@@ -17,9 +17,16 @@ function esc(str) {
 }
 
 function renderUnit(unit) {
-  return `      <div class="vocab-card"><div class="vocab-word">${esc(unit.term)}</div>
-<div class="vocab-def">(${esc(unit.pos)}) ${esc(unit.definition)}</div>
-<div class="vocab-example">${esc(unit.example)}</div>
+  const term = unit.antonym ? `${esc(unit.term)} ≠ ${esc(unit.antonym)}` : esc(unit.term);
+  const definition = unit.antonym && unit.antonym_definition
+    ? `(${esc(unit.pos)}) ${esc(unit.definition)} ≠ ${esc(unit.antonym_definition)}`
+    : `(${esc(unit.pos)}) ${esc(unit.definition)}`;
+  const example = unit.source === 'script'
+    ? `“${esc(unit.example)}”${unit.scene ? ` — ${esc(unit.scene)}` : ''}`
+    : esc(unit.example);
+  return `      <div class="vocab-card"><div class="vocab-word">${term}</div>
+<div class="vocab-def">${definition}</div>
+<div class="vocab-example">${example}</div>
 </div>`;
 }
 
@@ -97,12 +104,19 @@ function main() {
     for (const session of events.sessions) {
       const film = films[session.id];
       if (!film) continue;
-      session.vocabulary_primer = film.units.map(unit => ({
-        term: unit.term,
-        part_of_speech: unit.pos,
-        definition: unit.definition,
-        example: unit.example,
-      }));
+      session.vocabulary_primer = film.units.map(unit => {
+        const item = {
+          term: unit.term,
+          part_of_speech: unit.pos,
+          definition: unit.definition,
+          example: unit.example,
+        };
+        if (unit.antonym) item.antonym = unit.antonym;
+        if (unit.antonym_definition) item.antonym_definition = unit.antonym_definition;
+        if (unit.source) item.source = unit.source;
+        if (unit.scene) item.scene = unit.scene;
+        return item;
+      });
       updated += 1;
     }
     fs.writeFileSync(EVENTS_PATH, `${JSON.stringify(events, null, 2)}\n`);

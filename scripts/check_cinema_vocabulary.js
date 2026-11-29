@@ -45,6 +45,8 @@ function main() {
   const failures = [];
   const warnings = [];
   let checked = 0;
+  let totalUnits = 0;
+  let scriptVerified = 0;
 
   for (const [id, film] of Object.entries(films)) {
     const file = path.join(SESSION_DIR, `${id}.html`);
@@ -60,6 +62,9 @@ function main() {
     }
     checked += 1;
 
+    if (film.units.length !== 10) {
+      failures.push(`${id}: expected 10 units in data, found ${film.units.length}`);
+    }
     const expected = film.units.length;
     const cards = (section.match(/class="vocab-card"/g) || []).length;
     if (cards !== expected) {
@@ -71,15 +76,44 @@ function main() {
     }
 
     for (const unit of film.units) {
-      for (const [field, value] of Object.entries({
+      totalUnits += 1;
+      const fields = {
         term: unit.term,
         definition: unit.definition,
         example: unit.example,
-      })) {
+      };
+      if (unit.antonym) fields.antonym = unit.antonym;
+      if (unit.antonym_definition) fields.antonym_definition = unit.antonym_definition;
+      for (const [field, value] of Object.entries(fields)) {
         if (!value || !value.trim()) {
           failures.push(`${id}: empty ${field} for "${unit.term}"`);
         } else if (!section.includes(esc(value))) {
           failures.push(`${id}: ${field} for "${unit.term}" not rendered`);
+        }
+      }
+
+      if (unit.antonym) {
+        const expectedWord = `${esc(unit.term)} ≠ ${esc(unit.antonym)}`;
+        if (!section.includes(expectedWord)) {
+          failures.push(`${id}: antonym pair for "${unit.term}" not rendered`);
+        }
+      }
+
+      if (unit.source) {
+        if (!['script', 'context'].includes(unit.source)) {
+          failures.push(`${id}: invalid source "${unit.source}" for "${unit.term}"`);
+        }
+        if (unit.source === 'script') {
+          scriptVerified += 1;
+          if (unit.scene && !section.includes(esc(unit.scene))) {
+            failures.push(`${id}: scene for "${unit.term}" not rendered`);
+          }
+        }
+      }
+
+      for (const field of ['definition', 'example', 'antonym_definition']) {
+        if (unit[field] && /[\u0370-\u03FF\u0400-\u04FF]/.test(unit[field])) {
+          failures.push(`${id}: ${field} for "${unit.term}" must be monolingual English`);
         }
       }
     }
@@ -105,11 +139,14 @@ function main() {
   if (remaining > 0) {
     warnings.push(`${remaining} cinema page(s) outside data/cinema-vocabulary.json still contain filler vocabulary.`);
   }
+  if (totalUnits > 0 && scriptVerified < totalUnits) {
+    warnings.push(`${scriptVerified}/${totalUnits} vocabulary units are script-verified; the rest are film-context examples.`);
+  }
 
   for (const warning of warnings) console.warn(`WARN ${warning}`);
   for (const failure of failures) console.error(`FAIL ${failure}`);
   console.log(
-    `Checked ${checked} curated film(s); ${failures.length} failure(s); ${remaining} legacy page(s) remaining.`
+    `Checked ${checked} curated film(s); ${failures.length} failure(s); ${remaining} legacy page(s) remaining; ${scriptVerified}/${totalUnits} script-verified units.`
   );
   if (failures.length > 0) process.exit(1);
 }
