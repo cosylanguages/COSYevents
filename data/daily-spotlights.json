@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-11-28T12:35:44.048Z",
-  "display_date": "November 28, 2026",
-  "date": "2026-11-28",
-  "day": 28,
+  "updated_at": "2026-11-29T12:48:36.617Z",
+  "display_date": "November 29, 2026",
+  "date": "2026-11-29",
+  "day": 29,
   "month": 11,
   "items": {
     "celebration": {
@@ -42,182 +42,107 @@
     "science": {
       "category": "science",
       "categoryTitle": "Today in Science",
-      "title": "Pulsar discovery",
+      "title": "Concorde",
       "year": "",
       "badge": "Research & Discovery",
-      "description": "(source) In 1967, the first pulsating radio source (pulsar) was detected by an alert graduate student, Jocelyn Bell, then working under the direction of Prof. Anthony Hewish at the Mullard Radio Astronomy Observatory, Cambridge, England.",
+      "description": "(source) In 1962, the British Aircraft Corporation and the major French airline company, Sud Aviation, agreed to jointly design and manufacture a 100-seat supersonic passenger airliner.",
       "clubLink": "keeping-up-with-science.html",
       "clubName": "Keeping Up with Science",
       "source": "Today in Science History",
-      "sourceUrl": "https://todayinsci.com/11/11_28.htm",
+      "sourceUrl": "https://todayinsci.com/11/11_29.htm",
       "i18n": {
         "en": {
-          "title": "Pulsar discovery",
-          "description": "(source) In 1967, the first pulsating radio source (pulsar) was detected by an alert graduate student, Jocelyn Bell, then working under the direction of Prof. Anthony Hewish at the Mullard Radio Astronomy Observatory, Cambridge, England."
+          "title": "Concorde",
+          "description": "(source) In 1962, the British Aircraft Corporation and the major French airline company, Sud Aviation, agreed to jointly design and manufacture a 100-seat supersonic passenger airliner."
         },
         "fr": {
-          "title": "Pulsar discovery",
-          "description": "(source) In 1967, the first pulsating radio source (pulsar) was detected by an alert graduate student, Jocelyn Bell, then working under the direction of Prof. Anthony Hewish at the Mullard Radio Astronomy Observatory, Cambridge, England."
+          "title": "Concorde",
+          "description": "(Source) En 1962, la British Aircraft Corporation et la grande compagnie aérienne française Sud Aviation ont convenu de concevoir et de fabriquer conjointement un avion de ligne supersonique de 100 sièges."
         },
         "it": {
-          "title": "Pulsar discovery",
-          "description": "(source) In 1967, the first pulsating radio source (pulsar) was detected by an alert graduate student, Jocelyn Bell, then working under the direction of Prof. Anthony Hewish at the Mullard Radio Astronomy Observatory, Cambridge, England."
+          "title": "Concorde.",
+          "description": "(fonte) Nel 1962, la British Aircraft Corporation e la principale compagnia aerea francese, Sud Aviation, concordarono di progettare e produrre congiuntamente un aereo di linea passeggeri supersonico da 100 posti."
         },
         "ru": {
-          "title": "Pulsar discovery",
-          "description": "(source) In 1967, the first pulsating radio source (pulsar) was detected by an alert graduate student, Jocelyn Bell, then working under the direction of Prof. Anthony Hewish at the Mullard Radio Astronomy Observatory, Cambridge, England."
+          "title": "Concorde",
+          "description": "(источник) В 1962 году британская авиастроительная корпорация British Aircraft Corporation и крупная французская авиакомпания Sud Aviation договорились о совместной разработке и производстве сверхзвукового пассажирского авиалайнера на 100 мест."
         },
         "el": {
-          "title": "Pulsar discovery",
-          "description": "(source) In 1967, the first pulsating radio source (pulsar) was detected by an alert graduate student, Jocelyn Bell, then working under the direction of Prof. Anthony Hewish at the Mullard Radio Astronomy Observatory, Cambridge, England."
+          "title": "Concorde",
+          "description": "(πηγή) Το 1962, η British Aircraft Corporation και η μεγάλη γαλλική αεροπορική εταιρεία Sud Aviation συμφώνησαν να σχεδιάσουν και να κατασκευάσουν από κοινού ένα υπερηχητικό επιβατικό αεροσκάφος 100 θέσεων."
         }
       }
     },
     "music": {
       "category": "music",
       "categoryTitle": "Today in Music",
-      "title": "Jeux d'eau",
-      "year": "1901",
+      "title": "Il barbiere di Siviglia",
+      "year": "1825",
       "badge": "Music History",
-      "description": "Maurice Ravel's piano composition \"Jeux d'eau\" premieres",
+      "description": "Gioachino Rossini's comic opera \"Il barbiere di Siviglia\" (The Barber of Seville) is the first opera performed in Italian in the US, staged at New York City's Park Theater",
       "clubLink": "karaoke-club.html",
       "clubName": "Karaoke Club",
       "source": "On This Day - Today in Music",
       "sourceUrl": "https://www.onthisday.com/music/",
       "i18n": {
         "en": {
-          "title": "Jeux d'eau",
-          "description": "Maurice Ravel's piano composition \"Jeux d'eau\" premieres"
+          "title": "Il barbiere di Siviglia",
+          "description": "Gioachino Rossini's comic opera \"Il barbiere di Siviglia\" (The Barber of Seville) is the first opera performed in Italian in the US, staged at New York City's Park Theater"
         },
         "fr": {
-          "title": "Jeux d'eau",
-          "description": "Maurice Ravel's piano composition \"Jeux d'eau\" premieres"
+          "title": "Le Barbier de Séville",
+          "description": "L’opéra comique de Gioachino Rossini « Il barbiere di Siviglia » (Le Barbier de Séville) est le premier opéra joué en italien aux États-Unis, mis en scène au Park Theater de New York."
         },
         "it": {
-          "title": "Jeux d'eau",
-          "description": "Maurice Ravel's piano composition \"Jeux d'eau\" premieres"
+          "title": "Il barbiere di Siviglia",
+          "description": "Il \"Barbiere di Siviglia\", l'opera comica di Gioachino Rossini, è la prima opera eseguita in italiano negli Stati Uniti, rappresentata al Park Theater di New York City"
         },
         "ru": {
-          "title": "Jeux d'eau",
-          "description": "Maurice Ravel's piano composition \"Jeux d'eau\" premieres"
+          "title": "«Севильский цирюльник»",
+          "description": "Комическая опера Джоаккино Россини «Севильский цирюльник» стала первой оперой, исполненной на итальянском языке в США, и была поставлена в нью-йоркском театре «Парк-театр»."
         },
         "el": {
-          "title": "Jeux d'eau",
-          "description": "Maurice Ravel's piano composition \"Jeux d'eau\" premieres"
+          "title": "Ο κουρέας της Σεβίλλης",
+          "description": "Η κωμική όπερα του Τζοακίνο Ροσσίνι «Ο κουρέας της Σεβίλλης» (Il barbiere di Siviglia) είναι η πρώτη όπερα που παρουσιάστηκε στα ιταλικά στις ΗΠΑ, στο θέατρο Park Theater της Νέας Υόρκης"
         }
       }
     },
     "film": {
       "category": "film",
       "categoryTitle": "Today in Film & TV",
-      "title": "Gentlemen's Agreement",
-      "year": "1947",
+      "title": "Pal Joey,",
+      "year": "1941",
       "badge": "Cinema & Screen",
-      "description": "\"Gentlemen's Agreement\" directed by Elia Kazan, and starring Gregory Peck and Dorothy McGuire, premieres in New York City (Best Picture 1948)",
+      "description": "Richard Rodgers and Lorenz Hart's musical \"Pal Joey,\" starring Gene Kelly and Vivienne Segal, closes at the St. James Theatre in New York City after 374 performances",
       "clubLink": "cinema-nights/index.html",
       "clubName": "Cinema Nights",
       "source": "On This Day - Today in Film & TV",
       "sourceUrl": "https://www.onthisday.com/film-tv/",
       "i18n": {
         "en": {
-          "title": "Gentlemen's Agreement",
-          "description": "\"Gentlemen's Agreement\" directed by Elia Kazan, and starring Gregory Peck and Dorothy McGuire, premieres in New York City (Best Picture 1948)"
+          "title": "Pal Joey,",
+          "description": "Richard Rodgers and Lorenz Hart's musical \"Pal Joey,\" starring Gene Kelly and Vivienne Segal, closes at the St. James Theatre in New York City after 374 performances"
         },
         "fr": {
-          "title": "Gentlemen's Agreement",
-          "description": "\"Gentlemen's Agreement\" directed by Elia Kazan, and starring Gregory Peck and Dorothy McGuire, premieres in New York City (Best Picture 1948)"
+          "title": "Pal Joey,",
+          "description": "La comédie musicale « Pal Joey » de Richard Rodgers et Lorenz Hart, avec Gene Kelly et Vivienne Segal, se termine au St. James Theatre de New York après 374 représentations."
         },
         "it": {
-          "title": "Gentlemen's Agreement",
-          "description": "\"Gentlemen's Agreement\" directed by Elia Kazan, and starring Gregory Peck and Dorothy McGuire, premieres in New York City (Best Picture 1948)"
+          "title": "Amico Joey,",
+          "description": "Il musical \"Pal Joey\" di Richard Rodgers e Lorenz Hart, con Gene Kelly e Vivienne Segal, chiude al St. James Theatre di New York dopo 374 rappresentazioni."
         },
         "ru": {
-          "title": "Gentlemen's Agreement",
-          "description": "\"Gentlemen's Agreement\" directed by Elia Kazan, and starring Gregory Peck and Dorothy McGuire, premieres in New York City (Best Picture 1948)"
+          "title": "Друг Джоуи,",
+          "description": "Мюзикл Ричарда Роджерса и Лоренца Харта «Пэл Джоуи» с Джином Келли и Вивьен Сигал в главных ролях закрывается в театре Сент-Джеймс в Нью-Йорке после 374 представлений."
         },
         "el": {
-          "title": "Gentlemen's Agreement",
-          "description": "\"Gentlemen's Agreement\" directed by Elia Kazan, and starring Gregory Peck and Dorothy McGuire, premieres in New York City (Best Picture 1948)"
+          "title": "Φίλε Τζόι,",
+          "description": "Το μιούζικαλ «Pal Joey» των Ρίτσαρντ Ρότζερς και Λόρενς Χαρτ, με πρωταγωνιστές τον Τζιν Κέλι και τη Βιβιέν Σίγκαλ, κατεβαίνει από το θέατρο St. James της Νέας Υόρκης μετά από 374 παραστάσεις."
         }
       }
     }
   },
   "days": {
-    "2026-11-27": {
-      "display_date": "November 27, 2026",
-      "day": 27,
-      "month": 11,
-      "items": {
-        "celebration": {
-          "category": "celebration",
-          "categoryTitle": "Holiday of the Day",
-          "title": "World Kindness & Cultural Exchange Day",
-          "badge": "Celebration",
-          "description": "A global occasion celebrating unity, cross-cultural appreciation, and community traditions around the world.",
-          "details": "International Day of Global Friendship & Cultural Understanding",
-          "clubLink": "lets-celebrate.html",
-          "clubName": "Let's Celebrate",
-          "source": "Global Traditions & Festivals",
-          "sourceUrl": "https://cosylanguages.github.io/COSYevents/lets-celebrate.html",
-          "i18n": {
-            "en": {
-              "title": "World Kindness & Cultural Exchange Day",
-              "description": "A global occasion celebrating unity, cross-cultural appreciation, and community traditions around the world."
-            },
-            "fr": {
-              "title": "Journée mondiale de la bienveillance et des échanges culturels",
-              "description": "Une célébration planétaire dédiée à l’amitié, au dialogue interculturel et à la découverte des traditions de chaque pays."
-            },
-            "it": {
-              "title": "Giornata mondiale della gentilezza e dello scambio culturale",
-              "description": "Un momento globale per celebrare l’amicizia tra i popoli, il dialogo interculturale e le tradizioni della comunità."
-            },
-            "ru": {
-              "title": "Всемирный день доброты и культурного обмена",
-              "description": "Праздник взаимопонимания, межкультурного общения и уважения к традициям разных народов мира."
-            },
-            "el": {
-              "title": "Παγκόσμια Ημέρα Καλοσύνης και Πολιτιστικής Ανταλλαγής",
-              "description": "Μια παγκόσμια γιορτή αφιερωμένη στην αλληλοκατανόηση, τον διαπολιτισμικό διάλογο και τις κοινές παραδόσεις."
-            }
-          }
-        },
-        "science": {
-          "category": "science",
-          "categoryTitle": "Today in Science",
-          "title": "Sodium atmosphere",
-          "year": "",
-          "badge": "Research & Discovery",
-          "description": "(NASA) In 2001, sodium was detected in the atmosphere of an extrasolar planet by the Hubble Space Telescope. The planetary atmosphere of HD 209458b was the first outside our solar system to be measured. The planet, informally known as Osiris, was the first transiting planet discovered (5 Nov 1999).",
-          "clubLink": "keeping-up-with-science.html",
-          "clubName": "Keeping Up with Science",
-          "source": "Today in Science History",
-          "sourceUrl": "https://todayinsci.com/11/11_27.htm",
-          "i18n": {
-            "en": {
-              "title": "Sodium atmosphere",
-              "description": "(NASA) In 2001, sodium was detected in the atmosphere of an extrasolar planet by the Hubble Space Telescope. The planetary atmosphere of HD 209458b was the first outside our solar system to be measured. The planet, informally known as Osiris, was the first transiting planet discovered (5 Nov 1999)."
-            },
-            "fr": {
-              "title": "Sodium atmosphere",
-              "description": "(NASA) In 2001, sodium was detected in the atmosphere of an extrasolar planet by the Hubble Space Telescope. The planetary atmosphere of HD 209458b was the first outside our solar system to be measured. The planet, informally known as Osiris, was the first transiting planet discovered (5 Nov 1999)."
-            },
-            "it": {
-              "title": "Sodium atmosphere",
-              "description": "(NASA) In 2001, sodium was detected in the atmosphere of an extrasolar planet by the Hubble Space Telescope. The planetary atmosphere of HD 209458b was the first outside our solar system to be measured. The planet, informally known as Osiris, was the first transiting planet discovered (5 Nov 1999)."
-            },
-            "ru": {
-              "title": "Sodium atmosphere",
-              "description": "(NASA) In 2001, sodium was detected in the atmosphere of an extrasolar planet by the Hubble Space Telescope. The planetary atmosphere of HD 209458b was the first outside our solar system to be measured. The planet, informally known as Osiris, was the first transiting planet discovered (5 Nov 1999)."
-            },
-            "el": {
-              "title": "Sodium atmosphere",
-              "description": "(NASA) In 2001, sodium was detected in the atmosphere of an extrasolar planet by the Hubble Space Telescope. The planetary atmosphere of HD 209458b was the first outside our solar system to be measured. The planet, informally known as Osiris, was the first transiting planet discovered (5 Nov 1999)."
-            }
-          }
-        }
-      }
-    },
     "2026-11-28": {
       "display_date": "November 28, 2026",
       "day": 28,
@@ -274,88 +199,20 @@
               "description": "(source) In 1967, the first pulsating radio source (pulsar) was detected by an alert graduate student, Jocelyn Bell, then working under the direction of Prof. Anthony Hewish at the Mullard Radio Astronomy Observatory, Cambridge, England."
             },
             "fr": {
-              "title": "Pulsar discovery",
-              "description": "(source) In 1967, the first pulsating radio source (pulsar) was detected by an alert graduate student, Jocelyn Bell, then working under the direction of Prof. Anthony Hewish at the Mullard Radio Astronomy Observatory, Cambridge, England."
+              "title": "Découverte de pulsars",
+              "description": "(Source) En 1967, la première source radio pulsante (pulsar) a été détectée par une étudiante en master attentive, Jocelyn Bell, qui travaillait alors sous la direction du professeur Anthony Hewish à l'Observatoire de radioastronomie Mullard, à Cambridge, en Angleterre."
             },
             "it": {
-              "title": "Pulsar discovery",
-              "description": "(source) In 1967, the first pulsating radio source (pulsar) was detected by an alert graduate student, Jocelyn Bell, then working under the direction of Prof. Anthony Hewish at the Mullard Radio Astronomy Observatory, Cambridge, England."
+              "title": "Scoperta della pulsar",
+              "description": "(fonte) Nel 1967, la prima sorgente radio pulsante (pulsar) fu rilevata da una studentessa laureata molto attenta, Jocelyn Bell, che all'epoca lavorava sotto la direzione del prof. Anthony Hewish presso il Mullard Radio Astronomy Observatory di Cambridge, in Inghilterra."
             },
             "ru": {
-              "title": "Pulsar discovery",
-              "description": "(source) In 1967, the first pulsating radio source (pulsar) was detected by an alert graduate student, Jocelyn Bell, then working under the direction of Prof. Anthony Hewish at the Mullard Radio Astronomy Observatory, Cambridge, England."
+              "title": "Открытие пульсаров",
+              "description": "(источник) В 1967 году первый пульсирующий радиоисточник (пульсар) был обнаружен внимательной аспиранткой Джоселин Белл, которая в то время работала под руководством профессора Энтони Хьюиша в Радиоастрономической обсерватории Малларда в Кембридже, Англия."
             },
             "el": {
-              "title": "Pulsar discovery",
-              "description": "(source) In 1967, the first pulsating radio source (pulsar) was detected by an alert graduate student, Jocelyn Bell, then working under the direction of Prof. Anthony Hewish at the Mullard Radio Astronomy Observatory, Cambridge, England."
-            }
-          }
-        },
-        "music": {
-          "category": "music",
-          "categoryTitle": "Today in Music",
-          "title": "Jeux d'eau",
-          "year": "1901",
-          "badge": "Music History",
-          "description": "Maurice Ravel's piano composition \"Jeux d'eau\" premieres",
-          "clubLink": "karaoke-club.html",
-          "clubName": "Karaoke Club",
-          "source": "On This Day - Today in Music",
-          "sourceUrl": "https://www.onthisday.com/music/",
-          "i18n": {
-            "en": {
-              "title": "Jeux d'eau",
-              "description": "Maurice Ravel's piano composition \"Jeux d'eau\" premieres"
-            },
-            "fr": {
-              "title": "Jeux d'eau",
-              "description": "Maurice Ravel's piano composition \"Jeux d'eau\" premieres"
-            },
-            "it": {
-              "title": "Jeux d'eau",
-              "description": "Maurice Ravel's piano composition \"Jeux d'eau\" premieres"
-            },
-            "ru": {
-              "title": "Jeux d'eau",
-              "description": "Maurice Ravel's piano composition \"Jeux d'eau\" premieres"
-            },
-            "el": {
-              "title": "Jeux d'eau",
-              "description": "Maurice Ravel's piano composition \"Jeux d'eau\" premieres"
-            }
-          }
-        },
-        "film": {
-          "category": "film",
-          "categoryTitle": "Today in Film & TV",
-          "title": "Gentlemen's Agreement",
-          "year": "1947",
-          "badge": "Cinema & Screen",
-          "description": "\"Gentlemen's Agreement\" directed by Elia Kazan, and starring Gregory Peck and Dorothy McGuire, premieres in New York City (Best Picture 1948)",
-          "clubLink": "cinema-nights/index.html",
-          "clubName": "Cinema Nights",
-          "source": "On This Day - Today in Film & TV",
-          "sourceUrl": "https://www.onthisday.com/film-tv/",
-          "i18n": {
-            "en": {
-              "title": "Gentlemen's Agreement",
-              "description": "\"Gentlemen's Agreement\" directed by Elia Kazan, and starring Gregory Peck and Dorothy McGuire, premieres in New York City (Best Picture 1948)"
-            },
-            "fr": {
-              "title": "Gentlemen's Agreement",
-              "description": "\"Gentlemen's Agreement\" directed by Elia Kazan, and starring Gregory Peck and Dorothy McGuire, premieres in New York City (Best Picture 1948)"
-            },
-            "it": {
-              "title": "Gentlemen's Agreement",
-              "description": "\"Gentlemen's Agreement\" directed by Elia Kazan, and starring Gregory Peck and Dorothy McGuire, premieres in New York City (Best Picture 1948)"
-            },
-            "ru": {
-              "title": "Gentlemen's Agreement",
-              "description": "\"Gentlemen's Agreement\" directed by Elia Kazan, and starring Gregory Peck and Dorothy McGuire, premieres in New York City (Best Picture 1948)"
-            },
-            "el": {
-              "title": "Gentlemen's Agreement",
-              "description": "\"Gentlemen's Agreement\" directed by Elia Kazan, and starring Gregory Peck and Dorothy McGuire, premieres in New York City (Best Picture 1948)"
+              "title": "Ανακάλυψη πάλσαρ",
+              "description": "(πηγή) Το 1967, η πρώτη παλλόμενη ραδιοπηγή (πάλσαρ) εντοπίστηκε από μια προσεκτική μεταπτυχιακή φοιτήτρια, την Τζόσελιν Μπελ, η οποία τότε εργαζόταν υπό την καθοδήγηση του καθηγητή Άντονι Χιούις στο Αστεροσκοπείο Ραδιοαστρονομίας Μάλαρντ του Κέιμπριτζ στην Αγγλία."
             }
           }
         }
@@ -418,19 +275,162 @@
             },
             "fr": {
               "title": "Concorde",
-              "description": "(source) In 1962, the British Aircraft Corporation and the major French airline company, Sud Aviation, agreed to jointly design and manufacture a 100-seat supersonic passenger airliner."
+              "description": "(Source) En 1962, la British Aircraft Corporation et la grande compagnie aérienne française Sud Aviation ont convenu de concevoir et de fabriquer conjointement un avion de ligne supersonique de 100 sièges."
             },
             "it": {
-              "title": "Concorde",
-              "description": "(source) In 1962, the British Aircraft Corporation and the major French airline company, Sud Aviation, agreed to jointly design and manufacture a 100-seat supersonic passenger airliner."
+              "title": "Concorde.",
+              "description": "(fonte) Nel 1962, la British Aircraft Corporation e la principale compagnia aerea francese, Sud Aviation, concordarono di progettare e produrre congiuntamente un aereo di linea passeggeri supersonico da 100 posti."
             },
             "ru": {
               "title": "Concorde",
-              "description": "(source) In 1962, the British Aircraft Corporation and the major French airline company, Sud Aviation, agreed to jointly design and manufacture a 100-seat supersonic passenger airliner."
+              "description": "(источник) В 1962 году британская авиастроительная корпорация British Aircraft Corporation и крупная французская авиакомпания Sud Aviation договорились о совместной разработке и производстве сверхзвукового пассажирского авиалайнера на 100 мест."
             },
             "el": {
               "title": "Concorde",
-              "description": "(source) In 1962, the British Aircraft Corporation and the major French airline company, Sud Aviation, agreed to jointly design and manufacture a 100-seat supersonic passenger airliner."
+              "description": "(πηγή) Το 1962, η British Aircraft Corporation και η μεγάλη γαλλική αεροπορική εταιρεία Sud Aviation συμφώνησαν να σχεδιάσουν και να κατασκευάσουν από κοινού ένα υπερηχητικό επιβατικό αεροσκάφος 100 θέσεων."
+            }
+          }
+        },
+        "music": {
+          "category": "music",
+          "categoryTitle": "Today in Music",
+          "title": "Il barbiere di Siviglia",
+          "year": "1825",
+          "badge": "Music History",
+          "description": "Gioachino Rossini's comic opera \"Il barbiere di Siviglia\" (The Barber of Seville) is the first opera performed in Italian in the US, staged at New York City's Park Theater",
+          "clubLink": "karaoke-club.html",
+          "clubName": "Karaoke Club",
+          "source": "On This Day - Today in Music",
+          "sourceUrl": "https://www.onthisday.com/music/",
+          "i18n": {
+            "en": {
+              "title": "Il barbiere di Siviglia",
+              "description": "Gioachino Rossini's comic opera \"Il barbiere di Siviglia\" (The Barber of Seville) is the first opera performed in Italian in the US, staged at New York City's Park Theater"
+            },
+            "fr": {
+              "title": "Le Barbier de Séville",
+              "description": "L’opéra comique de Gioachino Rossini « Il barbiere di Siviglia » (Le Barbier de Séville) est le premier opéra joué en italien aux États-Unis, mis en scène au Park Theater de New York."
+            },
+            "it": {
+              "title": "Il barbiere di Siviglia",
+              "description": "Il \"Barbiere di Siviglia\", l'opera comica di Gioachino Rossini, è la prima opera eseguita in italiano negli Stati Uniti, rappresentata al Park Theater di New York City"
+            },
+            "ru": {
+              "title": "«Севильский цирюльник»",
+              "description": "Комическая опера Джоаккино Россини «Севильский цирюльник» стала первой оперой, исполненной на итальянском языке в США, и была поставлена в нью-йоркском театре «Парк-театр»."
+            },
+            "el": {
+              "title": "Ο κουρέας της Σεβίλλης",
+              "description": "Η κωμική όπερα του Τζοακίνο Ροσσίνι «Ο κουρέας της Σεβίλλης» (Il barbiere di Siviglia) είναι η πρώτη όπερα που παρουσιάστηκε στα ιταλικά στις ΗΠΑ, στο θέατρο Park Theater της Νέας Υόρκης"
+            }
+          }
+        },
+        "film": {
+          "category": "film",
+          "categoryTitle": "Today in Film & TV",
+          "title": "Pal Joey,",
+          "year": "1941",
+          "badge": "Cinema & Screen",
+          "description": "Richard Rodgers and Lorenz Hart's musical \"Pal Joey,\" starring Gene Kelly and Vivienne Segal, closes at the St. James Theatre in New York City after 374 performances",
+          "clubLink": "cinema-nights/index.html",
+          "clubName": "Cinema Nights",
+          "source": "On This Day - Today in Film & TV",
+          "sourceUrl": "https://www.onthisday.com/film-tv/",
+          "i18n": {
+            "en": {
+              "title": "Pal Joey,",
+              "description": "Richard Rodgers and Lorenz Hart's musical \"Pal Joey,\" starring Gene Kelly and Vivienne Segal, closes at the St. James Theatre in New York City after 374 performances"
+            },
+            "fr": {
+              "title": "Pal Joey,",
+              "description": "La comédie musicale « Pal Joey » de Richard Rodgers et Lorenz Hart, avec Gene Kelly et Vivienne Segal, se termine au St. James Theatre de New York après 374 représentations."
+            },
+            "it": {
+              "title": "Amico Joey,",
+              "description": "Il musical \"Pal Joey\" di Richard Rodgers e Lorenz Hart, con Gene Kelly e Vivienne Segal, chiude al St. James Theatre di New York dopo 374 rappresentazioni."
+            },
+            "ru": {
+              "title": "Друг Джоуи,",
+              "description": "Мюзикл Ричарда Роджерса и Лоренца Харта «Пэл Джоуи» с Джином Келли и Вивьен Сигал в главных ролях закрывается в театре Сент-Джеймс в Нью-Йорке после 374 представлений."
+            },
+            "el": {
+              "title": "Φίλε Τζόι,",
+              "description": "Το μιούζικαλ «Pal Joey» των Ρίτσαρντ Ρότζερς και Λόρενς Χαρτ, με πρωταγωνιστές τον Τζιν Κέλι και τη Βιβιέν Σίγκαλ, κατεβαίνει από το θέατρο St. James της Νέας Υόρκης μετά από 374 παραστάσεις."
+            }
+          }
+        }
+      }
+    },
+    "2026-11-30": {
+      "display_date": "November 30, 2026",
+      "day": 30,
+      "month": 11,
+      "items": {
+        "celebration": {
+          "category": "celebration",
+          "categoryTitle": "Holiday of the Day",
+          "title": "World Kindness & Cultural Exchange Day",
+          "badge": "Celebration",
+          "description": "A global occasion celebrating unity, cross-cultural appreciation, and community traditions around the world.",
+          "details": "International Day of Global Friendship & Cultural Understanding",
+          "clubLink": "lets-celebrate.html",
+          "clubName": "Let's Celebrate",
+          "source": "Global Traditions & Festivals",
+          "sourceUrl": "https://cosylanguages.github.io/COSYevents/lets-celebrate.html",
+          "i18n": {
+            "en": {
+              "title": "World Kindness & Cultural Exchange Day",
+              "description": "A global occasion celebrating unity, cross-cultural appreciation, and community traditions around the world."
+            },
+            "fr": {
+              "title": "Journée mondiale de la bienveillance et des échanges culturels",
+              "description": "Une célébration planétaire dédiée à l’amitié, au dialogue interculturel et à la découverte des traditions de chaque pays."
+            },
+            "it": {
+              "title": "Giornata mondiale della gentilezza e dello scambio culturale",
+              "description": "Un momento globale per celebrare l’amicizia tra i popoli, il dialogo interculturale e le tradizioni della comunità."
+            },
+            "ru": {
+              "title": "Всемирный день доброты и культурного обмена",
+              "description": "Праздник взаимопонимания, межкультурного общения и уважения к традициям разных народов мира."
+            },
+            "el": {
+              "title": "Παγκόσμια Ημέρα Καλοσύνης και Πολιτιστικής Ανταλλαγής",
+              "description": "Μια παγκόσμια γιορτή αφιερωμένη στην αλληλοκατανόηση, τον διαπολιτισμικό διάλογο και τις κοινές παραδόσεις."
+            }
+          }
+        },
+        "science": {
+          "category": "science",
+          "categoryTitle": "Today in Science",
+          "title": "Artificial heart",
+          "year": "",
+          "badge": "Research & Discovery",
+          "description": "(source) In 2001, Robert Tools, 59, the first person in the world to receive a fully self-contained artificial heart, died in Louisville, Ky. Five months earlier, on 2 Jul 2001, doctors at Jewish Hospital in Louisville had implanted the AbioCor heart replacement.",
+          "clubLink": "keeping-up-with-science.html",
+          "clubName": "Keeping Up with Science",
+          "source": "Today in Science History",
+          "sourceUrl": "https://todayinsci.com/11/11_30.htm",
+          "i18n": {
+            "en": {
+              "title": "Artificial heart",
+              "description": "(source) In 2001, Robert Tools, 59, the first person in the world to receive a fully self-contained artificial heart, died in Louisville, Ky. Five months earlier, on 2 Jul 2001, doctors at Jewish Hospital in Louisville had implanted the AbioCor heart replacement."
+            },
+            "fr": {
+              "title": "Coeur artificiel",
+              "description": "(source) En 2001, Robert Tools, 59 ans, la première personne au monde à recevoir un cœur artificiel entièrement autonome, est décédé à Louisville, dans le Kentucky. Cinq mois plus tôt, le 2 juillet 2001, les médecins du Jewish Hospital de Louisville lui avaient implanté le cœur artificiel AbioCor."
+            },
+            "it": {
+              "title": "Cuore artificiale",
+              "description": "(fonte) Nel 2001, Robert Tools, 59 anni, la prima persona al mondo a ricevere un cuore artificiale completamente autonomo, è morto a Louisville, Kentucky. Cinque mesi prima, il 2 luglio 2001, i medici del Jewish Hospital di Louisville avevano impiantato il cuore artificiale AbioCor."
+            },
+            "ru": {
+              "title": "SERDTSE ISKUSSTVENNOE",
+              "description": "(источник) В 2001 году в Луисвилле, штат Кентукки, скончался 59-летний Роберт Тулс, первый в мире человек, которому было имплантировано полностью автономное искусственное сердце."
+            },
+            "el": {
+              "title": "Τεχνητή καρδιά",
+              "description": "(πηγή) Το 2001, ο Robert Tools, 59 ετών, το πρώτο άτομο στον κόσμο που έλαβε μια πλήρως αυτόνομη τεχνητή καρδιά, απεβίωσε στο Λούισβιλ του Κεντάκι. Πέντε μήνες νωρίτερα, στις 2 Ιουλίου 2001, οι ιατροί του Εβραϊκού Νοσοκομείου του Λούισβιλ είχαν εμφυτεύσει την τεχνητή καρδιά AbioCor."
             }
           }
         }
