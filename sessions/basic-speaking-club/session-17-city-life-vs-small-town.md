@@ -10,6 +10,7 @@ duration: 60 minutes
 languages: 🇬🇧 English
 level: Beginner (A0–A1)
 topic: Culture & Society
+vocabulary_theme: City Life vs Small Town
 description: Comparing two places is the first real opinion a beginner can defend. Card 4 adds a small map and a stranger.
 vocabulary:
   - word: city
@@ -82,33 +83,33 @@ vocabulary:
     level: A1
     primary_theme: everyday-life
     sub_theme: travel
-cards:
-  - card: 1
-    title: Intro + 10 core words
-    minutes: 10
+rounds:
+  - round: 1
+    title: Vocabulary + 10 core words
+    minutes: 12
     goal: Recognise and say ten core words.
     frame: There is a park near my home.
-  - card: 2
+  - round: 2
     title: Discussion + opinion chunks
     minutes: 10
     goal: Give one opinion.
     frame: I think… / For me… / It is good. / It is bad.
-  - card: 3
-    title: Which will you choose? + preference chunks
-    minutes: 10
+  - round: 3
+    title: This or that + preference chunks
+    minutes: 8
     goal: Choose between two options and say why.
     frame: I prefer… / I like [A] more than [B]. / [A] is better for me.
-  - card: 4
-    title: 'Real-life mini-action: ask for directions'
+  - round: 4
+    title: Real-life mini-action
     minutes: 15
-    goal: Student B is new in the city. Student A lives here. B wants the park.
+    goal: Complete a short real-life exchange.
     frame: Excuse me, where is the park?
-  - card: 5
+  - round: 5
     title: Looking ahead
     minutes: 8
     goal: Say one simple plan.
     frame: Next year, I want to live… / This weekend, I will go to…
-  - card: 6
+  - round: 6
     title: Outro & takeaway
     minutes: 5
     goal: Keep one word and one small goal.
@@ -120,7 +121,13 @@ mistakes: []
 
 Comparing two places is the first real opinion a beginner can defend. Card 4 adds a small map and a stranger.
 
-## Card 1 — Intro + 10 core words (10 min)
+**By the end:** you can talk about city life vs small town and complete the task "ask for directions".
+
+**Grammar focus (target):** There is / there are; imperatives — e.g. There is a park in my city. Please walk with me.
+
+**Pronunciation:** Stress practice: SI-tee, town, VIL-ij. Say each word, then use it in a sentence.
+
+## Round 1 — Vocabulary + 10 core words (12 min)
 
 | Word | Picture cue | Say it |
 |---|---|---|
@@ -139,17 +146,19 @@ Warm-up: Name one place near your home: a park, a shop, a café.
 
 Say it: There is a park near my home.
 
-## Card 2 — Discussion + opinion chunks (10 min)
+## Round 2 — Discussion + opinion chunks (10 min)
 
-Chunks: I think… / For me… / It is good. / It is bad.
+Frames: I think… / For me… / It is good. / It is bad.
 
-Question: Is a city good for you? Why?
+Question: What is good or bad about city life for you?
 
-Model: For me, the city is good because everything is near.
+Model: Where I live, the city is good because everything is near.
 
-## Card 3 — Which will you choose? + preference chunks (10 min)
+Care note: Personal stories are optional. You can pass or use a fictional example.
 
-Chunks: I prefer… / I like [A] more than [B]. / [A] is better for me.
+## Round 3 — This or that + preference chunks (8 min)
+
+Frames: I prefer… / I like [A] more than [B]. / [A] is better for me.
 
 - a city or a small town
 - a park or a café
@@ -157,7 +166,9 @@ Chunks: I prefer… / I like [A] more than [B]. / [A] is better for me.
 
 Example: I prefer a small town because it is quiet.
 
-## Card 4 — Real-life mini-action: ask for directions (15 min)
+Quick play: Play 'guess the word': mime one of the ten words. Your partner has 30 seconds.
+
+## Round 4 — Real-life mini-action: ask for directions (15 min)
 
 Student B is new in the city. Student A lives here. B wants the park.
 
@@ -168,27 +179,35 @@ Student B is new in the city. Student A lives here. B wants the park.
 - Thank you very much.
 - You're welcome.
 
-How to run it: demo with one student (2 min) → pairs (5 min) → swap roles (5 min) → one pair performs for the room (3 min).
+Host script: Show the model with one pair (2 min). Breakout rooms of 2 (5 min). Swap roles (5 min). One pair shares one sentence in the main room (3 min).
 
-## Card 5 — Looking ahead (8 min)
+## Round 5 — Looking ahead (8 min)
 
-Chunks: Next year, I want to live… / This weekend, I will go to…
+Frames: Next year, I want to live… / This weekend, I will go to…
 
 Prompts: Where do you want to live next year? Where will you go this weekend?
 
 Model: Next year I want to live in a small town near the sea.
 
-## Card 6 — Outro & takeaway (5 min)
+## Round 6 — Outro & takeaway (5 min)
 
 One place word + one place you will go this weekend.
 
-Facilitator note: write the three best sentences on the board, then three corrections as "we said / we can say". Fluency first — do not interrupt during the cards.
+Self-check — tick the statements you can do:
+- I can say the ten words for city life vs small town.
+- I can ask and answer: What is good or bad about city life for you?
+- I can complete the task: ask for directions.
+- I can use: There is / there are; imperatives.
 
-## Helper sheet — the chunk ladder
+Exit ticket: write one word, one sentence and one question for next time.
+
+Host recap: ask each person for one sentence they are proud of. Type three good sentences in the chat. Then ask for one "we said / we can say" correction. Do not interrupt during the rounds.
+
+## Helper sheet — the language ladder
 
 | Function | A0 | A0+ | A1 |
 |---|---|---|---|
-| Opinion | Good. Bad. | I think it is good. | For me, the city is good because everything is near. |
+| Opinion | Good. Bad. | I think it is good. | Where I live, the city is good because everything is near. |
 | Preference | This. That. | I prefer this one. | I prefer a small town because it is quiet. |
 | Future | Tomorrow — home. | Tomorrow I will go home. | Next year I want to live in a small town near the sea. |
 

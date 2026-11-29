@@ -10,6 +10,7 @@ duration: 60 minutes
 languages: 🇬🇧 English
 level: Beginner (A0–A1)
 topic: Everyday Life
+vocabulary_theme: Family Roles & Responsibilities
 description: Family words are personal, so this session runs on photos and short answers. Card 4 is a friendly conversation, not a debate.
 vocabulary:
   - word: mother
@@ -17,98 +18,98 @@ vocabulary:
     definition: The woman in your family with children.
     example: My mother is a teacher.
     level: A1
-    primary_theme: everyday-life
-    sub_theme: home
+    primary_theme: culture-society
+    sub_theme: social-issues
   - word: father
     pos: noun
     definition: The man in your family with children.
     example: My father cooks well.
     level: A1
-    primary_theme: everyday-life
-    sub_theme: home
+    primary_theme: culture-society
+    sub_theme: social-issues
   - word: sister
     pos: noun
     definition: A girl or woman with the same parents.
     example: My sister is ten.
     level: A1
-    primary_theme: everyday-life
-    sub_theme: home
+    primary_theme: culture-society
+    sub_theme: social-issues
   - word: brother
     pos: noun
     definition: A boy or man with the same parents.
     example: I have one brother.
     level: A1
-    primary_theme: everyday-life
-    sub_theme: home
+    primary_theme: culture-society
+    sub_theme: social-issues
   - word: child
     pos: noun
     definition: A young person.
     example: They have two children.
     level: A1
-    primary_theme: everyday-life
-    sub_theme: home
+    primary_theme: culture-society
+    sub_theme: social-issues
   - word: cook
     pos: verb
     definition: To make food hot and ready.
     example: I cook every day.
     level: A1
-    primary_theme: everyday-life
-    sub_theme: home
+    primary_theme: culture-society
+    sub_theme: social-issues
   - word: clean
     pos: verb
     definition: To make a place not dirty.
     example: I clean on Saturday.
     level: A1
-    primary_theme: everyday-life
-    sub_theme: home
+    primary_theme: culture-society
+    sub_theme: social-issues
   - word: help
     pos: verb
     definition: To do part of the work for someone.
     example: My brother helps at home.
     level: A1
-    primary_theme: everyday-life
-    sub_theme: home
+    primary_theme: culture-society
+    sub_theme: social-issues
   - word: visit
     pos: verb
     definition: To go to someone's home for a time.
     example: We visit my mother on Sunday.
     level: A1
-    primary_theme: everyday-life
-    sub_theme: home
+    primary_theme: culture-society
+    sub_theme: social-issues
   - word: home
     pos: noun
     definition: The place where you live.
     example: I am at home now.
     level: A1
-    primary_theme: everyday-life
-    sub_theme: home
-cards:
-  - card: 1
-    title: Intro + 10 core words
-    minutes: 10
+    primary_theme: culture-society
+    sub_theme: social-issues
+rounds:
+  - round: 1
+    title: Vocabulary + 10 core words
+    minutes: 12
     goal: Recognise and say ten core words.
     frame: This is my sister. / She lives in my city.
-  - card: 2
+  - round: 2
     title: Discussion + opinion chunks
     minutes: 10
     goal: Give one opinion.
     frame: I think… / For me… / It is good. / It is bad.
-  - card: 3
-    title: Which will you choose? + preference chunks
-    minutes: 10
+  - round: 3
+    title: This or that + preference chunks
+    minutes: 8
     goal: Choose between two options and say why.
     frame: I prefer… / I like [A] more than [B]. / [A] is better for me.
-  - card: 4
-    title: 'Real-life mini-action: ask about a family'
+  - round: 4
+    title: Real-life mini-action
     minutes: 15
-    goal: Two friends talk about their families. Ask, answer, then swap.
+    goal: Complete a short real-life exchange.
     frame: Do you have brothers or sisters?
-  - card: 5
+  - round: 5
     title: Looking ahead
     minutes: 8
     goal: Say one simple plan.
     frame: This weekend, I will… / Next month, I want to…
-  - card: 6
+  - round: 6
     title: Outro & takeaway
     minutes: 5
     goal: Keep one word and one small goal.
@@ -120,7 +121,13 @@ mistakes: []
 
 Family words are personal, so this session runs on photos and short answers. Card 4 is a friendly conversation, not a debate.
 
-## Card 1 — Intro + 10 core words (10 min)
+**By the end:** you can talk about family roles & responsibilities and complete the task "ask about a family".
+
+**Grammar focus (target):** Past simple: was / were — e.g. Yesterday I was busy. My mother was at home.
+
+**Pronunciation:** Stress practice: MUTH-er, FAH-ther, SIS-ter. Say each word, then use it in a sentence.
+
+## Round 1 — Vocabulary + 10 core words (12 min)
 
 | Word | Picture cue | Say it |
 |---|---|---|
@@ -139,17 +146,19 @@ Warm-up: Show a photo on your phone. Who is in the photo? Say one word.
 
 Say it: This is my sister. / She lives in my city.
 
-## Card 2 — Discussion + opinion chunks (10 min)
+## Round 2 — Discussion + opinion chunks (10 min)
 
-Chunks: I think… / For me… / It is good. / It is bad.
+Frames: I think… / For me… / It is good. / It is bad.
 
 Question: Who cooks in your home?
 
-Model: For me, I cook, and my sister cleans.
+Model: I feel I cook, and my sister cleans.
 
-## Card 3 — Which will you choose? + preference chunks (10 min)
+Care note: Personal stories are optional. You can pass or use a fictional example.
 
-Chunks: I prefer… / I like [A] more than [B]. / [A] is better for me.
+## Round 3 — This or that + preference chunks (8 min)
+
+Frames: I prefer… / I like [A] more than [B]. / [A] is better for me.
 
 - a big family or a small family
 - cook at home or eat out
@@ -157,7 +166,9 @@ Chunks: I prefer… / I like [A] more than [B]. / [A] is better for me.
 
 Example: I prefer a small family because it is quiet.
 
-## Card 4 — Real-life mini-action: ask about a family (15 min)
+Quick play: Two truths and a lie about Family Roles & Responsibilities. Your group guesses the lie.
+
+## Round 4 — Real-life mini-action: ask about a family (15 min)
 
 Two friends talk about their families. Ask, answer, then swap.
 
@@ -168,27 +179,35 @@ Two friends talk about their families. Ask, answer, then swap.
 - Do you visit your family?
 - Yes, every Sunday.
 
-How to run it: demo with one student (2 min) → pairs (5 min) → swap roles (5 min) → one pair performs for the room (3 min).
+Host script: Show the model with one pair (2 min). Breakout rooms of 2 (5 min). Swap roles (5 min). One pair shares one sentence in the main room (3 min).
 
-## Card 5 — Looking ahead (8 min)
+## Round 5 — Looking ahead (8 min)
 
-Chunks: This weekend, I will… / Next month, I want to…
+Frames: This weekend, I will… / Next month, I want to…
 
 Prompts: Who will you visit this weekend? What do you want to do with your family next month?
 
 Model: This weekend I will visit my mother.
 
-## Card 6 — Outro & takeaway (5 min)
+## Round 6 — Outro & takeaway (5 min)
 
 One word + one person you will see this week.
 
-Facilitator note: write the three best sentences on the board, then three corrections as "we said / we can say". Fluency first — do not interrupt during the cards.
+Self-check — tick the statements you can do:
+- I can say the ten words for family roles & responsibilities.
+- I can ask and answer: Who cooks in your home?
+- I can complete the task: ask about a family.
+- I can use: Past simple: was / were.
 
-## Helper sheet — the chunk ladder
+Exit ticket: write one word, one sentence and one question for next time.
+
+Host recap: ask each person for one sentence they are proud of. Type three good sentences in the chat. Then ask for one "we said / we can say" correction. Do not interrupt during the rounds.
+
+## Helper sheet — the language ladder
 
 | Function | A0 | A0+ | A1 |
 |---|---|---|---|
-| Opinion | Good. Bad. | I think it is good. | For me, I cook, and my sister cleans. |
+| Opinion | Good. Bad. | I think it is good. | I feel I cook, and my sister cleans. |
 | Preference | This. That. | I prefer this one. | I prefer a small family because it is quiet. |
 | Future | Tomorrow — home. | Tomorrow I will go home. | This weekend I will visit my mother. |
 

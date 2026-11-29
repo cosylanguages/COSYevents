@@ -6,7 +6,7 @@
     "date": "15 January 2027",
     "topic": "Everyday Life",
     "sub_theme": "routines",
-    "lead": "Six cards, sixty minutes, ten words. Everyone speaks from the first minute, and every card carries a sentence frame you can read off the table.",
+    "lead": "You are at the club for the first time. Someone says hello. What do you say next? This session gives you the words.",
     "warmup": "Point to your name on your phone. Say it to your partner.",
     "say": "My name is Ana. / Nice to meet you.",
     "words": [
@@ -39,7 +39,7 @@
         "a flag on a map",
         "KUN-tree",
         "noun",
-        "A land with its own flag.",
+        "A land with its own name and flag.",
         "My country is hot."
       ],
       [
@@ -79,7 +79,7 @@
         "a phone in a hand",
         "fone",
         "noun",
-        "A small telephone you carry.",
+        "A small machine for calls and messages.",
         "My phone is new."
       ],
       [
@@ -91,8 +91,8 @@
         "This is a photo of my family."
       ]
     ],
-    "question": "Is your city friendly? Why?",
-    "model": "For me, my city is friendly because people say hello.",
+    "question": "How friendly is your city? Give one example.",
+    "model": "I think my city is friendly because people say hello.",
     "choices": [
       "a big city or a small town",
       "talk to new people or stay with friends",
@@ -118,7 +118,21 @@
     },
     "takeaway": "Say your name + one word you liked today.",
     "weaker": "let Card 4 be read word for word from the card.",
-    "stronger": "add a third question — \"Do you live near here?\""
+    "stronger": "add a third question — \"Do you live near here?\"",
+    "level": "A0-A1",
+    "vocabulary_theme": "Introductions & First Impressions",
+    "primary_theme": "everyday-life",
+    "play": "This or that: a big city or a small town. Which do you choose? Tell your partner why.",
+    "can_do": "you can talk about introductions & first impressions and complete the task \"meet someone new\".",
+    "grammar_focus": "Present simple: be, like, want, need",
+    "pronunciation": "Stress practice: naym, he-LO, frend. Say each word, then use it in a sentence.",
+    "grammar_example": "I am new here. I need a name and a phone number.",
+    "self_check": [
+      "I can say the ten words for introductions & first impressions.",
+      "I can ask and answer: How friendly is your city? Give one example.",
+      "I can complete the task: meet someone new.",
+      "I can use: Present simple: be, like, want, need."
+    ]
   },
   {
     "number": 2,
@@ -126,7 +140,7 @@
     "title": "Work & Career Choices",
     "date": "22 January 2027",
     "topic": "Work & Career",
-    "sub_theme": "routines",
+    "sub_theme": "business",
     "lead": "Ten work words, one opinion question, and a small conversation at a shop counter. No grammar lecture — just frames people can use on Monday.",
     "warmup": "Show your phone. Is your job in the phone? Point to one work app.",
     "say": "I work in a shop. / I start at nine.",
@@ -144,7 +158,7 @@
         "desks and chairs",
         "OF-is",
         "noun",
-        "A room where people work at desks.",
+        "A room where people work.",
         "I work in an office."
       ],
       [
@@ -212,8 +226,8 @@
         "I start at nine."
       ]
     ],
-    "question": "Is your job good for you? Why?",
-    "model": "For me, my job is good because the people are nice.",
+    "question": "What do you like or dislike about your job?",
+    "model": "In my job, my job is good because the people are nice.",
     "choices": [
       "an office job or a job at home",
       "a morning shift or an evening shift",
@@ -239,7 +253,21 @@
     },
     "takeaway": "One word from today + one job you want.",
     "weaker": "use only three questions in Card 4 and write them on the board.",
-    "stronger": "the shop says no, so B asks about a different job — \"Do you know a shop with a job?\""
+    "stronger": "the shop says no, so B asks about a different job — \"Do you know a shop with a job?\"",
+    "level": "A0-A1",
+    "vocabulary_theme": "Work & Career Choices",
+    "primary_theme": "work-career",
+    "play": "Play 'guess the word': mime one of the ten words. Your partner has 30 seconds.",
+    "can_do": "you can talk about work & career choices and complete the task \"ask about a job\".",
+    "grammar_focus": "Can for ability and requests",
+    "pronunciation": "Stress practice: job, OF-is, bos. Say each word, then use it in a sentence.",
+    "grammar_example": "I can start work at nine. Can you help me with the computer?",
+    "self_check": [
+      "I can say the ten words for work & career choices.",
+      "I can ask and answer: What do you like or dislike about your job?",
+      "I can complete the task: ask about a job.",
+      "I can use: Can for ability and requests."
+    ]
   },
   {
     "number": 3,
@@ -247,7 +275,7 @@
     "title": "Time Management & Daily Priorities",
     "date": "29 January 2027",
     "topic": "Everyday Life",
-    "sub_theme": "routines",
+    "sub_theme": "perspectives",
     "lead": "Time words are the easiest words to use at A0: today, tomorrow, nine o'clock. This session turns them into appointments and plans.",
     "warmup": "Look at your phone. What time is it now? Say the time to your partner.",
     "say": "It is nine o'clock. / I am busy today.",
@@ -333,7 +361,7 @@
         "My plan is simple."
       ]
     ],
-    "question": "Are you busy every day? Why?",
+    "question": "How busy is your week? What fills your time?",
     "model": "For me, I am busy every day because I work and cook.",
     "choices": [
       "a busy day or a free day",
@@ -360,7 +388,21 @@
     },
     "takeaway": "One word + one time you will do something tomorrow.",
     "weaker": "put three times on the board (nine, twelve, three) and let B point.",
-    "stronger": "Monday is full, so the receptionist offers Tuesday at four — B must accept or ask for another day."
+    "stronger": "Monday is full, so the receptionist offers Tuesday at four — B must accept or ask for another day.",
+    "level": "A0-A1",
+    "vocabulary_theme": "Time Management & Daily Priorities",
+    "primary_theme": "philosophy-ethics",
+    "play": "Poll: a busy day or a free day; work in the morning or work in the evening; make a plan or no plan. Vote in the poll or type A/B/C in the chat, then say one sentence.",
+    "can_do": "you can talk about time management & daily priorities and complete the task \"make an appointment\".",
+    "grammar_focus": "Will for plans and offers",
+    "pronunciation": "Stress practice: tighm, klok, ER-lee. Say each word, then use it in a sentence.",
+    "grammar_example": "I will sleep early tonight. I will call you in the morning.",
+    "self_check": [
+      "I can say the ten words for time management & daily priorities.",
+      "I can ask and answer: How busy is your week? What fills your time?",
+      "I can complete the task: make an appointment.",
+      "I can use: Will for plans and offers."
+    ]
   },
   {
     "number": 4,
@@ -368,7 +410,7 @@
     "title": "Family Roles & Responsibilities",
     "date": "5 February 2027",
     "topic": "Everyday Life",
-    "sub_theme": "home",
+    "sub_theme": "social-issues",
     "lead": "Family words are personal, so this session runs on photos and short answers. Card 4 is a friendly conversation, not a debate.",
     "warmup": "Show a photo on your phone. Who is in the photo? Say one word.",
     "say": "This is my sister. / She lives in my city.",
@@ -455,7 +497,7 @@
       ]
     ],
     "question": "Who cooks in your home?",
-    "model": "For me, I cook, and my sister cleans.",
+    "model": "I feel I cook, and my sister cleans.",
     "choices": [
       "a big family or a small family",
       "cook at home or eat out",
@@ -481,7 +523,21 @@
     },
     "takeaway": "One word + one person you will see this week.",
     "weaker": "write the six answers on the board so B can read them.",
-    "stronger": "add a follow-up — \"Who cooks in her home?\" — so the answers get longer."
+    "stronger": "add a follow-up — \"Who cooks in her home?\" — so the answers get longer.",
+    "level": "A0-A1",
+    "vocabulary_theme": "Family Roles & Responsibilities",
+    "primary_theme": "culture-society",
+    "play": "Two truths and a lie about Family Roles & Responsibilities. Your group guesses the lie.",
+    "can_do": "you can talk about family roles & responsibilities and complete the task \"ask about a family\".",
+    "grammar_focus": "Past simple: was / were",
+    "pronunciation": "Stress practice: MUTH-er, FAH-ther, SIS-ter. Say each word, then use it in a sentence.",
+    "grammar_example": "Yesterday I was busy. My mother was at home.",
+    "self_check": [
+      "I can say the ten words for family roles & responsibilities.",
+      "I can ask and answer: Who cooks in your home?",
+      "I can complete the task: ask about a family.",
+      "I can use: Past simple: was / were."
+    ]
   },
   {
     "number": 5,
@@ -489,8 +545,8 @@
     "title": "Appearance & First Judgments",
     "date": "12 February 2027",
     "topic": "Everyday Life",
-    "sub_theme": "routines",
-    "lead": "Describing people needs only two patterns: is and has. Ten words, three choices, and a short visit to an optician.",
+    "sub_theme": "hobbies",
+    "lead": "Describing people needs only two patterns: is and has. Ten words, three choices, and one quick look in the mirror.",
     "warmup": "Look at your partner. Say one true sentence: \"You have brown eyes.\"",
     "say": "She has long hair. / He is tall.",
     "words": [
@@ -575,8 +631,8 @@
         "He has a beard."
       ]
     ],
-    "question": "Do you like your photo? Why?",
-    "model": "For me, I don't like my photo because my eyes are closed.",
+    "question": "How do you feel about your photo? Why?",
+    "model": "I would say I don't like my photo because my eyes are closed.",
     "choices": [
       "short hair or long hair",
       "glasses or no glasses",
@@ -602,7 +658,21 @@
     },
     "takeaway": "One word + one thing you will wear tomorrow.",
     "weaker": "let A point at the glasses and say only \"These? These?\" plus the price.",
-    "stronger": "the glasses are too small, so B asks for a different pair and a different price."
+    "stronger": "the glasses are too small, so B asks for a different pair and a different price.",
+    "level": "A0-A1",
+    "vocabulary_theme": "Appearance & First Judgments",
+    "primary_theme": "everyday-life",
+    "play": "Rank the three choices from best to worst. Compare with your partner.",
+    "can_do": "you can talk about appearance & first judgments and complete the task \"at the optician\".",
+    "grammar_focus": "There is / there are; imperatives",
+    "pronunciation": "Stress practice: hair, ighz, tawl. Say each word, then use it in a sentence.",
+    "grammar_example": "There is a mirror in the hall. Please look at your hair.",
+    "self_check": [
+      "I can say the ten words for appearance & first judgments.",
+      "I can ask and answer: How do you feel about your photo? Why?",
+      "I can complete the task: at the optician.",
+      "I can use: There is / there are; imperatives."
+    ]
   },
   {
     "number": 6,
@@ -696,8 +766,8 @@
         "I am tired in the morning."
       ]
     ],
-    "question": "Is your morning good or bad? Why?",
-    "model": "For me, my morning is good because I have time for coffee.",
+    "question": "Describe your morning. What is good or bad about it?",
+    "model": "I think my morning is good because I have time for coffee.",
     "choices": [
       "early morning or late night",
       "breakfast at home or breakfast at a café",
@@ -723,7 +793,21 @@
     },
     "takeaway": "One word + one thing you will do tomorrow morning.",
     "weaker": "put the three prices on the board and let B point to the total.",
-    "stronger": "the sandwich is finished, so B chooses something else and asks the price again."
+    "stronger": "the sandwich is finished, so B chooses something else and asks the price again.",
+    "level": "A0-A1",
+    "vocabulary_theme": "Morning Routines & Productivity",
+    "primary_theme": "everyday-life",
+    "play": "This or that: early morning or late night. Which do you choose? Tell your partner why.",
+    "can_do": "you can talk about morning routines & productivity and complete the task \"buy breakfast\".",
+    "grammar_focus": "Would like + noun; polite requests",
+    "pronunciation": "Stress practice: a-LARM, SHOW-er, BREK-fast. Say each word, then use it in a sentence.",
+    "grammar_example": "I would like an alarm at six, please. Would you like some breakfast?",
+    "self_check": [
+      "I can say the ten words for morning routines & productivity.",
+      "I can ask and answer: Describe your morning. What is good or bad about it?",
+      "I can complete the task: buy breakfast.",
+      "I can use: Would like + noun; polite requests."
+    ]
   },
   {
     "number": 7,
@@ -731,7 +815,7 @@
     "title": "Evening Wind-Down & Work-Life Balance",
     "date": "26 February 2027",
     "topic": "Everyday Life",
-    "sub_theme": "routines",
+    "sub_theme": "business",
     "lead": "After work is when adults actually have time to talk. This session keeps the language small so the conversation can be long.",
     "warmup": "Mime one thing you do after work. Your partner says it.",
     "say": "In the evening I watch TV. / I relax at home.",
@@ -818,7 +902,7 @@
       ]
     ],
     "question": "What do you do in the evening? Is it good for you?",
-    "model": "For me, my evening is good because I walk and then relax.",
+    "model": "In my job, my evening is good because I walk and then relax.",
     "choices": [
       "watch TV or read a book",
       "walk after dinner or sit on the sofa",
@@ -843,7 +927,21 @@
     },
     "takeaway": "One word + one thing you will do tonight.",
     "weaker": "cut the invitation to three lines and let B read them.",
-    "stronger": "B is busy tonight, so they have to find another day and time."
+    "stronger": "B is busy tonight, so they have to find another day and time.",
+    "level": "A0-A1",
+    "vocabulary_theme": "Evening Wind-Down & Work-Life Balance",
+    "primary_theme": "work-career",
+    "play": "Play 'guess the word': mime one of the ten words. Your partner has 30 seconds.",
+    "can_do": "you can talk about evening wind-down & work-life balance and complete the task \"invite a friend for dinner\".",
+    "grammar_focus": "Present simple: be, like, want, need",
+    "pronunciation": "Stress practice: EEV-ning, DIN-er, tee-VEE. Say each word, then use it in a sentence.",
+    "grammar_example": "I need a quiet evening. I want to rest after work.",
+    "self_check": [
+      "I can say the ten words for evening wind-down & work-life balance.",
+      "I can ask and answer: What do you do in the evening? Is it good for you?",
+      "I can complete the task: invite a friend for dinner.",
+      "I can use: Present simple: be, like, want, need."
+    ]
   },
   {
     "number": 8,
@@ -937,8 +1035,8 @@
         "These are my keys."
       ]
     ],
-    "question": "Do you like your home? Why?",
-    "model": "For me, I like my home because it is quiet and near the bus.",
+    "question": "What do you like about your home? What would you change?",
+    "model": "I think I like my home because it is quiet and near the bus.",
     "choices": [
       "a flat or a house",
       "in the city centre or outside the city",
@@ -964,7 +1062,21 @@
     },
     "takeaway": "One word + one thing you want in your next home.",
     "weaker": "write the rent on a paper card so the numbers are read, not invented.",
-    "stronger": "the flat has no lift and B lives on the fifth floor — B must ask about it."
+    "stronger": "the flat has no lift and B lives on the fifth floor — B must ask about it.",
+    "level": "A0-A1",
+    "vocabulary_theme": "Home & Living Preferences",
+    "primary_theme": "everyday-life",
+    "play": "Poll: a flat or a house; in the city centre or outside the city; an old building or a new building. Vote in the poll or type A/B/C in the chat, then say one sentence.",
+    "can_do": "you can talk about home & living preferences and complete the task \"call about a flat\".",
+    "grammar_focus": "Can for ability and requests",
+    "pronunciation": "Stress practice: flat, hows, room. Say each word, then use it in a sentence.",
+    "grammar_example": "I can help with the cleaning. Can you open the window?",
+    "self_check": [
+      "I can say the ten words for home & living preferences.",
+      "I can ask and answer: What do you like about your home? What would you change?",
+      "I can complete the task: call about a flat.",
+      "I can use: Can for ability and requests."
+    ]
   },
   {
     "number": 9,
@@ -1058,7 +1170,7 @@
         "I buy too many things."
       ]
     ],
-    "question": "Is your home full of things? Is that good?",
+    "question": "Look around your home. What do you have too much of?",
     "model": "For me, my home is full, and I think it is too much.",
     "choices": [
       "many things or few things",
@@ -1084,7 +1196,21 @@
     },
     "takeaway": "One word + one thing you will give away.",
     "weaker": "use only three objects on the table and let B point.",
-    "stronger": "B wants the lamp but has no space, so they have to explain why not."
+    "stronger": "B wants the lamp but has no space, so they have to explain why not.",
+    "level": "A0-A1",
+    "vocabulary_theme": "Minimalism vs Comfort at Home",
+    "primary_theme": "everyday-life",
+    "play": "Two truths and a lie about Minimalism vs Comfort at Home. Your group guesses the lie.",
+    "can_do": "you can talk about minimalism vs comfort at home and complete the task \"give things away\".",
+    "grammar_focus": "Will for plans and offers",
+    "pronunciation": "Stress practice: boks, shelf, ohld. Say each word, then use it in a sentence.",
+    "grammar_example": "I will keep this chair. I will throw away the old box.",
+    "self_check": [
+      "I can say the ten words for minimalism vs comfort at home.",
+      "I can ask and answer: Look around your home. What do you have too much of?",
+      "I can complete the task: give things away.",
+      "I can use: Will for plans and offers."
+    ]
   },
   {
     "number": 10,
@@ -1178,8 +1304,8 @@
         "Can I taste it?"
       ]
     ],
-    "question": "What food is good for you? Why?",
-    "model": "For me, soup is good because it is hot and cheap.",
+    "question": "Which food makes you feel good? Why?",
+    "model": "Personally, soup is good because it is hot and cheap.",
     "choices": [
       "food from home or restaurant food",
       "sweet food or salty food",
@@ -1205,7 +1331,21 @@
     },
     "takeaway": "One food word + one dish you will eat this week.",
     "weaker": "give each student a food picture card and let them read the sentence from the card.",
-    "stronger": "add a comparison — \"Which is better, your food or my food?\""
+    "stronger": "add a comparison — \"Which is better, your food or my food?\"",
+    "level": "A0-A1",
+    "vocabulary_theme": "Food Culture & Personal Taste",
+    "primary_theme": "everyday-life",
+    "play": "Rank the three choices from best to worst. Compare with your partner.",
+    "can_do": "you can talk about food culture & personal taste and complete the task \"talk about food from your country\".",
+    "grammar_focus": "Past simple: was / were",
+    "pronunciation": "Stress practice: righs, bred, soop. Say each word, then use it in a sentence.",
+    "grammar_example": "Yesterday I was hungry. The rice was good.",
+    "self_check": [
+      "I can say the ten words for food culture & personal taste.",
+      "I can ask and answer: Which food makes you feel good? Why?",
+      "I can complete the task: talk about food from your country.",
+      "I can use: Past simple: was / were."
+    ]
   },
   {
     "number": 11,
@@ -1255,7 +1395,7 @@
         "a finger on a menu",
         "OR-der",
         "verb",
-        "To tell the waiter what you want.",
+        "To ask for food in a restaurant.",
         "I want to order now."
       ],
       [
@@ -1271,7 +1411,7 @@
         "coins on a table",
         "tip",
         "noun",
-        "Extra money you leave for the waiter.",
+        "Extra money for good service.",
         "We leave a small tip."
       ],
       [
@@ -1279,7 +1419,7 @@
         "a small price tag",
         "cheep",
         "adjective",
-        "Costing little money.",
+        "Not expensive.",
         "This restaurant is cheap."
       ],
       [
@@ -1287,7 +1427,7 @@
         "a big price tag",
         "ik-SPEN-siv",
         "adjective",
-        "Costing a lot of money.",
+        "Not cheap.",
         "The fish is too expensive."
       ],
       [
@@ -1299,7 +1439,7 @@
         "The soup is delicious."
       ]
     ],
-    "question": "Is a restaurant good for you? Why?",
+    "question": "When do you enjoy a restaurant? Why?",
     "model": "For me, a restaurant is good because the food is delicious.",
     "choices": [
       "eat at home or eat in a restaurant",
@@ -1326,7 +1466,21 @@
     },
     "takeaway": "One word from today + one place you want to eat next week.",
     "weaker": "use two choices in Card 3, and let Card 4 be read word for word.",
-    "stronger": "the dish is finished, so the customer must choose again — \"Do you have soup? No? OK, I want the salad.\""
+    "stronger": "the dish is finished, so the customer must choose again — \"Do you have soup? No? OK, I want the salad.\"",
+    "level": "A0-A1",
+    "vocabulary_theme": "Restaurants & Social Eating",
+    "primary_theme": "everyday-life",
+    "play": "This or that: eat at home or eat in a restaurant. Which do you choose? Tell your partner why.",
+    "can_do": "you can talk about restaurants & social eating and complete the task \"order a meal\".",
+    "grammar_focus": "There is / there are; imperatives",
+    "pronunciation": "Stress practice: MEN-yoo, WAY-ter, TAY-bul. Say each word, then use it in a sentence.",
+    "grammar_example": "There is a menu on the table. Please order the soup.",
+    "self_check": [
+      "I can say the ten words for restaurants & social eating.",
+      "I can ask and answer: When do you enjoy a restaurant? Why?",
+      "I can complete the task: order a meal.",
+      "I can use: There is / there are; imperatives."
+    ]
   },
   {
     "number": 12,
@@ -1334,7 +1488,7 @@
     "title": "Money Habits & Spending Priorities",
     "date": "2 April 2027",
     "topic": "Everyday Life",
-    "sub_theme": "dining-food",
+    "sub_theme": "routines",
     "lead": "Prices are numbers you already know. This session puts them to work at a shop counter, with no grammar beyond \"how much\".",
     "warmup": "Take out a coin or a note. Say how much it is.",
     "say": "It is five euros. / I pay by card.",
@@ -1420,8 +1574,8 @@
         "My bank is near here."
       ]
     ],
-    "question": "Is it easy to save money? Why?",
-    "model": "For me, it is difficult because the city is expensive.",
+    "question": "How easy is it to save money where you live? What makes it hard?",
+    "model": "In my opinion, it is difficult because the city is expensive.",
     "choices": [
       "pay by card or pay cash",
       "save the money or spend it",
@@ -1447,7 +1601,21 @@
     },
     "takeaway": "One word + one thing you will not buy this month.",
     "weaker": "put three prices on the board and let B point to the one they want.",
-    "stronger": "the card machine is broken, so B has to pay cash and check the change."
+    "stronger": "the card machine is broken, so B has to pay cash and check the change.",
+    "level": "A0-A1",
+    "vocabulary_theme": "Money Habits & Spending Priorities",
+    "primary_theme": "everyday-life",
+    "play": "Play 'guess the word': mime one of the ten words. Your partner has 30 seconds.",
+    "can_do": "you can talk about money habits & spending priorities and complete the task \"pay in a shop\".",
+    "grammar_focus": "Would like + noun; polite requests",
+    "pronunciation": "Stress practice: MUN-ee, prighs, cheep. Say each word, then use it in a sentence.",
+    "grammar_example": "I would like a new card, please. Would you like to pay in cash?",
+    "self_check": [
+      "I can say the ten words for money habits & spending priorities.",
+      "I can ask and answer: How easy is it to save money where you live? What makes it hard?",
+      "I can complete the task: pay in a shop.",
+      "I can use: Would like + noun; polite requests."
+    ]
   },
   {
     "number": 13,
@@ -1455,7 +1623,7 @@
     "title": "Fashion & Identity",
     "date": "9 April 2027",
     "topic": "Everyday Life",
-    "sub_theme": "routines",
+    "sub_theme": "hobbies",
     "lead": "Clothes are vocabulary you wear. Card 4 is a changing room, which gives every student a reason to say \"too big\" and \"too small\".",
     "warmup": "Look at your partner's shoes. Say the colour.",
     "say": "I wear black shoes. / This is my size.",
@@ -1541,7 +1709,7 @@
         "My shoes are new."
       ]
     ],
-    "question": "Do clothes say something about a person? Why?",
+    "question": "What do clothes say about a person? Give an example.",
     "model": "For me, clothes say a lot because I wear a uniform.",
     "choices": [
       "new clothes or old clothes",
@@ -1568,7 +1736,21 @@
     },
     "takeaway": "One word + one thing you will wear tomorrow.",
     "weaker": "write the three sizes on cards and let B hand one to A.",
-    "stronger": "the jacket is the last one and it is too expensive — B asks for something cheaper."
+    "stronger": "the jacket is the last one and it is too expensive — B asks for something cheaper.",
+    "level": "A0-A1",
+    "vocabulary_theme": "Fashion & Identity",
+    "primary_theme": "everyday-life",
+    "play": "Poll: new clothes or old clothes; bright colours or dark colours; comfortable clothes or beautiful clothes. Vote in the poll or type A/B/C in the chat, then say one sentence.",
+    "can_do": "you can talk about fashion & identity and complete the task \"buy a jacket\".",
+    "grammar_focus": "Present simple: be, like, want, need",
+    "pronunciation": "Stress practice: shert, shooz, JAK-it. Say each word, then use it in a sentence.",
+    "grammar_example": "I need a shirt. I want to buy a jacket.",
+    "self_check": [
+      "I can say the ten words for fashion & identity.",
+      "I can ask and answer: What do clothes say about a person? Give an example.",
+      "I can complete the task: buy a jacket.",
+      "I can use: Present simple: be, like, want, need."
+    ]
   },
   {
     "number": 14,
@@ -1576,7 +1758,7 @@
     "title": "Weather & Lifestyle Choices",
     "date": "16 April 2027",
     "topic": "Nature & Science",
-    "sub_theme": "travel",
+    "sub_theme": "environment",
     "lead": "Weather is the one topic every stranger shares. Ten words, three choices, and a short conversation about plans that depend on the sky.",
     "warmup": "Look out of the window. Say one word about the weather.",
     "say": "It is cold today. / I have an umbrella.",
@@ -1662,8 +1844,8 @@
         "Winter is long here."
       ]
     ],
-    "question": "Do you like the weather today? Why?",
-    "model": "For me, today is good because it is not too hot.",
+    "question": "How does today's weather make you feel?",
+    "model": "I feel today is good because it is not too hot.",
     "choices": [
       "hot weather or cold weather",
       "summer or winter",
@@ -1688,7 +1870,21 @@
     },
     "takeaway": "One weather word + one plan for the weekend.",
     "weaker": "draw two weather symbols (sun, rain) and let students point.",
-    "stronger": "the forecast says rain all weekend, so the pair has to change the plan twice."
+    "stronger": "the forecast says rain all weekend, so the pair has to change the plan twice.",
+    "level": "A0-A1",
+    "vocabulary_theme": "Weather & Lifestyle Choices",
+    "primary_theme": "nature-science",
+    "play": "Two truths and a lie about Weather & Lifestyle Choices. Your group guesses the lie.",
+    "can_do": "you can talk about weather & lifestyle choices and complete the task \"make a plan about the weather\".",
+    "grammar_focus": "Can for ability and requests",
+    "pronunciation": "Stress practice: sun, rayn, hot. Say each word, then use it in a sentence.",
+    "grammar_example": "I can walk in the rain. Can you bring an umbrella?",
+    "self_check": [
+      "I can say the ten words for weather & lifestyle choices.",
+      "I can ask and answer: How does today's weather make you feel?",
+      "I can complete the task: make a plan about the weather.",
+      "I can use: Can for ability and requests."
+    ]
   },
   {
     "number": 15,
@@ -1770,7 +1966,7 @@
         "people at desks",
         "klas",
         "noun",
-        "A lesson with a teacher.",
+        "A group lesson.",
         "My class is on Tuesday."
       ],
       [
@@ -1783,7 +1979,7 @@
       ]
     ],
     "question": "What do you do in your free time?",
-    "model": "For me, I draw in my free time because it is quiet.",
+    "model": "I would say I draw in my free time because it is quiet.",
     "choices": [
       "music or sport",
       "learn alone or learn in a class",
@@ -1809,7 +2005,21 @@
     },
     "takeaway": "One word + one thing you want to learn.",
     "weaker": "give B the three questions written on a card to read aloud.",
-    "stronger": "the Tuesday class is full, so A offers Thursday and B must choose."
+    "stronger": "the Tuesday class is full, so A offers Thursday and B must choose.",
+    "level": "A0-A1",
+    "vocabulary_theme": "Hobbies & Personal Growth",
+    "primary_theme": "everyday-life",
+    "play": "Rank the three choices from best to worst. Compare with your partner.",
+    "can_do": "you can talk about hobbies & personal growth and complete the task \"ask about a class\".",
+    "grammar_focus": "Will for plans and offers",
+    "pronunciation": "Stress practice: HOB-ee, MYOO-zik, gi-TAR. Say each word, then use it in a sentence.",
+    "grammar_example": "I will dance tonight. I will call you after.",
+    "self_check": [
+      "I can say the ten words for hobbies & personal growth.",
+      "I can ask and answer: What do you do in your free time?",
+      "I can complete the task: ask about a class.",
+      "I can use: Will for plans and offers."
+    ]
   },
   {
     "number": 16,
@@ -1903,8 +2113,8 @@
         "The match is on Saturday."
       ]
     ],
-    "question": "Do you like sport? Why?",
-    "model": "For me, sport is good because I sleep better after it.",
+    "question": "What sport do you enjoy, or why not?",
+    "model": "I think sport is good because I sleep better after it.",
     "choices": [
       "play a sport or watch a sport",
       "exercise alone or in a team",
@@ -1930,7 +2140,21 @@
     },
     "takeaway": "One sport word + one thing you will do next week.",
     "weaker": "write three times (six, eight, ten) on the board for B to choose from.",
-    "stronger": "the gym has a cheaper plan without a trainer — B must compare the two."
+    "stronger": "the gym has a cheaper plan without a trainer — B must compare the two.",
+    "level": "A0-A1",
+    "vocabulary_theme": "Sports, Health & Competition",
+    "primary_theme": "everyday-life",
+    "play": "This or that: play a sport or watch a sport. Which do you choose? Tell your partner why.",
+    "can_do": "you can talk about sports, health & competition and complete the task \"join a gym\".",
+    "grammar_focus": "Past simple: was / were",
+    "pronunciation": "Stress practice: run, swim, FOOT-bawl. Say each word, then use it in a sentence.",
+    "grammar_example": "Yesterday I was tired. The football match was long.",
+    "self_check": [
+      "I can say the ten words for sports, health & competition.",
+      "I can ask and answer: What sport do you enjoy, or why not?",
+      "I can complete the task: join a gym.",
+      "I can use: Past simple: was / were."
+    ]
   },
   {
     "number": 17,
@@ -2024,8 +2248,8 @@
         "I live in a small town."
       ]
     ],
-    "question": "Is a city good for you? Why?",
-    "model": "For me, the city is good because everything is near.",
+    "question": "What is good or bad about city life for you?",
+    "model": "Where I live, the city is good because everything is near.",
     "choices": [
       "a city or a small town",
       "a park or a café",
@@ -2051,7 +2275,21 @@
     },
     "takeaway": "One place word + one place you will go this weekend.",
     "weaker": "draw a simple map with three streets and let A point while speaking.",
-    "stronger": "B asks for a second place (a pharmacy) and A must give a longer route."
+    "stronger": "B asks for a second place (a pharmacy) and A must give a longer route.",
+    "level": "A0-A1",
+    "vocabulary_theme": "City Life vs Small Town",
+    "primary_theme": "everyday-life",
+    "play": "Play 'guess the word': mime one of the ten words. Your partner has 30 seconds.",
+    "can_do": "you can talk about city life vs small town and complete the task \"ask for directions\".",
+    "grammar_focus": "There is / there are; imperatives",
+    "pronunciation": "Stress practice: SI-tee, town, VIL-ij. Say each word, then use it in a sentence.",
+    "grammar_example": "There is a park in my city. Please walk with me.",
+    "self_check": [
+      "I can say the ten words for city life vs small town.",
+      "I can ask and answer: What is good or bad about city life for you?",
+      "I can complete the task: ask for directions.",
+      "I can use: There is / there are; imperatives."
+    ]
   },
   {
     "number": 18,
@@ -2077,7 +2315,7 @@
         "a train at a platform",
         "trayn",
         "noun",
-        "A long vehicle on rails.",
+        "A long vehicle for many people.",
         "The train is fast."
       ],
       [
@@ -2085,7 +2323,7 @@
         "a bicycle",
         "bighk",
         "noun",
-        "A vehicle with two wheels and pedals.",
+        "A thing with two wheels you ride.",
         "I go to work by bike."
       ],
       [
@@ -2145,7 +2383,7 @@
         "The bus is late again."
       ]
     ],
-    "question": "How do you go to work? Is it good?",
+    "question": "How do you travel to work? What is good or bad about it?",
     "model": "For me, the bike is good because it is cheap and fast.",
     "choices": [
       "the bus or the bike",
@@ -2172,7 +2410,21 @@
     },
     "takeaway": "One transport word + one place you will go next week.",
     "weaker": "use three destinations with the prices written on the board.",
-    "stronger": "the train is cancelled, so the clerk offers a bus and B must ask about the time again."
+    "stronger": "the train is cancelled, so the clerk offers a bus and B must ask about the time again.",
+    "level": "A0-A1",
+    "vocabulary_theme": "Transport Choices & Sustainability",
+    "primary_theme": "everyday-life",
+    "play": "Poll: the bus or the bike; a taxi or a walk; a paper ticket or a ticket on your phone. Vote in the poll or type A/B/C in the chat, then say one sentence.",
+    "can_do": "you can talk about transport choices & sustainability and complete the task \"buy a ticket\".",
+    "grammar_focus": "Would like + noun; polite requests",
+    "pronunciation": "Stress practice: bus, trayn, bighk. Say each word, then use it in a sentence.",
+    "grammar_example": "I would like a ticket, please. Would you like to take the bus?",
+    "self_check": [
+      "I can say the ten words for transport choices & sustainability.",
+      "I can ask and answer: How do you travel to work? What is good or bad about it?",
+      "I can complete the task: buy a ticket.",
+      "I can use: Would like + noun; polite requests."
+    ]
   },
   {
     "number": 19,
@@ -2180,7 +2432,7 @@
     "title": "Job Satisfaction & Motivation",
     "date": "21 May 2027",
     "topic": "Work & Career",
-    "sub_theme": "routines",
+    "sub_theme": "business",
     "lead": "Talking about work at A0 means talking about feelings and small requests, not careers. Card 4 is asking for a day off.",
     "warmup": "Say one good thing and one bad thing about your job. One word each.",
     "say": "My job is good. / The money is bad.",
@@ -2266,7 +2518,7 @@
         "I start at eight."
       ]
     ],
-    "question": "Are you happy at work? Why?",
+    "question": "What makes you happy or unhappy at work?",
     "model": "For me, I am happy at work because my team is friendly.",
     "choices": [
       "a good team or good money",
@@ -2292,7 +2544,21 @@
     },
     "takeaway": "One word + one thing you want to change at work.",
     "weaker": "give the boss three possible answers on the board to choose from.",
-    "stronger": "the boss says no, so B has to ask for a different day and give a better reason."
+    "stronger": "the boss says no, so B has to ask for a different day and give a better reason.",
+    "level": "A0-A1",
+    "vocabulary_theme": "Job Satisfaction & Motivation",
+    "primary_theme": "work-career",
+    "play": "Two truths and a lie about Job Satisfaction & Motivation. Your group guesses the lie.",
+    "can_do": "you can talk about job satisfaction & motivation and complete the task \"ask for a day off\".",
+    "grammar_focus": "Present simple: be, like, want, need",
+    "pronunciation": "Stress practice: HAP-ee, TIGH-erd, bos. Say each word, then use it in a sentence.",
+    "grammar_example": "I need a break. I want to ask my boss for a day off.",
+    "self_check": [
+      "I can say the ten words for job satisfaction & motivation.",
+      "I can ask and answer: What makes you happy or unhappy at work?",
+      "I can complete the task: ask for a day off.",
+      "I can use: Present simple: be, like, want, need."
+    ]
   },
   {
     "number": 20,
@@ -2300,7 +2566,7 @@
     "title": "Emotions & Mental Wellbeing",
     "date": "28 May 2027",
     "topic": "Psychology & Mind",
-    "sub_theme": "routines",
+    "sub_theme": "mental-health",
     "lead": "Feelings are A0 grammar with a big payoff: \"I am tired\" is a full conversation opener. Keep the session light and practical.",
     "warmup": "Show one face: happy, tired or worried. Your partner says the word.",
     "say": "I am tired today. / I feel good.",
@@ -2387,7 +2653,7 @@
       ]
     ],
     "question": "What do you do when you are stressed?",
-    "model": "For me, I walk when I am stressed because it helps.",
+    "model": "I would say I walk when I am stressed because it helps.",
     "choices": [
       "talk to a friend or stay alone",
       "walk outside or sleep",
@@ -2413,7 +2679,21 @@
     },
     "takeaway": "One feeling word + one thing you will do to relax.",
     "weaker": "put six faces on the table and let students point instead of naming the feeling.",
-    "stronger": "A has the same problem and they have to suggest two solutions to each other."
+    "stronger": "A has the same problem and they have to suggest two solutions to each other.",
+    "level": "A0-A1",
+    "vocabulary_theme": "Emotions & Mental Wellbeing",
+    "primary_theme": "psychology-mind",
+    "play": "Rank the three choices from best to worst. Compare with your partner.",
+    "can_do": "you can talk about emotions & mental wellbeing and complete the task \"ask a friend how they are\".",
+    "grammar_focus": "Can for ability and requests",
+    "pronunciation": "Stress practice: HAP-ee, sad, TIGH-erd. Say each word, then use it in a sentence.",
+    "grammar_example": "I can talk about my feelings. Can you help me?",
+    "self_check": [
+      "I can say the ten words for emotions & mental wellbeing.",
+      "I can ask and answer: What do you do when you are stressed?",
+      "I can complete the task: ask a friend how they are.",
+      "I can use: Can for ability and requests."
+    ]
   },
   {
     "number": 21,
@@ -2421,7 +2701,7 @@
     "title": "Health Choices & Prevention",
     "date": "4 June 2027",
     "topic": "Everyday Life",
-    "sub_theme": "routines",
+    "sub_theme": "mental-health",
     "lead": "Health talk at A0 is a shopping list of small habits. Ten words, three choices, and a pharmacy conversation everyone will need eventually.",
     "warmup": "Point to your body: head, stomach, throat. Say the words with your partner.",
     "say": "I sleep eight hours. / I drink water every day.",
@@ -2508,7 +2788,7 @@
       ]
     ],
     "question": "What is good for your health? Why?",
-    "model": "For me, walking is good because it is free and easy.",
+    "model": "I think walking is good because it is free and easy.",
     "choices": [
       "walk every day or go to the gym",
       "cook at home or order food",
@@ -2534,7 +2814,21 @@
     },
     "takeaway": "One word + one small health goal.",
     "weaker": "give the customer a card with the symptom written on it.",
-    "stronger": "the pharmacy is out of the medicine, so A suggests a doctor and B books a time."
+    "stronger": "the pharmacy is out of the medicine, so A suggests a doctor and B books a time.",
+    "level": "A0-A1",
+    "vocabulary_theme": "Health Choices & Prevention",
+    "primary_theme": "psychology-mind",
+    "play": "This or that: walk every day or go to the gym. Which do you choose? Tell your partner why.",
+    "can_do": "you can talk about health choices & prevention and complete the task \"at the pharmacy\".",
+    "grammar_focus": "Will for plans and offers",
+    "pronunciation": "Stress practice: sleep, WAW-ter, froot. Say each word, then use it in a sentence.",
+    "grammar_example": "I will rest tomorrow. I will call the doctor.",
+    "self_check": [
+      "I can say the ten words for health choices & prevention.",
+      "I can ask and answer: What is good for your health? Why?",
+      "I can complete the task: at the pharmacy.",
+      "I can use: Will for plans and offers."
+    ]
   },
   {
     "number": 22,
@@ -2542,7 +2836,7 @@
     "title": "Time Perception & Punctuality",
     "date": "11 June 2027",
     "topic": "Culture & Society",
-    "sub_theme": "routines",
+    "sub_theme": "perspectives",
     "lead": "Being late is a cultural topic you can handle with three words: sorry, bus, wait. Card 4 rehearses the apology until it feels normal.",
     "warmup": "Look at your phone. Say the time. Now say a time you are usually busy.",
     "say": "I am sorry I am late. / The bus was late.",
@@ -2628,8 +2922,8 @@
         "The train is on time."
       ]
     ],
-    "question": "Are you usually early or late? Why?",
-    "model": "For me, I am usually early because I don't like to hurry.",
+    "question": "Are you usually early or late? Give an example.",
+    "model": "In my opinion, I am usually early because I don't like to hurry.",
     "choices": [
       "arrive early or arrive on time",
       "wait ten minutes or leave",
@@ -2654,7 +2948,21 @@
     },
     "takeaway": "One time word + one time you will arrive tomorrow.",
     "weaker": "let A accept the apology with one word (\"OK\") and keep the scene at four lines.",
-    "stronger": "the meeting is important, so A is not happy and B has to explain and apologise twice."
+    "stronger": "the meeting is important, so A is not happy and B has to explain and apologise twice.",
+    "level": "A0-A1",
+    "vocabulary_theme": "Time Perception & Punctuality",
+    "primary_theme": "philosophy-ethics",
+    "play": "Play 'guess the word': mime one of the ten words. Your partner has 30 seconds.",
+    "can_do": "you can talk about time perception & punctuality and complete the task \"you are late for a meeting\".",
+    "grammar_focus": "Past simple: was / were",
+    "pronunciation": "Stress practice: MIN-it, our, ER-lee. Say each word, then use it in a sentence.",
+    "grammar_example": "Yesterday I was early. The bus was late.",
+    "self_check": [
+      "I can say the ten words for time perception & punctuality.",
+      "I can ask and answer: Are you usually early or late? Give an example.",
+      "I can complete the task: you are late for a meeting.",
+      "I can use: Past simple: was / were."
+    ]
   },
   {
     "number": 23,
@@ -2662,7 +2970,7 @@
     "title": "Shopping Ethics & Consumer Choices",
     "date": "18 June 2027",
     "topic": "Culture & Society",
-    "sub_theme": "dining-food",
+    "sub_theme": "routines",
     "lead": "\"Ethics\" becomes speakable at A0 when it turns into three questions: where is it from, who made it, and can I return it.",
     "warmup": "Look at one thing on your desk or in your bag. Where is it from?",
     "say": "It is from Spain. / I buy local food.",
@@ -2728,7 +3036,7 @@
         "a paper receipt",
         "ri-SEET",
         "noun",
-        "The paper that shows what you paid.",
+        "The paper you get after you pay.",
         "Here is your receipt."
       ],
       [
@@ -2748,7 +3056,7 @@
         "I choose the local one."
       ]
     ],
-    "question": "Do you buy local food? Why?",
+    "question": "How often do you buy local food? Why?",
     "model": "For me, I buy local food because it is fresh.",
     "choices": [
       "a local shop or a big supermarket",
@@ -2775,7 +3083,21 @@
     },
     "takeaway": "One word + one thing you will buy locally.",
     "weaker": "cut the return part and keep only the \"where is this from\" exchange.",
-    "stronger": "B has no receipt, so A has to explain the shop rules politely."
+    "stronger": "B has no receipt, so A has to explain the shop rules politely.",
+    "level": "A0-A1",
+    "vocabulary_theme": "Shopping Ethics & Consumer Choices",
+    "primary_theme": "everyday-life",
+    "play": "Poll: a local shop or a big supermarket; cheap things or good things; a new phone or the old phone. Vote in the poll or type A/B/C in the chat, then say one sentence.",
+    "can_do": "you can talk about shopping ethics & consumer choices and complete the task \"ask where food is from\".",
+    "grammar_focus": "There is / there are; imperatives",
+    "pronunciation": "Stress practice: shop, bigh, LOH-kul. Say each word, then use it in a sentence.",
+    "grammar_example": "There is a local shop near me. Please buy the cheap one.",
+    "self_check": [
+      "I can say the ten words for shopping ethics & consumer choices.",
+      "I can ask and answer: How often do you buy local food? Why?",
+      "I can complete the task: ask where food is from.",
+      "I can use: There is / there are; imperatives."
+    ]
   },
   {
     "number": 24,
@@ -2783,7 +3105,7 @@
     "title": "Healthcare Access & Expectations",
     "date": "25 June 2027",
     "topic": "Everyday Life",
-    "sub_theme": "routines",
+    "sub_theme": "mental-health",
     "lead": "The first real conversation many newcomers need is booking a doctor's appointment. Card 4 is exactly that phone call.",
     "warmup": "Point to the body words: head, stomach, throat, back. Say them with your partner.",
     "say": "I want an appointment. / I have a pain here.",
@@ -2817,7 +3139,7 @@
         "a green cross",
         "FAR-ma-see",
         "noun",
-        "The shop for medicine.",
+        "A shop that sells medicine.",
         "The pharmacy is open now."
       ],
       [
@@ -2869,8 +3191,8 @@
         "Can you help me?"
       ]
     ],
-    "question": "Is it easy to see a doctor in your city? Why?",
-    "model": "For me, it is difficult because the doctor is very busy.",
+    "question": "How easy is it to see a doctor where you live? Why?",
+    "model": "I feel it is difficult because the doctor is very busy.",
     "choices": [
       "a doctor near home or a big hospital",
       "a morning appointment or an evening appointment",
@@ -2896,7 +3218,21 @@
     },
     "takeaway": "One word + one appointment you need this month.",
     "weaker": "write the days and times on the board so B only has to choose.",
-    "stronger": "Tuesday is full, so A offers Thursday afternoon and B must check their calendar."
+    "stronger": "Tuesday is full, so A offers Thursday afternoon and B must check their calendar.",
+    "level": "A0-A1",
+    "vocabulary_theme": "Healthcare Access & Expectations",
+    "primary_theme": "psychology-mind",
+    "play": "Two truths and a lie about Healthcare Access & Expectations. Your group guesses the lie.",
+    "can_do": "you can talk about healthcare access & expectations and complete the task \"book an appointment\".",
+    "grammar_focus": "Would like + noun; polite requests",
+    "pronunciation": "Stress practice: DOK-ter, a-POINT-ment, HOS-pi-tal. Say each word, then use it in a sentence.",
+    "grammar_example": "I would like a doctor's appointment, please. Would you like to wait?",
+    "self_check": [
+      "I can say the ten words for healthcare access & expectations.",
+      "I can ask and answer: How easy is it to see a doctor where you live? Why?",
+      "I can complete the task: book an appointment.",
+      "I can use: Would like + noun; polite requests."
+    ]
   },
   {
     "number": 25,
@@ -2962,7 +3298,7 @@
         "letters from two alphabets",
         "LANG-gwij",
         "noun",
-        "English, Spanish, Arabic.",
+        "The words people speak.",
         "I learn two languages."
       ],
       [
@@ -2986,12 +3322,12 @@
         "two hands together",
         "help",
         "noun",
-        "Something that makes life easier.",
+        "Doing something for someone.",
         "Thank you for your help."
       ]
     ],
-    "question": "Do you like travel? Why?",
-    "model": "For me, travel is good because I see new food and new streets.",
+    "question": "What do you like or dislike about travel?",
+    "model": "I would say travel is good because I see new food and new streets.",
     "choices": [
       "plan everything or no plan",
       "a hotel or a flat",
@@ -3017,7 +3353,21 @@
     },
     "takeaway": "One word + one place you want to see.",
     "weaker": "give B a reservation card with name, room and dates written on it.",
-    "stronger": "the room is not ready, so B has to ask for a place to leave the bags."
+    "stronger": "the room is not ready, so B has to ask for a place to leave the bags.",
+    "level": "A0-A1",
+    "vocabulary_theme": "Travel Mindset & Cultural Curiosity",
+    "primary_theme": "everyday-life",
+    "play": "Rank the three choices from best to worst. Compare with your partner.",
+    "can_do": "you can talk about travel mindset & cultural curiosity and complete the task \"check in at a hotel\".",
+    "grammar_focus": "Present simple: be, like, want, need",
+    "pronunciation": "Stress practice: TRAV-el, TIK-it, ho-TEL. Say each word, then use it in a sentence.",
+    "grammar_example": "I need a ticket. I want to check in at the hotel.",
+    "self_check": [
+      "I can say the ten words for travel mindset & cultural curiosity.",
+      "I can ask and answer: What do you like or dislike about travel?",
+      "I can complete the task: check in at a hotel.",
+      "I can use: Present simple: be, like, want, need."
+    ]
   },
   {
     "number": 26,
@@ -3025,7 +3375,7 @@
     "title": "Social Plans & Boundaries",
     "date": "9 July 2027",
     "topic": "Culture & Society",
-    "sub_theme": "hobbies",
+    "sub_theme": "social-issues",
     "lead": "Saying no politely is the hardest A0 skill and the most useful. This session practises it until it is easy.",
     "warmup": "Say one thing you will do this weekend. One sentence.",
     "say": "Do you want to come? / Sorry, I am busy.",
@@ -3107,12 +3457,12 @@
         "a thumb down",
         "noh",
         "expression",
-        "A negative answer.",
+        "Not yes.",
         "No, thank you."
       ]
     ],
-    "question": "Is it easy to say no to friends? Why?",
-    "model": "For me, it is difficult because I don't want to be rude.",
+    "question": "How easy is it to say no to friends? What happens when you do?",
+    "model": "I think it is difficult because I don't want to be rude.",
     "choices": [
       "say yes always or say no sometimes",
       "plan early or plan at the last minute",
@@ -3138,7 +3488,21 @@
     },
     "takeaway": "One word + one plan you will make this week.",
     "weaker": "give B the phrase \"Sorry, I am busy\" on a card and let them read it.",
-    "stronger": "B is busy on Saturday and Sunday, so they must suggest a third option."
+    "stronger": "B is busy on Saturday and Sunday, so they must suggest a third option.",
+    "level": "A0-A1",
+    "vocabulary_theme": "Social Plans & Boundaries",
+    "primary_theme": "culture-society",
+    "play": "This or that: say yes always or say no sometimes. Which do you choose? Tell your partner why.",
+    "can_do": "you can talk about social plans & boundaries and complete the task \"invite and say no politely\".",
+    "grammar_focus": "Can for ability and requests",
+    "pronunciation": "Stress practice: plan, in-VIGHT, frend. Say each word, then use it in a sentence.",
+    "grammar_example": "I can invite a friend. Can you help me say no?",
+    "self_check": [
+      "I can say the ten words for social plans & boundaries.",
+      "I can ask and answer: How easy is it to say no to friends? What happens when you do?",
+      "I can complete the task: invite and say no politely.",
+      "I can use: Can for ability and requests."
+    ]
   },
   {
     "number": 27,
@@ -3232,8 +3596,8 @@
         "I am lost."
       ]
     ],
-    "question": "Do you use a map on your phone? Why?",
-    "model": "For me, the map is good because I am often lost.",
+    "question": "When do you use a map on your phone? Why?",
+    "model": "In my opinion, the map is good because I am often lost.",
     "choices": [
       "ask a person or use your phone",
       "walk or take a taxi",
@@ -3259,7 +3623,21 @@
     },
     "takeaway": "One direction word + one place you will go next week.",
     "weaker": "draw three streets on paper and let A point while speaking.",
-    "stronger": "A gives a longer route with four steps, and B repeats it back."
+    "stronger": "A gives a longer route with four steps, and B repeats it back.",
+    "level": "A0-A1",
+    "vocabulary_theme": "Navigation & Independence",
+    "primary_theme": "everyday-life",
+    "play": "Play 'guess the word': mime one of the ten words. Your partner has 30 seconds.",
+    "can_do": "you can talk about navigation & independence and complete the task \"find the pharmacy\".",
+    "grammar_focus": "Will for plans and offers",
+    "pronunciation": "Stress practice: map, left, right. Say each word, then use it in a sentence.",
+    "grammar_example": "I will ask for directions tomorrow. I will call you.",
+    "self_check": [
+      "I can say the ten words for navigation & independence.",
+      "I can ask and answer: When do you use a map on your phone? Why?",
+      "I can complete the task: find the pharmacy.",
+      "I can use: Will for plans and offers."
+    ]
   },
   {
     "number": 28,
@@ -3267,7 +3645,7 @@
     "title": "Learning Styles & Education Memories",
     "date": "23 July 2027",
     "topic": "Psychology & Mind",
-    "sub_theme": "hobbies",
+    "sub_theme": "mental-health",
     "lead": "The club itself is the topic: how do you learn, and what helps? Card 4 is a short conversation about an English course.",
     "warmup": "Say one word you learned in English this month.",
     "say": "I learn English at the club. / It is difficult but good.",
@@ -3317,7 +3695,7 @@
         "people at desks",
         "klas",
         "noun",
-        "A lesson with a teacher.",
+        "A group lesson.",
         "My class is on Monday."
       ],
       [
@@ -3380,7 +3758,21 @@
     },
     "takeaway": "One word + one thing you will practise this week.",
     "weaker": "put the three course times on the board and let B choose.",
-    "stronger": "the Monday class is full, so A offers a cheaper online class and B must compare."
+    "stronger": "the Monday class is full, so A offers a cheaper online class and B must compare.",
+    "level": "A0-A1",
+    "vocabulary_theme": "Learning Styles & Education Memories",
+    "primary_theme": "psychology-mind",
+    "play": "Poll: read a book or listen to audio; learn alone or learn in a class; study in the morning or study at night. Vote in the poll or type A/B/C in the chat, then say one sentence.",
+    "can_do": "you can talk about learning styles & education memories and complete the task \"ask about an English course\".",
+    "grammar_focus": "Past simple: was / were",
+    "pronunciation": "Stress practice: skool, TEE-cher, buk. Say each word, then use it in a sentence.",
+    "grammar_example": "Yesterday I was tired. The class was difficult.",
+    "self_check": [
+      "I can say the ten words for learning styles & education memories.",
+      "I can ask and answer: How do you learn best?",
+      "I can complete the task: ask about an English course.",
+      "I can use: Past simple: was / were."
+    ]
   },
   {
     "number": 29,
@@ -3388,7 +3780,7 @@
     "title": "Tech Dependence & Digital Habits",
     "date": "30 July 2027",
     "topic": "Technology & AI",
-    "sub_theme": "routines",
+    "sub_theme": "digital-lifestyle",
     "lead": "Everyone in the room has a phone, which makes this the easiest session to make concrete. Card 4 is asking for help with it.",
     "warmup": "Look at your phone. How many hours yesterday? Say the number.",
     "say": "I use my phone a lot. / My phone is off.",
@@ -3398,7 +3790,7 @@
         "a phone in a hand",
         "fone",
         "noun",
-        "A small telephone you carry.",
+        "A small machine for calls and messages.",
         "My phone is new."
       ],
       [
@@ -3454,7 +3846,7 @@
         "a bright screen",
         "on",
         "adverb",
-        "Working.",
+        "Working or active.",
         "The phone is on."
       ],
       [
@@ -3474,8 +3866,8 @@
         "The phone is quiet at night."
       ]
     ],
-    "question": "How many hours do you use your phone? Is it too much?",
-    "model": "For me, four hours is too much because I sleep late.",
+    "question": "How many hours do you use your phone? What would you change?",
+    "model": "I feel four hours is too much because I sleep late.",
     "choices": [
       "phone at dinner or no phone at dinner",
       "phone in the morning or a walk in the morning",
@@ -3501,7 +3893,21 @@
     },
     "takeaway": "One word + one thing you will do without your phone.",
     "weaker": "act the problem with the phone in hand, so the words come from the action.",
-    "stronger": "the phone needs a new battery, so A explains two options and B chooses."
+    "stronger": "the phone needs a new battery, so A explains two options and B chooses.",
+    "level": "A0-A1",
+    "vocabulary_theme": "Tech Dependence & Digital Habits",
+    "primary_theme": "technology-ai",
+    "play": "Two truths and a lie about Tech Dependence & Digital Habits. Your group guesses the lie.",
+    "can_do": "you can talk about tech dependence & digital habits and complete the task \"ask for help with a phone\".",
+    "grammar_focus": "There is / there are; imperatives",
+    "pronunciation": "Stress practice: fone, skreen, ap. Say each word, then use it in a sentence.",
+    "grammar_example": "There is a phone on the table. Please charge it.",
+    "self_check": [
+      "I can say the ten words for tech dependence & digital habits.",
+      "I can ask and answer: How many hours do you use your phone? What would you change?",
+      "I can complete the task: ask for help with a phone.",
+      "I can use: There is / there are; imperatives."
+    ]
   },
   {
     "number": 30,
@@ -3509,7 +3915,7 @@
     "title": "Life Reflections & Future Hopes",
     "date": "6 August 2027",
     "topic": "Philosophy & Ethics",
-    "sub_theme": "routines",
+    "sub_theme": "perspectives",
     "lead": "The last session of the course, so the language looks backwards and forwards: what was good this year, and what comes next.",
     "warmup": "Say one good thing about this year. One word is enough.",
     "say": "This year was good. / Next year I want to change my job.",
@@ -3596,7 +4002,7 @@
       ]
     ],
     "question": "What was good this year?",
-    "model": "For me, this year was good because I met new people.",
+    "model": "I would say this year was good because I met new people.",
     "choices": [
       "the same life or a new life",
       "stay in this city or move",
@@ -3622,6 +4028,20 @@
     },
     "takeaway": "One word from the course + one thing you will do next year.",
     "weaker": "let B answer with one word plus \"because\" and one noun.",
-    "stronger": "A has to give one piece of advice — \"You can start with a small course.\""
+    "stronger": "A has to give one piece of advice — \"You can start with a small course.\"",
+    "level": "A0-A1",
+    "vocabulary_theme": "Life Reflections & Future Hopes",
+    "primary_theme": "philosophy-ethics",
+    "play": "Rank the three choices from best to worst. Compare with your partner.",
+    "can_do": "you can talk about life reflections & future hopes and complete the task \"tell a friend your plan\".",
+    "grammar_focus": "Would like + noun; polite requests",
+    "pronunciation": "Stress practice: yeer, chayn, hohm. Say each word, then use it in a sentence.",
+    "grammar_example": "I would like a fresh start, please. Would you like to hear my plan?",
+    "self_check": [
+      "I can say the ten words for life reflections & future hopes.",
+      "I can ask and answer: What was good this year?",
+      "I can complete the task: tell a friend your plan.",
+      "I can use: Would like + noun; polite requests."
+    ]
   }
 ]

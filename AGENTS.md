@@ -162,3 +162,16 @@ npm run check-isolation
 npm run check-vendor
 node scripts/check_links.js
 ```
+
+## Speaking-club decks
+
+`scripts/build_basic_speaking_club.js` builds four level series from
+`data/basic-speaking-club-sessions.json` (A0–A1), `data/a2-speaking-club-sessions.json`,
+`data/b1-b2-speaking-club-sessions.json` and `data/c1-c2-speaking-club-sessions.json`.
+Every deck is six rounds and ten vocabulary units. Regenerate with
+`node scripts/build_basic_speaking_club.js`; `--check` must pass in CI.
+
+The level hubs (`a2-speaking-club.html`, `b1-b2-speaking-club.html`,
+`c1-c2-speaking-club.html`) are static and list every deck, so edit them when the
+deck list changes. `speaking-clubs.html` links all four level hubs.
+

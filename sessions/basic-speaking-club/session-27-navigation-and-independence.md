@@ -10,6 +10,7 @@ duration: 60 minutes
 languages: 🇬🇧 English
 level: Beginner (A0–A1)
 topic: Everyday Life
+vocabulary_theme: Navigation & Independence
 description: 'Left, right, straight, near, far: five words that turn a lost beginner into a person who can ask. Card 4 is a small map and a stranger.'
 vocabulary:
   - word: map
@@ -82,33 +83,33 @@ vocabulary:
     level: A1
     primary_theme: everyday-life
     sub_theme: travel
-cards:
-  - card: 1
-    title: Intro + 10 core words
-    minutes: 10
+rounds:
+  - round: 1
+    title: Vocabulary + 10 core words
+    minutes: 12
     goal: Recognise and say ten core words.
     frame: Go left, then right. / It is near the park.
-  - card: 2
+  - round: 2
     title: Discussion + opinion chunks
     minutes: 10
     goal: Give one opinion.
     frame: I think… / For me… / It is good. / It is bad.
-  - card: 3
-    title: Which will you choose? + preference chunks
-    minutes: 10
+  - round: 3
+    title: This or that + preference chunks
+    minutes: 8
     goal: Choose between two options and say why.
     frame: I prefer… / I like [A] more than [B]. / [A] is better for me.
-  - card: 4
-    title: 'Real-life mini-action: find the pharmacy'
+  - round: 4
+    title: Real-life mini-action
     minutes: 15
-    goal: Student B is lost. Student A lives in the area and gives directions.
+    goal: Complete a short real-life exchange.
     frame: Excuse me, I am lost. Where is the pharmacy?
-  - card: 5
+  - round: 5
     title: Looking ahead
     minutes: 8
     goal: Say one simple plan.
     frame: Next week, I want to go to… / Tomorrow, I will walk to…
-  - card: 6
+  - round: 6
     title: Outro & takeaway
     minutes: 5
     goal: Keep one word and one small goal.
@@ -120,7 +121,13 @@ mistakes: []
 
 Left, right, straight, near, far: five words that turn a lost beginner into a person who can ask. Card 4 is a small map and a stranger.
 
-## Card 1 — Intro + 10 core words (10 min)
+**By the end:** you can talk about navigation & independence and complete the task "find the pharmacy".
+
+**Grammar focus (target):** Will for plans and offers — e.g. I will ask for directions tomorrow. I will call you.
+
+**Pronunciation:** Stress practice: map, left, right. Say each word, then use it in a sentence.
+
+## Round 1 — Vocabulary + 10 core words (12 min)
 
 | Word | Picture cue | Say it |
 |---|---|---|
@@ -139,17 +146,19 @@ Warm-up: Point left. Point right. Say the words. Your partner does the same.
 
 Say it: Go left, then right. / It is near the park.
 
-## Card 2 — Discussion + opinion chunks (10 min)
+## Round 2 — Discussion + opinion chunks (10 min)
 
-Chunks: I think… / For me… / It is good. / It is bad.
+Frames: I think… / For me… / It is good. / It is bad.
 
-Question: Do you use a map on your phone? Why?
+Question: When do you use a map on your phone? Why?
 
-Model: For me, the map is good because I am often lost.
+Model: In my opinion, the map is good because I am often lost.
 
-## Card 3 — Which will you choose? + preference chunks (10 min)
+Care note: Personal stories are optional. You can pass or use a fictional example.
 
-Chunks: I prefer… / I like [A] more than [B]. / [A] is better for me.
+## Round 3 — This or that + preference chunks (8 min)
+
+Frames: I prefer… / I like [A] more than [B]. / [A] is better for me.
 
 - ask a person or use your phone
 - walk or take a taxi
@@ -157,7 +166,9 @@ Chunks: I prefer… / I like [A] more than [B]. / [A] is better for me.
 
 Example: I prefer to ask a person because it is faster.
 
-## Card 4 — Real-life mini-action: find the pharmacy (15 min)
+Quick play: Play 'guess the word': mime one of the ten words. Your partner has 30 seconds.
+
+## Round 4 — Real-life mini-action: find the pharmacy (15 min)
 
 Student B is lost. Student A lives in the area and gives directions.
 
@@ -168,27 +179,35 @@ Student B is lost. Student A lives in the area and gives directions.
 - Near the bank?
 - Yes, next to the bank.
 
-How to run it: demo with one student (2 min) → pairs (5 min) → swap roles (5 min) → one pair performs for the room (3 min).
+Host script: Show the model with one pair (2 min). Breakout rooms of 2 (5 min). Swap roles (5 min). One pair shares one sentence in the main room (3 min).
 
-## Card 5 — Looking ahead (8 min)
+## Round 5 — Looking ahead (8 min)
 
-Chunks: Next week, I want to go to… / Tomorrow, I will walk to…
+Frames: Next week, I want to go to… / Tomorrow, I will walk to…
 
 Prompts: Where do you want to go next week? Will you walk or take the bus?
 
 Model: Next week I want to go to the new market, and I will walk there.
 
-## Card 6 — Outro & takeaway (5 min)
+## Round 6 — Outro & takeaway (5 min)
 
 One direction word + one place you will go next week.
 
-Facilitator note: write the three best sentences on the board, then three corrections as "we said / we can say". Fluency first — do not interrupt during the cards.
+Self-check — tick the statements you can do:
+- I can say the ten words for navigation & independence.
+- I can ask and answer: When do you use a map on your phone? Why?
+- I can complete the task: find the pharmacy.
+- I can use: Will for plans and offers.
 
-## Helper sheet — the chunk ladder
+Exit ticket: write one word, one sentence and one question for next time.
+
+Host recap: ask each person for one sentence they are proud of. Type three good sentences in the chat. Then ask for one "we said / we can say" correction. Do not interrupt during the rounds.
+
+## Helper sheet — the language ladder
 
 | Function | A0 | A0+ | A1 |
 |---|---|---|---|
-| Opinion | Good. Bad. | I think it is good. | For me, the map is good because I am often lost. |
+| Opinion | Good. Bad. | I think it is good. | In my opinion, the map is good because I am often lost. |
 | Preference | This. That. | I prefer this one. | I prefer to ask a person because it is faster. |
 | Future | Tomorrow — home. | Tomorrow I will go home. | Next week I want to go to the new market, and I will walk there. |
 

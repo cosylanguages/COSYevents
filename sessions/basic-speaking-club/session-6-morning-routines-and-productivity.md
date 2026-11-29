@@ -10,6 +10,7 @@ duration: 60 minutes
 languages: 🇬🇧 English
 level: Beginner (A0–A1)
 topic: Everyday Life
+vocabulary_theme: Morning Routines & Productivity
 description: 'The morning is the easiest place to start speaking: everybody has one, and every action has a picture. Card 4 is breakfast at a café counter.'
 vocabulary:
   - word: alarm
@@ -82,33 +83,33 @@ vocabulary:
     level: A1
     primary_theme: everyday-life
     sub_theme: routines
-cards:
-  - card: 1
-    title: Intro + 10 core words
-    minutes: 10
+rounds:
+  - round: 1
+    title: Vocabulary + 10 core words
+    minutes: 12
     goal: Recognise and say ten core words.
     frame: I wake up at seven. / I drink coffee.
-  - card: 2
+  - round: 2
     title: Discussion + opinion chunks
     minutes: 10
     goal: Give one opinion.
     frame: I think… / For me… / It is good. / It is bad.
-  - card: 3
-    title: Which will you choose? + preference chunks
-    minutes: 10
+  - round: 3
+    title: This or that + preference chunks
+    minutes: 8
     goal: Choose between two options and say why.
     frame: I prefer… / I like [A] more than [B]. / [A] is better for me.
-  - card: 4
-    title: 'Real-life mini-action: buy breakfast'
+  - round: 4
+    title: Real-life mini-action
     minutes: 15
-    goal: Student A works at a café. Student B wants breakfast before work.
+    goal: Complete a short real-life exchange.
     frame: One coffee, please.
-  - card: 5
+  - round: 5
     title: Looking ahead
     minutes: 8
     goal: Say one simple plan.
     frame: Tomorrow, I will… / Next week, I want to…
-  - card: 6
+  - round: 6
     title: Outro & takeaway
     minutes: 5
     goal: Keep one word and one small goal.
@@ -120,7 +121,13 @@ mistakes: []
 
 The morning is the easiest place to start speaking: everybody has one, and every action has a picture. Card 4 is breakfast at a café counter.
 
-## Card 1 — Intro + 10 core words (10 min)
+**By the end:** you can talk about morning routines & productivity and complete the task "buy breakfast".
+
+**Grammar focus (target):** Would like + noun; polite requests — e.g. I would like an alarm at six, please. Would you like some breakfast?
+
+**Pronunciation:** Stress practice: a-LARM, SHOW-er, BREK-fast. Say each word, then use it in a sentence.
+
+## Round 1 — Vocabulary + 10 core words (12 min)
 
 | Word | Picture cue | Say it |
 |---|---|---|
@@ -139,17 +146,19 @@ Warm-up: Mime one morning action. Your partner says the word.
 
 Say it: I wake up at seven. / I drink coffee.
 
-## Card 2 — Discussion + opinion chunks (10 min)
+## Round 2 — Discussion + opinion chunks (10 min)
 
-Chunks: I think… / For me… / It is good. / It is bad.
+Frames: I think… / For me… / It is good. / It is bad.
 
-Question: Is your morning good or bad? Why?
+Question: Describe your morning. What is good or bad about it?
 
-Model: For me, my morning is good because I have time for coffee.
+Model: I think my morning is good because I have time for coffee.
 
-## Card 3 — Which will you choose? + preference chunks (10 min)
+Care note: Personal stories are optional. You can pass or use a fictional example.
 
-Chunks: I prefer… / I like [A] more than [B]. / [A] is better for me.
+## Round 3 — This or that + preference chunks (8 min)
+
+Frames: I prefer… / I like [A] more than [B]. / [A] is better for me.
 
 - early morning or late night
 - breakfast at home or breakfast at a café
@@ -157,7 +166,9 @@ Chunks: I prefer… / I like [A] more than [B]. / [A] is better for me.
 
 Example: I prefer to walk because the bus is late.
 
-## Card 4 — Real-life mini-action: buy breakfast (15 min)
+Quick play: This or that: early morning or late night. Which do you choose? Tell your partner why.
+
+## Round 4 — Real-life mini-action: buy breakfast (15 min)
 
 Student A works at a café. Student B wants breakfast before work.
 
@@ -168,27 +179,35 @@ Student A works at a café. Student B wants breakfast before work.
 - Five euros, please.
 - Thank you. Have a good day.
 
-How to run it: demo with one student (2 min) → pairs (5 min) → swap roles (5 min) → one pair performs for the room (3 min).
+Host script: Show the model with one pair (2 min). Breakout rooms of 2 (5 min). Swap roles (5 min). One pair shares one sentence in the main room (3 min).
 
-## Card 5 — Looking ahead (8 min)
+## Round 5 — Looking ahead (8 min)
 
-Chunks: Tomorrow, I will… / Next week, I want to…
+Frames: Tomorrow, I will… / Next week, I want to…
 
 Prompts: What time will you wake up tomorrow? What do you want to change in your morning?
 
 Model: Tomorrow I will wake up at six and walk to work.
 
-## Card 6 — Outro & takeaway (5 min)
+## Round 6 — Outro & takeaway (5 min)
 
 One word + one thing you will do tomorrow morning.
 
-Facilitator note: write the three best sentences on the board, then three corrections as "we said / we can say". Fluency first — do not interrupt during the cards.
+Self-check — tick the statements you can do:
+- I can say the ten words for morning routines & productivity.
+- I can ask and answer: Describe your morning. What is good or bad about it?
+- I can complete the task: buy breakfast.
+- I can use: Would like + noun; polite requests.
 
-## Helper sheet — the chunk ladder
+Exit ticket: write one word, one sentence and one question for next time.
+
+Host recap: ask each person for one sentence they are proud of. Type three good sentences in the chat. Then ask for one "we said / we can say" correction. Do not interrupt during the rounds.
+
+## Helper sheet — the language ladder
 
 | Function | A0 | A0+ | A1 |
 |---|---|---|---|
-| Opinion | Good. Bad. | I think it is good. | For me, my morning is good because I have time for coffee. |
+| Opinion | Good. Bad. | I think it is good. | I think my morning is good because I have time for coffee. |
 | Preference | This. That. | I prefer this one. | I prefer to walk because the bus is late. |
 | Future | Tomorrow — home. | Tomorrow I will go home. | Tomorrow I will wake up at six and walk to work. |
 

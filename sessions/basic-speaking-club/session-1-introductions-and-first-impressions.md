@@ -10,7 +10,8 @@ duration: 60 minutes
 languages: 🇬🇧 English
 level: Beginner (A0–A1)
 topic: Everyday Life
-description: Six cards, sixty minutes, ten words. Everyone speaks from the first minute, and every card carries a sentence frame you can read off the table.
+vocabulary_theme: Introductions & First Impressions
+description: You are at the club for the first time. Someone says hello. What do you say next? This session gives you the words.
 vocabulary:
   - word: name
     pos: noun
@@ -35,7 +36,7 @@ vocabulary:
     sub_theme: routines
   - word: country
     pos: noun
-    definition: A land with its own flag.
+    definition: A land with its own name and flag.
     example: My country is hot.
     level: A1
     primary_theme: everyday-life
@@ -70,7 +71,7 @@ vocabulary:
     sub_theme: routines
   - word: phone
     pos: noun
-    definition: A small telephone you carry.
+    definition: A small machine for calls and messages.
     example: My phone is new.
     level: A1
     primary_theme: everyday-life
@@ -82,33 +83,33 @@ vocabulary:
     level: A1
     primary_theme: everyday-life
     sub_theme: routines
-cards:
-  - card: 1
-    title: Intro + 10 core words
-    minutes: 10
+rounds:
+  - round: 1
+    title: Vocabulary + 10 core words
+    minutes: 12
     goal: Recognise and say ten core words.
     frame: My name is Ana. / Nice to meet you.
-  - card: 2
+  - round: 2
     title: Discussion + opinion chunks
     minutes: 10
     goal: Give one opinion.
     frame: I think… / For me… / It is good. / It is bad.
-  - card: 3
-    title: Which will you choose? + preference chunks
-    minutes: 10
+  - round: 3
+    title: This or that + preference chunks
+    minutes: 8
     goal: Choose between two options and say why.
     frame: I prefer… / I like [A] more than [B]. / [A] is better for me.
-  - card: 4
-    title: 'Real-life mini-action: meet someone new'
+  - round: 4
+    title: Real-life mini-action
     minutes: 15
-    goal: Student A is new at the club, Student B is a member. Say your name and ask two questions.
+    goal: Complete a short real-life exchange.
     frame: Hello. My name is…
-  - card: 5
+  - round: 5
     title: Looking ahead
     minutes: 8
     goal: Say one simple plan.
     frame: Tomorrow, I will… / Next week, I want to…
-  - card: 6
+  - round: 6
     title: Outro & takeaway
     minutes: 5
     goal: Keep one word and one small goal.
@@ -118,9 +119,15 @@ mistakes: []
 
 # Session 1: Introductions & First Impressions
 
-Six cards, sixty minutes, ten words. Everyone speaks from the first minute, and every card carries a sentence frame you can read off the table.
+You are at the club for the first time. Someone says hello. What do you say next? This session gives you the words.
 
-## Card 1 — Intro + 10 core words (10 min)
+**By the end:** you can talk about introductions & first impressions and complete the task "meet someone new".
+
+**Grammar focus (target):** Present simple: be, like, want, need — e.g. I am new here. I need a name and a phone number.
+
+**Pronunciation:** Stress practice: naym, he-LO, frend. Say each word, then use it in a sentence.
+
+## Round 1 — Vocabulary + 10 core words (12 min)
 
 | Word | Picture cue | Say it |
 |---|---|---|
@@ -139,17 +146,19 @@ Warm-up: Point to your name on your phone. Say it to your partner.
 
 Say it: My name is Ana. / Nice to meet you.
 
-## Card 2 — Discussion + opinion chunks (10 min)
+## Round 2 — Discussion + opinion chunks (10 min)
 
-Chunks: I think… / For me… / It is good. / It is bad.
+Frames: I think… / For me… / It is good. / It is bad.
 
-Question: Is your city friendly? Why?
+Question: How friendly is your city? Give one example.
 
-Model: For me, my city is friendly because people say hello.
+Model: I think my city is friendly because people say hello.
 
-## Card 3 — Which will you choose? + preference chunks (10 min)
+Care note: Personal stories are optional. You can pass or use a fictional example.
 
-Chunks: I prefer… / I like [A] more than [B]. / [A] is better for me.
+## Round 3 — This or that + preference chunks (8 min)
+
+Frames: I prefer… / I like [A] more than [B]. / [A] is better for me.
 
 - a big city or a small town
 - talk to new people or stay with friends
@@ -157,7 +166,9 @@ Chunks: I prefer… / I like [A] more than [B]. / [A] is better for me.
 
 Example: I prefer a small town because it is quiet.
 
-## Card 4 — Real-life mini-action: meet someone new (15 min)
+Quick play: This or that: a big city or a small town. Which do you choose? Tell your partner why.
+
+## Round 4 — Real-life mini-action: meet someone new (15 min)
 
 Student A is new at the club, Student B is a member. Say your name and ask two questions.
 
@@ -168,27 +179,35 @@ Student A is new at the club, Student B is a member. Say your name and ask two q
 - What is your job?
 - See you next week.
 
-How to run it: demo with one student (2 min) → pairs (5 min) → swap roles (5 min) → one pair performs for the room (3 min).
+Host script: Show the model with one pair (2 min). Breakout rooms of 2 (5 min). Swap roles (5 min). One pair shares one sentence in the main room (3 min).
 
-## Card 5 — Looking ahead (8 min)
+## Round 5 — Looking ahead (8 min)
 
-Chunks: Tomorrow, I will… / Next week, I want to…
+Frames: Tomorrow, I will… / Next week, I want to…
 
 Prompts: Who will you meet tomorrow? What do you want to do next week?
 
 Model: Next week I want to meet a new friend.
 
-## Card 6 — Outro & takeaway (5 min)
+## Round 6 — Outro & takeaway (5 min)
 
 Say your name + one word you liked today.
 
-Facilitator note: write the three best sentences on the board, then three corrections as "we said / we can say". Fluency first — do not interrupt during the cards.
+Self-check — tick the statements you can do:
+- I can say the ten words for introductions & first impressions.
+- I can ask and answer: How friendly is your city? Give one example.
+- I can complete the task: meet someone new.
+- I can use: Present simple: be, like, want, need.
 
-## Helper sheet — the chunk ladder
+Exit ticket: write one word, one sentence and one question for next time.
+
+Host recap: ask each person for one sentence they are proud of. Type three good sentences in the chat. Then ask for one "we said / we can say" correction. Do not interrupt during the rounds.
+
+## Helper sheet — the language ladder
 
 | Function | A0 | A0+ | A1 |
 |---|---|---|---|
-| Opinion | Good. Bad. | I think it is good. | For me, my city is friendly because people say hello. |
+| Opinion | Good. Bad. | I think it is good. | I think my city is friendly because people say hello. |
 | Preference | This. That. | I prefer this one. | I prefer a small town because it is quiet. |
 | Future | Tomorrow — home. | Tomorrow I will go home. | Next week I want to meet a new friend. |
 

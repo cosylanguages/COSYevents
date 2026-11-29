@@ -10,6 +10,7 @@ duration: 60 minutes
 languages: 🇬🇧 English
 level: Beginner (A0–A1)
 topic: Arts & Entertainment
+vocabulary_theme: Hobbies & Personal Growth
 description: Everyone has one thing they do for free. This session finds it, names it, and puts it in a sentence.
 vocabulary:
   - word: hobby
@@ -70,7 +71,7 @@ vocabulary:
     sub_theme: hobbies
   - word: class
     pos: noun
-    definition: A lesson with a teacher.
+    definition: A group lesson.
     example: My class is on Tuesday.
     level: A1
     primary_theme: everyday-life
@@ -82,33 +83,33 @@ vocabulary:
     level: A1
     primary_theme: everyday-life
     sub_theme: hobbies
-cards:
-  - card: 1
-    title: Intro + 10 core words
-    minutes: 10
+rounds:
+  - round: 1
+    title: Vocabulary + 10 core words
+    minutes: 12
     goal: Recognise and say ten core words.
     frame: My hobby is music. / I play the guitar.
-  - card: 2
+  - round: 2
     title: Discussion + opinion chunks
     minutes: 10
     goal: Give one opinion.
     frame: I think… / For me… / It is good. / It is bad.
-  - card: 3
-    title: Which will you choose? + preference chunks
-    minutes: 10
+  - round: 3
+    title: This or that + preference chunks
+    minutes: 8
     goal: Choose between two options and say why.
     frame: I prefer… / I like [A] more than [B]. / [A] is better for me.
-  - card: 4
-    title: 'Real-life mini-action: ask about a class'
+  - round: 4
+    title: Real-life mini-action
     minutes: 15
-    goal: Student A teaches a small guitar class. Student B wants to join.
+    goal: Complete a short real-life exchange.
     frame: I want to learn guitar.
-  - card: 5
+  - round: 5
     title: Looking ahead
     minutes: 8
     goal: Say one simple plan.
     frame: Next year, I want to learn… / This weekend, I will…
-  - card: 6
+  - round: 6
     title: Outro & takeaway
     minutes: 5
     goal: Keep one word and one small goal.
@@ -120,7 +121,13 @@ mistakes: []
 
 Everyone has one thing they do for free. This session finds it, names it, and puts it in a sentence.
 
-## Card 1 — Intro + 10 core words (10 min)
+**By the end:** you can talk about hobbies & personal growth and complete the task "ask about a class".
+
+**Grammar focus (target):** Will for plans and offers — e.g. I will dance tonight. I will call you after.
+
+**Pronunciation:** Stress practice: HOB-ee, MYOO-zik, gi-TAR. Say each word, then use it in a sentence.
+
+## Round 1 — Vocabulary + 10 core words (12 min)
 
 | Word | Picture cue | Say it |
 |---|---|---|
@@ -139,17 +146,19 @@ Warm-up: Mime your hobby. The group guesses the word.
 
 Say it: My hobby is music. / I play the guitar.
 
-## Card 2 — Discussion + opinion chunks (10 min)
+## Round 2 — Discussion + opinion chunks (10 min)
 
-Chunks: I think… / For me… / It is good. / It is bad.
+Frames: I think… / For me… / It is good. / It is bad.
 
 Question: What do you do in your free time?
 
-Model: For me, I draw in my free time because it is quiet.
+Model: I would say I draw in my free time because it is quiet.
 
-## Card 3 — Which will you choose? + preference chunks (10 min)
+Care note: Personal stories are optional. You can pass or use a fictional example.
 
-Chunks: I prefer… / I like [A] more than [B]. / [A] is better for me.
+## Round 3 — This or that + preference chunks (8 min)
+
+Frames: I prefer… / I like [A] more than [B]. / [A] is better for me.
 
 - music or sport
 - learn alone or learn in a class
@@ -157,7 +166,9 @@ Chunks: I prefer… / I like [A] more than [B]. / [A] is better for me.
 
 Example: I prefer a class because I meet people.
 
-## Card 4 — Real-life mini-action: ask about a class (15 min)
+Quick play: Rank the three choices from best to worst. Compare with your partner.
+
+## Round 4 — Real-life mini-action: ask about a class (15 min)
 
 Student A teaches a small guitar class. Student B wants to join.
 
@@ -168,27 +179,35 @@ Student A teaches a small guitar class. Student B wants to join.
 - How much is it?
 - Twenty euros for one hour.
 
-How to run it: demo with one student (2 min) → pairs (5 min) → swap roles (5 min) → one pair performs for the room (3 min).
+Host script: Show the model with one pair (2 min). Breakout rooms of 2 (5 min). Swap roles (5 min). One pair shares one sentence in the main room (3 min).
 
-## Card 5 — Looking ahead (8 min)
+## Round 5 — Looking ahead (8 min)
 
-Chunks: Next year, I want to learn… / This weekend, I will…
+Frames: Next year, I want to learn… / This weekend, I will…
 
 Prompts: What do you want to learn next year? What will you do this weekend?
 
 Model: Next year I want to learn to swim.
 
-## Card 6 — Outro & takeaway (5 min)
+## Round 6 — Outro & takeaway (5 min)
 
 One word + one thing you want to learn.
 
-Facilitator note: write the three best sentences on the board, then three corrections as "we said / we can say". Fluency first — do not interrupt during the cards.
+Self-check — tick the statements you can do:
+- I can say the ten words for hobbies & personal growth.
+- I can ask and answer: What do you do in your free time?
+- I can complete the task: ask about a class.
+- I can use: Will for plans and offers.
 
-## Helper sheet — the chunk ladder
+Exit ticket: write one word, one sentence and one question for next time.
+
+Host recap: ask each person for one sentence they are proud of. Type three good sentences in the chat. Then ask for one "we said / we can say" correction. Do not interrupt during the rounds.
+
+## Helper sheet — the language ladder
 
 | Function | A0 | A0+ | A1 |
 |---|---|---|---|
-| Opinion | Good. Bad. | I think it is good. | For me, I draw in my free time because it is quiet. |
+| Opinion | Good. Bad. | I think it is good. | I would say I draw in my free time because it is quiet. |
 | Preference | This. That. | I prefer this one. | I prefer a class because I meet people. |
 | Future | Tomorrow — home. | Tomorrow I will go home. | Next year I want to learn to swim. |
 

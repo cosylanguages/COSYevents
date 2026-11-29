@@ -10,6 +10,7 @@ duration: 60 minutes
 languages: 🇬🇧 English
 level: Beginner (A0–A1)
 topic: Everyday Life
+vocabulary_theme: Healthcare Access & Expectations
 description: The first real conversation many newcomers need is booking a doctor's appointment. Card 4 is exactly that phone call.
 vocabulary:
   - word: doctor
@@ -17,98 +18,98 @@ vocabulary:
     definition: The person who helps sick people.
     example: I need a doctor.
     level: A1
-    primary_theme: everyday-life
-    sub_theme: routines
+    primary_theme: psychology-mind
+    sub_theme: mental-health
   - word: appointment
     pos: noun
     definition: A time you agree for a visit.
     example: I have an appointment at ten.
     level: A1
-    primary_theme: everyday-life
-    sub_theme: routines
+    primary_theme: psychology-mind
+    sub_theme: mental-health
   - word: hospital
     pos: noun
     definition: The big place for sick people.
     example: The hospital is outside the city.
     level: A1
-    primary_theme: everyday-life
-    sub_theme: routines
+    primary_theme: psychology-mind
+    sub_theme: mental-health
   - word: pharmacy
     pos: noun
-    definition: The shop for medicine.
+    definition: A shop that sells medicine.
     example: The pharmacy is open now.
     level: A1
-    primary_theme: everyday-life
-    sub_theme: routines
+    primary_theme: psychology-mind
+    sub_theme: mental-health
   - word: wait
     pos: verb
     definition: To stay until it is your turn.
     example: I wait twenty minutes.
     level: A1
-    primary_theme: everyday-life
-    sub_theme: routines
+    primary_theme: psychology-mind
+    sub_theme: mental-health
   - word: medicine
     pos: noun
     definition: What you take when you are sick.
     example: Take this medicine.
     level: A1
-    primary_theme: everyday-life
-    sub_theme: routines
+    primary_theme: psychology-mind
+    sub_theme: mental-health
   - word: open
     pos: adjective
     definition: Not closed, ready for people.
     example: Are you open on Sunday?
     level: A1
-    primary_theme: everyday-life
-    sub_theme: routines
+    primary_theme: psychology-mind
+    sub_theme: mental-health
   - word: closed
     pos: adjective
     definition: Not open.
     example: The doctor is closed today.
     level: A1
-    primary_theme: everyday-life
-    sub_theme: routines
+    primary_theme: psychology-mind
+    sub_theme: mental-health
   - word: hurt
     pos: verb
     definition: To feel pain.
     example: My back hurts.
     level: A1
-    primary_theme: everyday-life
-    sub_theme: routines
+    primary_theme: psychology-mind
+    sub_theme: mental-health
   - word: help
     pos: verb
     definition: To do something for someone.
     example: Can you help me?
     level: A1
-    primary_theme: everyday-life
-    sub_theme: routines
-cards:
-  - card: 1
-    title: Intro + 10 core words
-    minutes: 10
+    primary_theme: psychology-mind
+    sub_theme: mental-health
+rounds:
+  - round: 1
+    title: Vocabulary + 10 core words
+    minutes: 12
     goal: Recognise and say ten core words.
     frame: I want an appointment. / I have a pain here.
-  - card: 2
+  - round: 2
     title: Discussion + opinion chunks
     minutes: 10
     goal: Give one opinion.
     frame: I think… / For me… / It is good. / It is bad.
-  - card: 3
-    title: Which will you choose? + preference chunks
-    minutes: 10
+  - round: 3
+    title: This or that + preference chunks
+    minutes: 8
     goal: Choose between two options and say why.
     frame: I prefer… / I like [A] more than [B]. / [A] is better for me.
-  - card: 4
-    title: 'Real-life mini-action: book an appointment'
+  - round: 4
+    title: Real-life mini-action
     minutes: 15
-    goal: Student A works at a clinic. Student B calls to book a visit.
+    goal: Complete a short real-life exchange.
     frame: Hello. I want an appointment.
-  - card: 5
+  - round: 5
     title: Looking ahead
     minutes: 8
     goal: Say one simple plan.
     frame: Next week, I will… / Tomorrow, I want to…
-  - card: 6
+  - round: 6
     title: Outro & takeaway
     minutes: 5
     goal: Keep one word and one small goal.
@@ -120,7 +121,13 @@ mistakes: []
 
 The first real conversation many newcomers need is booking a doctor's appointment. Card 4 is exactly that phone call.
 
-## Card 1 — Intro + 10 core words (10 min)
+**By the end:** you can talk about healthcare access & expectations and complete the task "book an appointment".
+
+**Grammar focus (target):** Would like + noun; polite requests — e.g. I would like a doctor's appointment, please. Would you like to wait?
+
+**Pronunciation:** Stress practice: DOK-ter, a-POINT-ment, HOS-pi-tal. Say each word, then use it in a sentence.
+
+## Round 1 — Vocabulary + 10 core words (12 min)
 
 | Word | Picture cue | Say it |
 |---|---|---|
@@ -139,17 +146,19 @@ Warm-up: Point to the body words: head, stomach, throat, back. Say them with you
 
 Say it: I want an appointment. / I have a pain here.
 
-## Card 2 — Discussion + opinion chunks (10 min)
+## Round 2 — Discussion + opinion chunks (10 min)
 
-Chunks: I think… / For me… / It is good. / It is bad.
+Frames: I think… / For me… / It is good. / It is bad.
 
-Question: Is it easy to see a doctor in your city? Why?
+Question: How easy is it to see a doctor where you live? Why?
 
-Model: For me, it is difficult because the doctor is very busy.
+Model: I feel it is difficult because the doctor is very busy.
 
-## Card 3 — Which will you choose? + preference chunks (10 min)
+Care note: Personal stories are optional. You can pass or use a fictional example.
 
-Chunks: I prefer… / I like [A] more than [B]. / [A] is better for me.
+## Round 3 — This or that + preference chunks (8 min)
+
+Frames: I prefer… / I like [A] more than [B]. / [A] is better for me.
 
 - a doctor near home or a big hospital
 - a morning appointment or an evening appointment
@@ -157,7 +166,9 @@ Chunks: I prefer… / I like [A] more than [B]. / [A] is better for me.
 
 Example: I prefer a morning appointment because I work in the evening.
 
-## Card 4 — Real-life mini-action: book an appointment (15 min)
+Quick play: Two truths and a lie about Healthcare Access & Expectations. Your group guesses the lie.
+
+## Round 4 — Real-life mini-action: book an appointment (15 min)
 
 Student A works at a clinic. Student B calls to book a visit.
 
@@ -168,27 +179,35 @@ Student A works at a clinic. Student B calls to book a visit.
 - Yes, in the morning.
 - Ten o'clock is OK?
 
-How to run it: demo with one student (2 min) → pairs (5 min) → swap roles (5 min) → one pair performs for the room (3 min).
+Host script: Show the model with one pair (2 min). Breakout rooms of 2 (5 min). Swap roles (5 min). One pair shares one sentence in the main room (3 min).
 
-## Card 5 — Looking ahead (8 min)
+## Round 5 — Looking ahead (8 min)
 
-Chunks: Next week, I will… / Tomorrow, I want to…
+Frames: Next week, I will… / Tomorrow, I want to…
 
 Prompts: When will you go to the doctor next? What do you want to ask about?
 
 Model: Next week I will go to the pharmacy and then to the doctor.
 
-## Card 6 — Outro & takeaway (5 min)
+## Round 6 — Outro & takeaway (5 min)
 
 One word + one appointment you need this month.
 
-Facilitator note: write the three best sentences on the board, then three corrections as "we said / we can say". Fluency first — do not interrupt during the cards.
+Self-check — tick the statements you can do:
+- I can say the ten words for healthcare access & expectations.
+- I can ask and answer: How easy is it to see a doctor where you live? Why?
+- I can complete the task: book an appointment.
+- I can use: Would like + noun; polite requests.
 
-## Helper sheet — the chunk ladder
+Exit ticket: write one word, one sentence and one question for next time.
+
+Host recap: ask each person for one sentence they are proud of. Type three good sentences in the chat. Then ask for one "we said / we can say" correction. Do not interrupt during the rounds.
+
+## Helper sheet — the language ladder
 
 | Function | A0 | A0+ | A1 |
 |---|---|---|---|
-| Opinion | Good. Bad. | I think it is good. | For me, it is difficult because the doctor is very busy. |
+| Opinion | Good. Bad. | I think it is good. | I feel it is difficult because the doctor is very busy. |
 | Preference | This. That. | I prefer this one. | I prefer a morning appointment because I work in the evening. |
 | Future | Tomorrow — home. | Tomorrow I will go home. | Next week I will go to the pharmacy and then to the doctor. |
 

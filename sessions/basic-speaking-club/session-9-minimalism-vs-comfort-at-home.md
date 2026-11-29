@@ -10,6 +10,7 @@ duration: 60 minutes
 languages: 🇬🇧 English
 level: Beginner (A0–A1)
 topic: Everyday Life
+vocabulary_theme: Minimalism vs Comfort at Home
 description: '"Minimalism" is a big word for a simple action: keep it or give it away. That action is Card 4.'
 vocabulary:
   - word: box
@@ -82,33 +83,33 @@ vocabulary:
     level: A1
     primary_theme: everyday-life
     sub_theme: home
-cards:
-  - card: 1
-    title: Intro + 10 core words
-    minutes: 10
+rounds:
+  - round: 1
+    title: Vocabulary + 10 core words
+    minutes: 12
     goal: Recognise and say ten core words.
     frame: I keep this. / I don't need this.
-  - card: 2
+  - round: 2
     title: Discussion + opinion chunks
     minutes: 10
     goal: Give one opinion.
     frame: I think… / For me… / It is good. / It is bad.
-  - card: 3
-    title: Which will you choose? + preference chunks
-    minutes: 10
+  - round: 3
+    title: This or that + preference chunks
+    minutes: 8
     goal: Choose between two options and say why.
     frame: I prefer… / I like [A] more than [B]. / [A] is better for me.
-  - card: 4
-    title: 'Real-life mini-action: give things away'
+  - round: 4
+    title: Real-life mini-action
     minutes: 15
-    goal: Student A is moving to a smaller flat. Student B takes some things.
+    goal: Complete a short real-life exchange.
     frame: Do you want this?
-  - card: 5
+  - round: 5
     title: Looking ahead
     minutes: 8
     goal: Say one simple plan.
     frame: This weekend, I will… / Next month, I want to…
-  - card: 6
+  - round: 6
     title: Outro & takeaway
     minutes: 5
     goal: Keep one word and one small goal.
@@ -120,7 +121,13 @@ mistakes: []
 
 "Minimalism" is a big word for a simple action: keep it or give it away. That action is Card 4.
 
-## Card 1 — Intro + 10 core words (10 min)
+**By the end:** you can talk about minimalism vs comfort at home and complete the task "give things away".
+
+**Grammar focus (target):** Will for plans and offers — e.g. I will keep this chair. I will throw away the old box.
+
+**Pronunciation:** Stress practice: boks, shelf, ohld. Say each word, then use it in a sentence.
+
+## Round 1 — Vocabulary + 10 core words (12 min)
 
 | Word | Picture cue | Say it |
 |---|---|---|
@@ -139,17 +146,19 @@ Warm-up: Look in your bag. What do you keep and never use? Say one thing.
 
 Say it: I keep this. / I don't need this.
 
-## Card 2 — Discussion + opinion chunks (10 min)
+## Round 2 — Discussion + opinion chunks (10 min)
 
-Chunks: I think… / For me… / It is good. / It is bad.
+Frames: I think… / For me… / It is good. / It is bad.
 
-Question: Is your home full of things? Is that good?
+Question: Look around your home. What do you have too much of?
 
 Model: For me, my home is full, and I think it is too much.
 
-## Card 3 — Which will you choose? + preference chunks (10 min)
+Care note: Personal stories are optional. You can pass or use a fictional example.
 
-Chunks: I prefer… / I like [A] more than [B]. / [A] is better for me.
+## Round 3 — This or that + preference chunks (8 min)
+
+Frames: I prefer… / I like [A] more than [B]. / [A] is better for me.
 
 - many things or few things
 - keep old things or give them away
@@ -157,7 +166,9 @@ Chunks: I prefer… / I like [A] more than [B]. / [A] is better for me.
 
 Example: I prefer few things because I can clean fast.
 
-## Card 4 — Real-life mini-action: give things away (15 min)
+Quick play: Two truths and a lie about Minimalism vs Comfort at Home. Your group guesses the lie.
+
+## Round 4 — Real-life mini-action: give things away (15 min)
 
 Student A is moving to a smaller flat. Student B takes some things.
 
@@ -167,23 +178,31 @@ Student A is moving to a smaller flat. Student B takes some things.
 - I don't need this one.
 - OK, I can give it to my sister.
 
-How to run it: demo with one student (2 min) → pairs (5 min) → swap roles (5 min) → one pair performs for the room (3 min).
+Host script: Show the model with one pair (2 min). Breakout rooms of 2 (5 min). Swap roles (5 min). One pair shares one sentence in the main room (3 min).
 
-## Card 5 — Looking ahead (8 min)
+## Round 5 — Looking ahead (8 min)
 
-Chunks: This weekend, I will… / Next month, I want to…
+Frames: This weekend, I will… / Next month, I want to…
 
 Prompts: What will you clean this weekend? What do you want to give away?
 
 Model: This weekend I will clean my shelf and give away three books.
 
-## Card 6 — Outro & takeaway (5 min)
+## Round 6 — Outro & takeaway (5 min)
 
 One word + one thing you will give away.
 
-Facilitator note: write the three best sentences on the board, then three corrections as "we said / we can say". Fluency first — do not interrupt during the cards.
+Self-check — tick the statements you can do:
+- I can say the ten words for minimalism vs comfort at home.
+- I can ask and answer: Look around your home. What do you have too much of?
+- I can complete the task: give things away.
+- I can use: Will for plans and offers.
 
-## Helper sheet — the chunk ladder
+Exit ticket: write one word, one sentence and one question for next time.
+
+Host recap: ask each person for one sentence they are proud of. Type three good sentences in the chat. Then ask for one "we said / we can say" correction. Do not interrupt during the rounds.
+
+## Helper sheet — the language ladder
 
 | Function | A0 | A0+ | A1 |
 |---|---|---|---|

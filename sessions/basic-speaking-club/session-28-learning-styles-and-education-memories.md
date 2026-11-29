@@ -10,6 +10,7 @@ duration: 60 minutes
 languages: 🇬🇧 English
 level: Beginner (A0–A1)
 topic: Psychology & Mind
+vocabulary_theme: Learning Styles & Education Memories
 description: 'The club itself is the topic: how do you learn, and what helps? Card 4 is a short conversation about an English course.'
 vocabulary:
   - word: school
@@ -17,98 +18,98 @@ vocabulary:
     definition: The place where children learn.
     example: My school was small.
     level: A1
-    primary_theme: everyday-life
-    sub_theme: hobbies
+    primary_theme: psychology-mind
+    sub_theme: mental-health
   - word: teacher
     pos: noun
     definition: The person who helps you learn.
     example: My teacher is patient.
     level: A1
-    primary_theme: everyday-life
-    sub_theme: hobbies
+    primary_theme: psychology-mind
+    sub_theme: mental-health
   - word: book
     pos: noun
     definition: Pages with words.
     example: I read one book a month.
     level: A1
-    primary_theme: everyday-life
-    sub_theme: hobbies
+    primary_theme: psychology-mind
+    sub_theme: mental-health
   - word: learn
     pos: verb
     definition: To get new knowledge.
     example: I learn ten words a week.
     level: A1
-    primary_theme: everyday-life
-    sub_theme: hobbies
+    primary_theme: psychology-mind
+    sub_theme: mental-health
   - word: English
     pos: noun
     definition: The language of this club.
     example: I learn English here.
     level: A1
-    primary_theme: everyday-life
-    sub_theme: hobbies
+    primary_theme: psychology-mind
+    sub_theme: mental-health
   - word: class
     pos: noun
-    definition: A lesson with a teacher.
+    definition: A group lesson.
     example: My class is on Monday.
     level: A1
-    primary_theme: everyday-life
-    sub_theme: hobbies
+    primary_theme: psychology-mind
+    sub_theme: mental-health
   - word: homework
     pos: noun
     definition: Work you do at home for a class.
     example: I do homework on the bus.
     level: A1
-    primary_theme: everyday-life
-    sub_theme: hobbies
+    primary_theme: psychology-mind
+    sub_theme: mental-health
   - word: easy
     pos: adjective
     definition: Not difficult.
     example: Listening is easy for me.
     level: A1
-    primary_theme: everyday-life
-    sub_theme: hobbies
+    primary_theme: psychology-mind
+    sub_theme: mental-health
   - word: difficult
     pos: adjective
     definition: Not easy.
     example: Speaking is difficult.
     level: A1
-    primary_theme: everyday-life
-    sub_theme: hobbies
+    primary_theme: psychology-mind
+    sub_theme: mental-health
   - word: remember
     pos: verb
     definition: To keep something in your mind.
     example: I remember new words with photos.
     level: A1
-    primary_theme: everyday-life
-    sub_theme: hobbies
-cards:
-  - card: 1
-    title: Intro + 10 core words
-    minutes: 10
+    primary_theme: psychology-mind
+    sub_theme: mental-health
+rounds:
+  - round: 1
+    title: Vocabulary + 10 core words
+    minutes: 12
     goal: Recognise and say ten core words.
     frame: I learn English at the club. / It is difficult but good.
-  - card: 2
+  - round: 2
     title: Discussion + opinion chunks
     minutes: 10
     goal: Give one opinion.
     frame: I think… / For me… / It is good. / It is bad.
-  - card: 3
-    title: Which will you choose? + preference chunks
-    minutes: 10
+  - round: 3
+    title: This or that + preference chunks
+    minutes: 8
     goal: Choose between two options and say why.
     frame: I prefer… / I like [A] more than [B]. / [A] is better for me.
-  - card: 4
-    title: 'Real-life mini-action: ask about an English course'
+  - round: 4
+    title: Real-life mini-action
     minutes: 15
-    goal: Student A works at a language school. Student B wants a course.
+    goal: Complete a short real-life exchange.
     frame: I want to learn English.
-  - card: 5
+  - round: 5
     title: Looking ahead
     minutes: 8
     goal: Say one simple plan.
     frame: Next year, I want to… / This month, I will…
-  - card: 6
+  - round: 6
     title: Outro & takeaway
     minutes: 5
     goal: Keep one word and one small goal.
@@ -120,7 +121,13 @@ mistakes: []
 
 The club itself is the topic: how do you learn, and what helps? Card 4 is a short conversation about an English course.
 
-## Card 1 — Intro + 10 core words (10 min)
+**By the end:** you can talk about learning styles & education memories and complete the task "ask about an English course".
+
+**Grammar focus (target):** Past simple: was / were — e.g. Yesterday I was tired. The class was difficult.
+
+**Pronunciation:** Stress practice: skool, TEE-cher, buk. Say each word, then use it in a sentence.
+
+## Round 1 — Vocabulary + 10 core words (12 min)
 
 | Word | Picture cue | Say it |
 |---|---|---|
@@ -139,17 +146,19 @@ Warm-up: Say one word you learned in English this month.
 
 Say it: I learn English at the club. / It is difficult but good.
 
-## Card 2 — Discussion + opinion chunks (10 min)
+## Round 2 — Discussion + opinion chunks (10 min)
 
-Chunks: I think… / For me… / It is good. / It is bad.
+Frames: I think… / For me… / It is good. / It is bad.
 
 Question: How do you learn best?
 
 Model: For me, I learn best with music because I remember the words.
 
-## Card 3 — Which will you choose? + preference chunks (10 min)
+Care note: Personal stories are optional. You can pass or use a fictional example.
 
-Chunks: I prefer… / I like [A] more than [B]. / [A] is better for me.
+## Round 3 — This or that + preference chunks (8 min)
+
+Frames: I prefer… / I like [A] more than [B]. / [A] is better for me.
 
 - read a book or listen to audio
 - learn alone or learn in a class
@@ -157,7 +166,9 @@ Chunks: I prefer… / I like [A] more than [B]. / [A] is better for me.
 
 Example: I prefer a class because I can speak with people.
 
-## Card 4 — Real-life mini-action: ask about an English course (15 min)
+Quick play: Poll: read a book or listen to audio; learn alone or learn in a class; study in the morning or study at night. Vote in the poll or type A/B/C in the chat, then say one sentence.
+
+## Round 4 — Real-life mini-action: ask about an English course (15 min)
 
 Student A works at a language school. Student B wants a course.
 
@@ -168,23 +179,31 @@ Student A works at a language school. Student B wants a course.
 - How many people are in the class?
 - Six people.
 
-How to run it: demo with one student (2 min) → pairs (5 min) → swap roles (5 min) → one pair performs for the room (3 min).
+Host script: Show the model with one pair (2 min). Breakout rooms of 2 (5 min). Swap roles (5 min). One pair shares one sentence in the main room (3 min).
 
-## Card 5 — Looking ahead (8 min)
+## Round 5 — Looking ahead (8 min)
 
-Chunks: Next year, I want to… / This month, I will…
+Frames: Next year, I want to… / This month, I will…
 
 Prompts: What do you want to do in English next year? What will you practise this month?
 
 Model: Next year I want to speak English at work.
 
-## Card 6 — Outro & takeaway (5 min)
+## Round 6 — Outro & takeaway (5 min)
 
 One word + one thing you will practise this week.
 
-Facilitator note: write the three best sentences on the board, then three corrections as "we said / we can say". Fluency first — do not interrupt during the cards.
+Self-check — tick the statements you can do:
+- I can say the ten words for learning styles & education memories.
+- I can ask and answer: How do you learn best?
+- I can complete the task: ask about an English course.
+- I can use: Past simple: was / were.
 
-## Helper sheet — the chunk ladder
+Exit ticket: write one word, one sentence and one question for next time.
+
+Host recap: ask each person for one sentence they are proud of. Type three good sentences in the chat. Then ask for one "we said / we can say" correction. Do not interrupt during the rounds.
+
+## Helper sheet — the language ladder
 
 | Function | A0 | A0+ | A1 |
 |---|---|---|---|

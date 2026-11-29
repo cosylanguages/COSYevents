@@ -1,0 +1,476 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Session 29: Attention Economies, Algorithms &amp; Digital Minimalism — C1–C2 Speaking Club (C1–C2)</title>
+  <link rel="canonical" href="https://cosylanguages.github.io/COSYevents/sessions/c1-c2-speaking-club/c1-c2-29-tech-dependence-and-digital-habits.html"/>
+  <meta name="description" content="Session 29: Attention Economies, Algorithms &amp; Digital Minimalism — 27 September 2027. C1–C2 Speaking Club (C1–C2) session with vocabulary, discussion questions and free materials.">
+  <script src="../../shared/js/cosy-theme.js"></script>
+  <link rel="stylesheet" href="../../shared/css/tokens.css">
+  <link rel="stylesheet" href="../../shared/css/sessions.css">
+  <style>
+    .vocab-grid {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin: 15px 0;
+    }
+    .vocab-pill {
+      background-color: var(--color-background-soft, #f0f4f1);
+      color: var(--color-primary-dark, #1c3b2b);
+      padding: 6px 14px;
+      border-radius: 20px;
+      font-weight: 600;
+      font-size: 0.95rem;
+      border: 1px solid var(--color-border, #e0e8e3);
+    }
+    .vocab-item {
+      background-color: var(--color-background-soft, #f0f4f1);
+      border: 1px solid var(--color-border, #e0e8e3);
+      border-radius: 10px;
+      padding: 10px 12px;
+      display: flex;
+      flex-direction: column;
+      gap: 2px;
+    }
+    .vocab-word {
+      font-weight: 700;
+      font-size: 1rem;
+      color: var(--color-primary-dark, #1c3b2b);
+    }
+    .vocab-cue {
+      font-size: 0.8rem;
+      color: var(--muted, #5c6b63);
+    }
+    .vocab-pron {
+      font-size: 0.78rem;
+      font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+      color: var(--teal, #0F6E56);
+    }
+    .frame-box {
+      background-color: var(--surface-color, #f8faf9);
+      border-left: 4px solid var(--teal, #2d6a4f);
+      padding: 15px;
+      margin: 15px 0;
+      border-radius: 0 8px 8px 0;
+    }
+    .question-card {
+      background: var(--surface-color, #ffffff);
+      border: 1px solid var(--border, #e2e8f0);
+      color: var(--ink, inherit);
+      border-radius: 8px;
+      padding: 16px;
+      margin-bottom: 12px;
+      box-shadow: 0 2px 4px rgba(0, 0, 0, 0.02);
+    }
+    .card-grid {
+      display: grid;
+      gap: 1.25rem;
+    }
+    .card {
+      background: var(--surface-color, #ffffff);
+      border: 1px solid var(--border, #e2e8f0);
+      border-radius: 12px;
+      padding: 1.25rem;
+      box-shadow: var(--shadow-sm, 0 1px 2px rgba(0, 0, 0, 0.04));
+    }
+    .card-head {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: baseline;
+      justify-content: space-between;
+      gap: 0.5rem;
+      margin-bottom: 0.75rem;
+    }
+    .card-head h2 {
+      margin: 0;
+      font-size: 1.1rem;
+      color: var(--ink, #1c3b2b);
+    }
+    .card-time {
+      font-size: 0.75rem;
+      font-weight: 700;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      color: var(--teal, #0F6E56);
+    }
+    .card p {
+      margin: 0.5rem 0;
+    }
+    .card ul {
+      margin: 0.5rem 0;
+      padding-left: 1.25rem;
+      line-height: 1.8;
+    }
+    .ladder {
+      width: 100%;
+      border-collapse: collapse;
+      margin: 0.75rem 0;
+      font-size: 0.9rem;
+    }
+    .ladder th,
+    .ladder td {
+      border: 1px solid var(--border, #e2e8f0);
+      padding: 0.5rem 0.6rem;
+      text-align: left;
+      vertical-align: top;
+    }
+    .ladder th {
+      background: var(--sage-pale, #eef4ef);
+      color: var(--ink, #1c3b2b);
+    }
+    .ladder code {
+      white-space: normal;
+    }
+    .card-skill {
+      display: block;
+      margin-top: 0.15rem;
+      font-size: 0.75rem;
+      font-weight: 600;
+      color: var(--muted, #5c6b63);
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+    }
+    .run-sheet {
+      margin: 1rem 0 1.25rem;
+      border: 1px solid var(--border, #e2e8f0);
+      border-radius: 10px;
+      background: var(--surface-color, #fff);
+      padding: 0.75rem 1rem;
+    }
+    .run-sheet summary {
+      cursor: pointer;
+      font-weight: 700;
+      color: var(--teal, #0F6E56);
+    }
+    .run-sheet-body {
+      margin-top: 0.75rem;
+      font-size: 0.95rem;
+      line-height: 1.6;
+    }
+    .run-sheet-body ul {
+      margin: 0.35rem 0 0.8rem 1.2rem;
+      padding: 0;
+    }
+    .run-sheet-body li {
+      margin: 0.2rem 0;
+    }
+    .say-btn {
+      background: none;
+      border: 1px solid var(--border, #e2e8f0);
+      border-radius: 999px;
+      cursor: pointer;
+      font-size: 0.85rem;
+      line-height: 1;
+      padding: 0.15rem 0.4rem;
+      margin-left: 0.35rem;
+      color: var(--teal, #0F6E56);
+    }
+    .say-btn:hover {
+      background: var(--surface-color, #f8faf9);
+    }
+    .care-note {
+      font-size: 0.85rem;
+      color: var(--muted, #5c6b63);
+      margin-top: 0.5rem;
+    }
+  </style>
+  <link rel="stylesheet" href="../../shared/css/clubs/basic-speaking-club.css">
+  <link rel="stylesheet" href="../../shared/css/dark-fixes.css">
+</head>
+<body class="theme-c1-c2-speaking" data-product="social">
+  <nav id="cosy-nav"></nav>
+  <header class="session-hero" style="background: linear-gradient(135deg, #3b1f4d, #7A280B);">
+  <div class="club-tag">C1–C2 Speaking Club</div>
+  <div class="session-decorator-icon">🧠</div>
+  <h1 data-cms-id="h1-1-b28d79">Session 29: Attention Economies, Algorithms &amp; Digital Minimalism</h1>
+  <p data-cms-id="p-1-764dcb" class="session-date">27 September 2027 · Advanced (C1–C2)</p>
+</header>
+  <main class="content-container">
+  <nav class="cosy-breadcrumbs">
+  <a href="../../index.html">Home</a> <span class="sep">/</span>
+  <a href="../../">Events</a> <span class="sep">/</span>
+  <a href="../../c1-c2-speaking-club.html">C1–C2 Speaking Club</a> <span class="sep">/</span>
+  <span class="current">Session 29: Attention Economies, Algorithms &amp; Digital Minimalism</span>
+</nav>
+
+
+                <details class="run-sheet">
+          <summary>▶ Run this session without a teacher (click to open)</summary>
+          <div class="run-sheet-body">
+            <p data-cms-id="p-2-08c056"><strong>Before you start.</strong> Choose a host and a timekeeper. Check your mic, camera (optional), chat and breakout rooms. Agree: English only, help each other, no interrupting, keep time, you can pass, share only what you are comfortable with. The host invites each person to speak, quieter voices first. Pair a more confident speaker with a quieter speaker, and rotate partners each round. The timekeeper gives a one-minute warning.</p>
+            <p data-cms-id="p-3-4aba45"><strong>If you are online.</strong> Use breakout rooms of 2. Platforms: Zoom Breakout Rooms · Teams Rooms · Meet Breakout rooms. With 3 people, C observes and times, then swap. With 4, make two pairs. With 6–10, make 3–5 rooms of 2; the host visits one room and the timekeeper keeps the main timer. With 10+, split into two groups, each with a host and a timekeeper; compare one idea at the end. If you cannot create breakout rooms, use the main room: one pair speaks, the others listen and note one sentence, then swap. If you are alone, record a voice note or use the chat, then join another room. If your camera is off, type your answer in the chat or describe instead of showing. Vote in the poll or type A/B/C in the chat — do not move around. Camera optional; mute when not speaking. Type HOST in the chat if your room needs help. Do not record without everyone's consent. Use captions if available.</p>
+            <p data-cms-id="p-4-9ec617"><strong>Repair kit.</strong> Use these when you get stuck: <em>Can you repeat that? · What does … mean? · How do you say …? · Can you speak more slowly? · I don't understand.</em></p>
+            <p data-cms-id="p-5-e94db5"><strong>Round map and skills.</strong></p>
+            <ul><li data-cms-id="li-1-9a675c"><strong>Round 1:</strong> Nuance &amp; register</li><li data-cms-id="li-2-c8f275"><strong>Round 2:</strong> Structured argument</li><li data-cms-id="li-3-4d55ea"><strong>Round 3:</strong> Concession &amp; rebuttal</li><li data-cms-id="li-4-ead289"><strong>Round 4:</strong> Mediation / complex scenario</li><li data-cms-id="li-5-53dac1"><strong>Round 5:</strong> Implications &amp; stance</li><li data-cms-id="li-6-9788eb"><strong>Round 6:</strong> Reflect &amp; self-check</li></ul>
+            <p data-cms-id="p-6-a1f52f"><strong>Host script.</strong> The host reads the round goal, starts the timer, and brings everyone back. <strong>Grammar challenge:</strong> use the target structure at least twice in Round 2 or Round 5.</p>
+            <ul><li data-cms-id="li-7-ab5699"><strong>Round 1:</strong> Read the ten items and examples. Each person uses three items with precision.</li><li data-cms-id="li-8-73f4fc"><strong>Round 2:</strong> Read the question and model. Prepare a claim, evidence and a concession.</li><li data-cms-id="li-9-d55f3b"><strong>Round 3:</strong> Read the position choice. Each person defends a position and concedes a point.</li><li data-cms-id="li-10-f44f86"><strong>Round 4:</strong> put pairs or trios in breakout rooms. Read the roles. Swap after 5 minutes. Hold a short whole-room debate.</li><li data-cms-id="li-11-521ac4"><strong>Round 5:</strong> Read the prompts. Each person projects consequences and implications.</li><li data-cms-id="li-12-980121"><strong>Round 6:</strong> Do the self-check. Each person gives two stars and a wish.</li></ul>
+            <p data-cms-id="p-7-78c468"><strong>At the end.</strong> Do the self-check. Then each person gives <strong>two stars and a wish</strong>: two things they did well and one thing they will try next time. Keep a notebook: one word, one sentence and one question for next time. Choose a different host for the next session.</p>
+          </div>
+        </details>
+
+        <div class="frame-box host-card">
+          <p data-cms-id="p-8-de7caf"><strong>Host card.</strong> 1. Say hello. 2. Read the items. 3. Ask for a claim, evidence and a concession. 4. Start the timer. 5. Say "two stars and a wish".</p>
+          <p data-cms-id="p-9-6ee281"><strong>If you are stuck:</strong> "Can you repeat that?" · "What does … mean?" · "How do you say …?" · "I don't understand."</p>
+          <p data-cms-id="p-10-43b76c"><strong>Online:</strong> pairs in rooms · 3 people = C times · vote in the chat. Personal stories are optional. Use captions; ask for repeats; use the chat if speaking is hard.</p>
+        </div>
+
+        <p data-cms-id="p-11-ea4d76" class="session-lead">Your screen time report arrives like a verdict. By the end, you will examine the attention economy and whether digital minimalism is a solution.</p>
+
+        <div class="frame-box session-meta">
+          <p data-cms-id="p-12-3760e6"><strong>By the end:</strong> you can discuss attention economies, algorithms &amp; digital minimalism and lead "testify before a tech committee" with evidence and concession.</p>
+          <p><strong>Grammar focus (target):</strong> Passive and nominalisation — e.g. What matters is not the screen but the attention. It was the algorithm that decided. <button class="say-btn" type="button" data-say="What matters is not the screen but the attention. It was the algorithm that decided." aria-label="Say: What matters is not the screen but the attention. It was the algorithm that decided.">🔊</button></p>
+          <p data-cms-id="p-13-ba5b45"><strong>Pronunciation:</strong> Stress practice: uh-TEN-shun i-KON-uh-mee, al-guh-RITH-mik kyur-AY-shun, DIJ-i-tul MIN-i-muh-liz-um. Say each word, then use it in a sentence.</p>
+        </div>
+
+        <div class="card-grid">
+
+          <section class="card">
+            <div class="card-head">
+              <div>
+                <h2 data-cms-id="h2-1-246e03">Round 1 — Vocabulary + 10 nuanced items</h2>
+                <span class="card-skill">Skill focus: Nuance &amp; register</span>
+              </div>
+              <span class="card-time">8 min</span>
+            </div>
+            <p data-cms-id="p-14-d2f6d4">Meet the ten words. Tap 🔊 to hear each word, repeat it, then use it in a sentence with your partner.</p>
+            <div class="vocab-grid">
+              <div class="vocab-item">
+                <span class="vocab-word">attention economy <button class="say-btn" type="button" data-say="attention economy" aria-label="Say: attention economy">🔊</button></span>
+                <span class="vocab-cue">a phone with a coin</span>
+                <span class="vocab-pron">uh-TEN-shun i-KON-uh-mee</span>
+              </div>
+              <div class="vocab-item">
+                <span class="vocab-word">algorithmic curation <button class="say-btn" type="button" data-say="algorithmic curation" aria-label="Say: algorithmic curation">🔊</button></span>
+                <span class="vocab-cue">a screen with an arrow</span>
+                <span class="vocab-pron">al-guh-RITH-mik kyur-AY-shun</span>
+              </div>
+              <div class="vocab-item">
+                <span class="vocab-word">digital minimalism <button class="say-btn" type="button" data-say="digital minimalism" aria-label="Say: digital minimalism">🔊</button></span>
+                <span class="vocab-cue">a phone in a drawer</span>
+                <span class="vocab-pron">DIJ-i-tul MIN-i-muh-liz-um</span>
+              </div>
+              <div class="vocab-item">
+                <span class="vocab-word">notification <button class="say-btn" type="button" data-say="notification" aria-label="Say: notification">🔊</button></span>
+                <span class="vocab-cue">a bell on a screen</span>
+                <span class="vocab-pron">noh-ti-fi-KAY-shun</span>
+              </div>
+              <div class="vocab-item">
+                <span class="vocab-word">multitasking <button class="say-btn" type="button" data-say="multitasking" aria-label="Say: multitasking">🔊</button></span>
+                <span class="vocab-cue">two hands doing two things</span>
+                <span class="vocab-pron">MUL-ti-task</span>
+              </div>
+              <div class="vocab-item">
+                <span class="vocab-word">sleep debt <button class="say-btn" type="button" data-say="sleep debt" aria-label="Say: sleep debt">🔊</button></span>
+                <span class="vocab-cue">a moon and a bed</span>
+                <span class="vocab-pron">sleep det</span>
+              </div>
+              <div class="vocab-item">
+                <span class="vocab-word">privacy <button class="say-btn" type="button" data-say="privacy" aria-label="Say: privacy">🔊</button></span>
+                <span class="vocab-cue">a lock on a phone</span>
+                <span class="vocab-pron">PRY-vuh-see</span>
+              </div>
+              <div class="vocab-item">
+                <span class="vocab-word">online identity <button class="say-btn" type="button" data-say="online identity" aria-label="Say: online identity">🔊</button></span>
+                <span class="vocab-cue">a profile picture</span>
+                <span class="vocab-pron">ON-lyn y-DEN-ti-tee</span>
+              </div>
+              <div class="vocab-item">
+                <span class="vocab-word">screen time <button class="say-btn" type="button" data-say="screen time" aria-label="Say: screen time">🔊</button></span>
+                <span class="vocab-cue">a timer on a phone</span>
+                <span class="vocab-pron">skreen tym</span>
+              </div>
+              <div class="vocab-item">
+                <span class="vocab-word">deep focus <button class="say-btn" type="button" data-say="deep focus" aria-label="Say: deep focus">🔊</button></span>
+                <span class="vocab-cue">a target</span>
+                <span class="vocab-pron">deep FOH-kus</span>
+              </div>
+            </div>
+            <div class="question-card">
+              <p data-cms-id="p-15-f89134"><strong>Warm-up:</strong> Look at your phone's screen time. What does it say about your week?</p>
+            </div>
+            <div class="frame-box">
+              <strong>Say it:</strong> <code>It could be contended that…</code>
+            </div>
+          </section>
+
+          <section class="card">
+            <div class="card-head">
+              <div>
+                <h2 data-cms-id="h2-2-9103da">Round 2 — Debate + rhetorical frames</h2>
+                <span class="card-skill">Skill focus: Structured argument</span>
+              </div>
+              <span class="card-time">12 min</span>
+            </div>
+            <p data-cms-id="p-16-feb80c">Think for 30 seconds, tell your partner, then three people share in the main room.</p>
+            <div class="frame-box">
+              <strong>Opinion frames:</strong> <code>It is worth considering… / One could argue… / The way I see it… / That may be true up to a point, but…</code>
+            </div>
+            <div class="question-card">
+              <p><strong>Question:</strong> When is digital minimalism a solution, and when is it a retreat? <button class="say-btn" type="button" data-say="When is digital minimalism a solution, and when is it a retreat?" aria-label="Say: When is digital minimalism a solution, and when is it a retreat?">🔊</button></p>
+              <p><strong>Model:</strong> The stronger argument is that digital minimalism helps individuals cope but leaves the attention economy untouched. <button class="say-btn" type="button" data-say="The stronger argument is that digital minimalism helps individuals cope but leaves the attention economy untouched." aria-label="Say: The stronger argument is that digital minimalism helps individuals cope but leaves the attention economy untouched.">🔊</button></p>
+            </div>
+            <p data-cms-id="p-17-30f3ae" class="care-note"><strong>Care note:</strong> Personal stories are optional. You can pass or use a fictional example.</p>
+          </section>
+
+          <section class="card">
+            <div class="card-head">
+              <div>
+                <h2 data-cms-id="h2-3-736d21">Round 3 — Position choice + concession</h2>
+                <span class="card-skill">Skill focus: Concession &amp; rebuttal</span>
+              </div>
+              <span class="card-time">10 min</span>
+            </div>
+            <p data-cms-id="p-18-542a25">Choose a side for each pair, then say your line with a reason.</p>
+            <div class="frame-box">
+              <strong>Preference frames:</strong> <code>I would favour… / I am inclined to… because… / On balance, … seems preferable because…</code>
+            </div>
+            <ul>
+              <li data-cms-id="li-13-0bf1a8">delete apps or regulate platforms</li>
+              <li data-cms-id="li-14-4ee710">individual discipline or collective action</li>
+              <li data-cms-id="li-15-78d7cb">speed or depth</li>
+            </ul>
+            <p data-cms-id="p-19-4fc817"><strong>Example:</strong> I am inclined to favour regulation because individual retreat cannot scale.</p>
+            <div class="question-card">
+              <p data-cms-id="p-20-af18c6"><strong>Quick play:</strong> Pitch a deliberately bad policy on Attention Economies, Algorithms &amp; Digital Minimalism. The group votes for the most plausible bad idea.</p>
+            </div>
+          </section>
+
+          <section class="card">
+            <div class="card-head">
+              <div>
+                <h2 data-cms-id="h2-4-c8e0e4">Round 4 — Scenario / roleplay: testify before a tech committee</h2>
+                <span class="card-skill">Skill focus: Mediation / complex scenario</span>
+              </div>
+              <span class="card-time">15 min</span>
+            </div>
+            <p data-cms-id="p-21-527d24">Student A is a platform executive. Student B is a legislator. Debate algorithmic transparency.</p>
+            <ul>
+              <li data-cms-id="li-16-949ce5">The design choice was…</li>
+              <li data-cms-id="li-17-e7492f">That may be true, but…</li>
+              <li data-cms-id="li-18-fd9040">What responsibility do platforms have?</li>
+              <li data-cms-id="li-19-d5ff7f">A regulatory framework would…</li>
+            </ul>
+            <p data-cms-id="p-22-88cba4"><strong>Host script:</strong> Model one position (2 min). Breakout rooms of 2–3 (5 min). Swap roles (5 min). Hold a short whole-room debate (3 min).</p>
+          </section>
+
+          <section class="card">
+            <div class="card-head">
+              <div>
+                <h2 data-cms-id="h2-5-1ffc72">Round 5 — Projection &amp; implications</h2>
+                <span class="card-skill">Skill focus: Implications &amp; stance</span>
+              </div>
+              <span class="card-time">8 min</span>
+            </div>
+            <div class="frame-box">
+              <strong>Future frames:</strong> <code>This may well… / The likely upshot is…</code>
+            </div>
+            <div class="question-card">
+              <p><strong>Prompts:</strong> How will digital life change? What would you regulate? <button class="say-btn" type="button" data-say="How will digital life change? What would you regulate?" aria-label="Say: How will digital life change? What would you regulate?">🔊</button></p>
+              <p><strong>Model:</strong> The likely upshot is that attention capture will face more regulation. <button class="say-btn" type="button" data-say="The likely upshot is that attention capture will face more regulation." aria-label="Say: The likely upshot is that attention capture will face more regulation.">🔊</button></p>
+            </div>
+          </section>
+
+          <section class="card">
+            <div class="card-head">
+              <div>
+                <h2 data-cms-id="h2-6-ec1637">Round 6 — Outro &amp; takeaway</h2>
+                <span class="card-skill">Skill focus: Reflect &amp; self-check</span>
+              </div>
+              <span class="card-time">5 min</span>
+            </div>
+            <p data-cms-id="p-23-45e97b"><strong>Wrap-up:</strong> Name one design harm and one possible remedy.</p>
+            <div class="question-card">
+              <p data-cms-id="p-24-3109a0"><strong>Self-check:</strong> tick the statements you can do.</p>
+              <ul>
+                <li data-cms-id="li-20-420c41">I can argue a position on attention economies, algorithms &amp; digital minimalism with evidence and concession.</li>
+                <li data-cms-id="li-21-175124">I can analyse: When is digital minimalism a solution, and when is it a retreat?</li>
+                <li data-cms-id="li-22-0d413c">I can lead: testify before a tech committee.</li>
+                <li data-cms-id="li-23-bcc277">I can use the target grammar: Passive and nominalisation.</li>
+              </ul>
+            </div>
+            <div class="question-card">
+              <p data-cms-id="p-25-89d707"><strong>Exit ticket:</strong> write one word, one sentence and one question for next time.</p>
+            </div>
+            <p data-cms-id="p-26-7b7ad8"><strong>Host recap:</strong> ask each person for one sentence they are proud of. Type three good sentences in the chat. Then ask for one "we said / we can say" correction. Do not interrupt during the rounds.</p>
+          </section>
+
+          <section class="card card-ladder">
+            <div class="card-head">
+              <h2 data-cms-id="h2-7-032b4e">Helper sheet — the language ladder</h2>
+              <span class="card-time">use the rung you are ready for</span>
+            </div>
+            <table class="ladder">
+              <thead>
+                <tr><th data-cms-id="th-1-f1e410">Function</th><th data-cms-id="th-2-28c270">C1</th><th data-cms-id="th-3-2e881d">C1+</th><th data-cms-id="th-4-cb7d29">C2</th></tr>
+              </thead>
+              <tbody>
+                <tr><td data-cms-id="td-1-b75aaa">Opinion</td><td data-cms-id="td-2-2e8828">I would argue…</td><td data-cms-id="td-3-95735d">It could be contended…</td><td data-cms-id="td-4-4953f6">The stronger argument is that digital minimalism helps individuals cope but leaves the attention economy untouched.</td></tr>
+                <tr><td data-cms-id="td-5-97d9b2">Preference</td><td data-cms-id="td-6-9b5698">I favour…</td><td data-cms-id="td-7-3be66a">On balance, I favour…</td><td data-cms-id="td-8-c0de5f">I am inclined to favour regulation because individual retreat cannot scale.</td></tr>
+                <tr><td data-cms-id="td-9-047ca5">Future</td><td data-cms-id="td-10-20e21a">This may well…</td><td data-cms-id="td-11-9c6645">The likely upshot is…</td><td data-cms-id="td-12-6c8161">The likely upshot is that attention capture will face more regulation.</td></tr>
+              </tbody>
+            </table>
+            <p data-cms-id="p-27-4c395d"><strong>Choose your rung.</strong> Comfortable: define three terms and give examples. Stretch: discuss whether focus is a right.</p>
+          </section>
+
+        </div>
+
+      <div class="session-footer">
+        <a href="../../c1-c2-speaking-club.html" class="btn btn-secondary">← Back to C1–C2 Speaking Club</a>
+      </div>
+</main>
+  <footer>
+    <div class="footer-inner">
+      <div class="footer-brand">
+        <div class="fb-logo">
+          <img alt="COSYlanguages logo" src="../../shared/images/logo.png"/>
+          <span class="fb-name">COSYlanguages</span>
+        </div>
+        <p data-cms-id="p-11-1bb45f" data-translate-key="footer_fb_p">Your friendly corner to master new languages and connect with the world. 🌍</p>
+      </div>
+      <div class="footer-links-col">
+        <h5 data-cms-id="h5-1-a16536" data-translate-key="footer_h5_courses">Courses</h5>
+        <a data-translate-key="course_general" href="https://cosylanguages.github.io/COSYlanguages/courses/general.html">General Course 📖</a>
+        <a data-translate-key="course_spoken" href="https://cosylanguages.github.io/COSYlanguages/courses/spoken.html">Spoken Course 🗣️</a>
+        <a data-translate-key="course_exam" href="https://cosylanguages.github.io/COSYlanguages/courses/exam-preparation.html">Exam Preparation 📝</a>
+        <a data-translate-key="course_travelling" href="https://cosylanguages.github.io/COSYlanguages/courses/travelling.html">Travelling Course ✈️</a>
+        <a data-translate-key="course_professional" href="https://cosylanguages.github.io/COSYlanguages/courses/professional.html">Professional Course 💼</a>
+        <a data-translate-key="course_relocation" href="https://cosylanguages.github.io/COSYlanguages/courses/relocation.html">Relocation Course 🏡</a>
+      </div>
+      <div class="footer-links-col">
+        <h5 data-cms-id="h5-2-b965ae" data-translate-key="footer_h5_explore">Explore</h5>
+        <a data-translate-key="nav_languages" href="https://cosylanguages.github.io/COSYlanguages/">Languages 🌍</a>
+        <a data-translate-key="nav_practice" href="../../practice/index.html">Free Practice 💡</a>
+        <a data-translate-key="nav_events" href="../../index.html">Events 🎉</a>
+        <a data-translate-key="nav_games" href="../../games/index.html">Games 🎮</a>
+      </div>
+      <div class="footer-links-col">
+        <h5 data-cms-id="h5-3-f6f4da">Project</h5>
+        <a href="../../privacy.html">Privacy &amp; Safety 🛡️</a>
+      </div>
+      <div class="footer-links-col">
+        <h5 data-cms-id="h5-4-b37456" data-translate-key="footer_h5_contact">Contact</h5>
+        <a href="https://wa.me/330766784195">WhatsApp 📱</a>
+        <a href="https://t.me/cosylanguagesproject">Telegram ✈️</a>
+        <a href="mailto:cosylanguages@gmail.com">cosylanguages@gmail.com ✉️</a>
+      </div>
+    </div>
+    <div class="footer-bottom" data-translate-key="footer_copy">© 2026 COSYlanguages : All rights reserved</div>
+  </footer>
+  <script src="../../shared/js/cosyevents-session.js"></script>
+  <script>
+  document.addEventListener('click', function (e) {
+    var btn = e.target.closest('.say-btn');
+    if (!btn || !window.speechSynthesis) return;
+    var text = btn.getAttribute('data-say');
+    if (!text) return;
+    window.speechSynthesis.cancel();
+    var u = new SpeechSynthesisUtterance(text);
+    u.lang = 'en-GB';
+    u.rate = 0.85;
+    window.speechSynthesis.speak(u);
+  });
+  </script>
+</body>
+</html>

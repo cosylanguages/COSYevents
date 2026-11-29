@@ -1,0 +1,4002 @@
+[
+  {
+    "number": 1,
+    "slug": "b1-b2-01-introductions-and-first-impressions",
+    "title": "Rapport, Small Talk & Professional Networking",
+    "date": "15 February 2027",
+    "level": "B1-B2",
+    "topic": "Culture & Society",
+    "vocabulary_theme": "Rapport, Small Talk & Professional Networking",
+    "primary_theme": "culture-society",
+    "sub_theme": "social-issues",
+    "lead": "You are about to network at an event. What do you say first? In this session, you will build rapport, question first impressions and network with purpose.",
+    "warmup": "What is your usual strategy when you meet someone new at a professional event?",
+    "say": "I try to… because…",
+    "words": [
+      [
+        "first impression",
+        "two people meeting",
+        "first im-PRESH-un",
+        "noun phrase",
+        "The opinion you form when you first meet someone.",
+        "My first impression of the city was positive."
+      ],
+      [
+        "small talk",
+        "two people chatting",
+        "smawl tawk",
+        "noun",
+        "Light conversation about unimportant topics.",
+        "We made small talk before the meeting."
+      ],
+      [
+        "rapport",
+        "two hands shaking",
+        "ra-POR",
+        "noun",
+        "A friendly understanding between people.",
+        "She builds rapport quickly."
+      ],
+      [
+        "self-deprecating",
+        "a person laughing at themselves",
+        "self DEP-ri-kay-ting",
+        "adjective",
+        "Making yourself the subject of a joke.",
+        "A little self-deprecating humour can relax a room."
+      ],
+      [
+        "approachable",
+        "a person with open arms",
+        "uh-PROH-chuh-bul",
+        "adjective",
+        "Easy to talk to.",
+        "A smile makes you more approachable."
+      ],
+      [
+        "perception",
+        "an eye and a brain",
+        "pur-SEP-shun",
+        "noun",
+        "The way you notice and understand something.",
+        "First perceptions are often wrong."
+      ],
+      [
+        "judgement",
+        "a balance scale",
+        "JUJ-munt",
+        "noun",
+        "An opinion formed about someone.",
+        "Try to suspend judgement."
+      ],
+      [
+        "authentic",
+        "a fingerprint",
+        "aw-THEN-tik",
+        "adjective",
+        "Genuine, not copied.",
+        "People respond to authentic behaviour."
+      ],
+      [
+        "networking",
+        "a web of people",
+        "NET-wur-king",
+        "noun",
+        "Meeting people for work or business.",
+        "Networking works best when you listen."
+      ],
+      [
+        "follow-up",
+        "an arrow looping back",
+        "FOL-oh up",
+        "noun",
+        "A message after a first meeting.",
+        "Send a short follow-up the next day."
+      ]
+    ],
+    "question": "How much can you really learn about someone in the first five minutes?",
+    "model": "From my point of view, five minutes shows you style, not substance; you need a real conversation to learn anything important.",
+    "choices": [
+      "trust first impressions or question them",
+      "prepare small talk or improvise",
+      "network widely or build a few deep relationships"
+    ],
+    "pref_example": "I would opt for a few deep relationships because they are more rewarding.",
+    "roleplay": {
+      "title": "network at an event",
+      "scenario": "Student A is at a professional event. Student B is a stranger. Introduce yourself, find common ground and end the conversation politely.",
+      "frames": [
+        "I do not think we have met. I am…",
+        "What brings you to this event?",
+        "That is interesting — how did you get into that?",
+        "It was great talking to you. Let us stay in touch."
+      ]
+    },
+    "future": {
+      "chunks": "I suspect… / It is likely that…",
+      "prompts": "Who will you contact after today? What will you say?",
+      "model": "I suspect I will follow up with two people this week."
+    },
+    "takeaway": "Name one first-impression signal and one way to go beyond it.",
+    "weaker": "use the frames as a script.",
+    "stronger": "discuss how cultural background changes first impressions.",
+    "play": "This or that: trust first impressions or question them. Which do you choose? Defend your choice against a partner who disagrees.",
+    "can_do": "you can discuss rapport, small talk & professional networking and manage \"network at an event\" with reasons and examples.",
+    "grammar_focus": "Present perfect simple and continuous",
+    "pronunciation": "Stress practice: first im-PRESH-un, smawl tawk, ra-POR. Say each word, then use it in a sentence.",
+    "grammar_example": "I have networked at events for years. I have been building rapport lately.",
+    "self_check": [
+      "I can discuss rapport, small talk & professional networking with reasons and examples.",
+      "I can respond to: How much can you really learn about someone in the first five minutes?",
+      "I can manage: network at an event.",
+      "I can use the target grammar: Present perfect simple and continuous."
+    ]
+  },
+  {
+    "number": 2,
+    "slug": "b1-b2-02-work-and-career-choices",
+    "title": "Salary, Security & the Shape of a Career",
+    "date": "22 February 2027",
+    "level": "B1-B2",
+    "topic": "Work & Career",
+    "vocabulary_theme": "Salary, Security & the Shape of a Career",
+    "primary_theme": "work-career",
+    "sub_theme": "future-of-work",
+    "lead": "Imagine you have to negotiate a job offer. Where do you start? Over six rounds, you will weigh salary, security and balance, and negotiate a job offer.",
+    "warmup": "What would make you turn down a job with a higher salary?",
+    "say": "I would rather… because…",
+    "words": [
+      [
+        "work-life balance",
+        "a scale with a laptop and a heart",
+        "wurk-lyf BAL-uns",
+        "noun",
+        "The division between work and personal life.",
+        "Remote work can improve work-life balance."
+      ],
+      [
+        "burnout",
+        "a battery at zero",
+        "BURN-owt",
+        "noun",
+        "Exhaustion caused by too much work.",
+        "Burnout is common in high-pressure jobs."
+      ],
+      [
+        "flexible",
+        "a bendy ruler",
+        "FLEK-si-bul",
+        "adjective",
+        "Able to change to suit the situation.",
+        "I want flexible hours."
+      ],
+      [
+        "career path",
+        "a winding road",
+        "kuh-REER path",
+        "noun",
+        "The series of jobs you take.",
+        "She changed her career path at forty."
+      ],
+      [
+        "trade-off",
+        "a seesaw",
+        "TRAYD-of",
+        "noun",
+        "A compromise where you lose one thing to gain another.",
+        "Higher pay often means a longer commute."
+      ],
+      [
+        "pension",
+        "a piggy bank",
+        "PEN-shun",
+        "noun",
+        "Money saved for when you retire.",
+        "A good pension is part of the package."
+      ],
+      [
+        "job security",
+        "a lock and a contract",
+        "job si-KYUR-i-tee",
+        "noun",
+        "The likelihood of keeping your job.",
+        "Freelancing offers less job security."
+      ],
+      [
+        "promotion",
+        "a ladder",
+        "pruh-MOH-shun",
+        "noun",
+        "A move to a higher position.",
+        "A promotion often brings more stress."
+      ],
+      [
+        "colleague",
+        "two people at one desk",
+        "KOL-eeg",
+        "noun",
+        "A person you work with.",
+        "My colleagues are supportive."
+      ],
+      [
+        "meaningful",
+        "a heart and a star",
+        "MEE-ning-ful",
+        "adjective",
+        "Important and satisfying.",
+        "Meaningful work matters more than a big salary."
+      ]
+    ],
+    "question": "How much salary would justify a long commute and long hours?",
+    "model": "It seems to me that a high salary is only worth it if it does not cost you your health or your relationships.",
+    "choices": [
+      "a high salary or free time",
+      "a stable job or a risky one",
+      "career growth or work-life balance"
+    ],
+    "pref_example": "I lean towards a stable job because it gives me peace of mind.",
+    "roleplay": {
+      "title": "negotiate a job offer",
+      "scenario": "Student A has a job offer with a higher salary but a longer commute. Student B is a mentor. Discuss the trade-offs.",
+      "frames": [
+        "The salary is attractive, but…",
+        "Have you considered…?",
+        "What matters most to you?",
+        "I would negotiate…"
+      ]
+    },
+    "future": {
+      "chunks": "It is likely that… / I suspect…",
+      "prompts": "What will you prioritise in your next job? Why?",
+      "model": "It is likely that I will prioritise flexibility over salary."
+    },
+    "takeaway": "Name one trade-off and one priority for your next job.",
+    "weaker": "choose two factors only.",
+    "stronger": "discuss how career priorities change with age.",
+    "play": "Play 'two truths and a lie' about Salary, Security & the Shape of a Career. The group must justify its guess.",
+    "can_do": "you can discuss salary, security & the shape of a career and manage \"negotiate a job offer\" with reasons and examples.",
+    "grammar_focus": "First and second conditionals",
+    "pronunciation": "Stress practice: wurk-lyf BAL-uns, BURN-owt, FLEK-si-bul. Say each word, then use it in a sentence.",
+    "grammar_example": "If I negotiate the offer, I will ask for more. If I had more security, I would take the risk.",
+    "self_check": [
+      "I can discuss salary, security & the shape of a career with reasons and examples.",
+      "I can respond to: How much salary would justify a long commute and long hours?",
+      "I can manage: negotiate a job offer.",
+      "I can use the target grammar: First and second conditionals."
+    ]
+  },
+  {
+    "number": 3,
+    "slug": "b1-b2-03-time-management-and-daily-priorities",
+    "title": "Priorities, Deadlines & Saying No",
+    "date": "1 March 2027",
+    "level": "B1-B2",
+    "topic": "Work & Career",
+    "vocabulary_theme": "Priorities, Deadlines & Saying No",
+    "primary_theme": "work-career",
+    "sub_theme": "business",
+    "lead": "Your task today: renegotiate a deadline. What language do you need? Today, you will diagnose poor time habits and renegotiate a deadline.",
+    "warmup": "Which time-management habit do you most want to break?",
+    "say": "I tend to… / I should…",
+    "words": [
+      [
+        "procrastinate",
+        "a person avoiding a task",
+        "proh-KRAS-ti-nayt",
+        "verb",
+        "To delay something you should do.",
+        "I procrastinate when a task feels too big."
+      ],
+      [
+        "prioritise",
+        "a list with stars",
+        "pry-OR-i-tyz",
+        "verb",
+        "To decide what is most important.",
+        "I prioritise the urgent tasks first."
+      ],
+      [
+        "deadline",
+        "a clock and a calendar",
+        "DED-lyn",
+        "noun",
+        "The time when work must finish.",
+        "The deadline is non-negotiable."
+      ],
+      [
+        "multitask",
+        "two hands doing two things",
+        "MUL-ti-task",
+        "verb",
+        "To do more than one thing at once.",
+        "Multitasking often reduces quality."
+      ],
+      [
+        "focus",
+        "a target",
+        "FOH-kus",
+        "noun",
+        "Attention on one thing.",
+        "Deep focus is hard with notifications."
+      ],
+      [
+        "delegate",
+        "a hand passing a folder",
+        "DEL-i-gayt",
+        "verb",
+        "To give work to someone else.",
+        "Good managers delegate."
+      ],
+      [
+        "take on too much",
+        "a plate piled too high",
+        "tayk on too much",
+        "phrase",
+        "To agree to more than you can do.",
+        "I take on too much every December."
+      ],
+      [
+        "buffer",
+        "a cushion",
+        "BUF-ur",
+        "noun",
+        "Extra time for delays.",
+        "Add a buffer between meetings."
+      ],
+      [
+        "productivity",
+        "a rising graph",
+        "proh-duk-TIV-i-tee",
+        "noun",
+        "How much useful work you do.",
+        "Productivity drops when people are tired."
+      ],
+      [
+        "boundary",
+        "a line in the sand",
+        "BOWN-duh-ree",
+        "noun",
+        "A limit you set.",
+        "Set a boundary around your evenings."
+      ]
+    ],
+    "question": "How far does productivity measure a person's value?",
+    "model": "As I see it, productivity measures output, not value; rest and care matter too.",
+    "choices": [
+      "plan every hour or leave space",
+      "do one thing well or many things quickly",
+      "protect evenings or answer messages"
+    ],
+    "pref_example": "I would opt for doing one thing well because quality matters more.",
+    "roleplay": {
+      "title": "renegotiate a deadline",
+      "scenario": "Student A has too much work before a deadline. Student B is a manager. Agree on what to prioritise, delegate or delay.",
+      "frames": [
+        "I can deliver X by Friday, but not Y.",
+        "Could we delegate…?",
+        "What is the real priority?",
+        "I need a buffer because…"
+      ]
+    },
+    "future": {
+      "chunks": "I suspect… / By next month…",
+      "prompts": "What will you stop doing to protect your time? What will you delegate?",
+      "model": "By next month I will delegate two routine tasks."
+    },
+    "takeaway": "Name one thing you will stop doing and one boundary you will set.",
+    "weaker": "choose one task to delay.",
+    "stronger": "discuss whether busyness is a status symbol.",
+    "play": "Rank the three options, then argue for the option you ranked last.",
+    "can_do": "you can discuss priorities, deadlines & saying no and manage \"renegotiate a deadline\" with reasons and examples.",
+    "grammar_focus": "Passive voice and reported speech",
+    "pronunciation": "Stress practice: proh-KRAS-ti-nayt, pry-OR-i-tyz, DED-lyn. Say each word, then use it in a sentence.",
+    "grammar_example": "I have prioritised deadlines for years. I have been saying no lately.",
+    "self_check": [
+      "I can discuss priorities, deadlines & saying no with reasons and examples.",
+      "I can respond to: How far does productivity measure a person's value?",
+      "I can manage: renegotiate a deadline.",
+      "I can use the target grammar: Passive voice and reported speech."
+    ]
+  },
+  {
+    "number": 4,
+    "slug": "b1-b2-04-family-roles-and-responsibilities",
+    "title": "Care, Duty & the Family Contract",
+    "date": "8 March 2027",
+    "level": "B1-B2",
+    "topic": "Culture & Society",
+    "vocabulary_theme": "Care, Duty & the Family Contract",
+    "primary_theme": "culture-society",
+    "sub_theme": "social-issues",
+    "lead": "What would you say if you had to mediate a care dispute? By the end, you will discuss care, fairness and changing family expectations.",
+    "warmup": "Who in your family carries most of the care work, and why?",
+    "say": "In my family, … / I think…",
+    "words": [
+      [
+        "caregiving",
+        "a hand holding an older hand",
+        "KAIR-giv-ing",
+        "noun",
+        "Looking after someone who needs help.",
+        "Caregiving often falls on women."
+      ],
+      [
+        "household",
+        "a house with a heart",
+        "HOWS-hohld",
+        "noun",
+        "All the people who live together.",
+        "The household shares the chores."
+      ],
+      [
+        "expectation",
+        "a list of duties",
+        "ek-spek-TAY-shun",
+        "noun",
+        "What people believe should happen.",
+        "Family expectations can be heavy."
+      ],
+      [
+        "negotiate",
+        "two hands on one rope",
+        "ni-GOH-shee-ayt",
+        "verb",
+        "To discuss and agree.",
+        "We negotiate who does what."
+      ],
+      [
+        "fairness",
+        "a balanced scale",
+        "FAIR-nis",
+        "noun",
+        "Treating people equally.",
+        "Fairness matters in chores."
+      ],
+      [
+        "generation",
+        "a row of people of different ages",
+        "jen-uh-RAY-shun",
+        "noun",
+        "All the people born around the same time.",
+        "The older generation has different habits."
+      ],
+      [
+        "independence",
+        "an open door",
+        "in-di-PEN-duns",
+        "noun",
+        "Being able to live your own life.",
+        "Teenagers need independence."
+      ],
+      [
+        "support",
+        "two hands under a heart",
+        "suh-PORT",
+        "noun",
+        "Help and care.",
+        "Family support is important."
+      ],
+      [
+        "sacrifice",
+        "a person giving something away",
+        "SAK-ri-fys",
+        "noun",
+        "Giving something up for others.",
+        "Parents make sacrifices."
+      ],
+      [
+        "tradition",
+        "a family table",
+        "truh-DISH-un",
+        "noun",
+        "A custom passed down.",
+        "Sunday lunch is a tradition."
+      ]
+    ],
+    "question": "What responsibility should adult children have for their parents?",
+    "model": "From where I stand, care is a choice shaped by love and resources, not a debt that children automatically owe.",
+    "choices": [
+      "care for parents at home or use professional care",
+      "share care equally or by ability",
+      "follow family tradition or make your own rules"
+    ],
+    "pref_example": "I lean towards professional care because it can be more sustainable.",
+    "roleplay": {
+      "title": "mediate a care dispute",
+      "scenario": "Student A and Student B are siblings. They disagree about who cares for an older parent. Mediate a fair plan.",
+      "frames": [
+        "The current arrangement is...",
+        "That is unfair because...",
+        "What could each of us commit to?",
+        "How do we handle emergencies?",
+        "When will we review it?"
+      ]
+    },
+    "future": {
+      "chunks": "It is likely that… / I suspect…",
+      "prompts": "What will your family do in the next five years? What will you contribute?",
+      "model": "It is likely that we will need professional help next year."
+    },
+    "takeaway": "Name one care responsibility and one way to make it fair.",
+    "weaker": "choose one responsibility only.",
+    "stronger": "discuss how migration affects family care.",
+    "play": "Pitch a deliberately bad solution to Care, Duty & the Family Contract. The group votes for the worst.",
+    "can_do": "you can discuss care, duty & the family contract and manage \"mediate a care dispute\" with reasons and examples.",
+    "grammar_focus": "Relative clauses and discourse markers",
+    "pronunciation": "Stress practice: KAIR-giv-ing, HOWS-hohld, ek-spek-TAY-shun. Say each word, then use it in a sentence.",
+    "grammar_example": "If we share the care, we will cope. If I had more time, I would help more.",
+    "self_check": [
+      "I can discuss care, duty & the family contract with reasons and examples.",
+      "I can respond to: What responsibility should adult children have for their parents?",
+      "I can manage: mediate a care dispute.",
+      "I can use the target grammar: Relative clauses and discourse markers."
+    ]
+  },
+  {
+    "number": 5,
+    "slug": "b1-b2-05-appearance-and-first-judgments",
+    "title": "Dress Codes, Bias & Self-Expression",
+    "date": "15 March 2027",
+    "level": "B1-B2",
+    "topic": "Culture & Society",
+    "vocabulary_theme": "Dress Codes, Bias & Self-Expression",
+    "primary_theme": "culture-society",
+    "sub_theme": "ethics",
+    "lead": "Picture the scene: you have to host a workplace podcast. What comes next? In this session, you will examine appearance bias, dress codes and self-expression.",
+    "warmup": "How much does appearance affect how you treat a stranger?",
+    "say": "I think… because…",
+    "words": [
+      [
+        "stereotype",
+        "a label on a person",
+        "STER-ee-uh-typ",
+        "noun",
+        "A fixed, too-simple idea about a group.",
+        "Appearance-based stereotypes are unfair."
+      ],
+      [
+        "bias",
+        "a tilted scale",
+        "BY-us",
+        "noun",
+        "An unfair preference.",
+        "We all have unconscious bias."
+      ],
+      [
+        "grooming",
+        "a comb and a brush",
+        "GROO-ming",
+        "noun",
+        "Keeping yourself clean and neat.",
+        "Professional grooming matters in interviews."
+      ],
+      [
+        "self-expression",
+        "a painted canvas",
+        "self ik-SPRESH-un",
+        "noun",
+        "Showing your identity.",
+        "Fashion is a form of self-expression."
+      ],
+      [
+        "professional",
+        "a suit and a briefcase",
+        "pruh-FESH-uh-nul",
+        "adjective",
+        "Suitable for work.",
+        "The dress code is professional."
+      ],
+      [
+        "judgement",
+        "a balance scale",
+        "JUJ-munt",
+        "noun",
+        "An opinion about someone.",
+        "Snap judgements are often wrong."
+      ],
+      [
+        "confidence",
+        "a person standing tall",
+        "KON-fi-duns",
+        "noun",
+        "Belief in yourself.",
+        "Clothes can affect confidence."
+      ],
+      [
+        "identity",
+        "a fingerprint",
+        "y-DEN-ti-tee",
+        "noun",
+        "Who you are.",
+        "Style is part of identity."
+      ],
+      [
+        "perception",
+        "an eye and a brain",
+        "pur-SEP-shun",
+        "noun",
+        "The way you notice something.",
+        "Perception is not reality."
+      ],
+      [
+        "impression",
+        "a photo of a face",
+        "im-PRESH-un",
+        "noun",
+        "The idea you get about someone.",
+        "Dress creates an impression."
+      ]
+    ],
+    "question": "What dress codes, if any, should workplaces have?",
+    "model": "From where I stand, a dress code is reasonable when it serves safety or clients, but not when it polices identity.",
+    "choices": [
+      "strict dress code or free choice",
+      "judge by appearance or delay judgement",
+      "uniform or personal style"
+    ],
+    "pref_example": "I would opt for free choice because it respects identity.",
+    "roleplay": {
+      "title": "host a workplace podcast",
+      "scenario": "Student A hosts a podcast about dress codes. Student B is a workplace researcher. Discuss bias, professionalism and self-expression.",
+      "frames": [
+        "What does the research show?",
+        "When do dress codes help?",
+        "When do they police identity?",
+        "What would a fair policy look like?",
+        "What should employers hear?"
+      ]
+    },
+    "future": {
+      "chunks": "It is likely that… / I suspect…",
+      "prompts": "Will dress codes change in the next ten years? How?",
+      "model": "It is likely that dress codes will become more flexible."
+    },
+    "takeaway": "Name one form of appearance bias and one way to reduce it.",
+    "weaker": "list two pros and two cons.",
+    "stronger": "discuss how dress codes affect gender and religion.",
+    "play": "Story chain: build a story about Dress Codes, Bias & Self-Expression. Each person adds one sentence and one consequence.",
+    "can_do": "you can discuss dress codes, bias & self-expression and manage \"host a workplace podcast\" with reasons and examples.",
+    "grammar_focus": "Modals of deduction: must, might, could",
+    "pronunciation": "Stress practice: STER-ee-uh-typ, BY-us, GROO-ming. Say each word, then use it in a sentence.",
+    "grammar_example": "The dress code was criticised by the staff. She said she would challenge it.",
+    "self_check": [
+      "I can discuss dress codes, bias & self-expression with reasons and examples.",
+      "I can respond to: What dress codes, if any, should workplaces have?",
+      "I can manage: host a workplace podcast.",
+      "I can use the target grammar: Modals of deduction: must, might, could."
+    ]
+  },
+  {
+    "number": 6,
+    "slug": "b1-b2-06-morning-routines-and-productivity",
+    "title": "Morning Routines: Tool or Trend?",
+    "date": "22 March 2027",
+    "level": "B1-B2",
+    "topic": "Work & Career",
+    "vocabulary_theme": "Morning Routines: Tool or Trend?",
+    "primary_theme": "work-career",
+    "sub_theme": "business",
+    "lead": "You are about to redesign a morning. What do you say first? Over six rounds, you will separate useful routines from productivity trends and redesign a morning.",
+    "warmup": "Which part of your morning would you most like to change?",
+    "say": "I usually… / I would like to…",
+    "words": [
+      [
+        "cortisol",
+        "a sunrise and a clock",
+        "KOR-ti-sol",
+        "noun",
+        "A hormone that helps you wake up.",
+        "Cortisol rises in the early morning."
+      ],
+      [
+        "sleep debt",
+        "a stack of unpaid bills",
+        "sleep det",
+        "noun",
+        "The missing sleep you have built up.",
+        "Sleep debt makes it hard to focus."
+      ],
+      [
+        "morning person",
+        "a sun and a smiling face",
+        "MOR-ning PUR-sun",
+        "noun",
+        "Someone who has energy early.",
+        "I am not a morning person."
+      ],
+      [
+        "snooze",
+        "a hand on a clock",
+        "snooz",
+        "verb",
+        "To delay the alarm.",
+        "I snooze three times."
+      ],
+      [
+        "commute",
+        "a crowded train",
+        "kuh-MYOOT",
+        "noun",
+        "The journey to work.",
+        "My commute is forty minutes."
+      ],
+      [
+        "deep work",
+        "a person in a quiet room",
+        "deep wurk",
+        "noun",
+        "Focused work without distraction.",
+        "I do deep work before email."
+      ],
+      [
+        "habit stacking",
+        "a chain of blocks",
+        "HAB-it STAK-ing",
+        "noun",
+        "Adding a new habit to an existing one.",
+        "Habit stacking helps me exercise."
+      ],
+      [
+        "screen",
+        "a phone screen",
+        "skreen",
+        "noun",
+        "The front of a device.",
+        "I avoid screens for an hour."
+      ],
+      [
+        "energised",
+        "a battery full",
+        "EN-ur-jyzd",
+        "adjective",
+        "Full of energy.",
+        "I feel energised after a walk."
+      ],
+      [
+        "routine",
+        "a repeating circle",
+        "roo-TEEN",
+        "noun",
+        "Things you do in the same order.",
+        "A short routine works best."
+      ]
+    ],
+    "question": "How much of the morning-routine trend is useful, and how much is hype?",
+    "model": "It seems to me that a routine helps only if it fits your life; copying someone elses morning is a trend, not a strategy.",
+    "choices": [
+      "wake early or wake late",
+      "plan the morning or improvise",
+      "deep work first or email first"
+    ],
+    "pref_example": "I would opt for deep work first because my attention is best early.",
+    "roleplay": {
+      "title": "redesign a morning",
+      "scenario": "Student As mornings are chaotic. Student B is a coach. Diagnose the problem and agree on three changes.",
+      "frames": [
+        "What time do you wake up?",
+        "What is the first thing you do?",
+        "Have you tried…?",
+        "That would give you…"
+      ]
+    },
+    "future": {
+      "chunks": "I suspect… / It is likely that…",
+      "prompts": "What will you change next week? What effect will it have?",
+      "model": "I suspect that moving my alarm earlier will give me a calmer start."
+    },
+    "takeaway": "Name one habit to keep and one to change.",
+    "weaker": "choose one change only.",
+    "stronger": "discuss whether productivity advice ignores shift workers.",
+    "play": "This or that: wake early or wake late. Which do you choose? Defend your choice against a partner who disagrees.",
+    "can_do": "you can discuss morning routines and manage \"redesign a morning\" with reasons and examples.",
+    "grammar_focus": "Hedging and concession: seem, tend, although",
+    "pronunciation": "Stress practice: KOR-ti-sol, sleep det, MOR-ning PUR-sun. Say each word, then use it in a sentence.",
+    "grammar_example": "If I redesign my morning, I will start earlier. If I had more energy, I would exercise.",
+    "self_check": [
+      "I can discuss morning routines with reasons and examples.",
+      "I can respond to: How much of the morning-routine trend is useful, and how much is hype?",
+      "I can manage: redesign a morning.",
+      "I can use the target grammar: Hedging and concession: seem, tend, although."
+    ]
+  },
+  {
+    "number": 7,
+    "slug": "b1-b2-07-evening-wind-down-and-work-life-balance",
+    "title": "Always-On Work & the Right to Disconnect",
+    "date": "29 March 2027",
+    "level": "B1-B2",
+    "topic": "Work & Career",
+    "vocabulary_theme": "Always-On Work & the Right to Disconnect",
+    "primary_theme": "work-career",
+    "sub_theme": "future-of-work",
+    "lead": "Imagine you have to negotiate an after-hours policy. Where do you start? Today, you will discuss boundaries, burnout and whether balance is personal or structural.",
+    "warmup": "What do you find hardest about switching off in the evening?",
+    "say": "I find it hard to… because…",
+    "words": [
+      [
+        "decompress",
+        "a balloon deflating",
+        "dee-kum-PRES",
+        "verb",
+        "To relax after pressure.",
+        "I decompress with a walk."
+      ],
+      [
+        "screen time",
+        "a thumb scrolling in the dark",
+        "skreen tym",
+        "noun",
+        "Time spent on devices.",
+        "Screen time keeps me awake."
+      ],
+      [
+        "wind down",
+        "a clock slowing",
+        "wynd down",
+        "phrasal verb",
+        "To relax before sleep.",
+        "I wind down with tea."
+      ],
+      [
+        "boundary",
+        "a line in the sand",
+        "BOWN-duh-ree",
+        "noun",
+        "A limit you set.",
+        "I set a boundary at eight."
+      ],
+      [
+        "overtime",
+        "a clock after hours",
+        "OH-vur-tym",
+        "noun",
+        "Extra hours at work.",
+        "Overtime is becoming normal."
+      ],
+      [
+        "burnout",
+        "a battery at zero",
+        "BURN-owt",
+        "noun",
+        "Exhaustion from too much work.",
+        "Burnout builds slowly."
+      ],
+      [
+        "recharge",
+        "a battery charging",
+        "ree-CHARJ",
+        "verb",
+        "To get your energy back.",
+        "I recharge at the weekend."
+      ],
+      [
+        "digital detox",
+        "a phone in a drawer",
+        "DIJ-i-tul DEE-toks",
+        "noun",
+        "A break from devices.",
+        "A short digital detox helps."
+      ],
+      [
+        "bedtime",
+        "a clock and a moon",
+        "BED-tym",
+        "noun",
+        "The time you go to sleep.",
+        "My bedtime is eleven."
+      ],
+      [
+        "restorative",
+        "a green plant",
+        "ri-STOR-uh-tiv",
+        "adjective",
+        "Making you feel healthy again.",
+        "Sleep is restorative."
+      ]
+    ],
+    "question": "Who should own work-life balance: the employee or the employer?",
+    "model": "In my view, it is shared: individuals set boundaries, but employers create the conditions that make balance possible.",
+    "choices": [
+      "switch off at a fixed time or stay available",
+      "a digital detox or no limits",
+      "protect weekends or work flexibly"
+    ],
+    "pref_example": "I would opt for a fixed switch-off time because it protects sleep.",
+    "roleplay": {
+      "title": "negotiate an after-hours policy",
+      "scenario": "Student A is an employee. Student B is a manager. Negotiate a team policy on after-hours messages.",
+      "frames": [
+        "The current expectation is...",
+        "That undermines recovery because...",
+        "A workable policy would...",
+        "How would we enforce it?",
+        "When will we review it?"
+      ]
+    },
+    "future": {
+      "chunks": "It is likely that… / I suspect…",
+      "prompts": "What will you stop doing in the evening? How will you protect it?",
+      "model": "It is likely that I will stop checking email after eight."
+    },
+    "takeaway": "Name one evening boundary and one way to recharge.",
+    "weaker": "choose one boundary only.",
+    "stronger": "discuss whether remote work blurs boundaries more than office work.",
+    "play": "Play 'two truths and a lie' about Always-On Work & the Right to Disconnect. The group must justify its guess.",
+    "can_do": "you can discuss always-on work & the right to disconnect and manage \"negotiate an after-hours policy\" with reasons and examples.",
+    "grammar_focus": "Present perfect simple and continuous",
+    "pronunciation": "Stress practice: dee-kum-PRES, skreen tym, wynd down. Say each word, then use it in a sentence.",
+    "grammar_example": "The policy was negotiated by the team. She said she would review it.",
+    "self_check": [
+      "I can discuss always-on work & the right to disconnect with reasons and examples.",
+      "I can respond to: Who should own work-life balance: the employee or the employer?",
+      "I can manage: negotiate an after-hours policy.",
+      "I can use the target grammar: Present perfect simple and continuous."
+    ]
+  },
+  {
+    "number": 8,
+    "slug": "b1-b2-08-home-and-living-preferences",
+    "title": "Housing, Density & the Cost of Belonging",
+    "date": "5 April 2027",
+    "level": "B1-B2",
+    "topic": "Everyday Life",
+    "vocabulary_theme": "Housing, Density & the Cost of Belonging",
+    "primary_theme": "everyday-life",
+    "sub_theme": "home",
+    "lead": "Your task today: advise a home buyer. What language do you need? By the end, you will compare renting and buying, space and commute, and advise a mover.",
+    "warmup": "What would you sacrifice for a shorter commute?",
+    "say": "I would trade… for… because…",
+    "words": [
+      [
+        "affordable",
+        "a price tag with a tick",
+        "uh-FOR-duh-bul",
+        "adjective",
+        "Cheap enough to pay for.",
+        "Affordable housing is hard to find."
+      ],
+      [
+        "mortgage",
+        "a house and a contract",
+        "MOR-gij",
+        "noun",
+        "A loan to buy a home.",
+        "We took out a mortgage."
+      ],
+      [
+        "neighbourhood",
+        "houses on a street",
+        "NAY-buh-hood",
+        "noun",
+        "The area around your home.",
+        "The neighbourhood is safe."
+      ],
+      [
+        "amenities",
+        "a shop, a park and a gym",
+        "uh-MEN-i-teez",
+        "noun",
+        "Useful facilities nearby.",
+        "The area has good amenities."
+      ],
+      [
+        "commute",
+        "a crowded train",
+        "kuh-MYOOT",
+        "noun",
+        "The journey to work.",
+        "A short commute improves life."
+      ],
+      [
+        "space",
+        "an empty room",
+        "spays",
+        "noun",
+        "Room to live and move.",
+        "We need more space."
+      ],
+      [
+        "cosy",
+        "a warm lamp",
+        "KOH-zee",
+        "adjective",
+        "Warm and comfortable.",
+        "The flat is small but cosy."
+      ],
+      [
+        "minimalist",
+        "a clean empty room",
+        "MIN-i-muh-list",
+        "adjective",
+        "Simple, with few things.",
+        "The design is minimalist."
+      ],
+      [
+        "housing market",
+        "a graph of house prices",
+        "HOW-zing MAR-kit",
+        "noun",
+        "The buying and selling of homes.",
+        "The housing market is expensive."
+      ],
+      [
+        "trade-off",
+        "a seesaw",
+        "TRAYD-of",
+        "noun",
+        "A compromise.",
+        "There is a trade-off between space and commute."
+      ]
+    ],
+    "question": "Which is the better trade-off: renting in the city or buying further out?",
+    "model": "From where I stand, it depends on your stage of life; renting buys flexibility, buying buys stability.",
+    "choices": [
+      "rent or buy",
+      "space or a short commute",
+      "city amenities or quiet"
+    ],
+    "pref_example": "I lean towards a short commute because time is the one thing you cannot buy back.",
+    "roleplay": {
+      "title": "advise a home buyer",
+      "scenario": "Student A is deciding where to live. Student B is a friend. Compare two options and make a recommendation.",
+      "frames": [
+        "The advantage of… is…",
+        "The downside is…",
+        "What matters most to you?",
+        "On balance, I would…"
+      ]
+    },
+    "future": {
+      "chunks": "I suspect… / It is likely that…",
+      "prompts": "Where will you live in five years? What will you prioritise?",
+      "model": "It is likely that I will move further out for more space."
+    },
+    "takeaway": "Name one housing trade-off and your priority.",
+    "weaker": "list two pros and two cons.",
+    "stronger": "discuss the effect of remote work on housing markets.",
+    "play": "Rank the three options, then argue for the option you ranked last.",
+    "can_do": "you can discuss housing, density & the cost of belonging and manage \"advise a home buyer\" with reasons and examples.",
+    "grammar_focus": "First and second conditionals",
+    "pronunciation": "Stress practice: uh-FOR-duh-bul, MOR-gij, NAY-buh-hood. Say each word, then use it in a sentence.",
+    "grammar_example": "The flat that we rented was expensive. However, I still recommend the area.",
+    "self_check": [
+      "I can discuss housing, density & the cost of belonging with reasons and examples.",
+      "I can respond to: Which is the better trade-off: renting in the city or buying further out?",
+      "I can manage: advise a home buyer.",
+      "I can use the target grammar: First and second conditionals."
+    ]
+  },
+  {
+    "number": 9,
+    "slug": "b1-b2-09-minimalism-vs-comfort-at-home",
+    "title": "Minimalism: Philosophy or Luxury?",
+    "date": "12 April 2027",
+    "level": "B1-B2",
+    "topic": "Everyday Life",
+    "vocabulary_theme": "Minimalism: Philosophy or Luxury?",
+    "primary_theme": "everyday-life",
+    "sub_theme": "home",
+    "lead": "What would you say if you had to mediate a flatmate clutter dispute? In this session, you will debate clutter, consumerism and what a comfortable home really needs.",
+    "warmup": "What object in your home would be hardest to give away?",
+    "say": "I could not give away… because…",
+    "words": [
+      [
+        "declutter",
+        "a box for donations",
+        "dee-KLUT-ur",
+        "verb",
+        "To remove things you do not need.",
+        "I declutter twice a year."
+      ],
+      [
+        "consumerism",
+        "a shopping bag and a bin",
+        "kun-SYOO-mur-iz-um",
+        "noun",
+        "A culture of buying more.",
+        "Consumerism fills our homes."
+      ],
+      [
+        "sentimental",
+        "a photo and a heart",
+        "sen-ti-MEN-tul",
+        "adjective",
+        "Valued for memories.",
+        "I keep sentimental objects."
+      ],
+      [
+        "functional",
+        "a simple tool",
+        "FUNK-shuh-nul",
+        "adjective",
+        "Useful and practical.",
+        "The furniture is functional."
+      ],
+      [
+        "spacious",
+        "a large empty room",
+        "SPAY-shus",
+        "adjective",
+        "With a lot of space.",
+        "The flat feels spacious."
+      ],
+      [
+        "aesthetic",
+        "a framed picture",
+        "es-THET-ik",
+        "noun",
+        "The look and style of something.",
+        "The room has a calm aesthetic."
+      ],
+      [
+        "storage",
+        "shelves and boxes",
+        "STOR-ij",
+        "noun",
+        "Space to keep things.",
+        "Good storage hides clutter."
+      ],
+      [
+        "impulse buy",
+        "a hand grabbing a product",
+        "IM-puls by",
+        "noun",
+        "Something bought without planning.",
+        "I regret that impulse buy."
+      ],
+      [
+        "capsule wardrobe",
+        "a rail with few clothes",
+        "KAP-sul WOR-drohb",
+        "noun",
+        "A small set of versatile clothes.",
+        "A capsule wardrobe simplifies mornings."
+      ],
+      [
+        "wellbeing",
+        "a plant and a sun",
+        "wel-BEE-ing",
+        "noun",
+        "Health and happiness.",
+        "A calm home supports wellbeing."
+      ]
+    ],
+    "question": "How does owning fewer things change how people feel?",
+    "model": "As I see it, fewer things can reduce stress, but the real benefit comes from choosing what matters, not from owning nothing.",
+    "choices": [
+      "keep fewer things or keep memories",
+      "buy new or repair",
+      "a minimalist home or a comfortable one"
+    ],
+    "pref_example": "I would opt for a comfortable home with clear storage because life needs mess sometimes.",
+    "roleplay": {
+      "title": "mediate a flatmate clutter dispute",
+      "scenario": "Student A likes a tidy home. Student B keeps everything. Mediate a shared-room plan.",
+      "frames": [
+        "What bothers you most?",
+        "What could you each keep?",
+        "Where should shared things go?",
+        "What is a fair weekly routine?",
+        "How will we check it is working?"
+      ]
+    },
+    "future": {
+      "chunks": "It is likely that… / I suspect…",
+      "prompts": "What will you declutter next? What will you keep?",
+      "model": "It is likely that I will donate two boxes and keep the photos."
+    },
+    "takeaway": "Name one thing you will keep for meaning and one you will remove.",
+    "weaker": "choose three objects to discuss.",
+    "stronger": "discuss how advertising creates false needs.",
+    "play": "Pitch a deliberately bad solution to Minimalism. The group votes for the worst.",
+    "can_do": "you can discuss minimalism and manage \"mediate a flatmate clutter dispute\" with reasons and examples.",
+    "grammar_focus": "Passive voice and reported speech",
+    "pronunciation": "Stress practice: dee-KLUT-ur, kun-SYOO-mur-iz-um, sen-ti-MEN-tul. Say each word, then use it in a sentence.",
+    "grammar_example": "If I declutter the room, I will feel calmer. If I had more space, I would keep it.",
+    "self_check": [
+      "I can discuss minimalism with reasons and examples.",
+      "I can respond to: How does owning fewer things change how people feel?",
+      "I can manage: mediate a flatmate clutter dispute.",
+      "I can use the target grammar: Passive voice and reported speech."
+    ]
+  },
+  {
+    "number": 10,
+    "slug": "b1-b2-10-food-culture-and-personal-taste",
+    "title": "Cuisine, Heritage & the Cost of Food",
+    "date": "19 April 2027",
+    "level": "B1-B2",
+    "topic": "Everyday Life",
+    "vocabulary_theme": "Cuisine, Heritage & the Cost of Food",
+    "primary_theme": "everyday-life",
+    "sub_theme": "dining-food",
+    "lead": "Picture the scene: you have to plan a sustainable menu. What comes next? Over six rounds, you will discuss cuisine, heritage and the real cost of what we eat.",
+    "warmup": "Which dish from your culture would you serve to a visitor first?",
+    "say": "I would serve… because…",
+    "words": [
+      [
+        "cuisine",
+        "a table of dishes",
+        "kwi-ZEEN",
+        "noun",
+        "A style of cooking.",
+        "Italian cuisine is regional."
+      ],
+      [
+        "heritage",
+        "a family recipe book",
+        "HER-i-tij",
+        "noun",
+        "Traditions passed down.",
+        "Food is part of heritage."
+      ],
+      [
+        "palate",
+        "a tongue",
+        "PAL-it",
+        "noun",
+        "Your sense of taste.",
+        "My palate prefers spicy food."
+      ],
+      [
+        "processed",
+        "a packet of food",
+        "PROH-sest",
+        "adjective",
+        "Changed industrially before sale.",
+        "Processed food is convenient but unhealthy."
+      ],
+      [
+        "seasonal",
+        "fruit in autumn",
+        "SEE-zun-ul",
+        "adjective",
+        "Available at a certain time.",
+        "We buy seasonal produce."
+      ],
+      [
+        "locally sourced",
+        "a farm and a shop",
+        "LOH-kuh-lee SORST",
+        "adjective",
+        "Produced nearby.",
+        "The restaurant uses locally sourced food."
+      ],
+      [
+        "food miles",
+        "a truck on a map",
+        "food mylz",
+        "noun",
+        "The distance food travels.",
+        "Food miles affect the planet."
+      ],
+      [
+        "comfort food",
+        "a bowl of soup",
+        "KUM-furt food",
+        "noun",
+        "Food that makes you feel better.",
+        "Soup is my comfort food."
+      ],
+      [
+        "fermentation",
+        "a jar of pickles",
+        "fur-men-TAY-shun",
+        "noun",
+        "A process that changes food with bacteria.",
+        "Kimchi is made by fermentation."
+      ],
+      [
+        "portion size",
+        "a plate of food",
+        "POR-shun syz",
+        "noun",
+        "The amount served.",
+        "Portion sizes are too big."
+      ]
+    ],
+    "question": "How much more should we pay for local and seasonal food?",
+    "model": "It seems to me that local food is worth a premium when it supports producers and reduces food miles, but not everyone can afford it.",
+    "choices": [
+      "buy local or buy cheap",
+      "traditional recipes or modern convenience",
+      "eat seasonally or eat what you like"
+    ],
+    "pref_example": "I would opt for seasonal food because it tastes better and costs less.",
+    "roleplay": {
+      "title": "plan a sustainable menu",
+      "scenario": "Student A is planning a dinner. Student B is a chef. Choose a menu that uses local, seasonal ingredients and explain the choices.",
+      "frames": [
+        "What is in season?",
+        "Could we use… instead?",
+        "That reduces food miles because…",
+        "The cost would be…"
+      ]
+    },
+    "future": {
+      "chunks": "It is likely that… / I suspect…",
+      "prompts": "What will you cook next week? How will you shop more sustainably?",
+      "model": "I suspect I will buy more seasonal vegetables next week."
+    },
+    "takeaway": "Name one food tradition and one sustainable choice.",
+    "weaker": "choose three ingredients only.",
+    "stronger": "discuss whether traditional food can survive global supply chains.",
+    "play": "Story chain: build a story about Cuisine, Heritage & the Cost of Food. Each person adds one sentence and one consequence.",
+    "can_do": "you can discuss cuisine, heritage & the cost of food and manage \"plan a sustainable menu\" with reasons and examples.",
+    "grammar_focus": "Relative clauses and discourse markers",
+    "pronunciation": "Stress practice: kwi-ZEEN, HER-i-tij, PAL-it. Say each word, then use it in a sentence.",
+    "grammar_example": "The menu was planned by the chef. She said she would use local food.",
+    "self_check": [
+      "I can discuss cuisine, heritage & the cost of food with reasons and examples.",
+      "I can respond to: How much more should we pay for local and seasonal food?",
+      "I can manage: plan a sustainable menu.",
+      "I can use the target grammar: Relative clauses and discourse markers."
+    ]
+  },
+  {
+    "number": 11,
+    "slug": "b1-b2-11-restaurants-and-social-eating",
+    "title": "Eating Out: Food, Service & Experience",
+    "date": "26 April 2027",
+    "level": "B1-B2",
+    "topic": "Everyday Life",
+    "vocabulary_theme": "Eating Out: Food, Service & Experience",
+    "primary_theme": "everyday-life",
+    "sub_theme": "dining-food",
+    "lead": "You are about to handle a restaurant problem. What do you say first? Today, you will discuss hospitality, dining etiquette and handling a restaurant problem.",
+    "warmup": "What makes a restaurant memorable for you?",
+    "say": "For me, … matters because…",
+    "words": [
+      [
+        "reservation",
+        "a name in a book",
+        "rez-ur-VAY-shun",
+        "noun",
+        "A table booked in advance.",
+        "We have a reservation for eight."
+      ],
+      [
+        "ambience",
+        "a warm restaurant room",
+        "AM-bee-uns",
+        "noun",
+        "The atmosphere of a place.",
+        "The ambience is relaxed."
+      ],
+      [
+        "tasting menu",
+        "a row of small plates",
+        "TAY-sting MEN-yoo",
+        "noun",
+        "A set menu of small dishes.",
+        "The tasting menu has seven courses."
+      ],
+      [
+        "dietary requirement",
+        "a leaf and a warning sign",
+        "DY-uh-tair-ee ri-KWY-ur-munt",
+        "noun",
+        "A food need, such as vegan or gluten-free.",
+        "Please tell us about any dietary requirement."
+      ],
+      [
+        "service charge",
+        "a line on a bill",
+        "SUR-vis charj",
+        "noun",
+        "An extra charge for service.",
+        "The service charge is included."
+      ],
+      [
+        "split the bill",
+        "a bill cut into pieces",
+        "split thuh bil",
+        "phrase",
+        "To divide the cost.",
+        "Let us split the bill."
+      ],
+      [
+        "wine pairing",
+        "a glass next to a plate",
+        "wyn PAIR-ing",
+        "noun",
+        "A wine chosen to match a dish.",
+        "The wine pairing was excellent."
+      ],
+      [
+        "local speciality",
+        "a regional dish",
+        "loh-KUL spesh-ee-AL-i-tee",
+        "noun",
+        "A food typical of the area.",
+        "The local speciality is seafood."
+      ],
+      [
+        "no-show",
+        "an empty chair at a table",
+        "NOH-shoh",
+        "noun",
+        "Someone who does not arrive for a booking.",
+        "No-shows cost restaurants money."
+      ],
+      [
+        "hospitality",
+        "a welcome hand",
+        "hos-pi-TAL-i-tee",
+        "noun",
+        "Friendly service for guests.",
+        "The hospitality was warm."
+      ]
+    ],
+    "question": "What matters more when you eat out: the food or the experience?",
+    "model": "As I see it, food is the reason we go, but ambience and service are why we remember it.",
+    "choices": [
+      "a tasting menu or a simple local dish",
+      "split the bill or take turns",
+      "a busy restaurant or a quiet one"
+    ],
+    "pref_example": "I would opt for a simple local dish because it tells you more about a place.",
+    "roleplay": {
+      "title": "handle a restaurant problem",
+      "scenario": "Student A is a customer with a dietary requirement. Student B is the manager. Resolve the issue politely.",
+      "frames": [
+        "I mentioned that I…",
+        "Could you check with the kitchen?",
+        "I am happy to wait, but…",
+        "What would you suggest?"
+      ]
+    },
+    "future": {
+      "chunks": "I suspect… / It is likely that…",
+      "prompts": "Where will you eat next? What will you order?",
+      "model": "I suspect I will try the local speciality next time."
+    },
+    "takeaway": "Name one restaurant word and one thing that makes hospitality good.",
+    "weaker": "use three frames only.",
+    "stronger": "discuss whether tipping should be replaced by a service charge.",
+    "play": "This or that: a tasting menu or a simple local dish. Which do you choose? Defend your choice against a partner who disagrees.",
+    "can_do": "you can discuss eating out and manage \"handle a restaurant problem\" with reasons and examples.",
+    "grammar_focus": "Modals of deduction: must, might, could",
+    "pronunciation": "Stress practice: rez-ur-VAY-shun, AM-bee-uns, TAY-sting MEN-yoo. Say each word, then use it in a sentence.",
+    "grammar_example": "The restaurant that we chose was busy. However, I still enjoyed the service.",
+    "self_check": [
+      "I can discuss eating out with reasons and examples.",
+      "I can respond to: What matters more when you eat out: the food or the experience?",
+      "I can manage: handle a restaurant problem.",
+      "I can use the target grammar: Modals of deduction: must, might, could."
+    ]
+  },
+  {
+    "number": 12,
+    "slug": "b1-b2-12-money-habits-and-spending-priorities",
+    "title": "Saving, Status & Financial Precarity",
+    "date": "3 May 2027",
+    "level": "B1-B2",
+    "topic": "Everyday Life",
+    "vocabulary_theme": "Saving, Status & Financial Precarity",
+    "primary_theme": "everyday-life",
+    "sub_theme": "routines",
+    "lead": "Imagine you have to coach a friend in debt. Where do you start? By the end, you will find spending leaks, set goals and discuss saving versus enjoying money.",
+    "warmup": "What is the last purchase you regretted, and why?",
+    "say": "I regret… because…",
+    "words": [
+      [
+        "disposable income",
+        "coins left after bills",
+        "dis-POH-zuh-bul IN-kum",
+        "noun",
+        "Money left after essential costs.",
+        "My disposable income is small."
+      ],
+      [
+        "impulse purchase",
+        "a hand grabbing a product",
+        "IM-puls PUR-chus",
+        "noun",
+        "Something bought without planning.",
+        "That jacket was an impulse purchase."
+      ],
+      [
+        "savings rate",
+        "a jar filling up",
+        "SAY-vingz rayt",
+        "noun",
+        "The percentage of income you save.",
+        "My savings rate is ten percent."
+      ],
+      [
+        "inflation",
+        "a rising price tag",
+        "in-FLAY-shun",
+        "noun",
+        "A general rise in prices.",
+        "Inflation makes everything more expensive."
+      ],
+      [
+        "debt",
+        "a chain and a coin",
+        "det",
+        "noun",
+        "Money you owe.",
+        "I want to pay off my debt."
+      ],
+      [
+        "subscription",
+        "a repeating bill",
+        "sub-SKRIP-shun",
+        "noun",
+        "A regular payment for a service.",
+        "I cancelled two subscriptions."
+      ],
+      [
+        "budgeting",
+        "a notebook with numbers",
+        "BUJ-i-ting",
+        "noun",
+        "Planning how to spend money.",
+        "Budgeting helps me save."
+      ],
+      [
+        "financial goal",
+        "a target with coins",
+        "fy-NAN-shul gohl",
+        "noun",
+        "Something you save for.",
+        "My financial goal is an emergency fund."
+      ],
+      [
+        "emergency fund",
+        "an umbrella and coins",
+        "i-MUR-jun-see fund",
+        "noun",
+        "Money saved for unexpected costs.",
+        "An emergency fund reduces stress."
+      ],
+      [
+        "value for money",
+        "a scale with a coin",
+        "VAL-yoo for MUN-ee",
+        "noun",
+        "Good quality for the price.",
+        "This laptop is good value for money."
+      ]
+    ],
+    "question": "How do you enjoy life and still save money?",
+    "model": "It seems to me that saving works best when it is automatic and small, so you do not feel deprived.",
+    "choices": [
+      "save a fixed amount or save what is left",
+      "pay off debt or invest",
+      "cash or card"
+    ],
+    "pref_example": "I would opt for automatic saving because it removes the decision.",
+    "roleplay": {
+      "title": "coach a friend in debt",
+      "scenario": "Student A is a money coach. Student B is in debt and ashamed. Diagnose the problem and agree on one step.",
+      "frames": [
+        "When did the debt start?",
+        "What are you avoiding?",
+        "What is one change you could make this week?",
+        "Who could help you?",
+        "How will you feel when it is done?"
+      ]
+    },
+    "future": {
+      "chunks": "It is likely that… / I suspect…",
+      "prompts": "What will you save for next year? What will you cut?",
+      "model": "It is likely that I will cancel two subscriptions and save the difference."
+    },
+    "takeaway": "Name one spending leak and one saving goal.",
+    "weaker": "choose one expense to cut.",
+    "stronger": "discuss whether financial education should be taught at school.",
+    "play": "Play 'two truths and a lie' about Saving, Status & Financial Precarity. The group must justify its guess.",
+    "can_do": "you can discuss saving, status & financial precarity and manage \"coach a friend in debt\" with reasons and examples.",
+    "grammar_focus": "Hedging and concession: seem, tend, although",
+    "pronunciation": "Stress practice: dis-POH-zuh-bul IN-kum, IM-puls PUR-chus, SAY-vingz rayt. Say each word, then use it in a sentence.",
+    "grammar_example": "I have reviewed my budget for years. I have been saving more lately.",
+    "self_check": [
+      "I can discuss saving, status & financial precarity with reasons and examples.",
+      "I can respond to: How do you enjoy life and still save money?",
+      "I can manage: coach a friend in debt.",
+      "I can use the target grammar: Hedging and concession: seem, tend, although."
+    ]
+  },
+  {
+    "number": 13,
+    "slug": "b1-b2-13-fashion-and-identity",
+    "title": "Ethical Fashion & the Supply Chain",
+    "date": "10 May 2027",
+    "level": "B1-B2",
+    "topic": "Culture & Society",
+    "vocabulary_theme": "Ethical Fashion & the Supply Chain",
+    "primary_theme": "culture-society",
+    "sub_theme": "ethics",
+    "lead": "Your task today: cross-examine a fashion brand. What language do you need? In this session, you will examine fast fashion, self-expression and whether ethics can be affordable.",
+    "warmup": "How much does what you wear affect how you feel?",
+    "say": "I feel… when I wear…",
+    "words": [
+      [
+        "fast fashion",
+        "a pile of cheap clothes",
+        "fast FASH-un",
+        "noun",
+        "Cheap clothes produced quickly.",
+        "Fast fashion harms the planet."
+      ],
+      [
+        "sustainable",
+        "a leaf on a hanger",
+        "suh-STAY-nuh-bul",
+        "adjective",
+        "Made without harming people or nature.",
+        "Sustainable brands cost more."
+      ],
+      [
+        "capsule wardrobe",
+        "a rail with few clothes",
+        "KAP-sul WOR-drohb",
+        "noun",
+        "A small set of versatile clothes.",
+        "A capsule wardrobe reduces choice."
+      ],
+      [
+        "self-expression",
+        "a painted canvas",
+        "self ik-SPRESH-un",
+        "noun",
+        "Showing your identity.",
+        "Fashion is self-expression."
+      ],
+      [
+        "dress code",
+        "a sign with a shirt",
+        "dres kohd",
+        "noun",
+        "Rules about what to wear.",
+        "The dress code is smart casual."
+      ],
+      [
+        "vintage",
+        "an old leather jacket",
+        "VIN-tij",
+        "adjective",
+        "Old but valued.",
+        "I bought a vintage coat."
+      ],
+      [
+        "trend cycle",
+        "a circle with an arrow",
+        "trend SY-kul",
+        "noun",
+        "The way styles become popular and fade.",
+        "The trend cycle is faster than ever."
+      ],
+      [
+        "ethical production",
+        "hands at a sewing machine",
+        "ETH-i-kul pruh-DUK-shun",
+        "noun",
+        "Making goods fairly and safely.",
+        "Ethical production matters to me."
+      ],
+      [
+        "uniform",
+        "a school shirt",
+        "YOO-ni-form",
+        "noun",
+        "Clothes everyone must wear.",
+        "A uniform removes morning decisions."
+      ],
+      [
+        "confidence",
+        "a person standing tall",
+        "KON-fi-duns",
+        "noun",
+        "Belief in yourself.",
+        "The right outfit can boost confidence."
+      ]
+    ],
+    "question": "How can fashion be both ethical and affordable?",
+    "model": "In my view, it can be more affordable if we buy less and repair more, but cheap new clothes hide their real cost.",
+    "choices": [
+      "buy less or buy cheap",
+      "new or second-hand",
+      "follow trends or ignore them"
+    ],
+    "pref_example": "I would opt for buying less and choosing better because it is more sustainable.",
+    "roleplay": {
+      "title": "cross-examine a fashion brand",
+      "scenario": "Student A is a journalist. Student B is a fashion brand spokesperson. Test the claims about ethics and supply chains.",
+      "frames": [
+        "Where is this made?",
+        "Who makes it, and what are they paid?",
+        "How is this different from greenwashing?",
+        "What happens to unsold stock?",
+        "Why should customers trust you?"
+      ]
+    },
+    "future": {
+      "chunks": "I suspect… / It is likely that…",
+      "prompts": "What will you buy differently next year? Why?",
+      "model": "I suspect I will buy more second-hand clothes next year."
+    },
+    "takeaway": "Name one fashion habit you will change and why.",
+    "weaker": "list two costs of fast fashion.",
+    "stronger": "discuss whether ethical fashion is a privilege.",
+    "play": "Rank the three options, then argue for the option you ranked last.",
+    "can_do": "you can discuss ethical fashion & the supply chain and manage \"cross-examine a fashion brand\" with reasons and examples.",
+    "grammar_focus": "Present perfect simple and continuous",
+    "pronunciation": "Stress practice: fast FASH-un, suh-STAY-nuh-bul, KAP-sul WOR-drohb. Say each word, then use it in a sentence.",
+    "grammar_example": "The brand was criticised by the campaigners. She said she would change the supply chain.",
+    "self_check": [
+      "I can discuss ethical fashion & the supply chain with reasons and examples.",
+      "I can respond to: How can fashion be both ethical and affordable?",
+      "I can manage: cross-examine a fashion brand.",
+      "I can use the target grammar: Present perfect simple and continuous."
+    ]
+  },
+  {
+    "number": 14,
+    "slug": "b1-b2-14-weather-and-lifestyle-choices",
+    "title": "Climate, Adaptation & Everyday Choices",
+    "date": "17 May 2027",
+    "level": "B1-B2",
+    "topic": "Nature & Science",
+    "vocabulary_theme": "Climate, Adaptation & Everyday Choices",
+    "primary_theme": "nature-science",
+    "sub_theme": "environment",
+    "lead": "What would you say if you had to plan for extreme weather? Over six rounds, you will discuss how climate shapes daily life and how cities can adapt.",
+    "warmup": "How does the weather change your daily plans?",
+    "say": "When the weather is…, I…",
+    "words": [
+      [
+        "climate",
+        "a globe with weather",
+        "KLY-mut",
+        "noun",
+        "The usual weather of a place.",
+        "The climate is changing."
+      ],
+      [
+        "heatwave",
+        "a sun over a city",
+        "HEET-wayv",
+        "noun",
+        "A long period of very hot weather.",
+        "The heatwave lasted a week."
+      ],
+      [
+        "adaptation",
+        "a plant bending in wind",
+        "ad-ap-TAY-shun",
+        "noun",
+        "Changing to fit new conditions.",
+        "Adaptation is necessary."
+      ],
+      [
+        "outdoor lifestyle",
+        "a person hiking",
+        "OWT-dor LYF-styl",
+        "noun",
+        "Spending a lot of time outside.",
+        "The climate supports an outdoor lifestyle."
+      ],
+      [
+        "forecast",
+        "a cloud with a sun",
+        "FOR-kast",
+        "noun",
+        "A weather report.",
+        "The forecast warns of storms."
+      ],
+      [
+        "extreme weather",
+        "a storm cloud",
+        "ik-STREEM WETH-ur",
+        "noun",
+        "Very severe weather.",
+        "Extreme weather is becoming common."
+      ],
+      [
+        "wardrobe",
+        "clothes on a rail",
+        "WOR-drohb",
+        "noun",
+        "Your set of clothes.",
+        "My wardrobe changes with the season."
+      ],
+      [
+        "mood",
+        "a weather face",
+        "mood",
+        "noun",
+        "How you feel.",
+        "Grey weather affects my mood."
+      ],
+      [
+        "migration",
+        "birds flying",
+        "my-GRAY-shun",
+        "noun",
+        "Moving to live elsewhere.",
+        "Climate migration is increasing."
+      ],
+      [
+        "seasonal",
+        "four trees",
+        "SEE-zun-ul",
+        "adjective",
+        "Related to the time of year.",
+        "Seasonal work is common here."
+      ]
+    ],
+    "question": "How does climate shape the way a country lives?",
+    "model": "It seems to me that climate shapes everything from architecture to daily routines, so a changing climate will change how we live.",
+    "choices": [
+      "adapt to the climate or fight it",
+      "an outdoor life or an indoor life",
+      "stay in one place or move"
+    ],
+    "pref_example": "I would opt for adapting our cities because moving is not possible for everyone.",
+    "roleplay": {
+      "title": "plan for extreme weather",
+      "scenario": "Student A is a city planner. Student B is a resident. Agree on three measures for a heatwave.",
+      "frames": [
+        "The forecast says…",
+        "We should prepare by…",
+        "That would help because…",
+        "What about…?"
+      ]
+    },
+    "future": {
+      "chunks": "It is likely that… / I suspect…",
+      "prompts": "How will your city change in ten years? What will you do?",
+      "model": "It is likely that we will see more heatwaves and need more shade."
+    },
+    "takeaway": "Name one climate effect and one adaptation.",
+    "weaker": "choose one measure only.",
+    "stronger": "discuss climate migration and responsibility.",
+    "play": "Pitch a deliberately bad solution to Climate, Adaptation & Everyday Choices. The group votes for the worst.",
+    "can_do": "you can discuss climate, adaptation & everyday choices and manage \"plan for extreme weather\" with reasons and examples.",
+    "grammar_focus": "First and second conditionals",
+    "pronunciation": "Stress practice: KLY-mut, HEET-wayv, ad-ap-TAY-shun. Say each word, then use it in a sentence.",
+    "grammar_example": "If we plan for extreme weather, we will be safer. If I had more money, I would adapt the house.",
+    "self_check": [
+      "I can discuss climate, adaptation & everyday choices with reasons and examples.",
+      "I can respond to: How does climate shape the way a country lives?",
+      "I can manage: plan for extreme weather.",
+      "I can use the target grammar: First and second conditionals."
+    ]
+  },
+  {
+    "number": 15,
+    "slug": "b1-b2-15-hobbies-and-personal-growth",
+    "title": "Mastery, Flow & the Meaning of Leisure",
+    "date": "24 May 2027",
+    "level": "B1-B2",
+    "topic": "Everyday Life",
+    "vocabulary_theme": "Mastery, Flow & the Meaning of Leisure",
+    "primary_theme": "everyday-life",
+    "sub_theme": "hobbies",
+    "lead": "Picture the scene: you have to pitch a side project. What comes next? Today, you will discuss mastery, flow and how to keep a hobby from becoming a chore.",
+    "warmup": "What hobby has taught you the most about yourself?",
+    "say": "… taught me… because…",
+    "words": [
+      [
+        "side project",
+        "a laptop and a plant",
+        "syd PROJ-ekt",
+        "noun",
+        "A personal project outside work.",
+        "My side project is a blog."
+      ],
+      [
+        "mastery",
+        "a mountain peak",
+        "MAS-tuh-ree",
+        "noun",
+        "A high level of skill.",
+        "Mastery takes years."
+      ],
+      [
+        "deliberate practice",
+        "a target with a pencil",
+        "di-LIB-ur-ut PRAK-tis",
+        "noun",
+        "Focused practice on a weakness.",
+        "Deliberate practice is uncomfortable."
+      ],
+      [
+        "burnout",
+        "a battery at zero",
+        "BURN-owt",
+        "noun",
+        "Exhaustion from too much work.",
+        "Hobbies can prevent burnout."
+      ],
+      [
+        "community",
+        "people in a circle",
+        "kuh-MYOO-ni-tee",
+        "noun",
+        "A group with shared interests.",
+        "The club has a warm community."
+      ],
+      [
+        "creative outlet",
+        "a paintbrush",
+        "kree-AY-tiv OWT-let",
+        "noun",
+        "A way to express ideas.",
+        "Painting is my creative outlet."
+      ],
+      [
+        "transferable skill",
+        "a bridge between two places",
+        "trans-FUR-uh-bul skil",
+        "noun",
+        "A skill useful in many areas.",
+        "Writing is a transferable skill."
+      ],
+      [
+        "flow",
+        "a river moving smoothly",
+        "floh",
+        "noun",
+        "A state of deep focus.",
+        "I lose track of time in flow."
+      ],
+      [
+        "motivation",
+        "a fire inside",
+        "moh-ti-VAY-shun",
+        "noun",
+        "The reason you want to do something.",
+        "My motivation drops in winter."
+      ],
+      [
+        "plateau",
+        "a flat mountain top",
+        "PLAT-oh",
+        "noun",
+        "A period with no progress.",
+        "Every learner hits a plateau."
+      ]
+    ],
+    "question": "How productive should a hobby be?",
+    "model": "As I see it, a hobby can be both, but its first job is to give you energy, not another deadline.",
+    "choices": [
+      "a productive hobby or a relaxing one",
+      "practise alone or join a group",
+      "focus on mastery or enjoy the process"
+    ],
+    "pref_example": "I would opt for enjoying the process because pressure kills the pleasure.",
+    "roleplay": {
+      "title": "pitch a side project",
+      "scenario": "Student A is an investor. Student B pitches a side project. Test the idea, the time and the money.",
+      "frames": [
+        "What is the idea?",
+        "Who is it for?",
+        "How much time will it take?",
+        "What could go wrong?",
+        "Why should I support it?"
+      ]
+    },
+    "future": {
+      "chunks": "I suspect… / It is likely that…",
+      "prompts": "What will you start next month? How will you keep it fun?",
+      "model": "I suspect I will start a small writing project next month."
+    },
+    "takeaway": "Name one hobby and one way to avoid turning it into a chore.",
+    "weaker": "choose one first step only.",
+    "stronger": "discuss the difference between deliberate practice and burnout.",
+    "play": "Story chain: build a story about Mastery, Flow & the Meaning of Leisure. Each person adds one sentence and one consequence.",
+    "can_do": "you can discuss mastery, flow & the meaning of leisure and manage \"pitch a side project\" with reasons and examples.",
+    "grammar_focus": "Passive voice and reported speech",
+    "pronunciation": "Stress practice: syd PROJ-ekt, MAS-tuh-ree, di-LIB-ur-ut PRAK-tis. Say each word, then use it in a sentence.",
+    "grammar_example": "If I start a side project, I will protect my evenings. If I had more time, I would pitch it.",
+    "self_check": [
+      "I can discuss mastery, flow & the meaning of leisure with reasons and examples.",
+      "I can respond to: How productive should a hobby be?",
+      "I can manage: pitch a side project.",
+      "I can use the target grammar: Passive voice and reported speech."
+    ]
+  },
+  {
+    "number": 16,
+    "slug": "b1-b2-16-sports-health-and-competition",
+    "title": "Elite Sport, Grassroots & the Price of Winning",
+    "date": "31 May 2027",
+    "level": "B1-B2",
+    "topic": "Culture & Society",
+    "vocabulary_theme": "Elite Sport, Grassroots & the Price of Winning",
+    "primary_theme": "culture-society",
+    "sub_theme": "social-issues",
+    "lead": "You are about to discuss a sponsorship deal. What do you say first? By the end, you will debate elite sport, fair play and the pressure to win.",
+    "warmup": "What does sport teach that nothing else can?",
+    "say": "Sport teaches… because…",
+    "words": [
+      [
+        "performance",
+        "a runner crossing a line",
+        "pur-FOR-muns",
+        "noun",
+        "How well someone does.",
+        "Performance improves with rest."
+      ],
+      [
+        "recovery",
+        "a person stretching",
+        "ri-KUV-uh-ree",
+        "noun",
+        "Time to rest and heal.",
+        "Recovery is part of training."
+      ],
+      [
+        "sponsorship",
+        "a logo on a shirt",
+        "SPON-sur-ship",
+        "noun",
+        "Money given in exchange for advertising.",
+        "Sponsorship funds many teams."
+      ],
+      [
+        "fair play",
+        "two hands shaking",
+        "fair play",
+        "noun",
+        "Honest and equal competition.",
+        "Fair play matters more than winning."
+      ],
+      [
+        "doping",
+        "a syringe crossed out",
+        "DOH-ping",
+        "noun",
+        "Using illegal drugs to improve sport.",
+        "Doping damages trust."
+      ],
+      [
+        "grassroots",
+        "a small local pitch",
+        "GRAS-roots",
+        "noun",
+        "Local, basic level of sport.",
+        "Grassroots clubs need funding."
+      ],
+      [
+        "accessibility",
+        "a ramp and a ball",
+        "ak-ses-i-BIL-i-tee",
+        "noun",
+        "Being open to everyone.",
+        "Accessibility in sport is improving."
+      ],
+      [
+        "mental health",
+        "a head and a heart",
+        "MEN-tul helth",
+        "noun",
+        "Emotional and psychological wellbeing.",
+        "Athletes talk about mental health more."
+      ],
+      [
+        "teamwork",
+        "hands in a circle",
+        "TEEM-wurk",
+        "noun",
+        "Working well together.",
+        "Teamwork wins matches."
+      ],
+      [
+        "pressure",
+        "a weight on shoulders",
+        "PRESH-ur",
+        "noun",
+        "The feeling of expectation.",
+        "Pressure affects performance."
+      ]
+    ],
+    "question": "What does elite sport give society, and what does it cost?",
+    "model": "It seems to me that elite sport inspires people, but its value depends on whether the money reaches grassroots sport too.",
+    "choices": [
+      "win at all costs or fair play",
+      "elite funding or grassroots funding",
+      "competition or participation"
+    ],
+    "pref_example": "I would opt for more grassroots funding because that is where most people play.",
+    "roleplay": {
+      "title": "discuss a sponsorship deal",
+      "scenario": "Student A is a team manager. Student B represents a sponsor with ethical concerns. Negotiate the deal.",
+      "frames": [
+        "The sponsorship would cover…",
+        "We need assurance that…",
+        "That would conflict with…",
+        "Could we agree to…?"
+      ]
+    },
+    "future": {
+      "chunks": "It is likely that… / I suspect…",
+      "prompts": "How will sport change in ten years? What should stay the same?",
+      "model": "It is likely that sponsorship will grow, but fair play must stay."
+    },
+    "takeaway": "Name one benefit and one risk of elite sport.",
+    "weaker": "list two benefits and two risks.",
+    "stronger": "discuss doping and the pressure to win.",
+    "play": "This or that: win at all costs or fair play. Which do you choose? Defend your choice against a partner who disagrees.",
+    "can_do": "you can discuss elite sport, grassroots & the price of winning and manage \"discuss a sponsorship deal\" with reasons and examples.",
+    "grammar_focus": "Relative clauses and discourse markers",
+    "pronunciation": "Stress practice: pur-FOR-muns, ri-KUV-uh-ree, SPON-sur-ship. Say each word, then use it in a sentence.",
+    "grammar_example": "The sponsorship that they offered was generous. However, I still worry about influence.",
+    "self_check": [
+      "I can discuss elite sport, grassroots & the price of winning with reasons and examples.",
+      "I can respond to: What does elite sport give society, and what does it cost?",
+      "I can manage: discuss a sponsorship deal.",
+      "I can use the target grammar: Relative clauses and discourse markers."
+    ]
+  },
+  {
+    "number": 17,
+    "slug": "b1-b2-17-city-life-vs-small-town",
+    "title": "Cities, Towns & the Geography of Opportunity",
+    "date": "7 June 2027",
+    "level": "B1-B2",
+    "topic": "Culture & Society",
+    "vocabulary_theme": "Cities, Towns & the Geography of Opportunity",
+    "primary_theme": "culture-society",
+    "sub_theme": "social-issues",
+    "lead": "Imagine you have to debate a city plan. Where do you start? In this session, you will debate urban growth, affordability and quality of life.",
+    "warmup": "What would make you leave a big city?",
+    "say": "I would leave if… because…",
+    "words": [
+      [
+        "urbanisation",
+        "a city growing",
+        "ur-bun-i-ZAY-shun",
+        "noun",
+        "The growth of cities.",
+        "Urbanisation is accelerating."
+      ],
+      [
+        "cost of living",
+        "a price tag and a house",
+        "kost of LIV-ing",
+        "noun",
+        "How expensive daily life is.",
+        "The cost of living is high."
+      ],
+      [
+        "infrastructure",
+        "roads, trains and pipes",
+        "IN-fruh-struk-chur",
+        "noun",
+        "Basic systems a place needs.",
+        "Infrastructure needs investment."
+      ],
+      [
+        "community",
+        "people in a circle",
+        "kuh-MYOO-ni-tee",
+        "noun",
+        "A group of people who support each other.",
+        "The community is strong."
+      ],
+      [
+        "anonymity",
+        "a person in a crowd",
+        "an-uh-NIM-i-tee",
+        "noun",
+        "Being unknown.",
+        "City anonymity can feel lonely."
+      ],
+      [
+        "public transport",
+        "a bus and a train",
+        "PUB-lik TRANS-port",
+        "noun",
+        "Shared transport services.",
+        "Public transport is reliable."
+      ],
+      [
+        "green space",
+        "a park in a city",
+        "green spays",
+        "noun",
+        "Parks and nature in a town.",
+        "Green space improves wellbeing."
+      ],
+      [
+        "remote work",
+        "a laptop at home",
+        "ri-MOHT wurk",
+        "noun",
+        "Working away from the office.",
+        "Remote work changes where people live."
+      ],
+      [
+        "gentrification",
+        "new shops in an old street",
+        "jen-tri-fi-KAY-shun",
+        "noun",
+        "Wealthier people changing a poor area.",
+        "Gentrification raises rents."
+      ],
+      [
+        "quality of life",
+        "a sun over a house",
+        "KWOL-i-tee of lyf",
+        "noun",
+        "How good daily life is.",
+        "Quality of life is subjective."
+      ]
+    ],
+    "question": "How are cities changing as places to live?",
+    "model": "From my point of view, cities are getting better in services but worse in affordability, so the answer depends on income.",
+    "choices": [
+      "grow the city or protect green space",
+      "invest in transport or housing",
+      "attract business or protect residents"
+    ],
+    "pref_example": "I would opt for investing in housing because people cannot live without it.",
+    "roleplay": {
+      "title": "debate a city plan",
+      "scenario": "Student A wants to build new offices. Student B wants affordable housing. Debate the plan and propose a compromise.",
+      "frames": [
+        "The plan would bring…",
+        "However, it would also…",
+        "What about…?",
+        "A compromise could be…"
+      ]
+    },
+    "future": {
+      "chunks": "I suspect… / It is likely that…",
+      "prompts": "How will your city change in twenty years? What should be protected?",
+      "model": "It is likely that my city will grow, so affordable housing must be protected."
+    },
+    "takeaway": "Name one city advantage and one city problem.",
+    "weaker": "list two advantages and two problems.",
+    "stronger": "discuss gentrification and who pays for it.",
+    "play": "Play 'two truths and a lie' about Cities, Towns & the Geography of Opportunity. The group must justify its guess.",
+    "can_do": "you can discuss cities, towns & the geography of opportunity and manage \"debate a city plan\" with reasons and examples.",
+    "grammar_focus": "Modals of deduction: must, might, could",
+    "pronunciation": "Stress practice: ur-bun-i-ZAY-shun, kost of LIV-ing, IN-fruh-struk-chur. Say each word, then use it in a sentence.",
+    "grammar_example": "The city plan was rejected by residents. She said she would consult again.",
+    "self_check": [
+      "I can discuss cities, towns & the geography of opportunity with reasons and examples.",
+      "I can respond to: How are cities changing as places to live?",
+      "I can manage: debate a city plan.",
+      "I can use the target grammar: Modals of deduction: must, might, could."
+    ]
+  },
+  {
+    "number": 18,
+    "slug": "b1-b2-18-transport-choices-and-sustainability",
+    "title": "Cars, Public Transport & the Right to Move",
+    "date": "14 June 2027",
+    "level": "B1-B2",
+    "topic": "Nature & Science",
+    "vocabulary_theme": "Cars, Public Transport & the Right to Move",
+    "primary_theme": "nature-science",
+    "sub_theme": "environment",
+    "lead": "Your task today: pitch a transport plan. What language do you need? Over six rounds, you will discuss congestion, emissions and fair ways to change transport.",
+    "warmup": "What would make you give up driving in the city?",
+    "say": "I would give up my car if… because…",
+    "words": [
+      [
+        "congestion",
+        "a traffic jam",
+        "kun-JES-chun",
+        "noun",
+        "Roads full of traffic.",
+        "Congestion wastes time."
+      ],
+      [
+        "emissions",
+        "smoke from a car",
+        "i-MISH-unz",
+        "noun",
+        "Gases released into the air.",
+        "Emissions harm the climate."
+      ],
+      [
+        "infrastructure",
+        "roads and cycle lanes",
+        "IN-fruh-struk-chur",
+        "noun",
+        "Basic transport systems.",
+        "We need better infrastructure."
+      ],
+      [
+        "cycling",
+        "a person on a bike",
+        "SY-kling",
+        "noun",
+        "Riding a bicycle.",
+        "Cycling is cheap and healthy."
+      ],
+      [
+        "public transport",
+        "a bus and a train",
+        "PUB-lik TRANS-port",
+        "noun",
+        "Shared transport services.",
+        "Public transport reduces congestion."
+      ],
+      [
+        "subsidy",
+        "a coin with a plus sign",
+        "SUB-si-dee",
+        "noun",
+        "Government money to lower a cost.",
+        "Bus subsidies keep fares low."
+      ],
+      [
+        "electric vehicle",
+        "a car with a plug",
+        "i-LEK-trik VEE-i-kul",
+        "noun",
+        "A car powered by electricity.",
+        "Electric vehicles reduce emissions."
+      ],
+      [
+        "urban planning",
+        "a map with buildings",
+        "UR-bun PLAN-ing",
+        "noun",
+        "Designing how a city works.",
+        "Urban planning shapes travel."
+      ],
+      [
+        "last mile",
+        "a person walking with a parcel",
+        "last myl",
+        "noun",
+        "The final part of a journey.",
+        "The last mile is often the hardest."
+      ],
+      [
+        "active travel",
+        "walking and cycling",
+        "AK-tiv TRAV-ul",
+        "noun",
+        "Travelling by foot or bike.",
+        "Active travel improves health."
+      ]
+    ],
+    "question": "How far should cities go to keep cars out of the centre?",
+    "model": "I would argue that a ban works only if public transport and active travel are good enough first.",
+    "choices": [
+      "ban cars or charge drivers",
+      "invest in buses or cycle lanes",
+      "electric cars or fewer cars"
+    ],
+    "pref_example": "I would opt for fewer cars because electric cars still cause congestion.",
+    "roleplay": {
+      "title": "pitch a transport plan",
+      "scenario": "Student A is a transport minister. Student B pitches a plan to cut car use. Test the evidence and equity.",
+      "frames": [
+        "What is the headline measure?",
+        "Who wins and who loses?",
+        "How will you fund it?",
+        "What if it fails?",
+        "How will you measure success?"
+      ]
+    },
+    "future": {
+      "chunks": "It is likely that… / I suspect…",
+      "prompts": "How will you travel in ten years? What would make you give up a car?",
+      "model": "It is likely that I will use public transport more if it improves."
+    },
+    "takeaway": "Name one transport problem and one sustainable solution.",
+    "weaker": "choose two measures only.",
+    "stronger": "discuss the fairness of congestion charges.",
+    "play": "Rank the three options, then argue for the option you ranked last.",
+    "can_do": "you can discuss cars, public transport & the right to move and manage \"pitch a transport plan\" with reasons and examples.",
+    "grammar_focus": "Hedging and concession: seem, tend, although",
+    "pronunciation": "Stress practice: kun-JES-chun, i-MISH-unz, IN-fruh-struk-chur. Say each word, then use it in a sentence.",
+    "grammar_example": "If we design a transport plan, we will cut cars. If I had more funding, I would extend the bus route.",
+    "self_check": [
+      "I can discuss cars, public transport & the right to move with reasons and examples.",
+      "I can respond to: How far should cities go to keep cars out of the centre?",
+      "I can manage: pitch a transport plan.",
+      "I can use the target grammar: Hedging and concession: seem, tend, although."
+    ]
+  },
+  {
+    "number": 19,
+    "slug": "b1-b2-19-job-satisfaction-and-motivation",
+    "title": "Engagement, Autonomy & the Meaning of Work",
+    "date": "21 June 2027",
+    "level": "B1-B2",
+    "topic": "Work & Career",
+    "vocabulary_theme": "Engagement, Autonomy & the Meaning of Work",
+    "primary_theme": "work-career",
+    "sub_theme": "business",
+    "lead": "What would you say if you had to discuss a motivation problem? Today, you will discuss autonomy, recognition and what makes work worth doing.",
+    "warmup": "What would make you leave a job you are good at?",
+    "say": "I would leave if… because…",
+    "words": [
+      [
+        "autonomy",
+        "a person steering a boat",
+        "aw-TON-uh-mee",
+        "noun",
+        "Freedom to decide how to work.",
+        "Autonomy increases motivation."
+      ],
+      [
+        "recognition",
+        "a medal and a smile",
+        "rek-ug-NISH-un",
+        "noun",
+        "Being noticed for good work.",
+        "Recognition matters more than money sometimes."
+      ],
+      [
+        "purpose",
+        "a compass",
+        "PUR-pus",
+        "noun",
+        "A reason for doing something.",
+        "A sense of purpose reduces burnout."
+      ],
+      [
+        "micromanagement",
+        "a person watching over a shoulder",
+        "MY-kroh-MAN-ij-munt",
+        "noun",
+        "Controlling every detail.",
+        "Micromanagement kills trust."
+      ],
+      [
+        "career ladder",
+        "a ladder",
+        "kuh-REER LAD-ur",
+        "noun",
+        "The steps to higher jobs.",
+        "Not everyone wants to climb the ladder."
+      ],
+      [
+        "feedback",
+        "a speech bubble",
+        "FEED-bak",
+        "noun",
+        "Comments about your work.",
+        "Useful feedback is specific."
+      ],
+      [
+        "intrinsic motivation",
+        "a fire inside",
+        "in-TRIN-zik moh-ti-VAY-shun",
+        "noun",
+        "Doing something because you enjoy it.",
+        "Intrinsic motivation lasts longer."
+      ],
+      [
+        "work culture",
+        "a group at a table",
+        "wurk KUL-chur",
+        "noun",
+        "The shared habits of a workplace.",
+        "Work culture shapes happiness."
+      ],
+      [
+        "quiet quitting",
+        "a person doing the minimum",
+        "KWY-ut KWIT-ing",
+        "noun",
+        "Doing only the minimum at work.",
+        "Quiet quitting is a response to burnout."
+      ],
+      [
+        "engagement",
+        "a person leaning in",
+        "en-GAYJ-munt",
+        "noun",
+        "Interest and involvement in work.",
+        "Engagement rises with autonomy."
+      ]
+    ],
+    "question": "What motivates people more: money or meaning?",
+    "model": "It strikes me that money removes worry, but meaning keeps people engaged after the salary stops feeling new.",
+    "choices": [
+      "a high salary or meaningful work",
+      "autonomy or close management",
+      "praise or promotion"
+    ],
+    "pref_example": "I would opt for autonomy because trust makes work feel adult.",
+    "roleplay": {
+      "title": "discuss a motivation problem",
+      "scenario": "Student A manages a disengaged team. Student B is a consultant. Diagnose the problem and suggest three changes.",
+      "frames": [
+        "The team seems…",
+        "Have you tried giving…?",
+        "What would make work meaningful?",
+        "That could improve…"
+      ]
+    },
+    "future": {
+      "chunks": "I suspect… / It is likely that…",
+      "prompts": "What will motivate you in your next role? What will you avoid?",
+      "model": "I suspect autonomy will motivate me more than a small pay rise."
+    },
+    "takeaway": "Name one motivator and one thing that demotivates people.",
+    "weaker": "choose one change only.",
+    "stronger": "discuss whether quiet quitting is lazy or rational.",
+    "play": "Pitch a deliberately bad solution to Engagement, Autonomy & the Meaning of Work. The group votes for the worst.",
+    "can_do": "you can discuss engagement, autonomy & the meaning of work and manage \"discuss a motivation problem\" with reasons and examples.",
+    "grammar_focus": "Present perfect simple and continuous",
+    "pronunciation": "Stress practice: aw-TON-uh-mee, rek-ug-NISH-un, PUR-pus. Say each word, then use it in a sentence.",
+    "grammar_example": "I have discussed motivation for years. I have been reviewing engagement lately.",
+    "self_check": [
+      "I can discuss engagement, autonomy & the meaning of work with reasons and examples.",
+      "I can respond to: What motivates people more: money or meaning?",
+      "I can manage: discuss a motivation problem.",
+      "I can use the target grammar: Present perfect simple and continuous."
+    ]
+  },
+  {
+    "number": 20,
+    "slug": "b1-b2-20-emotions-and-mental-wellbeing",
+    "title": "Resilience, Burnout & the Politics of Wellbeing",
+    "date": "28 June 2027",
+    "level": "B1-B2",
+    "topic": "Psychology & Mind",
+    "vocabulary_theme": "Resilience, Burnout & the Politics of Wellbeing",
+    "primary_theme": "psychology-mind",
+    "sub_theme": "mental-health",
+    "lead": "Picture the scene: you have to support a colleague. What comes next? By the end, you will discuss resilience, stigma and how to support someone at work.",
+    "warmup": "What helps you recover after a difficult week?",
+    "say": "I recover by… because…",
+    "words": [
+      [
+        "resilience",
+        "a tree bending in wind",
+        "ri-ZIL-yuns",
+        "noun",
+        "The ability to recover from difficulty.",
+        "Resilience can be learned."
+      ],
+      [
+        "anxiety",
+        "a racing heart",
+        "ang-ZY-uh-tee",
+        "noun",
+        "A feeling of worry and fear.",
+        "Anxiety affects sleep."
+      ],
+      [
+        "therapy",
+        "two people talking",
+        "THER-uh-pee",
+        "noun",
+        "Professional help for mental health.",
+        "Therapy is becoming more accepted."
+      ],
+      [
+        "stigma",
+        "a mark on a person",
+        "STIG-muh",
+        "noun",
+        "Shame attached to a condition.",
+        "We need to reduce stigma."
+      ],
+      [
+        "burnout",
+        "a battery at zero",
+        "BURN-owt",
+        "noun",
+        "Exhaustion from prolonged stress.",
+        "Burnout needs rest and support."
+      ],
+      [
+        "mindfulness",
+        "a person breathing",
+        "MYND-ful-nis",
+        "noun",
+        "Paying attention to the present.",
+        "Mindfulness reduces stress."
+      ],
+      [
+        "support network",
+        "a web of people",
+        "suh-PORT NET-wurk",
+        "noun",
+        "People who help you.",
+        "A support network matters."
+      ],
+      [
+        "emotional literacy",
+        "a heart with words",
+        "i-MOH-shuh-nul LIT-ur-uh-see",
+        "noun",
+        "The ability to understand feelings.",
+        "Emotional literacy helps communication."
+      ],
+      [
+        "boundaries",
+        "a line in the sand",
+        "BOWN-duh-reez",
+        "noun",
+        "Limits you set.",
+        "Boundaries protect energy."
+      ],
+      [
+        "balance",
+        "a scale",
+        "BAL-uns",
+        "noun",
+        "A healthy mix of things.",
+        "Balance is different for everyone."
+      ]
+    ],
+    "question": "How is society changing in the way it talks about mental health?",
+    "model": "I would argue that talking is more accepted, but access to real support has not kept up.",
+    "choices": [
+      "talk openly or keep feelings private",
+      "therapy or self-help",
+      "work pressure or personal boundaries"
+    ],
+    "pref_example": "I would opt for professional support when needed because it is more effective.",
+    "roleplay": {
+      "title": "support a colleague",
+      "scenario": "Student A is showing signs of burnout. Student B is a manager. Discuss the situation and agree on support.",
+      "frames": [
+        "I have noticed that…",
+        "How are you feeling?",
+        "What would help?",
+        "We can adjust…"
+      ]
+    },
+    "future": {
+      "chunks": "It is likely that… / I suspect…",
+      "prompts": "What will you do to protect your wellbeing next month? Who will support you?",
+      "model": "It is likely that I will set clearer boundaries next month."
+    },
+    "takeaway": "Name one wellbeing practice and one source of support.",
+    "weaker": "choose one support action.",
+    "stronger": "discuss the stigma around therapy in different cultures.",
+    "play": "Story chain: build a story about Resilience, Burnout & the Politics of Wellbeing. Each person adds one sentence and one consequence.",
+    "can_do": "you can discuss resilience, burnout & the politics of wellbeing and manage \"support a colleague\" with reasons and examples.",
+    "grammar_focus": "First and second conditionals",
+    "pronunciation": "Stress practice: ri-ZIL-yuns, ang-ZY-uh-tee, THER-uh-pee. Say each word, then use it in a sentence.",
+    "grammar_example": "It seems that people tend to hide burnout, although the workload is clear.",
+    "self_check": [
+      "I can discuss resilience, burnout & the politics of wellbeing with reasons and examples.",
+      "I can respond to: How is society changing in the way it talks about mental health?",
+      "I can manage: support a colleague.",
+      "I can use the target grammar: First and second conditionals."
+    ]
+  },
+  {
+    "number": 21,
+    "slug": "b1-b2-21-health-choices-and-prevention",
+    "title": "Prevention, Regulation & Public Health",
+    "date": "5 July 2027",
+    "level": "B1-B2",
+    "topic": "Everyday Life",
+    "vocabulary_theme": "Prevention, Regulation & Public Health",
+    "primary_theme": "everyday-life",
+    "sub_theme": "routines",
+    "lead": "You are about to interview a public health doctor. What do you say first? In this session, you will debate prevention, public health and health misinformation.",
+    "warmup": "What is one health habit you know you should change?",
+    "say": "I should… because…",
+    "words": [
+      [
+        "preventive care",
+        "a shield and a heart",
+        "pri-VEN-tiv kair",
+        "noun",
+        "Healthcare that stops illness before it starts.",
+        "Preventive care saves money."
+      ],
+      [
+        "screening",
+        "a magnifying glass on a body",
+        "SKREE-ning",
+        "noun",
+        "A test to find illness early.",
+        "Screening catches problems early."
+      ],
+      [
+        "lifestyle",
+        "a person walking and eating",
+        "LYF-styl",
+        "noun",
+        "The way you live.",
+        "Lifestyle affects health."
+      ],
+      [
+        "chronic",
+        "a long road",
+        "KRON-ik",
+        "adjective",
+        "Lasting a long time.",
+        "Chronic illness needs management."
+      ],
+      [
+        "vaccination",
+        "a needle and a shield",
+        "vak-si-NAY-shun",
+        "noun",
+        "A treatment that protects against disease.",
+        "Vaccination protects communities."
+      ],
+      [
+        "nutrition",
+        "a plate of vegetables",
+        "noo-TRISH-un",
+        "noun",
+        "The food you need for health.",
+        "Good nutrition supports energy."
+      ],
+      [
+        "sedentary",
+        "a person sitting",
+        "SED-un-tair-ee",
+        "adjective",
+        "With too little movement.",
+        "A sedentary lifestyle is risky."
+      ],
+      [
+        "sleep hygiene",
+        "a bed and a moon",
+        "sleep HY-jeen",
+        "noun",
+        "Habits that improve sleep.",
+        "Sleep hygiene matters for mood."
+      ],
+      [
+        "public health",
+        "a group of people and a cross",
+        "PUB-lik helth",
+        "noun",
+        "Health at the level of society.",
+        "Public health needs funding."
+      ],
+      [
+        "misinformation",
+        "a crossed-out question mark",
+        "mis-in-fur-MAY-shun",
+        "noun",
+        "False information spread as fact.",
+        "Misinformation about health is dangerous."
+      ]
+    ],
+    "question": "What should governments do to prevent illness rather than treat it?",
+    "model": "My sense is that prevention is cheaper in the long run, but it requires policies that people actually follow.",
+    "choices": [
+      "prevention or treatment",
+      "individual responsibility or government policy",
+      "screening or lifestyle education"
+    ],
+    "pref_example": "I would opt for prevention because it improves life before illness starts.",
+    "roleplay": {
+      "title": "interview a public health doctor",
+      "scenario": "Student A is a journalist. Student B is a public health doctor. Discuss prevention, regulation and misinformation.",
+      "frames": [
+        "What works in prevention?",
+        "Why is prevention underfunded?",
+        "How do you counter misinformation?",
+        "What would you regulate first?",
+        "What should the public understand?"
+      ]
+    },
+    "future": {
+      "chunks": "It is likely that… / I suspect…",
+      "prompts": "What will you change for your health next year? What should the government do?",
+      "model": "It is likely that I will book a screening next year."
+    },
+    "takeaway": "Name one prevention measure and one barrier to it.",
+    "weaker": "choose one measure only.",
+    "stronger": "discuss health misinformation and trust.",
+    "play": "This or that: prevention or treatment. Which do you choose? Defend your choice against a partner who disagrees.",
+    "can_do": "you can discuss prevention, regulation & public health and manage \"interview a public health doctor\" with reasons and examples.",
+    "grammar_focus": "Passive voice and reported speech",
+    "pronunciation": "Stress practice: pri-VEN-tiv kair, SKREE-ning, LYF-styl. Say each word, then use it in a sentence.",
+    "grammar_example": "The campaign was launched by the health team. She said she would evaluate it.",
+    "self_check": [
+      "I can discuss prevention, regulation & public health with reasons and examples.",
+      "I can respond to: What should governments do to prevent illness rather than treat it?",
+      "I can manage: interview a public health doctor.",
+      "I can use the target grammar: Passive voice and reported speech."
+    ]
+  },
+  {
+    "number": 22,
+    "slug": "b1-b2-22-time-perception-and-punctuality",
+    "title": "Punctuality, Power & Cultural Time",
+    "date": "12 July 2027",
+    "level": "B1-B2",
+    "topic": "Culture & Society",
+    "vocabulary_theme": "Punctuality, Power & Cultural Time",
+    "primary_theme": "culture-society",
+    "sub_theme": "social-issues",
+    "lead": "Imagine you have to explain a cultural difference. Where do you start? Over six rounds, you will compare cultural time values and the pressure of deadlines.",
+    "warmup": "Are you more relaxed or more anxious about time?",
+    "say": "I feel… about time because…",
+    "words": [
+      [
+        "deadline",
+        "a clock and a calendar",
+        "DED-lyn",
+        "noun",
+        "The time when work must finish.",
+        "The deadline creates pressure."
+      ],
+      [
+        "time pressure",
+        "a person under a clock",
+        "tym PRESH-ur",
+        "noun",
+        "The feeling of not having enough time.",
+        "Time pressure reduces quality."
+      ],
+      [
+        "procrastination",
+        "a person avoiding a task",
+        "proh-kras-ti-NAY-shun",
+        "noun",
+        "Delaying work.",
+        "Procrastination is about emotion, not laziness."
+      ],
+      [
+        "strict schedule",
+        "a single clock",
+        "strikt SKED-yool",
+        "noun",
+        "A plan with fixed times.",
+        "A strict schedule values punctuality."
+      ],
+      [
+        "flexible schedule",
+        "many clocks at once",
+        "FLEK-si-bul SKED-yool",
+        "noun",
+        "A plan that can change.",
+        "A flexible schedule juggles tasks."
+      ],
+      [
+        "flexible hours",
+        "a clock with arrows",
+        "FLEK-si-bul OW-urz",
+        "noun",
+        "A schedule you can adjust.",
+        "Flexible hours help parents."
+      ],
+      [
+        "urgency",
+        "a red alarm",
+        "UR-jun-see",
+        "noun",
+        "The quality of needing quick action.",
+        "Urgency is often artificial."
+      ],
+      [
+        "attention",
+        "a spotlight",
+        "uh-TEN-shun",
+        "noun",
+        "Focus on one thing.",
+        "Attention is limited."
+      ],
+      [
+        "scheduling",
+        "a calendar grid",
+        "SKED-joo-ling",
+        "noun",
+        "Planning times.",
+        "Scheduling protects priorities."
+      ],
+      [
+        "work-life",
+        "a scale",
+        "wurk lyf",
+        "noun",
+        "The balance between work and life.",
+        "Work-life balance matters."
+      ]
+    ],
+    "question": "How universal is punctuality as a value?",
+    "model": "I would argue that punctuality is cultural: it reflects how a society treats time, not how much it respects people.",
+    "choices": [
+      "strict time or flexible time",
+      "plan every hour or leave space",
+      "deadlines or quality"
+    ],
+    "pref_example": "I would opt for flexible time because it respects different rhythms.",
+    "roleplay": {
+      "title": "explain a cultural difference",
+      "scenario": "Student A is frustrated by a colleagues lateness. Student B explains a different cultural norm. Find a compromise.",
+      "frames": [
+        "In my culture, time is…",
+        "I understand, but…",
+        "Could we agree on…?",
+        "That would help both sides."
+      ]
+    },
+    "future": {
+      "chunks": "I suspect… / It is likely that…",
+      "prompts": "How will work schedules change in the future? What would you prefer?",
+      "model": "I suspect flexible hours will become more common."
+    },
+    "takeaway": "Name one time value and one way to respect another.",
+    "weaker": "list two cultural differences.",
+    "stronger": "discuss whether deadlines improve or damage work.",
+    "play": "Play 'two truths and a lie' about Punctuality, Power & Cultural Time. The group must justify its guess.",
+    "can_do": "you can discuss punctuality, power & cultural time and manage \"explain a cultural difference\" with reasons and examples.",
+    "grammar_focus": "Relative clauses and discourse markers",
+    "pronunciation": "Stress practice: DED-lyn, tym PRESH-ur, proh-kras-ti-NAY-shun. Say each word, then use it in a sentence.",
+    "grammar_example": "The difference that we discussed was cultural. However, I still see a pattern.",
+    "self_check": [
+      "I can discuss punctuality, power & cultural time with reasons and examples.",
+      "I can respond to: How universal is punctuality as a value?",
+      "I can manage: explain a cultural difference.",
+      "I can use the target grammar: Relative clauses and discourse markers."
+    ]
+  },
+  {
+    "number": 23,
+    "slug": "b1-b2-23-shopping-ethics-and-consumer-choices",
+    "title": "Supply Chains, Greenwashing & Consumer Power",
+    "date": "19 July 2027",
+    "level": "B1-B2",
+    "topic": "Culture & Society",
+    "vocabulary_theme": "Supply Chains, Greenwashing & Consumer Power",
+    "primary_theme": "culture-society",
+    "sub_theme": "ethics",
+    "lead": "Your task today: question a green claim. What language do you need? Today, you will examine supply chains, greenwashing and consumer power.",
+    "warmup": "Have you ever stopped buying from a brand because of its ethics?",
+    "say": "I stopped buying… because…",
+    "words": [
+      [
+        "supply chain",
+        "a chain of boxes",
+        "suh-PLY chayn",
+        "noun",
+        "The steps to make and deliver a product.",
+        "The supply chain is often invisible."
+      ],
+      [
+        "false claims",
+        "a green label on a product",
+        "fols klaymz",
+        "noun",
+        "Marketing that is not true.",
+        "False claims mislead shoppers."
+      ],
+      [
+        "circular economy",
+        "a circle of arrows",
+        "SUR-kyuh-lur i-KON-uh-mee",
+        "noun",
+        "An economy that reuses materials.",
+        "The circular economy reduces waste."
+      ],
+      [
+        "fair wage",
+        "coins and a handshake",
+        "fair wayj",
+        "noun",
+        "Pay that is enough to live on.",
+        "Fair wages matter to consumers."
+      ],
+      [
+        "carbon footprint",
+        "a foot and a cloud",
+        "KAR-bun FUT-print",
+        "noun",
+        "The emissions caused by an activity.",
+        "Flying has a large carbon footprint."
+      ],
+      [
+        "durability",
+        "a hammer and a shoe",
+        "dyur-uh-BIL-i-tee",
+        "noun",
+        "How long something lasts.",
+        "Durability reduces waste."
+      ],
+      [
+        "consumer power",
+        "a hand with a coin",
+        "kun-SYOO-mur POW-ur",
+        "noun",
+        "The influence shoppers have.",
+        "Consumer power can change companies."
+      ],
+      [
+        "boycott",
+        "a crossed-out logo",
+        "BOY-kot",
+        "noun",
+        "Refusing to buy from a company.",
+        "The boycott changed the policy."
+      ],
+      [
+        "transparency",
+        "a clear window",
+        "trans-PAIR-un-see",
+        "noun",
+        "Being open about how things are made.",
+        "Transparency builds trust."
+      ],
+      [
+        "local economy",
+        "a small shop and a coin",
+        "loh-KUL i-KON-uh-mee",
+        "noun",
+        "Businesses in your area.",
+        "Buying local supports the local economy."
+      ]
+    ],
+    "question": "How much can individual shopping choices really change?",
+    "model": "As I see it, individual choices matter, but they work best when they support laws and collective action.",
+    "choices": [
+      "buy ethically or buy cheap",
+      "individual action or government rules",
+      "local or global"
+    ],
+    "pref_example": "I would opt for both individual and political action because one alone is not enough.",
+    "roleplay": {
+      "title": "question a green claim",
+      "scenario": "Student A is a shopper. Student B is a brand representative. Challenge a green claim and ask for evidence.",
+      "frames": [
+        "What does this label mean?",
+        "Can you prove that?",
+        "How is the product made?",
+        "What happens at the end of its life?"
+      ]
+    },
+    "future": {
+      "chunks": "It is likely that… / I suspect…",
+      "prompts": "What will you buy differently next year? What rule would you support?",
+      "model": "I suspect I will buy fewer but more durable products."
+    },
+    "takeaway": "Name one ethical shopping choice and one limit of individual action.",
+    "weaker": "ask two questions only.",
+    "stronger": "discuss greenwashing and how to detect it.",
+    "play": "Rank the three options, then argue for the option you ranked last.",
+    "can_do": "you can discuss supply chains, greenwashing & consumer power and manage \"question a green claim\" with reasons and examples.",
+    "grammar_focus": "Modals of deduction: must, might, could",
+    "pronunciation": "Stress practice: suh-PLY chayn, fols klaymz, SUR-kyuh-lur i-KON-uh-mee. Say each word, then use it in a sentence.",
+    "grammar_example": "The green claim was questioned by journalists. She said she would prove it.",
+    "self_check": [
+      "I can discuss supply chains, greenwashing & consumer power with reasons and examples.",
+      "I can respond to: How much can individual shopping choices really change?",
+      "I can manage: question a green claim.",
+      "I can use the target grammar: Modals of deduction: must, might, could."
+    ]
+  },
+  {
+    "number": 24,
+    "slug": "b1-b2-24-healthcare-access-and-expectations",
+    "title": "Rationing, Fairness & the Healthcare Queue",
+    "date": "26 July 2027",
+    "level": "B1-B2",
+    "topic": "Culture & Society",
+    "vocabulary_theme": "Rationing, Fairness & the Healthcare Queue",
+    "primary_theme": "culture-society",
+    "sub_theme": "social-issues",
+    "lead": "What would you say if you had to debate a health budget? By the end, you will debate universal care, waiting times and hard budget choices.",
+    "warmup": "What should a good healthcare system guarantee?",
+    "say": "A good system should… because…",
+    "words": [
+      [
+        "universal healthcare",
+        "a hospital with open doors",
+        "yoo-ni-VUR-sul HELTH-kair",
+        "noun",
+        "Care available to everyone.",
+        "Universal healthcare reduces inequality."
+      ],
+      [
+        "waiting times",
+        "a clock and a queue",
+        "WAY-ting tymz",
+        "noun",
+        "How long patients wait.",
+        "Waiting times are rising."
+      ],
+      [
+        "private care",
+        "a key and a hospital",
+        "PRY-vut kair",
+        "noun",
+        "Healthcare you pay for.",
+        "Private care is faster but costly."
+      ],
+      [
+        "insurance",
+        "a shield and a paper",
+        "in-SHOR-uns",
+        "noun",
+        "A plan that covers medical costs.",
+        "Insurance does not cover everything."
+      ],
+      [
+        "triage",
+        "a sorting chart",
+        "TREE-ahzh",
+        "noun",
+        "Deciding who needs care first.",
+        "Triage saves lives in emergencies."
+      ],
+      [
+        "primary care",
+        "a family doctor",
+        "PRY-muh-ree kair",
+        "noun",
+        "Basic, first-contact healthcare.",
+        "Primary care keeps people out of hospital."
+      ],
+      [
+        "mental health services",
+        "a head and a cross",
+        "MEN-tul helth SUR-vis-iz",
+        "noun",
+        "Support for mental health.",
+        "Mental health services are underfunded."
+      ],
+      [
+        "aging population",
+        "older people in a line",
+        "AY-jing pop-yu-LAY-shun",
+        "noun",
+        "A society with more older people.",
+        "An aging population needs more care."
+      ],
+      [
+        "medical debt",
+        "a bill and a worried face",
+        "MED-i-kul det",
+        "noun",
+        "Money owed for healthcare.",
+        "Medical debt ruins families."
+      ],
+      [
+        "patient choice",
+        "two doors",
+        "PAY-shunt choys",
+        "noun",
+        "The right to choose care.",
+        "Patient choice needs good information."
+      ]
+    ],
+    "question": "What should be free at the point of use in healthcare?",
+    "model": "I would argue that free care at the point of use is fairer, but it must be funded properly to avoid long waits.",
+    "choices": [
+      "free care or private insurance",
+      "wait longer or pay more",
+      "prevention or treatment"
+    ],
+    "pref_example": "I would opt for free care because health should not depend on income.",
+    "roleplay": {
+      "title": "debate a health budget",
+      "scenario": "Student A is a health minister. Student B is a patient. Debate where to spend a limited budget.",
+      "frames": [
+        "The priority should be…",
+        "But that would mean…",
+        "How would you fund…?",
+        "A fair compromise is…"
+      ]
+    },
+    "future": {
+      "chunks": "It is likely that… / I suspect…",
+      "prompts": "How will healthcare change as populations age? What should be protected?",
+      "model": "It is likely that spending on primary care will need to rise."
+    },
+    "takeaway": "Name one healthcare value and one hard trade-off.",
+    "weaker": "list two priorities only.",
+    "stronger": "discuss medical debt and inequality.",
+    "play": "Pitch a deliberately bad solution to Rationing, Fairness & the Healthcare Queue. The group votes for the worst.",
+    "can_do": "you can discuss rationing, fairness & the healthcare queue and manage \"debate a health budget\" with reasons and examples.",
+    "grammar_focus": "Hedging and concession: seem, tend, although",
+    "pronunciation": "Stress practice: yoo-ni-VUR-sul HELTH-kair, WAY-ting tymz, PRY-vut kair. Say each word, then use it in a sentence.",
+    "grammar_example": "If we debate the health budget, we will disagree. If I had more evidence, I would decide.",
+    "self_check": [
+      "I can discuss rationing, fairness & the healthcare queue with reasons and examples.",
+      "I can respond to: What should be free at the point of use in healthcare?",
+      "I can manage: debate a health budget.",
+      "I can use the target grammar: Hedging and concession: seem, tend, although."
+    ]
+  },
+  {
+    "number": 25,
+    "slug": "b1-b2-25-travel-mindset-and-cultural-curiosity",
+    "title": "Tourism, Authenticity & the Host Community",
+    "date": "2 August 2027",
+    "level": "B1-B2",
+    "topic": "Culture & Society",
+    "vocabulary_theme": "Tourism, Authenticity & the Host Community",
+    "primary_theme": "culture-society",
+    "sub_theme": "social-issues",
+    "lead": "Picture the scene: you have to plan a responsible trip. What comes next? In this session, you will debate overtourism, authenticity and responsible travel.",
+    "warmup": "What is the difference between a tourist and a traveller?",
+    "say": "A traveller… while a tourist…",
+    "words": [
+      [
+        "mass tourism",
+        "a crowd at a landmark",
+        "mas TOOR-iz-um",
+        "noun",
+        "Very large numbers of tourists.",
+        "Mass tourism damages cities."
+      ],
+      [
+        "cultural appropriation",
+        "a hand taking a sacred object",
+        "KUL-chur-ul uh-proh-pree-AY-shun",
+        "noun",
+        "Using another culture without respect.",
+        "Cultural appropriation is controversial."
+      ],
+      [
+        "authenticity",
+        "an old handmade object",
+        "aw-then-TIS-i-tee",
+        "noun",
+        "Being real and genuine.",
+        "Tourists search for authenticity."
+      ],
+      [
+        "eco-tourism",
+        "a person hiking in a forest",
+        "EE-koh TOOR-iz-um",
+        "noun",
+        "Travel that protects nature.",
+        "Eco-tourism can fund conservation."
+      ],
+      [
+        "local economy",
+        "a market and a coin",
+        "loh-KUL i-KON-uh-mee",
+        "noun",
+        "Businesses in the area.",
+        "Tourism should support the local economy."
+      ],
+      [
+        "language barrier",
+        "two speech bubbles with a gap",
+        "LANG-gwij BAR-ee-ur",
+        "noun",
+        "Difficulty communicating.",
+        "A language barrier can be frustrating."
+      ],
+      [
+        "cultural relativism",
+        "two different flags",
+        "KUL-chur-ul REL-uh-tiv-iz-um",
+        "noun",
+        "Judging a culture by its own values.",
+        "Cultural relativism requires humility."
+      ],
+      [
+        "souvenir",
+        "a small gift",
+        "soo-vuh-NEER",
+        "noun",
+        "Something you buy to remember a trip.",
+        "Buy souvenirs from local makers."
+      ],
+      [
+        "homestay",
+        "a family welcoming a guest",
+        "HOHM-stay",
+        "noun",
+        "Staying with a local family.",
+        "A homestay teaches more than a hotel."
+      ],
+      [
+        "responsible travel",
+        "a footprint with a leaf",
+        "ri-SPON-si-bul TRAV-ul",
+        "noun",
+        "Travel that respects people and places.",
+        "Responsible travel is a choice."
+      ]
+    ],
+    "question": "How can tourism be a force for good?",
+    "model": "It strikes me that tourism can fund conservation and local jobs, but only if it is managed and the money stays local.",
+    "choices": [
+      "more tourism or fewer visitors",
+      "hotels or homestays",
+      "authentic experiences or comfortable ones"
+    ],
+    "pref_example": "I would opt for homestays because the money stays in the community.",
+    "roleplay": {
+      "title": "plan a responsible trip",
+      "scenario": "Student A is planning a trip. Student B is a local guide. Agree on three responsible choices.",
+      "frames": [
+        "Where does the money go?",
+        "Is this respectful?",
+        "Could we avoid…?",
+        "What would locals recommend?"
+      ]
+    },
+    "future": {
+      "chunks": "I suspect… / It is likely that…",
+      "prompts": "Where will you travel next? How will you travel responsibly?",
+      "model": "I suspect I will choose a homestay and local guides next year."
+    },
+    "takeaway": "Name one benefit and one danger of tourism.",
+    "weaker": "choose two choices only.",
+    "stronger": "discuss cultural appropriation and authenticity.",
+    "play": "Story chain: build a story about Tourism, Authenticity & the Host Community. Each person adds one sentence and one consequence.",
+    "can_do": "you can discuss tourism, authenticity & the host community and manage \"plan a responsible trip\" with reasons and examples.",
+    "grammar_focus": "Present perfect simple and continuous",
+    "pronunciation": "Stress practice: mas TOOR-iz-um, KUL-chur-ul uh-proh-pree-AY-shun, aw-then-TIS-i-tee. Say each word, then use it in a sentence.",
+    "grammar_example": "If we plan a responsible trip, we will spend locally. If I had more time, I would stay longer.",
+    "self_check": [
+      "I can discuss tourism, authenticity & the host community with reasons and examples.",
+      "I can respond to: How can tourism be a force for good?",
+      "I can manage: plan a responsible trip.",
+      "I can use the target grammar: Present perfect simple and continuous."
+    ]
+  },
+  {
+    "number": 26,
+    "slug": "b1-b2-26-social-plans-and-boundaries",
+    "title": "Boundaries, Reciprocity & Social Energy",
+    "date": "9 August 2027",
+    "level": "B1-B2",
+    "topic": "Culture & Society",
+    "vocabulary_theme": "Boundaries, Reciprocity & Social Energy",
+    "primary_theme": "culture-society",
+    "sub_theme": "social-issues",
+    "lead": "You are about to mediate a social-energy conflict. What do you say first? Over six rounds, you will discuss FOMO, social energy and how to protect time kindly.",
+    "warmup": "What makes it hard for you to say no to friends?",
+    "say": "It is hard to say no because…",
+    "words": [
+      [
+        "boundary",
+        "a line in the sand",
+        "BOWN-duh-ree",
+        "noun",
+        "A limit you set with others.",
+        "I set a boundary around weekends."
+      ],
+      [
+        "FOMO",
+        "a phone with a party photo",
+        "FOH-moh",
+        "noun",
+        "Fear of missing out.",
+        "FOMO makes me say yes too often."
+      ],
+      [
+        "commitment",
+        "a signed calendar",
+        "kuh-MIT-munt",
+        "noun",
+        "A promise to do something.",
+        "Every commitment costs time."
+      ],
+      [
+        "burnout",
+        "a battery at zero",
+        "BURN-owt",
+        "noun",
+        "Exhaustion from too much activity.",
+        "Social burnout is real."
+      ],
+      [
+        "assertiveness",
+        "a person standing firm",
+        "uh-SUR-tiv-nis",
+        "noun",
+        "Saying what you need calmly.",
+        "Assertiveness is not aggression."
+      ],
+      [
+        "reciprocity",
+        "two hands giving",
+        "res-i-PROS-i-tee",
+        "noun",
+        "Giving and receiving equally.",
+        "Friendship needs reciprocity."
+      ],
+      [
+        "ghosting",
+        "a phone with no reply",
+        "GOH-sting",
+        "noun",
+        "Suddenly stopping contact.",
+        "Ghosting is a form of avoidance."
+      ],
+      [
+        "social battery",
+        "a battery icon",
+        "SOH-shul BAT-uh-ree",
+        "noun",
+        "Your energy for social contact.",
+        "My social battery is low."
+      ],
+      [
+        "quality time",
+        "two people talking",
+        "KWOL-i-tee tym",
+        "noun",
+        "Time spent fully together.",
+        "Quality time beats quantity."
+      ],
+      [
+        "decline",
+        "a hand pushing away gently",
+        "di-KLYN",
+        "verb",
+        "To say no politely.",
+        "I declined the invitation."
+      ]
+    ],
+    "question": "When is protecting your time selfish, and when is it necessary?",
+    "model": "I would argue that protecting your time is necessary, because you cannot be a good friend when you are exhausted.",
+    "choices": [
+      "say yes or protect your time",
+      "honest decline or polite excuse",
+      "many friends or a few close ones"
+    ],
+    "pref_example": "I would opt for honest decline because it respects both people.",
+    "roleplay": {
+      "title": "mediate a social-energy conflict",
+      "scenario": "Student A and Student B are friends and flatmates. One needs quiet time, the other feels rejected. Mediate a plan.",
+      "frames": [
+        "What does the silence mean to you?",
+        "What would a fair signal look like?",
+        "How much notice do you need?",
+        "What should we do when plans change?",
+        "How will we check in?"
+      ]
+    },
+    "future": {
+      "chunks": "I suspect… / It is likely that…",
+      "prompts": "What will you say no to next month? What will you protect?",
+      "model": "It is likely that I will protect one evening a week."
+    },
+    "takeaway": "Name one boundary and one way to say no kindly.",
+    "weaker": "use two frames only.",
+    "stronger": "discuss FOMO and social media.",
+    "play": "This or that: say yes or protect your time. Which do you choose? Defend your choice against a partner who disagrees.",
+    "can_do": "you can discuss boundaries, reciprocity & social energy and manage \"mediate a social-energy conflict\" with reasons and examples.",
+    "grammar_focus": "First and second conditionals",
+    "pronunciation": "Stress practice: BOWN-duh-ree, FOH-moh, kuh-MIT-munt. Say each word, then use it in a sentence.",
+    "grammar_example": "It seems that people tend to protect their time, although the friendship is strong.",
+    "self_check": [
+      "I can discuss boundaries, reciprocity & social energy with reasons and examples.",
+      "I can respond to: When is protecting your time selfish, and when is it necessary?",
+      "I can manage: mediate a social-energy conflict.",
+      "I can use the target grammar: First and second conditionals."
+    ]
+  },
+  {
+    "number": 27,
+    "slug": "b1-b2-27-navigation-and-independence",
+    "title": "Navigation, Access & Independence",
+    "date": "16 August 2027",
+    "level": "B1-B2",
+    "topic": "Everyday Life",
+    "vocabulary_theme": "Navigation, Access & Independence",
+    "primary_theme": "everyday-life",
+    "sub_theme": "travel",
+    "lead": "Imagine you have to navigate without a phone. Where do you start? Today, you will discuss wayfinding, GPS dependence and the confidence to explore.",
+    "warmup": "Do you feel confident finding your way in a new city?",
+    "say": "I feel… because…",
+    "words": [
+      [
+        "sense of direction",
+        "a person reading a sign",
+        "sens of di-REK-shun",
+        "noun",
+        "The ability to find your way.",
+        "A sense of direction is a skill."
+      ],
+      [
+        "autonomy",
+        "a person steering a boat",
+        "aw-TON-uh-mee",
+        "noun",
+        "Independence to act.",
+        "Autonomy grows with confidence."
+      ],
+      [
+        "spatial awareness",
+        "a map in the mind",
+        "SPAY-shul uh-WAIR-nis",
+        "noun",
+        "Understanding space and direction.",
+        "Spatial awareness helps navigation."
+      ],
+      [
+        "GPS dependence",
+        "a phone with a route",
+        "JEE-pee-ES di-PEN-duns",
+        "noun",
+        "Relying on navigation apps.",
+        "GPS dependence weakens mental maps."
+      ],
+      [
+        "landmark",
+        "a tall tower",
+        "LAND-mark",
+        "noun",
+        "A place used to find your way.",
+        "The tower is a useful landmark."
+      ],
+      [
+        "public transport",
+        "a bus and a train",
+        "PUB-lik TRANS-port",
+        "noun",
+        "Shared transport services.",
+        "Public transport supports independence."
+      ],
+      [
+        "mobility",
+        "a person walking",
+        "moh-BIL-i-tee",
+        "noun",
+        "The ability to move around.",
+        "Mobility affects independence."
+      ],
+      [
+        "confidence",
+        "a person standing tall",
+        "KON-fi-duns",
+        "noun",
+        "Belief in yourself.",
+        "Confidence grows with practice."
+      ],
+      [
+        "risk",
+        "a warning sign",
+        "risk",
+        "noun",
+        "The chance of something going wrong.",
+        "Exploring involves risk."
+      ],
+      [
+        "exploration",
+        "a person with a map",
+        "ek-spluh-RAY-shun",
+        "noun",
+        "Discovering new places.",
+        "Exploration builds independence."
+      ]
+    ],
+    "question": "How do navigation apps change our independence?",
+    "model": "My sense is that apps are useful, but they can weaken our mental maps if we never try to find our own way.",
+    "choices": [
+      "follow GPS or learn the route",
+      "ask for help or figure it out",
+      "explore or stay safe"
+    ],
+    "pref_example": "I would opt for learning the route because it makes me feel free.",
+    "roleplay": {
+      "title": "navigate without a phone",
+      "scenario": "Student A has no phone. Student B is a local. Ask for directions and repeat them back to check.",
+      "frames": [
+        "Could you show me on the map?",
+        "So I go straight, then…?",
+        "Is there a landmark?",
+        "Thank you, I understand."
+      ]
+    },
+    "future": {
+      "chunks": "I suspect… / It is likely that…",
+      "prompts": "How will you explore a new place next month? What will you do without your phone?",
+      "model": "I suspect I will explore on foot without GPS next month."
+    },
+    "takeaway": "Name one navigation skill and one way to practise it.",
+    "weaker": "use three direction phrases.",
+    "stronger": "discuss whether technology reduces independence.",
+    "play": "Play 'two truths and a lie' about Navigation, Access & Independence. The group must justify its guess.",
+    "can_do": "you can discuss navigation, access & independence and manage \"navigate without a phone\" with reasons and examples.",
+    "grammar_focus": "Passive voice and reported speech",
+    "pronunciation": "Stress practice: sens of di-REK-shun, aw-TON-uh-mee, SPAY-shul uh-WAIR-nis. Say each word, then use it in a sentence.",
+    "grammar_example": "I have navigated without a phone for years. I have been using landmarks lately.",
+    "self_check": [
+      "I can discuss navigation, access & independence with reasons and examples.",
+      "I can respond to: How do navigation apps change our independence?",
+      "I can manage: navigate without a phone.",
+      "I can use the target grammar: Passive voice and reported speech."
+    ]
+  },
+  {
+    "number": 28,
+    "slug": "b1-b2-28-learning-styles-and-education-memories",
+    "title": "Memory, Assessment & the Education System",
+    "date": "23 August 2027",
+    "level": "B1-B2",
+    "topic": "Psychology & Mind",
+    "vocabulary_theme": "Memory, Assessment & the Education System",
+    "primary_theme": "psychology-mind",
+    "sub_theme": "cognition",
+    "lead": "Your task today: redesign a lesson. What language do you need? By the end, you will discuss how memory works and whether school teaches real learning.",
+    "warmup": "What is the most useful thing you learned at school?",
+    "say": "I learned… which helps me…",
+    "words": [
+      [
+        "learning strategies",
+        "a brain looking at itself",
+        "LUR-ning STRAT-uh-jeez",
+        "noun",
+        "Methods used to learn.",
+        "Learning strategies improve study."
+      ],
+      [
+        "retrieval practice",
+        "a hand pulling a word from memory",
+        "ri-TREE-vul PRAK-tis",
+        "noun",
+        "Recalling information to remember it.",
+        "Retrieval practice beats rereading."
+      ],
+      [
+        "spaced repetition",
+        "a calendar with repeats",
+        "spayst rep-i-TISH-un",
+        "noun",
+        "Reviewing at increasing intervals.",
+        "Spaced repetition builds long-term memory."
+      ],
+      [
+        "rote learning",
+        "a parrot with a book",
+        "roht LUR-ning",
+        "noun",
+        "Memorising by repetition.",
+        "Rote learning has limits."
+      ],
+      [
+        "curiosity",
+        "a cat and a question mark",
+        "kyur-ee-OS-i-tee",
+        "noun",
+        "A desire to learn.",
+        "Curiosity drives learning."
+      ],
+      [
+        "feedback",
+        "a speech bubble",
+        "FEED-bak",
+        "noun",
+        "Comments that help you improve.",
+        "Feedback accelerates progress."
+      ],
+      [
+        "motivation",
+        "a fire inside",
+        "moh-ti-VAY-shun",
+        "noun",
+        "The reason you want to learn.",
+        "Motivation changes over time."
+      ],
+      [
+        "critical thinking",
+        "a magnifying glass on a text",
+        "KRIT-i-kul THING-king",
+        "noun",
+        "Questioning and evaluating ideas.",
+        "Critical thinking resists misinformation."
+      ],
+      [
+        "lifelong learning",
+        "a path with no end",
+        "LYF-long LUR-ning",
+        "noun",
+        "Learning throughout life.",
+        "Lifelong learning keeps skills fresh."
+      ],
+      [
+        "failure",
+        "a person getting up",
+        "FAYL-yur",
+        "noun",
+        "Not succeeding at something.",
+        "Failure is part of learning."
+      ]
+    ],
+    "question": "How far is the education system designed for how people actually learn?",
+    "model": "I would argue that schools teach information but often neglect retrieval, curiosity and failure, which are how learning really works.",
+    "choices": [
+      "memorise or understand",
+      "grades or feedback",
+      "teach subjects or teach learning"
+    ],
+    "pref_example": "I would opt for teaching learning skills because they last longer.",
+    "roleplay": {
+      "title": "redesign a lesson",
+      "scenario": "Student A is a teacher. Student B is a student. Redesign one lesson to make it more memorable.",
+      "frames": [
+        "Students remember…",
+        "We could add…",
+        "Instead of…",
+        "That would help because…"
+      ]
+    },
+    "future": {
+      "chunks": "It is likely that… / I suspect…",
+      "prompts": "What will you learn next year? How will you learn it differently?",
+      "model": "I suspect I will use spaced repetition for new words."
+    },
+    "takeaway": "Name one learning technique and one memory of school.",
+    "weaker": "choose one technique only.",
+    "stronger": "discuss whether exams measure understanding.",
+    "play": "Rank the three options, then argue for the option you ranked last.",
+    "can_do": "you can discuss memory, assessment & the education system and manage \"redesign a lesson\" with reasons and examples.",
+    "grammar_focus": "Relative clauses and discourse markers",
+    "pronunciation": "Stress practice: LUR-ning STRAT-uh-jeez, ri-TREE-vul PRAK-tis, spayst rep-i-TISH-un. Say each word, then use it in a sentence.",
+    "grammar_example": "The lesson was redesigned by the teacher. She said she would assess understanding.",
+    "self_check": [
+      "I can discuss memory, assessment & the education system with reasons and examples.",
+      "I can respond to: How far is the education system designed for how people actually learn?",
+      "I can manage: redesign a lesson.",
+      "I can use the target grammar: Relative clauses and discourse markers."
+    ]
+  },
+  {
+    "number": 29,
+    "slug": "b1-b2-29-tech-dependence-and-digital-habits",
+    "title": "Attention, Algorithms & Digital Habits",
+    "date": "30 August 2027",
+    "level": "B1-B2",
+    "topic": "Technology & AI",
+    "vocabulary_theme": "Attention, Algorithms & Digital Habits",
+    "primary_theme": "technology-ai",
+    "sub_theme": "digital-lifestyle",
+    "lead": "What would you say if you had to audit your phone? In this session, you will examine the attention economy and design a healthier digital day.",
+    "warmup": "Which app takes most of your attention, and why?",
+    "say": "… takes my attention because…",
+    "words": [
+      [
+        "attention economy",
+        "a phone with a coin",
+        "uh-TEN-shun i-KON-uh-mee",
+        "noun",
+        "An economy based on capturing attention.",
+        "The attention economy profits from distraction."
+      ],
+      [
+        "algorithmic feed",
+        "a screen with an arrow",
+        "al-guh-RITH-mik feed",
+        "noun",
+        "Content chosen by an algorithm.",
+        "The algorithmic feed keeps me scrolling."
+      ],
+      [
+        "digital minimalism",
+        "a phone in a drawer",
+        "DIJ-i-tul MIN-i-muh-liz-um",
+        "noun",
+        "Using fewer digital tools on purpose.",
+        "Digital minimalism improves focus."
+      ],
+      [
+        "notification",
+        "a bell on a screen",
+        "noh-ti-fi-KAY-shun",
+        "noun",
+        "A message that interrupts you.",
+        "Notifications break concentration."
+      ],
+      [
+        "multitasking",
+        "two hands doing two things",
+        "MUL-ti-task",
+        "verb",
+        "Doing several things at once.",
+        "Multitasking reduces quality."
+      ],
+      [
+        "sleep",
+        "a moon and a bed",
+        "sleep",
+        "noun",
+        "Rest at night.",
+        "Screens delay sleep."
+      ],
+      [
+        "privacy",
+        "a lock on a phone",
+        "PRY-vuh-see",
+        "noun",
+        "Control over personal data.",
+        "Privacy is hard to protect online."
+      ],
+      [
+        "online identity",
+        "a profile picture",
+        "ON-lyn y-DEN-ti-tee",
+        "noun",
+        "How you present yourself online.",
+        "Online identity differs from real life."
+      ],
+      [
+        "screen time",
+        "a timer on a phone",
+        "skreen tym",
+        "noun",
+        "Time spent on devices.",
+        "My screen time is too high."
+      ],
+      [
+        "focus",
+        "a target",
+        "FOH-kus",
+        "noun",
+        "Attention on one thing.",
+        "Focus is a skill."
+      ]
+    ],
+    "question": "How are apps designed to help us, and how are they designed to use us?",
+    "model": "The evidence suggests that many apps help us in the moment, but their business model depends on keeping us engaged, not on making us happy.",
+    "choices": [
+      "keep apps or delete them",
+      "notifications on or off",
+      "use tech consciously or accept distraction"
+    ],
+    "pref_example": "I would opt for conscious use because the problem is design, not technology itself.",
+    "roleplay": {
+      "title": "audit your phone",
+      "scenario": "Student A wants to reduce screen time. Student B is a coach. Review three apps and agree on changes.",
+      "frames": [
+        "How much time do you spend on…?",
+        "What does this app give you?",
+        "Could you turn off…?",
+        "Let us try… for a week."
+      ]
+    },
+    "future": {
+      "chunks": "I suspect… / It is likely that…",
+      "prompts": "What will you change about your phone use next week? What will you keep?",
+      "model": "I suspect I will delete two apps and keep one useful one."
+    },
+    "takeaway": "Name one digital habit and one change.",
+    "weaker": "choose one app only.",
+    "stronger": "discuss the attention economy and regulation.",
+    "play": "Pitch a deliberately bad solution to Attention, Algorithms & Digital Habits. The group votes for the worst.",
+    "can_do": "you can discuss attention, algorithms & digital habits and manage \"audit your phone\" with reasons and examples.",
+    "grammar_focus": "Modals of deduction: must, might, could",
+    "pronunciation": "Stress practice: uh-TEN-shun i-KON-uh-mee, al-guh-RITH-mik feed, DIJ-i-tul MIN-i-muh-liz-um. Say each word, then use it in a sentence.",
+    "grammar_example": "I have audited my phone for years. I have been limiting screen time lately.",
+    "self_check": [
+      "I can discuss attention, algorithms & digital habits with reasons and examples.",
+      "I can respond to: How are apps designed to help us, and how are they designed to use us?",
+      "I can manage: audit your phone.",
+      "I can use the target grammar: Modals of deduction: must, might, could."
+    ]
+  },
+  {
+    "number": 30,
+    "slug": "b1-b2-30-life-reflections-and-future-hopes",
+    "title": "Purpose, Regret & the Good Life",
+    "date": "6 September 2027",
+    "level": "B1-B2",
+    "topic": "Philosophy & Ethics",
+    "vocabulary_theme": "Purpose, Regret & the Good Life",
+    "primary_theme": "philosophy-ethics",
+    "sub_theme": "perspectives",
+    "lead": "Picture the scene: you have to advise your younger self. What comes next? Over six rounds, you will reflect on purpose, regret and what makes a life well lived.",
+    "warmup": "What would you like to be remembered for?",
+    "say": "I would like to be remembered for…",
+    "words": [
+      [
+        "legacy",
+        "a tree growing from a seed",
+        "LEG-uh-see",
+        "noun",
+        "What you leave behind.",
+        "Her legacy is a school."
+      ],
+      [
+        "purpose",
+        "a compass",
+        "PUR-pus",
+        "noun",
+        "A reason for doing something.",
+        "Purpose guides decisions."
+      ],
+      [
+        "regret",
+        "a person looking back",
+        "ri-GRET",
+        "noun",
+        "Sadness about something you did not do.",
+        "Regret can teach you."
+      ],
+      [
+        "gratitude",
+        "two hands together",
+        "GRAT-i-tyood",
+        "noun",
+        "Thankfulness.",
+        "Gratitude improves wellbeing."
+      ],
+      [
+        "resilience",
+        "a tree bending in wind",
+        "ri-ZIL-yuns",
+        "noun",
+        "The ability to recover.",
+        "Resilience grows through difficulty."
+      ],
+      [
+        "ambition",
+        "a mountain peak",
+        "am-BISH-un",
+        "noun",
+        "A strong desire to achieve.",
+        "Ambition needs direction."
+      ],
+      [
+        "uncertainty",
+        "a foggy road",
+        "un-SUR-tun-tee",
+        "noun",
+        "Not knowing what will happen.",
+        "Uncertainty is part of life."
+      ],
+      [
+        "fulfilment",
+        "a person smiling with others",
+        "ful-FIL-munt",
+        "noun",
+        "A feeling of deep satisfaction.",
+        "Fulfilment is not the same as success."
+      ],
+      [
+        "values",
+        "a list of principles",
+        "VAL-yooz",
+        "noun",
+        "What matters most to you.",
+        "Values guide choices."
+      ],
+      [
+        "change",
+        "a butterfly",
+        "chaynj",
+        "noun",
+        "Becoming different.",
+        "Change is constant."
+      ]
+    ],
+    "question": "What makes a life well lived?",
+    "model": "In my view, a good life is built on purpose, relationships and the courage to change, not on achievements alone.",
+    "choices": [
+      "achievement or fulfilment",
+      "security or adventure",
+      "plan the future or live now"
+    ],
+    "pref_example": "I would opt for fulfilment because achievements fade quickly.",
+    "roleplay": {
+      "title": "advise your younger self",
+      "scenario": "Student A is 20 years older. Student B is 20 years younger. Give one piece of advice and explain why.",
+      "frames": [
+        "If I could tell you one thing…",
+        "The most important lesson was…",
+        "Do not worry so much about…",
+        "I wish I had…"
+      ]
+    },
+    "future": {
+      "chunks": "It is likely that… / I suspect…",
+      "prompts": "What will you want to be remembered for? What will you change next year?",
+      "model": "I suspect I will focus more on relationships than achievements."
+    },
+    "takeaway": "Name one value and one hope for the future.",
+    "weaker": "choose one value only.",
+    "stronger": "discuss regret, gratitude and the meaning of success.",
+    "play": "Story chain: build a story about Purpose, Regret & the Good Life. Each person adds one sentence and one consequence.",
+    "can_do": "you can discuss purpose, regret & the good life and manage \"advise your younger self\" with reasons and examples.",
+    "grammar_focus": "Hedging and concession: seem, tend, although",
+    "pronunciation": "Stress practice: LEG-uh-see, PUR-pus, ri-GRET. Say each word, then use it in a sentence.",
+    "grammar_example": "He must be reflective. She might change her plans. It could be true.",
+    "self_check": [
+      "I can discuss purpose, regret & the good life with reasons and examples.",
+      "I can respond to: What makes a life well lived?",
+      "I can manage: advise your younger self.",
+      "I can use the target grammar: Hedging and concession: seem, tend, although."
+    ]
+  }
+]

@@ -1,0 +1,4004 @@
+[
+  {
+    "number": 1,
+    "slug": "c1-c2-01-introductions-and-first-impressions",
+    "title": "Impression Management & the Performance of Authenticity",
+    "date": "15 March 2027",
+    "level": "C1-C2",
+    "topic": "Culture & Society",
+    "vocabulary_theme": "Impression Management & the Performance of Authenticity",
+    "primary_theme": "culture-society",
+    "sub_theme": "social-issues",
+    "lead": "You meet someone new and wonder which version of you they are seeing. In this session, you will interrogate impression management, charisma and the performance of authenticity.",
+    "warmup": "When you meet someone new, how much of your behaviour is deliberate?",
+    "say": "I would argue that… because…",
+    "words": [
+      [
+        "impression management",
+        "a mask and a mirror",
+        "im-PRESH-un MAN-ij-munt",
+        "noun",
+        "Controlling how others perceive you.",
+        "Impression management is constant online."
+      ],
+      [
+        "self-presentation",
+        "a person on a stage",
+        "self prez-un-TAY-shun",
+        "noun",
+        "The way you present yourself.",
+        "Self-presentation differs by context."
+      ],
+      [
+        "social capital",
+        "a web of people",
+        "SOH-shul KAP-i-tul",
+        "noun",
+        "The value of your relationships.",
+        "Social capital opens doors."
+      ],
+      [
+        "micro-expression",
+        "a fleeting face",
+        "MY-kroh ik-SPRESH-un",
+        "noun",
+        "A very brief facial movement.",
+        "Micro-expressions reveal hidden feelings."
+      ],
+      [
+        "charisma",
+        "a person holding a room",
+        "kuh-RIZ-muh",
+        "noun",
+        "Magnetic charm.",
+        "Charisma can be learned."
+      ],
+      [
+        "authenticity",
+        "a fingerprint",
+        "aw-then-TIS-i-tee",
+        "noun",
+        "Being genuine.",
+        "Authenticity is a performance too."
+      ],
+      [
+        "performative",
+        "a theatre mask",
+        "pur-FOR-muh-tiv",
+        "adjective",
+        "Done to impress others.",
+        "Performative kindness is hollow."
+      ],
+      [
+        "rapport",
+        "two hands shaking",
+        "ra-POR",
+        "noun",
+        "A friendly connection.",
+        "Rapport needs listening."
+      ],
+      [
+        "signalling",
+        "a flag",
+        "SIG-nuh-ling",
+        "noun",
+        "Communicating indirectly.",
+        "Status signalling drives luxury sales."
+      ],
+      [
+        "ambiguity",
+        "a foggy path",
+        "am-bi-GYOO-i-tee",
+        "noun",
+        "Unclear meaning.",
+        "Social ambiguity is uncomfortable."
+      ]
+    ],
+    "question": "To what extent can authenticity coexist with impression management?",
+    "model": "It could be contended that all social life involves impression management; authenticity lies in choosing which true parts of yourself to show.",
+    "choices": [
+      "manage impressions or be spontaneous",
+      "build social capital or ignore it",
+      "read micro-expressions or trust words"
+    ],
+    "pref_example": "On balance, I favour deliberate self-presentation because it is honest about the fact that context matters.",
+    "roleplay": {
+      "title": "host a podcast on charisma",
+      "scenario": "Student A hosts a podcast on charisma. Student B is a charisma coach. Interview them about authenticity, impression management and the cost of performance.",
+      "frames": [
+        "What does charisma actually mean?",
+        "Where is the line between charm and manipulation?",
+        "Can you teach authenticity?",
+        "What does performance cost the performer?",
+        "What would you say to a sceptic?"
+      ]
+    },
+    "future": {
+      "chunks": "This may well… / The likely upshot is…",
+      "prompts": "How will social media change self-presentation? What will remain authentic?",
+      "model": "The likely upshot is that self-presentation will become more curated and more distrusted."
+    },
+    "takeaway": "Name one impression-management strategy and one limit of it.",
+    "weaker": "define three terms and give examples.",
+    "stronger": "discuss charisma as a form of social power.",
+    "play": "This or that: manage impressions or be spontaneous. Which do you choose? Defend the option you dislike.",
+    "can_do": "you can discuss impression management & the performance of authenticity and lead \"host a podcast on charisma\" with evidence and concession.",
+    "grammar_focus": "Inversion for emphasis: Not only..., Rarely...",
+    "pronunciation": "Stress practice: im-PRESH-un MAN-ij-munt, self prez-un-TAY-shun, SOH-shul KAP-i-tul. Say each word, then use it in a sentence.",
+    "grammar_example": "Not only did the interview expose charisma, but it also questioned authenticity. Rarely have I seen such performance.",
+    "self_check": [
+      "I can argue a position on impression management & the performance of authenticity with evidence and concession.",
+      "I can analyse: To what extent can authenticity coexist with impression management?",
+      "I can lead: host a podcast on charisma.",
+      "I can use the target grammar: Inversion for emphasis: Not only..., Rarely...."
+    ]
+  },
+  {
+    "number": 2,
+    "slug": "c1-c2-02-work-and-career-choices",
+    "title": "Portfolio Careers, Precarity & the Future of Work",
+    "date": "22 March 2027",
+    "level": "C1-C2",
+    "topic": "Work & Career",
+    "vocabulary_theme": "Portfolio Careers, Precarity & the Future of Work",
+    "primary_theme": "work-career",
+    "sub_theme": "future-of-work",
+    "lead": "You have three clients, no single employer and no fixed office. Over six rounds, you will examine precarity, portfolio careers and the trade-off between autonomy and security.",
+    "warmup": "Would you trade a secure salary for complete control over your work?",
+    "say": "I would argue that… because…",
+    "words": [
+      [
+        "precarity",
+        "a person on a tightrope",
+        "pri-KAIR-i-tee",
+        "noun",
+        "A state of insecure work.",
+        "Precarity is common in gig work."
+      ],
+      [
+        "portfolio career",
+        "a folder with several labels",
+        "port-FOH-lee-oh kuh-REER",
+        "noun",
+        "A career of several roles.",
+        "A portfolio career offers variety."
+      ],
+      [
+        "remuneration",
+        "coins and a contract",
+        "ri-myoo-nur-AY-shun",
+        "noun",
+        "Payment for work.",
+        "Remuneration should reflect value."
+      ],
+      [
+        "autonomy",
+        "a person steering a boat",
+        "aw-TON-uh-mee",
+        "noun",
+        "Freedom to decide.",
+        "Autonomy is a form of pay."
+      ],
+      [
+        "career capital",
+        "a stack of coins and skills",
+        "kuh-REER KAP-i-tul",
+        "noun",
+        "Skills and networks you build.",
+        "Career capital buys options."
+      ],
+      [
+        "downshifting",
+        "a person slowing down",
+        "DOWN-shift-ing",
+        "noun",
+        "Choosing less work and less pay.",
+        "Downshifting can improve life."
+      ],
+      [
+        "quiet ambition",
+        "a small flame",
+        "KWY-ut am-BISH-un",
+        "noun",
+        "Ambition without public display.",
+        "Quiet ambition is often invisible."
+      ],
+      [
+        "leverage",
+        "a lever",
+        "LEV-ur-ij",
+        "noun",
+        "The power to negotiate.",
+        "Scarce skills give leverage."
+      ],
+      [
+        "burnout",
+        "a battery at zero",
+        "BURN-owt",
+        "noun",
+        "Exhaustion from work.",
+        "Burnout is structural, not personal."
+      ],
+      [
+        "purpose",
+        "a compass",
+        "PUR-pus",
+        "noun",
+        "A reason for work.",
+        "Purpose is not a substitute for pay."
+      ]
+    ],
+    "question": "How far is a portfolio career liberating, and where does it become precarious?",
+    "model": "One could argue that a portfolio career trades security for autonomy, so its value depends on your safety net.",
+    "choices": [
+      "security or autonomy",
+      "one employer or many clients",
+      "ambition or downshifting"
+    ],
+    "pref_example": "I am inclined to favour autonomy, provided there is a financial buffer.",
+    "roleplay": {
+      "title": "mediate a freelance contract dispute",
+      "scenario": "Student A is a freelancer. Student B is a client. Mediate a dispute about scope, late payment and boundaries.",
+      "frames": [
+        "What was agreed at the start?",
+        "What would a fair compromise be?",
+        "What would you need to continue?",
+        "How can we prevent this next time?",
+        "Who should make the next move?"
+      ]
+    },
+    "future": {
+      "chunks": "This may well… / The likely upshot is…",
+      "prompts": "How will careers change in ten years? What will you optimise for?",
+      "model": "The likely upshot is that more people will combine several income streams."
+    },
+    "takeaway": "Name one benefit and one risk of portfolio work.",
+    "weaker": "define three terms and give examples.",
+    "stronger": "discuss whether purpose is used to justify low pay.",
+    "play": "Play 'two truths and a lie' about Portfolio Careers, Precarity & the Future of Work. The group must challenge the claims.",
+    "can_do": "you can discuss portfolio careers, precarity & the future of work and lead \"mediate a freelance contract dispute\" with evidence and concession.",
+    "grammar_focus": "Cleft sentences: What matters is..., It is ... that...",
+    "pronunciation": "Stress practice: pri-KAIR-i-tee, port-FOH-lee-oh kuh-REER, ri-myoo-nur-AY-shun. Say each word, then use it in a sentence.",
+    "grammar_example": "What matters is not the contract but the precarity. It was the portfolio that exposed it.",
+    "self_check": [
+      "I can argue a position on portfolio careers, precarity & the future of work with evidence and concession.",
+      "I can analyse: How far is a portfolio career liberating, and where does it become precarious?",
+      "I can lead: mediate a freelance contract dispute.",
+      "I can use the target grammar: Cleft sentences: What matters is..., It is ... that...."
+    ]
+  },
+  {
+    "number": 3,
+    "slug": "c1-c2-03-time-management-and-daily-priorities",
+    "title": "Time, Attention & the Politics of Productivity",
+    "date": "29 March 2027",
+    "level": "C1-C2",
+    "topic": "Work & Career",
+    "vocabulary_theme": "Time, Attention & the Politics of Productivity",
+    "primary_theme": "work-career",
+    "sub_theme": "business",
+    "lead": "Your calendar is full, but your attention is not. Today, you will reframe time management as attention management and defend your calendar.",
+    "warmup": "Is your problem a lack of time or a lack of attention?",
+    "say": "I would argue that… because…",
+    "words": [
+      [
+        "temporal scarcity",
+        "an hourglass",
+        "TEM-pur-ul SKAIR-si-tee",
+        "noun",
+        "The feeling of never having enough time.",
+        "Temporal scarcity drives bad decisions."
+      ],
+      [
+        "cognitive load",
+        "a brain with weights",
+        "KOG-ni-tiv lohd",
+        "noun",
+        "The mental effort a task requires.",
+        "High cognitive load reduces judgement."
+      ],
+      [
+        "deep work",
+        "a person in a quiet room",
+        "deep wurk",
+        "noun",
+        "Focused work without distraction.",
+        "Deep work produces disproportionate value."
+      ],
+      [
+        "opportunity cost",
+        "two paths",
+        "op-ur-TYOO-ni-tee kost",
+        "noun",
+        "What you give up when you choose.",
+        "Every yes has an opportunity cost."
+      ],
+      [
+        "asynchronous",
+        "a clock with no hands",
+        "ay-SIN-kruh-nus",
+        "adjective",
+        "Not happening at the same time.",
+        "Asynchronous work crosses time zones."
+      ],
+      [
+        "fragmentation",
+        "a broken line",
+        "frag-mun-TAY-shun",
+        "noun",
+        "Work split into small pieces.",
+        "Fragmentation destroys focus."
+      ],
+      [
+        "urgency bias",
+        "a red alarm",
+        "UR-jun-see BY-us",
+        "noun",
+        "Prioritising what feels urgent.",
+        "Urgency bias crowds out important work."
+      ],
+      [
+        "boundary",
+        "a line in the sand",
+        "BOWN-duh-ree",
+        "noun",
+        "A limit you set.",
+        "Boundaries protect deep work."
+      ],
+      [
+        "deliberate",
+        "a target with an arrow",
+        "di-LIB-ur-ut",
+        "adjective",
+        "Done on purpose.",
+        "Deliberate planning beats reaction."
+      ],
+      [
+        "leverage",
+        "a lever",
+        "LEV-ur-ij",
+        "noun",
+        "Doing more with less.",
+        "Leverage means choosing the right work."
+      ]
+    ],
+    "question": "What if time management is really attention management?",
+    "model": "It seems to me that time is fixed and attention is scarce; managing attention is the real skill.",
+    "choices": [
+      "manage time or manage attention",
+      "respond quickly or protect focus",
+      "do more or do less"
+    ],
+    "pref_example": "On balance, I favour protecting attention because time without focus is wasted.",
+    "roleplay": {
+      "title": "coach a chronic procrastinator",
+      "scenario": "Student A is a productivity coach. Student B is a chronic procrastinator. Diagnose the pattern and agree on one change.",
+      "frames": [
+        "When does the delay start?",
+        "What are you avoiding?",
+        "What would make the first step smaller?",
+        "What will you try this week?",
+        "How will we know it worked?"
+      ]
+    },
+    "future": {
+      "chunks": "This may well… / The likely upshot is…",
+      "prompts": "How will work change if everyone protects deep work? What will you change?",
+      "model": "The likely upshot is that meetings will shrink and asynchronous work will grow."
+    },
+    "takeaway": "Name one source of fragmentation and one boundary.",
+    "weaker": "define three terms and give examples.",
+    "stronger": "discuss the ethics of productivity culture.",
+    "play": "Rank the three options, then argue for the one you ranked lowest.",
+    "can_do": "you can discuss time, attention & the politics of productivity and lead \"coach a chronic procrastinator\" with evidence and concession.",
+    "grammar_focus": "Concessive clauses: albeit, whereas, notwithstanding",
+    "pronunciation": "Stress practice: TEM-pur-ul SKAIR-si-tee, KOG-ni-tiv lohd, deep wurk. Say each word, then use it in a sentence.",
+    "grammar_example": "The calendar was necessary, albeit exhausting. Whereas some prioritised, others drifted.",
+    "self_check": [
+      "I can argue a position on time, attention & the politics of productivity with evidence and concession.",
+      "I can analyse: What if time management is really attention management?",
+      "I can lead: coach a chronic procrastinator.",
+      "I can use the target grammar: Concessive clauses: albeit, whereas, notwithstanding."
+    ]
+  },
+  {
+    "number": 4,
+    "slug": "c1-c2-04-family-roles-and-responsibilities",
+    "title": "Filial Piety, Care & the Family Burden",
+    "date": "5 April 2027",
+    "level": "C1-C2",
+    "topic": "Culture & Society",
+    "vocabulary_theme": "Filial Piety, Care & the Family Burden",
+    "primary_theme": "culture-society",
+    "sub_theme": "social-issues",
+    "lead": "Your parents expect care; your life expects something else. By the end, you will debate filial piety, care burdens and the ethics of obligation.",
+    "warmup": "Is caring for ageing parents a duty, a choice, or both?",
+    "say": "It could be contended that…",
+    "words": [
+      [
+        "intergenerational",
+        "three generations in a line",
+        "in-tur-jen-uh-RAY-shun-ul",
+        "adjective",
+        "Between generations.",
+        "Intergenerational care is common."
+      ],
+      [
+        "care burden",
+        "a person carrying a weight",
+        "kair BUR-dun",
+        "noun",
+        "The strain of caring for others.",
+        "The care burden falls unequally."
+      ],
+      [
+        "filial piety",
+        "an elder and a bow",
+        "FIL-ee-ul PY-i-tee",
+        "noun",
+        "Duty and respect toward parents.",
+        "Filial piety shapes expectations."
+      ],
+      [
+        "dependency ratio",
+        "young and old around a worker",
+        "di-PEN-dun-see RAY-shee-oh",
+        "noun",
+        "The number of dependants per worker.",
+        "The dependency ratio is rising."
+      ],
+      [
+        "emotional labour",
+        "a heart with a mask",
+        "i-MOH-shuh-nul LAY-bur",
+        "noun",
+        "Managing feelings as part of a role.",
+        "Care work involves emotional labour."
+      ],
+      [
+        "obligation",
+        "a chain and a heart",
+        "ob-li-GAY-shun",
+        "noun",
+        "A duty you feel bound to.",
+        "Obligation can feel like love."
+      ],
+      [
+        "reciprocity",
+        "two hands giving",
+        "res-i-PROS-i-tee",
+        "noun",
+        "Mutual exchange.",
+        "Care needs reciprocity."
+      ],
+      [
+        "kinship",
+        "a family tree",
+        "KIN-ship",
+        "noun",
+        "Family relationships.",
+        "Kinship networks provide support."
+      ],
+      [
+        "autonomy",
+        "an open door",
+        "aw-TON-uh-mee",
+        "noun",
+        "Independence.",
+        "Care can limit autonomy."
+      ],
+      [
+        "negotiation",
+        "two hands on one rope",
+        "ni-goh-shee-AY-shun",
+        "noun",
+        "Reaching an agreement.",
+        "Family care requires negotiation."
+      ]
+    ],
+    "question": "When does filial piety become a virtue, and when does it become an unfair burden?",
+    "model": "A defensible view is that filial piety is valuable when it is chosen, but harmful when it is imposed without support.",
+    "choices": [
+      "duty or choice",
+      "family care or state care",
+      "tradition or individual autonomy"
+    ],
+    "pref_example": "I am inclined to favour a mix of family and state support because care is too heavy for one family.",
+    "roleplay": {
+      "title": "mediate a family dispute",
+      "scenario": "Student A wants to move abroad. Student B expects them to care for a parent. Mediate the conflict.",
+      "frames": [
+        "I understand your expectation, but…",
+        "What would a fair arrangement look like?",
+        "I am willing to…",
+        "We need to consider…"
+      ]
+    },
+    "future": {
+      "chunks": "This may well… / The likely upshot is…",
+      "prompts": "How will aging populations change family roles? What should change?",
+      "model": "The likely upshot is that professional care will become normal, not shameful."
+    },
+    "takeaway": "Name one care obligation and one way to make it fair.",
+    "weaker": "define three terms and give examples.",
+    "stronger": "discuss the gendered distribution of care work.",
+    "play": "Pitch a deliberately bad policy on Filial Piety, Care & the Family Burden. The group votes for the most plausible bad idea.",
+    "can_do": "you can discuss filial piety, care & the family burden and lead \"mediate a family dispute\" with evidence and concession.",
+    "grammar_focus": "Subjunctive and formal stance: It is essential that..., Were I to...",
+    "pronunciation": "Stress practice: in-tur-jen-uh-RAY-shun-ul, kair BUR-dun, FIL-ee-ul PY-i-tee. Say each word, then use it in a sentence.",
+    "grammar_example": "It is essential that every family voice be heard. Were I to mediate, I would start with care.",
+    "self_check": [
+      "I can argue a position on filial piety, care & the family burden with evidence and concession.",
+      "I can analyse: When does filial piety become a virtue, and when does it become an unfair burden?",
+      "I can lead: mediate a family dispute.",
+      "I can use the target grammar: Subjunctive and formal stance: It is essential that..., Were I to...."
+    ]
+  },
+  {
+    "number": 5,
+    "slug": "c1-c2-05-appearance-and-first-judgments",
+    "title": "Appearance Bias, Objectification & the Politics of Dress",
+    "date": "12 April 2027",
+    "level": "C1-C2",
+    "topic": "Culture & Society",
+    "vocabulary_theme": "Appearance Bias, Objectification & the Politics of Dress",
+    "primary_theme": "culture-society",
+    "sub_theme": "ethics",
+    "lead": "You have five seconds to judge a face. What are you actually judging? This deck gives you the language to analyse implicit bias, objectification and the politics of dress.",
+    "warmup": "Can anyone claim to be immune to appearance bias?",
+    "say": "I would argue that… because…",
+    "words": [
+      [
+        "implicit bias",
+        "a tilted scale",
+        "im-PLIS-it BY-us",
+        "noun",
+        "An automatic, unconscious preference.",
+        "Implicit bias affects hiring."
+      ],
+      [
+        "aesthetic judgement",
+        "a framed picture",
+        "es-THET-ik JUJ-munt",
+        "noun",
+        "An opinion about beauty or style.",
+        "Aesthetic judgement is culturally shaped."
+      ],
+      [
+        "self-presentation",
+        "a person on a stage",
+        "self prez-un-TAY-shun",
+        "noun",
+        "How you present yourself.",
+        "Self-presentation is strategic."
+      ],
+      [
+        "objectification",
+        "a person as an object",
+        "ob-jek-ti-fi-KAY-shun",
+        "noun",
+        "Treating someone as a thing.",
+        "Objectification reduces people to appearance."
+      ],
+      [
+        "conformity",
+        "a row of identical shirts",
+        "kun-FOR-mi-tee",
+        "noun",
+        "Matching the group.",
+        "Conformity can be safe or stifling."
+      ],
+      [
+        "subversion",
+        "a torn shirt as art",
+        "sub-VUR-zhun",
+        "noun",
+        "Challenging a norm.",
+        "Fashion subversion signals rebellion."
+      ],
+      [
+        "dress code",
+        "a sign with a shirt",
+        "dres kohd",
+        "noun",
+        "Rules about clothing.",
+        "Dress codes encode power."
+      ],
+      [
+        "identity performance",
+        "a mask and a mirror",
+        "y-DEN-ti-tee pur-FOR-muns",
+        "noun",
+        "Acting out an identity.",
+        "Identity performance changes by audience."
+      ],
+      [
+        "privilege",
+        "a person on a raised platform",
+        "PRIV-uh-lij",
+        "noun",
+        "An unearned advantage.",
+        "Privilege shapes perception."
+      ],
+      [
+        "perception",
+        "an eye and a brain",
+        "pur-SEP-shun",
+        "noun",
+        "The way you notice something.",
+        "Perception is selective."
+      ]
+    ],
+    "question": "What would fair judgment of appearance require?",
+    "model": "The stronger argument is that judgement is unavoidable, but fairness requires awareness of the biases that shape it.",
+    "choices": [
+      "ignore appearance or examine bias",
+      "conform or subvert",
+      "dress codes or free expression"
+    ],
+    "pref_example": "On balance, I favour examining bias because denial does not remove it.",
+    "roleplay": {
+      "title": "debate a dress code",
+      "scenario": "Student A defends a strict dress code. Student B argues it is discriminatory. Debate with evidence and concession.",
+      "frames": [
+        "It could be argued that…",
+        "That may be true up to a point, but…",
+        "The evidence suggests…",
+        "A fairer policy would be…"
+      ]
+    },
+    "future": {
+      "chunks": "This may well… / The likely upshot is…",
+      "prompts": "How will appearance norms change? What should remain a choice?",
+      "model": "The likely upshot is that dress codes will loosen, but appearance bias will persist."
+    },
+    "takeaway": "Name one form of appearance bias and one way to counter it.",
+    "weaker": "define three terms and give examples.",
+    "stronger": "discuss objectification in advertising and social media.",
+    "play": "Story chain: build a case study about Appearance Bias, Objectification & the Politics of Dress. Each person adds one complication.",
+    "can_do": "you can discuss appearance bias, objectification & the politics of dress and lead \"debate a dress code\" with evidence and concession.",
+    "grammar_focus": "Passive and nominalisation",
+    "pronunciation": "Stress practice: im-PLIS-it BY-us, es-THET-ik JUJ-munt, self prez-un-TAY-shun. Say each word, then use it in a sentence.",
+    "grammar_example": "What matters is not the dress code but the bias. It was the judgment that hurt.",
+    "self_check": [
+      "I can argue a position on appearance bias, objectification & the politics of dress with evidence and concession.",
+      "I can analyse: What would fair judgment of appearance require?",
+      "I can lead: debate a dress code.",
+      "I can use the target grammar: Passive and nominalisation."
+    ]
+  },
+  {
+    "number": 6,
+    "slug": "c1-c2-06-morning-routines-and-productivity",
+    "title": "The Cult of the Morning Routine",
+    "date": "19 April 2027",
+    "level": "C1-C2",
+    "topic": "Work & Career",
+    "vocabulary_theme": "The Cult of the Morning Routine",
+    "primary_theme": "work-career",
+    "sub_theme": "business",
+    "lead": "You wake up, scroll, stretch, journal and still feel behind. In this session, you will interrogate the optimisation of mornings and the assumptions behind productivity advice.",
+    "warmup": "Is your morning designed for you, or for an ideal worker who does not exist?",
+    "say": "I would argue that… because…",
+    "words": [
+      [
+        "circadian rhythm",
+        "a sun and a clock",
+        "sur-KAY-dee-un RITH-um",
+        "noun",
+        "The body''s internal clock.",
+        "Circadian rhythms affect alertness."
+      ],
+      [
+        "chronotype",
+        "an early bird and an owl",
+        "KRON-oh-typ",
+        "noun",
+        "Your natural sleep pattern.",
+        "My chronotype is a night owl."
+      ],
+      [
+        "cognitive peak",
+        "a brain at noon",
+        "KOG-ni-tiv peek",
+        "noun",
+        "The time your thinking is sharpest.",
+        "My cognitive peak is mid-morning."
+      ],
+      [
+        "ritual",
+        "a candle and a cup",
+        "RICH-oo-ul",
+        "noun",
+        "A repeated symbolic action.",
+        "A morning ritual signals the day."
+      ],
+      [
+        "friction",
+        "a rough surface",
+        "FRIK-shun",
+        "noun",
+        "Anything that makes an action harder.",
+        "Reduce friction to build habits."
+      ],
+      [
+        "automation",
+        "a gear and a switch",
+        "aw-tuh-MAY-shun",
+        "noun",
+        "Making a process automatic.",
+        "Automation saves decisions."
+      ],
+      [
+        "attention residue",
+        "a fading trail",
+        "uh-TEN-shun REZ-i-doo",
+        "noun",
+        "Leftover focus on a previous task.",
+        "Attention residue slows switching."
+      ],
+      [
+        "sleep inertia",
+        "a person waking up",
+        "sleep i-NUR-shuh",
+        "noun",
+        "Grogginess after waking.",
+        "Sleep inertia fades after an hour."
+      ],
+      [
+        "optimisation",
+        "a dial turned to max",
+        "op-ti-mi-ZAY-shun",
+        "noun",
+        "Making something as efficient as possible.",
+        "Optimisation can become obsessive."
+      ],
+      [
+        "routine",
+        "a repeating circle",
+        "roo-TEEN",
+        "noun",
+        "Things you do in the same order.",
+        "A routine reduces cognitive load."
+      ]
+    ],
+    "question": "How has the pursuit of the perfect morning routine become counterproductive?",
+    "model": "My own view is that the optimisation of mornings is another form of work, and that rest resists being optimised.",
+    "choices": [
+      "optimise the morning or protect sleep",
+      "follow a ritual or stay flexible",
+      "automate decisions or make them consciously"
+    ],
+    "pref_example": "On balance, I favour protecting sleep over perfecting a routine.",
+    "roleplay": {
+      "title": "interrogate a productivity guru",
+      "scenario": "Student A sells a morning routine. Student B is a sceptical journalist. Question the evidence and the assumptions.",
+      "frames": [
+        "What evidence supports…?",
+        "That may work for you, but…",
+        "Who has the time for…?",
+        "It could be argued that…"
+      ]
+    },
+    "future": {
+      "chunks": "This may well… / The likely upshot is…",
+      "prompts": "How will work rhythms change? What will you refuse to optimise?",
+      "model": "The likely upshot is that chronotype-aware scheduling will become more common."
+    },
+    "takeaway": "Name one ritual you value and one thing you refuse to optimise.",
+    "weaker": "define three terms and give examples.",
+    "stronger": "discuss the class assumptions behind productivity advice.",
+    "play": "This or that: optimise the morning or protect sleep. Which do you choose? Defend the option you dislike.",
+    "can_do": "you can discuss the cult of the morning routine and lead \"interrogate a productivity guru\" with evidence and concession.",
+    "grammar_focus": "Hedging and modality: may well, could conceivably, tends to",
+    "pronunciation": "Stress practice: sur-KAY-dee-un RITH-um, KRON-oh-typ, KOG-ni-tiv peek. Say each word, then use it in a sentence.",
+    "grammar_example": "Not only did the routine fail, but it also increased anxiety. Rarely have I seen such a cult.",
+    "self_check": [
+      "I can argue a position on the cult of the morning routine with evidence and concession.",
+      "I can analyse: How has the pursuit of the perfect morning routine become counterproductive?",
+      "I can lead: interrogate a productivity guru.",
+      "I can use the target grammar: Hedging and modality: may well, could conceivably, tends to."
+    ]
+  },
+  {
+    "number": 7,
+    "slug": "c1-c2-07-evening-wind-down-and-work-life-balance",
+    "title": "Work-Life Balance in an Always-On Economy",
+    "date": "26 April 2027",
+    "level": "C1-C2",
+    "topic": "Work & Career",
+    "vocabulary_theme": "Work-Life Balance in an Always-On Economy",
+    "primary_theme": "work-career",
+    "sub_theme": "future-of-work",
+    "lead": "Your phone says 'always on'. Your body says 'not again'. Over six rounds, you will challenge the individualisation of work-life balance and negotiate availability.",
+    "warmup": "Can you genuinely detach from work, or is detachment a privilege?",
+    "say": "It could be contended that…",
+    "words": [
+      [
+        "detachment",
+        "a person leaving a laptop",
+        "di-TACH-munt",
+        "noun",
+        "Mentally disconnecting from work.",
+        "Detachment is hard in remote work."
+      ],
+      [
+        "rumination",
+        "a loop in the mind",
+        "roo-mi-NAY-shun",
+        "noun",
+        "Replaying thoughts repeatedly.",
+        "Rumination harms sleep."
+      ],
+      [
+        "always-on culture",
+        "a phone glowing at night",
+        "AWL-wayz-on KUL-chur",
+        "noun",
+        "The expectation of constant availability.",
+        "Always-on culture blurs boundaries."
+      ],
+      [
+        "recovery",
+        "a battery charging",
+        "ri-KUV-uh-ree",
+        "noun",
+        "Rest that restores energy.",
+        "Recovery needs real breaks."
+      ],
+      [
+        "digital sunset",
+        "a phone turned off",
+        "DIJ-i-tul SUN-set",
+        "noun",
+        "A set time to stop using screens.",
+        "A digital sunset improves sleep."
+      ],
+      [
+        "sleep hygiene",
+        "a bed and a moon",
+        "sleep HY-jeen",
+        "noun",
+        "Habits that improve sleep.",
+        "Sleep hygiene is not a luxury."
+      ],
+      [
+        "compartmentalise",
+        "boxes in a mind",
+        "kom-part-MEN-tul-yz",
+        "verb",
+        "To separate parts of life.",
+        "Compartmentalising helps some people switch off."
+      ],
+      [
+        "sustainable performance",
+        "a long steady road",
+        "suh-STAY-nuh-bul pur-FOR-muns",
+        "noun",
+        "Working well over time.",
+        "Sustainable performance beats burnout."
+      ],
+      [
+        "leisure",
+        "a person reading",
+        "LEE-zhur",
+        "noun",
+        "Free time for enjoyment.",
+        "Leisure is not laziness."
+      ],
+      [
+        "boundary",
+        "a line in the sand",
+        "BOWN-duh-ree",
+        "noun",
+        "A limit you set.",
+        "Boundaries protect recovery."
+      ]
+    ],
+    "question": "Why might work-life balance be an individual illusion in an always-on economy?",
+    "model": "It could be contended that balance is partly individual, but it is mostly structural: boundaries collapse when employers expect availability.",
+    "choices": [
+      "detach completely or stay available",
+      "digital sunset or no limits",
+      "compartmentalise or integrate"
+    ],
+    "pref_example": "I am inclined to favour structural change over individual willpower.",
+    "roleplay": {
+      "title": "mediate an always-on dispute",
+      "scenario": "Student A is a manager. Student B is an employee. Mediate a conflict about after-hours messages and the right to disconnect.",
+      "frames": [
+        "What counts as urgent?",
+        "What response time is reasonable?",
+        "What would a fair policy look like?",
+        "How would we review it?",
+        "What happens if someone breaks it?"
+      ]
+    },
+    "future": {
+      "chunks": "This may well… / The likely upshot is…",
+      "prompts": "How will always-on culture change? What policy would you support?",
+      "model": "The likely upshot is that right-to-disconnect laws will spread."
+    },
+    "takeaway": "Name one recovery practice and one structural barrier.",
+    "weaker": "define three terms and give examples.",
+    "stronger": "discuss the moral status of leisure.",
+    "play": "Play 'two truths and a lie' about Work-Life Balance in an Always-On Economy. The group must challenge the claims.",
+    "can_do": "you can discuss work-life balance in an always-on economy and lead \"mediate an always-on dispute\" with evidence and concession.",
+    "grammar_focus": "Inversion for emphasis: Not only..., Rarely...",
+    "pronunciation": "Stress practice: di-TACH-munt, roo-mi-NAY-shun, AWL-wayz-on KUL-chur. Say each word, then use it in a sentence.",
+    "grammar_example": "The policy was negotiated after the dispute. The implementation of the boundary was delayed.",
+    "self_check": [
+      "I can argue a position on work-life balance in an always-on economy with evidence and concession.",
+      "I can analyse: Why might work-life balance be an individual illusion in an always-on economy?",
+      "I can lead: mediate an always-on dispute.",
+      "I can use the target grammar: Inversion for emphasis: Not only..., Rarely...."
+    ]
+  },
+  {
+    "number": 8,
+    "slug": "c1-c2-08-home-and-living-preferences",
+    "title": "Gentrification, Displacement & the Right to the City",
+    "date": "3 May 2027",
+    "level": "C1-C2",
+    "topic": "Culture & Society",
+    "vocabulary_theme": "Gentrification, Displacement & the Right to the City",
+    "primary_theme": "culture-society",
+    "sub_theme": "social-issues",
+    "lead": "A cafe you loved has become a boutique hotel. Today, you will debate gentrification, density and the right to the city.",
+    "warmup": "What makes a neighbourhood a home rather than a location?",
+    "say": "I would argue that… because…",
+    "words": [
+      [
+        "gentrification",
+        "new shops in an old street",
+        "jen-tri-fi-KAY-shun",
+        "noun",
+        "Wealthier residents changing a poorer area.",
+        "Gentrification displaces communities."
+      ],
+      [
+        "housing affordability",
+        "a house and a shrinking coin",
+        "HOW-zing uh-for-duh-BIL-i-tee",
+        "noun",
+        "How affordable homes are.",
+        "Housing affordability is a crisis."
+      ],
+      [
+        "spatial justice",
+        "a map with scales",
+        "SPAY-shul JUS-tis",
+        "noun",
+        "Fair access to space and services.",
+        "Spatial justice shapes opportunity."
+      ],
+      [
+        "place attachment",
+        "a person hugging a house",
+        "plays uh-TACH-munt",
+        "noun",
+        "Emotional bonds to a place.",
+        "Place attachment affects wellbeing."
+      ],
+      [
+        "density",
+        "tall buildings close together",
+        "DEN-si-tee",
+        "noun",
+        "The number of people per area.",
+        "Density can support public transport."
+      ],
+      [
+        "public realm",
+        "a square with people",
+        "PUB-lik relm",
+        "noun",
+        "Shared public space.",
+        "The public realm belongs to everyone."
+      ],
+      [
+        "tenure",
+        "a key and a contract",
+        "TEN-yur",
+        "noun",
+        "The terms on which you occupy a home.",
+        "Tenure shapes security."
+      ],
+      [
+        "displacement",
+        "a family carrying boxes",
+        "dis-PLAYS-munt",
+        "noun",
+        "Being forced to leave an area.",
+        "Displacement is a hidden cost."
+      ],
+      [
+        "commute",
+        "a crowded train",
+        "kuh-MYOOT",
+        "noun",
+        "The journey to work.",
+        "Long commutes reduce wellbeing."
+      ],
+      [
+        "wellbeing",
+        "a plant and a sun",
+        "wel-BEE-ing",
+        "noun",
+        "Health and happiness.",
+        "Housing shapes wellbeing."
+      ]
+    ],
+    "question": "Under what conditions is gentrification harmful, and when might it help?",
+    "model": "One could argue that investment can improve services, but when it displaces the people who made a place liveable, the harm outweighs the gain.",
+    "choices": [
+      "invest or protect residents",
+      "density or green space",
+      "rent or buy"
+    ],
+    "pref_example": "On balance, I favour protecting residents because a neighbourhood is its people.",
+    "roleplay": {
+      "title": "argue a planning case",
+      "scenario": "Student A is a developer. Student B is a community organiser. Argue for and against a regeneration plan.",
+      "frames": [
+        "The investment would…",
+        "That may be true, but…",
+        "Who benefits and who pays?",
+        "A just alternative would be…"
+      ]
+    },
+    "future": {
+      "chunks": "This may well… / The likely upshot is…",
+      "prompts": "How will cities change? What would spatial justice look like?",
+      "model": "The likely upshot is that cities will densify and affordability will dominate politics."
+    },
+    "takeaway": "Name one housing trade-off and one question of justice.",
+    "weaker": "define three terms and give examples.",
+    "stronger": "discuss the right to the city.",
+    "play": "Rank the three options, then argue for the one you ranked lowest.",
+    "can_do": "you can discuss gentrification, displacement & the right to the city and lead \"argue a planning case\" with evidence and concession.",
+    "grammar_focus": "Cleft sentences: What matters is..., It is ... that...",
+    "pronunciation": "Stress practice: jen-tri-fi-KAY-shun, HOW-zing uh-for-duh-BIL-i-tee, SPAY-shul JUS-tis. Say each word, then use it in a sentence.",
+    "grammar_example": "The consultation was necessary, albeit tense. Whereas some gained, others were displaced.",
+    "self_check": [
+      "I can argue a position on gentrification, displacement & the right to the city with evidence and concession.",
+      "I can analyse: Under what conditions is gentrification harmful, and when might it help?",
+      "I can lead: argue a planning case.",
+      "I can use the target grammar: Cleft sentences: What matters is..., It is ... that...."
+    ]
+  },
+  {
+    "number": 9,
+    "slug": "c1-c2-09-minimalism-vs-comfort-at-home",
+    "title": "Minimalism: Philosophy, Aesthetic or Privilege?",
+    "date": "10 May 2027",
+    "level": "C1-C2",
+    "topic": "Philosophy & Ethics",
+    "vocabulary_theme": "Minimalism: Philosophy, Aesthetic or Privilege?",
+    "primary_theme": "philosophy-ethics",
+    "sub_theme": "perspectives",
+    "lead": "You own one chair and three plants. Is that freedom or a look? By the end, you will ask whether minimalism is a philosophy, an aesthetic or a privilege.",
+    "warmup": "Does owning less make you freer, or simply poorer in a different way?",
+    "say": "It could be contended that…",
+    "words": [
+      [
+        "asceticism",
+        "a bare room",
+        "uh-SET-i-siz-um",
+        "noun",
+        "A life of deliberate simplicity.",
+        "Minimalism can become asceticism."
+      ],
+      [
+        "curation",
+        "a gallery wall",
+        "kyur-AY-shun",
+        "noun",
+        "Selecting and arranging things.",
+        "Home design is curation."
+      ],
+      [
+        "consumerism",
+        "a shopping bag and a bin",
+        "kun-SYOO-mur-iz-um",
+        "noun",
+        "A culture of buying more.",
+        "Consumerism fills our homes."
+      ],
+      [
+        "sentimental value",
+        "a photo and a heart",
+        "sen-ti-MEN-tul VAL-yoo",
+        "noun",
+        "Worth because of memory.",
+        "The clock has sentimental value."
+      ],
+      [
+        "aesthetic",
+        "a framed picture",
+        "es-THET-ik",
+        "noun",
+        "The look and style of something.",
+        "The aesthetic is deliberately spare."
+      ],
+      [
+        "functionality",
+        "a simple tool",
+        "fungk-shuh-NAL-i-tee",
+        "noun",
+        "How well something works.",
+        "Functionality beats decoration."
+      ],
+      [
+        "abundance",
+        "a full table",
+        "uh-BUN-duns",
+        "noun",
+        "A large amount of something.",
+        "Abundance can feel overwhelming."
+      ],
+      [
+        "sufficiency",
+        "a bowl that is enough",
+        "suh-FISH-un-see",
+        "noun",
+        "Having enough, not more.",
+        "Sufficiency is a radical idea."
+      ],
+      [
+        "materiality",
+        "a hand touching wood",
+        "muh-teer-ee-AL-i-tee",
+        "noun",
+        "The physical quality of things.",
+        "Materiality matters in a digital age."
+      ],
+      [
+        "wellbeing",
+        "a plant and a sun",
+        "wel-BEE-ing",
+        "noun",
+        "Health and happiness.",
+        "A calm home supports wellbeing."
+      ]
+    ],
+    "question": "When is minimalism a philosophy, and when is it a luxury aesthetic?",
+    "model": "It seems to me that minimalism is only radical when it is about sufficiency, not when it is a costly look.",
+    "choices": [
+      "simplicity or abundance",
+      "curate or accumulate",
+      "comfort or discipline"
+    ],
+    "pref_example": "I am inclined to favour sufficiency, because it is more achievable than perfection.",
+    "roleplay": {
+      "title": "pitch a minimalism documentary",
+      "scenario": "Student A is a documentary producer. Student B pitches a film about minimalism. Decide whether to fund it.",
+      "frames": [
+        "What is the hook?",
+        "Who is the audience?",
+        "What is the tension?",
+        "Why now?",
+        "What would make this different from a lifestyle vlog?"
+      ]
+    },
+    "future": {
+      "chunks": "This may well… / The likely upshot is…",
+      "prompts": "How will consumption change? What will you keep?",
+      "model": "The likely upshot is that repair and reuse will become status symbols."
+    },
+    "takeaway": "Name one thing you keep for meaning and one limit of minimalism.",
+    "weaker": "define three terms and give examples.",
+    "stronger": "discuss whether minimalism is a form of privilege.",
+    "play": "Pitch a deliberately bad policy on Minimalism. The group votes for the most plausible bad idea.",
+    "can_do": "you can discuss minimalism and lead \"pitch a minimalism documentary\" with evidence and concession.",
+    "grammar_focus": "Concessive clauses: albeit, whereas, notwithstanding",
+    "pronunciation": "Stress practice: uh-SET-i-siz-um, kyur-AY-shun, kun-SYOO-mur-iz-um. Say each word, then use it in a sentence.",
+    "grammar_example": "What matters is not the object but the privilege. It was the aesthetic that sold.",
+    "self_check": [
+      "I can argue a position on minimalism with evidence and concession.",
+      "I can analyse: When is minimalism a philosophy, and when is it a luxury aesthetic?",
+      "I can lead: pitch a minimalism documentary.",
+      "I can use the target grammar: Concessive clauses: albeit, whereas, notwithstanding."
+    ]
+  },
+  {
+    "number": 10,
+    "slug": "c1-c2-10-food-culture-and-personal-taste",
+    "title": "Food, Identity & the Political Plate",
+    "date": "17 May 2027",
+    "level": "C1-C2",
+    "topic": "Culture & Society",
+    "vocabulary_theme": "Food, Identity & the Political Plate",
+    "primary_theme": "culture-society",
+    "sub_theme": "ethics",
+    "lead": "You order a meal and wonder who grew it, shipped it and cooked it. This deck gives you the language to debate food as pleasure, identity and political system.",
+    "warmup": "Is a meal ever only about taste?",
+    "say": "I would argue that… because…",
+    "words": [
+      [
+        "gastronomy",
+        "a beautifully plated dish",
+        "gas-TRON-uh-mee",
+        "noun",
+        "The art and science of food.",
+        "Gastronomy is cultural."
+      ],
+      [
+        "terroir",
+        "a hillside vineyard",
+        "tair-WAHR",
+        "noun",
+        "The place-specific character of food.",
+        "Terroir shapes wine."
+      ],
+      [
+        "food sovereignty",
+        "a community garden",
+        "food SOV-ur-un-tee",
+        "noun",
+        "Control over your own food system.",
+        "Food sovereignty is political."
+      ],
+      [
+        "ultra-processed",
+        "a packet with a long label",
+        "UL-truh PROH-sest",
+        "adjective",
+        "Industrially formulated food.",
+        "Ultra-processed food is cheap and addictive."
+      ],
+      [
+        "provenance",
+        "a farm label",
+        "PROV-uh-nuns",
+        "noun",
+        "The origin of food.",
+        "Provenance matters to consumers."
+      ],
+      [
+        "conviviality",
+        "a table of people laughing",
+        "kun-viv-ee-AL-i-tee",
+        "noun",
+        "The quality of being friendly and lively.",
+        "The conviviality of the meal mattered more than the food."
+      ],
+      [
+        "cultural hybridity",
+        "two cuisines on one plate",
+        "KUL-chur-ul hy-BRID-i-tee",
+        "noun",
+        "A mix of cultural influences.",
+        "Food shows cultural hybridity."
+      ],
+      [
+        "scarcity",
+        "an empty bowl",
+        "SKAIR-si-tee",
+        "noun",
+        "Not having enough.",
+        "Scarcity shapes cuisine."
+      ],
+      [
+        "indulgence",
+        "a slice of cake",
+        "in-DUL-juns",
+        "noun",
+        "Enjoying something pleasurable.",
+        "Indulgence is part of culture."
+      ],
+      [
+        "sustainability",
+        "a leaf and a fork",
+        "suh-stay-nuh-BIL-i-tee",
+        "noun",
+        "Avoiding harm to people and planet.",
+        "Sustainability is not only a diet."
+      ]
+    ],
+    "question": "How is food both a private pleasure and a political act?",
+    "model": "A defensible view is that every meal is both: it expresses taste and it participates in a system of production and power.",
+    "choices": [
+      "taste or ethics",
+      "local or global",
+      "tradition or innovation"
+    ],
+    "pref_example": "On balance, I favour treating food as political because the personal is entangled with the system.",
+    "roleplay": {
+      "title": "debate a food policy",
+      "scenario": "Student A defends cheap ultra-processed food. Student B argues for food sovereignty. Debate with evidence.",
+      "frames": [
+        "The evidence suggests…",
+        "That may be true up to a point, but…",
+        "Who can afford…?",
+        "A just policy would…"
+      ]
+    },
+    "future": {
+      "chunks": "This may well… / The likely upshot is…",
+      "prompts": "How will food systems change? What will you choose?",
+      "model": "The likely upshot is that climate pressure will make local food more central."
+    },
+    "takeaway": "Name one food pleasure and one political dimension.",
+    "weaker": "define three terms and give examples.",
+    "stronger": "discuss cultural appropriation in food.",
+    "play": "Story chain: build a case study about Food, Identity & the Political Plate. Each person adds one complication.",
+    "can_do": "you can discuss food, identity & the political plate and lead \"debate a food policy\" with evidence and concession.",
+    "grammar_focus": "Subjunctive and formal stance: It is essential that..., Were I to...",
+    "pronunciation": "Stress practice: gas-TRON-uh-mee, tair-WAHR, food SOV-ur-un-tee. Say each word, then use it in a sentence.",
+    "grammar_example": "Not only did the meal satisfy, but it also carried politics. Rarely have I seen such a plate.",
+    "self_check": [
+      "I can argue a position on food, identity & the political plate with evidence and concession.",
+      "I can analyse: How is food both a private pleasure and a political act?",
+      "I can lead: debate a food policy.",
+      "I can use the target grammar: Subjunctive and formal stance: It is essential that..., Were I to...."
+    ]
+  },
+  {
+    "number": 11,
+    "slug": "c1-c2-11-restaurants-and-social-eating",
+    "title": "Tipping, Service & the Ethics of Hospitality",
+    "date": "24 May 2027",
+    "level": "C1-C2",
+    "topic": "Culture & Society",
+    "vocabulary_theme": "Tipping, Service & the Ethics of Hospitality",
+    "primary_theme": "culture-society",
+    "sub_theme": "social-issues",
+    "lead": "The bill arrives and the tip is already a political decision. In this session, you will examine hospitality, tipping and the social meaning of eating together.",
+    "warmup": "Is a restaurant a business, a cultural institution, or both?",
+    "say": "It could be contended that…",
+    "words": [
+      [
+        "gastronomy",
+        "a plated dish",
+        "gas-TRON-uh-mee",
+        "noun",
+        "The art and science of food.",
+        "Gastronomy is cultural."
+      ],
+      [
+        "conviviality",
+        "a table of people laughing",
+        "kun-viv-ee-AL-i-tee",
+        "noun",
+        "The quality of being friendly and lively.",
+        "The conviviality of the meal mattered more than the food."
+      ],
+      [
+        "hospitality",
+        "a welcome hand",
+        "hos-pi-TAL-i-tee",
+        "noun",
+        "Friendly service for guests.",
+        "Hospitality was warm."
+      ],
+      [
+        "service economy",
+        "a tray and a coin",
+        "SUR-vis i-KON-uh-mee",
+        "noun",
+        "The business of serving people.",
+        "The service economy relies on tips."
+      ],
+      [
+        "tipping",
+        "coins on a plate",
+        "TIP-ing",
+        "noun",
+        "Giving extra money for service.",
+        "Tipping varies by country."
+      ],
+      [
+        "reservation",
+        "a name in a book",
+        "rez-ur-VAY-shun",
+        "noun",
+        "A table booked in advance.",
+        "We have a reservation."
+      ],
+      [
+        "dietary requirement",
+        "a leaf and a warning sign",
+        "DY-uh-tair-ee ri-KWY-ur-munt",
+        "noun",
+        "A food need.",
+        "Tell us about any dietary requirement."
+      ],
+      [
+        "ambience",
+        "a warm restaurant room",
+        "AM-bee-uns",
+        "noun",
+        "The atmosphere of a place.",
+        "The ambience is relaxed."
+      ],
+      [
+        "exclusivity",
+        "a velvet rope",
+        "ek-skloo-SIV-i-tee",
+        "noun",
+        "The quality of being restricted.",
+        "Exclusivity raises prices."
+      ],
+      [
+        "ritual",
+        "a candle and a plate",
+        "RICH-oo-ul",
+        "noun",
+        "A repeated symbolic action.",
+        "Dinner has its own ritual."
+      ]
+    ],
+    "question": "What would be gained and lost by abolishing tipping for a service charge?",
+    "model": "The stronger argument is that tipping hides labour costs and makes pay unpredictable, so a transparent service charge is fairer.",
+    "choices": [
+      "tipping or service charge",
+      "exclusivity or openness",
+      "local dishes or global menus"
+    ],
+    "pref_example": "On balance, I favour a service charge because it makes the cost visible.",
+    "roleplay": {
+      "title": "interrogate a restaurant critic",
+      "scenario": "Student A is a restaurant critic. Student B is a restaurateur. Debate authenticity, pricing and hospitality.",
+      "frames": [
+        "What makes a place authentic?",
+        "That may be true, but…",
+        "Who can afford it?",
+        "A fairer model would be…"
+      ]
+    },
+    "future": {
+      "chunks": "This may well… / The likely upshot is…",
+      "prompts": "How will dining change in ten years? What should be preserved?",
+      "model": "The likely upshot is that labour costs will rise and menus will shrink."
+    },
+    "takeaway": "Name one social function of restaurants and one tension.",
+    "weaker": "define three terms and give examples.",
+    "stronger": "discuss the ethics of exclusivity and scarcity.",
+    "play": "This or that: tipping or service charge. Which do you choose? Defend the option you dislike.",
+    "can_do": "you can discuss tipping, service & the ethics of hospitality and lead \"interrogate a restaurant critic\" with evidence and concession.",
+    "grammar_focus": "Passive and nominalisation",
+    "pronunciation": "Stress practice: gas-TRON-uh-mee, kun-viv-ee-AL-i-tee, hos-pi-TAL-i-tee. Say each word, then use it in a sentence.",
+    "grammar_example": "The bill was paid after the service. The abolition of tipping was debated.",
+    "self_check": [
+      "I can argue a position on tipping, service & the ethics of hospitality with evidence and concession.",
+      "I can analyse: What would be gained and lost by abolishing tipping for a service charge?",
+      "I can lead: interrogate a restaurant critic.",
+      "I can use the target grammar: Passive and nominalisation."
+    ]
+  },
+  {
+    "number": 12,
+    "slug": "c1-c2-12-money-habits-and-spending-priorities",
+    "title": "Financialisation, Precarity & the Limits of Advice",
+    "date": "31 May 2027",
+    "level": "C1-C2",
+    "topic": "Culture & Society",
+    "vocabulary_theme": "Financialisation, Precarity & the Limits of Advice",
+    "primary_theme": "culture-society",
+    "sub_theme": "ethics",
+    "lead": "You are told to budget better while rent rises faster than your pay. Over six rounds, you will examine financialisation, status consumption and the morality of saving.",
+    "warmup": "Is saving a virtue, a privilege, or a form of complicity?",
+    "say": "It could be contended that…",
+    "words": [
+      [
+        "financialisation",
+        "a graph and a coin",
+        "fi-nan-shuh-li-ZAY-shun",
+        "noun",
+        "The growing role of finance in life.",
+        "Financialisation shapes housing."
+      ],
+      [
+        "precarity",
+        "a person on a tightrope",
+        "pri-KAIR-i-tee",
+        "noun",
+        "Insecure conditions.",
+        "Precarity affects spending."
+      ],
+      [
+        "conspicuous consumption",
+        "a luxury bag",
+        "kun-SPIK-yoo-us kun-SUMP-shun",
+        "noun",
+        "Buying to show status.",
+        "Conspicuous consumption signals wealth."
+      ],
+      [
+        "inflation",
+        "a rising price tag",
+        "in-FLAY-shun",
+        "noun",
+        "A general rise in prices.",
+        "Inflation erodes savings."
+      ],
+      [
+        "debt",
+        "a chain and a coin",
+        "det",
+        "noun",
+        "Money you owe.",
+        "Debt constrains choices."
+      ],
+      [
+        "savings rate",
+        "a jar filling up",
+        "SAY-vingz rayt",
+        "noun",
+        "The share of income saved.",
+        "The savings rate is falling."
+      ],
+      [
+        "investment",
+        "a seed and a coin",
+        "in-VEST-munt",
+        "noun",
+        "Money put in to grow.",
+        "Investment carries risk."
+      ],
+      [
+        "inequality",
+        "a scale with unequal weights",
+        "in-i-KWOL-i-tee",
+        "noun",
+        "An unfair difference in wealth.",
+        "Inequality is widening."
+      ],
+      [
+        "subjective value",
+        "a price tag and a heart",
+        "sub-JEK-tiv VAL-yoo",
+        "noun",
+        "Worth as judged by the person who wants it.",
+        "Subjective value explains why prices feel arbitrary."
+      ],
+      [
+        "safety net",
+        "a net under a tightrope",
+        "SAYF-tee net",
+        "noun",
+        "A system that protects people from hardship.",
+        "A safety net matters more than luxury."
+      ]
+    ],
+    "question": "Why is personal finance advice not a substitute for structural change?",
+    "model": "My own view is that budgeting helps individuals cope, but it cannot fix wages, housing or healthcare.",
+    "choices": [
+      "save or spend",
+      "individual advice or structural reform",
+      "security or status"
+    ],
+    "pref_example": "I am inclined to favour structural reform because individual discipline has limits.",
+    "roleplay": {
+      "title": "interview a debt counsellor",
+      "scenario": "Student A is a journalist. Student B is a debt counsellor. Ask about precarity, shame and the limits of personal finance advice.",
+      "frames": [
+        "What do people misunderstand about debt?",
+        "When does advice become blame?",
+        "What would structural change look like?",
+        "What should policymakers hear?",
+        "What gives you hope?"
+      ]
+    },
+    "future": {
+      "chunks": "This may well… / The likely upshot is…",
+      "prompts": "How will money habits change? What would you reform?",
+      "model": "The likely upshot is that financial advice will grow while wages stagnate."
+    },
+    "takeaway": "Name one financial pressure and one structural cause.",
+    "weaker": "define three terms and give examples.",
+    "stronger": "discuss whether saving is a form of privilege.",
+    "play": "Play 'two truths and a lie' about Financialisation, Precarity & the Limits of Advice. The group must challenge the claims.",
+    "can_do": "you can discuss financialisation, precarity & the limits of advice and lead \"interview a debt counsellor\" with evidence and concession.",
+    "grammar_focus": "Hedging and modality: may well, could conceivably, tends to",
+    "pronunciation": "Stress practice: fi-nan-shuh-li-ZAY-shun, pri-KAIR-i-tee, kun-SPIK-yoo-us kun-SUMP-shun. Say each word, then use it in a sentence.",
+    "grammar_example": "The advice was necessary, albeit inadequate. Whereas some saved, others were blamed.",
+    "self_check": [
+      "I can argue a position on financialisation, precarity & the limits of advice with evidence and concession.",
+      "I can analyse: Why is personal finance advice not a substitute for structural change?",
+      "I can lead: interview a debt counsellor.",
+      "I can use the target grammar: Hedging and modality: may well, could conceivably, tends to."
+    ]
+  },
+  {
+    "number": 13,
+    "slug": "c1-c2-13-fashion-and-identity",
+    "title": "Ethical Fashion & the Contradictions of Capitalism",
+    "date": "7 June 2027",
+    "level": "C1-C2",
+    "topic": "Culture & Society",
+    "vocabulary_theme": "Ethical Fashion & the Contradictions of Capitalism",
+    "primary_theme": "culture-society",
+    "sub_theme": "ethics",
+    "lead": "You love a jacket and hate what its supply chain hides. Today, you will analyse fashion as semiotics, labour and resistance.",
+    "warmup": "Can clothing be political without being explicit?",
+    "say": "I would argue that… because…",
+    "words": [
+      [
+        "fast fashion",
+        "a pile of cheap clothes",
+        "fast FASH-un",
+        "noun",
+        "Cheap clothes produced quickly.",
+        "Fast fashion harms the planet."
+      ],
+      [
+        "semiotics",
+        "a shirt with symbols",
+        "see-mee-OT-iks",
+        "noun",
+        "The study of signs and meaning.",
+        "Fashion is rich in semiotics."
+      ],
+      [
+        "subculture",
+        "a group with a shared style",
+        "SUB-kul-chur",
+        "noun",
+        "A group with distinct norms.",
+        "Punk was a subculture."
+      ],
+      [
+        "identity",
+        "a fingerprint",
+        "y-DEN-ti-tee",
+        "noun",
+        "Who you are.",
+        "Style expresses identity."
+      ],
+      [
+        "objectification",
+        "a person as an object",
+        "ob-jek-ti-fi-KAY-shun",
+        "noun",
+        "Treating someone as a thing.",
+        "Objectification reduces people to appearance."
+      ],
+      [
+        "sustainability",
+        "a leaf on a hanger",
+        "suh-stay-nuh-BIL-i-tee",
+        "noun",
+        "Avoiding harm to people and planet.",
+        "Sustainability is hard to verify."
+      ],
+      [
+        "labour",
+        "hands at a sewing machine",
+        "LAY-bur",
+        "noun",
+        "Work, especially physical work.",
+        "Garment labour is often invisible."
+      ],
+      [
+        "trend cycle",
+        "a circle with an arrow",
+        "trend SY-kul",
+        "noun",
+        "The rise and fall of styles.",
+        "The trend cycle is accelerating."
+      ],
+      [
+        "resistance",
+        "a raised fist",
+        "ri-ZIS-tuns",
+        "noun",
+        "Refusal to conform.",
+        "Dress can be a form of resistance."
+      ],
+      [
+        "aesthetic",
+        "a framed picture",
+        "es-THET-ik",
+        "noun",
+        "The look and style of something.",
+        "The aesthetic is deliberately rough."
+      ]
+    ],
+    "question": "What would ethical fashion require of capitalism?",
+    "model": "It could be contended that ethical fashion can exist at the margins, but growth pressures push against it.",
+    "choices": [
+      "buy less or buy ethical",
+      "individual choice or regulation",
+      "style or comfort"
+    ],
+    "pref_example": "On balance, I favour regulation because voluntary ethics are fragile.",
+    "roleplay": {
+      "title": "debate a fashion label",
+      "scenario": "Student A runs a sustainable label. Student B is an investigative journalist. Test the claims.",
+      "frames": [
+        "Can you trace the supply chain?",
+        "What does sustainable mean here?",
+        "Who pays for the difference?",
+        "That sounds like greenwashing."
+      ]
+    },
+    "future": {
+      "chunks": "This may well… / The likely upshot is…",
+      "prompts": "How will fashion change? What would you regulate?",
+      "model": "The likely upshot is that resale and repair will grow, while fast fashion persists."
+    },
+    "takeaway": "Name one form of fashion labour and one form of resistance.",
+    "weaker": "define three terms and give examples.",
+    "stronger": "discuss whether ethical fashion is a privilege.",
+    "play": "Rank the three options, then argue for the one you ranked lowest.",
+    "can_do": "you can discuss ethical fashion & the contradictions of capitalism and lead \"debate a fashion label\" with evidence and concession.",
+    "grammar_focus": "Inversion for emphasis: Not only..., Rarely...",
+    "pronunciation": "Stress practice: fast FASH-un, see-mee-OT-iks, SUB-kul-chur. Say each word, then use it in a sentence.",
+    "grammar_example": "It is essential that every claim be tested. Were I to buy, I would ask for the supply chain.",
+    "self_check": [
+      "I can argue a position on ethical fashion & the contradictions of capitalism with evidence and concession.",
+      "I can analyse: What would ethical fashion require of capitalism?",
+      "I can lead: debate a fashion label.",
+      "I can use the target grammar: Inversion for emphasis: Not only..., Rarely...."
+    ]
+  },
+  {
+    "number": 14,
+    "slug": "c1-c2-14-weather-and-lifestyle-choices",
+    "title": "Climate Adaptation, Vulnerability & Justice",
+    "date": "14 June 2027",
+    "level": "C1-C2",
+    "topic": "Nature & Science",
+    "vocabulary_theme": "Climate Adaptation, Vulnerability & Justice",
+    "primary_theme": "nature-science",
+    "sub_theme": "environment",
+    "lead": "The flood water reaches the rich street last. By the end, you will examine climate adaptation, vulnerability and justice.",
+    "warmup": "Who is most vulnerable to extreme weather in your city?",
+    "say": "It could be contended that…",
+    "words": [
+      [
+        "climate",
+        "a globe with weather",
+        "KLY-mut",
+        "noun",
+        "The usual weather of a place.",
+        "The climate is changing."
+      ],
+      [
+        "adaptation",
+        "a plant bending in wind",
+        "ad-ap-TAY-shun",
+        "noun",
+        "Changing to fit new conditions.",
+        "Adaptation is uneven."
+      ],
+      [
+        "vulnerability",
+        "a cracked house",
+        "vul-nur-uh-BIL-i-tee",
+        "noun",
+        "Susceptibility to harm.",
+        "Vulnerability is socially distributed."
+      ],
+      [
+        "resilience",
+        "a tree bending in wind",
+        "ri-ZIL-yuns",
+        "noun",
+        "The ability to recover.",
+        "Resilience is not infinite."
+      ],
+      [
+        "migration",
+        "birds flying",
+        "my-GRAY-shun",
+        "noun",
+        "Moving to live elsewhere.",
+        "Climate migration is rising."
+      ],
+      [
+        "infrastructure",
+        "roads and pipes",
+        "IN-fruh-struk-chur",
+        "noun",
+        "Basic systems a place needs.",
+        "Infrastructure shapes adaptation."
+      ],
+      [
+        "seasonality",
+        "four trees",
+        "see-zuh-NAL-i-tee",
+        "noun",
+        "The pattern of seasons.",
+        "Seasonality affects work."
+      ],
+      [
+        "risk exposure",
+        "a house on a flood plain",
+        "risk ik-SPOH-zhur",
+        "noun",
+        "The degree to which someone is exposed to harm.",
+        "Risk exposure is unevenly shared."
+      ],
+      [
+        "justice",
+        "a balanced scale",
+        "JUS-tis",
+        "noun",
+        "Fairness in treatment.",
+        "Climate justice is a growing demand."
+      ],
+      [
+        "prospects",
+        "a road ahead",
+        "PROS-pekts",
+        "noun",
+        "The chances of future success.",
+        "The prospects depend on choices now."
+      ]
+    ],
+    "question": "Why is adaptation as much political as technical?",
+    "model": "One could argue that adaptation is mostly political, because decisions about who is protected and who pays are distributional.",
+    "choices": [
+      "adapt or mitigate",
+      "protect everyone or prioritise the vulnerable",
+      "individual or collective action"
+    ],
+    "pref_example": "I am inclined to favour prioritising the vulnerable because they have the least capacity to adapt.",
+    "roleplay": {
+      "title": "mediate a climate adaptation budget",
+      "scenario": "Student A is a mayor. Student B is a community organiser. Mediate a budget for flood defence and heat protection.",
+      "frames": [
+        "Who is most exposed?",
+        "What can we afford now?",
+        "What is non-negotiable?",
+        "How do we decide together?",
+        "What will we review next year?"
+      ]
+    },
+    "future": {
+      "chunks": "This may well… / The likely upshot is…",
+      "prompts": "How will your city adapt? What would justice require?",
+      "model": "The likely upshot is that adaptation will become a central political issue."
+    },
+    "takeaway": "Name one vulnerability and one adaptation.",
+    "weaker": "define three terms and give examples.",
+    "stronger": "discuss climate migration and responsibility.",
+    "play": "Pitch a deliberately bad policy on Climate Adaptation, Vulnerability & Justice. The group votes for the most plausible bad idea.",
+    "can_do": "you can discuss climate adaptation, vulnerability & justice and lead \"mediate a climate adaptation budget\" with evidence and concession.",
+    "grammar_focus": "Cleft sentences: What matters is..., It is ... that...",
+    "pronunciation": "Stress practice: KLY-mut, ad-ap-TAY-shun, vul-nur-uh-BIL-i-tee. Say each word, then use it in a sentence.",
+    "grammar_example": "The budget was mediated after the flood. The implementation of adaptation was delayed.",
+    "self_check": [
+      "I can argue a position on climate adaptation, vulnerability & justice with evidence and concession.",
+      "I can analyse: Why is adaptation as much political as technical?",
+      "I can lead: mediate a climate adaptation budget.",
+      "I can use the target grammar: Cleft sentences: What matters is..., It is ... that...."
+    ]
+  },
+  {
+    "number": 15,
+    "slug": "c1-c2-15-hobbies-and-personal-growth",
+    "title": "Leisure, Productivity & the Instrumentalisation of Play",
+    "date": "21 June 2027",
+    "level": "C1-C2",
+    "topic": "Philosophy & Ethics",
+    "vocabulary_theme": "Leisure, Productivity & the Instrumentalisation of Play",
+    "primary_theme": "philosophy-ethics",
+    "sub_theme": "perspectives",
+    "lead": "You finish a hobby and immediately ask whether it was productive. This deck gives you the language to interrogate mastery, play and the instrumentalisation of leisure.",
+    "warmup": "Has the pressure to be productive invaded your hobbies?",
+    "say": "I would argue that… because…",
+    "words": [
+      [
+        "mastery",
+        "a mountain peak",
+        "MAS-tuh-ree",
+        "noun",
+        "A high level of skill.",
+        "Mastery takes years."
+      ],
+      [
+        "deliberate practice",
+        "a target with a pencil",
+        "di-LIB-ur-ut PRAK-tis",
+        "noun",
+        "Focused practice on a weakness.",
+        "Deliberate practice is uncomfortable."
+      ],
+      [
+        "flow",
+        "a river moving smoothly",
+        "floh",
+        "noun",
+        "A state of deep focus.",
+        "Flow makes time disappear."
+      ],
+      [
+        "plateau",
+        "a flat mountain top",
+        "PLAT-oh",
+        "noun",
+        "A period with no progress.",
+        "Plateaus are normal."
+      ],
+      [
+        "transfer",
+        "a bridge between two places",
+        "TRANS-fur",
+        "noun",
+        "Using a skill in a new area.",
+        "Transfer is not automatic."
+      ],
+      [
+        "motivation",
+        "a fire inside",
+        "moh-ti-VAY-shun",
+        "noun",
+        "The reason you act.",
+        "Motivation fluctuates."
+      ],
+      [
+        "social fabric",
+        "a woven cloth",
+        "SOH-shul FAB-rik",
+        "noun",
+        "The connections that hold a group together.",
+        "Practice strengthens the social fabric."
+      ],
+      [
+        "burnout",
+        "a battery at zero",
+        "BURN-owt",
+        "noun",
+        "Exhaustion from too much work.",
+        "Hobbies can prevent burnout."
+      ],
+      [
+        "creativity",
+        "a paintbrush",
+        "kree-ay-TIV-i-tee",
+        "noun",
+        "The ability to make new things.",
+        "Creativity needs play."
+      ],
+      [
+        "identity",
+        "a fingerprint",
+        "y-DEN-ti-tee",
+        "noun",
+        "Who you are.",
+        "Hobbies shape identity."
+      ]
+    ],
+    "question": "What happens when leisure is expected to be productive?",
+    "model": "It seems to me that making leisure productive destroys the very thing that makes it restorative.",
+    "choices": [
+      "productive or playful",
+      "mastery or enjoyment",
+      "alone or in community"
+    ],
+    "pref_example": "On balance, I favour play because not everything needs to be optimised.",
+    "roleplay": {
+      "title": "coach a burnt-out hobbyist",
+      "scenario": "Student A is a coach. Student B turned a hobby into a side hustle and lost the joy. Diagnose and redesign.",
+      "frames": [
+        "When did it stop being fun?",
+        "What would you keep?",
+        "What would you drop?",
+        "What would play look like now?",
+        "What is the smallest change you could make?"
+      ]
+    },
+    "future": {
+      "chunks": "This may well… / The likely upshot is…",
+      "prompts": "How will leisure change? What will you protect?",
+      "model": "The likely upshot is that leisure will be increasingly monetised."
+    },
+    "takeaway": "Name one hobby and one way it resists productivity.",
+    "weaker": "define three terms and give examples.",
+    "stronger": "discuss whether mastery is worth the sacrifice.",
+    "play": "Story chain: build a case study about Leisure, Productivity & the Instrumentalisation of Play. Each person adds one complication.",
+    "can_do": "you can discuss leisure, productivity & the instrumentalisation of play and lead \"coach a burnt-out hobbyist\" with evidence and concession.",
+    "grammar_focus": "Concessive clauses: albeit, whereas, notwithstanding",
+    "pronunciation": "Stress practice: MAS-tuh-ree, di-LIB-ur-ut PRAK-tis, floh. Say each word, then use it in a sentence.",
+    "grammar_example": "What matters is not the hobby but the play. It was the productivity that ruined it.",
+    "self_check": [
+      "I can argue a position on leisure, productivity & the instrumentalisation of play with evidence and concession.",
+      "I can analyse: What happens when leisure is expected to be productive?",
+      "I can lead: coach a burnt-out hobbyist.",
+      "I can use the target grammar: Concessive clauses: albeit, whereas, notwithstanding."
+    ]
+  },
+  {
+    "number": 16,
+    "slug": "c1-c2-16-sports-health-and-competition",
+    "title": "Elite Sport, Public Money & Private Spectacle",
+    "date": "28 June 2027",
+    "level": "C1-C2",
+    "topic": "Culture & Society",
+    "vocabulary_theme": "Elite Sport, Public Money & Private Spectacle",
+    "primary_theme": "culture-society",
+    "sub_theme": "social-issues",
+    "lead": "A stadium roars while the local pitch loses its funding. In this session, you will debate the public value of elite sport and the price of winning.",
+    "warmup": "Think of a sports event you watched recently. What did you feel?",
+    "say": "It could be contended that…",
+    "words": [
+      [
+        "performance metrics",
+        "a scoreboard",
+        "pur-FOR-muns MET-riks",
+        "noun",
+        "Numbers used to measure how well someone does.",
+        "Performance metrics are measured and monetised."
+      ],
+      [
+        "recovery",
+        "a person stretching",
+        "ri-KUV-uh-ree",
+        "noun",
+        "Rest that restores.",
+        "Recovery is part of training."
+      ],
+      [
+        "sponsorship",
+        "a logo on a shirt",
+        "SPON-sur-ship",
+        "noun",
+        "Money for advertising.",
+        "Sponsorship shapes sport."
+      ],
+      [
+        "fair play",
+        "two hands shaking",
+        "fair play",
+        "noun",
+        "Honest competition.",
+        "Fair play is under pressure."
+      ],
+      [
+        "doping",
+        "a syringe crossed out",
+        "DOH-ping",
+        "noun",
+        "Using illegal drugs.",
+        "Doping damages trust."
+      ],
+      [
+        "grassroots",
+        "a small local pitch",
+        "GRAS-roots",
+        "noun",
+        "Local, basic level of sport.",
+        "Grassroots sport is underfunded."
+      ],
+      [
+        "accessibility",
+        "a ramp and a ball",
+        "ak-ses-i-BIL-i-tee",
+        "noun",
+        "Being open to everyone.",
+        "Accessibility is a right."
+      ],
+      [
+        "mental health",
+        "a head and a heart",
+        "MEN-tul helth",
+        "noun",
+        "Emotional wellbeing.",
+        "Athletes speak about mental health."
+      ],
+      [
+        "teamwork",
+        "hands in a circle",
+        "TEEM-wurk",
+        "noun",
+        "Working well together.",
+        "Teamwork beats talent."
+      ],
+      [
+        "strain",
+        "a weight on shoulders",
+        "strayn",
+        "noun",
+        "The stress of expectation.",
+        "Strain can distort performance."
+      ]
+    ],
+    "question": "How is elite sport both a public good and a private spectacle?",
+    "model": "A defensible view is that elite sport is a private spectacle subsidised by public money, and that the public should get more in return.",
+    "choices": [
+      "elite funding or grassroots funding",
+      "win at all costs or fair play",
+      "public money or private sponsorship"
+    ],
+    "pref_example": "On balance, I favour grassroots funding because participation matters more than medals.",
+    "roleplay": {
+      "title": "testify at a sports funding inquiry",
+      "scenario": "Student A is a sports minister. Student B is a grassroots coach. Debate how to allocate a limited budget.",
+      "frames": [
+        "The evidence shows…",
+        "That may be true, but…",
+        "Who actually benefits?",
+        "A fairer allocation would…"
+      ]
+    },
+    "future": {
+      "chunks": "This may well… / The likely upshot is…",
+      "prompts": "How will sport be funded in the future? What should change?",
+      "model": "The likely upshot is that sponsorship will grow and public funding will be scrutinised."
+    },
+    "takeaway": "Name one public benefit and one private interest in sport.",
+    "weaker": "define three terms and give examples.",
+    "stronger": "discuss doping and the commodification of the body.",
+    "play": "This or that: elite funding or grassroots funding. Which do you choose? Defend the option you dislike.",
+    "can_do": "you can discuss elite sport, public money & private spectacle and lead \"testify at a sports funding inquiry\" with evidence and concession.",
+    "grammar_focus": "Subjunctive and formal stance: It is essential that..., Were I to...",
+    "pronunciation": "Stress practice: pur-FOR-muns MET-riks, ri-KUV-uh-ree, SPON-sur-ship. Say each word, then use it in a sentence.",
+    "grammar_example": "Not only did the stadium roar, but it also drained the grassroots. Rarely have I seen such spectacle.",
+    "self_check": [
+      "I can argue a position on elite sport, public money & private spectacle with evidence and concession.",
+      "I can analyse: How is elite sport both a public good and a private spectacle?",
+      "I can lead: testify at a sports funding inquiry.",
+      "I can use the target grammar: Subjunctive and formal stance: It is essential that..., Were I to...."
+    ]
+  },
+  {
+    "number": 17,
+    "slug": "c1-c2-17-city-life-vs-small-town",
+    "title": "Urban Freedom, Inequality & the Public Realm",
+    "date": "5 July 2027",
+    "level": "C1-C2",
+    "topic": "Culture & Society",
+    "vocabulary_theme": "Urban Freedom, Inequality & the Public Realm",
+    "primary_theme": "culture-society",
+    "sub_theme": "social-issues",
+    "lead": "You love the city and fear the rent. Over six rounds, you will debate the city as a site of freedom, inequality and belonging.",
+    "warmup": "Think of a street in your city that you avoid. Why?",
+    "say": "One could argue that…",
+    "words": [
+      [
+        "urbanisation",
+        "a city growing",
+        "ur-bun-i-ZAY-shun",
+        "noun",
+        "The growth of cities.",
+        "Urbanisation is accelerating."
+      ],
+      [
+        "cost of living",
+        "a price tag and a house",
+        "kost of LIV-ing",
+        "noun",
+        "How expensive daily life is.",
+        "The cost of living drives migration."
+      ],
+      [
+        "infrastructure",
+        "roads and trains",
+        "IN-fruh-struk-chur",
+        "noun",
+        "Basic systems.",
+        "Infrastructure determines opportunity."
+      ],
+      [
+        "anonymity",
+        "a person in a crowd",
+        "an-uh-NIM-i-tee",
+        "noun",
+        "Being unknown.",
+        "Anonymity can be freedom or isolation."
+      ],
+      [
+        "public realm",
+        "a square with people",
+        "PUB-lik relm",
+        "noun",
+        "Shared public space.",
+        "The public realm is shrinking."
+      ],
+      [
+        "green space",
+        "a park in a city",
+        "green spays",
+        "noun",
+        "Parks and nature.",
+        "Green space is unevenly distributed."
+      ],
+      [
+        "gentrification",
+        "new shops in an old street",
+        "jen-tri-fi-KAY-shun",
+        "noun",
+        "Wealthier residents changing an area.",
+        "Gentrification displaces communities."
+      ],
+      [
+        "displacement",
+        "a family carrying boxes",
+        "dis-PLAYS-munt",
+        "noun",
+        "Being forced to leave.",
+        "Displacement is a hidden cost."
+      ],
+      [
+        "density",
+        "tall buildings close together",
+        "DEN-si-tee",
+        "noun",
+        "People per area.",
+        "Density can be sustainable."
+      ],
+      [
+        "liveability",
+        "a sun over a house",
+        "liv-uh-BIL-i-tee",
+        "noun",
+        "How good a place is to live in.",
+        "Liveability is contested."
+      ]
+    ],
+    "question": "How is the city both a site of freedom and of inequality?",
+    "model": "The stronger argument is that the city offers both: anonymity and opportunity for some, displacement and surveillance for others.",
+    "choices": [
+      "density or green space",
+      "growth or affordability",
+      "anonymity or community"
+    ],
+    "pref_example": "I am inclined to favour affordability because without it the rest is inaccessible.",
+    "roleplay": {
+      "title": "interview a city planner",
+      "scenario": "Student A is a journalist. Student B is a city planner. Discuss density, affordability and displacement.",
+      "frames": [
+        "Who is the city for?",
+        "What does density do to community?",
+        "What would you change first?",
+        "What is the trade-off?",
+        "What do residents misunderstand?"
+      ]
+    },
+    "future": {
+      "chunks": "This may well… / The likely upshot is…",
+      "prompts": "How will cities change? What would a just city look like?",
+      "model": "The likely upshot is that cities will densify and housing will dominate politics."
+    },
+    "takeaway": "Name one urban freedom and one urban injustice.",
+    "weaker": "define three terms and give examples.",
+    "stronger": "discuss the right to the city.",
+    "play": "Play 'two truths and a lie' about Urban Freedom, Inequality & the Public Realm. The group must challenge the claims.",
+    "can_do": "you can discuss urban freedom, inequality & the public realm and lead \"interview a city planner\" with evidence and concession.",
+    "grammar_focus": "Passive and nominalisation",
+    "pronunciation": "Stress practice: ur-bun-i-ZAY-shun, kost of LIV-ing, IN-fruh-struk-chur. Say each word, then use it in a sentence.",
+    "grammar_example": "The density was necessary, albeit unequal. Whereas some thrived, others were priced out.",
+    "self_check": [
+      "I can argue a position on urban freedom, inequality & the public realm with evidence and concession.",
+      "I can analyse: How is the city both a site of freedom and of inequality?",
+      "I can lead: interview a city planner.",
+      "I can use the target grammar: Passive and nominalisation."
+    ]
+  },
+  {
+    "number": 18,
+    "slug": "c1-c2-18-transport-choices-and-sustainability",
+    "title": "Transport Policy, Behaviour & the Politics of Mobility",
+    "date": "12 July 2027",
+    "level": "C1-C2",
+    "topic": "Nature & Science",
+    "vocabulary_theme": "Transport Policy, Behaviour & the Politics of Mobility",
+    "primary_theme": "nature-science",
+    "sub_theme": "environment",
+    "lead": "The city wants fewer cars; the suburb wants to keep driving. Today, you will debate congestion, equity and whether infrastructure or persuasion changes behaviour.",
+    "warmup": "How did you travel here today? What would make that trip better?",
+    "say": "It could be contended that…",
+    "words": [
+      [
+        "congestion",
+        "a traffic jam",
+        "kun-JES-chun",
+        "noun",
+        "Roads full of traffic.",
+        "Congestion has economic costs."
+      ],
+      [
+        "emissions",
+        "smoke from a car",
+        "i-MISH-unz",
+        "noun",
+        "Gases released into the air.",
+        "Emissions must fall."
+      ],
+      [
+        "infrastructure",
+        "roads and cycle lanes",
+        "IN-fruh-struk-chur",
+        "noun",
+        "Basic transport systems.",
+        "Infrastructure locks in behaviour."
+      ],
+      [
+        "subsidy",
+        "a coin with a plus sign",
+        "SUB-si-dee",
+        "noun",
+        "Government money to lower cost.",
+        "Subsidies shape choices."
+      ],
+      [
+        "electric vehicle",
+        "a car with a plug",
+        "i-LEK-trik VEE-i-kul",
+        "noun",
+        "A car powered by electricity.",
+        "Electric vehicles are not a total solution."
+      ],
+      [
+        "urban planning",
+        "a map with buildings",
+        "UR-bun PLAN-ing",
+        "noun",
+        "Designing how a city works.",
+        "Urban planning determines mobility."
+      ],
+      [
+        "last mile",
+        "a person walking with a parcel",
+        "last myl",
+        "noun",
+        "The final part of a journey.",
+        "The last mile is the hardest."
+      ],
+      [
+        "active travel",
+        "walking and cycling",
+        "AK-tiv TRAV-ul",
+        "noun",
+        "Travelling by foot or bike.",
+        "Active travel needs safe routes."
+      ],
+      [
+        "equity",
+        "a balanced scale",
+        "EK-wi-tee",
+        "noun",
+        "Fairness in access.",
+        "Transport equity matters."
+      ],
+      [
+        "behaviour change",
+        "a person switching paths",
+        "bi-HAY-vyur chaynj",
+        "noun",
+        "Changing what people do.",
+        "Behaviour change needs infrastructure."
+      ]
+    ],
+    "question": "How do transport policy and behaviour shape each other?",
+    "model": "My own view is that infrastructure shapes behaviour more reliably than persuasion, so policy must lead.",
+    "choices": [
+      "ban cars or price them",
+      "subsidise public transport or build roads",
+      "electric cars or fewer cars"
+    ],
+    "pref_example": "On balance, I favour investing in public transport because it is more equitable.",
+    "roleplay": {
+      "title": "defend a congestion charge",
+      "scenario": "Student A proposes a congestion charge. Student B is a small business owner. Debate the impact.",
+      "frames": [
+        "The revenue would fund…",
+        "That may be true, but…",
+        "What support would businesses get?",
+        "A fairer design would…"
+      ]
+    },
+    "future": {
+      "chunks": "This may well… / The likely upshot is…",
+      "prompts": "How will cities move people in 2050? What should be prioritised?",
+      "model": "The likely upshot is that car use will be priced and public transport will expand."
+    },
+    "takeaway": "Name one transport externality and one policy response.",
+    "weaker": "define three terms and give examples.",
+    "stronger": "discuss whether electric cars are a technological fix or a distraction.",
+    "play": "Rank the three options, then argue for the one you ranked lowest.",
+    "can_do": "you can discuss transport policy, behaviour & the politics of mobility and lead \"defend a congestion charge\" with evidence and concession.",
+    "grammar_focus": "Hedging and modality: may well, could conceivably, tends to",
+    "pronunciation": "Stress practice: kun-JES-chun, i-MISH-unz, IN-fruh-struk-chur. Say each word, then use it in a sentence.",
+    "grammar_example": "The plan was pitched after the consultation. The implementation of the charge was delayed.",
+    "self_check": [
+      "I can argue a position on transport policy, behaviour & the politics of mobility with evidence and concession.",
+      "I can analyse: How do transport policy and behaviour shape each other?",
+      "I can lead: defend a congestion charge.",
+      "I can use the target grammar: Hedging and modality: may well, could conceivably, tends to."
+    ]
+  },
+  {
+    "number": 19,
+    "slug": "c1-c2-19-job-satisfaction-and-motivation",
+    "title": "Engagement, Autonomy & the Managerial Ideal",
+    "date": "19 July 2027",
+    "level": "C1-C2",
+    "topic": "Work & Career",
+    "vocabulary_theme": "Engagement, Autonomy & the Managerial Ideal",
+    "primary_theme": "work-career",
+    "sub_theme": "business",
+    "lead": "The engagement survey arrives. Nobody feels engaged. By the end, you will interrogate engagement, autonomy and the politics of motivation.",
+    "warmup": "Think of a time you felt truly engaged at work. What caused it?",
+    "say": "One could argue that…",
+    "words": [
+      [
+        "autonomy",
+        "a person steering a boat",
+        "aw-TON-uh-mee",
+        "noun",
+        "Freedom to decide.",
+        "Autonomy increases motivation."
+      ],
+      [
+        "recognition",
+        "a medal and a smile",
+        "rek-ug-NISH-un",
+        "noun",
+        "Being noticed for good work.",
+        "Recognition is unevenly given."
+      ],
+      [
+        "purpose",
+        "a compass",
+        "PUR-pus",
+        "noun",
+        "A reason for work.",
+        "Purpose can be exploited."
+      ],
+      [
+        "micromanagement",
+        "a person watching over a shoulder",
+        "MY-kroh-MAN-ij-munt",
+        "noun",
+        "Controlling every detail.",
+        "Micromanagement destroys trust."
+      ],
+      [
+        "career capital",
+        "a stack of coins and skills",
+        "kuh-REER KAP-i-tul",
+        "noun",
+        "Skills and networks.",
+        "Career capital buys options."
+      ],
+      [
+        "feedback",
+        "a speech bubble",
+        "FEED-bak",
+        "noun",
+        "Comments about work.",
+        "Feedback must be specific."
+      ],
+      [
+        "intrinsic motivation",
+        "a fire inside",
+        "in-TRIN-zik moh-ti-VAY-shun",
+        "noun",
+        "Doing something for its own sake.",
+        "Intrinsic motivation is fragile."
+      ],
+      [
+        "work culture",
+        "a group at a table",
+        "wurk KUL-chur",
+        "noun",
+        "Shared habits of a workplace.",
+        "Work culture shapes behaviour."
+      ],
+      [
+        "quiet quitting",
+        "a person doing the minimum",
+        "KWY-ut KWIT-ing",
+        "noun",
+        "Doing only the minimum.",
+        "Quiet quitting is a symptom."
+      ],
+      [
+        "engagement",
+        "a person leaning in",
+        "en-GAYJ-munt",
+        "noun",
+        "Involvement in work.",
+        "Engagement is not the same as compliance."
+      ]
+    ],
+    "question": "When is engagement a meaningful ideal, and when is it a managerial demand?",
+    "model": "It could be contended that engagement discourse often shifts responsibility onto workers while leaving structures intact.",
+    "choices": [
+      "autonomy or control",
+      "purpose or pay",
+      "engagement or compliance"
+    ],
+    "pref_example": "I am inclined to favour autonomy because it is more honest than enforced enthusiasm.",
+    "roleplay": {
+      "title": "challenge an engagement survey",
+      "scenario": "Student A is an HR director. Student B is an employee representative. Debate an engagement survey.",
+      "frames": [
+        "The data shows…",
+        "That may be true, but…",
+        "What will change as a result?",
+        "A meaningful process would…"
+      ]
+    },
+    "future": {
+      "chunks": "This may well… / The likely upshot is…",
+      "prompts": "How will work motivation change? What would you redesign?",
+      "model": "The likely upshot is that autonomy and flexibility will matter more than perks."
+    },
+    "takeaway": "Name one genuine motivator and one managerial slogan.",
+    "weaker": "define three terms and give examples.",
+    "stronger": "discuss quiet quitting as resistance.",
+    "play": "Pitch a deliberately bad policy on Engagement, Autonomy & the Managerial Ideal. The group votes for the most plausible bad idea.",
+    "can_do": "you can discuss engagement, autonomy & the managerial ideal and lead \"challenge an engagement survey\" with evidence and concession.",
+    "grammar_focus": "Inversion for emphasis: Not only..., Rarely...",
+    "pronunciation": "Stress practice: aw-TON-uh-mee, rek-ug-NISH-un, PUR-pus. Say each word, then use it in a sentence.",
+    "grammar_example": "What matters is not the survey but the autonomy. It was the engagement that felt hollow.",
+    "self_check": [
+      "I can argue a position on engagement, autonomy & the managerial ideal with evidence and concession.",
+      "I can analyse: When is engagement a meaningful ideal, and when is it a managerial demand?",
+      "I can lead: challenge an engagement survey.",
+      "I can use the target grammar: Inversion for emphasis: Not only..., Rarely...."
+    ]
+  },
+  {
+    "number": 20,
+    "slug": "c1-c2-20-emotions-and-mental-wellbeing",
+    "title": "Resilience, Stigma & the Politics of Mental Health",
+    "date": "26 July 2027",
+    "level": "C1-C2",
+    "topic": "Psychology & Mind",
+    "vocabulary_theme": "Resilience, Stigma & the Politics of Mental Health",
+    "primary_theme": "psychology-mind",
+    "sub_theme": "mental-health",
+    "lead": "You are told to be resilient while the workload stays the same. This deck gives you the language to examine resilience discourse, stigma and the politics of wellbeing.",
+    "warmup": "When did you last hear the word 'resilience'? Who said it, and why?",
+    "say": "It could be contended that…",
+    "words": [
+      [
+        "resilience",
+        "a tree bending in wind",
+        "ri-ZIL-yuns",
+        "noun",
+        "The ability to recover.",
+        "Resilience is not a substitute for support."
+      ],
+      [
+        "anxiety",
+        "a racing heart",
+        "ang-ZY-uh-tee",
+        "noun",
+        "A feeling of worry and fear.",
+        "Anxiety is increasingly common."
+      ],
+      [
+        "therapy",
+        "two people talking",
+        "THER-uh-pee",
+        "noun",
+        "Professional help.",
+        "Therapy is effective but scarce."
+      ],
+      [
+        "stigma",
+        "a mark on a person",
+        "STIG-muh",
+        "noun",
+        "Shame attached to a condition.",
+        "Stigma prevents help-seeking."
+      ],
+      [
+        "burnout",
+        "a battery at zero",
+        "BURN-owt",
+        "noun",
+        "Exhaustion from prolonged stress.",
+        "Burnout is structural."
+      ],
+      [
+        "mindfulness",
+        "a person breathing",
+        "MYND-ful-nis",
+        "noun",
+        "Attention to the present.",
+        "Mindfulness is often individualised."
+      ],
+      [
+        "support network",
+        "a web of people",
+        "suh-PORT NET-wurk",
+        "noun",
+        "People who help you.",
+        "Support networks are unequal."
+      ],
+      [
+        "emotional literacy",
+        "a heart with words",
+        "i-MOH-shuh-nul LIT-ur-uh-see",
+        "noun",
+        "Understanding feelings.",
+        "Emotional literacy should be taught."
+      ],
+      [
+        "boundaries",
+        "a line in the sand",
+        "BOWN-duh-reez",
+        "noun",
+        "Limits you set.",
+        "Boundaries require power."
+      ],
+      [
+        "balance",
+        "a scale",
+        "BAL-uns",
+        "noun",
+        "A healthy mix.",
+        "Balance is a collective issue."
+      ]
+    ],
+    "question": "How can the language of resilience become a form of victim-blaming?",
+    "model": "One could argue that resilience talk helps individuals cope but can excuse the structures that cause harm.",
+    "choices": [
+      "individual resilience or structural change",
+      "therapy or community support",
+      "mindfulness or boundaries"
+    ],
+    "pref_example": "On balance, I favour structural change because resilience has limits.",
+    "roleplay": {
+      "title": "mediate a return-to-work plan",
+      "scenario": "Student A is a manager. Student B is an employee returning after burnout. Mediate a sustainable workload.",
+      "frames": [
+        "What would a sustainable week look like?",
+        "What support do you need?",
+        "What can we review in a month?",
+        "What is non-negotiable?",
+        "What happens if the plan fails?"
+      ]
+    },
+    "future": {
+      "chunks": "This may well… / The likely upshot is…",
+      "prompts": "How will mental health support change? What would you prioritise?",
+      "model": "The likely upshot is that structural reforms will be slower than individual interventions."
+    },
+    "takeaway": "Name one form of support and one structural cause.",
+    "weaker": "define three terms and give examples.",
+    "stronger": "discuss the commodification of wellness.",
+    "play": "Story chain: build a case study about Resilience, Stigma & the Politics of Mental Health. Each person adds one complication.",
+    "can_do": "you can discuss resilience, stigma & the politics of mental health and lead \"mediate a return-to-work plan\" with evidence and concession.",
+    "grammar_focus": "Cleft sentences: What matters is..., It is ... that...",
+    "pronunciation": "Stress practice: ri-ZIL-yuns, ang-ZY-uh-tee, THER-uh-pee. Say each word, then use it in a sentence.",
+    "grammar_example": "The programme may well help, though it could conceivably hide the workload. Resilience tends to shift blame slowly.",
+    "self_check": [
+      "I can argue a position on resilience, stigma & the politics of mental health with evidence and concession.",
+      "I can analyse: How can the language of resilience become a form of victim-blaming?",
+      "I can lead: mediate a return-to-work plan.",
+      "I can use the target grammar: Cleft sentences: What matters is..., It is ... that...."
+    ]
+  },
+  {
+    "number": 21,
+    "slug": "c1-c2-21-health-choices-and-prevention",
+    "title": "Prevention, Responsibility & the State",
+    "date": "2 August 2027",
+    "level": "C1-C2",
+    "topic": "Everyday Life",
+    "vocabulary_theme": "Prevention, Responsibility & the State",
+    "primary_theme": "everyday-life",
+    "sub_theme": "routines",
+    "lead": "You are asked to prevent illness but not to change the conditions that cause it. In this session, you will debate prevention, regulation and the politics of public health.",
+    "warmup": "When did you last do something to prevent illness rather than treat it?",
+    "say": "It could be contended that…",
+    "words": [
+      [
+        "preventive care",
+        "a shield and a heart",
+        "pri-VEN-tiv kair",
+        "noun",
+        "Care that stops illness.",
+        "Preventive care is underfunded."
+      ],
+      [
+        "screening",
+        "a magnifying glass on a body",
+        "SKREE-ning",
+        "noun",
+        "A test to find illness early.",
+        "Screening has costs and benefits."
+      ],
+      [
+        "lifestyle",
+        "a person walking and eating",
+        "LYF-styl",
+        "noun",
+        "The way you live.",
+        "Lifestyle is shaped by environment."
+      ],
+      [
+        "chronic",
+        "a long road",
+        "KRON-ik",
+        "adjective",
+        "Lasting a long time.",
+        "Chronic illness is expensive."
+      ],
+      [
+        "vaccination",
+        "a needle and a shield",
+        "vak-si-NAY-shun",
+        "noun",
+        "A treatment that protects.",
+        "Vaccination is a public good."
+      ],
+      [
+        "nutrition",
+        "a plate of vegetables",
+        "noo-TRISH-un",
+        "noun",
+        "The food you need.",
+        "Nutrition advice is contested."
+      ],
+      [
+        "sedentary",
+        "a person sitting",
+        "SED-un-tair-ee",
+        "adjective",
+        "With too little movement.",
+        "Sedentary work is common."
+      ],
+      [
+        "sleep hygiene",
+        "a bed and a moon",
+        "sleep HY-jeen",
+        "noun",
+        "Habits that improve sleep.",
+        "Sleep hygiene is not enough."
+      ],
+      [
+        "population health",
+        "a group of people and a cross",
+        "pop-yu-LAY-shun helth",
+        "noun",
+        "Health at the level of a whole society.",
+        "Population health is political."
+      ],
+      [
+        "misinformation",
+        "a crossed-out question mark",
+        "mis-in-fur-MAY-shun",
+        "noun",
+        "False information spread as fact.",
+        "Misinformation spreads faster than evidence."
+      ]
+    ],
+    "question": "Where does prevention sit between personal responsibility and state obligation?",
+    "model": "It seems to me that prevention is a state obligation, because individual choices are constrained by the environments people live in.",
+    "choices": [
+      "individual responsibility or state regulation",
+      "screening or education",
+      "treatment or prevention"
+    ],
+    "pref_example": "On balance, I favour state regulation because it changes the default.",
+    "roleplay": {
+      "title": "debate a sugar tax",
+      "scenario": "Student A is a public health official. Student B is a food industry representative. Debate a sugar tax.",
+      "frames": [
+        "The evidence suggests…",
+        "That may be true, but…",
+        "Who bears the cost?",
+        "A fairer policy would…"
+      ]
+    },
+    "future": {
+      "chunks": "This may well… / The likely upshot is…",
+      "prompts": "How will prevention change? What would you regulate?",
+      "model": "The likely upshot is that prevention will focus more on environments than on individual advice."
+    },
+    "takeaway": "Name one prevention measure and one structural barrier.",
+    "weaker": "define three terms and give examples.",
+    "stronger": "discuss health misinformation and trust.",
+    "play": "This or that: individual responsibility or state regulation. Which do you choose? Defend the option you dislike.",
+    "can_do": "you can discuss prevention, responsibility & the state and lead \"debate a sugar tax\" with evidence and concession.",
+    "grammar_focus": "Concessive clauses: albeit, whereas, notwithstanding",
+    "pronunciation": "Stress practice: pri-VEN-tiv kair, SKREE-ning, LYF-styl. Say each word, then use it in a sentence.",
+    "grammar_example": "The prevention was necessary, albeit underfunded. Whereas some acted, others waited.",
+    "self_check": [
+      "I can argue a position on prevention, responsibility & the state with evidence and concession.",
+      "I can analyse: Where does prevention sit between personal responsibility and state obligation?",
+      "I can lead: debate a sugar tax.",
+      "I can use the target grammar: Concessive clauses: albeit, whereas, notwithstanding."
+    ]
+  },
+  {
+    "number": 22,
+    "slug": "c1-c2-22-time-perception-and-punctuality",
+    "title": "Time Discipline, Power & Temporal Flexibility",
+    "date": "9 August 2027",
+    "level": "C1-C2",
+    "topic": "Culture & Society",
+    "vocabulary_theme": "Time Discipline, Power & Temporal Flexibility",
+    "primary_theme": "culture-society",
+    "sub_theme": "social-issues",
+    "lead": "A meeting starts late and someone is blamed for the culture. Over six rounds, you will examine time norms, power and the politics of scheduling.",
+    "warmup": "Think of someone who is always late. What do you assume about them?",
+    "say": "One could argue that…",
+    "words": [
+      [
+        "deadline",
+        "a clock and a calendar",
+        "DED-lyn",
+        "noun",
+        "The time when work must finish.",
+        "Deadlines are socially constructed."
+      ],
+      [
+        "time pressure",
+        "a person under a clock",
+        "tym PRESH-ur",
+        "noun",
+        "The feeling of not having enough time.",
+        "Time pressure reduces quality."
+      ],
+      [
+        "procrastination",
+        "a person avoiding a task",
+        "proh-kras-ti-NAY-shun",
+        "noun",
+        "Delaying work.",
+        "Procrastination is emotional."
+      ],
+      [
+        "time discipline",
+        "a single clock",
+        "tym DIS-uh-plin",
+        "noun",
+        "The enforcement of fixed, linear time.",
+        "Time discipline values punctuality."
+      ],
+      [
+        "temporal flexibility",
+        "many clocks at once",
+        "TEM-puh-rul flek-si-BIL-i-tee",
+        "noun",
+        "The practice of adapting time to circumstances.",
+        "Temporal flexibility juggles tasks."
+      ],
+      [
+        "flexible hours",
+        "a clock with arrows",
+        "FLEK-si-bul OW-urz",
+        "noun",
+        "A schedule you can adjust.",
+        "Flexible hours are unevenly available."
+      ],
+      [
+        "urgency",
+        "a red alarm",
+        "UR-jun-see",
+        "noun",
+        "The quality of needing quick action.",
+        "Urgency is often manufactured."
+      ],
+      [
+        "attention span",
+        "a spotlight",
+        "uh-TEN-shun span",
+        "noun",
+        "The length of time you can concentrate.",
+        "Attention spans are shrinking."
+      ],
+      [
+        "scheduling",
+        "a calendar grid",
+        "SKED-joo-ling",
+        "noun",
+        "Planning times.",
+        "Scheduling is a political act."
+      ],
+      [
+        "temporality",
+        "an hourglass",
+        "tem-puh-RAL-i-tee",
+        "noun",
+        "The experience of time.",
+        "Temporality differs across cultures."
+      ]
+    ],
+    "question": "How does punctuality function as a form of power?",
+    "model": "A defensible view is that punctuality is presented as neutral, but it encodes particular cultural and economic assumptions.",
+    "choices": [
+      "strict time or flexible time",
+      "individual schedules or shared rhythms",
+      "speed or quality"
+    ],
+    "pref_example": "I am inclined to favour flexibility because it accommodates different lives.",
+    "roleplay": {
+      "title": "mediate a cross-cultural conflict",
+      "scenario": "Student A manages a diverse team. Student B raises a conflict about time norms. Mediate and propose a policy.",
+      "frames": [
+        "The expectation is…",
+        "That may be true, but…",
+        "Whose norm is being imposed?",
+        "A workable compromise would…"
+      ]
+    },
+    "future": {
+      "chunks": "This may well… / The likely upshot is…",
+      "prompts": "How will time norms change? What would you protect?",
+      "model": "The likely upshot is that asynchronous work will loosen shared time norms."
+    },
+    "takeaway": "Name one time norm and one way it exercises power.",
+    "weaker": "define three terms and give examples.",
+    "stronger": "discuss the tyranny of the deadline.",
+    "play": "Play 'two truths and a lie' about Time Discipline, Power & Temporal Flexibility. The group must challenge the claims.",
+    "can_do": "you can discuss time discipline, power & temporal flexibility and lead \"mediate a cross-cultural conflict\" with evidence and concession.",
+    "grammar_focus": "Subjunctive and formal stance: It is essential that..., Were I to...",
+    "pronunciation": "Stress practice: DED-lyn, tym PRESH-ur, proh-kras-ti-NAY-shun. Say each word, then use it in a sentence.",
+    "grammar_example": "The deadline was set after the meeting. The enforcement of time discipline was contested.",
+    "self_check": [
+      "I can argue a position on time discipline, power & temporal flexibility with evidence and concession.",
+      "I can analyse: How does punctuality function as a form of power?",
+      "I can lead: mediate a cross-cultural conflict.",
+      "I can use the target grammar: Subjunctive and formal stance: It is essential that..., Were I to...."
+    ]
+  },
+  {
+    "number": 23,
+    "slug": "c1-c2-23-shopping-ethics-and-consumer-choices",
+    "title": "Ethical Consumption, Externalities & Collective Action",
+    "date": "16 August 2027",
+    "level": "C1-C2",
+    "topic": "Culture & Society",
+    "vocabulary_theme": "Ethical Consumption, Externalities & Collective Action",
+    "primary_theme": "culture-society",
+    "sub_theme": "ethics",
+    "lead": "You want to buy better and wonder whether it changes anything. Today, you will examine supply chains, externalities and whether ethical consumption is political.",
+    "warmup": "Look at one thing you are wearing. Where was it made, and who made it?",
+    "say": "It could be contended that…",
+    "words": [
+      [
+        "supply chain",
+        "a chain of boxes",
+        "suh-PLY chayn",
+        "noun",
+        "The steps to make and deliver a product.",
+        "Supply chains are opaque."
+      ],
+      [
+        "greenwashing",
+        "a green label on a product",
+        "GREEN-wosh-ing",
+        "noun",
+        "Marketing that seems greener.",
+        "Greenwashing misleads shoppers."
+      ],
+      [
+        "circular economy",
+        "a circle of arrows",
+        "SUR-kyuh-lur i-KON-uh-mee",
+        "noun",
+        "An economy that reuses materials.",
+        "The circular economy needs design."
+      ],
+      [
+        "fair wage",
+        "coins and a handshake",
+        "fair wayj",
+        "noun",
+        "Pay enough to live on.",
+        "Fair wages are rare in fashion."
+      ],
+      [
+        "carbon footprint",
+        "a foot and a cloud",
+        "KAR-bun FUT-print",
+        "noun",
+        "Emissions caused by an activity.",
+        "Carbon footprints shift responsibility."
+      ],
+      [
+        "durability",
+        "a hammer and a shoe",
+        "dyur-uh-BIL-i-tee",
+        "noun",
+        "How long something lasts.",
+        "Durability is the greenest option."
+      ],
+      [
+        "consumer power",
+        "a hand with a coin",
+        "kun-SYOO-mur POW-ur",
+        "noun",
+        "The influence shoppers have.",
+        "Consumer power is limited."
+      ],
+      [
+        "boycott",
+        "a crossed-out logo",
+        "BOY-kot",
+        "noun",
+        "Refusing to buy.",
+        "Boycotts can be effective."
+      ],
+      [
+        "transparency",
+        "a clear window",
+        "trans-PAIR-un-see",
+        "noun",
+        "Openness about production.",
+        "Transparency is hard to verify."
+      ],
+      [
+        "externalities",
+        "a factory and a cloud",
+        "ek-stur-NAL-i-teez",
+        "noun",
+        "Costs paid by others.",
+        "Externalities are hidden from prices."
+      ]
+    ],
+    "question": "When does ethical consumption become politics rather than lifestyle?",
+    "model": "The stronger argument is that ethical consumption becomes political only when it is collective; otherwise it is a lifestyle.",
+    "choices": [
+      "individual action or collective action",
+      "buy less or buy better",
+      "transparency or regulation"
+    ],
+    "pref_example": "On balance, I favour collective action because individual choices are too weak alone.",
+    "roleplay": {
+      "title": "cross-examine a brand",
+      "scenario": "Student A is a brand executive. Student B is a consumer rights lawyer. Cross-examine the sustainability claims.",
+      "frames": [
+        "Can you substantiate…?",
+        "That may be true, but…",
+        "What externalities are hidden?",
+        "A credible commitment would…"
+      ]
+    },
+    "future": {
+      "chunks": "This may well… / The likely upshot is…",
+      "prompts": "How will consumption change? What would you regulate?",
+      "model": "The likely upshot is that supply chain transparency will become legally required."
+    },
+    "takeaway": "Name one externality and one way to make it visible.",
+    "weaker": "define three terms and give examples.",
+    "stronger": "discuss whether boycotts work.",
+    "play": "Rank the three options, then argue for the one you ranked lowest.",
+    "can_do": "you can discuss ethical consumption, externalities & collective action and lead \"cross-examine a brand\" with evidence and concession.",
+    "grammar_focus": "Passive and nominalisation",
+    "pronunciation": "Stress practice: suh-PLY chayn, GREEN-wosh-ing, SUR-kyuh-lur i-KON-uh-mee. Say each word, then use it in a sentence.",
+    "grammar_example": "What matters is not the label but the externality. It was the consumption that signalled.",
+    "self_check": [
+      "I can argue a position on ethical consumption, externalities & collective action with evidence and concession.",
+      "I can analyse: When does ethical consumption become politics rather than lifestyle?",
+      "I can lead: cross-examine a brand.",
+      "I can use the target grammar: Passive and nominalisation."
+    ]
+  },
+  {
+    "number": 24,
+    "slug": "c1-c2-24-healthcare-access-and-expectations",
+    "title": "Rationing, Triage & the Ethics of Care",
+    "date": "23 August 2027",
+    "level": "C1-C2",
+    "topic": "Culture & Society",
+    "vocabulary_theme": "Rationing, Triage & the Ethics of Care",
+    "primary_theme": "culture-society",
+    "sub_theme": "social-issues",
+    "lead": "Someone waits for care while someone else pays to skip the queue. By the end, you will debate rationing, fairness and the limits of healthcare systems.",
+    "warmup": "When did you last wait for medical care? How did it feel?",
+    "say": "It could be contended that…",
+    "words": [
+      [
+        "universal healthcare",
+        "a hospital with open doors",
+        "yoo-ni-VUR-sul HELTH-kair",
+        "noun",
+        "Care available to everyone.",
+        "Universal healthcare is a political choice."
+      ],
+      [
+        "waiting times",
+        "a clock and a queue",
+        "WAY-ting tymz",
+        "noun",
+        "How long patients wait.",
+        "Waiting times ration care."
+      ],
+      [
+        "two-tier care",
+        "a key and a hospital",
+        "too-teer kair",
+        "noun",
+        "A system where paying patients get faster care.",
+        "Two-tier care creates inequality."
+      ],
+      [
+        "insurance",
+        "a shield and a paper",
+        "in-SHOR-uns",
+        "noun",
+        "A plan that covers costs.",
+        "Insurance markets exclude the sick."
+      ],
+      [
+        "triage",
+        "a sorting chart",
+        "TREE-ahzh",
+        "noun",
+        "Deciding who needs care first.",
+        "Triage is an ethical decision."
+      ],
+      [
+        "primary care",
+        "a family doctor",
+        "PRY-muh-ree kair",
+        "noun",
+        "First-contact healthcare.",
+        "Primary care is the foundation."
+      ],
+      [
+        "mental health services",
+        "a head and a cross",
+        "MEN-tul helth SUR-vis-iz",
+        "noun",
+        "Support for mental health.",
+        "Mental health services are rationed."
+      ],
+      [
+        "ageing population",
+        "older people in a line",
+        "AY-jing pop-yu-LAY-shun",
+        "noun",
+        "A society with more older people.",
+        "An ageing population raises costs."
+      ],
+      [
+        "medical debt",
+        "a bill and a worried face",
+        "MED-i-kul det",
+        "noun",
+        "Money owed for care.",
+        "Medical debt deepens inequality."
+      ],
+      [
+        "rationing",
+        "a limited stack of pills",
+        "RASH-un-ing",
+        "noun",
+        "Limiting access to scarce care.",
+        "Rationing is unavoidable."
+      ]
+    ],
+    "question": "Why is rationing in healthcare inevitable, and how should it be decided?",
+    "model": "My own view is that rationing is inevitable, but the real question is whether it is explicit, fair and democratic.",
+    "choices": [
+      "free care or private insurance",
+      "wait longer or pay more",
+      "explicit rationing or hidden rationing"
+    ],
+    "pref_example": "I am inclined to favour explicit rationing because hidden rationing is unjust.",
+    "roleplay": {
+      "title": "sit on a health prioritisation panel",
+      "scenario": "Student A is a clinician. Student B is a patient advocate. Decide how to allocate a scarce treatment.",
+      "frames": [
+        "The clinical evidence suggests…",
+        "That may be true, but…",
+        "What about fairness?",
+        "A transparent process would…"
+      ]
+    },
+    "future": {
+      "chunks": "This may well… / The likely upshot is…",
+      "prompts": "How will healthcare be rationed in the future? What would be fair?",
+      "model": "The likely upshot is that ageing populations will force explicit rationing debates."
+    },
+    "takeaway": "Name one form of rationing and one fairness principle.",
+    "weaker": "define three terms and give examples.",
+    "stronger": "discuss medical debt and the commodification of care.",
+    "play": "Pitch a deliberately bad policy on Rationing, Triage & the Ethics of Care. The group votes for the most plausible bad idea.",
+    "can_do": "you can discuss rationing, triage & the ethics of care and lead \"sit on a health prioritisation panel\" with evidence and concession.",
+    "grammar_focus": "Hedging and modality: may well, could conceivably, tends to",
+    "pronunciation": "Stress practice: yoo-ni-VUR-sul HELTH-kair, WAY-ting tymz, too-teer kair. Say each word, then use it in a sentence.",
+    "grammar_example": "Not only did the queue ration care, but it also exposed triage. Rarely have I seen such inequality.",
+    "self_check": [
+      "I can argue a position on rationing, triage & the ethics of care with evidence and concession.",
+      "I can analyse: Why is rationing in healthcare inevitable, and how should it be decided?",
+      "I can lead: sit on a health prioritisation panel.",
+      "I can use the target grammar: Hedging and modality: may well, could conceivably, tends to."
+    ]
+  },
+  {
+    "number": 25,
+    "slug": "c1-c2-25-travel-mindset-and-cultural-curiosity",
+    "title": "Overtourism, Authenticity & the Host Community",
+    "date": "30 August 2027",
+    "level": "C1-C2",
+    "topic": "Culture & Society",
+    "vocabulary_theme": "Overtourism, Authenticity & the Host Community",
+    "primary_theme": "culture-society",
+    "sub_theme": "social-issues",
+    "lead": "You want to see the world without becoming part of the problem. This deck gives you the language to debate overtourism, authenticity and the ethics of cultural exchange.",
+    "warmup": "Think of a place you visited that changed you. What changed?",
+    "say": "One could argue that…",
+    "words": [
+      [
+        "overtourism",
+        "a crowd at a landmark",
+        "oh-vur-TOOR-iz-um",
+        "noun",
+        "Too many tourists in one place.",
+        "Overtourism damages cities."
+      ],
+      [
+        "cultural appropriation",
+        "a hand taking a sacred object",
+        "KUL-chur-ul uh-proh-pree-AY-shun",
+        "noun",
+        "Using another culture without respect.",
+        "Cultural appropriation is contested."
+      ],
+      [
+        "authenticity",
+        "an old handmade object",
+        "aw-then-TIS-i-tee",
+        "noun",
+        "Being real and genuine.",
+        "Authenticity is often staged."
+      ],
+      [
+        "eco-tourism",
+        "a person hiking in a forest",
+        "EE-koh TOOR-iz-um",
+        "noun",
+        "Travel that protects nature.",
+        "Eco-tourism can be greenwashing."
+      ],
+      [
+        "political economy",
+        "a market and a flag",
+        "puh-LIT-i-kul i-KON-uh-mee",
+        "noun",
+        "The link between politics and money.",
+        "Tourism is a political economy."
+      ],
+      [
+        "language barrier",
+        "two speech bubbles with a gap",
+        "LANG-gwij BAR-ee-ur",
+        "noun",
+        "Difficulty communicating.",
+        "Language barriers shape experience."
+      ],
+      [
+        "cultural relativism",
+        "two different flags",
+        "KUL-chur-ul REL-uh-tiv-iz-um",
+        "noun",
+        "Judging a culture by its own values.",
+        "Cultural relativism requires humility."
+      ],
+      [
+        "commodification",
+        "a souvenir with a price tag",
+        "kuh-mod-i-fi-KAY-shun",
+        "noun",
+        "Turning culture into a product.",
+        "Commodification flattens meaning."
+      ],
+      [
+        "homestay",
+        "a family welcoming a guest",
+        "HOHM-stay",
+        "noun",
+        "Staying with a local family.",
+        "Homestays spread income."
+      ],
+      [
+        "responsible travel",
+        "a footprint with a leaf",
+        "ri-SPON-si-bul TRAV-ul",
+        "noun",
+        "Travel that respects people and places.",
+        "Responsible travel is not a slogan."
+      ]
+    ],
+    "question": "What would truly ethical tourism require?",
+    "model": "It could be contended that tourism always has costs, so the ethical question is who bears them and who benefits.",
+    "choices": [
+      "more tourism or fewer visitors",
+      "authenticity or comfort",
+      "local control or global markets"
+    ],
+    "pref_example": "On balance, I favour local control because communities should decide what tourism means.",
+    "roleplay": {
+      "title": "chair a tourism consultation",
+      "scenario": "Student A is a tourism minister. Student B is a local resident. Debate an overtourism strategy.",
+      "frames": [
+        "The revenue would…",
+        "That may be true, but…",
+        "Who bears the cost?",
+        "A community-led plan would…"
+      ]
+    },
+    "future": {
+      "chunks": "This may well… / The likely upshot is…",
+      "prompts": "How will travel change? What would you protect?",
+      "model": "The likely upshot is that tourist numbers will be capped in fragile places."
+    },
+    "takeaway": "Name one tourism benefit and one hidden cost.",
+    "weaker": "define three terms and give examples.",
+    "stronger": "discuss cultural appropriation and the commodification of tradition.",
+    "play": "Story chain: build a case study about Overtourism, Authenticity & the Host Community. Each person adds one complication.",
+    "can_do": "you can discuss overtourism, authenticity & the host community and lead \"chair a tourism consultation\" with evidence and concession.",
+    "grammar_focus": "Inversion for emphasis: Not only..., Rarely...",
+    "pronunciation": "Stress practice: oh-vur-TOOR-iz-um, KUL-chur-ul uh-proh-pree-AY-shun, aw-then-TIS-i-tee. Say each word, then use it in a sentence.",
+    "grammar_example": "The tourism was necessary, albeit destructive. Whereas some hosted, others were displaced.",
+    "self_check": [
+      "I can argue a position on overtourism, authenticity & the host community with evidence and concession.",
+      "I can analyse: What would truly ethical tourism require?",
+      "I can lead: chair a tourism consultation.",
+      "I can use the target grammar: Inversion for emphasis: Not only..., Rarely...."
+    ]
+  },
+  {
+    "number": 26,
+    "slug": "c1-c2-26-social-plans-and-boundaries",
+    "title": "Boundaries, Assertiveness & the Social Contract",
+    "date": "6 September 2027",
+    "level": "C1-C2",
+    "topic": "Culture & Society",
+    "vocabulary_theme": "Boundaries, Assertiveness & the Social Contract",
+    "primary_theme": "culture-society",
+    "sub_theme": "social-issues",
+    "lead": "A friend asks for your evening and you have nothing left to give. In this session, you will examine boundary-setting, power and the social contract.",
+    "warmup": "When did you last say no to a friend? What happened?",
+    "say": "It could be contended that…",
+    "words": [
+      [
+        "boundary",
+        "a line in the sand",
+        "BOWN-duh-ree",
+        "noun",
+        "A limit you set.",
+        "Boundaries are relational."
+      ],
+      [
+        "FOMO",
+        "a phone with a party photo",
+        "FOH-moh",
+        "noun",
+        "Fear of missing out.",
+        "FOMO is monetised."
+      ],
+      [
+        "commitment",
+        "a signed calendar",
+        "kuh-MIT-munt",
+        "noun",
+        "A promise to do something.",
+        "Commitments accumulate."
+      ],
+      [
+        "burnout",
+        "a battery at zero",
+        "BURN-owt",
+        "noun",
+        "Exhaustion from too much activity.",
+        "Social burnout is real."
+      ],
+      [
+        "assertiveness",
+        "a person standing firm",
+        "uh-SUR-tiv-nis",
+        "noun",
+        "Saying what you need calmly.",
+        "Assertiveness is gendered."
+      ],
+      [
+        "reciprocity",
+        "two hands giving",
+        "res-i-PROS-i-tee",
+        "noun",
+        "Giving and receiving equally.",
+        "Reciprocity is not always equal."
+      ],
+      [
+        "ghosting",
+        "a phone with no reply",
+        "GOH-sting",
+        "noun",
+        "Suddenly stopping contact.",
+        "Ghosting avoids conflict."
+      ],
+      [
+        "social battery",
+        "a battery icon",
+        "SOH-shul BAT-uh-ree",
+        "noun",
+        "Your energy for social contact.",
+        "Social batteries differ."
+      ],
+      [
+        "undivided attention",
+        "two people talking",
+        "un-di-VY-did uh-TEN-shun",
+        "noun",
+        "Full attention given to one person.",
+        "Undivided attention is hard to measure."
+      ],
+      [
+        "decline",
+        "a hand pushing away gently",
+        "di-KLYN",
+        "verb",
+        "To say no politely.",
+        "Declining is a skill."
+      ]
+    ],
+    "question": "How is boundary-setting both a personal skill and a collective negotiation?",
+    "model": "One could argue that boundaries are personal only in theory; in practice they are negotiated with people who have more or less power.",
+    "choices": [
+      "say yes or protect your time",
+      "honest decline or polite excuse",
+      "individual boundaries or collective norms"
+    ],
+    "pref_example": "On balance, I favour collective norms because individual boundary-setting cannot fix structural overload.",
+    "roleplay": {
+      "title": "coach a people-pleaser",
+      "scenario": "Student A is a coach. Student B cannot say no to friends. Diagnose the pattern and practise one refusal.",
+      "frames": [
+        "What happens when you say yes?",
+        "What are you afraid of?",
+        "What would a polite no sound like?",
+        "What will you try this week?",
+        "How will you handle the guilt?"
+      ]
+    },
+    "future": {
+      "chunks": "This may well… / The likely upshot is…",
+      "prompts": "How will social norms change? What would you negotiate?",
+      "model": "The likely upshot is that explicit social contracts will become more common."
+    },
+    "takeaway": "Name one boundary and one power dynamic behind it.",
+    "weaker": "define three terms and give examples.",
+    "stronger": "discuss FOMO and the monetisation of social life.",
+    "play": "This or that: say yes or protect your time. Which do you choose? Defend the option you dislike.",
+    "can_do": "you can discuss boundaries, assertiveness & the social contract and lead \"coach a people-pleaser\" with evidence and concession.",
+    "grammar_focus": "Cleft sentences: What matters is..., It is ... that...",
+    "pronunciation": "Stress practice: BOWN-duh-ree, FOH-moh, kuh-MIT-munt. Say each word, then use it in a sentence.",
+    "grammar_example": "What matters is not the boundary but the negotiation. It was the refusal that clarified.",
+    "self_check": [
+      "I can argue a position on boundaries, assertiveness & the social contract with evidence and concession.",
+      "I can analyse: How is boundary-setting both a personal skill and a collective negotiation?",
+      "I can lead: coach a people-pleaser.",
+      "I can use the target grammar: Cleft sentences: What matters is..., It is ... that...."
+    ]
+  },
+  {
+    "number": 27,
+    "slug": "c1-c2-27-navigation-and-independence",
+    "title": "Wayfinding, Access & the Meaning of Independence",
+    "date": "13 September 2027",
+    "level": "C1-C2",
+    "topic": "Everyday Life",
+    "vocabulary_theme": "Wayfinding, Access & the Meaning of Independence",
+    "primary_theme": "everyday-life",
+    "sub_theme": "travel",
+    "lead": "Your phone knows the way; you no longer do. Over six rounds, you will examine wayfinding, accessibility and the meaning of independence.",
+    "warmup": "When did you last get lost? What did you do?",
+    "say": "One could argue that…",
+    "words": [
+      [
+        "wayfinding",
+        "a person reading a sign",
+        "WAY-fynd-ing",
+        "noun",
+        "Finding your way.",
+        "Wayfinding is a design problem."
+      ],
+      [
+        "autonomy",
+        "a person steering a boat",
+        "aw-TON-uh-mee",
+        "noun",
+        "Independence to act.",
+        "Autonomy requires access."
+      ],
+      [
+        "spatial literacy",
+        "a map in the mind",
+        "SPAY-shul LIT-ur-uh-see",
+        "noun",
+        "The ability to understand space.",
+        "Spatial literacy is learned."
+      ],
+      [
+        "GPS dependence",
+        "a phone with a route",
+        "JEE-pee-ES di-PEN-duns",
+        "noun",
+        "Relying on navigation apps.",
+        "GPS dependence weakens mental maps."
+      ],
+      [
+        "landmark",
+        "a tall tower",
+        "LAND-mark",
+        "noun",
+        "A place used to find your way.",
+        "Landmarks anchor memory."
+      ],
+      [
+        "mobility",
+        "a person walking",
+        "moh-BIL-i-tee",
+        "noun",
+        "The ability to move around.",
+        "Mobility is unequally distributed."
+      ],
+      [
+        "confidence",
+        "a person standing tall",
+        "KON-fi-duns",
+        "noun",
+        "Belief in yourself.",
+        "Confidence grows with practice."
+      ],
+      [
+        "risk assessment",
+        "a warning sign",
+        "risk uh-SES-munt",
+        "noun",
+        "Judging how dangerous something is.",
+        "Risk assessment is perceived differently."
+      ],
+      [
+        "exploration",
+        "a person with a map",
+        "ek-spluh-RAY-shun",
+        "noun",
+        "Discovering new places.",
+        "Exploration requires safety."
+      ],
+      [
+        "accessibility",
+        "a ramp and a sign",
+        "ak-ses-i-BIL-i-tee",
+        "noun",
+        "Being open to everyone.",
+        "Accessibility shapes independence."
+      ]
+    ],
+    "question": "How does technology both expand and contract our independence?",
+    "model": "It seems to me that technology expands reach while contracting competence, so independence depends on how it is used.",
+    "choices": [
+      "follow GPS or learn the route",
+      "explore or stay safe",
+      "individual skill or accessible design"
+    ],
+    "pref_example": "I am inclined to favour accessible design because independence should not depend on individual heroism.",
+    "roleplay": {
+      "title": "design an accessible route",
+      "scenario": "Student A is a city planner. Student B uses a wheelchair. Redesign a route to the station.",
+      "frames": [
+        "The barrier is…",
+        "That may be true, but…",
+        "What would make it accessible?",
+        "A universal design approach would…"
+      ]
+    },
+    "future": {
+      "chunks": "This may well… / The likely upshot is…",
+      "prompts": "How will navigation change? What would you design?",
+      "model": "The likely upshot is that accessible wayfinding will become a legal requirement."
+    },
+    "takeaway": "Name one barrier to mobility and one design solution.",
+    "weaker": "define three terms and give examples.",
+    "stronger": "discuss whether GPS dependence is a loss of skill or a redistribution of it.",
+    "play": "Play 'two truths and a lie' about Wayfinding, Access & the Meaning of Independence. The group must challenge the claims.",
+    "can_do": "you can discuss wayfinding, access & the meaning of independence and lead \"design an accessible route\" with evidence and concession.",
+    "grammar_focus": "Concessive clauses: albeit, whereas, notwithstanding",
+    "pronunciation": "Stress practice: WAY-fynd-ing, aw-TON-uh-mee, SPAY-shul LIT-ur-uh-see. Say each word, then use it in a sentence.",
+    "grammar_example": "The app may well guide, though it could conceivably weaken memory. Independence tends to fade slowly.",
+    "self_check": [
+      "I can argue a position on wayfinding, access & the meaning of independence with evidence and concession.",
+      "I can analyse: How does technology both expand and contract our independence?",
+      "I can lead: design an accessible route.",
+      "I can use the target grammar: Concessive clauses: albeit, whereas, notwithstanding."
+    ]
+  },
+  {
+    "number": 28,
+    "slug": "c1-c2-28-learning-styles-and-education-memories",
+    "title": "Metacognition, Assessment & the Reproduction of Inequality",
+    "date": "20 September 2027",
+    "level": "C1-C2",
+    "topic": "Psychology & Mind",
+    "vocabulary_theme": "Metacognition, Assessment & the Reproduction of Inequality",
+    "primary_theme": "psychology-mind",
+    "sub_theme": "cognition",
+    "lead": "You remember a teacher who made you feel clever, or the opposite. Today, you will examine memory, assessment and whether education reproduces inequality.",
+    "warmup": "Think of a teacher who changed how you learn. What did they do?",
+    "say": "It could be contended that…",
+    "words": [
+      [
+        "metacognition",
+        "a brain looking at itself",
+        "met-uh-KOG-nish-un",
+        "noun",
+        "Thinking about how you think.",
+        "Metacognition improves learning."
+      ],
+      [
+        "retrieval practice",
+        "a hand pulling a word from memory",
+        "ri-TREE-vul PRAK-tis",
+        "noun",
+        "Recalling information to remember it.",
+        "Retrieval practice beats rereading."
+      ],
+      [
+        "spaced repetition",
+        "a calendar with repeats",
+        "spayst rep-i-TISH-un",
+        "noun",
+        "Reviewing at increasing intervals.",
+        "Spaced repetition builds memory."
+      ],
+      [
+        "rote learning",
+        "a parrot with a book",
+        "roht LUR-ning",
+        "noun",
+        "Memorising by repetition.",
+        "Rote learning has limits."
+      ],
+      [
+        "curiosity",
+        "a cat and a question mark",
+        "kyur-ee-OS-i-tee",
+        "noun",
+        "A desire to learn.",
+        "Curiosity is fragile."
+      ],
+      [
+        "feedback",
+        "a speech bubble",
+        "FEED-bak",
+        "noun",
+        "Comments that help you improve.",
+        "Feedback must be timely."
+      ],
+      [
+        "motivation",
+        "a fire inside",
+        "moh-ti-VAY-shun",
+        "noun",
+        "The reason you want to learn.",
+        "Motivation is contextual."
+      ],
+      [
+        "critical thinking",
+        "a magnifying glass on a text",
+        "KRIT-i-kul THING-king",
+        "noun",
+        "Questioning and evaluating ideas.",
+        "Critical thinking resists misinformation."
+      ],
+      [
+        "lifelong learning",
+        "a path with no end",
+        "LYF-long LUR-ning",
+        "noun",
+        "Learning throughout life.",
+        "Lifelong learning is a privilege."
+      ],
+      [
+        "failure",
+        "a person getting up",
+        "FAYL-yur",
+        "noun",
+        "Not succeeding.",
+        "Failure is data."
+      ]
+    ],
+    "question": "How does education both reproduce and reduce inequality?",
+    "model": "A defensible view is that education does both: it offers mobility while reproducing the advantages that students bring with them.",
+    "choices": [
+      "memorise or understand",
+      "grades or feedback",
+      "teach subjects or teach learning"
+    ],
+    "pref_example": "On balance, I favour teaching learning skills because they are more transferable.",
+    "roleplay": {
+      "title": "pitch an assessment reform",
+      "scenario": "Student A is a school principal. Student B pitches a new assessment model. Test the evidence and the workload.",
+      "frames": [
+        "What does the current system reward?",
+        "What would your model measure?",
+        "How would teachers manage the workload?",
+        "What would parents say?",
+        "How would you pilot it?"
+      ]
+    },
+    "future": {
+      "chunks": "This may well… / The likely upshot is…",
+      "prompts": "How will education change? What would you assess?",
+      "model": "The likely upshot is that assessment will shift toward projects and portfolios."
+    },
+    "takeaway": "Name one learning technique and one structural problem.",
+    "weaker": "define three terms and give examples.",
+    "stronger": "discuss whether lifelong learning is a policy or a slogan.",
+    "play": "Rank the three options, then argue for the one you ranked lowest.",
+    "can_do": "you can discuss metacognition, assessment & the reproduction of inequality and lead \"pitch an assessment reform\" with evidence and concession.",
+    "grammar_focus": "Subjunctive and formal stance: It is essential that..., Were I to...",
+    "pronunciation": "Stress practice: met-uh-KOG-nish-un, ri-TREE-vul PRAK-tis, spayst rep-i-TISH-un. Say each word, then use it in a sentence.",
+    "grammar_example": "Not only did the assessment reproduce inequality, but it also rewarded memory. Rarely have I seen such a gap.",
+    "self_check": [
+      "I can argue a position on metacognition, assessment & the reproduction of inequality with evidence and concession.",
+      "I can analyse: How does education both reproduce and reduce inequality?",
+      "I can lead: pitch an assessment reform.",
+      "I can use the target grammar: Subjunctive and formal stance: It is essential that..., Were I to...."
+    ]
+  },
+  {
+    "number": 29,
+    "slug": "c1-c2-29-tech-dependence-and-digital-habits",
+    "title": "Attention Economies, Algorithms & Digital Minimalism",
+    "date": "27 September 2027",
+    "level": "C1-C2",
+    "topic": "Technology & AI",
+    "vocabulary_theme": "Attention Economies, Algorithms & Digital Minimalism",
+    "primary_theme": "technology-ai",
+    "sub_theme": "digital-lifestyle",
+    "lead": "Your screen time report arrives like a verdict. By the end, you will examine the attention economy and whether digital minimalism is a solution.",
+    "warmup": "Look at your phone's screen time. What does it say about your week?",
+    "say": "It could be contended that…",
+    "words": [
+      [
+        "attention economy",
+        "a phone with a coin",
+        "uh-TEN-shun i-KON-uh-mee",
+        "noun",
+        "An economy based on capturing attention.",
+        "The attention economy profits from distraction."
+      ],
+      [
+        "algorithmic curation",
+        "a screen with an arrow",
+        "al-guh-RITH-mik kyur-AY-shun",
+        "noun",
+        "Content chosen by an algorithm.",
+        "Algorithmic curation shapes belief."
+      ],
+      [
+        "digital minimalism",
+        "a phone in a drawer",
+        "DIJ-i-tul MIN-i-muh-liz-um",
+        "noun",
+        "Using fewer digital tools.",
+        "Digital minimalism is a response."
+      ],
+      [
+        "notification",
+        "a bell on a screen",
+        "noh-ti-fi-KAY-shun",
+        "noun",
+        "A message that interrupts.",
+        "Notifications break concentration."
+      ],
+      [
+        "multitasking",
+        "two hands doing two things",
+        "MUL-ti-task",
+        "verb",
+        "Doing several things at once.",
+        "Multitasking is a myth."
+      ],
+      [
+        "sleep debt",
+        "a moon and a bed",
+        "sleep det",
+        "noun",
+        "The tiredness built up from too little sleep.",
+        "Screens increase sleep debt."
+      ],
+      [
+        "privacy",
+        "a lock on a phone",
+        "PRY-vuh-see",
+        "noun",
+        "Control over personal data.",
+        "Privacy is eroded by design."
+      ],
+      [
+        "online identity",
+        "a profile picture",
+        "ON-lyn y-DEN-ti-tee",
+        "noun",
+        "How you present yourself online.",
+        "Online identity is curated."
+      ],
+      [
+        "screen time",
+        "a timer on a phone",
+        "skreen tym",
+        "noun",
+        "Time spent on devices.",
+        "Screen time is a crude measure."
+      ],
+      [
+        "deep focus",
+        "a target",
+        "deep FOH-kus",
+        "noun",
+        "Concentrated attention on one task.",
+        "Deep focus is a skill and a right."
+      ]
+    ],
+    "question": "When is digital minimalism a solution, and when is it a retreat?",
+    "model": "The stronger argument is that digital minimalism helps individuals cope but leaves the attention economy untouched.",
+    "choices": [
+      "delete apps or regulate platforms",
+      "individual discipline or collective action",
+      "speed or depth"
+    ],
+    "pref_example": "I am inclined to favour regulation because individual retreat cannot scale.",
+    "roleplay": {
+      "title": "testify before a tech committee",
+      "scenario": "Student A is a platform executive. Student B is a legislator. Debate algorithmic transparency.",
+      "frames": [
+        "The design choice was…",
+        "That may be true, but…",
+        "What responsibility do platforms have?",
+        "A regulatory framework would…"
+      ]
+    },
+    "future": {
+      "chunks": "This may well… / The likely upshot is…",
+      "prompts": "How will digital life change? What would you regulate?",
+      "model": "The likely upshot is that attention capture will face more regulation."
+    },
+    "takeaway": "Name one design harm and one possible remedy.",
+    "weaker": "define three terms and give examples.",
+    "stronger": "discuss whether focus is a right.",
+    "play": "Pitch a deliberately bad policy on Attention Economies, Algorithms & Digital Minimalism. The group votes for the most plausible bad idea.",
+    "can_do": "you can discuss attention economies, algorithms & digital minimalism and lead \"testify before a tech committee\" with evidence and concession.",
+    "grammar_focus": "Passive and nominalisation",
+    "pronunciation": "Stress practice: uh-TEN-shun i-KON-uh-mee, al-guh-RITH-mik kyur-AY-shun, DIJ-i-tul MIN-i-muh-liz-um. Say each word, then use it in a sentence.",
+    "grammar_example": "What matters is not the screen but the attention. It was the algorithm that decided.",
+    "self_check": [
+      "I can argue a position on attention economies, algorithms & digital minimalism with evidence and concession.",
+      "I can analyse: When is digital minimalism a solution, and when is it a retreat?",
+      "I can lead: testify before a tech committee.",
+      "I can use the target grammar: Passive and nominalisation."
+    ]
+  },
+  {
+    "number": 30,
+    "slug": "c1-c2-30-life-reflections-and-future-hopes",
+    "title": "Meaning, Agency & the Limits of Choice",
+    "date": "4 October 2027",
+    "level": "C1-C2",
+    "topic": "Philosophy & Ethics",
+    "vocabulary_theme": "Meaning, Agency & the Limits of Choice",
+    "primary_theme": "philosophy-ethics",
+    "sub_theme": "perspectives",
+    "lead": "You look back and wonder how much of your life you chose. This deck gives you the language to reflect on meaning, regret and the limits of agency.",
+    "warmup": "Think of one choice that changed your life. Was it really a choice?",
+    "say": "One could argue that…",
+    "words": [
+      [
+        "legacy",
+        "a tree growing from a seed",
+        "LEG-uh-see",
+        "noun",
+        "What you leave behind.",
+        "Legacy is contested."
+      ],
+      [
+        "purpose",
+        "a compass",
+        "PUR-pus",
+        "noun",
+        "A reason for doing something.",
+        "Purpose is not fixed."
+      ],
+      [
+        "regret",
+        "a person looking back",
+        "ri-GRET",
+        "noun",
+        "Sadness about what you did not do.",
+        "Regret can be instructive."
+      ],
+      [
+        "gratitude",
+        "two hands together",
+        "GRAT-i-tyood",
+        "noun",
+        "Thankfulness.",
+        "Gratitude is not denial."
+      ],
+      [
+        "resilience",
+        "a tree bending in wind",
+        "ri-ZIL-yuns",
+        "noun",
+        "The ability to recover.",
+        "Resilience has limits."
+      ],
+      [
+        "ambition",
+        "a mountain peak",
+        "am-BISH-un",
+        "noun",
+        "A strong desire to achieve.",
+        "Ambition can be destructive."
+      ],
+      [
+        "uncertainty",
+        "a foggy road",
+        "un-SUR-tun-tee",
+        "noun",
+        "Not knowing what will happen.",
+        "Uncertainty is unavoidable."
+      ],
+      [
+        "fulfilment",
+        "a person smiling with others",
+        "ful-FIL-munt",
+        "noun",
+        "Deep satisfaction.",
+        "Fulfilment is not consumption."
+      ],
+      [
+        "values",
+        "a list of principles",
+        "VAL-yooz",
+        "noun",
+        "What matters most.",
+        "Values guide choices."
+      ],
+      [
+        "transformation",
+        "a butterfly",
+        "trans-for-MAY-shun",
+        "noun",
+        "A deep change in form or character.",
+        "Transformation is constant."
+      ]
+    ],
+    "question": "How is a meaningful life shaped by both choice and circumstance?",
+    "model": "My own view is that meaning is shaped by circumstance but not determined by it; agency lies in how we respond.",
+    "choices": [
+      "achievement or fulfilment",
+      "security or adventure",
+      "plan the future or live now"
+    ],
+    "pref_example": "On balance, I favour fulfilment because achievement alone is fragile.",
+    "roleplay": {
+      "title": "give a commencement speech",
+      "scenario": "Student A is a graduating student. Student B is a mentor. Draft one piece of advice about a meaningful life.",
+      "frames": [
+        "The most important lesson is…",
+        "That may be true, but…",
+        "What would you tell your younger self?",
+        "A meaningful life requires…"
+      ]
+    },
+    "future": {
+      "chunks": "This may well… / The likely upshot is…",
+      "prompts": "What will you want to be remembered for? What will you change next year?",
+      "model": "The likely upshot is that relationships will matter more than achievements."
+    },
+    "takeaway": "Name one value and one hope for the future.",
+    "weaker": "choose one value only.",
+    "stronger": "discuss regret, gratitude and the meaning of success.",
+    "play": "Story chain: build a case study about Meaning, Agency & the Limits of Choice. Each person adds one complication.",
+    "can_do": "you can discuss meaning, agency & the limits of choice and lead \"give a commencement speech\" with evidence and concession.",
+    "grammar_focus": "Hedging and modality: may well, could conceivably, tends to",
+    "pronunciation": "Stress practice: LEG-uh-see, PUR-pus, ri-GRET. Say each word, then use it in a sentence.",
+    "grammar_example": "The choice may well matter, though it could conceivably be circumstance. Agency tends to shift slowly.",
+    "self_check": [
+      "I can argue a position on meaning, agency & the limits of choice with evidence and concession.",
+      "I can analyse: How is a meaningful life shaped by both choice and circumstance?",
+      "I can lead: give a commencement speech.",
+      "I can use the target grammar: Hedging and modality: may well, could conceivably, tends to."
+    ]
+  }
+]

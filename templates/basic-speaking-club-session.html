@@ -25,6 +25,29 @@
       font-size: 0.95rem;
       border: 1px solid var(--color-border, #e0e8e3);
     }
+    .vocab-item {
+      background-color: var(--color-background-soft, #f0f4f1);
+      border: 1px solid var(--color-border, #e0e8e3);
+      border-radius: 10px;
+      padding: 10px 12px;
+      display: flex;
+      flex-direction: column;
+      gap: 2px;
+    }
+    .vocab-word {
+      font-weight: 700;
+      font-size: 1rem;
+      color: var(--color-primary-dark, #1c3b2b);
+    }
+    .vocab-cue {
+      font-size: 0.8rem;
+      color: var(--muted, #5c6b63);
+    }
+    .vocab-pron {
+      font-size: 0.78rem;
+      font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+      color: var(--teal, #0F6E56);
+    }
     .frame-box {
       background-color: var(--surface-color, #f8faf9);
       border-left: 4px solid var(--teal, #2d6a4f);
@@ -100,23 +123,75 @@
     .ladder code {
       white-space: normal;
     }
+    .card-skill {
+      display: block;
+      margin-top: 0.15rem;
+      font-size: 0.75rem;
+      font-weight: 600;
+      color: var(--muted, #5c6b63);
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+    }
+    .run-sheet {
+      margin: 1rem 0 1.25rem;
+      border: 1px solid var(--border, #e2e8f0);
+      border-radius: 10px;
+      background: var(--surface-color, #fff);
+      padding: 0.75rem 1rem;
+    }
+    .run-sheet summary {
+      cursor: pointer;
+      font-weight: 700;
+      color: var(--teal, #0F6E56);
+    }
+    .run-sheet-body {
+      margin-top: 0.75rem;
+      font-size: 0.95rem;
+      line-height: 1.6;
+    }
+    .run-sheet-body ul {
+      margin: 0.35rem 0 0.8rem 1.2rem;
+      padding: 0;
+    }
+    .run-sheet-body li {
+      margin: 0.2rem 0;
+    }
+    .say-btn {
+      background: none;
+      border: 1px solid var(--border, #e2e8f0);
+      border-radius: 999px;
+      cursor: pointer;
+      font-size: 0.85rem;
+      line-height: 1;
+      padding: 0.15rem 0.4rem;
+      margin-left: 0.35rem;
+      color: var(--teal, #0F6E56);
+    }
+    .say-btn:hover {
+      background: var(--surface-color, #f8faf9);
+    }
+    .care-note {
+      font-size: 0.85rem;
+      color: var(--muted, #5c6b63);
+      margin-top: 0.5rem;
+    }
   </style>
   <link rel="stylesheet" href="../../shared/css/clubs/basic-speaking-club.css">
   <link rel="stylesheet" href="../../shared/css/dark-fixes.css">
 </head>
-<body class="theme-basic-speaking" data-product="social">
+<body class="{{THEME_CLASS}}" data-product="social">
   <nav id="cosy-nav"></nav>
-  <header class="session-hero" style="background: linear-gradient(135deg, #087A80, #0B4749);">
-  <div class="club-tag">Basic Speaking Club</div>
-  <div class="session-decorator-icon">🌱</div>
+  <header class="session-hero" style="background: {{HERO}};">
+  <div class="club-tag">{{CLUB_TAG}}</div>
+  <div class="session-decorator-icon">{{DECORATOR}}</div>
   <h1>{{TITLE}}</h1>
-  <p class="session-date">{{DATE}}</p>
+  <p class="session-date">{{DATE}} · {{LEVEL}}</p>
 </header>
   <main class="content-container">
   <nav class="cosy-breadcrumbs">
   <a href="../../index.html">Home</a> <span class="sep">/</span>
   <a href="../../">Events</a> <span class="sep">/</span>
-  <a href="../../basic-speaking-club.html">Basic Speaking Club</a> <span class="sep">/</span>
+  <a href="../../{{HUB}}.html">{{CLUB_TAG}}</a> <span class="sep">/</span>
   <span class="current">{{BREADCRUMB}}</span>
 </nav>
 
@@ -124,7 +199,7 @@
         {{CONTENT}}
 
       <div class="session-footer">
-        <a href="../../basic-speaking-club.html" class="btn btn-secondary">← Back to Basic Speaking Club</a>
+        <a href="../../{{HUB}}.html" class="btn btn-secondary">← Back to {{CLUB_TAG}}</a>
       </div>
 </main>
   <footer>
@@ -166,5 +241,18 @@
     <div class="footer-bottom" data-translate-key="footer_copy">© 2026 COSYlanguages : All rights reserved</div>
   </footer>
   <script src="../../shared/js/cosyevents-session.js"></script>
+  <script>
+  document.addEventListener('click', function (e) {
+    var btn = e.target.closest('.say-btn');
+    if (!btn || !window.speechSynthesis) return;
+    var text = btn.getAttribute('data-say');
+    if (!text) return;
+    window.speechSynthesis.cancel();
+    var u = new SpeechSynthesisUtterance(text);
+    u.lang = 'en-GB';
+    u.rate = 0.85;
+    window.speechSynthesis.speak(u);
+  });
+  </script>
 </body>
 </html>

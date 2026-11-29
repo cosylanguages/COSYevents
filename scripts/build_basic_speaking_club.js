@@ -2,11 +2,11 @@
 'use strict';
 
 /**
- * Builds the A0–A1 Basic Speaking Club session pages from data/basic-speaking-club-sessions.json.
+ * Builds level-calibrated speaking-club session pages from data/*-speaking-club-sessions.json.
  *
- * Each session is the same six cards: ten core words, one opinion question, three
- * this-or-that choices, one real-life mini-action, one forward-looking frame and a
- * takeaway. The data file holds only the topic content; the structure lives here.
+ * Every session is the same six rounds: ten core words, one discussion question,
+ * three this-or-that choices, one real-life task, one forward-looking frame and a
+ * takeaway. The data files hold only the topic content; the structure lives here.
  *
  *   node scripts/build_basic_speaking_club.js          # write pages and markdown
  *   node scripts/build_basic_speaking_club.js --check  # exit 1 if a page is out of date
@@ -17,28 +17,230 @@ const path = require('path');
 const yaml = require('js-yaml');
 const { stampHtml } = require('./lib/cms_stamp');
 
-const DATA_PATH = path.join(__dirname, '../data/basic-speaking-club-sessions.json');
-const TEMPLATE_PATH = path.join(__dirname, '../templates/basic-speaking-club-session.html');
-const OUT_DIR = path.join(__dirname, '../sessions/basic-speaking-club');
+const ROOT = path.join(__dirname, '..');
+const SITE = 'https://cosylanguages.github.io/COSYevents';
+const ROUND_MINUTES = [10, 10, 10, 15, 8, 5];
 
-const CLUB_TAG = 'Basic Speaking Club';
-const LEVEL = 'Beginner (A0–A1)';
-const DURATION = '60 minutes';
-const LANGUAGES = '🇬🇧 English';
-const DECORATOR = '🌱';
-const RUN = 'demo with one student (2 min) → pairs (5 min) → swap roles (5 min) → one pair performs for the room (3 min).';
-const OPINION_CHUNKS = 'I think… / For me… / It is good. / It is bad.';
-const PREFERENCE_CHUNKS = 'I prefer… / I like [A] more than [B]. / [A] is better for me.';
-const CARD_6_NOTE = 'write the three best sentences on the board, then three corrections as "we said / we can say". Fluency first — do not interrupt during the cards.';
-
-const CARDS = [
-  { n: 1, title: 'Intro + 10 core words', time: '10 min' },
-  { n: 2, title: 'Discussion + opinion chunks', time: '10 min' },
-  { n: 3, title: 'Which will you choose? + preference chunks', time: '10 min' },
-  { n: 4, title: 'Real-life mini-action', time: '15 min' },
-  { n: 5, title: 'Looking ahead', time: '8 min' },
-  { n: 6, title: 'Outro & takeaway', time: '5 min' }
+const LEVELS = [
+  {
+    key: 'A0-A1',
+    roundMinutes: [12, 10, 8, 15, 8, 5],
+    data: 'data/basic-speaking-club-sessions.json',
+    out: 'sessions/basic-speaking-club',
+    hub: 'basic-speaking-club',
+    clubTag: 'Basic Speaking Club',
+    levelLabel: 'Beginner (A0–A1)',
+    levelRange: 'A0–A1',
+    themeClass: 'theme-basic-speaking',
+    decorator: '🌱',
+    duration: '60 minutes',
+    languages: '🇬🇧 English',
+    hero: 'linear-gradient(135deg, #087A80, #0B4749)',
+    defaultTopic: 'Everyday Life',
+    wordLevel: 'A1',
+    run: 'Show the model with one pair (2 min). Breakout rooms of 2 (5 min). Swap roles (5 min). One pair shares one sentence in the main room (3 min).',
+    opinionChunks: 'I think… / For me… / It is good. / It is bad.',
+    preferenceChunks: 'I prefer… / I like [A] more than [B]. / [A] is better for me.',
+    roundTitles: [
+      'Vocabulary + 10 core words',
+      'Discussion + opinion chunks',
+      'This or that + preference chunks',
+      'Real-life mini-action',
+      'Looking ahead',
+      'Outro & takeaway'
+    ],
+    roundGoals: [
+      'Recognise and say ten core words.',
+      'Give one opinion.',
+      'Choose between two options and say why.',
+      'Complete a short real-life exchange.',
+      'Say one simple plan.',
+      'Keep one word and one small goal.'
+    ],
+    ladderHeaders: ['Function', 'A0', 'A0+', 'A1'],
+    ladderRows: s => [
+      ['Opinion', 'Good. Bad.', 'I think it is good.', s.model],
+      ['Preference', 'This. That.', 'I prefer this one.', s.pref_example],
+      ['Future', 'Tomorrow — home.', 'Tomorrow I will go home.', s.future.model]
+    ]
+  },
+  {
+    key: 'A2',
+    roundMinutes: [10, 10, 10, 15, 8, 5],
+    data: 'data/a2-speaking-club-sessions.json',
+    out: 'sessions/a2-speaking-club',
+    hub: 'a2-speaking-club',
+    clubTag: 'A2 Speaking Club',
+    levelLabel: 'Elementary (A2)',
+    levelRange: 'A2',
+    themeClass: 'theme-a2-speaking',
+    decorator: '🌿',
+    duration: '60 minutes',
+    languages: '🇬🇧 English',
+    hero: 'linear-gradient(135deg, #0F6E56, #064E4A)',
+    defaultTopic: 'Everyday Life',
+    wordLevel: 'A2',
+    run: 'Show the model with one pair (2 min). Breakout rooms of 2 (5 min). Swap roles (5 min). Two pairs report one idea (3 min).',
+    opinionChunks: 'In my opinion… / I think… because… / For me… / I agree because…',
+    preferenceChunks: 'I would rather… / I prefer… because… / … is better for me because…',
+    roundTitles: [
+      'Vocabulary + 10 key words',
+      'Discussion + opinion frames',
+      'This or that + preference frames',
+      'Real-life task',
+      'Plans & predictions',
+      'Outro & takeaway'
+    ],
+    roundGoals: [
+      'Use ten key words in short sentences.',
+      'Give an opinion with a reason.',
+      'Compare two options and choose.',
+      'Complete a practical everyday task.',
+      'Talk about plans and predictions.',
+      'Review one phrase and one next step.'
+    ],
+    ladderHeaders: ['Function', 'A2', 'A2+', 'B1'],
+    ladderRows: s => [
+      ['Opinion', 'I think…', 'I think… because…', s.model],
+      ['Preference', 'I prefer…', 'I would rather… because…', s.pref_example],
+      ['Future', 'I am going to…', 'I think I will…', s.future.model]
+    ]
+  },
+  {
+    key: 'B1-B2',
+    roundMinutes: [8, 12, 10, 15, 8, 5],
+    data: 'data/b1-b2-speaking-club-sessions.json',
+    out: 'sessions/b1-b2-speaking-club',
+    hub: 'b1-b2-speaking-club',
+    clubTag: 'B1–B2 Speaking Club',
+    levelLabel: 'Intermediate (B1–B2)',
+    levelRange: 'B1–B2',
+    themeClass: 'theme-b1-b2-speaking',
+    decorator: '🚀',
+    duration: '60 minutes',
+    languages: '🇬🇧 English',
+    hero: 'linear-gradient(135deg, #1e2f6b, #0F6E56)',
+    defaultTopic: 'Culture & Society',
+    wordLevel: 'B1',
+    run: 'Model one exchange (2 min). Breakout rooms of 2–3 (5 min). Swap roles (5 min). Each group shares its decision (3 min).',
+    opinionChunks: 'From my point of view… / It seems to me… / I would argue that… / I take your point, but…',
+    preferenceChunks: 'I would opt for… / I lean towards… because… / … appeals to me because…',
+    roundTitles: [
+      'Vocabulary + 10 target words',
+      'Discussion + hedging language',
+      'Dilemma + stance frames',
+      'Scenario task',
+      'Speculation & projection',
+      'Outro & takeaway'
+    ],
+    roundGoals: [
+      'Use ten target words accurately.',
+      'Develop an argument with hedging.',
+      'Take a stance on a dilemma.',
+      'Negotiate a realistic scenario.',
+      'Speculate about causes and effects.',
+      'Consolidate one structure and one correction.'
+    ],
+    ladderHeaders: ['Function', 'B1', 'B1+', 'B2'],
+    ladderRows: s => [
+      ['Opinion', 'I think…', 'It seems to me…', s.model],
+      ['Preference', 'I prefer…', 'I would opt for…', s.pref_example],
+      ['Future', 'It will probably…', 'It is likely that…', s.future.model]
+    ]
+  },
+  {
+    key: 'C1-C2',
+    roundMinutes: [8, 12, 10, 15, 8, 5],
+    data: 'data/c1-c2-speaking-club-sessions.json',
+    out: 'sessions/c1-c2-speaking-club',
+    hub: 'c1-c2-speaking-club',
+    clubTag: 'C1–C2 Speaking Club',
+    levelLabel: 'Advanced (C1–C2)',
+    levelRange: 'C1–C2',
+    themeClass: 'theme-c1-c2-speaking',
+    decorator: '🧠',
+    duration: '60 minutes',
+    languages: '🇬🇧 English',
+    hero: 'linear-gradient(135deg, #3b1f4d, #7A280B)',
+    defaultTopic: 'Philosophy & Ethics',
+    wordLevel: 'C1',
+    run: 'Model one position (2 min). Breakout rooms of 2–3 (5 min). Swap roles (5 min). Hold a short whole-room debate (3 min).',
+    opinionChunks: 'It is worth considering… / One could argue… / The way I see it… / That may be true up to a point, but…',
+    preferenceChunks: 'I would favour… / I am inclined to… because… / On balance, … seems preferable because…',
+    roundTitles: [
+      'Vocabulary + 10 nuanced items',
+      'Debate + rhetorical frames',
+      'Position choice + concession',
+      'Scenario / roleplay',
+      'Projection & implications',
+      'Outro & takeaway'
+    ],
+    roundGoals: [
+      'Use ten nuanced items with precision.',
+      'Build a structured argument.',
+      'Defend a position and concede a point.',
+      'Handle a complex scenario.',
+      'Project consequences and implications.',
+      'Refine register and repair one error.'
+    ],
+    ladderHeaders: ['Function', 'C1', 'C1+', 'C2'],
+    ladderRows: s => [
+      ['Opinion', 'I would argue…', 'It could be contended…', s.model],
+      ['Preference', 'I favour…', 'On balance, I favour…', s.pref_example],
+      ['Future', 'This may well…', 'The likely upshot is…', s.future.model]
+    ]
+  }
 ];
+
+
+const ROUND_SKILLS = {
+  'A0-A1': ['Notice & repeat', 'Say your opinion', 'Choose & say why', 'Mini-action roleplay', 'One simple plan', 'Reflect & self-check'],
+  'A2': ['Words in context', 'Opinion with reason', 'Compare & choose', 'Everyday task', 'Plans & predictions', 'Reflect & self-check'],
+  'B1-B2': ['Collocation & nuance', 'Argument with hedging', 'Dilemma & stance', 'Negotiation / mediation', 'Speculation & projection', 'Reflect & self-check'],
+  'C1-C2': ['Nuance & register', 'Structured argument', 'Concession & rebuttal', 'Mediation / complex scenario', 'Implications & stance', 'Reflect & self-check']
+};
+
+const HOST_CARDS = {
+  'A0-A1': '1. Say hello. 2. Read the words. 3. Ask the question. 4. Start the timer. 5. Say "two stars and a wish".',
+  'A2': '1. Say hello. 2. Read the words. 3. Ask for a reason. 4. Start the timer. 5. Say "two stars and a wish".',
+  'B1-B2': '1. Say hello. 2. Read the words. 3. Ask for a claim and a hedge. 4. Start the timer. 5. Say "two stars and a wish".',
+  'C1-C2': '1. Say hello. 2. Read the items. 3. Ask for a claim, evidence and a concession. 4. Start the timer. 5. Say "two stars and a wish".'
+};
+
+const HOST_SCRIPTS = {
+  'A0-A1': [
+    'Read the ten words. Repeat each one. Then each person says one sentence with a word.',
+    'Read the question and the model. 30 seconds to think. Each person answers. Then compare.',
+    'Read the choice. Each person chooses and says why. Use the frame.',
+    'put pairs in breakout rooms. A and B read the roles. Swap after 5 minutes. One pair shares one sentence.',
+    'Read the prompts. Each person says one plan for next week.',
+    'Do the self-check. Each person gives two stars and a wish.'
+  ],
+  'A2': [
+    'Read the ten words and examples. Each person uses three words in a sentence.',
+    'Read the question and model. 30 seconds to prepare. Each person gives an opinion with because.',
+    'Read the choices. Each person chooses and gives one reason.',
+    'put pairs in breakout rooms. Read the roles. Swap after 5 minutes. Two pairs report one idea.',
+    'Read the prompts. Each person talks about a plan or prediction.',
+    'Do the self-check. Each person gives two stars and a wish.'
+  ],
+  'B1-B2': [
+    'Read the ten words and examples. Each person uses three words in a precise sentence.',
+    'Read the question and model. Prepare one claim, one reason and one hedge.',
+    'Read the dilemma. Each person takes a stance and concedes one point.',
+    'put pairs or trios in breakout rooms. Read the roles. Swap after 5 minutes. Each group shares its decision.',
+    'Read the prompts. Each person speculates about causes and effects.',
+    'Do the self-check. Each person gives two stars and a wish.'
+  ],
+  'C1-C2': [
+    'Read the ten items and examples. Each person uses three items with precision.',
+    'Read the question and model. Prepare a claim, evidence and a concession.',
+    'Read the position choice. Each person defends a position and concedes a point.',
+    'put pairs or trios in breakout rooms. Read the roles. Swap after 5 minutes. Hold a short whole-room debate.',
+    'Read the prompts. Each person projects consequences and implications.',
+    'Do the self-check. Each person gives two stars and a wish.'
+  ]
+};
 
 function esc(str) {
   return String(str)
@@ -51,28 +253,41 @@ function attr(str) {
   return esc(str).replace(/"/g, '&quot;');
 }
 
-function pageTitle(s) {
-  return `Session ${s.number}: ${s.title} — Basic Speaking Club (A0–A1)`;
+function sayBtn(text) {
+  return `<button class="say-btn" type="button" data-say="${attr(text)}" aria-label="Say: ${attr(text)}">🔊</button>`;
 }
 
 function sessionHeading(s) {
   return `Session ${s.number}: ${s.title}`;
 }
 
-function cardHead(card, extra) {
+function pageTitle(s, cfg) {
+  return `${sessionHeading(s)} — ${cfg.clubTag} (${cfg.levelRange})`;
+}
+
+function roundHead(cfg, n, extra) {
+  const title = cfg.roundTitles[n - 1];
+  const skill = (ROUND_SKILLS[cfg.key] || [])[n - 1] || '';
   return `            <div class="card-head">
-              <h2>Card ${card.n} — ${esc(card.title)}${extra ? ': ' + esc(extra) : ''}</h2>
-              <span class="card-time">${card.time}</span>
+              <div>
+                <h2>Round ${n} — ${esc(title)}${extra ? ': ' + esc(extra) : ''}</h2>
+                <span class="card-skill">Skill focus: ${esc(skill)}</span>
+              </div>
+              <span class="card-time">${(cfg.roundMinutes || ROUND_MINUTES)[n - 1]} min</span>
             </div>`;
 }
 
-function card1(s) {
-  const pills = s.words.map(w => `              <span class="vocab-pill">${esc(w[0])}</span>`).join('\n');
+function round1(s, cfg) {
+  const items = s.words.map(w => `              <div class="vocab-item">
+                <span class="vocab-word">${esc(w[0])} ${sayBtn(w[0])}</span>
+                <span class="vocab-cue">${esc(w[1])}</span>
+                <span class="vocab-pron">${esc(w[2])}</span>
+              </div>`).join('\n');
   return `          <section class="card">
-${cardHead(CARDS[0])}
-            <p>Point, repeat, then test your partner. Use pictures or real objects on the table.</p>
+${roundHead(cfg, 1)}
+            <p>Meet the ten words. Tap 🔊 to hear each word, repeat it, then use it in a sentence with your partner.</p>
             <div class="vocab-grid">
-${pills}
+${items}
             </div>
             <div class="question-card">
               <p><strong>Warm-up:</strong> ${esc(s.warmup)}</p>
@@ -83,155 +298,202 @@ ${pills}
           </section>`;
 }
 
-function card2(s) {
+function round2(s, cfg) {
   return `          <section class="card">
-${cardHead(CARDS[1])}
-            <p>Think alone for 30 seconds, tell your partner, then three people tell the room.</p>
+${roundHead(cfg, 2)}
+            <p>Think for 30 seconds, tell your partner, then three people share in the main room.</p>
             <div class="frame-box">
-              <strong>Opinion chunks:</strong> <code>${esc(OPINION_CHUNKS)}</code>
+              <strong>Opinion frames:</strong> <code>${esc(cfg.opinionChunks)}</code>
             </div>
             <div class="question-card">
-              <p><strong>Question:</strong> ${esc(s.question)}</p>
-              <p><strong>Model:</strong> ${esc(s.model)}</p>
+              <p><strong>Question:</strong> ${esc(s.question)} ${sayBtn(s.question)}</p>
+              <p><strong>Model:</strong> ${esc(s.model)} ${sayBtn(s.model)}</p>
             </div>
+            <p class="care-note"><strong>Care note:</strong> Personal stories are optional. You can pass or use a fictional example.</p>
           </section>`;
 }
 
-function card3(s) {
+function round3(s, cfg) {
   const choices = s.choices.map(c => `              <li>${esc(c)}</li>`).join('\n');
   return `          <section class="card">
-${cardHead(CARDS[2])}
-            <p>Hands up for each side first, then each person says their line.</p>
+${roundHead(cfg, 3)}
+            <p>Choose a side for each pair, then say your line with a reason.</p>
             <div class="frame-box">
-              <strong>Preference chunks:</strong> <code>${esc(PREFERENCE_CHUNKS)}</code>
+              <strong>Preference frames:</strong> <code>${esc(cfg.preferenceChunks)}</code>
             </div>
             <ul>
 ${choices}
             </ul>
             <p><strong>Example:</strong> ${esc(s.pref_example)}</p>
+${s.play ? `            <div class="question-card">
+              <p><strong>Quick play:</strong> ${esc(s.play)}</p>
+            </div>` : ''}
           </section>`;
 }
 
-function card4(s) {
+function round4(s, cfg) {
   const frames = s.roleplay.frames.map(f => `              <li>${esc(f)}</li>`).join('\n');
   return `          <section class="card">
-${cardHead(CARDS[3], s.roleplay.title)}
+${roundHead(cfg, 4, s.roleplay.title)}
             <p>${esc(s.roleplay.scenario)}</p>
             <ul>
 ${frames}
             </ul>
-            <p><strong>How to run it:</strong> ${esc(RUN)}</p>
+            <p><strong>Host script:</strong> ${esc(cfg.run)}</p>
           </section>`;
 }
 
-function card5(s) {
+function round5(s, cfg) {
   return `          <section class="card">
-${cardHead(CARDS[4])}
+${roundHead(cfg, 5)}
             <div class="frame-box">
-              <strong>Future chunks:</strong> <code>${esc(s.future.chunks)}</code>
+              <strong>Future frames:</strong> <code>${esc(s.future.chunks)}</code>
             </div>
             <div class="question-card">
-              <p><strong>Prompts:</strong> ${esc(s.future.prompts)}</p>
-              <p><strong>Model:</strong> ${esc(s.future.model)}</p>
+              <p><strong>Prompts:</strong> ${esc(s.future.prompts)} ${sayBtn(s.future.prompts)}</p>
+              <p><strong>Model:</strong> ${esc(s.future.model)} ${sayBtn(s.future.model)}</p>
             </div>
           </section>`;
 }
 
-function card6(s) {
+function round6(s, cfg) {
   return `          <section class="card">
-${cardHead(CARDS[5])}
+${roundHead(cfg, 6)}
             <p><strong>Wrap-up:</strong> ${esc(s.takeaway)}</p>
-            <p><strong>Facilitator note:</strong> ${CARD_6_NOTE}</p>
+${Array.isArray(s.self_check) && s.self_check.length ? `            <div class="question-card">
+              <p><strong>Self-check:</strong> tick the statements you can do.</p>
+              <ul>
+${s.self_check.map(x => `                <li>${esc(x)}</li>`).join('\n')}
+              </ul>
+            </div>` : ''}
+            <div class="question-card">
+              <p><strong>Exit ticket:</strong> write one word, one sentence and one question for next time.</p>
+            </div>
+            <p><strong>Host recap:</strong> ask each person for one sentence they are proud of. Type three good sentences in the chat. Then ask for one "we said / we can say" correction. Do not interrupt during the rounds.</p>
           </section>`;
 }
 
-function ladder(s) {
+function ladder(s, cfg) {
+  const head = cfg.ladderHeaders.map(h => `<th>${esc(h)}</th>`).join('');
+  const rows = cfg.ladderRows(s).map(r => `                <tr>${r.map(c => `<td>${esc(c)}</td>`).join('')}</tr>`).join('\n');
   return `          <section class="card card-ladder">
             <div class="card-head">
-              <h2>Helper sheet — the chunk ladder</h2>
+              <h2>Helper sheet — the language ladder</h2>
               <span class="card-time">use the rung you are ready for</span>
             </div>
             <table class="ladder">
               <thead>
-                <tr><th>Function</th><th>A0</th><th>A0+</th><th>A1</th></tr>
+                <tr>${head}</tr>
               </thead>
               <tbody>
-                <tr><td>Opinion</td><td>Good. Bad.</td><td>I think it is good.</td><td>${esc(s.model)}</td></tr>
-                <tr><td>Preference</td><td>This. That.</td><td>I prefer this one.</td><td>${esc(s.pref_example)}</td></tr>
-                <tr><td>Future</td><td>Tomorrow — home.</td><td>Tomorrow I will go home.</td><td>${esc(s.future.model)}</td></tr>
+${rows}
               </tbody>
             </table>
-            <p><strong>Weaker group:</strong> ${esc(s.weaker)} <strong>Stronger group:</strong> ${esc(s.stronger)}</p>
+            <p><strong>Choose your rung.</strong> Comfortable: ${esc(s.weaker)} Stretch: ${esc(s.stronger)}</p>
           </section>`;
 }
 
-function contentHtml(s) {
-  return `        <p class="session-lead">${esc(s.lead)}</p>
+function contentHtml(s, cfg) {
+  const skills = (ROUND_SKILLS[cfg.key] || []).map((x, i) => `<li><strong>Round ${i + 1}:</strong> ${esc(x)}</li>`).join('');
+  const script = (HOST_SCRIPTS[cfg.key] || []).map((x, i) => `<li><strong>Round ${i + 1}:</strong> ${esc(x)}</li>`).join('');
+  return `        <details class="run-sheet">
+          <summary>▶ Run this session without a teacher (click to open)</summary>
+          <div class="run-sheet-body">
+            <p><strong>Before you start.</strong> Choose a host and a timekeeper. Check your mic, camera (optional), chat and breakout rooms. Agree: English only, help each other, no interrupting, keep time, you can pass, share only what you are comfortable with. The host invites each person to speak, quieter voices first. Pair a more confident speaker with a quieter speaker, and rotate partners each round. The timekeeper gives a one-minute warning.</p>
+            <p><strong>If you are online.</strong> Use breakout rooms of 2. Platforms: Zoom Breakout Rooms · Teams Rooms · Meet Breakout rooms. With 3 people, C observes and times, then swap. With 4, make two pairs. With 6–10, make 3–5 rooms of 2; the host visits one room and the timekeeper keeps the main timer. With 10+, split into two groups, each with a host and a timekeeper; compare one idea at the end. If you cannot create breakout rooms, use the main room: one pair speaks, the others listen and note one sentence, then swap. If you are alone, record a voice note or use the chat, then join another room. If your camera is off, type your answer in the chat or describe instead of showing. Vote in the poll or type A/B/C in the chat — do not move around. Camera optional; mute when not speaking. Type HOST in the chat if your room needs help. Do not record without everyone's consent. Use captions if available.</p>
+            <p><strong>Repair kit.</strong> Use these when you get stuck: <em>Can you repeat that? · What does … mean? · How do you say …? · Can you speak more slowly? · I don't understand.</em></p>
+            <p><strong>Round map and skills.</strong></p>
+            <ul>${skills}</ul>
+            <p><strong>Host script.</strong> The host reads the round goal, starts the timer, and brings everyone back. <strong>Grammar challenge:</strong> use the target structure at least twice in Round 2 or Round 5.</p>
+            <ul>${script}</ul>
+            <p><strong>At the end.</strong> Do the self-check. Then each person gives <strong>two stars and a wish</strong>: two things they did well and one thing they will try next time. Keep a notebook: one word, one sentence and one question for next time. Choose a different host for the next session.</p>
+          </div>
+        </details>
+
+        <div class="frame-box host-card">
+          <p><strong>Host card.</strong> ${esc(HOST_CARDS[cfg.key] || '')}</p>
+          <p><strong>If you are stuck:</strong> "Can you repeat that?" · "What does … mean?" · "How do you say …?" · "I don't understand."</p>
+          <p><strong>Online:</strong> pairs in rooms · 3 people = C times · vote in the chat. Personal stories are optional. Use captions; ask for repeats; use the chat if speaking is hard.</p>
+        </div>
+
+        <p class="session-lead">${esc(s.lead)}</p>
+
+        <div class="frame-box session-meta">
+          <p><strong>By the end:</strong> ${esc(s.can_do || '')}</p>
+          <p><strong>Grammar focus (target):</strong> ${esc(s.grammar_focus || '')} — e.g. ${esc(s.grammar_example || '')} ${sayBtn(s.grammar_example || '')}</p>
+          <p><strong>Pronunciation:</strong> ${esc(s.pronunciation || '')}</p>
+        </div>
 
         <div class="card-grid">
 
-${card1(s)}
+${round1(s, cfg)}
 
-${card2(s)}
+${round2(s, cfg)}
 
-${card3(s)}
+${round3(s, cfg)}
 
-${card4(s)}
+${round4(s, cfg)}
 
-${card5(s)}
+${round5(s, cfg)}
 
-${card6(s)}
+${round6(s, cfg)}
 
-${ladder(s)}
+${ladder(s, cfg)}
 
         </div>`;
 }
 
-function renderHtml(s, template) {
+function renderHtml(s, cfg, template) {
   const html = template
-    .replace(/{{PAGE_TITLE}}/g, () => attr(pageTitle(s)))
-    .replace(/{{CANONICAL_URL}}/g, () => `https://cosylanguages.github.io/COSYevents/sessions/basic-speaking-club/${s.slug}.html`)
-    .replace(/{{DESCRIPTION}}/g, () => attr(`${sessionHeading(s)} — ${s.date}. Basic Speaking Club session with vocabulary, discussion questions and free materials.`))
+    .replace(/{{PAGE_TITLE}}/g, () => attr(pageTitle(s, cfg)))
+    .replace(/{{CANONICAL_URL}}/g, () => `${SITE}/${cfg.out}/${s.slug}.html`)
+    .replace(/{{DESCRIPTION}}/g, () => attr(`${sessionHeading(s)} — ${s.date}. ${cfg.clubTag} (${cfg.levelRange}) session with vocabulary, discussion questions and free materials.`))
     .replace(/{{TITLE}}/g, () => esc(sessionHeading(s)))
     .replace(/{{DATE}}/g, () => esc(s.date))
+    .replace(/{{LEVEL}}/g, () => esc(cfg.levelLabel))
     .replace(/{{BREADCRUMB}}/g, () => esc(sessionHeading(s)))
-    .replace(/{{CONTENT}}/g, () => contentHtml(s));
+    .replace(/{{CLUB_TAG}}/g, () => esc(cfg.clubTag))
+    .replace(/{{DECORATOR}}/g, () => esc(cfg.decorator))
+    .replace(/{{HERO}}/g, () => cfg.hero)
+    .replace(/{{THEME_CLASS}}/g, () => cfg.themeClass)
+    .replace(/{{HUB}}/g, () => cfg.hub)
+    .replace(/{{CONTENT}}/g, () => contentHtml(s, cfg));
   return stampHtml(html).html;
 }
 
-function renderMarkdown(s) {
+function renderMarkdown(s, cfg) {
   const vocabulary = s.words.map(w => ({
     word: w[0],
     pos: w[3],
     definition: w[4],
     example: w[5],
-    level: 'A1',
-    primary_theme: 'everyday-life',
+    level: cfg.wordLevel,
+    primary_theme: s.primary_theme || 'everyday-life',
     sub_theme: s.sub_theme || 'routines'
   }));
 
   const front = {
     title: sessionHeading(s),
-    page_title: pageTitle(s),
+    page_title: pageTitle(s, cfg),
     breadcrumbs_current: sessionHeading(s),
-    club_tag: CLUB_TAG,
+    club_tag: cfg.clubTag,
     date: s.date,
-    theme_class: 'theme-basic-speaking',
-    decorator_icon: DECORATOR,
-    duration: DURATION,
-    languages: LANGUAGES,
-    level: LEVEL,
-    topic: s.topic || 'Everyday Life',
+    theme_class: cfg.themeClass,
+    decorator_icon: cfg.decorator,
+    duration: cfg.duration,
+    languages: cfg.languages,
+    level: cfg.levelLabel,
+    topic: s.topic || cfg.defaultTopic,
+    vocabulary_theme: s.vocabulary_theme || s.title,
     description: s.lead,
     vocabulary,
-    cards: [
-      { card: 1, title: CARDS[0].title, minutes: 10, goal: 'Recognise and say ten core words.', frame: s.say },
-      { card: 2, title: CARDS[1].title, minutes: 10, goal: 'Give one opinion.', frame: OPINION_CHUNKS },
-      { card: 3, title: CARDS[2].title, minutes: 10, goal: 'Choose between two options and say why.', frame: PREFERENCE_CHUNKS },
-      { card: 4, title: `${CARDS[3].title}: ${s.roleplay.title}`, minutes: 15, goal: s.roleplay.scenario, frame: s.roleplay.frames[0] },
-      { card: 5, title: CARDS[4].title, minutes: 8, goal: 'Say one simple plan.', frame: s.future.chunks },
-      { card: 6, title: CARDS[5].title, minutes: 5, goal: 'Keep one word and one small goal.', frame: s.takeaway }
-    ],
+    rounds: cfg.roundTitles.map((title, i) => ({
+      round: i + 1,
+      title,
+      minutes: (cfg.roundMinutes || ROUND_MINUTES)[i],
+      goal: cfg.roundGoals[i],
+      frame: [s.say, cfg.opinionChunks, cfg.preferenceChunks, s.roleplay.frames[0], s.future.chunks, s.takeaway][i]
+    })),
     mistakes: []
   };
 
@@ -239,11 +501,21 @@ function renderMarkdown(s) {
     .map(w => `| ${w[0]} | ${w[1]} | ${w[2]} |`)
     .join('\n');
 
+  const ladderRows = cfg.ladderRows(s)
+    .map(r => `| ${r.join(' | ')} |`)
+    .join('\n');
+
   const body = `# ${sessionHeading(s)}
 
 ${s.lead}
 
-## Card 1 — ${CARDS[0].title} (10 min)
+**By the end:** ${s.can_do || ''}
+
+**Grammar focus (target):** ${s.grammar_focus || ''} — e.g. ${s.grammar_example || ''}
+
+**Pronunciation:** ${s.pronunciation || ''}
+
+## Round 1 — ${cfg.roundTitles[0]} (${(cfg.roundMinutes || ROUND_MINUTES)[0]} min)
 
 | Word | Picture cue | Say it |
 |---|---|---|
@@ -253,51 +525,58 @@ Warm-up: ${s.warmup}
 
 Say it: ${s.say}
 
-## Card 2 — ${CARDS[1].title} (10 min)
+## Round 2 — ${cfg.roundTitles[1]} (${(cfg.roundMinutes || ROUND_MINUTES)[1]} min)
 
-Chunks: ${OPINION_CHUNKS}
+Frames: ${cfg.opinionChunks}
 
 Question: ${s.question}
 
 Model: ${s.model}
 
-## Card 3 — ${CARDS[2].title} (10 min)
+Care note: Personal stories are optional. You can pass or use a fictional example.
 
-Chunks: ${PREFERENCE_CHUNKS}
+## Round 3 — ${cfg.roundTitles[2]} (${(cfg.roundMinutes || ROUND_MINUTES)[2]} min)
+
+Frames: ${cfg.preferenceChunks}
 
 ${s.choices.map(c => `- ${c}`).join('\n')}
 
 Example: ${s.pref_example}
 
-## Card 4 — ${CARDS[3].title}: ${s.roleplay.title} (15 min)
+Quick play: ${s.play || ''}
+
+## Round 4 — ${cfg.roundTitles[3]}: ${s.roleplay.title} (${(cfg.roundMinutes || ROUND_MINUTES)[3]} min)
 
 ${s.roleplay.scenario}
 
 ${s.roleplay.frames.map(f => `- ${f}`).join('\n')}
 
-How to run it: ${RUN}
+Host script: ${cfg.run}
 
-## Card 5 — ${CARDS[4].title} (8 min)
+## Round 5 — ${cfg.roundTitles[4]} (${(cfg.roundMinutes || ROUND_MINUTES)[4]} min)
 
-Chunks: ${s.future.chunks}
+Frames: ${s.future.chunks}
 
 Prompts: ${s.future.prompts}
 
 Model: ${s.future.model}
 
-## Card 6 — ${CARDS[5].title} (5 min)
+## Round 6 — ${cfg.roundTitles[5]} (${(cfg.roundMinutes || ROUND_MINUTES)[5]} min)
 
 ${s.takeaway}
 
-Facilitator note: ${CARD_6_NOTE}
+Self-check — tick the statements you can do:
+${(s.self_check || []).map(x => `- ${x}`).join('\n')}
 
-## Helper sheet — the chunk ladder
+Exit ticket: write one word, one sentence and one question for next time.
 
-| Function | A0 | A0+ | A1 |
-|---|---|---|---|
-| Opinion | Good. Bad. | I think it is good. | ${s.model} |
-| Preference | This. That. | I prefer this one. | ${s.pref_example} |
-| Future | Tomorrow — home. | Tomorrow I will go home. | ${s.future.model} |
+Host recap: ask each person for one sentence they are proud of. Type three good sentences in the chat. Then ask for one "we said / we can say" correction. Do not interrupt during the rounds.
+
+## Helper sheet — the language ladder
+
+| ${cfg.ladderHeaders.join(' | ')} |
+|---${cfg.ladderHeaders.slice(1).map(() => '|---').join('')}|
+${ladderRows}
 
 Weaker group: ${s.weaker} Stronger group: ${s.stronger}
 `;
@@ -306,24 +585,33 @@ Weaker group: ${s.weaker} Stronger group: ${s.stronger}
 }
 
 function build({ check = false } = {}) {
-  const sessions = JSON.parse(fs.readFileSync(DATA_PATH, 'utf8'));
-  const template = fs.readFileSync(TEMPLATE_PATH, 'utf8');
+  const template = fs.readFileSync(path.join(ROOT, 'templates/basic-speaking-club-session.html'), 'utf8');
   const stale = [];
+  let total = 0;
 
-  for (const s of sessions) {
-    const htmlPath = path.join(OUT_DIR, `${s.slug}.html`);
-    const mdPath = path.join(OUT_DIR, `${s.slug}.md`);
-    const html = renderHtml(s, template);
-    const md = renderMarkdown(s);
+  for (const cfg of LEVELS) {
+    const dataPath = path.join(ROOT, cfg.data);
+    if (!fs.existsSync(dataPath)) continue;
+    const sessions = JSON.parse(fs.readFileSync(dataPath, 'utf8'));
+    const outDir = path.join(ROOT, cfg.out);
+    if (!check && !fs.existsSync(outDir)) fs.mkdirSync(outDir, { recursive: true });
 
-    for (const [file, next] of [[htmlPath, html], [mdPath, md]]) {
-      const current = fs.existsSync(file) ? fs.readFileSync(file, 'utf8') : null;
-      if (current === next) continue;
-      if (check) {
-        stale.push(path.relative(path.join(__dirname, '..'), file));
-      } else {
-        fs.writeFileSync(file, next, 'utf8');
-        console.log(`[written] ${path.relative(path.join(__dirname, '..'), file)}`);
+    for (const s of sessions) {
+      total++;
+      const htmlPath = path.join(outDir, `${s.slug}.html`);
+      const mdPath = path.join(outDir, `${s.slug}.md`);
+      const html = renderHtml(s, cfg, template);
+      const md = renderMarkdown(s, cfg);
+
+      for (const [file, next] of [[htmlPath, html], [mdPath, md]]) {
+        const current = fs.existsSync(file) ? fs.readFileSync(file, 'utf8') : null;
+        if (current === next) continue;
+        if (check) {
+          stale.push(path.relative(ROOT, file));
+        } else {
+          fs.writeFileSync(file, next, 'utf8');
+          console.log(`[written] ${path.relative(ROOT, file)}`);
+        }
       }
     }
   }
@@ -333,11 +621,11 @@ function build({ check = false } = {}) {
     stale.forEach(f => console.error(`  ${f}`));
     process.exit(1);
   }
-  if (check) console.log(`All ${sessions.length} basic speaking club sessions are up to date.`);
+  if (check) console.log(`All ${total} speaking-club sessions are up to date.`);
 }
 
 if (require.main === module) {
   build({ check: process.argv.includes('--check') });
 }
 
-module.exports = { build, renderHtml, renderMarkdown };
+module.exports = { build, renderHtml, renderMarkdown, LEVELS };

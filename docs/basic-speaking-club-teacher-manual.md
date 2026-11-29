@@ -1,4 +1,4 @@
-# COSYlanguages A0–A1 Speaking Club Teacher Manual
+# COSYlanguages Speaking Club Teacher & Host Manual (A0–C2)
 
 ## Part 1. Teaching Philosophy, Classroom Management & Lesson Delivery System
 
@@ -63,9 +63,9 @@ Words must cycle through:
 
 ---
 
-### Part 2. The Six-Card Session Structure
+### Part 2. The Six-Round Session Structure
 
-Every session page in the club follows the same six cards. The order never changes,
+Every session page in the club follows the same six rounds. The order never changes,
 so the group always knows what happens next and all their attention stays on the words.
 
 **Where the content lives.** The topic content for all 30 sessions is in
@@ -78,22 +78,22 @@ npm run check-basic-speaking-club     # fail if a page is out of date
 ```
 
 Edit the data file, not the HTML. A new session is a new object in the array — the six
-cards, the timings and the helper sheet come from the template.
+rounds, the timings and the helper sheet come from the template.
 
-| Card | Time | What happens | What students produce |
+| Round | Time | What happens | What students produce |
 |---|---|---|---|
-| 1. Intro + 10 core words | 10 min | Ten words with pictures or real objects; show, repeat, then pairs test each other | Single words, pointing, repetition |
+| 1. Vocabulary + 10 core words | 10 min | Ten words with pictures or real objects; show, repeat, then pairs test each other | Single words, pointing, repetition |
 | 2. Discussion + opinion chunks | 10 min | One question, one model answer, then think → partner → room | One opinion sentence |
 | 3. Which will you choose? | 10 min | Three this-or-that choices; hands up first, then say the line | "I prefer X" plus a reason if ready |
 | 4. Real-life mini-action | 15 min | Role-play in pairs: order, ask, or solve a small everyday problem | A four to six line exchange |
 | 5. Looking ahead | 8 min | Simple future frames about tonight, the weekend, next week | One plan sentence |
 | 6. Outro & takeaway | 5 min | One word you liked + one tiny goal, then board work | Two short sentences |
 
-Cards 1–6 total 58 minutes, which leaves two minutes of slack. Card 4 is the only
-card that gets more time when the group is slow. For a 90-minute club, run the six
-cards first and add a second round of Card 4 with new partners.
+Rounds 1–6 total 58 minutes, which leaves two minutes of slack. Round 4 is the only
+round that gets more time when the group is slow. For a 90-minute club, run the six
+rounds first and add a second round of Round 4 with new partners.
 
-**How to run Card 4:** demo with one strong student (2 min) → pairs (5 min) →
+**How to run Round 4:** demo with one strong student (2 min) → pairs (5 min) →
 swap roles (5 min) → one pair performs for the room (3 min). Without the demo, A0
 pairs freeze on the first line.
 
@@ -110,15 +110,15 @@ and let people climb when they are ready. Never ask which rung someone is on.
 
 Two rules keep the ladder honest:
 
-1. **One frame per card is compulsory.** The A0 rung is the minimum, never the fallback.
+1. **One frame per round is compulsory.** The A0 rung is the minimum, never the fallback.
 2. **The A1 rung is offered, not taught.** Say it once, write it on the board, leave it there.
 
 ### Part 2c. Delivery Routines
 
 - **Rehearse, then perform.** Cards 2, 3 and 5 go: think alone (30 seconds) → say it to your partner → two or three people say it to the room.
-- **Delayed correction only.** Keep a small paper. Write three errors, maximum, without interrupting. At Card 6 put them on the board as "we said / we can say".
+- **Delayed correction only.** Keep a small paper. Write three errors, maximum, without interrupting. At Round 6 put them on the board as "we said / we can say".
 - **Point, don't explain.** If a word fails, point at the picture, mime it, or give the first sound. Translation is the last resort, and only for a noun.
-- **Same seat, new partner.** Card 4 always swaps partners; Cards 2 and 3 keep the same partner.
+- **Same seat, new partner.** Round 4 always swaps partners; Rounds 2 and 3 keep the same partner.
 
 ---
 
@@ -191,3 +191,54 @@ A0 rung is always a shorter version of the same frame (for example `I want…` b
 28. **Session 28:** Learning Styles & Education Memories (*Used to + verb*)
 29. **Session 29:** Tech Dependence & Digital Habits (*Spend + time + -ing*)
 30. **Session 30:** Life Reflections & Future Hopes (*Would like to + verb*)
+
+---
+
+## Part 4. Self-run and online mode
+
+The decks can be used without a teacher. Each page opens with a collapsible **Run this session without a teacher** panel and a visible **Host card**.
+
+### Before the session
+
+1. Choose a host and a timekeeper.
+2. Check mic, camera (optional), chat and breakout rooms.
+3. Agree: English only, help each other, no interrupting, keep time, you can pass, share only what you are comfortable with.
+4. Pair a more confident speaker with a quieter speaker. Rotate partners each round.
+5. Open the deck and the run-sheet panel.
+
+### Online logistics
+
+- Pairs: breakout rooms of 2.
+- Trios: A and B speak; C observes, times and gives feedback. Swap.
+- Four: two pairs in one room, then swap.
+- Six to ten: 3–5 rooms of 2; the host visits one room; the timekeeper keeps the main timer.
+- Alone: record a voice note or use the chat, then join another room.
+- Camera off: type your answer in the chat or describe instead of showing.
+- Voting: use the poll or type A/B/C in the chat. Do not move around.
+- Help: type HOST in the chat.
+- Platforms: Zoom Breakout Rooms; Teams Rooms; Meet Breakout rooms.
+
+### Level-specific round map
+
+| Level | Round 1 | Round 2 | Round 3 | Round 4 | Round 5 | Round 6 |
+|---|---|---|---|---|---|---|
+| A0–A1 | Notice & repeat | Say your opinion | Choose & say why | Mini-action roleplay | One simple plan | Reflect & self-check |
+| A2 | Words in context | Opinion with reason | Compare & choose | Everyday task | Plans & predictions | Reflect & self-check |
+| B1–B2 | Collocation & nuance | Argument with hedging | Dilemma & stance | Negotiation / mediation | Speculation & projection | Reflect & self-check |
+| C1–C2 | Nuance & register | Structured argument | Concession & rebuttal | Mediation / complex scenario | Implications & stance | Reflect & self-check |
+
+### Audio
+
+Tap 🔊 next to a word, question, model or grammar example to hear it. The browser reads the text aloud. If audio is unavailable, use the respelling in the vocabulary grid.
+
+### Feedback and progress
+
+- **Two stars and a wish:** two things you did well, one thing you will try next time.
+- **Exit ticket:** one word, one sentence, one question for next time.
+- **Notebook:** keep the exit tickets in one place to see progress.
+- **Portfolio:** copy the table in `docs/progress-portfolio.md` and keep one row per session.
+- **Observation sheet:** use `docs/host-observation-sheet.md` to note who spoke, who was quiet and what to review.
+
+### Host guide
+
+A one-page guide is in `docs/self-run-host-guide.md`.

@@ -10,6 +10,7 @@ duration: 60 minutes
 languages: 🇬🇧 English
 level: Beginner (A0–A1)
 topic: Everyday Life
+vocabulary_theme: Sports, Health & Competition
 description: 'Sport gives beginners verbs they can mime: run, swim, play, win. Card 4 is a conversation at a gym desk.'
 vocabulary:
   - word: run
@@ -82,33 +83,33 @@ vocabulary:
     level: A1
     primary_theme: everyday-life
     sub_theme: hobbies
-cards:
-  - card: 1
-    title: Intro + 10 core words
-    minutes: 10
+rounds:
+  - round: 1
+    title: Vocabulary + 10 core words
+    minutes: 12
     goal: Recognise and say ten core words.
     frame: I play football. / I go swimming.
-  - card: 2
+  - round: 2
     title: Discussion + opinion chunks
     minutes: 10
     goal: Give one opinion.
     frame: I think… / For me… / It is good. / It is bad.
-  - card: 3
-    title: Which will you choose? + preference chunks
-    minutes: 10
+  - round: 3
+    title: This or that + preference chunks
+    minutes: 8
     goal: Choose between two options and say why.
     frame: I prefer… / I like [A] more than [B]. / [A] is better for me.
-  - card: 4
-    title: 'Real-life mini-action: join a gym'
+  - round: 4
+    title: Real-life mini-action
     minutes: 15
-    goal: Student A works at a gym. Student B wants to join.
+    goal: Complete a short real-life exchange.
     frame: I want to join the gym.
-  - card: 5
+  - round: 5
     title: Looking ahead
     minutes: 8
     goal: Say one simple plan.
     frame: Next week, I will… / This year, I want to…
-  - card: 6
+  - round: 6
     title: Outro & takeaway
     minutes: 5
     goal: Keep one word and one small goal.
@@ -120,7 +121,13 @@ mistakes: []
 
 Sport gives beginners verbs they can mime: run, swim, play, win. Card 4 is a conversation at a gym desk.
 
-## Card 1 — Intro + 10 core words (10 min)
+**By the end:** you can talk about sports, health & competition and complete the task "join a gym".
+
+**Grammar focus (target):** Past simple: was / were — e.g. Yesterday I was tired. The football match was long.
+
+**Pronunciation:** Stress practice: run, swim, FOOT-bawl. Say each word, then use it in a sentence.
+
+## Round 1 — Vocabulary + 10 core words (12 min)
 
 | Word | Picture cue | Say it |
 |---|---|---|
@@ -139,17 +146,19 @@ Warm-up: Mime one sport. Your partner says the word.
 
 Say it: I play football. / I go swimming.
 
-## Card 2 — Discussion + opinion chunks (10 min)
+## Round 2 — Discussion + opinion chunks (10 min)
 
-Chunks: I think… / For me… / It is good. / It is bad.
+Frames: I think… / For me… / It is good. / It is bad.
 
-Question: Do you like sport? Why?
+Question: What sport do you enjoy, or why not?
 
-Model: For me, sport is good because I sleep better after it.
+Model: I think sport is good because I sleep better after it.
 
-## Card 3 — Which will you choose? + preference chunks (10 min)
+Care note: Personal stories are optional. You can pass or use a fictional example.
 
-Chunks: I prefer… / I like [A] more than [B]. / [A] is better for me.
+## Round 3 — This or that + preference chunks (8 min)
+
+Frames: I prefer… / I like [A] more than [B]. / [A] is better for me.
 
 - play a sport or watch a sport
 - exercise alone or in a team
@@ -157,7 +166,9 @@ Chunks: I prefer… / I like [A] more than [B]. / [A] is better for me.
 
 Example: I prefer the evening because I am tired in the morning.
 
-## Card 4 — Real-life mini-action: join a gym (15 min)
+Quick play: This or that: play a sport or watch a sport. Which do you choose? Tell your partner why.
+
+## Round 4 — Real-life mini-action: join a gym (15 min)
 
 Student A works at a gym. Student B wants to join.
 
@@ -168,27 +179,35 @@ Student A works at a gym. Student B wants to join.
 - From six to ten.
 - OK, thank you.
 
-How to run it: demo with one student (2 min) → pairs (5 min) → swap roles (5 min) → one pair performs for the room (3 min).
+Host script: Show the model with one pair (2 min). Breakout rooms of 2 (5 min). Swap roles (5 min). One pair shares one sentence in the main room (3 min).
 
-## Card 5 — Looking ahead (8 min)
+## Round 5 — Looking ahead (8 min)
 
-Chunks: Next week, I will… / This year, I want to…
+Frames: Next week, I will… / This year, I want to…
 
 Prompts: What will you do for your body next week? What do you want to try this year?
 
 Model: Next week I will swim two times.
 
-## Card 6 — Outro & takeaway (5 min)
+## Round 6 — Outro & takeaway (5 min)
 
 One sport word + one thing you will do next week.
 
-Facilitator note: write the three best sentences on the board, then three corrections as "we said / we can say". Fluency first — do not interrupt during the cards.
+Self-check — tick the statements you can do:
+- I can say the ten words for sports, health & competition.
+- I can ask and answer: What sport do you enjoy, or why not?
+- I can complete the task: join a gym.
+- I can use: Past simple: was / were.
 
-## Helper sheet — the chunk ladder
+Exit ticket: write one word, one sentence and one question for next time.
+
+Host recap: ask each person for one sentence they are proud of. Type three good sentences in the chat. Then ask for one "we said / we can say" correction. Do not interrupt during the rounds.
+
+## Helper sheet — the language ladder
 
 | Function | A0 | A0+ | A1 |
 |---|---|---|---|
-| Opinion | Good. Bad. | I think it is good. | For me, sport is good because I sleep better after it. |
+| Opinion | Good. Bad. | I think it is good. | I think sport is good because I sleep better after it. |
 | Preference | This. That. | I prefer this one. | I prefer the evening because I am tired in the morning. |
 | Future | Tomorrow — home. | Tomorrow I will go home. | Next week I will swim two times. |
 

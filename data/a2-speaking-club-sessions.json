@@ -1,0 +1,4005 @@
+[
+  {
+    "number": 1,
+    "slug": "a2-01-introductions-and-first-impressions",
+    "title": "First Impressions & Small Talk",
+    "date": "15 January 2027",
+    "level": "A2",
+    "topic": "Everyday Life",
+    "vocabulary_theme": "First Impressions & Small Talk",
+    "primary_theme": "everyday-life",
+    "sub_theme": "routines",
+    "lead": "You are about to meet a new neighbour. What do you say first? In this session, you will introduce yourself, make small talk and leave a good first impression.",
+    "warmup": "Think of the last new person you met. What did you say first?",
+    "say": "Hi, I am… / Nice to meet you. / I live in…",
+    "words": [
+      [
+        "neighbour",
+        "two doors side by side",
+        "NAY-buh",
+        "noun",
+        "A person who lives near you.",
+        "My neighbour is friendly."
+      ],
+      [
+        "colleague",
+        "two people at one desk",
+        "KOL-eeg",
+        "noun",
+        "A person you work with.",
+        "My colleague speaks French."
+      ],
+      [
+        "nickname",
+        "a short name on a badge",
+        "NIK-naym",
+        "noun",
+        "A short friendly name people use.",
+        "My nickname is Alex."
+      ],
+      [
+        "handshake",
+        "two hands meeting",
+        "HAND-shayk",
+        "noun",
+        "A greeting with your hand.",
+        "A handshake is polite here."
+      ],
+      [
+        "polite",
+        "a small bow",
+        "puh-LYT",
+        "adjective",
+        "Behaving in a kind, correct way.",
+        "She is always polite."
+      ],
+      [
+        "shy",
+        "a person looking down",
+        "shy",
+        "adjective",
+        "Nervous about talking to new people.",
+        "I am shy with strangers."
+      ],
+      [
+        "friendly",
+        "two people smiling",
+        "FREND-lee",
+        "adjective",
+        "Kind and easy to talk to.",
+        "The staff are friendly."
+      ],
+      [
+        "impression",
+        "a first photo of a face",
+        "im-PRESH-un",
+        "noun",
+        "The idea you get about someone.",
+        "He made a good impression."
+      ],
+      [
+        "background",
+        "a family tree",
+        "BAK-grownd",
+        "noun",
+        "Your family, country and history.",
+        "Tell me about your background."
+      ],
+      [
+        "introduce",
+        "two people pointing at each other",
+        "in-truh-DYOOS",
+        "verb",
+        "To tell people each other''s names.",
+        "Let me introduce my friend."
+      ]
+    ],
+    "question": "What makes a good first impression when you meet a new neighbour?",
+    "model": "For me, a smile and a simple hello make a good first impression because they feel friendly.",
+    "choices": [
+      "a handshake or a smile",
+      "small talk or a real question",
+      "a nickname or your full name"
+    ],
+    "pref_example": "I would rather use a smile than a handshake because it is warmer.",
+    "roleplay": {
+      "title": "meet a new neighbour",
+      "scenario": "Student A has just moved into the building. Student B lives next door. Introduce yourselves and find two things you have in common.",
+      "frames": [
+        "Hi, I am… I live in…",
+        "Nice to meet you. How long have you lived here?",
+        "I work as… What about you?",
+        "We should have a coffee sometime."
+      ]
+    },
+    "future": {
+      "chunks": "Next week I am going to… / I think I will…",
+      "prompts": "Will you invite your neighbour for coffee? What will you say?",
+      "model": "Next week I am going to invite my neighbour for a coffee."
+    },
+    "takeaway": "Say your name, your job and one thing you have in common with your partner.",
+    "weaker": "give the first line and let the pair read the rest.",
+    "stronger": "ask two follow-up questions and use one past tense sentence.",
+    "play": "This or that: a handshake or a smile. Which do you choose? Give one reason and one example.",
+    "can_do": "you can handle \"meet a new neighbour\" and discuss first impressions & small talk in short turns.",
+    "grammar_focus": "Present simple and continuous",
+    "pronunciation": "Stress practice: NAY-buh, KOL-eeg, NIK-naym. Say each word, then use it in a sentence.",
+    "grammar_example": "I usually meet new people at work, but today I am meeting a neighbour.",
+    "self_check": [
+      "I can use the ten words to talk about first impressions & small talk.",
+      "I can give my opinion on: What makes a good first impression when you meet a new neighbour?",
+      "I can handle: meet a new neighbour.",
+      "I can use the target grammar: Present simple and continuous."
+    ]
+  },
+  {
+    "number": 2,
+    "slug": "a2-02-work-and-career-choices",
+    "title": "Jobs, Hours & Remote Work",
+    "date": "22 January 2027",
+    "level": "A2",
+    "topic": "Work & Career",
+    "vocabulary_theme": "Jobs, Hours & Remote Work",
+    "primary_theme": "work-career",
+    "sub_theme": "business",
+    "lead": "Imagine you have to interview for a weekend job. Where do you start? Over six rounds, you will talk about jobs, hours, pay and the choice between office and remote work.",
+    "warmup": "Would you prefer to work from home or in an office? Why?",
+    "say": "I work as… / I would like to…",
+    "words": [
+      [
+        "shift",
+        "a clock with an arrow",
+        "shift",
+        "noun",
+        "A period of work time.",
+        "I work the night shift."
+      ],
+      [
+        "salary",
+        "coins in a wallet",
+        "SAL-uh-ree",
+        "noun",
+        "Money you earn each month.",
+        "The salary is good."
+      ],
+      [
+        "office",
+        "a desk and a chair",
+        "OF-is",
+        "noun",
+        "A place where people work.",
+        "I work in a small office."
+      ],
+      [
+        "remote",
+        "a laptop on a sofa",
+        "ri-MOHT",
+        "adjective",
+        "Working from home or away from the office.",
+        "I have two remote days."
+      ],
+      [
+        "skill",
+        "a hand holding a tool",
+        "skil",
+        "noun",
+        "Something you can do well.",
+        "Writing is a useful skill."
+      ],
+      [
+        "training",
+        "a person with a book",
+        "TRAY-ning",
+        "noun",
+        "Teaching for a job.",
+        "The training lasts one week."
+      ],
+      [
+        "interview",
+        "two people at a table",
+        "IN-tuh-vyoo",
+        "noun",
+        "A meeting to get a job.",
+        "My interview is on Monday."
+      ],
+      [
+        "deadline",
+        "a clock and a calendar",
+        "DED-lyn",
+        "noun",
+        "The time when work must finish.",
+        "The deadline is Friday."
+      ],
+      [
+        "colleague",
+        "two people at one desk",
+        "KOL-eeg",
+        "noun",
+        "A person you work with.",
+        "My colleague is helpful."
+      ],
+      [
+        "promotion",
+        "a person climbing stairs",
+        "pruh-MOH-shun",
+        "noun",
+        "A move to a better job.",
+        "She got a promotion."
+      ]
+    ],
+    "question": "Which would you choose: a higher salary or more free time? Why?",
+    "model": "I think more free time is better because I can rest and learn new skills.",
+    "choices": [
+      "a higher salary or more free time",
+      "an office or remote work",
+      "a big company or a small team"
+    ],
+    "pref_example": "I would rather work remotely because I save time on my commute.",
+    "roleplay": {
+      "title": "interview for a weekend job",
+      "scenario": "Student A is a shop manager. Student B wants a weekend job. Ask and answer simple questions.",
+      "frames": [
+        "What job do you want?",
+        "When can you work?",
+        "What can you do well?",
+        "Why do you want this job?",
+        "When can you start?"
+      ]
+    },
+    "future": {
+      "chunks": "Next year I want to… / I am going to…",
+      "prompts": "What job will you do next year? What skill will you learn?",
+      "model": "Next year I am going to learn a new skill for my job."
+    },
+    "takeaway": "Say one job word and one thing you want from your next job.",
+    "weaker": "read the roleplay frames together first.",
+    "stronger": "add a question about salary and one about holidays.",
+    "play": "Play 'two truths and a lie' about Jobs, Hours & Remote Work. The group asks two follow-up questions.",
+    "can_do": "you can handle \"interview for a weekend job\" and discuss jobs, hours & remote work in short turns.",
+    "grammar_focus": "Going to and will for plans and predictions",
+    "pronunciation": "Stress practice: shift, SAL-uh-ree, OF-is. Say each word, then use it in a sentence.",
+    "grammar_example": "I am going to ask about the job this week. I think it will help.",
+    "self_check": [
+      "I can use the ten words to talk about jobs, hours & remote work.",
+      "I can give my opinion on: Which would you choose: a higher salary or more free time? Why?",
+      "I can handle: interview for a weekend job.",
+      "I can use the target grammar: Going to and will for plans and predictions."
+    ]
+  },
+  {
+    "number": 3,
+    "slug": "a2-03-time-management-and-daily-priorities",
+    "title": "Planning a Busy Week",
+    "date": "29 January 2027",
+    "level": "A2",
+    "topic": "Everyday Life",
+    "vocabulary_theme": "Planning a Busy Week",
+    "primary_theme": "everyday-life",
+    "sub_theme": "routines",
+    "lead": "Your task today: plan a busy week. What language do you need? Today, you will plan a week, name priorities and talk about what can wait.",
+    "warmup": "What is the first thing you do when your day feels too busy?",
+    "say": "First I… / After that I…",
+    "words": [
+      [
+        "schedule",
+        "a weekly planner",
+        "SKED-yool",
+        "noun",
+        "A plan of times and activities.",
+        "My schedule is full."
+      ],
+      [
+        "calendar",
+        "a page with dates",
+        "KAL-un-dur",
+        "noun",
+        "A tool that shows days and events.",
+        "I put it in my calendar."
+      ],
+      [
+        "deadline",
+        "a clock and a calendar",
+        "DED-lyn",
+        "noun",
+        "The time when something must be finished.",
+        "The deadline is today."
+      ],
+      [
+        "urgent",
+        "a red exclamation mark",
+        "UR-junt",
+        "adjective",
+        "Needing attention now.",
+        "This email is urgent."
+      ],
+      [
+        "task",
+        "a checklist",
+        "task",
+        "noun",
+        "A small piece of work.",
+        "I have three tasks today."
+      ],
+      [
+        "delay",
+        "a clock with a pause sign",
+        "di-LAY",
+        "verb",
+        "To make something happen later.",
+        "The train delay is 20 minutes."
+      ],
+      [
+        "reminder",
+        "a bell on a phone",
+        "ri-MYN-dur",
+        "noun",
+        "A message that helps you remember.",
+        "I set a reminder for nine."
+      ],
+      [
+        "priority",
+        "a star on a list",
+        "pry-OR-i-tee",
+        "noun",
+        "The most important thing.",
+        "Health is my first priority."
+      ],
+      [
+        "on time",
+        "a clock at nine",
+        "on tym",
+        "phrase",
+        "Not early and not late.",
+        "The meeting started on time."
+      ],
+      [
+        "free time",
+        "a hammock",
+        "free tym",
+        "noun",
+        "Time when you are not working.",
+        "I read in my free time."
+      ]
+    ],
+    "question": "How do you decide what to do first when everything feels urgent?",
+    "model": "Personally, I do the shortest urgent task first because it stops the stress.",
+    "choices": [
+      "a paper list or a phone calendar",
+      "do it now or plan it for later",
+      "one big task or many small tasks"
+    ],
+    "pref_example": "I prefer a phone calendar because it sends me reminders.",
+    "roleplay": {
+      "title": "plan a busy week",
+      "scenario": "Student A has five tasks this week. Student B is a coach. Agree on the order and explain why.",
+      "frames": [
+        "First, I need to…",
+        "This is urgent because…",
+        "I can delay… until…",
+        "Can you remind me to…?"
+      ]
+    },
+    "future": {
+      "chunks": "Tomorrow I am going to… / By Friday I will have…",
+      "prompts": "What will you do first tomorrow? What can you delay?",
+      "model": "Tomorrow I am going to finish the urgent task before lunch."
+    },
+    "takeaway": "Name one priority for tomorrow and one thing you can delay.",
+    "weaker": "choose only three tasks for the plan.",
+    "stronger": "add a reason with because and a time phrase.",
+    "play": "Rank the three options. Then try to change your partner's order.",
+    "can_do": "you can handle \"plan a busy week\" and discuss planning a busy week in short turns.",
+    "grammar_focus": "Past simple for stories",
+    "pronunciation": "Stress practice: SKED-yool, KAL-un-dur, DED-lyn. Say each word, then use it in a sentence.",
+    "grammar_example": "Last week I planned my week. We finished the urgent tasks together.",
+    "self_check": [
+      "I can use the ten words to talk about planning a busy week.",
+      "I can give my opinion on: How do you decide what to do first when everything feels urgent?",
+      "I can handle: plan a busy week.",
+      "I can use the target grammar: Past simple for stories."
+    ]
+  },
+  {
+    "number": 4,
+    "slug": "a2-04-family-roles-and-responsibilities",
+    "title": "Sharing the Chores at Home",
+    "date": "5 February 2027",
+    "level": "A2",
+    "topic": "Everyday Life",
+    "vocabulary_theme": "Sharing the Chores at Home",
+    "primary_theme": "everyday-life",
+    "sub_theme": "routines",
+    "lead": "What would you say if you had to mediate a chores dispute? By the end, you will describe household jobs, family roles and how people share the work.",
+    "warmup": "Who does most of the cooking in your home?",
+    "say": "In my home, … / I am responsible for…",
+    "words": [
+      [
+        "chores",
+        "a broom and a plate",
+        "chorz",
+        "noun",
+        "Small jobs around the house.",
+        "We share the chores."
+      ],
+      [
+        "look after",
+        "an adult and a child",
+        "look AF-tur",
+        "phrasal verb",
+        "To take care of a child.",
+        "I look after my nephew on Fridays."
+      ],
+      [
+        "household",
+        "a house with a heart",
+        "HOWS-hohld",
+        "noun",
+        "All the people who live together.",
+        "Our household has four people."
+      ],
+      [
+        "share",
+        "two hands holding one apple",
+        "shair",
+        "verb",
+        "To divide something between people.",
+        "We share the cooking."
+      ],
+      [
+        "responsibility",
+        "a person carrying a box",
+        "ri-spon-si-BIL-i-tee",
+        "noun",
+        "A duty you must do.",
+        "Feeding the cat is my responsibility."
+      ],
+      [
+        "grandparent",
+        "an older couple",
+        "GRAND-pair-unt",
+        "noun",
+        "The parent of your mother or father.",
+        "My grandparent lives with us."
+      ],
+      [
+        "cousin",
+        "two children side by side",
+        "KUZ-un",
+        "noun",
+        "The child of your aunt or uncle.",
+        "My cousin visits in summer."
+      ],
+      [
+        "support",
+        "two hands under a heart",
+        "suh-PORT",
+        "noun",
+        "Help and care from others.",
+        "My family gives me support."
+      ],
+      [
+        "rules",
+        "a list on the fridge",
+        "roolz",
+        "noun",
+        "Things you must or must not do.",
+        "We have simple house rules."
+      ],
+      [
+        "allowance",
+        "coins in a child''s hand",
+        "uh-LOW-uns",
+        "noun",
+        "Money given regularly.",
+        "My son gets a small allowance."
+      ]
+    ],
+    "question": "What household chores should children do, and why?",
+    "model": "I think children should help because chores teach responsibility and teamwork.",
+    "choices": [
+      "share chores equally or divide them by age",
+      "children get an allowance or help for free",
+      "live with grandparents or live separately"
+    ],
+    "pref_example": "I would rather share chores equally because it feels fair.",
+    "roleplay": {
+      "title": "mediate a chores dispute",
+      "scenario": "Student A and Student B share a flat. They disagree about the chores. Find a fair plan.",
+      "frames": [
+        "I do the cooking, so...",
+        "I think we should...",
+        "That is fair, but...",
+        "Can we try...?",
+        "Let us agree on..."
+      ]
+    },
+    "future": {
+      "chunks": "This weekend we are going to… / Next month I will…",
+      "prompts": "What will you do at home this weekend? Who will help?",
+      "model": "This weekend we are going to clean the kitchen together."
+    },
+    "takeaway": "Say one chore you do and one person who supports you.",
+    "weaker": "use only three chores in the plan.",
+    "stronger": "add a rule for guests and explain it.",
+    "play": "Pitch a terrible idea about Sharing the Chores at Home. The group votes for the worst pitch.",
+    "can_do": "you can handle \"mediate a chores dispute\" and discuss sharing the chores at home in short turns.",
+    "grammar_focus": "Comparatives and superlatives",
+    "pronunciation": "Stress practice: chorz, look AF-tur, HOWS-hohld. Say each word, then use it in a sentence.",
+    "grammar_example": "This plan is cheaper, but that one is better.",
+    "self_check": [
+      "I can use the ten words to talk about sharing the chores at home.",
+      "I can give my opinion on: What household chores should children do, and why?",
+      "I can handle: mediate a chores dispute.",
+      "I can use the target grammar: Comparatives and superlatives."
+    ]
+  },
+  {
+    "number": 5,
+    "slug": "a2-05-appearance-and-first-judgments",
+    "title": "Clothes, Style & First Judgments",
+    "date": "12 February 2027",
+    "level": "A2",
+    "topic": "Everyday Life",
+    "vocabulary_theme": "Clothes, Style & First Judgments",
+    "primary_theme": "everyday-life",
+    "sub_theme": "routines",
+    "lead": "Picture the scene: you have to choose an outfit. What comes next? In this session, you will describe clothes and appearance, and discuss why we judge people quickly.",
+    "warmup": "What do your clothes say about you today?",
+    "say": "I am wearing… / It looks…",
+    "words": [
+      [
+        "appearance",
+        "a mirror",
+        "uh-PEER-uns",
+        "noun",
+        "The way someone looks.",
+        "Appearance is not everything."
+      ],
+      [
+        "stylish",
+        "a person in a nice coat",
+        "STY-lish",
+        "adjective",
+        "Looking fashionable.",
+        "She has a stylish jacket."
+      ],
+      [
+        "tidy",
+        "a neat desk",
+        "TY-dee",
+        "adjective",
+        "Clean and in order.",
+        "His office is always tidy."
+      ],
+      [
+        "casual",
+        "jeans and a T-shirt",
+        "KAZH-oo-ul",
+        "adjective",
+        "Relaxed, not formal.",
+        "The dress code is casual."
+      ],
+      [
+        "confident",
+        "a person standing tall",
+        "KON-fi-dunt",
+        "adjective",
+        "Sure about yourself.",
+        "He looks confident on stage."
+      ],
+      [
+        "judge",
+        "a person with a magnifying glass",
+        "juj",
+        "verb",
+        "To form an opinion about someone.",
+        "Do not judge people by their clothes."
+      ],
+      [
+        "tattoo",
+        "a small design on an arm",
+        "ta-TOO",
+        "noun",
+        "A picture made on the skin.",
+        "She has a small tattoo."
+      ],
+      [
+        "glasses",
+        "a pair of spectacles",
+        "GLAS-iz",
+        "noun",
+        "Lenses you wear to see better.",
+        "I wear glasses for reading."
+      ],
+      [
+        "haircut",
+        "scissors and hair",
+        "HAIR-kut",
+        "noun",
+        "The style of your hair after cutting.",
+        "I like your new haircut."
+      ],
+      [
+        "outfit",
+        "clothes on a hanger",
+        "OWT-fit",
+        "noun",
+        "A set of clothes.",
+        "That outfit is perfect for the party."
+      ]
+    ],
+    "question": "How quickly do people judge appearance? Give an example.",
+    "model": "The way I see it, people judge too quickly because clothes are the first thing we see.",
+    "choices": [
+      "dress for comfort or dress for style",
+      "a uniform or free clothes",
+      "short hair or long hair"
+    ],
+    "pref_example": "I would rather dress for comfort because I feel more confident.",
+    "roleplay": {
+      "title": "choose an outfit",
+      "scenario": "Student A is going to a job interview. Student B is a friend. Choose an outfit together and explain your choice.",
+      "frames": [
+        "I think this outfit is…",
+        "It is too casual because…",
+        "A smarter choice would be…",
+        "You will look confident in…"
+      ]
+    },
+    "future": {
+      "chunks": "Next week I am going to… / I might…",
+      "prompts": "What will you wear to your next important meeting? Why?",
+      "model": "Next week I am going to wear a smart jacket to my meeting."
+    },
+    "takeaway": "Say one appearance word and one reason not to judge quickly.",
+    "weaker": "choose between two outfits only.",
+    "stronger": "describe a time when you judged someone and were wrong.",
+    "play": "Story chain: start a story about Clothes, Style & First Judgments. Each person adds one sentence.",
+    "can_do": "you can handle \"choose an outfit\" and discuss clothes, style & first judgments in short turns.",
+    "grammar_focus": "Present perfect for experience",
+    "pronunciation": "Stress practice: uh-PEER-uns, STY-lish, TY-dee. Say each word, then use it in a sentence.",
+    "grammar_example": "I have chosen an outfit before. Have you ever judged someone by their clothes?",
+    "self_check": [
+      "I can use the ten words to talk about clothes, style & first judgments.",
+      "I can give my opinion on: How quickly do people judge appearance? Give an example.",
+      "I can handle: choose an outfit.",
+      "I can use the target grammar: Present perfect for experience."
+    ]
+  },
+  {
+    "number": 6,
+    "slug": "a2-06-morning-routines-and-productivity",
+    "title": "Building a Better Morning",
+    "date": "19 February 2027",
+    "level": "A2",
+    "topic": "Everyday Life",
+    "vocabulary_theme": "Building a Better Morning",
+    "primary_theme": "everyday-life",
+    "sub_theme": "routines",
+    "lead": "You are about to plan a better morning. What do you say first? Over six rounds, you will describe your morning and choose changes that make the day easier.",
+    "warmup": "What is the first thing you do after you wake up?",
+    "say": "I wake up at… / Then I…",
+    "words": [
+      [
+        "alarm",
+        "a clock ringing",
+        "uh-LARM",
+        "noun",
+        "A sound that wakes you.",
+        "My alarm rings at six."
+      ],
+      [
+        "get up",
+        "a person leaving bed",
+        "get up",
+        "phrasal verb",
+        "To leave your bed in the morning.",
+        "I get up at six."
+      ],
+      [
+        "commute",
+        "a train full of people",
+        "kuh-MYOOT",
+        "noun",
+        "The journey to work.",
+        "My commute is thirty minutes."
+      ],
+      [
+        "breakfast",
+        "a bowl and a cup",
+        "BREK-fust",
+        "noun",
+        "The first meal of the day.",
+        "I eat breakfast at home."
+      ],
+      [
+        "shower",
+        "water from above",
+        "SHOW-ur",
+        "noun",
+        "Washing your body.",
+        "I take a shower before work."
+      ],
+      [
+        "routine",
+        "a repeating circle",
+        "roo-TEEN",
+        "noun",
+        "Things you do in the same order.",
+        "My morning routine is simple."
+      ],
+      [
+        "energy",
+        "a battery",
+        "EN-ur-jee",
+        "noun",
+        "The power to do things.",
+        "I have more energy after coffee."
+      ],
+      [
+        "focused",
+        "a target",
+        "FOH-kust",
+        "adjective",
+        "Able to think about one thing.",
+        "I feel focused in the morning."
+      ],
+      [
+        "rush",
+        "a person running",
+        "rush",
+        "verb",
+        "To move very quickly.",
+        "I rush when I am late."
+      ],
+      [
+        "habit",
+        "a path worn in grass",
+        "HAB-it",
+        "noun",
+        "Something you do often.",
+        "Reading is a good habit."
+      ]
+    ],
+    "question": "How important is a morning routine for a good day?",
+    "model": "I think morning routines are important because they help me feel calm and focused.",
+    "choices": [
+      "a long breakfast or no breakfast",
+      "wake up early or wake up late",
+      "exercise in the morning or in the evening"
+    ],
+    "pref_example": "I would rather exercise in the morning because I have more energy.",
+    "roleplay": {
+      "title": "plan a better morning",
+      "scenario": "Student A always feels rushed. Student B is a friend. Suggest three changes to the morning routine.",
+      "frames": [
+        "You could…",
+        "Why not try…?",
+        "That would help because…",
+        "I will try it tomorrow."
+      ]
+    },
+    "future": {
+      "chunks": "Tomorrow morning I am going to… / I will…",
+      "prompts": "What will you change tomorrow morning? What time will you wake up?",
+      "model": "Tomorrow morning I am going to prepare breakfast the night before."
+    },
+    "takeaway": "Say one morning habit and one change you will try.",
+    "weaker": "choose one change only.",
+    "stronger": "explain how the change affects your energy or focus.",
+    "play": "This or that: a long breakfast or no breakfast. Which do you choose? Give one reason and one example.",
+    "can_do": "you can handle \"plan a better morning\" and discuss building a better morning in short turns.",
+    "grammar_focus": "First conditional and because clauses",
+    "pronunciation": "Stress practice: uh-LARM, get up, kuh-MYOOT. Say each word, then use it in a sentence.",
+    "grammar_example": "I am going to build a better morning. I think it will help.",
+    "self_check": [
+      "I can use the ten words to talk about building a better morning.",
+      "I can give my opinion on: How important is a morning routine for a good day?",
+      "I can handle: plan a better morning.",
+      "I can use the target grammar: First conditional and because clauses."
+    ]
+  },
+  {
+    "number": 7,
+    "slug": "a2-07-evening-wind-down-and-work-life-balance",
+    "title": "Switching Off After Work",
+    "date": "26 February 2027",
+    "level": "A2",
+    "topic": "Everyday Life",
+    "vocabulary_theme": "Switching Off After Work",
+    "primary_theme": "everyday-life",
+    "sub_theme": "routines",
+    "lead": "Imagine you have to protect your evening. Where do you start? Today, you will talk about relaxing, screen time and protecting the end of the day.",
+    "warmup": "How do you feel at the end of a normal working day?",
+    "say": "After work I… / I need to…",
+    "words": [
+      [
+        "rest",
+        "a person in a hammock",
+        "rest",
+        "verb",
+        "To stop working and relax.",
+        "I rest with music."
+      ],
+      [
+        "screen time",
+        "a phone timer",
+        "skreen tym",
+        "noun",
+        "Time spent on devices.",
+        "I limit my screen time."
+      ],
+      [
+        "relax",
+        "a person in a hammock",
+        "ri-LAKS",
+        "verb",
+        "To rest and feel calm.",
+        "I relax in the bath."
+      ],
+      [
+        "balance",
+        "a scale",
+        "BAL-uns",
+        "noun",
+        "A good mix of work and life.",
+        "I want a better balance."
+      ],
+      [
+        "overtime",
+        "a clock after hours",
+        "OH-vur-tym",
+        "noun",
+        "Extra hours at work.",
+        "I worked overtime last night."
+      ],
+      [
+        "switch off",
+        "a light switch",
+        "swich of",
+        "phrasal verb",
+        "To stop thinking about work.",
+        "I switch off after dinner."
+      ],
+      [
+        "bath",
+        "a tub with bubbles",
+        "bath",
+        "noun",
+        "Washing in a tub.",
+        "A warm bath helps me sleep."
+      ],
+      [
+        "read",
+        "an open book",
+        "reed",
+        "verb",
+        "To look at words and understand.",
+        "I read before bed."
+      ],
+      [
+        "tired",
+        "a yawning face",
+        "TY-urd",
+        "adjective",
+        "Needing rest.",
+        "I am too tired to cook."
+      ],
+      [
+        "bedtime",
+        "a clock and a moon",
+        "BED-tym",
+        "noun",
+        "The time you go to sleep.",
+        "My bedtime is eleven."
+      ]
+    ],
+    "question": "What would a real work-life balance look like for you?",
+    "model": "The way I see it, balance is possible if you switch off at a fixed time.",
+    "choices": [
+      "a fixed bedtime or a flexible one",
+      "screen time before bed or a book",
+      "work late or finish early"
+    ],
+    "pref_example": "I would rather read a book than watch my phone before bed.",
+    "roleplay": {
+      "title": "protect your evening",
+      "scenario": "Student A keeps answering work messages at night. Student B is a coach. Agree on three evening rules.",
+      "frames": [
+        "I need to switch off because…",
+        "I will stop at…",
+        "Could you help me by…?",
+        "That feels more balanced."
+      ]
+    },
+    "future": {
+      "chunks": "Tonight I am going to… / Next week I will…",
+      "prompts": "What will you do tonight to relax? What time will you switch off?",
+      "model": "Tonight I am going to switch off my phone at nine."
+    },
+    "takeaway": "Say one way you unwind and one evening rule you will try.",
+    "weaker": "choose one rule only.",
+    "stronger": "add a consequence if the rule is broken.",
+    "play": "Play 'two truths and a lie' about Switching Off After Work. The group asks two follow-up questions.",
+    "can_do": "you can handle \"protect your evening\" and discuss switching off after work in short turns.",
+    "grammar_focus": "Present simple and continuous",
+    "pronunciation": "Stress practice: rest, skreen tym, ri-LAKS. Say each word, then use it in a sentence.",
+    "grammar_example": "Last week I rested after work. We switched off together.",
+    "self_check": [
+      "I can use the ten words to talk about switching off after work.",
+      "I can give my opinion on: What would a real work-life balance look like for you?",
+      "I can handle: protect your evening.",
+      "I can use the target grammar: Present simple and continuous."
+    ]
+  },
+  {
+    "number": 8,
+    "slug": "a2-08-home-and-living-preferences",
+    "title": "Renting, Buying & Feeling at Home",
+    "date": "5 March 2027",
+    "level": "A2",
+    "topic": "Everyday Life",
+    "vocabulary_theme": "Renting, Buying & Feeling at Home",
+    "primary_theme": "everyday-life",
+    "sub_theme": "home",
+    "lead": "Your task today: ask about a flat. What language do you need? By the end, you will describe homes, ask about rent and compare city and country living.",
+    "warmup": "Describe your home in three words.",
+    "say": "I live in… / It has…",
+    "words": [
+      [
+        "flat",
+        "a building with windows",
+        "flat",
+        "noun",
+        "A home on one floor.",
+        "I rent a small flat."
+      ],
+      [
+        "rent",
+        "coins and a house",
+        "rent",
+        "noun",
+        "Money paid to live somewhere.",
+        "The rent is high."
+      ],
+      [
+        "landlord",
+        "a person with keys",
+        "LAND-lord",
+        "noun",
+        "The owner of a rented home.",
+        "My landlord is helpful."
+      ],
+      [
+        "neighbourhood",
+        "houses on a street",
+        "NAY-buh-hood",
+        "noun",
+        "The area around your home.",
+        "The neighbourhood is quiet."
+      ],
+      [
+        "furniture",
+        "a sofa and a table",
+        "FUR-ni-chur",
+        "noun",
+        "Tables, chairs and beds.",
+        "The flat has new furniture."
+      ],
+      [
+        "balcony",
+        "a small outdoor space",
+        "BAL-kuh-nee",
+        "noun",
+        "An outdoor platform on a building.",
+        "We drink coffee on the balcony."
+      ],
+      [
+        "cosy",
+        "a warm room",
+        "KOH-zee",
+        "adjective",
+        "Warm and comfortable.",
+        "The living room is cosy."
+      ],
+      [
+        "spacious",
+        "a large empty room",
+        "SPAY-shus",
+        "adjective",
+        "With a lot of space.",
+        "The kitchen is spacious."
+      ],
+      [
+        "move",
+        "boxes and a van",
+        "moov",
+        "verb",
+        "To go to a new home.",
+        "We move next month."
+      ],
+      [
+        "deposit",
+        "a key and coins",
+        "di-POZ-it",
+        "noun",
+        "Money paid before renting.",
+        "The deposit is one month of rent."
+      ]
+    ],
+    "question": "Which is better where you live: renting or buying? Why?",
+    "model": "I think renting is better for me because I can move easily for work.",
+    "choices": [
+      "rent or buy",
+      "a city flat or a house outside the city",
+      "furnished or unfurnished"
+    ],
+    "pref_example": "I would rather live outside the city because it is quieter and cheaper.",
+    "roleplay": {
+      "title": "ask about a flat",
+      "scenario": "Student A is looking for a flat. Student B is the landlord. Ask about rent, furniture and the neighbourhood.",
+      "frames": [
+        "How much is the rent?",
+        "Is it furnished?",
+        "What is the neighbourhood like?",
+        "Is the deposit refundable?"
+      ]
+    },
+    "future": {
+      "chunks": "Next year I want to… / I am going to…",
+      "prompts": "Where will you live next year? What will your home have?",
+      "model": "Next year I am going to look for a flat with a balcony."
+    },
+    "takeaway": "Say one home word and one thing your ideal home has.",
+    "weaker": "use three questions only.",
+    "stronger": "compare two homes and explain your choice.",
+    "play": "Rank the three options. Then try to change your partner's order.",
+    "can_do": "you can handle \"ask about a flat\" and discuss renting, buying & feeling at home in short turns.",
+    "grammar_focus": "Going to and will for plans and predictions",
+    "pronunciation": "Stress practice: flat, rent, LAND-lord. Say each word, then use it in a sentence.",
+    "grammar_example": "This flat is cheaper, but that one is better.",
+    "self_check": [
+      "I can use the ten words to talk about renting, buying & feeling at home.",
+      "I can give my opinion on: Which is better where you live: renting or buying? Why?",
+      "I can handle: ask about a flat.",
+      "I can use the target grammar: Going to and will for plans and predictions."
+    ]
+  },
+  {
+    "number": 9,
+    "slug": "a2-09-minimalism-vs-comfort-at-home",
+    "title": "Tidy Homes, Clear Minds",
+    "date": "12 March 2027",
+    "level": "A2",
+    "topic": "Everyday Life",
+    "vocabulary_theme": "Tidy Homes, Clear Minds",
+    "primary_theme": "everyday-life",
+    "sub_theme": "home",
+    "lead": "What would you say if you had to host a tiny-home tour? In this session, you will talk about clutter, storage and the balance between simplicity and comfort.",
+    "warmup": "Look around the room. Is there anything you do not need?",
+    "say": "I could remove… / I need…",
+    "words": [
+      [
+        "clutter",
+        "a messy desk",
+        "KLUT-ur",
+        "noun",
+        "Too many things in a space.",
+        "I want less clutter."
+      ],
+      [
+        "throw away",
+        "a box for donations",
+        "throh uh-WAY",
+        "phrasal verb",
+        "To remove things you do not need.",
+        "I throw away old things every spring."
+      ],
+      [
+        "storage",
+        "shelves and boxes",
+        "STOR-ij",
+        "noun",
+        "Space to keep things.",
+        "The flat has good storage."
+      ],
+      [
+        "essential",
+        "a small toolbox",
+        "i-SEN-shul",
+        "adjective",
+        "Necessary, not extra.",
+        "A bed is essential."
+      ],
+      [
+        "comfort",
+        "a soft armchair",
+        "KUM-furt",
+        "noun",
+        "A pleasant, easy feeling.",
+        "Comfort matters at home."
+      ],
+      [
+        "tidy",
+        "a neat shelf",
+        "TY-dee",
+        "adjective",
+        "Clean and organised.",
+        "Keep the table tidy."
+      ],
+      [
+        "shelf",
+        "a wooden board",
+        "shelf",
+        "noun",
+        "A flat board for storing things.",
+        "Put the books on the shelf."
+      ],
+      [
+        "donate",
+        "a hand giving a box",
+        "doh-NAYT",
+        "verb",
+        "To give something to others.",
+        "I donate old clothes."
+      ],
+      [
+        "space",
+        "an empty room",
+        "spays",
+        "noun",
+        "An area that is free.",
+        "We need more space."
+      ],
+      [
+        "cosy",
+        "a warm lamp",
+        "KOH-zee",
+        "adjective",
+        "Warm and comfortable.",
+        "The corner is cosy."
+      ]
+    ],
+    "question": "How does a minimalist home change daily life?",
+    "model": "In my experience, minimalism helps because I spend less time cleaning and more time relaxing.",
+    "choices": [
+      "many things or few things",
+      "a tidy home or a lived-in home",
+      "buy new or reuse old"
+    ],
+    "pref_example": "I would rather keep a few good things than many cheap things.",
+    "roleplay": {
+      "title": "host a tiny-home tour",
+      "scenario": "Student A gives a tour of a very small home. Student B asks questions about the space.",
+      "frames": [
+        "This is the living room. It is also my office.",
+        "I keep things under the bed.",
+        "There is no space for...",
+        "I like it because...",
+        "What would you change?"
+      ]
+    },
+    "future": {
+      "chunks": "This weekend I am going to… / I will…",
+      "prompts": "What will you declutter this weekend? Where will you put it?",
+      "model": "This weekend I am going to donate three bags of clothes."
+    },
+    "takeaway": "Say one thing you will keep and one thing you will donate.",
+    "weaker": "declutter one shelf only.",
+    "stronger": "explain the difference between essential and comfort.",
+    "play": "Pitch a terrible idea about Tidy Homes, Clear Minds. The group votes for the worst pitch.",
+    "can_do": "you can handle \"host a tiny-home tour\" and discuss tidy homes, clear minds in short turns.",
+    "grammar_focus": "Past simple for stories",
+    "pronunciation": "Stress practice: KLUT-ur, throh uh-WAY, STOR-ij. Say each word, then use it in a sentence.",
+    "grammar_example": "I have thrown away old things before. Have you ever tidied a room?",
+    "self_check": [
+      "I can use the ten words to talk about tidy homes, clear minds.",
+      "I can give my opinion on: How does a minimalist home change daily life?",
+      "I can handle: host a tiny-home tour.",
+      "I can use the target grammar: Past simple for stories."
+    ]
+  },
+  {
+    "number": 10,
+    "slug": "a2-10-food-culture-and-personal-taste",
+    "title": "Flavours, Ingredients & Family Food",
+    "date": "19 March 2027",
+    "level": "A2",
+    "topic": "Everyday Life",
+    "vocabulary_theme": "Flavours, Ingredients & Family Food",
+    "primary_theme": "everyday-life",
+    "sub_theme": "dining-food",
+    "lead": "Picture the scene: you have to pitch a family menu. What comes next? Over six rounds, you will describe flavours, ingredients and the food that feels like home.",
+    "warmup": "What food reminds you of your family?",
+    "say": "It tastes… / We eat it with…",
+    "words": [
+      [
+        "ingredient",
+        "vegetables on a board",
+        "in-GREE-dee-unt",
+        "noun",
+        "One food used in a recipe.",
+        "Tomato is the main ingredient."
+      ],
+      [
+        "recipe",
+        "a page of cooking steps",
+        "RES-i-pee",
+        "noun",
+        "Instructions for cooking a dish.",
+        "My mother''s recipe is simple."
+      ],
+      [
+        "spicy",
+        "a red chilli",
+        "SPY-see",
+        "adjective",
+        "With a strong hot taste.",
+        "This curry is too spicy."
+      ],
+      [
+        "sweet",
+        "a piece of cake",
+        "sweet",
+        "adjective",
+        "With a sugar taste.",
+        "The dessert is very sweet."
+      ],
+      [
+        "sour",
+        "a lemon",
+        "SOW-ur",
+        "adjective",
+        "With a sharp taste like lemon.",
+        "The sauce is a little sour."
+      ],
+      [
+        "portion",
+        "a plate of food",
+        "POR-shun",
+        "noun",
+        "The amount for one person.",
+        "The portion is too big."
+      ],
+      [
+        "seasonal",
+        "fruit in autumn",
+        "SEE-zun-ul",
+        "adjective",
+        "Available at a certain time of year.",
+        "We buy seasonal vegetables."
+      ],
+      [
+        "taste",
+        "a tongue",
+        "tayst",
+        "noun",
+        "The flavour of food.",
+        "The soup has a strong taste."
+      ],
+      [
+        "dish",
+        "a bowl of food",
+        "dish",
+        "noun",
+        "A prepared food.",
+        "This dish is from my country."
+      ],
+      [
+        "snack",
+        "a small bag of nuts",
+        "snak",
+        "noun",
+        "A small food between meals.",
+        "I have a snack at four."
+      ]
+    ],
+    "question": "How important is seasonal food to you? Why?",
+    "model": "I would say seasonal food tastes better and is often cheaper.",
+    "choices": [
+      "cook at home or eat out",
+      "spicy food or mild food",
+      "a big lunch or a light dinner"
+    ],
+    "pref_example": "I would rather cook at home because I can control the ingredients.",
+    "roleplay": {
+      "title": "pitch a family menu",
+      "scenario": "Student A pitches a menu for a family dinner. Student B is the family cook. Decide together.",
+      "frames": [
+        "I suggest... because...",
+        "It is cheap and easy to cook.",
+        "Some people do not eat...",
+        "We could also have...",
+        "What do you think?"
+      ]
+    },
+    "future": {
+      "chunks": "This weekend I am going to… / I will cook…",
+      "prompts": "What will you cook this weekend? Which ingredients will you buy?",
+      "model": "This weekend I am going to cook a simple dish with seasonal vegetables."
+    },
+    "takeaway": "Say one ingredient you love and one dish you will cook.",
+    "weaker": "choose a dish from the examples on the board.",
+    "stronger": "describe a family recipe and why it matters.",
+    "play": "Story chain: start a story about Flavours, Ingredients & Family Food. Each person adds one sentence.",
+    "can_do": "you can handle \"pitch a family menu\" and discuss flavours, ingredients & family food in short turns.",
+    "grammar_focus": "Comparatives and superlatives",
+    "pronunciation": "Stress practice: in-GREE-dee-unt, RES-i-pee, SPY-see. Say each word, then use it in a sentence.",
+    "grammar_example": "I have cooked this dish before. Have you ever tried it?",
+    "self_check": [
+      "I can use the ten words to talk about flavours, ingredients & family food.",
+      "I can give my opinion on: How important is seasonal food to you? Why?",
+      "I can handle: pitch a family menu.",
+      "I can use the target grammar: Comparatives and superlatives."
+    ]
+  },
+  {
+    "number": 11,
+    "slug": "a2-11-restaurants-and-social-eating",
+    "title": "Sharing Dishes & Splitting the Bill",
+    "date": "26 March 2027",
+    "level": "A2",
+    "topic": "Everyday Life",
+    "vocabulary_theme": "Sharing Dishes & Splitting the Bill",
+    "primary_theme": "everyday-life",
+    "sub_theme": "dining-food",
+    "lead": "You are about to review a restaurant visit. What do you say first? Today, you will order a meal, ask about dishes and handle the bill with friends.",
+    "warmup": "What is the last restaurant you went to?",
+    "say": "I would like… / Could I have…?",
+    "words": [
+      [
+        "menu",
+        "a list of dishes",
+        "MEN-yoo",
+        "noun",
+        "The list of food in a restaurant.",
+        "Can I see the menu?"
+      ],
+      [
+        "order",
+        "a waiter writing",
+        "OR-dur",
+        "verb",
+        "To ask for food.",
+        "We order two starters."
+      ],
+      [
+        "bill",
+        "a paper with a total",
+        "bil",
+        "noun",
+        "The paper showing what you must pay.",
+        "The bill is on the table."
+      ],
+      [
+        "tip",
+        "coins on a plate",
+        "tip",
+        "noun",
+        "Extra money for good service.",
+        "We leave a tip."
+      ],
+      [
+        "reservation",
+        "a name in a book",
+        "rez-ur-VAY-shun",
+        "noun",
+        "A table booked in advance.",
+        "I have a reservation for two."
+      ],
+      [
+        "waiter",
+        "a person with a tray",
+        "WAY-tur",
+        "noun",
+        "A person who serves food.",
+        "The waiter is friendly."
+      ],
+      [
+        "starter",
+        "a small plate",
+        "STAR-tur",
+        "noun",
+        "A small dish before the main meal.",
+        "We share a starter."
+      ],
+      [
+        "main course",
+        "a full plate",
+        "mayn kors",
+        "noun",
+        "The biggest dish of the meal.",
+        "My main course is fish."
+      ],
+      [
+        "share",
+        "two forks on one plate",
+        "shair",
+        "verb",
+        "To eat the same dish together.",
+        "We share three dishes."
+      ],
+      [
+        "split",
+        "a bill cut in two",
+        "split",
+        "verb",
+        "To divide the cost.",
+        "Let us split the bill."
+      ]
+    ],
+    "question": "Which do you prefer: sharing dishes or ordering your own? Why?",
+    "model": "The way I see it, sharing is better because you can try more dishes.",
+    "choices": [
+      "share dishes or order separately",
+      "a starter or no starter",
+      "pay together or split the bill"
+    ],
+    "pref_example": "I would rather split the bill because it feels fair.",
+    "roleplay": {
+      "title": "review a restaurant visit",
+      "scenario": "Student A is a food blogger. Student B is a reader. Review a restaurant visit and answer questions.",
+      "frames": [
+        "The food was...",
+        "The service was...",
+        "I would go back because...",
+        "I would not recommend...",
+        "What do you want to know?"
+      ]
+    },
+    "future": {
+      "chunks": "Next weekend I am going to… / We will…",
+      "prompts": "Where will you eat next weekend? What will you order?",
+      "model": "Next weekend I am going to try a new restaurant with a friend."
+    },
+    "takeaway": "Say one restaurant word and one dish you would order.",
+    "weaker": "use the menu on the board.",
+    "stronger": "ask about allergies and a vegetarian option.",
+    "play": "This or that: share dishes or order separately. Which do you choose? Give one reason and one example.",
+    "can_do": "you can handle \"review a restaurant visit\" and discuss sharing dishes & splitting the bill in short turns.",
+    "grammar_focus": "Present perfect for experience",
+    "pronunciation": "Stress practice: MEN-yoo, OR-dur, bil. Say each word, then use it in a sentence.",
+    "grammar_example": "Last week I reviewed a restaurant. We shared the dishes together.",
+    "self_check": [
+      "I can use the ten words to talk about sharing dishes & splitting the bill.",
+      "I can give my opinion on: Which do you prefer: sharing dishes or ordering your own? Why?",
+      "I can handle: review a restaurant visit.",
+      "I can use the target grammar: Present perfect for experience."
+    ]
+  },
+  {
+    "number": 12,
+    "slug": "a2-12-money-habits-and-spending-priorities",
+    "title": "Saving, Spending & Enjoying Money",
+    "date": "2 April 2027",
+    "level": "A2",
+    "topic": "Everyday Life",
+    "vocabulary_theme": "Saving, Spending & Enjoying Money",
+    "primary_theme": "everyday-life",
+    "sub_theme": "routines",
+    "lead": "Imagine you have to coach a friend with a money problem. Where do you start? By the end, you will talk about budgets, bills and the choice between saving and spending.",
+    "warmup": "What do you spend too much money on?",
+    "say": "I spend… on… / I save…",
+    "words": [
+      [
+        "budget",
+        "a notebook with numbers",
+        "BUJ-it",
+        "noun",
+        "A plan for your money.",
+        "I have a monthly budget."
+      ],
+      [
+        "save",
+        "coins in a jar",
+        "sayv",
+        "verb",
+        "To keep money for later.",
+        "I save ten percent."
+      ],
+      [
+        "spend",
+        "a hand paying",
+        "spend",
+        "verb",
+        "To use money.",
+        "I spend too much on coffee."
+      ],
+      [
+        "bill",
+        "a paper with a total",
+        "bil",
+        "noun",
+        "A request for payment.",
+        "The electricity bill is high."
+      ],
+      [
+        "receipt",
+        "a small paper slip",
+        "ri-SEET",
+        "noun",
+        "Proof you paid.",
+        "Keep the receipt."
+      ],
+      [
+        "discount",
+        "a red price tag",
+        "DIS-kownt",
+        "noun",
+        "A lower price.",
+        "The shop gives a student discount."
+      ],
+      [
+        "afford",
+        "a wallet with one coin",
+        "uh-FORD",
+        "verb",
+        "To have enough money.",
+        "I cannot afford a new phone."
+      ],
+      [
+        "loan",
+        "a hand giving money",
+        "loan",
+        "noun",
+        "Money you borrow.",
+        "We took a loan for the car."
+      ],
+      [
+        "cash",
+        "notes and coins",
+        "cash",
+        "noun",
+        "Physical money.",
+        "I paid in cash."
+      ],
+      [
+        "value",
+        "a price tag and a heart",
+        "VAL-yoo",
+        "noun",
+        "How much something is worth.",
+        "This coat is good value."
+      ]
+    ],
+    "question": "How do you balance saving money and enjoying it now?",
+    "model": "I think it is better to save some money and enjoy some now because both matter.",
+    "choices": [
+      "save or spend",
+      "a budget or no plan",
+      "cash or card"
+    ],
+    "pref_example": "I would rather pay in cash for small things because I see how much I spend.",
+    "roleplay": {
+      "title": "coach a friend with a money problem",
+      "scenario": "Student A is a friend. Student B spends too much. Give simple advice.",
+      "frames": [
+        "How much do you spend on...?",
+        "You could save... by...",
+        "What do you really need?",
+        "Try this for one month.",
+        "How do you feel about that?"
+      ]
+    },
+    "future": {
+      "chunks": "Next month I am going to… / I will save…",
+      "prompts": "What will you save for next month? What will you spend less on?",
+      "model": "Next month I am going to save for a short holiday."
+    },
+    "takeaway": "Say one money word and one thing you will spend less on.",
+    "weaker": "choose three bills only.",
+    "stronger": "explain the difference between a need and a want.",
+    "play": "Play 'two truths and a lie' about Saving, Spending & Enjoying Money. The group asks two follow-up questions.",
+    "can_do": "you can handle \"coach a friend with a money problem\" and discuss saving, spending & enjoying money in short turns.",
+    "grammar_focus": "First conditional and because clauses",
+    "pronunciation": "Stress practice: BUJ-it, sayv, spend. Say each word, then use it in a sentence.",
+    "grammar_example": "Last week I saved money. We spent less together.",
+    "self_check": [
+      "I can use the ten words to talk about saving, spending & enjoying money.",
+      "I can give my opinion on: How do you balance saving money and enjoying it now?",
+      "I can handle: coach a friend with a money problem.",
+      "I can use the target grammar: First conditional and because clauses."
+    ]
+  },
+  {
+    "number": 13,
+    "slug": "a2-13-fashion-and-identity",
+    "title": "What Your Clothes Say",
+    "date": "9 April 2027",
+    "level": "A2",
+    "topic": "Everyday Life",
+    "vocabulary_theme": "What Your Clothes Say",
+    "primary_theme": "everyday-life",
+    "sub_theme": "hobbies",
+    "lead": "Your task today: shop for an outfit. What language do you need? In this session, you will describe style, choose outfits and discuss what clothes say about us.",
+    "warmup": "What is your favourite piece of clothing and why?",
+    "say": "I like… because… / It looks…",
+    "words": [
+      [
+        "outfit",
+        "clothes on a hanger",
+        "OWT-fit",
+        "noun",
+        "A set of clothes.",
+        "That outfit is perfect."
+      ],
+      [
+        "trend",
+        "a rising line",
+        "trend",
+        "noun",
+        "A popular style.",
+        "Short jackets are a trend."
+      ],
+      [
+        "brand",
+        "a logo on a shirt",
+        "brand",
+        "noun",
+        "The company that makes a product.",
+        "I do not follow brands."
+      ],
+      [
+        "second-hand",
+        "a shop with old clothes",
+        "SEK-und hand",
+        "adjective",
+        "Used and bought again.",
+        "I buy second-hand clothes."
+      ],
+      [
+        "style",
+        "a person posing",
+        "styl",
+        "noun",
+        "A way of dressing or doing things.",
+        "Her style is simple."
+      ],
+      [
+        "uniform",
+        "a school shirt",
+        "YOO-ni-form",
+        "noun",
+        "Clothes everyone must wear.",
+        "We wear a uniform at work."
+      ],
+      [
+        "accessory",
+        "a watch and a bag",
+        "ak-SES-uh-ree",
+        "noun",
+        "An extra item like a bag or watch.",
+        "A scarf is my favourite accessory."
+      ],
+      [
+        "fit",
+        "a shirt that fits",
+        "fit",
+        "verb",
+        "To be the right size.",
+        "This jacket fits well."
+      ],
+      [
+        "comfortable",
+        "a soft shoe",
+        "KUM-fur-tuh-bul",
+        "adjective",
+        "Nice to wear or use.",
+        "These shoes are comfortable."
+      ],
+      [
+        "express",
+        "a painted face",
+        "ik-SPRES",
+        "verb",
+        "To show who you are.",
+        "Clothes help me express myself."
+      ]
+    ],
+    "question": "What do your clothes say about you?",
+    "model": "Personally, clothes express us because we choose what to show.",
+    "choices": [
+      "follow trends or ignore them",
+      "new clothes or second-hand",
+      "a uniform or free choice"
+    ],
+    "pref_example": "I would rather buy second-hand because it is cheaper and more original.",
+    "roleplay": {
+      "title": "shop for an outfit",
+      "scenario": "Student A needs an outfit for a party. Student B is a friend. Choose clothes and explain the style.",
+      "frames": [
+        "What is the dress code?",
+        "This fits well because…",
+        "It is too expensive for me.",
+        "This expresses my style."
+      ]
+    },
+    "future": {
+      "chunks": "Next month I am going to… / I might buy…",
+      "prompts": "What will you wear to your next party? Will you buy something new?",
+      "model": "Next month I am going to wear a second-hand jacket to a party."
+    },
+    "takeaway": "Say one fashion word and one thing your style says about you.",
+    "weaker": "choose from three outfits.",
+    "stronger": "discuss the ethics of fast fashion.",
+    "play": "Rank the three options. Then try to change your partner's order.",
+    "can_do": "you can handle \"shop for an outfit\" and discuss what your clothes say in short turns.",
+    "grammar_focus": "Present simple and continuous",
+    "pronunciation": "Stress practice: OWT-fit, trend, brand. Say each word, then use it in a sentence.",
+    "grammar_example": "I usually wear simple clothes, but today I am wearing something new.",
+    "self_check": [
+      "I can use the ten words to talk about what your clothes say.",
+      "I can give my opinion on: What do your clothes say about you?",
+      "I can handle: shop for an outfit.",
+      "I can use the target grammar: Present simple and continuous."
+    ]
+  },
+  {
+    "number": 14,
+    "slug": "a2-14-weather-and-lifestyle-choices",
+    "title": "Weather, Mood & Daily Plans",
+    "date": "16 April 2027",
+    "level": "A2",
+    "topic": "Nature & Science",
+    "vocabulary_theme": "Weather, Mood & Daily Plans",
+    "primary_theme": "nature-science",
+    "sub_theme": "environment",
+    "lead": "What would you say if you had to plan for the weather? Over six rounds, you will read a forecast, describe seasons and plan around the weather.",
+    "warmup": "What is your favourite kind of weather?",
+    "say": "It is… / When it rains, I…",
+    "words": [
+      [
+        "forecast",
+        "a cloud with a sun",
+        "FOR-kast",
+        "noun",
+        "A weather report.",
+        "The forecast says rain."
+      ],
+      [
+        "temperature",
+        "a thermometer",
+        "TEM-pur-uh-chur",
+        "noun",
+        "How hot or cold it is.",
+        "The temperature is twenty."
+      ],
+      [
+        "humid",
+        "water in the air",
+        "HYOO-mid",
+        "adjective",
+        "With wet, heavy air.",
+        "Summer is very humid."
+      ],
+      [
+        "mild",
+        "a light jacket",
+        "myld",
+        "adjective",
+        "Not too hot or cold.",
+        "The weather is mild today."
+      ],
+      [
+        "storm",
+        "a cloud with lightning",
+        "storm",
+        "noun",
+        "Bad weather with wind and rain.",
+        "A storm is coming."
+      ],
+      [
+        "season",
+        "four trees",
+        "SEE-zun",
+        "noun",
+        "A part of the year.",
+        "Autumn is my favourite season."
+      ],
+      [
+        "umbrella",
+        "a person with an umbrella",
+        "um-BREL-uh",
+        "noun",
+        "A thing that keeps rain off.",
+        "Take an umbrella."
+      ],
+      [
+        "sunshine",
+        "a bright sun",
+        "SUN-shyn",
+        "noun",
+        "Light from the sun.",
+        "We had sunshine all day."
+      ],
+      [
+        "layer",
+        "two shirts",
+        "LAY-ur",
+        "noun",
+        "A piece of clothing you add.",
+        "Wear a warm layer."
+      ],
+      [
+        "climate",
+        "a globe with weather",
+        "KLY-mut",
+        "noun",
+        "The usual weather of a place.",
+        "The climate is changing."
+      ]
+    ],
+    "question": "How does the weather change your mood and your plans?",
+    "model": "I think the weather changes my mood because I prefer sunny days.",
+    "choices": [
+      "sun or rain",
+      "a hot climate or a cold one",
+      "stay inside or go out"
+    ],
+    "pref_example": "I would rather live in a mild climate because extreme weather is tiring.",
+    "roleplay": {
+      "title": "plan for the weather",
+      "scenario": "Student A is visiting Student Bs city. Student B checks the forecast and suggests a plan.",
+      "frames": [
+        "What is the forecast?",
+        "You should bring…",
+        "If it rains, we can…",
+        "The temperature will be…"
+      ]
+    },
+    "future": {
+      "chunks": "Tomorrow it is going to… / I will…",
+      "prompts": "What will the weather be like tomorrow? What will you do?",
+      "model": "Tomorrow it is going to rain, so I will stay at home."
+    },
+    "takeaway": "Say one weather word and one plan for the next sunny day.",
+    "weaker": "use the forecast on the board.",
+    "stronger": "compare the climate of two countries.",
+    "play": "Pitch a terrible idea about Weather, Mood & Daily Plans. The group votes for the worst pitch.",
+    "can_do": "you can handle \"plan for the weather\" and discuss weather, mood & daily plans in short turns.",
+    "grammar_focus": "Going to and will for plans and predictions",
+    "pronunciation": "Stress practice: FOR-kast, TEM-pur-uh-chur, HYOO-mid. Say each word, then use it in a sentence.",
+    "grammar_example": "I am going to plan for the weather this week. I think it will help.",
+    "self_check": [
+      "I can use the ten words to talk about weather, mood & daily plans.",
+      "I can give my opinion on: How does the weather change your mood and your plans?",
+      "I can handle: plan for the weather.",
+      "I can use the target grammar: Going to and will for plans and predictions."
+    ]
+  },
+  {
+    "number": 15,
+    "slug": "a2-15-hobbies-and-personal-growth",
+    "title": "Starting a New Hobby",
+    "date": "23 April 2027",
+    "level": "A2",
+    "topic": "Everyday Life",
+    "vocabulary_theme": "Starting a New Hobby",
+    "primary_theme": "everyday-life",
+    "sub_theme": "hobbies",
+    "lead": "Picture the scene: you have to pitch a new hobby to a friend. What comes next? Today, you will describe hobbies, talk about practice and choose something new to try.",
+    "warmup": "What do you do to relax after a busy day?",
+    "say": "I enjoy… / I would like to learn…",
+    "words": [
+      [
+        "hobby",
+        "a guitar and a book",
+        "HOB-ee",
+        "noun",
+        "Something you do for fun.",
+        "My hobby is photography."
+      ],
+      [
+        "skill",
+        "a hand with a tool",
+        "skil",
+        "noun",
+        "Something you can do well.",
+        "Cooking is a useful skill."
+      ],
+      [
+        "practice",
+        "a repeating arrow",
+        "PRAK-tis",
+        "noun",
+        "Doing something often to improve.",
+        "Practice makes progress."
+      ],
+      [
+        "improve",
+        "a rising graph",
+        "im-PROOV",
+        "verb",
+        "To get better.",
+        "I want to improve my English."
+      ],
+      [
+        "join",
+        "a hand joining a group",
+        "joyn",
+        "verb",
+        "To become part of a group.",
+        "I joined a running club."
+      ],
+      [
+        "club",
+        "a group at a table",
+        "klub",
+        "noun",
+        "A group with a shared interest.",
+        "The club meets on Mondays."
+      ],
+      [
+        "creative",
+        "paint and a brush",
+        "kree-AY-tiv",
+        "adjective",
+        "Using new ideas.",
+        "Writing is creative work."
+      ],
+      [
+        "challenge",
+        "a mountain to climb",
+        "CHAL-inj",
+        "noun",
+        "Something difficult but useful.",
+        "Learning a language is a challenge."
+      ],
+      [
+        "progress",
+        "a step forward",
+        "PROH-gres",
+        "noun",
+        "Movement toward a goal.",
+        "I can see my progress."
+      ],
+      [
+        "relax",
+        "a person in a hammock",
+        "ri-LAKS",
+        "verb",
+        "To rest and feel calm.",
+        "I relax when I paint."
+      ]
+    ],
+    "question": "How important is it for a hobby to challenge you?",
+    "model": "Personally, a hobby should be fun first, but a challenge makes it more interesting.",
+    "choices": [
+      "a relaxing hobby or a challenging one",
+      "learn alone or join a club",
+      "practice daily or weekly"
+    ],
+    "pref_example": "I would rather join a club because I meet people and stay motivated.",
+    "roleplay": {
+      "title": "pitch a new hobby to a friend",
+      "scenario": "Student A wants to start a hobby. Student B is not sure. Pitch the hobby and answer questions.",
+      "frames": [
+        "You should try... because...",
+        "It is cheap and fun.",
+        "You only need...",
+        "We can do it together.",
+        "What do you think?"
+      ]
+    },
+    "future": {
+      "chunks": "Next month I am going to… / I want to…",
+      "prompts": "What hobby will you try next month? How will you practise?",
+      "model": "Next month I am going to join a photography club."
+    },
+    "takeaway": "Say one hobby word and one skill you want to improve.",
+    "weaker": "choose one hobby from the board.",
+    "stronger": "explain how a hobby helped you grow.",
+    "play": "Story chain: start a story about Starting a New Hobby. Each person adds one sentence.",
+    "can_do": "you can handle \"pitch a new hobby to a friend\" and discuss starting a new hobby in short turns.",
+    "grammar_focus": "Past simple for stories",
+    "pronunciation": "Stress practice: HOB-ee, skil, PRAK-tis. Say each word, then use it in a sentence.",
+    "grammar_example": "I have tried a new hobby before. Have you ever painted?",
+    "self_check": [
+      "I can use the ten words to talk about starting a new hobby.",
+      "I can give my opinion on: How important is it for a hobby to challenge you?",
+      "I can handle: pitch a new hobby to a friend.",
+      "I can use the target grammar: Past simple for stories."
+    ]
+  },
+  {
+    "number": 16,
+    "slug": "a2-16-sports-health-and-competition",
+    "title": "Competition, Teamwork & Health",
+    "date": "30 April 2027",
+    "level": "A2",
+    "topic": "Everyday Life",
+    "vocabulary_theme": "Competition, Teamwork & Health",
+    "primary_theme": "everyday-life",
+    "sub_theme": "hobbies",
+    "lead": "You are about to interview a club coach. What do you say first? By the end, you will talk about sport, fitness and whether competition helps or hurts.",
+    "warmup": "What sport did you play as a child?",
+    "say": "I play… / I go…",
+    "words": [
+      [
+        "coach",
+        "a person with a whistle",
+        "kohch",
+        "noun",
+        "A person who trains a team.",
+        "Our coach is strict."
+      ],
+      [
+        "team",
+        "a group in matching shirts",
+        "teem",
+        "noun",
+        "A group who play together.",
+        "I play on a local team."
+      ],
+      [
+        "match",
+        "two teams on a field",
+        "mach",
+        "noun",
+        "A game between two teams.",
+        "The match starts at six."
+      ],
+      [
+        "fitness",
+        "a person running",
+        "FIT-nis",
+        "noun",
+        "The condition of your body.",
+        "Swimming improves fitness."
+      ],
+      [
+        "injury",
+        "a bandage on a knee",
+        "IN-jur-ee",
+        "noun",
+        "Damage to your body.",
+        "He has a knee injury."
+      ],
+      [
+        "training",
+        "a person lifting weights",
+        "TRAY-ning",
+        "noun",
+        "Practice for sport.",
+        "Training is twice a week."
+      ],
+      [
+        "compete",
+        "two runners at a line",
+        "kum-PEET",
+        "verb",
+        "To try to win.",
+        "I compete in small races."
+      ],
+      [
+        "score",
+        "a number on a board",
+        "skor",
+        "noun",
+        "The points in a game.",
+        "The score was two to one."
+      ],
+      [
+        "routine",
+        "a repeating circle",
+        "roo-TEEN",
+        "noun",
+        "A regular set of actions.",
+        "My fitness routine is simple."
+      ],
+      [
+        "energy",
+        "a battery",
+        "EN-ur-jee",
+        "noun",
+        "The power to do things.",
+        "I have more energy after exercise."
+      ]
+    ],
+    "question": "How does competition affect your health and motivation?",
+    "model": "I would say competition is good if it motivates you, but not if it makes you anxious.",
+    "choices": [
+      "compete or exercise for fun",
+      "team sports or solo sports",
+      "train daily or twice a week"
+    ],
+    "pref_example": "I would rather exercise for fun because competition makes me nervous.",
+    "roleplay": {
+      "title": "interview a club coach",
+      "scenario": "Student A is a new member. Student B is the coach. Ask about times, costs and training.",
+      "frames": [
+        "When does the club meet?",
+        "How much does it cost?",
+        "Do I need special clothes?",
+        "Can beginners join?",
+        "What should I bring?"
+      ]
+    },
+    "future": {
+      "chunks": "Next month I am going to… / I will…",
+      "prompts": "What sport will you try next month? How will you train?",
+      "model": "Next month I am going to join a beginners running group."
+    },
+    "takeaway": "Say one sport word and one way you will stay active.",
+    "weaker": "choose one sport from the board.",
+    "stronger": "explain how sport affects mental health.",
+    "play": "This or that: compete or exercise for fun. Which do you choose? Give one reason and one example.",
+    "can_do": "you can handle \"interview a club coach\" and discuss competition, teamwork & health in short turns.",
+    "grammar_focus": "Comparatives and superlatives",
+    "pronunciation": "Stress practice: kohch, teem, mach. Say each word, then use it in a sentence.",
+    "grammar_example": "If I join the club, I will train because it is fun.",
+    "self_check": [
+      "I can use the ten words to talk about competition, teamwork & health.",
+      "I can give my opinion on: How does competition affect your health and motivation?",
+      "I can handle: interview a club coach.",
+      "I can use the target grammar: Comparatives and superlatives."
+    ]
+  },
+  {
+    "number": 17,
+    "slug": "a2-17-city-life-vs-small-town",
+    "title": "City Comforts & Small-Town Calm",
+    "date": "7 May 2027",
+    "level": "A2",
+    "topic": "Culture & Society",
+    "vocabulary_theme": "City Comforts & Small-Town Calm",
+    "primary_theme": "culture-society",
+    "sub_theme": "social-issues",
+    "lead": "Imagine you have to choose where to live. Where do you start? In this session, you will compare city and town life: noise, rent, transport and community.",
+    "warmup": "Would you rather live in a city or a small town?",
+    "say": "In the city… / In a small town…",
+    "words": [
+      [
+        "commute",
+        "a crowded train",
+        "kuh-MYOOT",
+        "noun",
+        "The journey to work.",
+        "My commute is one hour."
+      ],
+      [
+        "crowd",
+        "many people on a street",
+        "crowd",
+        "noun",
+        "A large group of people.",
+        "The crowd is noisy."
+      ],
+      [
+        "quiet",
+        "an empty street",
+        "KWY-ut",
+        "adjective",
+        "With little noise.",
+        "The town is very quiet."
+      ],
+      [
+        "rent",
+        "coins and a house",
+        "rent",
+        "noun",
+        "Money paid to live somewhere.",
+        "The rent is lower here."
+      ],
+      [
+        "local",
+        "a small shop",
+        "loh-KUL",
+        "adjective",
+        "Belonging to the area.",
+        "I shop at the local market."
+      ],
+      [
+        "traffic",
+        "cars in a line",
+        "TRAF-ik",
+        "noun",
+        "Cars moving on roads.",
+        "The traffic is terrible."
+      ],
+      [
+        "community",
+        "people in a circle",
+        "kuh-MYOO-ni-tee",
+        "noun",
+        "The people who live together.",
+        "The community is friendly."
+      ],
+      [
+        "countryside",
+        "green fields",
+        "KUN-tree-syd",
+        "noun",
+        "Land outside cities.",
+        "We walk in the countryside."
+      ],
+      [
+        "convenient",
+        "a shop next to a bus",
+        "kun-VEEN-yunt",
+        "adjective",
+        "Easy and useful.",
+        "The city is convenient."
+      ],
+      [
+        "noise",
+        "a speaker with waves",
+        "noyz",
+        "noun",
+        "Loud sound.",
+        "I cannot sleep because of the noise."
+      ]
+    ],
+    "question": "Which suits you better: a city or a small town? Why?",
+    "model": "The way I see it, a small town is better for me because it is quieter and cheaper.",
+    "choices": [
+      "a big city or a small town",
+      "a flat or a house",
+      "public transport or a car"
+    ],
+    "pref_example": "I would rather live in a small town because the community is friendlier.",
+    "roleplay": {
+      "title": "choose where to live",
+      "scenario": "Student A wants to move. Student B asks questions and compares city and town life.",
+      "frames": [
+        "What do you need nearby?",
+        "How long is the commute?",
+        "The rent is…",
+        "I prefer… because…"
+      ]
+    },
+    "future": {
+      "chunks": "Next year I am going to… / I might move…",
+      "prompts": "Where will you live next year? What will you need nearby?",
+      "model": "Next year I am going to move to a quieter area."
+    },
+    "takeaway": "Say one city word and one town word you like.",
+    "weaker": "compare two places only.",
+    "stronger": "discuss traffic, rent and community in detail.",
+    "play": "Play 'two truths and a lie' about City Comforts & Small-Town Calm. The group asks two follow-up questions.",
+    "can_do": "you can handle \"choose where to live\" and discuss city comforts & small-town calm in short turns.",
+    "grammar_focus": "Present perfect for experience",
+    "pronunciation": "Stress practice: kuh-MYOOT, crowd, KWY-ut. Say each word, then use it in a sentence.",
+    "grammar_example": "This city is busier, but that town is calmer.",
+    "self_check": [
+      "I can use the ten words to talk about city comforts & small-town calm.",
+      "I can give my opinion on: Which suits you better: a city or a small town? Why?",
+      "I can handle: choose where to live.",
+      "I can use the target grammar: Present perfect for experience."
+    ]
+  },
+  {
+    "number": 18,
+    "slug": "a2-18-transport-choices-and-sustainability",
+    "title": "Getting Around Without a Car",
+    "date": "14 May 2027",
+    "level": "A2",
+    "topic": "Culture & Society",
+    "vocabulary_theme": "Getting Around Without a Car",
+    "primary_theme": "culture-society",
+    "sub_theme": "social-issues",
+    "lead": "Your task today: plan a journey. What language do you need? Over six rounds, you will plan journeys, compare transport and talk about greener choices.",
+    "warmup": "How do you usually travel to work or school?",
+    "say": "I go by… / It takes…",
+    "words": [
+      [
+        "bus pass",
+        "a card in a wallet",
+        "bus pas",
+        "noun",
+        "A ticket for many bus trips.",
+        "I buy a monthly bus pass."
+      ],
+      [
+        "cycle lane",
+        "a bike on a green path",
+        "SY-kul layn",
+        "noun",
+        "A road for bicycles.",
+        "The cycle lane is safe."
+      ],
+      [
+        "fare",
+        "coins in a machine",
+        "fair",
+        "noun",
+        "The price of a journey.",
+        "The fare is two euros."
+      ],
+      [
+        "traffic",
+        "cars in a line",
+        "TRAF-ik",
+        "noun",
+        "Cars moving on roads.",
+        "The traffic is heavy."
+      ],
+      [
+        "electric",
+        "a car with a plug",
+        "i-LEK-trik",
+        "adjective",
+        "Powered by electricity.",
+        "I drive an electric car."
+      ],
+      [
+        "petrol",
+        "a fuel pump",
+        "PET-rul",
+        "noun",
+        "Fuel for cars.",
+        "Petrol is expensive."
+      ],
+      [
+        "journey",
+        "a route on a map",
+        "JUR-nee",
+        "noun",
+        "Travel from one place to another.",
+        "The journey takes forty minutes."
+      ],
+      [
+        "reliable",
+        "a clock with a tick",
+        "ri-LY-uh-bul",
+        "adjective",
+        "Always working well.",
+        "The train is reliable."
+      ],
+      [
+        "crowded",
+        "people in a bus",
+        "KROWD-id",
+        "adjective",
+        "Full of people.",
+        "The bus is crowded at eight."
+      ],
+      [
+        "sustainable",
+        "a green leaf",
+        "suh-STAY-nuh-bul",
+        "adjective",
+        "Not harmful to the planet.",
+        "Cycling is sustainable."
+      ]
+    ],
+    "question": "What would happen if cities made public transport free?",
+    "model": "In my experience, free public transport would help because fewer people would drive.",
+    "choices": [
+      "public transport or a car",
+      "a bike or a bus",
+      "electric or petrol"
+    ],
+    "pref_example": "I would rather cycle because it is cheap and sustainable.",
+    "roleplay": {
+      "title": "plan a journey",
+      "scenario": "Student A is new in town. Student B explains the best way to get to the station.",
+      "frames": [
+        "Which bus goes to…?",
+        "How much is the fare?",
+        "How long is the journey?",
+        "Is it reliable?"
+      ]
+    },
+    "future": {
+      "chunks": "Tomorrow I am going to… / I will travel by…",
+      "prompts": "How will you travel to work tomorrow? Why?",
+      "model": "Tomorrow I am going to take the bus because the traffic is bad."
+    },
+    "takeaway": "Say one transport word and one greener choice you will try.",
+    "weaker": "choose between two routes.",
+    "stronger": "compare the cost and time of two options.",
+    "play": "Rank the three options. Then try to change your partner's order.",
+    "can_do": "you can handle \"plan a journey\" and discuss getting around without a car in short turns.",
+    "grammar_focus": "First conditional and because clauses",
+    "pronunciation": "Stress practice: bus pas, SY-kul layn, fair. Say each word, then use it in a sentence.",
+    "grammar_example": "If I take the bus, I will arrive because it is faster.",
+    "self_check": [
+      "I can use the ten words to talk about getting around without a car.",
+      "I can give my opinion on: What would happen if cities made public transport free?",
+      "I can handle: plan a journey.",
+      "I can use the target grammar: First conditional and because clauses."
+    ]
+  },
+  {
+    "number": 19,
+    "slug": "a2-19-job-satisfaction-and-motivation",
+    "title": "What Makes Work Worth It",
+    "date": "21 May 2027",
+    "level": "A2",
+    "topic": "Work & Career",
+    "vocabulary_theme": "What Makes Work Worth It",
+    "primary_theme": "work-career",
+    "sub_theme": "business",
+    "lead": "What would you say if you had to host a work podcast? Today, you will discuss what makes work satisfying and what you want to change.",
+    "warmup": "What makes you feel good at work or study?",
+    "say": "I feel good when… / I would like…",
+    "words": [
+      [
+        "motivation",
+        "a fire inside",
+        "moh-ti-VAY-shun",
+        "noun",
+        "The reason you want to do something.",
+        "My motivation is my family."
+      ],
+      [
+        "reward",
+        "a medal",
+        "ri-WORD",
+        "noun",
+        "Something good you get for effort.",
+        "The reward is a bonus."
+      ],
+      [
+        "manager",
+        "a person at a desk",
+        "MAN-uh-jur",
+        "noun",
+        "A person who leads a team.",
+        "My manager listens."
+      ],
+      [
+        "meaningful",
+        "a heart and a star",
+        "MEE-ning-ful",
+        "adjective",
+        "Important and useful.",
+        "My work feels meaningful."
+      ],
+      [
+        "stressful",
+        "a person with many papers",
+        "STRES-ful",
+        "adjective",
+        "Causing worry.",
+        "The job is stressful."
+      ],
+      [
+        "feedback",
+        "a speech bubble",
+        "FEED-bak",
+        "noun",
+        "Comments about your work.",
+        "I get feedback every month."
+      ],
+      [
+        "secure",
+        "a lock",
+        "si-KYUR",
+        "adjective",
+        "Safe and certain.",
+        "I want a secure job."
+      ],
+      [
+        "boring",
+        "a yawning face",
+        "BOR-ing",
+        "adjective",
+        "Not interesting.",
+        "The task is boring."
+      ],
+      [
+        "proud",
+        "a person with a flag",
+        "prowd",
+        "adjective",
+        "Happy about something you did.",
+        "I am proud of my team."
+      ],
+      [
+        "team",
+        "a group in matching shirts",
+        "teem",
+        "noun",
+        "A group who work together.",
+        "Our team is small."
+      ]
+    ],
+    "question": "What matters more: a good salary or meaningful work?",
+    "model": "In my experience, meaningful work matters more because I spend so much time at work.",
+    "choices": [
+      "a high salary or meaningful work",
+      "a big team or a small team",
+      "feedback or freedom"
+    ],
+    "pref_example": "I would rather have a supportive manager than a higher salary.",
+    "roleplay": {
+      "title": "host a work podcast",
+      "scenario": "Student A hosts a podcast about jobs. Student B talks about what makes work good or bad.",
+      "frames": [
+        "What do you like about your job?",
+        "What is difficult?",
+        "When do you feel happy at work?",
+        "What would you change?",
+        "What advice would you give?"
+      ]
+    },
+    "future": {
+      "chunks": "Next year I want to… / I am going to…",
+      "prompts": "What will you change about your work next year? What motivates you?",
+      "model": "Next year I am going to look for more meaningful projects."
+    },
+    "takeaway": "Say one work word and one thing that motivates you.",
+    "weaker": "choose one change only.",
+    "stronger": "compare two jobs and justify your choice.",
+    "play": "Pitch a terrible idea about What Makes Work Worth It. The group votes for the worst pitch.",
+    "can_do": "you can handle \"host a work podcast\" and discuss what makes work worth it in short turns.",
+    "grammar_focus": "Present simple and continuous",
+    "pronunciation": "Stress practice: moh-ti-VAY-shun, ri-WORD, MAN-uh-jur. Say each word, then use it in a sentence.",
+    "grammar_example": "I have talked about job satisfaction before. Have you ever asked for a change?",
+    "self_check": [
+      "I can use the ten words to talk about what makes work worth it.",
+      "I can give my opinion on: What matters more: a good salary or meaningful work?",
+      "I can handle: host a work podcast.",
+      "I can use the target grammar: Present simple and continuous."
+    ]
+  },
+  {
+    "number": 20,
+    "slug": "a2-20-emotions-and-mental-wellbeing",
+    "title": "Stress, Calm & Talking It Through",
+    "date": "28 May 2027",
+    "level": "A2",
+    "topic": "Psychology & Mind",
+    "vocabulary_theme": "Stress, Calm & Talking It Through",
+    "primary_theme": "psychology-mind",
+    "sub_theme": "mental-health",
+    "lead": "Picture the scene: you have to coach a stressed friend. What comes next? By the end, you will name feelings, describe stress and choose healthy ways to cope.",
+    "warmup": "How are you feeling today, in one word?",
+    "say": "I feel… because…",
+    "words": [
+      [
+        "stress",
+        "a tight rope",
+        "stres",
+        "noun",
+        "Worry from pressure.",
+        "I feel stress before exams."
+      ],
+      [
+        "anxious",
+        "a person biting nails",
+        "ANG-shus",
+        "adjective",
+        "Worried and nervous.",
+        "I feel anxious in crowds."
+      ],
+      [
+        "calm",
+        "a still lake",
+        "kahm",
+        "adjective",
+        "Relaxed and quiet.",
+        "The music keeps me calm."
+      ],
+      [
+        "mood",
+        "a weather face",
+        "mood",
+        "noun",
+        "How you feel at a time.",
+        "My mood is good today."
+      ],
+      [
+        "support",
+        "two hands under a heart",
+        "suh-PORT",
+        "noun",
+        "Help from others.",
+        "I have support from friends."
+      ],
+      [
+        "lonely",
+        "a person alone",
+        "LOHN-lee",
+        "adjective",
+        "Sad because you are alone.",
+        "I feel lonely in a new city."
+      ],
+      [
+        "grateful",
+        "hands together",
+        "GRAYT-ful",
+        "adjective",
+        "Thankful.",
+        "I am grateful for my family."
+      ],
+      [
+        "pressure",
+        "a heavy weight",
+        "PRESH-ur",
+        "noun",
+        "A difficult feeling of expectation.",
+        "I feel pressure at work."
+      ],
+      [
+        "breathe",
+        "a person breathing",
+        "breedh",
+        "verb",
+        "To take air in and out.",
+        "Breathe slowly and relax."
+      ],
+      [
+        "balance",
+        "a scale",
+        "BAL-uns",
+        "noun",
+        "A good mix of things.",
+        "I need more balance."
+      ]
+    ],
+    "question": "How comfortable are you talking about stress at work?",
+    "model": "For me, it is important to talk about stress because silence makes it worse.",
+    "choices": [
+      "talk about feelings or keep them private",
+      "ask for help or solve it alone",
+      "exercise or rest"
+    ],
+    "pref_example": "I would rather talk to a friend than keep my feelings private.",
+    "roleplay": {
+      "title": "coach a stressed friend",
+      "scenario": "Student A is a friend. Student B is stressed. Listen and give simple advice.",
+      "frames": [
+        "What is making you stressed?",
+        "When do you feel calm?",
+        "You could try...",
+        "Do you want to talk about it?",
+        "What can I do to help?"
+      ]
+    },
+    "future": {
+      "chunks": "Tomorrow I am going to… / I will try…",
+      "prompts": "What will you do tomorrow to feel calmer? Who will you talk to?",
+      "model": "Tomorrow I am going to take a walk and call a friend."
+    },
+    "takeaway": "Say one feeling word and one thing that helps you feel calm.",
+    "weaker": "choose one action only.",
+    "stronger": "discuss the difference between stress and anxiety.",
+    "play": "Story chain: start a story about Stress, Calm & Talking It Through. Each person adds one sentence.",
+    "can_do": "you can handle \"coach a stressed friend\" and discuss stress, calm & talking it through in short turns.",
+    "grammar_focus": "Going to and will for plans and predictions",
+    "pronunciation": "Stress practice: stres, ANG-shus, kahm. Say each word, then use it in a sentence.",
+    "grammar_example": "I usually listen to friends, but today I am coaching one.",
+    "self_check": [
+      "I can use the ten words to talk about stress, calm & talking it through.",
+      "I can give my opinion on: How comfortable are you talking about stress at work?",
+      "I can handle: coach a stressed friend.",
+      "I can use the target grammar: Going to and will for plans and predictions."
+    ]
+  },
+  {
+    "number": 21,
+    "slug": "a2-21-health-choices-and-prevention",
+    "title": "Small Habits, Better Health",
+    "date": "4 June 2027",
+    "level": "A2",
+    "topic": "Everyday Life",
+    "vocabulary_theme": "Small Habits, Better Health",
+    "primary_theme": "everyday-life",
+    "sub_theme": "routines",
+    "lead": "You are about to visit a pharmacy. What do you say first? In this session, you will describe symptoms, ask a pharmacist for advice and choose healthy habits.",
+    "warmup": "What do you do when you feel a cold coming?",
+    "say": "I have a… / I should…",
+    "words": [
+      [
+        "symptom",
+        "a red dot on a body",
+        "SIMP-tum",
+        "noun",
+        "A sign of illness.",
+        "A cough is a symptom."
+      ],
+      [
+        "appointment",
+        "a date in a diary",
+        "uh-POYNT-munt",
+        "noun",
+        "A fixed time to see someone.",
+        "I have an appointment at three."
+      ],
+      [
+        "pharmacy",
+        "a green cross",
+        "FAR-muh-see",
+        "noun",
+        "A shop for medicine.",
+        "The pharmacy is open late."
+      ],
+      [
+        "medicine",
+        "a small bottle",
+        "MED-i-sin",
+        "noun",
+        "Something you take when ill.",
+        "Take this medicine twice a day."
+      ],
+      [
+        "prevention",
+        "a shield",
+        "pri-VEN-shun",
+        "noun",
+        "Stopping something before it starts.",
+        "Prevention is better than cure."
+      ],
+      [
+        "check-up",
+        "a doctor with a chart",
+        "CHEK-up",
+        "noun",
+        "A regular health examination.",
+        "I have a check-up every year."
+      ],
+      [
+        "healthy",
+        "a green apple",
+        "HEL-thee",
+        "adjective",
+        "Good for your body.",
+        "Walking is healthy."
+      ],
+      [
+        "habit",
+        "a path worn in grass",
+        "HAB-it",
+        "noun",
+        "Something you do often.",
+        "Sleeping well is a good habit."
+      ],
+      [
+        "sleep",
+        "a moon and a bed",
+        "sleep",
+        "noun",
+        "Rest at night.",
+        "I need eight hours of sleep."
+      ],
+      [
+        "exercise",
+        "a person stretching",
+        "EK-sur-syz",
+        "noun",
+        "Physical activity.",
+        "Daily exercise helps my mood."
+      ]
+    ],
+    "question": "Which matters more: prevention or treatment? Why?",
+    "model": "Personally, prevention is more important because it keeps people out of hospital.",
+    "choices": [
+      "prevention or treatment",
+      "a yearly check-up or only when ill",
+      "exercise or diet"
+    ],
+    "pref_example": "I would rather exercise regularly than take medicine later.",
+    "roleplay": {
+      "title": "visit a pharmacy",
+      "scenario": "Student A feels ill. Student B is a pharmacist. Explain the symptoms and ask for advice.",
+      "frames": [
+        "I have a…",
+        "How often should I take it?",
+        "Are there side effects?",
+        "Should I see a doctor?"
+      ]
+    },
+    "future": {
+      "chunks": "Next week I am going to… / I will…",
+      "prompts": "What will you do for your health next week? What habit will you change?",
+      "model": "Next week I am going to walk for thirty minutes every day."
+    },
+    "takeaway": "Say one health word and one healthy habit you will start.",
+    "weaker": "choose one symptom and one medicine.",
+    "stronger": "discuss the cost of prevention versus treatment.",
+    "play": "This or that: prevention or treatment. Which do you choose? Give one reason and one example.",
+    "can_do": "you can handle \"visit a pharmacy\" and discuss small habits, better health in short turns.",
+    "grammar_focus": "Past simple for stories",
+    "pronunciation": "Stress practice: SIMP-tum, uh-POYNT-munt, FAR-muh-see. Say each word, then use it in a sentence.",
+    "grammar_example": "I have visited a pharmacy before. Have you ever asked for medicine?",
+    "self_check": [
+      "I can use the ten words to talk about small habits, better health.",
+      "I can give my opinion on: Which matters more: prevention or treatment? Why?",
+      "I can handle: visit a pharmacy.",
+      "I can use the target grammar: Past simple for stories."
+    ]
+  },
+  {
+    "number": 22,
+    "slug": "a2-22-time-perception-and-punctuality",
+    "title": "Early, Late & Always Rushing",
+    "date": "11 June 2027",
+    "level": "A2",
+    "topic": "Culture & Society",
+    "vocabulary_theme": "Early, Late & Always Rushing",
+    "primary_theme": "culture-society",
+    "sub_theme": "social-issues",
+    "lead": "Imagine you have to explain a delay. Where do you start? Over six rounds, you will talk about time, delays and what punctuality means in different places.",
+    "warmup": "Are you usually early, on time or late?",
+    "say": "I usually… / I was late because…",
+    "words": [
+      [
+        "on time",
+        "a clock at nine",
+        "on tym",
+        "phrase",
+        "At the agreed time.",
+        "She is always on time."
+      ],
+      [
+        "late",
+        "a clock after nine",
+        "layt",
+        "adjective",
+        "After the agreed time.",
+        "The bus is late."
+      ],
+      [
+        "delay",
+        "a clock with a pause sign",
+        "di-LAY",
+        "noun",
+        "A wait that makes something later.",
+        "There is a delay of ten minutes."
+      ],
+      [
+        "wait",
+        "a person on a bench",
+        "wayt",
+        "verb",
+        "To stay until something happens.",
+        "We wait for the train."
+      ],
+      [
+        "rush",
+        "a person running",
+        "rush",
+        "verb",
+        "To move quickly.",
+        "I rush in the morning."
+      ],
+      [
+        "deadline",
+        "a clock and a calendar",
+        "DED-lyn",
+        "noun",
+        "The time when something must finish.",
+        "The deadline is noon."
+      ],
+      [
+        "schedule",
+        "a weekly planner",
+        "SKED-yool",
+        "noun",
+        "A plan of times.",
+        "My schedule is tight."
+      ],
+      [
+        "patient",
+        "a person with a watch",
+        "PAY-shunt",
+        "adjective",
+        "Able to wait calmly.",
+        "Please be patient."
+      ],
+      [
+        "early",
+        "a clock before nine",
+        "UR-lee",
+        "adjective",
+        "Before the agreed time.",
+        "I arrived early."
+      ],
+      [
+        "excuse",
+        "a speech bubble",
+        "ik-SKYOOZ",
+        "noun",
+        "A reason for being late.",
+        "That is a good excuse."
+      ]
+    ],
+    "question": "What does punctuality signal in your culture?",
+    "model": "I think punctuality shows respect because you value the other persons time.",
+    "choices": [
+      "arrive early or exactly on time",
+      "be patient or complain",
+      "a strict schedule or a flexible one"
+    ],
+    "pref_example": "I would rather arrive early than rush at the last minute.",
+    "roleplay": {
+      "title": "explain a delay",
+      "scenario": "Student A is late for a meeting. Student B is waiting. Explain the delay and apologise.",
+      "frames": [
+        "I am sorry I am late.",
+        "There was a delay because…",
+        "I should have…",
+        "Can we start now?"
+      ]
+    },
+    "future": {
+      "chunks": "Tomorrow I will… / I am going to…",
+      "prompts": "What time will you leave tomorrow to be on time? What will you change?",
+      "model": "Tomorrow I will leave ten minutes earlier to be on time."
+    },
+    "takeaway": "Say one time word and one change that will make you more punctual.",
+    "weaker": "use two apology frames only.",
+    "stronger": "discuss cultural differences in punctuality.",
+    "play": "Play 'two truths and a lie' about Early, Late & Always Rushing. The group asks two follow-up questions.",
+    "can_do": "you can handle \"explain a delay\" and discuss early, late & always rushing in short turns.",
+    "grammar_focus": "Comparatives and superlatives",
+    "pronunciation": "Stress practice: on tym, layt, di-LAY. Say each word, then use it in a sentence.",
+    "grammar_example": "Last week I explained a delay. We apologised together.",
+    "self_check": [
+      "I can use the ten words to talk about early, late & always rushing.",
+      "I can give my opinion on: What does punctuality signal in your culture?",
+      "I can handle: explain a delay.",
+      "I can use the target grammar: Comparatives and superlatives."
+    ]
+  },
+  {
+    "number": 23,
+    "slug": "a2-23-shopping-ethics-and-consumer-choices",
+    "title": "Price, Quality & Ethical Shopping",
+    "date": "18 June 2027",
+    "level": "A2",
+    "topic": "Culture & Society",
+    "vocabulary_theme": "Price, Quality & Ethical Shopping",
+    "primary_theme": "culture-society",
+    "sub_theme": "ethics",
+    "lead": "Your task today: choose a product. What language do you need? Today, you will compare price, quality and ethics when you choose what to buy.",
+    "warmup": "Do you think about where a product comes from before you buy it?",
+    "say": "I usually buy… / I would pay more for…",
+    "words": [
+      [
+        "ethical",
+        "a balance and a leaf",
+        "ETH-i-kul",
+        "adjective",
+        "Morally right.",
+        "I try to make ethical choices."
+      ],
+      [
+        "local",
+        "a small shop",
+        "loh-KUL",
+        "adjective",
+        "From the area.",
+        "Local food is fresher."
+      ],
+      [
+        "fair trade",
+        "hands holding a coin",
+        "fair trayd",
+        "noun",
+        "Trade that treats producers well.",
+        "This coffee is fair trade."
+      ],
+      [
+        "packaging",
+        "a box and plastic",
+        "PAK-i-jing",
+        "noun",
+        "The material around a product.",
+        "The packaging is too much."
+      ],
+      [
+        "waste",
+        "a bin full of food",
+        "wayst",
+        "noun",
+        "Things thrown away.",
+        "We should reduce waste."
+      ],
+      [
+        "second-hand",
+        "a shop with old clothes",
+        "SEK-und hand",
+        "adjective",
+        "Used and bought again.",
+        "I buy second-hand furniture."
+      ],
+      [
+        "quality",
+        "a gold star",
+        "KWOL-i-tee",
+        "noun",
+        "How good something is.",
+        "The quality is excellent."
+      ],
+      [
+        "cheap",
+        "a small price tag",
+        "cheep",
+        "adjective",
+        "Low in price.",
+        "Cheap shoes break quickly."
+      ],
+      [
+        "brand",
+        "a logo on a shirt",
+        "brand",
+        "noun",
+        "The company that makes a product.",
+        "I do not follow brands."
+      ],
+      [
+        "choice",
+        "two paths",
+        "choys",
+        "noun",
+        "A decision between options.",
+        "You have a choice."
+      ]
+    ],
+    "question": "How much do shoppers really care about ethics?",
+    "model": "The way I see it, more shoppers care, but price is still the biggest factor.",
+    "choices": [
+      "buy local or buy cheap",
+      "new or second-hand",
+      "pay more for quality or pay less"
+    ],
+    "pref_example": "I would rather pay more for quality because it lasts longer.",
+    "roleplay": {
+      "title": "choose a product",
+      "scenario": "Student A wants to buy a jacket. Student B asks questions about price, quality and ethics.",
+      "frames": [
+        "Where was it made?",
+        "Is it second-hand?",
+        "Is there a fair trade option?",
+        "I would pay more because…"
+      ]
+    },
+    "future": {
+      "chunks": "Next month I am going to… / I will buy…",
+      "prompts": "What will you buy more ethically next month? How?",
+      "model": "Next month I am going to buy second-hand clothes."
+    },
+    "takeaway": "Say one shopping word and one ethical choice you will make.",
+    "weaker": "choose between two products.",
+    "stronger": "discuss the real cost of fast fashion.",
+    "play": "Rank the three options. Then try to change your partner's order.",
+    "can_do": "you can handle \"choose a product\" and discuss price, quality & ethical shopping in short turns.",
+    "grammar_focus": "Present perfect for experience",
+    "pronunciation": "Stress practice: ETH-i-kul, loh-KUL, fair trayd. Say each word, then use it in a sentence.",
+    "grammar_example": "This product is cheaper, but that one is better.",
+    "self_check": [
+      "I can use the ten words to talk about price, quality & ethical shopping.",
+      "I can give my opinion on: How much do shoppers really care about ethics?",
+      "I can handle: choose a product.",
+      "I can use the target grammar: Present perfect for experience."
+    ]
+  },
+  {
+    "number": 24,
+    "slug": "a2-24-healthcare-access-and-expectations",
+    "title": "Getting Care When You Need It",
+    "date": "25 June 2027",
+    "level": "A2",
+    "topic": "Everyday Life",
+    "vocabulary_theme": "Getting Care When You Need It",
+    "primary_theme": "everyday-life",
+    "sub_theme": "routines",
+    "lead": "What would you say if you had to call a clinic to change an appointment? By the end, you will book an appointment, ask about cost and describe what good service means.",
+    "warmup": "How easy is it to see a doctor where you live?",
+    "say": "I need to… / It takes…",
+    "words": [
+      [
+        "clinic",
+        "a small hospital",
+        "KLIN-ik",
+        "noun",
+        "A place for medical care.",
+        "The clinic opens at eight."
+      ],
+      [
+        "appointment",
+        "a date in a diary",
+        "uh-POYNT-munt",
+        "noun",
+        "A fixed time to see a doctor.",
+        "I need an appointment."
+      ],
+      [
+        "waiting list",
+        "a line of people",
+        "WAY-ting list",
+        "noun",
+        "A list of people waiting.",
+        "The waiting list is long."
+      ],
+      [
+        "insurance",
+        "a shield and a paper",
+        "in-SHOR-uns",
+        "noun",
+        "Money paid to cover health costs.",
+        "My insurance covers this."
+      ],
+      [
+        "treatment",
+        "a doctor with a chart",
+        "TREET-munt",
+        "noun",
+        "Medical care for an illness.",
+        "The treatment lasts a week."
+      ],
+      [
+        "prescription",
+        "a paper with a cross",
+        "pri-SKRIP-shun",
+        "noun",
+        "A doctor''s order for medicine.",
+        "I need a prescription."
+      ],
+      [
+        "emergency",
+        "a red cross",
+        "i-MUR-jun-see",
+        "noun",
+        "A serious situation needing fast help.",
+        "Call this number in an emergency."
+      ],
+      [
+        "cost",
+        "coins and a bill",
+        "kost",
+        "noun",
+        "The money you must pay.",
+        "The cost is high."
+      ],
+      [
+        "doctor",
+        "a person in a white coat",
+        "DOK-tur",
+        "noun",
+        "A person who treats illness.",
+        "The doctor is kind."
+      ],
+      [
+        "service",
+        "a bell on a desk",
+        "SUR-vis",
+        "noun",
+        "Help given to people.",
+        "The service is slow."
+      ]
+    ],
+    "question": "What should healthcare cover for everyone?",
+    "model": "In my experience, basic healthcare should be free because health is not a luxury.",
+    "choices": [
+      "free healthcare or private insurance",
+      "a clinic or a hospital",
+      "wait or pay more"
+    ],
+    "pref_example": "I would rather wait longer than pay a high cost.",
+    "roleplay": {
+      "title": "call a clinic to change an appointment",
+      "scenario": "Student A is a patient. Student B is a receptionist. Change an appointment and explain the problem.",
+      "frames": [
+        "I have an appointment on...",
+        "I need to change it because...",
+        "Is there anything later?",
+        "What should I bring?",
+        "Thank you for your help."
+      ]
+    },
+    "future": {
+      "chunks": "Next week I am going to… / I will…",
+      "prompts": "What will you do if you feel ill next week? Who will you call?",
+      "model": "Next week I am going to book a check-up at the clinic."
+    },
+    "takeaway": "Say one healthcare word and one expectation you have of the service.",
+    "weaker": "use three questions only.",
+    "stronger": "compare public and private healthcare.",
+    "play": "Pitch a terrible idea about Getting Care When You Need It. The group votes for the worst pitch.",
+    "can_do": "you can handle \"call a clinic to change an appointment\" and discuss getting care when you need it in short turns.",
+    "grammar_focus": "First conditional and because clauses",
+    "pronunciation": "Stress practice: KLIN-ik, uh-POYNT-munt, WAY-ting list. Say each word, then use it in a sentence.",
+    "grammar_example": "I have booked an appointment before. Have you ever changed one?",
+    "self_check": [
+      "I can use the ten words to talk about getting care when you need it.",
+      "I can give my opinion on: What should healthcare cover for everyone?",
+      "I can handle: call a clinic to change an appointment.",
+      "I can use the target grammar: First conditional and because clauses."
+    ]
+  },
+  {
+    "number": 25,
+    "slug": "a2-25-travel-mindset-and-cultural-curiosity",
+    "title": "Travelling with Curiosity",
+    "date": "2 July 2027",
+    "level": "A2",
+    "topic": "Culture & Society",
+    "vocabulary_theme": "Travelling with Curiosity",
+    "primary_theme": "culture-society",
+    "sub_theme": "social-issues",
+    "lead": "Picture the scene: you have to ask a local for advice. What comes next? In this session, you will plan a trip, ask locals for advice and talk about respectful travel.",
+    "warmup": "What is the best place you have visited?",
+    "say": "I would like to visit… / I am interested in…",
+    "words": [
+      [
+        "journey",
+        "a route on a map",
+        "JUR-nee",
+        "noun",
+        "Travel from one place to another.",
+        "The journey was long."
+      ],
+      [
+        "souvenir",
+        "a small gift",
+        "soo-vuh-NEER",
+        "noun",
+        "Something you buy to remember a trip.",
+        "I bought a small souvenir."
+      ],
+      [
+        "local",
+        "a small shop",
+        "loh-KUL",
+        "adjective",
+        "Belonging to the area.",
+        "We ate at a local restaurant."
+      ],
+      [
+        "custom",
+        "people shaking hands",
+        "KUS-tum",
+        "noun",
+        "A traditional way of doing something.",
+        "It is a local custom."
+      ],
+      [
+        "map",
+        "a book with a map",
+        "map",
+        "noun",
+        "A drawing of a place.",
+        "The map shows this street."
+      ],
+      [
+        "explore",
+        "a person with a map",
+        "ik-SPLOR",
+        "verb",
+        "To travel and discover.",
+        "I like to explore on foot."
+      ],
+      [
+        "respect",
+        "two hands together",
+        "ri-SPEKT",
+        "verb",
+        "To treat carefully and kindly.",
+        "Respect local traditions."
+      ],
+      [
+        "language",
+        "speech bubbles",
+        "LANG-gwij",
+        "noun",
+        "The words people speak.",
+        "I try to learn a little of the language."
+      ],
+      [
+        "adventure",
+        "a mountain path",
+        "ad-VEN-chur",
+        "noun",
+        "An exciting experience.",
+        "The trip was a real adventure."
+      ],
+      [
+        "tourist",
+        "a person with a camera",
+        "TOOR-ist",
+        "noun",
+        "A person visiting a place.",
+        "The town is full of tourists."
+      ]
+    ],
+    "question": "How can a tourist respect local culture?",
+    "model": "I would say it is possible if you listen, ask questions and avoid treating the place as a photo set.",
+    "choices": [
+      "a guidebook or a local friend",
+      "a hotel or a local guesthouse",
+      "a short trip or a long stay"
+    ],
+    "pref_example": "I would rather stay longer in one place than visit five cities quickly.",
+    "roleplay": {
+      "title": "ask a local for advice",
+      "scenario": "Student A is visiting Student Bs town. Ask for advice about food, customs and places to visit.",
+      "frames": [
+        "What should I see?",
+        "Is there a local custom I should know?",
+        "Where do locals eat?",
+        "Thank you for your help."
+      ]
+    },
+    "future": {
+      "chunks": "Next year I am going to… / I want to…",
+      "prompts": "Where will you travel next year? How will you respect the local culture?",
+      "model": "Next year I am going to stay with a local family and learn a few words."
+    },
+    "takeaway": "Say one travel word and one way to be a respectful visitor.",
+    "weaker": "ask three questions only.",
+    "stronger": "discuss the effect of tourism on small communities.",
+    "play": "Story chain: start a story about Travelling with Curiosity. Each person adds one sentence.",
+    "can_do": "you can handle \"ask a local for advice\" and discuss travelling with curiosity in short turns.",
+    "grammar_focus": "Present simple and continuous",
+    "pronunciation": "Stress practice: JUR-nee, soo-vuh-NEER, loh-KUL. Say each word, then use it in a sentence.",
+    "grammar_example": "If I ask a local, I will learn because it is friendly.",
+    "self_check": [
+      "I can use the ten words to talk about travelling with curiosity.",
+      "I can give my opinion on: How can a tourist respect local culture?",
+      "I can handle: ask a local for advice.",
+      "I can use the target grammar: Present simple and continuous."
+    ]
+  },
+  {
+    "number": 26,
+    "slug": "a2-26-social-plans-and-boundaries",
+    "title": "Invitations, Energy & Saying No",
+    "date": "9 July 2027",
+    "level": "A2",
+    "topic": "Culture & Society",
+    "vocabulary_theme": "Invitations, Energy & Saying No",
+    "primary_theme": "culture-society",
+    "sub_theme": "social-issues",
+    "lead": "You are about to practise saying no to a friend. What do you say first? Over six rounds, you will make plans, decline politely and talk about personal space.",
+    "warmup": "How do you feel when a friend cancels at the last minute?",
+    "say": "I would love to… / I am sorry, but…",
+    "words": [
+      [
+        "invite",
+        "a hand waving to come",
+        "in-VYT",
+        "verb",
+        "To ask someone to join.",
+        "I invite my friends for dinner."
+      ],
+      [
+        "cancel",
+        "a cross on a calendar",
+        "KAN-sul",
+        "verb",
+        "To say a plan will not happen.",
+        "I need to cancel tonight."
+      ],
+      [
+        "excuse",
+        "a speech bubble",
+        "ik-SKYOOZ",
+        "noun",
+        "A reason you give.",
+        "That is a good excuse."
+      ],
+      [
+        "boundary",
+        "a line in the sand",
+        "BOWN-duh-ree",
+        "noun",
+        "A limit you set.",
+        "I have clear boundaries."
+      ],
+      [
+        "polite",
+        "a small bow",
+        "puh-LYT",
+        "adjective",
+        "Behaving kindly and correctly.",
+        "She gave a polite no."
+      ],
+      [
+        "decline",
+        "a hand pushing away gently",
+        "di-KLYN",
+        "verb",
+        "To say no politely.",
+        "I declined the invitation."
+      ],
+      [
+        "catch up",
+        "two people with coffee",
+        "kach up",
+        "phrasal verb",
+        "To meet and share news.",
+        "Let us catch up next week."
+      ],
+      [
+        "prefer",
+        "a balance scale",
+        "pri-FUR",
+        "verb",
+        "To like one thing more.",
+        "I prefer a quiet evening."
+      ],
+      [
+        "space",
+        "an empty chair",
+        "spays",
+        "noun",
+        "Time or room for yourself.",
+        "I need some space."
+      ],
+      [
+        "respect",
+        "two hands together",
+        "ri-SPEKT",
+        "verb",
+        "To accept someone''s limits.",
+        "Respect my decision."
+      ]
+    ],
+    "question": "When is it okay to say no to friends?",
+    "model": "For me, it is not rude if you say no politely and suggest another time.",
+    "choices": [
+      "say yes to everything or protect your time",
+      "meet in a group or one to one",
+      "cancel or keep the plan"
+    ],
+    "pref_example": "I would rather decline politely than cancel at the last minute.",
+    "roleplay": {
+      "title": "practise saying no to a friend",
+      "scenario": "Student A asks Student B to do three things. Student B practises a polite no.",
+      "frames": [
+        "I would love to, but...",
+        "I am busy with...",
+        "Can we do it another time?",
+        "I need some quiet time.",
+        "Thank you for understanding."
+      ]
+    },
+    "future": {
+      "chunks": "Next week I am going to… / I will…",
+      "prompts": "What will you do next weekend? Will you invite anyone?",
+      "model": "Next week I am going to catch up with a friend on Friday."
+    },
+    "takeaway": "Say one social word and one polite way to say no.",
+    "weaker": "use two frames only.",
+    "stronger": "explain why boundaries protect friendships.",
+    "play": "This or that: say yes to everything or protect your time. Which do you choose? Give one reason and one example.",
+    "can_do": "you can handle \"practise saying no to a friend\" and discuss invitations, energy & saying no in short turns.",
+    "grammar_focus": "Going to and will for plans and predictions",
+    "pronunciation": "Stress practice: in-VYT, KAN-sul, ik-SKYOOZ. Say each word, then use it in a sentence.",
+    "grammar_example": "I usually say yes, but today I am practising a polite no.",
+    "self_check": [
+      "I can use the ten words to talk about invitations, energy & saying no.",
+      "I can give my opinion on: When is it okay to say no to friends?",
+      "I can handle: practise saying no to a friend.",
+      "I can use the target grammar: Going to and will for plans and predictions."
+    ]
+  },
+  {
+    "number": 27,
+    "slug": "a2-27-navigation-and-independence",
+    "title": "Maps, Landmarks & Finding Your Way",
+    "date": "16 July 2027",
+    "level": "A2",
+    "topic": "Everyday Life",
+    "vocabulary_theme": "Maps, Landmarks & Finding Your Way",
+    "primary_theme": "everyday-life",
+    "sub_theme": "travel",
+    "lead": "Imagine you have to test a navigation app. Where do you start? Today, you will ask for directions, read a map and talk about travelling confidently.",
+    "warmup": "Do you prefer a map or asking a person for directions?",
+    "say": "How do I get to…? / Is it far?",
+    "words": [
+      [
+        "direction",
+        "a compass",
+        "di-REK-shun",
+        "noun",
+        "The way to go.",
+        "Ask for directions."
+      ],
+      [
+        "map",
+        "a paper map",
+        "map",
+        "noun",
+        "A drawing of an area.",
+        "I use a map on my phone."
+      ],
+      [
+        "landmark",
+        "a tall tower",
+        "LAND-mark",
+        "noun",
+        "A famous place to help you find the way.",
+        "The tower is a good landmark."
+      ],
+      [
+        "route",
+        "a line on a map",
+        "root",
+        "noun",
+        "The way from one place to another.",
+        "This route is faster."
+      ],
+      [
+        "lost",
+        "a person with a question mark",
+        "lost",
+        "adjective",
+        "Not knowing where you are.",
+        "I am lost."
+      ],
+      [
+        "sign",
+        "a street sign",
+        "syn",
+        "noun",
+        "A board with information.",
+        "Follow the sign."
+      ],
+      [
+        "transport",
+        "a bus and a bike",
+        "TRANS-port",
+        "noun",
+        "Ways of travelling.",
+        "Public transport is good here."
+      ],
+      [
+        "ask",
+        "a person raising a hand",
+        "ask",
+        "verb",
+        "To say a question.",
+        "Ask a local for help."
+      ],
+      [
+        "confident",
+        "a person standing tall",
+        "KON-fi-dunt",
+        "adjective",
+        "Sure about yourself.",
+        "I feel confident with a map."
+      ],
+      [
+        "explore",
+        "a person with a map",
+        "ik-SPLOR",
+        "verb",
+        "To travel and discover.",
+        "I like to explore new streets."
+      ]
+    ],
+    "question": "Which works better: a map or asking a local? Why?",
+    "model": "The way I see it, asking a local is better because they know the quickest route.",
+    "choices": [
+      "a map or a local person",
+      "walk or take the bus",
+      "plan the route or explore"
+    ],
+    "pref_example": "I would rather explore without a plan because I discover more.",
+    "roleplay": {
+      "title": "test a navigation app",
+      "scenario": "Student A is a navigation app tester. Student B is a user. Test the app and report a problem.",
+      "frames": [
+        "The app says...",
+        "The map is wrong here.",
+        "I cannot find...",
+        "Can you show me the way?",
+        "What should we change?"
+      ]
+    },
+    "future": {
+      "chunks": "Tomorrow I am going to… / I will…",
+      "prompts": "Where will you go tomorrow? How will you find the way?",
+      "model": "Tomorrow I am going to explore a new area with a map."
+    },
+    "takeaway": "Say one navigation word and one way you stay independent.",
+    "weaker": "use three direction phrases.",
+    "stronger": "give clear directions to a place you know.",
+    "play": "Play 'two truths and a lie' about Maps, Landmarks & Finding Your Way. The group asks two follow-up questions.",
+    "can_do": "you can handle \"test a navigation app\" and discuss maps, landmarks & finding your way in short turns.",
+    "grammar_focus": "Past simple for stories",
+    "pronunciation": "Stress practice: di-REK-shun, map, LAND-mark. Say each word, then use it in a sentence.",
+    "grammar_example": "Last week I tested a navigation app. We got lost together.",
+    "self_check": [
+      "I can use the ten words to talk about maps, landmarks & finding your way.",
+      "I can give my opinion on: Which works better: a map or asking a local? Why?",
+      "I can handle: test a navigation app.",
+      "I can use the target grammar: Past simple for stories."
+    ]
+  },
+  {
+    "number": 28,
+    "slug": "a2-28-learning-styles-and-education-memories",
+    "title": "How You Learn Best",
+    "date": "23 July 2027",
+    "level": "A2",
+    "topic": "Psychology & Mind",
+    "vocabulary_theme": "How You Learn Best",
+    "primary_theme": "psychology-mind",
+    "sub_theme": "cognition",
+    "lead": "Your task today: plan a study session. What language do you need? By the end, you will talk about how you learn, remember school and plan a study habit.",
+    "warmup": "What helps you remember new words?",
+    "say": "I learn best when… / I find it easy to…",
+    "words": [
+      [
+        "review",
+        "a book and a pencil",
+        "ri-VYOO",
+        "verb",
+        "To look at something again to learn it.",
+        "I review new words."
+      ],
+      [
+        "explain",
+        "a person at a board",
+        "ik-SPLAYN",
+        "verb",
+        "To make something clear.",
+        "Can you explain this rule?"
+      ],
+      [
+        "practise",
+        "a repeating arrow",
+        "PRAK-tis",
+        "verb",
+        "To do something often to improve.",
+        "I practise every day."
+      ],
+      [
+        "mistake",
+        "a red cross",
+        "mi-STAYK",
+        "noun",
+        "Something done wrong.",
+        "Mistakes help you learn."
+      ],
+      [
+        "teacher",
+        "a person with a book",
+        "TEE-chur",
+        "noun",
+        "A person who helps you learn.",
+        "My teacher is patient."
+      ],
+      [
+        "subject",
+        "a school timetable",
+        "SUB-jekt",
+        "noun",
+        "An area of study.",
+        "My favourite subject is history."
+      ],
+      [
+        "exam",
+        "a paper and a pen",
+        "ig-ZAM",
+        "noun",
+        "A test of knowledge.",
+        "The exam is on Friday."
+      ],
+      [
+        "group",
+        "three people at a table",
+        "groop",
+        "noun",
+        "A small set of people.",
+        "I study in a group."
+      ],
+      [
+        "visual",
+        "a picture and an eye",
+        "VIZH-oo-ul",
+        "adjective",
+        "Using pictures.",
+        "I am a visual learner."
+      ],
+      [
+        "progress",
+        "a step forward",
+        "PROH-gres",
+        "noun",
+        "Movement toward a goal.",
+        "I can see my progress."
+      ]
+    ],
+    "question": "When do you learn better: alone or in a group?",
+    "model": "I would say a group helps because you can explain ideas to each other.",
+    "choices": [
+      "study alone or in a group",
+      "learn by reading or by listening",
+      "practise daily or weekly"
+    ],
+    "pref_example": "I would rather learn in a group because I stay motivated.",
+    "roleplay": {
+      "title": "plan a study session",
+      "scenario": "Student A wants to prepare for an exam. Student B is a study partner. Agree on a plan.",
+      "frames": [
+        "What do you need to practise?",
+        "Let us meet on…",
+        "I can explain…",
+        "We should test each other."
+      ]
+    },
+    "future": {
+      "chunks": "Next week I am going to… / I will…",
+      "prompts": "What will you study next week? How will you practise?",
+      "model": "Next week I am going to practise speaking with a study partner."
+    },
+    "takeaway": "Say one learning word and one study habit you will try.",
+    "weaker": "choose one study method.",
+    "stronger": "describe a teacher who changed how you learn.",
+    "play": "Rank the three options. Then try to change your partner's order.",
+    "can_do": "you can handle \"plan a study session\" and discuss how you learn best in short turns.",
+    "grammar_focus": "Comparatives and superlatives",
+    "pronunciation": "Stress practice: ri-VYOO, ik-SPLAYN, PRAK-tis. Say each word, then use it in a sentence.",
+    "grammar_example": "I am going to plan a study session this week. I think it will help.",
+    "self_check": [
+      "I can use the ten words to talk about how you learn best.",
+      "I can give my opinion on: When do you learn better: alone or in a group?",
+      "I can handle: plan a study session.",
+      "I can use the target grammar: Comparatives and superlatives."
+    ]
+  },
+  {
+    "number": 29,
+    "slug": "a2-29-tech-dependence-and-digital-habits",
+    "title": "Phones, Apps & Screen Time",
+    "date": "30 July 2027",
+    "level": "A2",
+    "topic": "Technology & AI",
+    "vocabulary_theme": "Phones, Apps & Screen Time",
+    "primary_theme": "technology-ai",
+    "sub_theme": "digital-lifestyle",
+    "lead": "What would you say if you had to set a digital rule? In this session, you will talk about phones, notifications and how to focus in a digital day.",
+    "warmup": "How many times do you check your phone in an hour?",
+    "say": "I use my phone for… / I should…",
+    "words": [
+      [
+        "notification",
+        "a bell on a screen",
+        "noh-ti-fi-KAY-shun",
+        "noun",
+        "A message that pops up.",
+        "I turned off notifications."
+      ],
+      [
+        "screen",
+        "a phone screen",
+        "skreen",
+        "noun",
+        "The front of a device.",
+        "I look at my screen too much."
+      ],
+      [
+        "app",
+        "a grid of icons",
+        "ap",
+        "noun",
+        "A program on a phone.",
+        "This app helps me plan."
+      ],
+      [
+        "charge",
+        "a battery with a plug",
+        "charj",
+        "verb",
+        "To put power into a device.",
+        "I charge my phone at night."
+      ],
+      [
+        "battery",
+        "a battery icon",
+        "BAT-uh-ree",
+        "noun",
+        "The power in a device.",
+        "My battery is low."
+      ],
+      [
+        "offline",
+        "a crossed-out Wi-Fi sign",
+        "OF-lyn",
+        "adjective",
+        "Not connected to the internet.",
+        "I spend an hour offline."
+      ],
+      [
+        "scroll",
+        "a finger moving down",
+        "skrohl",
+        "verb",
+        "To move through a screen.",
+        "I scroll before bed."
+      ],
+      [
+        "device",
+        "a phone and a laptop",
+        "di-VYS",
+        "noun",
+        "A piece of technology.",
+        "I use too many devices."
+      ],
+      [
+        "habit",
+        "a path worn in grass",
+        "HAB-it",
+        "noun",
+        "Something you do often.",
+        "Checking my phone is a habit."
+      ],
+      [
+        "focus",
+        "a target",
+        "FOH-kus",
+        "noun",
+        "Attention on one thing.",
+        "I need more focus."
+      ]
+    ],
+    "question": "How dependent are you on your phone? Give an example.",
+    "model": "The way I see it, we are too dependent because we check them without thinking.",
+    "choices": [
+      "keep notifications on or turn them off",
+      "a phone-free hour or no limits",
+      "use a phone or a notebook"
+    ],
+    "pref_example": "I would rather have one phone-free hour a day than delete all my apps.",
+    "roleplay": {
+      "title": "set a digital rule",
+      "scenario": "Student A checks their phone too often. Student B is a coach. Agree on three digital rules.",
+      "frames": [
+        "I check my phone when…",
+        "I could turn off…",
+        "I will try…",
+        "That would help me focus."
+      ]
+    },
+    "future": {
+      "chunks": "Tomorrow I am going to… / I will…",
+      "prompts": "What will you change about your phone use tomorrow? How will you focus?",
+      "model": "Tomorrow I am going to keep my phone in another room for one hour."
+    },
+    "takeaway": "Say one tech word and one digital habit you will change.",
+    "weaker": "choose one rule only.",
+    "stronger": "discuss how apps are designed to keep us scrolling.",
+    "play": "Pitch a terrible idea about Phones, Apps & Screen Time. The group votes for the worst pitch.",
+    "can_do": "you can handle \"set a digital rule\" and discuss phones, apps & screen time in short turns.",
+    "grammar_focus": "Present perfect for experience",
+    "pronunciation": "Stress practice: noh-ti-fi-KAY-shun, skreen, ap. Say each word, then use it in a sentence.",
+    "grammar_example": "If I set a digital rule, I will sleep because it is quieter.",
+    "self_check": [
+      "I can use the ten words to talk about phones, apps & screen time.",
+      "I can give my opinion on: How dependent are you on your phone? Give an example.",
+      "I can handle: set a digital rule.",
+      "I can use the target grammar: Present perfect for experience."
+    ]
+  },
+  {
+    "number": 30,
+    "slug": "a2-30-life-reflections-and-future-hopes",
+    "title": "Looking Back, Looking Forward",
+    "date": "6 August 2027",
+    "level": "A2",
+    "topic": "Philosophy & Ethics",
+    "vocabulary_theme": "Looking Back, Looking Forward",
+    "primary_theme": "philosophy-ethics",
+    "sub_theme": "perspectives",
+    "lead": "Picture the scene: you have to talk about a goal. What comes next? Over six rounds, you will look back, name a goal and choose one small step for the future.",
+    "warmup": "What is one thing you are proud of this year?",
+    "say": "I hope to… / Next year I want to…",
+    "words": [
+      [
+        "goal",
+        "a target with an arrow",
+        "gohl",
+        "noun",
+        "Something you want to achieve.",
+        "My goal is to speak English well."
+      ],
+      [
+        "dream",
+        "a star and a cloud",
+        "dreem",
+        "noun",
+        "Something you really want.",
+        "My dream is to travel."
+      ],
+      [
+        "experience",
+        "a photo album",
+        "ik-SPEER-ee-uns",
+        "noun",
+        "Something you have done.",
+        "Travel is a good experience."
+      ],
+      [
+        "grateful",
+        "hands together",
+        "GRAYT-ful",
+        "adjective",
+        "Thankful.",
+        "I am grateful for my friends."
+      ],
+      [
+        "change",
+        "a butterfly",
+        "chaynj",
+        "noun",
+        "Something becoming different.",
+        "Change can be good."
+      ],
+      [
+        "plan",
+        "a list with boxes",
+        "plan",
+        "noun",
+        "Steps to reach a goal.",
+        "I have a plan for next year."
+      ],
+      [
+        "opportunity",
+        "an open door",
+        "op-ur-TYOO-ni-tee",
+        "noun",
+        "A chance to do something.",
+        "This is a good opportunity."
+      ],
+      [
+        "challenge",
+        "a mountain to climb",
+        "CHAL-inj",
+        "noun",
+        "Something difficult.",
+        "Learning English is a challenge."
+      ],
+      [
+        "achieve",
+        "a person at the top",
+        "uh-CHEEV",
+        "verb",
+        "To reach a goal.",
+        "I want to achieve my goal."
+      ],
+      [
+        "future",
+        "a road ahead",
+        "FYOO-chur",
+        "noun",
+        "The time after now.",
+        "I am hopeful about the future."
+      ]
+    ],
+    "question": "Which matters more: making plans or enjoying the present?",
+    "model": "In my experience, both matter: a plan gives direction, but the present is where life happens.",
+    "choices": [
+      "a clear plan or an open future",
+      "change now or wait",
+      "a big dream or a small goal"
+    ],
+    "pref_example": "I would rather take one small step now than wait for a perfect plan.",
+    "roleplay": {
+      "title": "talk about a goal",
+      "scenario": "Student A has a goal for next year. Student B asks questions and helps make a simple plan.",
+      "frames": [
+        "My goal is…",
+        "I will start by…",
+        "The biggest challenge is…",
+        "I can ask… for help."
+      ]
+    },
+    "future": {
+      "chunks": "Next year I am going to… / I hope to…",
+      "prompts": "What is one goal for next year? What will you do first?",
+      "model": "Next year I am going to practise English every day and travel more."
+    },
+    "takeaway": "Say one goal and one small step you will take this week.",
+    "weaker": "choose one goal only.",
+    "stronger": "explain how past experience shapes your future plans.",
+    "play": "Story chain: start a story about Looking Back, Looking Forward. Each person adds one sentence.",
+    "can_do": "you can handle \"talk about a goal\" and discuss looking back, looking forward in short turns.",
+    "grammar_focus": "First conditional and because clauses",
+    "pronunciation": "Stress practice: gohl, dreem, ik-SPEER-ee-uns. Say each word, then use it in a sentence.",
+    "grammar_example": "I am going to set a new goal this week. I think it will help.",
+    "self_check": [
+      "I can use the ten words to talk about looking back, looking forward.",
+      "I can give my opinion on: Which matters more: making plans or enjoying the present?",
+      "I can handle: talk about a goal.",
+      "I can use the target grammar: First conditional and because clauses."
+    ]
+  }
+]

@@ -1,0 +1,453 @@
+<!DOCTYPE html>
+
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>A2 Speaking Club (A2) : COSYlanguages</title>
+<link href="shared/images/logo.png" rel="icon"/>
+<script src="shared/js/cosy-theme.js"></script>
+<link rel="stylesheet" href="shared/css/tokens.css">
+  <link rel="stylesheet" href="shared/css/sessions.css">
+<style>
+  .hero h1, .section-header h2 { font-family: 'Playfair Display', serif; }
+  .club-hero { background: linear-gradient(135deg, #0F6E56, #07382c); color: white; padding: 4rem 2rem; text-align: center; }
+  .club-hero h1 { font-size: clamp(2rem, 5vw, 3rem); margin-bottom: 1rem; }
+  .club-hero p { max-width: 600px; margin: 0 auto; opacity: 0.9; }
+  .filter-btn {
+    padding: 0.5rem 1rem;
+    border-radius: 20px;
+    border: 1px solid var(--border);
+    background: var(--cream, #FAF7F2);
+    cursor: pointer;
+    font-size: 0.85rem;
+    font-weight: 600;
+    transition: all 0.2s ease;
+  }
+  .filter-btn:hover { background: var(--border); }
+  .filter-btn.active { background: #0F6E56; color: white; border-color: #0F6E56; }
+  .basic-session-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+    gap: 1.25rem;
+    margin-top: 1.5rem;
+  }
+  .basic-card {
+    background: #FFF;
+    border: 1px solid var(--border);
+    border-radius: 16px;
+    padding: 1.25rem;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    transition: transform 0.2s, box-shadow 0.2s;
+  }
+  .basic-card:hover { transform: translateY(-3px); box-shadow: var(--shadow-md, 0 10px 20px rgba(0,0,0,0.08)); }
+</style>
+  <meta name="description" content="A2 Speaking Club (A2) — COSYevents: live language events in English, French, Russian, Italian and Greek.">
+  <link rel="icon" href="shared/assets/favicon-32.png" type="image/png" sizes="32x32">
+  <link rel="apple-touch-icon" href="shared/assets/apple-touch-icon.png">
+  <link rel="manifest" href="manifest.json">
+  <meta name="theme-color" content="#087a80">
+  <meta property="og:title" content="A2 Speaking Club (A2) : COSYlanguages">
+  <meta property="og:description" content="Public calendar and catalog for COSYevents — speaking clubs, cinema nights, karaoke, games, and long reads.">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="https://cosylanguages.github.io/COSYevents/shared/assets/og-image.png">
+  <meta property="og:locale" content="en_US">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="canonical" href="https://cosylanguages.github.io/COSYevents/a2-speaking-club.html">
+  <link rel="stylesheet" href="shared/vendor/cosylanguages/css/ecosystem-strip.css">
+  <link rel="stylesheet" href="shared/css/dark-fixes.css">
+</head>
+<body data-product="social">
+<div data-ecosystem-strip data-self="events"></div>
+
+<nav id="cosy-nav"></nav>
+<header class="club-hero" style="background: linear-gradient(135deg, #0F6E56, #064E4A);">
+<div style="font-size: 3rem; margin-bottom: 0.5rem;">🌿</div>
+<h1 data-cms-id="h1-1-f3e641">A2 Speaking Club (A2)</h1>
+<p data-cms-id="p-1-77e488">Elementary adult speaking sessions that turn everyday situations into confident conversation. Ten key words, clear frames and six rounds of supported practice.</p>
+</header>
+<section class="container" style="padding: 2rem 1.5rem 5rem;">
+<a class="back-link" href="speaking-clubs.html" style="margin-bottom: 2rem; display: inline-flex; align-items: center; gap: 0.5rem; text-decoration: none; color: var(--muted); font-size: 0.9rem;">← All Speaking Clubs</a>
+<div class="club-content-grid">
+<div class="club-main">
+
+<div class="section-header" style="margin-bottom: 1.5rem;">
+<h2 data-cms-id="h2-1-9b036a" style="font-size: 1.5rem;">📅 Session Info</h2>
+</div>
+<div class="session-info"><table>
+<tr><td data-cms-id="td-1-041a5d">Format</td><td data-cms-id="td-2-d79145">Self-run A2 Adult Speaking Club (A2)</td></tr>
+<tr><td data-cms-id="td-3-55f8eb">Description</td><td data-cms-id="td-4-78ff2b">Interactive 60-minute adult speaking sessions for self-run groups: practical vocabulary, opinion frames and real-life tasks.</td></tr>
+<tr><td data-cms-id="td-5-0a8ada">Schedule</td><td data-cms-id="td-6-2f7e43">Self-paced; run a deck any time. Live sessions weekly in CET.</td></tr>
+<tr><td data-cms-id="td-7-137000">Duration</td><td data-cms-id="td-8-b4bfff">60 min</td></tr>
+<tr><td data-cms-id="td-9-db07be">Languages</td><td data-cms-id="td-10-c97fc5">🇬🇧 English</td></tr>
+</table></div>
+<div style="display:flex;gap:10px;align-items:center;margin-top:1rem;">
+<a class="join-btn" href="https://wa.me/330766784195?text=Hi!%20I%27d%20like%20to%20join%20the%20a2%20Speaking%20Club." style="background:#0F6E56; color:white; padding:0.6rem 1.2rem; border-radius:8px; text-decoration:none; font-weight:700;">💬 Register interest</a>
+</div>
+
+<div class="history-block" id="a2-hist" style="margin-top: 3rem;">
+<div class="section-header" style="margin-bottom: 1rem;">
+<h2 data-cms-id="h2-2-058d9a" style="font-size: 1.5rem;">📚 Complete 30-Session Curriculum Catalog</h2>
+<p data-cms-id="p-2-278353" style="font-size: 0.9rem; color: var(--muted); margin-top: 0.25rem;">Browse all ready-to-run adult A2 session decks below.</p>
+</div>
+<div class="club-filters-level" style="justify-content: flex-start; margin-bottom: 1.5rem; display: flex; gap: 0.5rem; flex-wrap: wrap;">
+<button class="filter-btn active" data-level="all">All Sessions</button>
+</div>
+<div class="basic-session-grid">
+<div class="basic-card history-session" data-level="a2">
+<div>
+<div style="display:flex; gap:0.5rem; margin-bottom:0.5rem;"><span class="club-tag" style="background:#E1F5EE; color:#0F6E56; font-weight:700; font-size:0.75rem; padding:2px 8px; border-radius:4px;">Session 1 • A2</span></div>
+<h4 data-cms-id="h4-1-d9af2d" style="margin:0 0 0.5rem; font-family:'Playfair Display', serif; font-size:1.1rem; color:var(--ink);">First Impressions &amp; Small Talk</h4>
+<p data-cms-id="p-3-3cf4a8" style="font-size:0.85rem; color:var(--muted); margin-bottom:1rem; line-height:1.5;">You are about to meet a new neighbour.</p>
+</div>
+<div style="display:flex; justify-content:space-between; align-items:center;">
+<a href="sessions/a2-speaking-club/a2-01-introductions-and-first-impressions.html" style="background:#0F6E56; color:#fff; text-decoration:none; padding:0.4rem 0.8rem; border-radius:6px; font-size:0.8rem; font-weight:600;">Open Session Deck ➔</a>
+</div>
+</div>
+<div class="basic-card history-session" data-level="a2">
+<div>
+<div style="display:flex; gap:0.5rem; margin-bottom:0.5rem;"><span class="club-tag" style="background:#E1F5EE; color:#0F6E56; font-weight:700; font-size:0.75rem; padding:2px 8px; border-radius:4px;">Session 2 • A2</span></div>
+<h4 data-cms-id="h4-2-02cf85" style="margin:0 0 0.5rem; font-family:'Playfair Display', serif; font-size:1.1rem; color:var(--ink);">Jobs, Hours &amp; Remote Work</h4>
+<p data-cms-id="p-4-11a600" style="font-size:0.85rem; color:var(--muted); margin-bottom:1rem; line-height:1.5;">Imagine you have to interview for a weekend job.</p>
+</div>
+<div style="display:flex; justify-content:space-between; align-items:center;">
+<a href="sessions/a2-speaking-club/a2-02-work-and-career-choices.html" style="background:#0F6E56; color:#fff; text-decoration:none; padding:0.4rem 0.8rem; border-radius:6px; font-size:0.8rem; font-weight:600;">Open Session Deck ➔</a>
+</div>
+</div>
+<div class="basic-card history-session" data-level="a2">
+<div>
+<div style="display:flex; gap:0.5rem; margin-bottom:0.5rem;"><span class="club-tag" style="background:#E1F5EE; color:#0F6E56; font-weight:700; font-size:0.75rem; padding:2px 8px; border-radius:4px;">Session 3 • A2</span></div>
+<h4 data-cms-id="h4-3-b29029" style="margin:0 0 0.5rem; font-family:'Playfair Display', serif; font-size:1.1rem; color:var(--ink);">Planning a Busy Week</h4>
+<p data-cms-id="p-5-51fbcd" style="font-size:0.85rem; color:var(--muted); margin-bottom:1rem; line-height:1.5;">Your task today: plan a busy week.</p>
+</div>
+<div style="display:flex; justify-content:space-between; align-items:center;">
+<a href="sessions/a2-speaking-club/a2-03-time-management-and-daily-priorities.html" style="background:#0F6E56; color:#fff; text-decoration:none; padding:0.4rem 0.8rem; border-radius:6px; font-size:0.8rem; font-weight:600;">Open Session Deck ➔</a>
+</div>
+</div>
+<div class="basic-card history-session" data-level="a2">
+<div>
+<div style="display:flex; gap:0.5rem; margin-bottom:0.5rem;"><span class="club-tag" style="background:#E1F5EE; color:#0F6E56; font-weight:700; font-size:0.75rem; padding:2px 8px; border-radius:4px;">Session 4 • A2</span></div>
+<h4 data-cms-id="h4-4-8b3bb0" style="margin:0 0 0.5rem; font-family:'Playfair Display', serif; font-size:1.1rem; color:var(--ink);">Sharing the Chores at Home</h4>
+<p data-cms-id="p-6-d563aa" style="font-size:0.85rem; color:var(--muted); margin-bottom:1rem; line-height:1.5;">What would you say if you had to mediate a chores dispute?</p>
+</div>
+<div style="display:flex; justify-content:space-between; align-items:center;">
+<a href="sessions/a2-speaking-club/a2-04-family-roles-and-responsibilities.html" style="background:#0F6E56; color:#fff; text-decoration:none; padding:0.4rem 0.8rem; border-radius:6px; font-size:0.8rem; font-weight:600;">Open Session Deck ➔</a>
+</div>
+</div>
+<div class="basic-card history-session" data-level="a2">
+<div>
+<div style="display:flex; gap:0.5rem; margin-bottom:0.5rem;"><span class="club-tag" style="background:#E1F5EE; color:#0F6E56; font-weight:700; font-size:0.75rem; padding:2px 8px; border-radius:4px;">Session 5 • A2</span></div>
+<h4 data-cms-id="h4-5-87cf74" style="margin:0 0 0.5rem; font-family:'Playfair Display', serif; font-size:1.1rem; color:var(--ink);">Clothes, Style &amp; First Judgments</h4>
+<p data-cms-id="p-7-434b3b" style="font-size:0.85rem; color:var(--muted); margin-bottom:1rem; line-height:1.5;">Picture the scene: you have to choose an outfit.</p>
+</div>
+<div style="display:flex; justify-content:space-between; align-items:center;">
+<a href="sessions/a2-speaking-club/a2-05-appearance-and-first-judgments.html" style="background:#0F6E56; color:#fff; text-decoration:none; padding:0.4rem 0.8rem; border-radius:6px; font-size:0.8rem; font-weight:600;">Open Session Deck ➔</a>
+</div>
+</div>
+<div class="basic-card history-session" data-level="a2">
+<div>
+<div style="display:flex; gap:0.5rem; margin-bottom:0.5rem;"><span class="club-tag" style="background:#E1F5EE; color:#0F6E56; font-weight:700; font-size:0.75rem; padding:2px 8px; border-radius:4px;">Session 6 • A2</span></div>
+<h4 data-cms-id="h4-6-8e37fd" style="margin:0 0 0.5rem; font-family:'Playfair Display', serif; font-size:1.1rem; color:var(--ink);">Building a Better Morning</h4>
+<p data-cms-id="p-8-420f8f" style="font-size:0.85rem; color:var(--muted); margin-bottom:1rem; line-height:1.5;">You are about to plan a better morning.</p>
+</div>
+<div style="display:flex; justify-content:space-between; align-items:center;">
+<a href="sessions/a2-speaking-club/a2-06-morning-routines-and-productivity.html" style="background:#0F6E56; color:#fff; text-decoration:none; padding:0.4rem 0.8rem; border-radius:6px; font-size:0.8rem; font-weight:600;">Open Session Deck ➔</a>
+</div>
+</div>
+<div class="basic-card history-session" data-level="a2">
+<div>
+<div style="display:flex; gap:0.5rem; margin-bottom:0.5rem;"><span class="club-tag" style="background:#E1F5EE; color:#0F6E56; font-weight:700; font-size:0.75rem; padding:2px 8px; border-radius:4px;">Session 7 • A2</span></div>
+<h4 data-cms-id="h4-7-e9251f" style="margin:0 0 0.5rem; font-family:'Playfair Display', serif; font-size:1.1rem; color:var(--ink);">Switching Off After Work</h4>
+<p data-cms-id="p-9-363111" style="font-size:0.85rem; color:var(--muted); margin-bottom:1rem; line-height:1.5;">Imagine you have to protect your evening.</p>
+</div>
+<div style="display:flex; justify-content:space-between; align-items:center;">
+<a href="sessions/a2-speaking-club/a2-07-evening-wind-down-and-work-life-balance.html" style="background:#0F6E56; color:#fff; text-decoration:none; padding:0.4rem 0.8rem; border-radius:6px; font-size:0.8rem; font-weight:600;">Open Session Deck ➔</a>
+</div>
+</div>
+<div class="basic-card history-session" data-level="a2">
+<div>
+<div style="display:flex; gap:0.5rem; margin-bottom:0.5rem;"><span class="club-tag" style="background:#E1F5EE; color:#0F6E56; font-weight:700; font-size:0.75rem; padding:2px 8px; border-radius:4px;">Session 8 • A2</span></div>
+<h4 data-cms-id="h4-8-180d00" style="margin:0 0 0.5rem; font-family:'Playfair Display', serif; font-size:1.1rem; color:var(--ink);">Renting, Buying &amp; Feeling at Home</h4>
+<p data-cms-id="p-10-be2a87" style="font-size:0.85rem; color:var(--muted); margin-bottom:1rem; line-height:1.5;">Your task today: ask about a flat.</p>
+</div>
+<div style="display:flex; justify-content:space-between; align-items:center;">
+<a href="sessions/a2-speaking-club/a2-08-home-and-living-preferences.html" style="background:#0F6E56; color:#fff; text-decoration:none; padding:0.4rem 0.8rem; border-radius:6px; font-size:0.8rem; font-weight:600;">Open Session Deck ➔</a>
+</div>
+</div>
+<div class="basic-card history-session" data-level="a2">
+<div>
+<div style="display:flex; gap:0.5rem; margin-bottom:0.5rem;"><span class="club-tag" style="background:#E1F5EE; color:#0F6E56; font-weight:700; font-size:0.75rem; padding:2px 8px; border-radius:4px;">Session 9 • A2</span></div>
+<h4 data-cms-id="h4-9-f7fd91" style="margin:0 0 0.5rem; font-family:'Playfair Display', serif; font-size:1.1rem; color:var(--ink);">Tidy Homes, Clear Minds</h4>
+<p data-cms-id="p-11-21d75b" style="font-size:0.85rem; color:var(--muted); margin-bottom:1rem; line-height:1.5;">What would you say if you had to host a tiny-home tour?</p>
+</div>
+<div style="display:flex; justify-content:space-between; align-items:center;">
+<a href="sessions/a2-speaking-club/a2-09-minimalism-vs-comfort-at-home.html" style="background:#0F6E56; color:#fff; text-decoration:none; padding:0.4rem 0.8rem; border-radius:6px; font-size:0.8rem; font-weight:600;">Open Session Deck ➔</a>
+</div>
+</div>
+<div class="basic-card history-session" data-level="a2">
+<div>
+<div style="display:flex; gap:0.5rem; margin-bottom:0.5rem;"><span class="club-tag" style="background:#E1F5EE; color:#0F6E56; font-weight:700; font-size:0.75rem; padding:2px 8px; border-radius:4px;">Session 10 • A2</span></div>
+<h4 data-cms-id="h4-10-383b58" style="margin:0 0 0.5rem; font-family:'Playfair Display', serif; font-size:1.1rem; color:var(--ink);">Flavours, Ingredients &amp; Family Food</h4>
+<p data-cms-id="p-12-6caf6f" style="font-size:0.85rem; color:var(--muted); margin-bottom:1rem; line-height:1.5;">Picture the scene: you have to pitch a family menu.</p>
+</div>
+<div style="display:flex; justify-content:space-between; align-items:center;">
+<a href="sessions/a2-speaking-club/a2-10-food-culture-and-personal-taste.html" style="background:#0F6E56; color:#fff; text-decoration:none; padding:0.4rem 0.8rem; border-radius:6px; font-size:0.8rem; font-weight:600;">Open Session Deck ➔</a>
+</div>
+</div>
+<div class="basic-card history-session" data-level="a2">
+<div>
+<div style="display:flex; gap:0.5rem; margin-bottom:0.5rem;"><span class="club-tag" style="background:#E1F5EE; color:#0F6E56; font-weight:700; font-size:0.75rem; padding:2px 8px; border-radius:4px;">Session 11 • A2</span></div>
+<h4 data-cms-id="h4-11-41669f" style="margin:0 0 0.5rem; font-family:'Playfair Display', serif; font-size:1.1rem; color:var(--ink);">Sharing Dishes &amp; Splitting the Bill</h4>
+<p data-cms-id="p-13-82c1b5" style="font-size:0.85rem; color:var(--muted); margin-bottom:1rem; line-height:1.5;">You are about to review a restaurant visit.</p>
+</div>
+<div style="display:flex; justify-content:space-between; align-items:center;">
+<a href="sessions/a2-speaking-club/a2-11-restaurants-and-social-eating.html" style="background:#0F6E56; color:#fff; text-decoration:none; padding:0.4rem 0.8rem; border-radius:6px; font-size:0.8rem; font-weight:600;">Open Session Deck ➔</a>
+</div>
+</div>
+<div class="basic-card history-session" data-level="a2">
+<div>
+<div style="display:flex; gap:0.5rem; margin-bottom:0.5rem;"><span class="club-tag" style="background:#E1F5EE; color:#0F6E56; font-weight:700; font-size:0.75rem; padding:2px 8px; border-radius:4px;">Session 12 • A2</span></div>
+<h4 data-cms-id="h4-12-432a99" style="margin:0 0 0.5rem; font-family:'Playfair Display', serif; font-size:1.1rem; color:var(--ink);">Saving, Spending &amp; Enjoying Money</h4>
+<p data-cms-id="p-14-220e7b" style="font-size:0.85rem; color:var(--muted); margin-bottom:1rem; line-height:1.5;">Imagine you have to coach a friend with a money problem.</p>
+</div>
+<div style="display:flex; justify-content:space-between; align-items:center;">
+<a href="sessions/a2-speaking-club/a2-12-money-habits-and-spending-priorities.html" style="background:#0F6E56; color:#fff; text-decoration:none; padding:0.4rem 0.8rem; border-radius:6px; font-size:0.8rem; font-weight:600;">Open Session Deck ➔</a>
+</div>
+</div>
+<div class="basic-card history-session" data-level="a2">
+<div>
+<div style="display:flex; gap:0.5rem; margin-bottom:0.5rem;"><span class="club-tag" style="background:#E1F5EE; color:#0F6E56; font-weight:700; font-size:0.75rem; padding:2px 8px; border-radius:4px;">Session 13 • A2</span></div>
+<h4 data-cms-id="h4-13-93b886" style="margin:0 0 0.5rem; font-family:'Playfair Display', serif; font-size:1.1rem; color:var(--ink);">What Your Clothes Say</h4>
+<p data-cms-id="p-15-3ca63a" style="font-size:0.85rem; color:var(--muted); margin-bottom:1rem; line-height:1.5;">Your task today: shop for an outfit.</p>
+</div>
+<div style="display:flex; justify-content:space-between; align-items:center;">
+<a href="sessions/a2-speaking-club/a2-13-fashion-and-identity.html" style="background:#0F6E56; color:#fff; text-decoration:none; padding:0.4rem 0.8rem; border-radius:6px; font-size:0.8rem; font-weight:600;">Open Session Deck ➔</a>
+</div>
+</div>
+<div class="basic-card history-session" data-level="a2">
+<div>
+<div style="display:flex; gap:0.5rem; margin-bottom:0.5rem;"><span class="club-tag" style="background:#E1F5EE; color:#0F6E56; font-weight:700; font-size:0.75rem; padding:2px 8px; border-radius:4px;">Session 14 • A2</span></div>
+<h4 data-cms-id="h4-14-11b08a" style="margin:0 0 0.5rem; font-family:'Playfair Display', serif; font-size:1.1rem; color:var(--ink);">Weather, Mood &amp; Daily Plans</h4>
+<p data-cms-id="p-16-da5c74" style="font-size:0.85rem; color:var(--muted); margin-bottom:1rem; line-height:1.5;">What would you say if you had to plan for the weather?</p>
+</div>
+<div style="display:flex; justify-content:space-between; align-items:center;">
+<a href="sessions/a2-speaking-club/a2-14-weather-and-lifestyle-choices.html" style="background:#0F6E56; color:#fff; text-decoration:none; padding:0.4rem 0.8rem; border-radius:6px; font-size:0.8rem; font-weight:600;">Open Session Deck ➔</a>
+</div>
+</div>
+<div class="basic-card history-session" data-level="a2">
+<div>
+<div style="display:flex; gap:0.5rem; margin-bottom:0.5rem;"><span class="club-tag" style="background:#E1F5EE; color:#0F6E56; font-weight:700; font-size:0.75rem; padding:2px 8px; border-radius:4px;">Session 15 • A2</span></div>
+<h4 data-cms-id="h4-15-0ea0f5" style="margin:0 0 0.5rem; font-family:'Playfair Display', serif; font-size:1.1rem; color:var(--ink);">Starting a New Hobby</h4>
+<p data-cms-id="p-17-ee73d8" style="font-size:0.85rem; color:var(--muted); margin-bottom:1rem; line-height:1.5;">Picture the scene: you have to pitch a new hobby to a friend.</p>
+</div>
+<div style="display:flex; justify-content:space-between; align-items:center;">
+<a href="sessions/a2-speaking-club/a2-15-hobbies-and-personal-growth.html" style="background:#0F6E56; color:#fff; text-decoration:none; padding:0.4rem 0.8rem; border-radius:6px; font-size:0.8rem; font-weight:600;">Open Session Deck ➔</a>
+</div>
+</div>
+<div class="basic-card history-session" data-level="a2">
+<div>
+<div style="display:flex; gap:0.5rem; margin-bottom:0.5rem;"><span class="club-tag" style="background:#E1F5EE; color:#0F6E56; font-weight:700; font-size:0.75rem; padding:2px 8px; border-radius:4px;">Session 16 • A2</span></div>
+<h4 data-cms-id="h4-16-434919" style="margin:0 0 0.5rem; font-family:'Playfair Display', serif; font-size:1.1rem; color:var(--ink);">Competition, Teamwork &amp; Health</h4>
+<p data-cms-id="p-18-347ffe" style="font-size:0.85rem; color:var(--muted); margin-bottom:1rem; line-height:1.5;">You are about to interview a club coach.</p>
+</div>
+<div style="display:flex; justify-content:space-between; align-items:center;">
+<a href="sessions/a2-speaking-club/a2-16-sports-health-and-competition.html" style="background:#0F6E56; color:#fff; text-decoration:none; padding:0.4rem 0.8rem; border-radius:6px; font-size:0.8rem; font-weight:600;">Open Session Deck ➔</a>
+</div>
+</div>
+<div class="basic-card history-session" data-level="a2">
+<div>
+<div style="display:flex; gap:0.5rem; margin-bottom:0.5rem;"><span class="club-tag" style="background:#E1F5EE; color:#0F6E56; font-weight:700; font-size:0.75rem; padding:2px 8px; border-radius:4px;">Session 17 • A2</span></div>
+<h4 data-cms-id="h4-17-539e5f" style="margin:0 0 0.5rem; font-family:'Playfair Display', serif; font-size:1.1rem; color:var(--ink);">City Comforts &amp; Small-Town Calm</h4>
+<p data-cms-id="p-19-cddcf0" style="font-size:0.85rem; color:var(--muted); margin-bottom:1rem; line-height:1.5;">Imagine you have to choose where to live.</p>
+</div>
+<div style="display:flex; justify-content:space-between; align-items:center;">
+<a href="sessions/a2-speaking-club/a2-17-city-life-vs-small-town.html" style="background:#0F6E56; color:#fff; text-decoration:none; padding:0.4rem 0.8rem; border-radius:6px; font-size:0.8rem; font-weight:600;">Open Session Deck ➔</a>
+</div>
+</div>
+<div class="basic-card history-session" data-level="a2">
+<div>
+<div style="display:flex; gap:0.5rem; margin-bottom:0.5rem;"><span class="club-tag" style="background:#E1F5EE; color:#0F6E56; font-weight:700; font-size:0.75rem; padding:2px 8px; border-radius:4px;">Session 18 • A2</span></div>
+<h4 data-cms-id="h4-18-6daace" style="margin:0 0 0.5rem; font-family:'Playfair Display', serif; font-size:1.1rem; color:var(--ink);">Getting Around Without a Car</h4>
+<p data-cms-id="p-20-8b095f" style="font-size:0.85rem; color:var(--muted); margin-bottom:1rem; line-height:1.5;">Your task today: plan a journey.</p>
+</div>
+<div style="display:flex; justify-content:space-between; align-items:center;">
+<a href="sessions/a2-speaking-club/a2-18-transport-choices-and-sustainability.html" style="background:#0F6E56; color:#fff; text-decoration:none; padding:0.4rem 0.8rem; border-radius:6px; font-size:0.8rem; font-weight:600;">Open Session Deck ➔</a>
+</div>
+</div>
+<div class="basic-card history-session" data-level="a2">
+<div>
+<div style="display:flex; gap:0.5rem; margin-bottom:0.5rem;"><span class="club-tag" style="background:#E1F5EE; color:#0F6E56; font-weight:700; font-size:0.75rem; padding:2px 8px; border-radius:4px;">Session 19 • A2</span></div>
+<h4 data-cms-id="h4-19-308df3" style="margin:0 0 0.5rem; font-family:'Playfair Display', serif; font-size:1.1rem; color:var(--ink);">What Makes Work Worth It</h4>
+<p data-cms-id="p-21-243eb7" style="font-size:0.85rem; color:var(--muted); margin-bottom:1rem; line-height:1.5;">What would you say if you had to host a work podcast?</p>
+</div>
+<div style="display:flex; justify-content:space-between; align-items:center;">
+<a href="sessions/a2-speaking-club/a2-19-job-satisfaction-and-motivation.html" style="background:#0F6E56; color:#fff; text-decoration:none; padding:0.4rem 0.8rem; border-radius:6px; font-size:0.8rem; font-weight:600;">Open Session Deck ➔</a>
+</div>
+</div>
+<div class="basic-card history-session" data-level="a2">
+<div>
+<div style="display:flex; gap:0.5rem; margin-bottom:0.5rem;"><span class="club-tag" style="background:#E1F5EE; color:#0F6E56; font-weight:700; font-size:0.75rem; padding:2px 8px; border-radius:4px;">Session 20 • A2</span></div>
+<h4 data-cms-id="h4-20-d5a8ff" style="margin:0 0 0.5rem; font-family:'Playfair Display', serif; font-size:1.1rem; color:var(--ink);">Stress, Calm &amp; Talking It Through</h4>
+<p data-cms-id="p-22-b96c5e" style="font-size:0.85rem; color:var(--muted); margin-bottom:1rem; line-height:1.5;">Picture the scene: you have to coach a stressed friend.</p>
+</div>
+<div style="display:flex; justify-content:space-between; align-items:center;">
+<a href="sessions/a2-speaking-club/a2-20-emotions-and-mental-wellbeing.html" style="background:#0F6E56; color:#fff; text-decoration:none; padding:0.4rem 0.8rem; border-radius:6px; font-size:0.8rem; font-weight:600;">Open Session Deck ➔</a>
+</div>
+</div>
+<div class="basic-card history-session" data-level="a2">
+<div>
+<div style="display:flex; gap:0.5rem; margin-bottom:0.5rem;"><span class="club-tag" style="background:#E1F5EE; color:#0F6E56; font-weight:700; font-size:0.75rem; padding:2px 8px; border-radius:4px;">Session 21 • A2</span></div>
+<h4 data-cms-id="h4-21-3a3877" style="margin:0 0 0.5rem; font-family:'Playfair Display', serif; font-size:1.1rem; color:var(--ink);">Small Habits, Better Health</h4>
+<p data-cms-id="p-23-4e1fa2" style="font-size:0.85rem; color:var(--muted); margin-bottom:1rem; line-height:1.5;">You are about to visit a pharmacy.</p>
+</div>
+<div style="display:flex; justify-content:space-between; align-items:center;">
+<a href="sessions/a2-speaking-club/a2-21-health-choices-and-prevention.html" style="background:#0F6E56; color:#fff; text-decoration:none; padding:0.4rem 0.8rem; border-radius:6px; font-size:0.8rem; font-weight:600;">Open Session Deck ➔</a>
+</div>
+</div>
+<div class="basic-card history-session" data-level="a2">
+<div>
+<div style="display:flex; gap:0.5rem; margin-bottom:0.5rem;"><span class="club-tag" style="background:#E1F5EE; color:#0F6E56; font-weight:700; font-size:0.75rem; padding:2px 8px; border-radius:4px;">Session 22 • A2</span></div>
+<h4 data-cms-id="h4-22-2a09f1" style="margin:0 0 0.5rem; font-family:'Playfair Display', serif; font-size:1.1rem; color:var(--ink);">Early, Late &amp; Always Rushing</h4>
+<p data-cms-id="p-24-cc955a" style="font-size:0.85rem; color:var(--muted); margin-bottom:1rem; line-height:1.5;">Imagine you have to explain a delay.</p>
+</div>
+<div style="display:flex; justify-content:space-between; align-items:center;">
+<a href="sessions/a2-speaking-club/a2-22-time-perception-and-punctuality.html" style="background:#0F6E56; color:#fff; text-decoration:none; padding:0.4rem 0.8rem; border-radius:6px; font-size:0.8rem; font-weight:600;">Open Session Deck ➔</a>
+</div>
+</div>
+<div class="basic-card history-session" data-level="a2">
+<div>
+<div style="display:flex; gap:0.5rem; margin-bottom:0.5rem;"><span class="club-tag" style="background:#E1F5EE; color:#0F6E56; font-weight:700; font-size:0.75rem; padding:2px 8px; border-radius:4px;">Session 23 • A2</span></div>
+<h4 data-cms-id="h4-23-42bb76" style="margin:0 0 0.5rem; font-family:'Playfair Display', serif; font-size:1.1rem; color:var(--ink);">Price, Quality &amp; Ethical Shopping</h4>
+<p data-cms-id="p-25-fa2224" style="font-size:0.85rem; color:var(--muted); margin-bottom:1rem; line-height:1.5;">Your task today: choose a product.</p>
+</div>
+<div style="display:flex; justify-content:space-between; align-items:center;">
+<a href="sessions/a2-speaking-club/a2-23-shopping-ethics-and-consumer-choices.html" style="background:#0F6E56; color:#fff; text-decoration:none; padding:0.4rem 0.8rem; border-radius:6px; font-size:0.8rem; font-weight:600;">Open Session Deck ➔</a>
+</div>
+</div>
+<div class="basic-card history-session" data-level="a2">
+<div>
+<div style="display:flex; gap:0.5rem; margin-bottom:0.5rem;"><span class="club-tag" style="background:#E1F5EE; color:#0F6E56; font-weight:700; font-size:0.75rem; padding:2px 8px; border-radius:4px;">Session 24 • A2</span></div>
+<h4 data-cms-id="h4-24-5bb609" style="margin:0 0 0.5rem; font-family:'Playfair Display', serif; font-size:1.1rem; color:var(--ink);">Getting Care When You Need It</h4>
+<p data-cms-id="p-26-1e8ad8" style="font-size:0.85rem; color:var(--muted); margin-bottom:1rem; line-height:1.5;">What would you say if you had to call a clinic to change an appointment?</p>
+</div>
+<div style="display:flex; justify-content:space-between; align-items:center;">
+<a href="sessions/a2-speaking-club/a2-24-healthcare-access-and-expectations.html" style="background:#0F6E56; color:#fff; text-decoration:none; padding:0.4rem 0.8rem; border-radius:6px; font-size:0.8rem; font-weight:600;">Open Session Deck ➔</a>
+</div>
+</div>
+<div class="basic-card history-session" data-level="a2">
+<div>
+<div style="display:flex; gap:0.5rem; margin-bottom:0.5rem;"><span class="club-tag" style="background:#E1F5EE; color:#0F6E56; font-weight:700; font-size:0.75rem; padding:2px 8px; border-radius:4px;">Session 25 • A2</span></div>
+<h4 data-cms-id="h4-25-12ba02" style="margin:0 0 0.5rem; font-family:'Playfair Display', serif; font-size:1.1rem; color:var(--ink);">Travelling with Curiosity</h4>
+<p data-cms-id="p-27-f8e905" style="font-size:0.85rem; color:var(--muted); margin-bottom:1rem; line-height:1.5;">Picture the scene: you have to ask a local for advice.</p>
+</div>
+<div style="display:flex; justify-content:space-between; align-items:center;">
+<a href="sessions/a2-speaking-club/a2-25-travel-mindset-and-cultural-curiosity.html" style="background:#0F6E56; color:#fff; text-decoration:none; padding:0.4rem 0.8rem; border-radius:6px; font-size:0.8rem; font-weight:600;">Open Session Deck ➔</a>
+</div>
+</div>
+<div class="basic-card history-session" data-level="a2">
+<div>
+<div style="display:flex; gap:0.5rem; margin-bottom:0.5rem;"><span class="club-tag" style="background:#E1F5EE; color:#0F6E56; font-weight:700; font-size:0.75rem; padding:2px 8px; border-radius:4px;">Session 26 • A2</span></div>
+<h4 data-cms-id="h4-26-5ee8a3" style="margin:0 0 0.5rem; font-family:'Playfair Display', serif; font-size:1.1rem; color:var(--ink);">Invitations, Energy &amp; Saying No</h4>
+<p data-cms-id="p-28-b21799" style="font-size:0.85rem; color:var(--muted); margin-bottom:1rem; line-height:1.5;">You are about to practise saying no to a friend.</p>
+</div>
+<div style="display:flex; justify-content:space-between; align-items:center;">
+<a href="sessions/a2-speaking-club/a2-26-social-plans-and-boundaries.html" style="background:#0F6E56; color:#fff; text-decoration:none; padding:0.4rem 0.8rem; border-radius:6px; font-size:0.8rem; font-weight:600;">Open Session Deck ➔</a>
+</div>
+</div>
+<div class="basic-card history-session" data-level="a2">
+<div>
+<div style="display:flex; gap:0.5rem; margin-bottom:0.5rem;"><span class="club-tag" style="background:#E1F5EE; color:#0F6E56; font-weight:700; font-size:0.75rem; padding:2px 8px; border-radius:4px;">Session 27 • A2</span></div>
+<h4 data-cms-id="h4-27-491b22" style="margin:0 0 0.5rem; font-family:'Playfair Display', serif; font-size:1.1rem; color:var(--ink);">Maps, Landmarks &amp; Finding Your Way</h4>
+<p data-cms-id="p-29-3ab0f3" style="font-size:0.85rem; color:var(--muted); margin-bottom:1rem; line-height:1.5;">Imagine you have to test a navigation app.</p>
+</div>
+<div style="display:flex; justify-content:space-between; align-items:center;">
+<a href="sessions/a2-speaking-club/a2-27-navigation-and-independence.html" style="background:#0F6E56; color:#fff; text-decoration:none; padding:0.4rem 0.8rem; border-radius:6px; font-size:0.8rem; font-weight:600;">Open Session Deck ➔</a>
+</div>
+</div>
+<div class="basic-card history-session" data-level="a2">
+<div>
+<div style="display:flex; gap:0.5rem; margin-bottom:0.5rem;"><span class="club-tag" style="background:#E1F5EE; color:#0F6E56; font-weight:700; font-size:0.75rem; padding:2px 8px; border-radius:4px;">Session 28 • A2</span></div>
+<h4 data-cms-id="h4-28-f52b23" style="margin:0 0 0.5rem; font-family:'Playfair Display', serif; font-size:1.1rem; color:var(--ink);">How You Learn Best</h4>
+<p data-cms-id="p-30-5a9b0c" style="font-size:0.85rem; color:var(--muted); margin-bottom:1rem; line-height:1.5;">Your task today: plan a study session.</p>
+</div>
+<div style="display:flex; justify-content:space-between; align-items:center;">
+<a href="sessions/a2-speaking-club/a2-28-learning-styles-and-education-memories.html" style="background:#0F6E56; color:#fff; text-decoration:none; padding:0.4rem 0.8rem; border-radius:6px; font-size:0.8rem; font-weight:600;">Open Session Deck ➔</a>
+</div>
+</div>
+<div class="basic-card history-session" data-level="a2">
+<div>
+<div style="display:flex; gap:0.5rem; margin-bottom:0.5rem;"><span class="club-tag" style="background:#E1F5EE; color:#0F6E56; font-weight:700; font-size:0.75rem; padding:2px 8px; border-radius:4px;">Session 29 • A2</span></div>
+<h4 data-cms-id="h4-29-ad830d" style="margin:0 0 0.5rem; font-family:'Playfair Display', serif; font-size:1.1rem; color:var(--ink);">Phones, Apps &amp; Screen Time</h4>
+<p data-cms-id="p-31-9f45dc" style="font-size:0.85rem; color:var(--muted); margin-bottom:1rem; line-height:1.5;">What would you say if you had to set a digital rule?</p>
+</div>
+<div style="display:flex; justify-content:space-between; align-items:center;">
+<a href="sessions/a2-speaking-club/a2-29-tech-dependence-and-digital-habits.html" style="background:#0F6E56; color:#fff; text-decoration:none; padding:0.4rem 0.8rem; border-radius:6px; font-size:0.8rem; font-weight:600;">Open Session Deck ➔</a>
+</div>
+</div>
+<div class="basic-card history-session" data-level="a2">
+<div>
+<div style="display:flex; gap:0.5rem; margin-bottom:0.5rem;"><span class="club-tag" style="background:#E1F5EE; color:#0F6E56; font-weight:700; font-size:0.75rem; padding:2px 8px; border-radius:4px;">Session 30 • A2</span></div>
+<h4 data-cms-id="h4-30-a33569" style="margin:0 0 0.5rem; font-family:'Playfair Display', serif; font-size:1.1rem; color:var(--ink);">Looking Back, Looking Forward</h4>
+<p data-cms-id="p-32-2167dd" style="font-size:0.85rem; color:var(--muted); margin-bottom:1rem; line-height:1.5;">Picture the scene: you have to talk about a goal.</p>
+</div>
+<div style="display:flex; justify-content:space-between; align-items:center;">
+<a href="sessions/a2-speaking-club/a2-30-life-reflections-and-future-hopes.html" style="background:#0F6E56; color:#fff; text-decoration:none; padding:0.4rem 0.8rem; border-radius:6px; font-size:0.8rem; font-weight:600;">Open Session Deck ➔</a>
+</div>
+</div>
+</div>
+</div>
+
+</div>
+
+<div class="club-sidebar">
+<div class="sidebar-promo" style="background: var(--cream); padding: 1.5rem; border-radius: 16px; border: 1px solid var(--border);">
+<h3 data-cms-id="h3-1-542fb6" style="font-size: 1rem; margin-bottom: .5rem; color: #0F6E56;">A2 Session Formula</h3>
+<p data-cms-id="p-33-6ed335" style="font-size: .85rem; color: var(--muted); line-height: 1.5;">Every session follows a six-round framework: Vocabulary → Discussion → This or That → Real-Life Task → Plans & Predictions → Takeaway.</p>
+</div>
+<div class="sidebar-promo" style="background: var(--cream); padding: 1.5rem; border-radius: 16px; border: 1px solid var(--border); margin-top: 1rem;">
+<h3 data-cms-id="h3-2-2a6167" style="font-size: 1rem; margin-bottom: .5rem; color: #0F6E56;">Run it yourself</h3>
+<p data-cms-id="p-34-64b00d" style="font-size: .85rem; color: var(--muted); line-height: 1.5;">No teacher? Choose a host and a timekeeper, open a deck, and follow the six rounds. Each deck includes a host script, breakout-room logistics, skill labels and a self-check.</p>
+<p style="font-size: .85rem; margin-top: .5rem;"><a href="docs/self-run-host-guide.md" style="color: #0F6E56; font-weight: 700;">Open the host guide →</a></p>
+</div>
+</div>
+</div>
+</section>
+
+<footer>
+<div class="footer-inner">
+<div class="footer-brand">
+<div class="fb-logo">
+<img alt="COSYlanguages logo" src="shared/images/logo.png"/>
+<span class="fb-name">COSYlanguages</span>
+</div>
+<p data-cms-id="p-34-1bb45f">Your friendly corner to master new languages and connect with the world. 🌍</p>
+</div>
+<div class="footer-links-col">
+<h5 data-cms-id="h5-1-a16536">Courses</h5>
+<a href="https://cosylanguages.github.io/COSYlanguages/courses/general.html">General Course 📖</a>
+<a href="https://cosylanguages.github.io/COSYlanguages/courses/spoken.html">Spoken Course 🗣️</a>
+</div>
+<div class="footer-links-col">
+<h5 data-cms-id="h5-2-b965ae">Explore</h5>
+<a href="https://cosylanguages.github.io/COSYlanguages/#languages">Languages 🌍</a>
+<a href="practice/index.html">Free Practice 💡</a>
+<a href="speaking-clubs.html">Events 🎉</a>
+</div>
+<div class="footer-links-col">
+<h5 data-cms-id="h5-3-f6f4da">Project</h5>
+<a href="privacy.html">Privacy &amp; legal notice</a>
+</div>
+<div class="footer-links-col">
+<h5 data-cms-id="h5-4-b37456">Contact</h5>
+<a href="https://wa.me/330766784195">WhatsApp 📱</a>
+<a href="https://t.me/cosylanguagesproject">Telegram ✈️</a>
+</div>
+</div>
+<div class="footer-bottom">© 2026 COSYlanguages : All rights reserved</div>
+</footer>
+<script src="shared/js/cosyevents-session.js"></script>
+  <script src="shared/vendor/cosylanguages/js/ecosystem-strip.js" defer></script>
+</body>
+</html>

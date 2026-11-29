@@ -10,6 +10,7 @@ duration: 60 minutes
 languages: 🇬🇧 English
 level: Beginner (A0–A1)
 topic: Everyday Life
+vocabulary_theme: Food Culture & Personal Taste
 description: 'Food is the safest topic in any language: everyone has an opinion and a photo. This session uses both.'
 vocabulary:
   - word: rice
@@ -82,33 +83,33 @@ vocabulary:
     level: A1
     primary_theme: everyday-life
     sub_theme: dining-food
-cards:
-  - card: 1
-    title: Intro + 10 core words
-    minutes: 10
+rounds:
+  - round: 1
+    title: Vocabulary + 10 core words
+    minutes: 12
     goal: Recognise and say ten core words.
     frame: In my country we eat rice. / It is very good.
-  - card: 2
+  - round: 2
     title: Discussion + opinion chunks
     minutes: 10
     goal: Give one opinion.
     frame: I think… / For me… / It is good. / It is bad.
-  - card: 3
-    title: Which will you choose? + preference chunks
-    minutes: 10
+  - round: 3
+    title: This or that + preference chunks
+    minutes: 8
     goal: Choose between two options and say why.
     frame: I prefer… / I like [A] more than [B]. / [A] is better for me.
-  - card: 4
-    title: 'Real-life mini-action: talk about food from your country'
+  - round: 4
+    title: Real-life mini-action
     minutes: 15
-    goal: Two people describe one dish from home. Ask, answer, then swap.
+    goal: Complete a short real-life exchange.
     frame: In my country we eat…
-  - card: 5
+  - round: 5
     title: Looking ahead
     minutes: 8
     goal: Say one simple plan.
     frame: This weekend, I want to cook… / Tonight, I will eat…
-  - card: 6
+  - round: 6
     title: Outro & takeaway
     minutes: 5
     goal: Keep one word and one small goal.
@@ -120,7 +121,13 @@ mistakes: []
 
 Food is the safest topic in any language: everyone has an opinion and a photo. This session uses both.
 
-## Card 1 — Intro + 10 core words (10 min)
+**By the end:** you can talk about food culture & personal taste and complete the task "talk about food from your country".
+
+**Grammar focus (target):** Past simple: was / were — e.g. Yesterday I was hungry. The rice was good.
+
+**Pronunciation:** Stress practice: righs, bred, soop. Say each word, then use it in a sentence.
+
+## Round 1 — Vocabulary + 10 core words (12 min)
 
 | Word | Picture cue | Say it |
 |---|---|---|
@@ -139,17 +146,19 @@ Warm-up: Open your phone. Find one food photo. Show it and say the word.
 
 Say it: In my country we eat rice. / It is very good.
 
-## Card 2 — Discussion + opinion chunks (10 min)
+## Round 2 — Discussion + opinion chunks (10 min)
 
-Chunks: I think… / For me… / It is good. / It is bad.
+Frames: I think… / For me… / It is good. / It is bad.
 
-Question: What food is good for you? Why?
+Question: Which food makes you feel good? Why?
 
-Model: For me, soup is good because it is hot and cheap.
+Model: Personally, soup is good because it is hot and cheap.
 
-## Card 3 — Which will you choose? + preference chunks (10 min)
+Care note: Personal stories are optional. You can pass or use a fictional example.
 
-Chunks: I prefer… / I like [A] more than [B]. / [A] is better for me.
+## Round 3 — This or that + preference chunks (8 min)
+
+Frames: I prefer… / I like [A] more than [B]. / [A] is better for me.
 
 - food from home or restaurant food
 - sweet food or salty food
@@ -157,7 +166,9 @@ Chunks: I prefer… / I like [A] more than [B]. / [A] is better for me.
 
 Example: I prefer home food because I know the salt.
 
-## Card 4 — Real-life mini-action: talk about food from your country (15 min)
+Quick play: Rank the three choices from best to worst. Compare with your partner.
+
+## Round 4 — Real-life mini-action: talk about food from your country (15 min)
 
 Two people describe one dish from home. Ask, answer, then swap.
 
@@ -168,27 +179,35 @@ Two people describe one dish from home. Ask, answer, then swap.
 - Do you like it?
 - Yes, I love it.
 
-How to run it: demo with one student (2 min) → pairs (5 min) → swap roles (5 min) → one pair performs for the room (3 min).
+Host script: Show the model with one pair (2 min). Breakout rooms of 2 (5 min). Swap roles (5 min). One pair shares one sentence in the main room (3 min).
 
-## Card 5 — Looking ahead (8 min)
+## Round 5 — Looking ahead (8 min)
 
-Chunks: This weekend, I want to cook… / Tonight, I will eat…
+Frames: This weekend, I want to cook… / Tonight, I will eat…
 
 Prompts: What do you want to cook this weekend? What will you eat tonight?
 
 Model: This weekend I want to cook rice and fish.
 
-## Card 6 — Outro & takeaway (5 min)
+## Round 6 — Outro & takeaway (5 min)
 
 One food word + one dish you will eat this week.
 
-Facilitator note: write the three best sentences on the board, then three corrections as "we said / we can say". Fluency first — do not interrupt during the cards.
+Self-check — tick the statements you can do:
+- I can say the ten words for food culture & personal taste.
+- I can ask and answer: Which food makes you feel good? Why?
+- I can complete the task: talk about food from your country.
+- I can use: Past simple: was / were.
 
-## Helper sheet — the chunk ladder
+Exit ticket: write one word, one sentence and one question for next time.
+
+Host recap: ask each person for one sentence they are proud of. Type three good sentences in the chat. Then ask for one "we said / we can say" correction. Do not interrupt during the rounds.
+
+## Helper sheet — the language ladder
 
 | Function | A0 | A0+ | A1 |
 |---|---|---|---|
-| Opinion | Good. Bad. | I think it is good. | For me, soup is good because it is hot and cheap. |
+| Opinion | Good. Bad. | I think it is good. | Personally, soup is good because it is hot and cheap. |
 | Preference | This. That. | I prefer this one. | I prefer home food because I know the salt. |
 | Future | Tomorrow — home. | Tomorrow I will go home. | This weekend I want to cook rice and fish. |
 

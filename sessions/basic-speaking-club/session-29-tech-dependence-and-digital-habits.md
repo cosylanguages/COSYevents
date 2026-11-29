@@ -10,105 +10,106 @@ duration: 60 minutes
 languages: 🇬🇧 English
 level: Beginner (A0–A1)
 topic: Technology & AI
+vocabulary_theme: Tech Dependence & Digital Habits
 description: Everyone in the room has a phone, which makes this the easiest session to make concrete. Card 4 is asking for help with it.
 vocabulary:
   - word: phone
     pos: noun
-    definition: A small telephone you carry.
+    definition: A small machine for calls and messages.
     example: My phone is new.
     level: A1
-    primary_theme: everyday-life
-    sub_theme: routines
+    primary_theme: technology-ai
+    sub_theme: digital-lifestyle
   - word: screen
     pos: noun
     definition: The glass front of a phone.
     example: I look at the screen too much.
     level: A1
-    primary_theme: everyday-life
-    sub_theme: routines
+    primary_theme: technology-ai
+    sub_theme: digital-lifestyle
   - word: app
     pos: noun
     definition: A program on a phone.
     example: This app is useful.
     level: A1
-    primary_theme: everyday-life
-    sub_theme: routines
+    primary_theme: technology-ai
+    sub_theme: digital-lifestyle
   - word: message
     pos: noun
     definition: A short text you send.
     example: I send a message.
     level: A1
-    primary_theme: everyday-life
-    sub_theme: routines
+    primary_theme: technology-ai
+    sub_theme: digital-lifestyle
   - word: photo
     pos: noun
     definition: A picture from a camera.
     example: I take photos of food.
     level: A1
-    primary_theme: everyday-life
-    sub_theme: routines
+    primary_theme: technology-ai
+    sub_theme: digital-lifestyle
   - word: charge
     pos: verb
     definition: To put electricity in a phone.
     example: I charge my phone at night.
     level: A1
-    primary_theme: everyday-life
-    sub_theme: routines
+    primary_theme: technology-ai
+    sub_theme: digital-lifestyle
   - word: 'off'
     pos: adverb
     definition: Not on, not working.
     example: My phone is off.
     level: A1
-    primary_theme: everyday-life
-    sub_theme: routines
+    primary_theme: technology-ai
+    sub_theme: digital-lifestyle
   - word: 'on'
     pos: adverb
-    definition: Working.
+    definition: Working or active.
     example: The phone is on.
     level: A1
-    primary_theme: everyday-life
-    sub_theme: routines
+    primary_theme: technology-ai
+    sub_theme: digital-lifestyle
   - word: night
     pos: noun
     definition: The dark hours.
     example: I read at night.
     level: A1
-    primary_theme: everyday-life
-    sub_theme: routines
+    primary_theme: technology-ai
+    sub_theme: digital-lifestyle
   - word: quiet
     pos: adjective
     definition: With little sound.
     example: The phone is quiet at night.
     level: A1
-    primary_theme: everyday-life
-    sub_theme: routines
-cards:
-  - card: 1
-    title: Intro + 10 core words
-    minutes: 10
+    primary_theme: technology-ai
+    sub_theme: digital-lifestyle
+rounds:
+  - round: 1
+    title: Vocabulary + 10 core words
+    minutes: 12
     goal: Recognise and say ten core words.
     frame: I use my phone a lot. / My phone is off.
-  - card: 2
+  - round: 2
     title: Discussion + opinion chunks
     minutes: 10
     goal: Give one opinion.
     frame: I think… / For me… / It is good. / It is bad.
-  - card: 3
-    title: Which will you choose? + preference chunks
-    minutes: 10
+  - round: 3
+    title: This or that + preference chunks
+    minutes: 8
     goal: Choose between two options and say why.
     frame: I prefer… / I like [A] more than [B]. / [A] is better for me.
-  - card: 4
-    title: 'Real-life mini-action: ask for help with a phone'
+  - round: 4
+    title: Real-life mini-action
     minutes: 15
-    goal: Student B has a problem with a phone. Student A helps.
+    goal: Complete a short real-life exchange.
     frame: Can you help me?
-  - card: 5
+  - round: 5
     title: Looking ahead
     minutes: 8
     goal: Say one simple plan.
     frame: Tonight, I will… / Next week, I want to…
-  - card: 6
+  - round: 6
     title: Outro & takeaway
     minutes: 5
     goal: Keep one word and one small goal.
@@ -120,7 +121,13 @@ mistakes: []
 
 Everyone in the room has a phone, which makes this the easiest session to make concrete. Card 4 is asking for help with it.
 
-## Card 1 — Intro + 10 core words (10 min)
+**By the end:** you can talk about tech dependence & digital habits and complete the task "ask for help with a phone".
+
+**Grammar focus (target):** There is / there are; imperatives — e.g. There is a phone on the table. Please charge it.
+
+**Pronunciation:** Stress practice: fone, skreen, ap. Say each word, then use it in a sentence.
+
+## Round 1 — Vocabulary + 10 core words (12 min)
 
 | Word | Picture cue | Say it |
 |---|---|---|
@@ -139,17 +146,19 @@ Warm-up: Look at your phone. How many hours yesterday? Say the number.
 
 Say it: I use my phone a lot. / My phone is off.
 
-## Card 2 — Discussion + opinion chunks (10 min)
+## Round 2 — Discussion + opinion chunks (10 min)
 
-Chunks: I think… / For me… / It is good. / It is bad.
+Frames: I think… / For me… / It is good. / It is bad.
 
-Question: How many hours do you use your phone? Is it too much?
+Question: How many hours do you use your phone? What would you change?
 
-Model: For me, four hours is too much because I sleep late.
+Model: I feel four hours is too much because I sleep late.
 
-## Card 3 — Which will you choose? + preference chunks (10 min)
+Care note: Personal stories are optional. You can pass or use a fictional example.
 
-Chunks: I prefer… / I like [A] more than [B]. / [A] is better for me.
+## Round 3 — This or that + preference chunks (8 min)
+
+Frames: I prefer… / I like [A] more than [B]. / [A] is better for me.
 
 - phone at dinner or no phone at dinner
 - phone in the morning or a walk in the morning
@@ -157,7 +166,9 @@ Chunks: I prefer… / I like [A] more than [B]. / [A] is better for me.
 
 Example: I prefer a call because messages are slow.
 
-## Card 4 — Real-life mini-action: ask for help with a phone (15 min)
+Quick play: Two truths and a lie about Tech Dependence & Digital Habits. Your group guesses the lie.
+
+## Round 4 — Real-life mini-action: ask for help with a phone (15 min)
 
 Student B has a problem with a phone. Student A helps.
 
@@ -168,27 +179,35 @@ Student B has a problem with a phone. Student A helps.
 - Here. Thank you.
 - Now it is on.
 
-How to run it: demo with one student (2 min) → pairs (5 min) → swap roles (5 min) → one pair performs for the room (3 min).
+Host script: Show the model with one pair (2 min). Breakout rooms of 2 (5 min). Swap roles (5 min). One pair shares one sentence in the main room (3 min).
 
-## Card 5 — Looking ahead (8 min)
+## Round 5 — Looking ahead (8 min)
 
-Chunks: Tonight, I will… / Next week, I want to…
+Frames: Tonight, I will… / Next week, I want to…
 
 Prompts: What time will you turn off your phone tonight? What do you want to do without your phone?
 
 Model: Tonight I will turn off my phone at ten.
 
-## Card 6 — Outro & takeaway (5 min)
+## Round 6 — Outro & takeaway (5 min)
 
 One word + one thing you will do without your phone.
 
-Facilitator note: write the three best sentences on the board, then three corrections as "we said / we can say". Fluency first — do not interrupt during the cards.
+Self-check — tick the statements you can do:
+- I can say the ten words for tech dependence & digital habits.
+- I can ask and answer: How many hours do you use your phone? What would you change?
+- I can complete the task: ask for help with a phone.
+- I can use: There is / there are; imperatives.
 
-## Helper sheet — the chunk ladder
+Exit ticket: write one word, one sentence and one question for next time.
+
+Host recap: ask each person for one sentence they are proud of. Type three good sentences in the chat. Then ask for one "we said / we can say" correction. Do not interrupt during the rounds.
+
+## Helper sheet — the language ladder
 
 | Function | A0 | A0+ | A1 |
 |---|---|---|---|
-| Opinion | Good. Bad. | I think it is good. | For me, four hours is too much because I sleep late. |
+| Opinion | Good. Bad. | I think it is good. | I feel four hours is too much because I sleep late. |
 | Preference | This. That. | I prefer this one. | I prefer a call because messages are slow. |
 | Future | Tomorrow — home. | Tomorrow I will go home. | Tonight I will turn off my phone at ten. |
 
