@@ -4,6 +4,32 @@
 (function () {
   'use strict';
 
+  // Inline session handlers (round toggles) expect this global.
+  if (!window.COSY) {
+    window.COSY = {
+      toggleRound: function (id) {
+        var el = document.getElementById(id);
+        if (!el) return;
+        var body = el.querySelector('.round-body');
+        var toggle = el.querySelector('.round-toggle');
+        if (!body) return;
+        var open = body.style.display !== 'none';
+        body.style.display = open ? 'none' : 'block';
+        if (toggle) toggle.textContent = open ? '▼' : '▲';
+      },
+      toggleBlock: function (id) {
+        var el = document.getElementById(id);
+        if (!el) return;
+        var body = el.querySelector('.round-body, .mistake-body');
+        var toggle = el.querySelector('.round-toggle, .mistake-toggle');
+        if (!body) return;
+        var open = body.style.display !== 'none';
+        body.style.display = open ? 'none' : 'block';
+        if (toggle) toggle.textContent = open ? '▼' : '▲';
+      }
+    };
+  }
+
   function rootPrefix() {
     var me = document.currentScript;
     var src = me && me.getAttribute('src');

@@ -13,7 +13,7 @@ const CLUB_SESSIONS = {
     'sessions/cinema-club/16-wishes.html',
     'sessions/cinema-club/a-quiet-place.html',
     'sessions/cinema-club/about-time.html',
-    'sessions/cinema-club/adolescence.html'
+    'sessions/cinema-club/bird-box.html'
   ],
   'debatable-relatable': [
     'sessions/debatable-relatable/ai-and-art.html',

@@ -16,6 +16,11 @@ function getFiles(dir, fileList = []) {
   return fileList;
 }
 
+function isRedirectStub(filePath) {
+  const html = fs.readFileSync(filePath, 'utf8');
+  return /<meta\b[^>]*http-equiv\s*=\s*["']refresh["']/i.test(html);
+}
+
 function getExplicitSessionLevels(filePath) {
   const html = fs.readFileSync(filePath, 'utf8');
   const levelTexts = [];
@@ -36,7 +41,7 @@ const allSessionFilesOnDisk = [
   ...getFiles('sessions'),
   ...getFiles('fr/sessions'),
   ...getFiles('ru/sessions')
-];
+].filter(filePath => !isRedirectStub(filePath));
 
 console.log('Total session HTML files on disk:', allSessionFilesOnDisk.length);
 

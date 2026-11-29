@@ -884,9 +884,9 @@ footer {
    - .btn-trailer, .btn-play-game : Event & multimedia card action links
    - .btn-print, .btn-reset, .btn-verify, .btn-action-sm
                            : Printable material action controls
-   - .btn-add-dict, .btn-pronounce, .btn-pronounce-card, .btn-remove-card,
+   - .btn-pronounce, .btn-pronounce-card, .btn-remove-card,
      .btn-save-manual, .btn-notebook-action
-                           : Dictionary, notebook, and pronunciation tools
+                           : Notebook and pronunciation tools
    - .btn-disabled-stub, .btn-flex-1, .btn-outline-top-spaced, .btn-submit-brown, .btn-submit-fit
                            : Contextual layout and state utility modifiers
    ───────────────────────────────────────────────────────────────────────────── */
@@ -3633,9 +3633,6 @@ vim-choice { margin-bottom: 1.5rem; }
 .btn-play-game { background: var(--indigo); color: white; border: none; border-radius: 12px; padding: .5rem 1.2rem; font-size: .8rem; font-weight: 600; cursor: pointer; text-decoration: none; display: inline-flex; align-items: center; gap: 5px; transition: all 0.2s; margin-top: .5rem; box-shadow: var(--shadow-sm); }
 .btn-play-game:hover { opacity: 0.9; color: white; transform: translateY(-1px); box-shadow: var(--shadow); }
 
-.btn-add-dict { background: none; border: 1px solid var(--border); border-radius: 6px; padding: 2px 8px; font-size: .7rem; cursor: pointer; color: var(--muted); margin-top: 5px; transition: all .2s; }
-.btn-add-dict:hover { background: var(--cream); border-color: var(--teal); color: var(--teal); }
-
 .btn-pronounce {
   background: none;
   border: 1px solid var(--border);
@@ -3861,7 +3858,7 @@ vim-choice { margin-bottom: 1.5rem; }
 /* ── Print/PDF Styles ── */
 @media print {
   /* Hide interactive elements and navigation/footer */
-  nav, #cosy-nav, footer, .back-link, .cosy-breadcrumbs, .btn-add-dict, .btn-pronounce, .btn-print, .round-toggle, .club-filters, .filter-btn, .vim-instruction, .btn-play-game {
+  nav, #cosy-nav, footer, .back-link, .cosy-breadcrumbs, .btn-pronounce, .btn-print, .round-toggle, .club-filters, .filter-btn, .vim-instruction, .btn-play-game {
     display: none !important;
   }
 
@@ -4333,12 +4330,6 @@ vim-choice { margin-bottom: 1.5rem; }
 .theme-cinema .vocab-card:hover {
   border-color: #1F3C3D;
   box-shadow: 0 8px 24px rgba(61, 43, 31, 0.1);
-}
-
-.theme-cinema .btn-add-dict:hover {
-  background: var(--cream);
-  border-color: #1F3C3D;
-  color: #1F3C3D;
 }
 
 .theme-cinema .btn-pronounce:hover {

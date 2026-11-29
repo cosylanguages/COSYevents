@@ -44,17 +44,6 @@
     "topic_detail": "Character Studies & Narrative"
   },
   {
-    "title": "Adolescence : COSYlanguages",
-    "href": "sessions/cinema-club/adolescence.html",
-    "level": "B1",
-    "lang": "English",
-    "club": "Cinema Club",
-    "format": "Cinema Club",
-    "theme_area": "Cinema & Film",
-    "sub_topic": "Drama & Human Stories",
-    "topic_detail": "Character Studies & Narrative"
-  },
-  {
     "title": "Angels & Demons : COSYlanguages",
     "href": "sessions/cinema-club/angels-and-demons.html",
     "level": "B2",
@@ -91,17 +80,6 @@
     "title": "Bird Box : COSYlanguages",
     "href": "sessions/cinema-club/bird-box.html",
     "level": "B2",
-    "lang": "English",
-    "club": "Cinema Club",
-    "format": "Cinema Club",
-    "theme_area": "Cinema & Film",
-    "sub_topic": "Drama & Human Stories",
-    "topic_detail": "Character Studies & Narrative"
-  },
-  {
-    "title": "Black Mirror : COSYlanguages",
-    "href": "sessions/cinema-club/black-mirror.html",
-    "level": "C1",
     "lang": "English",
     "club": "Cinema Club",
     "format": "Cinema Club",
@@ -198,17 +176,6 @@
     "topic_detail": "Character Studies & Narrative"
   },
   {
-    "title": "Crazy Ex-Girlfriend : COSYlanguages",
-    "href": "sessions/cinema-club/crazy-ex-girlfriend.html",
-    "level": "C1",
-    "lang": "English",
-    "club": "Cinema Club",
-    "format": "Cinema Club",
-    "theme_area": "Cinema & Film",
-    "sub_topic": "Drama & Human Stories",
-    "topic_detail": "Character Studies & Narrative"
-  },
-  {
     "title": "Death Becomes Her : COSYlanguages",
     "href": "sessions/cinema-club/death-becomes-her.html",
     "level": "B2",
@@ -264,17 +231,6 @@
     "topic_detail": "Character Studies & Narrative"
   },
   {
-    "title": "Fleabag : COSYlanguages",
-    "href": "sessions/cinema-club/fleabag.html",
-    "level": "C1",
-    "lang": "English",
-    "club": "Cinema Club",
-    "format": "Cinema Club",
-    "theme_area": "Cinema & Film",
-    "sub_topic": "Drama & Human Stories",
-    "topic_detail": "Character Studies & Narrative"
-  },
-  {
     "title": "Free Guy (Intermediate) : COSYlanguages",
     "href": "sessions/cinema-club/free-guy-intermediate.html",
     "level": "B1",
@@ -300,28 +256,6 @@
     "title": "Funny Girl : COSYlanguages",
     "href": "sessions/cinema-club/funny-girl.html",
     "level": "B2",
-    "lang": "English",
-    "club": "Cinema Club",
-    "format": "Cinema Club",
-    "theme_area": "Cinema & Film",
-    "sub_topic": "Drama & Human Stories",
-    "topic_detail": "Character Studies & Narrative"
-  },
-  {
-    "title": "Glee (Upper Intermediate) : COSYlanguages",
-    "href": "sessions/cinema-club/glee-upper-intermediate.html",
-    "level": "B2",
-    "lang": "English",
-    "club": "Cinema Club",
-    "format": "Cinema Club",
-    "theme_area": "Cinema & Film",
-    "sub_topic": "Drama & Human Stories",
-    "topic_detail": "Character Studies & Narrative"
-  },
-  {
-    "title": "Glee (Intermediate) : COSYlanguages",
-    "href": "sessions/cinema-club/glee-intermediate.html",
-    "level": "B1",
     "lang": "English",
     "club": "Cinema Club",
     "format": "Cinema Club",
@@ -495,17 +429,6 @@
     "topic_detail": "Character Studies & Narrative"
   },
   {
-    "title": "Killing Eve : COSYlanguages",
-    "href": "sessions/cinema-club/killing-eve.html",
-    "level": "B2-C1",
-    "lang": "English",
-    "club": "Cinema Club",
-    "format": "Cinema Club",
-    "theme_area": "Cinema & Film",
-    "sub_topic": "Drama & Human Stories",
-    "topic_detail": "Character Studies & Narrative"
-  },
-  {
     "title": "Kinky Boots : COSYlanguages",
     "href": "sessions/cinema-club/kinky-boots.html",
     "level": "B2",
@@ -528,17 +451,6 @@
     "topic_detail": "Character Studies & Narrative"
   },
   {
-    "title": "La Valla (The Barrier) : COSYlanguages",
-    "href": "sessions/cinema-club/la-valla.html",
-    "level": "B2",
-    "lang": "Spanish",
-    "club": "Cinema Club",
-    "format": "Cinema Club",
-    "theme_area": "Cinema & Film",
-    "sub_topic": "Drama & Human Stories",
-    "topic_detail": "Character Studies & Narrative"
-  },
-  {
     "title": "Leave the World Behind : COSYlanguages",
     "href": "sessions/cinema-club/leave-the-world-behind.html",
     "level": "B2",
@@ -554,17 +466,6 @@
     "href": "sessions/cinema-club/lending-my-wings.html",
     "level": "B1",
     "lang": "Spanish",
-    "club": "Cinema Club",
-    "format": "Cinema Club",
-    "theme_area": "Cinema & Film",
-    "sub_topic": "Drama & Human Stories",
-    "topic_detail": "Character Studies & Narrative"
-  },
-  {
-    "title": "Lost : COSYlanguages",
-    "href": "sessions/cinema-club/lost.html",
-    "level": "B2",
-    "lang": "English",
     "club": "Cinema Club",
     "format": "Cinema Club",
     "theme_area": "Cinema & Film",
@@ -825,17 +726,6 @@
     "topic_detail": "Character Studies & Narrative"
   },
   {
-    "title": "Sex and the City : COSYlanguages",
-    "href": "sessions/cinema-club/sex-and-the-city.html",
-    "level": "B2-C1",
-    "lang": "English",
-    "club": "Cinema Club",
-    "format": "Cinema Club",
-    "theme_area": "Cinema & Film",
-    "sub_topic": "Drama & Human Stories",
-    "topic_detail": "Character Studies & Narrative"
-  },
-  {
     "title": "She's the Man : COSYlanguages",
     "href": "sessions/cinema-club/shes-the-man.html",
     "level": "B1",
@@ -894,17 +784,6 @@
     "title": "Suspiria (2018) : COSYlanguages",
     "href": "sessions/cinema-club/suspiria-2018.html",
     "level": "C1",
-    "lang": "English",
-    "club": "Cinema Club",
-    "format": "Cinema Club",
-    "theme_area": "Cinema & Film",
-    "sub_topic": "Drama & Human Stories",
-    "topic_detail": "Character Studies & Narrative"
-  },
-  {
-    "title": "The Act : COSYlanguages",
-    "href": "sessions/cinema-club/the-act.html",
-    "level": "B2",
     "lang": "English",
     "club": "Cinema Club",
     "format": "Cinema Club",
@@ -1078,17 +957,6 @@
     "topic_detail": "Character Studies & Narrative"
   },
   {
-    "title": "The Odyssey : COSYlanguages",
-    "href": "sessions/cinema-club/the-odyssey.html",
-    "level": "B2",
-    "lang": "English",
-    "club": "Cinema Club",
-    "format": "Cinema Club",
-    "theme_area": "Cinema & Film",
-    "sub_topic": "Drama & Human Stories",
-    "topic_detail": "Character Studies & Narrative"
-  },
-  {
     "title": "The Others : COSYlanguages",
     "href": "sessions/cinema-club/the-others.html",
     "level": "B2",
@@ -1125,28 +993,6 @@
     "title": "The Pianist (Intermediate) : COSYlanguages",
     "href": "sessions/cinema-club/the-pianist-intermediate.html",
     "level": "B1",
-    "lang": "English",
-    "club": "Cinema Club",
-    "format": "Cinema Club",
-    "theme_area": "Cinema & Film",
-    "sub_topic": "Drama & Human Stories",
-    "topic_detail": "Character Studies & Narrative"
-  },
-  {
-    "title": "The Queen's Gambit : COSYlanguages",
-    "href": "sessions/cinema-club/the-queens-gambit.html",
-    "level": "B2-C1",
-    "lang": "English",
-    "club": "Cinema Club",
-    "format": "Cinema Club",
-    "theme_area": "Cinema & Film",
-    "sub_topic": "Drama & Human Stories",
-    "topic_detail": "Character Studies & Narrative"
-  },
-  {
-    "title": "The Regime : COSYlanguages",
-    "href": "sessions/cinema-club/the-regime.html",
-    "level": "C1",
     "lang": "English",
     "club": "Cinema Club",
     "format": "Cinema Club",
@@ -1212,17 +1058,6 @@
   {
     "title": "What Women Want (Upper Intermediate) : COSYlanguages",
     "href": "sessions/cinema-club/what-women-want-upper-intermediate.html",
-    "level": "B2",
-    "lang": "English",
-    "club": "Cinema Club",
-    "format": "Cinema Club",
-    "theme_area": "Cinema & Film",
-    "sub_topic": "Drama & Human Stories",
-    "topic_detail": "Character Studies & Narrative"
-  },
-  {
-    "title": "Why Women Kill : COSYlanguages",
-    "href": "sessions/cinema-club/why-women-kill.html",
     "level": "B2",
     "lang": "English",
     "club": "Cinema Club",

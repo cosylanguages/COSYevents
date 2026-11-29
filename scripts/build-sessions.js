@@ -434,7 +434,6 @@ function generateSessionHtml(data, clubSlug = 'mind-matters', sessionSlug = '') 
 <div class="vocab-word">${v.word}</div>
 <div class="vocab-def">${v.definition}</div>
 <div class="vocab-example">${v.example}</div>
-<button class="btn-add-dict" onclick="COSY.addToDict({word:'${escapeAttrSingleQuotes(v.word)}', definition:'${escapeAttrSingleQuotes(v.definition)}', example:'${escapeAttrSingleQuotes(v.example)}'}, this)">Add to Dictionary</button>
 </div>`).join('');
 
   const warmUpQuestionsHtml = (data.warm_up?.questions || []).map(q => `<li>${q}</li>`).join('\n');
@@ -755,7 +754,6 @@ function generateGatedSessionHtml(data, clubSlug = 'mind-matters', sessionId = '
 <div class="vocab-word">${v.word}</div>
 <div class="vocab-def">${v.definition}</div>
 <div class="vocab-example">${v.example}</div>
-<button class="btn-add-dict" onclick="COSY.addToDict({word:'${escapeAttrSingleQuotes(v.word)}', definition:'${escapeAttrSingleQuotes(v.definition)}', example:'${escapeAttrSingleQuotes(v.example)}'}, this)">Add to Dictionary</button>
 </div>`).join('');
 
   html = html

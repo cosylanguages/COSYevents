@@ -132,19 +132,6 @@
           card.appendChild(oppDiv);
         }
 
-        // Add to Dictionary button using DOM API event listener (safe, no inline HTML strings)
-        var btn = createElement('button', 'btn-add-dict', 'Add to Dictionary');
-        btn.addEventListener('click', function () {
-          if (window.COSY && window.COSY.addToDict) {
-            window.COSY.addToDict({
-              word: v.word || '',
-              definition: v.definition || '',
-              example: v.example || ''
-            }, btn);
-          }
-        });
-        card.appendChild(btn);
-
         vocabGrid.appendChild(card);
       });
 

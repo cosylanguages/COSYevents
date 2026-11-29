@@ -53,8 +53,7 @@ body[class*="theme-life-"] .mistake-header {
   color: var(--life-theme-text) !important;
 }
 
-body[class*="theme-life-"] .btn-primary,
-body[class*="theme-life-"] .btn-add-dict {
+body[class*="theme-life-"] .btn-primary {
   background-color: var(--life-theme-accent-ink) !important;
   border-color: var(--life-theme-accent-ink) !important;
   color: #FFFFFF !important;

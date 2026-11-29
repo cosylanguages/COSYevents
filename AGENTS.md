@@ -175,3 +175,14 @@ The level hubs (`a2-speaking-club.html`, `b1-b2-speaking-club.html`,
 `c1-c2-speaking-club.html`) are static and list every deck, so edit them when the
 deck list changes. `speaking-clubs.html` links all four level hubs.
 
+## Cinema Club vocabulary
+
+`data/cinema-vocabulary.json` is the source of truth for film-specific
+vocabulary. Each film has ten units with a real definition and a film-specific
+example. `scripts/apply_cinema_vocabulary.js` renders the section and
+`scripts/check_cinema_vocabulary.js` validates it; both run in `npm test`.
+
+TV series are not part of Cinema Club. Retired series pages are `noindex`
+redirect stubs to `cinema-club.html`, and `scripts/verify_catalog.js` skips
+meta-refresh stubs when comparing `data/sessions.json` with the files on disk.
+

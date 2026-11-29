@@ -1,6 +1,6 @@
 {
   "note": "Redirect stubs keep legacy URLs working on GitHub Pages, which cannot serve 301s. Run `npm run check-redirects -- --update` after intentionally adding or removing one.",
-  "count": 19,
+  "count": 34,
   "stubs": [
     {
       "path": "cinema-club/index.html",
@@ -96,6 +96,81 @@
       "path": "practice/index.html",
       "target": "https://cosylanguages.github.io/COSYlanguages/",
       "kind": "external"
+    },
+    {
+      "path": "sessions/cinema-club/adolescence.html",
+      "target": "../../cinema-club.html",
+      "kind": "internal"
+    },
+    {
+      "path": "sessions/cinema-club/black-mirror.html",
+      "target": "../../cinema-club.html",
+      "kind": "internal"
+    },
+    {
+      "path": "sessions/cinema-club/crazy-ex-girlfriend.html",
+      "target": "../../cinema-club.html",
+      "kind": "internal"
+    },
+    {
+      "path": "sessions/cinema-club/fleabag.html",
+      "target": "../../cinema-club.html",
+      "kind": "internal"
+    },
+    {
+      "path": "sessions/cinema-club/glee-intermediate.html",
+      "target": "../../cinema-club.html",
+      "kind": "internal"
+    },
+    {
+      "path": "sessions/cinema-club/glee-upper-intermediate.html",
+      "target": "../../cinema-club.html",
+      "kind": "internal"
+    },
+    {
+      "path": "sessions/cinema-club/killing-eve.html",
+      "target": "../../cinema-club.html",
+      "kind": "internal"
+    },
+    {
+      "path": "sessions/cinema-club/la-valla.html",
+      "target": "../../cinema-club.html",
+      "kind": "internal"
+    },
+    {
+      "path": "sessions/cinema-club/lost.html",
+      "target": "../../cinema-club.html",
+      "kind": "internal"
+    },
+    {
+      "path": "sessions/cinema-club/sex-and-the-city.html",
+      "target": "../../cinema-club.html",
+      "kind": "internal"
+    },
+    {
+      "path": "sessions/cinema-club/the-act.html",
+      "target": "../../cinema-club.html",
+      "kind": "internal"
+    },
+    {
+      "path": "sessions/cinema-club/the-odyssey.html",
+      "target": "../../cinema-club.html",
+      "kind": "internal"
+    },
+    {
+      "path": "sessions/cinema-club/the-queens-gambit.html",
+      "target": "../../cinema-club.html",
+      "kind": "internal"
+    },
+    {
+      "path": "sessions/cinema-club/the-regime.html",
+      "target": "../../cinema-club.html",
+      "kind": "internal"
+    },
+    {
+      "path": "sessions/cinema-club/why-women-kill.html",
+      "target": "../../cinema-club.html",
+      "kind": "internal"
     }
   ]
 }

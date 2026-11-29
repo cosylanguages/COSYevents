@@ -53,7 +53,6 @@ body[class*="theme-debate-"] .mistake-header {
 }
 
 body[class*="theme-debate-"] .btn-primary,
-body[class*="theme-debate-"] .btn-add-dict,
 body[class*="theme-debate-"] .btn-verify {
   background-color: var(--debate-theme-accent) !important;
   border-color: var(--debate-theme-accent) !important;

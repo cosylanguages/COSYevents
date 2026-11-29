@@ -287,8 +287,7 @@ body[class*="theme-mind-"] .mistake-header {
   color: var(--mind-theme-text) !important;
 }
 
-body[class*="theme-mind-"] .btn-primary,
-body[class*="theme-mind-"] .btn-add-dict {
+body[class*="theme-mind-"] .btn-primary {
   background-color: var(--mind-theme-accent) !important;
   border-color: var(--mind-theme-accent) !important;
   color: #FFFFFF !important;
