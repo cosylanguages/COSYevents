@@ -32,6 +32,8 @@
     "check-basic-speaking-club": "node scripts/build_basic_speaking_club.js --check",
     "apply-cinema-vocabulary": "node scripts/apply_cinema_vocabulary.js",
     "check-cinema-vocabulary": "node scripts/check_cinema_vocabulary.js",
+    "apply-karaoke-lyric-expressions": "python3 scripts/apply_karaoke_lyric_expressions.py",
+    "check-karaoke-lyric-expressions": "python3 scripts/apply_karaoke_lyric_expressions.py --check",
     "check-i18n": "node scripts/build_localized_manifest.js --check",
     "test-lang": "node scripts/test_lang.js",
     "test-calendar-i18n": "node scripts/test_calendar_i18n.js",

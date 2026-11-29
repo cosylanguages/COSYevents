@@ -1,6 +1,6 @@
 {
   "note": "Redirect stubs keep legacy URLs working on GitHub Pages, which cannot serve 301s. Run `npm run check-redirects -- --update` after intentionally adding or removing one.",
-  "count": 34,
+  "count": 60,
   "stubs": [
     {
       "path": "cinema-club/index.html",
@@ -103,8 +103,28 @@
       "kind": "internal"
     },
     {
+      "path": "sessions/cinema-club/beautiful-thing-intermediate.html",
+      "target": "beautiful-thing.html",
+      "kind": "internal"
+    },
+    {
+      "path": "sessions/cinema-club/beautiful-thing-upper-intermediate.html",
+      "target": "beautiful-thing.html",
+      "kind": "internal"
+    },
+    {
       "path": "sessions/cinema-club/black-mirror.html",
       "target": "../../cinema-club.html",
+      "kind": "internal"
+    },
+    {
+      "path": "sessions/cinema-club/coda-intermediate.html",
+      "target": "coda.html",
+      "kind": "internal"
+    },
+    {
+      "path": "sessions/cinema-club/coda-upper-intermediate.html",
+      "target": "coda.html",
       "kind": "internal"
     },
     {
@@ -118,6 +138,16 @@
       "kind": "internal"
     },
     {
+      "path": "sessions/cinema-club/free-guy-intermediate.html",
+      "target": "free-guy.html",
+      "kind": "internal"
+    },
+    {
+      "path": "sessions/cinema-club/free-guy-upper-intermediate.html",
+      "target": "free-guy.html",
+      "kind": "internal"
+    },
+    {
       "path": "sessions/cinema-club/glee-intermediate.html",
       "target": "../../cinema-club.html",
       "kind": "internal"
@@ -125,6 +155,26 @@
     {
       "path": "sessions/cinema-club/glee-upper-intermediate.html",
       "target": "../../cinema-club.html",
+      "kind": "internal"
+    },
+    {
+      "path": "sessions/cinema-club/hello-dolly-intermediate.html",
+      "target": "hello-dolly.html",
+      "kind": "internal"
+    },
+    {
+      "path": "sessions/cinema-club/hello-dolly-upper-intermediate.html",
+      "target": "hello-dolly.html",
+      "kind": "internal"
+    },
+    {
+      "path": "sessions/cinema-club/julie-and-julia-intermediate.html",
+      "target": "julie-and-julia.html",
+      "kind": "internal"
+    },
+    {
+      "path": "sessions/cinema-club/julie-and-julia-upper-intermediate.html",
+      "target": "julie-and-julia.html",
       "kind": "internal"
     },
     {
@@ -143,8 +193,28 @@
       "kind": "internal"
     },
     {
+      "path": "sessions/cinema-club/roman-holiday-intermediate.html",
+      "target": "roman-holiday.html",
+      "kind": "internal"
+    },
+    {
+      "path": "sessions/cinema-club/roman-holiday-upper-intermediate.html",
+      "target": "roman-holiday.html",
+      "kind": "internal"
+    },
+    {
       "path": "sessions/cinema-club/sex-and-the-city.html",
       "target": "../../cinema-club.html",
+      "kind": "internal"
+    },
+    {
+      "path": "sessions/cinema-club/stepmom-intermediate.html",
+      "target": "stepmom.html",
+      "kind": "internal"
+    },
+    {
+      "path": "sessions/cinema-club/stepmom-upper-intermediate.html",
+      "target": "stepmom.html",
       "kind": "internal"
     },
     {
@@ -153,8 +223,58 @@
       "kind": "internal"
     },
     {
+      "path": "sessions/cinema-club/the-devil-wears-prada-intermediate.html",
+      "target": "the-devil-wears-prada.html",
+      "kind": "internal"
+    },
+    {
+      "path": "sessions/cinema-club/the-devil-wears-prada-upper-intermediate.html",
+      "target": "the-devil-wears-prada.html",
+      "kind": "internal"
+    },
+    {
+      "path": "sessions/cinema-club/the-first-wives-club-intermediate.html",
+      "target": "the-first-wives-club.html",
+      "kind": "internal"
+    },
+    {
+      "path": "sessions/cinema-club/the-first-wives-club-upper-intermediate.html",
+      "target": "the-first-wives-club.html",
+      "kind": "internal"
+    },
+    {
+      "path": "sessions/cinema-club/the-mummy-intermediate.html",
+      "target": "the-mummy.html",
+      "kind": "internal"
+    },
+    {
+      "path": "sessions/cinema-club/the-mummy-upper-intermediate.html",
+      "target": "the-mummy.html",
+      "kind": "internal"
+    },
+    {
+      "path": "sessions/cinema-club/the-notebook-intermediate.html",
+      "target": "the-notebook.html",
+      "kind": "internal"
+    },
+    {
+      "path": "sessions/cinema-club/the-notebook-upper-intermediate.html",
+      "target": "the-notebook.html",
+      "kind": "internal"
+    },
+    {
       "path": "sessions/cinema-club/the-odyssey.html",
       "target": "../../cinema-club.html",
+      "kind": "internal"
+    },
+    {
+      "path": "sessions/cinema-club/the-pianist-intermediate.html",
+      "target": "the-pianist.html",
+      "kind": "internal"
+    },
+    {
+      "path": "sessions/cinema-club/the-pianist-upper-intermediate.html",
+      "target": "the-pianist.html",
       "kind": "internal"
     },
     {
@@ -165,6 +285,16 @@
     {
       "path": "sessions/cinema-club/the-regime.html",
       "target": "../../cinema-club.html",
+      "kind": "internal"
+    },
+    {
+      "path": "sessions/cinema-club/what-women-want-intermediate.html",
+      "target": "what-women-want.html",
+      "kind": "internal"
+    },
+    {
+      "path": "sessions/cinema-club/what-women-want-upper-intermediate.html",
+      "target": "what-women-want.html",
       "kind": "internal"
     },
     {

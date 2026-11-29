@@ -174,6 +174,45 @@ Every deck is six rounds and ten vocabulary units. Regenerate with
 The level hubs (`a2-speaking-club.html`, `b1-b2-speaking-club.html`,
 `c1-c2-speaking-club.html`) are static and list every deck, so edit them when the
 deck list changes. `speaking-clubs.html` links all four level hubs.
+`data/events/speaking-clubs.json` mirrors the four level clubs with 30 sessions
+each; keep it in sync when decks change.
+
+## Karaoke Club vocabulary
+
+Every individual song page carries ten core vocabulary units, including words,
+phrases and collocations taken from that song's lyrics. A second, additive layer
+adds five lyric expressions per song: exact words, phrasal verbs or collocations
+from the lyrics with a definition, a quoted lyric example and an opposite. The
+core ten stay in place so the discussion rounds keep referring to the same
+concepts; the lyric layer makes the deck explicitly song-derived. A song page
+therefore shows 15 cards, and a challenge `index.html` mirrors all 15.
+
+`data/karaoke-lyric-expressions.json` is the source of truth for the lyric layer
+and now covers all 121 song pages: 56 English, 33 French, 16 Russian, 7 Greek,
+6 Italian and 3 Spanish. Terms stay in the song's language; definitions are
+monolingual English and opposites stay in the song's language.
+`scripts/apply_karaoke_lyric_expressions.py` renders the data into song pages and
+challenge index sections; run it after editing the data, then
+`python3 scripts/apply_karaoke_lyric_expressions.py --check` to confirm every
+song and challenge section is current. Challenge and marathon pages are search
+groups: they aggregate the individual song decks and must not be treated as a
+single club.
+
+The lyric examples must be exact quotations. For songs with a cached full lyric
+that is straightforward. For songs where only the page's gap-fill lyric excerpt
+is available, derive the five expressions from that excerpt and keep the quoted
+example inside the excerpt (gap answers count as part of the line); do not invent
+a line to make a nicer example.
+
+## Speaking clubs
+
+`data/basic-speaking-club-sessions.json`, `data/a2-speaking-club-sessions.json`,
+`data/b1-b2-speaking-club-sessions.json` and `data/c1-c2-speaking-club-sessions.json`
+each hold 30 adult sessions for their CEFR band. Every session needs a
+`vocabulary_theme`, exactly ten unique `words`, and the full round payload:
+`question` + `model`, three `choices`, `roleplay`, `future` and `self_check`.
+`scripts/build_basic_speaking_club.js` renders the six-round page structure and
+`--check` (part of `npm test`) fails when a generated page is stale.
 
 ## Cinema Club vocabulary
 
@@ -181,6 +220,10 @@ deck list changes. `speaking-clubs.html` links all four level hubs.
 vocabulary. Each film has ten units with a real definition and a film-specific
 example. `scripts/apply_cinema_vocabulary.js` renders the section and
 `scripts/check_cinema_vocabulary.js` validates it; both run in `npm test`.
+`scripts/verify_cinema_scripts.py` prefers a local `/tmp/cinema-scripts/<film>.txt`
+over the cached HTML. Three scripts are supplied that way for copyright reasons
+(`the-substance`, `the-devil-wears-prada`, `the-pianist`); when the text file is
+absent the verifier keeps the already verified units instead of downgrading them.
 
 TV series are not part of Cinema Club. Retired series pages are `noindex`
 redirect stubs to `cinema-club.html`, and `scripts/verify_catalog.js` skips

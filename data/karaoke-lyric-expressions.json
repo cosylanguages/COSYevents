@@ -1,0 +1,3874 @@
+{
+  "sessions/karaoke-club/as-it-was.html": [
+    {
+      "term": "hold back",
+      "definition": "stop someone or something from moving forward or making progress",
+      "example": "“Gravity’s holdin’ me back.”",
+      "opposite": "let go"
+    },
+    {
+      "term": "in the way",
+      "definition": "blocking someone or something; preventing progress",
+      "example": "“When everything gets in the way.”",
+      "opposite": "out of the way"
+    },
+    {
+      "term": "not the same",
+      "definition": "changed; no longer like before",
+      "example": "“You know it’s not the same as it was.”",
+      "opposite": "unchanged"
+    },
+    {
+      "term": "talk about",
+      "definition": "discuss something with someone",
+      "example": "“I don’t want to talk about the way that it was.”",
+      "opposite": "avoid"
+    },
+    {
+      "term": "hold out",
+      "definition": "extend your hand or offer something to someone",
+      "example": "“I want you to hold out the palm of your hand.”",
+      "opposite": "withdraw"
+    }
+  ],
+  "sessions/karaoke-club/california-dreaming.html": [
+    {
+      "term": "winter",
+      "definition": "the coldest season of the year",
+      "example": "“On a winter’s day.”",
+      "opposite": "summer"
+    },
+    {
+      "term": "dreaming",
+      "definition": "imagining something pleasant while awake; hoping for something",
+      "example": "“California dreaming.”",
+      "opposite": "waking"
+    },
+    {
+      "term": "pretend",
+      "definition": "act as if something is true when it is not",
+      "example": "“And I pretend to pray.”",
+      "opposite": "admit"
+    },
+    {
+      "term": "pray",
+      "definition": "speak to a god or say a prayer",
+      "example": "“And I pretend to pray.”",
+      "opposite": "curse"
+    },
+    {
+      "term": "grey",
+      "definition": "the colour between black and white; dull or cloudy",
+      "example": "“And the sky is grey.”",
+      "opposite": "bright"
+    }
+  ],
+  "sessions/karaoke-club/coming-around-again.html": [
+    {
+      "term": "believe in",
+      "definition": "have faith or trust in someone or something",
+      "example": "“And I believe in love.”",
+      "opposite": "doubt"
+    },
+    {
+      "term": "fall apart",
+      "definition": "break into pieces; lose control emotionally",
+      "example": "“So don’t mind if I fall apart.”",
+      "opposite": "hold together"
+    },
+    {
+      "term": "broken heart",
+      "definition": "a feeling of deep sadness after a loss or disappointment in love",
+      "example": "“There’s more room in a broken heart.”",
+      "opposite": "whole heart"
+    },
+    {
+      "term": "on paper",
+      "definition": "in theory or as written, rather than in reality",
+      "example": "“So good on paper.”",
+      "opposite": "in reality"
+    },
+    {
+      "term": "stay the same",
+      "definition": "remain unchanged",
+      "example": "“I know nothing stays the same.”",
+      "opposite": "change"
+    }
+  ],
+  "sessions/karaoke-club/im-afraid-of-americans.html": [
+    {
+      "term": "afraid",
+      "definition": "feeling fear or worry",
+      "example": "“I’m afraid of Americans.”",
+      "opposite": "unafraid"
+    },
+    {
+      "term": "pretend",
+      "definition": "act as if something is true when it is not",
+      "example": "“They don’t even just pretend.”",
+      "opposite": "admit"
+    },
+    {
+      "term": "joke",
+      "definition": "something said to make people laugh",
+      "example": "“Johnny wants to think of a joke.”",
+      "opposite": "seriousness"
+    },
+    {
+      "term": "brain",
+      "definition": "the organ inside the head that controls thought and feeling",
+      "example": "“Johnny wants a brain.”",
+      "opposite": "body"
+    },
+    {
+      "term": "woman",
+      "definition": "an adult female person",
+      "example": "“Johnny wants a woman.”",
+      "opposite": "man"
+    }
+  ],
+  "sessions/karaoke-club/its-raining-men.html": [
+    {
+      "term": "hallelujah",
+      "definition": "a shout of praise or joy",
+      "example": "“It’s rainin’ men. Hallelujah.”",
+      "opposite": "lament"
+    },
+    {
+      "term": "humidity",
+      "definition": "the amount of water in the air",
+      "example": "“Humidity is rising.”",
+      "opposite": "dryness"
+    },
+    {
+      "term": "weather",
+      "definition": "the state of the atmosphere, including rain, sun and wind",
+      "example": "“I feel stormy weather.”",
+      "opposite": "calm"
+    },
+    {
+      "term": "perfect",
+      "definition": "as good as it is possible to be",
+      "example": "“Could find a perfect guy.”",
+      "opposite": "imperfect"
+    },
+    {
+      "term": "source",
+      "definition": "the place something comes from",
+      "example": "“According to all sources.”",
+      "opposite": "destination"
+    }
+  ],
+  "sessions/karaoke-club/left-outside-alone.html": [
+    {
+      "term": "outside",
+      "definition": "not inside a building or group",
+      "example": "“To be left outside alone.”",
+      "opposite": "inside"
+    },
+    {
+      "term": "alone",
+      "definition": "without other people",
+      "example": "“To be left outside alone.”",
+      "opposite": "together"
+    },
+    {
+      "term": "safe",
+      "definition": "protected from danger or harm",
+      "example": "“I don’t feel safe.”",
+      "opposite": "dangerous"
+    },
+    {
+      "term": "fantasy",
+      "definition": "a pleasant situation imagined in the mind",
+      "example": "“Been living in a fantasy without meaning.”",
+      "opposite": "reality"
+    },
+    {
+      "term": "fairy tale",
+      "definition": "a traditional children’s story with magic; a romanticised idea",
+      "example": "“For you to bring a fairy tale my way.”",
+      "opposite": "nightmare"
+    }
+  ],
+  "sessions/karaoke-club/one-of-the-greats.html": [
+    {
+      "term": "burst",
+      "definition": "break open suddenly; appear with force",
+      "example": "“Streetlights bursting overhead.”",
+      "opposite": "implode"
+    },
+    {
+      "term": "overhead",
+      "definition": "above your head",
+      "example": "“Streetlights bursting overhead.”",
+      "opposite": "below"
+    },
+    {
+      "term": "dead",
+      "definition": "no longer alive",
+      "example": "“I came back from the dead.”",
+      "opposite": "alive"
+    },
+    {
+      "term": "regret",
+      "definition": "feel sorry or disappointed about something",
+      "example": "“Do you regret bringing me back to life?”",
+      "opposite": "accept"
+    },
+    {
+      "term": "prize",
+      "definition": "something given for victory or success",
+      "example": "“Do I win the prize?”",
+      "opposite": "punishment"
+    }
+  ],
+  "sessions/karaoke-club/overprotected.html": [
+    {
+      "term": "worry",
+      "definition": "feel anxious or troubled",
+      "example": "“You will find it out, don’t worry.”",
+      "opposite": "reassure"
+    },
+    {
+      "term": "destiny",
+      "definition": "the events that will necessarily happen to a person",
+      "example": "“What I’m gonna do about my destiny?”",
+      "opposite": "chance"
+    },
+    {
+      "term": "protected",
+      "definition": "kept safe from danger or harm",
+      "example": "“I don’t wanna be so damn protected.”",
+      "opposite": "exposed"
+    },
+    {
+      "term": "perspective",
+      "definition": "a way of looking at or thinking about something",
+      "example": "“You’re gonna have to see through my perspective.”",
+      "opposite": "blindness"
+    },
+    {
+      "term": "fed up",
+      "definition": "annoyed or bored with a situation",
+      "example": "“I’m so fed up with people telling me to be someone else.”",
+      "opposite": "content"
+    }
+  ],
+  "sessions/karaoke-club/second-hand-rose.html": [
+    {
+      "term": "second hand",
+      "definition": "not new; previously owned by someone else",
+      "example": "“Father has a business strictly second hand.”",
+      "opposite": "brand new"
+    },
+    {
+      "term": "wear",
+      "definition": "have clothes on your body",
+      "example": "“I’m wearing second hand hats.”",
+      "opposite": "remove"
+    },
+    {
+      "term": "sick of",
+      "definition": "tired of or annoyed by something",
+      "example": "“I’m sick of second hand things.”",
+      "opposite": "fond of"
+    },
+    {
+      "term": "old fur coat",
+      "definition": "a coat made from animal fur that has been owned for a long time",
+      "example": "“Oh look there my old fur coat.”",
+      "opposite": "new coat"
+    },
+    {
+      "term": "someone wore before",
+      "definition": "previously used by another person",
+      "example": "“Even things I’m wearing someone wore before.”",
+      "opposite": "never worn"
+    }
+  ],
+  "sessions/karaoke-club/the-greatest.html": [
+    {
+      "term": "miss",
+      "definition": "feel sad because someone or something is not with you",
+      "example": "“I miss Long Beach and I miss you babe.”",
+      "opposite": "be with"
+    },
+    {
+      "term": "loss",
+      "definition": "the fact of no longer having something",
+      "example": "“The greatest loss of them all.”",
+      "opposite": "gain"
+    },
+    {
+      "term": "wake-up call",
+      "definition": "an event that makes you realise something important",
+      "example": "“Don’t leave, I just need a wake-up call.”",
+      "opposite": "denial"
+    },
+    {
+      "term": "on fire",
+      "definition": "burning; full of energy or emotion",
+      "example": "“Those nights were on fire.”",
+      "opposite": "cold"
+    },
+    {
+      "term": "guess",
+      "definition": "try to answer without being sure",
+      "example": "“I guess I’m signing off after all.”",
+      "opposite": "know"
+    }
+  ],
+  "sessions/karaoke-club/where-is-my-husband.html": [
+    {
+      "term": "diamond",
+      "definition": "a very hard, transparent precious stone",
+      "example": "“I would like a diamond ring on my wedding finger.”",
+      "opposite": "fake diamond"
+    },
+    {
+      "term": "hell",
+      "definition": "a place or state of great suffering; used for emphasis",
+      "example": "“Where the hell is my husband?”",
+      "opposite": "heaven"
+    },
+    {
+      "term": "husband",
+      "definition": "a married man, in relation to his wife",
+      "example": "“Where the hell is my husband?”",
+      "opposite": "wife"
+    },
+    {
+      "term": "wedding",
+      "definition": "a marriage ceremony",
+      "example": "“On my wedding finger.”",
+      "opposite": "divorce"
+    },
+    {
+      "term": "tired of",
+      "definition": "bored or annoyed by something that has continued too long",
+      "example": "“I’m tired of living like this.”",
+      "opposite": "eager for"
+    }
+  ],
+  "sessions/karaoke-club/challenges/abba-challenge/angeleyes.html": [
+    {
+      "term": "look into",
+      "definition": "direct your eyes towards something; examine",
+      "example": "“Look into his angeleyes.”",
+      "opposite": "look away"
+    },
+    {
+      "term": "find out",
+      "definition": "discover a fact",
+      "example": "“One day you’ll find out he wears a disguise.”",
+      "opposite": "keep secret"
+    },
+    {
+      "term": "paradise",
+      "definition": "a place or state of perfect happiness",
+      "example": "“You’ll think you’re in paradise.”",
+      "opposite": "hell"
+    },
+    {
+      "term": "disguise",
+      "definition": "something worn or done to hide your identity",
+      "example": "“He wears a disguise.”",
+      "opposite": "reveal"
+    },
+    {
+      "term": "lonely",
+      "definition": "sad because you have no company",
+      "example": "“Sometimes when I’m lonely I sit and think about him.”",
+      "opposite": "sociable"
+    }
+  ],
+  "sessions/karaoke-club/challenges/abba-challenge/me-and-i.html": [
+    {
+      "term": "mood",
+      "definition": "a temporary state of feeling",
+      "example": "“Gloomy moods and inspiration.”",
+      "opposite": "cheerfulness"
+    },
+    {
+      "term": "inspiration",
+      "definition": "a sudden good idea or the feeling that makes you creative",
+      "example": "“Gloomy moods and inspiration.”",
+      "opposite": "block"
+    },
+    {
+      "term": "combination",
+      "definition": "two or more things joined together",
+      "example": "“We’re a funny combination.”",
+      "opposite": "separation"
+    },
+    {
+      "term": "split",
+      "definition": "divided into parts; separated",
+      "example": "“My split identity.”",
+      "opposite": "whole"
+    },
+    {
+      "term": "identity",
+      "definition": "who a person is; the qualities that make them unique",
+      "example": "“My split identity.”",
+      "opposite": "anonymity"
+    }
+  ],
+  "sessions/karaoke-club/challenges/cass-elliot-challenge/its-getting-better.html": [
+    {
+      "term": "everyday",
+      "definition": "happening every day; ordinary",
+      "example": "“Getting better everyday, better everyday.”",
+      "opposite": "rare"
+    },
+    {
+      "term": "warm",
+      "definition": "having a comfortable heat; friendly",
+      "example": "“Growing stronger, warm and wilder.”",
+      "opposite": "cold"
+    },
+    {
+      "term": "quietly",
+      "definition": "with little noise; in a calm way",
+      "example": "“It just started quietly and grew.”",
+      "opposite": "loudly"
+    },
+    {
+      "term": "turn out",
+      "definition": "happen or develop in a particular way",
+      "example": "“It isn’t half of what it’s going to turn out to be.”",
+      "opposite": "stay the same"
+    },
+    {
+      "term": "poetry",
+      "definition": "literature in verse; beautiful writing",
+      "example": "“It would come with rockets, bells and poetry.”",
+      "opposite": "prose"
+    }
+  ],
+  "sessions/karaoke-club/challenges/cass-elliot-challenge/make-your-own-kind-of-music.html": [
+    {
+      "term": "kind",
+      "definition": "a type or category",
+      "example": "“You gotta make your own kind of music.”",
+      "opposite": "difference"
+    },
+    {
+      "term": "special",
+      "definition": "better or different in a good way",
+      "example": "“Sing your own special song.”",
+      "opposite": "ordinary"
+    },
+    {
+      "term": "lonely",
+      "definition": "sad because you have no company",
+      "example": "“The loneliest kind of lonely.”",
+      "opposite": "sociable"
+    },
+    {
+      "term": "nowhere",
+      "definition": "not in any place",
+      "example": "“It can’t be nowhere.”",
+      "opposite": "everywhere"
+    },
+    {
+      "term": "sell",
+      "definition": "exchange something for money; persuade someone",
+      "example": "“They may try and sell ya.”",
+      "opposite": "buy"
+    }
+  ],
+  "sessions/karaoke-club/challenges/crazy-ex-girlfriend-challenge/lets-generalize-about-men.html": [
+    {
+      "term": "generalize",
+      "definition": "make a broad statement about a group",
+      "example": "“Let’s generalize about men.”",
+      "opposite": "be specific"
+    },
+    {
+      "term": "repressed",
+      "definition": "unable to express feelings freely",
+      "example": "“All men are completely repressed.”",
+      "opposite": "expressive"
+    },
+    {
+      "term": "opposite sex",
+      "definition": "the other gender",
+      "example": "“At every member of the opposite sex.”",
+      "opposite": "same sex"
+    },
+    {
+      "term": "listen",
+      "definition": "pay attention to someone speaking",
+      "example": "“And why do men never listen and only think about themselves.”",
+      "opposite": "ignore"
+    },
+    {
+      "term": "admit",
+      "definition": "agree that something is true",
+      "example": "“Let’s get super lit, and not admit.”",
+      "opposite": "deny"
+    }
+  ],
+  "sessions/karaoke-club/challenges/crazy-ex-girlfriend-challenge/settle-for-me.html": [
+    {
+      "term": "settle",
+      "definition": "accept something less than you want",
+      "example": "“I’d rather bleed than settle for less.”",
+      "opposite": "hold out for more"
+    },
+    {
+      "term": "reflection",
+      "definition": "a thought or image of something",
+      "example": "“Just a reflection on my bitterness.”",
+      "opposite": "original"
+    },
+    {
+      "term": "bitterness",
+      "definition": "a feeling of anger and disappointment",
+      "example": "“Just a reflection on my bitterness.”",
+      "opposite": "sweetness"
+    },
+    {
+      "term": "reputation",
+      "definition": "what people think of you",
+      "example": "“No reputation is worth all this mess.”",
+      "opposite": "disrepute"
+    },
+    {
+      "term": "bleed",
+      "definition": "lose blood",
+      "example": "“I’d rather bleed than settle for less.”",
+      "opposite": "heal"
+    }
+  ],
+  "sessions/karaoke-club/challenges/crazy-ex-girlfriend-challenge/sex-with-a-stranger.html": [
+    {
+      "term": "stranger",
+      "definition": "a person you do not know",
+      "example": "“Hey, sexy stranger, come back to my place.”",
+      "opposite": "acquaintance"
+    },
+    {
+      "term": "murderer",
+      "definition": "a person who kills someone",
+      "example": "“I hope you’re not a murderer.”",
+      "opposite": "innocent"
+    },
+    {
+      "term": "steal",
+      "definition": "take something without permission",
+      "example": "“Please don’t steal anything on the way.”",
+      "opposite": "give"
+    },
+    {
+      "term": "window",
+      "definition": "an opening in a wall; a period of opportunity",
+      "example": "“Most people don’t know about the window.”",
+      "opposite": "wall"
+    },
+    {
+      "term": "promise",
+      "definition": "say you will certainly do something",
+      "example": "“I promise I’ll be back.”",
+      "opposite": "break a promise"
+    }
+  ],
+  "sessions/karaoke-club/challenges/crazy-ex-girlfriend-challenge/sexy-getting-ready-song.html": [
+    {
+      "term": "sexy",
+      "definition": "sexually attractive",
+      "example": "“It’s the sexy getting-ready song.”",
+      "opposite": "unattractive"
+    },
+    {
+      "term": "ready",
+      "definition": "prepared for something",
+      "example": "“The sexy getting-ready song.”",
+      "opposite": "unprepared"
+    },
+    {
+      "term": "body",
+      "definition": "the whole physical structure of a person",
+      "example": "“Cause I want my body.”",
+      "opposite": "mind"
+    },
+    {
+      "term": "smooth",
+      "definition": "flat and even; without roughness",
+      "example": "“Everything shiny and smooth.”",
+      "opposite": "rough"
+    },
+    {
+      "term": "soft",
+      "definition": "not hard; gentle",
+      "example": "“To be so soft for you.”",
+      "opposite": "hard"
+    }
+  ],
+  "sessions/karaoke-club/challenges/crazy-ex-girlfriend-challenge/slow-motion.html": [
+    {
+      "term": "slow motion",
+      "definition": "movement at a slower speed than normal",
+      "example": "“So let’s just take it slow, slow motion.”",
+      "opposite": "fast forward"
+    },
+    {
+      "term": "moment",
+      "definition": "a very short period of time",
+      "example": "“Been waiting all day to get you in this moment.”",
+      "opposite": "eternity"
+    },
+    {
+      "term": "promise",
+      "definition": "say you will certainly do something",
+      "example": "“Baby, I can’t promise I’ll still be here by tomorrow.”",
+      "opposite": "break a promise"
+    },
+    {
+      "term": "spend",
+      "definition": "use time or money",
+      "example": "“Just someone to spend a little time.”",
+      "opposite": "save"
+    },
+    {
+      "term": "all of me",
+      "definition": "your whole self",
+      "example": "“I can give you all of me tonight.”",
+      "opposite": "nothing"
+    }
+  ],
+  "sessions/karaoke-club/challenges/gossip-challenge/casualties-of-war.html": [
+    {
+      "term": "casualties of war",
+      "definition": "people killed or injured in a war",
+      "example": "“Baby, please, we’re casualties of war.”",
+      "opposite": "survivors"
+    },
+    {
+      "term": "fight",
+      "definition": "use force against someone; argue",
+      "example": "“You lost a fight, I heard it was a good fight.”",
+      "opposite": "surrender"
+    },
+    {
+      "term": "broken dreams",
+      "definition": "hopes that have been destroyed",
+      "example": "“Of broken dreams.”",
+      "opposite": "fulfilled dreams"
+    },
+    {
+      "term": "ghost",
+      "definition": "the spirit of a dead person",
+      "example": "“As though I’d seen a ghost.”",
+      "opposite": "living person"
+    },
+    {
+      "term": "fall down",
+      "definition": "drop to the ground",
+      "example": "“When you fall down do you hear the sound.”",
+      "opposite": "stand up"
+    }
+  ],
+  "sessions/karaoke-club/challenges/gossip-challenge/get-a-job.html": [
+    {
+      "term": "rent",
+      "definition": "money paid regularly to use a home",
+      "example": "“When I ask you for the rent.”",
+      "opposite": "own"
+    },
+    {
+      "term": "hire",
+      "definition": "give someone a job",
+      "example": "“Who’s gonna hire you with you lack of experience?”",
+      "opposite": "fire"
+    },
+    {
+      "term": "spending",
+      "definition": "using money",
+      "example": "“What good can happen spending other people’s money.”",
+      "opposite": "saving"
+    },
+    {
+      "term": "end up",
+      "definition": "finally be in a situation",
+      "example": "“It’s all gona end up tomorrow.”",
+      "opposite": "start out"
+    },
+    {
+      "term": "party",
+      "definition": "a social event; celebrate",
+      "example": "“I’d love to stay and party but I gotta go to work.”",
+      "opposite": "work"
+    }
+  ],
+  "sessions/karaoke-club/challenges/gossip-challenge/heavy-cross.html": [
+    {
+      "term": "heavy cross",
+      "definition": "a difficult burden or responsibility",
+      "example": "“A heavy cross to carry along.”",
+      "opposite": "light load"
+    },
+    {
+      "term": "carry",
+      "definition": "hold and move something",
+      "example": "“A heavy cross to carry along.”",
+      "opposite": "drop"
+    },
+    {
+      "term": "face",
+      "definition": "deal with something difficult",
+      "example": "“A cruel world to face on your own.”",
+      "opposite": "avoid"
+    },
+    {
+      "term": "up to",
+      "definition": "be someone’s responsibility or choice",
+      "example": "“It’s up to me and you to proove it.”",
+      "opposite": "out of my hands"
+    },
+    {
+      "term": "on your own",
+      "definition": "without help",
+      "example": "“A cruel world to face on your own.”",
+      "opposite": "together"
+    }
+  ],
+  "sessions/karaoke-club/challenges/gossip-challenge/men-in-love.html": [
+    {
+      "term": "shame",
+      "definition": "a painful feeling of guilt or embarrassment",
+      "example": "“Shame, shame, shame.”",
+      "opposite": "pride"
+    },
+    {
+      "term": "guilty",
+      "definition": "feeling responsible for something wrong",
+      "example": "“You’re guilty of love.”",
+      "opposite": "innocent"
+    },
+    {
+      "term": "crime",
+      "definition": "an illegal act",
+      "example": "“It’s the perfect crime.”",
+      "opposite": "lawful act"
+    },
+    {
+      "term": "dance",
+      "definition": "move rhythmically to music",
+      "example": "“Dance like there’s nobody looking.”",
+      "opposite": "stand still"
+    },
+    {
+      "term": "beginning",
+      "definition": "the start of something",
+      "example": "“Since the beginning of time.”",
+      "opposite": "end"
+    }
+  ],
+  "sessions/karaoke-club/challenges/gossip-challenge/move-in-the-right-direction.html": [
+    {
+      "term": "move in the right direction",
+      "definition": "make progress toward a goal",
+      "example": "“Move in the right direction.”",
+      "opposite": "go backwards"
+    },
+    {
+      "term": "lose my mind",
+      "definition": "go crazy; become very upset",
+      "example": "“I won’t lose my mind.”",
+      "opposite": "stay calm"
+    },
+    {
+      "term": "one step closer",
+      "definition": "nearer to a goal by one stage",
+      "example": "“One step closer, I’m feeling fine.”",
+      "opposite": "further away"
+    },
+    {
+      "term": "hold back",
+      "definition": "stop yourself from expressing emotion",
+      "example": "“I will hold back tears.”",
+      "opposite": "let go"
+    },
+    {
+      "term": "forward",
+      "definition": "toward the front or the future",
+      "example": "“I’m moving forward.”",
+      "opposite": "backward"
+    }
+  ],
+  "sessions/karaoke-club/challenges/gossip-challenge/pop-goes-the-world.html": [
+    {
+      "term": "naturally",
+      "definition": "in a natural way; as expected",
+      "example": "“We’ll do what come naturally.”",
+      "opposite": "artificially"
+    },
+    {
+      "term": "casually",
+      "definition": "in a relaxed, informal way",
+      "example": "“We’ll approach it casually.”",
+      "opposite": "formally"
+    },
+    {
+      "term": "yesterday",
+      "definition": "the day before today; the past",
+      "example": "“Goodbye to yesterday.”",
+      "opposite": "tomorrow"
+    },
+    {
+      "term": "apology",
+      "definition": "words saying sorry",
+      "example": "“With no apology.”",
+      "opposite": "insult"
+    },
+    {
+      "term": "sensation",
+      "definition": "a feeling or exciting experience",
+      "example": "“New sensation.”",
+      "opposite": "numbness"
+    }
+  ],
+  "sessions/karaoke-club/challenges/gossip-challenge/standing-in-the-way-of-control.html": [
+    {
+      "term": "in the way",
+      "definition": "blocking or preventing something",
+      "example": "“Standing in the way of control.”",
+      "opposite": "out of the way"
+    },
+    {
+      "term": "way",
+      "definition": "a method or route",
+      "example": "“Standing in the way of control.”",
+      "opposite": "blocked path"
+    },
+    {
+      "term": "know",
+      "definition": "have knowledge or awareness",
+      "example": "“Survive the only way that you know.”",
+      "opposite": "ignore"
+    },
+    {
+      "term": "wall",
+      "definition": "a vertical structure; a barrier",
+      "example": "“Your back’s against the wall.”",
+      "opposite": "opening"
+    },
+    {
+      "term": "against the wall",
+      "definition": "trapped with no escape",
+      "example": "“Your back’s against the wall.”",
+      "opposite": "free"
+    }
+  ],
+  "sessions/karaoke-club/challenges/heathers-challenge/lifeboat.html": [
+    {
+      "term": "fight",
+      "definition": "try to stop or defeat something",
+      "example": "“I can’t fight the ocean.”",
+      "opposite": "surrender"
+    },
+    {
+      "term": "comfortable",
+      "definition": "feeling relaxed and safe",
+      "example": "“Shit gets too comfortable.”",
+      "opposite": "uncomfortable"
+    },
+    {
+      "term": "out of sight",
+      "definition": "not visible; far away",
+      "example": "“We’re drifting out of sight.”",
+      "opposite": "in sight"
+    },
+    {
+      "term": "memory",
+      "definition": "something remembered from the past",
+      "example": "“We’re just a memory.”",
+      "opposite": "future"
+    },
+    {
+      "term": "let it go",
+      "definition": "stop holding onto something",
+      "example": "“It’s hard to let it go.”",
+      "opposite": "hold on"
+    }
+  ],
+  "sessions/karaoke-club/challenges/heathers-challenge/seventeen.html": [
+    {
+      "term": "maybe",
+      "definition": "perhaps",
+      "example": "“Maybe dancing...”",
+      "opposite": "certainly"
+    },
+    {
+      "term": "deep breath",
+      "definition": "a large slow breath to calm down",
+      "example": "“Take a deep breath.”",
+      "opposite": "panic"
+    },
+    {
+      "term": "badly",
+      "definition": "in a severe way",
+      "example": "“Badly damaged.”",
+      "opposite": "well"
+    },
+    {
+      "term": "summer clothes",
+      "definition": "light clothes for warm weather",
+      "example": "“Then go buy some summer clothes.”",
+      "opposite": "winter clothes"
+    },
+    {
+      "term": "let go",
+      "definition": "release or stop holding",
+      "example": "“But we let go.”",
+      "opposite": "hold on"
+    }
+  ],
+  "sessions/karaoke-club/challenges/kate-bush-challenge/army-dreamers.html": [
+    {
+      "term": "waste",
+      "definition": "use something badly; loss",
+      "example": "“What a waste.”",
+      "opposite": "save"
+    },
+    {
+      "term": "proper education",
+      "definition": "good formal schooling",
+      "example": "“He never had a proper education.”",
+      "opposite": "ignorance"
+    },
+    {
+      "term": "politician",
+      "definition": "a person in politics",
+      "example": "“Should have been a politician.”",
+      "opposite": "private citizen"
+    },
+    {
+      "term": "rock star",
+      "definition": "a famous rock musician",
+      "example": "“Should have been a rock star.”",
+      "opposite": "unknown musician"
+    },
+    {
+      "term": "soldier",
+      "definition": "a member of an army",
+      "example": "“To carry home my little soldier.”",
+      "opposite": "civilian"
+    }
+  ],
+  "sessions/karaoke-club/challenges/kate-bush-challenge/oh-to-be-in-love.html": [
+    {
+      "term": "in love",
+      "definition": "feeling deep romantic affection",
+      "example": "“Oh! To be in love.”",
+      "opposite": "indifferent"
+    },
+    {
+      "term": "shift",
+      "definition": "move slightly",
+      "example": "“As you shift along the floor.”",
+      "opposite": "stay still"
+    },
+    {
+      "term": "swing",
+      "definition": "move back and forth",
+      "example": "“Stop the swing of the pendulum.”",
+      "opposite": "stillness"
+    },
+    {
+      "term": "dream",
+      "definition": "images in sleep; a hope",
+      "example": "“You could have been anyone’s dream.”",
+      "opposite": "reality"
+    },
+    {
+      "term": "tomorrow",
+      "definition": "the day after today",
+      "example": "“Slipping into tomorrow too quick.”",
+      "opposite": "yesterday"
+    }
+  ],
+  "sessions/karaoke-club/challenges/es/esteman-challenge/amor-libre.html": [
+    {
+      "term": "incrustado",
+      "definition": "fixed firmly inside something",
+      "example": "“Me vi incrustado en ese lugar.”",
+      "opposite": "libre"
+    },
+    {
+      "term": "irrealidad",
+      "definition": "a state that is not real",
+      "example": "“De mentiras y de irrealidad.”",
+      "opposite": "realidad"
+    },
+    {
+      "term": "maquillado",
+      "definition": "made up with cosmetics; disguised",
+      "example": "“Maquillado para lo perfecto.”",
+      "opposite": "al natural"
+    },
+    {
+      "term": "sensación",
+      "definition": "a feeling in the body or mind",
+      "example": "“Libre sensación.”",
+      "opposite": "insensibilidad"
+    },
+    {
+      "term": "corazón",
+      "definition": "the organ that pumps blood; the centre of feeling",
+      "example": "“Libre corazón.”",
+      "opposite": "mente"
+    }
+  ],
+  "sessions/karaoke-club/challenges/es/esteman-challenge/te-alejas-mas-de-mi.html": [
+    {
+      "term": "pesado",
+      "definition": "annoying or tiresome; heavy",
+      "example": "“Amor, no quiero ser pesado.”",
+      "opposite": "ligero"
+    },
+    {
+      "term": "razón",
+      "definition": "the ability to think; a reason",
+      "example": "“Destruyendo la razón.”",
+      "opposite": "sinrazón"
+    },
+    {
+      "term": "pared",
+      "definition": "a vertical surface that divides a room",
+      "example": "“Tu corazón tiene paredes que no puedo destrozar.”",
+      "opposite": "ventana"
+    },
+    {
+      "term": "aceptar",
+      "definition": "agree to receive or deal with something",
+      "example": "“No lo quiero aceptar.”",
+      "opposite": "rechazar"
+    },
+    {
+      "term": "fallido",
+      "definition": "failed or unsuccessful",
+      "example": "“Un amor fallido que se va al olvido.”",
+      "opposite": "exitoso"
+    }
+  ],
+  "sessions/karaoke-club/it/due-grosse-lacrime-bianche.html": [
+    {
+      "term": "affittare",
+      "definition": "rent out a room or home",
+      "example": "“Non è una stanza che si affitta.”",
+      "opposite": "comprare"
+    },
+    {
+      "term": "perla",
+      "definition": "a small round jewel formed inside an oyster",
+      "example": "“Come due perle del mare.”",
+      "opposite": "sasso"
+    },
+    {
+      "term": "bianco",
+      "definition": "the colour of milk or snow",
+      "example": "“Due grosse lacrime bianche.”",
+      "opposite": "nero"
+    },
+    {
+      "term": "nascondere",
+      "definition": "put something where it cannot be seen",
+      "example": "“La testa sotto il cuscino io nasconderò.”",
+      "opposite": "mostrare"
+    },
+    {
+      "term": "rumore",
+      "definition": "sound, especially loud or unpleasant sound",
+      "example": "“Che non faranno rumore.”",
+      "opposite": "silenzio"
+    }
+  ],
+  "sessions/karaoke-club/it/luomo-che-amava-le-donne.html": [
+    {
+      "term": "lontano",
+      "definition": "far away in space or time",
+      "example": "“Sempre lontano.”",
+      "opposite": "vicino"
+    },
+    {
+      "term": "dimenticare",
+      "definition": "forget; fail to remember",
+      "example": "“Dimenticarti è difficile.”",
+      "opposite": "ricordare"
+    },
+    {
+      "term": "difficile",
+      "definition": "not easy",
+      "example": "“Dimenticarti è difficile.”",
+      "opposite": "facile"
+    },
+    {
+      "term": "limite",
+      "definition": "a boundary or the greatest possible amount",
+      "example": "“Qual è il tuo limite.”",
+      "opposite": "illimitato"
+    },
+    {
+      "term": "addio",
+      "definition": "a final goodbye",
+      "example": "“Nell’attesa di un addio.”",
+      "opposite": "incontro"
+    }
+  ],
+  "sessions/karaoke-club/it/unatta-estate.html": [
+    {
+      "term": "inverno",
+      "definition": "the coldest season of the year",
+      "example": "“Che è stato buio l’inverno.”",
+      "opposite": "estate"
+    },
+    {
+      "term": "primavera",
+      "definition": "the season between winter and summer",
+      "example": "“E così immobile la primavera.”",
+      "opposite": "autunno"
+    },
+    {
+      "term": "rincuorare",
+      "definition": "give someone comfort or courage",
+      "example": "“Vediamo se questo tempo ci rincuora.”",
+      "opposite": "scoraggiare"
+    },
+    {
+      "term": "consolare",
+      "definition": "comfort someone who is sad",
+      "example": "“Se questa estate ci consola.”",
+      "opposite": "rattristare"
+    },
+    {
+      "term": "nuotare",
+      "definition": "move through water using the body",
+      "example": "“E nuoteremo con il cuore in gola fino all’orizzonte.”",
+      "opposite": "affogare"
+    }
+  ],
+  "sessions/karaoke-club/challenges/ru/fleur-challenge/chelovek-33-cherty.html": [
+    {
+      "term": "уломать",
+      "definition": "persuade someone until they agree",
+      "example": "“Друзья уломали остаться.”",
+      "opposite": "отговорить"
+    },
+    {
+      "term": "пугать",
+      "definition": "make someone feel afraid",
+      "example": "“Это меня почему-то пугает.”",
+      "opposite": "успокаивать"
+    },
+    {
+      "term": "поглощать",
+      "definition": "take in or completely fill",
+      "example": "“Мир чужих, загадочных снов меня поглощает.”",
+      "opposite": "отталкивать"
+    },
+    {
+      "term": "осторожность",
+      "definition": "care taken to avoid danger",
+      "example": "“Осторожность моя не напрасна.”",
+      "opposite": "безрассудство"
+    },
+    {
+      "term": "зануда",
+      "definition": "a boring, tedious person",
+      "example": "“Или вдруг ты зануда жуткий.”",
+      "opposite": "весельчак"
+    }
+  ],
+  "sessions/karaoke-club/fr/immobile.html": [
+    {
+      "term": "s'approcher",
+      "definition": "come closer to something",
+      "example": "“Je m’approche du vide qui me guette.”",
+      "opposite": "s’éloigner"
+    },
+    {
+      "term": "plonger",
+      "definition": "dive or fall deeply into something",
+      "example": "“Je plonge, je mets en premier la tête.”",
+      "opposite": "émerger"
+    },
+    {
+      "term": "se recouvrir",
+      "definition": "become covered again",
+      "example": "“Mon coeur se recouvre peu à peu de bleu.”",
+      "opposite": "se découvrir"
+    },
+    {
+      "term": "confiance",
+      "definition": "trust in someone or something",
+      "example": "“Le jeu de la confiance.”",
+      "opposite": "méfiance"
+    },
+    {
+      "term": "tourner la page",
+      "definition": "move on from the past",
+      "example": "“Ne pas pouvoir tourner la page.”",
+      "opposite": "rester bloqué"
+    }
+  ],
+  "sessions/karaoke-club/fr/laziza.html": [
+    {
+      "term": "enrouler",
+      "definition": "wrap something around",
+      "example": "“Petite brune enroule d’un drap court autour de moi.”",
+      "opposite": "dérouler"
+    },
+    {
+      "term": "fardeau",
+      "definition": "a heavy burden",
+      "example": "“Ne la porte pas comme on porte un fardeau.”",
+      "opposite": "allègement"
+    },
+    {
+      "term": "trembler",
+      "definition": "shake with fear or cold",
+      "example": "“Quand tu marches le soir ne tremble pas.”",
+      "opposite": "rester stable"
+    },
+    {
+      "term": "regard",
+      "definition": "a look or gaze",
+      "example": "“Laisse glisser les mauvais regards.”",
+      "opposite": "aveuglement"
+    },
+    {
+      "term": "choix",
+      "definition": "the act of choosing; an option",
+      "example": "“Tu n’as pas le choix.”",
+      "opposite": "liberté"
+    }
+  ],
+  "sessions/karaoke-club/fr/leffet-de-masse.html": [
+    {
+      "term": "rire de",
+      "definition": "laugh at someone",
+      "example": "“Tu riais de lui car il était différent.”",
+      "opposite": "respecter"
+    },
+    {
+      "term": "écran",
+      "definition": "a screen that shows images",
+      "example": "“Sur les écrans, sous des masques.”",
+      "opposite": "visage"
+    },
+    {
+      "term": "masque",
+      "definition": "a covering for the face; a false appearance",
+      "example": "“Sous des masques.”",
+      "opposite": "visage"
+    },
+    {
+      "term": "idiot",
+      "definition": "stupid or foolish",
+      "example": "“Qu’est-c’qu’on peut être idiot quand on est plus nombreux.”",
+      "opposite": "intelligent"
+    },
+    {
+      "term": "à l'écart",
+      "definition": "apart from other people",
+      "example": "“Il était à l’écart et on était plusieurs.”",
+      "opposite": "au centre"
+    }
+  ],
+  "sessions/karaoke-club/fr/ma-philosophie.html": [
+    {
+      "term": "poing levé",
+      "definition": "a raised fist, a sign of strength or protest",
+      "example": "“Je reste le poing levé.”",
+      "opposite": "bras baissés"
+    },
+    {
+      "term": "bomber le torse",
+      "definition": "push out your chest to look confident",
+      "example": "“Lever la tête, bomber le torse.”",
+      "opposite": "se recroqueviller"
+    },
+    {
+      "term": "redoubler d'efforts",
+      "definition": "work harder at something",
+      "example": "“Sans cesse redoubler d’efforts.”",
+      "opposite": "relâcher ses efforts"
+    },
+    {
+      "term": "à l'usure",
+      "definition": "by gradual wearing down; over time",
+      "example": "“Même à l’usure.”",
+      "opposite": "d’un coup"
+    },
+    {
+      "term": "sacrifice",
+      "definition": "giving up something valuable",
+      "example": "“Des sacrifices, s’il le faut j’en ferai.”",
+      "opposite": "gain"
+    }
+  ],
+  "sessions/karaoke-club/fr/salut.html": [
+    {
+      "term": "long",
+      "definition": "lasting a lot of time",
+      "example": "“Le temps m’a paru très long.”",
+      "opposite": "court"
+    },
+    {
+      "term": "fatigué",
+      "definition": "tired",
+      "example": "“Et je me sens fatigué.”",
+      "opposite": "reposé"
+    },
+    {
+      "term": "se perdre",
+      "definition": "get lost; lose your way",
+      "example": "“Il s’est perdu.”",
+      "opposite": "se retrouver"
+    },
+    {
+      "term": "revenir",
+      "definition": "come back to a place or person",
+      "example": "“Il est revenu.”",
+      "opposite": "partir"
+    },
+    {
+      "term": "idées folles",
+      "definition": "wild or unrealistic ideas",
+      "example": "“Des idées folles, mais j’étais fou.”",
+      "opposite": "idées raisonnables"
+    }
+  ],
+  "sessions/karaoke-club/fr/toi-mon-amour.html": [
+    {
+      "term": "cœur lourd",
+      "definition": "a sad or troubled heart",
+      "example": "“Toi qui as le cœur lourd mon amour.”",
+      "opposite": "cœur léger"
+    },
+    {
+      "term": "pour toujours",
+      "definition": "forever",
+      "example": "“Est-ce que tu m’aimes toujours, pour toujours.”",
+      "opposite": "jamais"
+    },
+    {
+      "term": "ignorer",
+      "definition": "not know something",
+      "example": "“Avant toi j’ignorais tout ça.”",
+      "opposite": "savoir"
+    },
+    {
+      "term": "envie",
+      "definition": "a desire or wish",
+      "example": "“Mon corps en a envie tous les jours.”",
+      "opposite": "dégoût"
+    },
+    {
+      "term": "se battre",
+      "definition": "fight for something",
+      "example": "“Mon cœur se bat pour toi mon amour.”",
+      "opposite": "abandonner"
+    }
+  ],
+  "sessions/karaoke-club/fr/voila.html": [
+    {
+      "term": "à demi",
+      "definition": "half; partly",
+      "example": "“Moi la chanteuse à demi.”",
+      "opposite": "entièrement"
+    },
+    {
+      "term": "rêve fou",
+      "definition": "a wild or unrealistic dream",
+      "example": "“Cette fille aux yeux noirs et de son rêve fou.”",
+      "opposite": "réalité"
+    },
+    {
+      "term": "yeux noirs",
+      "definition": "dark-coloured eyes",
+      "example": "“Cette fille aux yeux noirs.”",
+      "opposite": "yeux clairs"
+    },
+    {
+      "term": "supplier",
+      "definition": "beg someone earnestly",
+      "example": "“J’vous en supplie restez longtemps.”",
+      "opposite": "exiger"
+    },
+    {
+      "term": "bruit",
+      "definition": "sound, especially unwanted sound",
+      "example": "“Me voilà dans le bruit et dans le silence.”",
+      "opposite": "silence"
+    }
+  ],
+  "sessions/karaoke-club/challenges/fr/angele-challenge/balance-ton-quoi.html": [
+    {
+      "term": "casser les codes",
+      "definition": "break social rules or expectations",
+      "example": "“Faudrait p’t’être casser les codes.”",
+      "opposite": "suivre les règles"
+    },
+    {
+      "term": "à demi-mot",
+      "definition": "indirectly; without saying everything",
+      "example": "“Les gens me disent à demi-mot.”",
+      "opposite": "franchement"
+    },
+    {
+      "term": "parler mal de",
+      "definition": "speak badly about someone",
+      "example": "“Même si tu parles mal des filles.”",
+      "opposite": "parler en bien"
+    },
+    {
+      "term": "poème",
+      "definition": "a piece of writing in verse",
+      "example": "“Le plus beau des poèmes.”",
+      "opposite": "prose"
+    },
+    {
+      "term": "la rue",
+      "definition": "the street; public space",
+      "example": "“Y a plus d’respect dans la rue.”",
+      "opposite": "la maison"
+    }
+  ],
+  "sessions/karaoke-club/challenges/fr/angele-challenge/oui-ou-non.html": [
+    {
+      "term": "sourire",
+      "definition": "smile",
+      "example": "“Regarde comment je souris.”",
+      "opposite": "pleurer"
+    },
+    {
+      "term": "donner tort",
+      "definition": "say that someone is wrong",
+      "example": "“Au plus j’te donne tort.”",
+      "opposite": "donner raison"
+    },
+    {
+      "term": "oublier",
+      "definition": "forget",
+      "example": "“J’vais devoir t’oublier.”",
+      "opposite": "se souvenir"
+    },
+    {
+      "term": "faire marcher",
+      "definition": "lead someone on; keep them waiting",
+      "example": "“Demain tu m’f’ras marcher.”",
+      "opposite": "être sincère"
+    },
+    {
+      "term": "mensonge",
+      "definition": "a lie",
+      "example": "“Finalement c’est des mensonges.”",
+      "opposite": "vérité"
+    }
+  ],
+  "sessions/karaoke-club/challenges/fr/fabienne-thibeault-challenge/le-monde-est-stone.html": [
+    {
+      "term": "éclater",
+      "definition": "burst or explode",
+      "example": "“J’ai la tête qui éclate.”",
+      "opposite": "se calmer"
+    },
+    {
+      "term": "asphalte",
+      "definition": "the hard surface of a road",
+      "example": "“M’étendre sur l’asphalte.”",
+      "opposite": "herbe"
+    },
+    {
+      "term": "tourner à l'envers",
+      "definition": "go wrong; be upside down",
+      "example": "“J’sais pas si c’est la terre qui tourne à l’envers.”",
+      "opposite": "aller droit"
+    },
+    {
+      "term": "se battre",
+      "definition": "fight; struggle",
+      "example": "“J’ai plus envie d’me battre.”",
+      "opposite": "abandonner"
+    },
+    {
+      "term": "château de cartes",
+      "definition": "a fragile plan or structure",
+      "example": "“Comme des châteaux de cartes.”",
+      "opposite": "forteresse"
+    }
+  ],
+  "sessions/karaoke-club/challenges/fr/fabienne-thibeault-challenge/les-uns-contre-les-autres.html": [
+    {
+      "term": "se cajoler",
+      "definition": "cuddle; show affection",
+      "example": "“On se caresse, on se cajole.”",
+      "opposite": "se repousser"
+    },
+    {
+      "term": "se consoler",
+      "definition": "comfort each other",
+      "example": "“On se comprend, on se console.”",
+      "opposite": "s’ignorer"
+    },
+    {
+      "term": "se déchirer",
+      "definition": "tear each other apart; fight bitterly",
+      "example": "“On se déteste, on se déchire.”",
+      "opposite": "se réconcilier"
+    },
+    {
+      "term": "se détruire",
+      "definition": "destroy each other",
+      "example": "“On se détruit, on se désire.”",
+      "opposite": "se construire"
+    },
+    {
+      "term": "au bout du compte",
+      "definition": "in the end; ultimately",
+      "example": "“Mais au bout du compte.”",
+      "opposite": "au départ"
+    }
+  ],
+  "sessions/karaoke-club/challenges/fr/fabienne-thibeault-challenge/un-garcon-pas-comme-les-autres.html": [
+    {
+      "term": "folle de lui",
+      "definition": "crazy about him",
+      "example": "“Je suis folle de lui.”",
+      "opposite": "indifférente"
+    },
+    {
+      "term": "se jeter sur",
+      "definition": "rush at someone",
+      "example": "“Je me suis jetée sur lui dans la rue.”",
+      "opposite": "reculer"
+    },
+    {
+      "term": "avoir envie de",
+      "definition": "want something or someone",
+      "example": "“J’avais envie de lui.”",
+      "opposite": "ne pas vouloir"
+    },
+    {
+      "term": "se faire une raison",
+      "definition": "accept a disappointing fact",
+      "example": "“Je devrais me faire une raison.”",
+      "opposite": "se révolter"
+    },
+    {
+      "term": "galaxie",
+      "definition": "a very large system of stars",
+      "example": "“On dirait qu’il vit dans une autre galaxie.”",
+      "opposite": "la Terre"
+    }
+  ],
+  "sessions/karaoke-club/challenges/fr/la-zarra-challenge/diva.html": [
+    {
+      "term": "sans scrupules",
+      "definition": "without moral hesitation",
+      "example": "“Sans scrupules, sans façon.”",
+      "opposite": "avec scrupules"
+    },
+    {
+      "term": "cœur en carton",
+      "definition": "a fragile or fake heart",
+      "example": "“J’ai le cœur en carton.”",
+      "opposite": "cœur solide"
+    },
+    {
+      "term": "contrefaçon",
+      "definition": "a fake copy",
+      "example": "“J’suis qu’une contrefaçon.”",
+      "opposite": "original"
+    },
+    {
+      "term": "péter les plombs",
+      "definition": "lose your temper; go crazy",
+      "example": "“Et des fois j’pète les plombs.”",
+      "opposite": "rester calme"
+    },
+    {
+      "term": "train de vie",
+      "definition": "way of living, especially an expensive one",
+      "example": "“J’attends ce train de vie de pacha.”",
+      "opposite": "vie modeste"
+    }
+  ],
+  "sessions/karaoke-club/challenges/fr/la-zarra-challenge/tu-ten-iras.html": [
+    {
+      "term": "se lasser",
+      "definition": "get bored or tired of something",
+      "example": "“Et tu te lasseras.”",
+      "opposite": "s’attacher"
+    },
+    {
+      "term": "brimer",
+      "definition": "restrict or oppress someone",
+      "example": "“J’me sens brimée.”",
+      "opposite": "libérer"
+    },
+    {
+      "term": "s'exprimer",
+      "definition": "express yourself",
+      "example": "“Du mal à m’exprimer.”",
+      "opposite": "se taire"
+    },
+    {
+      "term": "redouter",
+      "definition": "dread something",
+      "example": "“À force de redouter.”",
+      "opposite": "espérer"
+    },
+    {
+      "term": "au revoir",
+      "definition": "goodbye",
+      "example": "“J’ai plus la force de devoir dire au revoir.”",
+      "opposite": "bonjour"
+    }
+  ],
+  "sessions/karaoke-club/challenges/fr/madame-monsieur-challenge/comme-un-voleur.html": [
+    {
+      "term": "se démerder",
+      "definition": "manage; cope by your own efforts",
+      "example": "“On se démerde, on triche un peu.”",
+      "opposite": "abandonner"
+    },
+    {
+      "term": "tricher",
+      "definition": "cheat; break the rules",
+      "example": "“On se démerde, on triche un peu.”",
+      "opposite": "respecter les règles"
+    },
+    {
+      "term": "piquer",
+      "definition": "steal or take something",
+      "example": "“J’leur pique le pire et le meilleur.”",
+      "opposite": "rendre"
+    },
+    {
+      "term": "coups du sort",
+      "definition": "unlucky events caused by chance",
+      "example": "“Mais d’où ça vient, ces coups du sort?”",
+      "opposite": "chance"
+    },
+    {
+      "term": "jeter les dés",
+      "definition": "roll the dice; take a chance",
+      "example": "“Quand c’est pas toi qui jette les dés.”",
+      "opposite": "décider"
+    }
+  ],
+  "sessions/karaoke-club/challenges/fr/madame-monsieur-challenge/comme-une-reine.html": [
+    {
+      "term": "reflet",
+      "definition": "the image you see in a mirror",
+      "example": "“Le reflet qui fait mal est plus violent que des balles.”",
+      "opposite": "original"
+    },
+    {
+      "term": "désamour",
+      "definition": "the loss of love",
+      "example": "“Le désamour est tel entre toi et toi-même.”",
+      "opposite": "amour"
+    },
+    {
+      "term": "réaliser",
+      "definition": "become aware of something",
+      "example": "“J’aimerais que tu réalises.”",
+      "opposite": "ignorer"
+    },
+    {
+      "term": "mener la danse",
+      "definition": "take the lead",
+      "example": "“Tu vas mener la danse.”",
+      "opposite": "suivre"
+    },
+    {
+      "term": "ravaler ses larmes",
+      "definition": "hold back tears",
+      "example": "“Tu ravales tes larmes.”",
+      "opposite": "pleurer"
+    }
+  ],
+  "sessions/karaoke-club/challenges/fr/madame-monsieur-challenge/tour-eiffel.html": [
+    {
+      "term": "s'éveiller",
+      "definition": "wake up",
+      "example": "“Paris s’éveille.”",
+      "opposite": "s’endormir"
+    },
+    {
+      "term": "bon débarras",
+      "definition": "good riddance",
+      "example": "“J’te quitte bon débarras.”",
+      "opposite": "bienvenue"
+    },
+    {
+      "term": "claquer la porte",
+      "definition": "slam the door",
+      "example": "“Claque la porte quand tu sors.”",
+      "opposite": "fermer doucement"
+    },
+    {
+      "term": "à double-tour",
+      "definition": "locked twice for security",
+      "example": "“J’ferme la porte à double-tour.”",
+      "opposite": "entrouverte"
+    },
+    {
+      "term": "prendre de la hauteur",
+      "definition": "gain perspective; rise above a situation",
+      "example": "“J’prends d’la hauteur, enfin j’te vois.”",
+      "opposite": "rester au ras du sol"
+    }
+  ],
+  "sessions/karaoke-club/challenges/fr/maelle-challenge/flash.html": [
+    {
+      "term": "redouter",
+      "definition": "dread something",
+      "example": "“Je redoute le monde.”",
+      "opposite": "affronter"
+    },
+    {
+      "term": "emporter",
+      "definition": "carry someone or something away",
+      "example": "“M’emporte et revienne.”",
+      "opposite": "retenir"
+    },
+    {
+      "term": "picoter",
+      "definition": "tingle or prickle",
+      "example": "“Je ressens ses mains qui picotent.”",
+      "opposite": "engourdir"
+    },
+    {
+      "term": "fuir",
+      "definition": "flee from something",
+      "example": "“Qu’est-ce que tu veux fuir?”",
+      "opposite": "affronter"
+    },
+    {
+      "term": "s'assombrir",
+      "definition": "grow dark or gloomy",
+      "example": "“Tout s’assombrit.”",
+      "opposite": "s’éclaircir"
+    }
+  ],
+  "sessions/karaoke-club/challenges/fr/maelle-challenge/je-taime-comme-je-taime.html": [
+    {
+      "term": "évidence",
+      "definition": "something obvious and certain",
+      "example": "“Est comme une évidence qui colore.”",
+      "opposite": "doute"
+    },
+    {
+      "term": "remord",
+      "definition": "a feeling of regret",
+      "example": "“Chacune de mes pensées, chaque remord.”",
+      "opposite": "satisfaction"
+    },
+    {
+      "term": "essuyer",
+      "definition": "wipe away tears or liquid",
+      "example": "“J’essuie tes larmes.”",
+      "opposite": "laisser couler"
+    },
+    {
+      "term": "armure",
+      "definition": "protective armour",
+      "example": "“Au chaud sous ton armure.”",
+      "opposite": "vulnérabilité"
+    },
+    {
+      "term": "calmant",
+      "definition": "a painkiller or soothing thing",
+      "example": "“Un calmant.”",
+      "opposite": "stimulant"
+    }
+  ],
+  "sessions/karaoke-club/challenges/fr/maelle-challenge/toutes-les-machines-ont-le-coeur.html": [
+    {
+      "term": "battre",
+      "definition": "beat; pulse",
+      "example": "“Qui bat, qui bat, qui bat.”",
+      "opposite": "s’arrêter"
+    },
+    {
+      "term": "taper",
+      "definition": "type on a keyboard",
+      "example": "“On tape nos vies dedans.”",
+      "opposite": "effacer"
+    },
+    {
+      "term": "étincelle",
+      "definition": "a small spark",
+      "example": "“Des étincelles et des îles.”",
+      "opposite": "obscurité"
+    },
+    {
+      "term": "déployer",
+      "definition": "unfold or spread out",
+      "example": "“Des ailes que je déploie.”",
+      "opposite": "replier"
+    },
+    {
+      "term": "fragile",
+      "definition": "easily broken or damaged",
+      "example": "“Et le monde est fragile.”",
+      "opposite": "solide"
+    }
+  ],
+  "sessions/karaoke-club/challenges/fr/zazie-challenge/je-suis-un-homme.html": [
+    {
+      "term": "tourner en rond",
+      "definition": "go in circles; make no progress",
+      "example": "“Moi je tourne en rond.”",
+      "opposite": "avancer"
+    },
+    {
+      "term": "à reculons",
+      "definition": "backwards",
+      "example": "“J’avance, avance à reculons.”",
+      "opposite": "en avant"
+    },
+    {
+      "term": "roi des cons",
+      "definition": "the king of fools",
+      "example": "“Je suis le roi, le roi des cons.”",
+      "opposite": "sage"
+    },
+    {
+      "term": "au pied du mur",
+      "definition": "cornered with no escape",
+      "example": "“Je suis un homme au pied du mur.”",
+      "opposite": "libre"
+    },
+    {
+      "term": "punition",
+      "definition": "a punishment",
+      "example": "“Pour ma peine, ma punition.”",
+      "opposite": "récompense"
+    }
+  ],
+  "sessions/karaoke-club/challenges/fr/zazie-challenge/speed.html": [
+    {
+      "term": "hiberner",
+      "definition": "hibernate; sleep through winter",
+      "example": "“Des mois, que tu hibernes.”",
+      "opposite": "se réveiller"
+    },
+    {
+      "term": "caverne",
+      "definition": "a cave",
+      "example": "“Que tu sors pas de ta caverne.”",
+      "opposite": "plein air"
+    },
+    {
+      "term": "flambant",
+      "definition": "brand-new; bright and fresh",
+      "example": "“T’es flambant vieux!”",
+      "opposite": "usé"
+    },
+    {
+      "term": "cage",
+      "definition": "a cage; a confined space",
+      "example": "“Sors de ta cage!”",
+      "opposite": "liberté"
+    },
+    {
+      "term": "cogner",
+      "definition": "bang or hit hard",
+      "example": "“Cogne et sors.”",
+      "opposite": "caresser"
+    }
+  ],
+  "sessions/karaoke-club/unlikely-lovers.html": [
+    {
+      "term": "end up as lovers",
+      "definition": "become lovers in the end",
+      "example": "“Who’d believe that we two would end up as lovers?”",
+      "opposite": "part ways"
+    },
+    {
+      "term": "passionately",
+      "definition": "with strong emotion",
+      "example": "“Passionately lovers.”",
+      "opposite": "coldly"
+    },
+    {
+      "term": "get morbid",
+      "definition": "become gloomy or preoccupied with death",
+      "example": "“Please don’t get morbid.”",
+      "opposite": "stay cheerful"
+    },
+    {
+      "term": "reply",
+      "definition": "answer someone",
+      "example": "“Do you want me to reply?”",
+      "opposite": "ignore"
+    },
+    {
+      "term": "who’d believe",
+      "definition": "it is surprising that",
+      "example": "“Who’d believe that we two…”",
+      "opposite": "it is expected"
+    }
+  ],
+  "sessions/karaoke-club/mixed-up-world.html": [
+    {
+      "term": "messed up",
+      "definition": "confused or emotionally troubled",
+      "example": "“I’m feeling all messed up.”",
+      "opposite": "calm"
+    },
+    {
+      "term": "voice inside my head",
+      "definition": "inner thoughts or self-talk",
+      "example": "“I have a voice inside my head.”",
+      "opposite": "silence"
+    },
+    {
+      "term": "bring you down",
+      "definition": "make someone feel sad",
+      "example": "“Don’t want to bring you down.”",
+      "opposite": "cheer up"
+    },
+    {
+      "term": "turn to the left",
+      "definition": "change direction to the left",
+      "example": "“I have a voice inside my head, it says turn to the left.”",
+      "opposite": "turn to the right"
+    },
+    {
+      "term": "mixed up world",
+      "definition": "a confusing world",
+      "example": "“(It’s a mixed up world).”",
+      "opposite": "ordered world"
+    }
+  ],
+  "sessions/karaoke-club/challenges/crazy-ex-girlfriend-challenge/after-everything-ive-done-for-you.html": [
+    {
+      "term": "shut up",
+      "definition": "stop talking",
+      "example": "“Time for you to shut up!”",
+      "opposite": "speak up"
+    },
+    {
+      "term": "sit down",
+      "definition": "take a seat",
+      "example": "“Time for you to sit down!”",
+      "opposite": "stand up"
+    },
+    {
+      "term": "tired of",
+      "definition": "bored or annoyed by",
+      "example": "“Paula’s tired of being your sidekick.”",
+      "opposite": "interested in"
+    },
+    {
+      "term": "sidekick",
+      "definition": "a close assistant or follower",
+      "example": "“Paula’s tired of being your sidekick.”",
+      "opposite": "leader"
+    },
+    {
+      "term": "henchman",
+      "definition": "a loyal supporter who does unpleasant tasks",
+      "example": "“Your henchman.”",
+      "opposite": "boss"
+    }
+  ],
+  "sessions/karaoke-club/challenges/crazy-ex-girlfriend-challenge/women-gotta-stick-together.html": [
+    {
+      "term": "stick together",
+      "definition": "stay united",
+      "example": "“Women gotta stick together.”",
+      "opposite": "drift apart"
+    },
+    {
+      "term": "each and every day",
+      "definition": "every day without exception",
+      "example": "“Each and every day.”",
+      "opposite": "once in a while"
+    },
+    {
+      "term": "in each and every way",
+      "definition": "in every possible way",
+      "example": "“In each and every way.”",
+      "opposite": "in no way"
+    },
+    {
+      "term": "females helping females",
+      "definition": "women supporting women",
+      "example": "“Females helping females.”",
+      "opposite": "women competing"
+    },
+    {
+      "term": "for the greater good",
+      "definition": "for the benefit of everyone",
+      "example": "“For the greater good.”",
+      "opposite": "for selfish reasons"
+    }
+  ],
+  "sessions/karaoke-club/challenges/crazy-ex-girlfriend-challenge/you-stupid-bitch.html": [
+    {
+      "term": "done it now",
+      "definition": "made a serious mistake",
+      "example": "“Well, Rebecca, you’ve done it now.”",
+      "opposite": "got away with it"
+    },
+    {
+      "term": "tap you on the shoulder",
+      "definition": "get your attention",
+      "example": "“Karma’s come to tap you on the shoulder.”",
+      "opposite": "leave you alone"
+    },
+    {
+      "term": "all that lying",
+      "definition": "all the dishonesty",
+      "example": "“All that lying that’s been festering.”",
+      "opposite": "honesty"
+    },
+    {
+      "term": "breaking and entering",
+      "definition": "illegally entering a building",
+      "example": "“Plus breaking and entering.”",
+      "opposite": "lawful entry"
+    },
+    {
+      "term": "come to",
+      "definition": "arrive in order to confront",
+      "example": "“Karma’s come to tap you on the shoulder.”",
+      "opposite": "go away"
+    }
+  ],
+  "sessions/karaoke-club/challenges/crazy-ex-girlfriend-challenge/love-kernels.html": [
+    {
+      "term": "little things",
+      "definition": "small details that show care",
+      "example": "“It’s the little things.”",
+      "opposite": "big gestures"
+    },
+    {
+      "term": "here and there",
+      "definition": "in various places or at various times",
+      "example": "“Little compliments here and there.”",
+      "opposite": "now and then"
+    },
+    {
+      "term": "live for days off",
+      "definition": "survive on something for a long time",
+      "example": "“I can live for days off a single…”",
+      "opposite": "starve from"
+    },
+    {
+      "term": "hint to hint",
+      "definition": "from one hint to another",
+      "example": "“Livin’ from compliment to compliment, hint to hint.”",
+      "opposite": "directly"
+    },
+    {
+      "term": "storin’ them in my body",
+      "definition": "keeping them inside myself",
+      "example": "“Storin’ them in my body through long periods of drought.”",
+      "opposite": "throwing them away"
+    }
+  ],
+  "sessions/karaoke-club/challenges/crazy-ex-girlfriend-challenge/whatll-it-be.html": [
+    {
+      "term": "walked through the door",
+      "definition": "entered a place",
+      "example": "“Not one customer’s walked through the door.”",
+      "opposite": "left the room"
+    },
+    {
+      "term": "slingin’ drinks",
+      "definition": "serving drinks, especially as a bartender",
+      "example": "“But I’m still here, slingin’ drinks for a living.”",
+      "opposite": "managing a company"
+    },
+    {
+      "term": "for a living",
+      "definition": "as a job",
+      "example": "“Slingin’ drinks for a living.”",
+      "opposite": "for fun"
+    },
+    {
+      "term": "played piano",
+      "definition": "performed on the piano",
+      "example": "“I’ve never played piano before.”",
+      "opposite": "listened to piano"
+    },
+    {
+      "term": "not bad",
+      "definition": "fairly good",
+      "example": "“Not bad.”",
+      "opposite": "terrible"
+    }
+  ],
+  "sessions/karaoke-club/challenges/crazy-ex-girlfriend-challenge/face-your-fears.html": [
+    {
+      "term": "afraid of",
+      "definition": "frightened by",
+      "example": "“I used to be afraid of so much in this world.”",
+      "opposite": "unafraid of"
+    },
+    {
+      "term": "run and hide",
+      "definition": "avoid a problem",
+      "example": "“I can’t just run and hide from life.”",
+      "opposite": "face up to"
+    },
+    {
+      "term": "pull a gun on",
+      "definition": "point a gun at someone",
+      "example": "“Now if someone pulls a gun on me, I pull out my knife.”",
+      "opposite": "put the gun down"
+    },
+    {
+      "term": "pull out",
+      "definition": "take something out",
+      "example": "“I pull out my knife.”",
+      "opposite": "put away"
+    },
+    {
+      "term": "follow",
+      "definition": "understand what someone means",
+      "example": "“I don’t follow…”",
+      "opposite": "understand"
+    }
+  ],
+  "sessions/karaoke-club/challenges/crazy-ex-girlfriend-challenge/eleven-oclock.html": [
+    {
+      "term": "deadline",
+      "definition": "the latest time to finish something",
+      "example": "“And the deadline is anytime today.”",
+      "opposite": "no deadline"
+    },
+    {
+      "term": "anytime today",
+      "definition": "at some point today",
+      "example": "“The deadline is anytime today.”",
+      "opposite": "never"
+    },
+    {
+      "term": "just like",
+      "definition": "in the same way as",
+      "example": "“Just like I didn’t know at eleven o’clock yesterday.”",
+      "opposite": "unlike"
+    },
+    {
+      "term": "didn’t know",
+      "definition": "was not aware",
+      "example": "“I didn’t know at eleven o’clock yesterday.”",
+      "opposite": "knew"
+    },
+    {
+      "term": "by tonight",
+      "definition": "before the end of today",
+      "example": "“I won’t know by eleven o’clock tonight.”",
+      "opposite": "by yesterday"
+    }
+  ],
+  "sessions/karaoke-club/challenges/crazy-ex-girlfriend-challenge/a-diagnosis.html": [
+    {
+      "term": "known something was wrong",
+      "definition": "been aware that something is not right",
+      "example": "“For almost 30 years, I’ve known something was wrong.”",
+      "opposite": "believed everything was fine"
+    },
+    {
+      "term": "fake it till you make it",
+      "definition": "pretend to be confident until you succeed",
+      "example": "“Fake it till you make it, that’s how I got by.”",
+      "opposite": "admit you can’t do it"
+    },
+    {
+      "term": "get by",
+      "definition": "survive with limited resources",
+      "example": "“That’s how I got by.”",
+      "opposite": "thrive"
+    },
+    {
+      "term": "trial and error",
+      "definition": "trying different methods until one works",
+      "example": "“All the solutions were trial and error.”",
+      "opposite": "a proven method"
+    },
+    {
+      "term": "sadness and terror",
+      "definition": "deep unhappiness and fear",
+      "example": "“The reason for my sadness and terror.”",
+      "opposite": "joy and calm"
+    }
+  ],
+  "sessions/karaoke-club/challenges/crazy-ex-girlfriend-challenge/antidepressants-are-so-not-a-big-deal.html": [
+    {
+      "term": "fluoxetine",
+      "definition": "an antidepressant medicine",
+      "example": "“Fluoxetine, fluoxetine!”",
+      "opposite": "placebo"
+    },
+    {
+      "term": "paroxetine",
+      "definition": "an antidepressant medicine",
+      "example": "“Paroxetine, paroxetine!”",
+      "opposite": "placebo"
+    },
+    {
+      "term": "citalopram",
+      "definition": "an antidepressant medicine",
+      "example": "“Citalopram, citalopram!”",
+      "opposite": "placebo"
+    },
+    {
+      "term": "once a day",
+      "definition": "one time each day",
+      "example": "“Take once a day.”",
+      "opposite": "several times a day"
+    },
+    {
+      "term": "take once a day",
+      "definition": "use one dose daily",
+      "example": "“Take once a day.”",
+      "opposite": "skip a dose"
+    }
+  ],
+  "sessions/karaoke-club/challenges/crazy-ex-girlfriend-challenge/group-hang.html": [
+    {
+      "term": "cut short",
+      "definition": "ended earlier than planned",
+      "example": "“Our time together was cut short by the enemy of romance.”",
+      "opposite": "extended"
+    },
+    {
+      "term": "enemy of romance",
+      "definition": "something that ruins a romantic mood",
+      "example": "“The enemy of romance…”",
+      "opposite": "friend of romance"
+    },
+    {
+      "term": "far away",
+      "definition": "at a great distance",
+      "example": "“You’re so far away in a group hang!”",
+      "opposite": "close by"
+    },
+    {
+      "term": "group hang",
+      "definition": "a social gathering with several people",
+      "example": "“It was a group hang.”",
+      "opposite": "one-on-one date"
+    },
+    {
+      "term": "romantic meal",
+      "definition": "a meal with a romantic mood",
+      "example": "“We were having a romantic Mexican meal.”",
+      "opposite": "casual group meal"
+    }
+  ],
+  "sessions/karaoke-club/challenges/crazy-ex-girlfriend-challenge/im-the-villain-in-my-own-story.html": [
+    {
+      "term": "be good to others",
+      "definition": "treat people kindly",
+      "example": "“I try to be good to others.”",
+      "opposite": "treat people badly"
+    },
+    {
+      "term": "treat like brothers and sisters",
+      "definition": "treat with family-like care",
+      "example": "“Treat my fellow men like brothers and sisters.”",
+      "opposite": "treat as strangers"
+    },
+    {
+      "term": "zero in on",
+      "definition": "focus closely on",
+      "example": "“So how come I can’t zero in on why this song sounds so sinister?”",
+      "opposite": "ignore"
+    },
+    {
+      "term": "sounds sinister",
+      "definition": "seems evil or threatening",
+      "example": "“Why this song sounds so sinister?”",
+      "opposite": "sounds innocent"
+    },
+    {
+      "term": "the hero in",
+      "definition": "the main good character in a story",
+      "example": "“That’s the story I’m the hero in.”",
+      "opposite": "the villain in"
+    }
+  ],
+  "sessions/karaoke-club/challenges/crazy-ex-girlfriend-challenge/fit-hot-guys-have-problems-too.html": [
+    {
+      "term": "what people think",
+      "definition": "other people’s opinions",
+      "example": "“We know what people think when they see us.”",
+      "opposite": "what we think"
+    },
+    {
+      "term": "so hot",
+      "definition": "very attractive",
+      "example": "“That we’re so hot, it’s insane.”",
+      "opposite": "unattractive"
+    },
+    {
+      "term": "it’s insane",
+      "definition": "it is crazy",
+      "example": "“That we’re so hot, it’s insane.”",
+      "opposite": "it’s normal"
+    },
+    {
+      "term": "when they see us",
+      "definition": "when people look at us",
+      "example": "“We know what people think when they see us.”",
+      "opposite": "when we are alone"
+    },
+    {
+      "term": "one, two, three, four",
+      "definition": "count aloud to start a song",
+      "example": "“One, two, three, four!”",
+      "opposite": "fade out"
+    }
+  ],
+  "sessions/karaoke-club/challenges/crazy-ex-girlfriend-challenge/i-hate-everything-but-you.html": [
+    {
+      "term": "kids screaming with joy",
+      "definition": "children shouting happily",
+      "example": "“The smell of the water, kids screaming with joy.”",
+      "opposite": "children crying"
+    },
+    {
+      "term": "having so much fun",
+      "definition": "enjoying yourself a lot",
+      "example": "“While everyone was laughing and having so much fun.”",
+      "opposite": "being miserable"
+    },
+    {
+      "term": "this sucks",
+      "definition": "this is very bad",
+      "example": "“I would mutter, ‘this sucks.’”",
+      "opposite": "this is great"
+    },
+    {
+      "term": "’til the day was done",
+      "definition": "until the day ended",
+      "example": "“‘Til the day was done.”",
+      "opposite": "before the day began"
+    },
+    {
+      "term": "detest",
+      "definition": "hate strongly",
+      "example": "“I detested most stuff and I still do.”",
+      "opposite": "love"
+    }
+  ],
+  "sessions/karaoke-club/challenges/crazy-ex-girlfriend-challenge/im-a-good-person.html": [
+    {
+      "term": "better than you",
+      "definition": "superior to you",
+      "example": "“I’m a good person, better than you.”",
+      "opposite": "worse than you"
+    },
+    {
+      "term": "can’t you see",
+      "definition": "do you not understand?",
+      "example": "“I’m a good person, can’t you see?”",
+      "opposite": "you can see"
+    },
+    {
+      "term": "Doctors Without Borders",
+      "definition": "an international medical charity",
+      "example": "“Doctors Without Borders don’t have nothin’ on me.”",
+      "opposite": "a selfish person"
+    },
+    {
+      "term": "nothin’ on me",
+      "definition": "cannot compare with me",
+      "example": "“Doctors Without Borders don’t have nothin’ on me.”",
+      "opposite": "are far better than me"
+    },
+    {
+      "term": "if you ask why",
+      "definition": "if you want a reason",
+      "example": "“And if you ask why.”",
+      "opposite": "without asking"
+    }
+  ],
+  "sessions/karaoke-club/challenges/crazy-ex-girlfriend-challenge/wheres-the-bathroom.html": [
+    {
+      "term": "where’s the door",
+      "definition": "asking for the exit",
+      "example": "“Where’s the [__________], where’s the door?”",
+      "opposite": "where’s the entrance"
+    },
+    {
+      "term": "on the wall",
+      "definition": "fixed to a vertical surface",
+      "example": "“on the wall!”",
+      "opposite": "on the floor"
+    },
+    {
+      "term": "right now",
+      "definition": "immediately",
+      "example": "“my hands right now.”",
+      "opposite": "later"
+    },
+    {
+      "term": "so extremely small",
+      "definition": "very tiny",
+      "example": "“so extremely small?”",
+      "opposite": "so extremely large"
+    },
+    {
+      "term": "my hands",
+      "definition": "the two hands of the speaker",
+      "example": "“my hands right now.”",
+      "opposite": "my feet"
+    }
+  ],
+  "sessions/karaoke-club/challenges/crazy-ex-girlfriend-challenge/so-maternal.html": [
+    {
+      "term": "let kids be kids",
+      "definition": "allow children to behave naturally",
+      "example": "“How do we let kids be kids?”",
+      "opposite": "control children"
+    },
+    {
+      "term": "keep them safe",
+      "definition": "protect them from harm",
+      "example": "“But still keep them safe?”",
+      "opposite": "put them in danger"
+    },
+    {
+      "term": "face facts",
+      "definition": "accept the truth",
+      "example": "“Let’s face facts, moms say that.”",
+      "opposite": "deny reality"
+    },
+    {
+      "term": "step aside",
+      "definition": "move out of the way; let someone else act",
+      "example": "“Step aside ladies, give your babies…”",
+      "opposite": "take over"
+    },
+    {
+      "term": "this good at it",
+      "definition": "so skilled at something",
+      "example": "“When they’re not this good at it!”",
+      "opposite": "bad at it"
+    }
+  ],
+  "sessions/karaoke-club/challenges/crazy-ex-girlfriend-challenge/oh-my-god-i-think-i-like-you.html": [
+    {
+      "term": "tearing me up",
+      "definition": "causing great emotional or physical pain",
+      "example": "“You’ve been tearing me up for a week and a half.”",
+      "opposite": "comforting me"
+    },
+    {
+      "term": "in my heart",
+      "definition": "emotionally",
+      "example": "“I don’t mean, like, in my heart.”",
+      "opposite": "in my body"
+    },
+    {
+      "term": "physically",
+      "definition": "in the body",
+      "example": "“I mean, physically, you’ve been tearin’ me up.”",
+      "opposite": "emotionally"
+    },
+    {
+      "term": "beggin’ for more",
+      "definition": "asking desperately for more",
+      "example": "“But as I’m beggin’ for more.”",
+      "opposite": "refusing"
+    },
+    {
+      "term": "lady parts",
+      "definition": "a euphemism for female genitals",
+      "example": "“It’s D-Day in my lady parts.”",
+      "opposite": "male parts"
+    }
+  ],
+  "sessions/karaoke-club/challenges/crazy-ex-girlfriend-challenge/dont-be-a-lawyer.html": [
+    {
+      "term": "pretty smart kid",
+      "definition": "a fairly intelligent child",
+      "example": "“Twenty years old, pretty smart kid.”",
+      "opposite": "slow learner"
+    },
+    {
+      "term": "didn’t know what I wanted to do",
+      "definition": "was unsure about a career",
+      "example": "“Didn’t know what I wanted to do.”",
+      "opposite": "knew my goal"
+    },
+    {
+      "term": "just like that",
+      "definition": "suddenly and easily",
+      "example": "“And then just like that.”",
+      "opposite": "after a long struggle"
+    },
+    {
+      "term": "got accepted",
+      "definition": "was offered a place",
+      "example": "“Got accepted at Glendale U.”",
+      "opposite": "was rejected"
+    },
+    {
+      "term": "take the LSAT",
+      "definition": "sit the law school admission test",
+      "example": "“So I took the LSAT.”",
+      "opposite": "skip the LSAT"
+    }
+  ],
+  "sessions/karaoke-club/challenges/crazy-ex-girlfriend-challenge/whos-the-new-guy.html": [
+    {
+      "term": "don’t trust him",
+      "definition": "have no confidence in him",
+      "example": "“Who’s the new guy? I don’t trust him.”",
+      "opposite": "trust him"
+    },
+    {
+      "term": "what’s his purpose",
+      "definition": "what is his role or reason for being here?",
+      "example": "“What’s his purpose going to be?”",
+      "opposite": "what’s his name"
+    },
+    {
+      "term": "going to be",
+      "definition": "will be",
+      "example": "“What’s his purpose going to be?”",
+      "opposite": "used to be"
+    },
+    {
+      "term": "such a character",
+      "definition": "a very unusual person",
+      "example": "“I mean, he’s such a ‘character.’”",
+      "opposite": "a dull person"
+    },
+    {
+      "term": "not relatable at all",
+      "definition": "impossible to identify with",
+      "example": "“Such a big persona that’s not relatable at all.”",
+      "opposite": "very relatable"
+    }
+  ],
+  "sessions/karaoke-club/challenges/crazy-ex-girlfriend-challenge/sexy-french-depression.html": [
+    {
+      "term": "dark from sadness",
+      "definition": "made dark by unhappiness",
+      "example": "“My eyes are dark from sadness.”",
+      "opposite": "bright with joy"
+    },
+    {
+      "term": "red from pain",
+      "definition": "made red by suffering",
+      "example": "“My lips are red from pain.”",
+      "opposite": "pale with relief"
+    },
+    {
+      "term": "’eaves with sobs",
+      "definition": "rises and falls with crying",
+      "example": "“My bosom ’eaves with sobs.”",
+      "opposite": "laughs with joy"
+    },
+    {
+      "term": "walk so slowly",
+      "definition": "move at a very slow pace",
+      "example": "“I walk, oh, so slowly.”",
+      "opposite": "run quickly"
+    },
+    {
+      "term": "sexy French depression",
+      "definition": "a glamorous image of sadness",
+      "example": "“I’m in a sexy French depression.”",
+      "opposite": "cheerful American optimism"
+    }
+  ],
+  "sessions/karaoke-club/challenges/crazy-ex-girlfriend-challenge/without-love-you-can-save-the-world.html": [
+    {
+      "term": "10,000 hours",
+      "definition": "the time said to be needed for mastery",
+      "example": "“10,000 hours in anything makes you an expert.”",
+      "opposite": "a few minutes"
+    },
+    {
+      "term": "fretting over",
+      "definition": "worrying about",
+      "example": "“I’ve spent way more time than that fretting over guys.”",
+      "opposite": "ignoring"
+    },
+    {
+      "term": "find myself wondering",
+      "definition": "realize I am thinking",
+      "example": "“And now I find myself wondering why.”",
+      "opposite": "know for certain"
+    },
+    {
+      "term": "could have used",
+      "definition": "had the opportunity to use",
+      "example": "“I could have used that time to cure leukaemia.”",
+      "opposite": "wasted"
+    },
+    {
+      "term": "cure leukaemia",
+      "definition": "find a medical treatment for leukemia",
+      "example": "“I could have used that time to cure leukaemia.”",
+      "opposite": "cause leukaemia"
+    }
+  ],
+  "sessions/karaoke-club/es/nuevo-verano.html": [
+    {
+      "term": "La luna se refleja",
+      "definition": "the moon is reflected",
+      "example": "“La luna se refleja en mis uñas mordidas.”",
+      "opposite": "La luna se oculta"
+    },
+    {
+      "term": "uñas mordidas",
+      "definition": "bitten nails",
+      "example": "“La luna se refleja en mis uñas mordidas.”",
+      "opposite": "uñas cuidadas"
+    },
+    {
+      "term": "Todas las estrellas",
+      "definition": "all the stars",
+      "example": "“Todas las estrellas están juntas en mi bebida.”",
+      "opposite": "ninguna estrella"
+    },
+    {
+      "term": "no importa",
+      "definition": "it doesn’t matter",
+      "example": "“Pero no importa porque es verano.”",
+      "opposite": "sí importa"
+    },
+    {
+      "term": "últimamente",
+      "definition": "recently",
+      "example": "“Y además últimamente estoy hablando.”",
+      "opposite": "antes"
+    }
+  ],
+  "sessions/karaoke-club/el/na-i-agapi-na.html": [
+    {
+      "term": "στ’ όνειρό μου",
+      "definition": "in my dream",
+      "example": "“Να η αγάπη να, στ’ όνειρό μου ήρθε ξανά.”",
+      "opposite": "στην πραγματικότητα"
+    },
+    {
+      "term": "ήρθε ξανά",
+      "definition": "came again",
+      "example": "“Να η αγάπη να, στ’ όνειρό μου ήρθε ξανά.”",
+      "opposite": "έφυγε για πάντα"
+    },
+    {
+      "term": "χωρίς να βγάλει μιλιά",
+      "definition": "without saying a word",
+      "example": "“μα χωρίς να βγάλει μιλιά μου ξανάπε.”",
+      "opposite": "μιλώντας πολύ"
+    },
+    {
+      "term": "φεύγω αντίο",
+      "definition": "I leave, goodbye",
+      "example": "“φεύγω αντίο αντίο.”",
+      "opposite": "μένω"
+    },
+    {
+      "term": "δεν υπάρχει πια πουθενά",
+      "definition": "it no longer exists anywhere",
+      "example": "“Να η αγάπη να, δεν υπάρχει πια πουθενά.”",
+      "opposite": "υπάρχει παντού"
+    }
+  ],
+  "sessions/karaoke-club/el/faros.html": [
+    {
+      "term": "Θέλω την αγάπη σου",
+      "definition": "I want your love",
+      "example": "“Θέλω την αγάπη σου για καύσιμο.”",
+      "opposite": "Δεν θέλω την αγάπη σου"
+    },
+    {
+      "term": "για καύσιμο",
+      "definition": "as fuel",
+      "example": "“Θέλω την αγάπη σου για καύσιμο.”",
+      "opposite": "για τίποτα"
+    },
+    {
+      "term": "δραπετεύω από",
+      "definition": "I escape from",
+      "example": "“Να δραπετεύω από τις άγουρες τις μέρες.”",
+      "opposite": "επιστρέφω σε"
+    },
+    {
+      "term": "άγουρες μέρες",
+      "definition": "unripe or immature days",
+      "example": "“Να δραπετεύω από τις άγουρες τις μέρες.”",
+      "opposite": "ώριμες μέρες"
+    },
+    {
+      "term": "μες στα κύματα",
+      "definition": "in the waves",
+      "example": "“Θέλω να με ρίχνεις μες στα κύματα.”",
+      "opposite": "έξω από τα κύματα"
+    }
+  ],
+  "sessions/karaoke-club/el/an-einai-i-agapi-amartia.html": [
+    {
+      "term": "δεν έχουν το δικαίωμα",
+      "definition": "they do not have the right",
+      "example": "“Δεν έχουν το δικαίωμα για σένανε, μου λένε.”",
+      "opposite": "έχουν το δικαίωμα"
+    },
+    {
+      "term": "να τρέχω σαν τρελή",
+      "definition": "to run like a madwoman",
+      "example": "“Να τρέχω σαν τρελή για να σε βρω.”",
+      "opposite": "να περπατώ ήρεμα"
+    },
+    {
+      "term": "να λιώνω",
+      "definition": "to melt",
+      "example": "“να λιώνω.”",
+      "opposite": "να παγώνω"
+    },
+    {
+      "term": "να πονώ",
+      "definition": "to hurt",
+      "example": "“να πονώ.”",
+      "opposite": "να νιώθω καλά"
+    },
+    {
+      "term": "να λαχταρώ",
+      "definition": "to long for",
+      "example": "“να λαχταρώ.”",
+      "opposite": "να αδιαφορώ"
+    }
+  ],
+  "sessions/karaoke-club/challenges/el/mple-challenge/to-idio-to-theo.html": [
+    {
+      "term": "Πάνω σου η γη ξυπνάει",
+      "definition": "the earth wakes on you",
+      "example": "“Πάνω σου η γη ξυπνάει.”",
+      "opposite": "η γη κοιμάται"
+    },
+    {
+      "term": "ήλιος μπαίνει από παντού",
+      "definition": "the sun enters from everywhere",
+      "example": "“ήλιος μπαίνει από παντού.”",
+      "opposite": "σκοτάδι παντού"
+    },
+    {
+      "term": "κάθομαι και σε κοιτάζω",
+      "definition": "I sit and look at you",
+      "example": "“κάθομαι και σε κοιτάζω.”",
+      "opposite": "φεύγω"
+    },
+    {
+      "term": "μη με φοβάσαι",
+      "definition": "don’t be afraid of me",
+      "example": "“μη με φοβάσαι.”",
+      "opposite": "φοβάμαι"
+    },
+    {
+      "term": "από τον ύπνο",
+      "definition": "from sleep",
+      "example": "“Είσαι ακόμα από τον ύπνο.”",
+      "opposite": "ξύπνιος"
+    }
+  ],
+  "sessions/karaoke-club/challenges/el/mple-challenge/fovamai.html": [
+    {
+      "term": "πετάω",
+      "definition": "I fly",
+      "example": "“Μέσα στα μαλλιά σου πετάω.”",
+      "opposite": "πέφτω"
+    },
+    {
+      "term": "μεθάω",
+      "definition": "I get drunk",
+      "example": "“Τις στιγμές μου μεθάω.”",
+      "opposite": "νηφάλια"
+    },
+    {
+      "term": "Σ’ αγαπώ και φεύγω",
+      "definition": "I love you and I leave",
+      "example": "“Σ’ αγαπώ και φεύγω.”",
+      "opposite": "Σ’ αγαπώ και μένω"
+    },
+    {
+      "term": "λιώνω",
+      "definition": "I melt",
+      "example": "“Πάνω στα δυο χέρια σου λιώνω.”",
+      "opposite": "παγώνω"
+    },
+    {
+      "term": "Πάρε με μαζί σου",
+      "definition": "take me with you",
+      "example": "“Πάρε με μαζί σου.”",
+      "opposite": "Άφησέ με εδώ"
+    }
+  ],
+  "sessions/karaoke-club/challenges/el/arletta-challenge/kapoies-nychtes.html": [
+    {
+      "term": "Κάποιες νύχτες",
+      "definition": "some nights",
+      "example": "“Κάποιες νύχτες το φεγγάρι μας τρελαίνει και γελά.”",
+      "opposite": "Κάθε βράδυ"
+    },
+    {
+      "term": "μας τρελαίνει",
+      "definition": "drives us crazy",
+      "example": "“Κάποιες νύχτες το φεγγάρι μας τρελαίνει και γελά.”",
+      "opposite": "μας ηρεμεί"
+    },
+    {
+      "term": "πικραμένο",
+      "definition": "bitter or sad",
+      "example": "“Κάποιες νύχτες το φεγγάρι πικραμένο δε μιλά.”",
+      "opposite": "χαρούμενο"
+    },
+    {
+      "term": "δε μιλά",
+      "definition": "does not speak",
+      "example": "“Κάποιες νύχτες το φεγγάρι πικραμένο δε μιλά.”",
+      "opposite": "μιλά"
+    },
+    {
+      "term": "στη λύπη μας πενθεί",
+      "definition": "mourns in our sadness",
+      "example": "“Κατοικεί στα βλέφαρα μας και στη λύπη μας πενθεί.”",
+      "opposite": "στη χαρά μας γελά"
+    }
+  ],
+  "sessions/karaoke-club/challenges/el/arletta-challenge/o-gatos.html": [
+    {
+      "term": "Ψάχνοντας σε παλιά χαρτιά",
+      "definition": "searching through old papers",
+      "example": "“Ψάχνοντας σε παλιά χαρτιά.”",
+      "opposite": "βρίσκοντας αμέσως"
+    },
+    {
+      "term": "σε βρήκα κάπου ανάμεσα",
+      "definition": "I found you somewhere in between",
+      "example": "“σε βρήκα κάπου ανάμεσα.”",
+      "opposite": "σε έχασα"
+    },
+    {
+      "term": "σ’ ένα εισιτήριο",
+      "definition": "on a ticket",
+      "example": "“σ’ ένα εισιτήριο του ΟΣΕ.”",
+      "opposite": "χωρίς εισιτήριο"
+    },
+    {
+      "term": "παλιούς λογαριασμούς",
+      "definition": "old bills",
+      "example": "“κάτι παλιούς λογαριασμούς.”",
+      "opposite": "νέους λογαριασμούς"
+    },
+    {
+      "term": "Ίσως έχεις κρατήσει",
+      "definition": "maybe you have kept",
+      "example": "“Ίσως έχεις κρατήσει μια φωτογραφία.”",
+      "opposite": "Ίσως έχεις πετάξει"
+    }
+  ],
+  "sessions/karaoke-club/challenges/it/massimo-ranieri-challenge/chi-sara-con-te.html": [
+    {
+      "term": "primo appuntamento",
+      "definition": "first date",
+      "example": "“Come al nostro primo appuntamento un anno fa.”",
+      "opposite": "ultimo appuntamento"
+    },
+    {
+      "term": "un anno fa",
+      "definition": "a year ago",
+      "example": "“Come al nostro primo appuntamento un anno fa.”",
+      "opposite": "tra un anno"
+    },
+    {
+      "term": "si ripeterà",
+      "definition": "will happen again",
+      "example": "“Oggi aspetto un’altra e tutto si ripeterà.”",
+      "opposite": "non si ripeterà"
+    },
+    {
+      "term": "prendo la sua mano",
+      "definition": "I take her hand",
+      "example": "“Camminiamo un poco e mentre prendo la sua mano.”",
+      "opposite": "lascio la sua mano"
+    },
+    {
+      "term": "Chi sarà con te",
+      "definition": "who will be with you",
+      "example": "“Chi sarà con te, forse la sua mano, stringerà la tua.”",
+      "opposite": "Chi sarà senza di te"
+    }
+  ],
+  "sessions/karaoke-club/challenges/it/massimo-ranieri-challenge/lamore-e-un-attimo.html": [
+    {
+      "term": "perdono amore mio",
+      "definition": "forgive me, my love",
+      "example": "“Ciao perdono amore mio.”",
+      "opposite": "addio amore mio"
+    },
+    {
+      "term": "scrivo a te",
+      "definition": "I write to you",
+      "example": "“Stasera scrivo a te l’ultima lettera.”",
+      "opposite": "non ti scrivo"
+    },
+    {
+      "term": "ultima lettera",
+      "definition": "last letter",
+      "example": "“Stasera scrivo a te l’ultima lettera.”",
+      "opposite": "prima lettera"
+    },
+    {
+      "term": "ho strappate mille",
+      "definition": "I have torn up a thousand",
+      "example": "“Ne ho strappate mille sai.”",
+      "opposite": "ho scritto mille"
+    },
+    {
+      "term": "ti lascerò",
+      "definition": "I will leave you",
+      "example": "“Perché ti lascerò ma non so dirtelo.”",
+      "opposite": "ti terrò"
+    }
+  ],
+  "sessions/karaoke-club/it/un-raggio-di-sole.html": [
+    {
+      "term": "un raggio di sole",
+      "definition": "a ray of sunshine",
+      "example": "“Un raggio di sole per te.”",
+      "opposite": "un cielo nuvoloso"
+    },
+    {
+      "term": "illumina tutto intorno",
+      "definition": "lights up everything around",
+      "example": "“Che illumina tutto intorno a me.”",
+      "opposite": "oscura tutto intorno"
+    },
+    {
+      "term": "cielo stellato",
+      "definition": "starry sky",
+      "example": "“In questo cielo stellato.”",
+      "opposite": "cielo nuvoloso"
+    },
+    {
+      "term": "si è risvegliato",
+      "definition": "has woken up",
+      "example": "“Il mio cuore si è risvegliato.”",
+      "opposite": "si è addormentato"
+    },
+    {
+      "term": "per te",
+      "definition": "for you",
+      "example": "“Un raggio di sole per te.”",
+      "opposite": "per nessuno"
+    }
+  ],
+  "sessions/karaoke-club/challenges/fr/angelina-wismes-challenge/la-tour-eiffel-est-pour-moi.html": [
+    {
+      "term": "De ma fenêtre",
+      "definition": "from my window",
+      "example": "“De ma fenêtre je la voyais quand j’habitais à Nantes.”",
+      "opposite": "Dehors"
+    },
+    {
+      "term": "étoiles filantes",
+      "definition": "shooting stars",
+      "example": "“Depuis Paris elle m’envoyait toutes ses étoiles filantes.”",
+      "opposite": "étoiles fixes"
+    },
+    {
+      "term": "à dix-huit ans",
+      "definition": "at eighteen years old",
+      "example": "“À dix-huit ans, libre enfin, j’ai pris à huit heures trente.”",
+      "opposite": "à quarante ans"
+    },
+    {
+      "term": "libre enfin",
+      "definition": "free at last",
+      "example": "“À dix-huit ans, libre enfin, j’ai pris à huit heures trente.”",
+      "opposite": "enfermée"
+    },
+    {
+      "term": "le premier train",
+      "definition": "the first train",
+      "example": "“Ma jeunesse et le premier train pour voir la flamboyante.”",
+      "opposite": "le dernier train"
+    }
+  ],
+  "sessions/karaoke-club/challenges/fr/angelina-wismes-challenge/le-soleil-noir.html": [
+    {
+      "term": "la pluie",
+      "definition": "rain",
+      "example": "“Pour ne plus, jamais plus, vous parler de la pluie.”",
+      "opposite": "le soleil"
+    },
+    {
+      "term": "matins gris",
+      "definition": "grey mornings",
+      "example": "“Plus jamais du ciel lourd, jamais des matins gris.”",
+      "opposite": "matins lumineux"
+    },
+    {
+      "term": "sortie des brumes",
+      "definition": "come out of the fog",
+      "example": "“Je suis sortie des brumes et je me suis enfuie.”",
+      "opposite": "entrée dans les brumes"
+    },
+    {
+      "term": "je me suis enfuie",
+      "definition": "I ran away",
+      "example": "“Je suis sortie des brumes et je me suis enfuie.”",
+      "opposite": "je suis restée"
+    },
+    {
+      "term": "ciels plus légers",
+      "definition": "lighter skies",
+      "example": "“Sous des ciels plus légers, pays de paradis.”",
+      "opposite": "ciels plus lourds"
+    }
+  ],
+  "sessions/karaoke-club/challenges/fr/zazie-challenge/nos-ames-sont.html": [
+    {
+      "term": "enfants sages",
+      "definition": "well-behaved children",
+      "example": "“Ce que nos âmes sont enfants sages.”",
+      "opposite": "enfants turbulents"
+    },
+    {
+      "term": "têtes brûlées",
+      "definition": "reckless people",
+      "example": "“Qui tournent dans la cages de nos têtes brûlées.”",
+      "opposite": "têtes froides"
+    },
+    {
+      "term": "ce qu’elles pensent",
+      "definition": "what they think",
+      "example": "“Ce que nos âmes sont ou ce qu’elles pensent.”",
+      "opposite": "ce qu’elles cachent"
+    },
+    {
+      "term": "guerres déclarées",
+      "definition": "declared wars",
+      "example": "“De nous, de la violence, de nos guerres déclarées.”",
+      "opposite": "paix signée"
+    },
+    {
+      "term": "ce que nos âmes sont",
+      "definition": "what our souls are",
+      "example": "“Ce que nos âmes sont belles.”",
+      "opposite": "ce que nos âmes ne sont pas"
+    }
+  ],
+  "sessions/karaoke-club/challenges/fr/zazie-challenge/couleur.html": [
+    {
+      "term": "tout le monde m’aime",
+      "definition": "everyone loves me",
+      "example": "“Je suis brune ou blonde, tout le monde m’aime.”",
+      "opposite": "personne ne m’aime"
+    },
+    {
+      "term": "je me promène",
+      "definition": "I walk around",
+      "example": "“Dans la rue, dans la vie, je me promène.”",
+      "opposite": "je reste chez moi"
+    },
+    {
+      "term": "jouer au cow-boy",
+      "definition": "play at being a cowboy",
+      "example": "“En jouant au cow-boy, ou plutôt à l’indienne.”",
+      "opposite": "être sérieux"
+    },
+    {
+      "term": "c’est pareil",
+      "definition": "it is the same",
+      "example": "“Dans tes gènes, et bien, oui, c’est pareil.”",
+      "opposite": "c’est différent"
+    },
+    {
+      "term": "brune ou blonde",
+      "definition": "brown-haired or blonde",
+      "example": "“Je suis brune ou blonde, tout le monde m’aime.”",
+      "opposite": "ni brune ni blonde"
+    }
+  ],
+  "sessions/karaoke-club/challenges/fr/madame-monsieur-challenge/les-lois-de-lattraction.html": [
+    {
+      "term": "pas prête",
+      "definition": "not ready",
+      "example": "“Je suis pas prête la Terre a tourné.”",
+      "opposite": "prête"
+    },
+    {
+      "term": "un peu désaxée",
+      "definition": "a little off-balance",
+      "example": "“Et mon étoile est un peu désaxée.”",
+      "opposite": "bien alignée"
+    },
+    {
+      "term": "je vais marcher",
+      "definition": "I am going to walk",
+      "example": "“Mais somnambule, funambule, je vais marcher.”",
+      "opposite": "je vais rester"
+    },
+    {
+      "term": "j’envoie des DM",
+      "definition": "I send direct messages",
+      "example": "“J’envoie des DM à la fille que j’étais.”",
+      "opposite": "je reçois des DM"
+    },
+    {
+      "term": "la fille que j’étais",
+      "definition": "the girl I used to be",
+      "example": "“J’envoie des DM à la fille que j’étais.”",
+      "opposite": "la femme que je suis"
+    }
+  ],
+  "sessions/karaoke-club/challenges/fr/madame-monsieur-challenge/faudrait-pas.html": [
+    {
+      "term": "faire de moi",
+      "definition": "do with me",
+      "example": "“Qu’est ce-que tu vas faire de moi.”",
+      "opposite": "laisser tranquille"
+    },
+    {
+      "term": "lu quelques pages",
+      "definition": "read a few pages",
+      "example": "“Attends d’avoir lu quelques pages.”",
+      "opposite": "lu tout le livre"
+    },
+    {
+      "term": "regarde-moi",
+      "definition": "look at me",
+      "example": "“Regarde, mais regarde-moi.”",
+      "opposite": "détourne les yeux"
+    },
+    {
+      "term": "t’es pas prêt",
+      "definition": "you are not ready",
+      "example": "“T’es pas prêt pour mon cinéma.”",
+      "opposite": "tu es prêt"
+    },
+    {
+      "term": "mon cinéma",
+      "definition": "my drama or show",
+      "example": "“T’es pas prêt pour mon cinéma.”",
+      "opposite": "la réalité"
+    }
+  ],
+  "sessions/karaoke-club/challenges/fr/fabienne-thibeault-challenge/la-complainte-de-la-serveuse-automate.html": [
+    {
+      "term": "pas demandé à venir au monde",
+      "definition": "didn’t ask to be born",
+      "example": "“J’ai pas demandé à venir au monde.”",
+      "opposite": "voulu naître"
+    },
+    {
+      "term": "qu’on m’fiche la paix",
+      "definition": "leave me alone",
+      "example": "“J’voudrais seulement qu’on m’fiche la paix.”",
+      "opposite": "qu’on me dérange"
+    },
+    {
+      "term": "pas envie de",
+      "definition": "don’t want to",
+      "example": "“J’ai pas envie d’faire comme tout l’monde.”",
+      "opposite": "envie de"
+    },
+    {
+      "term": "comme tout l’monde",
+      "definition": "like everyone else",
+      "example": "“J’ai pas envie d’faire comme tout l’monde.”",
+      "opposite": "différemment"
+    },
+    {
+      "term": "payer mon loyer",
+      "definition": "pay my rent",
+      "example": "“Mais faut bien que j’paie mon loyer.”",
+      "opposite": "ne pas payer"
+    }
+  ],
+  "sessions/karaoke-club/fr/bien-plus-fort.html": [
+    {
+      "term": "plus fort que le vent",
+      "definition": "stronger than the wind",
+      "example": "“Bien plus fort que le vent.”",
+      "opposite": "plus faible que le vent"
+    },
+    {
+      "term": "plus grand que la terre",
+      "definition": "bigger than the earth",
+      "example": "“Et plus grand que la terre.”",
+      "opposite": "plus petit que la terre"
+    },
+    {
+      "term": "ton amour pour moi",
+      "definition": "your love for me",
+      "example": "“Est ton amour pour moi.”",
+      "opposite": "ta haine pour moi"
+    },
+    {
+      "term": "aujourd’hui et demain",
+      "definition": "today and tomorrow",
+      "example": "“Aujourd’hui et demain et toujours.”",
+      "opposite": "hier"
+    },
+    {
+      "term": "plus rouge que le sang",
+      "definition": "redder than blood",
+      "example": "“Bien plus rouge que le sang.”",
+      "opposite": "plus pâle que la neige"
+    }
+  ],
+  "sessions/karaoke-club/fr/la-nuit-nen-finit-plus.html": [
+    {
+      "term": "je ne dors pas",
+      "definition": "I am not sleeping",
+      "example": "“Quand je ne dors pas.”",
+      "opposite": "je dors"
+    },
+    {
+      "term": "se traîne",
+      "definition": "drags on",
+      "example": "“La nuit se traîne.”",
+      "opposite": "passe vite"
+    },
+    {
+      "term": "n’en finit plus",
+      "definition": "never ends",
+      "example": "“La nuit n’en finit plus.”",
+      "opposite": "se termine"
+    },
+    {
+      "term": "j’attends que",
+      "definition": "I wait for",
+      "example": "“Et j’attends que quelque chose vienne.”",
+      "opposite": "j’arrête d’attendre"
+    },
+    {
+      "term": "je ne sais qui",
+      "definition": "I don’t know who",
+      "example": "“Mais je ne sais qui je ne sais quoi.”",
+      "opposite": "je sais qui"
+    }
+  ],
+  "sessions/karaoke-club/fr/un-premier-amour.html": [
+    {
+      "term": "ne s’oublie jamais",
+      "definition": "is never forgotten",
+      "example": "“Ne s’oublie jamais.”",
+      "opposite": "s’oublie vite"
+    },
+    {
+      "term": "on le cherche toujours",
+      "definition": "we always look for it",
+      "example": "“Un premier amour, on le cherche toujours.”",
+      "opposite": "on l’évite"
+    },
+    {
+      "term": "toute sa vie",
+      "definition": "one’s whole life",
+      "example": "“Dans d’autres amours, toute sa vie on court après.”",
+      "opposite": "un moment"
+    },
+    {
+      "term": "court après",
+      "definition": "runs after",
+      "example": "“Dans d’autres amours, toute sa vie on court après.”",
+      "opposite": "laisse partir"
+    },
+    {
+      "term": "fait rêver",
+      "definition": "makes you dream",
+      "example": "“Il nous a troublés et fait rêver et fait trembler.”",
+      "opposite": "fait cauchemarder"
+    }
+  ],
+  "sessions/karaoke-club/fr/ouvrir-les-yeux.html": [
+    {
+      "term": "me voilà",
+      "definition": "here I am",
+      "example": "“Et me voilà.”",
+      "opposite": "me voici parti"
+    },
+    {
+      "term": "seule sans toi",
+      "definition": "alone without you",
+      "example": "“Seule sans toi.”",
+      "opposite": "ensemble avec toi"
+    },
+    {
+      "term": "devenu froid",
+      "definition": "become cold",
+      "example": "“Mon cœur est devenu froid.”",
+      "opposite": "devenu chaud"
+    },
+    {
+      "term": "je le vois",
+      "definition": "I see it",
+      "example": "“Mais je le vois.”",
+      "opposite": "je l’ignore"
+    },
+    {
+      "term": "on veut juste oublier",
+      "definition": "we just want to forget",
+      "example": "“On veut juste oublier.”",
+      "opposite": "on veut se souvenir"
+    }
+  ],
+  "sessions/karaoke-club/ru/u-mamy-est-sekret.html": [
+    {
+      "term": "знает все страшилки",
+      "definition": "knows all the scary stories",
+      "example": "“Мама знает все страшилки до одной.”",
+      "opposite": "не знает страшилок"
+    },
+    {
+      "term": "делать замок из картона",
+      "definition": "make a cardboard castle",
+      "example": "“И умеет делать замок из картона.”",
+      "opposite": "ломать замок"
+    },
+    {
+      "term": "лепить пластилин",
+      "definition": "model with plasticine",
+      "example": "“Она любит пластилин лепить со мной.”",
+      "opposite": "не любит лепить"
+    },
+    {
+      "term": "меняет номер телефона",
+      "definition": "changes phone number",
+      "example": "“И меняет часто номер телефона.”",
+      "opposite": "сохраняет номер"
+    },
+    {
+      "term": "делит пополам",
+      "definition": "divides in half",
+      "example": "“Шоколадку всегда делит пополам.”",
+      "opposite": "забирает всё"
+    }
+  ],
+  "sessions/karaoke-club/ru/vyshe-domov.html": [
+    {
+      "term": "В этих городах",
+      "definition": "in these cities",
+      "example": "“В этих городах.”",
+      "opposite": "В деревнях"
+    },
+    {
+      "term": "Мы могли бы стать",
+      "definition": "we could become",
+      "example": "“Мы могли бы стать.”",
+      "opposite": "Мы не смогли стать"
+    },
+    {
+      "term": "Выше домов",
+      "definition": "above the houses",
+      "example": "“Выше домов.”",
+      "opposite": "Ниже домов"
+    },
+    {
+      "term": "Выходи, идём",
+      "definition": "come out, let’s go",
+      "example": "“Выходи, идём.”",
+      "opposite": "Оставайся дома"
+    },
+    {
+      "term": "Дышать огнём",
+      "definition": "breathe fire",
+      "example": "“Дышать огнём.”",
+      "opposite": "Дышать воздухом"
+    }
+  ],
+  "sessions/karaoke-club/ru/jim-beam.html": [
+    {
+      "term": "никто не танцует",
+      "definition": "nobody dances",
+      "example": "“На которой никто не танцует.”",
+      "opposite": "все танцуют"
+    },
+    {
+      "term": "музыка не качает",
+      "definition": "the music doesn’t groove",
+      "example": "“Эта музыка не качает.”",
+      "opposite": "музыка качает"
+    },
+    {
+      "term": "как в лихорадке",
+      "definition": "as if in a fever",
+      "example": "“Танцы, как в лихорадке.”",
+      "opposite": "как в покое"
+    },
+    {
+      "term": "как обычно",
+      "definition": "as usual",
+      "example": "“Ты, как обычно, в чёрном.”",
+      "opposite": "как никогда"
+    },
+    {
+      "term": "излучаю тревогу",
+      "definition": "I radiate anxiety",
+      "example": "“Ну а я излучаю тревогу и грусть.”",
+      "opposite": "излучаю спокойствие"
+    }
+  ],
+  "sessions/karaoke-club/challenges/ru/mariia-chaikovska-challenge/zelyonaya-stranitsa.html": [
+    {
+      "term": "открываем зеленую страницу",
+      "definition": "we open a green page",
+      "example": "“Мы открываем зеленую страницу.”",
+      "opposite": "закрываем страницу"
+    },
+    {
+      "term": "книге жизни",
+      "definition": "book of life",
+      "example": "“В нашей книге жизни и судьбы.”",
+      "opposite": "книге смерти"
+    },
+    {
+      "term": "легкая птица",
+      "definition": "a light bird",
+      "example": "“Перелетает легкая птица.”",
+      "opposite": "тяжелая птица"
+    },
+    {
+      "term": "сбываются мечты",
+      "definition": "dreams come true",
+      "example": "“Сбываются давние мечты.”",
+      "opposite": "мечты рушатся"
+    },
+    {
+      "term": "свежий лист",
+      "definition": "a fresh leaf or sheet",
+      "example": "“Зеленая страница, свежий лист.”",
+      "opposite": "сухой лист"
+    }
+  ],
+  "sessions/karaoke-club/challenges/ru/mariia-chaikovska-challenge/babushka.html": [
+    {
+      "term": "на краю села",
+      "definition": "at the edge of the village",
+      "example": "“Старый дом на краю села.”",
+      "opposite": "в центре села"
+    },
+    {
+      "term": "пекла пироги",
+      "definition": "baked pies",
+      "example": "“Там бабушка пекла пироги и ждала.”",
+      "opposite": "не пекла пироги"
+    },
+    {
+      "term": "за чашкой чая",
+      "definition": "over a cup of tea",
+      "example": "“За чашкой чая текла беседа.”",
+      "opposite": "без чая"
+    },
+    {
+      "term": "от заката до рассвета",
+      "definition": "from sunset to sunrise",
+      "example": "“От заката и до самого рассвета.”",
+      "opposite": "от рассвета до заката"
+    },
+    {
+      "term": "хранит вся земля",
+      "definition": "the whole earth keeps",
+      "example": "“Твое тепло хранит вся земля.”",
+      "opposite": "теряет вся земля"
+    }
+  ],
+  "sessions/karaoke-club/challenges/ru/mariia-chaikovska-challenge/zuby.html": [
+    {
+      "term": "стиснув зубы",
+      "definition": "clenching one’s teeth",
+      "example": "“Стиснув зубы, иду вперед.”",
+      "opposite": "расслабив зубы"
+    },
+    {
+      "term": "иду вперед",
+      "definition": "I move forward",
+      "example": "“Стиснув зубы, иду вперед.”",
+      "opposite": "иду назад"
+    },
+    {
+      "term": "никто не знает",
+      "definition": "nobody knows",
+      "example": "“Никто не знает, что меня ждет.”",
+      "opposite": "все знают"
+    },
+    {
+      "term": "острый клык",
+      "definition": "a sharp fang",
+      "example": "“Каждое слово как острый клык.”",
+      "opposite": "мягкое слово"
+    },
+    {
+      "term": "давно привык",
+      "definition": "have long been used to",
+      "example": "“К этой боли я давно привык.”",
+      "opposite": "не могу привыкнуть"
+    }
+  ],
+  "sessions/karaoke-club/challenges/ru/alla-pugacheva-challenge/volshebnik-nedouchka.html": [
+    {
+      "term": "вычислить путь звезды",
+      "definition": "calculate the path of a star",
+      "example": "“Вычислить путь звезды, развести сады.”",
+      "opposite": "заблудиться"
+    },
+    {
+      "term": "развести сады",
+      "definition": "plant gardens",
+      "example": "“Вычислить путь звезды, развести сады.”",
+      "opposite": "вырубить сады"
+    },
+    {
+      "term": "сделать грозу",
+      "definition": "make a thunderstorm",
+      "example": "“Сделать хотел грозу, а получил козу.”",
+      "opposite": "остановить грозу"
+    },
+    {
+      "term": "ну что за чудеса",
+      "definition": "what miracles!",
+      "example": "“Вместо веселой грозы, ну что за чудеса!”",
+      "opposite": "ничего чудесного"
+    },
+    {
+      "term": "даром тратили время",
+      "definition": "wasted time for nothing",
+      "example": "“Даром преподаватели время со мною тратили.”",
+      "opposite": "тратили время с пользой"
+    }
+  ],
+  "sessions/karaoke-club/challenges/ru/alla-pugacheva-challenge/a-znaesh-vse-esche-budet.html": [
+    {
+      "term": "всё ещё будет",
+      "definition": "it will still happen",
+      "example": "“А знаешь, всё ещё будет!”",
+      "opposite": "уже не будет"
+    },
+    {
+      "term": "ветер подует",
+      "definition": "the wind will blow",
+      "example": "“Южный ветер ещё подует.”",
+      "opposite": "ветер стихнет"
+    },
+    {
+      "term": "память перелистает",
+      "definition": "memory will turn the pages",
+      "example": "“И память перелистает.”",
+      "opposite": "память забудет"
+    },
+    {
+      "term": "встретиться нас заставит",
+      "definition": "will force us to meet",
+      "example": "“И встретиться нас заставит.”",
+      "opposite": "разлучит нас"
+    },
+    {
+      "term": "счастье придет",
+      "definition": "happiness will come",
+      "example": "“Счастье придет и разбудит.”",
+      "opposite": "счастье уйдёт"
+    }
+  ],
+  "sessions/karaoke-club/challenges/ru/alla-pugacheva-challenge/pesnya-pervoklassnika.html": [
+    {
+      "term": "нагружать всё больше",
+      "definition": "load more and more",
+      "example": "“Нагружать все больше нас стали почему-то.”",
+      "opposite": "разгружать"
+    },
+    {
+      "term": "первый класс",
+      "definition": "first grade",
+      "example": "“Нынче в школе первый класс вроде института.”",
+      "opposite": "выпускной класс"
+    },
+    {
+      "term": "вроде института",
+      "definition": "like a college",
+      "example": "“Нынче в школе первый класс вроде института.”",
+      "opposite": "как детский сад"
+    },
+    {
+      "term": "пишут диктанты",
+      "definition": "write dictations",
+      "example": "“Нам пишут диктанты, решаем задачи.”",
+      "opposite": "не пишут диктанты"
+    },
+    {
+      "term": "решаем задачи",
+      "definition": "solve problems",
+      "example": "“Нам пишут диктанты, решаем задачи.”",
+      "opposite": "не решаем задачи"
+    }
+  ],
+  "sessions/karaoke-club/challenges/ru/zemfira-challenge/progulka.html": [
+    {
+      "term": "идем по мокрому мостовому",
+      "definition": "walk along the wet pavement",
+      "example": "“Мы с тобой идем по мокрому мостовому.”",
+      "opposite": "стоим на месте"
+    },
+    {
+      "term": "не нужно больше ничего другого",
+      "definition": "we don’t need anything else",
+      "example": "“Нам с тобой не нужно больше ничего другого.”",
+      "opposite": "нужно много всего"
+    },
+    {
+      "term": "капли на пальто",
+      "definition": "drops on the coat",
+      "example": "“Капли на пальто, холодный свежий ветер.”",
+      "opposite": "сухое пальто"
+    },
+    {
+      "term": "самая красивая прогулка",
+      "definition": "the most beautiful walk",
+      "example": "“Самая красивая прогулка на свете.”",
+      "opposite": "самая скучная прогулка"
+    },
+    {
+      "term": "пусть идет дождь",
+      "definition": "let it rain",
+      "example": "“И пусть идет дождь, пусть дует ветер.”",
+      "opposite": "пусть будет сухо"
+    }
+  ],
+  "sessions/karaoke-club/challenges/ru/zemfira-challenge/hoches.html": [
+    {
+      "term": "не умирай",
+      "definition": "don’t die",
+      "example": "“Пожалуйста, не умирай.”",
+      "opposite": "живи"
+    },
+    {
+      "term": "мне придётся тоже",
+      "definition": "I will have to too",
+      "example": "“Или мне придётся тоже.”",
+      "opposite": "мне не придётся"
+    },
+    {
+      "term": "сразу в рай",
+      "definition": "straight to heaven",
+      "example": "“Ты конечно сразу в рай.”",
+      "opposite": "прямо в ад"
+    },
+    {
+      "term": "сладких апельсинов",
+      "definition": "sweet oranges",
+      "example": "“Хочешь сладких апельсинов?”",
+      "opposite": "кислых апельсинов"
+    },
+    {
+      "term": "летних дождей",
+      "definition": "summer rains",
+      "example": "“Хочешь летних дождей?”",
+      "opposite": "зимних снегов"
+    }
+  ],
+  "sessions/karaoke-club/challenges/ru/zemfira-challenge/arivederchi.html": [
+    {
+      "term": "меняют пароли",
+      "definition": "change passwords",
+      "example": "“Вороны-москвички меняют пароли.”",
+      "opposite": "сохраняют пароли"
+    },
+    {
+      "term": "стирают следы",
+      "definition": "erase traces",
+      "example": "“Стирают следы, забывают о боли.”",
+      "opposite": "оставляют следы"
+    },
+    {
+      "term": "улетаю",
+      "definition": "I fly away",
+      "example": "“Я улетаю, прощай мой любимый город.”",
+      "opposite": "прилетаю"
+    },
+    {
+      "term": "прощай",
+      "definition": "goodbye",
+      "example": "“Я улетаю, прощай мой любимый город.”",
+      "opposite": "здравствуй"
+    },
+    {
+      "term": "ласковый зверь",
+      "definition": "gentle beast",
+      "example": "“Ариведерчи, мой ласковый зверь.”",
+      "opposite": "жестокий зверь"
+    }
+  ],
+  "sessions/karaoke-club/challenges/ru/zemfira-challenge/iskala.html": [
+    {
+      "term": "сумасшедшими ночами",
+      "definition": "crazy nights",
+      "example": "“Я искала тебя сумасшедшими ночами.”",
+      "opposite": "спокойными ночами"
+    },
+    {
+      "term": "между неба и землей",
+      "definition": "between heaven and earth",
+      "example": "“Я искала тебя между неба и землей.”",
+      "opposite": "на земле"
+    },
+    {
+      "term": "темными вечерами",
+      "definition": "dark evenings",
+      "example": "“Я искала тебя темными вечерами.”",
+      "opposite": "светлыми вечерами"
+    },
+    {
+      "term": "нашла лишь боль",
+      "definition": "found only pain",
+      "example": "“Я искала тебя, а нашла лишь боль.”",
+      "opposite": "нашла счастье"
+    },
+    {
+      "term": "искала тебя",
+      "definition": "I searched for you",
+      "example": "“Искала тебя, искала.”",
+      "opposite": "нашла тебя"
+    }
+  ],
+  "sessions/karaoke-club/challenges/ru/zemfira-challenge/lyubov-kak-sluchaynaya-smert.html": [
+    {
+      "term": "сквозь призму стекла",
+      "definition": "through the prism of glass",
+      "example": "“Ты смотришь на меня сквозь призму стекла.”",
+      "opposite": "напрямую"
+    },
+    {
+      "term": "случайно прошла",
+      "definition": "passed by chance",
+      "example": "“Словно наша жизнь случайно прошла.”",
+      "opposite": "прошла закономерно"
+    },
+    {
+      "term": "никто не искал",
+      "definition": "nobody searched",
+      "example": "“Никто не искал, никто не просил.”",
+      "opposite": "все искали"
+    },
+    {
+      "term": "не осталось ни чувств, ни сил",
+      "definition": "no feelings or strength left",
+      "example": "“У нас не осталось ни чувств и ни сил.”",
+      "opposite": "полно чувств и сил"
+    },
+    {
+      "term": "случайная смерть",
+      "definition": "accidental death",
+      "example": "“Любовь как случайная смерть.”",
+      "opposite": "закономерная жизнь"
+    }
+  ],
+  "sessions/karaoke-club/challenges/ru/fleur-challenge/formalin.html": [
+    {
+      "term": "в стеклянной банке",
+      "definition": "in a glass jar",
+      "example": "“В стеклянной банке замерли слова.”",
+      "opposite": "на свободе"
+    },
+    {
+      "term": "замерли слова",
+      "definition": "the words froze",
+      "example": "“В стеклянной банке замерли слова.”",
+      "opposite": "ожили слова"
+    },
+    {
+      "term": "так и не сказала",
+      "definition": "never said",
+      "example": "“Которые я так и не сказала.”",
+      "opposite": "сказала"
+    },
+    {
+      "term": "по-прежнему жива",
+      "definition": "still alive",
+      "example": "“Печаль моя по-прежнему жива.”",
+      "opposite": "мертва"
+    },
+    {
+      "term": "никогда не остыли",
+      "definition": "never cooled down",
+      "example": "“Чтобы они никогда не остыли.”",
+      "opposite": "остыли"
+    }
+  ],
+  "sessions/karaoke-club/challenges/gossip-challenge/crazy-again.html": [
+    {
+      "term": "it happens all the time",
+      "definition": "it occurs frequently",
+      "example": "“Situations occur when romance is a blur, it happens all the time.”",
+      "opposite": "it rarely happens"
+    },
+    {
+      "term": "send me a savior",
+      "definition": "send someone to rescue me",
+      "example": "“Send me a savior.”",
+      "opposite": "leave me alone"
+    },
+    {
+      "term": "spare me the words",
+      "definition": "do not repeat those words",
+      "example": "“So spare me the words that I’ve already heard over a thousand times.”",
+      "opposite": "tell me again"
+    },
+    {
+      "term": "over a thousand times",
+      "definition": "more than a thousand times",
+      "example": "“So spare me the words that I’ve already heard over a thousand times.”",
+      "opposite": "never"
+    },
+    {
+      "term": "fall out of favor",
+      "definition": "stop being liked",
+      "example": "“Did I fall out of favor?”",
+      "opposite": "become a favorite"
+    }
+  ],
+  "sessions/karaoke-club/challenges/gossip-challenge/real-power.html": [
+    {
+      "term": "hold the key to the town",
+      "definition": "control access to the town",
+      "example": "“You think you hold the key to the town.”",
+      "opposite": "lose control of the town"
+    },
+    {
+      "term": "tear the people down",
+      "definition": "destroy the people",
+      "example": "“Thinking you can tear the people down.”",
+      "opposite": "build the people up"
+    },
+    {
+      "term": "rising from the ground",
+      "definition": "emerging from the ground",
+      "example": "“But there’s a force rising from the ground.”",
+      "opposite": "sinking into the ground"
+    },
+    {
+      "term": "a louder noise",
+      "definition": "a noise that is louder",
+      "example": "“A louder noise, a deeper sound.”",
+      "opposite": "a quieter noise"
+    },
+    {
+      "term": "a deeper sound",
+      "definition": "a sound that is deeper",
+      "example": "“A louder noise, a deeper sound.”",
+      "opposite": "a higher sound"
+    }
+  ]
+}
