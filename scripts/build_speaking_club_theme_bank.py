@@ -57,7 +57,7 @@ def build_section():
             session = sessions[index]
             cells.append(
                 f'<td><a href="{directory}/{esc(session["slug"])}.html">{esc(session["title"])}</a>'
-                f'<span class="theme-bank-meta">10 words · 2 discussion rounds</span></td>'
+                f'<span class="theme-bank-meta">10 words · 6 rounds</span></td>'
             )
         rows.append(f'<tr><td class="theme-bank-number">{index + 1:02d}</td>{"".join(cells)}</tr>')
 
