@@ -22,7 +22,7 @@ const BLOCK_TAGS = new Set(['h1', 'h2', 'h3', 'h4', 'h5', 'h6', 'p', 'li', 'td',
 const INLINE_OK = new Set(['a', 'b', 'strong', 'i', 'em', 'u', 's', 'del', 'ins', 'mark', 'kbd', 'abbr', 'br', 'span', 'code', 'small', 'sup', 'sub']);
 const ATTR_OK = new Set(['class', 'lang', 'title', 'aria-label', 'dir']);
 const SKIP_ANCESTORS = new Set(['script', 'style', 'template', 'noscript', 'svg', 'math', 'form', 'button', 'select', 'textarea', 'nav', 'head', 'title']);
-const SKIP_CLASS = /\b(ce-session-nav|cosy-nav|cosy-account|ce-lang)\b/;
+const SKIP_CLASS = /\b(ce-session-nav|cosy-nav|cosy-account|ce-lang|round-header)\b/;
 
 function attrs(node) { const o = {}; (node.attrs || []).forEach(a => { o[a.name] = a.value; }); return o; }
 

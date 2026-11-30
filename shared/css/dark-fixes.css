@@ -68,12 +68,14 @@ a[href*="whatsapp"]:not(footer a):not(.ev-btn):not(.btn) { background: #0f6b35 !
 
 /* ── Slide/overview blocks: pastel panels with flipped ink ── */
 :root[data-theme="dark"] .ce-slide-item > div,
+:root[data-theme="dark"] .round-header,
 :root[data-theme="dark"] .ce-slide-item > div > div,
 :root[data-theme="dark"] .parlor-ledger,
 :root[data-theme="dark"] .ce-slide-overview-wrapper { background: #232c24 !important; }
 :root[data-theme="dark"] .ce-slide-item > div,
 :root[data-theme="dark"] .ce-slide-item > div > div,
-:root[data-theme="dark"] .parlor-ledger { color: #d6f7f5 !important; border-color: rgba(255,255,255,.14) !important; }
+:root[data-theme="dark"] .parlor-ledger,
+:root[data-theme="dark"] .round-header { color: #d6f7f5 !important; border-color: rgba(255,255,255,.14) !important; }
 
 /* ── Wonder voiceover widget is painted from JS with fixed pastels ── */
 :root[data-theme="dark"] .wonder-voiceover-player,

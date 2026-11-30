@@ -3536,7 +3536,7 @@ html[data-theme="dark"], body.theme-dark {
 /* Discussion Rounds */
 .round-block { border: 1px solid var(--border); border-radius: 24px; overflow: hidden; margin-bottom: 1rem; background: var(--surface-color); box-shadow: 0 2px 8px rgba(0,0,0,0.02); transition: all 0.2s; }
 .round-block:hover { box-shadow: 0 4px 12px rgba(0,0,0,0.05); }
-.round-header { display: flex; align-items: center; justify-content: space-between; padding: .8rem 1.2rem; cursor: pointer; user-select: none; font-size: .85rem; font-weight: 700; transition: background 0.2s; }
+.round-header { display: flex; align-items: center; justify-content: space-between; padding: .8rem 1.2rem; margin: 0; font-family: inherit; cursor: pointer; user-select: none; font-size: .85rem; font-weight: 700; transition: background 0.2s; }
 .round-toggle { font-size: .72rem; color: var(--muted); transition: transform .2s; }
 .round-block.open .round-toggle { transform: rotate(180deg); }
 .round-body { display: none; padding: .7rem 1rem 1rem; border-top: 1px solid var(--border); }

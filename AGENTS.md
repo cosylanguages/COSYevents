@@ -334,6 +334,28 @@ Session pages still carry flag emoji in their "Languages" metadata because that
 text comes from session data. Converting it means changing the data and the
 generators together, so it is a separate job.
 
+## Headings
+
+Headings describe structure only. A session deck nests as `h1` (session title)
+→ `h2` (section) → `h3` (round). Round headers carry `.round-header` and are
+`h3` in decks that already have an `h2` section and `h2` in karaoke pages that
+have none.
+
+Decorative titles inside callout and card components (theme box, cinema slate,
+science journal, quote author, debate duel, life ledger, philosophers ledger,
+wonder columns, sources) are `<p class="box-title">`, not headings. They keep
+the title look through CSS, so they stay out of the outline. When a component's
+title tag changes, mirror the tag selector with the class selector in every
+theme and dark variant, or the title silently loses its styling.
+
+Round headers are exempt from CMS stamping (`SKIP_CLASS` in
+`scripts/lib/cms_stamp.js`): they carry the `onclick` collapse handler, and the
+editor's sanitizer would strip it on save.
+
+`scripts/check_heading_order.js` runs in `npm test` and fails on any new skipped
+level. After a deliberate fix, shrink `reports/heading-order-baseline.json` with
+`--update`.
+
 ## Verification
 
 ```bash

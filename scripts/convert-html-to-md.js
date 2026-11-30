@@ -195,7 +195,7 @@ function parseSessionHtml(htmlContent) {
   const r1BlockMatch = htmlContent.match(/<div class="round-block round-1[^"]*" id="s-r1">([\s\S]*?)(?=<div class="round-block lst|<div class="round-block round-2)/i);
   if (r1BlockMatch) {
     const r1Block = r1BlockMatch[1];
-    const headerTitle = extractMatch(r1Block, /<div class="round-header"[^>]*>\s*<span>([\s\S]*?)<\/span>/i);
+    const headerTitle = extractMatch(r1Block, /<(?:div|h[23]) class="round-header"[^>]*>\s*<span>([\s\S]*?)<\/span>/i);
     const r1Title = headerTitle ? headerTitle.replace(/^🔵\s*/, '').trim() : 'Round 1';
     const badge = extractMatch(r1Block, /<div class="round-type-badge">([\s\S]*?)<\/div>/i);
     const instruction = extractMatch(r1Block, /<div class="vim-instruction">([\s\S]*?)<\/div>/i);
@@ -208,7 +208,7 @@ function parseSessionHtml(htmlContent) {
   const lstBlockMatch = htmlContent.match(/<div class="round-block lst[^"]*" id="s-lst">([\s\S]*?)(?=<div class="round-block round-2)/i);
   if (lstBlockMatch) {
     const lstBlock = lstBlockMatch[1];
-    const headerTitle = extractMatch(lstBlock, /<div class="round-header"[^>]*>\s*<span>([\s\S]*?)<\/span>/i);
+    const headerTitle = extractMatch(lstBlock, /<(?:div|h[23]) class="round-header"[^>]*>\s*<span>([\s\S]*?)<\/span>/i);
     const lstTitle = headerTitle ? headerTitle.replace(/^🟣\s*/, '').trim() : "Let's Speak Together";
     const bodyMatch = lstBlock.match(/<div class="round-body"[^>]*>([\s\S]*?)<\/div>\s*<\/div>/i);
     let note = '';
@@ -228,7 +228,7 @@ function parseSessionHtml(htmlContent) {
   const r2BlockMatch = htmlContent.match(/<div class="round-block round-2[^"]*" id="s-r2">([\s\S]*?)(?=<div class="round-block|<div class="mistake-block)/i);
   if (r2BlockMatch) {
     const r2Block = r2BlockMatch[1];
-    const headerTitle = extractMatch(r2Block, /<div class="round-header"[^>]*>\s*<span>([\s\S]*?)<\/span>/i);
+    const headerTitle = extractMatch(r2Block, /<(?:div|h[23]) class="round-header"[^>]*>\s*<span>([\s\S]*?)<\/span>/i);
     const r2Title = headerTitle ? headerTitle.replace(/^🟢\s*/, '').trim() : 'Round 2';
     const badge = extractMatch(r2Block, /<div class="round-type-badge">([\s\S]*?)<\/div>/i);
     const instruction = extractMatch(r2Block, /<div class="vim-instruction">([\s\S]*?)<\/div>/i);

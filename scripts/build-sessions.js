@@ -519,9 +519,9 @@ ${descriptionHtml}
 <h2 class="section-title">🎙️ Discussion Structure</h2>
 <div class="rounds-container">
 <div class="round-block warm-up open" id="s-warm">
-<div class="round-header" onclick="COSY.toggleRound('s-warm')" style="background:#EFFCFB;">
+<h3 class="round-header" onclick="COSY.toggleRound('s-warm')" style="background:#EFFCFB;">
 <span>🟠 Warm-up</span><span class="round-toggle">▲</span>
-</div>
+</h3>
 <div class="round-body" style="display:block;">
 ${warmUpInstruction}<ul class="round-questions">
 ${warmUpQuestionsHtml}
@@ -529,26 +529,26 @@ ${warmUpQuestionsHtml}
 </div>
 </div>${grammarHtml}
 <div class="round-block round-1 open" id="s-r1">
-<div class="round-header" onclick="COSY.toggleRound('s-r1')" style="background:#E1F5EE;">
+<h3 class="round-header" onclick="COSY.toggleRound('s-r1')" style="background:#E1F5EE;">
 <span>🔵 ${round1Title}</span><span class="round-toggle">▲</span>
-</div>
+</h3>
 <div class="round-body" style="display:block;">
 ${round1Badge}
 ${round1Instruction}${round1ItemsHtml}
 </div>
 </div>
 <div class="round-block lst open" id="s-lst">
-<div class="round-header" onclick="COSY.toggleRound('s-lst')" style="background:#EEEDFE;">
+<h3 class="round-header" onclick="COSY.toggleRound('s-lst')" style="background:#EEEDFE;">
 <span>🟣 ${lstTitle}</span><span class="round-toggle">▲</span>
-</div>
+</h3>
 <div class="round-body" style="display:block; padding: 1.5rem 1.25rem;">
 ${lstContentHtml}
 </div>
 </div>
 <div class="round-block round-2 open" id="s-r2">
-<div class="round-header" onclick="COSY.toggleRound('s-r2')" style="background:#EAF3DE;">
+<h3 class="round-header" onclick="COSY.toggleRound('s-r2')" style="background:#EAF3DE;">
 <span>🟢 ${round2Title}</span><span class="round-toggle">▲</span>
-</div>
+</h3>
 <div class="round-body" style="display:block;">
 ${round2Badge}
 ${round2Instruction}${round2ItemsHtml}
