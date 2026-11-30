@@ -250,6 +250,18 @@ and the event cards print that field verbatim. The feed does not trust it: it
 converts from `Europe/Paris` and writes UTC. `DTSTAMP` is the latest event
 start, not the build time, so an unchanged data file produces an unchanged feed.
 
+## Method page
+
+`how-we-teach.html` states the pedagogy the decks already implement: one
+language for the session, ten units per session explained in the target
+language, six rounds in a fixed order, small teacher-led groups, levels that
+describe the task. It is English-only and linked from the homepage chips, the
+homepage footer and the thematic clubs hero.
+
+Keep it true to `scripts/build_basic_speaking_club.js`: if a round name, a round
+count or a level range changes there, this page is wrong and nothing fails to
+tell you.
+
 ## Verification
 
 ```bash
