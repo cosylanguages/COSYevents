@@ -213,7 +213,7 @@ const HOST_SCRIPTS = {
     'Read the ten words. Repeat each one. Then each person says one sentence with a word.',
     'Read the question and the model. 30 seconds to think. Each person answers. Then compare.',
     'Read the choice. Each person chooses and says why. Use the frame.',
-    'put pairs in breakout rooms. A and B read the roles. Swap after 5 minutes. One pair shares one sentence.',
+    'Put pairs in breakout rooms. A and B read the roles. Swap after 5 minutes. One pair shares one sentence.',
     'Read the prompts. Each person says one plan for next week.',
     'Do the self-check. Each person gives two stars and a wish.'
   ],
@@ -221,7 +221,7 @@ const HOST_SCRIPTS = {
     'Read the ten words and examples. Each person uses three words in a sentence.',
     'Read the question and model. 30 seconds to prepare. Each person gives an opinion with because.',
     'Read the choices. Each person chooses and gives one reason.',
-    'put pairs in breakout rooms. Read the roles. Swap after 5 minutes. Two pairs report one idea.',
+    'Put pairs in breakout rooms. Read the roles. Swap after 5 minutes. Two pairs report one idea.',
     'Read the prompts. Each person talks about a plan or prediction.',
     'Do the self-check. Each person gives two stars and a wish.'
   ],
@@ -229,7 +229,7 @@ const HOST_SCRIPTS = {
     'Read the ten words and examples. Each person uses three words in a precise sentence.',
     'Read the question and model. Prepare one claim, one reason and one hedge.',
     'Read the dilemma. Each person takes a stance and concedes one point.',
-    'put pairs or trios in breakout rooms. Read the roles. Swap after 5 minutes. Each group shares its decision.',
+    'Put pairs or trios in breakout rooms. Read the roles. Swap after 5 minutes. Each group shares its decision.',
     'Read the prompts. Each person speculates about causes and effects.',
     'Do the self-check. Each person gives two stars and a wish.'
   ],
@@ -237,7 +237,7 @@ const HOST_SCRIPTS = {
     'Read the ten items and examples. Each person uses three items with precision.',
     'Read the question and model. Prepare a claim, evidence and a concession.',
     'Read the position choice. Each person defends a position and concedes a point.',
-    'put pairs or trios in breakout rooms. Read the roles. Swap after 5 minutes. Hold a short whole-room debate.',
+    'Put pairs or trios in breakout rooms. Read the roles. Swap after 5 minutes. Hold a short whole-room debate.',
     'Read the prompts. Each person projects consequences and implications.',
     'Do the self-check. Each person gives two stars and a wish.'
   ]
@@ -714,6 +714,16 @@ function runSheetBody(cfg, skills, script) {
             <p><strong>Round map and skills.</strong></p>
             <ul>${skills}</ul>
             <p><strong>Host script.</strong> The host reads the round goal. The host starts the timer. The host brings everyone back. <strong>Grammar challenge:</strong> use the target structure two times in Round 2 or Round 5.</p>
+            <ul>${script}</ul>
+            <p><strong>At the end.</strong> Do the self-check. Each person says two good things and one wish. Write one word, one sentence and one question for next time. Choose a new host.</p>`;
+  }
+  if (cfg.key === 'A2') {
+    return `<p><strong>Before you start.</strong> Choose a host and a timekeeper. Check your mic and chat. Agree: English only, help each other, no interrupting, keep time, you can pass. The host invites each person to speak. The timekeeper gives a one-minute warning.</p>
+            <p><strong>If you are online.</strong> Work in pairs in breakout rooms. 3 people: A and B speak, C listens and times, then swap. 4 people: two pairs. 6–10 people: rooms of 2. Alone: record a voice note. Camera off: type in the chat. Mute when you are not speaking.</p>
+            <p><strong>If you get stuck.</strong> <em>Can you repeat that? · What does … mean? · How do you say …? · Can you speak more slowly? · I don't understand.</em></p>
+            <p><strong>Round map and skills.</strong></p>
+            <ul>${skills}</ul>
+            <p><strong>Host script.</strong> The host reads the round goal. The host starts the timer. The host brings everyone back. <strong>Grammar challenge:</strong> use the target structure at least twice in Round 2 or Round 5.</p>
             <ul>${script}</ul>
             <p><strong>At the end.</strong> Do the self-check. Each person says two good things and one wish. Write one word, one sentence and one question for next time. Choose a new host.</p>`;
   }
