@@ -208,7 +208,7 @@ Describing people needs only two patterns: is and has. Ten words, three choices,
 | clothes | a shirt and trousers | klohz |
 | beard | a face with a beard | beerd |
 
-Warm-up: Look at your partner. Say one true sentence: "You have brown eyes."
+Warm-up: Look at your partner. Say one true sentence about their hair or glasses.
 
 Say it: She has long hair. / He is tall.
 

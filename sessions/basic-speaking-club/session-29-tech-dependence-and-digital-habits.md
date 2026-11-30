@@ -208,7 +208,7 @@ Everyone in the room has a phone, which makes this the easiest session to make c
 | night | a dark sky | night |
 | quiet | a finger on the lips | KWAI-et |
 
-Warm-up: Look at your phone. How many hours yesterday? Say the number.
+Warm-up: Look at your phone. Find your screen time. Say the number of hours.
 
 Say it: I use my phone a lot. / My phone is off.
 

@@ -208,7 +208,7 @@ Ten work words, one opinion question, and a small conversation at a shop counter
 | break | a cup and a clock | brayk |
 | start | a clock at nine | start |
 
-Warm-up: Show your phone. Is your job in the phone? Point to one work app.
+Warm-up: Show your phone. Find one app for work. Point to it.
 
 Say it: I work in a shop. / I start at nine.
 
