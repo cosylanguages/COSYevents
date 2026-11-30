@@ -319,7 +319,7 @@ One transport word + one place you will go next week.
 Self-check — tick the statements you can do:
 - I can say the ten words for transport.
 - I can ask and answer: How do you go to work? What is good or bad?
-- I can complete the task: buy a ticket.
+- I can complete the task: buy a ticket and ask about the time.
 - I can use: Would like + noun; polite requests.
 
 Exit ticket: write one word, one sentence and one question for next time.

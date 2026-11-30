@@ -319,7 +319,7 @@ One word + one time you will do something tomorrow.
 Self-check — tick the statements you can do:
 - I can say the ten words for time and appointments.
 - I can ask and answer: Are you busy this week? What do you do?
-- I can complete the task: make an appointment.
+- I can complete the task: make an appointment and say a time.
 - I can use: Will for plans and offers.
 
 Exit ticket: write one word, one sentence and one question for next time.

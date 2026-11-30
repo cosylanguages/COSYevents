@@ -318,7 +318,7 @@ One word + one thing you want to change at work.
 Self-check — tick the statements you can do:
 - I can say the ten words for good days at work.
 - I can ask and answer: What is good or bad at work?
-- I can complete the task: ask for a day off.
+- I can complete the task: ask for a day off and give a reason.
 - I can use: Present simple: be, like, want, need.
 
 Exit ticket: write one word, one sentence and one question for next time.

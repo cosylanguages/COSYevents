@@ -319,7 +319,7 @@ One word from today + one place you want to eat next week.
 Self-check — tick the statements you can do:
 - I can say the ten words for restaurants.
 - I can ask and answer: Do you like restaurants? Why?
-- I can complete the task: order a meal.
+- I can complete the task: order a meal and ask for the bill.
 - I can use: There is / there are; Please + verb
 
 Exit ticket: write one word, one sentence and one question for next time.

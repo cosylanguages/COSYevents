@@ -319,7 +319,7 @@ One word + one plan you will make this week.
 Self-check — tick the statements you can do:
 - I can say the ten words for plans with friends.
 - I can ask and answer: Is it easy to say no to a friend? Why?
-- I can complete the task: invite and say no politely.
+- I can complete the task: invite a friend and say no politely.
 - I can use: Can for ability and requests.
 
 Exit ticket: write one word, one sentence and one question for next time.

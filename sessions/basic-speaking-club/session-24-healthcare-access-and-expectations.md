@@ -319,7 +319,7 @@ One word + one appointment you need this month.
 Self-check — tick the statements you can do:
 - I can say the ten words for the doctor.
 - I can ask and answer: Is it easy to see a doctor? Why?
-- I can complete the task: book an appointment.
+- I can complete the task: book an appointment and say when you are free.
 - I can use: Would like + noun; polite requests.
 
 Exit ticket: write one word, one sentence and one question for next time.

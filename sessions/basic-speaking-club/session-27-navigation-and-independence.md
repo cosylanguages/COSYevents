@@ -319,7 +319,7 @@ One direction word + one place you will go next week.
 Self-check — tick the statements you can do:
 - I can say the ten words for finding places.
 - I can ask and answer: When do you use a map? Why?
-- I can complete the task: find the pharmacy.
+- I can complete the task: ask for directions and find a place.
 - I can use: Will for plans and offers.
 
 Exit ticket: write one word, one sentence and one question for next time.

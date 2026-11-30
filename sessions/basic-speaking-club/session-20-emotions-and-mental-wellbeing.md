@@ -319,7 +319,7 @@ One feeling word + one thing you will do to relax.
 Self-check — tick the statements you can do:
 - I can say the ten words for feelings.
 - I can ask and answer: What do you do when you are worried?
-- I can complete the task: ask a friend how they are.
+- I can complete the task: ask a friend how they are and say how you feel.
 - I can use: Can for ability and requests.
 
 Exit ticket: write one word, one sentence and one question for next time.

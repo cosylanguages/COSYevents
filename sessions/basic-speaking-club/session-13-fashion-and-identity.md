@@ -319,7 +319,7 @@ One word + one thing you will wear tomorrow.
 Self-check — tick the statements you can do:
 - I can say the ten words for clothes.
 - I can ask and answer: What clothes do you like? Give an example.
-- I can complete the task: buy a jacket.
+- I can complete the task: buy a jacket and ask for your size.
 - I can use: Present simple: be, like, want, need.
 
 Exit ticket: write one word, one sentence and one question for next time.

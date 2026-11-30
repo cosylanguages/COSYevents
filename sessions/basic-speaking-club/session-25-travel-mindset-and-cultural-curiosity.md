@@ -319,7 +319,7 @@ One word + one place you want to see.
 Self-check — tick the statements you can do:
 - I can say the ten words for travel.
 - I can ask and answer: What is good or bad about travel?
-- I can complete the task: check in at a hotel.
+- I can complete the task: check in at a hotel and ask about breakfast.
 - I can use: Present simple: be, like, want, need.
 
 Exit ticket: write one word, one sentence and one question for next time.

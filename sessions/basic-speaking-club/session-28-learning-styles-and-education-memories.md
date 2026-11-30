@@ -319,7 +319,7 @@ One word + one thing you will practise this week.
 Self-check — tick the statements you can do:
 - I can say the ten words for learning english.
 - I can ask and answer: How do you learn English? What helps you?
-- I can complete the task: ask about an English course.
+- I can complete the task: ask about an English course and talk about how you learn.
 - I can use: Past simple: was / were.
 
 Exit ticket: write one word, one sentence and one question for next time.

@@ -319,7 +319,7 @@ One word + one thing you want to learn.
 Self-check — tick the statements you can do:
 - I can say the ten words for hobbies.
 - I can ask and answer: What do you do in your free time?
-- I can complete the task: ask about a class.
+- I can complete the task: ask about a class and say what you like.
 - I can use: Will for plans and offers.
 
 Exit ticket: write one word, one sentence and one question for next time.

@@ -319,7 +319,7 @@ One food word + one dish you will eat this week.
 Self-check — tick the statements you can do:
 - I can say the ten words for food.
 - I can ask and answer: What food makes you feel good? Why?
-- I can complete the task: talk about food from your country.
+- I can complete the task: talk about food from your country and ask about other food.
 - I can use: Past simple: was / were.
 
 Exit ticket: write one word, one sentence and one question for next time.

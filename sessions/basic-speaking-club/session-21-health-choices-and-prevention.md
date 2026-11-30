@@ -319,7 +319,7 @@ One word + one small health goal.
 Self-check — tick the statements you can do:
 - I can say the ten words for health.
 - I can ask and answer: What is good for your health? Why?
-- I can complete the task: buy medicine at the pharmacy.
+- I can complete the task: buy medicine at the pharmacy and ask how to take it.
 - I can use: Will for plans and offers.
 
 Exit ticket: write one word, one sentence and one question for next time.

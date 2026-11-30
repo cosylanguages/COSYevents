@@ -319,7 +319,7 @@ One place word + one place you will go this weekend.
 Self-check — tick the statements you can do:
 - I can say the ten words for places to live.
 - I can ask and answer: What is good or bad about city life for you?
-- I can complete the task: ask for directions.
+- I can complete the task: ask for directions and say where you want to go.
 - I can use: There is / there are; Please + verb
 
 Exit ticket: write one word, one sentence and one question for next time.

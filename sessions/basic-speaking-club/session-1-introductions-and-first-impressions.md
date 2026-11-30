@@ -319,7 +319,7 @@ Say your name + one word you liked today.
 Self-check — tick the statements you can do:
 - I can say the ten words for meeting people.
 - I can ask and answer: Is your city friendly? Give one example.
-- I can complete the task: meet someone new.
+- I can complete the task: meet someone new and ask two simple questions.
 - I can use: Present simple: be, like, want, need.
 
 Exit ticket: write one word, one sentence and one question for next time.

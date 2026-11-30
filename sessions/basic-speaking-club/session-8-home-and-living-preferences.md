@@ -319,7 +319,7 @@ One word + one thing you want in your next home.
 Self-check — tick the statements you can do:
 - I can say the ten words for homes.
 - I can ask and answer: What do you like about your home? What do you want to change?
-- I can complete the task: call about a flat.
+- I can complete the task: call about a flat and ask three questions.
 - I can use: Can for ability and requests.
 
 Exit ticket: write one word, one sentence and one question for next time.

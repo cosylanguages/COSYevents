@@ -318,7 +318,7 @@ One word + one thing you will give away.
 Self-check — tick the statements you can do:
 - I can say the ten words for things at home.
 - I can ask and answer: What do you have a lot of in your home?
-- I can complete the task: give things away.
+- I can complete the task: give things away and say why.
 - I can use: Will for plans and offers.
 
 Exit ticket: write one word, one sentence and one question for next time.

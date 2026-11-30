@@ -319,7 +319,7 @@ One sport word + one thing you will do next week.
 Self-check — tick the statements you can do:
 - I can say the ten words for sport and health.
 - I can ask and answer: Do you like sport? Why?
-- I can complete the task: join a gym.
+- I can complete the task: join a gym and ask about the price.
 - I can use: Past simple: was / were.
 
 Exit ticket: write one word, one sentence and one question for next time.

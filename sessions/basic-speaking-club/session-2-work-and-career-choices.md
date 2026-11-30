@@ -319,7 +319,7 @@ One word from today + one job you want.
 Self-check — tick the statements you can do:
 - I can say the ten words for jobs.
 - I can ask and answer: What is good or bad about your job?
-- I can complete the task: ask about a job.
+- I can complete the task: ask about a job and talk about hours and money.
 - I can use: Can for ability and requests.
 
 Exit ticket: write one word, one sentence and one question for next time.

@@ -318,7 +318,7 @@ One word + one thing you will do tonight.
 Self-check — tick the statements you can do:
 - I can say the ten words for evenings and rest.
 - I can ask and answer: What do you do in the evening? Is it good for you?
-- I can complete the task: invite a friend for dinner.
+- I can complete the task: invite a friend for dinner and say what to bring.
 - I can use: Present simple: be, like, want, need.
 
 Exit ticket: write one word, one sentence and one question for next time.

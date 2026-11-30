@@ -319,7 +319,7 @@ One word + one thing you will do tomorrow morning.
 Self-check — tick the statements you can do:
 - I can say the ten words for morning routines.
 - I can ask and answer: What do you do in the morning? Is your morning good?
-- I can complete the task: buy breakfast.
+- I can complete the task: buy breakfast and say what you want.
 - I can use: Would like + noun; polite requests.
 
 Exit ticket: write one word, one sentence and one question for next time.

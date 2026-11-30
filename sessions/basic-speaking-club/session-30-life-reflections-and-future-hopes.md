@@ -319,7 +319,7 @@ One word from the course + one thing you will do next year.
 Self-check — tick the statements you can do:
 - I can say the ten words for future plans.
 - I can ask and answer: What was good this year? What do you hope for next year?
-- I can complete the task: tell a friend your plan.
+- I can complete the task: tell a friend your plan and ask about their plan.
 - I can use: Would like + noun; polite requests.
 
 Exit ticket: write one word, one sentence and one question for next time.

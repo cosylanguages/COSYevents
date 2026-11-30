@@ -319,7 +319,7 @@ One word + one thing you will wear tomorrow.
 Self-check — tick the statements you can do:
 - I can say the ten words for looks and glasses.
 - I can ask and answer: Do you like your photo? Why?
-- I can complete the task: buy new glasses.
+- I can complete the task: buy new glasses and ask about the price.
 - I can use: There is / there are; Please + verb
 
 Exit ticket: write one word, one sentence and one question for next time.

@@ -319,7 +319,7 @@ One word + one thing you will buy locally.
 Self-check — tick the statements you can do:
 - I can say the ten words for shopping.
 - I can ask and answer: Do you buy local food? Why?
-- I can complete the task: ask where food is from.
+- I can complete the task: ask where food is from and return something.
 - I can use: There is / there are; Please + verb
 
 Exit ticket: write one word, one sentence and one question for next time.

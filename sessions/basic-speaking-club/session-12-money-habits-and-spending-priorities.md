@@ -319,7 +319,7 @@ One word + one thing you will not buy this month.
 Self-check — tick the statements you can do:
 - I can say the ten words for money and shops.
 - I can ask and answer: Is it easy to save money? Why or why not?
-- I can complete the task: pay in a shop.
+- I can complete the task: pay in a shop and ask about the price.
 - I can use: Would like + noun; polite requests.
 
 Exit ticket: write one word, one sentence and one question for next time.
