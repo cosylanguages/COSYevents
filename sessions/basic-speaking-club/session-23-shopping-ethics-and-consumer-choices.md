@@ -189,7 +189,7 @@ mistakes: []
 
 **By the end:** you can talk about shopping and complete the task "ask where food is from".
 
-**Grammar focus (target):** There is / there are; imperatives — e.g. There is a local shop near me. Please buy the cheap one.
+**Grammar focus (target):** There is / there are; Please + verb — e.g. There is a local shop near me. Please buy the cheap one.
 
 **Pronunciation:** Stress practice: shop, bigh, LOH-kul. Say each word, then use it in a sentence.
 
@@ -320,7 +320,7 @@ Self-check — tick the statements you can do:
 - I can say the ten words for shopping.
 - I can ask and answer: Do you buy local food? Why?
 - I can complete the task: ask where food is from.
-- I can use: There is / there are; imperatives.
+- I can use: There is / there are; Please + verb
 
 Exit ticket: write one word, one sentence and one question for next time.
 

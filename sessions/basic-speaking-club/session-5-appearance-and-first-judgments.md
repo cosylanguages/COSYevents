@@ -189,7 +189,7 @@ Describing people needs only two patterns: is and has. Ten words, three choices,
 
 **By the end:** you can talk about looks and glasses and complete the task "at the optician".
 
-**Grammar focus (target):** There is / there are; imperatives — e.g. There is a mirror in the hall. Please look at your hair.
+**Grammar focus (target):** There is / there are; Please + verb — e.g. There is a mirror in the hall. Please look at your hair.
 
 **Pronunciation:** Stress practice: hair, ighz, tawl. Say each word, then use it in a sentence.
 
@@ -320,7 +320,7 @@ Self-check — tick the statements you can do:
 - I can say the ten words for looks and glasses.
 - I can ask and answer: Do you like your photo? Why?
 - I can complete the task: at the optician.
-- I can use: There is / there are; imperatives.
+- I can use: There is / there are; Please + verb
 
 Exit ticket: write one word, one sentence and one question for next time.
 

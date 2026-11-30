@@ -189,7 +189,7 @@ Everyone in the room has a phone, which makes this the easiest session to make c
 
 **By the end:** you can talk about phones and help and complete the task "ask for help with a phone".
 
-**Grammar focus (target):** There is / there are; imperatives — e.g. There is a phone on the table. Please charge it.
+**Grammar focus (target):** There is / there are; Please + verb — e.g. There is a phone on the table. Please charge it.
 
 **Pronunciation:** Stress practice: fone, skreen, ap. Say each word, then use it in a sentence.
 
@@ -320,7 +320,7 @@ Self-check — tick the statements you can do:
 - I can say the ten words for phones and help.
 - I can ask and answer: How many hours do you use your phone? Is that too much?
 - I can complete the task: ask for help with a phone.
-- I can use: There is / there are; imperatives.
+- I can use: There is / there are; Please + verb
 
 Exit ticket: write one word, one sentence and one question for next time.
 

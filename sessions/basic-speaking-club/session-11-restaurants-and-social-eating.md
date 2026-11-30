@@ -189,7 +189,7 @@ Ordering food is the most useful A0 conversation there is. Round 4 runs it twice
 
 **By the end:** you can talk about restaurants and complete the task "order a meal".
 
-**Grammar focus (target):** There is / there are; imperatives — e.g. There is a menu on the table. Please order the soup.
+**Grammar focus (target):** There is / there are; Please + verb — e.g. There is a menu on the table. Please order the soup.
 
 **Pronunciation:** Stress practice: MEN-yoo, WAY-ter, TAY-bul. Say each word, then use it in a sentence.
 
@@ -320,7 +320,7 @@ Self-check — tick the statements you can do:
 - I can say the ten words for restaurants.
 - I can ask and answer: Do you like restaurants? Why?
 - I can complete the task: order a meal.
-- I can use: There is / there are; imperatives.
+- I can use: There is / there are; Please + verb
 
 Exit ticket: write one word, one sentence and one question for next time.
 

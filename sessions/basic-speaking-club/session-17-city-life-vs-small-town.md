@@ -189,7 +189,7 @@ Comparing two places is the first real opinion a beginner can defend. Round 4 ad
 
 **By the end:** you can talk about places to live and complete the task "ask for directions".
 
-**Grammar focus (target):** There is / there are; imperatives — e.g. There is a park in my city. Please walk with me.
+**Grammar focus (target):** There is / there are; Please + verb — e.g. There is a park in my city. Please walk with me.
 
 **Pronunciation:** Stress practice: SI-tee, town, VIL-ij. Say each word, then use it in a sentence.
 
@@ -320,7 +320,7 @@ Self-check — tick the statements you can do:
 - I can say the ten words for places to live.
 - I can ask and answer: What is good or bad about city life for you?
 - I can complete the task: ask for directions.
-- I can use: There is / there are; imperatives.
+- I can use: There is / there are; Please + verb
 
 Exit ticket: write one word, one sentence and one question for next time.
 
