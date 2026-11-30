@@ -164,6 +164,20 @@ Fonts request. `privacy.html` and `fr/privacy.html` now state that fonts are
 self-hosted. Any future change to hosting or assets must be checked against
 those pages.
 
+## Speaking clubs
+
+Every speaking-club session has six rounds: vocabulary, discussion, this-or-that,
+roleplay, future plans, reflection. The hub says "6 rounds"; do not reintroduce
+"2 discussion rounds".
+
+`can_do` is the learner-facing task, and the self-check task line must mirror it,
+not just its first clause. `grammar_example` is the model shown in Round 2 and
+Round 6; keep it natural and tied to the session's words. Vocabulary cards render
+`words[i][4]`, so Round 1 can ask learners to use the definition.
+
+Quoted models and examples do not take an extra terminal period; the generator
+strips it before wrapping the quote.
+
 ## Verification
 
 ```bash
