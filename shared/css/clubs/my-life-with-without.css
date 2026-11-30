@@ -68,11 +68,13 @@ body[class*="theme-life-"] .life-ledger-column {
   border-color: var(--life-theme-border) !important;
 }
 
-body[class*="theme-life-"] .life-ledger-column.with h5 {
+body[class*="theme-life-"] .life-ledger-column.with h5,
+body[class*="theme-life-"] .life-ledger-column.with .box-title {
   color: var(--life-theme-accent-ink) !important;
 }
 
-body[class*="theme-life-"] .life-ledger-column.without h5 {
+body[class*="theme-life-"] .life-ledger-column.without h5,
+body[class*="theme-life-"] .life-ledger-column.without .box-title {
   color: var(--life-theme-accent-contrast, #E67E22) !important;
 }
 

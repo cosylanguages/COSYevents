@@ -124,7 +124,8 @@ body.theme-cinema {
   pointer-events: none;
   z-index: 1;
 }
-.cinema-slate-box h3 {
+.cinema-slate-box h3,
+.cinema-slate-box .box-title {
   font-family: var(--cosy-font-serif, 'Fraunces', Georgia, serif), serif;
   color: #BA7517;
   margin-top: 0;

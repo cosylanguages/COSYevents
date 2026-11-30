@@ -210,7 +210,8 @@
   z-index: 1;
 }
 
-.celebrate-theme-box h3 {
+.celebrate-theme-box h3,
+.celebrate-theme-box .box-title {
   font-family: var(--cosy-font-serif, 'Fraunces', Georgia, serif), serif;
   color: #BA7517;
   margin-top: 0;
@@ -305,7 +306,8 @@ body[class*="theme-celebrate-"] .btn-primary {
   color: #FFFFFF !important;
 }
 
-body[class*="theme-celebrate-"] .celebrate-theme-box h3 {
+body[class*="theme-celebrate-"] .celebrate-theme-box h3,
+body[class*="theme-celebrate-"] .celebrate-theme-box .box-title {
   color: var(--celebrate-theme-accent) !important;
 }
 

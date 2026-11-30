@@ -164,7 +164,7 @@ def render_page(film):
 
   <div class="cinema-slate-box">
     <div class="clapper-strip" style="margin: -1.5rem -1.5rem 1.5rem -1.5rem;"></div>
-    <h3>{ui['slate_title']}: {title}</h3>
+    <p class="box-title">{ui['slate_title']}: {title}</p>
     <p style="color: rgba(250, 247, 242, 0.8); margin-bottom: 1.5rem;">{ui['slate_intro']}</p>
     <div class="cinema-slate-grid">
       <div class="cinema-slate-item"><strong>{ui['protagonist']}</strong><span>{esc(slate['protagonist'])}</span></div>

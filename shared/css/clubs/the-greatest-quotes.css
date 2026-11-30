@@ -202,8 +202,10 @@ html[data-theme="dark"] .quotes-card-view:hover {
   filter: blur(1px);
 }
 
-.philosophers-ledger h4 {
+.philosophers-ledger h4,
+.philosophers-ledger .box-title {
   margin: 0 0 0.5rem;
+  line-height: 1.7;
   font-family: var(--cosy-font-sans, system-ui, sans-serif), sans-serif;
   font-size: 0.75rem;
   text-transform: uppercase;
@@ -226,7 +228,8 @@ html[data-theme="dark"] .philosophers-ledger {
   color: #F5EBE6 !important;
 }
 
-html[data-theme="dark"] .philosophers-ledger h4 {
+html[data-theme="dark"] .philosophers-ledger h4,
+html[data-theme="dark"] .philosophers-ledger .box-title {
   color: #D7CCC8 !important;
 }
 
@@ -467,7 +470,8 @@ body[class*="theme-quotes-"] .round-block {
 }
 
 /* Specific elements inside main boxes */
-body[class*="theme-quotes-"] .philosophers-ledger h4 {
+body[class*="theme-quotes-"] .philosophers-ledger h4,
+body[class*="theme-quotes-"] .philosophers-ledger .box-title {
   color: var(--quotes-theme-accent) !important;
 }
 

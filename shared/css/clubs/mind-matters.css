@@ -176,7 +176,8 @@
   background: #993556;
 }
 
-.mind-profile-box h3 {
+.mind-profile-box h3,
+.mind-profile-box .box-title {
   font-family: var(--cosy-font-serif, 'Fraunces', Georgia, serif), serif;
   font-size: 1.2rem;
   font-weight: 700;
@@ -293,7 +294,8 @@ body[class*="theme-mind-"] .btn-primary {
   color: #FFFFFF !important;
 }
 
-body[class*="theme-mind-"] .mind-profile-box h3 {
+body[class*="theme-mind-"] .mind-profile-box h3,
+body[class*="theme-mind-"] .mind-profile-box .box-title {
   color: var(--mind-theme-accent) !important;
 }
 

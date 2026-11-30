@@ -218,7 +218,7 @@ def check_karaoke_challenges_localized() -> list[str]:
             if CHALLENGE_LOCALIZED_MARKER not in page:
                 problems.append(f"{path.relative_to(ROOT)}: missing localized challenge marker")
                 continue
-            theme_match = re.search(r"❤️\s*(?:Theme|Thème|Тема|Tema|Θέμα)\s*:\s*(.*?)</h3>", page, re.S)
+            theme_match = re.search(r"❤️\s*(?:Theme|Thème|Тема|Tema|Θέμα)\s*:\s*(.*?)</(?:h3|p)>", page, re.S)
             theme = text(theme_match.group(1)) if theme_match else ""
             if not theme:
                 problems.append(f"{path.relative_to(ROOT)}: no localized theme heading")
@@ -253,7 +253,7 @@ def check_karaoke_roots_localized() -> list[str]:
             if KARAOKE_ROOT_LOCALIZED_MARKER not in page:
                 problems.append(f"{path.relative_to(ROOT)}: missing localized root marker")
                 continue
-            theme_match = re.search(r"❤️\s*(?:Theme|Thème|Тема|Tema|Θέμα)\s*:\s*(.*?)</h3>", page, re.S)
+            theme_match = re.search(r"❤️\s*(?:Theme|Thème|Тема|Tema|Θέμα)\s*:\s*(.*?)</(?:h3|p)>", page, re.S)
             theme = text(theme_match.group(1)) if theme_match else ""
             if not theme:
                 problems.append(f"{path.relative_to(ROOT)}: no localized theme heading")

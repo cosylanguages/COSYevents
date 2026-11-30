@@ -117,7 +117,7 @@ def build_round(core: list[dict], lyric: list[dict], song: str) -> str:
 
 
 def parse_theme(page: str) -> str:
-    match = re.search(r"❤️ Theme:\s*(.*?)</h3>", page, re.S)
+    match = re.search(r"❤️ Theme:\s*(.*?)</(?:h3|p)>", page, re.S)
     return text(match.group(1)) if match else "the song's main idea"
 
 

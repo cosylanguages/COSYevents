@@ -411,7 +411,7 @@ def vocab_terms(page: str) -> list[str]:
 
 
 def parse_theme(page: str) -> str:
-    match = re.search(r"❤️\s*(?:Theme|Thème|Тема|Tema|Θέμα)\s*:\s*(.*?)</h3>", page, re.S)
+    match = re.search(r"❤️\s*(?:Theme|Thème|Тема|Tema|Θέμα)\s*:\s*(.*?)</(?:h3|p)>", page, re.S)
     return text(match.group(1)) if match else ""
 
 

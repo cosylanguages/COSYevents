@@ -67,7 +67,8 @@ body[class*="theme-debate-"] .session-hero {
   background: var(--debate-theme-hero, linear-gradient(135deg, #1E3A8A, #0F172A)) !important;
 }
 
-body[class*="theme-debate-"] .debate-duel-box h3 {
+body[class*="theme-debate-"] .debate-duel-box h3,
+body[class*="theme-debate-"] .debate-duel-box .box-title {
   color: var(--debate-theme-accent) !important;
 }
 body[class*="theme-debate-"] .debate-duel-item span {

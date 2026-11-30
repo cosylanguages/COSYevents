@@ -169,7 +169,7 @@ function renderQuoteAuthorProfile(data, slug, lang = 'en') {
 </div>
 <div class="quote-author-details">
 <div class="quote-author-header">
-<h3 class="quote-author-name">${name}</h3>
+<p class="box-title quote-author-name">${name}</p>
 <span class="quote-author-years">${years}</span>
 </div>
 <div class="quote-author-job">${job}</div>
@@ -188,7 +188,7 @@ function renderFormatProfile(data, clubSlug = '', slug = '') {
   if (data.mind_profile) {
     return `
 <div class="mind-profile-box">
-<h3>🧠 Subconscious Mind Profile</h3>
+<p class="box-title">🧠 Subconscious Mind Profile</p>
 <div class="mind-profile-grid">
 <div class="mind-profile-item">
 <strong>Core Human Tendency</strong>
@@ -214,7 +214,7 @@ function renderFormatProfile(data, clubSlug = '', slug = '') {
     const d = data.debate_duel;
     return `
 <div class="debate-duel-box">
-<h3>🔥 Debate Duel</h3>
+<p class="box-title">🔥 Debate Duel</p>
 <div class="debate-duel-grid">
 <div class="debate-duel-item">
 <strong>Core Dilemma</strong>
@@ -240,7 +240,7 @@ function renderFormatProfile(data, clubSlug = '', slug = '') {
     const c = data.celebrate_theme;
     return `
 <div class="celebrate-theme-box">
-<h3>🪔 Celebration Snapshot</h3>
+<p class="box-title">🪔 Celebration Snapshot</p>
 <div class="celebrate-theme-box-grid">
 <div class="celebrate-theme-item">
 <strong>Thematic Symbol</strong>
@@ -266,14 +266,14 @@ function renderFormatProfile(data, clubSlug = '', slug = '') {
     const l = data.life_ledger;
     return `
 <div class="life-ledger-box">
-<h3 class="life-ledger-title">${l.title || '⚖️ Dual-Perspective Balance Sheet'}</h3>
+<p class="life-ledger-title">${l.title || '⚖️ Dual-Perspective Balance Sheet'}</p>
 <div class="life-ledger-grid">
 <div class="life-ledger-column with">
-<h5>${l.with_title || 'Presence (With)'}</h5>
+<p class="box-title">${l.with_title || 'Presence (With)'}</p>
 <p>${l.with_content || ''}</p>
 </div>
 <div class="life-ledger-column without">
-<h5>${l.without_title || 'Absence (Without)'}</h5>
+<p class="box-title">${l.without_title || 'Absence (Without)'}</p>
 <p>${l.without_content || ''}</p>
 </div>
 </div>
@@ -318,7 +318,7 @@ function renderFormatProfile(data, clubSlug = '', slug = '') {
     const f = data.film_metadata;
     return `
 <div class="mind-profile-box">
-<h3>🎬 Film Profile</h3>
+<p class="box-title">🎬 Film Profile</p>
 <div class="mind-profile-grid">
 <div class="mind-profile-item"><strong>Movie Title</strong><span>${f.movie_title || ''}</span></div>
 <div class="mind-profile-item"><strong>Director</strong><span>${f.director || ''}</span></div>
@@ -345,7 +345,7 @@ ${gapFillLines.map(l => `<li>${l}</li>`).join('\n')}
 
     return `
 <div class="mind-profile-box">
-<h3>🎤 Song & Lyric Profile</h3>
+<p class="box-title">🎤 Song &amp; Lyric Profile</p>
 <div class="mind-profile-grid">
 <div class="mind-profile-item"><strong>Track Title</strong><span>${s.song_title || ''}</span></div>
 <div class="mind-profile-item"><strong>Artist</strong><span>${s.artist || ''}</span></div>
@@ -360,7 +360,7 @@ ${gapFillHtml}
     const st = data.science_takeaway;
     return `
 <div class="mind-profile-box">
-<h3>🔬 Scientific Profile & Takeaway</h3>
+<p class="box-title">🔬 Scientific Profile &amp; Takeaway</p>
 <div class="mind-profile-grid">
 <div class="mind-profile-item"><strong>Core Finding</strong><span>${st.core_finding || ''}</span></div>
 <div class="mind-profile-item"><strong>Field of Study</strong><span>${st.scientific_field || ''}</span></div>

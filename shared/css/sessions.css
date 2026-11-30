@@ -587,6 +587,14 @@ p {
     margin: 0;
 }
 
+/* Callout and card titles are labels, not document sections. They keep the
+   heading look through this class, so they stay out of the heading outline. */
+.box-title {
+    font-family: var(--font-serif);
+    font-weight: 600;
+    margin: 0;
+}
+
 /* ── Theme Overrides ────────────────────────────────── */
 body.theme-paper {
     background: var(--paper-bg);
@@ -3800,6 +3808,12 @@ vim-choice { margin-bottom: 1.5rem; }
 }
 
 /* ── Theme Snapshot Box (Cinema Club / Karaoke Club) ── */
+/* Box titles with no rule of their own: keep the size and rhythm the heading
+   element used to get from the tag itself. */
+.quote-author-header .box-title { font-size: 1.35rem; font-weight: 700; margin: 0; line-height: 1.25; }
+.celebrate-theme-box .box-title { font-size: 1.25rem; margin: 0 0 1rem; }
+.panel-perspective-mirror .box-title { margin: 0 0 1rem; }
+
 .theme-box {
   background: var(--cream);
   border-radius: 16px;
@@ -3813,8 +3827,9 @@ vim-choice { margin-bottom: 1.5rem; }
   transform: translateY(-1px);
   box-shadow: var(--shadow-md);
 }
-.theme-box h3 {
-  margin-top: 0;
+.theme-box h3,
+.theme-box .box-title {
+  margin: 0;
   font-family: var(--cosy-font-serif, 'Fraunces', Georgia, serif), serif;
   font-size: 1.25rem;
   color: var(--indigo);
@@ -4555,7 +4570,8 @@ vim-choice { margin-bottom: 1.5rem; }
   z-index: 1;
 }
 
-.cinema-slate-box h3 {
+.cinema-slate-box h3,
+.cinema-slate-box .box-title {
   font-family: var(--cosy-font-serif, 'Fraunces', Georgia, serif), serif;
   color: #BA7517; /* Accent gold */
   margin-top: 0;
@@ -4801,7 +4817,9 @@ vim-choice { margin-bottom: 1.5rem; }
   gap: 1rem;
 }
 
-.science-journal-item h5 {
+.science-journal-item h5,
+.science-journal-item .box-title {
+  line-height: 1.7;
   font-family: var(--cosy-font-sans, system-ui, sans-serif), sans-serif;
   font-size: 0.75rem;
   text-transform: uppercase;
@@ -4980,7 +4998,9 @@ vim-choice { margin-bottom: 1.5rem; }
   border-left: 3px solid #E67E22; /* warm contrast orange */
 }
 
-.life-ledger-column h5 {
+.life-ledger-column h5,
+.life-ledger-column .box-title {
+  line-height: 1.7;
   margin-top: 0;
   margin-bottom: 0.5rem;
   font-size: 0.9rem;
@@ -4989,11 +5009,13 @@ vim-choice { margin-bottom: 1.5rem; }
   letter-spacing: 0.05em;
 }
 
-.life-ledger-column.with h5 {
+.life-ledger-column.with h5,
+.life-ledger-column.with .box-title {
   color: #3B6D11;
 }
 
-.life-ledger-column.without h5 {
+.life-ledger-column.without h5,
+.life-ledger-column.without .box-title {
   color: #D35400;
 }
 
@@ -5044,12 +5066,16 @@ body.theme-dark .life-ledger-column {
 }
 
 html[data-theme="dark"] .life-ledger-column.with h5,
-body.theme-dark .life-ledger-column.with h5 {
+html[data-theme="dark"] .life-ledger-column.with .box-title,
+body.theme-dark .life-ledger-column.with h5,
+body.theme-dark .life-ledger-column.with .box-title {
   color: #a3e4d7;
 }
 
 html[data-theme="dark"] .life-ledger-column.without h5,
-body.theme-dark .life-ledger-column.without h5 {
+html[data-theme="dark"] .life-ledger-column.without .box-title,
+body.theme-dark .life-ledger-column.without h5,
+body.theme-dark .life-ledger-column.without .box-title {
   color: #6EC3C8;
 }
 
@@ -5225,7 +5251,8 @@ body.theme-dark .life-ledger-column.without h5 {
   background: #993556;
 }
 
-.mind-profile-box h3 {
+.mind-profile-box h3,
+.mind-profile-box .box-title {
   font-family: var(--cosy-font-serif, 'Fraunces', Georgia, serif), serif;
   font-size: 1.2rem;
   font-weight: 700;
@@ -5409,7 +5436,9 @@ body.theme-dark .life-ledger-column.without h5 {
   flex-direction: column;
 }
 
-.wonder-column-item h5 {
+.wonder-column-item h5,
+.wonder-column-item .box-title {
+  line-height: 1.7;
   font-family: var(--cosy-font-sans, system-ui, sans-serif), sans-serif;
   font-size: 0.75rem;
   text-transform: uppercase;
@@ -5571,7 +5600,8 @@ html[data-theme="dark"] .debate-card-title {
   position: relative;
 }
 
-.debate-duel-box h3 {
+.debate-duel-box h3,
+.debate-duel-box .box-title {
   font-family: var(--cosy-font-serif, 'Fraunces', Georgia, serif), serif;
   font-size: 1.25rem;
   color: var(--ink-deep, #1C1917);
@@ -5618,7 +5648,8 @@ html[data-theme="dark"] .debate-card-title {
 html[data-theme="dark"] .debate-duel-box {
   background: #252220;
 }
-html[data-theme="dark"] .debate-duel-box h3 {
+html[data-theme="dark"] .debate-duel-box h3,
+html[data-theme="dark"] .debate-duel-box .box-title {
   color: #FAF7F2;
 }
 html[data-theme="dark"] .debate-duel-item span {
