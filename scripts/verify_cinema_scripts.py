@@ -1295,10 +1295,10 @@ def main():
         elif fid in SCRIPT_FILMS:
             text = parse_script(fid)
             if not text:
-                for unit in film['units']:
-                    unit['source'] = 'context'
-                    unit.pop('scene', None)
-                    add_antonym(unit)
+                # Missing script cache must not downgrade verified units.
+                total_units += len(film['units'])
+                script_units += sum(1 for unit in film['units'] if unit.get('source') == 'script')
+                continue
             else:
                 themes = theme_words_for(film)
                 script_kept = []
