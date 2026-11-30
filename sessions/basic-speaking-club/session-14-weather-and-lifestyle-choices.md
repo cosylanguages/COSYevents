@@ -259,7 +259,7 @@ Frames: I prefer… / I like [A] more than [B]. / [A] is better for me.
 
 Example: I prefer winter because I can wear my coat.
 
-Quick play: Two truths and a lie about Weather. Your group guesses the lie.
+Quick play: Say two true things and one false thing about Weather. Your group guesses the false thing.
 
 ## Round 4 — Real-life mini-action: make a plan about the weather (15 min)
 

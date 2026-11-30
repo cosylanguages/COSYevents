@@ -259,7 +259,7 @@ Frames: I prefer… / I like [A] more than [B]. / [A] is better for me.
 
 Example: I prefer a call because messages are slow.
 
-Quick play: Two truths and a lie about Phones and Help. Your group guesses the lie.
+Quick play: Say two true things and one false thing about Phones and Help. Your group guesses the false thing.
 
 ## Round 4 — Real-life mini-action: ask for help with a phone (15 min)
 

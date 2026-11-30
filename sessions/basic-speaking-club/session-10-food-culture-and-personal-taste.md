@@ -259,7 +259,7 @@ Frames: I prefer… / I like [A] more than [B]. / [A] is better for me.
 
 Example: I prefer home food because I know the salt.
 
-Quick play: Rank the three choices from best to worst. Compare with your partner.
+Quick play: Look at the three choices in Round 3. Rank them. Compare with your partner.
 
 ## Round 4 — Real-life mini-action: talk about food from your country (15 min)
 

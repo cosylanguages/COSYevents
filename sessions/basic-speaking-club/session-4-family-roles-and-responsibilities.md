@@ -259,7 +259,7 @@ Frames: I prefer… / I like [A] more than [B]. / [A] is better for me.
 
 Example: I prefer a small family because it is quiet.
 
-Quick play: Two truths and a lie about Family. Your group guesses the lie.
+Quick play: Say two true things and one false thing about Family. Your group guesses the false thing.
 
 ## Round 4 — Real-life mini-action: ask about a family (15 min)
 

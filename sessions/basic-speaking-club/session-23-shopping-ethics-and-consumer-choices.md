@@ -259,7 +259,7 @@ Frames: I prefer… / I like [A] more than [B]. / [A] is better for me.
 
 Example: I prefer the local shop because the people know me.
 
-Quick play: Poll: a local shop or a big supermarket; cheap things or good things; a new phone or the old phone. Vote in the poll or type A/B/C in the chat, then say one sentence.
+Quick play: Poll: a local shop or a big supermarket; cheap things or good things; a new phone or the old phone. Vote A, B or C. Then say one sentence.
 
 ## Round 4 — Real-life mini-action: ask where food is from (15 min)
 

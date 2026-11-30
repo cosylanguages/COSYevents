@@ -259,7 +259,7 @@ Frames: I prefer… / I like [A] more than [B]. / [A] is better for me.
 
 Example: I prefer a class because I can speak with people.
 
-Quick play: Poll: read a book or listen to audio; learn alone or learn in a class; study in the morning or study at night. Vote in the poll or type A/B/C in the chat, then say one sentence.
+Quick play: Poll: read a book or listen to audio; learn alone or learn in a class; study in the morning or study at night. Vote A, B or C. Then say one sentence.
 
 ## Round 4 — Real-life mini-action: ask about an English course (15 min)
 

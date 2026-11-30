@@ -259,7 +259,7 @@ Frames: I prefer… / I like [A] more than [B]. / [A] is better for me.
 
 Example: I prefer an old building because the rooms are big.
 
-Quick play: Poll: a flat or a house; in the city centre or outside the city; an old building or a new building. Vote in the poll or type A/B/C in the chat, then say one sentence.
+Quick play: Poll: a flat or a house; in the city centre or outside the city; an old building or a new building. Vote A, B or C. Then say one sentence.
 
 ## Round 4 — Real-life mini-action: call about a flat (15 min)
 

@@ -259,7 +259,7 @@ Frames: I prefer… / I like [A] more than [B]. / [A] is better for me.
 
 Example: I prefer a good team because the days are fast.
 
-Quick play: Two truths and a lie about Good Days at Work. Your group guesses the lie.
+Quick play: Say two true things and one false thing about Good Days at Work. Your group guesses the false thing.
 
 ## Round 4 — Real-life mini-action: ask for a day off (15 min)
 

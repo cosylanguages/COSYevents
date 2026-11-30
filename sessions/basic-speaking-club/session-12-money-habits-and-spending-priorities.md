@@ -259,7 +259,7 @@ Frames: I prefer… / I like [A] more than [B]. / [A] is better for me.
 
 Example: I prefer cash because I spend less.
 
-Quick play: Play 'guess the word': mime one of the ten words. Your partner has 30 seconds.
+Quick play: Play 'guess the word': act one word. Your partner has 30 seconds.
 
 ## Round 4 — Real-life mini-action: pay in a shop (15 min)
 

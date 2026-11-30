@@ -259,7 +259,7 @@ Frames: I prefer… / I like [A] more than [B]. / [A] is better for me.
 
 Example: I prefer a morning appointment because I work in the evening.
 
-Quick play: Two truths and a lie about The Doctor. Your group guesses the lie.
+Quick play: Say two true things and one false thing about The Doctor. Your group guesses the false thing.
 
 ## Round 4 — Real-life mini-action: book an appointment (15 min)
 

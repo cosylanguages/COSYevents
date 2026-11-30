@@ -259,7 +259,7 @@ Frames: I prefer… / I like [A] more than [B]. / [A] is better for me.
 
 Example: I prefer a class because I meet people.
 
-Quick play: Rank the three choices from best to worst. Compare with your partner.
+Quick play: Look at the three choices in Round 3. Rank them. Compare with your partner.
 
 ## Round 4 — Real-life mini-action: ask about a class (15 min)
 

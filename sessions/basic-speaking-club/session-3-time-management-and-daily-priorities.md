@@ -259,7 +259,7 @@ Frames: I prefer… / I like [A] more than [B]. / [A] is better for me.
 
 Example: I prefer a free day because I can sleep.
 
-Quick play: Poll: a busy day or a free day; work in the morning or work in the evening; make a plan or no plan. Vote in the poll or type A/B/C in the chat, then say one sentence.
+Quick play: Poll: a busy day or a free day; work in the morning or work in the evening; make a plan or no plan. Vote A, B or C. Then say one sentence.
 
 ## Round 4 — Real-life mini-action: make an appointment (15 min)
 

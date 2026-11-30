@@ -259,7 +259,7 @@ Frames: I prefer… / I like [A] more than [B]. / [A] is better for me.
 
 Example: I prefer comfortable clothes because I walk to work.
 
-Quick play: Poll: new clothes or old clothes; bright colours or dark colours; comfortable clothes or beautiful clothes. Vote in the poll or type A/B/C in the chat, then say one sentence.
+Quick play: Poll: new clothes or old clothes; bright colours or dark colours; comfortable clothes or beautiful clothes. Vote A, B or C. Then say one sentence.
 
 ## Round 4 — Real-life mini-action: buy a jacket (15 min)
 

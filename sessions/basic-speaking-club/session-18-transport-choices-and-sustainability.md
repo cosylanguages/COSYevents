@@ -259,7 +259,7 @@ Frames: I prefer… / I like [A] more than [B]. / [A] is better for me.
 
 Example: I prefer the train because the bus is always late.
 
-Quick play: Poll: the bus or the bike; a taxi or a walk; a paper ticket or a ticket on your phone. Vote in the poll or type A/B/C in the chat, then say one sentence.
+Quick play: Poll: the bus or the bike; a taxi or a walk; a paper ticket or a ticket on your phone. Vote A, B or C. Then say one sentence.
 
 ## Round 4 — Real-life mini-action: buy a ticket (15 min)
 
