@@ -11,6 +11,12 @@
  * shared/vendor/ with a pinned version and a recorded SHA-256; run
  * scripts/vendor_supabase.js after changing the dependency.
  *
+ * A page can also pull a CDN script at runtime by assigning script.src, which
+ * no markup scan sees: shared/js/cms-boot.js and auth-sso.js both loaded
+ * Supabase from jsDelivr that way long after the vendoring was done. Those
+ * .js files are scanned too, with comments stripped so a file may still
+ * document which package it vendors.
+ *
  * The privacy pages used to disclose the Google Fonts request, so removing
  * that dependency also required updating that text. Keep both in step.
  */
@@ -18,7 +24,8 @@
 const fs = require('fs');
 const path = require('path');
 
-const SKIP_DIRS = new Set(['node_modules', '.git', 'verification', 'reports']);
+const SKIP_DIRS = new Set(['node_modules', '.git', 'verification', 'reports', 'vendor']);
+const CDN_HOST = /(?:cdn\.jsdelivr\.net|unpkg\.com|cdnjs\.cloudflare\.com|esm\.sh)/i;
 const FONT_CDN = /fonts\.(googleapis|gstatic)\.com/i;
 const EXTERNAL_SCRIPT = /<script\b[^>]*\bsrc\s*=\s*["']https?:\/\//i;
 const EXTERNAL_FONT_RULE = /@import\s+(?:url\()?['"]?https?:\/\/fonts\.(?:googleapis|gstatic)\.com/i;
@@ -30,11 +37,17 @@ function walk(dir, out = []) {
     if (entry.isDirectory()) {
       if (SKIP_DIRS.has(entry.name)) continue;
       walk(full, out);
-    } else if (/\.(html|css)$/i.test(entry.name)) {
+    } else if (/\.(html|css|js)$/i.test(entry.name)) {
       out.push(full);
     }
   }
   return out;
+}
+
+function stripComments(source) {
+  return source
+    .replace(/\/\*[\s\S]*?\*\//g, '')
+    .replace(/(^|[^:'"\\])\/\/[^\n]*/g, '$1');
 }
 
 const root = path.resolve(__dirname, '..');
@@ -44,11 +57,16 @@ for (const file of walk(root)) {
   const rel = path.relative(root, file);
   const lines = fs.readFileSync(file, 'utf8').split('\n');
 
-  lines.forEach((line, i) => {
+  const isJs = /\.js$/i.test(file);
+  const scanned = isJs ? stripComments(fs.readFileSync(file, 'utf8')).split('\n') : lines;
+
+  scanned.forEach((line, i) => {
     const isMarkup = /\.html$/i.test(file);
     let bad = false;
     if (isMarkup) {
       bad = (/<link\b/i.test(line) && FONT_CDN.test(line)) || EXTERNAL_SCRIPT.test(line);
+    } else if (isJs) {
+      bad = CDN_HOST.test(line);
     } else {
       bad = EXTERNAL_FONT_RULE.test(line);
     }

@@ -227,6 +227,13 @@ Third-party scripts are vendored too: `@supabase/supabase-js` lives in
 never use a floating range such as `@2` - `live-classroom.html` did, which
 meant an arbitrary future release executed on the page.
 
+`npm run check-external-assets` also scans `.js`, because a loader can pull a CDN
+script by assigning `script.src` where no markup scan will see it.
+`shared/js/cms-boot.js` and `auth-sso.js` both fetched Supabase from jsDelivr
+that way for months after the vendoring, on every page that loads the founder
+CMS or the cross-site SSO. If you add a loader, point it at
+`shared/vendor/supabase.js`.
+
 Italic cuts live in `shared/fonts/` and are declared in
 `shared/css/product-fonts.css`, because the vendored `fonts.css` ships upright
 faces only while 398 pages set italic. Commissioner has no true italic, so body

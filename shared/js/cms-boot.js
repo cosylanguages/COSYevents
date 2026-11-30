@@ -8,7 +8,6 @@
   if (window.__cosyCmsBoot) return;
   window.__cosyCmsBoot = true;
 
-  var SUPABASE_SDK_URL = 'https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.49.1';
 
   function root() {
     var cs = document.currentScript && document.currentScript.getAttribute('src');
@@ -44,9 +43,9 @@
 
   function loadSdk(cb) {
     if (window.supabase && window.supabase.createClient) return cb(window.supabase);
-    var existing = document.querySelector('script[src*="supabase-js"]');
+    var existing = document.querySelector('script[src*="vendor/supabase.js"]');
     if (existing) { existing.addEventListener('load', function () { cb(window.supabase); }); return; }
-    loadScript(SUPABASE_SDK_URL, function (ok) { cb(ok ? window.supabase : null); });
+    loadScript(ROOT + 'shared/vendor/supabase.js', function (ok) { cb(ok ? window.supabase : null); });
   }
 
   loadConfig(function (cfg) {

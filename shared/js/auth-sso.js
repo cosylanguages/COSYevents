@@ -1,13 +1,11 @@
 /**
  * COSY Ecosystem Cross-Domain Single Sign-On (SSO) Handler (auth-sso.js)
- * - Ensures Supabase JS SDK (https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.49.1) is loaded.
+ * - Ensures the vendored Supabase JS SDK (shared/vendor/supabase.js) is loaded.
  * - Strips any tokens in location.hash from address bar without restoring sessions via URL parameters.
  * - Sessions are shared via common localStorage storageKey 'cosy-auth'.
  */
 (function () {
   'use strict';
-
-  var SUPABASE_SDK_URL = 'https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.49.1';
 
   function loadSupabaseSdk(callback) {
     if (window.supabase && window.supabase.createClient) {
@@ -22,12 +20,12 @@
       return;
     }
     var script = document.createElement('script');
-    script.src = SUPABASE_SDK_URL;
+    script.src = getScriptBaseUrl() + 'shared/vendor/supabase.js';
     script.onload = function () {
       if (callback) callback(window.supabase);
     };
     script.onerror = function () {
-      console.warn('AuthSSO: Failed to load Supabase JS SDK from CDN');
+      console.warn('AuthSSO: Failed to load the vendored Supabase JS SDK');
     };
     document.head.appendChild(script);
   }
