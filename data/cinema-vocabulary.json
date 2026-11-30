@@ -305,8 +305,9 @@
         "term": "creature",
         "pos": "noun",
         "definition": "an animal or imagined being.",
-        "example": "The creatures are blind but react instantly to any sound.",
-        "source": "context"
+        "example": "We can hear the creature BREATHING now.",
+        "source": "script",
+        "scene": ""
       },
       {
         "section": "film",
@@ -623,16 +624,16 @@
         "term": "dalmatian",
         "pos": "noun",
         "definition": "a dog with a white coat and black spots.",
-        "example": "Pongo and Perdita are dalmatians who live with Roger and Anita in London.",
-        "source": "context"
+        "example": "The animated Dalmatian runs into a hollow log.",
+        "source": "script"
       },
       {
         "section": "film",
         "term": "puppy",
         "pos": "noun",
         "definition": "a young dog.",
-        "example": "The dalmatian puppies are born in Roger and Anita's home.",
-        "source": "context"
+        "example": "Jasper puts the last Puppy into the writhing burlap sack.",
+        "source": "script"
       },
       {
         "section": "film",
@@ -657,8 +658,8 @@
         "term": "rescue",
         "pos": "verb",
         "definition": "to save someone from danger.",
-        "example": "The adult dogs rescue the puppies from Cruella's mansion.",
-        "source": "context",
+        "example": "I've never been rescued before.",
+        "source": "script",
         "antonym": "abandon",
         "antonym_definition": "to leave someone without help."
       },
@@ -667,8 +668,8 @@
         "term": "spot",
         "pos": "noun",
         "definition": "a small round mark.",
-        "example": "Each dalmatian puppy has its own pattern of spots.",
-        "source": "context"
+        "example": "She bends down and carefully wipes a spot of mud off her shoe.",
+        "source": "script"
       },
       {
         "section": "film",
@@ -683,8 +684,8 @@
         "term": "villain",
         "pos": "noun",
         "definition": "the main bad character in a story.",
-        "example": "Cruella De Vil is one of Disney's most famous villains.",
-        "source": "context",
+        "example": "What if it had a better villain?",
+        "source": "script",
         "antonym": "hero",
         "antonym_definition": "a person admired for courage or good deeds."
       },
@@ -701,8 +702,8 @@
         "term": "escape",
         "pos": "verb",
         "definition": "to get away from a place or danger.",
-        "example": "The puppies escape from Cruella's house with help from the other animals.",
-        "source": "context",
+        "example": "The fence is too narrow for stock to escape.",
+        "source": "script",
         "antonym": "capture",
         "antonym_definition": "the act of catching someone or something."
       }
@@ -5441,10 +5442,11 @@
         "term": "trauma",
         "pos": "noun",
         "definition": "deep emotional pain after a difficult experience.",
-        "example": "The protagonist struggles to overcome childhood trauma and begin a journey of emotional healing.",
-        "source": "context",
+        "example": "He looks completely battered by trauma and self-loathing.",
+        "source": "script",
         "antonym": "peace",
-        "antonym_definition": "a state of calm and quiet."
+        "antonym_definition": "a state of calm and quiet.",
+        "scene": ""
       },
       {
         "section": "film",
@@ -5461,18 +5463,20 @@
         "term": "possession",
         "pos": "noun",
         "definition": "the state of being controlled by a spirit.",
-        "example": "Possession is an important idea in Hereditary.",
-        "source": "context"
+        "example": "Annie opens the book to find that it’s filled with vivid etchings of DEMONIC POSSESSION RITUALS.",
+        "source": "script",
+        "scene": ""
       },
       {
         "section": "film",
         "term": "power",
         "pos": "noun",
         "definition": "the ability to control people or events.",
-        "example": "Power is an important idea in Hereditary.",
-        "source": "context",
+        "example": "Steve turns to Peter: he’s doing everything in his power to keep from exploding into tears.",
+        "source": "script",
         "antonym": "weakness",
-        "antonym_definition": "the state of being weak."
+        "antonym_definition": "the state of being weak.",
+        "scene": ""
       }
     ]
   },

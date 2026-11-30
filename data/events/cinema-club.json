@@ -184,15 +184,15 @@
           "term": "dalmatian",
           "part_of_speech": "noun",
           "definition": "a dog with a white coat and black spots.",
-          "example": "Pongo and Perdita are dalmatians who live with Roger and Anita in London.",
-          "source": "context"
+          "example": "The animated Dalmatian runs into a hollow log.",
+          "source": "script"
         },
         {
           "term": "puppy",
           "part_of_speech": "noun",
           "definition": "a young dog.",
-          "example": "The dalmatian puppies are born in Roger and Anita's home.",
-          "source": "context"
+          "example": "Jasper puts the last Puppy into the writhing burlap sack.",
+          "source": "script"
         },
         {
           "term": "fur coat",
@@ -214,17 +214,17 @@
           "term": "rescue",
           "part_of_speech": "verb",
           "definition": "to save someone from danger.",
-          "example": "The adult dogs rescue the puppies from Cruella's mansion.",
+          "example": "I've never been rescued before.",
           "antonym": "abandon",
           "antonym_definition": "to leave someone without help.",
-          "source": "context"
+          "source": "script"
         },
         {
           "term": "spot",
           "part_of_speech": "noun",
           "definition": "a small round mark.",
-          "example": "Each dalmatian puppy has its own pattern of spots.",
-          "source": "context"
+          "example": "She bends down and carefully wipes a spot of mud off her shoe.",
+          "source": "script"
         },
         {
           "term": "kennel",
@@ -237,10 +237,10 @@
           "term": "villain",
           "part_of_speech": "noun",
           "definition": "the main bad character in a story.",
-          "example": "Cruella De Vil is one of Disney's most famous villains.",
+          "example": "What if it had a better villain?",
           "antonym": "hero",
           "antonym_definition": "a person admired for courage or good deeds.",
-          "source": "context"
+          "source": "script"
         },
         {
           "term": "henchman",
@@ -253,10 +253,10 @@
           "term": "escape",
           "part_of_speech": "verb",
           "definition": "to get away from a place or danger.",
-          "example": "The puppies escape from Cruella's house with help from the other animals.",
+          "example": "The fence is too narrow for stock to escape.",
           "antonym": "capture",
           "antonym_definition": "the act of catching someone or something.",
-          "source": "context"
+          "source": "script"
         }
       ],
       "prompts": [
@@ -532,8 +532,8 @@
           "term": "creature",
           "part_of_speech": "noun",
           "definition": "an animal or imagined being.",
-          "example": "The creatures are blind but react instantly to any sound.",
-          "source": "context"
+          "example": "We can hear the creature BREATHING now.",
+          "source": "script"
         },
         {
           "term": "barefoot",
@@ -3630,10 +3630,10 @@
           "term": "trauma",
           "part_of_speech": "noun",
           "definition": "deep emotional pain after a difficult experience.",
-          "example": "The protagonist struggles to overcome childhood trauma and begin a journey of emotional healing.",
+          "example": "He looks completely battered by trauma and self-loathing.",
           "antonym": "peace",
           "antonym_definition": "a state of calm and quiet.",
-          "source": "context"
+          "source": "script"
         },
         {
           "term": "survival",
@@ -3648,17 +3648,17 @@
           "term": "possession",
           "part_of_speech": "noun",
           "definition": "the state of being controlled by a spirit.",
-          "example": "Possession is an important idea in Hereditary.",
-          "source": "context"
+          "example": "Annie opens the book to find that it’s filled with vivid etchings of DEMONIC POSSESSION RITUALS.",
+          "source": "script"
         },
         {
           "term": "power",
           "part_of_speech": "noun",
           "definition": "the ability to control people or events.",
-          "example": "Power is an important idea in Hereditary.",
+          "example": "Steve turns to Peter: he’s doing everything in his power to keep from exploding into tears.",
           "antonym": "weakness",
           "antonym_definition": "the state of being weak.",
-          "source": "context"
+          "source": "script"
         }
       ],
       "prompts": [
