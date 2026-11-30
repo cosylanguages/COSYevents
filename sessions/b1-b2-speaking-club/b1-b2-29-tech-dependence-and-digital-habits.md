@@ -89,31 +89,97 @@ rounds:
     minutes: 8
     goal: Use ten target words accurately.
     frame: … takes my attention because…
+    items:
+      - main: 'Which word is more useful for you: "attention economy" or "algorithmic feed"? Say why.'
+        personal: When did you last use "attention economy" in a real conversation?
+      - main: Use "digital minimalism" in a true sentence about your week.
+        personal: What makes "digital minimalism" easy or hard for you to remember?
+      - main: 'Finish the statement: "notification" matters because ...'
+        personal: Who in your life would use "notification" most often?
+      - main: Which two words in this round are easiest to confuse? Explain the difference.
+        personal: Which word would you like to use more confidently?
+      - main: 'Do you agree or disagree: you can learn "multitasking" without translating it.'
+        personal: What memory or picture helps you remember "multitasking"?
   - round: 2
     title: Discussion + hedging language
     minutes: 12
     goal: Develop an argument with hedging.
     frame: From my point of view… / It seems to me… / I would argue that… / I take your point, but…
+    items:
+      - main: How are apps designed to help us, and how are they designed to use us?
+        personal: What is your own experience with attention, algorithms & digital habits?
+      - main: Why is attention, algorithms & digital habits important in everyday life?
+        personal: Who do you talk to about attention, algorithms & digital habits?
+      - main: 'Do you agree or disagree: Attention, Algorithms & Digital Habits is mostly a matter of habit.'
+        personal: Which habit would you like to change?
+      - main: 'Finish the statement: "For me, attention, algorithms & digital habits is ..."'
+        personal: What would you change about your own attention, algorithms & digital habits?
+      - main: 'Discuss this view: "The evidence suggests that many apps help us in the moment, but their business model depends on keeping us engaged, not on making us happy." Do you agree?'
+        personal: What is one small thing you could try this week?
   - round: 3
     title: Dilemma + stance frames
     minutes: 10
     goal: Take a stance on a dilemma.
     frame: I would opt for… / I lean towards… because… / … appeals to me because…
+    items:
+      - main: 'Which do you prefer: keep apps or delete them? Why?'
+        personal: What does that choice say about your personality?
+      - main: 'Which do you prefer: notifications on or off? Why?'
+        personal: Has that preference changed in the last five years?
+      - main: 'Which do you prefer: use tech consciously or accept distraction? Why?'
+        personal: Who in your life would choose differently?
+      - main: 'Finish the statement: "I would choose ... because ..."'
+        personal: What would make you change your mind?
+      - main: 'Do you agree or disagree: Attention, Algorithms & Digital Habits is a matter of personal taste.'
+        personal: How would you explain your choice to a friend?
   - round: 4
     title: Scenario task
     minutes: 15
     goal: Negotiate a realistic scenario.
     frame: How much time do you spend on…?
+    items:
+      - main: 'Roleplay: Student A wants to reduce screen time. Student B is a coach. Review three apps and agree on changes.'
+        personal: Have you ever been in a similar situation?
+      - main: What would you say first in this situation?
+        personal: What is easy or difficult for you in this role?
+      - main: Which phrase from the frame box fits best? Why?
+        personal: Which phrase would you really use?
+      - main: How would you ask a follow-up question?
+        personal: How do you feel when you have to do this in English?
+      - main: What could go wrong, and how would you repair it?
+        personal: What will you say next time?
   - round: 5
     title: Speculation & projection
     minutes: 8
     goal: Speculate about causes and effects.
     frame: I suspect… / It is likely that…
+    items:
+      - main: What will you change about your phone use next week?
+        personal: What are you looking forward to?
+      - main: What will you keep?
+        personal: What might get in the way?
+      - main: What is one thing you will not do next week? Why?
+        personal: Who can help you?
+      - main: 'Finish the statement: "Next month, I hope ..."'
+        personal: How will you feel when you finish?
+      - main: 'Do you agree or disagree: small plans are better than big plans.'
+        personal: What is your first step?
   - round: 6
     title: Outro & takeaway
     minutes: 5
     goal: Consolidate one structure and one correction.
     frame: Name one digital habit and one change.
+    items:
+      - main: Which self-check statement is easiest? Which is hardest?
+        personal: How do you feel about your speaking today?
+      - main: What is one sentence you are proud of from today?
+        personal: What helped you most?
+      - main: Which word or phrase will you keep?
+        personal: What will you practise before the next session?
+      - main: What will you do differently next time?
+        personal: Who can you practise with?
+      - main: 'Finish the statement: "Today I learned ..."'
+        personal: What is your one small goal?
 mistakes: []
 ---
 
@@ -146,11 +212,35 @@ Warm-up: Which app takes most of your attention, and why?
 
 Say it: … takes my attention because…
 
+Synonyms / antonyms: help = assist ≠ hinder · think = believe ≠ doubt · need = require ≠ have · get = obtain ≠ lose · use = employ ≠ waste · show = demonstrate ≠ hide
+
+1. **Main:** Which word is more useful for you: "attention economy" or "algorithmic feed"? Say why.
+   **Personal:** When did you last use "attention economy" in a real conversation?
+2. **Main:** Use "digital minimalism" in a true sentence about your week.
+   **Personal:** What makes "digital minimalism" easy or hard for you to remember?
+3. **Main:** Finish the statement: "notification" matters because ...
+   **Personal:** Who in your life would use "notification" most often?
+4. **Main:** Which two words in this round are easiest to confuse? Explain the difference.
+   **Personal:** Which word would you like to use more confidently?
+5. **Main:** Do you agree or disagree: you can learn "multitasking" without translating it.
+   **Personal:** What memory or picture helps you remember "multitasking"?
+
 ## Round 2 — Discussion + hedging language (12 min)
 
 Frames: From my point of view… / It seems to me… / I would argue that… / I take your point, but…
 
-Question: How are apps designed to help us, and how are they designed to use us?
+Synonyms / antonyms: help = assist ≠ hinder · use = employ ≠ waste · important = crucial ≠ trivial · change = alter ≠ preserve · many = numerous ≠ few
+
+1. **Main:** How are apps designed to help us, and how are they designed to use us?
+   **Personal:** What is your own experience with attention, algorithms & digital habits?
+2. **Main:** Why is attention, algorithms & digital habits important in everyday life?
+   **Personal:** Who do you talk to about attention, algorithms & digital habits?
+3. **Main:** Do you agree or disagree: Attention, Algorithms & Digital Habits is mostly a matter of habit.
+   **Personal:** Which habit would you like to change?
+4. **Main:** Finish the statement: "For me, attention, algorithms & digital habits is ..."
+   **Personal:** What would you change about your own attention, algorithms & digital habits?
+5. **Main:** Discuss this view: "The evidence suggests that many apps help us in the moment, but their business model depends on keeping us engaged, not on making us happy." Do you agree?
+   **Personal:** What is one small thing you could try this week?
 
 Model: The evidence suggests that many apps help us in the moment, but their business model depends on keeping us engaged, not on making us happy.
 
@@ -160,9 +250,18 @@ Care note: Personal stories are optional. You can pass or use a fictional exampl
 
 Frames: I would opt for… / I lean towards… because… / … appeals to me because…
 
-- keep apps or delete them
-- notifications on or off
-- use tech consciously or accept distraction
+Synonyms / antonyms: help = assist ≠ hinder · think = believe ≠ doubt · need = require ≠ have · get = obtain ≠ lose · use = employ ≠ waste · show = demonstrate ≠ hide
+
+1. **Main:** Which do you prefer: keep apps or delete them? Why?
+   **Personal:** What does that choice say about your personality?
+2. **Main:** Which do you prefer: notifications on or off? Why?
+   **Personal:** Has that preference changed in the last five years?
+3. **Main:** Which do you prefer: use tech consciously or accept distraction? Why?
+   **Personal:** Who in your life would choose differently?
+4. **Main:** Finish the statement: "I would choose ... because ..."
+   **Personal:** What would make you change your mind?
+5. **Main:** Do you agree or disagree: Attention, Algorithms & Digital Habits is a matter of personal taste.
+   **Personal:** How would you explain your choice to a friend?
 
 Example: I would opt for conscious use because the problem is design, not technology itself.
 
@@ -170,8 +269,20 @@ Quick play: Pitch a deliberately bad solution to Attention, Algorithms & Digital
 
 ## Round 4 — Scenario task: audit your phone (15 min)
 
-Student A wants to reduce screen time. Student B is a coach. Review three apps and agree on changes.
+Synonyms / antonyms: help = assist ≠ hinder · think = believe ≠ doubt · need = require ≠ have · get = obtain ≠ lose · use = employ ≠ waste · show = demonstrate ≠ hide
 
+1. **Main:** Roleplay: Student A wants to reduce screen time. Student B is a coach. Review three apps and agree on changes.
+   **Personal:** Have you ever been in a similar situation?
+2. **Main:** What would you say first in this situation?
+   **Personal:** What is easy or difficult for you in this role?
+3. **Main:** Which phrase from the frame box fits best? Why?
+   **Personal:** Which phrase would you really use?
+4. **Main:** How would you ask a follow-up question?
+   **Personal:** How do you feel when you have to do this in English?
+5. **Main:** What could go wrong, and how would you repair it?
+   **Personal:** What will you say next time?
+
+Useful frames:
 - How much time do you spend on…?
 - What does this app give you?
 - Could you turn off…?
@@ -183,13 +294,37 @@ Host script: Model one exchange (2 min). Breakout rooms of 2–3 (5 min). Swap r
 
 Frames: I suspect… / It is likely that…
 
-Prompts: What will you change about your phone use next week? What will you keep?
+Synonyms / antonyms: help = assist ≠ hinder · think = believe ≠ doubt · need = require ≠ have · get = obtain ≠ lose · use = employ ≠ waste · show = demonstrate ≠ hide
+
+1. **Main:** What will you change about your phone use next week?
+   **Personal:** What are you looking forward to?
+2. **Main:** What will you keep?
+   **Personal:** What might get in the way?
+3. **Main:** What is one thing you will not do next week? Why?
+   **Personal:** Who can help you?
+4. **Main:** Finish the statement: "Next month, I hope ..."
+   **Personal:** How will you feel when you finish?
+5. **Main:** Do you agree or disagree: small plans are better than big plans.
+   **Personal:** What is your first step?
 
 Model: I suspect I will delete two apps and keep one useful one.
 
 ## Round 6 — Outro & takeaway (5 min)
 
 Name one digital habit and one change.
+
+Synonyms / antonyms: help = assist ≠ hinder · think = believe ≠ doubt · need = require ≠ have · get = obtain ≠ lose · use = employ ≠ waste · show = demonstrate ≠ hide
+
+1. **Main:** Which self-check statement is easiest? Which is hardest?
+   **Personal:** How do you feel about your speaking today?
+2. **Main:** What is one sentence you are proud of from today?
+   **Personal:** What helped you most?
+3. **Main:** Which word or phrase will you keep?
+   **Personal:** What will you practise before the next session?
+4. **Main:** What will you do differently next time?
+   **Personal:** Who can you practise with?
+5. **Main:** Finish the statement: "Today I learned ..."
+   **Personal:** What is your one small goal?
 
 Self-check — tick the statements you can do:
 - I can discuss attention, algorithms & digital habits with reasons and examples.

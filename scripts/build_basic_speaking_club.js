@@ -277,53 +277,182 @@ function roundHead(cfg, n, extra) {
             </div>`;
 }
 
+const SYNONYM_PAIRS = {
+  'B1-B2': [
+    ['help', 'assist', 'hinder'], ['think', 'believe', 'doubt'], ['need', 'require', 'have'],
+    ['get', 'obtain', 'lose'], ['use', 'employ', 'waste'], ['show', 'demonstrate', 'hide'],
+    ['important', 'crucial', 'trivial'], ['problem', 'issue', 'solution'],
+    ['choose', 'select', 'reject'], ['start', 'begin', 'finish'], ['say', 'state', 'withhold'],
+    ['change', 'alter', 'preserve'], ['difficult', 'challenging', 'easy'],
+    ['many', 'numerous', 'few'], ['often', 'frequently', 'rarely'],
+    ['really', 'genuinely', 'barely']
+  ],
+  'C1-C2': [
+    ['help', 'facilitate', 'obstruct'], ['think', 'contend', 'dismiss'],
+    ['need', 'necessitate', 'forgo'], ['get', 'acquire', 'forfeit'],
+    ['use', 'utilise', 'squander'], ['show', 'illustrate', 'conceal'],
+    ['important', 'pivotal', 'inconsequential'], ['problem', 'predicament', 'solution'],
+    ['choose', 'opt for', 'repudiate'], ['start', 'initiate', 'terminate'],
+    ['say', 'assert', 'suppress'], ['change', 'transform', 'perpetuate'],
+    ['difficult', 'formidable', 'effortless'], ['many', 'a multiplicity of', 'a dearth of'],
+    ['often', 'with frequency', 'infrequently'], ['really', 'veritably', 'scarcely']
+  ]
+};
+
+function themeName(s) {
+  return s.vocabulary_theme || s.title;
+}
+
+function themeLower(s) {
+  return themeName(s).toLowerCase();
+}
+
+function splitQuestions(text) {
+  return String(text || '')
+    .split(/\?+/)
+    .map(part => part.trim())
+    .filter(Boolean)
+    .map(part => `${part}?`);
+}
+
+function roundItems(s, cfg, n) {
+  const words = s.words.map(w => w[0]);
+  const theme = themeName(s);
+  const lower = themeLower(s);
+  if (n === 1) {
+    return [
+      { main: `Which word is more useful for you: "${words[0]}" or "${words[1]}"? Say why.`, personal: `When did you last use "${words[0]}" in a real conversation?` },
+      { main: `Use "${words[2]}" in a true sentence about your week.`, personal: `What makes "${words[2]}" easy or hard for you to remember?` },
+      { main: `Finish the statement: "${words[3]}" matters because ...`, personal: `Who in your life would use "${words[3]}" most often?` },
+      { main: `Which two words in this round are easiest to confuse? Explain the difference.`, personal: `Which word would you like to use more confidently?` },
+      { main: `Do you agree or disagree: you can learn "${words[4]}" without translating it.`, personal: `What memory or picture helps you remember "${words[4]}"?` }
+    ];
+  }
+  if (n === 2) {
+    return [
+      { main: s.question, personal: `What is your own experience with ${lower}?` },
+      { main: `Why is ${lower} important in everyday life?`, personal: `Who do you talk to about ${lower}?` },
+      { main: `Do you agree or disagree: ${theme} is mostly a matter of habit.`, personal: `Which habit would you like to change?` },
+      { main: `Finish the statement: "For me, ${lower} is ..."`, personal: `What would you change about your own ${lower}?` },
+      { main: `Discuss this view: "${s.model}" Do you agree?`, personal: `What is one small thing you could try this week?` }
+    ];
+  }
+  if (n === 3) {
+    const choiceItems = s.choices.slice(0, 3).map((choice, i) => ({
+      main: `Which do you prefer: ${choice}? Why?`,
+      personal: [
+        `What does that choice say about your personality?`,
+        `Has that preference changed in the last five years?`,
+        `Who in your life would choose differently?`
+      ][i]
+    }));
+    return choiceItems.concat([
+      { main: `Finish the statement: "I would choose ... because ..."`, personal: `What would make you change your mind?` },
+      { main: `Do you agree or disagree: ${theme} is a matter of personal taste.`, personal: `How would you explain your choice to a friend?` }
+    ]);
+  }
+  if (n === 4) {
+    return [
+      { main: `Roleplay: ${s.roleplay.scenario}`, personal: `Have you ever been in a similar situation?` },
+      { main: `What would you say first in this situation?`, personal: `What is easy or difficult for you in this role?` },
+      { main: `Which phrase from the frame box fits best? Why?`, personal: `Which phrase would you really use?` },
+      { main: `How would you ask a follow-up question?`, personal: `How do you feel when you have to do this in English?` },
+      { main: `What could go wrong, and how would you repair it?`, personal: `What will you say next time?` }
+    ];
+  }
+  if (n === 5) {
+    const prompts = splitQuestions(s.future.prompts).slice(0, 2);
+    while (prompts.length < 2) prompts.push(`What will you do next week?`);
+    return [
+      { main: prompts[0], personal: `What are you looking forward to?` },
+      { main: prompts[1], personal: `What might get in the way?` },
+      { main: `What is one thing you will not do next week? Why?`, personal: `Who can help you?` },
+      { main: `Finish the statement: "Next month, I hope ..."`, personal: `How will you feel when you finish?` },
+      { main: `Do you agree or disagree: small plans are better than big plans.`, personal: `What is your first step?` }
+    ];
+  }
+  return [
+    { main: `Which self-check statement is easiest? Which is hardest?`, personal: `How do you feel about your speaking today?` },
+    { main: `What is one sentence you are proud of from today?`, personal: `What helped you most?` },
+    { main: `Which word or phrase will you keep?`, personal: `What will you practise before the next session?` },
+    { main: `What will you do differently next time?`, personal: `Who can you practise with?` },
+    { main: `Finish the statement: "Today I learned ..."`, personal: `What is your one small goal?` }
+  ];
+}
+
+function roundItemsHtml(items) {
+  return `            <div class="round-items">
+${items.map(item => `              <div class="round-item">
+                <div class="round-item-main">${esc(item.main)}</div>
+                <div class="round-item-personal">★ ${esc(item.personal)}</div>
+              </div>`).join('\n')}
+            </div>`;
+}
+
+function synonymBox(cfg, items) {
+  const pairs = SYNONYM_PAIRS[cfg.key];
+  if (!pairs) return '';
+  const text = items.map(item => `${item.main} ${item.personal}`).join(' ').toLowerCase();
+  const present = pairs.filter(([word]) => new RegExp(`\\b${word}\\b`).test(text));
+  const selected = (present.length >= 5 ? present : pairs).slice(0, 6);
+  const list = selected.map(([word, synonym, antonym]) => `${word} = ${synonym} ≠ ${antonym}`).join(' · ');
+  return `            <div class="frame-box synonym-box">
+              <strong>Synonyms / antonyms to stretch your answer:</strong> <code>${esc(list)}</code>
+            </div>`;
+}
+
+
 function round1(s, cfg) {
   const items = s.words.map(w => `              <div class="vocab-item">
                 <span class="vocab-word">${esc(w[0])} ${sayBtn(w[0])}</span>
                 <span class="vocab-cue">${esc(w[1])}</span>
                 <span class="vocab-pron">${esc(w[2])}</span>
               </div>`).join('\n');
+  const prompts = roundItems(s, cfg, 1);
   return `          <section class="card">
 ${roundHead(cfg, 1)}
             <p>Meet the ten words. Tap 🔊 to hear each word, repeat it, then use it in a sentence with your partner.</p>
             <div class="vocab-grid">
 ${items}
             </div>
+${synonymBox(cfg, prompts)}
             <div class="question-card">
               <p><strong>Warm-up:</strong> ${esc(s.warmup)}</p>
             </div>
             <div class="frame-box">
               <strong>Say it:</strong> <code>${esc(s.say)}</code>
             </div>
+${roundItemsHtml(prompts)}
           </section>`;
 }
 
 function round2(s, cfg) {
+  const prompts = roundItems(s, cfg, 2);
   return `          <section class="card">
 ${roundHead(cfg, 2)}
             <p>Think for 30 seconds, tell your partner, then three people share in the main room.</p>
             <div class="frame-box">
               <strong>Opinion frames:</strong> <code>${esc(cfg.opinionChunks)}</code>
             </div>
-            <div class="question-card">
-              <p><strong>Question:</strong> ${esc(s.question)} ${sayBtn(s.question)}</p>
-              <p><strong>Model:</strong> ${esc(s.model)} ${sayBtn(s.model)}</p>
+${synonymBox(cfg, prompts)}
+${roundItemsHtml(prompts)}
+            <div class="frame-box">
+              <strong>Model answer:</strong> ${esc(s.model)} ${sayBtn(s.model)}
             </div>
             <p class="care-note"><strong>Care note:</strong> Personal stories are optional. You can pass or use a fictional example.</p>
           </section>`;
 }
 
 function round3(s, cfg) {
-  const choices = s.choices.map(c => `              <li>${esc(c)}</li>`).join('\n');
+  const prompts = roundItems(s, cfg, 3);
   return `          <section class="card">
 ${roundHead(cfg, 3)}
             <p>Choose a side for each pair, then say your line with a reason.</p>
             <div class="frame-box">
               <strong>Preference frames:</strong> <code>${esc(cfg.preferenceChunks)}</code>
             </div>
-            <ul>
-${choices}
-            </ul>
+${synonymBox(cfg, prompts)}
+${roundItemsHtml(prompts)}
             <p><strong>Example:</strong> ${esc(s.pref_example)}</p>
 ${s.play ? `            <div class="question-card">
               <p><strong>Quick play:</strong> ${esc(s.play)}</p>
@@ -333,33 +462,44 @@ ${s.play ? `            <div class="question-card">
 
 function round4(s, cfg) {
   const frames = s.roleplay.frames.map(f => `              <li>${esc(f)}</li>`).join('\n');
+  const prompts = roundItems(s, cfg, 4);
   return `          <section class="card">
 ${roundHead(cfg, 4, s.roleplay.title)}
             <p>${esc(s.roleplay.scenario)}</p>
-            <ul>
+${synonymBox(cfg, prompts)}
+${roundItemsHtml(prompts)}
+            <div class="frame-box">
+              <strong>Useful frames:</strong>
+              <ul>
 ${frames}
-            </ul>
+              </ul>
+            </div>
             <p><strong>Host script:</strong> ${esc(cfg.run)}</p>
           </section>`;
 }
 
 function round5(s, cfg) {
+  const prompts = roundItems(s, cfg, 5);
   return `          <section class="card">
 ${roundHead(cfg, 5)}
             <div class="frame-box">
               <strong>Future frames:</strong> <code>${esc(s.future.chunks)}</code>
             </div>
-            <div class="question-card">
-              <p><strong>Prompts:</strong> ${esc(s.future.prompts)} ${sayBtn(s.future.prompts)}</p>
-              <p><strong>Model:</strong> ${esc(s.future.model)} ${sayBtn(s.future.model)}</p>
+${synonymBox(cfg, prompts)}
+${roundItemsHtml(prompts)}
+            <div class="frame-box">
+              <strong>Model answer:</strong> ${esc(s.future.model)} ${sayBtn(s.future.model)}
             </div>
           </section>`;
 }
 
 function round6(s, cfg) {
+  const prompts = roundItems(s, cfg, 6);
   return `          <section class="card">
 ${roundHead(cfg, 6)}
             <p><strong>Wrap-up:</strong> ${esc(s.takeaway)}</p>
+${synonymBox(cfg, prompts)}
+${roundItemsHtml(prompts)}
 ${Array.isArray(s.self_check) && s.self_check.length ? `            <div class="question-card">
               <p><strong>Self-check:</strong> tick the statements you can do.</p>
               <ul>
@@ -461,7 +601,21 @@ function renderHtml(s, cfg, template) {
   return stampHtml(html).html;
 }
 
+function mdRoundItems(items) {
+  return items.map((item, i) => `${i + 1}. **Main:** ${item.main}\n   **Personal:** ${item.personal}`).join('\n');
+}
+
+function mdSynonyms(cfg, items) {
+  const pairs = SYNONYM_PAIRS[cfg.key];
+  if (!pairs) return '';
+  const text = items.map(item => `${item.main} ${item.personal}`).join(' ').toLowerCase();
+  const present = pairs.filter(([word]) => new RegExp(`\\b${word}\\b`).test(text));
+  const selected = (present.length >= 5 ? present : pairs).slice(0, 6);
+  return `Synonyms / antonyms: ${selected.map(([word, synonym, antonym]) => `${word} = ${synonym} ≠ ${antonym}`).join(' · ')}\n\n`;
+}
+
 function renderMarkdown(s, cfg) {
+  const roundPrompts = [1, 2, 3, 4, 5, 6].map(n => roundItems(s, cfg, n));
   const vocabulary = s.words.map(w => ({
     word: w[0],
     pos: w[3],
@@ -492,7 +646,8 @@ function renderMarkdown(s, cfg) {
       title,
       minutes: (cfg.roundMinutes || ROUND_MINUTES)[i],
       goal: cfg.roundGoals[i],
-      frame: [s.say, cfg.opinionChunks, cfg.preferenceChunks, s.roleplay.frames[0], s.future.chunks, s.takeaway][i]
+      frame: [s.say, cfg.opinionChunks, cfg.preferenceChunks, s.roleplay.frames[0], s.future.chunks, s.takeaway][i],
+      items: roundPrompts[i]
     })),
     mistakes: []
   };
@@ -525,11 +680,13 @@ Warm-up: ${s.warmup}
 
 Say it: ${s.say}
 
+${mdSynonyms(cfg, roundPrompts[0])}${mdRoundItems(roundPrompts[0])}
+
 ## Round 2 — ${cfg.roundTitles[1]} (${(cfg.roundMinutes || ROUND_MINUTES)[1]} min)
 
 Frames: ${cfg.opinionChunks}
 
-Question: ${s.question}
+${mdSynonyms(cfg, roundPrompts[1])}${mdRoundItems(roundPrompts[1])}
 
 Model: ${s.model}
 
@@ -539,7 +696,7 @@ Care note: Personal stories are optional. You can pass or use a fictional exampl
 
 Frames: ${cfg.preferenceChunks}
 
-${s.choices.map(c => `- ${c}`).join('\n')}
+${mdSynonyms(cfg, roundPrompts[2])}${mdRoundItems(roundPrompts[2])}
 
 Example: ${s.pref_example}
 
@@ -547,8 +704,9 @@ Quick play: ${s.play || ''}
 
 ## Round 4 — ${cfg.roundTitles[3]}: ${s.roleplay.title} (${(cfg.roundMinutes || ROUND_MINUTES)[3]} min)
 
-${s.roleplay.scenario}
+${mdSynonyms(cfg, roundPrompts[3])}${mdRoundItems(roundPrompts[3])}
 
+Useful frames:
 ${s.roleplay.frames.map(f => `- ${f}`).join('\n')}
 
 Host script: ${cfg.run}
@@ -557,13 +715,15 @@ Host script: ${cfg.run}
 
 Frames: ${s.future.chunks}
 
-Prompts: ${s.future.prompts}
+${mdSynonyms(cfg, roundPrompts[4])}${mdRoundItems(roundPrompts[4])}
 
 Model: ${s.future.model}
 
 ## Round 6 — ${cfg.roundTitles[5]} (${(cfg.roundMinutes || ROUND_MINUTES)[5]} min)
 
 ${s.takeaway}
+
+${mdSynonyms(cfg, roundPrompts[5])}${mdRoundItems(roundPrompts[5])}
 
 Self-check — tick the statements you can do:
 ${(s.self_check || []).map(x => `- ${x}`).join('\n')}

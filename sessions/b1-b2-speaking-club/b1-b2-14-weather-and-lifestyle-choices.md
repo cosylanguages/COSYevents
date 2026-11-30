@@ -89,31 +89,97 @@ rounds:
     minutes: 8
     goal: Use ten target words accurately.
     frame: When the weather is…, I…
+    items:
+      - main: 'Which word is more useful for you: "climate" or "heatwave"? Say why.'
+        personal: When did you last use "climate" in a real conversation?
+      - main: Use "adaptation" in a true sentence about your week.
+        personal: What makes "adaptation" easy or hard for you to remember?
+      - main: 'Finish the statement: "outdoor lifestyle" matters because ...'
+        personal: Who in your life would use "outdoor lifestyle" most often?
+      - main: Which two words in this round are easiest to confuse? Explain the difference.
+        personal: Which word would you like to use more confidently?
+      - main: 'Do you agree or disagree: you can learn "forecast" without translating it.'
+        personal: What memory or picture helps you remember "forecast"?
   - round: 2
     title: Discussion + hedging language
     minutes: 12
     goal: Develop an argument with hedging.
     frame: From my point of view… / It seems to me… / I would argue that… / I take your point, but…
+    items:
+      - main: How does climate shape the way a country lives?
+        personal: What is your own experience with climate, adaptation & everyday choices?
+      - main: Why is climate, adaptation & everyday choices important in everyday life?
+        personal: Who do you talk to about climate, adaptation & everyday choices?
+      - main: 'Do you agree or disagree: Climate, Adaptation & Everyday Choices is mostly a matter of habit.'
+        personal: Which habit would you like to change?
+      - main: 'Finish the statement: "For me, climate, adaptation & everyday choices is ..."'
+        personal: What would you change about your own climate, adaptation & everyday choices?
+      - main: 'Discuss this view: "It seems to me that climate shapes everything from architecture to daily routines, so a changing climate will change how we live." Do you agree?'
+        personal: What is one small thing you could try this week?
   - round: 3
     title: Dilemma + stance frames
     minutes: 10
     goal: Take a stance on a dilemma.
     frame: I would opt for… / I lean towards… because… / … appeals to me because…
+    items:
+      - main: 'Which do you prefer: adapt to the climate or fight it? Why?'
+        personal: What does that choice say about your personality?
+      - main: 'Which do you prefer: an outdoor life or an indoor life? Why?'
+        personal: Has that preference changed in the last five years?
+      - main: 'Which do you prefer: stay in one place or move? Why?'
+        personal: Who in your life would choose differently?
+      - main: 'Finish the statement: "I would choose ... because ..."'
+        personal: What would make you change your mind?
+      - main: 'Do you agree or disagree: Climate, Adaptation & Everyday Choices is a matter of personal taste.'
+        personal: How would you explain your choice to a friend?
   - round: 4
     title: Scenario task
     minutes: 15
     goal: Negotiate a realistic scenario.
     frame: The forecast says…
+    items:
+      - main: 'Roleplay: Student A is a city planner. Student B is a resident. Agree on three measures for a heatwave.'
+        personal: Have you ever been in a similar situation?
+      - main: What would you say first in this situation?
+        personal: What is easy or difficult for you in this role?
+      - main: Which phrase from the frame box fits best? Why?
+        personal: Which phrase would you really use?
+      - main: How would you ask a follow-up question?
+        personal: How do you feel when you have to do this in English?
+      - main: What could go wrong, and how would you repair it?
+        personal: What will you say next time?
   - round: 5
     title: Speculation & projection
     minutes: 8
     goal: Speculate about causes and effects.
     frame: It is likely that… / I suspect…
+    items:
+      - main: How will your city change in ten years?
+        personal: What are you looking forward to?
+      - main: What will you do?
+        personal: What might get in the way?
+      - main: What is one thing you will not do next week? Why?
+        personal: Who can help you?
+      - main: 'Finish the statement: "Next month, I hope ..."'
+        personal: How will you feel when you finish?
+      - main: 'Do you agree or disagree: small plans are better than big plans.'
+        personal: What is your first step?
   - round: 6
     title: Outro & takeaway
     minutes: 5
     goal: Consolidate one structure and one correction.
     frame: Name one climate effect and one adaptation.
+    items:
+      - main: Which self-check statement is easiest? Which is hardest?
+        personal: How do you feel about your speaking today?
+      - main: What is one sentence you are proud of from today?
+        personal: What helped you most?
+      - main: Which word or phrase will you keep?
+        personal: What will you practise before the next session?
+      - main: What will you do differently next time?
+        personal: Who can you practise with?
+      - main: 'Finish the statement: "Today I learned ..."'
+        personal: What is your one small goal?
 mistakes: []
 ---
 
@@ -146,11 +212,35 @@ Warm-up: How does the weather change your daily plans?
 
 Say it: When the weather is…, I…
 
+Synonyms / antonyms: help = assist ≠ hinder · think = believe ≠ doubt · need = require ≠ have · get = obtain ≠ lose · use = employ ≠ waste · show = demonstrate ≠ hide
+
+1. **Main:** Which word is more useful for you: "climate" or "heatwave"? Say why.
+   **Personal:** When did you last use "climate" in a real conversation?
+2. **Main:** Use "adaptation" in a true sentence about your week.
+   **Personal:** What makes "adaptation" easy or hard for you to remember?
+3. **Main:** Finish the statement: "outdoor lifestyle" matters because ...
+   **Personal:** Who in your life would use "outdoor lifestyle" most often?
+4. **Main:** Which two words in this round are easiest to confuse? Explain the difference.
+   **Personal:** Which word would you like to use more confidently?
+5. **Main:** Do you agree or disagree: you can learn "forecast" without translating it.
+   **Personal:** What memory or picture helps you remember "forecast"?
+
 ## Round 2 — Discussion + hedging language (12 min)
 
 Frames: From my point of view… / It seems to me… / I would argue that… / I take your point, but…
 
-Question: How does climate shape the way a country lives?
+Synonyms / antonyms: help = assist ≠ hinder · think = believe ≠ doubt · need = require ≠ have · get = obtain ≠ lose · use = employ ≠ waste · show = demonstrate ≠ hide
+
+1. **Main:** How does climate shape the way a country lives?
+   **Personal:** What is your own experience with climate, adaptation & everyday choices?
+2. **Main:** Why is climate, adaptation & everyday choices important in everyday life?
+   **Personal:** Who do you talk to about climate, adaptation & everyday choices?
+3. **Main:** Do you agree or disagree: Climate, Adaptation & Everyday Choices is mostly a matter of habit.
+   **Personal:** Which habit would you like to change?
+4. **Main:** Finish the statement: "For me, climate, adaptation & everyday choices is ..."
+   **Personal:** What would you change about your own climate, adaptation & everyday choices?
+5. **Main:** Discuss this view: "It seems to me that climate shapes everything from architecture to daily routines, so a changing climate will change how we live." Do you agree?
+   **Personal:** What is one small thing you could try this week?
 
 Model: It seems to me that climate shapes everything from architecture to daily routines, so a changing climate will change how we live.
 
@@ -160,9 +250,18 @@ Care note: Personal stories are optional. You can pass or use a fictional exampl
 
 Frames: I would opt for… / I lean towards… because… / … appeals to me because…
 
-- adapt to the climate or fight it
-- an outdoor life or an indoor life
-- stay in one place or move
+Synonyms / antonyms: help = assist ≠ hinder · think = believe ≠ doubt · need = require ≠ have · get = obtain ≠ lose · use = employ ≠ waste · show = demonstrate ≠ hide
+
+1. **Main:** Which do you prefer: adapt to the climate or fight it? Why?
+   **Personal:** What does that choice say about your personality?
+2. **Main:** Which do you prefer: an outdoor life or an indoor life? Why?
+   **Personal:** Has that preference changed in the last five years?
+3. **Main:** Which do you prefer: stay in one place or move? Why?
+   **Personal:** Who in your life would choose differently?
+4. **Main:** Finish the statement: "I would choose ... because ..."
+   **Personal:** What would make you change your mind?
+5. **Main:** Do you agree or disagree: Climate, Adaptation & Everyday Choices is a matter of personal taste.
+   **Personal:** How would you explain your choice to a friend?
 
 Example: I would opt for adapting our cities because moving is not possible for everyone.
 
@@ -170,8 +269,20 @@ Quick play: Pitch a deliberately bad solution to Climate, Adaptation & Everyday 
 
 ## Round 4 — Scenario task: plan for extreme weather (15 min)
 
-Student A is a city planner. Student B is a resident. Agree on three measures for a heatwave.
+Synonyms / antonyms: help = assist ≠ hinder · think = believe ≠ doubt · need = require ≠ have · get = obtain ≠ lose · use = employ ≠ waste · show = demonstrate ≠ hide
 
+1. **Main:** Roleplay: Student A is a city planner. Student B is a resident. Agree on three measures for a heatwave.
+   **Personal:** Have you ever been in a similar situation?
+2. **Main:** What would you say first in this situation?
+   **Personal:** What is easy or difficult for you in this role?
+3. **Main:** Which phrase from the frame box fits best? Why?
+   **Personal:** Which phrase would you really use?
+4. **Main:** How would you ask a follow-up question?
+   **Personal:** How do you feel when you have to do this in English?
+5. **Main:** What could go wrong, and how would you repair it?
+   **Personal:** What will you say next time?
+
+Useful frames:
 - The forecast says…
 - We should prepare by…
 - That would help because…
@@ -183,13 +294,37 @@ Host script: Model one exchange (2 min). Breakout rooms of 2–3 (5 min). Swap r
 
 Frames: It is likely that… / I suspect…
 
-Prompts: How will your city change in ten years? What will you do?
+Synonyms / antonyms: help = assist ≠ hinder · think = believe ≠ doubt · need = require ≠ have · get = obtain ≠ lose · use = employ ≠ waste · show = demonstrate ≠ hide
+
+1. **Main:** How will your city change in ten years?
+   **Personal:** What are you looking forward to?
+2. **Main:** What will you do?
+   **Personal:** What might get in the way?
+3. **Main:** What is one thing you will not do next week? Why?
+   **Personal:** Who can help you?
+4. **Main:** Finish the statement: "Next month, I hope ..."
+   **Personal:** How will you feel when you finish?
+5. **Main:** Do you agree or disagree: small plans are better than big plans.
+   **Personal:** What is your first step?
 
 Model: It is likely that we will see more heatwaves and need more shade.
 
 ## Round 6 — Outro & takeaway (5 min)
 
 Name one climate effect and one adaptation.
+
+Synonyms / antonyms: help = assist ≠ hinder · think = believe ≠ doubt · need = require ≠ have · get = obtain ≠ lose · use = employ ≠ waste · show = demonstrate ≠ hide
+
+1. **Main:** Which self-check statement is easiest? Which is hardest?
+   **Personal:** How do you feel about your speaking today?
+2. **Main:** What is one sentence you are proud of from today?
+   **Personal:** What helped you most?
+3. **Main:** Which word or phrase will you keep?
+   **Personal:** What will you practise before the next session?
+4. **Main:** What will you do differently next time?
+   **Personal:** Who can you practise with?
+5. **Main:** Finish the statement: "Today I learned ..."
+   **Personal:** What is your one small goal?
 
 Self-check — tick the statements you can do:
 - I can discuss climate, adaptation & everyday choices with reasons and examples.

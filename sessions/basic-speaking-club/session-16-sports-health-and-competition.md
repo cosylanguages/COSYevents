@@ -89,31 +89,97 @@ rounds:
     minutes: 12
     goal: Recognise and say ten core words.
     frame: I play football. / I go swimming.
+    items:
+      - main: 'Which word is more useful for you: "run" or "swim"? Say why.'
+        personal: When did you last use "run" in a real conversation?
+      - main: Use "football" in a true sentence about your week.
+        personal: What makes "football" easy or hard for you to remember?
+      - main: 'Finish the statement: "gym" matters because ...'
+        personal: Who in your life would use "gym" most often?
+      - main: Which two words in this round are easiest to confuse? Explain the difference.
+        personal: Which word would you like to use more confidently?
+      - main: 'Do you agree or disagree: you can learn "team" without translating it.'
+        personal: What memory or picture helps you remember "team"?
   - round: 2
     title: Discussion + opinion chunks
     minutes: 10
     goal: Give one opinion.
     frame: I think… / For me… / It is good. / It is bad.
+    items:
+      - main: What sport do you enjoy, or why not?
+        personal: What is your own experience with sports, health & competition?
+      - main: Why is sports, health & competition important in everyday life?
+        personal: Who do you talk to about sports, health & competition?
+      - main: 'Do you agree or disagree: Sports, Health & Competition is mostly a matter of habit.'
+        personal: Which habit would you like to change?
+      - main: 'Finish the statement: "For me, sports, health & competition is ..."'
+        personal: What would you change about your own sports, health & competition?
+      - main: 'Discuss this view: "I think sport is good because I sleep better after it." Do you agree?'
+        personal: What is one small thing you could try this week?
   - round: 3
     title: This or that + preference chunks
     minutes: 8
     goal: Choose between two options and say why.
     frame: I prefer… / I like [A] more than [B]. / [A] is better for me.
+    items:
+      - main: 'Which do you prefer: play a sport or watch a sport? Why?'
+        personal: What does that choice say about your personality?
+      - main: 'Which do you prefer: exercise alone or in a team? Why?'
+        personal: Has that preference changed in the last five years?
+      - main: 'Which do you prefer: exercise in the morning or in the evening? Why?'
+        personal: Who in your life would choose differently?
+      - main: 'Finish the statement: "I would choose ... because ..."'
+        personal: What would make you change your mind?
+      - main: 'Do you agree or disagree: Sports, Health & Competition is a matter of personal taste.'
+        personal: How would you explain your choice to a friend?
   - round: 4
     title: Real-life mini-action
     minutes: 15
     goal: Complete a short real-life exchange.
     frame: I want to join the gym.
+    items:
+      - main: 'Roleplay: Student A works at a gym. Student B wants to join.'
+        personal: Have you ever been in a similar situation?
+      - main: What would you say first in this situation?
+        personal: What is easy or difficult for you in this role?
+      - main: Which phrase from the frame box fits best? Why?
+        personal: Which phrase would you really use?
+      - main: How would you ask a follow-up question?
+        personal: How do you feel when you have to do this in English?
+      - main: What could go wrong, and how would you repair it?
+        personal: What will you say next time?
   - round: 5
     title: Looking ahead
     minutes: 8
     goal: Say one simple plan.
     frame: Next week, I will… / This year, I want to…
+    items:
+      - main: What will you do for your body next week?
+        personal: What are you looking forward to?
+      - main: What do you want to try this year?
+        personal: What might get in the way?
+      - main: What is one thing you will not do next week? Why?
+        personal: Who can help you?
+      - main: 'Finish the statement: "Next month, I hope ..."'
+        personal: How will you feel when you finish?
+      - main: 'Do you agree or disagree: small plans are better than big plans.'
+        personal: What is your first step?
   - round: 6
     title: Outro & takeaway
     minutes: 5
     goal: Keep one word and one small goal.
     frame: One sport word + one thing you will do next week.
+    items:
+      - main: Which self-check statement is easiest? Which is hardest?
+        personal: How do you feel about your speaking today?
+      - main: What is one sentence you are proud of from today?
+        personal: What helped you most?
+      - main: Which word or phrase will you keep?
+        personal: What will you practise before the next session?
+      - main: What will you do differently next time?
+        personal: Who can you practise with?
+      - main: 'Finish the statement: "Today I learned ..."'
+        personal: What is your one small goal?
 mistakes: []
 ---
 
@@ -146,11 +212,31 @@ Warm-up: Mime one sport. Your partner says the word.
 
 Say it: I play football. / I go swimming.
 
+1. **Main:** Which word is more useful for you: "run" or "swim"? Say why.
+   **Personal:** When did you last use "run" in a real conversation?
+2. **Main:** Use "football" in a true sentence about your week.
+   **Personal:** What makes "football" easy or hard for you to remember?
+3. **Main:** Finish the statement: "gym" matters because ...
+   **Personal:** Who in your life would use "gym" most often?
+4. **Main:** Which two words in this round are easiest to confuse? Explain the difference.
+   **Personal:** Which word would you like to use more confidently?
+5. **Main:** Do you agree or disagree: you can learn "team" without translating it.
+   **Personal:** What memory or picture helps you remember "team"?
+
 ## Round 2 — Discussion + opinion chunks (10 min)
 
 Frames: I think… / For me… / It is good. / It is bad.
 
-Question: What sport do you enjoy, or why not?
+1. **Main:** What sport do you enjoy, or why not?
+   **Personal:** What is your own experience with sports, health & competition?
+2. **Main:** Why is sports, health & competition important in everyday life?
+   **Personal:** Who do you talk to about sports, health & competition?
+3. **Main:** Do you agree or disagree: Sports, Health & Competition is mostly a matter of habit.
+   **Personal:** Which habit would you like to change?
+4. **Main:** Finish the statement: "For me, sports, health & competition is ..."
+   **Personal:** What would you change about your own sports, health & competition?
+5. **Main:** Discuss this view: "I think sport is good because I sleep better after it." Do you agree?
+   **Personal:** What is one small thing you could try this week?
 
 Model: I think sport is good because I sleep better after it.
 
@@ -160,9 +246,16 @@ Care note: Personal stories are optional. You can pass or use a fictional exampl
 
 Frames: I prefer… / I like [A] more than [B]. / [A] is better for me.
 
-- play a sport or watch a sport
-- exercise alone or in a team
-- exercise in the morning or in the evening
+1. **Main:** Which do you prefer: play a sport or watch a sport? Why?
+   **Personal:** What does that choice say about your personality?
+2. **Main:** Which do you prefer: exercise alone or in a team? Why?
+   **Personal:** Has that preference changed in the last five years?
+3. **Main:** Which do you prefer: exercise in the morning or in the evening? Why?
+   **Personal:** Who in your life would choose differently?
+4. **Main:** Finish the statement: "I would choose ... because ..."
+   **Personal:** What would make you change your mind?
+5. **Main:** Do you agree or disagree: Sports, Health & Competition is a matter of personal taste.
+   **Personal:** How would you explain your choice to a friend?
 
 Example: I prefer the evening because I am tired in the morning.
 
@@ -170,8 +263,18 @@ Quick play: This or that: play a sport or watch a sport. Which do you choose? Te
 
 ## Round 4 — Real-life mini-action: join a gym (15 min)
 
-Student A works at a gym. Student B wants to join.
+1. **Main:** Roleplay: Student A works at a gym. Student B wants to join.
+   **Personal:** Have you ever been in a similar situation?
+2. **Main:** What would you say first in this situation?
+   **Personal:** What is easy or difficult for you in this role?
+3. **Main:** Which phrase from the frame box fits best? Why?
+   **Personal:** Which phrase would you really use?
+4. **Main:** How would you ask a follow-up question?
+   **Personal:** How do you feel when you have to do this in English?
+5. **Main:** What could go wrong, and how would you repair it?
+   **Personal:** What will you say next time?
 
+Useful frames:
 - I want to join the gym.
 - How much is it?
 - Thirty euros a month.
@@ -185,13 +288,33 @@ Host script: Show the model with one pair (2 min). Breakout rooms of 2 (5 min). 
 
 Frames: Next week, I will… / This year, I want to…
 
-Prompts: What will you do for your body next week? What do you want to try this year?
+1. **Main:** What will you do for your body next week?
+   **Personal:** What are you looking forward to?
+2. **Main:** What do you want to try this year?
+   **Personal:** What might get in the way?
+3. **Main:** What is one thing you will not do next week? Why?
+   **Personal:** Who can help you?
+4. **Main:** Finish the statement: "Next month, I hope ..."
+   **Personal:** How will you feel when you finish?
+5. **Main:** Do you agree or disagree: small plans are better than big plans.
+   **Personal:** What is your first step?
 
 Model: Next week I will swim two times.
 
 ## Round 6 — Outro & takeaway (5 min)
 
 One sport word + one thing you will do next week.
+
+1. **Main:** Which self-check statement is easiest? Which is hardest?
+   **Personal:** How do you feel about your speaking today?
+2. **Main:** What is one sentence you are proud of from today?
+   **Personal:** What helped you most?
+3. **Main:** Which word or phrase will you keep?
+   **Personal:** What will you practise before the next session?
+4. **Main:** What will you do differently next time?
+   **Personal:** Who can you practise with?
+5. **Main:** Finish the statement: "Today I learned ..."
+   **Personal:** What is your one small goal?
 
 Self-check — tick the statements you can do:
 - I can say the ten words for sports, health & competition.

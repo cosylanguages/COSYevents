@@ -89,31 +89,97 @@ rounds:
     minutes: 8
     goal: Use ten nuanced items with precision.
     frame: It could be contended that…
+    items:
+      - main: 'Which word is more useful for you: "gastronomy" or "conviviality"? Say why.'
+        personal: When did you last use "gastronomy" in a real conversation?
+      - main: Use "hospitality" in a true sentence about your week.
+        personal: What makes "hospitality" easy or hard for you to remember?
+      - main: 'Finish the statement: "service economy" matters because ...'
+        personal: Who in your life would use "service economy" most often?
+      - main: Which two words in this round are easiest to confuse? Explain the difference.
+        personal: Which word would you like to use more confidently?
+      - main: 'Do you agree or disagree: you can learn "tipping" without translating it.'
+        personal: What memory or picture helps you remember "tipping"?
   - round: 2
     title: Debate + rhetorical frames
     minutes: 12
     goal: Build a structured argument.
     frame: It is worth considering… / One could argue… / The way I see it… / That may be true up to a point, but…
+    items:
+      - main: What would be gained and lost by abolishing tipping for a service charge?
+        personal: What is your own experience with tipping, service & the ethics of hospitality?
+      - main: Why is tipping, service & the ethics of hospitality important in everyday life?
+        personal: Who do you talk to about tipping, service & the ethics of hospitality?
+      - main: 'Do you agree or disagree: Tipping, Service & the Ethics of Hospitality is mostly a matter of habit.'
+        personal: Which habit would you like to change?
+      - main: 'Finish the statement: "For me, tipping, service & the ethics of hospitality is ..."'
+        personal: What would you change about your own tipping, service & the ethics of hospitality?
+      - main: 'Discuss this view: "The stronger argument is that tipping hides labour costs and makes pay unpredictable, so a transparent service charge is fairer." Do you agree?'
+        personal: What is one small thing you could try this week?
   - round: 3
     title: Position choice + concession
     minutes: 10
     goal: Defend a position and concede a point.
     frame: I would favour… / I am inclined to… because… / On balance, … seems preferable because…
+    items:
+      - main: 'Which do you prefer: tipping or service charge? Why?'
+        personal: What does that choice say about your personality?
+      - main: 'Which do you prefer: exclusivity or openness? Why?'
+        personal: Has that preference changed in the last five years?
+      - main: 'Which do you prefer: local dishes or global menus? Why?'
+        personal: Who in your life would choose differently?
+      - main: 'Finish the statement: "I would choose ... because ..."'
+        personal: What would make you change your mind?
+      - main: 'Do you agree or disagree: Tipping, Service & the Ethics of Hospitality is a matter of personal taste.'
+        personal: How would you explain your choice to a friend?
   - round: 4
     title: Scenario / roleplay
     minutes: 15
     goal: Handle a complex scenario.
     frame: What makes a place authentic?
+    items:
+      - main: 'Roleplay: Student A is a restaurant critic. Student B is a restaurateur. Debate authenticity, pricing and hospitality.'
+        personal: Have you ever been in a similar situation?
+      - main: What would you say first in this situation?
+        personal: What is easy or difficult for you in this role?
+      - main: Which phrase from the frame box fits best? Why?
+        personal: Which phrase would you really use?
+      - main: How would you ask a follow-up question?
+        personal: How do you feel when you have to do this in English?
+      - main: What could go wrong, and how would you repair it?
+        personal: What will you say next time?
   - round: 5
     title: Projection & implications
     minutes: 8
     goal: Project consequences and implications.
     frame: This may well… / The likely upshot is…
+    items:
+      - main: How will dining change in ten years?
+        personal: What are you looking forward to?
+      - main: What should be preserved?
+        personal: What might get in the way?
+      - main: What is one thing you will not do next week? Why?
+        personal: Who can help you?
+      - main: 'Finish the statement: "Next month, I hope ..."'
+        personal: How will you feel when you finish?
+      - main: 'Do you agree or disagree: small plans are better than big plans.'
+        personal: What is your first step?
   - round: 6
     title: Outro & takeaway
     minutes: 5
     goal: Refine register and repair one error.
     frame: Name one social function of restaurants and one tension.
+    items:
+      - main: Which self-check statement is easiest? Which is hardest?
+        personal: How do you feel about your speaking today?
+      - main: What is one sentence you are proud of from today?
+        personal: What helped you most?
+      - main: Which word or phrase will you keep?
+        personal: What will you practise before the next session?
+      - main: What will you do differently next time?
+        personal: Who can you practise with?
+      - main: 'Finish the statement: "Today I learned ..."'
+        personal: What is your one small goal?
 mistakes: []
 ---
 
@@ -146,11 +212,35 @@ Warm-up: Is a restaurant a business, a cultural institution, or both?
 
 Say it: It could be contended that…
 
+Synonyms / antonyms: help = facilitate ≠ obstruct · think = contend ≠ dismiss · need = necessitate ≠ forgo · get = acquire ≠ forfeit · use = utilise ≠ squander · show = illustrate ≠ conceal
+
+1. **Main:** Which word is more useful for you: "gastronomy" or "conviviality"? Say why.
+   **Personal:** When did you last use "gastronomy" in a real conversation?
+2. **Main:** Use "hospitality" in a true sentence about your week.
+   **Personal:** What makes "hospitality" easy or hard for you to remember?
+3. **Main:** Finish the statement: "service economy" matters because ...
+   **Personal:** Who in your life would use "service economy" most often?
+4. **Main:** Which two words in this round are easiest to confuse? Explain the difference.
+   **Personal:** Which word would you like to use more confidently?
+5. **Main:** Do you agree or disagree: you can learn "tipping" without translating it.
+   **Personal:** What memory or picture helps you remember "tipping"?
+
 ## Round 2 — Debate + rhetorical frames (12 min)
 
 Frames: It is worth considering… / One could argue… / The way I see it… / That may be true up to a point, but…
 
-Question: What would be gained and lost by abolishing tipping for a service charge?
+Synonyms / antonyms: help = facilitate ≠ obstruct · think = contend ≠ dismiss · need = necessitate ≠ forgo · get = acquire ≠ forfeit · use = utilise ≠ squander · show = illustrate ≠ conceal
+
+1. **Main:** What would be gained and lost by abolishing tipping for a service charge?
+   **Personal:** What is your own experience with tipping, service & the ethics of hospitality?
+2. **Main:** Why is tipping, service & the ethics of hospitality important in everyday life?
+   **Personal:** Who do you talk to about tipping, service & the ethics of hospitality?
+3. **Main:** Do you agree or disagree: Tipping, Service & the Ethics of Hospitality is mostly a matter of habit.
+   **Personal:** Which habit would you like to change?
+4. **Main:** Finish the statement: "For me, tipping, service & the ethics of hospitality is ..."
+   **Personal:** What would you change about your own tipping, service & the ethics of hospitality?
+5. **Main:** Discuss this view: "The stronger argument is that tipping hides labour costs and makes pay unpredictable, so a transparent service charge is fairer." Do you agree?
+   **Personal:** What is one small thing you could try this week?
 
 Model: The stronger argument is that tipping hides labour costs and makes pay unpredictable, so a transparent service charge is fairer.
 
@@ -160,9 +250,18 @@ Care note: Personal stories are optional. You can pass or use a fictional exampl
 
 Frames: I would favour… / I am inclined to… because… / On balance, … seems preferable because…
 
-- tipping or service charge
-- exclusivity or openness
-- local dishes or global menus
+Synonyms / antonyms: help = facilitate ≠ obstruct · think = contend ≠ dismiss · need = necessitate ≠ forgo · get = acquire ≠ forfeit · use = utilise ≠ squander · show = illustrate ≠ conceal
+
+1. **Main:** Which do you prefer: tipping or service charge? Why?
+   **Personal:** What does that choice say about your personality?
+2. **Main:** Which do you prefer: exclusivity or openness? Why?
+   **Personal:** Has that preference changed in the last five years?
+3. **Main:** Which do you prefer: local dishes or global menus? Why?
+   **Personal:** Who in your life would choose differently?
+4. **Main:** Finish the statement: "I would choose ... because ..."
+   **Personal:** What would make you change your mind?
+5. **Main:** Do you agree or disagree: Tipping, Service & the Ethics of Hospitality is a matter of personal taste.
+   **Personal:** How would you explain your choice to a friend?
 
 Example: On balance, I favour a service charge because it makes the cost visible.
 
@@ -170,8 +269,20 @@ Quick play: This or that: tipping or service charge. Which do you choose? Defend
 
 ## Round 4 — Scenario / roleplay: interrogate a restaurant critic (15 min)
 
-Student A is a restaurant critic. Student B is a restaurateur. Debate authenticity, pricing and hospitality.
+Synonyms / antonyms: help = facilitate ≠ obstruct · think = contend ≠ dismiss · need = necessitate ≠ forgo · get = acquire ≠ forfeit · use = utilise ≠ squander · show = illustrate ≠ conceal
 
+1. **Main:** Roleplay: Student A is a restaurant critic. Student B is a restaurateur. Debate authenticity, pricing and hospitality.
+   **Personal:** Have you ever been in a similar situation?
+2. **Main:** What would you say first in this situation?
+   **Personal:** What is easy or difficult for you in this role?
+3. **Main:** Which phrase from the frame box fits best? Why?
+   **Personal:** Which phrase would you really use?
+4. **Main:** How would you ask a follow-up question?
+   **Personal:** How do you feel when you have to do this in English?
+5. **Main:** What could go wrong, and how would you repair it?
+   **Personal:** What will you say next time?
+
+Useful frames:
 - What makes a place authentic?
 - That may be true, but…
 - Who can afford it?
@@ -183,13 +294,37 @@ Host script: Model one position (2 min). Breakout rooms of 2–3 (5 min). Swap r
 
 Frames: This may well… / The likely upshot is…
 
-Prompts: How will dining change in ten years? What should be preserved?
+Synonyms / antonyms: help = facilitate ≠ obstruct · think = contend ≠ dismiss · need = necessitate ≠ forgo · get = acquire ≠ forfeit · use = utilise ≠ squander · show = illustrate ≠ conceal
+
+1. **Main:** How will dining change in ten years?
+   **Personal:** What are you looking forward to?
+2. **Main:** What should be preserved?
+   **Personal:** What might get in the way?
+3. **Main:** What is one thing you will not do next week? Why?
+   **Personal:** Who can help you?
+4. **Main:** Finish the statement: "Next month, I hope ..."
+   **Personal:** How will you feel when you finish?
+5. **Main:** Do you agree or disagree: small plans are better than big plans.
+   **Personal:** What is your first step?
 
 Model: The likely upshot is that labour costs will rise and menus will shrink.
 
 ## Round 6 — Outro & takeaway (5 min)
 
 Name one social function of restaurants and one tension.
+
+Synonyms / antonyms: help = facilitate ≠ obstruct · think = contend ≠ dismiss · need = necessitate ≠ forgo · get = acquire ≠ forfeit · use = utilise ≠ squander · show = illustrate ≠ conceal
+
+1. **Main:** Which self-check statement is easiest? Which is hardest?
+   **Personal:** How do you feel about your speaking today?
+2. **Main:** What is one sentence you are proud of from today?
+   **Personal:** What helped you most?
+3. **Main:** Which word or phrase will you keep?
+   **Personal:** What will you practise before the next session?
+4. **Main:** What will you do differently next time?
+   **Personal:** Who can you practise with?
+5. **Main:** Finish the statement: "Today I learned ..."
+   **Personal:** What is your one small goal?
 
 Self-check — tick the statements you can do:
 - I can argue a position on tipping, service & the ethics of hospitality with evidence and concession.

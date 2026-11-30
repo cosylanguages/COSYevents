@@ -89,31 +89,97 @@ rounds:
     minutes: 8
     goal: Use ten nuanced items with precision.
     frame: One could argue that…
+    items:
+      - main: 'Which word is more useful for you: "deadline" or "time pressure"? Say why.'
+        personal: When did you last use "deadline" in a real conversation?
+      - main: Use "procrastination" in a true sentence about your week.
+        personal: What makes "procrastination" easy or hard for you to remember?
+      - main: 'Finish the statement: "time discipline" matters because ...'
+        personal: Who in your life would use "time discipline" most often?
+      - main: Which two words in this round are easiest to confuse? Explain the difference.
+        personal: Which word would you like to use more confidently?
+      - main: 'Do you agree or disagree: you can learn "temporal flexibility" without translating it.'
+        personal: What memory or picture helps you remember "temporal flexibility"?
   - round: 2
     title: Debate + rhetorical frames
     minutes: 12
     goal: Build a structured argument.
     frame: It is worth considering… / One could argue… / The way I see it… / That may be true up to a point, but…
+    items:
+      - main: How does punctuality function as a form of power?
+        personal: What is your own experience with time discipline, power & temporal flexibility?
+      - main: Why is time discipline, power & temporal flexibility important in everyday life?
+        personal: Who do you talk to about time discipline, power & temporal flexibility?
+      - main: 'Do you agree or disagree: Time Discipline, Power & Temporal Flexibility is mostly a matter of habit.'
+        personal: Which habit would you like to change?
+      - main: 'Finish the statement: "For me, time discipline, power & temporal flexibility is ..."'
+        personal: What would you change about your own time discipline, power & temporal flexibility?
+      - main: 'Discuss this view: "A defensible view is that punctuality is presented as neutral, but it encodes particular cultural and economic assumptions." Do you agree?'
+        personal: What is one small thing you could try this week?
   - round: 3
     title: Position choice + concession
     minutes: 10
     goal: Defend a position and concede a point.
     frame: I would favour… / I am inclined to… because… / On balance, … seems preferable because…
+    items:
+      - main: 'Which do you prefer: strict time or flexible time? Why?'
+        personal: What does that choice say about your personality?
+      - main: 'Which do you prefer: individual schedules or shared rhythms? Why?'
+        personal: Has that preference changed in the last five years?
+      - main: 'Which do you prefer: speed or quality? Why?'
+        personal: Who in your life would choose differently?
+      - main: 'Finish the statement: "I would choose ... because ..."'
+        personal: What would make you change your mind?
+      - main: 'Do you agree or disagree: Time Discipline, Power & Temporal Flexibility is a matter of personal taste.'
+        personal: How would you explain your choice to a friend?
   - round: 4
     title: Scenario / roleplay
     minutes: 15
     goal: Handle a complex scenario.
     frame: The expectation is…
+    items:
+      - main: 'Roleplay: Student A manages a diverse team. Student B raises a conflict about time norms. Mediate and propose a policy.'
+        personal: Have you ever been in a similar situation?
+      - main: What would you say first in this situation?
+        personal: What is easy or difficult for you in this role?
+      - main: Which phrase from the frame box fits best? Why?
+        personal: Which phrase would you really use?
+      - main: How would you ask a follow-up question?
+        personal: How do you feel when you have to do this in English?
+      - main: What could go wrong, and how would you repair it?
+        personal: What will you say next time?
   - round: 5
     title: Projection & implications
     minutes: 8
     goal: Project consequences and implications.
     frame: This may well… / The likely upshot is…
+    items:
+      - main: How will time norms change?
+        personal: What are you looking forward to?
+      - main: What would you protect?
+        personal: What might get in the way?
+      - main: What is one thing you will not do next week? Why?
+        personal: Who can help you?
+      - main: 'Finish the statement: "Next month, I hope ..."'
+        personal: How will you feel when you finish?
+      - main: 'Do you agree or disagree: small plans are better than big plans.'
+        personal: What is your first step?
   - round: 6
     title: Outro & takeaway
     minutes: 5
     goal: Refine register and repair one error.
     frame: Name one time norm and one way it exercises power.
+    items:
+      - main: Which self-check statement is easiest? Which is hardest?
+        personal: How do you feel about your speaking today?
+      - main: What is one sentence you are proud of from today?
+        personal: What helped you most?
+      - main: Which word or phrase will you keep?
+        personal: What will you practise before the next session?
+      - main: What will you do differently next time?
+        personal: Who can you practise with?
+      - main: 'Finish the statement: "Today I learned ..."'
+        personal: What is your one small goal?
 mistakes: []
 ---
 
@@ -146,11 +212,35 @@ Warm-up: Think of someone who is always late. What do you assume about them?
 
 Say it: One could argue that…
 
+Synonyms / antonyms: help = facilitate ≠ obstruct · think = contend ≠ dismiss · need = necessitate ≠ forgo · get = acquire ≠ forfeit · use = utilise ≠ squander · show = illustrate ≠ conceal
+
+1. **Main:** Which word is more useful for you: "deadline" or "time pressure"? Say why.
+   **Personal:** When did you last use "deadline" in a real conversation?
+2. **Main:** Use "procrastination" in a true sentence about your week.
+   **Personal:** What makes "procrastination" easy or hard for you to remember?
+3. **Main:** Finish the statement: "time discipline" matters because ...
+   **Personal:** Who in your life would use "time discipline" most often?
+4. **Main:** Which two words in this round are easiest to confuse? Explain the difference.
+   **Personal:** Which word would you like to use more confidently?
+5. **Main:** Do you agree or disagree: you can learn "temporal flexibility" without translating it.
+   **Personal:** What memory or picture helps you remember "temporal flexibility"?
+
 ## Round 2 — Debate + rhetorical frames (12 min)
 
 Frames: It is worth considering… / One could argue… / The way I see it… / That may be true up to a point, but…
 
-Question: How does punctuality function as a form of power?
+Synonyms / antonyms: help = facilitate ≠ obstruct · think = contend ≠ dismiss · need = necessitate ≠ forgo · get = acquire ≠ forfeit · use = utilise ≠ squander · show = illustrate ≠ conceal
+
+1. **Main:** How does punctuality function as a form of power?
+   **Personal:** What is your own experience with time discipline, power & temporal flexibility?
+2. **Main:** Why is time discipline, power & temporal flexibility important in everyday life?
+   **Personal:** Who do you talk to about time discipline, power & temporal flexibility?
+3. **Main:** Do you agree or disagree: Time Discipline, Power & Temporal Flexibility is mostly a matter of habit.
+   **Personal:** Which habit would you like to change?
+4. **Main:** Finish the statement: "For me, time discipline, power & temporal flexibility is ..."
+   **Personal:** What would you change about your own time discipline, power & temporal flexibility?
+5. **Main:** Discuss this view: "A defensible view is that punctuality is presented as neutral, but it encodes particular cultural and economic assumptions." Do you agree?
+   **Personal:** What is one small thing you could try this week?
 
 Model: A defensible view is that punctuality is presented as neutral, but it encodes particular cultural and economic assumptions.
 
@@ -160,9 +250,18 @@ Care note: Personal stories are optional. You can pass or use a fictional exampl
 
 Frames: I would favour… / I am inclined to… because… / On balance, … seems preferable because…
 
-- strict time or flexible time
-- individual schedules or shared rhythms
-- speed or quality
+Synonyms / antonyms: help = facilitate ≠ obstruct · think = contend ≠ dismiss · need = necessitate ≠ forgo · get = acquire ≠ forfeit · use = utilise ≠ squander · show = illustrate ≠ conceal
+
+1. **Main:** Which do you prefer: strict time or flexible time? Why?
+   **Personal:** What does that choice say about your personality?
+2. **Main:** Which do you prefer: individual schedules or shared rhythms? Why?
+   **Personal:** Has that preference changed in the last five years?
+3. **Main:** Which do you prefer: speed or quality? Why?
+   **Personal:** Who in your life would choose differently?
+4. **Main:** Finish the statement: "I would choose ... because ..."
+   **Personal:** What would make you change your mind?
+5. **Main:** Do you agree or disagree: Time Discipline, Power & Temporal Flexibility is a matter of personal taste.
+   **Personal:** How would you explain your choice to a friend?
 
 Example: I am inclined to favour flexibility because it accommodates different lives.
 
@@ -170,8 +269,20 @@ Quick play: Play 'two truths and a lie' about Time Discipline, Power & Temporal 
 
 ## Round 4 — Scenario / roleplay: mediate a cross-cultural conflict (15 min)
 
-Student A manages a diverse team. Student B raises a conflict about time norms. Mediate and propose a policy.
+Synonyms / antonyms: help = facilitate ≠ obstruct · think = contend ≠ dismiss · need = necessitate ≠ forgo · get = acquire ≠ forfeit · use = utilise ≠ squander · show = illustrate ≠ conceal
 
+1. **Main:** Roleplay: Student A manages a diverse team. Student B raises a conflict about time norms. Mediate and propose a policy.
+   **Personal:** Have you ever been in a similar situation?
+2. **Main:** What would you say first in this situation?
+   **Personal:** What is easy or difficult for you in this role?
+3. **Main:** Which phrase from the frame box fits best? Why?
+   **Personal:** Which phrase would you really use?
+4. **Main:** How would you ask a follow-up question?
+   **Personal:** How do you feel when you have to do this in English?
+5. **Main:** What could go wrong, and how would you repair it?
+   **Personal:** What will you say next time?
+
+Useful frames:
 - The expectation is…
 - That may be true, but…
 - Whose norm is being imposed?
@@ -183,13 +294,37 @@ Host script: Model one position (2 min). Breakout rooms of 2–3 (5 min). Swap r
 
 Frames: This may well… / The likely upshot is…
 
-Prompts: How will time norms change? What would you protect?
+Synonyms / antonyms: help = facilitate ≠ obstruct · think = contend ≠ dismiss · need = necessitate ≠ forgo · get = acquire ≠ forfeit · use = utilise ≠ squander · show = illustrate ≠ conceal
+
+1. **Main:** How will time norms change?
+   **Personal:** What are you looking forward to?
+2. **Main:** What would you protect?
+   **Personal:** What might get in the way?
+3. **Main:** What is one thing you will not do next week? Why?
+   **Personal:** Who can help you?
+4. **Main:** Finish the statement: "Next month, I hope ..."
+   **Personal:** How will you feel when you finish?
+5. **Main:** Do you agree or disagree: small plans are better than big plans.
+   **Personal:** What is your first step?
 
 Model: The likely upshot is that asynchronous work will loosen shared time norms.
 
 ## Round 6 — Outro & takeaway (5 min)
 
 Name one time norm and one way it exercises power.
+
+Synonyms / antonyms: help = facilitate ≠ obstruct · think = contend ≠ dismiss · need = necessitate ≠ forgo · get = acquire ≠ forfeit · use = utilise ≠ squander · show = illustrate ≠ conceal
+
+1. **Main:** Which self-check statement is easiest? Which is hardest?
+   **Personal:** How do you feel about your speaking today?
+2. **Main:** What is one sentence you are proud of from today?
+   **Personal:** What helped you most?
+3. **Main:** Which word or phrase will you keep?
+   **Personal:** What will you practise before the next session?
+4. **Main:** What will you do differently next time?
+   **Personal:** Who can you practise with?
+5. **Main:** Finish the statement: "Today I learned ..."
+   **Personal:** What is your one small goal?
 
 Self-check — tick the statements you can do:
 - I can argue a position on time discipline, power & temporal flexibility with evidence and concession.

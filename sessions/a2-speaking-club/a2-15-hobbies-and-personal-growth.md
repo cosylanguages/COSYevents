@@ -89,31 +89,97 @@ rounds:
     minutes: 10
     goal: Use ten key words in short sentences.
     frame: I enjoy… / I would like to learn…
+    items:
+      - main: 'Which word is more useful for you: "hobby" or "skill"? Say why.'
+        personal: When did you last use "hobby" in a real conversation?
+      - main: Use "practice" in a true sentence about your week.
+        personal: What makes "practice" easy or hard for you to remember?
+      - main: 'Finish the statement: "improve" matters because ...'
+        personal: Who in your life would use "improve" most often?
+      - main: Which two words in this round are easiest to confuse? Explain the difference.
+        personal: Which word would you like to use more confidently?
+      - main: 'Do you agree or disagree: you can learn "join" without translating it.'
+        personal: What memory or picture helps you remember "join"?
   - round: 2
     title: Discussion + opinion frames
     minutes: 10
     goal: Give an opinion with a reason.
     frame: In my opinion… / I think… because… / For me… / I agree because…
+    items:
+      - main: How important is it for a hobby to challenge you?
+        personal: What is your own experience with starting a new hobby?
+      - main: Why is starting a new hobby important in everyday life?
+        personal: Who do you talk to about starting a new hobby?
+      - main: 'Do you agree or disagree: Starting a New Hobby is mostly a matter of habit.'
+        personal: Which habit would you like to change?
+      - main: 'Finish the statement: "For me, starting a new hobby is ..."'
+        personal: What would you change about your own starting a new hobby?
+      - main: 'Discuss this view: "Personally, a hobby should be fun first, but a challenge makes it more interesting." Do you agree?'
+        personal: What is one small thing you could try this week?
   - round: 3
     title: This or that + preference frames
     minutes: 10
     goal: Compare two options and choose.
     frame: I would rather… / I prefer… because… / … is better for me because…
+    items:
+      - main: 'Which do you prefer: a relaxing hobby or a challenging one? Why?'
+        personal: What does that choice say about your personality?
+      - main: 'Which do you prefer: learn alone or join a club? Why?'
+        personal: Has that preference changed in the last five years?
+      - main: 'Which do you prefer: practice daily or weekly? Why?'
+        personal: Who in your life would choose differently?
+      - main: 'Finish the statement: "I would choose ... because ..."'
+        personal: What would make you change your mind?
+      - main: 'Do you agree or disagree: Starting a New Hobby is a matter of personal taste.'
+        personal: How would you explain your choice to a friend?
   - round: 4
     title: Real-life task
     minutes: 15
     goal: Complete a practical everyday task.
     frame: You should try... because...
+    items:
+      - main: 'Roleplay: Student A wants to start a hobby. Student B is not sure. Pitch the hobby and answer questions.'
+        personal: Have you ever been in a similar situation?
+      - main: What would you say first in this situation?
+        personal: What is easy or difficult for you in this role?
+      - main: Which phrase from the frame box fits best? Why?
+        personal: Which phrase would you really use?
+      - main: How would you ask a follow-up question?
+        personal: How do you feel when you have to do this in English?
+      - main: What could go wrong, and how would you repair it?
+        personal: What will you say next time?
   - round: 5
     title: Plans & predictions
     minutes: 8
     goal: Talk about plans and predictions.
     frame: Next month I am going to… / I want to…
+    items:
+      - main: What hobby will you try next month?
+        personal: What are you looking forward to?
+      - main: How will you practise?
+        personal: What might get in the way?
+      - main: What is one thing you will not do next week? Why?
+        personal: Who can help you?
+      - main: 'Finish the statement: "Next month, I hope ..."'
+        personal: How will you feel when you finish?
+      - main: 'Do you agree or disagree: small plans are better than big plans.'
+        personal: What is your first step?
   - round: 6
     title: Outro & takeaway
     minutes: 5
     goal: Review one phrase and one next step.
     frame: Say one hobby word and one skill you want to improve.
+    items:
+      - main: Which self-check statement is easiest? Which is hardest?
+        personal: How do you feel about your speaking today?
+      - main: What is one sentence you are proud of from today?
+        personal: What helped you most?
+      - main: Which word or phrase will you keep?
+        personal: What will you practise before the next session?
+      - main: What will you do differently next time?
+        personal: Who can you practise with?
+      - main: 'Finish the statement: "Today I learned ..."'
+        personal: What is your one small goal?
 mistakes: []
 ---
 
@@ -146,11 +212,31 @@ Warm-up: What do you do to relax after a busy day?
 
 Say it: I enjoy… / I would like to learn…
 
+1. **Main:** Which word is more useful for you: "hobby" or "skill"? Say why.
+   **Personal:** When did you last use "hobby" in a real conversation?
+2. **Main:** Use "practice" in a true sentence about your week.
+   **Personal:** What makes "practice" easy or hard for you to remember?
+3. **Main:** Finish the statement: "improve" matters because ...
+   **Personal:** Who in your life would use "improve" most often?
+4. **Main:** Which two words in this round are easiest to confuse? Explain the difference.
+   **Personal:** Which word would you like to use more confidently?
+5. **Main:** Do you agree or disagree: you can learn "join" without translating it.
+   **Personal:** What memory or picture helps you remember "join"?
+
 ## Round 2 — Discussion + opinion frames (10 min)
 
 Frames: In my opinion… / I think… because… / For me… / I agree because…
 
-Question: How important is it for a hobby to challenge you?
+1. **Main:** How important is it for a hobby to challenge you?
+   **Personal:** What is your own experience with starting a new hobby?
+2. **Main:** Why is starting a new hobby important in everyday life?
+   **Personal:** Who do you talk to about starting a new hobby?
+3. **Main:** Do you agree or disagree: Starting a New Hobby is mostly a matter of habit.
+   **Personal:** Which habit would you like to change?
+4. **Main:** Finish the statement: "For me, starting a new hobby is ..."
+   **Personal:** What would you change about your own starting a new hobby?
+5. **Main:** Discuss this view: "Personally, a hobby should be fun first, but a challenge makes it more interesting." Do you agree?
+   **Personal:** What is one small thing you could try this week?
 
 Model: Personally, a hobby should be fun first, but a challenge makes it more interesting.
 
@@ -160,9 +246,16 @@ Care note: Personal stories are optional. You can pass or use a fictional exampl
 
 Frames: I would rather… / I prefer… because… / … is better for me because…
 
-- a relaxing hobby or a challenging one
-- learn alone or join a club
-- practice daily or weekly
+1. **Main:** Which do you prefer: a relaxing hobby or a challenging one? Why?
+   **Personal:** What does that choice say about your personality?
+2. **Main:** Which do you prefer: learn alone or join a club? Why?
+   **Personal:** Has that preference changed in the last five years?
+3. **Main:** Which do you prefer: practice daily or weekly? Why?
+   **Personal:** Who in your life would choose differently?
+4. **Main:** Finish the statement: "I would choose ... because ..."
+   **Personal:** What would make you change your mind?
+5. **Main:** Do you agree or disagree: Starting a New Hobby is a matter of personal taste.
+   **Personal:** How would you explain your choice to a friend?
 
 Example: I would rather join a club because I meet people and stay motivated.
 
@@ -170,8 +263,18 @@ Quick play: Story chain: start a story about Starting a New Hobby. Each person a
 
 ## Round 4 — Real-life task: pitch a new hobby to a friend (15 min)
 
-Student A wants to start a hobby. Student B is not sure. Pitch the hobby and answer questions.
+1. **Main:** Roleplay: Student A wants to start a hobby. Student B is not sure. Pitch the hobby and answer questions.
+   **Personal:** Have you ever been in a similar situation?
+2. **Main:** What would you say first in this situation?
+   **Personal:** What is easy or difficult for you in this role?
+3. **Main:** Which phrase from the frame box fits best? Why?
+   **Personal:** Which phrase would you really use?
+4. **Main:** How would you ask a follow-up question?
+   **Personal:** How do you feel when you have to do this in English?
+5. **Main:** What could go wrong, and how would you repair it?
+   **Personal:** What will you say next time?
 
+Useful frames:
 - You should try... because...
 - It is cheap and fun.
 - You only need...
@@ -184,13 +287,33 @@ Host script: Show the model with one pair (2 min). Breakout rooms of 2 (5 min). 
 
 Frames: Next month I am going to… / I want to…
 
-Prompts: What hobby will you try next month? How will you practise?
+1. **Main:** What hobby will you try next month?
+   **Personal:** What are you looking forward to?
+2. **Main:** How will you practise?
+   **Personal:** What might get in the way?
+3. **Main:** What is one thing you will not do next week? Why?
+   **Personal:** Who can help you?
+4. **Main:** Finish the statement: "Next month, I hope ..."
+   **Personal:** How will you feel when you finish?
+5. **Main:** Do you agree or disagree: small plans are better than big plans.
+   **Personal:** What is your first step?
 
 Model: Next month I am going to join a photography club.
 
 ## Round 6 — Outro & takeaway (5 min)
 
 Say one hobby word and one skill you want to improve.
+
+1. **Main:** Which self-check statement is easiest? Which is hardest?
+   **Personal:** How do you feel about your speaking today?
+2. **Main:** What is one sentence you are proud of from today?
+   **Personal:** What helped you most?
+3. **Main:** Which word or phrase will you keep?
+   **Personal:** What will you practise before the next session?
+4. **Main:** What will you do differently next time?
+   **Personal:** Who can you practise with?
+5. **Main:** Finish the statement: "Today I learned ..."
+   **Personal:** What is your one small goal?
 
 Self-check — tick the statements you can do:
 - I can use the ten words to talk about starting a new hobby.

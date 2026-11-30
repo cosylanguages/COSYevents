@@ -89,31 +89,97 @@ rounds:
     minutes: 8
     goal: Use ten nuanced items with precision.
     frame: It could be contended that…
+    items:
+      - main: 'Which word is more useful for you: "intergenerational" or "care burden"? Say why.'
+        personal: When did you last use "intergenerational" in a real conversation?
+      - main: Use "filial piety" in a true sentence about your week.
+        personal: What makes "filial piety" easy or hard for you to remember?
+      - main: 'Finish the statement: "dependency ratio" matters because ...'
+        personal: Who in your life would use "dependency ratio" most often?
+      - main: Which two words in this round are easiest to confuse? Explain the difference.
+        personal: Which word would you like to use more confidently?
+      - main: 'Do you agree or disagree: you can learn "emotional labour" without translating it.'
+        personal: What memory or picture helps you remember "emotional labour"?
   - round: 2
     title: Debate + rhetorical frames
     minutes: 12
     goal: Build a structured argument.
     frame: It is worth considering… / One could argue… / The way I see it… / That may be true up to a point, but…
+    items:
+      - main: When does filial piety become a virtue, and when does it become an unfair burden?
+        personal: What is your own experience with filial piety, care & the family burden?
+      - main: Why is filial piety, care & the family burden important in everyday life?
+        personal: Who do you talk to about filial piety, care & the family burden?
+      - main: 'Do you agree or disagree: Filial Piety, Care & the Family Burden is mostly a matter of habit.'
+        personal: Which habit would you like to change?
+      - main: 'Finish the statement: "For me, filial piety, care & the family burden is ..."'
+        personal: What would you change about your own filial piety, care & the family burden?
+      - main: 'Discuss this view: "A defensible view is that filial piety is valuable when it is chosen, but harmful when it is imposed without support." Do you agree?'
+        personal: What is one small thing you could try this week?
   - round: 3
     title: Position choice + concession
     minutes: 10
     goal: Defend a position and concede a point.
     frame: I would favour… / I am inclined to… because… / On balance, … seems preferable because…
+    items:
+      - main: 'Which do you prefer: duty or choice? Why?'
+        personal: What does that choice say about your personality?
+      - main: 'Which do you prefer: family care or state care? Why?'
+        personal: Has that preference changed in the last five years?
+      - main: 'Which do you prefer: tradition or individual autonomy? Why?'
+        personal: Who in your life would choose differently?
+      - main: 'Finish the statement: "I would choose ... because ..."'
+        personal: What would make you change your mind?
+      - main: 'Do you agree or disagree: Filial Piety, Care & the Family Burden is a matter of personal taste.'
+        personal: How would you explain your choice to a friend?
   - round: 4
     title: Scenario / roleplay
     minutes: 15
     goal: Handle a complex scenario.
     frame: I understand your expectation, but…
+    items:
+      - main: 'Roleplay: Student A wants to move abroad. Student B expects them to care for a parent. Mediate the conflict.'
+        personal: Have you ever been in a similar situation?
+      - main: What would you say first in this situation?
+        personal: What is easy or difficult for you in this role?
+      - main: Which phrase from the frame box fits best? Why?
+        personal: Which phrase would you really use?
+      - main: How would you ask a follow-up question?
+        personal: How do you feel when you have to do this in English?
+      - main: What could go wrong, and how would you repair it?
+        personal: What will you say next time?
   - round: 5
     title: Projection & implications
     minutes: 8
     goal: Project consequences and implications.
     frame: This may well… / The likely upshot is…
+    items:
+      - main: How will aging populations change family roles?
+        personal: What are you looking forward to?
+      - main: What should change?
+        personal: What might get in the way?
+      - main: What is one thing you will not do next week? Why?
+        personal: Who can help you?
+      - main: 'Finish the statement: "Next month, I hope ..."'
+        personal: How will you feel when you finish?
+      - main: 'Do you agree or disagree: small plans are better than big plans.'
+        personal: What is your first step?
   - round: 6
     title: Outro & takeaway
     minutes: 5
     goal: Refine register and repair one error.
     frame: Name one care obligation and one way to make it fair.
+    items:
+      - main: Which self-check statement is easiest? Which is hardest?
+        personal: How do you feel about your speaking today?
+      - main: What is one sentence you are proud of from today?
+        personal: What helped you most?
+      - main: Which word or phrase will you keep?
+        personal: What will you practise before the next session?
+      - main: What will you do differently next time?
+        personal: Who can you practise with?
+      - main: 'Finish the statement: "Today I learned ..."'
+        personal: What is your one small goal?
 mistakes: []
 ---
 
@@ -146,11 +212,35 @@ Warm-up: Is caring for ageing parents a duty, a choice, or both?
 
 Say it: It could be contended that…
 
+Synonyms / antonyms: help = facilitate ≠ obstruct · think = contend ≠ dismiss · need = necessitate ≠ forgo · get = acquire ≠ forfeit · use = utilise ≠ squander · show = illustrate ≠ conceal
+
+1. **Main:** Which word is more useful for you: "intergenerational" or "care burden"? Say why.
+   **Personal:** When did you last use "intergenerational" in a real conversation?
+2. **Main:** Use "filial piety" in a true sentence about your week.
+   **Personal:** What makes "filial piety" easy or hard for you to remember?
+3. **Main:** Finish the statement: "dependency ratio" matters because ...
+   **Personal:** Who in your life would use "dependency ratio" most often?
+4. **Main:** Which two words in this round are easiest to confuse? Explain the difference.
+   **Personal:** Which word would you like to use more confidently?
+5. **Main:** Do you agree or disagree: you can learn "emotional labour" without translating it.
+   **Personal:** What memory or picture helps you remember "emotional labour"?
+
 ## Round 2 — Debate + rhetorical frames (12 min)
 
 Frames: It is worth considering… / One could argue… / The way I see it… / That may be true up to a point, but…
 
-Question: When does filial piety become a virtue, and when does it become an unfair burden?
+Synonyms / antonyms: help = facilitate ≠ obstruct · think = contend ≠ dismiss · need = necessitate ≠ forgo · get = acquire ≠ forfeit · use = utilise ≠ squander · show = illustrate ≠ conceal
+
+1. **Main:** When does filial piety become a virtue, and when does it become an unfair burden?
+   **Personal:** What is your own experience with filial piety, care & the family burden?
+2. **Main:** Why is filial piety, care & the family burden important in everyday life?
+   **Personal:** Who do you talk to about filial piety, care & the family burden?
+3. **Main:** Do you agree or disagree: Filial Piety, Care & the Family Burden is mostly a matter of habit.
+   **Personal:** Which habit would you like to change?
+4. **Main:** Finish the statement: "For me, filial piety, care & the family burden is ..."
+   **Personal:** What would you change about your own filial piety, care & the family burden?
+5. **Main:** Discuss this view: "A defensible view is that filial piety is valuable when it is chosen, but harmful when it is imposed without support." Do you agree?
+   **Personal:** What is one small thing you could try this week?
 
 Model: A defensible view is that filial piety is valuable when it is chosen, but harmful when it is imposed without support.
 
@@ -160,9 +250,18 @@ Care note: Personal stories are optional. You can pass or use a fictional exampl
 
 Frames: I would favour… / I am inclined to… because… / On balance, … seems preferable because…
 
-- duty or choice
-- family care or state care
-- tradition or individual autonomy
+Synonyms / antonyms: help = facilitate ≠ obstruct · think = contend ≠ dismiss · need = necessitate ≠ forgo · get = acquire ≠ forfeit · use = utilise ≠ squander · show = illustrate ≠ conceal
+
+1. **Main:** Which do you prefer: duty or choice? Why?
+   **Personal:** What does that choice say about your personality?
+2. **Main:** Which do you prefer: family care or state care? Why?
+   **Personal:** Has that preference changed in the last five years?
+3. **Main:** Which do you prefer: tradition or individual autonomy? Why?
+   **Personal:** Who in your life would choose differently?
+4. **Main:** Finish the statement: "I would choose ... because ..."
+   **Personal:** What would make you change your mind?
+5. **Main:** Do you agree or disagree: Filial Piety, Care & the Family Burden is a matter of personal taste.
+   **Personal:** How would you explain your choice to a friend?
 
 Example: I am inclined to favour a mix of family and state support because care is too heavy for one family.
 
@@ -170,8 +269,20 @@ Quick play: Pitch a deliberately bad policy on Filial Piety, Care & the Family B
 
 ## Round 4 — Scenario / roleplay: mediate a family dispute (15 min)
 
-Student A wants to move abroad. Student B expects them to care for a parent. Mediate the conflict.
+Synonyms / antonyms: help = facilitate ≠ obstruct · think = contend ≠ dismiss · need = necessitate ≠ forgo · get = acquire ≠ forfeit · use = utilise ≠ squander · show = illustrate ≠ conceal
 
+1. **Main:** Roleplay: Student A wants to move abroad. Student B expects them to care for a parent. Mediate the conflict.
+   **Personal:** Have you ever been in a similar situation?
+2. **Main:** What would you say first in this situation?
+   **Personal:** What is easy or difficult for you in this role?
+3. **Main:** Which phrase from the frame box fits best? Why?
+   **Personal:** Which phrase would you really use?
+4. **Main:** How would you ask a follow-up question?
+   **Personal:** How do you feel when you have to do this in English?
+5. **Main:** What could go wrong, and how would you repair it?
+   **Personal:** What will you say next time?
+
+Useful frames:
 - I understand your expectation, but…
 - What would a fair arrangement look like?
 - I am willing to…
@@ -183,13 +294,37 @@ Host script: Model one position (2 min). Breakout rooms of 2–3 (5 min). Swap r
 
 Frames: This may well… / The likely upshot is…
 
-Prompts: How will aging populations change family roles? What should change?
+Synonyms / antonyms: help = facilitate ≠ obstruct · think = contend ≠ dismiss · need = necessitate ≠ forgo · get = acquire ≠ forfeit · use = utilise ≠ squander · show = illustrate ≠ conceal
+
+1. **Main:** How will aging populations change family roles?
+   **Personal:** What are you looking forward to?
+2. **Main:** What should change?
+   **Personal:** What might get in the way?
+3. **Main:** What is one thing you will not do next week? Why?
+   **Personal:** Who can help you?
+4. **Main:** Finish the statement: "Next month, I hope ..."
+   **Personal:** How will you feel when you finish?
+5. **Main:** Do you agree or disagree: small plans are better than big plans.
+   **Personal:** What is your first step?
 
 Model: The likely upshot is that professional care will become normal, not shameful.
 
 ## Round 6 — Outro & takeaway (5 min)
 
 Name one care obligation and one way to make it fair.
+
+Synonyms / antonyms: help = facilitate ≠ obstruct · think = contend ≠ dismiss · need = necessitate ≠ forgo · get = acquire ≠ forfeit · use = utilise ≠ squander · show = illustrate ≠ conceal
+
+1. **Main:** Which self-check statement is easiest? Which is hardest?
+   **Personal:** How do you feel about your speaking today?
+2. **Main:** What is one sentence you are proud of from today?
+   **Personal:** What helped you most?
+3. **Main:** Which word or phrase will you keep?
+   **Personal:** What will you practise before the next session?
+4. **Main:** What will you do differently next time?
+   **Personal:** Who can you practise with?
+5. **Main:** Finish the statement: "Today I learned ..."
+   **Personal:** What is your one small goal?
 
 Self-check — tick the statements you can do:
 - I can argue a position on filial piety, care & the family burden with evidence and concession.

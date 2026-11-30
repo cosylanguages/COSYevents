@@ -89,31 +89,97 @@ rounds:
     minutes: 12
     goal: Recognise and say ten core words.
     frame: I wake up at seven. / I drink coffee.
+    items:
+      - main: 'Which word is more useful for you: "alarm" or "shower"? Say why.'
+        personal: When did you last use "alarm" in a real conversation?
+      - main: Use "breakfast" in a true sentence about your week.
+        personal: What makes "breakfast" easy or hard for you to remember?
+      - main: 'Finish the statement: "coffee" matters because ...'
+        personal: Who in your life would use "coffee" most often?
+      - main: Which two words in this round are easiest to confuse? Explain the difference.
+        personal: Which word would you like to use more confidently?
+      - main: 'Do you agree or disagree: you can learn "bus" without translating it.'
+        personal: What memory or picture helps you remember "bus"?
   - round: 2
     title: Discussion + opinion chunks
     minutes: 10
     goal: Give one opinion.
     frame: I think… / For me… / It is good. / It is bad.
+    items:
+      - main: Describe your morning. What is good or bad about it?
+        personal: What is your own experience with morning routines & productivity?
+      - main: Why is morning routines & productivity important in everyday life?
+        personal: Who do you talk to about morning routines & productivity?
+      - main: 'Do you agree or disagree: Morning Routines & Productivity is mostly a matter of habit.'
+        personal: Which habit would you like to change?
+      - main: 'Finish the statement: "For me, morning routines & productivity is ..."'
+        personal: What would you change about your own morning routines & productivity?
+      - main: 'Discuss this view: "I think my morning is good because I have time for coffee." Do you agree?'
+        personal: What is one small thing you could try this week?
   - round: 3
     title: This or that + preference chunks
     minutes: 8
     goal: Choose between two options and say why.
     frame: I prefer… / I like [A] more than [B]. / [A] is better for me.
+    items:
+      - main: 'Which do you prefer: early morning or late night? Why?'
+        personal: What does that choice say about your personality?
+      - main: 'Which do you prefer: breakfast at home or breakfast at a café? Why?'
+        personal: Has that preference changed in the last five years?
+      - main: 'Which do you prefer: walk to work or take the bus? Why?'
+        personal: Who in your life would choose differently?
+      - main: 'Finish the statement: "I would choose ... because ..."'
+        personal: What would make you change your mind?
+      - main: 'Do you agree or disagree: Morning Routines & Productivity is a matter of personal taste.'
+        personal: How would you explain your choice to a friend?
   - round: 4
     title: Real-life mini-action
     minutes: 15
     goal: Complete a short real-life exchange.
     frame: One coffee, please.
+    items:
+      - main: 'Roleplay: Student A works at a café. Student B wants breakfast before work.'
+        personal: Have you ever been in a similar situation?
+      - main: What would you say first in this situation?
+        personal: What is easy or difficult for you in this role?
+      - main: Which phrase from the frame box fits best? Why?
+        personal: Which phrase would you really use?
+      - main: How would you ask a follow-up question?
+        personal: How do you feel when you have to do this in English?
+      - main: What could go wrong, and how would you repair it?
+        personal: What will you say next time?
   - round: 5
     title: Looking ahead
     minutes: 8
     goal: Say one simple plan.
     frame: Tomorrow, I will… / Next week, I want to…
+    items:
+      - main: What time will you wake up tomorrow?
+        personal: What are you looking forward to?
+      - main: What do you want to change in your morning?
+        personal: What might get in the way?
+      - main: What is one thing you will not do next week? Why?
+        personal: Who can help you?
+      - main: 'Finish the statement: "Next month, I hope ..."'
+        personal: How will you feel when you finish?
+      - main: 'Do you agree or disagree: small plans are better than big plans.'
+        personal: What is your first step?
   - round: 6
     title: Outro & takeaway
     minutes: 5
     goal: Keep one word and one small goal.
     frame: One word + one thing you will do tomorrow morning.
+    items:
+      - main: Which self-check statement is easiest? Which is hardest?
+        personal: How do you feel about your speaking today?
+      - main: What is one sentence you are proud of from today?
+        personal: What helped you most?
+      - main: Which word or phrase will you keep?
+        personal: What will you practise before the next session?
+      - main: What will you do differently next time?
+        personal: Who can you practise with?
+      - main: 'Finish the statement: "Today I learned ..."'
+        personal: What is your one small goal?
 mistakes: []
 ---
 
@@ -146,11 +212,31 @@ Warm-up: Mime one morning action. Your partner says the word.
 
 Say it: I wake up at seven. / I drink coffee.
 
+1. **Main:** Which word is more useful for you: "alarm" or "shower"? Say why.
+   **Personal:** When did you last use "alarm" in a real conversation?
+2. **Main:** Use "breakfast" in a true sentence about your week.
+   **Personal:** What makes "breakfast" easy or hard for you to remember?
+3. **Main:** Finish the statement: "coffee" matters because ...
+   **Personal:** Who in your life would use "coffee" most often?
+4. **Main:** Which two words in this round are easiest to confuse? Explain the difference.
+   **Personal:** Which word would you like to use more confidently?
+5. **Main:** Do you agree or disagree: you can learn "bus" without translating it.
+   **Personal:** What memory or picture helps you remember "bus"?
+
 ## Round 2 — Discussion + opinion chunks (10 min)
 
 Frames: I think… / For me… / It is good. / It is bad.
 
-Question: Describe your morning. What is good or bad about it?
+1. **Main:** Describe your morning. What is good or bad about it?
+   **Personal:** What is your own experience with morning routines & productivity?
+2. **Main:** Why is morning routines & productivity important in everyday life?
+   **Personal:** Who do you talk to about morning routines & productivity?
+3. **Main:** Do you agree or disagree: Morning Routines & Productivity is mostly a matter of habit.
+   **Personal:** Which habit would you like to change?
+4. **Main:** Finish the statement: "For me, morning routines & productivity is ..."
+   **Personal:** What would you change about your own morning routines & productivity?
+5. **Main:** Discuss this view: "I think my morning is good because I have time for coffee." Do you agree?
+   **Personal:** What is one small thing you could try this week?
 
 Model: I think my morning is good because I have time for coffee.
 
@@ -160,9 +246,16 @@ Care note: Personal stories are optional. You can pass or use a fictional exampl
 
 Frames: I prefer… / I like [A] more than [B]. / [A] is better for me.
 
-- early morning or late night
-- breakfast at home or breakfast at a café
-- walk to work or take the bus
+1. **Main:** Which do you prefer: early morning or late night? Why?
+   **Personal:** What does that choice say about your personality?
+2. **Main:** Which do you prefer: breakfast at home or breakfast at a café? Why?
+   **Personal:** Has that preference changed in the last five years?
+3. **Main:** Which do you prefer: walk to work or take the bus? Why?
+   **Personal:** Who in your life would choose differently?
+4. **Main:** Finish the statement: "I would choose ... because ..."
+   **Personal:** What would make you change your mind?
+5. **Main:** Do you agree or disagree: Morning Routines & Productivity is a matter of personal taste.
+   **Personal:** How would you explain your choice to a friend?
 
 Example: I prefer to walk because the bus is late.
 
@@ -170,8 +263,18 @@ Quick play: This or that: early morning or late night. Which do you choose? Tell
 
 ## Round 4 — Real-life mini-action: buy breakfast (15 min)
 
-Student A works at a café. Student B wants breakfast before work.
+1. **Main:** Roleplay: Student A works at a café. Student B wants breakfast before work.
+   **Personal:** Have you ever been in a similar situation?
+2. **Main:** What would you say first in this situation?
+   **Personal:** What is easy or difficult for you in this role?
+3. **Main:** Which phrase from the frame box fits best? Why?
+   **Personal:** Which phrase would you really use?
+4. **Main:** How would you ask a follow-up question?
+   **Personal:** How do you feel when you have to do this in English?
+5. **Main:** What could go wrong, and how would you repair it?
+   **Personal:** What will you say next time?
 
+Useful frames:
 - One coffee, please.
 - And one sandwich, please.
 - Here you are.
@@ -185,13 +288,33 @@ Host script: Show the model with one pair (2 min). Breakout rooms of 2 (5 min). 
 
 Frames: Tomorrow, I will… / Next week, I want to…
 
-Prompts: What time will you wake up tomorrow? What do you want to change in your morning?
+1. **Main:** What time will you wake up tomorrow?
+   **Personal:** What are you looking forward to?
+2. **Main:** What do you want to change in your morning?
+   **Personal:** What might get in the way?
+3. **Main:** What is one thing you will not do next week? Why?
+   **Personal:** Who can help you?
+4. **Main:** Finish the statement: "Next month, I hope ..."
+   **Personal:** How will you feel when you finish?
+5. **Main:** Do you agree or disagree: small plans are better than big plans.
+   **Personal:** What is your first step?
 
 Model: Tomorrow I will wake up at six and walk to work.
 
 ## Round 6 — Outro & takeaway (5 min)
 
 One word + one thing you will do tomorrow morning.
+
+1. **Main:** Which self-check statement is easiest? Which is hardest?
+   **Personal:** How do you feel about your speaking today?
+2. **Main:** What is one sentence you are proud of from today?
+   **Personal:** What helped you most?
+3. **Main:** Which word or phrase will you keep?
+   **Personal:** What will you practise before the next session?
+4. **Main:** What will you do differently next time?
+   **Personal:** Who can you practise with?
+5. **Main:** Finish the statement: "Today I learned ..."
+   **Personal:** What is your one small goal?
 
 Self-check — tick the statements you can do:
 - I can say the ten words for morning routines & productivity.

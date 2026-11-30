@@ -89,31 +89,97 @@ rounds:
     minutes: 12
     goal: Recognise and say ten core words.
     frame: It is nine o'clock. / I am busy today.
+    items:
+      - main: 'Which word is more useful for you: "time" or "clock"? Say why.'
+        personal: When did you last use "time" in a real conversation?
+      - main: Use "early" in a true sentence about your week.
+        personal: What makes "early" easy or hard for you to remember?
+      - main: 'Finish the statement: "late" matters because ...'
+        personal: Who in your life would use "late" most often?
+      - main: Which two words in this round are easiest to confuse? Explain the difference.
+        personal: Which word would you like to use more confidently?
+      - main: 'Do you agree or disagree: you can learn "busy" without translating it.'
+        personal: What memory or picture helps you remember "busy"?
   - round: 2
     title: Discussion + opinion chunks
     minutes: 10
     goal: Give one opinion.
     frame: I think… / For me… / It is good. / It is bad.
+    items:
+      - main: How busy is your week? What fills your time?
+        personal: What is your own experience with time management & daily priorities?
+      - main: Why is time management & daily priorities important in everyday life?
+        personal: Who do you talk to about time management & daily priorities?
+      - main: 'Do you agree or disagree: Time Management & Daily Priorities is mostly a matter of habit.'
+        personal: Which habit would you like to change?
+      - main: 'Finish the statement: "For me, time management & daily priorities is ..."'
+        personal: What would you change about your own time management & daily priorities?
+      - main: 'Discuss this view: "For me, I am busy every day because I work and cook." Do you agree?'
+        personal: What is one small thing you could try this week?
   - round: 3
     title: This or that + preference chunks
     minutes: 8
     goal: Choose between two options and say why.
     frame: I prefer… / I like [A] more than [B]. / [A] is better for me.
+    items:
+      - main: 'Which do you prefer: a busy day or a free day? Why?'
+        personal: What does that choice say about your personality?
+      - main: 'Which do you prefer: work in the morning or work in the evening? Why?'
+        personal: Has that preference changed in the last five years?
+      - main: 'Which do you prefer: make a plan or no plan? Why?'
+        personal: Who in your life would choose differently?
+      - main: 'Finish the statement: "I would choose ... because ..."'
+        personal: What would make you change your mind?
+      - main: 'Do you agree or disagree: Time Management & Daily Priorities is a matter of personal taste.'
+        personal: How would you explain your choice to a friend?
   - round: 4
     title: Real-life mini-action
     minutes: 15
     goal: Complete a short real-life exchange.
     frame: Hello. I want an appointment.
+    items:
+      - main: 'Roleplay: Student A works at a reception desk. Student B wants an appointment this week.'
+        personal: Have you ever been in a similar situation?
+      - main: What would you say first in this situation?
+        personal: What is easy or difficult for you in this role?
+      - main: Which phrase from the frame box fits best? Why?
+        personal: Which phrase would you really use?
+      - main: How would you ask a follow-up question?
+        personal: How do you feel when you have to do this in English?
+      - main: What could go wrong, and how would you repair it?
+        personal: What will you say next time?
   - round: 5
     title: Looking ahead
     minutes: 8
     goal: Say one simple plan.
     frame: Tonight, I will… / Tomorrow, I want to…
+    items:
+      - main: What will you do tonight?
+        personal: What are you looking forward to?
+      - main: What do you want to do tomorrow morning?
+        personal: What might get in the way?
+      - main: What is one thing you will not do next week? Why?
+        personal: Who can help you?
+      - main: 'Finish the statement: "Next month, I hope ..."'
+        personal: How will you feel when you finish?
+      - main: 'Do you agree or disagree: small plans are better than big plans.'
+        personal: What is your first step?
   - round: 6
     title: Outro & takeaway
     minutes: 5
     goal: Keep one word and one small goal.
     frame: One word + one time you will do something tomorrow.
+    items:
+      - main: Which self-check statement is easiest? Which is hardest?
+        personal: How do you feel about your speaking today?
+      - main: What is one sentence you are proud of from today?
+        personal: What helped you most?
+      - main: Which word or phrase will you keep?
+        personal: What will you practise before the next session?
+      - main: What will you do differently next time?
+        personal: Who can you practise with?
+      - main: 'Finish the statement: "Today I learned ..."'
+        personal: What is your one small goal?
 mistakes: []
 ---
 
@@ -146,11 +212,31 @@ Warm-up: Look at your phone. What time is it now? Say the time to your partner.
 
 Say it: It is nine o'clock. / I am busy today.
 
+1. **Main:** Which word is more useful for you: "time" or "clock"? Say why.
+   **Personal:** When did you last use "time" in a real conversation?
+2. **Main:** Use "early" in a true sentence about your week.
+   **Personal:** What makes "early" easy or hard for you to remember?
+3. **Main:** Finish the statement: "late" matters because ...
+   **Personal:** Who in your life would use "late" most often?
+4. **Main:** Which two words in this round are easiest to confuse? Explain the difference.
+   **Personal:** Which word would you like to use more confidently?
+5. **Main:** Do you agree or disagree: you can learn "busy" without translating it.
+   **Personal:** What memory or picture helps you remember "busy"?
+
 ## Round 2 — Discussion + opinion chunks (10 min)
 
 Frames: I think… / For me… / It is good. / It is bad.
 
-Question: How busy is your week? What fills your time?
+1. **Main:** How busy is your week? What fills your time?
+   **Personal:** What is your own experience with time management & daily priorities?
+2. **Main:** Why is time management & daily priorities important in everyday life?
+   **Personal:** Who do you talk to about time management & daily priorities?
+3. **Main:** Do you agree or disagree: Time Management & Daily Priorities is mostly a matter of habit.
+   **Personal:** Which habit would you like to change?
+4. **Main:** Finish the statement: "For me, time management & daily priorities is ..."
+   **Personal:** What would you change about your own time management & daily priorities?
+5. **Main:** Discuss this view: "For me, I am busy every day because I work and cook." Do you agree?
+   **Personal:** What is one small thing you could try this week?
 
 Model: For me, I am busy every day because I work and cook.
 
@@ -160,9 +246,16 @@ Care note: Personal stories are optional. You can pass or use a fictional exampl
 
 Frames: I prefer… / I like [A] more than [B]. / [A] is better for me.
 
-- a busy day or a free day
-- work in the morning or work in the evening
-- make a plan or no plan
+1. **Main:** Which do you prefer: a busy day or a free day? Why?
+   **Personal:** What does that choice say about your personality?
+2. **Main:** Which do you prefer: work in the morning or work in the evening? Why?
+   **Personal:** Has that preference changed in the last five years?
+3. **Main:** Which do you prefer: make a plan or no plan? Why?
+   **Personal:** Who in your life would choose differently?
+4. **Main:** Finish the statement: "I would choose ... because ..."
+   **Personal:** What would make you change your mind?
+5. **Main:** Do you agree or disagree: Time Management & Daily Priorities is a matter of personal taste.
+   **Personal:** How would you explain your choice to a friend?
 
 Example: I prefer a free day because I can sleep.
 
@@ -170,8 +263,18 @@ Quick play: Poll: a busy day or a free day; work in the morning or work in the e
 
 ## Round 4 — Real-life mini-action: make an appointment (15 min)
 
-Student A works at a reception desk. Student B wants an appointment this week.
+1. **Main:** Roleplay: Student A works at a reception desk. Student B wants an appointment this week.
+   **Personal:** Have you ever been in a similar situation?
+2. **Main:** What would you say first in this situation?
+   **Personal:** What is easy or difficult for you in this role?
+3. **Main:** Which phrase from the frame box fits best? Why?
+   **Personal:** Which phrase would you really use?
+4. **Main:** How would you ask a follow-up question?
+   **Personal:** How do you feel when you have to do this in English?
+5. **Main:** What could go wrong, and how would you repair it?
+   **Personal:** What will you say next time?
 
+Useful frames:
 - Hello. I want an appointment.
 - What day?
 - Monday, please.
@@ -185,13 +288,33 @@ Host script: Show the model with one pair (2 min). Breakout rooms of 2 (5 min). 
 
 Frames: Tonight, I will… / Tomorrow, I want to…
 
-Prompts: What will you do tonight? What do you want to do tomorrow morning?
+1. **Main:** What will you do tonight?
+   **Personal:** What are you looking forward to?
+2. **Main:** What do you want to do tomorrow morning?
+   **Personal:** What might get in the way?
+3. **Main:** What is one thing you will not do next week? Why?
+   **Personal:** Who can help you?
+4. **Main:** Finish the statement: "Next month, I hope ..."
+   **Personal:** How will you feel when you finish?
+5. **Main:** Do you agree or disagree: small plans are better than big plans.
+   **Personal:** What is your first step?
 
 Model: Tonight I will sleep early.
 
 ## Round 6 — Outro & takeaway (5 min)
 
 One word + one time you will do something tomorrow.
+
+1. **Main:** Which self-check statement is easiest? Which is hardest?
+   **Personal:** How do you feel about your speaking today?
+2. **Main:** What is one sentence you are proud of from today?
+   **Personal:** What helped you most?
+3. **Main:** Which word or phrase will you keep?
+   **Personal:** What will you practise before the next session?
+4. **Main:** What will you do differently next time?
+   **Personal:** Who can you practise with?
+5. **Main:** Finish the statement: "Today I learned ..."
+   **Personal:** What is your one small goal?
 
 Self-check — tick the statements you can do:
 - I can say the ten words for time management & daily priorities.

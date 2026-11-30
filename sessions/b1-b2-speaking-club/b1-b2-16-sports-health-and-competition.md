@@ -89,31 +89,97 @@ rounds:
     minutes: 8
     goal: Use ten target words accurately.
     frame: Sport teaches… because…
+    items:
+      - main: 'Which word is more useful for you: "performance" or "recovery"? Say why.'
+        personal: When did you last use "performance" in a real conversation?
+      - main: Use "sponsorship" in a true sentence about your week.
+        personal: What makes "sponsorship" easy or hard for you to remember?
+      - main: 'Finish the statement: "fair play" matters because ...'
+        personal: Who in your life would use "fair play" most often?
+      - main: Which two words in this round are easiest to confuse? Explain the difference.
+        personal: Which word would you like to use more confidently?
+      - main: 'Do you agree or disagree: you can learn "doping" without translating it.'
+        personal: What memory or picture helps you remember "doping"?
   - round: 2
     title: Discussion + hedging language
     minutes: 12
     goal: Develop an argument with hedging.
     frame: From my point of view… / It seems to me… / I would argue that… / I take your point, but…
+    items:
+      - main: What does elite sport give society, and what does it cost?
+        personal: What is your own experience with elite sport, grassroots & the price of winning?
+      - main: Why is elite sport, grassroots & the price of winning important in everyday life?
+        personal: Who do you talk to about elite sport, grassroots & the price of winning?
+      - main: 'Do you agree or disagree: Elite Sport, Grassroots & the Price of Winning is mostly a matter of habit.'
+        personal: Which habit would you like to change?
+      - main: 'Finish the statement: "For me, elite sport, grassroots & the price of winning is ..."'
+        personal: What would you change about your own elite sport, grassroots & the price of winning?
+      - main: 'Discuss this view: "It seems to me that elite sport inspires people, but its value depends on whether the money reaches grassroots sport too." Do you agree?'
+        personal: What is one small thing you could try this week?
   - round: 3
     title: Dilemma + stance frames
     minutes: 10
     goal: Take a stance on a dilemma.
     frame: I would opt for… / I lean towards… because… / … appeals to me because…
+    items:
+      - main: 'Which do you prefer: win at all costs or fair play? Why?'
+        personal: What does that choice say about your personality?
+      - main: 'Which do you prefer: elite funding or grassroots funding? Why?'
+        personal: Has that preference changed in the last five years?
+      - main: 'Which do you prefer: competition or participation? Why?'
+        personal: Who in your life would choose differently?
+      - main: 'Finish the statement: "I would choose ... because ..."'
+        personal: What would make you change your mind?
+      - main: 'Do you agree or disagree: Elite Sport, Grassroots & the Price of Winning is a matter of personal taste.'
+        personal: How would you explain your choice to a friend?
   - round: 4
     title: Scenario task
     minutes: 15
     goal: Negotiate a realistic scenario.
     frame: The sponsorship would cover…
+    items:
+      - main: 'Roleplay: Student A is a team manager. Student B represents a sponsor with ethical concerns. Negotiate the deal.'
+        personal: Have you ever been in a similar situation?
+      - main: What would you say first in this situation?
+        personal: What is easy or difficult for you in this role?
+      - main: Which phrase from the frame box fits best? Why?
+        personal: Which phrase would you really use?
+      - main: How would you ask a follow-up question?
+        personal: How do you feel when you have to do this in English?
+      - main: What could go wrong, and how would you repair it?
+        personal: What will you say next time?
   - round: 5
     title: Speculation & projection
     minutes: 8
     goal: Speculate about causes and effects.
     frame: It is likely that… / I suspect…
+    items:
+      - main: How will sport change in ten years?
+        personal: What are you looking forward to?
+      - main: What should stay the same?
+        personal: What might get in the way?
+      - main: What is one thing you will not do next week? Why?
+        personal: Who can help you?
+      - main: 'Finish the statement: "Next month, I hope ..."'
+        personal: How will you feel when you finish?
+      - main: 'Do you agree or disagree: small plans are better than big plans.'
+        personal: What is your first step?
   - round: 6
     title: Outro & takeaway
     minutes: 5
     goal: Consolidate one structure and one correction.
     frame: Name one benefit and one risk of elite sport.
+    items:
+      - main: Which self-check statement is easiest? Which is hardest?
+        personal: How do you feel about your speaking today?
+      - main: What is one sentence you are proud of from today?
+        personal: What helped you most?
+      - main: Which word or phrase will you keep?
+        personal: What will you practise before the next session?
+      - main: What will you do differently next time?
+        personal: Who can you practise with?
+      - main: 'Finish the statement: "Today I learned ..."'
+        personal: What is your one small goal?
 mistakes: []
 ---
 
@@ -146,11 +212,35 @@ Warm-up: What does sport teach that nothing else can?
 
 Say it: Sport teaches… because…
 
+Synonyms / antonyms: help = assist ≠ hinder · think = believe ≠ doubt · need = require ≠ have · get = obtain ≠ lose · use = employ ≠ waste · show = demonstrate ≠ hide
+
+1. **Main:** Which word is more useful for you: "performance" or "recovery"? Say why.
+   **Personal:** When did you last use "performance" in a real conversation?
+2. **Main:** Use "sponsorship" in a true sentence about your week.
+   **Personal:** What makes "sponsorship" easy or hard for you to remember?
+3. **Main:** Finish the statement: "fair play" matters because ...
+   **Personal:** Who in your life would use "fair play" most often?
+4. **Main:** Which two words in this round are easiest to confuse? Explain the difference.
+   **Personal:** Which word would you like to use more confidently?
+5. **Main:** Do you agree or disagree: you can learn "doping" without translating it.
+   **Personal:** What memory or picture helps you remember "doping"?
+
 ## Round 2 — Discussion + hedging language (12 min)
 
 Frames: From my point of view… / It seems to me… / I would argue that… / I take your point, but…
 
-Question: What does elite sport give society, and what does it cost?
+Synonyms / antonyms: help = assist ≠ hinder · think = believe ≠ doubt · need = require ≠ have · get = obtain ≠ lose · use = employ ≠ waste · show = demonstrate ≠ hide
+
+1. **Main:** What does elite sport give society, and what does it cost?
+   **Personal:** What is your own experience with elite sport, grassroots & the price of winning?
+2. **Main:** Why is elite sport, grassroots & the price of winning important in everyday life?
+   **Personal:** Who do you talk to about elite sport, grassroots & the price of winning?
+3. **Main:** Do you agree or disagree: Elite Sport, Grassroots & the Price of Winning is mostly a matter of habit.
+   **Personal:** Which habit would you like to change?
+4. **Main:** Finish the statement: "For me, elite sport, grassroots & the price of winning is ..."
+   **Personal:** What would you change about your own elite sport, grassroots & the price of winning?
+5. **Main:** Discuss this view: "It seems to me that elite sport inspires people, but its value depends on whether the money reaches grassroots sport too." Do you agree?
+   **Personal:** What is one small thing you could try this week?
 
 Model: It seems to me that elite sport inspires people, but its value depends on whether the money reaches grassroots sport too.
 
@@ -160,9 +250,18 @@ Care note: Personal stories are optional. You can pass or use a fictional exampl
 
 Frames: I would opt for… / I lean towards… because… / … appeals to me because…
 
-- win at all costs or fair play
-- elite funding or grassroots funding
-- competition or participation
+Synonyms / antonyms: help = assist ≠ hinder · think = believe ≠ doubt · need = require ≠ have · get = obtain ≠ lose · use = employ ≠ waste · show = demonstrate ≠ hide
+
+1. **Main:** Which do you prefer: win at all costs or fair play? Why?
+   **Personal:** What does that choice say about your personality?
+2. **Main:** Which do you prefer: elite funding or grassroots funding? Why?
+   **Personal:** Has that preference changed in the last five years?
+3. **Main:** Which do you prefer: competition or participation? Why?
+   **Personal:** Who in your life would choose differently?
+4. **Main:** Finish the statement: "I would choose ... because ..."
+   **Personal:** What would make you change your mind?
+5. **Main:** Do you agree or disagree: Elite Sport, Grassroots & the Price of Winning is a matter of personal taste.
+   **Personal:** How would you explain your choice to a friend?
 
 Example: I would opt for more grassroots funding because that is where most people play.
 
@@ -170,8 +269,20 @@ Quick play: This or that: win at all costs or fair play. Which do you choose? De
 
 ## Round 4 — Scenario task: discuss a sponsorship deal (15 min)
 
-Student A is a team manager. Student B represents a sponsor with ethical concerns. Negotiate the deal.
+Synonyms / antonyms: help = assist ≠ hinder · think = believe ≠ doubt · need = require ≠ have · get = obtain ≠ lose · use = employ ≠ waste · show = demonstrate ≠ hide
 
+1. **Main:** Roleplay: Student A is a team manager. Student B represents a sponsor with ethical concerns. Negotiate the deal.
+   **Personal:** Have you ever been in a similar situation?
+2. **Main:** What would you say first in this situation?
+   **Personal:** What is easy or difficult for you in this role?
+3. **Main:** Which phrase from the frame box fits best? Why?
+   **Personal:** Which phrase would you really use?
+4. **Main:** How would you ask a follow-up question?
+   **Personal:** How do you feel when you have to do this in English?
+5. **Main:** What could go wrong, and how would you repair it?
+   **Personal:** What will you say next time?
+
+Useful frames:
 - The sponsorship would cover…
 - We need assurance that…
 - That would conflict with…
@@ -183,13 +294,37 @@ Host script: Model one exchange (2 min). Breakout rooms of 2–3 (5 min). Swap r
 
 Frames: It is likely that… / I suspect…
 
-Prompts: How will sport change in ten years? What should stay the same?
+Synonyms / antonyms: help = assist ≠ hinder · think = believe ≠ doubt · need = require ≠ have · get = obtain ≠ lose · use = employ ≠ waste · show = demonstrate ≠ hide
+
+1. **Main:** How will sport change in ten years?
+   **Personal:** What are you looking forward to?
+2. **Main:** What should stay the same?
+   **Personal:** What might get in the way?
+3. **Main:** What is one thing you will not do next week? Why?
+   **Personal:** Who can help you?
+4. **Main:** Finish the statement: "Next month, I hope ..."
+   **Personal:** How will you feel when you finish?
+5. **Main:** Do you agree or disagree: small plans are better than big plans.
+   **Personal:** What is your first step?
 
 Model: It is likely that sponsorship will grow, but fair play must stay.
 
 ## Round 6 — Outro & takeaway (5 min)
 
 Name one benefit and one risk of elite sport.
+
+Synonyms / antonyms: help = assist ≠ hinder · think = believe ≠ doubt · need = require ≠ have · get = obtain ≠ lose · use = employ ≠ waste · show = demonstrate ≠ hide
+
+1. **Main:** Which self-check statement is easiest? Which is hardest?
+   **Personal:** How do you feel about your speaking today?
+2. **Main:** What is one sentence you are proud of from today?
+   **Personal:** What helped you most?
+3. **Main:** Which word or phrase will you keep?
+   **Personal:** What will you practise before the next session?
+4. **Main:** What will you do differently next time?
+   **Personal:** Who can you practise with?
+5. **Main:** Finish the statement: "Today I learned ..."
+   **Personal:** What is your one small goal?
 
 Self-check — tick the statements you can do:
 - I can discuss elite sport, grassroots & the price of winning with reasons and examples.

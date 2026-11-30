@@ -89,31 +89,97 @@ rounds:
     minutes: 10
     goal: Use ten key words in short sentences.
     frame: I need to… / It takes…
+    items:
+      - main: 'Which word is more useful for you: "clinic" or "appointment"? Say why.'
+        personal: When did you last use "clinic" in a real conversation?
+      - main: Use "waiting list" in a true sentence about your week.
+        personal: What makes "waiting list" easy or hard for you to remember?
+      - main: 'Finish the statement: "insurance" matters because ...'
+        personal: Who in your life would use "insurance" most often?
+      - main: Which two words in this round are easiest to confuse? Explain the difference.
+        personal: Which word would you like to use more confidently?
+      - main: 'Do you agree or disagree: you can learn "treatment" without translating it.'
+        personal: What memory or picture helps you remember "treatment"?
   - round: 2
     title: Discussion + opinion frames
     minutes: 10
     goal: Give an opinion with a reason.
     frame: In my opinion… / I think… because… / For me… / I agree because…
+    items:
+      - main: What should healthcare cover for everyone?
+        personal: What is your own experience with getting care when you need it?
+      - main: Why is getting care when you need it important in everyday life?
+        personal: Who do you talk to about getting care when you need it?
+      - main: 'Do you agree or disagree: Getting Care When You Need It is mostly a matter of habit.'
+        personal: Which habit would you like to change?
+      - main: 'Finish the statement: "For me, getting care when you need it is ..."'
+        personal: What would you change about your own getting care when you need it?
+      - main: 'Discuss this view: "In my experience, basic healthcare should be free because health is not a luxury." Do you agree?'
+        personal: What is one small thing you could try this week?
   - round: 3
     title: This or that + preference frames
     minutes: 10
     goal: Compare two options and choose.
     frame: I would rather… / I prefer… because… / … is better for me because…
+    items:
+      - main: 'Which do you prefer: free healthcare or private insurance? Why?'
+        personal: What does that choice say about your personality?
+      - main: 'Which do you prefer: a clinic or a hospital? Why?'
+        personal: Has that preference changed in the last five years?
+      - main: 'Which do you prefer: wait or pay more? Why?'
+        personal: Who in your life would choose differently?
+      - main: 'Finish the statement: "I would choose ... because ..."'
+        personal: What would make you change your mind?
+      - main: 'Do you agree or disagree: Getting Care When You Need It is a matter of personal taste.'
+        personal: How would you explain your choice to a friend?
   - round: 4
     title: Real-life task
     minutes: 15
     goal: Complete a practical everyday task.
     frame: I have an appointment on...
+    items:
+      - main: 'Roleplay: Student A is a patient. Student B is a receptionist. Change an appointment and explain the problem.'
+        personal: Have you ever been in a similar situation?
+      - main: What would you say first in this situation?
+        personal: What is easy or difficult for you in this role?
+      - main: Which phrase from the frame box fits best? Why?
+        personal: Which phrase would you really use?
+      - main: How would you ask a follow-up question?
+        personal: How do you feel when you have to do this in English?
+      - main: What could go wrong, and how would you repair it?
+        personal: What will you say next time?
   - round: 5
     title: Plans & predictions
     minutes: 8
     goal: Talk about plans and predictions.
     frame: Next week I am going to… / I will…
+    items:
+      - main: What will you do if you feel ill next week?
+        personal: What are you looking forward to?
+      - main: Who will you call?
+        personal: What might get in the way?
+      - main: What is one thing you will not do next week? Why?
+        personal: Who can help you?
+      - main: 'Finish the statement: "Next month, I hope ..."'
+        personal: How will you feel when you finish?
+      - main: 'Do you agree or disagree: small plans are better than big plans.'
+        personal: What is your first step?
   - round: 6
     title: Outro & takeaway
     minutes: 5
     goal: Review one phrase and one next step.
     frame: Say one healthcare word and one expectation you have of the service.
+    items:
+      - main: Which self-check statement is easiest? Which is hardest?
+        personal: How do you feel about your speaking today?
+      - main: What is one sentence you are proud of from today?
+        personal: What helped you most?
+      - main: Which word or phrase will you keep?
+        personal: What will you practise before the next session?
+      - main: What will you do differently next time?
+        personal: Who can you practise with?
+      - main: 'Finish the statement: "Today I learned ..."'
+        personal: What is your one small goal?
 mistakes: []
 ---
 
@@ -146,11 +212,31 @@ Warm-up: How easy is it to see a doctor where you live?
 
 Say it: I need to… / It takes…
 
+1. **Main:** Which word is more useful for you: "clinic" or "appointment"? Say why.
+   **Personal:** When did you last use "clinic" in a real conversation?
+2. **Main:** Use "waiting list" in a true sentence about your week.
+   **Personal:** What makes "waiting list" easy or hard for you to remember?
+3. **Main:** Finish the statement: "insurance" matters because ...
+   **Personal:** Who in your life would use "insurance" most often?
+4. **Main:** Which two words in this round are easiest to confuse? Explain the difference.
+   **Personal:** Which word would you like to use more confidently?
+5. **Main:** Do you agree or disagree: you can learn "treatment" without translating it.
+   **Personal:** What memory or picture helps you remember "treatment"?
+
 ## Round 2 — Discussion + opinion frames (10 min)
 
 Frames: In my opinion… / I think… because… / For me… / I agree because…
 
-Question: What should healthcare cover for everyone?
+1. **Main:** What should healthcare cover for everyone?
+   **Personal:** What is your own experience with getting care when you need it?
+2. **Main:** Why is getting care when you need it important in everyday life?
+   **Personal:** Who do you talk to about getting care when you need it?
+3. **Main:** Do you agree or disagree: Getting Care When You Need It is mostly a matter of habit.
+   **Personal:** Which habit would you like to change?
+4. **Main:** Finish the statement: "For me, getting care when you need it is ..."
+   **Personal:** What would you change about your own getting care when you need it?
+5. **Main:** Discuss this view: "In my experience, basic healthcare should be free because health is not a luxury." Do you agree?
+   **Personal:** What is one small thing you could try this week?
 
 Model: In my experience, basic healthcare should be free because health is not a luxury.
 
@@ -160,9 +246,16 @@ Care note: Personal stories are optional. You can pass or use a fictional exampl
 
 Frames: I would rather… / I prefer… because… / … is better for me because…
 
-- free healthcare or private insurance
-- a clinic or a hospital
-- wait or pay more
+1. **Main:** Which do you prefer: free healthcare or private insurance? Why?
+   **Personal:** What does that choice say about your personality?
+2. **Main:** Which do you prefer: a clinic or a hospital? Why?
+   **Personal:** Has that preference changed in the last five years?
+3. **Main:** Which do you prefer: wait or pay more? Why?
+   **Personal:** Who in your life would choose differently?
+4. **Main:** Finish the statement: "I would choose ... because ..."
+   **Personal:** What would make you change your mind?
+5. **Main:** Do you agree or disagree: Getting Care When You Need It is a matter of personal taste.
+   **Personal:** How would you explain your choice to a friend?
 
 Example: I would rather wait longer than pay a high cost.
 
@@ -170,8 +263,18 @@ Quick play: Pitch a terrible idea about Getting Care When You Need It. The group
 
 ## Round 4 — Real-life task: call a clinic to change an appointment (15 min)
 
-Student A is a patient. Student B is a receptionist. Change an appointment and explain the problem.
+1. **Main:** Roleplay: Student A is a patient. Student B is a receptionist. Change an appointment and explain the problem.
+   **Personal:** Have you ever been in a similar situation?
+2. **Main:** What would you say first in this situation?
+   **Personal:** What is easy or difficult for you in this role?
+3. **Main:** Which phrase from the frame box fits best? Why?
+   **Personal:** Which phrase would you really use?
+4. **Main:** How would you ask a follow-up question?
+   **Personal:** How do you feel when you have to do this in English?
+5. **Main:** What could go wrong, and how would you repair it?
+   **Personal:** What will you say next time?
 
+Useful frames:
 - I have an appointment on...
 - I need to change it because...
 - Is there anything later?
@@ -184,13 +287,33 @@ Host script: Show the model with one pair (2 min). Breakout rooms of 2 (5 min). 
 
 Frames: Next week I am going to… / I will…
 
-Prompts: What will you do if you feel ill next week? Who will you call?
+1. **Main:** What will you do if you feel ill next week?
+   **Personal:** What are you looking forward to?
+2. **Main:** Who will you call?
+   **Personal:** What might get in the way?
+3. **Main:** What is one thing you will not do next week? Why?
+   **Personal:** Who can help you?
+4. **Main:** Finish the statement: "Next month, I hope ..."
+   **Personal:** How will you feel when you finish?
+5. **Main:** Do you agree or disagree: small plans are better than big plans.
+   **Personal:** What is your first step?
 
 Model: Next week I am going to book a check-up at the clinic.
 
 ## Round 6 — Outro & takeaway (5 min)
 
 Say one healthcare word and one expectation you have of the service.
+
+1. **Main:** Which self-check statement is easiest? Which is hardest?
+   **Personal:** How do you feel about your speaking today?
+2. **Main:** What is one sentence you are proud of from today?
+   **Personal:** What helped you most?
+3. **Main:** Which word or phrase will you keep?
+   **Personal:** What will you practise before the next session?
+4. **Main:** What will you do differently next time?
+   **Personal:** Who can you practise with?
+5. **Main:** Finish the statement: "Today I learned ..."
+   **Personal:** What is your one small goal?
 
 Self-check — tick the statements you can do:
 - I can use the ten words to talk about getting care when you need it.

@@ -89,31 +89,97 @@ rounds:
     minutes: 8
     goal: Use ten nuanced items with precision.
     frame: It could be contended that…
+    items:
+      - main: 'Which word is more useful for you: "boundary" or "FOMO"? Say why.'
+        personal: When did you last use "boundary" in a real conversation?
+      - main: Use "commitment" in a true sentence about your week.
+        personal: What makes "commitment" easy or hard for you to remember?
+      - main: 'Finish the statement: "burnout" matters because ...'
+        personal: Who in your life would use "burnout" most often?
+      - main: Which two words in this round are easiest to confuse? Explain the difference.
+        personal: Which word would you like to use more confidently?
+      - main: 'Do you agree or disagree: you can learn "assertiveness" without translating it.'
+        personal: What memory or picture helps you remember "assertiveness"?
   - round: 2
     title: Debate + rhetorical frames
     minutes: 12
     goal: Build a structured argument.
     frame: It is worth considering… / One could argue… / The way I see it… / That may be true up to a point, but…
+    items:
+      - main: How is boundary-setting both a personal skill and a collective negotiation?
+        personal: What is your own experience with boundaries, assertiveness & the social contract?
+      - main: Why is boundaries, assertiveness & the social contract important in everyday life?
+        personal: Who do you talk to about boundaries, assertiveness & the social contract?
+      - main: 'Do you agree or disagree: Boundaries, Assertiveness & the Social Contract is mostly a matter of habit.'
+        personal: Which habit would you like to change?
+      - main: 'Finish the statement: "For me, boundaries, assertiveness & the social contract is ..."'
+        personal: What would you change about your own boundaries, assertiveness & the social contract?
+      - main: 'Discuss this view: "One could argue that boundaries are personal only in theory; in practice they are negotiated with people who have more or less power." Do you agree?'
+        personal: What is one small thing you could try this week?
   - round: 3
     title: Position choice + concession
     minutes: 10
     goal: Defend a position and concede a point.
     frame: I would favour… / I am inclined to… because… / On balance, … seems preferable because…
+    items:
+      - main: 'Which do you prefer: say yes or protect your time? Why?'
+        personal: What does that choice say about your personality?
+      - main: 'Which do you prefer: honest decline or polite excuse? Why?'
+        personal: Has that preference changed in the last five years?
+      - main: 'Which do you prefer: individual boundaries or collective norms? Why?'
+        personal: Who in your life would choose differently?
+      - main: 'Finish the statement: "I would choose ... because ..."'
+        personal: What would make you change your mind?
+      - main: 'Do you agree or disagree: Boundaries, Assertiveness & the Social Contract is a matter of personal taste.'
+        personal: How would you explain your choice to a friend?
   - round: 4
     title: Scenario / roleplay
     minutes: 15
     goal: Handle a complex scenario.
     frame: What happens when you say yes?
+    items:
+      - main: 'Roleplay: Student A is a coach. Student B cannot say no to friends. Diagnose the pattern and practise one refusal.'
+        personal: Have you ever been in a similar situation?
+      - main: What would you say first in this situation?
+        personal: What is easy or difficult for you in this role?
+      - main: Which phrase from the frame box fits best? Why?
+        personal: Which phrase would you really use?
+      - main: How would you ask a follow-up question?
+        personal: How do you feel when you have to do this in English?
+      - main: What could go wrong, and how would you repair it?
+        personal: What will you say next time?
   - round: 5
     title: Projection & implications
     minutes: 8
     goal: Project consequences and implications.
     frame: This may well… / The likely upshot is…
+    items:
+      - main: How will social norms change?
+        personal: What are you looking forward to?
+      - main: What would you negotiate?
+        personal: What might get in the way?
+      - main: What is one thing you will not do next week? Why?
+        personal: Who can help you?
+      - main: 'Finish the statement: "Next month, I hope ..."'
+        personal: How will you feel when you finish?
+      - main: 'Do you agree or disagree: small plans are better than big plans.'
+        personal: What is your first step?
   - round: 6
     title: Outro & takeaway
     minutes: 5
     goal: Refine register and repair one error.
     frame: Name one boundary and one power dynamic behind it.
+    items:
+      - main: Which self-check statement is easiest? Which is hardest?
+        personal: How do you feel about your speaking today?
+      - main: What is one sentence you are proud of from today?
+        personal: What helped you most?
+      - main: Which word or phrase will you keep?
+        personal: What will you practise before the next session?
+      - main: What will you do differently next time?
+        personal: Who can you practise with?
+      - main: 'Finish the statement: "Today I learned ..."'
+        personal: What is your one small goal?
 mistakes: []
 ---
 
@@ -146,11 +212,35 @@ Warm-up: When did you last say no to a friend? What happened?
 
 Say it: It could be contended that…
 
+Synonyms / antonyms: help = facilitate ≠ obstruct · think = contend ≠ dismiss · need = necessitate ≠ forgo · get = acquire ≠ forfeit · use = utilise ≠ squander · show = illustrate ≠ conceal
+
+1. **Main:** Which word is more useful for you: "boundary" or "FOMO"? Say why.
+   **Personal:** When did you last use "boundary" in a real conversation?
+2. **Main:** Use "commitment" in a true sentence about your week.
+   **Personal:** What makes "commitment" easy or hard for you to remember?
+3. **Main:** Finish the statement: "burnout" matters because ...
+   **Personal:** Who in your life would use "burnout" most often?
+4. **Main:** Which two words in this round are easiest to confuse? Explain the difference.
+   **Personal:** Which word would you like to use more confidently?
+5. **Main:** Do you agree or disagree: you can learn "assertiveness" without translating it.
+   **Personal:** What memory or picture helps you remember "assertiveness"?
+
 ## Round 2 — Debate + rhetorical frames (12 min)
 
 Frames: It is worth considering… / One could argue… / The way I see it… / That may be true up to a point, but…
 
-Question: How is boundary-setting both a personal skill and a collective negotiation?
+Synonyms / antonyms: help = facilitate ≠ obstruct · think = contend ≠ dismiss · need = necessitate ≠ forgo · get = acquire ≠ forfeit · use = utilise ≠ squander · show = illustrate ≠ conceal
+
+1. **Main:** How is boundary-setting both a personal skill and a collective negotiation?
+   **Personal:** What is your own experience with boundaries, assertiveness & the social contract?
+2. **Main:** Why is boundaries, assertiveness & the social contract important in everyday life?
+   **Personal:** Who do you talk to about boundaries, assertiveness & the social contract?
+3. **Main:** Do you agree or disagree: Boundaries, Assertiveness & the Social Contract is mostly a matter of habit.
+   **Personal:** Which habit would you like to change?
+4. **Main:** Finish the statement: "For me, boundaries, assertiveness & the social contract is ..."
+   **Personal:** What would you change about your own boundaries, assertiveness & the social contract?
+5. **Main:** Discuss this view: "One could argue that boundaries are personal only in theory; in practice they are negotiated with people who have more or less power." Do you agree?
+   **Personal:** What is one small thing you could try this week?
 
 Model: One could argue that boundaries are personal only in theory; in practice they are negotiated with people who have more or less power.
 
@@ -160,9 +250,18 @@ Care note: Personal stories are optional. You can pass or use a fictional exampl
 
 Frames: I would favour… / I am inclined to… because… / On balance, … seems preferable because…
 
-- say yes or protect your time
-- honest decline or polite excuse
-- individual boundaries or collective norms
+Synonyms / antonyms: help = facilitate ≠ obstruct · think = contend ≠ dismiss · need = necessitate ≠ forgo · get = acquire ≠ forfeit · use = utilise ≠ squander · show = illustrate ≠ conceal
+
+1. **Main:** Which do you prefer: say yes or protect your time? Why?
+   **Personal:** What does that choice say about your personality?
+2. **Main:** Which do you prefer: honest decline or polite excuse? Why?
+   **Personal:** Has that preference changed in the last five years?
+3. **Main:** Which do you prefer: individual boundaries or collective norms? Why?
+   **Personal:** Who in your life would choose differently?
+4. **Main:** Finish the statement: "I would choose ... because ..."
+   **Personal:** What would make you change your mind?
+5. **Main:** Do you agree or disagree: Boundaries, Assertiveness & the Social Contract is a matter of personal taste.
+   **Personal:** How would you explain your choice to a friend?
 
 Example: On balance, I favour collective norms because individual boundary-setting cannot fix structural overload.
 
@@ -170,8 +269,20 @@ Quick play: This or that: say yes or protect your time. Which do you choose? Def
 
 ## Round 4 — Scenario / roleplay: coach a people-pleaser (15 min)
 
-Student A is a coach. Student B cannot say no to friends. Diagnose the pattern and practise one refusal.
+Synonyms / antonyms: help = facilitate ≠ obstruct · think = contend ≠ dismiss · need = necessitate ≠ forgo · get = acquire ≠ forfeit · use = utilise ≠ squander · show = illustrate ≠ conceal
 
+1. **Main:** Roleplay: Student A is a coach. Student B cannot say no to friends. Diagnose the pattern and practise one refusal.
+   **Personal:** Have you ever been in a similar situation?
+2. **Main:** What would you say first in this situation?
+   **Personal:** What is easy or difficult for you in this role?
+3. **Main:** Which phrase from the frame box fits best? Why?
+   **Personal:** Which phrase would you really use?
+4. **Main:** How would you ask a follow-up question?
+   **Personal:** How do you feel when you have to do this in English?
+5. **Main:** What could go wrong, and how would you repair it?
+   **Personal:** What will you say next time?
+
+Useful frames:
 - What happens when you say yes?
 - What are you afraid of?
 - What would a polite no sound like?
@@ -184,13 +295,37 @@ Host script: Model one position (2 min). Breakout rooms of 2–3 (5 min). Swap r
 
 Frames: This may well… / The likely upshot is…
 
-Prompts: How will social norms change? What would you negotiate?
+Synonyms / antonyms: help = facilitate ≠ obstruct · think = contend ≠ dismiss · need = necessitate ≠ forgo · get = acquire ≠ forfeit · use = utilise ≠ squander · show = illustrate ≠ conceal
+
+1. **Main:** How will social norms change?
+   **Personal:** What are you looking forward to?
+2. **Main:** What would you negotiate?
+   **Personal:** What might get in the way?
+3. **Main:** What is one thing you will not do next week? Why?
+   **Personal:** Who can help you?
+4. **Main:** Finish the statement: "Next month, I hope ..."
+   **Personal:** How will you feel when you finish?
+5. **Main:** Do you agree or disagree: small plans are better than big plans.
+   **Personal:** What is your first step?
 
 Model: The likely upshot is that explicit social contracts will become more common.
 
 ## Round 6 — Outro & takeaway (5 min)
 
 Name one boundary and one power dynamic behind it.
+
+Synonyms / antonyms: help = facilitate ≠ obstruct · think = contend ≠ dismiss · need = necessitate ≠ forgo · get = acquire ≠ forfeit · use = utilise ≠ squander · show = illustrate ≠ conceal
+
+1. **Main:** Which self-check statement is easiest? Which is hardest?
+   **Personal:** How do you feel about your speaking today?
+2. **Main:** What is one sentence you are proud of from today?
+   **Personal:** What helped you most?
+3. **Main:** Which word or phrase will you keep?
+   **Personal:** What will you practise before the next session?
+4. **Main:** What will you do differently next time?
+   **Personal:** Who can you practise with?
+5. **Main:** Finish the statement: "Today I learned ..."
+   **Personal:** What is your one small goal?
 
 Self-check — tick the statements you can do:
 - I can argue a position on boundaries, assertiveness & the social contract with evidence and concession.

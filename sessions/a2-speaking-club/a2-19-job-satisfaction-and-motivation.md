@@ -89,31 +89,97 @@ rounds:
     minutes: 10
     goal: Use ten key words in short sentences.
     frame: I feel good when… / I would like…
+    items:
+      - main: 'Which word is more useful for you: "motivation" or "reward"? Say why.'
+        personal: When did you last use "motivation" in a real conversation?
+      - main: Use "manager" in a true sentence about your week.
+        personal: What makes "manager" easy or hard for you to remember?
+      - main: 'Finish the statement: "meaningful" matters because ...'
+        personal: Who in your life would use "meaningful" most often?
+      - main: Which two words in this round are easiest to confuse? Explain the difference.
+        personal: Which word would you like to use more confidently?
+      - main: 'Do you agree or disagree: you can learn "stressful" without translating it.'
+        personal: What memory or picture helps you remember "stressful"?
   - round: 2
     title: Discussion + opinion frames
     minutes: 10
     goal: Give an opinion with a reason.
     frame: In my opinion… / I think… because… / For me… / I agree because…
+    items:
+      - main: 'What matters more: a good salary or meaningful work?'
+        personal: What is your own experience with what makes work worth it?
+      - main: Why is what makes work worth it important in everyday life?
+        personal: Who do you talk to about what makes work worth it?
+      - main: 'Do you agree or disagree: What Makes Work Worth It is mostly a matter of habit.'
+        personal: Which habit would you like to change?
+      - main: 'Finish the statement: "For me, what makes work worth it is ..."'
+        personal: What would you change about your own what makes work worth it?
+      - main: 'Discuss this view: "In my experience, meaningful work matters more because I spend so much time at work." Do you agree?'
+        personal: What is one small thing you could try this week?
   - round: 3
     title: This or that + preference frames
     minutes: 10
     goal: Compare two options and choose.
     frame: I would rather… / I prefer… because… / … is better for me because…
+    items:
+      - main: 'Which do you prefer: a high salary or meaningful work? Why?'
+        personal: What does that choice say about your personality?
+      - main: 'Which do you prefer: a big team or a small team? Why?'
+        personal: Has that preference changed in the last five years?
+      - main: 'Which do you prefer: feedback or freedom? Why?'
+        personal: Who in your life would choose differently?
+      - main: 'Finish the statement: "I would choose ... because ..."'
+        personal: What would make you change your mind?
+      - main: 'Do you agree or disagree: What Makes Work Worth It is a matter of personal taste.'
+        personal: How would you explain your choice to a friend?
   - round: 4
     title: Real-life task
     minutes: 15
     goal: Complete a practical everyday task.
     frame: What do you like about your job?
+    items:
+      - main: 'Roleplay: Student A hosts a podcast about jobs. Student B talks about what makes work good or bad.'
+        personal: Have you ever been in a similar situation?
+      - main: What would you say first in this situation?
+        personal: What is easy or difficult for you in this role?
+      - main: Which phrase from the frame box fits best? Why?
+        personal: Which phrase would you really use?
+      - main: How would you ask a follow-up question?
+        personal: How do you feel when you have to do this in English?
+      - main: What could go wrong, and how would you repair it?
+        personal: What will you say next time?
   - round: 5
     title: Plans & predictions
     minutes: 8
     goal: Talk about plans and predictions.
     frame: Next year I want to… / I am going to…
+    items:
+      - main: What will you change about your work next year?
+        personal: What are you looking forward to?
+      - main: What motivates you?
+        personal: What might get in the way?
+      - main: What is one thing you will not do next week? Why?
+        personal: Who can help you?
+      - main: 'Finish the statement: "Next month, I hope ..."'
+        personal: How will you feel when you finish?
+      - main: 'Do you agree or disagree: small plans are better than big plans.'
+        personal: What is your first step?
   - round: 6
     title: Outro & takeaway
     minutes: 5
     goal: Review one phrase and one next step.
     frame: Say one work word and one thing that motivates you.
+    items:
+      - main: Which self-check statement is easiest? Which is hardest?
+        personal: How do you feel about your speaking today?
+      - main: What is one sentence you are proud of from today?
+        personal: What helped you most?
+      - main: Which word or phrase will you keep?
+        personal: What will you practise before the next session?
+      - main: What will you do differently next time?
+        personal: Who can you practise with?
+      - main: 'Finish the statement: "Today I learned ..."'
+        personal: What is your one small goal?
 mistakes: []
 ---
 
@@ -146,11 +212,31 @@ Warm-up: What makes you feel good at work or study?
 
 Say it: I feel good when… / I would like…
 
+1. **Main:** Which word is more useful for you: "motivation" or "reward"? Say why.
+   **Personal:** When did you last use "motivation" in a real conversation?
+2. **Main:** Use "manager" in a true sentence about your week.
+   **Personal:** What makes "manager" easy or hard for you to remember?
+3. **Main:** Finish the statement: "meaningful" matters because ...
+   **Personal:** Who in your life would use "meaningful" most often?
+4. **Main:** Which two words in this round are easiest to confuse? Explain the difference.
+   **Personal:** Which word would you like to use more confidently?
+5. **Main:** Do you agree or disagree: you can learn "stressful" without translating it.
+   **Personal:** What memory or picture helps you remember "stressful"?
+
 ## Round 2 — Discussion + opinion frames (10 min)
 
 Frames: In my opinion… / I think… because… / For me… / I agree because…
 
-Question: What matters more: a good salary or meaningful work?
+1. **Main:** What matters more: a good salary or meaningful work?
+   **Personal:** What is your own experience with what makes work worth it?
+2. **Main:** Why is what makes work worth it important in everyday life?
+   **Personal:** Who do you talk to about what makes work worth it?
+3. **Main:** Do you agree or disagree: What Makes Work Worth It is mostly a matter of habit.
+   **Personal:** Which habit would you like to change?
+4. **Main:** Finish the statement: "For me, what makes work worth it is ..."
+   **Personal:** What would you change about your own what makes work worth it?
+5. **Main:** Discuss this view: "In my experience, meaningful work matters more because I spend so much time at work." Do you agree?
+   **Personal:** What is one small thing you could try this week?
 
 Model: In my experience, meaningful work matters more because I spend so much time at work.
 
@@ -160,9 +246,16 @@ Care note: Personal stories are optional. You can pass or use a fictional exampl
 
 Frames: I would rather… / I prefer… because… / … is better for me because…
 
-- a high salary or meaningful work
-- a big team or a small team
-- feedback or freedom
+1. **Main:** Which do you prefer: a high salary or meaningful work? Why?
+   **Personal:** What does that choice say about your personality?
+2. **Main:** Which do you prefer: a big team or a small team? Why?
+   **Personal:** Has that preference changed in the last five years?
+3. **Main:** Which do you prefer: feedback or freedom? Why?
+   **Personal:** Who in your life would choose differently?
+4. **Main:** Finish the statement: "I would choose ... because ..."
+   **Personal:** What would make you change your mind?
+5. **Main:** Do you agree or disagree: What Makes Work Worth It is a matter of personal taste.
+   **Personal:** How would you explain your choice to a friend?
 
 Example: I would rather have a supportive manager than a higher salary.
 
@@ -170,8 +263,18 @@ Quick play: Pitch a terrible idea about What Makes Work Worth It. The group vote
 
 ## Round 4 — Real-life task: host a work podcast (15 min)
 
-Student A hosts a podcast about jobs. Student B talks about what makes work good or bad.
+1. **Main:** Roleplay: Student A hosts a podcast about jobs. Student B talks about what makes work good or bad.
+   **Personal:** Have you ever been in a similar situation?
+2. **Main:** What would you say first in this situation?
+   **Personal:** What is easy or difficult for you in this role?
+3. **Main:** Which phrase from the frame box fits best? Why?
+   **Personal:** Which phrase would you really use?
+4. **Main:** How would you ask a follow-up question?
+   **Personal:** How do you feel when you have to do this in English?
+5. **Main:** What could go wrong, and how would you repair it?
+   **Personal:** What will you say next time?
 
+Useful frames:
 - What do you like about your job?
 - What is difficult?
 - When do you feel happy at work?
@@ -184,13 +287,33 @@ Host script: Show the model with one pair (2 min). Breakout rooms of 2 (5 min). 
 
 Frames: Next year I want to… / I am going to…
 
-Prompts: What will you change about your work next year? What motivates you?
+1. **Main:** What will you change about your work next year?
+   **Personal:** What are you looking forward to?
+2. **Main:** What motivates you?
+   **Personal:** What might get in the way?
+3. **Main:** What is one thing you will not do next week? Why?
+   **Personal:** Who can help you?
+4. **Main:** Finish the statement: "Next month, I hope ..."
+   **Personal:** How will you feel when you finish?
+5. **Main:** Do you agree or disagree: small plans are better than big plans.
+   **Personal:** What is your first step?
 
 Model: Next year I am going to look for more meaningful projects.
 
 ## Round 6 — Outro & takeaway (5 min)
 
 Say one work word and one thing that motivates you.
+
+1. **Main:** Which self-check statement is easiest? Which is hardest?
+   **Personal:** How do you feel about your speaking today?
+2. **Main:** What is one sentence you are proud of from today?
+   **Personal:** What helped you most?
+3. **Main:** Which word or phrase will you keep?
+   **Personal:** What will you practise before the next session?
+4. **Main:** What will you do differently next time?
+   **Personal:** Who can you practise with?
+5. **Main:** Finish the statement: "Today I learned ..."
+   **Personal:** What is your one small goal?
 
 Self-check — tick the statements you can do:
 - I can use the ten words to talk about what makes work worth it.
