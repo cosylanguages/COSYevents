@@ -238,7 +238,7 @@ Frames: I think… / For me… / It is good. / It is bad.
 5. **Main:** Which word is most important for “Being on Time”: “on time” or “minute”? Say why.
    **Personal:** Which word will you use again?
 
-Model: In my opinion, I am usually early because I don't like to hurry.
+Model: I am usually early because I don't like to hurry.
 
 Care note: Personal stories are optional. You can pass or use a fictional example.
 
@@ -329,7 +329,7 @@ Host recap: ask each person for one sentence they are proud of. Type three good 
 
 | Function | A0 | A0+ | A1 |
 |---|---|---|---|
-| Opinion | Good. Bad. | I think it is good. | In my opinion, I am usually early because I don't like to hurry. |
+| Opinion | Good. Bad. | I think it is good. | I am usually early because I don't like to hurry. |
 | Preference | This. That. | I prefer this one. | I prefer to arrive early because I can relax. |
 | Future | Tomorrow — home. | Tomorrow I will go home. | Tomorrow I will leave at eight and arrive on time. |
 

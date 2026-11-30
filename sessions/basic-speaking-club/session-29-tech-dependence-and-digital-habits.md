@@ -106,7 +106,7 @@ rounds:
     goal: Give one opinion.
     frame: I think… / For me… / It is good. / It is bad.
     items:
-      - main: How many hours do you use your phone? What would you change? Use one word from today. Then say which word.
+      - main: How many hours do you use your phone? Is that too much? Use one word from today. Then say which word.
         personal: Why did you choose it?
       - main: Read the model answer aloud. Then change one word.
         personal: Which word did you change?
@@ -227,7 +227,7 @@ Say it: I use my phone a lot. / My phone is off.
 
 Frames: I think… / For me… / It is good. / It is bad.
 
-1. **Main:** How many hours do you use your phone? What would you change? Use one word from today. Then say which word.
+1. **Main:** How many hours do you use your phone? Is that too much? Use one word from today. Then say which word.
    **Personal:** Why did you choose it?
 2. **Main:** Read the model answer aloud. Then change one word.
    **Personal:** Which word did you change?
@@ -238,7 +238,7 @@ Frames: I think… / For me… / It is good. / It is bad.
 5. **Main:** Which word is most important for “Phones and Help”: “quiet” or “phone”? Say why.
    **Personal:** Which word will you use again?
 
-Model: I feel four hours is too much because I sleep late.
+Model: I use my phone for four hours. I think it is too much.
 
 Care note: Personal stories are optional. You can pass or use a fictional example.
 
@@ -318,7 +318,7 @@ One word + one thing you will do without your phone.
 
 Self-check — tick the statements you can do:
 - I can say the ten words for phones and help.
-- I can ask and answer: How many hours do you use your phone? What would you change?
+- I can ask and answer: How many hours do you use your phone? Is that too much?
 - I can complete the task: ask for help with a phone.
 - I can use: There is / there are; imperatives.
 
@@ -330,7 +330,7 @@ Host recap: ask each person for one sentence they are proud of. Type three good 
 
 | Function | A0 | A0+ | A1 |
 |---|---|---|---|
-| Opinion | Good. Bad. | I think it is good. | I feel four hours is too much because I sleep late. |
+| Opinion | Good. Bad. | I think it is good. | I use my phone for four hours. I think it is too much. |
 | Preference | This. That. | I prefer this one. | I prefer a call because messages are slow. |
 | Future | Tomorrow — home. | Tomorrow I will go home. | Tonight I will turn off my phone at ten. |
 

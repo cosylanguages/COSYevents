@@ -238,7 +238,7 @@ Frames: I think… / For me… / It is good. / It is bad.
 5. **Main:** Which word is most important for “Evenings and Rest”: “bed” or “evening”? Say why.
    **Personal:** Which word will you use again?
 
-Model: In my job, my evening is good because I walk and then relax.
+Model: In the evening, I walk and then relax. I feel good.
 
 Care note: Personal stories are optional. You can pass or use a fictional example.
 
@@ -329,7 +329,7 @@ Host recap: ask each person for one sentence they are proud of. Type three good 
 
 | Function | A0 | A0+ | A1 |
 |---|---|---|---|
-| Opinion | Good. Bad. | I think it is good. | In my job, my evening is good because I walk and then relax. |
+| Opinion | Good. Bad. | I think it is good. | In the evening, I walk and then relax. I feel good. |
 | Preference | This. That. | I prefer this one. | I prefer a book because the TV is too loud. |
 | Future | Tomorrow — home. | Tomorrow I will go home. | Tonight I will walk for twenty minutes and go to bed early. |
 

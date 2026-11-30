@@ -106,7 +106,7 @@ rounds:
     goal: Give one opinion.
     frame: I think… / For me… / It is good. / It is bad.
     items:
-      - main: What do clothes say about a person? Give an example. Use one word from today. Then say which word.
+      - main: What clothes do you like? Give an example. Use one word from today. Then say which word.
         personal: Why did you choose it?
       - main: Read the model answer aloud. Then change one word.
         personal: Which word did you change?
@@ -227,7 +227,7 @@ Say it: I wear black shoes. / This is my size.
 
 Frames: I think… / For me… / It is good. / It is bad.
 
-1. **Main:** What do clothes say about a person? Give an example. Use one word from today. Then say which word.
+1. **Main:** What clothes do you like? Give an example. Use one word from today. Then say which word.
    **Personal:** Why did you choose it?
 2. **Main:** Read the model answer aloud. Then change one word.
    **Personal:** Which word did you change?
@@ -238,7 +238,7 @@ Frames: I think… / For me… / It is good. / It is bad.
 5. **Main:** Which word is most important for “Clothes”: “new” or “shirt”? Say why.
    **Personal:** Which word will you use again?
 
-Model: For me, clothes say a lot because I wear a uniform.
+Model: I like old clothes. I wear a jacket at work.
 
 Care note: Personal stories are optional. You can pass or use a fictional example.
 
@@ -318,7 +318,7 @@ One word + one thing you will wear tomorrow.
 
 Self-check — tick the statements you can do:
 - I can say the ten words for clothes.
-- I can ask and answer: What do clothes say about a person? Give an example.
+- I can ask and answer: What clothes do you like? Give an example.
 - I can complete the task: buy a jacket.
 - I can use: Present simple: be, like, want, need.
 
@@ -330,7 +330,7 @@ Host recap: ask each person for one sentence they are proud of. Type three good 
 
 | Function | A0 | A0+ | A1 |
 |---|---|---|---|
-| Opinion | Good. Bad. | I think it is good. | For me, clothes say a lot because I wear a uniform. |
+| Opinion | Good. Bad. | I think it is good. | I like old clothes. I wear a jacket at work. |
 | Preference | This. That. | I prefer this one. | I prefer comfortable clothes because I walk to work. |
 | Future | Tomorrow — home. | Tomorrow I will go home. | Next month I want to buy a warm jacket. |
 

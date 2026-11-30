@@ -106,7 +106,7 @@ rounds:
     goal: Give one opinion.
     frame: I think… / For me… / It is good. / It is bad.
     items:
-      - main: How easy is it to say no to friends? What happens when you do? Use one word from today. Then say which word.
+      - main: Is it easy to say no to a friend? Why? Use one word from today. Then say which word.
         personal: Why did you choose it?
       - main: Read the model answer aloud. Then change one word.
         personal: Which word did you change?
@@ -227,7 +227,7 @@ Say it: Do you want to come? / Sorry, I am busy.
 
 Frames: I think… / For me… / It is good. / It is bad.
 
-1. **Main:** How easy is it to say no to friends? What happens when you do? Use one word from today. Then say which word.
+1. **Main:** Is it easy to say no to a friend? Why? Use one word from today. Then say which word.
    **Personal:** Why did you choose it?
 2. **Main:** Read the model answer aloud. Then change one word.
    **Personal:** Which word did you change?
@@ -238,7 +238,7 @@ Frames: I think… / For me… / It is good. / It is bad.
 5. **Main:** Which word is most important for “Plans with Friends”: “no” or “plan”? Say why.
    **Personal:** Which word will you use again?
 
-Model: I think it is difficult because I don't want to be rude.
+Model: I think it is difficult because I want to be nice.
 
 Care note: Personal stories are optional. You can pass or use a fictional example.
 
@@ -318,7 +318,7 @@ One word + one plan you will make this week.
 
 Self-check — tick the statements you can do:
 - I can say the ten words for plans with friends.
-- I can ask and answer: How easy is it to say no to friends? What happens when you do?
+- I can ask and answer: Is it easy to say no to a friend? Why?
 - I can complete the task: invite and say no politely.
 - I can use: Can for ability and requests.
 
@@ -330,7 +330,7 @@ Host recap: ask each person for one sentence they are proud of. Type three good 
 
 | Function | A0 | A0+ | A1 |
 |---|---|---|---|
-| Opinion | Good. Bad. | I think it is good. | I think it is difficult because I don't want to be rude. |
+| Opinion | Good. Bad. | I think it is good. | I think it is difficult because I want to be nice. |
 | Preference | This. That. | I prefer this one. | I prefer a small group because I can talk to everybody. |
 | Future | Tomorrow — home. | Tomorrow I will go home. | Next weekend I want to have dinner with two friends. |
 

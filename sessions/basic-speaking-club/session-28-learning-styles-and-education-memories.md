@@ -106,7 +106,7 @@ rounds:
     goal: Give one opinion.
     frame: I think… / For me… / It is good. / It is bad.
     items:
-      - main: How do you learn best? Use one word from today. Then say which word.
+      - main: How do you learn English? What helps you? Use one word from today. Then say which word.
         personal: Why did you choose it?
       - main: Read the model answer aloud. Then change one word.
         personal: Which word did you change?
@@ -227,7 +227,7 @@ Say it: I learn English at the club. / It is difficult but good.
 
 Frames: I think… / For me… / It is good. / It is bad.
 
-1. **Main:** How do you learn best? Use one word from today. Then say which word.
+1. **Main:** How do you learn English? What helps you? Use one word from today. Then say which word.
    **Personal:** Why did you choose it?
 2. **Main:** Read the model answer aloud. Then change one word.
    **Personal:** Which word did you change?
@@ -238,7 +238,7 @@ Frames: I think… / For me… / It is good. / It is bad.
 5. **Main:** Which word is most important for “Learning English”: “remember” or “school”? Say why.
    **Personal:** Which word will you use again?
 
-Model: For me, I learn best with music because I remember the words.
+Model: For me, music helps because I remember the words.
 
 Care note: Personal stories are optional. You can pass or use a fictional example.
 
@@ -318,7 +318,7 @@ One word + one thing you will practise this week.
 
 Self-check — tick the statements you can do:
 - I can say the ten words for learning english.
-- I can ask and answer: How do you learn best?
+- I can ask and answer: How do you learn English? What helps you?
 - I can complete the task: ask about an English course.
 - I can use: Past simple: was / were.
 
@@ -330,7 +330,7 @@ Host recap: ask each person for one sentence they are proud of. Type three good 
 
 | Function | A0 | A0+ | A1 |
 |---|---|---|---|
-| Opinion | Good. Bad. | I think it is good. | For me, I learn best with music because I remember the words. |
+| Opinion | Good. Bad. | I think it is good. | For me, music helps because I remember the words. |
 | Preference | This. That. | I prefer this one. | I prefer a class because I can speak with people. |
 | Future | Tomorrow — home. | Tomorrow I will go home. | Next year I want to speak English at work. |
 

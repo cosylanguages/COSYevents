@@ -238,7 +238,7 @@ Frames: I think… / For me… / It is good. / It is bad.
 5. **Main:** Which word is most important for “Hobbies”: “free time” or “hobby”? Say why.
    **Personal:** Which word will you use again?
 
-Model: I would say I draw in my free time because it is quiet.
+Model: I draw in my free time because it is quiet.
 
 Care note: Personal stories are optional. You can pass or use a fictional example.
 
@@ -330,7 +330,7 @@ Host recap: ask each person for one sentence they are proud of. Type three good 
 
 | Function | A0 | A0+ | A1 |
 |---|---|---|---|
-| Opinion | Good. Bad. | I think it is good. | I would say I draw in my free time because it is quiet. |
+| Opinion | Good. Bad. | I think it is good. | I draw in my free time because it is quiet. |
 | Preference | This. That. | I prefer this one. | I prefer a class because I meet people. |
 | Future | Tomorrow — home. | Tomorrow I will go home. | Next year I want to learn to swim. |
 

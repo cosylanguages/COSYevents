@@ -106,7 +106,7 @@ rounds:
     goal: Give one opinion.
     frame: I think… / For me… / It is good. / It is bad.
     items:
-      - main: How do you feel about your photo? Why? Use one word from today. Then say which word.
+      - main: Do you like your photo? Why? Use one word from today. Then say which word.
         personal: Why did you choose it?
       - main: Read the model answer aloud. Then change one word.
         personal: Which word did you change?
@@ -227,7 +227,7 @@ Say it: She has long hair. / He is tall.
 
 Frames: I think… / For me… / It is good. / It is bad.
 
-1. **Main:** How do you feel about your photo? Why? Use one word from today. Then say which word.
+1. **Main:** Do you like your photo? Why? Use one word from today. Then say which word.
    **Personal:** Why did you choose it?
 2. **Main:** Read the model answer aloud. Then change one word.
    **Personal:** Which word did you change?
@@ -238,7 +238,7 @@ Frames: I think… / For me… / It is good. / It is bad.
 5. **Main:** Which word is most important for “Looks and Glasses”: “beard” or “hair”? Say why.
    **Personal:** Which word will you use again?
 
-Model: I would say I don't like my photo because my eyes are closed.
+Model: I don't like my photo because my eyes are closed.
 
 Care note: Personal stories are optional. You can pass or use a fictional example.
 
@@ -318,7 +318,7 @@ One word + one thing you will wear tomorrow.
 
 Self-check — tick the statements you can do:
 - I can say the ten words for looks and glasses.
-- I can ask and answer: How do you feel about your photo? Why?
+- I can ask and answer: Do you like your photo? Why?
 - I can complete the task: at the optician.
 - I can use: There is / there are; imperatives.
 
@@ -330,7 +330,7 @@ Host recap: ask each person for one sentence they are proud of. Type three good 
 
 | Function | A0 | A0+ | A1 |
 |---|---|---|---|
-| Opinion | Good. Bad. | I think it is good. | I would say I don't like my photo because my eyes are closed. |
+| Opinion | Good. Bad. | I think it is good. | I don't like my photo because my eyes are closed. |
 | Preference | This. That. | I prefer this one. | I prefer comfortable clothes because I walk a lot. |
 | Future | Tomorrow — home. | Tomorrow I will go home. | Next month I want to buy new glasses. |
 

@@ -238,7 +238,7 @@ Frames: I think… / For me… / It is good. / It is bad.
 5. **Main:** Which word is most important for “Family”: “home” or “mother”? Say why.
    **Personal:** Which word will you use again?
 
-Model: I feel I cook, and my sister cleans.
+Model: My mother cooks, and I clean.
 
 Care note: Personal stories are optional. You can pass or use a fictional example.
 
@@ -330,7 +330,7 @@ Host recap: ask each person for one sentence they are proud of. Type three good 
 
 | Function | A0 | A0+ | A1 |
 |---|---|---|---|
-| Opinion | Good. Bad. | I think it is good. | I feel I cook, and my sister cleans. |
+| Opinion | Good. Bad. | I think it is good. | My mother cooks, and I clean. |
 | Preference | This. That. | I prefer this one. | I prefer a small family because it is quiet. |
 | Future | Tomorrow — home. | Tomorrow I will go home. | This weekend I will visit my mother. |
 

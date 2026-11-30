@@ -106,7 +106,7 @@ rounds:
     goal: Give one opinion.
     frame: I think… / For me… / It is good. / It is bad.
     items:
-      - main: How busy is your week? What fills your time? Use one word from today. Then say which word.
+      - main: Are you busy this week? What do you do? Use one word from today. Then say which word.
         personal: Why did you choose it?
       - main: Read the model answer aloud. Then change one word.
         personal: Which word did you change?
@@ -227,7 +227,7 @@ Say it: It is nine o'clock. / I am busy today.
 
 Frames: I think… / For me… / It is good. / It is bad.
 
-1. **Main:** How busy is your week? What fills your time? Use one word from today. Then say which word.
+1. **Main:** Are you busy this week? What do you do? Use one word from today. Then say which word.
    **Personal:** Why did you choose it?
 2. **Main:** Read the model answer aloud. Then change one word.
    **Personal:** Which word did you change?
@@ -318,7 +318,7 @@ One word + one time you will do something tomorrow.
 
 Self-check — tick the statements you can do:
 - I can say the ten words for time and appointments.
-- I can ask and answer: How busy is your week? What fills your time?
+- I can ask and answer: Are you busy this week? What do you do?
 - I can complete the task: make an appointment.
 - I can use: Will for plans and offers.
 

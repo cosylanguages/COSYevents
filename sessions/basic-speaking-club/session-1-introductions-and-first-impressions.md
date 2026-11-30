@@ -106,7 +106,7 @@ rounds:
     goal: Give one opinion.
     frame: I think… / For me… / It is good. / It is bad.
     items:
-      - main: How friendly is your city? Give one example. Use one word from today. Then say which word.
+      - main: Is your city friendly? Give one example. Use one word from today. Then say which word.
         personal: Why did you choose it?
       - main: Read the model answer aloud. Then change one word.
         personal: Which word did you change?
@@ -227,7 +227,7 @@ Say it: My name is Ana. / Nice to meet you.
 
 Frames: I think… / For me… / It is good. / It is bad.
 
-1. **Main:** How friendly is your city? Give one example. Use one word from today. Then say which word.
+1. **Main:** Is your city friendly? Give one example. Use one word from today. Then say which word.
    **Personal:** Why did you choose it?
 2. **Main:** Read the model answer aloud. Then change one word.
    **Personal:** Which word did you change?
@@ -318,7 +318,7 @@ Say your name + one word you liked today.
 
 Self-check — tick the statements you can do:
 - I can say the ten words for meeting people.
-- I can ask and answer: How friendly is your city? Give one example.
+- I can ask and answer: Is your city friendly? Give one example.
 - I can complete the task: meet someone new.
 - I can use: Present simple: be, like, want, need.
 

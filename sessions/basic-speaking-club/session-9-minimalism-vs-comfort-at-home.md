@@ -106,7 +106,7 @@ rounds:
     goal: Give one opinion.
     frame: I think… / For me… / It is good. / It is bad.
     items:
-      - main: Look around your home. What do you have too much of? Use one word from today. Then say which word.
+      - main: What do you have a lot of in your home? Use one word from today. Then say which word.
         personal: Why did you choose it?
       - main: Read the model answer aloud. Then change one word.
         personal: Which word did you change?
@@ -227,7 +227,7 @@ Say it: I keep this. / I don't need this.
 
 Frames: I think… / For me… / It is good. / It is bad.
 
-1. **Main:** Look around your home. What do you have too much of? Use one word from today. Then say which word.
+1. **Main:** What do you have a lot of in your home? Use one word from today. Then say which word.
    **Personal:** Why did you choose it?
 2. **Main:** Read the model answer aloud. Then change one word.
    **Personal:** Which word did you change?
@@ -238,7 +238,7 @@ Frames: I think… / For me… / It is good. / It is bad.
 5. **Main:** Which word is most important for “Things at Home”: “buy” or “box”? Say why.
    **Personal:** Which word will you use again?
 
-Model: For me, my home is full, and I think it is too much.
+Model: I have many old boxes in my home.
 
 Care note: Personal stories are optional. You can pass or use a fictional example.
 
@@ -317,7 +317,7 @@ One word + one thing you will give away.
 
 Self-check — tick the statements you can do:
 - I can say the ten words for things at home.
-- I can ask and answer: Look around your home. What do you have too much of?
+- I can ask and answer: What do you have a lot of in your home?
 - I can complete the task: give things away.
 - I can use: Will for plans and offers.
 
@@ -329,7 +329,7 @@ Host recap: ask each person for one sentence they are proud of. Type three good 
 
 | Function | A0 | A0+ | A1 |
 |---|---|---|---|
-| Opinion | Good. Bad. | I think it is good. | For me, my home is full, and I think it is too much. |
+| Opinion | Good. Bad. | I think it is good. | I have many old boxes in my home. |
 | Preference | This. That. | I prefer this one. | I prefer few things because I can clean fast. |
 | Future | Tomorrow — home. | Tomorrow I will go home. | This weekend I will clean my shelf and give away three books. |
 

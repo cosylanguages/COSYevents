@@ -106,7 +106,7 @@ rounds:
     goal: Give one opinion.
     frame: I think… / For me… / It is good. / It is bad.
     items:
-      - main: What sport do you enjoy, or why not? Use one word from today. Then say which word.
+      - main: Do you like sport? Why? Use one word from today. Then say which word.
         personal: Why did you choose it?
       - main: Read the model answer aloud. Then change one word.
         personal: Which word did you change?
@@ -227,7 +227,7 @@ Say it: I play football. / I go swimming.
 
 Frames: I think… / For me… / It is good. / It is bad.
 
-1. **Main:** What sport do you enjoy, or why not? Use one word from today. Then say which word.
+1. **Main:** Do you like sport? Why? Use one word from today. Then say which word.
    **Personal:** Why did you choose it?
 2. **Main:** Read the model answer aloud. Then change one word.
    **Personal:** Which word did you change?
@@ -238,7 +238,7 @@ Frames: I think… / For me… / It is good. / It is bad.
 5. **Main:** Which word is most important for “Sport and Health”: “match” or “run”? Say why.
    **Personal:** Which word will you use again?
 
-Model: I think sport is good because I sleep better after it.
+Model: I like football because it is fun.
 
 Care note: Personal stories are optional. You can pass or use a fictional example.
 
@@ -318,7 +318,7 @@ One sport word + one thing you will do next week.
 
 Self-check — tick the statements you can do:
 - I can say the ten words for sport and health.
-- I can ask and answer: What sport do you enjoy, or why not?
+- I can ask and answer: Do you like sport? Why?
 - I can complete the task: join a gym.
 - I can use: Past simple: was / were.
 
@@ -330,7 +330,7 @@ Host recap: ask each person for one sentence they are proud of. Type three good 
 
 | Function | A0 | A0+ | A1 |
 |---|---|---|---|
-| Opinion | Good. Bad. | I think it is good. | I think sport is good because I sleep better after it. |
+| Opinion | Good. Bad. | I think it is good. | I like football because it is fun. |
 | Preference | This. That. | I prefer this one. | I prefer the evening because I am tired in the morning. |
 | Future | Tomorrow — home. | Tomorrow I will go home. | Next week I will swim two times. |
 

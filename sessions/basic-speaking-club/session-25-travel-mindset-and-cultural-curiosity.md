@@ -106,7 +106,7 @@ rounds:
     goal: Give one opinion.
     frame: I think… / For me… / It is good. / It is bad.
     items:
-      - main: What do you like or dislike about travel? Use one word from today. Then say which word.
+      - main: What is good or bad about travel? Use one word from today. Then say which word.
         personal: Why did you choose it?
       - main: Read the model answer aloud. Then change one word.
         personal: Which word did you change?
@@ -227,7 +227,7 @@ Say it: I have a reservation. / My name is Ana Silva.
 
 Frames: I think… / For me… / It is good. / It is bad.
 
-1. **Main:** What do you like or dislike about travel? Use one word from today. Then say which word.
+1. **Main:** What is good or bad about travel? Use one word from today. Then say which word.
    **Personal:** Why did you choose it?
 2. **Main:** Read the model answer aloud. Then change one word.
    **Personal:** Which word did you change?
@@ -238,7 +238,7 @@ Frames: I think… / For me… / It is good. / It is bad.
 5. **Main:** Which word is most important for “Travel”: “help” or “travel”? Say why.
    **Personal:** Which word will you use again?
 
-Model: I would say travel is good because I see new food and new streets.
+Model: I think travel is good because I see new food and new streets.
 
 Care note: Personal stories are optional. You can pass or use a fictional example.
 
@@ -318,7 +318,7 @@ One word + one place you want to see.
 
 Self-check — tick the statements you can do:
 - I can say the ten words for travel.
-- I can ask and answer: What do you like or dislike about travel?
+- I can ask and answer: What is good or bad about travel?
 - I can complete the task: check in at a hotel.
 - I can use: Present simple: be, like, want, need.
 
@@ -330,7 +330,7 @@ Host recap: ask each person for one sentence they are proud of. Type three good 
 
 | Function | A0 | A0+ | A1 |
 |---|---|---|---|
-| Opinion | Good. Bad. | I think it is good. | I would say travel is good because I see new food and new streets. |
+| Opinion | Good. Bad. | I think it is good. | I think travel is good because I see new food and new streets. |
 | Preference | This. That. | I prefer this one. | I prefer a flat because I can cook. |
 | Future | Tomorrow — home. | Tomorrow I will go home. | Next year I want to travel to Italy and eat in small restaurants. |
 

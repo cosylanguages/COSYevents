@@ -106,7 +106,7 @@ rounds:
     goal: Give one opinion.
     frame: I think… / For me… / It is good. / It is bad.
     items:
-      - main: What do you do when you are stressed? Use one word from today. Then say which word.
+      - main: What do you do when you are worried? Use one word from today. Then say which word.
         personal: Why did you choose it?
       - main: Read the model answer aloud. Then change one word.
         personal: Which word did you change?
@@ -227,7 +227,7 @@ Say it: I am tired today. / I feel good.
 
 Frames: I think… / For me… / It is good. / It is bad.
 
-1. **Main:** What do you do when you are stressed? Use one word from today. Then say which word.
+1. **Main:** What do you do when you are worried? Use one word from today. Then say which word.
    **Personal:** Why did you choose it?
 2. **Main:** Read the model answer aloud. Then change one word.
    **Personal:** Which word did you change?
@@ -238,7 +238,7 @@ Frames: I think… / For me… / It is good. / It is bad.
 5. **Main:** Which word is most important for “Feelings”: “friend” or “happy”? Say why.
    **Personal:** Which word will you use again?
 
-Model: I would say I walk when I am stressed because it helps.
+Model: I walk when I am worried because it helps.
 
 Care note: Personal stories are optional. You can pass or use a fictional example.
 
@@ -318,7 +318,7 @@ One feeling word + one thing you will do to relax.
 
 Self-check — tick the statements you can do:
 - I can say the ten words for feelings.
-- I can ask and answer: What do you do when you are stressed?
+- I can ask and answer: What do you do when you are worried?
 - I can complete the task: ask a friend how they are.
 - I can use: Can for ability and requests.
 
@@ -330,7 +330,7 @@ Host recap: ask each person for one sentence they are proud of. Type three good 
 
 | Function | A0 | A0+ | A1 |
 |---|---|---|---|
-| Opinion | Good. Bad. | I think it is good. | I would say I walk when I am stressed because it helps. |
+| Opinion | Good. Bad. | I think it is good. | I walk when I am worried because it helps. |
 | Preference | This. That. | I prefer this one. | I prefer to talk because my friend is a good listener. |
 | Future | Tomorrow — home. | Tomorrow I will go home. | This weekend I will walk and sleep, and next week I want to work less. |
 

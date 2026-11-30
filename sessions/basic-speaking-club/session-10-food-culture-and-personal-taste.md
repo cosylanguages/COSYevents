@@ -106,7 +106,7 @@ rounds:
     goal: Give one opinion.
     frame: I think… / For me… / It is good. / It is bad.
     items:
-      - main: Which food makes you feel good? Why? Use one word from today. Then say which word.
+      - main: What food makes you feel good? Why? Use one word from today. Then say which word.
         personal: Why did you choose it?
       - main: Read the model answer aloud. Then change one word.
         personal: Which word did you change?
@@ -227,7 +227,7 @@ Say it: In my country we eat rice. / It is very good.
 
 Frames: I think… / For me… / It is good. / It is bad.
 
-1. **Main:** Which food makes you feel good? Why? Use one word from today. Then say which word.
+1. **Main:** What food makes you feel good? Why? Use one word from today. Then say which word.
    **Personal:** Why did you choose it?
 2. **Main:** Read the model answer aloud. Then change one word.
    **Personal:** Which word did you change?
@@ -238,7 +238,7 @@ Frames: I think… / For me… / It is good. / It is bad.
 5. **Main:** Which word is most important for “Food”: “taste” or “rice”? Say why.
    **Personal:** Which word will you use again?
 
-Model: Personally, soup is good because it is hot and cheap.
+Model: For me, soup is good because it is hot and cheap.
 
 Care note: Personal stories are optional. You can pass or use a fictional example.
 
@@ -318,7 +318,7 @@ One food word + one dish you will eat this week.
 
 Self-check — tick the statements you can do:
 - I can say the ten words for food.
-- I can ask and answer: Which food makes you feel good? Why?
+- I can ask and answer: What food makes you feel good? Why?
 - I can complete the task: talk about food from your country.
 - I can use: Past simple: was / were.
 
@@ -330,7 +330,7 @@ Host recap: ask each person for one sentence they are proud of. Type three good 
 
 | Function | A0 | A0+ | A1 |
 |---|---|---|---|
-| Opinion | Good. Bad. | I think it is good. | Personally, soup is good because it is hot and cheap. |
+| Opinion | Good. Bad. | I think it is good. | For me, soup is good because it is hot and cheap. |
 | Preference | This. That. | I prefer this one. | I prefer home food because I know the salt. |
 | Future | Tomorrow — home. | Tomorrow I will go home. | This weekend I want to cook rice and fish. |
 

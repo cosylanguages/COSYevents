@@ -91,7 +91,7 @@
         "This is a photo of my family."
       ]
     ],
-    "question": "How friendly is your city? Give one example.",
+    "question": "Is your city friendly? Give one example.",
     "model": "I think my city is friendly because people say hello.",
     "choices": [
       "a big city or a small town",
@@ -129,7 +129,7 @@
     "grammar_example": "I am new here. I need a name and a phone number.",
     "self_check": [
       "I can say the ten words for meeting people.",
-      "I can ask and answer: How friendly is your city? Give one example.",
+      "I can ask and answer: Is your city friendly? Give one example.",
       "I can complete the task: meet someone new.",
       "I can use: Present simple: be, like, want, need."
     ]
@@ -226,8 +226,8 @@
         "I start at nine."
       ]
     ],
-    "question": "What do you like or dislike about your job?",
-    "model": "In my job, my job is good because the people are nice.",
+    "question": "What is good or bad about your job?",
+    "model": "I like my job because the people are nice.",
     "choices": [
       "an office job or a job at home",
       "a morning shift or an evening shift",
@@ -264,7 +264,7 @@
     "grammar_example": "I can start work at nine. Can you help me with the computer?",
     "self_check": [
       "I can say the ten words for jobs.",
-      "I can ask and answer: What do you like or dislike about your job?",
+      "I can ask and answer: What is good or bad about your job?",
       "I can complete the task: ask about a job.",
       "I can use: Can for ability and requests."
     ]
@@ -361,7 +361,7 @@
         "My plan is simple."
       ]
     ],
-    "question": "How busy is your week? What fills your time?",
+    "question": "Are you busy this week? What do you do?",
     "model": "For me, I am busy every day because I work and cook.",
     "choices": [
       "a busy day or a free day",
@@ -399,7 +399,7 @@
     "grammar_example": "I will sleep early tonight. I will call you in the morning.",
     "self_check": [
       "I can say the ten words for time and appointments.",
-      "I can ask and answer: How busy is your week? What fills your time?",
+      "I can ask and answer: Are you busy this week? What do you do?",
       "I can complete the task: make an appointment.",
       "I can use: Will for plans and offers."
     ]
@@ -497,7 +497,7 @@
       ]
     ],
     "question": "Who cooks in your home?",
-    "model": "I feel I cook, and my sister cleans.",
+    "model": "My mother cooks, and I clean.",
     "choices": [
       "a big family or a small family",
       "cook at home or eat out",
@@ -631,8 +631,8 @@
         "He has a beard."
       ]
     ],
-    "question": "How do you feel about your photo? Why?",
-    "model": "I would say I don't like my photo because my eyes are closed.",
+    "question": "Do you like your photo? Why?",
+    "model": "I don't like my photo because my eyes are closed.",
     "choices": [
       "short hair or long hair",
       "glasses or no glasses",
@@ -669,7 +669,7 @@
     "grammar_example": "There is a mirror in the hall. Please look at your hair.",
     "self_check": [
       "I can say the ten words for looks and glasses.",
-      "I can ask and answer: How do you feel about your photo? Why?",
+      "I can ask and answer: Do you like your photo? Why?",
       "I can complete the task: at the optician.",
       "I can use: There is / there are; imperatives."
     ]
@@ -766,8 +766,8 @@
         "I am tired in the morning."
       ]
     ],
-    "question": "Describe your morning. What is good or bad about it?",
-    "model": "I think my morning is good because I have time for coffee.",
+    "question": "What do you do in the morning? Is your morning good?",
+    "model": "I drink coffee and go to work. My morning is good.",
     "choices": [
       "early morning or late night",
       "breakfast at home or breakfast at a café",
@@ -804,7 +804,7 @@
     "grammar_example": "I would like an alarm at six, please. Would you like some breakfast?",
     "self_check": [
       "I can say the ten words for morning routines.",
-      "I can ask and answer: Describe your morning. What is good or bad about it?",
+      "I can ask and answer: What do you do in the morning? Is your morning good?",
       "I can complete the task: buy breakfast.",
       "I can use: Would like + noun; polite requests."
     ]
@@ -902,7 +902,7 @@
       ]
     ],
     "question": "What do you do in the evening? Is it good for you?",
-    "model": "In my job, my evening is good because I walk and then relax.",
+    "model": "In the evening, I walk and then relax. I feel good.",
     "choices": [
       "watch TV or read a book",
       "walk after dinner or sit on the sofa",
@@ -1035,8 +1035,8 @@
         "These are my keys."
       ]
     ],
-    "question": "What do you like about your home? What would you change?",
-    "model": "I think I like my home because it is quiet and near the bus.",
+    "question": "What do you like about your home? What do you want to change?",
+    "model": "I like my home because it is quiet. I want a bigger kitchen.",
     "choices": [
       "a flat or a house",
       "in the city centre or outside the city",
@@ -1073,7 +1073,7 @@
     "grammar_example": "I can help with the cleaning. Can you open the window?",
     "self_check": [
       "I can say the ten words for homes.",
-      "I can ask and answer: What do you like about your home? What would you change?",
+      "I can ask and answer: What do you like about your home? What do you want to change?",
       "I can complete the task: call about a flat.",
       "I can use: Can for ability and requests."
     ]
@@ -1170,8 +1170,8 @@
         "I buy too many things."
       ]
     ],
-    "question": "Look around your home. What do you have too much of?",
-    "model": "For me, my home is full, and I think it is too much.",
+    "question": "What do you have a lot of in your home?",
+    "model": "I have many old boxes in my home.",
     "choices": [
       "many things or few things",
       "keep old things or give them away",
@@ -1207,7 +1207,7 @@
     "grammar_example": "I will keep this chair. I will throw away the old box.",
     "self_check": [
       "I can say the ten words for things at home.",
-      "I can ask and answer: Look around your home. What do you have too much of?",
+      "I can ask and answer: What do you have a lot of in your home?",
       "I can complete the task: give things away.",
       "I can use: Will for plans and offers."
     ]
@@ -1304,8 +1304,8 @@
         "Can I taste it?"
       ]
     ],
-    "question": "Which food makes you feel good? Why?",
-    "model": "Personally, soup is good because it is hot and cheap.",
+    "question": "What food makes you feel good? Why?",
+    "model": "For me, soup is good because it is hot and cheap.",
     "choices": [
       "food from home or restaurant food",
       "sweet food or salty food",
@@ -1342,7 +1342,7 @@
     "grammar_example": "Yesterday I was hungry. The rice was good.",
     "self_check": [
       "I can say the ten words for food.",
-      "I can ask and answer: Which food makes you feel good? Why?",
+      "I can ask and answer: What food makes you feel good? Why?",
       "I can complete the task: talk about food from your country.",
       "I can use: Past simple: was / were."
     ]
@@ -1439,8 +1439,8 @@
         "The soup is delicious."
       ]
     ],
-    "question": "When do you enjoy a restaurant? Why?",
-    "model": "For me, a restaurant is good because the food is delicious.",
+    "question": "Do you like restaurants? Why?",
+    "model": "Yes, I like restaurants because the food is delicious.",
     "choices": [
       "eat at home or eat in a restaurant",
       "a quiet restaurant or a busy restaurant",
@@ -1477,7 +1477,7 @@
     "grammar_example": "There is a menu on the table. Please order the soup.",
     "self_check": [
       "I can say the ten words for restaurants.",
-      "I can ask and answer: When do you enjoy a restaurant? Why?",
+      "I can ask and answer: Do you like restaurants? Why?",
       "I can complete the task: order a meal.",
       "I can use: There is / there are; imperatives."
     ]
@@ -1574,8 +1574,8 @@
         "My bank is near here."
       ]
     ],
-    "question": "How easy is it to save money where you live? What makes it hard?",
-    "model": "In my opinion, it is difficult because the city is expensive.",
+    "question": "Is it easy to save money? Why or why not?",
+    "model": "For me, it is difficult because the city is expensive.",
     "choices": [
       "pay by card or pay cash",
       "save the money or spend it",
@@ -1612,7 +1612,7 @@
     "grammar_example": "I would like a new card, please. Would you like to pay in cash?",
     "self_check": [
       "I can say the ten words for money and shops.",
-      "I can ask and answer: How easy is it to save money where you live? What makes it hard?",
+      "I can ask and answer: Is it easy to save money? Why or why not?",
       "I can complete the task: pay in a shop.",
       "I can use: Would like + noun; polite requests."
     ]
@@ -1709,8 +1709,8 @@
         "My shoes are new."
       ]
     ],
-    "question": "What do clothes say about a person? Give an example.",
-    "model": "For me, clothes say a lot because I wear a uniform.",
+    "question": "What clothes do you like? Give an example.",
+    "model": "I like old clothes. I wear a jacket at work.",
     "choices": [
       "new clothes or old clothes",
       "bright colours or dark colours",
@@ -1747,7 +1747,7 @@
     "grammar_example": "I need a shirt. I want to buy a jacket.",
     "self_check": [
       "I can say the ten words for clothes.",
-      "I can ask and answer: What do clothes say about a person? Give an example.",
+      "I can ask and answer: What clothes do you like? Give an example.",
       "I can complete the task: buy a jacket.",
       "I can use: Present simple: be, like, want, need."
     ]
@@ -1844,8 +1844,8 @@
         "Winter is long here."
       ]
     ],
-    "question": "How does today's weather make you feel?",
-    "model": "I feel today is good because it is not too hot.",
+    "question": "What is the weather today? Do you like it?",
+    "model": "The weather is good today. I like it because it is not too hot.",
     "choices": [
       "hot weather or cold weather",
       "summer or winter",
@@ -1881,7 +1881,7 @@
     "grammar_example": "I can walk in the rain. Can you bring an umbrella?",
     "self_check": [
       "I can say the ten words for weather.",
-      "I can ask and answer: How does today's weather make you feel?",
+      "I can ask and answer: What is the weather today? Do you like it?",
       "I can complete the task: make a plan about the weather.",
       "I can use: Can for ability and requests."
     ]
@@ -1979,7 +1979,7 @@
       ]
     ],
     "question": "What do you do in your free time?",
-    "model": "I would say I draw in my free time because it is quiet.",
+    "model": "I draw in my free time because it is quiet.",
     "choices": [
       "music or sport",
       "learn alone or learn in a class",
@@ -2113,8 +2113,8 @@
         "The match is on Saturday."
       ]
     ],
-    "question": "What sport do you enjoy, or why not?",
-    "model": "I think sport is good because I sleep better after it.",
+    "question": "Do you like sport? Why?",
+    "model": "I like football because it is fun.",
     "choices": [
       "play a sport or watch a sport",
       "exercise alone or in a team",
@@ -2151,7 +2151,7 @@
     "grammar_example": "Yesterday I was tired. The football match was long.",
     "self_check": [
       "I can say the ten words for sport and health.",
-      "I can ask and answer: What sport do you enjoy, or why not?",
+      "I can ask and answer: Do you like sport? Why?",
       "I can complete the task: join a gym.",
       "I can use: Past simple: was / were."
     ]
@@ -2249,7 +2249,7 @@
       ]
     ],
     "question": "What is good or bad about city life for you?",
-    "model": "Where I live, the city is good because everything is near.",
+    "model": "The city is good because everything is near.",
     "choices": [
       "a city or a small town",
       "a park or a café",
@@ -2383,7 +2383,7 @@
         "The bus is late again."
       ]
     ],
-    "question": "How do you travel to work? What is good or bad about it?",
+    "question": "How do you go to work? What is good or bad?",
     "model": "For me, the bike is good because it is cheap and fast.",
     "choices": [
       "the bus or the bike",
@@ -2421,7 +2421,7 @@
     "grammar_example": "I would like a ticket, please. Would you like to take the bus?",
     "self_check": [
       "I can say the ten words for transport.",
-      "I can ask and answer: How do you travel to work? What is good or bad about it?",
+      "I can ask and answer: How do you go to work? What is good or bad?",
       "I can complete the task: buy a ticket.",
       "I can use: Would like + noun; polite requests."
     ]
@@ -2518,7 +2518,7 @@
         "I start at eight."
       ]
     ],
-    "question": "What makes you happy or unhappy at work?",
+    "question": "What is good or bad at work?",
     "model": "For me, I am happy at work because my team is friendly.",
     "choices": [
       "a good team or good money",
@@ -2555,7 +2555,7 @@
     "grammar_example": "I need a break. I want to ask my boss for a day off.",
     "self_check": [
       "I can say the ten words for good days at work.",
-      "I can ask and answer: What makes you happy or unhappy at work?",
+      "I can ask and answer: What is good or bad at work?",
       "I can complete the task: ask for a day off.",
       "I can use: Present simple: be, like, want, need."
     ]
@@ -2652,8 +2652,8 @@
         "My friend listens."
       ]
     ],
-    "question": "What do you do when you are stressed?",
-    "model": "I would say I walk when I am stressed because it helps.",
+    "question": "What do you do when you are worried?",
+    "model": "I walk when I am worried because it helps.",
     "choices": [
       "talk to a friend or stay alone",
       "walk outside or sleep",
@@ -2690,7 +2690,7 @@
     "grammar_example": "I can talk about my feelings. Can you help me?",
     "self_check": [
       "I can say the ten words for feelings.",
-      "I can ask and answer: What do you do when you are stressed?",
+      "I can ask and answer: What do you do when you are worried?",
       "I can complete the task: ask a friend how they are.",
       "I can use: Can for ability and requests."
     ]
@@ -2923,7 +2923,7 @@
       ]
     ],
     "question": "Are you usually early or late? Give an example.",
-    "model": "In my opinion, I am usually early because I don't like to hurry.",
+    "model": "I am usually early because I don't like to hurry.",
     "choices": [
       "arrive early or arrive on time",
       "wait ten minutes or leave",
@@ -3056,8 +3056,8 @@
         "I choose the local one."
       ]
     ],
-    "question": "How often do you buy local food? Why?",
-    "model": "For me, I buy local food because it is fresh.",
+    "question": "Do you buy local food? Why?",
+    "model": "Yes, I buy local food because it is fresh.",
     "choices": [
       "a local shop or a big supermarket",
       "cheap things or good things",
@@ -3094,7 +3094,7 @@
     "grammar_example": "There is a local shop near me. Please buy the cheap one.",
     "self_check": [
       "I can say the ten words for shopping.",
-      "I can ask and answer: How often do you buy local food? Why?",
+      "I can ask and answer: Do you buy local food? Why?",
       "I can complete the task: ask where food is from.",
       "I can use: There is / there are; imperatives."
     ]
@@ -3191,8 +3191,8 @@
         "Can you help me?"
       ]
     ],
-    "question": "How easy is it to see a doctor where you live? Why?",
-    "model": "I feel it is difficult because the doctor is very busy.",
+    "question": "Is it easy to see a doctor? Why?",
+    "model": "I think it is difficult because the doctor is very busy.",
     "choices": [
       "a doctor near home or a big hospital",
       "a morning appointment or an evening appointment",
@@ -3229,7 +3229,7 @@
     "grammar_example": "I would like a doctor's appointment, please. Would you like to wait?",
     "self_check": [
       "I can say the ten words for the doctor.",
-      "I can ask and answer: How easy is it to see a doctor where you live? Why?",
+      "I can ask and answer: Is it easy to see a doctor? Why?",
       "I can complete the task: book an appointment.",
       "I can use: Would like + noun; polite requests."
     ]
@@ -3326,8 +3326,8 @@
         "Thank you for your help."
       ]
     ],
-    "question": "What do you like or dislike about travel?",
-    "model": "I would say travel is good because I see new food and new streets.",
+    "question": "What is good or bad about travel?",
+    "model": "I think travel is good because I see new food and new streets.",
     "choices": [
       "plan everything or no plan",
       "a hotel or a flat",
@@ -3364,7 +3364,7 @@
     "grammar_example": "I need a ticket. I want to check in at the hotel.",
     "self_check": [
       "I can say the ten words for travel.",
-      "I can ask and answer: What do you like or dislike about travel?",
+      "I can ask and answer: What is good or bad about travel?",
       "I can complete the task: check in at a hotel.",
       "I can use: Present simple: be, like, want, need."
     ]
@@ -3461,8 +3461,8 @@
         "No, thank you."
       ]
     ],
-    "question": "How easy is it to say no to friends? What happens when you do?",
-    "model": "I think it is difficult because I don't want to be rude.",
+    "question": "Is it easy to say no to a friend? Why?",
+    "model": "I think it is difficult because I want to be nice.",
     "choices": [
       "say yes always or say no sometimes",
       "plan early or plan at the last minute",
@@ -3499,7 +3499,7 @@
     "grammar_example": "I can invite a friend. Can you help me say no?",
     "self_check": [
       "I can say the ten words for plans with friends.",
-      "I can ask and answer: How easy is it to say no to friends? What happens when you do?",
+      "I can ask and answer: Is it easy to say no to a friend? Why?",
       "I can complete the task: invite and say no politely.",
       "I can use: Can for ability and requests."
     ]
@@ -3596,8 +3596,8 @@
         "I am lost."
       ]
     ],
-    "question": "When do you use a map on your phone? Why?",
-    "model": "In my opinion, the map is good because I am often lost.",
+    "question": "When do you use a map? Why?",
+    "model": "I use a map when I am lost because I don't know the city.",
     "choices": [
       "ask a person or use your phone",
       "walk or take a taxi",
@@ -3634,7 +3634,7 @@
     "grammar_example": "I will ask for directions tomorrow. I will call you.",
     "self_check": [
       "I can say the ten words for finding places.",
-      "I can ask and answer: When do you use a map on your phone? Why?",
+      "I can ask and answer: When do you use a map? Why?",
       "I can complete the task: find the pharmacy.",
       "I can use: Will for plans and offers."
     ]
@@ -3731,8 +3731,8 @@
         "I remember new words with photos."
       ]
     ],
-    "question": "How do you learn best?",
-    "model": "For me, I learn best with music because I remember the words.",
+    "question": "How do you learn English? What helps you?",
+    "model": "For me, music helps because I remember the words.",
     "choices": [
       "read a book or listen to audio",
       "learn alone or learn in a class",
@@ -3769,7 +3769,7 @@
     "grammar_example": "Yesterday I was tired. The class was difficult.",
     "self_check": [
       "I can say the ten words for learning english.",
-      "I can ask and answer: How do you learn best?",
+      "I can ask and answer: How do you learn English? What helps you?",
       "I can complete the task: ask about an English course.",
       "I can use: Past simple: was / were."
     ]
@@ -3866,8 +3866,8 @@
         "The phone is quiet at night."
       ]
     ],
-    "question": "How many hours do you use your phone? What would you change?",
-    "model": "I feel four hours is too much because I sleep late.",
+    "question": "How many hours do you use your phone? Is that too much?",
+    "model": "I use my phone for four hours. I think it is too much.",
     "choices": [
       "phone at dinner or no phone at dinner",
       "phone in the morning or a walk in the morning",
@@ -3904,7 +3904,7 @@
     "grammar_example": "There is a phone on the table. Please charge it.",
     "self_check": [
       "I can say the ten words for phones and help.",
-      "I can ask and answer: How many hours do you use your phone? What would you change?",
+      "I can ask and answer: How many hours do you use your phone? Is that too much?",
       "I can complete the task: ask for help with a phone.",
       "I can use: There is / there are; imperatives."
     ]
@@ -4001,8 +4001,8 @@
         "My hope is a quiet flat."
       ]
     ],
-    "question": "What was good this year?",
-    "model": "I would say this year was good because I met new people.",
+    "question": "What was good this year? What do you hope for next year?",
+    "model": "This year was good because I met new people. Next year, I hope to learn English.",
     "choices": [
       "the same life or a new life",
       "stay in this city or move",
@@ -4039,7 +4039,7 @@
     "grammar_example": "I would like a fresh start, please. Would you like to hear my plan?",
     "self_check": [
       "I can say the ten words for future plans.",
-      "I can ask and answer: What was good this year?",
+      "I can ask and answer: What was good this year? What do you hope for next year?",
       "I can complete the task: tell a friend your plan.",
       "I can use: Would like + noun; polite requests."
     ]

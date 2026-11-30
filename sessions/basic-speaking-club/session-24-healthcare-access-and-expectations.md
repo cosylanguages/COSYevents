@@ -106,7 +106,7 @@ rounds:
     goal: Give one opinion.
     frame: I think… / For me… / It is good. / It is bad.
     items:
-      - main: How easy is it to see a doctor where you live? Why? Use one word from today. Then say which word.
+      - main: Is it easy to see a doctor? Why? Use one word from today. Then say which word.
         personal: Why did you choose it?
       - main: Read the model answer aloud. Then change one word.
         personal: Which word did you change?
@@ -227,7 +227,7 @@ Say it: I want an appointment. / I have a pain here.
 
 Frames: I think… / For me… / It is good. / It is bad.
 
-1. **Main:** How easy is it to see a doctor where you live? Why? Use one word from today. Then say which word.
+1. **Main:** Is it easy to see a doctor? Why? Use one word from today. Then say which word.
    **Personal:** Why did you choose it?
 2. **Main:** Read the model answer aloud. Then change one word.
    **Personal:** Which word did you change?
@@ -238,7 +238,7 @@ Frames: I think… / For me… / It is good. / It is bad.
 5. **Main:** Which word is most important for “The Doctor”: “help” or “doctor”? Say why.
    **Personal:** Which word will you use again?
 
-Model: I feel it is difficult because the doctor is very busy.
+Model: I think it is difficult because the doctor is very busy.
 
 Care note: Personal stories are optional. You can pass or use a fictional example.
 
@@ -318,7 +318,7 @@ One word + one appointment you need this month.
 
 Self-check — tick the statements you can do:
 - I can say the ten words for the doctor.
-- I can ask and answer: How easy is it to see a doctor where you live? Why?
+- I can ask and answer: Is it easy to see a doctor? Why?
 - I can complete the task: book an appointment.
 - I can use: Would like + noun; polite requests.
 
@@ -330,7 +330,7 @@ Host recap: ask each person for one sentence they are proud of. Type three good 
 
 | Function | A0 | A0+ | A1 |
 |---|---|---|---|
-| Opinion | Good. Bad. | I think it is good. | I feel it is difficult because the doctor is very busy. |
+| Opinion | Good. Bad. | I think it is good. | I think it is difficult because the doctor is very busy. |
 | Preference | This. That. | I prefer this one. | I prefer a morning appointment because I work in the evening. |
 | Future | Tomorrow — home. | Tomorrow I will go home. | Next week I will go to the pharmacy and then to the doctor. |
 

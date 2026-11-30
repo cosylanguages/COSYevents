@@ -106,7 +106,7 @@ rounds:
     goal: Give one opinion.
     frame: I think… / For me… / It is good. / It is bad.
     items:
-      - main: How do you travel to work? What is good or bad about it? Use one word from today. Then say which word.
+      - main: How do you go to work? What is good or bad? Use one word from today. Then say which word.
         personal: Why did you choose it?
       - main: Read the model answer aloud. Then change one word.
         personal: Which word did you change?
@@ -227,7 +227,7 @@ Say it: I come by bus. / The bus is late.
 
 Frames: I think… / For me… / It is good. / It is bad.
 
-1. **Main:** How do you travel to work? What is good or bad about it? Use one word from today. Then say which word.
+1. **Main:** How do you go to work? What is good or bad? Use one word from today. Then say which word.
    **Personal:** Why did you choose it?
 2. **Main:** Read the model answer aloud. Then change one word.
    **Personal:** Which word did you change?
@@ -318,7 +318,7 @@ One transport word + one place you will go next week.
 
 Self-check — tick the statements you can do:
 - I can say the ten words for transport.
-- I can ask and answer: How do you travel to work? What is good or bad about it?
+- I can ask and answer: How do you go to work? What is good or bad?
 - I can complete the task: buy a ticket.
 - I can use: Would like + noun; polite requests.
 

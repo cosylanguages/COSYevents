@@ -106,7 +106,7 @@ rounds:
     goal: Give one opinion.
     frame: I think… / For me… / It is good. / It is bad.
     items:
-      - main: How often do you buy local food? Why? Use one word from today. Then say which word.
+      - main: Do you buy local food? Why? Use one word from today. Then say which word.
         personal: Why did you choose it?
       - main: Read the model answer aloud. Then change one word.
         personal: Which word did you change?
@@ -227,7 +227,7 @@ Say it: It is from Spain. / I buy local food.
 
 Frames: I think… / For me… / It is good. / It is bad.
 
-1. **Main:** How often do you buy local food? Why? Use one word from today. Then say which word.
+1. **Main:** Do you buy local food? Why? Use one word from today. Then say which word.
    **Personal:** Why did you choose it?
 2. **Main:** Read the model answer aloud. Then change one word.
    **Personal:** Which word did you change?
@@ -238,7 +238,7 @@ Frames: I think… / For me… / It is good. / It is bad.
 5. **Main:** Which word is most important for “Shopping”: “choose” or “shop”? Say why.
    **Personal:** Which word will you use again?
 
-Model: For me, I buy local food because it is fresh.
+Model: Yes, I buy local food because it is fresh.
 
 Care note: Personal stories are optional. You can pass or use a fictional example.
 
@@ -318,7 +318,7 @@ One word + one thing you will buy locally.
 
 Self-check — tick the statements you can do:
 - I can say the ten words for shopping.
-- I can ask and answer: How often do you buy local food? Why?
+- I can ask and answer: Do you buy local food? Why?
 - I can complete the task: ask where food is from.
 - I can use: There is / there are; imperatives.
 
@@ -330,7 +330,7 @@ Host recap: ask each person for one sentence they are proud of. Type three good 
 
 | Function | A0 | A0+ | A1 |
 |---|---|---|---|
-| Opinion | Good. Bad. | I think it is good. | For me, I buy local food because it is fresh. |
+| Opinion | Good. Bad. | I think it is good. | Yes, I buy local food because it is fresh. |
 | Preference | This. That. | I prefer this one. | I prefer the local shop because the people know me. |
 | Future | Tomorrow — home. | Tomorrow I will go home. | Next month I want to buy local vegetables at the market. |
 

@@ -106,7 +106,7 @@ rounds:
     goal: Give one opinion.
     frame: I think… / For me… / It is good. / It is bad.
     items:
-      - main: What was good this year? Use one word from today. Then say which word.
+      - main: What was good this year? What do you hope for next year? Use one word from today. Then say which word.
         personal: Why did you choose it?
       - main: Read the model answer aloud. Then change one word.
         personal: Which word did you change?
@@ -227,7 +227,7 @@ Say it: This year was good. / Next year I want to change my job.
 
 Frames: I think… / For me… / It is good. / It is bad.
 
-1. **Main:** What was good this year? Use one word from today. Then say which word.
+1. **Main:** What was good this year? What do you hope for next year? Use one word from today. Then say which word.
    **Personal:** Why did you choose it?
 2. **Main:** Read the model answer aloud. Then change one word.
    **Personal:** Which word did you change?
@@ -238,7 +238,7 @@ Frames: I think… / For me… / It is good. / It is bad.
 5. **Main:** Which word is most important for “Future Plans”: “hope” or “year”? Say why.
    **Personal:** Which word will you use again?
 
-Model: I would say this year was good because I met new people.
+Model: This year was good because I met new people. Next year, I hope to learn English.
 
 Care note: Personal stories are optional. You can pass or use a fictional example.
 
@@ -318,7 +318,7 @@ One word from the course + one thing you will do next year.
 
 Self-check — tick the statements you can do:
 - I can say the ten words for future plans.
-- I can ask and answer: What was good this year?
+- I can ask and answer: What was good this year? What do you hope for next year?
 - I can complete the task: tell a friend your plan.
 - I can use: Would like + noun; polite requests.
 
@@ -330,7 +330,7 @@ Host recap: ask each person for one sentence they are proud of. Type three good 
 
 | Function | A0 | A0+ | A1 |
 |---|---|---|---|
-| Opinion | Good. Bad. | I think it is good. | I would say this year was good because I met new people. |
+| Opinion | Good. Bad. | I think it is good. | This year was good because I met new people. Next year, I hope to learn English. |
 | Preference | This. That. | I prefer this one. | I prefer to learn now because I have time. |
 | Future | Tomorrow — home. | Tomorrow I will go home. | Next year I will start an English course, and in five years I want to work in another country. |
 

@@ -106,7 +106,7 @@ rounds:
     goal: Give one opinion.
     frame: I think… / For me… / It is good. / It is bad.
     items:
-      - main: How does today's weather make you feel? Use one word from today. Then say which word.
+      - main: What is the weather today? Do you like it? Use one word from today. Then say which word.
         personal: Why did you choose it?
       - main: Read the model answer aloud. Then change one word.
         personal: Which word did you change?
@@ -227,7 +227,7 @@ Say it: It is cold today. / I have an umbrella.
 
 Frames: I think… / For me… / It is good. / It is bad.
 
-1. **Main:** How does today's weather make you feel? Use one word from today. Then say which word.
+1. **Main:** What is the weather today? Do you like it? Use one word from today. Then say which word.
    **Personal:** Why did you choose it?
 2. **Main:** Read the model answer aloud. Then change one word.
    **Personal:** Which word did you change?
@@ -238,7 +238,7 @@ Frames: I think… / For me… / It is good. / It is bad.
 5. **Main:** Which word is most important for “Weather”: “winter” or “sun”? Say why.
    **Personal:** Which word will you use again?
 
-Model: I feel today is good because it is not too hot.
+Model: The weather is good today. I like it because it is not too hot.
 
 Care note: Personal stories are optional. You can pass or use a fictional example.
 
@@ -317,7 +317,7 @@ One weather word + one plan for the weekend.
 
 Self-check — tick the statements you can do:
 - I can say the ten words for weather.
-- I can ask and answer: How does today's weather make you feel?
+- I can ask and answer: What is the weather today? Do you like it?
 - I can complete the task: make a plan about the weather.
 - I can use: Can for ability and requests.
 
@@ -329,7 +329,7 @@ Host recap: ask each person for one sentence they are proud of. Type three good 
 
 | Function | A0 | A0+ | A1 |
 |---|---|---|---|
-| Opinion | Good. Bad. | I think it is good. | I feel today is good because it is not too hot. |
+| Opinion | Good. Bad. | I think it is good. | The weather is good today. I like it because it is not too hot. |
 | Preference | This. That. | I prefer this one. | I prefer winter because I can wear my coat. |
 | Future | Tomorrow — home. | Tomorrow I will go home. | This weekend, if it is sunny, I will walk in the park. |
 

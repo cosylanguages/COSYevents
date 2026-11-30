@@ -106,7 +106,7 @@ rounds:
     goal: Give one opinion.
     frame: I think… / For me… / It is good. / It is bad.
     items:
-      - main: What makes you happy or unhappy at work? Use one word from today. Then say which word.
+      - main: What is good or bad at work? Use one word from today. Then say which word.
         personal: Why did you choose it?
       - main: Read the model answer aloud. Then change one word.
         personal: Which word did you change?
@@ -227,7 +227,7 @@ Say it: My job is good. / The money is bad.
 
 Frames: I think… / For me… / It is good. / It is bad.
 
-1. **Main:** What makes you happy or unhappy at work? Use one word from today. Then say which word.
+1. **Main:** What is good or bad at work? Use one word from today. Then say which word.
    **Personal:** Why did you choose it?
 2. **Main:** Read the model answer aloud. Then change one word.
    **Personal:** Which word did you change?
@@ -317,7 +317,7 @@ One word + one thing you want to change at work.
 
 Self-check — tick the statements you can do:
 - I can say the ten words for good days at work.
-- I can ask and answer: What makes you happy or unhappy at work?
+- I can ask and answer: What is good or bad at work?
 - I can complete the task: ask for a day off.
 - I can use: Present simple: be, like, want, need.
 

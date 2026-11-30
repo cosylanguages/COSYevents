@@ -106,7 +106,7 @@ rounds:
     goal: Give one opinion.
     frame: I think… / For me… / It is good. / It is bad.
     items:
-      - main: When do you enjoy a restaurant? Why? Use one word from today. Then say which word.
+      - main: Do you like restaurants? Why? Use one word from today. Then say which word.
         personal: Why did you choose it?
       - main: Read the model answer aloud. Then change one word.
         personal: Which word did you change?
@@ -227,7 +227,7 @@ Say it: It is a menu. / This is water. / I like soup.
 
 Frames: I think… / For me… / It is good. / It is bad.
 
-1. **Main:** When do you enjoy a restaurant? Why? Use one word from today. Then say which word.
+1. **Main:** Do you like restaurants? Why? Use one word from today. Then say which word.
    **Personal:** Why did you choose it?
 2. **Main:** Read the model answer aloud. Then change one word.
    **Personal:** Which word did you change?
@@ -238,7 +238,7 @@ Frames: I think… / For me… / It is good. / It is bad.
 5. **Main:** Which word is most important for “Restaurants”: “delicious” or “menu”? Say why.
    **Personal:** Which word will you use again?
 
-Model: For me, a restaurant is good because the food is delicious.
+Model: Yes, I like restaurants because the food is delicious.
 
 Care note: Personal stories are optional. You can pass or use a fictional example.
 
@@ -318,7 +318,7 @@ One word from today + one place you want to eat next week.
 
 Self-check — tick the statements you can do:
 - I can say the ten words for restaurants.
-- I can ask and answer: When do you enjoy a restaurant? Why?
+- I can ask and answer: Do you like restaurants? Why?
 - I can complete the task: order a meal.
 - I can use: There is / there are; imperatives.
 
@@ -330,7 +330,7 @@ Host recap: ask each person for one sentence they are proud of. Type three good 
 
 | Function | A0 | A0+ | A1 |
 |---|---|---|---|
-| Opinion | Good. Bad. | I think it is good. | For me, a restaurant is good because the food is delicious. |
+| Opinion | Good. Bad. | I think it is good. | Yes, I like restaurants because the food is delicious. |
 | Preference | This. That. | I prefer this one. | I prefer a quiet restaurant because I can talk. |
 | Future | Tomorrow — home. | Tomorrow I will go home. | Tonight I will cook pasta. Next weekend I want to eat in a new restaurant. |
 

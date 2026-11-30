@@ -106,7 +106,7 @@ rounds:
     goal: Give one opinion.
     frame: I think… / For me… / It is good. / It is bad.
     items:
-      - main: What do you like or dislike about your job? Use one word from today. Then say which word.
+      - main: What is good or bad about your job? Use one word from today. Then say which word.
         personal: Why did you choose it?
       - main: Read the model answer aloud. Then change one word.
         personal: Which word did you change?
@@ -227,7 +227,7 @@ Say it: I work in a shop. / I start at nine.
 
 Frames: I think… / For me… / It is good. / It is bad.
 
-1. **Main:** What do you like or dislike about your job? Use one word from today. Then say which word.
+1. **Main:** What is good or bad about your job? Use one word from today. Then say which word.
    **Personal:** Why did you choose it?
 2. **Main:** Read the model answer aloud. Then change one word.
    **Personal:** Which word did you change?
@@ -238,7 +238,7 @@ Frames: I think… / For me… / It is good. / It is bad.
 5. **Main:** Which word is most important for “Jobs”: “start” or “job”? Say why.
    **Personal:** Which word will you use again?
 
-Model: In my job, my job is good because the people are nice.
+Model: I like my job because the people are nice.
 
 Care note: Personal stories are optional. You can pass or use a fictional example.
 
@@ -318,7 +318,7 @@ One word from today + one job you want.
 
 Self-check — tick the statements you can do:
 - I can say the ten words for jobs.
-- I can ask and answer: What do you like or dislike about your job?
+- I can ask and answer: What is good or bad about your job?
 - I can complete the task: ask about a job.
 - I can use: Can for ability and requests.
 
@@ -330,7 +330,7 @@ Host recap: ask each person for one sentence they are proud of. Type three good 
 
 | Function | A0 | A0+ | A1 |
 |---|---|---|---|
-| Opinion | Good. Bad. | I think it is good. | In my job, my job is good because the people are nice. |
+| Opinion | Good. Bad. | I think it is good. | I like my job because the people are nice. |
 | Preference | This. That. | I prefer this one. | I prefer a morning shift because I sleep early. |
 | Future | Tomorrow — home. | Tomorrow I will go home. | Next year I want to work in a bigger office. |
 

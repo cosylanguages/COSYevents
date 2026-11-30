@@ -238,7 +238,7 @@ Frames: I think… / For me… / It is good. / It is bad.
 5. **Main:** Which word is most important for “Places to Live”: “live” or “city”? Say why.
    **Personal:** Which word will you use again?
 
-Model: Where I live, the city is good because everything is near.
+Model: The city is good because everything is near.
 
 Care note: Personal stories are optional. You can pass or use a fictional example.
 
@@ -330,7 +330,7 @@ Host recap: ask each person for one sentence they are proud of. Type three good 
 
 | Function | A0 | A0+ | A1 |
 |---|---|---|---|
-| Opinion | Good. Bad. | I think it is good. | Where I live, the city is good because everything is near. |
+| Opinion | Good. Bad. | I think it is good. | The city is good because everything is near. |
 | Preference | This. That. | I prefer this one. | I prefer a small town because it is quiet. |
 | Future | Tomorrow — home. | Tomorrow I will go home. | Next year I want to live in a small town near the sea. |
 

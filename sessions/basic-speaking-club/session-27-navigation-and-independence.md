@@ -106,7 +106,7 @@ rounds:
     goal: Give one opinion.
     frame: I think… / For me… / It is good. / It is bad.
     items:
-      - main: When do you use a map on your phone? Why? Use one word from today. Then say which word.
+      - main: When do you use a map? Why? Use one word from today. Then say which word.
         personal: Why did you choose it?
       - main: Read the model answer aloud. Then change one word.
         personal: Which word did you change?
@@ -227,7 +227,7 @@ Say it: Go left, then right. / It is near the park.
 
 Frames: I think… / For me… / It is good. / It is bad.
 
-1. **Main:** When do you use a map on your phone? Why? Use one word from today. Then say which word.
+1. **Main:** When do you use a map? Why? Use one word from today. Then say which word.
    **Personal:** Why did you choose it?
 2. **Main:** Read the model answer aloud. Then change one word.
    **Personal:** Which word did you change?
@@ -238,7 +238,7 @@ Frames: I think… / For me… / It is good. / It is bad.
 5. **Main:** Which word is most important for “Finding Places”: “lost” or “map”? Say why.
    **Personal:** Which word will you use again?
 
-Model: In my opinion, the map is good because I am often lost.
+Model: I use a map when I am lost because I don't know the city.
 
 Care note: Personal stories are optional. You can pass or use a fictional example.
 
@@ -318,7 +318,7 @@ One direction word + one place you will go next week.
 
 Self-check — tick the statements you can do:
 - I can say the ten words for finding places.
-- I can ask and answer: When do you use a map on your phone? Why?
+- I can ask and answer: When do you use a map? Why?
 - I can complete the task: find the pharmacy.
 - I can use: Will for plans and offers.
 
@@ -330,7 +330,7 @@ Host recap: ask each person for one sentence they are proud of. Type three good 
 
 | Function | A0 | A0+ | A1 |
 |---|---|---|---|
-| Opinion | Good. Bad. | I think it is good. | In my opinion, the map is good because I am often lost. |
+| Opinion | Good. Bad. | I think it is good. | I use a map when I am lost because I don't know the city. |
 | Preference | This. That. | I prefer this one. | I prefer to ask a person because it is faster. |
 | Future | Tomorrow — home. | Tomorrow I will go home. | Next week I want to go to the new market, and I will walk there. |
 

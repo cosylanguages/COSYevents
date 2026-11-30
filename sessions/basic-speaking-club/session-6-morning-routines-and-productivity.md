@@ -106,7 +106,7 @@ rounds:
     goal: Give one opinion.
     frame: I think… / For me… / It is good. / It is bad.
     items:
-      - main: Describe your morning. What is good or bad about it? Use one word from today. Then say which word.
+      - main: What do you do in the morning? Is your morning good? Use one word from today. Then say which word.
         personal: Why did you choose it?
       - main: Read the model answer aloud. Then change one word.
         personal: Which word did you change?
@@ -227,7 +227,7 @@ Say it: I wake up at seven. / I drink coffee.
 
 Frames: I think… / For me… / It is good. / It is bad.
 
-1. **Main:** Describe your morning. What is good or bad about it? Use one word from today. Then say which word.
+1. **Main:** What do you do in the morning? Is your morning good? Use one word from today. Then say which word.
    **Personal:** Why did you choose it?
 2. **Main:** Read the model answer aloud. Then change one word.
    **Personal:** Which word did you change?
@@ -238,7 +238,7 @@ Frames: I think… / For me… / It is good. / It is bad.
 5. **Main:** Which word is most important for “Morning Routines”: “tired” or “alarm”? Say why.
    **Personal:** Which word will you use again?
 
-Model: I think my morning is good because I have time for coffee.
+Model: I drink coffee and go to work. My morning is good.
 
 Care note: Personal stories are optional. You can pass or use a fictional example.
 
@@ -318,7 +318,7 @@ One word + one thing you will do tomorrow morning.
 
 Self-check — tick the statements you can do:
 - I can say the ten words for morning routines.
-- I can ask and answer: Describe your morning. What is good or bad about it?
+- I can ask and answer: What do you do in the morning? Is your morning good?
 - I can complete the task: buy breakfast.
 - I can use: Would like + noun; polite requests.
 
@@ -330,7 +330,7 @@ Host recap: ask each person for one sentence they are proud of. Type three good 
 
 | Function | A0 | A0+ | A1 |
 |---|---|---|---|
-| Opinion | Good. Bad. | I think it is good. | I think my morning is good because I have time for coffee. |
+| Opinion | Good. Bad. | I think it is good. | I drink coffee and go to work. My morning is good. |
 | Preference | This. That. | I prefer this one. | I prefer to walk because the bus is late. |
 | Future | Tomorrow — home. | Tomorrow I will go home. | Tomorrow I will wake up at six and walk to work. |
 

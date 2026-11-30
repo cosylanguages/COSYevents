@@ -106,7 +106,7 @@ rounds:
     goal: Give one opinion.
     frame: I think… / For me… / It is good. / It is bad.
     items:
-      - main: How easy is it to save money where you live? What makes it hard? Use one word from today. Then say which word.
+      - main: Is it easy to save money? Why or why not? Use one word from today. Then say which word.
         personal: Why did you choose it?
       - main: Read the model answer aloud. Then change one word.
         personal: Which word did you change?
@@ -227,7 +227,7 @@ Say it: It is five euros. / I pay by card.
 
 Frames: I think… / For me… / It is good. / It is bad.
 
-1. **Main:** How easy is it to save money where you live? What makes it hard? Use one word from today. Then say which word.
+1. **Main:** Is it easy to save money? Why or why not? Use one word from today. Then say which word.
    **Personal:** Why did you choose it?
 2. **Main:** Read the model answer aloud. Then change one word.
    **Personal:** Which word did you change?
@@ -238,7 +238,7 @@ Frames: I think… / For me… / It is good. / It is bad.
 5. **Main:** Which word is most important for “Money and Shops”: “bank” or “money”? Say why.
    **Personal:** Which word will you use again?
 
-Model: In my opinion, it is difficult because the city is expensive.
+Model: For me, it is difficult because the city is expensive.
 
 Care note: Personal stories are optional. You can pass or use a fictional example.
 
@@ -318,7 +318,7 @@ One word + one thing you will not buy this month.
 
 Self-check — tick the statements you can do:
 - I can say the ten words for money and shops.
-- I can ask and answer: How easy is it to save money where you live? What makes it hard?
+- I can ask and answer: Is it easy to save money? Why or why not?
 - I can complete the task: pay in a shop.
 - I can use: Would like + noun; polite requests.
 
@@ -330,7 +330,7 @@ Host recap: ask each person for one sentence they are proud of. Type three good 
 
 | Function | A0 | A0+ | A1 |
 |---|---|---|---|
-| Opinion | Good. Bad. | I think it is good. | In my opinion, it is difficult because the city is expensive. |
+| Opinion | Good. Bad. | I think it is good. | For me, it is difficult because the city is expensive. |
 | Preference | This. That. | I prefer this one. | I prefer cash because I spend less. |
 | Future | Tomorrow — home. | Tomorrow I will go home. | Next month I will save fifty euros for a new phone. |
 

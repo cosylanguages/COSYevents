@@ -106,7 +106,7 @@ rounds:
     goal: Give one opinion.
     frame: I think… / For me… / It is good. / It is bad.
     items:
-      - main: What do you like about your home? What would you change? Use one word from today. Then say which word.
+      - main: What do you like about your home? What do you want to change? Use one word from today. Then say which word.
         personal: Why did you choose it?
       - main: Read the model answer aloud. Then change one word.
         personal: Which word did you change?
@@ -227,7 +227,7 @@ Say it: There is a kitchen. / My flat is small.
 
 Frames: I think… / For me… / It is good. / It is bad.
 
-1. **Main:** What do you like about your home? What would you change? Use one word from today. Then say which word.
+1. **Main:** What do you like about your home? What do you want to change? Use one word from today. Then say which word.
    **Personal:** Why did you choose it?
 2. **Main:** Read the model answer aloud. Then change one word.
    **Personal:** Which word did you change?
@@ -238,7 +238,7 @@ Frames: I think… / For me… / It is good. / It is bad.
 5. **Main:** Which word is most important for “Homes”: “keys” or “flat”? Say why.
    **Personal:** Which word will you use again?
 
-Model: I think I like my home because it is quiet and near the bus.
+Model: I like my home because it is quiet. I want a bigger kitchen.
 
 Care note: Personal stories are optional. You can pass or use a fictional example.
 
@@ -318,7 +318,7 @@ One word + one thing you want in your next home.
 
 Self-check — tick the statements you can do:
 - I can say the ten words for homes.
-- I can ask and answer: What do you like about your home? What would you change?
+- I can ask and answer: What do you like about your home? What do you want to change?
 - I can complete the task: call about a flat.
 - I can use: Can for ability and requests.
 
@@ -330,7 +330,7 @@ Host recap: ask each person for one sentence they are proud of. Type three good 
 
 | Function | A0 | A0+ | A1 |
 |---|---|---|---|
-| Opinion | Good. Bad. | I think it is good. | I think I like my home because it is quiet and near the bus. |
+| Opinion | Good. Bad. | I think it is good. | I like my home because it is quiet. I want a bigger kitchen. |
 | Preference | This. That. | I prefer this one. | I prefer an old building because the rooms are big. |
 | Future | Tomorrow — home. | Tomorrow I will go home. | Next year I want to live in a flat near the park. |
 
