@@ -1,6 +1,6 @@
 {
   "note": "Redirect stubs keep legacy URLs working on GitHub Pages, which cannot serve 301s. Run `npm run check-redirects -- --update` after intentionally adding or removing one.",
-  "count": 61,
+  "count": 62,
   "stubs": [
     {
       "path": "cinema-club/index.html",
@@ -86,6 +86,11 @@
       "path": "games/index.html",
       "target": "https://cosylanguages.github.io/COSYgames/",
       "kind": "external"
+    },
+    {
+      "path": "intermediate-speaking-club.html",
+      "target": "b1-b2-speaking-club.html",
+      "kind": "internal"
     },
     {
       "path": "karaoke-club/index.html",
