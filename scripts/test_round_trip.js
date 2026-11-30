@@ -1,7 +1,7 @@
 const fs = require('fs');
 const path = require('path');
 const http = require('http');
-const { chromium } = require('playwright');
+const { launchChromium } = require('./lib/launch_chromium');
 
 const ROOT = path.join(__dirname, '..');
 const EXPORT_DIR = path.join(ROOT, 'private/session-exports');
@@ -117,7 +117,7 @@ function normalizeText(text) {
 async function verifyRoundTrip() {
   const port = 8089;
   const server = await startStaticServer(port);
-  const browser = await chromium.launch();
+  const browser = await launchChromium();
   const context = await browser.newContext();
   const page = await context.newPage();
 

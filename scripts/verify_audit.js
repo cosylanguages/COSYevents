@@ -1,4 +1,4 @@
-const { chromium } = require('playwright');
+const { launchChromium } = require('./lib/launch_chromium');
 const http = require('http');
 const fs = require('fs');
 const path = require('path');
@@ -140,7 +140,7 @@ async function run() {
   const server = await startServer(PORT);
   console.log(`Verification Server running on http://localhost:${PORT}/`);
 
-  const browser = await chromium.launch({ headless: true });
+  const browser = await launchChromium();
   fs.mkdirSync(path.resolve(__dirname, '../verification'), { recursive: true });
 
   const viewports = [

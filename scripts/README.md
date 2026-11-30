@@ -36,6 +36,8 @@ Scripts marked with an npm name are exposed in `package.json`; the rest are run 
 | `check_orphan_classes.js` | `check-orphans` | Finds CSS classes used in HTML but defined nowhere |
 | `check_brand_name.js` | `check-brand-name` | Fails when a page, data file or doc says plain "COSY" instead of "COSYlanguages". |
 | `check_i18n_keys.js` | `check-i18n-keys` | Fails when markup uses a `data-translate-key` the session dictionary lacks, or a language block is missing a key. |
+| `audit_overflow.js` | — | Reports pages that scroll sideways at 360/390/768px and names the offending elements. Needs a browser; set `AUDIT_BASE` and `CHROMIUM_PATH`. |
+| `lib/launch_chromium.js` | — | Shared Chromium launcher; honours `CHROMIUM_PATH` for the browser-based scripts. |
 | `optimize_music.sh` | — | Re-encodes `shared/audio/music/*.mp3` to mono 96 kb/s and strips cover art (needs ffmpeg; not in CI). |
 | `refresh_copyright_year.js` | `refresh-copyright-year` / `check-copyright-year` | Rolls `© 2026` and the ecosystem note forward to the current year; `--check` reports staleness. |
 | `check_isolation.js` | `check-isolation`, `audit-isolation` | Fails when a page loads an asset from another repository in the COSYlanguages ecosystem or from a folder outside its own and `shared/`. `--update` rewrites `reports/isolation-baseline.json` and `reports/isolation-report.md` |

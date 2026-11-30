@@ -1470,8 +1470,10 @@ textarea.form-control {
   color: var(--st-accent);
 }
 
-/* Phone: header controls scroll instead of widening the page */
-@media (max-width: 700px) {
+/* Narrow screens: header controls scroll instead of widening the page. The
+   breakpoint sits at 900px because at tablet portrait widths the full toolbar
+   is still wider than the viewport and pushed the whole page sideways. */
+@media (max-width: 900px) {
   .studio-header { height: auto; min-height: var(--st-header-h); flex-wrap: wrap; row-gap: 6px; padding-top: 6px; padding-bottom: 6px; }
   .studio-header-left { flex: 1 1 100%; }
   .studio-header-right { flex: 1 1 100%; max-width: 100%; overflow-x: auto; padding-bottom: 2px; }

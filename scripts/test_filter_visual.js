@@ -1,7 +1,7 @@
 const fs = require('fs');
 const http = require('http');
 const path = require('path');
-const { chromium } = require('playwright');
+const { launchChromium } = require('./lib/launch_chromium');
 
 const ROOT = path.join(__dirname, '..');
 const SCREENSHOT_DIR = path.join(ROOT, 'verification/filter-screenshots');
@@ -58,7 +58,7 @@ async function runVerification() {
 
   let browser;
   try {
-    browser = await chromium.launch({ headless: true });
+    browser = await launchChromium();
 
     // Test Viewports
     const viewports = [

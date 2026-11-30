@@ -1,7 +1,7 @@
 const fs = require('fs');
 const http = require('http');
 const path = require('path');
-const { chromium } = require('playwright');
+const { launchChromium } = require('./lib/launch_chromium');
 
 const ROOT = path.join(__dirname, '..');
 const SCREENSHOT_DIR = path.join(ROOT, 'verification');
@@ -59,7 +59,7 @@ async function main() {
 
   let browser;
   try {
-    browser = await chromium.launch({ headless: true });
+    browser = await launchChromium();
 
     // ── Test Case 1: Disabled Mode ──────────────────────────────────────
     console.log('E2E Test 1: Disabled Mode (default config)');

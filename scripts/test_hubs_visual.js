@@ -1,7 +1,7 @@
 const fs = require('fs');
 const http = require('http');
 const path = require('path');
-const { chromium } = require('playwright');
+const { launchChromium } = require('./lib/launch_chromium');
 
 const ROOT = path.join(__dirname, '..');
 const EVENTS = require('../shared/calendar-data/events.json');
@@ -58,7 +58,7 @@ async function main() {
   let browser;
 
   try {
-    browser = await chromium.launch({ headless: true });
+    browser = await launchChromium();
     for (const hub of HUBS) {
       const expected = EVENTS.filter(event => event.type === hub.type && event.date >= today).length;
       for (const viewport of VIEWPORTS) {

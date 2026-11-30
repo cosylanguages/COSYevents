@@ -464,6 +464,20 @@ computed styles in light and dark.
 level. The repo has none, so the baseline is empty; after a deliberate fix, shrink `reports/heading-order-baseline.json` with
 `--update`.
 
+## Browser audits
+
+Two audits walk real rendered pages and are not in CI because they need a
+browser. Both accept `AUDIT_BASE` (a served copy) and `CHROMIUM_PATH` (a system
+Chromium); `scripts/lib/launch_chromium.js` is shared by every browser script so
+that variable works everywhere, not just in the two that happened to support it.
+
+- `npm run audit:contrast` measures text against its own background in both
+  themes.
+- `node scripts/audit_overflow.js [page.html ...]` reports pages that scroll
+  sideways at 360, 390 and 768px and names the elements that stick out. It found
+  `studio.html` pushing 1033px at tablet width, because its header toolbar only
+  wrapped below 700px; the breakpoint is now 900px.
+
 ## Verification
 
 ```bash
