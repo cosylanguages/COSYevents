@@ -522,19 +522,19 @@
           "term": "soundproof",
           "part_of_speech": "adjective",
           "definition": "designed to prevent sound from entering or escaping.",
-          "example": "Lee builds a soundproof cellar for Evelyn and the newborn baby.",
+          "example": "The surrounding walls are built like a bomb shelter of sorts - heavily reinforced with sound dampening materials.",
           "antonym": "echoing",
           "antonym_definition": "sending sound back again.",
-          "source": "context"
+          "source": "script"
         },
         {
           "term": "sign language",
           "part_of_speech": "noun",
           "definition": "a language that uses hand movements and facial expressions.",
-          "example": "The family uses sign language to communicate without making noise.",
+          "example": "John motions for Mia to make a run for the shed. He signals a silent countdown with his fingers.",
           "antonym": "spoken language",
           "antonym_definition": "language expressed with the voice.",
-          "source": "context"
+          "source": "script"
         },
         {
           "term": "creature",
@@ -549,10 +549,10 @@
           "term": "barefoot",
           "part_of_speech": "adjective",
           "definition": "without shoes.",
-          "example": "The family walks barefoot on paths of sand to muffle their footsteps.",
+          "example": "Mia removes her shoes. Tip-toes to the crib. One foot precisely placed in front of the other.",
           "antonym": "shod",
           "antonym_definition": "wearing shoes.",
-          "source": "context"
+          "source": "script"
         }
       ],
       "prompts": [
@@ -2283,10 +2283,10 @@
           "term": "immortality",
           "part_of_speech": "noun",
           "definition": "the ability to live forever.",
-          "example": "Madeline and Helen drink a potion that gives them immortality.",
+          "example": "Drink that potion, and you will never grow even one day older again.",
           "antonym": "mortality",
           "antonym_definition": "the condition of being certain to die.",
-          "source": "context"
+          "source": "script"
         }
       ],
       "prompts": [
@@ -3698,13 +3698,13 @@
           "source": "script"
         },
         {
-          "term": "survival",
+          "term": "death",
           "part_of_speech": "noun",
-          "definition": "the state of continuing to live.",
-          "example": "The community's struggle for survival saved them from the brink of total extinction.",
-          "antonym": "death",
-          "antonym_definition": "the end of life.",
-          "source": "context"
+          "definition": "the end of life.",
+          "example": "My mom died a week ago.",
+          "antonym": "life",
+          "antonym_definition": "the state of being alive.",
+          "source": "script"
         },
         {
           "term": "possession",
@@ -3797,10 +3797,10 @@
           "term": "wilderness",
           "part_of_speech": "noun",
           "definition": "a wild natural area.",
-          "example": "The pets cross the wilderness to find their family.",
+          "example": "Trying to find three animals in the wilderness... is like trying to find a needle in a haystack.",
           "antonym": "civilization",
           "antonym_definition": "a developed society with cities and laws.",
-          "source": "context"
+          "source": "script"
         },
         {
           "term": "loyal",
@@ -3847,19 +3847,19 @@
           "term": "rescue",
           "part_of_speech": "verb",
           "definition": "to save someone from danger.",
-          "example": "The family rescues the pets at the end of the film.",
+          "example": "This family came along, and... they rescued me... 'cause they adopted me and brought me to live with them at their house.",
           "antonym": "abandon",
           "antonym_definition": "to leave someone without help.",
-          "source": "context"
+          "source": "script"
         },
         {
           "term": "bond",
           "part_of_speech": "noun",
           "definition": "a close relationship.",
-          "example": "The bond between the animals and their owners drives the story.",
+          "example": "I had a family, and I had found out that sacrifice... and friendship and even love... were more than just the mushy stuff.",
           "antonym": "separation",
           "antonym_definition": "the state of being apart.",
-          "source": "context"
+          "source": "script"
         },
         {
           "term": "brave",
@@ -4814,17 +4814,17 @@
           "term": "curse",
           "part_of_speech": "noun",
           "definition": "a magical wish that something bad will happen.",
-          "example": "A witch's curse changes Jacob's life.",
+          "example": "Cursed dwarf, wait for you.",
           "antonym": "blessing",
           "antonym_definition": "something good that you are grateful for.",
-          "source": "context"
+          "source": "script"
         },
         {
           "term": "herb",
           "part_of_speech": "noun",
           "definition": "a plant used for cooking or medicine.",
-          "example": "Jacob learns to cook with rare herbs.",
-          "source": "context"
+          "example": "Who sells herbal medicine on the market?",
+          "source": "script"
         },
         {
           "term": "kitchen",
@@ -4844,8 +4844,8 @@
           "term": "goose",
           "part_of_speech": "noun",
           "definition": "a large water bird.",
-          "example": "Jacob befriends a goose in the story.",
-          "source": "context"
+          "example": "Just a goose.",
+          "source": "script"
         },
         {
           "term": "kindness",
@@ -4860,10 +4860,10 @@
           "term": "appearance",
           "part_of_speech": "noun",
           "definition": "the way someone or something looks.",
-          "example": "Jacob's appearance changes after the curse.",
+          "example": "Look at his nose.",
           "antonym": "reality",
           "antonym_definition": "the real world, not how things seem.",
-          "source": "context"
+          "source": "script"
         },
         {
           "term": "freedom",
@@ -8017,10 +8017,10 @@
           "term": "stinginess",
           "part_of_speech": "noun",
           "definition": "unwillingness to spend money.",
-          "example": "His stinginess turns small purchases into major negotiations.",
+          "example": "Okay, so you're still cheap.",
           "antonym": "generosity",
           "antonym_definition": "the habit of giving freely to others.",
-          "source": "context"
+          "source": "script"
         },
         {
           "term": "wallet",
@@ -8042,19 +8042,19 @@
           "term": "spend",
           "part_of_speech": "verb",
           "definition": "to use money to buy things.",
-          "example": "Every time he has to spend, he looks physically pained.",
+          "example": "I came to pay for them.",
           "antonym": "save",
           "antonym_definition": "to keep money for later.",
-          "source": "context"
+          "source": "script"
         },
         {
           "term": "repay",
           "part_of_speech": "verb",
           "definition": "to pay money back.",
-          "example": "He expects friends to repay every cent immediately.",
+          "example": "You'll pay whenever you can.",
           "antonym": "borrow",
           "antonym_definition": "to take money and agree to return it.",
-          "source": "context"
+          "source": "script"
         },
         {
           "term": "bank account",
@@ -8076,10 +8076,10 @@
           "term": "miser",
           "part_of_speech": "noun",
           "definition": "a person who hates spending money.",
-          "example": "The title character is a miser who counts every cent.",
+          "example": "The stingiest, miserliest guy I ever met?",
           "antonym": "spendthrift",
           "antonym_definition": "a person who spends money carelessly.",
-          "source": "context"
+          "source": "script"
         },
         {
           "term": "cash",
@@ -8756,10 +8756,10 @@
           "term": "class differences",
           "part_of_speech": "noun",
           "definition": "the gap between social groups.",
-          "example": "The class differences separate Matvey's poor friends from Alisa's rich family.",
+          "example": "I steal from the rich. Your kind has been stealing from the poor for centuries.",
           "antonym": "equality",
           "antonym_definition": "the state of being equal.",
-          "source": "context"
+          "source": "script"
         },
         {
           "term": "skates",
@@ -9741,15 +9741,15 @@
           "term": "phone call",
           "part_of_speech": "noun",
           "definition": "a conversation by telephone.",
-          "example": "The film begins with a phone call across time.",
-          "source": "context"
+          "example": "I lost my phone.",
+          "source": "script"
         },
         {
           "term": "temporal loop",
           "part_of_speech": "noun",
           "definition": "a repeated period of time.",
-          "example": "The story uses a temporal loop to connect the two women.",
-          "source": "context"
+          "example": "How many times I called you?",
+          "source": "script"
         },
         {
           "term": "serial killer",
@@ -9762,10 +9762,10 @@
           "term": "past",
           "part_of_speech": "noun",
           "definition": "the time that has elapsed.",
-          "example": "Seo-yeon speaks to someone in the past.",
+          "example": "A long time ago when I was young.",
           "antonym": "future",
           "antonym_definition": "the time that has not happened yet.",
-          "source": "context"
+          "source": "script"
         },
         {
           "term": "future",
@@ -9787,28 +9787,28 @@
           "term": "warning",
           "part_of_speech": "noun",
           "definition": "a statement about danger.",
-          "example": "Seo-yeon gives Young-sook a warning.",
+          "example": "I warned you.",
           "antonym": "reassurance",
           "antonym_definition": "words that make someone feel less worried.",
-          "source": "context"
+          "source": "script"
         },
         {
           "term": "consequence",
           "part_of_speech": "noun",
           "definition": "a result of an action.",
-          "example": "Every change in the past has a consequence.",
+          "example": "It can change a person's life, you know.",
           "antonym": "cause",
           "antonym_definition": "the reason something happens.",
-          "source": "context"
+          "source": "script"
         },
         {
           "term": "survival",
           "part_of_speech": "noun",
           "definition": "the state of continuing to live.",
-          "example": "Seo-yeon fights for survival.",
+          "example": "I saved your dad's life.",
           "antonym": "death",
           "antonym_definition": "the end of life.",
-          "source": "context"
+          "source": "script"
         },
         {
           "term": "fate",
@@ -10445,10 +10445,10 @@
           "term": "survival",
           "part_of_speech": "noun",
           "definition": "the state of continuing to live.",
-          "example": "The community's struggle for survival saved them from the brink of total extinction.",
+          "example": "They survived.",
           "antonym": "death",
           "antonym_definition": "the end of life.",
-          "source": "context"
+          "source": "script"
         },
         {
           "term": "quarantine",
@@ -10463,10 +10463,10 @@
           "term": "hostile takeover",
           "part_of_speech": "noun phrase",
           "definition": "the act of taking control of a company against its wishes.",
-          "example": "The alien takes over human bodies in a hostile takeover of the mind.",
+          "example": "That's invading people's bodies.",
           "antonym": "friendly merger",
           "antonym_definition": "a merger agreed by both companies.",
-          "source": "context"
+          "source": "script"
         },
         {
           "term": "epidemic",
@@ -10490,10 +10490,10 @@
           "term": "first",
           "part_of_speech": "noun",
           "definition": "the first or highest in an ordering or series.",
-          "example": "The first sign of the epidemic is a strange change in behaviour.",
+          "example": "It was one of the first steps.",
           "antonym": "last",
           "antonym_definition": "coming after all others.",
-          "source": "context"
+          "source": "script"
         },
         {
           "term": "family",
@@ -10517,19 +10517,19 @@
           "term": "science",
           "part_of_speech": "noun",
           "definition": "a particular branch of scientific knowledge.",
-          "example": "The science in the film tries to explain the epidemic.",
+          "example": "50 scientists have resigned.",
           "antonym": "superstition",
           "antonym_definition": "a belief not based on evidence or reason.",
-          "source": "context"
+          "source": "script"
         },
         {
           "term": "fear",
           "part_of_speech": "noun",
           "definition": "an anxious feeling.",
-          "example": "Fear spreads faster than the virus.",
+          "example": "I would be afraid of him.",
           "antonym": "courage",
           "antonym_definition": "the ability to face danger without fear.",
-          "source": "context"
+          "source": "script"
         }
       ],
       "prompts": [
@@ -11366,10 +11366,10 @@
           "term": "class",
           "part_of_speech": "noun",
           "definition": "a collection of things sharing a common attribute.",
-          "example": "Their class is different: she is a model, he is a writer.",
+          "example": "Hey, are the Weyderhauses rich?",
           "antonym": "equality",
           "antonym_definition": "the state of being equal.",
-          "source": "context"
+          "source": "script"
         },
         {
           "term": "couple",
@@ -11384,28 +11384,28 @@
           "term": "difference",
           "part_of_speech": "noun",
           "definition": "the quality of being unlike or dissimilar.",
-          "example": "The difference between them is also what attracts them.",
+          "example": "That's two completely different girls.",
           "antonym": "similarity",
           "antonym_definition": "the state of being almost the same.",
-          "source": "context"
+          "source": "script"
         },
         {
           "term": "independence",
           "part_of_speech": "noun",
           "definition": "freedom from control or influence of another or others.",
-          "example": "Doris wants independence, not a man who controls her.",
+          "example": "Freedom of choice. I'm not square.",
           "antonym": "dependence",
           "antonym_definition": "the state of needing someone or something.",
-          "source": "context"
+          "source": "script"
         },
         {
           "term": "romance",
           "part_of_speech": "noun",
           "definition": "a relationship between two lovers.",
-          "example": "Their romance begins with an argument in a bookstore.",
+          "example": "That was not making love.",
           "antonym": "friendship",
           "antonym_definition": "a close relationship without romance.",
-          "source": "context"
+          "source": "script"
         }
       ],
       "prompts": [
@@ -11920,10 +11920,10 @@
           "term": "curse",
           "part_of_speech": "noun",
           "definition": "a magical wish that something bad will happen.",
-          "example": "A curse turns Odette into a swan.",
+          "example": "You know that, I am under a spell.",
           "antonym": "blessing",
           "antonym_definition": "something good that you are grateful for.",
-          "source": "context"
+          "source": "script"
         },
         {
           "term": "swan",
@@ -11950,10 +11950,10 @@
           "term": "true love",
           "part_of_speech": "noun",
           "definition": "genuine romantic love.",
-          "example": "True love can break the curse.",
+          "example": "In hopes that they will fall in love.",
           "antonym": "hatred",
           "antonym_definition": "a strong feeling of dislike.",
-          "source": "context"
+          "source": "script"
         },
         {
           "term": "ball",
@@ -11966,10 +11966,10 @@
           "term": "promise",
           "part_of_speech": "noun",
           "definition": "a statement that you will do something.",
-          "example": "Derek makes a promise to Odette.",
+          "example": "Promise me, Derek, you'll tell me.",
           "antonym": "lie",
           "antonym_definition": "a statement that is not true.",
-          "source": "context"
+          "source": "script"
         },
         {
           "term": "courage",
