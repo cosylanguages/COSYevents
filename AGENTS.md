@@ -563,15 +563,12 @@ is available, derive the five expressions from that excerpt and keep the quoted
 example inside the excerpt (gap answers count as part of the line); do not invent
 a line to make a nicer example.
 
-## Speaking clubs
+## Speaking-club session data
 
-`data/basic-speaking-club-sessions.json`, `data/a2-speaking-club-sessions.json`,
-`data/b1-b2-speaking-club-sessions.json` and `data/c1-c2-speaking-club-sessions.json`
-each hold 30 adult sessions for their CEFR band. Every session needs a
-`vocabulary_theme`, exactly ten unique `words`, and the full round payload:
-`question` + `model`, three `choices`, `roleplay`, `future` and `self_check`.
-`scripts/build_basic_speaking_club.js` renders the six-round page structure and
-`--check` (part of `npm test`) fails when a generated page is stale.
+Each of the four level data files holds 30 adult sessions for its CEFR band.
+Every session needs a `vocabulary_theme`, exactly ten unique `words`, and the
+full round payload: `question` + `model`, three `choices`, `roleplay`, `future`
+and `self_check`. "Speaking-club decks" above holds the generator contract.
 
 ## Cinema Club vocabulary
 
