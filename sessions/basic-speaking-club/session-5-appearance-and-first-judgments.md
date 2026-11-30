@@ -189,7 +189,7 @@ Describing people needs only two patterns: is and has. Ten words, three choices,
 
 **By the end:** you can buy new glasses and ask about the price.
 
-**Grammar focus (target):** There is / there are; Please + verb — e.g. There is a mirror in the hall. Please look at your hair.
+**Grammar focus (target):** There is / there are; Please + verb — e.g. There is a mirror in the hall. Please look at your glasses in the mirror.
 
 **Pronunciation:** Stress practice: hair, ighz, tawl. Say each word, then use it in a sentence.
 

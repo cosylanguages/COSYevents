@@ -189,7 +189,7 @@ Saying no politely is the hardest A0 skill and the most useful. This session pra
 
 **By the end:** you can invite a friend and say no politely.
 
-**Grammar focus (target):** Can for ability and requests — e.g. I can invite a friend. Can you help me say no?
+**Grammar focus (target):** Can for ability and requests — e.g. I can invite a friend. Can you help me choose a time?
 
 **Pronunciation:** Stress practice: plan, in-VIGHT, frend. Say each word, then use it in a sentence.
 
