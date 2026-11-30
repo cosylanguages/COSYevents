@@ -59,8 +59,8 @@ function parseSessionHtml(htmlContent) {
 
   const metaItems = htmlContent.match(/<div class="meta-item">[\s\S]*?<\/div>/gi) || [];
   for (const item of metaItems) {
-    const h4 = extractMatch(item, /<h4>([\s\S]*?)<\/h4>/i);
-    const p = extractMatch(item, /<p>([\s\S]*?)<\/p>/i);
+    const h4 = extractMatch(item, /<(?:p class="meta-label"|h4)[^>]*>([\s\S]*?)<\/(?:p|h4)>/i);
+    const p = extractMatch(item, /(?:<\/p>|<\/h4>)\s*<p[^>]*>([\s\S]*?)<\/p>/i);
     if (/duration/i.test(h4)) duration = p;
     else if (/languages/i.test(h4)) languages = p;
     else if (/level/i.test(h4)) level = p;

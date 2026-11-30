@@ -401,10 +401,10 @@ function generateSessionHtml(data, clubSlug = 'mind-matters', sessionSlug = '') 
   const breadcrumbCurrent = data.breadcrumbs_current || data.title;
   const duration = data.duration || '60 minutes';
   const languages = data.languages || '🇬🇧 English';
-  const targetGrammar = data.target_grammar ? `<div class="meta-item"><h4>Grammar Focus</h4><p>${data.target_grammar}</p></div>` : '';
+  const targetGrammar = data.target_grammar ? `<div class="meta-item"><p class="meta-label">Grammar Focus</p><p>${data.target_grammar}</p></div>` : '';
   const topicKey = data.topic ? 'Topic' : (data.theme ? 'Theme' : (data.resources ? 'Resources' : 'Topic'));
   const topicValue = data.topic || data.theme || data.resources || '';
-  const metaTopicHtml = topicValue ? `<div class="meta-item"><h4>${topicKey}</h4><p>${topicValue}</p></div>` : '';
+  const metaTopicHtml = topicValue ? `<div class="meta-item"><p class="meta-label">${topicKey}</p><p>${topicValue}</p></div>` : '';
 
   let descriptionHtml = '';
   if (data.description) {
@@ -501,9 +501,9 @@ ${item.personal ? `<div class="round-item-personal">${item.personal}</div>` : ''
 </nav>
 <a class="back-link" href="${config.href}">← Back to Club</a>
 <div class="session-meta-grid">
-<div class="meta-item"><h4>Duration</h4><p>${duration}</p></div>
-<div class="meta-item"><h4>Languages</h4><p>${languages}</p></div>
-<div class="meta-item"><h4>Level</h4><p>${data.level}</p></div>
+<div class="meta-item"><p class="meta-label">Duration</p><p>${duration}</p></div>
+<div class="meta-item"><p class="meta-label">Languages</p><p>${languages}</p></div>
+<div class="meta-item"><p class="meta-label">Level</p><p>${data.level}</p></div>
 ${metaTopicHtml}
 ${targetGrammar}
 </div>
@@ -745,7 +745,7 @@ function generateGatedSessionHtml(data, clubSlug = 'mind-matters', sessionId = '
   const languages = data.languages || '🇬🇧 English';
   const topicKey = data.topic ? 'Topic' : (data.theme ? 'Theme' : (data.resources ? 'Resources' : 'Topic'));
   const topicValue = data.topic || data.theme || data.resources || '';
-  const metaTopicHtml = topicValue ? `<div class="meta-item"><h4>${topicKey}</h4><p>${topicValue}</p></div>` : '';
+  const metaTopicHtml = topicValue ? `<div class="meta-item"><p class="meta-label">${topicKey}</p><p>${topicValue}</p></div>` : '';
   const summary = (data.description || data.summary || '').replace(/<[^>]+>/g, '').trim();
 
   const sid = sessionId || `session-${clubSlug}-${data.title.toLowerCase().replace(/[^a-z0-9]+/g, '-')}`;

@@ -152,11 +152,11 @@ def render_page(film):
   </nav>
   <a href="../../cinema-club.html" class="back-link">{ui['back']}</a>
   <div class="session-meta-grid">
-    <div class="meta-item"><h4>{ui['duration']}</h4><p>{esc(film['duration'])}</p></div>
-    <div class="meta-item"><h4>{ui['variety']}</h4><p>{variety}</p></div>
-    <div class="meta-item"><h4>{ui['level']}</h4><p>{level}</p></div>
-    <div class="meta-item"><h4>{ui['thematic']}</h4><p>{esc(film['thematic_focus'])}</p></div>
-    <div class="meta-item"><h4>{ui['grammar']}</h4><p>{esc(film['grammar_focus'])}</p></div>
+    <div class="meta-item"><p class="meta-label">{ui['duration']}</p><p>{esc(film['duration'])}</p></div>
+    <div class="meta-item"><p class="meta-label">{ui['variety']}</p><p>{variety}</p></div>
+    <div class="meta-item"><p class="meta-label">{ui['level']}</p><p>{level}</p></div>
+    <div class="meta-item"><p class="meta-label">{ui['thematic']}</p><p>{esc(film['thematic_focus'])}</p></div>
+    <div class="meta-item"><p class="meta-label">{ui['grammar']}</p><p>{esc(film['grammar_focus'])}</p></div>
   </div>
   <div style="margin-bottom: 2rem; line-height: 1.6; color: var(--ink-soft); font-size: 0.95rem;">
     <p>{film['intro']}</p>
@@ -253,7 +253,7 @@ def render_page(film):
 <p>{ui['footer_blurb']}</p>
 </div>
 <div class="footer-links-col">
-<h5>{ui['courses']}</h5>
+<h3>{ui['courses']}</h3>
 <a href="https://cosylanguages.github.io/COSYlanguages/courses/general.html">{ui['general']}</a>
 <a href="https://cosylanguages.github.io/COSYlanguages/courses/spoken.html">{ui['spoken']}</a>
 <a href="https://cosylanguages.github.io/COSYlanguages/courses/exam-preparation.html">{ui['exam']}</a>
@@ -262,18 +262,18 @@ def render_page(film):
 <a href="https://cosylanguages.github.io/COSYlanguages/courses/relocation.html">{ui['relocation']}</a>
 </div>
 <div class="footer-links-col">
-<h5>{ui['explore']}</h5>
+<h3>{ui['explore']}</h3>
 <a href="https://cosylanguages.github.io/COSYlanguages/">{ui['languages']}</a>
 <a href="../../practice/index.html">{ui['practice']}</a>
 <a href="../../index.html">{ui['events_link']}</a>
 <a href="../../games/index.html">{ui['games']}</a>
 </div>
 <div class="footer-links-col">
-<h5>{ui['project']}</h5>
+<h3>{ui['project']}</h3>
 <a href="../../privacy.html">{ui['privacy']}</a>
 </div>
 <div class="footer-links-col">
-<h5>{ui['contact']}</h5>
+<h3>{ui['contact']}</h3>
 <a href="https://wa.me/330766784195">WhatsApp 📱</a>
 <a href="https://t.me/cosylanguagesproject">Telegram ✈️</a>
 <a href="mailto:cosylanguages@gmail.com">cosylanguages@gmail.com ✉️</a>

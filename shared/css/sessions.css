@@ -3669,7 +3669,8 @@ vim-choice { margin-bottom: 1.5rem; }
 .content-container { max-width: 1000px; margin: 0 auto; padding: 0 1.5rem 5rem; }
 
 .session-meta-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 1.5rem; margin-bottom: 3rem; background: var(--warm-white); padding: 2rem; border-radius: 24px; border: 1px solid var(--border); box-shadow: var(--shadow-sm); }
-.meta-item h4 { font-size: 0.7rem; text-transform: uppercase; color: var(--muted); letter-spacing: 0.1em; margin-bottom: 0.3rem; }
+.meta-item h4,
+.meta-item .meta-label { font-family: var(--font-serif); font-size: 0.7rem; font-weight: 600; text-transform: uppercase; color: var(--muted); letter-spacing: 0.1em; margin: 0 0 0.3rem; }
 .meta-item p { font-weight: 600; font-size: 1rem; margin: 0; }
 .meta-item a { color: var(--cosy-ink-sage, var(--teal)); text-decoration: none; }
 
@@ -6477,10 +6478,12 @@ body.theme-dark .session-jump-link.active {
    that force --ink light (cinema) don't cause white-on-white. */
 .session-meta-grid { --ink: #28251d; --ink-muted: #5f5e58; --muted: #5f5e58; color: #28251d; }
 .session-meta-grid .meta-item, .session-meta-grid .meta-item p { color: #28251d; }
-.session-meta-grid .meta-item h4 { color: #5f5e58; }
+.session-meta-grid .meta-item h4,
+.session-meta-grid .meta-item .meta-label { color: #5f5e58; }
 :root[data-theme="dark"] .session-meta-grid, :root[data-theme="dark"] .session-meta-grid .meta-item,
 :root[data-theme="dark"] .session-meta-grid .meta-item p { color: #cdccca; }
-:root[data-theme="dark"] .session-meta-grid .meta-item h4 { color: #a9b3aa; }
+:root[data-theme="dark"] .session-meta-grid .meta-item h4,
+:root[data-theme="dark"] .session-meta-grid .meta-item .meta-label { color: #a9b3aa; }
 :root[data-theme="dark"] .session-meta-grid .meta-item a,
 :root[data-theme="dark"] .session-meta-grid .meta-item p a { color: var(--cosy-ink-sage, #8fb3b1); }
 

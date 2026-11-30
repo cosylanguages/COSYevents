@@ -72,25 +72,25 @@
     var metaGrid = createElement('div', 'session-meta-grid');
 
     var durItem = createElement('div', 'meta-item');
-    durItem.appendChild(createElement('h4', null, 'Duration'));
+    durItem.appendChild(createElement('p', 'meta-label', 'Duration'));
     durItem.appendChild(createElement('p', null, duration));
     metaGrid.appendChild(durItem);
 
     var langItem = createElement('div', 'meta-item');
-    langItem.appendChild(createElement('h4', null, 'Languages'));
+    langItem.appendChild(createElement('p', 'meta-label', 'Languages'));
     langItem.appendChild(createElement('p', null, language));
     metaGrid.appendChild(langItem);
 
     if (level) {
       var levelItem = createElement('div', 'meta-item');
-      levelItem.appendChild(createElement('h4', null, 'Level'));
+      levelItem.appendChild(createElement('p', 'meta-label', 'Level'));
       levelItem.appendChild(createElement('p', null, level));
       metaGrid.appendChild(levelItem);
     }
 
     if (summary) {
       var summaryItem = createElement('div', 'meta-item');
-      summaryItem.appendChild(createElement('h4', null, 'Topic'));
+      summaryItem.appendChild(createElement('p', 'meta-label', 'Topic'));
       summaryItem.appendChild(createElement('p', null, summary));
       metaGrid.appendChild(summaryItem);
     }

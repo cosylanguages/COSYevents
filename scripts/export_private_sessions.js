@@ -22,7 +22,7 @@ function sessionIdFromHref(href) {
 function readLabeledMeta($) {
   const meta = {};
   $('.meta-item').each((_, element) => {
-    const label = cleanText($(element).find('h4').first().text()).toLowerCase();
+    const label = cleanText($(element).find('.meta-label, h4').first().text()).toLowerCase();
     const value = cleanText($(element).find('p').first().text());
     if (label && value) meta[label] = value;
   });
@@ -146,7 +146,7 @@ function extractGrammar($, meta) {
 function extractSources($, href) {
   const candidates = [];
   $('.meta-item').each((_, element) => {
-    const label = cleanText($(element).find('h4').first().text());
+    const label = cleanText($(element).find('.meta-label, h4').first().text());
     if (!/resource|source|reference/i.test(label)) return;
     $(element).find('a[href]').each((__, link) => {
       candidates.push({ title: cleanText($(link).text()), url: $(link).attr('href') });

@@ -60,7 +60,6 @@ a[href*="whatsapp"]:not(footer a):not(.ev-btn):not(.btn) { background: #0f6b35 !
 :root[data-theme="dark"] footer,
 :root[data-theme="dark"] .footer-inner { background: #1a1f1a !important; color: #c9e9e7; }
 :root[data-theme="dark"] .footer-links-col h3,
-:root[data-theme="dark"] .footer-links-col h5,
 :root[data-theme="dark"] .fb-name,
 :root[data-theme="dark"] .footer-brand .fb-name { color: #d6f7f5 !important; }
 :root[data-theme="dark"] .footer-links-col a,
@@ -122,8 +121,7 @@ body[class*="theme-quotes-"] .ledger-next-btn {
 /* Footer brand text must follow the page ink, never a fixed light value */
 .footer-brand .fb-name,
 .footer-brand .fb-logo span,
-.footer-links-col h3,
-.footer-links-col h5 {
+.footer-links-col h3 {
   background: transparent !important;
   color: var(--ink, #28251d) !important;
 }
