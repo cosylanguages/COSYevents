@@ -152,7 +152,9 @@ body[class*="theme-quotes-"] .ledger-next-btn {
 html[data-theme="dark"] .pinned-challenges-section > h3,
 body.theme-dark .pinned-challenges-section > h3 { color: #d6f7f5 !important; }
 
+:root[data-theme="dark"] .history-session h3,
 :root[data-theme="dark"] .history-session h4,
+:root[data-theme="dark"] .perspective-mirror-grid h3,
 :root[data-theme="dark"] .perspective-mirror-grid h4,
 :root[data-theme="dark"] .perspective-mirror-grid strong { color: #d6f7f5 !important; }
 :root[data-theme="dark"] body[class*="theme-celebrate-"] h1,

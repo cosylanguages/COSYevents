@@ -352,8 +352,16 @@ Round headers are exempt from CMS stamping (`SKIP_CLASS` in
 `scripts/lib/cms_stamp.js`): they carry the `onclick` collapse handler, and the
 editor's sanitizer would strip it on save.
 
+Club hubs list their sessions as cards. The card title is an `h3` under the hub's
+`h2`, and a card title that carries its own inline `font-size` must keep it: the
+user-agent size for `h3` is larger, so dropping the pin changes the card. Several
+dark-mode rules key on the tag (`.history-session h4`, `.pm-col h5`,
+`.club-card h3`), so when a title's tag changes, add the new tag to those
+selectors in both `sessions.css` and `dark-fixes.css`, then re-check with
+computed styles in light and dark.
+
 `scripts/check_heading_order.js` runs in `npm test` and fails on any new skipped
-level. After a deliberate fix, shrink `reports/heading-order-baseline.json` with
+level. The repo has none, so the baseline is empty; after a deliberate fix, shrink `reports/heading-order-baseline.json` with
 `--update`.
 
 ## Verification

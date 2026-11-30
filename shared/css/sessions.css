@@ -5853,6 +5853,7 @@ html[data-theme="dark"] .debate-duel-item span {
   border-radius: 12px;
   padding: 1.25rem;
 }
+.pm-col h3,
 .pm-col h5 {
   margin-top: 0;
   margin-bottom: 0.5rem;
@@ -5887,7 +5888,9 @@ body.theme-dark .history-session {
   color: #f3f5f3 !important;
 }
 
+html[data-theme="dark"] .history-session h3,
 html[data-theme="dark"] .history-session h4,
+body.theme-dark .history-session h3,
 body.theme-dark .history-session h4 {
   color: #ffffff !important;
 }
