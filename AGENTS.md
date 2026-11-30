@@ -190,7 +190,11 @@ to the last Round 1 item and the first Round 2 item, and replaces the vague
 regenerate those pages with that script rather than editing them by hand. Part 2
 also names any target word its prompt would otherwise miss, so every round stays
 vocabulary-driven. After either change, run `node scripts/stamp_cms_ids.js` and
-`npm test`.
+`npm test`. `npm test` also runs `scripts/check_cinema_vocabulary.js`, which
+keeps the rendered vocabulary grid in sync with `data/cinema-vocabulary.json`.
+Do not run `scripts/verify_cinema_scripts.py` without the script cache in
+`/tmp/cinema-scripts`: it downgrades `source: "script"` to `source: "context"`
+and strips the quoted examples when it cannot verify them.
 
 ## Speaking-club decks
 
