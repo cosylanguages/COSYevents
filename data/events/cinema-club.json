@@ -202,13 +202,13 @@
           "source": "script"
         },
         {
-          "term": "kidnap",
+          "term": "steal",
           "part_of_speech": "verb",
-          "definition": "to take someone away illegally.",
-          "example": "Cruella's henchmen kidnap the puppies and take them to her country house.",
-          "antonym": "release",
-          "antonym_definition": "to let someone go free.",
-          "source": "context"
+          "definition": "to take something without permission.",
+          "example": "They're going to try and steal you away.",
+          "antonym": "give",
+          "antonym_definition": "to hand something to someone.",
+          "source": "script"
         },
         {
           "term": "rescue",
@@ -3862,13 +3862,13 @@
           "source": "script"
         },
         {
-          "term": "brave",
-          "part_of_speech": "adjective",
-          "definition": "willing to face danger.",
-          "example": "Chance tries to be brave even when he is scared.",
-          "antonym": "cowardly",
-          "antonym_definition": "not brave; easily frightened.",
-          "source": "context"
+          "term": "care",
+          "part_of_speech": "noun",
+          "definition": "the work of providing treatment or attention.",
+          "example": "She'll take good care of you.",
+          "antonym": "neglect",
+          "antonym_definition": "failure to give attention or protection.",
+          "source": "script"
         }
       ],
       "prompts": [
@@ -4827,18 +4827,22 @@
           "source": "script"
         },
         {
-          "term": "kitchen",
+          "term": "magic",
           "part_of_speech": "noun",
-          "definition": "a room where food is prepared.",
-          "example": "Jacob becomes a skilled cook in the duke's kitchen.",
-          "source": "context"
+          "definition": "a special power that seems impossible.",
+          "example": "The magic book is gone.",
+          "antonym": "reality",
+          "antonym_definition": "the world as it actually is.",
+          "source": "script"
         },
         {
-          "term": "spell",
-          "part_of_speech": "noun",
-          "definition": "words or actions that use magic.",
-          "example": "The witch casts a spell on Jacob.",
-          "source": "context"
+          "term": "escape",
+          "part_of_speech": "verb",
+          "definition": "to get away from a place or danger.",
+          "example": "We have to escape.",
+          "antonym": "capture",
+          "antonym_definition": "the act of catching someone or something.",
+          "source": "script"
         },
         {
           "term": "goose",
@@ -8005,13 +8009,13 @@
       "level_range": "B1–B2",
       "vocabulary_primer": [
         {
-          "term": "greed",
-          "part_of_speech": "noun",
-          "definition": "a strong desire for more money or things.",
-          "example": "Patrick's greed turns every family meal into a fight about money.",
-          "antonym": "generosity",
-          "antonym_definition": "the habit of giving freely to others.",
-          "source": "context"
+          "term": "generous",
+          "part_of_speech": "adjective",
+          "definition": "willing to give and share.",
+          "example": "He's the most generous person I know.",
+          "antonym": "stingy",
+          "antonym_definition": "unwilling to give or spend.",
+          "source": "script"
         },
         {
           "term": "stinginess",
@@ -8023,11 +8027,13 @@
           "source": "script"
         },
         {
-          "term": "wallet",
-          "part_of_speech": "noun",
-          "definition": "a small case for money and cards.",
-          "example": "He guards his wallet as if it were a national treasure.",
-          "source": "context"
+          "term": "careful",
+          "part_of_speech": "adjective",
+          "definition": "giving attention to avoid danger or mistakes.",
+          "example": "Careful with my tux.",
+          "antonym": "careless",
+          "antonym_definition": "not giving enough attention to danger or mistakes.",
+          "source": "script"
         },
         {
           "term": "save",
@@ -8057,20 +8063,22 @@
           "source": "script"
         },
         {
-          "term": "bank account",
+          "term": "bankruptcy",
           "part_of_speech": "noun",
-          "definition": "a record of money kept in a bank.",
-          "example": "He checks his bank account every morning before breakfast.",
-          "source": "context"
+          "definition": "the state of being unable to pay debts.",
+          "example": "I need to declare bankruptcy!",
+          "antonym": "solvency",
+          "antonym_definition": "the state of having enough money to pay debts.",
+          "source": "script"
         },
         {
-          "term": "fortune",
+          "term": "peace",
           "part_of_speech": "noun",
-          "definition": "a large amount of money.",
-          "example": "He dreams of a fortune but refuses to spend a single euro.",
-          "antonym": "poverty",
-          "antonym_definition": "the state of being very poor.",
-          "source": "context"
+          "definition": "a state without conflict or disturbance.",
+          "example": "I need peace and quiet for my music.",
+          "antonym": "conflict",
+          "antonym_definition": "a serious disagreement or fight.",
+          "source": "script"
         },
         {
           "term": "miser",
@@ -10478,13 +10486,13 @@
           "source": "script"
         },
         {
-          "term": "silence",
-          "part_of_speech": "word",
-          "definition": "a complete lack of sound.",
-          "example": "The silence between the characters hides their fear.",
-          "antonym": "noise",
-          "antonym_definition": "sound, especially a loud or unpleasant sound.",
-          "source": "context"
+          "term": "immune",
+          "part_of_speech": "adjective",
+          "definition": "not affected by a disease.",
+          "example": "That means you're immune.",
+          "antonym": "susceptible",
+          "antonym_definition": "likely to be affected by something.",
+          "source": "script"
         },
         {
           "term": "first",
@@ -11318,13 +11326,13 @@
       "level_range": "B1–B2",
       "vocabulary_primer": [
         {
-          "term": "snob",
-          "part_of_speech": "noun",
-          "definition": "a person who looks down on others with inferior social status or taste.",
-          "example": "Miranda Priestly acts as an elitist fashion snob who demands perfection.",
-          "antonym": "egalitarian",
-          "antonym_definition": "a person who believes everyone is equal.",
-          "source": "context"
+          "term": "honest",
+          "part_of_speech": "adjective",
+          "definition": "truthful and sincere.",
+          "example": "I mean, honest, cross my heart.",
+          "antonym": "dishonest",
+          "antonym_definition": "not truthful.",
+          "source": "script"
         },
         {
           "term": "odd couple",
@@ -11372,13 +11380,13 @@
           "source": "script"
         },
         {
-          "term": "couple",
-          "part_of_speech": "noun",
-          "definition": "a pair who associate with one another.",
-          "example": "The couple spend the night talking instead of sleeping.",
-          "antonym": "individual",
-          "antonym_definition": "one person alone.",
-          "source": "context"
+          "term": "married",
+          "part_of_speech": "adjective",
+          "definition": "having a husband or wife.",
+          "example": "We decided we'd be married.",
+          "antonym": "single",
+          "antonym_definition": "not having a husband or wife.",
+          "source": "script"
         },
         {
           "term": "difference",

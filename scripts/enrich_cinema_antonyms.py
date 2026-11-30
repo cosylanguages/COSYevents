@@ -179,6 +179,18 @@ ANTONYMS = {
     "mirror": ("window", "an opening in a wall that lets you see outside."),
     "neighbour": ("stranger", "a person you do not know."),
     "texts": ("speech", "spoken language."),
+    # Replacements for units whose scripts do not use the original term.
+    "bankruptcy": ("solvency", "the state of having enough money to pay debts."),
+    "care": ("neglect", "failure to give attention or protection."),
+    "careful": ("careless", "not giving enough attention to danger or mistakes."),
+    "escape": ("capture", "the act of catching someone or something."),
+    "generous": ("stingy", "unwilling to give or spend."),
+    "honest": ("dishonest", "not truthful."),
+    "immune": ("susceptible", "likely to be affected by something."),
+    "magic": ("reality", "the world as it actually is."),
+    "married": ("single", "not having a husband or wife."),
+    "peace": ("conflict", "a serious disagreement or fight."),
+    "steal": ("give", "to hand something to someone."),
 }
 
 
