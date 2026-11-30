@@ -115,16 +115,21 @@ async function run() {
   const sessionDirs = ['sessions', 'fr/sessions', 'ru/sessions'];
   let allPages = [];
 
-  sessionDirs.forEach(dir => {
-    const fullDir = path.join(rootDir, dir);
-    if (fs.existsSync(fullDir)) {
-      const files = getAllHtmlFiles(fullDir);
-      files.forEach(f => {
-        const rel = path.relative(rootDir, f);
-        allPages.push(rel);
-      });
-    }
-  });
+  const requested = process.argv.slice(2).filter((a) => !a.startsWith('-'));
+  if (requested.length) {
+    allPages = requested.map((p) => path.relative(rootDir, path.resolve(p)));
+  } else {
+    sessionDirs.forEach(dir => {
+      const fullDir = path.join(rootDir, dir);
+      if (fs.existsSync(fullDir)) {
+        const files = getAllHtmlFiles(fullDir);
+        files.forEach(f => {
+          const rel = path.relative(rootDir, f);
+          allPages.push(rel);
+        });
+      }
+    });
+  }
 
   console.log(`Found ${allPages.length} session pages to test.`);
 
