@@ -290,6 +290,7 @@
         <span class="chip-lbl" style="font-size: 0.75rem; font-weight: 800; color: var(--muted);">1. LEVEL:</span>
         <select id="calc-level-select" class="calc-chip-select" aria-label="Level" style="border: none; background: transparent; font-weight: 700; color: var(--ink); font-size: 0.9rem; cursor: pointer;">
           <option value="beginner">🌱 Beginner (A0–A1)</option>
+          <option value="a2">🌿 Elementary (A2)</option>
           <option value="intermediate" selected>🚀 Intermediate (B1–B2)</option>
           <option value="advanced">🧠 Advanced (C1–C2)</option>
         </select>
@@ -673,6 +674,7 @@ document.addEventListener('DOMContentLoaded', () => {
 
       let levelLabel = 'Intermediate (B1–B2)';
       if (level === 'beginner') levelLabel = 'Beginner (A0–A1)';
+      if (level === 'a2') levelLabel = 'Elementary (A2)';
       if (level === 'advanced') levelLabel = 'Advanced (C1–C2)';
 
       let priceStr = '€45';

@@ -349,6 +349,7 @@
             <span class="chip-lbl">1. LEVEL:</span>
             <select id="calc-level-select" class="calc-chip-select" aria-label="Level">
               <option value="beginner">🌱 Beginner (A0–A1)</option>
+              <option value="a2">🌿 Elementary (A2)</option>
               <option value="intermediate" selected>🚀 Intermediate (B1–B2)</option>
               <option value="advanced">🧠 Advanced (C1–C2)</option>
             </select>
@@ -456,6 +457,7 @@
 
           let levelLabel = 'Intermediate (B1–B2)';
           if (level === 'beginner') levelLabel = 'Beginner (A0–A1)';
+          if (level === 'a2') levelLabel = 'Elementary (A2)';
           if (level === 'advanced') levelLabel = 'Advanced (C1–C2)';
 
           let priceStr = '€45';
