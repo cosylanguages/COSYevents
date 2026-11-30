@@ -611,7 +611,10 @@ ${roundHead(cfg, 2)}
             <div class="frame-box">
               <strong>Opinion frames:</strong> <code>${esc(cfg.opinionChunks)}</code>
             </div>
-${synonymBox(cfg, prompts, s)}
+${s.grammar_example ? `            <div class="frame-box grammar-box">
+              <strong>Grammar focus — ${esc(s.grammar_focus || '')}</strong> <code>${esc(s.grammar_example)}</code>
+            </div>
+` : ''}${synonymBox(cfg, prompts, s)}
 ${roundItemsHtml(prompts)}
             <div class="frame-box">
               <strong>Model answer:</strong> ${esc(s.model)} ${sayBtn(s.model)}
@@ -717,7 +720,7 @@ function runSheetBody(cfg, skills, script) {
             <p><strong>If you get stuck.</strong> <em>Can you repeat that? · What does … mean? · How do you say …? · Can you speak more slowly? · I don't understand.</em></p>
             <p><strong>Round map and skills.</strong></p>
             <ul>${skills}</ul>
-            <p><strong>Host script.</strong> The host reads the round goal. The host starts the timer. The host brings everyone back. <strong>Grammar challenge:</strong> use the target structure two times in Round 2 or Round 5.</p>
+            <p><strong>Host script.</strong> The host reads the round goal. The host starts the timer. The host brings everyone back. <strong>Grammar challenge:</strong> use the Round 2 grammar focus two times in Round 2 or Round 5.</p>
             <ul>${script}</ul>
             <p><strong>At the end.</strong> Do the self-check. Each person says two good things and one wish. Write one word, one sentence and one question for next time. Choose a new host.</p>`;
   }
@@ -727,7 +730,7 @@ function runSheetBody(cfg, skills, script) {
             <p><strong>If you get stuck.</strong> <em>Can you repeat that? · What does … mean? · How do you say …? · Can you speak more slowly? · I don't understand.</em></p>
             <p><strong>Round map and skills.</strong></p>
             <ul>${skills}</ul>
-            <p><strong>Host script.</strong> The host reads the round goal. The host starts the timer. The host brings everyone back. <strong>Grammar challenge:</strong> use the target structure at least twice in Round 2 or Round 5.</p>
+            <p><strong>Host script.</strong> The host reads the round goal. The host starts the timer. The host brings everyone back. <strong>Grammar challenge:</strong> use the Round 2 grammar focus at least twice in Round 2 or Round 5.</p>
             <ul>${script}</ul>
             <p><strong>At the end.</strong> Do the self-check. Each person says two good things and one wish. Write one word, one sentence and one question for next time. Choose a new host.</p>`;
   }
@@ -736,7 +739,7 @@ function runSheetBody(cfg, skills, script) {
             <p><strong>Repair kit.</strong> Use these when you get stuck: <em>Can you repeat that? · What does … mean? · How do you say …? · Can you speak more slowly? · I don't understand.</em></p>
             <p><strong>Round map and skills.</strong></p>
             <ul>${skills}</ul>
-            <p><strong>Host script.</strong> The host reads the round goal, starts the timer, and brings everyone back. <strong>Grammar challenge:</strong> use the target structure at least twice in Round 2 or Round 5.</p>
+            <p><strong>Host script.</strong> The host reads the round goal, starts the timer, and brings everyone back. <strong>Grammar challenge:</strong> use the Round 2 grammar focus at least twice in Round 2 or Round 5.</p>
             <ul>${script}</ul>
             <p><strong>At the end.</strong> Do the self-check. Then each person gives <strong>two stars and a wish</strong>: two things they did well and one thing they will try next time. Keep a notebook: one word, one sentence and one question for next time. Choose a different host for the next session.</p>`;
 }
