@@ -195,7 +195,9 @@
         "definition": "a chance to do something.",
         "example": "She may be heinous, but the job is a great opportunity.",
         "source": "script",
-        "scene": ""
+        "scene": "",
+        "antonym": "obstacle",
+        "antonym_definition": "something that blocks progress."
       },
       {
         "section": "film",
@@ -294,7 +296,9 @@
         "pos": "adjective",
         "definition": "designed to prevent sound from entering or escaping.",
         "example": "Lee builds a soundproof cellar for Evelyn and the newborn baby.",
-        "source": "context"
+        "source": "context",
+        "antonym": "echoing",
+        "antonym_definition": "sending sound back again."
       },
       {
         "section": "film",
@@ -313,7 +317,9 @@
         "definition": "an animal or imagined being.",
         "example": "We can hear the creature BREATHING now.",
         "source": "script",
-        "scene": ""
+        "scene": "",
+        "antonym": "human",
+        "antonym_definition": "a person, not an animal or imaginary being."
       },
       {
         "section": "film",
@@ -365,7 +371,9 @@
         "definition": "a set of instructions for cooking a dish.",
         "example": "You're supposed to be preparing the Gusteau recipe.",
         "scene": "",
-        "source": "script"
+        "source": "script",
+        "antonym": "improvisation",
+        "antonym_definition": "the act of inventing something without a fixed plan."
       },
       {
         "section": "film",
@@ -782,7 +790,9 @@
         "definition": "to become an adult.",
         "example": "Because it's time you grow up.",
         "scene": "",
-        "source": "script"
+        "source": "script",
+        "antonym": "regress",
+        "antonym_definition": "to return to an earlier or less mature state."
       },
       {
         "section": "film",
@@ -904,7 +914,9 @@
         "definition": "a device that explodes.",
         "example": "The bomb is in St.",
         "scene": "",
-        "source": "script"
+        "source": "script",
+        "antonym": "dud",
+        "antonym_definition": "something that fails to work or explode."
       },
       {
         "section": "film",
@@ -1071,7 +1083,9 @@
         "definition": "an animal or imagined being.",
         "example": "You got world religion and mythology that's full of mentions of demons or spirit creatures.",
         "scene": "",
-        "source": "script"
+        "source": "script",
+        "antonym": "human",
+        "antonym_definition": "a person, not an animal or imaginary being."
       },
       {
         "section": "film",
@@ -1210,7 +1224,9 @@
         "definition": "an act of entertaining an audience.",
         "example": "It's one performance for a good cause.",
         "scene": "",
-        "source": "script"
+        "source": "script",
+        "antonym": "rehearsal",
+        "antonym_definition": "a practice session before a public performance."
       },
       {
         "section": "film",
@@ -2135,7 +2151,9 @@
         "definition": "the locus of feelings and intuitions.",
         "example": "I've loved another with all my heart and soul and for me that has always been enough.",
         "source": "script",
-        "scene": ""
+        "scene": "",
+        "antonym": "mind",
+        "antonym_definition": "the part of a person that thinks and reasons."
       }
     ]
   },
@@ -2258,7 +2276,9 @@
         "definition": "an animal or imagined being.",
         "example": "This creature, Sir It can alternate between two entirely separate breathing mechanisms.",
         "scene": "",
-        "source": "script"
+        "source": "script",
+        "antonym": "human",
+        "antonym_definition": "a person, not an animal or imaginary being."
       },
       {
         "section": "film",
@@ -2650,7 +2670,9 @@
         "definition": "a living organism characterized by voluntary movement.",
         "example": "No mortal weapon can kill this creature.",
         "source": "script",
-        "scene": ""
+        "scene": "",
+        "antonym": "human",
+        "antonym_definition": "a person, not an animal or imaginary being."
       },
       {
         "section": "film",
@@ -2846,7 +2868,9 @@
         "definition": "a change of appearance to hide your identity.",
         "example": "I plan to enter her sick room|disguised as a thermometer.",
         "scene": "",
-        "source": "script"
+        "source": "script",
+        "antonym": "revelation",
+        "antonym_definition": "the act of making something known."
       },
       {
         "section": "film",
@@ -3374,7 +3398,9 @@
         "definition": "instructions for cooking a dish.",
         "example": "You're supposed to be preparing the Gusteau recipe.",
         "scene": "",
-        "source": "script"
+        "source": "script",
+        "antonym": "improvisation",
+        "antonym_definition": "the act of inventing something without a fixed plan."
       },
       {
         "section": "film",
@@ -3762,7 +3788,9 @@
         "definition": "instructions for cooking a dish.",
         "example": "I'll go through the whole recipe with you.",
         "scene": "",
-        "source": "script"
+        "source": "script",
+        "antonym": "improvisation",
+        "antonym_definition": "the act of inventing something without a fixed plan."
       },
       {
         "section": "film",
@@ -3913,7 +3941,9 @@
         "definition": "interfering in other people's affairs.",
         "example": "Bossy, scheming, meddling, irritating, inquisitive, exasperating.",
         "scene": "",
-        "source": "script"
+        "source": "script",
+        "antonym": "helping",
+        "antonym_definition": "giving useful assistance."
       },
       {
         "section": "film",
@@ -4421,7 +4451,9 @@
         "definition": "a search for facts.",
         "example": "I-I-I'll go talk to neighbors, We'll handle the ground investigation, Mr.",
         "scene": "",
-        "source": "script"
+        "source": "script",
+        "antonym": "cover-up",
+        "antonym_definition": "an attempt to hide the truth."
       },
       {
         "section": "film",
@@ -4575,9 +4607,7 @@
         "definition": "a person who is in charge.",
         "example": "Chief and I could figure out a way to entrap him.",
         "source": "script",
-        "scene": "",
-        "antonym": "subordinate",
-        "antonym_definition": "a person with a lower rank."
+        "scene": ""
       },
       {
         "section": "film",
@@ -4630,7 +4660,9 @@
         "definition": "the locus of feelings and intuitions.",
         "example": "I'm supposed to listen with my heart.",
         "source": "script",
-        "scene": ""
+        "scene": "",
+        "antonym": "mind",
+        "antonym_definition": "the part of a person that thinks and reasons."
       }
     ]
   },
@@ -4667,7 +4699,9 @@
         "definition": "something bad that happens by chance.",
         "example": "Nothing, nothing, an accident, I'm fine.",
         "scene": "",
-        "source": "script"
+        "source": "script",
+        "antonym": "intention",
+        "antonym_definition": "a plan or purpose to do something."
       },
       {
         "section": "film",
@@ -4809,7 +4843,9 @@
         "pos": "noun",
         "definition": "a statement about danger.",
         "example": "Seo-yeon gives Young-sook a warning.",
-        "source": "context"
+        "source": "context",
+        "antonym": "reassurance",
+        "antonym_definition": "words that make someone feel less worried."
       },
       {
         "section": "film",
@@ -4876,9 +4912,7 @@
         "definition": "a person who is owned by someone.",
         "example": "Reverend Horrox say, slaves like camel, bred for desert.",
         "source": "script",
-        "scene": "",
-        "antonym": "master",
-        "antonym_definition": "a person who owns or controls others."
+        "scene": ""
       },
       {
         "section": "film",
@@ -5018,7 +5052,9 @@
         "definition": "an explosive device fused to explode under specific conditions.",
         "example": "Get the bomb unit online, send 'em a still.",
         "source": "script",
-        "scene": ""
+        "scene": "",
+        "antonym": "dud",
+        "antonym_definition": "something that fails to work or explode."
       },
       {
         "section": "film",
@@ -5258,7 +5294,9 @@
         "definition": "the act of killing yourself.",
         "example": "I just remembered there was a suicide in my building last night, a woman slit her throat.",
         "source": "script",
-        "scene": ""
+        "scene": "",
+        "antonym": "survival",
+        "antonym_definition": "the state of continuing to live."
       },
       {
         "section": "film",
@@ -5597,7 +5635,9 @@
         "definition": "the state of being controlled by a spirit.",
         "example": "Annie opens the book to find that it’s filled with vivid etchings of DEMONIC POSSESSION RITUALS.",
         "source": "script",
-        "scene": ""
+        "scene": "",
+        "antonym": "exorcism",
+        "antonym_definition": "the act of driving an evil spirit out."
       },
       {
         "section": "film",
@@ -5710,7 +5750,9 @@
         "definition": "the place designated as the end (as of a race or journey).",
         "example": "You have to look up and focus on your goal!",
         "source": "script",
-        "scene": ""
+        "scene": "",
+        "antonym": "aimlessness",
+        "antonym_definition": "the state of having no purpose."
       },
       {
         "section": "film",
@@ -6222,7 +6264,9 @@
         "definition": "a dramatic or musical entertainment.",
         "example": "Love is everywhere Sweden 50 more performances to go Can we take a quick photo?",
         "source": "script",
-        "scene": ""
+        "scene": "",
+        "antonym": "rehearsals",
+        "antonym_definition": "practice sessions before public performances."
       },
       {
         "section": "film",
@@ -6478,7 +6522,9 @@
         "definition": "the locus of feelings and intuitions.",
         "example": "Be still my heart - So am I.",
         "source": "script",
-        "scene": ""
+        "scene": "",
+        "antonym": "mind",
+        "antonym_definition": "the part of a person that thinks and reasons."
       }
     ]
   },
@@ -6536,9 +6582,7 @@
         "definition": "a person who exercises control over workers.",
         "example": "I'm here, boss.",
         "source": "script",
-        "scene": "",
-        "antonym": "employee",
-        "antonym_definition": "a person who works for an employer."
+        "scene": ""
       },
       {
         "section": "film",
@@ -6660,7 +6704,9 @@
         "definition": "a feeling or understanding.",
         "example": "Pelle has an immaculate sense for people.",
         "source": "script",
-        "scene": ""
+        "scene": "",
+        "antonym": "nonsense",
+        "antonym_definition": "something with no meaning or logic."
       },
       {
         "section": "film",
@@ -6851,7 +6897,9 @@
         "definition": "a cunning or deceitful action or device.",
         "example": "Ladies and gentlemen, I am the next great magician, and I will give $100 to anyone who can tell me how this trick is done.",
         "source": "script",
-        "scene": ""
+        "scene": "",
+        "antonym": "honesty",
+        "antonym_definition": "the quality of being truthful."
       },
       {
         "section": "film",
@@ -7211,7 +7259,9 @@
         "pos": "noun",
         "definition": "an act of entertaining an audience.",
         "example": "The performance must feel real even after many takes.",
-        "source": "context"
+        "source": "context",
+        "antonym": "rehearsal",
+        "antonym_definition": "a practice session before a public performance."
       },
       {
         "section": "film",
@@ -7227,7 +7277,9 @@
         "pos": "noun",
         "definition": "the performance of a part or role in a drama.",
         "example": "Acting is not just speaking lines; it is listening too.",
-        "source": "context"
+        "source": "context",
+        "antonym": "reality",
+        "antonym_definition": "real life, not a performed role."
       },
       {
         "section": "film",
@@ -7802,7 +7854,9 @@
         "definition": "a unit of language that native speakers can identify.",
         "example": "In man words, it's time to pounce.",
         "source": "script",
-        "scene": ""
+        "scene": "",
+        "antonym": "silence",
+        "antonym_definition": "the absence of speech or sound."
       }
     ]
   },
@@ -7860,9 +7914,7 @@
         "definition": "a father or mother.",
         "example": "My parents had a subscription to TV Guide.",
         "source": "script",
-        "scene": "",
-        "antonym": "children",
-        "antonym_definition": "young people below the age of adulthood."
+        "scene": ""
       },
       {
         "section": "film",
@@ -8099,7 +8151,9 @@
         "definition": "a systematic means of communicating by the use of sounds or conventional symbols.",
         "example": "Into the word stock of a given language, we will learn crucial information about the relationship between memory and computation that is the very essence of communication.",
         "source": "script",
-        "scene": ""
+        "scene": "",
+        "antonym": "silence",
+        "antonym_definition": "the absence of speech or sound."
       },
       {
         "section": "film",
@@ -8308,9 +8362,7 @@
         "definition": "a person whose occupation is teaching.",
         "example": "He says you're the best teacher he's ever had.",
         "source": "script",
-        "scene": "",
-        "antonym": "student",
-        "antonym_definition": "a person who is learning."
+        "scene": ""
       },
       {
         "section": "film",
@@ -8359,7 +8411,9 @@
         "definition": "a communication (usually brief) that is written or spoken or signaled.",
         "example": "What would you do if you had such limited time to send a message?",
         "source": "script",
-        "scene": ""
+        "scene": "",
+        "antonym": "silence",
+        "antonym_definition": "the absence of communication or sound."
       }
     ]
   },
@@ -8765,9 +8819,7 @@
         "definition": "a person working in the service of another (especially in the household).",
         "example": "The servants had left during the night.",
         "source": "script",
-        "scene": "",
-        "antonym": "masters",
-        "antonym_definition": "people who employ servants."
+        "scene": ""
       },
       {
         "section": "film",
@@ -8875,7 +8927,9 @@
         "pos": "noun",
         "definition": "a collection of things sharing a common attribute.",
         "example": "Their class is different: she is a model, he is a writer.",
-        "source": "context"
+        "source": "context",
+        "antonym": "equality",
+        "antonym_definition": "the state of being equal."
       },
       {
         "section": "film",
@@ -9096,7 +9150,9 @@
         "definition": "a radical who employs terror as a political weapon.",
         "example": "Our surveillance cameras captured several images of the terrorist.",
         "source": "script",
-        "scene": ""
+        "scene": "",
+        "antonym": "pacifist",
+        "antonym_definition": "a person who opposes war and violence."
       },
       {
         "section": "film",
@@ -9203,7 +9259,9 @@
         "definition": "a written work or composition that has been published (printed on pages bound together).",
         "example": "Storybooks for women, sacred books for men!",
         "source": "script",
-        "scene": ""
+        "scene": "",
+        "antonym": "ignorance",
+        "antonym_definition": "a lack of knowledge or information."
       },
       {
         "section": "film",

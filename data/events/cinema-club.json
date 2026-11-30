@@ -359,6 +359,8 @@
           "part_of_speech": "phrasal verb",
           "definition": "to become an adult.",
           "example": "Because it's time you grow up.",
+          "antonym": "regress",
+          "antonym_definition": "to return to an earlier or less mature state.",
           "source": "script"
         },
         {
@@ -521,6 +523,8 @@
           "part_of_speech": "adjective",
           "definition": "designed to prevent sound from entering or escaping.",
           "example": "Lee builds a soundproof cellar for Evelyn and the newborn baby.",
+          "antonym": "echoing",
+          "antonym_definition": "sending sound back again.",
           "source": "context"
         },
         {
@@ -537,6 +541,8 @@
           "part_of_speech": "noun",
           "definition": "an animal or imagined being.",
           "example": "We can hear the creature BREATHING now.",
+          "antonym": "human",
+          "antonym_definition": "a person, not an animal or imaginary being.",
           "source": "script"
         },
         {
@@ -805,6 +811,8 @@
           "part_of_speech": "noun",
           "definition": "a device that explodes.",
           "example": "The bomb is in St.",
+          "antonym": "dud",
+          "antonym_definition": "something that fails to work or explode.",
           "source": "script"
         },
         {
@@ -1050,6 +1058,8 @@
           "part_of_speech": "noun",
           "definition": "an animal or imagined being.",
           "example": "You got world religion and mythology that's full of mentions of demons or spirit creatures.",
+          "antonym": "human",
+          "antonym_definition": "a person, not an animal or imaginary being.",
           "source": "script"
         },
         {
@@ -1218,6 +1228,8 @@
           "part_of_speech": "noun",
           "definition": "an act of entertaining an audience.",
           "example": "It's one performance for a good cause.",
+          "antonym": "rehearsal",
+          "antonym_definition": "a practice session before a public performance.",
           "source": "script"
         },
         {
@@ -1779,8 +1791,6 @@
           "part_of_speech": "noun",
           "definition": "a person who is owned by someone.",
           "example": "Reverend Horrox say, slaves like camel, bred for desert.",
-          "antonym": "master",
-          "antonym_definition": "a person who owns or controls others.",
           "source": "script"
         },
         {
@@ -2092,6 +2102,8 @@
           "part_of_speech": "noun",
           "definition": "an explosive device fused to explode under specific conditions.",
           "example": "Get the bomb unit online, send 'em a still.",
+          "antonym": "dud",
+          "antonym_definition": "something that fails to work or explode.",
           "source": "script"
         },
         {
@@ -2826,6 +2838,8 @@
           "part_of_speech": "noun",
           "definition": "the act of killing yourself.",
           "example": "I just remembered there was a suicide in my building last night, a woman slit her throat.",
+          "antonym": "survival",
+          "antonym_definition": "the state of continuing to live.",
           "source": "script"
         },
         {
@@ -3520,6 +3534,8 @@
           "part_of_speech": "noun",
           "definition": "interfering in other people's affairs.",
           "example": "Bossy, scheming, meddling, irritating, inquisitive, exasperating.",
+          "antonym": "helping",
+          "antonym_definition": "giving useful assistance.",
           "source": "script"
         },
         {
@@ -3693,6 +3709,8 @@
           "part_of_speech": "noun",
           "definition": "the state of being controlled by a spirit.",
           "example": "Annie opens the book to find that it’s filled with vivid etchings of DEMONIC POSSESSION RITUALS.",
+          "antonym": "exorcism",
+          "antonym_definition": "the act of driving an evil spirit out.",
           "source": "script"
         },
         {
@@ -3983,6 +4001,8 @@
           "part_of_speech": "noun",
           "definition": "the place designated as the end (as of a race or journey).",
           "example": "You have to look up and focus on your goal!",
+          "antonym": "aimlessness",
+          "antonym_definition": "the state of having no purpose.",
           "source": "script"
         },
         {
@@ -4500,6 +4520,8 @@
           "part_of_speech": "noun",
           "definition": "instructions for cooking a dish.",
           "example": "I'll go through the whole recipe with you.",
+          "antonym": "improvisation",
+          "antonym_definition": "the act of inventing something without a fixed plan.",
           "source": "script"
         },
         {
@@ -5395,6 +5417,8 @@
           "part_of_speech": "noun",
           "definition": "a dramatic or musical entertainment.",
           "example": "Love is everywhere Sweden 50 more performances to go Can we take a quick photo?",
+          "antonym": "rehearsals",
+          "antonym_definition": "practice sessions before public performances.",
           "source": "script"
         },
         {
@@ -5719,6 +5743,8 @@
           "part_of_speech": "noun",
           "definition": "the locus of feelings and intuitions.",
           "example": "Be still my heart - So am I.",
+          "antonym": "mind",
+          "antonym_definition": "the part of a person that thinks and reasons.",
           "source": "script"
         }
       ],
@@ -5962,8 +5988,6 @@
           "part_of_speech": "noun",
           "definition": "a person who exercises control over workers.",
           "example": "I'm here, boss.",
-          "antonym": "employee",
-          "antonym_definition": "a person who works for an employer.",
           "source": "script"
         },
         {
@@ -6274,6 +6298,8 @@
           "part_of_speech": "noun",
           "definition": "a feeling or understanding.",
           "example": "Pelle has an immaculate sense for people.",
+          "antonym": "nonsense",
+          "antonym_definition": "something with no meaning or logic.",
           "source": "script"
         },
         {
@@ -6521,6 +6547,8 @@
           "part_of_speech": "noun",
           "definition": "a search for facts.",
           "example": "I-I-I'll go talk to neighbors, We'll handle the ground investigation, Mr.",
+          "antonym": "cover-up",
+          "antonym_definition": "an attempt to hide the truth.",
           "source": "script"
         },
         {
@@ -6827,6 +6855,8 @@
           "part_of_speech": "noun",
           "definition": "a cunning or deceitful action or device.",
           "example": "Ladies and gentlemen, I am the next great magician, and I will give $100 to anyone who can tell me how this trick is done.",
+          "antonym": "honesty",
+          "antonym_definition": "the quality of being truthful.",
           "source": "script"
         },
         {
@@ -7133,8 +7163,6 @@
           "part_of_speech": "noun",
           "definition": "a person who is in charge.",
           "example": "Chief and I could figure out a way to entrap him.",
-          "antonym": "subordinate",
-          "antonym_definition": "a person with a lower rank.",
           "source": "script"
         },
         {
@@ -7178,6 +7206,8 @@
           "part_of_speech": "noun",
           "definition": "the locus of feelings and intuitions.",
           "example": "I'm supposed to listen with my heart.",
+          "antonym": "mind",
+          "antonym_definition": "the part of a person that thinks and reasons.",
           "source": "script"
         }
       ],
@@ -7438,6 +7468,8 @@
           "part_of_speech": "noun",
           "definition": "an act of entertaining an audience.",
           "example": "The performance must feel real even after many takes.",
+          "antonym": "rehearsal",
+          "antonym_definition": "a practice session before a public performance.",
           "source": "context"
         },
         {
@@ -7452,6 +7484,8 @@
           "part_of_speech": "noun",
           "definition": "the performance of a part or role in a drama.",
           "example": "Acting is not just speaking lines; it is listening too.",
+          "antonym": "reality",
+          "antonym_definition": "real life, not a performed role.",
           "source": "context"
         },
         {
@@ -8132,6 +8166,8 @@
           "part_of_speech": "noun",
           "definition": "a set of instructions for cooking a dish.",
           "example": "You're supposed to be preparing the Gusteau recipe.",
+          "antonym": "improvisation",
+          "antonym_definition": "the act of inventing something without a fixed plan.",
           "source": "script"
         },
         {
@@ -8271,6 +8307,8 @@
           "part_of_speech": "noun",
           "definition": "instructions for cooking a dish.",
           "example": "You're supposed to be preparing the Gusteau recipe.",
+          "antonym": "improvisation",
+          "antonym_definition": "the act of inventing something without a fixed plan.",
           "source": "script"
         },
         {
@@ -8411,6 +8449,8 @@
           "part_of_speech": "noun",
           "definition": "a change of appearance to hide your identity.",
           "example": "I plan to enter her sick room|disguised as a thermometer.",
+          "antonym": "revelation",
+          "antonym_definition": "the act of making something known.",
           "source": "script"
         },
         {
@@ -8890,6 +8930,8 @@
           "part_of_speech": "noun",
           "definition": "a unit of language that native speakers can identify.",
           "example": "In man words, it's time to pounce.",
+          "antonym": "silence",
+          "antonym_definition": "the absence of speech or sound.",
           "source": "script"
         }
       ],
@@ -8994,8 +9036,6 @@
           "part_of_speech": "noun",
           "definition": "a father or mother.",
           "example": "My parents had a subscription to TV Guide.",
-          "antonym": "children",
-          "antonym_definition": "young people below the age of adulthood.",
           "source": "script"
         },
         {
@@ -9297,6 +9337,8 @@
           "part_of_speech": "noun",
           "definition": "a systematic means of communicating by the use of sounds or conventional symbols.",
           "example": "Into the word stock of a given language, we will learn crucial information about the relationship between memory and computation that is the very essence of communication.",
+          "antonym": "silence",
+          "antonym_definition": "the absence of speech or sound.",
           "source": "script"
         },
         {
@@ -9562,6 +9604,8 @@
           "part_of_speech": "noun",
           "definition": "something bad that happens by chance.",
           "example": "Nothing, nothing, an accident, I'm fine.",
+          "antonym": "intention",
+          "antonym_definition": "a plan or purpose to do something.",
           "source": "script"
         },
         {
@@ -9734,6 +9778,8 @@
           "part_of_speech": "noun",
           "definition": "a statement about danger.",
           "example": "Seo-yeon gives Young-sook a warning.",
+          "antonym": "reassurance",
+          "antonym_definition": "words that make someone feel less worried.",
           "source": "context"
         },
         {
@@ -9858,8 +9904,6 @@
           "part_of_speech": "noun",
           "definition": "a person whose occupation is teaching.",
           "example": "He says you're the best teacher he's ever had.",
-          "antonym": "student",
-          "antonym_definition": "a person who is learning.",
           "source": "script"
         },
         {
@@ -9899,6 +9943,8 @@
           "part_of_speech": "noun",
           "definition": "a communication (usually brief) that is written or spoken or signaled.",
           "example": "What would you do if you had such limited time to send a message?",
+          "antonym": "silence",
+          "antonym_definition": "the absence of communication or sound.",
           "source": "script"
         }
       ],
@@ -10023,6 +10069,8 @@
           "part_of_speech": "noun",
           "definition": "a chance to do something.",
           "example": "She may be heinous, but the job is a great opportunity.",
+          "antonym": "obstacle",
+          "antonym_definition": "something that blocks progress.",
           "source": "script"
         },
         {
@@ -10880,6 +10928,8 @@
           "part_of_speech": "noun",
           "definition": "a living organism characterized by voluntary movement.",
           "example": "No mortal weapon can kill this creature.",
+          "antonym": "human",
+          "antonym_definition": "a person, not an animal or imaginary being.",
           "source": "script"
         },
         {
@@ -11047,6 +11097,8 @@
           "part_of_speech": "noun",
           "definition": "the locus of feelings and intuitions.",
           "example": "I've loved another with all my heart and soul and for me that has always been enough.",
+          "antonym": "mind",
+          "antonym_definition": "the part of a person that thinks and reasons.",
           "source": "script"
         }
       ],
@@ -11159,8 +11211,6 @@
           "part_of_speech": "noun",
           "definition": "a person working in the service of another (especially in the household).",
           "example": "The servants had left during the night.",
-          "antonym": "masters",
-          "antonym_definition": "people who employ servants.",
           "source": "script"
         },
         {
@@ -11307,6 +11357,8 @@
           "part_of_speech": "noun",
           "definition": "a collection of things sharing a common attribute.",
           "example": "Their class is different: she is a model, he is a writer.",
+          "antonym": "equality",
+          "antonym_definition": "the state of being equal.",
           "source": "context"
         },
         {
@@ -11554,6 +11606,8 @@
           "part_of_speech": "noun",
           "definition": "an animal or imagined being.",
           "example": "This creature, Sir It can alternate between two entirely separate breathing mechanisms.",
+          "antonym": "human",
+          "antonym_definition": "a person, not an animal or imaginary being.",
           "source": "script"
         },
         {
@@ -12027,6 +12081,8 @@
           "part_of_speech": "noun",
           "definition": "a radical who employs terror as a political weapon.",
           "example": "Our surveillance cameras captured several images of the terrorist.",
+          "antonym": "pacifist",
+          "antonym_definition": "a person who opposes war and violence.",
           "source": "script"
         },
         {
@@ -12313,6 +12369,8 @@
           "part_of_speech": "noun",
           "definition": "a written work or composition that has been published (printed on pages bound together).",
           "example": "Storybooks for women, sacred books for men!",
+          "antonym": "ignorance",
+          "antonym_definition": "a lack of knowledge or information.",
           "source": "script"
         },
         {
