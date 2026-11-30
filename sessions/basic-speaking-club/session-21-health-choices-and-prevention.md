@@ -98,7 +98,7 @@ rounds:
         personal: Which word was harder to guess?
       - main: 'Read: “I take medicine at night”. Which word is it: “medicine” or “rest”?'
         personal: Which word is in “I rest after work”?
-      - main: Choose “tired” or “every day” for “at the pharmacy”. Say it in a short sentence.
+      - main: Choose “tired” or “every day” for “buy medicine at the pharmacy”. Say it in a short sentence.
         personal: Which word will you use today?
   - round: 2
     title: Discussion + opinion chunks
@@ -138,7 +138,7 @@ rounds:
     goal: Complete a short real-life exchange.
     frame: Good morning. Can I help you?
     items:
-      - main: 'Roleplay: at the pharmacy. Start with “hello”.'
+      - main: 'Roleplay: buy medicine at the pharmacy. Start with “hello”.'
         personal: Have you done this before?
       - main: In the roleplay, use “walk” in one sentence.
         personal: Was it easy to use?
@@ -220,7 +220,7 @@ Say it: I sleep eight hours. / I drink water every day.
    **Personal:** Which word was harder to guess?
 4. **Main:** Read: “I take medicine at night”. Which word is it: “medicine” or “rest”?
    **Personal:** Which word is in “I rest after work”?
-5. **Main:** Choose “tired” or “every day” for “at the pharmacy”. Say it in a short sentence.
+5. **Main:** Choose “tired” or “every day” for “buy medicine at the pharmacy”. Say it in a short sentence.
    **Personal:** Which word will you use today?
 
 ## Round 2 — Discussion + opinion chunks (10 min)
@@ -261,9 +261,9 @@ Example: I prefer to cook because restaurant food has too much salt.
 
 Quick play: This or that: walk every day or go to the gym. Which do you choose? Tell your partner why.
 
-## Round 4 — Real-life mini-action: at the pharmacy (15 min)
+## Round 4 — Real-life mini-action: buy medicine at the pharmacy (15 min)
 
-1. **Main:** Roleplay: at the pharmacy. Start with “hello”.
+1. **Main:** Roleplay: buy medicine at the pharmacy. Start with “hello”.
    **Personal:** Have you done this before?
 2. **Main:** In the roleplay, use “walk” in one sentence.
    **Personal:** Was it easy to use?

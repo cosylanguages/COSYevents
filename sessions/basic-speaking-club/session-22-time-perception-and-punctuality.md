@@ -98,7 +98,7 @@ rounds:
         personal: Which word was harder to guess?
       - main: 'Read: “The meeting starts at nine”. Which word is it: “meeting” or “sorry”?'
         personal: Which word is in “Sorry, I am late”?
-      - main: Choose “hurry” or “on time” for “you are late for a meeting”. Say it in a short sentence.
+      - main: Choose “hurry” or “on time” for “say sorry for being late”. Say it in a short sentence.
         personal: Which word will you use today?
   - round: 2
     title: Discussion + opinion chunks
@@ -138,7 +138,7 @@ rounds:
     goal: Complete a short real-life exchange.
     frame: Sorry I am late.
     items:
-      - main: 'Roleplay: you are late for a meeting. Start with “hello”.'
+      - main: 'Roleplay: say sorry for being late. Start with “hello”.'
         personal: Have you done this before?
       - main: In the roleplay, use “wait” in one sentence.
         personal: Was it easy to use?
@@ -220,7 +220,7 @@ Say it: I am sorry I am late. / The bus was late.
    **Personal:** Which word was harder to guess?
 4. **Main:** Read: “The meeting starts at nine”. Which word is it: “meeting” or “sorry”?
    **Personal:** Which word is in “Sorry, I am late”?
-5. **Main:** Choose “hurry” or “on time” for “you are late for a meeting”. Say it in a short sentence.
+5. **Main:** Choose “hurry” or “on time” for “say sorry for being late”. Say it in a short sentence.
    **Personal:** Which word will you use today?
 
 ## Round 2 — Discussion + opinion chunks (10 min)
@@ -261,9 +261,9 @@ Example: I prefer to arrive early because I can relax.
 
 Quick play: Play 'guess the word': act one word. Your partner has 30 seconds.
 
-## Round 4 — Real-life mini-action: you are late for a meeting (15 min)
+## Round 4 — Real-life mini-action: say sorry for being late (15 min)
 
-1. **Main:** Roleplay: you are late for a meeting. Start with “hello”.
+1. **Main:** Roleplay: say sorry for being late. Start with “hello”.
    **Personal:** Have you done this before?
 2. **Main:** In the roleplay, use “wait” in one sentence.
    **Personal:** Was it easy to use?

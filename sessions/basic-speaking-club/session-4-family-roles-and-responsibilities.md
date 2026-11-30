@@ -98,7 +98,7 @@ rounds:
         personal: Which word was harder to guess?
       - main: 'Read: “I clean on Saturday”. Which word is it: “clean” or “visit”?'
         personal: Which word is in “We visit my mother on Sunday”?
-      - main: Choose “help” or “home” for “ask about a family”. Say it in a short sentence.
+      - main: Choose “help” or “home” for “talk about your family”. Say it in a short sentence.
         personal: Which word will you use today?
   - round: 2
     title: Discussion + opinion chunks
@@ -138,7 +138,7 @@ rounds:
     goal: Complete a short real-life exchange.
     frame: Do you have brothers or sisters?
     items:
-      - main: 'Roleplay: ask about a family. Start with “hello”.'
+      - main: 'Roleplay: talk about your family. Start with “hello”.'
         personal: Have you done this before?
       - main: In the roleplay, use “child” in one sentence.
         personal: Was it easy to use?
@@ -220,7 +220,7 @@ Say it: This is my sister. / She lives in my city.
    **Personal:** Which word was harder to guess?
 4. **Main:** Read: “I clean on Saturday”. Which word is it: “clean” or “visit”?
    **Personal:** Which word is in “We visit my mother on Sunday”?
-5. **Main:** Choose “help” or “home” for “ask about a family”. Say it in a short sentence.
+5. **Main:** Choose “help” or “home” for “talk about your family”. Say it in a short sentence.
    **Personal:** Which word will you use today?
 
 ## Round 2 — Discussion + opinion chunks (10 min)
@@ -261,9 +261,9 @@ Example: I prefer a small family because it is quiet.
 
 Quick play: Say two true things and one false thing about Family. Your group guesses the false thing.
 
-## Round 4 — Real-life mini-action: ask about a family (15 min)
+## Round 4 — Real-life mini-action: talk about your family (15 min)
 
-1. **Main:** Roleplay: ask about a family. Start with “hello”.
+1. **Main:** Roleplay: talk about your family. Start with “hello”.
    **Personal:** Have you done this before?
 2. **Main:** In the roleplay, use “child” in one sentence.
    **Personal:** Was it easy to use?

@@ -98,7 +98,7 @@ rounds:
         personal: Which word was harder to guess?
       - main: 'Read: “I wear a coat in winter”. Which word is it: “coat” or “summer”?'
         personal: Which word is in “In summer I swim”?
-      - main: Choose “umbrella” or “winter” for “make a plan about the weather”. Say it in a short sentence.
+      - main: Choose “umbrella” or “winter” for “choose a plan for the weather”. Say it in a short sentence.
         personal: Which word will you use today?
   - round: 2
     title: Discussion + opinion chunks
@@ -138,7 +138,7 @@ rounds:
     goal: Complete a short real-life exchange.
     frame: Is it cold today?
     items:
-      - main: 'Roleplay: make a plan about the weather. Start with “hello”.'
+      - main: 'Roleplay: choose a plan for the weather. Start with “hello”.'
         personal: Have you done this before?
       - main: In the roleplay, use “wind” in one sentence.
         personal: Was it easy to use?
@@ -220,7 +220,7 @@ Say it: It is cold today. / I have an umbrella.
    **Personal:** Which word was harder to guess?
 4. **Main:** Read: “I wear a coat in winter”. Which word is it: “coat” or “summer”?
    **Personal:** Which word is in “In summer I swim”?
-5. **Main:** Choose “umbrella” or “winter” for “make a plan about the weather”. Say it in a short sentence.
+5. **Main:** Choose “umbrella” or “winter” for “choose a plan for the weather”. Say it in a short sentence.
    **Personal:** Which word will you use today?
 
 ## Round 2 — Discussion + opinion chunks (10 min)
@@ -261,9 +261,9 @@ Example: I prefer winter because I can wear my coat.
 
 Quick play: Say two true things and one false thing about Weather. Your group guesses the false thing.
 
-## Round 4 — Real-life mini-action: make a plan about the weather (15 min)
+## Round 4 — Real-life mini-action: choose a plan for the weather (15 min)
 
-1. **Main:** Roleplay: make a plan about the weather. Start with “hello”.
+1. **Main:** Roleplay: choose a plan for the weather. Start with “hello”.
    **Personal:** Have you done this before?
 2. **Main:** In the roleplay, use “wind” in one sentence.
    **Personal:** Was it easy to use?

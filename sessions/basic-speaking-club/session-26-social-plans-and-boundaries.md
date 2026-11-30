@@ -98,7 +98,7 @@ rounds:
         personal: Which word was harder to guess?
       - main: 'Read: “The cinema is near here”. Which word is it: “cinema” or “yes”?'
         personal: Which word is in “Yes, I want to come”?
-      - main: Choose “time” or “no” for “invite and say no politely”. Say it in a short sentence.
+      - main: Choose “time” or “no” for “invite a friend and say no politely”. Say it in a short sentence.
         personal: Which word will you use today?
   - round: 2
     title: Discussion + opinion chunks
@@ -138,7 +138,7 @@ rounds:
     goal: Complete a short real-life exchange.
     frame: Do you want to come on Saturday?
     items:
-      - main: 'Roleplay: invite and say no politely. Start with “hello”.'
+      - main: 'Roleplay: invite a friend and say no politely. Start with “hello”.'
         personal: Have you done this before?
       - main: In the roleplay, use “busy” in one sentence.
         personal: Was it easy to use?
@@ -220,7 +220,7 @@ Say it: Do you want to come? / Sorry, I am busy.
    **Personal:** Which word was harder to guess?
 4. **Main:** Read: “The cinema is near here”. Which word is it: “cinema” or “yes”?
    **Personal:** Which word is in “Yes, I want to come”?
-5. **Main:** Choose “time” or “no” for “invite and say no politely”. Say it in a short sentence.
+5. **Main:** Choose “time” or “no” for “invite a friend and say no politely”. Say it in a short sentence.
    **Personal:** Which word will you use today?
 
 ## Round 2 — Discussion + opinion chunks (10 min)
@@ -261,9 +261,9 @@ Example: I prefer a small group because I can talk to everybody.
 
 Quick play: This or that: say yes always or say no sometimes. Which do you choose? Tell your partner why.
 
-## Round 4 — Real-life mini-action: invite and say no politely (15 min)
+## Round 4 — Real-life mini-action: invite a friend and say no politely (15 min)
 
-1. **Main:** Roleplay: invite and say no politely. Start with “hello”.
+1. **Main:** Roleplay: invite a friend and say no politely. Start with “hello”.
    **Personal:** Have you done this before?
 2. **Main:** In the roleplay, use “busy” in one sentence.
    **Personal:** Was it easy to use?

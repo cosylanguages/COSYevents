@@ -98,7 +98,7 @@ rounds:
         personal: Which word was harder to guess?
       - main: 'Read: “She has a nice smile”. Which word is it: “smile” or “clothes”?'
         personal: Which word is in “His clothes are black”?
-      - main: Choose “glasses” or “beard” for “at the optician”. Say it in a short sentence.
+      - main: Choose “glasses” or “beard” for “buy new glasses”. Say it in a short sentence.
         personal: Which word will you use today?
   - round: 2
     title: Discussion + opinion chunks
@@ -138,7 +138,7 @@ rounds:
     goal: Complete a short real-life exchange.
     frame: Hello. I want new glasses.
     items:
-      - main: 'Roleplay: at the optician. Start with “hello”.'
+      - main: 'Roleplay: buy new glasses. Start with “hello”.'
         personal: Have you done this before?
       - main: In the roleplay, use “young” in one sentence.
         personal: Was it easy to use?
@@ -220,7 +220,7 @@ Say it: She has long hair. / He is tall.
    **Personal:** Which word was harder to guess?
 4. **Main:** Read: “She has a nice smile”. Which word is it: “smile” or “clothes”?
    **Personal:** Which word is in “His clothes are black”?
-5. **Main:** Choose “glasses” or “beard” for “at the optician”. Say it in a short sentence.
+5. **Main:** Choose “glasses” or “beard” for “buy new glasses”. Say it in a short sentence.
    **Personal:** Which word will you use today?
 
 ## Round 2 — Discussion + opinion chunks (10 min)
@@ -261,9 +261,9 @@ Example: I prefer comfortable clothes because I walk a lot.
 
 Quick play: Look at the three choices in Round 3. Rank them. Compare with your partner.
 
-## Round 4 — Real-life mini-action: at the optician (15 min)
+## Round 4 — Real-life mini-action: buy new glasses (15 min)
 
-1. **Main:** Roleplay: at the optician. Start with “hello”.
+1. **Main:** Roleplay: buy new glasses. Start with “hello”.
    **Personal:** Have you done this before?
 2. **Main:** In the roleplay, use “young” in one sentence.
    **Personal:** Was it easy to use?

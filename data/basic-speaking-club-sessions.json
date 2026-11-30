@@ -505,7 +505,7 @@
     ],
     "pref_example": "I prefer a small family because it is quiet.",
     "roleplay": {
-      "title": "ask about a family",
+      "title": "talk about your family",
       "scenario": "Two friends talk about their families. Ask, answer, then swap.",
       "frames": [
         "Do you have brothers or sisters?",
@@ -640,7 +640,7 @@
     ],
     "pref_example": "I prefer comfortable clothes because I walk a lot.",
     "roleplay": {
-      "title": "at the optician",
+      "title": "buy new glasses",
       "scenario": "Student A works in an optician's shop. Student B wants new glasses.",
       "frames": [
         "Hello. I want new glasses.",
@@ -1853,7 +1853,7 @@
     ],
     "pref_example": "I prefer winter because I can wear my coat.",
     "roleplay": {
-      "title": "make a plan about the weather",
+      "title": "choose a plan for the weather",
       "scenario": "Two friends want to go out today. Look out of the window and decide.",
       "frames": [
         "Is it cold today?",
@@ -2796,7 +2796,7 @@
     ],
     "pref_example": "I prefer to cook because restaurant food has too much salt.",
     "roleplay": {
-      "title": "at the pharmacy",
+      "title": "buy medicine at the pharmacy",
       "scenario": "Student A is the pharmacist. Student B has a headache.",
       "frames": [
         "Good morning. Can I help you?",
@@ -2931,7 +2931,7 @@
     ],
     "pref_example": "I prefer to arrive early because I can relax.",
     "roleplay": {
-      "title": "you are late for a meeting",
+      "title": "say sorry for being late",
       "scenario": "Student B arrives late. Student A is waiting.",
       "frames": [
         "Sorry I am late.",
@@ -3470,7 +3470,7 @@
     ],
     "pref_example": "I prefer a small group because I can talk to everybody.",
     "roleplay": {
-      "title": "invite and say no politely",
+      "title": "invite a friend and say no politely",
       "scenario": "Student A invites Student B out. B is busy and suggests another day.",
       "frames": [
         "Do you want to come on Saturday?",
