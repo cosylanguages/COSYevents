@@ -98,7 +98,7 @@ rounds:
         personal: Which word was easier to explain?
       - main: 'Which example sounds more natural: “My colleague is helpful.” for “colleague” or “She got a promotion.” for “promotion”? Why?'
         personal: Which example can you use this week?
-      - main: Choose two words for “Student A is a shop manager. Student B wants a weekend job. Ask and answer simple questions.”. Say why each one matters.
+      - main: Choose two words for “Student A is a shop manager. Student B wants a weekend job. Ask and answer simple questions”. Say why each one matters.
         personal: Which word will you use first?
   - round: 2
     title: Discussion + opinion frames
@@ -108,9 +108,9 @@ rounds:
     items:
       - main: 'Which would you choose: a higher salary or more free time? Why? Use “shift” and “salary” in your answer.'
         personal: Which word helped you answer?
-      - main: The model answer is “I think more free time is better because I can rest and learn new skills.”. Replace one word with “office”. Does the meaning change?
+      - main: The model answer is “I think more free time is better because I can rest and learn new skills”. Replace one word with “office”. Does the meaning change?
         personal: Which version sounds better?
-      - main: Some people say “I think more free time is better because I can rest and learn new skills.”. Use “remote” or “skill” to agree or disagree.
+      - main: Some people say “I think more free time is better because I can rest and learn new skills”. Use “remote” or “skill” to agree or disagree.
         personal: What is your reason?
       - main: Tell a short story about “Jobs, Hours & Remote Work” using “training”, “interview”, and “deadline”.
         personal: Which word was hardest to use?
@@ -220,7 +220,7 @@ Say it: I work as… / I would like to…
    **Personal:** Which word was easier to explain?
 4. **Main:** Which example sounds more natural: “My colleague is helpful.” for “colleague” or “She got a promotion.” for “promotion”? Why?
    **Personal:** Which example can you use this week?
-5. **Main:** Choose two words for “Student A is a shop manager. Student B wants a weekend job. Ask and answer simple questions.”. Say why each one matters.
+5. **Main:** Choose two words for “Student A is a shop manager. Student B wants a weekend job. Ask and answer simple questions”. Say why each one matters.
    **Personal:** Which word will you use first?
 
 ## Round 2 — Discussion + opinion frames (10 min)
@@ -229,9 +229,9 @@ Frames: In my opinion… / I think… because… / For me… / I agree because�
 
 1. **Main:** Which would you choose: a higher salary or more free time? Why? Use “shift” and “salary” in your answer.
    **Personal:** Which word helped you answer?
-2. **Main:** The model answer is “I think more free time is better because I can rest and learn new skills.”. Replace one word with “office”. Does the meaning change?
+2. **Main:** The model answer is “I think more free time is better because I can rest and learn new skills”. Replace one word with “office”. Does the meaning change?
    **Personal:** Which version sounds better?
-3. **Main:** Some people say “I think more free time is better because I can rest and learn new skills.”. Use “remote” or “skill” to agree or disagree.
+3. **Main:** Some people say “I think more free time is better because I can rest and learn new skills”. Use “remote” or “skill” to agree or disagree.
    **Personal:** What is your reason?
 4. **Main:** Tell a short story about “Jobs, Hours & Remote Work” using “training”, “interview”, and “deadline”.
    **Personal:** Which word was hardest to use?

@@ -98,7 +98,7 @@ rounds:
         personal: 'Which definition was harder to explain: “community” or “creative outlet”? Why?'
       - main: The examples are “Writing is a transferable skill.” for “transferable skill” and “My motivation drops in winter.” for “motivation”. Which one sounds more like real speech? Replace “flow” with “plateau” in one of them and say what changes.
         personal: What picture or memory helps you remember “transferable skill”?
-      - main: Choose three words from today that you would need in “Student A is an investor. Student B pitches a side project. Test the idea, the time and the money.”. Say why each one matters.
+      - main: Choose three words from today that you would need in “Student A is an investor. Student B pitches a side project. Test the idea, the time and the money”. Say why each one matters.
         personal: Which word from the ten would you like to use more confidently?
   - round: 2
     title: Discussion + hedging language
@@ -108,9 +108,9 @@ rounds:
     items:
       - main: How productive should a hobby be?
         personal: 'Which word from today helps you answer: “side project”, “mastery”, or “deliberate practice”? Use it in your answer.'
-      - main: The model answer is “As I see it, a hobby can be both, but its first job is to give you energy, not another deadline.”. Replace one word in it with “burnout” or “community”. Does the meaning change?
+      - main: The model answer is “As I see it, a hobby can be both, but its first job is to give you energy, not another deadline”. Replace one word in it with “burnout” or “community”. Does the meaning change?
         personal: Which version sounds more like you?
-      - main: Some people say “As I see it, a hobby can be both, but its first job is to give you energy, not another deadline.”. Which word from today (“creative outlet” or “transferable skill”) would you use to challenge or support that view?
+      - main: Some people say “As I see it, a hobby can be both, but its first job is to give you energy, not another deadline”. Which word from today (“creative outlet” or “transferable skill”) would you use to challenge or support that view?
         personal: What would change your mind?
       - main: Tell a short story about “Mastery, Flow & the Meaning of Leisure” using “flow”, “motivation”, and “plateau”. It can be real or invented.
         personal: Which word was hardest to fit into the story?
@@ -222,7 +222,7 @@ Synonyms / antonyms: help = assist ≠ hinder · think = believe ≠ doubt · ne
    **Personal:** Which definition was harder to explain: “community” or “creative outlet”? Why?
 4. **Main:** The examples are “Writing is a transferable skill.” for “transferable skill” and “My motivation drops in winter.” for “motivation”. Which one sounds more like real speech? Replace “flow” with “plateau” in one of them and say what changes.
    **Personal:** What picture or memory helps you remember “transferable skill”?
-5. **Main:** Choose three words from today that you would need in “Student A is an investor. Student B pitches a side project. Test the idea, the time and the money.”. Say why each one matters.
+5. **Main:** Choose three words from today that you would need in “Student A is an investor. Student B pitches a side project. Test the idea, the time and the money”. Say why each one matters.
    **Personal:** Which word from the ten would you like to use more confidently?
 
 ## Round 2 — Discussion + hedging language (12 min)
@@ -233,9 +233,9 @@ Synonyms / antonyms: help = assist ≠ hinder · think = believe ≠ doubt · ne
 
 1. **Main:** How productive should a hobby be?
    **Personal:** Which word from today helps you answer: “side project”, “mastery”, or “deliberate practice”? Use it in your answer.
-2. **Main:** The model answer is “As I see it, a hobby can be both, but its first job is to give you energy, not another deadline.”. Replace one word in it with “burnout” or “community”. Does the meaning change?
+2. **Main:** The model answer is “As I see it, a hobby can be both, but its first job is to give you energy, not another deadline”. Replace one word in it with “burnout” or “community”. Does the meaning change?
    **Personal:** Which version sounds more like you?
-3. **Main:** Some people say “As I see it, a hobby can be both, but its first job is to give you energy, not another deadline.”. Which word from today (“creative outlet” or “transferable skill”) would you use to challenge or support that view?
+3. **Main:** Some people say “As I see it, a hobby can be both, but its first job is to give you energy, not another deadline”. Which word from today (“creative outlet” or “transferable skill”) would you use to challenge or support that view?
    **Personal:** What would change your mind?
 4. **Main:** Tell a short story about “Mastery, Flow & the Meaning of Leisure” using “flow”, “motivation”, and “plateau”. It can be real or invented.
    **Personal:** Which word was hardest to fit into the story?

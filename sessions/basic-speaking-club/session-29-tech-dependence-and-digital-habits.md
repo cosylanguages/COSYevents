@@ -96,8 +96,8 @@ rounds:
         personal: Which sentence was easier?
       - main: Explain “photo” with three words. Your partner guesses the word. Then do “charge”.
         personal: Which word was harder to guess?
-      - main: 'Read: “My phone is off.”. Which word is it: “off” or “night”?'
-        personal: Which word is in “I read at night.”?
+      - main: 'Read: “My phone is off”. Which word is it: “off” or “night”?'
+        personal: Which word is in “I read at night”?
       - main: Choose “on” or “quiet” for “ask for help with a phone”. Say it in a short sentence.
         personal: Which word will you use today?
   - round: 2
@@ -218,8 +218,8 @@ Say it: I use my phone a lot. / My phone is off.
    **Personal:** Which sentence was easier?
 3. **Main:** Explain “photo” with three words. Your partner guesses the word. Then do “charge”.
    **Personal:** Which word was harder to guess?
-4. **Main:** Read: “My phone is off.”. Which word is it: “off” or “night”?
-   **Personal:** Which word is in “I read at night.”?
+4. **Main:** Read: “My phone is off”. Which word is it: “off” or “night”?
+   **Personal:** Which word is in “I read at night”?
 5. **Main:** Choose “on” or “quiet” for “ask for help with a phone”. Say it in a short sentence.
    **Personal:** Which word will you use today?
 

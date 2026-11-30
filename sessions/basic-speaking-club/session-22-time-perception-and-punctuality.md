@@ -96,8 +96,8 @@ rounds:
         personal: Which sentence was easier?
       - main: Explain “wait” with three words. Your partner guesses the word. Then do “clock”.
         personal: Which word was harder to guess?
-      - main: 'Read: “The meeting starts at nine.”. Which word is it: “meeting” or “sorry”?'
-        personal: Which word is in “Sorry, I am late.”?
+      - main: 'Read: “The meeting starts at nine”. Which word is it: “meeting” or “sorry”?'
+        personal: Which word is in “Sorry, I am late”?
       - main: Choose “hurry” or “on time” for “you are late for a meeting”. Say it in a short sentence.
         personal: Which word will you use today?
   - round: 2
@@ -218,8 +218,8 @@ Say it: I am sorry I am late. / The bus was late.
    **Personal:** Which sentence was easier?
 3. **Main:** Explain “wait” with three words. Your partner guesses the word. Then do “clock”.
    **Personal:** Which word was harder to guess?
-4. **Main:** Read: “The meeting starts at nine.”. Which word is it: “meeting” or “sorry”?
-   **Personal:** Which word is in “Sorry, I am late.”?
+4. **Main:** Read: “The meeting starts at nine”. Which word is it: “meeting” or “sorry”?
+   **Personal:** Which word is in “Sorry, I am late”?
 5. **Main:** Choose “hurry” or “on time” for “you are late for a meeting”. Say it in a short sentence.
    **Personal:** Which word will you use today?
 

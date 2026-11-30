@@ -98,7 +98,7 @@ rounds:
         personal: Which definition was more precise?
       - main: The examples are “Tenure shapes security.” for “tenure” and “Long commutes reduce wellbeing.” for “commute”. Which register do they belong to, and how would you rewrite one for a formal audience?
         personal: Which example would persuade a sceptical reader?
-      - main: Choose “displacement” or “wellbeing” as the most persuasive word for “Student A is a developer. Student B is a community organiser. Argue for and against a regeneration plan.”. Justify your choice.
+      - main: Choose “displacement” or “wellbeing” as the most persuasive word for “Student A is a developer. Student B is a community organiser. Argue for and against a regeneration plan”. Justify your choice.
         personal: Which word would you cut first?
   - round: 2
     title: Debate + rhetorical frames
@@ -108,9 +108,9 @@ rounds:
     items:
       - main: Under what conditions is gentrification harmful, and when might it help? Take a position and use “gentrification” and “housing affordability” to defend it.
         personal: What is the strongest counter-argument?
-      - main: The model answer is “One could argue that investment can improve services, but when it displaces the people who made a place liveable, the harm outweighs the gain.”. Rewrite it for a sceptical academic audience, keeping “spatial justice”.
+      - main: The model answer is “One could argue that investment can improve services, but when it displaces the people who made a place liveable, the harm outweighs the gain”. Rewrite it for a sceptical academic audience, keeping “spatial justice”.
         personal: 'What did you change: lexis, grammar, or tone?'
-      - main: Some people say “One could argue that investment can improve services, but when it displaces the people who made a place liveable, the harm outweighs the gain.”. Use “place attachment” or “density” to challenge the claim, then qualify your challenge.
+      - main: Some people say “One could argue that investment can improve services, but when it displaces the people who made a place liveable, the harm outweighs the gain”. Use “place attachment” or “density” to challenge the claim, then qualify your challenge.
         personal: What evidence would you need?
       - main: Tell a short case study about “Gentrification, Displacement & the Right to the City” using “public realm”, “tenure”, and “displacement”. End with a policy implication.
         personal: Who would benefit from your proposal?
@@ -222,7 +222,7 @@ Synonyms / antonyms: help = facilitate ≠ obstruct · think = contend ≠ dismi
    **Personal:** Which definition was more precise?
 4. **Main:** The examples are “Tenure shapes security.” for “tenure” and “Long commutes reduce wellbeing.” for “commute”. Which register do they belong to, and how would you rewrite one for a formal audience?
    **Personal:** Which example would persuade a sceptical reader?
-5. **Main:** Choose “displacement” or “wellbeing” as the most persuasive word for “Student A is a developer. Student B is a community organiser. Argue for and against a regeneration plan.”. Justify your choice.
+5. **Main:** Choose “displacement” or “wellbeing” as the most persuasive word for “Student A is a developer. Student B is a community organiser. Argue for and against a regeneration plan”. Justify your choice.
    **Personal:** Which word would you cut first?
 
 ## Round 2 — Debate + rhetorical frames (12 min)
@@ -233,9 +233,9 @@ Synonyms / antonyms: help = facilitate ≠ obstruct · need = necessitate ≠ fo
 
 1. **Main:** Under what conditions is gentrification harmful, and when might it help? Take a position and use “gentrification” and “housing affordability” to defend it.
    **Personal:** What is the strongest counter-argument?
-2. **Main:** The model answer is “One could argue that investment can improve services, but when it displaces the people who made a place liveable, the harm outweighs the gain.”. Rewrite it for a sceptical academic audience, keeping “spatial justice”.
+2. **Main:** The model answer is “One could argue that investment can improve services, but when it displaces the people who made a place liveable, the harm outweighs the gain”. Rewrite it for a sceptical academic audience, keeping “spatial justice”.
    **Personal:** What did you change: lexis, grammar, or tone?
-3. **Main:** Some people say “One could argue that investment can improve services, but when it displaces the people who made a place liveable, the harm outweighs the gain.”. Use “place attachment” or “density” to challenge the claim, then qualify your challenge.
+3. **Main:** Some people say “One could argue that investment can improve services, but when it displaces the people who made a place liveable, the harm outweighs the gain”. Use “place attachment” or “density” to challenge the claim, then qualify your challenge.
    **Personal:** What evidence would you need?
 4. **Main:** Tell a short case study about “Gentrification, Displacement & the Right to the City” using “public realm”, “tenure”, and “displacement”. End with a policy implication.
    **Personal:** Who would benefit from your proposal?
@@ -330,7 +330,7 @@ Self-check — tick the statements you can do:
 - I can argue a position on gentrification, displacement & the right to the city with evidence and concession.
 - I can analyse: Under what conditions is gentrification harmful, and when might it help?
 - I can lead: argue a planning case.
-- I can use the target grammar: Cleft sentences: What matters is..., It is ... that....
+- I can use the target grammar: Cleft sentences: What matters is..., It is ... that...
 
 Exit ticket: write one word, one sentence and one question for next time.
 

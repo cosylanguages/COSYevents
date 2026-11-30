@@ -98,7 +98,7 @@ rounds:
         personal: 'Which definition was harder to explain: “multitasking” or “sleep”? Why?'
       - main: The examples are “Privacy is hard to protect online.” for “privacy” and “My screen time is too high.” for “screen time”. Which one sounds more like real speech? Replace “online identity” with “focus” in one of them and say what changes.
         personal: What picture or memory helps you remember “privacy”?
-      - main: Choose three words from today that you would need in “Student A wants to reduce screen time. Student B is a coach. Review three apps and agree on changes.”. Say why each one matters.
+      - main: Choose three words from today that you would need in “Student A wants to reduce screen time. Student B is a coach. Review three apps and agree on changes”. Say why each one matters.
         personal: Which word from the ten would you like to use more confidently?
   - round: 2
     title: Discussion + hedging language
@@ -108,9 +108,9 @@ rounds:
     items:
       - main: How are apps designed to help us, and how are they designed to use us?
         personal: 'Which word from today helps you answer: “attention economy”, “algorithmic feed”, or “digital minimalism”? Use it in your answer.'
-      - main: The model answer is “The evidence suggests that many apps help us in the moment, but their business model depends on keeping us engaged, not on making us happy.”. Replace one word in it with “notification” or “multitasking”. Does the meaning change?
+      - main: The model answer is “The evidence suggests that many apps help us in the moment, but their business model depends on keeping us engaged, not on making us happy”. Replace one word in it with “notification” or “multitasking”. Does the meaning change?
         personal: Which version sounds more like you?
-      - main: Some people say “The evidence suggests that many apps help us in the moment, but their business model depends on keeping us engaged, not on making us happy.”. Which word from today (“sleep” or “privacy”) would you use to challenge or support that view?
+      - main: Some people say “The evidence suggests that many apps help us in the moment, but their business model depends on keeping us engaged, not on making us happy”. Which word from today (“sleep” or “privacy”) would you use to challenge or support that view?
         personal: What would change your mind?
       - main: Tell a short story about “Attention, Algorithms & Digital Habits” using “online identity”, “screen time”, and “focus”. It can be real or invented.
         personal: Which word was hardest to fit into the story?
@@ -222,7 +222,7 @@ Synonyms / antonyms: help = assist ≠ hinder · need = require ≠ have · use 
    **Personal:** Which definition was harder to explain: “multitasking” or “sleep”? Why?
 4. **Main:** The examples are “Privacy is hard to protect online.” for “privacy” and “My screen time is too high.” for “screen time”. Which one sounds more like real speech? Replace “online identity” with “focus” in one of them and say what changes.
    **Personal:** What picture or memory helps you remember “privacy”?
-5. **Main:** Choose three words from today that you would need in “Student A wants to reduce screen time. Student B is a coach. Review three apps and agree on changes.”. Say why each one matters.
+5. **Main:** Choose three words from today that you would need in “Student A wants to reduce screen time. Student B is a coach. Review three apps and agree on changes”. Say why each one matters.
    **Personal:** Which word from the ten would you like to use more confidently?
 
 ## Round 2 — Discussion + hedging language (12 min)
@@ -233,9 +233,9 @@ Synonyms / antonyms: help = assist ≠ hinder · use = employ ≠ waste · choos
 
 1. **Main:** How are apps designed to help us, and how are they designed to use us?
    **Personal:** Which word from today helps you answer: “attention economy”, “algorithmic feed”, or “digital minimalism”? Use it in your answer.
-2. **Main:** The model answer is “The evidence suggests that many apps help us in the moment, but their business model depends on keeping us engaged, not on making us happy.”. Replace one word in it with “notification” or “multitasking”. Does the meaning change?
+2. **Main:** The model answer is “The evidence suggests that many apps help us in the moment, but their business model depends on keeping us engaged, not on making us happy”. Replace one word in it with “notification” or “multitasking”. Does the meaning change?
    **Personal:** Which version sounds more like you?
-3. **Main:** Some people say “The evidence suggests that many apps help us in the moment, but their business model depends on keeping us engaged, not on making us happy.”. Which word from today (“sleep” or “privacy”) would you use to challenge or support that view?
+3. **Main:** Some people say “The evidence suggests that many apps help us in the moment, but their business model depends on keeping us engaged, not on making us happy”. Which word from today (“sleep” or “privacy”) would you use to challenge or support that view?
    **Personal:** What would change your mind?
 4. **Main:** Tell a short story about “Attention, Algorithms & Digital Habits” using “online identity”, “screen time”, and “focus”. It can be real or invented.
    **Personal:** Which word was hardest to fit into the story?

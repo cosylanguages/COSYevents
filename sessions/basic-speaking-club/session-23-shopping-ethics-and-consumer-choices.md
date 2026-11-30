@@ -96,8 +96,8 @@ rounds:
         personal: Which sentence was easier?
       - main: Explain “expensive” with three words. Your partner guesses the word. Then do “plastic bag”.
         personal: Which word was harder to guess?
-      - main: 'Read: “The workers are friendly.”. Which word is it: “worker” or “return”?'
-        personal: Which word is in “I want to return this.”?
+      - main: 'Read: “The workers are friendly”. Which word is it: “worker” or “return”?'
+        personal: Which word is in “I want to return this”?
       - main: Choose “receipt” or “choose” for “ask where food is from”. Say it in a short sentence.
         personal: Which word will you use today?
   - round: 2
@@ -218,8 +218,8 @@ Say it: It is from Spain. / I buy local food.
    **Personal:** Which sentence was easier?
 3. **Main:** Explain “expensive” with three words. Your partner guesses the word. Then do “plastic bag”.
    **Personal:** Which word was harder to guess?
-4. **Main:** Read: “The workers are friendly.”. Which word is it: “worker” or “return”?
-   **Personal:** Which word is in “I want to return this.”?
+4. **Main:** Read: “The workers are friendly”. Which word is it: “worker” or “return”?
+   **Personal:** Which word is in “I want to return this”?
 5. **Main:** Choose “receipt” or “choose” for “ask where food is from”. Say it in a short sentence.
    **Personal:** Which word will you use today?
 

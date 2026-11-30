@@ -96,8 +96,8 @@ rounds:
         personal: Which sentence was easier?
       - main: Explain “pay” with three words. Your partner guesses the word. Then do “card”.
         personal: Which word was harder to guess?
-      - main: 'Read: “I have cash.”. Which word is it: “cash” or “spend”?'
-        personal: Which word is in “I spend too much on coffee.”?
+      - main: 'Read: “I have cash”. Which word is it: “cash” or “spend”?'
+        personal: Which word is in “I spend too much on coffee”?
       - main: Choose “save” or “bank” for “pay in a shop”. Say it in a short sentence.
         personal: Which word will you use today?
   - round: 2
@@ -218,8 +218,8 @@ Say it: It is five euros. / I pay by card.
    **Personal:** Which sentence was easier?
 3. **Main:** Explain “pay” with three words. Your partner guesses the word. Then do “card”.
    **Personal:** Which word was harder to guess?
-4. **Main:** Read: “I have cash.”. Which word is it: “cash” or “spend”?
-   **Personal:** Which word is in “I spend too much on coffee.”?
+4. **Main:** Read: “I have cash”. Which word is it: “cash” or “spend”?
+   **Personal:** Which word is in “I spend too much on coffee”?
 5. **Main:** Choose “save” or “bank” for “pay in a shop”. Say it in a short sentence.
    **Personal:** Which word will you use today?
 

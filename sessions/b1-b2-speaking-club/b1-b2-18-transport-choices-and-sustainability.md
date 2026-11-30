@@ -98,7 +98,7 @@ rounds:
         personal: 'Which definition was harder to explain: “public transport” or “subsidy”? Why?'
       - main: The examples are “Electric vehicles reduce emissions.” for “electric vehicle” and “The last mile is often the hardest.” for “last mile”. Which one sounds more like real speech? Replace “urban planning” with “active travel” in one of them and say what changes.
         personal: What picture or memory helps you remember “electric vehicle”?
-      - main: Choose three words from today that you would need in “Student A is a transport minister. Student B pitches a plan to cut car use. Test the evidence and equity.”. Say why each one matters.
+      - main: Choose three words from today that you would need in “Student A is a transport minister. Student B pitches a plan to cut car use. Test the evidence and equity”. Say why each one matters.
         personal: Which word from the ten would you like to use more confidently?
   - round: 2
     title: Discussion + hedging language
@@ -108,9 +108,9 @@ rounds:
     items:
       - main: How far should cities go to keep cars out of the centre?
         personal: 'Which word from today helps you answer: “congestion”, “emissions”, or “infrastructure”? Use it in your answer.'
-      - main: The model answer is “I would argue that a ban works only if public transport and active travel are good enough first.”. Replace one word in it with “cycling” or “public transport”. Does the meaning change?
+      - main: The model answer is “I would argue that a ban works only if public transport and active travel are good enough first”. Replace one word in it with “cycling” or “public transport”. Does the meaning change?
         personal: Which version sounds more like you?
-      - main: Some people say “I would argue that a ban works only if public transport and active travel are good enough first.”. Which word from today (“subsidy” or “electric vehicle”) would you use to challenge or support that view?
+      - main: Some people say “I would argue that a ban works only if public transport and active travel are good enough first”. Which word from today (“subsidy” or “electric vehicle”) would you use to challenge or support that view?
         personal: What would change your mind?
       - main: Tell a short story about “Cars, Public Transport & the Right to Move” using “urban planning”, “last mile”, and “active travel”. It can be real or invented.
         personal: Which word was hardest to fit into the story?
@@ -222,7 +222,7 @@ Synonyms / antonyms: need = require ≠ have · use = employ ≠ waste · choose
    **Personal:** Which definition was harder to explain: “public transport” or “subsidy”? Why?
 4. **Main:** The examples are “Electric vehicles reduce emissions.” for “electric vehicle” and “The last mile is often the hardest.” for “last mile”. Which one sounds more like real speech? Replace “urban planning” with “active travel” in one of them and say what changes.
    **Personal:** What picture or memory helps you remember “electric vehicle”?
-5. **Main:** Choose three words from today that you would need in “Student A is a transport minister. Student B pitches a plan to cut car use. Test the evidence and equity.”. Say why each one matters.
+5. **Main:** Choose three words from today that you would need in “Student A is a transport minister. Student B pitches a plan to cut car use. Test the evidence and equity”. Say why each one matters.
    **Personal:** Which word from the ten would you like to use more confidently?
 
 ## Round 2 — Discussion + hedging language (12 min)
@@ -233,9 +233,9 @@ Synonyms / antonyms: help = assist ≠ hinder · think = believe ≠ doubt · ne
 
 1. **Main:** How far should cities go to keep cars out of the centre?
    **Personal:** Which word from today helps you answer: “congestion”, “emissions”, or “infrastructure”? Use it in your answer.
-2. **Main:** The model answer is “I would argue that a ban works only if public transport and active travel are good enough first.”. Replace one word in it with “cycling” or “public transport”. Does the meaning change?
+2. **Main:** The model answer is “I would argue that a ban works only if public transport and active travel are good enough first”. Replace one word in it with “cycling” or “public transport”. Does the meaning change?
    **Personal:** Which version sounds more like you?
-3. **Main:** Some people say “I would argue that a ban works only if public transport and active travel are good enough first.”. Which word from today (“subsidy” or “electric vehicle”) would you use to challenge or support that view?
+3. **Main:** Some people say “I would argue that a ban works only if public transport and active travel are good enough first”. Which word from today (“subsidy” or “electric vehicle”) would you use to challenge or support that view?
    **Personal:** What would change your mind?
 4. **Main:** Tell a short story about “Cars, Public Transport & the Right to Move” using “urban planning”, “last mile”, and “active travel”. It can be real or invented.
    **Personal:** Which word was hardest to fit into the story?

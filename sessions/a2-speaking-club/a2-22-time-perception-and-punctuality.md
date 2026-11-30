@@ -98,7 +98,7 @@ rounds:
         personal: Which word was easier to explain?
       - main: 'Which example sounds more natural: “I arrived early.” for “early” or “That is a good excuse.” for “excuse”? Why?'
         personal: Which example can you use this week?
-      - main: Choose two words for “Student A is late for a meeting. Student B is waiting. Explain the delay and apologise.”. Say why each one matters.
+      - main: Choose two words for “Student A is late for a meeting. Student B is waiting. Explain the delay and apologise”. Say why each one matters.
         personal: Which word will you use first?
   - round: 2
     title: Discussion + opinion frames
@@ -108,9 +108,9 @@ rounds:
     items:
       - main: What does punctuality signal in your culture? Use “on time” and “late” in your answer.
         personal: Which word helped you answer?
-      - main: The model answer is “I think punctuality shows respect because you value the other persons time.”. Replace one word with “delay”. Does the meaning change?
+      - main: The model answer is “I think punctuality shows respect because you value the other person's time”. Replace one word with “delay”. Does the meaning change?
         personal: Which version sounds better?
-      - main: Some people say “I think punctuality shows respect because you value the other persons time.”. Use “wait” or “rush” to agree or disagree.
+      - main: Some people say “I think punctuality shows respect because you value the other person's time”. Use “wait” or “rush” to agree or disagree.
         personal: What is your reason?
       - main: Tell a short story about “Early, Late & Always Rushing” using “deadline”, “schedule”, and “patient”.
         personal: Which word was hardest to use?
@@ -220,7 +220,7 @@ Say it: I usually… / I was late because…
    **Personal:** Which word was easier to explain?
 4. **Main:** Which example sounds more natural: “I arrived early.” for “early” or “That is a good excuse.” for “excuse”? Why?
    **Personal:** Which example can you use this week?
-5. **Main:** Choose two words for “Student A is late for a meeting. Student B is waiting. Explain the delay and apologise.”. Say why each one matters.
+5. **Main:** Choose two words for “Student A is late for a meeting. Student B is waiting. Explain the delay and apologise”. Say why each one matters.
    **Personal:** Which word will you use first?
 
 ## Round 2 — Discussion + opinion frames (10 min)
@@ -229,16 +229,16 @@ Frames: In my opinion… / I think… because… / For me… / I agree because�
 
 1. **Main:** What does punctuality signal in your culture? Use “on time” and “late” in your answer.
    **Personal:** Which word helped you answer?
-2. **Main:** The model answer is “I think punctuality shows respect because you value the other persons time.”. Replace one word with “delay”. Does the meaning change?
+2. **Main:** The model answer is “I think punctuality shows respect because you value the other person's time”. Replace one word with “delay”. Does the meaning change?
    **Personal:** Which version sounds better?
-3. **Main:** Some people say “I think punctuality shows respect because you value the other persons time.”. Use “wait” or “rush” to agree or disagree.
+3. **Main:** Some people say “I think punctuality shows respect because you value the other person's time”. Use “wait” or “rush” to agree or disagree.
    **Personal:** What is your reason?
 4. **Main:** Tell a short story about “Early, Late & Always Rushing” using “deadline”, “schedule”, and “patient”.
    **Personal:** Which word was hardest to use?
 5. **Main:** Which of the ten words is most useful in “Early, Late & Always Rushing”? Choose one and explain why.
    **Personal:** Who would disagree?
 
-Model: I think punctuality shows respect because you value the other persons time.
+Model: I think punctuality shows respect because you value the other person's time.
 
 Care note: Personal stories are optional. You can pass or use a fictional example.
 
@@ -328,7 +328,7 @@ Host recap: ask each person for one sentence they are proud of. Type three good 
 
 | Function | A2 | A2+ | B1 |
 |---|---|---|---|
-| Opinion | I think… | I think… because… | I think punctuality shows respect because you value the other persons time. |
+| Opinion | I think… | I think… because… | I think punctuality shows respect because you value the other person's time. |
 | Preference | I prefer… | I would rather… because… | I would rather arrive early than rush at the last minute. |
 | Future | I am going to… | I think I will… | Tomorrow I will leave ten minutes earlier to be on time. |
 

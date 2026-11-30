@@ -325,16 +325,19 @@ function roundItems(s, cfg, n) {
   const w = i => words[i % words.length];
   const d = i => defs[i % defs.length];
   const ex = i => examples[i % examples.length];
+  const exq = i => examples[i % examples.length].replace(/[.?!]$/, '');
   const question = String(s.question || '').replace(/[?.!]+$/, '');
+  const mq = String(s.model || '').replace(/\.$/, '');
   const roleTitle = s.roleplay && s.roleplay.title ? s.roleplay.title : lower;
   const roleScenario = s.roleplay && s.roleplay.scenario ? s.roleplay.scenario : s.question;
+  const roleScenarioQuote = String(roleScenario).replace(/\.$/, '');
   if (n === 1) {
     if (cfg.key === 'A0-A1') {
       return [
         { main: `Say “${w(0)}”. Say “${w(1)}”. Which one do you like more?`, personal: `Why?` },
         { main: `Use “${w(2)}” in one short sentence. Then use “${w(3)}” in one short sentence.`, personal: `Which sentence was easier?` },
         { main: `Explain “${w(4)}” with three words. Your partner guesses the word. Then do “${w(5)}”.`, personal: `Which word was harder to guess?` },
-        { main: `Read: “${ex(6)}”. Which word is it: “${w(6)}” or “${w(8)}”?`, personal: `Which word is in “${ex(8)}”?` },
+        { main: `Read: “${exq(6)}”. Which word is it: “${w(6)}” or “${w(8)}”?`, personal: `Which word is in “${exq(8)}”?` },
         { main: `Choose “${w(7)}” or “${w(9)}” for “${roleTitle}”. Say it in a short sentence.`, personal: `Which word will you use today?` }
       ];
     }
@@ -344,7 +347,7 @@ function roundItems(s, cfg, n) {
         { main: `Use “${w(4)}” and “${w(5)}” in one sentence about “${question}”.`, personal: `Which word was easier to use?` },
         { main: `Explain “${w(6)}” in two simple sentences. Do not say the word. Then do “${w(7)}”.`, personal: `Which word was easier to explain?` },
         { main: `Which example sounds more natural: “${ex(8)}” for “${w(8)}” or “${ex(9)}” for “${w(9)}”? Why?`, personal: `Which example can you use this week?` },
-        { main: `Choose two words for “${roleScenario}”. Say why each one matters.`, personal: `Which word will you use first?` }
+        { main: `Choose two words for “${roleScenarioQuote}”. Say why each one matters.`, personal: `Which word will you use first?` }
       ];
     }
     if (cfg.key === 'C1-C2') {
@@ -353,7 +356,7 @@ function roundItems(s, cfg, n) {
         { main: `Put “${w(2)}” and “${w(3)}” into a sentence that could appear in a policy debate about “${question}”. Which word carries more rhetorical weight?`, personal: `What would an opponent say about your sentence?` },
         { main: `Define “${w(4)}” without using its root or synonyms. Your partner guesses. Then do the same with “${w(5)}”.`, personal: `Which definition was more precise?` },
         { main: `The examples are “${ex(6)}” for “${w(6)}” and “${ex(8)}” for “${w(8)}”. Which register do they belong to, and how would you rewrite one for a formal audience?`, personal: `Which example would persuade a sceptical reader?` },
-        { main: `Choose “${w(7)}” or “${w(9)}” as the most persuasive word for “${roleScenario}”. Justify your choice.`, personal: `Which word would you cut first?` }
+        { main: `Choose “${w(7)}” or “${w(9)}” as the most persuasive word for “${roleScenarioQuote}”. Justify your choice.`, personal: `Which word would you cut first?` }
       ];
     }
     return [
@@ -361,7 +364,7 @@ function roundItems(s, cfg, n) {
       { main: `Put “${w(2)}” and “${w(3)}” into one sentence about “${question}”. Then say which word does more work.`, personal: `Which word is easier to pronounce: “${w(2)}” or “${w(3)}”?` },
       { main: `Explain “${w(4)}” without saying the word. Your partner guesses. Then do the same with “${w(5)}”.`, personal: `Which definition was harder to explain: “${w(4)}” or “${w(5)}”? Why?` },
       { main: `The examples are “${ex(6)}” for “${w(6)}” and “${ex(8)}” for “${w(8)}”. Which one sounds more like real speech? Replace “${w(7)}” with “${w(9)}” in one of them and say what changes.`, personal: `What picture or memory helps you remember “${w(6)}”?` },
-      { main: `Choose three words from today that you would need in “${roleScenario}”. Say why each one matters.`, personal: `Which word from the ten would you like to use more confidently?` }
+      { main: `Choose three words from today that you would need in “${roleScenarioQuote}”. Say why each one matters.`, personal: `Which word from the ten would you like to use more confidently?` }
     ];
   }
   if (n === 2) {
@@ -377,8 +380,8 @@ function roundItems(s, cfg, n) {
     if (cfg.key === 'A2') {
       return [
         { main: `${s.question} Use “${w(0)}” and “${w(1)}” in your answer.`, personal: `Which word helped you answer?` },
-        { main: `The model answer is “${s.model}”. Replace one word with “${w(2)}”. Does the meaning change?`, personal: `Which version sounds better?` },
-        { main: `Some people say “${s.model}”. Use “${w(3)}” or “${w(4)}” to agree or disagree.`, personal: `What is your reason?` },
+        { main: `The model answer is “${mq}”. Replace one word with “${w(2)}”. Does the meaning change?`, personal: `Which version sounds better?` },
+        { main: `Some people say “${mq}”. Use “${w(3)}” or “${w(4)}” to agree or disagree.`, personal: `What is your reason?` },
         { main: `Tell a short story about “${theme}” using “${w(5)}”, “${w(6)}”, and “${w(7)}”.`, personal: `Which word was hardest to use?` },
         { main: `Which of the ten words is most useful in “${theme}”? Choose one and explain why.`, personal: `Who would disagree?` }
       ];
@@ -386,16 +389,16 @@ function roundItems(s, cfg, n) {
     if (cfg.key === 'C1-C2') {
       return [
         { main: `${s.question} Take a position and use “${w(0)}” and “${w(1)}” to defend it.`, personal: `What is the strongest counter-argument?` },
-        { main: `The model answer is “${s.model}”. Rewrite it for a sceptical academic audience, keeping “${w(2)}”.`, personal: `What did you change: lexis, grammar, or tone?` },
-        { main: `Some people say “${s.model}”. Use “${w(3)}” or “${w(4)}” to challenge the claim, then qualify your challenge.`, personal: `What evidence would you need?` },
+        { main: `The model answer is “${mq}”. Rewrite it for a sceptical academic audience, keeping “${w(2)}”.`, personal: `What did you change: lexis, grammar, or tone?` },
+        { main: `Some people say “${mq}”. Use “${w(3)}” or “${w(4)}” to challenge the claim, then qualify your challenge.`, personal: `What evidence would you need?` },
         { main: `Tell a short case study about “${theme}” using “${w(5)}”, “${w(6)}”, and “${w(7)}”. End with a policy implication.`, personal: `Who would benefit from your proposal?` },
         { main: `Which of the ten words is most contested in “${theme}”? Choose one and explain the disagreement.`, personal: `Which stakeholder would disagree most?` }
       ];
     }
     return [
       { main: s.question, personal: `Which word from today helps you answer: “${w(0)}”, “${w(1)}”, or “${w(2)}”? Use it in your answer.` },
-      { main: `The model answer is “${s.model}”. Replace one word in it with “${w(3)}” or “${w(4)}”. Does the meaning change?`, personal: `Which version sounds more like you?` },
-      { main: `Some people say “${s.model}”. Which word from today (“${w(5)}” or “${w(6)}”) would you use to challenge or support that view?`, personal: `What would change your mind?` },
+      { main: `The model answer is “${mq}”. Replace one word in it with “${w(3)}” or “${w(4)}”. Does the meaning change?`, personal: `Which version sounds more like you?` },
+      { main: `Some people say “${mq}”. Which word from today (“${w(5)}” or “${w(6)}”) would you use to challenge or support that view?`, personal: `What would change your mind?` },
       { main: `Tell a short story about “${theme}” using “${w(7)}”, “${w(8)}”, and “${w(9)}”. It can be real or invented.`, personal: `Which word was hardest to fit into the story?` },
       { main: `Which of the ten words is the most controversial in a discussion about “${theme}”? Choose one and explain why.`, personal: `Who would disagree with you?` }
     ];

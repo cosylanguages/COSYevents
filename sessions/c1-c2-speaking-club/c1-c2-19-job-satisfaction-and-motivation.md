@@ -98,7 +98,7 @@ rounds:
         personal: Which definition was more precise?
       - main: The examples are “Intrinsic motivation is fragile.” for “intrinsic motivation” and “Quiet quitting is a symptom.” for “quiet quitting”. Which register do they belong to, and how would you rewrite one for a formal audience?
         personal: Which example would persuade a sceptical reader?
-      - main: Choose “work culture” or “engagement” as the most persuasive word for “Student A is an HR director. Student B is an employee representative. Debate an engagement survey.”. Justify your choice.
+      - main: Choose “work culture” or “engagement” as the most persuasive word for “Student A is an HR director. Student B is an employee representative. Debate an engagement survey”. Justify your choice.
         personal: Which word would you cut first?
   - round: 2
     title: Debate + rhetorical frames
@@ -108,9 +108,9 @@ rounds:
     items:
       - main: When is engagement a meaningful ideal, and when is it a managerial demand? Take a position and use “autonomy” and “recognition” to defend it.
         personal: What is the strongest counter-argument?
-      - main: The model answer is “It could be contended that engagement discourse often shifts responsibility onto workers while leaving structures intact.”. Rewrite it for a sceptical academic audience, keeping “purpose”.
+      - main: The model answer is “It could be contended that engagement discourse often shifts responsibility onto workers while leaving structures intact”. Rewrite it for a sceptical academic audience, keeping “purpose”.
         personal: 'What did you change: lexis, grammar, or tone?'
-      - main: Some people say “It could be contended that engagement discourse often shifts responsibility onto workers while leaving structures intact.”. Use “micromanagement” or “career capital” to challenge the claim, then qualify your challenge.
+      - main: Some people say “It could be contended that engagement discourse often shifts responsibility onto workers while leaving structures intact”. Use “micromanagement” or “career capital” to challenge the claim, then qualify your challenge.
         personal: What evidence would you need?
       - main: Tell a short case study about “Engagement, Autonomy & the Managerial Ideal” using “feedback”, “intrinsic motivation”, and “work culture”. End with a policy implication.
         personal: Who would benefit from your proposal?
@@ -222,7 +222,7 @@ Synonyms / antonyms: help = facilitate ≠ obstruct · think = contend ≠ dismi
    **Personal:** Which definition was more precise?
 4. **Main:** The examples are “Intrinsic motivation is fragile.” for “intrinsic motivation” and “Quiet quitting is a symptom.” for “quiet quitting”. Which register do they belong to, and how would you rewrite one for a formal audience?
    **Personal:** Which example would persuade a sceptical reader?
-5. **Main:** Choose “work culture” or “engagement” as the most persuasive word for “Student A is an HR director. Student B is an employee representative. Debate an engagement survey.”. Justify your choice.
+5. **Main:** Choose “work culture” or “engagement” as the most persuasive word for “Student A is an HR director. Student B is an employee representative. Debate an engagement survey”. Justify your choice.
    **Personal:** Which word would you cut first?
 
 ## Round 2 — Debate + rhetorical frames (12 min)
@@ -233,9 +233,9 @@ Synonyms / antonyms: need = necessitate ≠ forgo · use = utilise ≠ squander 
 
 1. **Main:** When is engagement a meaningful ideal, and when is it a managerial demand? Take a position and use “autonomy” and “recognition” to defend it.
    **Personal:** What is the strongest counter-argument?
-2. **Main:** The model answer is “It could be contended that engagement discourse often shifts responsibility onto workers while leaving structures intact.”. Rewrite it for a sceptical academic audience, keeping “purpose”.
+2. **Main:** The model answer is “It could be contended that engagement discourse often shifts responsibility onto workers while leaving structures intact”. Rewrite it for a sceptical academic audience, keeping “purpose”.
    **Personal:** What did you change: lexis, grammar, or tone?
-3. **Main:** Some people say “It could be contended that engagement discourse often shifts responsibility onto workers while leaving structures intact.”. Use “micromanagement” or “career capital” to challenge the claim, then qualify your challenge.
+3. **Main:** Some people say “It could be contended that engagement discourse often shifts responsibility onto workers while leaving structures intact”. Use “micromanagement” or “career capital” to challenge the claim, then qualify your challenge.
    **Personal:** What evidence would you need?
 4. **Main:** Tell a short case study about “Engagement, Autonomy & the Managerial Ideal” using “feedback”, “intrinsic motivation”, and “work culture”. End with a policy implication.
    **Personal:** Who would benefit from your proposal?
@@ -330,7 +330,7 @@ Self-check — tick the statements you can do:
 - I can argue a position on engagement, autonomy & the managerial ideal with evidence and concession.
 - I can analyse: When is engagement a meaningful ideal, and when is it a managerial demand?
 - I can lead: challenge an engagement survey.
-- I can use the target grammar: Inversion for emphasis: Not only..., Rarely....
+- I can use the target grammar: Inversion for emphasis: Not only..., Rarely...
 
 Exit ticket: write one word, one sentence and one question for next time.
 

@@ -96,8 +96,8 @@ rounds:
         personal: Which sentence was easier?
       - main: Explain “food” with three words. Your partner guesses the word. Then do “photo”.
         personal: Which word was harder to guess?
-      - main: 'Read: “I learn two languages.”. Which word is it: “language” or “city”?'
-        personal: Which word is in “This city is beautiful.”?
+      - main: 'Read: “I learn two languages”. Which word is it: “language” or “city”?'
+        personal: Which word is in “This city is beautiful”?
       - main: Choose “ask” or “help” for “check in at a hotel”. Say it in a short sentence.
         personal: Which word will you use today?
   - round: 2
@@ -218,8 +218,8 @@ Say it: I have a reservation. / My name is Ana Silva.
    **Personal:** Which sentence was easier?
 3. **Main:** Explain “food” with three words. Your partner guesses the word. Then do “photo”.
    **Personal:** Which word was harder to guess?
-4. **Main:** Read: “I learn two languages.”. Which word is it: “language” or “city”?
-   **Personal:** Which word is in “This city is beautiful.”?
+4. **Main:** Read: “I learn two languages”. Which word is it: “language” or “city”?
+   **Personal:** Which word is in “This city is beautiful”?
 5. **Main:** Choose “ask” or “help” for “check in at a hotel”. Say it in a short sentence.
    **Personal:** Which word will you use today?
 

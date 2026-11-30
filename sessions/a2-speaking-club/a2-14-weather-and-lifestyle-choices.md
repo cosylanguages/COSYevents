@@ -98,7 +98,7 @@ rounds:
         personal: Which word was easier to explain?
       - main: 'Which example sounds more natural: “Wear a warm layer.” for “layer” or “The climate is changing.” for “climate”? Why?'
         personal: Which example can you use this week?
-      - main: Choose two words for “Student A is visiting Student Bs city. Student B checks the forecast and suggests a plan.”. Say why each one matters.
+      - main: Choose two words for “Student A is visiting Student Bs city. Student B checks the forecast and suggests a plan”. Say why each one matters.
         personal: Which word will you use first?
   - round: 2
     title: Discussion + opinion frames
@@ -108,9 +108,9 @@ rounds:
     items:
       - main: How does the weather change your mood and your plans? Use “forecast” and “temperature” in your answer.
         personal: Which word helped you answer?
-      - main: The model answer is “I think the weather changes my mood because I prefer sunny days.”. Replace one word with “humid”. Does the meaning change?
+      - main: The model answer is “I think the weather changes my mood because I prefer sunny days”. Replace one word with “humid”. Does the meaning change?
         personal: Which version sounds better?
-      - main: Some people say “I think the weather changes my mood because I prefer sunny days.”. Use “mild” or “storm” to agree or disagree.
+      - main: Some people say “I think the weather changes my mood because I prefer sunny days”. Use “mild” or “storm” to agree or disagree.
         personal: What is your reason?
       - main: Tell a short story about “Weather, Mood & Daily Plans” using “season”, “umbrella”, and “sunshine”.
         personal: Which word was hardest to use?
@@ -220,7 +220,7 @@ Say it: It is… / When it rains, I…
    **Personal:** Which word was easier to explain?
 4. **Main:** Which example sounds more natural: “Wear a warm layer.” for “layer” or “The climate is changing.” for “climate”? Why?
    **Personal:** Which example can you use this week?
-5. **Main:** Choose two words for “Student A is visiting Student Bs city. Student B checks the forecast and suggests a plan.”. Say why each one matters.
+5. **Main:** Choose two words for “Student A is visiting Student Bs city. Student B checks the forecast and suggests a plan”. Say why each one matters.
    **Personal:** Which word will you use first?
 
 ## Round 2 — Discussion + opinion frames (10 min)
@@ -229,9 +229,9 @@ Frames: In my opinion… / I think… because… / For me… / I agree because�
 
 1. **Main:** How does the weather change your mood and your plans? Use “forecast” and “temperature” in your answer.
    **Personal:** Which word helped you answer?
-2. **Main:** The model answer is “I think the weather changes my mood because I prefer sunny days.”. Replace one word with “humid”. Does the meaning change?
+2. **Main:** The model answer is “I think the weather changes my mood because I prefer sunny days”. Replace one word with “humid”. Does the meaning change?
    **Personal:** Which version sounds better?
-3. **Main:** Some people say “I think the weather changes my mood because I prefer sunny days.”. Use “mild” or “storm” to agree or disagree.
+3. **Main:** Some people say “I think the weather changes my mood because I prefer sunny days”. Use “mild” or “storm” to agree or disagree.
    **Personal:** What is your reason?
 4. **Main:** Tell a short story about “Weather, Mood & Daily Plans” using “season”, “umbrella”, and “sunshine”.
    **Personal:** Which word was hardest to use?

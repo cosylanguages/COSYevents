@@ -96,8 +96,8 @@ rounds:
         personal: Which sentence was easier?
       - main: Explain “worried” with three words. Your partner guesses the word. Then do “calm”.
         personal: Which word was harder to guess?
-      - main: 'Read: “I feel good today.”. Which word is it: “good” or “talk”?'
-        personal: Which word is in “I talk to my friend.”?
+      - main: 'Read: “I feel good today”. Which word is it: “good” or “talk”?'
+        personal: Which word is in “I talk to my friend”?
       - main: Choose “bad” or “friend” for “ask a friend how they are”. Say it in a short sentence.
         personal: Which word will you use today?
   - round: 2
@@ -218,8 +218,8 @@ Say it: I am tired today. / I feel good.
    **Personal:** Which sentence was easier?
 3. **Main:** Explain “worried” with three words. Your partner guesses the word. Then do “calm”.
    **Personal:** Which word was harder to guess?
-4. **Main:** Read: “I feel good today.”. Which word is it: “good” or “talk”?
-   **Personal:** Which word is in “I talk to my friend.”?
+4. **Main:** Read: “I feel good today”. Which word is it: “good” or “talk”?
+   **Personal:** Which word is in “I talk to my friend”?
 5. **Main:** Choose “bad” or “friend” for “ask a friend how they are”. Say it in a short sentence.
    **Personal:** Which word will you use today?
 

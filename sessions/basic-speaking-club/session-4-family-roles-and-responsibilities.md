@@ -96,8 +96,8 @@ rounds:
         personal: Which sentence was easier?
       - main: Explain “child” with three words. Your partner guesses the word. Then do “cook”.
         personal: Which word was harder to guess?
-      - main: 'Read: “I clean on Saturday.”. Which word is it: “clean” or “visit”?'
-        personal: Which word is in “We visit my mother on Sunday.”?
+      - main: 'Read: “I clean on Saturday”. Which word is it: “clean” or “visit”?'
+        personal: Which word is in “We visit my mother on Sunday”?
       - main: Choose “help” or “home” for “ask about a family”. Say it in a short sentence.
         personal: Which word will you use today?
   - round: 2
@@ -218,8 +218,8 @@ Say it: This is my sister. / She lives in my city.
    **Personal:** Which sentence was easier?
 3. **Main:** Explain “child” with three words. Your partner guesses the word. Then do “cook”.
    **Personal:** Which word was harder to guess?
-4. **Main:** Read: “I clean on Saturday.”. Which word is it: “clean” or “visit”?
-   **Personal:** Which word is in “We visit my mother on Sunday.”?
+4. **Main:** Read: “I clean on Saturday”. Which word is it: “clean” or “visit”?
+   **Personal:** Which word is in “We visit my mother on Sunday”?
 5. **Main:** Choose “help” or “home” for “ask about a family”. Say it in a short sentence.
    **Personal:** Which word will you use today?
 

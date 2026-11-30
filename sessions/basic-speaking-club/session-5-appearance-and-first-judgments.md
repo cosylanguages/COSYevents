@@ -96,8 +96,8 @@ rounds:
         personal: Which sentence was easier?
       - main: Explain “young” with three words. Your partner guesses the word. Then do “old”.
         personal: Which word was harder to guess?
-      - main: 'Read: “She has a nice smile.”. Which word is it: “smile” or “clothes”?'
-        personal: Which word is in “His clothes are black.”?
+      - main: 'Read: “She has a nice smile”. Which word is it: “smile” or “clothes”?'
+        personal: Which word is in “His clothes are black”?
       - main: Choose “glasses” or “beard” for “at the optician”. Say it in a short sentence.
         personal: Which word will you use today?
   - round: 2
@@ -218,8 +218,8 @@ Say it: She has long hair. / He is tall.
    **Personal:** Which sentence was easier?
 3. **Main:** Explain “young” with three words. Your partner guesses the word. Then do “old”.
    **Personal:** Which word was harder to guess?
-4. **Main:** Read: “She has a nice smile.”. Which word is it: “smile” or “clothes”?
-   **Personal:** Which word is in “His clothes are black.”?
+4. **Main:** Read: “She has a nice smile”. Which word is it: “smile” or “clothes”?
+   **Personal:** Which word is in “His clothes are black”?
 5. **Main:** Choose “glasses” or “beard” for “at the optician”. Say it in a short sentence.
    **Personal:** Which word will you use today?
 

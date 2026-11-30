@@ -98,7 +98,7 @@ rounds:
         personal: 'Which definition was harder to explain: “spacious” or “aesthetic”? Why?'
       - main: The examples are “Good storage hides clutter.” for “storage” and “A capsule wardrobe simplifies mornings.” for “capsule wardrobe”. Which one sounds more like real speech? Replace “impulse buy” with “wellbeing” in one of them and say what changes.
         personal: What picture or memory helps you remember “storage”?
-      - main: Choose three words from today that you would need in “Student A likes a tidy home. Student B keeps everything. Mediate a shared-room plan.”. Say why each one matters.
+      - main: Choose three words from today that you would need in “Student A likes a tidy home. Student B keeps everything. Mediate a shared-room plan”. Say why each one matters.
         personal: Which word from the ten would you like to use more confidently?
   - round: 2
     title: Discussion + hedging language
@@ -108,9 +108,9 @@ rounds:
     items:
       - main: How does owning fewer things change how people feel?
         personal: 'Which word from today helps you answer: “declutter”, “consumerism”, or “sentimental”? Use it in your answer.'
-      - main: The model answer is “As I see it, fewer things can reduce stress, but the real benefit comes from choosing what matters, not from owning nothing.”. Replace one word in it with “functional” or “spacious”. Does the meaning change?
+      - main: The model answer is “As I see it, fewer things can reduce stress, but the real benefit comes from choosing what matters, not from owning nothing”. Replace one word in it with “functional” or “spacious”. Does the meaning change?
         personal: Which version sounds more like you?
-      - main: Some people say “As I see it, fewer things can reduce stress, but the real benefit comes from choosing what matters, not from owning nothing.”. Which word from today (“aesthetic” or “storage”) would you use to challenge or support that view?
+      - main: Some people say “As I see it, fewer things can reduce stress, but the real benefit comes from choosing what matters, not from owning nothing”. Which word from today (“aesthetic” or “storage”) would you use to challenge or support that view?
         personal: What would change your mind?
       - main: 'Tell a short story about “Minimalism: Philosophy or Luxury?” using “impulse buy”, “capsule wardrobe”, and “wellbeing”. It can be real or invented.'
         personal: Which word was hardest to fit into the story?
@@ -222,7 +222,7 @@ Synonyms / antonyms: need = require ≠ have · use = employ ≠ waste · choose
    **Personal:** Which definition was harder to explain: “spacious” or “aesthetic”? Why?
 4. **Main:** The examples are “Good storage hides clutter.” for “storage” and “A capsule wardrobe simplifies mornings.” for “capsule wardrobe”. Which one sounds more like real speech? Replace “impulse buy” with “wellbeing” in one of them and say what changes.
    **Personal:** What picture or memory helps you remember “storage”?
-5. **Main:** Choose three words from today that you would need in “Student A likes a tidy home. Student B keeps everything. Mediate a shared-room plan.”. Say why each one matters.
+5. **Main:** Choose three words from today that you would need in “Student A likes a tidy home. Student B keeps everything. Mediate a shared-room plan”. Say why each one matters.
    **Personal:** Which word from the ten would you like to use more confidently?
 
 ## Round 2 — Discussion + hedging language (12 min)
@@ -233,9 +233,9 @@ Synonyms / antonyms: help = assist ≠ hinder · think = believe ≠ doubt · ne
 
 1. **Main:** How does owning fewer things change how people feel?
    **Personal:** Which word from today helps you answer: “declutter”, “consumerism”, or “sentimental”? Use it in your answer.
-2. **Main:** The model answer is “As I see it, fewer things can reduce stress, but the real benefit comes from choosing what matters, not from owning nothing.”. Replace one word in it with “functional” or “spacious”. Does the meaning change?
+2. **Main:** The model answer is “As I see it, fewer things can reduce stress, but the real benefit comes from choosing what matters, not from owning nothing”. Replace one word in it with “functional” or “spacious”. Does the meaning change?
    **Personal:** Which version sounds more like you?
-3. **Main:** Some people say “As I see it, fewer things can reduce stress, but the real benefit comes from choosing what matters, not from owning nothing.”. Which word from today (“aesthetic” or “storage”) would you use to challenge or support that view?
+3. **Main:** Some people say “As I see it, fewer things can reduce stress, but the real benefit comes from choosing what matters, not from owning nothing”. Which word from today (“aesthetic” or “storage”) would you use to challenge or support that view?
    **Personal:** What would change your mind?
 4. **Main:** Tell a short story about “Minimalism: Philosophy or Luxury?” using “impulse buy”, “capsule wardrobe”, and “wellbeing”. It can be real or invented.
    **Personal:** Which word was hardest to fit into the story?

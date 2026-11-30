@@ -98,7 +98,7 @@ rounds:
         personal: Which definition was more precise?
       - main: The examples are “Confidence grows with practice.” for “confidence” and “Exploration requires safety.” for “exploration”. Which register do they belong to, and how would you rewrite one for a formal audience?
         personal: Which example would persuade a sceptical reader?
-      - main: Choose “risk assessment” or “accessibility” as the most persuasive word for “Student A is a city planner. Student B uses a wheelchair. Redesign a route to the station.”. Justify your choice.
+      - main: Choose “risk assessment” or “accessibility” as the most persuasive word for “Student A is a city planner. Student B uses a wheelchair. Redesign a route to the station”. Justify your choice.
         personal: Which word would you cut first?
   - round: 2
     title: Debate + rhetorical frames
@@ -108,9 +108,9 @@ rounds:
     items:
       - main: How does technology both expand and contract our independence? Take a position and use “wayfinding” and “autonomy” to defend it.
         personal: What is the strongest counter-argument?
-      - main: The model answer is “It seems to me that technology expands reach while contracting competence, so independence depends on how it is used.”. Rewrite it for a sceptical academic audience, keeping “spatial literacy”.
+      - main: The model answer is “It seems to me that technology expands reach while contracting competence, so independence depends on how it is used”. Rewrite it for a sceptical academic audience, keeping “spatial literacy”.
         personal: 'What did you change: lexis, grammar, or tone?'
-      - main: Some people say “It seems to me that technology expands reach while contracting competence, so independence depends on how it is used.”. Use “GPS dependence” or “landmark” to challenge the claim, then qualify your challenge.
+      - main: Some people say “It seems to me that technology expands reach while contracting competence, so independence depends on how it is used”. Use “GPS dependence” or “landmark” to challenge the claim, then qualify your challenge.
         personal: What evidence would you need?
       - main: Tell a short case study about “Wayfinding, Access & the Meaning of Independence” using “mobility”, “confidence”, and “risk assessment”. End with a policy implication.
         personal: Who would benefit from your proposal?
@@ -222,7 +222,7 @@ Synonyms / antonyms: help = facilitate ≠ obstruct · think = contend ≠ dismi
    **Personal:** Which definition was more precise?
 4. **Main:** The examples are “Confidence grows with practice.” for “confidence” and “Exploration requires safety.” for “exploration”. Which register do they belong to, and how would you rewrite one for a formal audience?
    **Personal:** Which example would persuade a sceptical reader?
-5. **Main:** Choose “risk assessment” or “accessibility” as the most persuasive word for “Student A is a city planner. Student B uses a wheelchair. Redesign a route to the station.”. Justify your choice.
+5. **Main:** Choose “risk assessment” or “accessibility” as the most persuasive word for “Student A is a city planner. Student B uses a wheelchair. Redesign a route to the station”. Justify your choice.
    **Personal:** Which word would you cut first?
 
 ## Round 2 — Debate + rhetorical frames (12 min)
@@ -233,9 +233,9 @@ Synonyms / antonyms: need = necessitate ≠ forgo · use = utilise ≠ squander 
 
 1. **Main:** How does technology both expand and contract our independence? Take a position and use “wayfinding” and “autonomy” to defend it.
    **Personal:** What is the strongest counter-argument?
-2. **Main:** The model answer is “It seems to me that technology expands reach while contracting competence, so independence depends on how it is used.”. Rewrite it for a sceptical academic audience, keeping “spatial literacy”.
+2. **Main:** The model answer is “It seems to me that technology expands reach while contracting competence, so independence depends on how it is used”. Rewrite it for a sceptical academic audience, keeping “spatial literacy”.
    **Personal:** What did you change: lexis, grammar, or tone?
-3. **Main:** Some people say “It seems to me that technology expands reach while contracting competence, so independence depends on how it is used.”. Use “GPS dependence” or “landmark” to challenge the claim, then qualify your challenge.
+3. **Main:** Some people say “It seems to me that technology expands reach while contracting competence, so independence depends on how it is used”. Use “GPS dependence” or “landmark” to challenge the claim, then qualify your challenge.
    **Personal:** What evidence would you need?
 4. **Main:** Tell a short case study about “Wayfinding, Access & the Meaning of Independence” using “mobility”, “confidence”, and “risk assessment”. End with a policy implication.
    **Personal:** Who would benefit from your proposal?

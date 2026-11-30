@@ -98,7 +98,7 @@ rounds:
         personal: Which definition was more precise?
       - main: The examples are “Urgency is often manufactured.” for “urgency” and “Scheduling is a political act.” for “scheduling”. Which register do they belong to, and how would you rewrite one for a formal audience?
         personal: Which example would persuade a sceptical reader?
-      - main: Choose “attention span” or “temporality” as the most persuasive word for “Student A manages a diverse team. Student B raises a conflict about time norms. Mediate and propose a policy.”. Justify your choice.
+      - main: Choose “attention span” or “temporality” as the most persuasive word for “Student A manages a diverse team. Student B raises a conflict about time norms. Mediate and propose a policy”. Justify your choice.
         personal: Which word would you cut first?
   - round: 2
     title: Debate + rhetorical frames
@@ -108,9 +108,9 @@ rounds:
     items:
       - main: How does punctuality function as a form of power? Take a position and use “deadline” and “time pressure” to defend it.
         personal: What is the strongest counter-argument?
-      - main: The model answer is “A defensible view is that punctuality is presented as neutral, but it encodes particular cultural and economic assumptions.”. Rewrite it for a sceptical academic audience, keeping “procrastination”.
+      - main: The model answer is “A defensible view is that punctuality is presented as neutral, but it encodes particular cultural and economic assumptions”. Rewrite it for a sceptical academic audience, keeping “procrastination”.
         personal: 'What did you change: lexis, grammar, or tone?'
-      - main: Some people say “A defensible view is that punctuality is presented as neutral, but it encodes particular cultural and economic assumptions.”. Use “time discipline” or “temporal flexibility” to challenge the claim, then qualify your challenge.
+      - main: Some people say “A defensible view is that punctuality is presented as neutral, but it encodes particular cultural and economic assumptions”. Use “time discipline” or “temporal flexibility” to challenge the claim, then qualify your challenge.
         personal: What evidence would you need?
       - main: Tell a short case study about “Time Discipline, Power & Temporal Flexibility” using “flexible hours”, “urgency”, and “attention span”. End with a policy implication.
         personal: Who would benefit from your proposal?
@@ -222,7 +222,7 @@ Synonyms / antonyms: help = facilitate ≠ obstruct · think = contend ≠ dismi
    **Personal:** Which definition was more precise?
 4. **Main:** The examples are “Urgency is often manufactured.” for “urgency” and “Scheduling is a political act.” for “scheduling”. Which register do they belong to, and how would you rewrite one for a formal audience?
    **Personal:** Which example would persuade a sceptical reader?
-5. **Main:** Choose “attention span” or “temporality” as the most persuasive word for “Student A manages a diverse team. Student B raises a conflict about time norms. Mediate and propose a policy.”. Justify your choice.
+5. **Main:** Choose “attention span” or “temporality” as the most persuasive word for “Student A manages a diverse team. Student B raises a conflict about time norms. Mediate and propose a policy”. Justify your choice.
    **Personal:** Which word would you cut first?
 
 ## Round 2 — Debate + rhetorical frames (12 min)
@@ -233,9 +233,9 @@ Synonyms / antonyms: need = necessitate ≠ forgo · use = utilise ≠ squander 
 
 1. **Main:** How does punctuality function as a form of power? Take a position and use “deadline” and “time pressure” to defend it.
    **Personal:** What is the strongest counter-argument?
-2. **Main:** The model answer is “A defensible view is that punctuality is presented as neutral, but it encodes particular cultural and economic assumptions.”. Rewrite it for a sceptical academic audience, keeping “procrastination”.
+2. **Main:** The model answer is “A defensible view is that punctuality is presented as neutral, but it encodes particular cultural and economic assumptions”. Rewrite it for a sceptical academic audience, keeping “procrastination”.
    **Personal:** What did you change: lexis, grammar, or tone?
-3. **Main:** Some people say “A defensible view is that punctuality is presented as neutral, but it encodes particular cultural and economic assumptions.”. Use “time discipline” or “temporal flexibility” to challenge the claim, then qualify your challenge.
+3. **Main:** Some people say “A defensible view is that punctuality is presented as neutral, but it encodes particular cultural and economic assumptions”. Use “time discipline” or “temporal flexibility” to challenge the claim, then qualify your challenge.
    **Personal:** What evidence would you need?
 4. **Main:** Tell a short case study about “Time Discipline, Power & Temporal Flexibility” using “flexible hours”, “urgency”, and “attention span”. End with a policy implication.
    **Personal:** Who would benefit from your proposal?
@@ -330,7 +330,7 @@ Self-check — tick the statements you can do:
 - I can argue a position on time discipline, power & temporal flexibility with evidence and concession.
 - I can analyse: How does punctuality function as a form of power?
 - I can lead: mediate a cross-cultural conflict.
-- I can use the target grammar: Subjunctive and formal stance: It is essential that..., Were I to....
+- I can use the target grammar: Subjunctive and formal stance: It is essential that..., Were I to...
 
 Exit ticket: write one word, one sentence and one question for next time.
 

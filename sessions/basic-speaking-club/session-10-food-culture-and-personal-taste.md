@@ -96,8 +96,8 @@ rounds:
         personal: Which sentence was easier?
       - main: Explain “meat” with three words. Your partner guesses the word. Then do “fish”.
         personal: Which word was harder to guess?
-      - main: 'Read: “This cake is too sweet.”. Which word is it: “sweet” or “cook”?'
-        personal: Which word is in “I cook on Sunday.”?
+      - main: 'Read: “This cake is too sweet”. Which word is it: “sweet” or “cook”?'
+        personal: Which word is in “I cook on Sunday”?
       - main: Choose “salt” or “taste” for “talk about food from your country”. Say it in a short sentence.
         personal: Which word will you use today?
   - round: 2
@@ -218,8 +218,8 @@ Say it: In my country we eat rice. / It is very good.
    **Personal:** Which sentence was easier?
 3. **Main:** Explain “meat” with three words. Your partner guesses the word. Then do “fish”.
    **Personal:** Which word was harder to guess?
-4. **Main:** Read: “This cake is too sweet.”. Which word is it: “sweet” or “cook”?
-   **Personal:** Which word is in “I cook on Sunday.”?
+4. **Main:** Read: “This cake is too sweet”. Which word is it: “sweet” or “cook”?
+   **Personal:** Which word is in “I cook on Sunday”?
 5. **Main:** Choose “salt” or “taste” for “talk about food from your country”. Say it in a short sentence.
    **Personal:** Which word will you use today?
 

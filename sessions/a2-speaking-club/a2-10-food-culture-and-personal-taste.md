@@ -98,7 +98,7 @@ rounds:
         personal: Which word was easier to explain?
       - main: 'Which example sounds more natural: “This dish is from my country.” for “dish” or “I have a snack at four.” for “snack”? Why?'
         personal: Which example can you use this week?
-      - main: Choose two words for “Student A pitches a menu for a family dinner. Student B is the family cook. Decide together.”. Say why each one matters.
+      - main: Choose two words for “Student A pitches a menu for a family dinner. Student B is the family cook. Decide together”. Say why each one matters.
         personal: Which word will you use first?
   - round: 2
     title: Discussion + opinion frames
@@ -108,9 +108,9 @@ rounds:
     items:
       - main: How important is seasonal food to you? Why? Use “ingredient” and “recipe” in your answer.
         personal: Which word helped you answer?
-      - main: The model answer is “I would say seasonal food tastes better and is often cheaper.”. Replace one word with “spicy”. Does the meaning change?
+      - main: The model answer is “I would say seasonal food tastes better and is often cheaper”. Replace one word with “spicy”. Does the meaning change?
         personal: Which version sounds better?
-      - main: Some people say “I would say seasonal food tastes better and is often cheaper.”. Use “sweet” or “sour” to agree or disagree.
+      - main: Some people say “I would say seasonal food tastes better and is often cheaper”. Use “sweet” or “sour” to agree or disagree.
         personal: What is your reason?
       - main: Tell a short story about “Flavours, Ingredients & Family Food” using “portion”, “seasonal”, and “taste”.
         personal: Which word was hardest to use?
@@ -220,7 +220,7 @@ Say it: It tastes… / We eat it with…
    **Personal:** Which word was easier to explain?
 4. **Main:** Which example sounds more natural: “This dish is from my country.” for “dish” or “I have a snack at four.” for “snack”? Why?
    **Personal:** Which example can you use this week?
-5. **Main:** Choose two words for “Student A pitches a menu for a family dinner. Student B is the family cook. Decide together.”. Say why each one matters.
+5. **Main:** Choose two words for “Student A pitches a menu for a family dinner. Student B is the family cook. Decide together”. Say why each one matters.
    **Personal:** Which word will you use first?
 
 ## Round 2 — Discussion + opinion frames (10 min)
@@ -229,9 +229,9 @@ Frames: In my opinion… / I think… because… / For me… / I agree because�
 
 1. **Main:** How important is seasonal food to you? Why? Use “ingredient” and “recipe” in your answer.
    **Personal:** Which word helped you answer?
-2. **Main:** The model answer is “I would say seasonal food tastes better and is often cheaper.”. Replace one word with “spicy”. Does the meaning change?
+2. **Main:** The model answer is “I would say seasonal food tastes better and is often cheaper”. Replace one word with “spicy”. Does the meaning change?
    **Personal:** Which version sounds better?
-3. **Main:** Some people say “I would say seasonal food tastes better and is often cheaper.”. Use “sweet” or “sour” to agree or disagree.
+3. **Main:** Some people say “I would say seasonal food tastes better and is often cheaper”. Use “sweet” or “sour” to agree or disagree.
    **Personal:** What is your reason?
 4. **Main:** Tell a short story about “Flavours, Ingredients & Family Food” using “portion”, “seasonal”, and “taste”.
    **Personal:** Which word was hardest to use?

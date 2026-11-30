@@ -96,8 +96,8 @@ rounds:
         personal: Which sentence was easier?
       - main: Explain “bus” with three words. Your partner guesses the word. Then do “hurry”.
         personal: Which word was harder to guess?
-      - main: 'Read: “I brush my teeth.”. Which word is it: “brush” or “early”?'
-        personal: Which word is in “I wake up early.”?
+      - main: 'Read: “I brush my teeth”. Which word is it: “brush” or “early”?'
+        personal: Which word is in “I wake up early”?
       - main: Choose “work” or “tired” for “buy breakfast”. Say it in a short sentence.
         personal: Which word will you use today?
   - round: 2
@@ -218,8 +218,8 @@ Say it: I wake up at seven. / I drink coffee.
    **Personal:** Which sentence was easier?
 3. **Main:** Explain “bus” with three words. Your partner guesses the word. Then do “hurry”.
    **Personal:** Which word was harder to guess?
-4. **Main:** Read: “I brush my teeth.”. Which word is it: “brush” or “early”?
-   **Personal:** Which word is in “I wake up early.”?
+4. **Main:** Read: “I brush my teeth”. Which word is it: “brush” or “early”?
+   **Personal:** Which word is in “I wake up early”?
 5. **Main:** Choose “work” or “tired” for “buy breakfast”. Say it in a short sentence.
    **Personal:** Which word will you use today?
 

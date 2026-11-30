@@ -98,7 +98,7 @@ rounds:
         personal: Which definition was more precise?
       - main: The examples are “Quiet ambition is often invisible.” for “quiet ambition” and “Burnout is structural, not personal.” for “burnout”. Which register do they belong to, and how would you rewrite one for a formal audience?
         personal: Which example would persuade a sceptical reader?
-      - main: Choose “leverage” or “purpose” as the most persuasive word for “Student A is a freelancer. Student B is a client. Mediate a dispute about scope, late payment and boundaries.”. Justify your choice.
+      - main: Choose “leverage” or “purpose” as the most persuasive word for “Student A is a freelancer. Student B is a client. Mediate a dispute about scope, late payment and boundaries”. Justify your choice.
         personal: Which word would you cut first?
   - round: 2
     title: Debate + rhetorical frames
@@ -108,9 +108,9 @@ rounds:
     items:
       - main: How far is a portfolio career liberating, and where does it become precarious? Take a position and use “precarity” and “portfolio career” to defend it.
         personal: What is the strongest counter-argument?
-      - main: The model answer is “One could argue that a portfolio career trades security for autonomy, so its value depends on your safety net.”. Rewrite it for a sceptical academic audience, keeping “remuneration”.
+      - main: The model answer is “One could argue that a portfolio career trades security for autonomy, so its value depends on your safety net”. Rewrite it for a sceptical academic audience, keeping “remuneration”.
         personal: 'What did you change: lexis, grammar, or tone?'
-      - main: Some people say “One could argue that a portfolio career trades security for autonomy, so its value depends on your safety net.”. Use “autonomy” or “career capital” to challenge the claim, then qualify your challenge.
+      - main: Some people say “One could argue that a portfolio career trades security for autonomy, so its value depends on your safety net”. Use “autonomy” or “career capital” to challenge the claim, then qualify your challenge.
         personal: What evidence would you need?
       - main: Tell a short case study about “Portfolio Careers, Precarity & the Future of Work” using “downshifting”, “quiet ambition”, and “leverage”. End with a policy implication.
         personal: Who would benefit from your proposal?
@@ -222,7 +222,7 @@ Synonyms / antonyms: help = facilitate ≠ obstruct · think = contend ≠ dismi
    **Personal:** Which definition was more precise?
 4. **Main:** The examples are “Quiet ambition is often invisible.” for “quiet ambition” and “Burnout is structural, not personal.” for “burnout”. Which register do they belong to, and how would you rewrite one for a formal audience?
    **Personal:** Which example would persuade a sceptical reader?
-5. **Main:** Choose “leverage” or “purpose” as the most persuasive word for “Student A is a freelancer. Student B is a client. Mediate a dispute about scope, late payment and boundaries.”. Justify your choice.
+5. **Main:** Choose “leverage” or “purpose” as the most persuasive word for “Student A is a freelancer. Student B is a client. Mediate a dispute about scope, late payment and boundaries”. Justify your choice.
    **Personal:** Which word would you cut first?
 
 ## Round 2 — Debate + rhetorical frames (12 min)
@@ -233,9 +233,9 @@ Synonyms / antonyms: need = necessitate ≠ forgo · use = utilise ≠ squander 
 
 1. **Main:** How far is a portfolio career liberating, and where does it become precarious? Take a position and use “precarity” and “portfolio career” to defend it.
    **Personal:** What is the strongest counter-argument?
-2. **Main:** The model answer is “One could argue that a portfolio career trades security for autonomy, so its value depends on your safety net.”. Rewrite it for a sceptical academic audience, keeping “remuneration”.
+2. **Main:** The model answer is “One could argue that a portfolio career trades security for autonomy, so its value depends on your safety net”. Rewrite it for a sceptical academic audience, keeping “remuneration”.
    **Personal:** What did you change: lexis, grammar, or tone?
-3. **Main:** Some people say “One could argue that a portfolio career trades security for autonomy, so its value depends on your safety net.”. Use “autonomy” or “career capital” to challenge the claim, then qualify your challenge.
+3. **Main:** Some people say “One could argue that a portfolio career trades security for autonomy, so its value depends on your safety net”. Use “autonomy” or “career capital” to challenge the claim, then qualify your challenge.
    **Personal:** What evidence would you need?
 4. **Main:** Tell a short case study about “Portfolio Careers, Precarity & the Future of Work” using “downshifting”, “quiet ambition”, and “leverage”. End with a policy implication.
    **Personal:** Who would benefit from your proposal?
@@ -331,7 +331,7 @@ Self-check — tick the statements you can do:
 - I can argue a position on portfolio careers, precarity & the future of work with evidence and concession.
 - I can analyse: How far is a portfolio career liberating, and where does it become precarious?
 - I can lead: mediate a freelance contract dispute.
-- I can use the target grammar: Cleft sentences: What matters is..., It is ... that....
+- I can use the target grammar: Cleft sentences: What matters is..., It is ... that...
 
 Exit ticket: write one word, one sentence and one question for next time.
 

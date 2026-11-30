@@ -96,8 +96,8 @@ rounds:
         personal: Which sentence was easier?
       - main: Explain “money” with three words. Your partner guesses the word. Then do “meeting”.
         personal: Which word was harder to guess?
-      - main: 'Read: “My computer is old.”. Which word is it: “computer” or “break”?'
-        personal: Which word is in “My break is at one.”?
+      - main: 'Read: “My computer is old”. Which word is it: “computer” or “break”?'
+        personal: Which word is in “My break is at one”?
       - main: Choose “email” or “start” for “ask about a job”. Say it in a short sentence.
         personal: Which word will you use today?
   - round: 2
@@ -218,8 +218,8 @@ Say it: I work in a shop. / I start at nine.
    **Personal:** Which sentence was easier?
 3. **Main:** Explain “money” with three words. Your partner guesses the word. Then do “meeting”.
    **Personal:** Which word was harder to guess?
-4. **Main:** Read: “My computer is old.”. Which word is it: “computer” or “break”?
-   **Personal:** Which word is in “My break is at one.”?
+4. **Main:** Read: “My computer is old”. Which word is it: “computer” or “break”?
+   **Personal:** Which word is in “My break is at one”?
 5. **Main:** Choose “email” or “start” for “ask about a job”. Say it in a short sentence.
    **Personal:** Which word will you use today?
 

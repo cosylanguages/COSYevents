@@ -98,7 +98,7 @@ rounds:
         personal: Which definition was more precise?
       - main: The examples are “Care needs reciprocity.” for “reciprocity” and “Care can limit autonomy.” for “autonomy”. Which register do they belong to, and how would you rewrite one for a formal audience?
         personal: Which example would persuade a sceptical reader?
-      - main: Choose “kinship” or “negotiation” as the most persuasive word for “Student A wants to move abroad. Student B expects them to care for a parent. Mediate the conflict.”. Justify your choice.
+      - main: Choose “kinship” or “negotiation” as the most persuasive word for “Student A wants to move abroad. Student B expects them to care for a parent. Mediate the conflict”. Justify your choice.
         personal: Which word would you cut first?
   - round: 2
     title: Debate + rhetorical frames
@@ -108,9 +108,9 @@ rounds:
     items:
       - main: When does filial piety become a virtue, and when does it become an unfair burden? Take a position and use “intergenerational” and “care burden” to defend it.
         personal: What is the strongest counter-argument?
-      - main: The model answer is “A defensible view is that filial piety is valuable when it is chosen, but harmful when it is imposed without support.”. Rewrite it for a sceptical academic audience, keeping “filial piety”.
+      - main: The model answer is “A defensible view is that filial piety is valuable when it is chosen, but harmful when it is imposed without support”. Rewrite it for a sceptical academic audience, keeping “filial piety”.
         personal: 'What did you change: lexis, grammar, or tone?'
-      - main: Some people say “A defensible view is that filial piety is valuable when it is chosen, but harmful when it is imposed without support.”. Use “dependency ratio” or “emotional labour” to challenge the claim, then qualify your challenge.
+      - main: Some people say “A defensible view is that filial piety is valuable when it is chosen, but harmful when it is imposed without support”. Use “dependency ratio” or “emotional labour” to challenge the claim, then qualify your challenge.
         personal: What evidence would you need?
       - main: Tell a short case study about “Filial Piety, Care & the Family Burden” using “obligation”, “reciprocity”, and “kinship”. End with a policy implication.
         personal: Who would benefit from your proposal?
@@ -222,7 +222,7 @@ Synonyms / antonyms: help = facilitate ≠ obstruct · think = contend ≠ dismi
    **Personal:** Which definition was more precise?
 4. **Main:** The examples are “Care needs reciprocity.” for “reciprocity” and “Care can limit autonomy.” for “autonomy”. Which register do they belong to, and how would you rewrite one for a formal audience?
    **Personal:** Which example would persuade a sceptical reader?
-5. **Main:** Choose “kinship” or “negotiation” as the most persuasive word for “Student A wants to move abroad. Student B expects them to care for a parent. Mediate the conflict.”. Justify your choice.
+5. **Main:** Choose “kinship” or “negotiation” as the most persuasive word for “Student A wants to move abroad. Student B expects them to care for a parent. Mediate the conflict”. Justify your choice.
    **Personal:** Which word would you cut first?
 
 ## Round 2 — Debate + rhetorical frames (12 min)
@@ -233,9 +233,9 @@ Synonyms / antonyms: need = necessitate ≠ forgo · use = utilise ≠ squander 
 
 1. **Main:** When does filial piety become a virtue, and when does it become an unfair burden? Take a position and use “intergenerational” and “care burden” to defend it.
    **Personal:** What is the strongest counter-argument?
-2. **Main:** The model answer is “A defensible view is that filial piety is valuable when it is chosen, but harmful when it is imposed without support.”. Rewrite it for a sceptical academic audience, keeping “filial piety”.
+2. **Main:** The model answer is “A defensible view is that filial piety is valuable when it is chosen, but harmful when it is imposed without support”. Rewrite it for a sceptical academic audience, keeping “filial piety”.
    **Personal:** What did you change: lexis, grammar, or tone?
-3. **Main:** Some people say “A defensible view is that filial piety is valuable when it is chosen, but harmful when it is imposed without support.”. Use “dependency ratio” or “emotional labour” to challenge the claim, then qualify your challenge.
+3. **Main:** Some people say “A defensible view is that filial piety is valuable when it is chosen, but harmful when it is imposed without support”. Use “dependency ratio” or “emotional labour” to challenge the claim, then qualify your challenge.
    **Personal:** What evidence would you need?
 4. **Main:** Tell a short case study about “Filial Piety, Care & the Family Burden” using “obligation”, “reciprocity”, and “kinship”. End with a policy implication.
    **Personal:** Who would benefit from your proposal?
@@ -330,7 +330,7 @@ Self-check — tick the statements you can do:
 - I can argue a position on filial piety, care & the family burden with evidence and concession.
 - I can analyse: When does filial piety become a virtue, and when does it become an unfair burden?
 - I can lead: mediate a family dispute.
-- I can use the target grammar: Subjunctive and formal stance: It is essential that..., Were I to....
+- I can use the target grammar: Subjunctive and formal stance: It is essential that..., Were I to...
 
 Exit ticket: write one word, one sentence and one question for next time.
 

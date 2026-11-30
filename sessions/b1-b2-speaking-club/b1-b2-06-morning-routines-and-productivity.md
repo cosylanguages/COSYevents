@@ -98,7 +98,7 @@ rounds:
         personal: 'Which definition was harder to explain: “commute” or “deep work”? Why?'
       - main: The examples are “Habit stacking helps me exercise.” for “habit stacking” and “I feel energised after a walk.” for “energised”. Which one sounds more like real speech? Replace “screen” with “routine” in one of them and say what changes.
         personal: What picture or memory helps you remember “habit stacking”?
-      - main: Choose three words from today that you would need in “Student As mornings are chaotic. Student B is a coach. Diagnose the problem and agree on three changes.”. Say why each one matters.
+      - main: Choose three words from today that you would need in “Student As mornings are chaotic. Student B is a coach. Diagnose the problem and agree on three changes”. Say why each one matters.
         personal: Which word from the ten would you like to use more confidently?
   - round: 2
     title: Discussion + hedging language
@@ -108,9 +108,9 @@ rounds:
     items:
       - main: How much of the morning-routine trend is useful, and how much is hype?
         personal: 'Which word from today helps you answer: “cortisol”, “sleep debt”, or “morning person”? Use it in your answer.'
-      - main: The model answer is “It seems to me that a routine helps only if it fits your life; copying someone elses morning is a trend, not a strategy.”. Replace one word in it with “snooze” or “commute”. Does the meaning change?
+      - main: The model answer is “It seems to me that a routine helps only if it fits your life; copying someone elses morning is a trend, not a strategy”. Replace one word in it with “snooze” or “commute”. Does the meaning change?
         personal: Which version sounds more like you?
-      - main: Some people say “It seems to me that a routine helps only if it fits your life; copying someone elses morning is a trend, not a strategy.”. Which word from today (“deep work” or “habit stacking”) would you use to challenge or support that view?
+      - main: Some people say “It seems to me that a routine helps only if it fits your life; copying someone elses morning is a trend, not a strategy”. Which word from today (“deep work” or “habit stacking”) would you use to challenge or support that view?
         personal: What would change your mind?
       - main: 'Tell a short story about “Morning Routines: Tool or Trend?” using “screen”, “energised”, and “routine”. It can be real or invented.'
         personal: Which word was hardest to fit into the story?
@@ -222,7 +222,7 @@ Synonyms / antonyms: need = require ≠ have · use = employ ≠ waste · proble
    **Personal:** Which definition was harder to explain: “commute” or “deep work”? Why?
 4. **Main:** The examples are “Habit stacking helps me exercise.” for “habit stacking” and “I feel energised after a walk.” for “energised”. Which one sounds more like real speech? Replace “screen” with “routine” in one of them and say what changes.
    **Personal:** What picture or memory helps you remember “habit stacking”?
-5. **Main:** Choose three words from today that you would need in “Student As mornings are chaotic. Student B is a coach. Diagnose the problem and agree on three changes.”. Say why each one matters.
+5. **Main:** Choose three words from today that you would need in “Student As mornings are chaotic. Student B is a coach. Diagnose the problem and agree on three changes”. Say why each one matters.
    **Personal:** Which word from the ten would you like to use more confidently?
 
 ## Round 2 — Discussion + hedging language (12 min)
@@ -233,9 +233,9 @@ Synonyms / antonyms: help = assist ≠ hinder · think = believe ≠ doubt · ne
 
 1. **Main:** How much of the morning-routine trend is useful, and how much is hype?
    **Personal:** Which word from today helps you answer: “cortisol”, “sleep debt”, or “morning person”? Use it in your answer.
-2. **Main:** The model answer is “It seems to me that a routine helps only if it fits your life; copying someone elses morning is a trend, not a strategy.”. Replace one word in it with “snooze” or “commute”. Does the meaning change?
+2. **Main:** The model answer is “It seems to me that a routine helps only if it fits your life; copying someone elses morning is a trend, not a strategy”. Replace one word in it with “snooze” or “commute”. Does the meaning change?
    **Personal:** Which version sounds more like you?
-3. **Main:** Some people say “It seems to me that a routine helps only if it fits your life; copying someone elses morning is a trend, not a strategy.”. Which word from today (“deep work” or “habit stacking”) would you use to challenge or support that view?
+3. **Main:** Some people say “It seems to me that a routine helps only if it fits your life; copying someone elses morning is a trend, not a strategy”. Which word from today (“deep work” or “habit stacking”) would you use to challenge or support that view?
    **Personal:** What would change your mind?
 4. **Main:** Tell a short story about “Morning Routines: Tool or Trend?” using “screen”, “energised”, and “routine”. It can be real or invented.
    **Personal:** Which word was hardest to fit into the story?

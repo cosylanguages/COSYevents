@@ -96,8 +96,8 @@ rounds:
         personal: Which sentence was easier?
       - main: Explain “dance” with three words. Your partner guesses the word. Then do “read”.
         personal: Which word was harder to guess?
-      - main: 'Read: “I draw people.”. Which word is it: “draw” or “class”?'
-        personal: Which word is in “My class is on Tuesday.”?
+      - main: 'Read: “I draw people”. Which word is it: “draw” or “class”?'
+        personal: Which word is in “My class is on Tuesday”?
       - main: Choose “learn” or “free time” for “ask about a class”. Say it in a short sentence.
         personal: Which word will you use today?
   - round: 2
@@ -218,8 +218,8 @@ Say it: My hobby is music. / I play the guitar.
    **Personal:** Which sentence was easier?
 3. **Main:** Explain “dance” with three words. Your partner guesses the word. Then do “read”.
    **Personal:** Which word was harder to guess?
-4. **Main:** Read: “I draw people.”. Which word is it: “draw” or “class”?
-   **Personal:** Which word is in “My class is on Tuesday.”?
+4. **Main:** Read: “I draw people”. Which word is it: “draw” or “class”?
+   **Personal:** Which word is in “My class is on Tuesday”?
 5. **Main:** Choose “learn” or “free time” for “ask about a class”. Say it in a short sentence.
    **Personal:** Which word will you use today?
 

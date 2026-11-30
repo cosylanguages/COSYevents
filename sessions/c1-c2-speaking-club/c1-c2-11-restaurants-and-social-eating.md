@@ -98,7 +98,7 @@ rounds:
         personal: Which definition was more precise?
       - main: The examples are “Tell us about any dietary requirement.” for “dietary requirement” and “Exclusivity raises prices.” for “exclusivity”. Which register do they belong to, and how would you rewrite one for a formal audience?
         personal: Which example would persuade a sceptical reader?
-      - main: Choose “ambience” or “ritual” as the most persuasive word for “Student A is a restaurant critic. Student B is a restaurateur. Debate authenticity, pricing and hospitality.”. Justify your choice.
+      - main: Choose “ambience” or “ritual” as the most persuasive word for “Student A is a restaurant critic. Student B is a restaurateur. Debate authenticity, pricing and hospitality”. Justify your choice.
         personal: Which word would you cut first?
   - round: 2
     title: Debate + rhetorical frames
@@ -108,9 +108,9 @@ rounds:
     items:
       - main: What would be gained and lost by abolishing tipping for a service charge? Take a position and use “gastronomy” and “conviviality” to defend it.
         personal: What is the strongest counter-argument?
-      - main: The model answer is “The stronger argument is that tipping hides labour costs and makes pay unpredictable, so a transparent service charge is fairer.”. Rewrite it for a sceptical academic audience, keeping “hospitality”.
+      - main: The model answer is “The stronger argument is that tipping hides labour costs and makes pay unpredictable, so a transparent service charge is fairer”. Rewrite it for a sceptical academic audience, keeping “hospitality”.
         personal: 'What did you change: lexis, grammar, or tone?'
-      - main: Some people say “The stronger argument is that tipping hides labour costs and makes pay unpredictable, so a transparent service charge is fairer.”. Use “service economy” or “tipping” to challenge the claim, then qualify your challenge.
+      - main: Some people say “The stronger argument is that tipping hides labour costs and makes pay unpredictable, so a transparent service charge is fairer”. Use “service economy” or “tipping” to challenge the claim, then qualify your challenge.
         personal: What evidence would you need?
       - main: Tell a short case study about “Tipping, Service & the Ethics of Hospitality” using “reservation”, “dietary requirement”, and “ambience”. End with a policy implication.
         personal: Who would benefit from your proposal?
@@ -222,7 +222,7 @@ Synonyms / antonyms: help = facilitate ≠ obstruct · think = contend ≠ dismi
    **Personal:** Which definition was more precise?
 4. **Main:** The examples are “Tell us about any dietary requirement.” for “dietary requirement” and “Exclusivity raises prices.” for “exclusivity”. Which register do they belong to, and how would you rewrite one for a formal audience?
    **Personal:** Which example would persuade a sceptical reader?
-5. **Main:** Choose “ambience” or “ritual” as the most persuasive word for “Student A is a restaurant critic. Student B is a restaurateur. Debate authenticity, pricing and hospitality.”. Justify your choice.
+5. **Main:** Choose “ambience” or “ritual” as the most persuasive word for “Student A is a restaurant critic. Student B is a restaurateur. Debate authenticity, pricing and hospitality”. Justify your choice.
    **Personal:** Which word would you cut first?
 
 ## Round 2 — Debate + rhetorical frames (12 min)
@@ -233,9 +233,9 @@ Synonyms / antonyms: need = necessitate ≠ forgo · use = utilise ≠ squander 
 
 1. **Main:** What would be gained and lost by abolishing tipping for a service charge? Take a position and use “gastronomy” and “conviviality” to defend it.
    **Personal:** What is the strongest counter-argument?
-2. **Main:** The model answer is “The stronger argument is that tipping hides labour costs and makes pay unpredictable, so a transparent service charge is fairer.”. Rewrite it for a sceptical academic audience, keeping “hospitality”.
+2. **Main:** The model answer is “The stronger argument is that tipping hides labour costs and makes pay unpredictable, so a transparent service charge is fairer”. Rewrite it for a sceptical academic audience, keeping “hospitality”.
    **Personal:** What did you change: lexis, grammar, or tone?
-3. **Main:** Some people say “The stronger argument is that tipping hides labour costs and makes pay unpredictable, so a transparent service charge is fairer.”. Use “service economy” or “tipping” to challenge the claim, then qualify your challenge.
+3. **Main:** Some people say “The stronger argument is that tipping hides labour costs and makes pay unpredictable, so a transparent service charge is fairer”. Use “service economy” or “tipping” to challenge the claim, then qualify your challenge.
    **Personal:** What evidence would you need?
 4. **Main:** Tell a short case study about “Tipping, Service & the Ethics of Hospitality” using “reservation”, “dietary requirement”, and “ambience”. End with a policy implication.
    **Personal:** Who would benefit from your proposal?

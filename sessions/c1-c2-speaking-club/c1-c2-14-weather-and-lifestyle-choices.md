@@ -98,7 +98,7 @@ rounds:
         personal: Which definition was more precise?
       - main: The examples are “Seasonality affects work.” for “seasonality” and “Climate justice is a growing demand.” for “justice”. Which register do they belong to, and how would you rewrite one for a formal audience?
         personal: Which example would persuade a sceptical reader?
-      - main: Choose “risk exposure” or “prospects” as the most persuasive word for “Student A is a mayor. Student B is a community organiser. Mediate a budget for flood defence and heat protection.”. Justify your choice.
+      - main: Choose “risk exposure” or “prospects” as the most persuasive word for “Student A is a mayor. Student B is a community organiser. Mediate a budget for flood defence and heat protection”. Justify your choice.
         personal: Which word would you cut first?
   - round: 2
     title: Debate + rhetorical frames
@@ -108,9 +108,9 @@ rounds:
     items:
       - main: Why is adaptation as much political as technical? Take a position and use “climate” and “adaptation” to defend it.
         personal: What is the strongest counter-argument?
-      - main: The model answer is “One could argue that adaptation is mostly political, because decisions about who is protected and who pays are distributional.”. Rewrite it for a sceptical academic audience, keeping “vulnerability”.
+      - main: The model answer is “One could argue that adaptation is mostly political, because decisions about who is protected and who pays are distributional”. Rewrite it for a sceptical academic audience, keeping “vulnerability”.
         personal: 'What did you change: lexis, grammar, or tone?'
-      - main: Some people say “One could argue that adaptation is mostly political, because decisions about who is protected and who pays are distributional.”. Use “resilience” or “migration” to challenge the claim, then qualify your challenge.
+      - main: Some people say “One could argue that adaptation is mostly political, because decisions about who is protected and who pays are distributional”. Use “resilience” or “migration” to challenge the claim, then qualify your challenge.
         personal: What evidence would you need?
       - main: Tell a short case study about “Climate Adaptation, Vulnerability & Justice” using “infrastructure”, “seasonality”, and “risk exposure”. End with a policy implication.
         personal: Who would benefit from your proposal?
@@ -222,7 +222,7 @@ Synonyms / antonyms: help = facilitate ≠ obstruct · think = contend ≠ dismi
    **Personal:** Which definition was more precise?
 4. **Main:** The examples are “Seasonality affects work.” for “seasonality” and “Climate justice is a growing demand.” for “justice”. Which register do they belong to, and how would you rewrite one for a formal audience?
    **Personal:** Which example would persuade a sceptical reader?
-5. **Main:** Choose “risk exposure” or “prospects” as the most persuasive word for “Student A is a mayor. Student B is a community organiser. Mediate a budget for flood defence and heat protection.”. Justify your choice.
+5. **Main:** Choose “risk exposure” or “prospects” as the most persuasive word for “Student A is a mayor. Student B is a community organiser. Mediate a budget for flood defence and heat protection”. Justify your choice.
    **Personal:** Which word would you cut first?
 
 ## Round 2 — Debate + rhetorical frames (12 min)
@@ -233,9 +233,9 @@ Synonyms / antonyms: need = necessitate ≠ forgo · use = utilise ≠ squander 
 
 1. **Main:** Why is adaptation as much political as technical? Take a position and use “climate” and “adaptation” to defend it.
    **Personal:** What is the strongest counter-argument?
-2. **Main:** The model answer is “One could argue that adaptation is mostly political, because decisions about who is protected and who pays are distributional.”. Rewrite it for a sceptical academic audience, keeping “vulnerability”.
+2. **Main:** The model answer is “One could argue that adaptation is mostly political, because decisions about who is protected and who pays are distributional”. Rewrite it for a sceptical academic audience, keeping “vulnerability”.
    **Personal:** What did you change: lexis, grammar, or tone?
-3. **Main:** Some people say “One could argue that adaptation is mostly political, because decisions about who is protected and who pays are distributional.”. Use “resilience” or “migration” to challenge the claim, then qualify your challenge.
+3. **Main:** Some people say “One could argue that adaptation is mostly political, because decisions about who is protected and who pays are distributional”. Use “resilience” or “migration” to challenge the claim, then qualify your challenge.
    **Personal:** What evidence would you need?
 4. **Main:** Tell a short case study about “Climate Adaptation, Vulnerability & Justice” using “infrastructure”, “seasonality”, and “risk exposure”. End with a policy implication.
    **Personal:** Who would benefit from your proposal?
@@ -331,7 +331,7 @@ Self-check — tick the statements you can do:
 - I can argue a position on climate adaptation, vulnerability & justice with evidence and concession.
 - I can analyse: Why is adaptation as much political as technical?
 - I can lead: mediate a climate adaptation budget.
-- I can use the target grammar: Cleft sentences: What matters is..., It is ... that....
+- I can use the target grammar: Cleft sentences: What matters is..., It is ... that...
 
 Exit ticket: write one word, one sentence and one question for next time.
 

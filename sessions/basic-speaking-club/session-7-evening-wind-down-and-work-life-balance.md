@@ -96,8 +96,8 @@ rounds:
         personal: Which sentence was easier?
       - main: Explain “relax” with three words. Your partner guesses the word. Then do “tired”.
         personal: Which word was harder to guess?
-      - main: 'Read: “I read a book in bed.”. Which word is it: “book” or “music”?'
-        personal: Which word is in “I listen to music.”?
+      - main: 'Read: “I read a book in bed”. Which word is it: “book” or “music”?'
+        personal: Which word is in “I listen to music”?
       - main: Choose “tea” or “bed” for “invite a friend for dinner”. Say it in a short sentence.
         personal: Which word will you use today?
   - round: 2
@@ -218,8 +218,8 @@ Say it: In the evening I watch TV. / I relax at home.
    **Personal:** Which sentence was easier?
 3. **Main:** Explain “relax” with three words. Your partner guesses the word. Then do “tired”.
    **Personal:** Which word was harder to guess?
-4. **Main:** Read: “I read a book in bed.”. Which word is it: “book” or “music”?
-   **Personal:** Which word is in “I listen to music.”?
+4. **Main:** Read: “I read a book in bed”. Which word is it: “book” or “music”?
+   **Personal:** Which word is in “I listen to music”?
 5. **Main:** Choose “tea” or “bed” for “invite a friend for dinner”. Say it in a short sentence.
    **Personal:** Which word will you use today?
 

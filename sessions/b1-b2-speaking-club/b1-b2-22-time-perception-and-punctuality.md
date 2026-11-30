@@ -98,7 +98,7 @@ rounds:
         personal: 'Which definition was harder to explain: “flexible schedule” or “flexible hours”? Why?'
       - main: The examples are “Urgency is often artificial.” for “urgency” and “Scheduling protects priorities.” for “scheduling”. Which one sounds more like real speech? Replace “attention” with “work-life” in one of them and say what changes.
         personal: What picture or memory helps you remember “urgency”?
-      - main: Choose three words from today that you would need in “Student A is frustrated by a colleagues lateness. Student B explains a different cultural norm. Find a compromise.”. Say why each one matters.
+      - main: Choose three words from today that you would need in “Student A is frustrated by a colleagues lateness. Student B explains a different cultural norm. Find a compromise”. Say why each one matters.
         personal: Which word from the ten would you like to use more confidently?
   - round: 2
     title: Discussion + hedging language
@@ -108,9 +108,9 @@ rounds:
     items:
       - main: How universal is punctuality as a value?
         personal: 'Which word from today helps you answer: “deadline”, “time pressure”, or “procrastination”? Use it in your answer.'
-      - main: 'The model answer is “I would argue that punctuality is cultural: it reflects how a society treats time, not how much it respects people.”. Replace one word in it with “strict schedule” or “flexible schedule”. Does the meaning change?'
+      - main: 'The model answer is “I would argue that punctuality is cultural: it reflects how a society treats time, not how much it respects people”. Replace one word in it with “strict schedule” or “flexible schedule”. Does the meaning change?'
         personal: Which version sounds more like you?
-      - main: 'Some people say “I would argue that punctuality is cultural: it reflects how a society treats time, not how much it respects people.”. Which word from today (“flexible hours” or “urgency”) would you use to challenge or support that view?'
+      - main: 'Some people say “I would argue that punctuality is cultural: it reflects how a society treats time, not how much it respects people”. Which word from today (“flexible hours” or “urgency”) would you use to challenge or support that view?'
         personal: What would change your mind?
       - main: Tell a short story about “Punctuality, Power & Cultural Time” using “attention”, “scheduling”, and “work-life”. It can be real or invented.
         personal: Which word was hardest to fit into the story?
@@ -222,7 +222,7 @@ Synonyms / antonyms: need = require ≠ have · use = employ ≠ waste · choose
    **Personal:** Which definition was harder to explain: “flexible schedule” or “flexible hours”? Why?
 4. **Main:** The examples are “Urgency is often artificial.” for “urgency” and “Scheduling protects priorities.” for “scheduling”. Which one sounds more like real speech? Replace “attention” with “work-life” in one of them and say what changes.
    **Personal:** What picture or memory helps you remember “urgency”?
-5. **Main:** Choose three words from today that you would need in “Student A is frustrated by a colleagues lateness. Student B explains a different cultural norm. Find a compromise.”. Say why each one matters.
+5. **Main:** Choose three words from today that you would need in “Student A is frustrated by a colleagues lateness. Student B explains a different cultural norm. Find a compromise”. Say why each one matters.
    **Personal:** Which word from the ten would you like to use more confidently?
 
 ## Round 2 — Discussion + hedging language (12 min)
@@ -233,9 +233,9 @@ Synonyms / antonyms: help = assist ≠ hinder · think = believe ≠ doubt · ne
 
 1. **Main:** How universal is punctuality as a value?
    **Personal:** Which word from today helps you answer: “deadline”, “time pressure”, or “procrastination”? Use it in your answer.
-2. **Main:** The model answer is “I would argue that punctuality is cultural: it reflects how a society treats time, not how much it respects people.”. Replace one word in it with “strict schedule” or “flexible schedule”. Does the meaning change?
+2. **Main:** The model answer is “I would argue that punctuality is cultural: it reflects how a society treats time, not how much it respects people”. Replace one word in it with “strict schedule” or “flexible schedule”. Does the meaning change?
    **Personal:** Which version sounds more like you?
-3. **Main:** Some people say “I would argue that punctuality is cultural: it reflects how a society treats time, not how much it respects people.”. Which word from today (“flexible hours” or “urgency”) would you use to challenge or support that view?
+3. **Main:** Some people say “I would argue that punctuality is cultural: it reflects how a society treats time, not how much it respects people”. Which word from today (“flexible hours” or “urgency”) would you use to challenge or support that view?
    **Personal:** What would change your mind?
 4. **Main:** Tell a short story about “Punctuality, Power & Cultural Time” using “attention”, “scheduling”, and “work-life”. It can be real or invented.
    **Personal:** Which word was hardest to fit into the story?

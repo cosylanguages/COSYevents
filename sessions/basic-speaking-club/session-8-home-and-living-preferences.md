@@ -96,8 +96,8 @@ rounds:
         personal: Which sentence was easier?
       - main: Explain “bathroom” with three words. Your partner guesses the word. Then do “window”.
         personal: Which word was harder to guess?
-      - main: 'Read: “We have a small garden.”. Which word is it: “garden” or “neighbour”?'
-        personal: Which word is in “My neighbour is friendly.”?
+      - main: 'Read: “We have a small garden”. Which word is it: “garden” or “neighbour”?'
+        personal: Which word is in “My neighbour is friendly”?
       - main: Choose “street” or “keys” for “call about a flat”. Say it in a short sentence.
         personal: Which word will you use today?
   - round: 2
@@ -218,8 +218,8 @@ Say it: There is a kitchen. / My flat is small.
    **Personal:** Which sentence was easier?
 3. **Main:** Explain “bathroom” with three words. Your partner guesses the word. Then do “window”.
    **Personal:** Which word was harder to guess?
-4. **Main:** Read: “We have a small garden.”. Which word is it: “garden” or “neighbour”?
-   **Personal:** Which word is in “My neighbour is friendly.”?
+4. **Main:** Read: “We have a small garden”. Which word is it: “garden” or “neighbour”?
+   **Personal:** Which word is in “My neighbour is friendly”?
 5. **Main:** Choose “street” or “keys” for “call about a flat”. Say it in a short sentence.
    **Personal:** Which word will you use today?
 

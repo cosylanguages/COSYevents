@@ -98,7 +98,7 @@ rounds:
         personal: Which definition was more precise?
       - main: The examples are “Performative kindness is hollow.” for “performative” and “Status signalling drives luxury sales.” for “signalling”. Which register do they belong to, and how would you rewrite one for a formal audience?
         personal: Which example would persuade a sceptical reader?
-      - main: Choose “rapport” or “ambiguity” as the most persuasive word for “Student A hosts a podcast on charisma. Student B is a charisma coach. Interview them about authenticity, impression management and the cost of performance.”. Justify your choice.
+      - main: Choose “rapport” or “ambiguity” as the most persuasive word for “Student A hosts a podcast on charisma. Student B is a charisma coach. Interview them about authenticity, impression management and the cost of performance”. Justify your choice.
         personal: Which word would you cut first?
   - round: 2
     title: Debate + rhetorical frames
@@ -108,9 +108,9 @@ rounds:
     items:
       - main: To what extent can authenticity coexist with impression management? Take a position and use “impression management” and “self-presentation” to defend it.
         personal: What is the strongest counter-argument?
-      - main: The model answer is “It could be contended that all social life involves impression management; authenticity lies in choosing which true parts of yourself to show.”. Rewrite it for a sceptical academic audience, keeping “social capital”.
+      - main: The model answer is “It could be contended that all social life involves impression management; authenticity lies in choosing which true parts of yourself to show”. Rewrite it for a sceptical academic audience, keeping “social capital”.
         personal: 'What did you change: lexis, grammar, or tone?'
-      - main: Some people say “It could be contended that all social life involves impression management; authenticity lies in choosing which true parts of yourself to show.”. Use “micro-expression” or “charisma” to challenge the claim, then qualify your challenge.
+      - main: Some people say “It could be contended that all social life involves impression management; authenticity lies in choosing which true parts of yourself to show”. Use “micro-expression” or “charisma” to challenge the claim, then qualify your challenge.
         personal: What evidence would you need?
       - main: Tell a short case study about “Impression Management & the Performance of Authenticity” using “authenticity”, “performative”, and “rapport”. End with a policy implication.
         personal: Who would benefit from your proposal?
@@ -222,7 +222,7 @@ Synonyms / antonyms: help = facilitate ≠ obstruct · think = contend ≠ dismi
    **Personal:** Which definition was more precise?
 4. **Main:** The examples are “Performative kindness is hollow.” for “performative” and “Status signalling drives luxury sales.” for “signalling”. Which register do they belong to, and how would you rewrite one for a formal audience?
    **Personal:** Which example would persuade a sceptical reader?
-5. **Main:** Choose “rapport” or “ambiguity” as the most persuasive word for “Student A hosts a podcast on charisma. Student B is a charisma coach. Interview them about authenticity, impression management and the cost of performance.”. Justify your choice.
+5. **Main:** Choose “rapport” or “ambiguity” as the most persuasive word for “Student A hosts a podcast on charisma. Student B is a charisma coach. Interview them about authenticity, impression management and the cost of performance”. Justify your choice.
    **Personal:** Which word would you cut first?
 
 ## Round 2 — Debate + rhetorical frames (12 min)
@@ -233,9 +233,9 @@ Synonyms / antonyms: need = necessitate ≠ forgo · use = utilise ≠ squander 
 
 1. **Main:** To what extent can authenticity coexist with impression management? Take a position and use “impression management” and “self-presentation” to defend it.
    **Personal:** What is the strongest counter-argument?
-2. **Main:** The model answer is “It could be contended that all social life involves impression management; authenticity lies in choosing which true parts of yourself to show.”. Rewrite it for a sceptical academic audience, keeping “social capital”.
+2. **Main:** The model answer is “It could be contended that all social life involves impression management; authenticity lies in choosing which true parts of yourself to show”. Rewrite it for a sceptical academic audience, keeping “social capital”.
    **Personal:** What did you change: lexis, grammar, or tone?
-3. **Main:** Some people say “It could be contended that all social life involves impression management; authenticity lies in choosing which true parts of yourself to show.”. Use “micro-expression” or “charisma” to challenge the claim, then qualify your challenge.
+3. **Main:** Some people say “It could be contended that all social life involves impression management; authenticity lies in choosing which true parts of yourself to show”. Use “micro-expression” or “charisma” to challenge the claim, then qualify your challenge.
    **Personal:** What evidence would you need?
 4. **Main:** Tell a short case study about “Impression Management & the Performance of Authenticity” using “authenticity”, “performative”, and “rapport”. End with a policy implication.
    **Personal:** Who would benefit from your proposal?
@@ -331,7 +331,7 @@ Self-check — tick the statements you can do:
 - I can argue a position on impression management & the performance of authenticity with evidence and concession.
 - I can analyse: To what extent can authenticity coexist with impression management?
 - I can lead: host a podcast on charisma.
-- I can use the target grammar: Inversion for emphasis: Not only..., Rarely....
+- I can use the target grammar: Inversion for emphasis: Not only..., Rarely...
 
 Exit ticket: write one word, one sentence and one question for next time.
 

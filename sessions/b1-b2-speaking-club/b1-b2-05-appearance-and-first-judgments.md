@@ -98,7 +98,7 @@ rounds:
         personal: 'Which definition was harder to explain: “professional” or “judgement”? Why?'
       - main: The examples are “Clothes can affect confidence.” for “confidence” and “Perception is not reality.” for “perception”. Which one sounds more like real speech? Replace “identity” with “impression” in one of them and say what changes.
         personal: What picture or memory helps you remember “confidence”?
-      - main: Choose three words from today that you would need in “Student A hosts a podcast about dress codes. Student B is a workplace researcher. Discuss bias, professionalism and self-expression.”. Say why each one matters.
+      - main: Choose three words from today that you would need in “Student A hosts a podcast about dress codes. Student B is a workplace researcher. Discuss bias, professionalism and self-expression”. Say why each one matters.
         personal: Which word from the ten would you like to use more confidently?
   - round: 2
     title: Discussion + hedging language
@@ -108,9 +108,9 @@ rounds:
     items:
       - main: What dress codes, if any, should workplaces have?
         personal: 'Which word from today helps you answer: “stereotype”, “bias”, or “grooming”? Use it in your answer.'
-      - main: The model answer is “From where I stand, a dress code is reasonable when it serves safety or clients, but not when it polices identity.”. Replace one word in it with “self-expression” or “professional”. Does the meaning change?
+      - main: The model answer is “From where I stand, a dress code is reasonable when it serves safety or clients, but not when it polices identity”. Replace one word in it with “self-expression” or “professional”. Does the meaning change?
         personal: Which version sounds more like you?
-      - main: Some people say “From where I stand, a dress code is reasonable when it serves safety or clients, but not when it polices identity.”. Which word from today (“judgement” or “confidence”) would you use to challenge or support that view?
+      - main: Some people say “From where I stand, a dress code is reasonable when it serves safety or clients, but not when it polices identity”. Which word from today (“judgement” or “confidence”) would you use to challenge or support that view?
         personal: What would change your mind?
       - main: Tell a short story about “Dress Codes, Bias & Self-Expression” using “identity”, “perception”, and “impression”. It can be real or invented.
         personal: Which word was hardest to fit into the story?
@@ -222,7 +222,7 @@ Synonyms / antonyms: help = assist ≠ hinder · think = believe ≠ doubt · ne
    **Personal:** Which definition was harder to explain: “professional” or “judgement”? Why?
 4. **Main:** The examples are “Clothes can affect confidence.” for “confidence” and “Perception is not reality.” for “perception”. Which one sounds more like real speech? Replace “identity” with “impression” in one of them and say what changes.
    **Personal:** What picture or memory helps you remember “confidence”?
-5. **Main:** Choose three words from today that you would need in “Student A hosts a podcast about dress codes. Student B is a workplace researcher. Discuss bias, professionalism and self-expression.”. Say why each one matters.
+5. **Main:** Choose three words from today that you would need in “Student A hosts a podcast about dress codes. Student B is a workplace researcher. Discuss bias, professionalism and self-expression”. Say why each one matters.
    **Personal:** Which word from the ten would you like to use more confidently?
 
 ## Round 2 — Discussion + hedging language (12 min)
@@ -233,9 +233,9 @@ Synonyms / antonyms: help = assist ≠ hinder · think = believe ≠ doubt · ne
 
 1. **Main:** What dress codes, if any, should workplaces have?
    **Personal:** Which word from today helps you answer: “stereotype”, “bias”, or “grooming”? Use it in your answer.
-2. **Main:** The model answer is “From where I stand, a dress code is reasonable when it serves safety or clients, but not when it polices identity.”. Replace one word in it with “self-expression” or “professional”. Does the meaning change?
+2. **Main:** The model answer is “From where I stand, a dress code is reasonable when it serves safety or clients, but not when it polices identity”. Replace one word in it with “self-expression” or “professional”. Does the meaning change?
    **Personal:** Which version sounds more like you?
-3. **Main:** Some people say “From where I stand, a dress code is reasonable when it serves safety or clients, but not when it polices identity.”. Which word from today (“judgement” or “confidence”) would you use to challenge or support that view?
+3. **Main:** Some people say “From where I stand, a dress code is reasonable when it serves safety or clients, but not when it polices identity”. Which word from today (“judgement” or “confidence”) would you use to challenge or support that view?
    **Personal:** What would change your mind?
 4. **Main:** Tell a short story about “Dress Codes, Bias & Self-Expression” using “identity”, “perception”, and “impression”. It can be real or invented.
    **Personal:** Which word was hardest to fit into the story?

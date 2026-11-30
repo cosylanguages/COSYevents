@@ -98,7 +98,7 @@ rounds:
         personal: Which definition was more precise?
       - main: The examples are “Compartmentalising helps some people switch off.” for “compartmentalise” and “Leisure is not laziness.” for “leisure”. Which register do they belong to, and how would you rewrite one for a formal audience?
         personal: Which example would persuade a sceptical reader?
-      - main: Choose “sustainable performance” or “boundary” as the most persuasive word for “Student A is a manager. Student B is an employee. Mediate a conflict about after-hours messages and the right to disconnect.”. Justify your choice.
+      - main: Choose “sustainable performance” or “boundary” as the most persuasive word for “Student A is a manager. Student B is an employee. Mediate a conflict about after-hours messages and the right to disconnect”. Justify your choice.
         personal: Which word would you cut first?
   - round: 2
     title: Debate + rhetorical frames
@@ -108,9 +108,9 @@ rounds:
     items:
       - main: Why might work-life balance be an individual illusion in an always-on economy? Take a position and use “detachment” and “rumination” to defend it.
         personal: What is the strongest counter-argument?
-      - main: 'The model answer is “It could be contended that balance is partly individual, but it is mostly structural: boundaries collapse when employers expect availability.”. Rewrite it for a sceptical academic audience, keeping “always-on culture”.'
+      - main: 'The model answer is “It could be contended that balance is partly individual, but it is mostly structural: boundaries collapse when employers expect availability”. Rewrite it for a sceptical academic audience, keeping “always-on culture”.'
         personal: 'What did you change: lexis, grammar, or tone?'
-      - main: 'Some people say “It could be contended that balance is partly individual, but it is mostly structural: boundaries collapse when employers expect availability.”. Use “recovery” or “digital sunset” to challenge the claim, then qualify your challenge.'
+      - main: 'Some people say “It could be contended that balance is partly individual, but it is mostly structural: boundaries collapse when employers expect availability”. Use “recovery” or “digital sunset” to challenge the claim, then qualify your challenge.'
         personal: What evidence would you need?
       - main: Tell a short case study about “Work-Life Balance in an Always-On Economy” using “sleep hygiene”, “compartmentalise”, and “sustainable performance”. End with a policy implication.
         personal: Who would benefit from your proposal?
@@ -222,7 +222,7 @@ Synonyms / antonyms: help = facilitate ≠ obstruct · think = contend ≠ dismi
    **Personal:** Which definition was more precise?
 4. **Main:** The examples are “Compartmentalising helps some people switch off.” for “compartmentalise” and “Leisure is not laziness.” for “leisure”. Which register do they belong to, and how would you rewrite one for a formal audience?
    **Personal:** Which example would persuade a sceptical reader?
-5. **Main:** Choose “sustainable performance” or “boundary” as the most persuasive word for “Student A is a manager. Student B is an employee. Mediate a conflict about after-hours messages and the right to disconnect.”. Justify your choice.
+5. **Main:** Choose “sustainable performance” or “boundary” as the most persuasive word for “Student A is a manager. Student B is an employee. Mediate a conflict about after-hours messages and the right to disconnect”. Justify your choice.
    **Personal:** Which word would you cut first?
 
 ## Round 2 — Debate + rhetorical frames (12 min)
@@ -233,9 +233,9 @@ Synonyms / antonyms: need = necessitate ≠ forgo · use = utilise ≠ squander 
 
 1. **Main:** Why might work-life balance be an individual illusion in an always-on economy? Take a position and use “detachment” and “rumination” to defend it.
    **Personal:** What is the strongest counter-argument?
-2. **Main:** The model answer is “It could be contended that balance is partly individual, but it is mostly structural: boundaries collapse when employers expect availability.”. Rewrite it for a sceptical academic audience, keeping “always-on culture”.
+2. **Main:** The model answer is “It could be contended that balance is partly individual, but it is mostly structural: boundaries collapse when employers expect availability”. Rewrite it for a sceptical academic audience, keeping “always-on culture”.
    **Personal:** What did you change: lexis, grammar, or tone?
-3. **Main:** Some people say “It could be contended that balance is partly individual, but it is mostly structural: boundaries collapse when employers expect availability.”. Use “recovery” or “digital sunset” to challenge the claim, then qualify your challenge.
+3. **Main:** Some people say “It could be contended that balance is partly individual, but it is mostly structural: boundaries collapse when employers expect availability”. Use “recovery” or “digital sunset” to challenge the claim, then qualify your challenge.
    **Personal:** What evidence would you need?
 4. **Main:** Tell a short case study about “Work-Life Balance in an Always-On Economy” using “sleep hygiene”, “compartmentalise”, and “sustainable performance”. End with a policy implication.
    **Personal:** Who would benefit from your proposal?
@@ -331,7 +331,7 @@ Self-check — tick the statements you can do:
 - I can argue a position on work-life balance in an always-on economy with evidence and concession.
 - I can analyse: Why might work-life balance be an individual illusion in an always-on economy?
 - I can lead: mediate an always-on dispute.
-- I can use the target grammar: Inversion for emphasis: Not only..., Rarely....
+- I can use the target grammar: Inversion for emphasis: Not only..., Rarely...
 
 Exit ticket: write one word, one sentence and one question for next time.
 

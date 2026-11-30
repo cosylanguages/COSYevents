@@ -98,7 +98,7 @@ rounds:
         personal: Which word was easier to explain?
       - main: 'Which example sounds more natural: “My fitness routine is simple.” for “routine” or “I have more energy after exercise.” for “energy”? Why?'
         personal: Which example can you use this week?
-      - main: Choose two words for “Student A is a new member. Student B is the coach. Ask about times, costs and training.”. Say why each one matters.
+      - main: Choose two words for “Student A is a new member. Student B is the coach. Ask about times, costs and training”. Say why each one matters.
         personal: Which word will you use first?
   - round: 2
     title: Discussion + opinion frames
@@ -108,9 +108,9 @@ rounds:
     items:
       - main: How does competition affect your health and motivation? Use “coach” and “team” in your answer.
         personal: Which word helped you answer?
-      - main: The model answer is “I would say competition is good if it motivates you, but not if it makes you anxious.”. Replace one word with “match”. Does the meaning change?
+      - main: The model answer is “I would say competition is good if it motivates you, but not if it makes you anxious”. Replace one word with “match”. Does the meaning change?
         personal: Which version sounds better?
-      - main: Some people say “I would say competition is good if it motivates you, but not if it makes you anxious.”. Use “fitness” or “injury” to agree or disagree.
+      - main: Some people say “I would say competition is good if it motivates you, but not if it makes you anxious”. Use “fitness” or “injury” to agree or disagree.
         personal: What is your reason?
       - main: Tell a short story about “Competition, Teamwork & Health” using “training”, “compete”, and “score”.
         personal: Which word was hardest to use?
@@ -220,7 +220,7 @@ Say it: I play… / I go…
    **Personal:** Which word was easier to explain?
 4. **Main:** Which example sounds more natural: “My fitness routine is simple.” for “routine” or “I have more energy after exercise.” for “energy”? Why?
    **Personal:** Which example can you use this week?
-5. **Main:** Choose two words for “Student A is a new member. Student B is the coach. Ask about times, costs and training.”. Say why each one matters.
+5. **Main:** Choose two words for “Student A is a new member. Student B is the coach. Ask about times, costs and training”. Say why each one matters.
    **Personal:** Which word will you use first?
 
 ## Round 2 — Discussion + opinion frames (10 min)
@@ -229,9 +229,9 @@ Frames: In my opinion… / I think… because… / For me… / I agree because�
 
 1. **Main:** How does competition affect your health and motivation? Use “coach” and “team” in your answer.
    **Personal:** Which word helped you answer?
-2. **Main:** The model answer is “I would say competition is good if it motivates you, but not if it makes you anxious.”. Replace one word with “match”. Does the meaning change?
+2. **Main:** The model answer is “I would say competition is good if it motivates you, but not if it makes you anxious”. Replace one word with “match”. Does the meaning change?
    **Personal:** Which version sounds better?
-3. **Main:** Some people say “I would say competition is good if it motivates you, but not if it makes you anxious.”. Use “fitness” or “injury” to agree or disagree.
+3. **Main:** Some people say “I would say competition is good if it motivates you, but not if it makes you anxious”. Use “fitness” or “injury” to agree or disagree.
    **Personal:** What is your reason?
 4. **Main:** Tell a short story about “Competition, Teamwork & Health” using “training”, “compete”, and “score”.
    **Personal:** Which word was hardest to use?

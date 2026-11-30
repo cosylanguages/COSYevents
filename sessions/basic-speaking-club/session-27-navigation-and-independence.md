@@ -96,8 +96,8 @@ rounds:
         personal: Which sentence was easier?
       - main: Explain “near” with three words. Your partner guesses the word. Then do “far”.
         personal: Which word was harder to guess?
-      - main: 'Read: “This street is long.”. Which word is it: “street” or “ask”?'
-        personal: Which word is in “I ask a person.”?
+      - main: 'Read: “This street is long”. Which word is it: “street” or “ask”?'
+        personal: Which word is in “I ask a person”?
       - main: Choose “bus stop” or “lost” for “find the pharmacy”. Say it in a short sentence.
         personal: Which word will you use today?
   - round: 2
@@ -218,8 +218,8 @@ Say it: Go left, then right. / It is near the park.
    **Personal:** Which sentence was easier?
 3. **Main:** Explain “near” with three words. Your partner guesses the word. Then do “far”.
    **Personal:** Which word was harder to guess?
-4. **Main:** Read: “This street is long.”. Which word is it: “street” or “ask”?
-   **Personal:** Which word is in “I ask a person.”?
+4. **Main:** Read: “This street is long”. Which word is it: “street” or “ask”?
+   **Personal:** Which word is in “I ask a person”?
 5. **Main:** Choose “bus stop” or “lost” for “find the pharmacy”. Say it in a short sentence.
    **Personal:** Which word will you use today?
 

@@ -96,8 +96,8 @@ rounds:
         personal: Which sentence was easier?
       - main: Explain “family” with three words. Your partner guesses the word. Then do “learn”.
         personal: Which word was harder to guess?
-      - main: 'Read: “I am happy here.”. Which word is it: “happy” or “next”?'
-        personal: Which word is in “Next year I will move.”?
+      - main: 'Read: “I am happy here”. Which word is it: “happy” or “next”?'
+        personal: Which word is in “Next year I will move”?
       - main: Choose “plan” or “hope” for “tell a friend your plan”. Say it in a short sentence.
         personal: Which word will you use today?
   - round: 2
@@ -218,8 +218,8 @@ Say it: This year was good. / Next year I want to change my job.
    **Personal:** Which sentence was easier?
 3. **Main:** Explain “family” with three words. Your partner guesses the word. Then do “learn”.
    **Personal:** Which word was harder to guess?
-4. **Main:** Read: “I am happy here.”. Which word is it: “happy” or “next”?
-   **Personal:** Which word is in “Next year I will move.”?
+4. **Main:** Read: “I am happy here”. Which word is it: “happy” or “next”?
+   **Personal:** Which word is in “Next year I will move”?
 5. **Main:** Choose “plan” or “hope” for “tell a friend your plan”. Say it in a short sentence.
    **Personal:** Which word will you use today?
 

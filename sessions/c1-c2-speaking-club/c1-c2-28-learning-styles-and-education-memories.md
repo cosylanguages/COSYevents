@@ -98,7 +98,7 @@ rounds:
         personal: Which definition was more precise?
       - main: The examples are “Motivation is contextual.” for “motivation” and “Lifelong learning is a privilege.” for “lifelong learning”. Which register do they belong to, and how would you rewrite one for a formal audience?
         personal: Which example would persuade a sceptical reader?
-      - main: Choose “critical thinking” or “failure” as the most persuasive word for “Student A is a school principal. Student B pitches a new assessment model. Test the evidence and the workload.”. Justify your choice.
+      - main: Choose “critical thinking” or “failure” as the most persuasive word for “Student A is a school principal. Student B pitches a new assessment model. Test the evidence and the workload”. Justify your choice.
         personal: Which word would you cut first?
   - round: 2
     title: Debate + rhetorical frames
@@ -108,9 +108,9 @@ rounds:
     items:
       - main: How does education both reproduce and reduce inequality? Take a position and use “metacognition” and “retrieval practice” to defend it.
         personal: What is the strongest counter-argument?
-      - main: 'The model answer is “A defensible view is that education does both: it offers mobility while reproducing the advantages that students bring with them.”. Rewrite it for a sceptical academic audience, keeping “spaced repetition”.'
+      - main: 'The model answer is “A defensible view is that education does both: it offers mobility while reproducing the advantages that students bring with them”. Rewrite it for a sceptical academic audience, keeping “spaced repetition”.'
         personal: 'What did you change: lexis, grammar, or tone?'
-      - main: 'Some people say “A defensible view is that education does both: it offers mobility while reproducing the advantages that students bring with them.”. Use “rote learning” or “curiosity” to challenge the claim, then qualify your challenge.'
+      - main: 'Some people say “A defensible view is that education does both: it offers mobility while reproducing the advantages that students bring with them”. Use “rote learning” or “curiosity” to challenge the claim, then qualify your challenge.'
         personal: What evidence would you need?
       - main: Tell a short case study about “Metacognition, Assessment & the Reproduction of Inequality” using “feedback”, “motivation”, and “critical thinking”. End with a policy implication.
         personal: Who would benefit from your proposal?
@@ -222,7 +222,7 @@ Synonyms / antonyms: help = facilitate ≠ obstruct · think = contend ≠ dismi
    **Personal:** Which definition was more precise?
 4. **Main:** The examples are “Motivation is contextual.” for “motivation” and “Lifelong learning is a privilege.” for “lifelong learning”. Which register do they belong to, and how would you rewrite one for a formal audience?
    **Personal:** Which example would persuade a sceptical reader?
-5. **Main:** Choose “critical thinking” or “failure” as the most persuasive word for “Student A is a school principal. Student B pitches a new assessment model. Test the evidence and the workload.”. Justify your choice.
+5. **Main:** Choose “critical thinking” or “failure” as the most persuasive word for “Student A is a school principal. Student B pitches a new assessment model. Test the evidence and the workload”. Justify your choice.
    **Personal:** Which word would you cut first?
 
 ## Round 2 — Debate + rhetorical frames (12 min)
@@ -233,9 +233,9 @@ Synonyms / antonyms: need = necessitate ≠ forgo · use = utilise ≠ squander 
 
 1. **Main:** How does education both reproduce and reduce inequality? Take a position and use “metacognition” and “retrieval practice” to defend it.
    **Personal:** What is the strongest counter-argument?
-2. **Main:** The model answer is “A defensible view is that education does both: it offers mobility while reproducing the advantages that students bring with them.”. Rewrite it for a sceptical academic audience, keeping “spaced repetition”.
+2. **Main:** The model answer is “A defensible view is that education does both: it offers mobility while reproducing the advantages that students bring with them”. Rewrite it for a sceptical academic audience, keeping “spaced repetition”.
    **Personal:** What did you change: lexis, grammar, or tone?
-3. **Main:** Some people say “A defensible view is that education does both: it offers mobility while reproducing the advantages that students bring with them.”. Use “rote learning” or “curiosity” to challenge the claim, then qualify your challenge.
+3. **Main:** Some people say “A defensible view is that education does both: it offers mobility while reproducing the advantages that students bring with them”. Use “rote learning” or “curiosity” to challenge the claim, then qualify your challenge.
    **Personal:** What evidence would you need?
 4. **Main:** Tell a short case study about “Metacognition, Assessment & the Reproduction of Inequality” using “feedback”, “motivation”, and “critical thinking”. End with a policy implication.
    **Personal:** Who would benefit from your proposal?
@@ -331,7 +331,7 @@ Self-check — tick the statements you can do:
 - I can argue a position on metacognition, assessment & the reproduction of inequality with evidence and concession.
 - I can analyse: How does education both reproduce and reduce inequality?
 - I can lead: pitch an assessment reform.
-- I can use the target grammar: Subjunctive and formal stance: It is essential that..., Were I to....
+- I can use the target grammar: Subjunctive and formal stance: It is essential that..., Were I to...
 
 Exit ticket: write one word, one sentence and one question for next time.
 

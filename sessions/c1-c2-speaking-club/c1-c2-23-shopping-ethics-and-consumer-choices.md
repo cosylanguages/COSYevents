@@ -98,7 +98,7 @@ rounds:
         personal: Which definition was more precise?
       - main: The examples are “Consumer power is limited.” for “consumer power” and “Transparency is hard to verify.” for “transparency”. Which register do they belong to, and how would you rewrite one for a formal audience?
         personal: Which example would persuade a sceptical reader?
-      - main: Choose “boycott” or “externalities” as the most persuasive word for “Student A is a brand executive. Student B is a consumer rights lawyer. Cross-examine the sustainability claims.”. Justify your choice.
+      - main: Choose “boycott” or “externalities” as the most persuasive word for “Student A is a brand executive. Student B is a consumer rights lawyer. Cross-examine the sustainability claims”. Justify your choice.
         personal: Which word would you cut first?
   - round: 2
     title: Debate + rhetorical frames
@@ -108,9 +108,9 @@ rounds:
     items:
       - main: When does ethical consumption become politics rather than lifestyle? Take a position and use “supply chain” and “greenwashing” to defend it.
         personal: What is the strongest counter-argument?
-      - main: The model answer is “The stronger argument is that ethical consumption becomes political only when it is collective; otherwise it is a lifestyle.”. Rewrite it for a sceptical academic audience, keeping “circular economy”.
+      - main: The model answer is “The stronger argument is that ethical consumption becomes political only when it is collective; otherwise it is a lifestyle”. Rewrite it for a sceptical academic audience, keeping “circular economy”.
         personal: 'What did you change: lexis, grammar, or tone?'
-      - main: Some people say “The stronger argument is that ethical consumption becomes political only when it is collective; otherwise it is a lifestyle.”. Use “fair wage” or “carbon footprint” to challenge the claim, then qualify your challenge.
+      - main: Some people say “The stronger argument is that ethical consumption becomes political only when it is collective; otherwise it is a lifestyle”. Use “fair wage” or “carbon footprint” to challenge the claim, then qualify your challenge.
         personal: What evidence would you need?
       - main: Tell a short case study about “Ethical Consumption, Externalities & Collective Action” using “durability”, “consumer power”, and “boycott”. End with a policy implication.
         personal: Who would benefit from your proposal?
@@ -222,7 +222,7 @@ Synonyms / antonyms: help = facilitate ≠ obstruct · think = contend ≠ dismi
    **Personal:** Which definition was more precise?
 4. **Main:** The examples are “Consumer power is limited.” for “consumer power” and “Transparency is hard to verify.” for “transparency”. Which register do they belong to, and how would you rewrite one for a formal audience?
    **Personal:** Which example would persuade a sceptical reader?
-5. **Main:** Choose “boycott” or “externalities” as the most persuasive word for “Student A is a brand executive. Student B is a consumer rights lawyer. Cross-examine the sustainability claims.”. Justify your choice.
+5. **Main:** Choose “boycott” or “externalities” as the most persuasive word for “Student A is a brand executive. Student B is a consumer rights lawyer. Cross-examine the sustainability claims”. Justify your choice.
    **Personal:** Which word would you cut first?
 
 ## Round 2 — Debate + rhetorical frames (12 min)
@@ -233,9 +233,9 @@ Synonyms / antonyms: need = necessitate ≠ forgo · use = utilise ≠ squander 
 
 1. **Main:** When does ethical consumption become politics rather than lifestyle? Take a position and use “supply chain” and “greenwashing” to defend it.
    **Personal:** What is the strongest counter-argument?
-2. **Main:** The model answer is “The stronger argument is that ethical consumption becomes political only when it is collective; otherwise it is a lifestyle.”. Rewrite it for a sceptical academic audience, keeping “circular economy”.
+2. **Main:** The model answer is “The stronger argument is that ethical consumption becomes political only when it is collective; otherwise it is a lifestyle”. Rewrite it for a sceptical academic audience, keeping “circular economy”.
    **Personal:** What did you change: lexis, grammar, or tone?
-3. **Main:** Some people say “The stronger argument is that ethical consumption becomes political only when it is collective; otherwise it is a lifestyle.”. Use “fair wage” or “carbon footprint” to challenge the claim, then qualify your challenge.
+3. **Main:** Some people say “The stronger argument is that ethical consumption becomes political only when it is collective; otherwise it is a lifestyle”. Use “fair wage” or “carbon footprint” to challenge the claim, then qualify your challenge.
    **Personal:** What evidence would you need?
 4. **Main:** Tell a short case study about “Ethical Consumption, Externalities & Collective Action” using “durability”, “consumer power”, and “boycott”. End with a policy implication.
    **Personal:** Who would benefit from your proposal?

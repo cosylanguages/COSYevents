@@ -96,8 +96,8 @@ rounds:
         personal: Which sentence was easier?
       - main: Explain “English” with three words. Your partner guesses the word. Then do “class”.
         personal: Which word was harder to guess?
-      - main: 'Read: “I do homework on the bus.”. Which word is it: “homework” or “difficult”?'
-        personal: Which word is in “Speaking is difficult.”?
+      - main: 'Read: “I do homework on the bus”. Which word is it: “homework” or “difficult”?'
+        personal: Which word is in “Speaking is difficult”?
       - main: Choose “easy” or “remember” for “ask about an English course”. Say it in a short sentence.
         personal: Which word will you use today?
   - round: 2
@@ -218,8 +218,8 @@ Say it: I learn English at the club. / It is difficult but good.
    **Personal:** Which sentence was easier?
 3. **Main:** Explain “English” with three words. Your partner guesses the word. Then do “class”.
    **Personal:** Which word was harder to guess?
-4. **Main:** Read: “I do homework on the bus.”. Which word is it: “homework” or “difficult”?
-   **Personal:** Which word is in “Speaking is difficult.”?
+4. **Main:** Read: “I do homework on the bus”. Which word is it: “homework” or “difficult”?
+   **Personal:** Which word is in “Speaking is difficult”?
 5. **Main:** Choose “easy” or “remember” for “ask about an English course”. Say it in a short sentence.
    **Personal:** Which word will you use today?
 

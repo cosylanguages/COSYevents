@@ -98,7 +98,7 @@ rounds:
         personal: Which definition was more precise?
       - main: The examples are “Accessibility is a right.” for “accessibility” and “Teamwork beats talent.” for “teamwork”. Which register do they belong to, and how would you rewrite one for a formal audience?
         personal: Which example would persuade a sceptical reader?
-      - main: Choose “mental health” or “strain” as the most persuasive word for “Student A is a sports minister. Student B is a grassroots coach. Debate how to allocate a limited budget.”. Justify your choice.
+      - main: Choose “mental health” or “strain” as the most persuasive word for “Student A is a sports minister. Student B is a grassroots coach. Debate how to allocate a limited budget”. Justify your choice.
         personal: Which word would you cut first?
   - round: 2
     title: Debate + rhetorical frames
@@ -108,9 +108,9 @@ rounds:
     items:
       - main: How is elite sport both a public good and a private spectacle? Take a position and use “performance metrics” and “recovery” to defend it.
         personal: What is the strongest counter-argument?
-      - main: The model answer is “A defensible view is that elite sport is a private spectacle subsidised by public money, and that the public should get more in return.”. Rewrite it for a sceptical academic audience, keeping “sponsorship”.
+      - main: The model answer is “A defensible view is that elite sport is a private spectacle subsidised by public money, and that the public should get more in return”. Rewrite it for a sceptical academic audience, keeping “sponsorship”.
         personal: 'What did you change: lexis, grammar, or tone?'
-      - main: Some people say “A defensible view is that elite sport is a private spectacle subsidised by public money, and that the public should get more in return.”. Use “fair play” or “doping” to challenge the claim, then qualify your challenge.
+      - main: Some people say “A defensible view is that elite sport is a private spectacle subsidised by public money, and that the public should get more in return”. Use “fair play” or “doping” to challenge the claim, then qualify your challenge.
         personal: What evidence would you need?
       - main: Tell a short case study about “Elite Sport, Public Money & Private Spectacle” using “grassroots”, “accessibility”, and “mental health”. End with a policy implication.
         personal: Who would benefit from your proposal?
@@ -222,7 +222,7 @@ Synonyms / antonyms: help = facilitate ≠ obstruct · think = contend ≠ dismi
    **Personal:** Which definition was more precise?
 4. **Main:** The examples are “Accessibility is a right.” for “accessibility” and “Teamwork beats talent.” for “teamwork”. Which register do they belong to, and how would you rewrite one for a formal audience?
    **Personal:** Which example would persuade a sceptical reader?
-5. **Main:** Choose “mental health” or “strain” as the most persuasive word for “Student A is a sports minister. Student B is a grassroots coach. Debate how to allocate a limited budget.”. Justify your choice.
+5. **Main:** Choose “mental health” or “strain” as the most persuasive word for “Student A is a sports minister. Student B is a grassroots coach. Debate how to allocate a limited budget”. Justify your choice.
    **Personal:** Which word would you cut first?
 
 ## Round 2 — Debate + rhetorical frames (12 min)
@@ -233,9 +233,9 @@ Synonyms / antonyms: need = necessitate ≠ forgo · get = acquire ≠ forfeit �
 
 1. **Main:** How is elite sport both a public good and a private spectacle? Take a position and use “performance metrics” and “recovery” to defend it.
    **Personal:** What is the strongest counter-argument?
-2. **Main:** The model answer is “A defensible view is that elite sport is a private spectacle subsidised by public money, and that the public should get more in return.”. Rewrite it for a sceptical academic audience, keeping “sponsorship”.
+2. **Main:** The model answer is “A defensible view is that elite sport is a private spectacle subsidised by public money, and that the public should get more in return”. Rewrite it for a sceptical academic audience, keeping “sponsorship”.
    **Personal:** What did you change: lexis, grammar, or tone?
-3. **Main:** Some people say “A defensible view is that elite sport is a private spectacle subsidised by public money, and that the public should get more in return.”. Use “fair play” or “doping” to challenge the claim, then qualify your challenge.
+3. **Main:** Some people say “A defensible view is that elite sport is a private spectacle subsidised by public money, and that the public should get more in return”. Use “fair play” or “doping” to challenge the claim, then qualify your challenge.
    **Personal:** What evidence would you need?
 4. **Main:** Tell a short case study about “Elite Sport, Public Money & Private Spectacle” using “grassroots”, “accessibility”, and “mental health”. End with a policy implication.
    **Personal:** Who would benefit from your proposal?
@@ -330,7 +330,7 @@ Self-check — tick the statements you can do:
 - I can argue a position on elite sport, public money & private spectacle with evidence and concession.
 - I can analyse: How is elite sport both a public good and a private spectacle?
 - I can lead: testify at a sports funding inquiry.
-- I can use the target grammar: Subjunctive and formal stance: It is essential that..., Were I to....
+- I can use the target grammar: Subjunctive and formal stance: It is essential that..., Were I to...
 
 Exit ticket: write one word, one sentence and one question for next time.
 

@@ -98,7 +98,7 @@ rounds:
         personal: 'Which definition was harder to explain: “triage” or “primary care”? Why?'
       - main: The examples are “Mental health services are underfunded.” for “mental health services” and “Medical debt ruins families.” for “medical debt”. Which one sounds more like real speech? Replace “aging population” with “patient choice” in one of them and say what changes.
         personal: What picture or memory helps you remember “mental health services”?
-      - main: Choose three words from today that you would need in “Student A is a health minister. Student B is a patient. Debate where to spend a limited budget.”. Say why each one matters.
+      - main: Choose three words from today that you would need in “Student A is a health minister. Student B is a patient. Debate where to spend a limited budget”. Say why each one matters.
         personal: Which word from the ten would you like to use more confidently?
   - round: 2
     title: Discussion + hedging language
@@ -108,9 +108,9 @@ rounds:
     items:
       - main: What should be free at the point of use in healthcare?
         personal: 'Which word from today helps you answer: “universal healthcare”, “waiting times”, or “private care”? Use it in your answer.'
-      - main: The model answer is “I would argue that free care at the point of use is fairer, but it must be funded properly to avoid long waits.”. Replace one word in it with “insurance” or “triage”. Does the meaning change?
+      - main: The model answer is “I would argue that free care at the point of use is fairer, but it must be funded properly to avoid long waits”. Replace one word in it with “insurance” or “triage”. Does the meaning change?
         personal: Which version sounds more like you?
-      - main: Some people say “I would argue that free care at the point of use is fairer, but it must be funded properly to avoid long waits.”. Which word from today (“primary care” or “mental health services”) would you use to challenge or support that view?
+      - main: Some people say “I would argue that free care at the point of use is fairer, but it must be funded properly to avoid long waits”. Which word from today (“primary care” or “mental health services”) would you use to challenge or support that view?
         personal: What would change your mind?
       - main: Tell a short story about “Rationing, Fairness & the Healthcare Queue” using “aging population”, “medical debt”, and “patient choice”. It can be real or invented.
         personal: Which word was hardest to fit into the story?
@@ -222,7 +222,7 @@ Synonyms / antonyms: help = assist ≠ hinder · think = believe ≠ doubt · ne
    **Personal:** Which definition was harder to explain: “triage” or “primary care”? Why?
 4. **Main:** The examples are “Mental health services are underfunded.” for “mental health services” and “Medical debt ruins families.” for “medical debt”. Which one sounds more like real speech? Replace “aging population” with “patient choice” in one of them and say what changes.
    **Personal:** What picture or memory helps you remember “mental health services”?
-5. **Main:** Choose three words from today that you would need in “Student A is a health minister. Student B is a patient. Debate where to spend a limited budget.”. Say why each one matters.
+5. **Main:** Choose three words from today that you would need in “Student A is a health minister. Student B is a patient. Debate where to spend a limited budget”. Say why each one matters.
    **Personal:** Which word from the ten would you like to use more confidently?
 
 ## Round 2 — Discussion + hedging language (12 min)
@@ -233,9 +233,9 @@ Synonyms / antonyms: help = assist ≠ hinder · think = believe ≠ doubt · ne
 
 1. **Main:** What should be free at the point of use in healthcare?
    **Personal:** Which word from today helps you answer: “universal healthcare”, “waiting times”, or “private care”? Use it in your answer.
-2. **Main:** The model answer is “I would argue that free care at the point of use is fairer, but it must be funded properly to avoid long waits.”. Replace one word in it with “insurance” or “triage”. Does the meaning change?
+2. **Main:** The model answer is “I would argue that free care at the point of use is fairer, but it must be funded properly to avoid long waits”. Replace one word in it with “insurance” or “triage”. Does the meaning change?
    **Personal:** Which version sounds more like you?
-3. **Main:** Some people say “I would argue that free care at the point of use is fairer, but it must be funded properly to avoid long waits.”. Which word from today (“primary care” or “mental health services”) would you use to challenge or support that view?
+3. **Main:** Some people say “I would argue that free care at the point of use is fairer, but it must be funded properly to avoid long waits”. Which word from today (“primary care” or “mental health services”) would you use to challenge or support that view?
    **Personal:** What would change your mind?
 4. **Main:** Tell a short story about “Rationing, Fairness & the Healthcare Queue” using “aging population”, “medical debt”, and “patient choice”. It can be real or invented.
    **Personal:** Which word was hardest to fit into the story?

@@ -98,7 +98,7 @@ rounds:
         personal: 'Which definition was harder to explain: “trade-off” or “pension”? Why?'
       - main: The examples are “Freelancing offers less job security.” for “job security” and “My colleagues are supportive.” for “colleague”. Which one sounds more like real speech? Replace “promotion” with “meaningful” in one of them and say what changes.
         personal: What picture or memory helps you remember “job security”?
-      - main: Choose three words from today that you would need in “Student A has a job offer with a higher salary but a longer commute. Student B is a mentor. Discuss the trade-offs.”. Say why each one matters.
+      - main: Choose three words from today that you would need in “Student A has a job offer with a higher salary but a longer commute. Student B is a mentor. Discuss the trade-offs”. Say why each one matters.
         personal: Which word from the ten would you like to use more confidently?
   - round: 2
     title: Discussion + hedging language
@@ -108,9 +108,9 @@ rounds:
     items:
       - main: How much salary would justify a long commute and long hours?
         personal: 'Which word from today helps you answer: “work-life balance”, “burnout”, or “flexible”? Use it in your answer.'
-      - main: The model answer is “It seems to me that a high salary is only worth it if it does not cost you your health or your relationships.”. Replace one word in it with “career path” or “trade-off”. Does the meaning change?
+      - main: The model answer is “It seems to me that a high salary is only worth it if it does not cost you your health or your relationships”. Replace one word in it with “career path” or “trade-off”. Does the meaning change?
         personal: Which version sounds more like you?
-      - main: Some people say “It seems to me that a high salary is only worth it if it does not cost you your health or your relationships.”. Which word from today (“pension” or “job security”) would you use to challenge or support that view?
+      - main: Some people say “It seems to me that a high salary is only worth it if it does not cost you your health or your relationships”. Which word from today (“pension” or “job security”) would you use to challenge or support that view?
         personal: What would change your mind?
       - main: Tell a short story about “Salary, Security & the Shape of a Career” using “promotion”, “colleague”, and “meaningful”. It can be real or invented.
         personal: Which word was hardest to fit into the story?
@@ -222,7 +222,7 @@ Synonyms / antonyms: help = assist ≠ hinder · think = believe ≠ doubt · ne
    **Personal:** Which definition was harder to explain: “trade-off” or “pension”? Why?
 4. **Main:** The examples are “Freelancing offers less job security.” for “job security” and “My colleagues are supportive.” for “colleague”. Which one sounds more like real speech? Replace “promotion” with “meaningful” in one of them and say what changes.
    **Personal:** What picture or memory helps you remember “job security”?
-5. **Main:** Choose three words from today that you would need in “Student A has a job offer with a higher salary but a longer commute. Student B is a mentor. Discuss the trade-offs.”. Say why each one matters.
+5. **Main:** Choose three words from today that you would need in “Student A has a job offer with a higher salary but a longer commute. Student B is a mentor. Discuss the trade-offs”. Say why each one matters.
    **Personal:** Which word from the ten would you like to use more confidently?
 
 ## Round 2 — Discussion + hedging language (12 min)
@@ -233,9 +233,9 @@ Synonyms / antonyms: help = assist ≠ hinder · think = believe ≠ doubt · ne
 
 1. **Main:** How much salary would justify a long commute and long hours?
    **Personal:** Which word from today helps you answer: “work-life balance”, “burnout”, or “flexible”? Use it in your answer.
-2. **Main:** The model answer is “It seems to me that a high salary is only worth it if it does not cost you your health or your relationships.”. Replace one word in it with “career path” or “trade-off”. Does the meaning change?
+2. **Main:** The model answer is “It seems to me that a high salary is only worth it if it does not cost you your health or your relationships”. Replace one word in it with “career path” or “trade-off”. Does the meaning change?
    **Personal:** Which version sounds more like you?
-3. **Main:** Some people say “It seems to me that a high salary is only worth it if it does not cost you your health or your relationships.”. Which word from today (“pension” or “job security”) would you use to challenge or support that view?
+3. **Main:** Some people say “It seems to me that a high salary is only worth it if it does not cost you your health or your relationships”. Which word from today (“pension” or “job security”) would you use to challenge or support that view?
    **Personal:** What would change your mind?
 4. **Main:** Tell a short story about “Salary, Security & the Shape of a Career” using “promotion”, “colleague”, and “meaningful”. It can be real or invented.
    **Personal:** Which word was hardest to fit into the story?

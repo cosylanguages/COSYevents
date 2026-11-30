@@ -96,8 +96,8 @@ rounds:
         personal: Which sentence was easier?
       - main: Explain “order” with three words. Your partner guesses the word. Then do “bill”.
         personal: Which word was harder to guess?
-      - main: 'Read: “We leave a small tip.”. Which word is it: “tip” or “expensive”?'
-        personal: Which word is in “The fish is too expensive.”?
+      - main: 'Read: “We leave a small tip”. Which word is it: “tip” or “expensive”?'
+        personal: Which word is in “The fish is too expensive”?
       - main: Choose “cheap” or “delicious” for “order a meal”. Say it in a short sentence.
         personal: Which word will you use today?
   - round: 2
@@ -218,8 +218,8 @@ Say it: It is a menu. / This is water. / I like soup.
    **Personal:** Which sentence was easier?
 3. **Main:** Explain “order” with three words. Your partner guesses the word. Then do “bill”.
    **Personal:** Which word was harder to guess?
-4. **Main:** Read: “We leave a small tip.”. Which word is it: “tip” or “expensive”?
-   **Personal:** Which word is in “The fish is too expensive.”?
+4. **Main:** Read: “We leave a small tip”. Which word is it: “tip” or “expensive”?
+   **Personal:** Which word is in “The fish is too expensive”?
 5. **Main:** Choose “cheap” or “delicious” for “order a meal”. Say it in a short sentence.
    **Personal:** Which word will you use today?
 

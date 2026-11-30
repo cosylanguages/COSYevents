@@ -98,7 +98,7 @@ rounds:
         personal: 'Which definition was harder to explain: “carbon footprint” or “durability”? Why?'
       - main: The examples are “Consumer power can change companies.” for “consumer power” and “Transparency builds trust.” for “transparency”. Which one sounds more like real speech? Replace “boycott” with “local economy” in one of them and say what changes.
         personal: What picture or memory helps you remember “consumer power”?
-      - main: Choose three words from today that you would need in “Student A is a shopper. Student B is a brand representative. Challenge a green claim and ask for evidence.”. Say why each one matters.
+      - main: Choose three words from today that you would need in “Student A is a shopper. Student B is a brand representative. Challenge a green claim and ask for evidence”. Say why each one matters.
         personal: Which word from the ten would you like to use more confidently?
   - round: 2
     title: Discussion + hedging language
@@ -108,9 +108,9 @@ rounds:
     items:
       - main: How much can individual shopping choices really change?
         personal: 'Which word from today helps you answer: “supply chain”, “false claims”, or “circular economy”? Use it in your answer.'
-      - main: The model answer is “As I see it, individual choices matter, but they work best when they support laws and collective action.”. Replace one word in it with “fair wage” or “carbon footprint”. Does the meaning change?
+      - main: The model answer is “As I see it, individual choices matter, but they work best when they support laws and collective action”. Replace one word in it with “fair wage” or “carbon footprint”. Does the meaning change?
         personal: Which version sounds more like you?
-      - main: Some people say “As I see it, individual choices matter, but they work best when they support laws and collective action.”. Which word from today (“durability” or “consumer power”) would you use to challenge or support that view?
+      - main: Some people say “As I see it, individual choices matter, but they work best when they support laws and collective action”. Which word from today (“durability” or “consumer power”) would you use to challenge or support that view?
         personal: What would change your mind?
       - main: Tell a short story about “Supply Chains, Greenwashing & Consumer Power” using “boycott”, “transparency”, and “local economy”. It can be real or invented.
         personal: Which word was hardest to fit into the story?
@@ -222,7 +222,7 @@ Synonyms / antonyms: need = require ≠ have · use = employ ≠ waste · choose
    **Personal:** Which definition was harder to explain: “carbon footprint” or “durability”? Why?
 4. **Main:** The examples are “Consumer power can change companies.” for “consumer power” and “Transparency builds trust.” for “transparency”. Which one sounds more like real speech? Replace “boycott” with “local economy” in one of them and say what changes.
    **Personal:** What picture or memory helps you remember “consumer power”?
-5. **Main:** Choose three words from today that you would need in “Student A is a shopper. Student B is a brand representative. Challenge a green claim and ask for evidence.”. Say why each one matters.
+5. **Main:** Choose three words from today that you would need in “Student A is a shopper. Student B is a brand representative. Challenge a green claim and ask for evidence”. Say why each one matters.
    **Personal:** Which word from the ten would you like to use more confidently?
 
 ## Round 2 — Discussion + hedging language (12 min)
@@ -233,9 +233,9 @@ Synonyms / antonyms: use = employ ≠ waste · choose = select ≠ reject · say
 
 1. **Main:** How much can individual shopping choices really change?
    **Personal:** Which word from today helps you answer: “supply chain”, “false claims”, or “circular economy”? Use it in your answer.
-2. **Main:** The model answer is “As I see it, individual choices matter, but they work best when they support laws and collective action.”. Replace one word in it with “fair wage” or “carbon footprint”. Does the meaning change?
+2. **Main:** The model answer is “As I see it, individual choices matter, but they work best when they support laws and collective action”. Replace one word in it with “fair wage” or “carbon footprint”. Does the meaning change?
    **Personal:** Which version sounds more like you?
-3. **Main:** Some people say “As I see it, individual choices matter, but they work best when they support laws and collective action.”. Which word from today (“durability” or “consumer power”) would you use to challenge or support that view?
+3. **Main:** Some people say “As I see it, individual choices matter, but they work best when they support laws and collective action”. Which word from today (“durability” or “consumer power”) would you use to challenge or support that view?
    **Personal:** What would change your mind?
 4. **Main:** Tell a short story about “Supply Chains, Greenwashing & Consumer Power” using “boycott”, “transparency”, and “local economy”. It can be real or invented.
    **Personal:** Which word was hardest to fit into the story?

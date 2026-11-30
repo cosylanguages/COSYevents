@@ -96,8 +96,8 @@ rounds:
         personal: Which sentence was easier?
       - main: Explain “keep” with three words. Your partner guesses the word. Then do “bin”.
         personal: Which word was harder to guess?
-      - main: 'Read: “My room is tidy.”. Which word is it: “tidy” or “empty”?'
-        personal: Which word is in “The flat is empty.”?
+      - main: 'Read: “My room is tidy”. Which word is it: “tidy” or “empty”?'
+        personal: Which word is in “The flat is empty”?
       - main: Choose “full” or “buy” for “give things away”. Say it in a short sentence.
         personal: Which word will you use today?
   - round: 2
@@ -218,8 +218,8 @@ Say it: I keep this. / I don't need this.
    **Personal:** Which sentence was easier?
 3. **Main:** Explain “keep” with three words. Your partner guesses the word. Then do “bin”.
    **Personal:** Which word was harder to guess?
-4. **Main:** Read: “My room is tidy.”. Which word is it: “tidy” or “empty”?
-   **Personal:** Which word is in “The flat is empty.”?
+4. **Main:** Read: “My room is tidy”. Which word is it: “tidy” or “empty”?
+   **Personal:** Which word is in “The flat is empty”?
 5. **Main:** Choose “full” or “buy” for “give things away”. Say it in a short sentence.
    **Personal:** Which word will you use today?
 

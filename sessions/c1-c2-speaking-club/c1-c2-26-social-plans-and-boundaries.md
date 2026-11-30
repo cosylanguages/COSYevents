@@ -98,7 +98,7 @@ rounds:
         personal: Which definition was more precise?
       - main: The examples are “Ghosting avoids conflict.” for “ghosting” and “Undivided attention is hard to measure.” for “undivided attention”. Which register do they belong to, and how would you rewrite one for a formal audience?
         personal: Which example would persuade a sceptical reader?
-      - main: Choose “social battery” or “decline” as the most persuasive word for “Student A is a coach. Student B cannot say no to friends. Diagnose the pattern and practise one refusal.”. Justify your choice.
+      - main: Choose “social battery” or “decline” as the most persuasive word for “Student A is a coach. Student B cannot say no to friends. Diagnose the pattern and practise one refusal”. Justify your choice.
         personal: Which word would you cut first?
   - round: 2
     title: Debate + rhetorical frames
@@ -108,9 +108,9 @@ rounds:
     items:
       - main: How is boundary-setting both a personal skill and a collective negotiation? Take a position and use “boundary” and “FOMO” to defend it.
         personal: What is the strongest counter-argument?
-      - main: The model answer is “One could argue that boundaries are personal only in theory; in practice they are negotiated with people who have more or less power.”. Rewrite it for a sceptical academic audience, keeping “commitment”.
+      - main: The model answer is “One could argue that boundaries are personal only in theory; in practice they are negotiated with people who have more or less power”. Rewrite it for a sceptical academic audience, keeping “commitment”.
         personal: 'What did you change: lexis, grammar, or tone?'
-      - main: Some people say “One could argue that boundaries are personal only in theory; in practice they are negotiated with people who have more or less power.”. Use “burnout” or “assertiveness” to challenge the claim, then qualify your challenge.
+      - main: Some people say “One could argue that boundaries are personal only in theory; in practice they are negotiated with people who have more or less power”. Use “burnout” or “assertiveness” to challenge the claim, then qualify your challenge.
         personal: What evidence would you need?
       - main: Tell a short case study about “Boundaries, Assertiveness & the Social Contract” using “reciprocity”, “ghosting”, and “social battery”. End with a policy implication.
         personal: Who would benefit from your proposal?
@@ -222,7 +222,7 @@ Synonyms / antonyms: help = facilitate ≠ obstruct · think = contend ≠ dismi
    **Personal:** Which definition was more precise?
 4. **Main:** The examples are “Ghosting avoids conflict.” for “ghosting” and “Undivided attention is hard to measure.” for “undivided attention”. Which register do they belong to, and how would you rewrite one for a formal audience?
    **Personal:** Which example would persuade a sceptical reader?
-5. **Main:** Choose “social battery” or “decline” as the most persuasive word for “Student A is a coach. Student B cannot say no to friends. Diagnose the pattern and practise one refusal.”. Justify your choice.
+5. **Main:** Choose “social battery” or “decline” as the most persuasive word for “Student A is a coach. Student B cannot say no to friends. Diagnose the pattern and practise one refusal”. Justify your choice.
    **Personal:** Which word would you cut first?
 
 ## Round 2 — Debate + rhetorical frames (12 min)
@@ -233,9 +233,9 @@ Synonyms / antonyms: need = necessitate ≠ forgo · use = utilise ≠ squander 
 
 1. **Main:** How is boundary-setting both a personal skill and a collective negotiation? Take a position and use “boundary” and “FOMO” to defend it.
    **Personal:** What is the strongest counter-argument?
-2. **Main:** The model answer is “One could argue that boundaries are personal only in theory; in practice they are negotiated with people who have more or less power.”. Rewrite it for a sceptical academic audience, keeping “commitment”.
+2. **Main:** The model answer is “One could argue that boundaries are personal only in theory; in practice they are negotiated with people who have more or less power”. Rewrite it for a sceptical academic audience, keeping “commitment”.
    **Personal:** What did you change: lexis, grammar, or tone?
-3. **Main:** Some people say “One could argue that boundaries are personal only in theory; in practice they are negotiated with people who have more or less power.”. Use “burnout” or “assertiveness” to challenge the claim, then qualify your challenge.
+3. **Main:** Some people say “One could argue that boundaries are personal only in theory; in practice they are negotiated with people who have more or less power”. Use “burnout” or “assertiveness” to challenge the claim, then qualify your challenge.
    **Personal:** What evidence would you need?
 4. **Main:** Tell a short case study about “Boundaries, Assertiveness & the Social Contract” using “reciprocity”, “ghosting”, and “social battery”. End with a policy implication.
    **Personal:** Who would benefit from your proposal?
@@ -331,7 +331,7 @@ Self-check — tick the statements you can do:
 - I can argue a position on boundaries, assertiveness & the social contract with evidence and concession.
 - I can analyse: How is boundary-setting both a personal skill and a collective negotiation?
 - I can lead: coach a people-pleaser.
-- I can use the target grammar: Cleft sentences: What matters is..., It is ... that....
+- I can use the target grammar: Cleft sentences: What matters is..., It is ... that...
 
 Exit ticket: write one word, one sentence and one question for next time.
 

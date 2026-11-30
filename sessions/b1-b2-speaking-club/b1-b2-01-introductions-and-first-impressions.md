@@ -98,7 +98,7 @@ rounds:
         personal: 'Which definition was harder to explain: “approachable” or “perception”? Why?'
       - main: The examples are “Try to suspend judgement.” for “judgement” and “Networking works best when you listen.” for “networking”. Which one sounds more like real speech? Replace “authentic” with “follow-up” in one of them and say what changes.
         personal: What picture or memory helps you remember “judgement”?
-      - main: Choose three words from today that you would need in “Student A is at a professional event. Student B is a stranger. Introduce yourself, find common ground and end the conversation politely.”. Say why each one matters.
+      - main: Choose three words from today that you would need in “Student A is at a professional event. Student B is a stranger. Introduce yourself, find common ground and end the conversation politely”. Say why each one matters.
         personal: Which word from the ten would you like to use more confidently?
   - round: 2
     title: Discussion + hedging language
@@ -108,9 +108,9 @@ rounds:
     items:
       - main: How much can you really learn about someone in the first five minutes?
         personal: 'Which word from today helps you answer: “first impression”, “small talk”, or “rapport”? Use it in your answer.'
-      - main: The model answer is “From my point of view, five minutes shows you style, not substance; you need a real conversation to learn anything important.”. Replace one word in it with “self-deprecating” or “approachable”. Does the meaning change?
+      - main: The model answer is “From my point of view, five minutes shows you style, not substance; you need a real conversation to learn anything important”. Replace one word in it with “self-deprecating” or “approachable”. Does the meaning change?
         personal: Which version sounds more like you?
-      - main: Some people say “From my point of view, five minutes shows you style, not substance; you need a real conversation to learn anything important.”. Which word from today (“perception” or “judgement”) would you use to challenge or support that view?
+      - main: Some people say “From my point of view, five minutes shows you style, not substance; you need a real conversation to learn anything important”. Which word from today (“perception” or “judgement”) would you use to challenge or support that view?
         personal: What would change your mind?
       - main: Tell a short story about “Rapport, Small Talk & Professional Networking” using “authentic”, “networking”, and “follow-up”. It can be real or invented.
         personal: Which word was hardest to fit into the story?
@@ -222,7 +222,7 @@ Synonyms / antonyms: need = require ≠ have · use = employ ≠ waste · choose
    **Personal:** Which definition was harder to explain: “approachable” or “perception”? Why?
 4. **Main:** The examples are “Try to suspend judgement.” for “judgement” and “Networking works best when you listen.” for “networking”. Which one sounds more like real speech? Replace “authentic” with “follow-up” in one of them and say what changes.
    **Personal:** What picture or memory helps you remember “judgement”?
-5. **Main:** Choose three words from today that you would need in “Student A is at a professional event. Student B is a stranger. Introduce yourself, find common ground and end the conversation politely.”. Say why each one matters.
+5. **Main:** Choose three words from today that you would need in “Student A is at a professional event. Student B is a stranger. Introduce yourself, find common ground and end the conversation politely”. Say why each one matters.
    **Personal:** Which word from the ten would you like to use more confidently?
 
 ## Round 2 — Discussion + hedging language (12 min)
@@ -233,9 +233,9 @@ Synonyms / antonyms: need = require ≠ have · use = employ ≠ waste · import
 
 1. **Main:** How much can you really learn about someone in the first five minutes?
    **Personal:** Which word from today helps you answer: “first impression”, “small talk”, or “rapport”? Use it in your answer.
-2. **Main:** The model answer is “From my point of view, five minutes shows you style, not substance; you need a real conversation to learn anything important.”. Replace one word in it with “self-deprecating” or “approachable”. Does the meaning change?
+2. **Main:** The model answer is “From my point of view, five minutes shows you style, not substance; you need a real conversation to learn anything important”. Replace one word in it with “self-deprecating” or “approachable”. Does the meaning change?
    **Personal:** Which version sounds more like you?
-3. **Main:** Some people say “From my point of view, five minutes shows you style, not substance; you need a real conversation to learn anything important.”. Which word from today (“perception” or “judgement”) would you use to challenge or support that view?
+3. **Main:** Some people say “From my point of view, five minutes shows you style, not substance; you need a real conversation to learn anything important”. Which word from today (“perception” or “judgement”) would you use to challenge or support that view?
    **Personal:** What would change your mind?
 4. **Main:** Tell a short story about “Rapport, Small Talk & Professional Networking” using “authentic”, “networking”, and “follow-up”. It can be real or invented.
    **Personal:** Which word was hardest to fit into the story?

@@ -98,7 +98,7 @@ rounds:
         personal: Which definition was more precise?
       - main: The examples are “Investment carries risk.” for “investment” and “Subjective value explains why prices feel arbitrary.” for “subjective value”. Which register do they belong to, and how would you rewrite one for a formal audience?
         personal: Which example would persuade a sceptical reader?
-      - main: Choose “inequality” or “safety net” as the most persuasive word for “Student A is a journalist. Student B is a debt counsellor. Ask about precarity, shame and the limits of personal finance advice.”. Justify your choice.
+      - main: Choose “inequality” or “safety net” as the most persuasive word for “Student A is a journalist. Student B is a debt counsellor. Ask about precarity, shame and the limits of personal finance advice”. Justify your choice.
         personal: Which word would you cut first?
   - round: 2
     title: Debate + rhetorical frames
@@ -108,9 +108,9 @@ rounds:
     items:
       - main: Why is personal finance advice not a substitute for structural change? Take a position and use “financialisation” and “precarity” to defend it.
         personal: What is the strongest counter-argument?
-      - main: The model answer is “My own view is that budgeting helps individuals cope, but it cannot fix wages, housing or healthcare.”. Rewrite it for a sceptical academic audience, keeping “conspicuous consumption”.
+      - main: The model answer is “My own view is that budgeting helps individuals cope, but it cannot fix wages, housing or healthcare”. Rewrite it for a sceptical academic audience, keeping “conspicuous consumption”.
         personal: 'What did you change: lexis, grammar, or tone?'
-      - main: Some people say “My own view is that budgeting helps individuals cope, but it cannot fix wages, housing or healthcare.”. Use “inflation” or “debt” to challenge the claim, then qualify your challenge.
+      - main: Some people say “My own view is that budgeting helps individuals cope, but it cannot fix wages, housing or healthcare”. Use “inflation” or “debt” to challenge the claim, then qualify your challenge.
         personal: What evidence would you need?
       - main: Tell a short case study about “Financialisation, Precarity & the Limits of Advice” using “savings rate”, “investment”, and “inequality”. End with a policy implication.
         personal: Who would benefit from your proposal?
@@ -222,7 +222,7 @@ Synonyms / antonyms: help = facilitate ≠ obstruct · think = contend ≠ dismi
    **Personal:** Which definition was more precise?
 4. **Main:** The examples are “Investment carries risk.” for “investment” and “Subjective value explains why prices feel arbitrary.” for “subjective value”. Which register do they belong to, and how would you rewrite one for a formal audience?
    **Personal:** Which example would persuade a sceptical reader?
-5. **Main:** Choose “inequality” or “safety net” as the most persuasive word for “Student A is a journalist. Student B is a debt counsellor. Ask about precarity, shame and the limits of personal finance advice.”. Justify your choice.
+5. **Main:** Choose “inequality” or “safety net” as the most persuasive word for “Student A is a journalist. Student B is a debt counsellor. Ask about precarity, shame and the limits of personal finance advice”. Justify your choice.
    **Personal:** Which word would you cut first?
 
 ## Round 2 — Debate + rhetorical frames (12 min)
@@ -233,9 +233,9 @@ Synonyms / antonyms: need = necessitate ≠ forgo · use = utilise ≠ squander 
 
 1. **Main:** Why is personal finance advice not a substitute for structural change? Take a position and use “financialisation” and “precarity” to defend it.
    **Personal:** What is the strongest counter-argument?
-2. **Main:** The model answer is “My own view is that budgeting helps individuals cope, but it cannot fix wages, housing or healthcare.”. Rewrite it for a sceptical academic audience, keeping “conspicuous consumption”.
+2. **Main:** The model answer is “My own view is that budgeting helps individuals cope, but it cannot fix wages, housing or healthcare”. Rewrite it for a sceptical academic audience, keeping “conspicuous consumption”.
    **Personal:** What did you change: lexis, grammar, or tone?
-3. **Main:** Some people say “My own view is that budgeting helps individuals cope, but it cannot fix wages, housing or healthcare.”. Use “inflation” or “debt” to challenge the claim, then qualify your challenge.
+3. **Main:** Some people say “My own view is that budgeting helps individuals cope, but it cannot fix wages, housing or healthcare”. Use “inflation” or “debt” to challenge the claim, then qualify your challenge.
    **Personal:** What evidence would you need?
 4. **Main:** Tell a short case study about “Financialisation, Precarity & the Limits of Advice” using “savings rate”, “investment”, and “inequality”. End with a policy implication.
    **Personal:** Who would benefit from your proposal?

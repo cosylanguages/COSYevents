@@ -98,7 +98,7 @@ rounds:
         personal: Which definition was more precise?
       - main: The examples are “Abundance can feel overwhelming.” for “abundance” and “Materiality matters in a digital age.” for “materiality”. Which register do they belong to, and how would you rewrite one for a formal audience?
         personal: Which example would persuade a sceptical reader?
-      - main: Choose “sufficiency” or “wellbeing” as the most persuasive word for “Student A is a documentary producer. Student B pitches a film about minimalism. Decide whether to fund it.”. Justify your choice.
+      - main: Choose “sufficiency” or “wellbeing” as the most persuasive word for “Student A is a documentary producer. Student B pitches a film about minimalism. Decide whether to fund it”. Justify your choice.
         personal: Which word would you cut first?
   - round: 2
     title: Debate + rhetorical frames
@@ -108,9 +108,9 @@ rounds:
     items:
       - main: When is minimalism a philosophy, and when is it a luxury aesthetic? Take a position and use “asceticism” and “curation” to defend it.
         personal: What is the strongest counter-argument?
-      - main: The model answer is “It seems to me that minimalism is only radical when it is about sufficiency, not when it is a costly look.”. Rewrite it for a sceptical academic audience, keeping “consumerism”.
+      - main: The model answer is “It seems to me that minimalism is only radical when it is about sufficiency, not when it is a costly look”. Rewrite it for a sceptical academic audience, keeping “consumerism”.
         personal: 'What did you change: lexis, grammar, or tone?'
-      - main: Some people say “It seems to me that minimalism is only radical when it is about sufficiency, not when it is a costly look.”. Use “sentimental value” or “aesthetic” to challenge the claim, then qualify your challenge.
+      - main: Some people say “It seems to me that minimalism is only radical when it is about sufficiency, not when it is a costly look”. Use “sentimental value” or “aesthetic” to challenge the claim, then qualify your challenge.
         personal: What evidence would you need?
       - main: 'Tell a short case study about “Minimalism: Philosophy, Aesthetic or Privilege?” using “functionality”, “abundance”, and “sufficiency”. End with a policy implication.'
         personal: Who would benefit from your proposal?
@@ -222,7 +222,7 @@ Synonyms / antonyms: help = facilitate ≠ obstruct · think = contend ≠ dismi
    **Personal:** Which definition was more precise?
 4. **Main:** The examples are “Abundance can feel overwhelming.” for “abundance” and “Materiality matters in a digital age.” for “materiality”. Which register do they belong to, and how would you rewrite one for a formal audience?
    **Personal:** Which example would persuade a sceptical reader?
-5. **Main:** Choose “sufficiency” or “wellbeing” as the most persuasive word for “Student A is a documentary producer. Student B pitches a film about minimalism. Decide whether to fund it.”. Justify your choice.
+5. **Main:** Choose “sufficiency” or “wellbeing” as the most persuasive word for “Student A is a documentary producer. Student B pitches a film about minimalism. Decide whether to fund it”. Justify your choice.
    **Personal:** Which word would you cut first?
 
 ## Round 2 — Debate + rhetorical frames (12 min)
@@ -233,9 +233,9 @@ Synonyms / antonyms: need = necessitate ≠ forgo · use = utilise ≠ squander 
 
 1. **Main:** When is minimalism a philosophy, and when is it a luxury aesthetic? Take a position and use “asceticism” and “curation” to defend it.
    **Personal:** What is the strongest counter-argument?
-2. **Main:** The model answer is “It seems to me that minimalism is only radical when it is about sufficiency, not when it is a costly look.”. Rewrite it for a sceptical academic audience, keeping “consumerism”.
+2. **Main:** The model answer is “It seems to me that minimalism is only radical when it is about sufficiency, not when it is a costly look”. Rewrite it for a sceptical academic audience, keeping “consumerism”.
    **Personal:** What did you change: lexis, grammar, or tone?
-3. **Main:** Some people say “It seems to me that minimalism is only radical when it is about sufficiency, not when it is a costly look.”. Use “sentimental value” or “aesthetic” to challenge the claim, then qualify your challenge.
+3. **Main:** Some people say “It seems to me that minimalism is only radical when it is about sufficiency, not when it is a costly look”. Use “sentimental value” or “aesthetic” to challenge the claim, then qualify your challenge.
    **Personal:** What evidence would you need?
 4. **Main:** Tell a short case study about “Minimalism: Philosophy, Aesthetic or Privilege?” using “functionality”, “abundance”, and “sufficiency”. End with a policy implication.
    **Personal:** Who would benefit from your proposal?

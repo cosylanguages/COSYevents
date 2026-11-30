@@ -98,7 +98,7 @@ rounds:
         personal: 'Which definition was harder to explain: “service charge” or “split the bill”? Why?'
       - main: The examples are “The wine pairing was excellent.” for “wine pairing” and “No-shows cost restaurants money.” for “no-show”. Which one sounds more like real speech? Replace “local speciality” with “hospitality” in one of them and say what changes.
         personal: What picture or memory helps you remember “wine pairing”?
-      - main: Choose three words from today that you would need in “Student A is a customer with a dietary requirement. Student B is the manager. Resolve the issue politely.”. Say why each one matters.
+      - main: Choose three words from today that you would need in “Student A is a customer with a dietary requirement. Student B is the manager. Resolve the issue politely”. Say why each one matters.
         personal: Which word from the ten would you like to use more confidently?
   - round: 2
     title: Discussion + hedging language
@@ -108,9 +108,9 @@ rounds:
     items:
       - main: 'What matters more when you eat out: the food or the experience?'
         personal: 'Which word from today helps you answer: “reservation”, “ambience”, or “tasting menu”? Use it in your answer.'
-      - main: The model answer is “As I see it, food is the reason we go, but ambience and service are why we remember it.”. Replace one word in it with “dietary requirement” or “service charge”. Does the meaning change?
+      - main: The model answer is “As I see it, food is the reason we go, but ambience and service are why we remember it”. Replace one word in it with “dietary requirement” or “service charge”. Does the meaning change?
         personal: Which version sounds more like you?
-      - main: Some people say “As I see it, food is the reason we go, but ambience and service are why we remember it.”. Which word from today (“split the bill” or “wine pairing”) would you use to challenge or support that view?
+      - main: Some people say “As I see it, food is the reason we go, but ambience and service are why we remember it”. Which word from today (“split the bill” or “wine pairing”) would you use to challenge or support that view?
         personal: What would change your mind?
       - main: 'Tell a short story about “Eating Out: Food, Service & Experience” using “local speciality”, “no-show”, and “hospitality”. It can be real or invented.'
         personal: Which word was hardest to fit into the story?
@@ -222,7 +222,7 @@ Synonyms / antonyms: need = require ≠ have · use = employ ≠ waste · show =
    **Personal:** Which definition was harder to explain: “service charge” or “split the bill”? Why?
 4. **Main:** The examples are “The wine pairing was excellent.” for “wine pairing” and “No-shows cost restaurants money.” for “no-show”. Which one sounds more like real speech? Replace “local speciality” with “hospitality” in one of them and say what changes.
    **Personal:** What picture or memory helps you remember “wine pairing”?
-5. **Main:** Choose three words from today that you would need in “Student A is a customer with a dietary requirement. Student B is the manager. Resolve the issue politely.”. Say why each one matters.
+5. **Main:** Choose three words from today that you would need in “Student A is a customer with a dietary requirement. Student B is the manager. Resolve the issue politely”. Say why each one matters.
    **Personal:** Which word from the ten would you like to use more confidently?
 
 ## Round 2 — Discussion + hedging language (12 min)
@@ -233,9 +233,9 @@ Synonyms / antonyms: use = employ ≠ waste · show = demonstrate ≠ hide · ch
 
 1. **Main:** What matters more when you eat out: the food or the experience?
    **Personal:** Which word from today helps you answer: “reservation”, “ambience”, or “tasting menu”? Use it in your answer.
-2. **Main:** The model answer is “As I see it, food is the reason we go, but ambience and service are why we remember it.”. Replace one word in it with “dietary requirement” or “service charge”. Does the meaning change?
+2. **Main:** The model answer is “As I see it, food is the reason we go, but ambience and service are why we remember it”. Replace one word in it with “dietary requirement” or “service charge”. Does the meaning change?
    **Personal:** Which version sounds more like you?
-3. **Main:** Some people say “As I see it, food is the reason we go, but ambience and service are why we remember it.”. Which word from today (“split the bill” or “wine pairing”) would you use to challenge or support that view?
+3. **Main:** Some people say “As I see it, food is the reason we go, but ambience and service are why we remember it”. Which word from today (“split the bill” or “wine pairing”) would you use to challenge or support that view?
    **Personal:** What would change your mind?
 4. **Main:** Tell a short story about “Eating Out: Food, Service & Experience” using “local speciality”, “no-show”, and “hospitality”. It can be real or invented.
    **Personal:** Which word was hardest to fit into the story?

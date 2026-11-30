@@ -96,8 +96,8 @@ rounds:
         personal: Which sentence was easier?
       - main: Explain “wind” with three words. Your partner guesses the word. Then do “snow”.
         personal: Which word was harder to guess?
-      - main: 'Read: “I wear a coat in winter.”. Which word is it: “coat” or “summer”?'
-        personal: Which word is in “In summer I swim.”?
+      - main: 'Read: “I wear a coat in winter”. Which word is it: “coat” or “summer”?'
+        personal: Which word is in “In summer I swim”?
       - main: Choose “umbrella” or “winter” for “make a plan about the weather”. Say it in a short sentence.
         personal: Which word will you use today?
   - round: 2
@@ -218,8 +218,8 @@ Say it: It is cold today. / I have an umbrella.
    **Personal:** Which sentence was easier?
 3. **Main:** Explain “wind” with three words. Your partner guesses the word. Then do “snow”.
    **Personal:** Which word was harder to guess?
-4. **Main:** Read: “I wear a coat in winter.”. Which word is it: “coat” or “summer”?
-   **Personal:** Which word is in “In summer I swim.”?
+4. **Main:** Read: “I wear a coat in winter”. Which word is it: “coat” or “summer”?
+   **Personal:** Which word is in “In summer I swim”?
 5. **Main:** Choose “umbrella” or “winter” for “make a plan about the weather”. Say it in a short sentence.
    **Personal:** Which word will you use today?
 

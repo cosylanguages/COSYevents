@@ -98,7 +98,7 @@ rounds:
         personal: 'Which definition was harder to explain: “focus” or “delegate”? Why?'
       - main: The examples are “I take on too much every December.” for “take on too much” and “Productivity drops when people are tired.” for “productivity”. Which one sounds more like real speech? Replace “buffer” with “boundary” in one of them and say what changes.
         personal: What picture or memory helps you remember “take on too much”?
-      - main: Choose three words from today that you would need in “Student A has too much work before a deadline. Student B is a manager. Agree on what to prioritise, delegate or delay.”. Say why each one matters.
+      - main: Choose three words from today that you would need in “Student A has too much work before a deadline. Student B is a manager. Agree on what to prioritise, delegate or delay”. Say why each one matters.
         personal: Which word from the ten would you like to use more confidently?
   - round: 2
     title: Discussion + hedging language
@@ -108,9 +108,9 @@ rounds:
     items:
       - main: How far does productivity measure a person's value?
         personal: 'Which word from today helps you answer: “procrastinate”, “prioritise”, or “deadline”? Use it in your answer.'
-      - main: The model answer is “As I see it, productivity measures output, not value; rest and care matter too.”. Replace one word in it with “multitask” or “focus”. Does the meaning change?
+      - main: The model answer is “As I see it, productivity measures output, not value; rest and care matter too”. Replace one word in it with “multitask” or “focus”. Does the meaning change?
         personal: Which version sounds more like you?
-      - main: Some people say “As I see it, productivity measures output, not value; rest and care matter too.”. Which word from today (“delegate” or “take on too much”) would you use to challenge or support that view?
+      - main: Some people say “As I see it, productivity measures output, not value; rest and care matter too”. Which word from today (“delegate” or “take on too much”) would you use to challenge or support that view?
         personal: What would change your mind?
       - main: Tell a short story about “Priorities, Deadlines & Saying No” using “buffer”, “productivity”, and “boundary”. It can be real or invented.
         personal: Which word was hardest to fit into the story?
@@ -222,7 +222,7 @@ Synonyms / antonyms: need = require ≠ have · use = employ ≠ waste · import
    **Personal:** Which definition was harder to explain: “focus” or “delegate”? Why?
 4. **Main:** The examples are “I take on too much every December.” for “take on too much” and “Productivity drops when people are tired.” for “productivity”. Which one sounds more like real speech? Replace “buffer” with “boundary” in one of them and say what changes.
    **Personal:** What picture or memory helps you remember “take on too much”?
-5. **Main:** Choose three words from today that you would need in “Student A has too much work before a deadline. Student B is a manager. Agree on what to prioritise, delegate or delay.”. Say why each one matters.
+5. **Main:** Choose three words from today that you would need in “Student A has too much work before a deadline. Student B is a manager. Agree on what to prioritise, delegate or delay”. Say why each one matters.
    **Personal:** Which word from the ten would you like to use more confidently?
 
 ## Round 2 — Discussion + hedging language (12 min)
@@ -233,9 +233,9 @@ Synonyms / antonyms: help = assist ≠ hinder · think = believe ≠ doubt · ne
 
 1. **Main:** How far does productivity measure a person's value?
    **Personal:** Which word from today helps you answer: “procrastinate”, “prioritise”, or “deadline”? Use it in your answer.
-2. **Main:** The model answer is “As I see it, productivity measures output, not value; rest and care matter too.”. Replace one word in it with “multitask” or “focus”. Does the meaning change?
+2. **Main:** The model answer is “As I see it, productivity measures output, not value; rest and care matter too”. Replace one word in it with “multitask” or “focus”. Does the meaning change?
    **Personal:** Which version sounds more like you?
-3. **Main:** Some people say “As I see it, productivity measures output, not value; rest and care matter too.”. Which word from today (“delegate” or “take on too much”) would you use to challenge or support that view?
+3. **Main:** Some people say “As I see it, productivity measures output, not value; rest and care matter too”. Which word from today (“delegate” or “take on too much”) would you use to challenge or support that view?
    **Personal:** What would change your mind?
 4. **Main:** Tell a short story about “Priorities, Deadlines & Saying No” using “buffer”, “productivity”, and “boundary”. It can be real or invented.
    **Personal:** Which word was hardest to fit into the story?

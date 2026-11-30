@@ -98,7 +98,7 @@ rounds:
         personal: 'Which definition was harder to explain: “debt” or “subscription”? Why?'
       - main: The examples are “Budgeting helps me save.” for “budgeting” and “An emergency fund reduces stress.” for “emergency fund”. Which one sounds more like real speech? Replace “financial goal” with “value for money” in one of them and say what changes.
         personal: What picture or memory helps you remember “budgeting”?
-      - main: Choose three words from today that you would need in “Student A is a money coach. Student B is in debt and ashamed. Diagnose the problem and agree on one step.”. Say why each one matters.
+      - main: Choose three words from today that you would need in “Student A is a money coach. Student B is in debt and ashamed. Diagnose the problem and agree on one step”. Say why each one matters.
         personal: Which word from the ten would you like to use more confidently?
   - round: 2
     title: Discussion + hedging language
@@ -108,9 +108,9 @@ rounds:
     items:
       - main: How do you enjoy life and still save money?
         personal: 'Which word from today helps you answer: “disposable income”, “impulse purchase”, or “savings rate”? Use it in your answer.'
-      - main: The model answer is “It seems to me that saving works best when it is automatic and small, so you do not feel deprived.”. Replace one word in it with “inflation” or “debt”. Does the meaning change?
+      - main: The model answer is “It seems to me that saving works best when it is automatic and small, so you do not feel deprived”. Replace one word in it with “inflation” or “debt”. Does the meaning change?
         personal: Which version sounds more like you?
-      - main: Some people say “It seems to me that saving works best when it is automatic and small, so you do not feel deprived.”. Which word from today (“subscription” or “budgeting”) would you use to challenge or support that view?
+      - main: Some people say “It seems to me that saving works best when it is automatic and small, so you do not feel deprived”. Which word from today (“subscription” or “budgeting”) would you use to challenge or support that view?
         personal: What would change your mind?
       - main: Tell a short story about “Saving, Status & Financial Precarity” using “financial goal”, “emergency fund”, and “value for money”. It can be real or invented.
         personal: Which word was hardest to fit into the story?
@@ -222,7 +222,7 @@ Synonyms / antonyms: need = require ≠ have · use = employ ≠ waste · proble
    **Personal:** Which definition was harder to explain: “debt” or “subscription”? Why?
 4. **Main:** The examples are “Budgeting helps me save.” for “budgeting” and “An emergency fund reduces stress.” for “emergency fund”. Which one sounds more like real speech? Replace “financial goal” with “value for money” in one of them and say what changes.
    **Personal:** What picture or memory helps you remember “budgeting”?
-5. **Main:** Choose three words from today that you would need in “Student A is a money coach. Student B is in debt and ashamed. Diagnose the problem and agree on one step.”. Say why each one matters.
+5. **Main:** Choose three words from today that you would need in “Student A is a money coach. Student B is in debt and ashamed. Diagnose the problem and agree on one step”. Say why each one matters.
    **Personal:** Which word from the ten would you like to use more confidently?
 
 ## Round 2 — Discussion + hedging language (12 min)
@@ -233,9 +233,9 @@ Synonyms / antonyms: help = assist ≠ hinder · think = believe ≠ doubt · ne
 
 1. **Main:** How do you enjoy life and still save money?
    **Personal:** Which word from today helps you answer: “disposable income”, “impulse purchase”, or “savings rate”? Use it in your answer.
-2. **Main:** The model answer is “It seems to me that saving works best when it is automatic and small, so you do not feel deprived.”. Replace one word in it with “inflation” or “debt”. Does the meaning change?
+2. **Main:** The model answer is “It seems to me that saving works best when it is automatic and small, so you do not feel deprived”. Replace one word in it with “inflation” or “debt”. Does the meaning change?
    **Personal:** Which version sounds more like you?
-3. **Main:** Some people say “It seems to me that saving works best when it is automatic and small, so you do not feel deprived.”. Which word from today (“subscription” or “budgeting”) would you use to challenge or support that view?
+3. **Main:** Some people say “It seems to me that saving works best when it is automatic and small, so you do not feel deprived”. Which word from today (“subscription” or “budgeting”) would you use to challenge or support that view?
    **Personal:** What would change your mind?
 4. **Main:** Tell a short story about “Saving, Status & Financial Precarity” using “financial goal”, “emergency fund”, and “value for money”. It can be real or invented.
    **Personal:** Which word was hardest to fit into the story?

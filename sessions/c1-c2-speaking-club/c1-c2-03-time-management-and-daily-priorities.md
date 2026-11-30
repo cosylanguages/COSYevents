@@ -98,7 +98,7 @@ rounds:
         personal: Which definition was more precise?
       - main: The examples are “Urgency bias crowds out important work.” for “urgency bias” and “Deliberate planning beats reaction.” for “deliberate”. Which register do they belong to, and how would you rewrite one for a formal audience?
         personal: Which example would persuade a sceptical reader?
-      - main: Choose “boundary” or “leverage” as the most persuasive word for “Student A is a productivity coach. Student B is a chronic procrastinator. Diagnose the pattern and agree on one change.”. Justify your choice.
+      - main: Choose “boundary” or “leverage” as the most persuasive word for “Student A is a productivity coach. Student B is a chronic procrastinator. Diagnose the pattern and agree on one change”. Justify your choice.
         personal: Which word would you cut first?
   - round: 2
     title: Debate + rhetorical frames
@@ -108,9 +108,9 @@ rounds:
     items:
       - main: What if time management is really attention management? Take a position and use “temporal scarcity” and “cognitive load” to defend it.
         personal: What is the strongest counter-argument?
-      - main: The model answer is “It seems to me that time is fixed and attention is scarce; managing attention is the real skill.”. Rewrite it for a sceptical academic audience, keeping “deep work”.
+      - main: The model answer is “It seems to me that time is fixed and attention is scarce; managing attention is the real skill”. Rewrite it for a sceptical academic audience, keeping “deep work”.
         personal: 'What did you change: lexis, grammar, or tone?'
-      - main: Some people say “It seems to me that time is fixed and attention is scarce; managing attention is the real skill.”. Use “opportunity cost” or “asynchronous” to challenge the claim, then qualify your challenge.
+      - main: Some people say “It seems to me that time is fixed and attention is scarce; managing attention is the real skill”. Use “opportunity cost” or “asynchronous” to challenge the claim, then qualify your challenge.
         personal: What evidence would you need?
       - main: Tell a short case study about “Time, Attention & the Politics of Productivity” using “fragmentation”, “urgency bias”, and “boundary”. End with a policy implication.
         personal: Who would benefit from your proposal?
@@ -222,7 +222,7 @@ Synonyms / antonyms: use = utilise ≠ squander · important = pivotal ≠ incon
    **Personal:** Which definition was more precise?
 4. **Main:** The examples are “Urgency bias crowds out important work.” for “urgency bias” and “Deliberate planning beats reaction.” for “deliberate”. Which register do they belong to, and how would you rewrite one for a formal audience?
    **Personal:** Which example would persuade a sceptical reader?
-5. **Main:** Choose “boundary” or “leverage” as the most persuasive word for “Student A is a productivity coach. Student B is a chronic procrastinator. Diagnose the pattern and agree on one change.”. Justify your choice.
+5. **Main:** Choose “boundary” or “leverage” as the most persuasive word for “Student A is a productivity coach. Student B is a chronic procrastinator. Diagnose the pattern and agree on one change”. Justify your choice.
    **Personal:** Which word would you cut first?
 
 ## Round 2 — Debate + rhetorical frames (12 min)
@@ -233,9 +233,9 @@ Synonyms / antonyms: need = necessitate ≠ forgo · use = utilise ≠ squander 
 
 1. **Main:** What if time management is really attention management? Take a position and use “temporal scarcity” and “cognitive load” to defend it.
    **Personal:** What is the strongest counter-argument?
-2. **Main:** The model answer is “It seems to me that time is fixed and attention is scarce; managing attention is the real skill.”. Rewrite it for a sceptical academic audience, keeping “deep work”.
+2. **Main:** The model answer is “It seems to me that time is fixed and attention is scarce; managing attention is the real skill”. Rewrite it for a sceptical academic audience, keeping “deep work”.
    **Personal:** What did you change: lexis, grammar, or tone?
-3. **Main:** Some people say “It seems to me that time is fixed and attention is scarce; managing attention is the real skill.”. Use “opportunity cost” or “asynchronous” to challenge the claim, then qualify your challenge.
+3. **Main:** Some people say “It seems to me that time is fixed and attention is scarce; managing attention is the real skill”. Use “opportunity cost” or “asynchronous” to challenge the claim, then qualify your challenge.
    **Personal:** What evidence would you need?
 4. **Main:** Tell a short case study about “Time, Attention & the Politics of Productivity” using “fragmentation”, “urgency bias”, and “boundary”. End with a policy implication.
    **Personal:** Who would benefit from your proposal?

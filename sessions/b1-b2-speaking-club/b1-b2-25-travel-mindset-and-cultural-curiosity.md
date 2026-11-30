@@ -98,7 +98,7 @@ rounds:
         personal: 'Which definition was harder to explain: “local economy” or “language barrier”? Why?'
       - main: The examples are “Cultural relativism requires humility.” for “cultural relativism” and “A homestay teaches more than a hotel.” for “homestay”. Which one sounds more like real speech? Replace “souvenir” with “responsible travel” in one of them and say what changes.
         personal: What picture or memory helps you remember “cultural relativism”?
-      - main: Choose three words from today that you would need in “Student A is planning a trip. Student B is a local guide. Agree on three responsible choices.”. Say why each one matters.
+      - main: Choose three words from today that you would need in “Student A is planning a trip. Student B is a local guide. Agree on three responsible choices”. Say why each one matters.
         personal: Which word from the ten would you like to use more confidently?
   - round: 2
     title: Discussion + hedging language
@@ -108,9 +108,9 @@ rounds:
     items:
       - main: How can tourism be a force for good?
         personal: 'Which word from today helps you answer: “mass tourism”, “cultural appropriation”, or “authenticity”? Use it in your answer.'
-      - main: The model answer is “It strikes me that tourism can fund conservation and local jobs, but only if it is managed and the money stays local.”. Replace one word in it with “eco-tourism” or “local economy”. Does the meaning change?
+      - main: The model answer is “It strikes me that tourism can fund conservation and local jobs, but only if it is managed and the money stays local”. Replace one word in it with “eco-tourism” or “local economy”. Does the meaning change?
         personal: Which version sounds more like you?
-      - main: Some people say “It strikes me that tourism can fund conservation and local jobs, but only if it is managed and the money stays local.”. Which word from today (“language barrier” or “cultural relativism”) would you use to challenge or support that view?
+      - main: Some people say “It strikes me that tourism can fund conservation and local jobs, but only if it is managed and the money stays local”. Which word from today (“language barrier” or “cultural relativism”) would you use to challenge or support that view?
         personal: What would change your mind?
       - main: Tell a short story about “Tourism, Authenticity & the Host Community” using “souvenir”, “homestay”, and “responsible travel”. It can be real or invented.
         personal: Which word was hardest to fit into the story?
@@ -222,7 +222,7 @@ Synonyms / antonyms: help = assist ≠ hinder · think = believe ≠ doubt · ne
    **Personal:** Which definition was harder to explain: “local economy” or “language barrier”? Why?
 4. **Main:** The examples are “Cultural relativism requires humility.” for “cultural relativism” and “A homestay teaches more than a hotel.” for “homestay”. Which one sounds more like real speech? Replace “souvenir” with “responsible travel” in one of them and say what changes.
    **Personal:** What picture or memory helps you remember “cultural relativism”?
-5. **Main:** Choose three words from today that you would need in “Student A is planning a trip. Student B is a local guide. Agree on three responsible choices.”. Say why each one matters.
+5. **Main:** Choose three words from today that you would need in “Student A is planning a trip. Student B is a local guide. Agree on three responsible choices”. Say why each one matters.
    **Personal:** Which word from the ten would you like to use more confidently?
 
 ## Round 2 — Discussion + hedging language (12 min)
@@ -233,9 +233,9 @@ Synonyms / antonyms: help = assist ≠ hinder · think = believe ≠ doubt · ne
 
 1. **Main:** How can tourism be a force for good?
    **Personal:** Which word from today helps you answer: “mass tourism”, “cultural appropriation”, or “authenticity”? Use it in your answer.
-2. **Main:** The model answer is “It strikes me that tourism can fund conservation and local jobs, but only if it is managed and the money stays local.”. Replace one word in it with “eco-tourism” or “local economy”. Does the meaning change?
+2. **Main:** The model answer is “It strikes me that tourism can fund conservation and local jobs, but only if it is managed and the money stays local”. Replace one word in it with “eco-tourism” or “local economy”. Does the meaning change?
    **Personal:** Which version sounds more like you?
-3. **Main:** Some people say “It strikes me that tourism can fund conservation and local jobs, but only if it is managed and the money stays local.”. Which word from today (“language barrier” or “cultural relativism”) would you use to challenge or support that view?
+3. **Main:** Some people say “It strikes me that tourism can fund conservation and local jobs, but only if it is managed and the money stays local”. Which word from today (“language barrier” or “cultural relativism”) would you use to challenge or support that view?
    **Personal:** What would change your mind?
 4. **Main:** Tell a short story about “Tourism, Authenticity & the Host Community” using “souvenir”, “homestay”, and “responsible travel”. It can be real or invented.
    **Personal:** Which word was hardest to fit into the story?

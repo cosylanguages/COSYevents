@@ -98,7 +98,7 @@ rounds:
         personal: Which definition was more precise?
       - main: The examples are “Mental health services are rationed.” for “mental health services” and “Medical debt deepens inequality.” for “medical debt”. Which register do they belong to, and how would you rewrite one for a formal audience?
         personal: Which example would persuade a sceptical reader?
-      - main: Choose “ageing population” or “rationing” as the most persuasive word for “Student A is a clinician. Student B is a patient advocate. Decide how to allocate a scarce treatment.”. Justify your choice.
+      - main: Choose “ageing population” or “rationing” as the most persuasive word for “Student A is a clinician. Student B is a patient advocate. Decide how to allocate a scarce treatment”. Justify your choice.
         personal: Which word would you cut first?
   - round: 2
     title: Debate + rhetorical frames
@@ -108,9 +108,9 @@ rounds:
     items:
       - main: Why is rationing in healthcare inevitable, and how should it be decided? Take a position and use “universal healthcare” and “waiting times” to defend it.
         personal: What is the strongest counter-argument?
-      - main: The model answer is “My own view is that rationing is inevitable, but the real question is whether it is explicit, fair and democratic.”. Rewrite it for a sceptical academic audience, keeping “two-tier care”.
+      - main: The model answer is “My own view is that rationing is inevitable, but the real question is whether it is explicit, fair and democratic”. Rewrite it for a sceptical academic audience, keeping “two-tier care”.
         personal: 'What did you change: lexis, grammar, or tone?'
-      - main: Some people say “My own view is that rationing is inevitable, but the real question is whether it is explicit, fair and democratic.”. Use “insurance” or “triage” to challenge the claim, then qualify your challenge.
+      - main: Some people say “My own view is that rationing is inevitable, but the real question is whether it is explicit, fair and democratic”. Use “insurance” or “triage” to challenge the claim, then qualify your challenge.
         personal: What evidence would you need?
       - main: Tell a short case study about “Rationing, Triage & the Ethics of Care” using “primary care”, “mental health services”, and “ageing population”. End with a policy implication.
         personal: Who would benefit from your proposal?
@@ -222,7 +222,7 @@ Synonyms / antonyms: help = facilitate ≠ obstruct · think = contend ≠ dismi
    **Personal:** Which definition was more precise?
 4. **Main:** The examples are “Mental health services are rationed.” for “mental health services” and “Medical debt deepens inequality.” for “medical debt”. Which register do they belong to, and how would you rewrite one for a formal audience?
    **Personal:** Which example would persuade a sceptical reader?
-5. **Main:** Choose “ageing population” or “rationing” as the most persuasive word for “Student A is a clinician. Student B is a patient advocate. Decide how to allocate a scarce treatment.”. Justify your choice.
+5. **Main:** Choose “ageing population” or “rationing” as the most persuasive word for “Student A is a clinician. Student B is a patient advocate. Decide how to allocate a scarce treatment”. Justify your choice.
    **Personal:** Which word would you cut first?
 
 ## Round 2 — Debate + rhetorical frames (12 min)
@@ -233,9 +233,9 @@ Synonyms / antonyms: need = necessitate ≠ forgo · use = utilise ≠ squander 
 
 1. **Main:** Why is rationing in healthcare inevitable, and how should it be decided? Take a position and use “universal healthcare” and “waiting times” to defend it.
    **Personal:** What is the strongest counter-argument?
-2. **Main:** The model answer is “My own view is that rationing is inevitable, but the real question is whether it is explicit, fair and democratic.”. Rewrite it for a sceptical academic audience, keeping “two-tier care”.
+2. **Main:** The model answer is “My own view is that rationing is inevitable, but the real question is whether it is explicit, fair and democratic”. Rewrite it for a sceptical academic audience, keeping “two-tier care”.
    **Personal:** What did you change: lexis, grammar, or tone?
-3. **Main:** Some people say “My own view is that rationing is inevitable, but the real question is whether it is explicit, fair and democratic.”. Use “insurance” or “triage” to challenge the claim, then qualify your challenge.
+3. **Main:** Some people say “My own view is that rationing is inevitable, but the real question is whether it is explicit, fair and democratic”. Use “insurance” or “triage” to challenge the claim, then qualify your challenge.
    **Personal:** What evidence would you need?
 4. **Main:** Tell a short case study about “Rationing, Triage & the Ethics of Care” using “primary care”, “mental health services”, and “ageing population”. End with a policy implication.
    **Personal:** Who would benefit from your proposal?

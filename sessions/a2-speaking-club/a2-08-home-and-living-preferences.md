@@ -98,7 +98,7 @@ rounds:
         personal: Which word was easier to explain?
       - main: 'Which example sounds more natural: “We move next month.” for “move” or “The deposit is one month of rent.” for “deposit”? Why?'
         personal: Which example can you use this week?
-      - main: Choose two words for “Student A is looking for a flat. Student B is the landlord. Ask about rent, furniture and the neighbourhood.”. Say why each one matters.
+      - main: Choose two words for “Student A is looking for a flat. Student B is the landlord. Ask about rent, furniture and the neighbourhood”. Say why each one matters.
         personal: Which word will you use first?
   - round: 2
     title: Discussion + opinion frames
@@ -108,9 +108,9 @@ rounds:
     items:
       - main: 'Which is better where you live: renting or buying? Why? Use “flat” and “rent” in your answer.'
         personal: Which word helped you answer?
-      - main: The model answer is “I think renting is better for me because I can move easily for work.”. Replace one word with “landlord”. Does the meaning change?
+      - main: The model answer is “I think renting is better for me because I can move easily for work”. Replace one word with “landlord”. Does the meaning change?
         personal: Which version sounds better?
-      - main: Some people say “I think renting is better for me because I can move easily for work.”. Use “neighbourhood” or “furniture” to agree or disagree.
+      - main: Some people say “I think renting is better for me because I can move easily for work”. Use “neighbourhood” or “furniture” to agree or disagree.
         personal: What is your reason?
       - main: Tell a short story about “Renting, Buying & Feeling at Home” using “balcony”, “cosy”, and “spacious”.
         personal: Which word was hardest to use?
@@ -220,7 +220,7 @@ Say it: I live in… / It has…
    **Personal:** Which word was easier to explain?
 4. **Main:** Which example sounds more natural: “We move next month.” for “move” or “The deposit is one month of rent.” for “deposit”? Why?
    **Personal:** Which example can you use this week?
-5. **Main:** Choose two words for “Student A is looking for a flat. Student B is the landlord. Ask about rent, furniture and the neighbourhood.”. Say why each one matters.
+5. **Main:** Choose two words for “Student A is looking for a flat. Student B is the landlord. Ask about rent, furniture and the neighbourhood”. Say why each one matters.
    **Personal:** Which word will you use first?
 
 ## Round 2 — Discussion + opinion frames (10 min)
@@ -229,9 +229,9 @@ Frames: In my opinion… / I think… because… / For me… / I agree because�
 
 1. **Main:** Which is better where you live: renting or buying? Why? Use “flat” and “rent” in your answer.
    **Personal:** Which word helped you answer?
-2. **Main:** The model answer is “I think renting is better for me because I can move easily for work.”. Replace one word with “landlord”. Does the meaning change?
+2. **Main:** The model answer is “I think renting is better for me because I can move easily for work”. Replace one word with “landlord”. Does the meaning change?
    **Personal:** Which version sounds better?
-3. **Main:** Some people say “I think renting is better for me because I can move easily for work.”. Use “neighbourhood” or “furniture” to agree or disagree.
+3. **Main:** Some people say “I think renting is better for me because I can move easily for work”. Use “neighbourhood” or “furniture” to agree or disagree.
    **Personal:** What is your reason?
 4. **Main:** Tell a short story about “Renting, Buying & Feeling at Home” using “balcony”, “cosy”, and “spacious”.
    **Personal:** Which word was hardest to use?

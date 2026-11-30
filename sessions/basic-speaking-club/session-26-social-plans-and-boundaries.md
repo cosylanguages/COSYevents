@@ -96,8 +96,8 @@ rounds:
         personal: Which sentence was easier?
       - main: Explain “busy” with three words. Your partner guesses the word. Then do “dinner”.
         personal: Which word was harder to guess?
-      - main: 'Read: “The cinema is near here.”. Which word is it: “cinema” or “yes”?'
-        personal: Which word is in “Yes, I want to come.”?
+      - main: 'Read: “The cinema is near here”. Which word is it: “cinema” or “yes”?'
+        personal: Which word is in “Yes, I want to come”?
       - main: Choose “time” or “no” for “invite and say no politely”. Say it in a short sentence.
         personal: Which word will you use today?
   - round: 2
@@ -218,8 +218,8 @@ Say it: Do you want to come? / Sorry, I am busy.
    **Personal:** Which sentence was easier?
 3. **Main:** Explain “busy” with three words. Your partner guesses the word. Then do “dinner”.
    **Personal:** Which word was harder to guess?
-4. **Main:** Read: “The cinema is near here.”. Which word is it: “cinema” or “yes”?
-   **Personal:** Which word is in “Yes, I want to come.”?
+4. **Main:** Read: “The cinema is near here”. Which word is it: “cinema” or “yes”?
+   **Personal:** Which word is in “Yes, I want to come”?
 5. **Main:** Choose “time” or “no” for “invite and say no politely”. Say it in a short sentence.
    **Personal:** Which word will you use today?
 

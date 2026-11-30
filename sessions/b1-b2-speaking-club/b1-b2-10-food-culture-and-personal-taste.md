@@ -98,7 +98,7 @@ rounds:
         personal: 'Which definition was harder to explain: “seasonal” or “locally sourced”? Why?'
       - main: The examples are “Food miles affect the planet.” for “food miles” and “Kimchi is made by fermentation.” for “fermentation”. Which one sounds more like real speech? Replace “comfort food” with “portion size” in one of them and say what changes.
         personal: What picture or memory helps you remember “food miles”?
-      - main: Choose three words from today that you would need in “Student A is planning a dinner. Student B is a chef. Choose a menu that uses local, seasonal ingredients and explain the choices.”. Say why each one matters.
+      - main: Choose three words from today that you would need in “Student A is planning a dinner. Student B is a chef. Choose a menu that uses local, seasonal ingredients and explain the choices”. Say why each one matters.
         personal: Which word from the ten would you like to use more confidently?
   - round: 2
     title: Discussion + hedging language
@@ -108,9 +108,9 @@ rounds:
     items:
       - main: How much more should we pay for local and seasonal food?
         personal: 'Which word from today helps you answer: “cuisine”, “heritage”, or “palate”? Use it in your answer.'
-      - main: The model answer is “It seems to me that local food is worth a premium when it supports producers and reduces food miles, but not everyone can afford it.”. Replace one word in it with “processed” or “seasonal”. Does the meaning change?
+      - main: The model answer is “It seems to me that local food is worth a premium when it supports producers and reduces food miles, but not everyone can afford it”. Replace one word in it with “processed” or “seasonal”. Does the meaning change?
         personal: Which version sounds more like you?
-      - main: Some people say “It seems to me that local food is worth a premium when it supports producers and reduces food miles, but not everyone can afford it.”. Which word from today (“locally sourced” or “food miles”) would you use to challenge or support that view?
+      - main: Some people say “It seems to me that local food is worth a premium when it supports producers and reduces food miles, but not everyone can afford it”. Which word from today (“locally sourced” or “food miles”) would you use to challenge or support that view?
         personal: What would change your mind?
       - main: Tell a short story about “Cuisine, Heritage & the Cost of Food” using “comfort food”, “fermentation”, and “portion size”. It can be real or invented.
         personal: Which word was hardest to fit into the story?
@@ -222,7 +222,7 @@ Synonyms / antonyms: help = assist ≠ hinder · think = believe ≠ doubt · ne
    **Personal:** Which definition was harder to explain: “seasonal” or “locally sourced”? Why?
 4. **Main:** The examples are “Food miles affect the planet.” for “food miles” and “Kimchi is made by fermentation.” for “fermentation”. Which one sounds more like real speech? Replace “comfort food” with “portion size” in one of them and say what changes.
    **Personal:** What picture or memory helps you remember “food miles”?
-5. **Main:** Choose three words from today that you would need in “Student A is planning a dinner. Student B is a chef. Choose a menu that uses local, seasonal ingredients and explain the choices.”. Say why each one matters.
+5. **Main:** Choose three words from today that you would need in “Student A is planning a dinner. Student B is a chef. Choose a menu that uses local, seasonal ingredients and explain the choices”. Say why each one matters.
    **Personal:** Which word from the ten would you like to use more confidently?
 
 ## Round 2 — Discussion + hedging language (12 min)
@@ -233,9 +233,9 @@ Synonyms / antonyms: help = assist ≠ hinder · think = believe ≠ doubt · ne
 
 1. **Main:** How much more should we pay for local and seasonal food?
    **Personal:** Which word from today helps you answer: “cuisine”, “heritage”, or “palate”? Use it in your answer.
-2. **Main:** The model answer is “It seems to me that local food is worth a premium when it supports producers and reduces food miles, but not everyone can afford it.”. Replace one word in it with “processed” or “seasonal”. Does the meaning change?
+2. **Main:** The model answer is “It seems to me that local food is worth a premium when it supports producers and reduces food miles, but not everyone can afford it”. Replace one word in it with “processed” or “seasonal”. Does the meaning change?
    **Personal:** Which version sounds more like you?
-3. **Main:** Some people say “It seems to me that local food is worth a premium when it supports producers and reduces food miles, but not everyone can afford it.”. Which word from today (“locally sourced” or “food miles”) would you use to challenge or support that view?
+3. **Main:** Some people say “It seems to me that local food is worth a premium when it supports producers and reduces food miles, but not everyone can afford it”. Which word from today (“locally sourced” or “food miles”) would you use to challenge or support that view?
    **Personal:** What would change your mind?
 4. **Main:** Tell a short story about “Cuisine, Heritage & the Cost of Food” using “comfort food”, “fermentation”, and “portion size”. It can be real or invented.
    **Personal:** Which word was hardest to fit into the story?

@@ -98,7 +98,7 @@ rounds:
         personal: Which definition was more precise?
       - main: The examples are “The last mile is the hardest.” for “last mile” and “Transport equity matters.” for “equity”. Which register do they belong to, and how would you rewrite one for a formal audience?
         personal: Which example would persuade a sceptical reader?
-      - main: Choose “active travel” or “behaviour change” as the most persuasive word for “Student A proposes a congestion charge. Student B is a small business owner. Debate the impact.”. Justify your choice.
+      - main: Choose “active travel” or “behaviour change” as the most persuasive word for “Student A proposes a congestion charge. Student B is a small business owner. Debate the impact”. Justify your choice.
         personal: Which word would you cut first?
   - round: 2
     title: Debate + rhetorical frames
@@ -108,9 +108,9 @@ rounds:
     items:
       - main: How do transport policy and behaviour shape each other? Take a position and use “congestion” and “emissions” to defend it.
         personal: What is the strongest counter-argument?
-      - main: The model answer is “My own view is that infrastructure shapes behaviour more reliably than persuasion, so policy must lead.”. Rewrite it for a sceptical academic audience, keeping “infrastructure”.
+      - main: The model answer is “My own view is that infrastructure shapes behaviour more reliably than persuasion, so policy must lead”. Rewrite it for a sceptical academic audience, keeping “infrastructure”.
         personal: 'What did you change: lexis, grammar, or tone?'
-      - main: Some people say “My own view is that infrastructure shapes behaviour more reliably than persuasion, so policy must lead.”. Use “subsidy” or “electric vehicle” to challenge the claim, then qualify your challenge.
+      - main: Some people say “My own view is that infrastructure shapes behaviour more reliably than persuasion, so policy must lead”. Use “subsidy” or “electric vehicle” to challenge the claim, then qualify your challenge.
         personal: What evidence would you need?
       - main: Tell a short case study about “Transport Policy, Behaviour & the Politics of Mobility” using “urban planning”, “last mile”, and “active travel”. End with a policy implication.
         personal: Who would benefit from your proposal?
@@ -222,7 +222,7 @@ Synonyms / antonyms: help = facilitate ≠ obstruct · think = contend ≠ dismi
    **Personal:** Which definition was more precise?
 4. **Main:** The examples are “The last mile is the hardest.” for “last mile” and “Transport equity matters.” for “equity”. Which register do they belong to, and how would you rewrite one for a formal audience?
    **Personal:** Which example would persuade a sceptical reader?
-5. **Main:** Choose “active travel” or “behaviour change” as the most persuasive word for “Student A proposes a congestion charge. Student B is a small business owner. Debate the impact.”. Justify your choice.
+5. **Main:** Choose “active travel” or “behaviour change” as the most persuasive word for “Student A proposes a congestion charge. Student B is a small business owner. Debate the impact”. Justify your choice.
    **Personal:** Which word would you cut first?
 
 ## Round 2 — Debate + rhetorical frames (12 min)
@@ -233,9 +233,9 @@ Synonyms / antonyms: need = necessitate ≠ forgo · use = utilise ≠ squander 
 
 1. **Main:** How do transport policy and behaviour shape each other? Take a position and use “congestion” and “emissions” to defend it.
    **Personal:** What is the strongest counter-argument?
-2. **Main:** The model answer is “My own view is that infrastructure shapes behaviour more reliably than persuasion, so policy must lead.”. Rewrite it for a sceptical academic audience, keeping “infrastructure”.
+2. **Main:** The model answer is “My own view is that infrastructure shapes behaviour more reliably than persuasion, so policy must lead”. Rewrite it for a sceptical academic audience, keeping “infrastructure”.
    **Personal:** What did you change: lexis, grammar, or tone?
-3. **Main:** Some people say “My own view is that infrastructure shapes behaviour more reliably than persuasion, so policy must lead.”. Use “subsidy” or “electric vehicle” to challenge the claim, then qualify your challenge.
+3. **Main:** Some people say “My own view is that infrastructure shapes behaviour more reliably than persuasion, so policy must lead”. Use “subsidy” or “electric vehicle” to challenge the claim, then qualify your challenge.
    **Personal:** What evidence would you need?
 4. **Main:** Tell a short case study about “Transport Policy, Behaviour & the Politics of Mobility” using “urban planning”, “last mile”, and “active travel”. End with a policy implication.
    **Personal:** Who would benefit from your proposal?

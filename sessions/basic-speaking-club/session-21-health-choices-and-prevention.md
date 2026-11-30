@@ -96,8 +96,8 @@ rounds:
         personal: Which sentence was easier?
       - main: Explain “walk” with three words. Your partner guesses the word. Then do “doctor”.
         personal: Which word was harder to guess?
-      - main: 'Read: “I take medicine at night.”. Which word is it: “medicine” or “rest”?'
-        personal: Which word is in “I rest after work.”?
+      - main: 'Read: “I take medicine at night”. Which word is it: “medicine” or “rest”?'
+        personal: Which word is in “I rest after work”?
       - main: Choose “tired” or “every day” for “at the pharmacy”. Say it in a short sentence.
         personal: Which word will you use today?
   - round: 2
@@ -218,8 +218,8 @@ Say it: I sleep eight hours. / I drink water every day.
    **Personal:** Which sentence was easier?
 3. **Main:** Explain “walk” with three words. Your partner guesses the word. Then do “doctor”.
    **Personal:** Which word was harder to guess?
-4. **Main:** Read: “I take medicine at night.”. Which word is it: “medicine” or “rest”?
-   **Personal:** Which word is in “I rest after work.”?
+4. **Main:** Read: “I take medicine at night”. Which word is it: “medicine” or “rest”?
+   **Personal:** Which word is in “I rest after work”?
 5. **Main:** Choose “tired” or “every day” for “at the pharmacy”. Say it in a short sentence.
    **Personal:** Which word will you use today?
 

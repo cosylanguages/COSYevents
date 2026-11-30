@@ -98,7 +98,7 @@ rounds:
         personal: 'Which definition was harder to explain: “vaccination” or “nutrition”? Why?'
       - main: The examples are “A sedentary lifestyle is risky.” for “sedentary” and “Public health needs funding.” for “public health”. Which one sounds more like real speech? Replace “sleep hygiene” with “misinformation” in one of them and say what changes.
         personal: What picture or memory helps you remember “sedentary”?
-      - main: Choose three words from today that you would need in “Student A is a journalist. Student B is a public health doctor. Discuss prevention, regulation and misinformation.”. Say why each one matters.
+      - main: Choose three words from today that you would need in “Student A is a journalist. Student B is a public health doctor. Discuss prevention, regulation and misinformation”. Say why each one matters.
         personal: Which word from the ten would you like to use more confidently?
   - round: 2
     title: Discussion + hedging language
@@ -108,9 +108,9 @@ rounds:
     items:
       - main: What should governments do to prevent illness rather than treat it?
         personal: 'Which word from today helps you answer: “preventive care”, “screening”, or “lifestyle”? Use it in your answer.'
-      - main: The model answer is “My sense is that prevention is cheaper in the long run, but it requires policies that people actually follow.”. Replace one word in it with “chronic” or “vaccination”. Does the meaning change?
+      - main: The model answer is “My sense is that prevention is cheaper in the long run, but it requires policies that people actually follow”. Replace one word in it with “chronic” or “vaccination”. Does the meaning change?
         personal: Which version sounds more like you?
-      - main: Some people say “My sense is that prevention is cheaper in the long run, but it requires policies that people actually follow.”. Which word from today (“nutrition” or “sedentary”) would you use to challenge or support that view?
+      - main: Some people say “My sense is that prevention is cheaper in the long run, but it requires policies that people actually follow”. Which word from today (“nutrition” or “sedentary”) would you use to challenge or support that view?
         personal: What would change your mind?
       - main: Tell a short story about “Prevention, Regulation & Public Health” using “sleep hygiene”, “public health”, and “misinformation”. It can be real or invented.
         personal: Which word was hardest to fit into the story?
@@ -222,7 +222,7 @@ Synonyms / antonyms: help = assist ≠ hinder · think = believe ≠ doubt · ne
    **Personal:** Which definition was harder to explain: “vaccination” or “nutrition”? Why?
 4. **Main:** The examples are “A sedentary lifestyle is risky.” for “sedentary” and “Public health needs funding.” for “public health”. Which one sounds more like real speech? Replace “sleep hygiene” with “misinformation” in one of them and say what changes.
    **Personal:** What picture or memory helps you remember “sedentary”?
-5. **Main:** Choose three words from today that you would need in “Student A is a journalist. Student B is a public health doctor. Discuss prevention, regulation and misinformation.”. Say why each one matters.
+5. **Main:** Choose three words from today that you would need in “Student A is a journalist. Student B is a public health doctor. Discuss prevention, regulation and misinformation”. Say why each one matters.
    **Personal:** Which word from the ten would you like to use more confidently?
 
 ## Round 2 — Discussion + hedging language (12 min)
@@ -233,9 +233,9 @@ Synonyms / antonyms: help = assist ≠ hinder · think = believe ≠ doubt · ne
 
 1. **Main:** What should governments do to prevent illness rather than treat it?
    **Personal:** Which word from today helps you answer: “preventive care”, “screening”, or “lifestyle”? Use it in your answer.
-2. **Main:** The model answer is “My sense is that prevention is cheaper in the long run, but it requires policies that people actually follow.”. Replace one word in it with “chronic” or “vaccination”. Does the meaning change?
+2. **Main:** The model answer is “My sense is that prevention is cheaper in the long run, but it requires policies that people actually follow”. Replace one word in it with “chronic” or “vaccination”. Does the meaning change?
    **Personal:** Which version sounds more like you?
-3. **Main:** Some people say “My sense is that prevention is cheaper in the long run, but it requires policies that people actually follow.”. Which word from today (“nutrition” or “sedentary”) would you use to challenge or support that view?
+3. **Main:** Some people say “My sense is that prevention is cheaper in the long run, but it requires policies that people actually follow”. Which word from today (“nutrition” or “sedentary”) would you use to challenge or support that view?
    **Personal:** What would change your mind?
 4. **Main:** Tell a short story about “Prevention, Regulation & Public Health” using “sleep hygiene”, “public health”, and “misinformation”. It can be real or invented.
    **Personal:** Which word was hardest to fit into the story?

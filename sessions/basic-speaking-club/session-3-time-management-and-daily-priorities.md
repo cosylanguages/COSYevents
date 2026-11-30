@@ -96,8 +96,8 @@ rounds:
         personal: Which sentence was easier?
       - main: Explain “busy” with three words. Your partner guesses the word. Then do “free”.
         personal: Which word was harder to guess?
-      - main: 'Read: “I go to work at eight.”. Which word is it: “work” or “sleep”?'
-        personal: Which word is in “I sleep eight hours.”?
+      - main: 'Read: “I go to work at eight”. Which word is it: “work” or “sleep”?'
+        personal: Which word is in “I sleep eight hours”?
       - main: Choose “dinner” or “plan” for “make an appointment”. Say it in a short sentence.
         personal: Which word will you use today?
   - round: 2
@@ -218,8 +218,8 @@ Say it: It is nine o'clock. / I am busy today.
    **Personal:** Which sentence was easier?
 3. **Main:** Explain “busy” with three words. Your partner guesses the word. Then do “free”.
    **Personal:** Which word was harder to guess?
-4. **Main:** Read: “I go to work at eight.”. Which word is it: “work” or “sleep”?
-   **Personal:** Which word is in “I sleep eight hours.”?
+4. **Main:** Read: “I go to work at eight”. Which word is it: “work” or “sleep”?
+   **Personal:** Which word is in “I sleep eight hours”?
 5. **Main:** Choose “dinner” or “plan” for “make an appointment”. Say it in a short sentence.
    **Personal:** Which word will you use today?
 

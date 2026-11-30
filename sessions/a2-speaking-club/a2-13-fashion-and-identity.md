@@ -98,7 +98,7 @@ rounds:
         personal: Which word was easier to explain?
       - main: 'Which example sounds more natural: “These shoes are comfortable.” for “comfortable” or “Clothes help me express myself.” for “express”? Why?'
         personal: Which example can you use this week?
-      - main: Choose two words for “Student A needs an outfit for a party. Student B is a friend. Choose clothes and explain the style.”. Say why each one matters.
+      - main: Choose two words for “Student A needs an outfit for a party. Student B is a friend. Choose clothes and explain the style”. Say why each one matters.
         personal: Which word will you use first?
   - round: 2
     title: Discussion + opinion frames
@@ -108,9 +108,9 @@ rounds:
     items:
       - main: What do your clothes say about you? Use “outfit” and “trend” in your answer.
         personal: Which word helped you answer?
-      - main: The model answer is “Personally, clothes express us because we choose what to show.”. Replace one word with “brand”. Does the meaning change?
+      - main: The model answer is “Personally, clothes express us because we choose what to show”. Replace one word with “brand”. Does the meaning change?
         personal: Which version sounds better?
-      - main: Some people say “Personally, clothes express us because we choose what to show.”. Use “second-hand” or “style” to agree or disagree.
+      - main: Some people say “Personally, clothes express us because we choose what to show”. Use “second-hand” or “style” to agree or disagree.
         personal: What is your reason?
       - main: Tell a short story about “What Your Clothes Say” using “uniform”, “accessory”, and “fit”.
         personal: Which word was hardest to use?
@@ -220,7 +220,7 @@ Say it: I like… because… / It looks…
    **Personal:** Which word was easier to explain?
 4. **Main:** Which example sounds more natural: “These shoes are comfortable.” for “comfortable” or “Clothes help me express myself.” for “express”? Why?
    **Personal:** Which example can you use this week?
-5. **Main:** Choose two words for “Student A needs an outfit for a party. Student B is a friend. Choose clothes and explain the style.”. Say why each one matters.
+5. **Main:** Choose two words for “Student A needs an outfit for a party. Student B is a friend. Choose clothes and explain the style”. Say why each one matters.
    **Personal:** Which word will you use first?
 
 ## Round 2 — Discussion + opinion frames (10 min)
@@ -229,9 +229,9 @@ Frames: In my opinion… / I think… because… / For me… / I agree because�
 
 1. **Main:** What do your clothes say about you? Use “outfit” and “trend” in your answer.
    **Personal:** Which word helped you answer?
-2. **Main:** The model answer is “Personally, clothes express us because we choose what to show.”. Replace one word with “brand”. Does the meaning change?
+2. **Main:** The model answer is “Personally, clothes express us because we choose what to show”. Replace one word with “brand”. Does the meaning change?
    **Personal:** Which version sounds better?
-3. **Main:** Some people say “Personally, clothes express us because we choose what to show.”. Use “second-hand” or “style” to agree or disagree.
+3. **Main:** Some people say “Personally, clothes express us because we choose what to show”. Use “second-hand” or “style” to agree or disagree.
    **Personal:** What is your reason?
 4. **Main:** Tell a short story about “What Your Clothes Say” using “uniform”, “accessory”, and “fit”.
    **Personal:** Which word was hardest to use?

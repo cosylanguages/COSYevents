@@ -98,7 +98,7 @@ rounds:
         personal: 'Which definition was harder to explain: “burnout” or “mindfulness”? Why?'
       - main: The examples are “A support network matters.” for “support network” and “Boundaries protect energy.” for “boundaries”. Which one sounds more like real speech? Replace “emotional literacy” with “balance” in one of them and say what changes.
         personal: What picture or memory helps you remember “support network”?
-      - main: Choose three words from today that you would need in “Student A is showing signs of burnout. Student B is a manager. Discuss the situation and agree on support.”. Say why each one matters.
+      - main: Choose three words from today that you would need in “Student A is showing signs of burnout. Student B is a manager. Discuss the situation and agree on support”. Say why each one matters.
         personal: Which word from the ten would you like to use more confidently?
   - round: 2
     title: Discussion + hedging language
@@ -108,9 +108,9 @@ rounds:
     items:
       - main: How is society changing in the way it talks about mental health?
         personal: 'Which word from today helps you answer: “resilience”, “anxiety”, or “therapy”? Use it in your answer.'
-      - main: The model answer is “I would argue that talking is more accepted, but access to real support has not kept up.”. Replace one word in it with “stigma” or “burnout”. Does the meaning change?
+      - main: The model answer is “I would argue that talking is more accepted, but access to real support has not kept up”. Replace one word in it with “stigma” or “burnout”. Does the meaning change?
         personal: Which version sounds more like you?
-      - main: Some people say “I would argue that talking is more accepted, but access to real support has not kept up.”. Which word from today (“mindfulness” or “support network”) would you use to challenge or support that view?
+      - main: Some people say “I would argue that talking is more accepted, but access to real support has not kept up”. Which word from today (“mindfulness” or “support network”) would you use to challenge or support that view?
         personal: What would change your mind?
       - main: Tell a short story about “Resilience, Burnout & the Politics of Wellbeing” using “emotional literacy”, “boundaries”, and “balance”. It can be real or invented.
         personal: Which word was hardest to fit into the story?
@@ -222,7 +222,7 @@ Synonyms / antonyms: help = assist ≠ hinder · think = believe ≠ doubt · ne
    **Personal:** Which definition was harder to explain: “burnout” or “mindfulness”? Why?
 4. **Main:** The examples are “A support network matters.” for “support network” and “Boundaries protect energy.” for “boundaries”. Which one sounds more like real speech? Replace “emotional literacy” with “balance” in one of them and say what changes.
    **Personal:** What picture or memory helps you remember “support network”?
-5. **Main:** Choose three words from today that you would need in “Student A is showing signs of burnout. Student B is a manager. Discuss the situation and agree on support.”. Say why each one matters.
+5. **Main:** Choose three words from today that you would need in “Student A is showing signs of burnout. Student B is a manager. Discuss the situation and agree on support”. Say why each one matters.
    **Personal:** Which word from the ten would you like to use more confidently?
 
 ## Round 2 — Discussion + hedging language (12 min)
@@ -233,9 +233,9 @@ Synonyms / antonyms: help = assist ≠ hinder · think = believe ≠ doubt · ne
 
 1. **Main:** How is society changing in the way it talks about mental health?
    **Personal:** Which word from today helps you answer: “resilience”, “anxiety”, or “therapy”? Use it in your answer.
-2. **Main:** The model answer is “I would argue that talking is more accepted, but access to real support has not kept up.”. Replace one word in it with “stigma” or “burnout”. Does the meaning change?
+2. **Main:** The model answer is “I would argue that talking is more accepted, but access to real support has not kept up”. Replace one word in it with “stigma” or “burnout”. Does the meaning change?
    **Personal:** Which version sounds more like you?
-3. **Main:** Some people say “I would argue that talking is more accepted, but access to real support has not kept up.”. Which word from today (“mindfulness” or “support network”) would you use to challenge or support that view?
+3. **Main:** Some people say “I would argue that talking is more accepted, but access to real support has not kept up”. Which word from today (“mindfulness” or “support network”) would you use to challenge or support that view?
    **Personal:** What would change your mind?
 4. **Main:** Tell a short story about “Resilience, Burnout & the Politics of Wellbeing” using “emotional literacy”, “boundaries”, and “balance”. It can be real or invented.
    **Personal:** Which word was hardest to fit into the story?

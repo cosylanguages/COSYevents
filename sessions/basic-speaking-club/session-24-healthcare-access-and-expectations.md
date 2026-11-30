@@ -58,7 +58,7 @@ vocabulary:
   - word: open
     pos: adjective
     definition: Not closed, ready for people.
-    example: Are you open on Sunday?
+    example: The shop is open on Sunday.
     level: A1
     primary_theme: psychology-mind
     sub_theme: mental-health
@@ -96,8 +96,8 @@ rounds:
         personal: Which sentence was easier?
       - main: Explain “wait” with three words. Your partner guesses the word. Then do “medicine”.
         personal: Which word was harder to guess?
-      - main: 'Read: “Are you open on Sunday?”. Which word is it: “open” or “hurt”?'
-        personal: Which word is in “My back hurts.”?
+      - main: 'Read: “The shop is open on Sunday”. Which word is it: “open” or “hurt”?'
+        personal: Which word is in “My back hurts”?
       - main: Choose “closed” or “help” for “book an appointment”. Say it in a short sentence.
         personal: Which word will you use today?
   - round: 2
@@ -218,8 +218,8 @@ Say it: I want an appointment. / I have a pain here.
    **Personal:** Which sentence was easier?
 3. **Main:** Explain “wait” with three words. Your partner guesses the word. Then do “medicine”.
    **Personal:** Which word was harder to guess?
-4. **Main:** Read: “Are you open on Sunday?”. Which word is it: “open” or “hurt”?
-   **Personal:** Which word is in “My back hurts.”?
+4. **Main:** Read: “The shop is open on Sunday”. Which word is it: “open” or “hurt”?
+   **Personal:** Which word is in “My back hurts”?
 5. **Main:** Choose “closed” or “help” for “book an appointment”. Say it in a short sentence.
    **Personal:** Which word will you use today?
 

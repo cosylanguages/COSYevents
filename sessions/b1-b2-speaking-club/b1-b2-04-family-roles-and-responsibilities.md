@@ -98,7 +98,7 @@ rounds:
         personal: 'Which definition was harder to explain: “fairness” or “generation”? Why?'
       - main: The examples are “Teenagers need independence.” for “independence” and “Parents make sacrifices.” for “sacrifice”. Which one sounds more like real speech? Replace “support” with “tradition” in one of them and say what changes.
         personal: What picture or memory helps you remember “independence”?
-      - main: Choose three words from today that you would need in “Student A and Student B are siblings. They disagree about who cares for an older parent. Mediate a fair plan.”. Say why each one matters.
+      - main: Choose three words from today that you would need in “Student A and Student B are siblings. They disagree about who cares for an older parent. Mediate a fair plan”. Say why each one matters.
         personal: Which word from the ten would you like to use more confidently?
   - round: 2
     title: Discussion + hedging language
@@ -108,9 +108,9 @@ rounds:
     items:
       - main: What responsibility should adult children have for their parents?
         personal: 'Which word from today helps you answer: “caregiving”, “household”, or “expectation”? Use it in your answer.'
-      - main: The model answer is “From where I stand, care is a choice shaped by love and resources, not a debt that children automatically owe.”. Replace one word in it with “negotiate” or “fairness”. Does the meaning change?
+      - main: The model answer is “From where I stand, care is a choice shaped by love and resources, not a debt that children automatically owe”. Replace one word in it with “negotiate” or “fairness”. Does the meaning change?
         personal: Which version sounds more like you?
-      - main: Some people say “From where I stand, care is a choice shaped by love and resources, not a debt that children automatically owe.”. Which word from today (“generation” or “independence”) would you use to challenge or support that view?
+      - main: Some people say “From where I stand, care is a choice shaped by love and resources, not a debt that children automatically owe”. Which word from today (“generation” or “independence”) would you use to challenge or support that view?
         personal: What would change your mind?
       - main: Tell a short story about “Care, Duty & the Family Contract” using “support”, “sacrifice”, and “tradition”. It can be real or invented.
         personal: Which word was hardest to fit into the story?
@@ -222,7 +222,7 @@ Synonyms / antonyms: help = assist ≠ hinder · need = require ≠ have · use 
    **Personal:** Which definition was harder to explain: “fairness” or “generation”? Why?
 4. **Main:** The examples are “Teenagers need independence.” for “independence” and “Parents make sacrifices.” for “sacrifice”. Which one sounds more like real speech? Replace “support” with “tradition” in one of them and say what changes.
    **Personal:** What picture or memory helps you remember “independence”?
-5. **Main:** Choose three words from today that you would need in “Student A and Student B are siblings. They disagree about who cares for an older parent. Mediate a fair plan.”. Say why each one matters.
+5. **Main:** Choose three words from today that you would need in “Student A and Student B are siblings. They disagree about who cares for an older parent. Mediate a fair plan”. Say why each one matters.
    **Personal:** Which word from the ten would you like to use more confidently?
 
 ## Round 2 — Discussion + hedging language (12 min)
@@ -233,9 +233,9 @@ Synonyms / antonyms: help = assist ≠ hinder · think = believe ≠ doubt · ne
 
 1. **Main:** What responsibility should adult children have for their parents?
    **Personal:** Which word from today helps you answer: “caregiving”, “household”, or “expectation”? Use it in your answer.
-2. **Main:** The model answer is “From where I stand, care is a choice shaped by love and resources, not a debt that children automatically owe.”. Replace one word in it with “negotiate” or “fairness”. Does the meaning change?
+2. **Main:** The model answer is “From where I stand, care is a choice shaped by love and resources, not a debt that children automatically owe”. Replace one word in it with “negotiate” or “fairness”. Does the meaning change?
    **Personal:** Which version sounds more like you?
-3. **Main:** Some people say “From where I stand, care is a choice shaped by love and resources, not a debt that children automatically owe.”. Which word from today (“generation” or “independence”) would you use to challenge or support that view?
+3. **Main:** Some people say “From where I stand, care is a choice shaped by love and resources, not a debt that children automatically owe”. Which word from today (“generation” or “independence”) would you use to challenge or support that view?
    **Personal:** What would change your mind?
 4. **Main:** Tell a short story about “Care, Duty & the Family Contract” using “support”, “sacrifice”, and “tradition”. It can be real or invented.
    **Personal:** Which word was hardest to fit into the story?

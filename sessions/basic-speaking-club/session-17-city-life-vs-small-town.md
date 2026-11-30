@@ -96,8 +96,8 @@ rounds:
         personal: Which sentence was easier?
       - main: Explain “shop” with three words. Your partner guesses the word. Then do “noisy”.
         personal: Which word was harder to guess?
-      - main: 'Read: “My town is quiet.”. Which word is it: “quiet” or “walk”?'
-        personal: Which word is in “I walk to the shop.”?
+      - main: 'Read: “My town is quiet”. Which word is it: “quiet” or “walk”?'
+        personal: Which word is in “I walk to the shop”?
       - main: Choose “people” or “live” for “ask for directions”. Say it in a short sentence.
         personal: Which word will you use today?
   - round: 2
@@ -218,8 +218,8 @@ Say it: There is a park near my home.
    **Personal:** Which sentence was easier?
 3. **Main:** Explain “shop” with three words. Your partner guesses the word. Then do “noisy”.
    **Personal:** Which word was harder to guess?
-4. **Main:** Read: “My town is quiet.”. Which word is it: “quiet” or “walk”?
-   **Personal:** Which word is in “I walk to the shop.”?
+4. **Main:** Read: “My town is quiet”. Which word is it: “quiet” or “walk”?
+   **Personal:** Which word is in “I walk to the shop”?
 5. **Main:** Choose “people” or “live” for “ask for directions”. Say it in a short sentence.
    **Personal:** Which word will you use today?
 

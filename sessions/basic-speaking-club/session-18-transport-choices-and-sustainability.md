@@ -96,8 +96,8 @@ rounds:
         personal: Which sentence was easier?
       - main: Explain “ticket” with three words. Your partner guesses the word. Then do “stop”.
         personal: Which word was harder to guess?
-      - main: 'Read: “I walk to the station.”. Which word is it: “walk” or “fast”?'
-        personal: Which word is in “The train is fast.”?
+      - main: 'Read: “I walk to the station”. Which word is it: “walk” or “fast”?'
+        personal: Which word is in “The train is fast”?
       - main: Choose “cheap” or “late” for “buy a ticket”. Say it in a short sentence.
         personal: Which word will you use today?
   - round: 2
@@ -218,8 +218,8 @@ Say it: I come by bus. / The bus is late.
    **Personal:** Which sentence was easier?
 3. **Main:** Explain “ticket” with three words. Your partner guesses the word. Then do “stop”.
    **Personal:** Which word was harder to guess?
-4. **Main:** Read: “I walk to the station.”. Which word is it: “walk” or “fast”?
-   **Personal:** Which word is in “The train is fast.”?
+4. **Main:** Read: “I walk to the station”. Which word is it: “walk” or “fast”?
+   **Personal:** Which word is in “The train is fast”?
 5. **Main:** Choose “cheap” or “late” for “buy a ticket”. Say it in a short sentence.
    **Personal:** Which word will you use today?
 

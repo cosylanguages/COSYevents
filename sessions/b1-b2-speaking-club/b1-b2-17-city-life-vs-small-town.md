@@ -98,7 +98,7 @@ rounds:
         personal: 'Which definition was harder to explain: “anonymity” or “public transport”? Why?'
       - main: The examples are “Green space improves wellbeing.” for “green space” and “Gentrification raises rents.” for “gentrification”. Which one sounds more like real speech? Replace “remote work” with “quality of life” in one of them and say what changes.
         personal: What picture or memory helps you remember “green space”?
-      - main: Choose three words from today that you would need in “Student A wants to build new offices. Student B wants affordable housing. Debate the plan and propose a compromise.”. Say why each one matters.
+      - main: Choose three words from today that you would need in “Student A wants to build new offices. Student B wants affordable housing. Debate the plan and propose a compromise”. Say why each one matters.
         personal: Which word from the ten would you like to use more confidently?
   - round: 2
     title: Discussion + hedging language
@@ -108,9 +108,9 @@ rounds:
     items:
       - main: How are cities changing as places to live?
         personal: 'Which word from today helps you answer: “urbanisation”, “cost of living”, or “infrastructure”? Use it in your answer.'
-      - main: The model answer is “From my point of view, cities are getting better in services but worse in affordability, so the answer depends on income.”. Replace one word in it with “community” or “anonymity”. Does the meaning change?
+      - main: The model answer is “From my point of view, cities are getting better in services but worse in affordability, so the answer depends on income”. Replace one word in it with “community” or “anonymity”. Does the meaning change?
         personal: Which version sounds more like you?
-      - main: Some people say “From my point of view, cities are getting better in services but worse in affordability, so the answer depends on income.”. Which word from today (“public transport” or “green space”) would you use to challenge or support that view?
+      - main: Some people say “From my point of view, cities are getting better in services but worse in affordability, so the answer depends on income”. Which word from today (“public transport” or “green space”) would you use to challenge or support that view?
         personal: What would change your mind?
       - main: Tell a short story about “Cities, Towns & the Geography of Opportunity” using “remote work”, “gentrification”, and “quality of life”. It can be real or invented.
         personal: Which word was hardest to fit into the story?
@@ -222,7 +222,7 @@ Synonyms / antonyms: help = assist ≠ hinder · think = believe ≠ doubt · ne
    **Personal:** Which definition was harder to explain: “anonymity” or “public transport”? Why?
 4. **Main:** The examples are “Green space improves wellbeing.” for “green space” and “Gentrification raises rents.” for “gentrification”. Which one sounds more like real speech? Replace “remote work” with “quality of life” in one of them and say what changes.
    **Personal:** What picture or memory helps you remember “green space”?
-5. **Main:** Choose three words from today that you would need in “Student A wants to build new offices. Student B wants affordable housing. Debate the plan and propose a compromise.”. Say why each one matters.
+5. **Main:** Choose three words from today that you would need in “Student A wants to build new offices. Student B wants affordable housing. Debate the plan and propose a compromise”. Say why each one matters.
    **Personal:** Which word from the ten would you like to use more confidently?
 
 ## Round 2 — Discussion + hedging language (12 min)
@@ -233,9 +233,9 @@ Synonyms / antonyms: help = assist ≠ hinder · think = believe ≠ doubt · ne
 
 1. **Main:** How are cities changing as places to live?
    **Personal:** Which word from today helps you answer: “urbanisation”, “cost of living”, or “infrastructure”? Use it in your answer.
-2. **Main:** The model answer is “From my point of view, cities are getting better in services but worse in affordability, so the answer depends on income.”. Replace one word in it with “community” or “anonymity”. Does the meaning change?
+2. **Main:** The model answer is “From my point of view, cities are getting better in services but worse in affordability, so the answer depends on income”. Replace one word in it with “community” or “anonymity”. Does the meaning change?
    **Personal:** Which version sounds more like you?
-3. **Main:** Some people say “From my point of view, cities are getting better in services but worse in affordability, so the answer depends on income.”. Which word from today (“public transport” or “green space”) would you use to challenge or support that view?
+3. **Main:** Some people say “From my point of view, cities are getting better in services but worse in affordability, so the answer depends on income”. Which word from today (“public transport” or “green space”) would you use to challenge or support that view?
    **Personal:** What would change your mind?
 4. **Main:** Tell a short story about “Cities, Towns & the Geography of Opportunity” using “remote work”, “gentrification”, and “quality of life”. It can be real or invented.
    **Personal:** Which word was hardest to fit into the story?

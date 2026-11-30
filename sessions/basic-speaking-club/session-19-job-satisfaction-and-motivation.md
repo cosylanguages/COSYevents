@@ -96,8 +96,8 @@ rounds:
         personal: Which sentence was easier?
       - main: Explain “money” with three words. Your partner guesses the word. Then do “help”.
         personal: Which word was harder to guess?
-      - main: 'Read: “I learn new things here.”. Which word is it: “learn” or “day off”?'
-        personal: Which word is in “I want a day off.”?
+      - main: 'Read: “I learn new things here”. Which word is it: “learn” or “day off”?'
+        personal: Which word is in “I want a day off”?
       - main: Choose “change” or “start” for “ask for a day off”. Say it in a short sentence.
         personal: Which word will you use today?
   - round: 2
@@ -218,8 +218,8 @@ Say it: My job is good. / The money is bad.
    **Personal:** Which sentence was easier?
 3. **Main:** Explain “money” with three words. Your partner guesses the word. Then do “help”.
    **Personal:** Which word was harder to guess?
-4. **Main:** Read: “I learn new things here.”. Which word is it: “learn” or “day off”?
-   **Personal:** Which word is in “I want a day off.”?
+4. **Main:** Read: “I learn new things here”. Which word is it: “learn” or “day off”?
+   **Personal:** Which word is in “I want a day off”?
 5. **Main:** Choose “change” or “start” for “ask for a day off”. Say it in a short sentence.
    **Personal:** Which word will you use today?
 

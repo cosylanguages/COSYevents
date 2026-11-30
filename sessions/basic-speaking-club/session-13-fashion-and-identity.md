@@ -96,8 +96,8 @@ rounds:
         personal: Which sentence was easier?
       - main: Explain “size” with three words. Your partner guesses the word. Then do “colour”.
         personal: Which word was harder to guess?
-      - main: 'Read: “I wear a jacket in winter.”. Which word is it: “wear” or “old”?'
-        personal: Which word is in “This is my old jacket.”?
+      - main: 'Read: “I wear a jacket in winter”. Which word is it: “wear” or “old”?'
+        personal: Which word is in “This is my old jacket”?
       - main: Choose “buy” or “new” for “buy a jacket”. Say it in a short sentence.
         personal: Which word will you use today?
   - round: 2
@@ -218,8 +218,8 @@ Say it: I wear black shoes. / This is my size.
    **Personal:** Which sentence was easier?
 3. **Main:** Explain “size” with three words. Your partner guesses the word. Then do “colour”.
    **Personal:** Which word was harder to guess?
-4. **Main:** Read: “I wear a jacket in winter.”. Which word is it: “wear” or “old”?
-   **Personal:** Which word is in “This is my old jacket.”?
+4. **Main:** Read: “I wear a jacket in winter”. Which word is it: “wear” or “old”?
+   **Personal:** Which word is in “This is my old jacket”?
 5. **Main:** Choose “buy” or “new” for “buy a jacket”. Say it in a short sentence.
    **Personal:** Which word will you use today?
 

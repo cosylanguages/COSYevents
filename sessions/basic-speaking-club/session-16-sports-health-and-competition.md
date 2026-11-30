@@ -96,8 +96,8 @@ rounds:
         personal: Which sentence was easier?
       - main: Explain “team” with three words. Your partner guesses the word. Then do “win”.
         personal: Which word was harder to guess?
-      - main: 'Read: “We lose a lot.”. Which word is it: “lose” or “strong”?'
-        personal: Which word is in “My legs are strong.”?
+      - main: 'Read: “We lose a lot”. Which word is it: “lose” or “strong”?'
+        personal: Which word is in “My legs are strong”?
       - main: Choose “tired” or “match” for “join a gym”. Say it in a short sentence.
         personal: Which word will you use today?
   - round: 2
@@ -218,8 +218,8 @@ Say it: I play football. / I go swimming.
    **Personal:** Which sentence was easier?
 3. **Main:** Explain “team” with three words. Your partner guesses the word. Then do “win”.
    **Personal:** Which word was harder to guess?
-4. **Main:** Read: “We lose a lot.”. Which word is it: “lose” or “strong”?
-   **Personal:** Which word is in “My legs are strong.”?
+4. **Main:** Read: “We lose a lot”. Which word is it: “lose” or “strong”?
+   **Personal:** Which word is in “My legs are strong”?
 5. **Main:** Choose “tired” or “match” for “join a gym”. Say it in a short sentence.
    **Personal:** Which word will you use today?
 

@@ -98,7 +98,7 @@ rounds:
         personal: Which definition was more precise?
       - main: The examples are “Food shows cultural hybridity.” for “cultural hybridity” and “Indulgence is part of culture.” for “indulgence”. Which register do they belong to, and how would you rewrite one for a formal audience?
         personal: Which example would persuade a sceptical reader?
-      - main: Choose “scarcity” or “sustainability” as the most persuasive word for “Student A defends cheap ultra-processed food. Student B argues for food sovereignty. Debate with evidence.”. Justify your choice.
+      - main: Choose “scarcity” or “sustainability” as the most persuasive word for “Student A defends cheap ultra-processed food. Student B argues for food sovereignty. Debate with evidence”. Justify your choice.
         personal: Which word would you cut first?
   - round: 2
     title: Debate + rhetorical frames
@@ -108,9 +108,9 @@ rounds:
     items:
       - main: How is food both a private pleasure and a political act? Take a position and use “gastronomy” and “terroir” to defend it.
         personal: What is the strongest counter-argument?
-      - main: 'The model answer is “A defensible view is that every meal is both: it expresses taste and it participates in a system of production and power.”. Rewrite it for a sceptical academic audience, keeping “food sovereignty”.'
+      - main: 'The model answer is “A defensible view is that every meal is both: it expresses taste and it participates in a system of production and power”. Rewrite it for a sceptical academic audience, keeping “food sovereignty”.'
         personal: 'What did you change: lexis, grammar, or tone?'
-      - main: 'Some people say “A defensible view is that every meal is both: it expresses taste and it participates in a system of production and power.”. Use “ultra-processed” or “provenance” to challenge the claim, then qualify your challenge.'
+      - main: 'Some people say “A defensible view is that every meal is both: it expresses taste and it participates in a system of production and power”. Use “ultra-processed” or “provenance” to challenge the claim, then qualify your challenge.'
         personal: What evidence would you need?
       - main: Tell a short case study about “Food, Identity & the Political Plate” using “conviviality”, “cultural hybridity”, and “scarcity”. End with a policy implication.
         personal: Who would benefit from your proposal?
@@ -222,7 +222,7 @@ Synonyms / antonyms: help = facilitate ≠ obstruct · think = contend ≠ dismi
    **Personal:** Which definition was more precise?
 4. **Main:** The examples are “Food shows cultural hybridity.” for “cultural hybridity” and “Indulgence is part of culture.” for “indulgence”. Which register do they belong to, and how would you rewrite one for a formal audience?
    **Personal:** Which example would persuade a sceptical reader?
-5. **Main:** Choose “scarcity” or “sustainability” as the most persuasive word for “Student A defends cheap ultra-processed food. Student B argues for food sovereignty. Debate with evidence.”. Justify your choice.
+5. **Main:** Choose “scarcity” or “sustainability” as the most persuasive word for “Student A defends cheap ultra-processed food. Student B argues for food sovereignty. Debate with evidence”. Justify your choice.
    **Personal:** Which word would you cut first?
 
 ## Round 2 — Debate + rhetorical frames (12 min)
@@ -233,9 +233,9 @@ Synonyms / antonyms: need = necessitate ≠ forgo · use = utilise ≠ squander 
 
 1. **Main:** How is food both a private pleasure and a political act? Take a position and use “gastronomy” and “terroir” to defend it.
    **Personal:** What is the strongest counter-argument?
-2. **Main:** The model answer is “A defensible view is that every meal is both: it expresses taste and it participates in a system of production and power.”. Rewrite it for a sceptical academic audience, keeping “food sovereignty”.
+2. **Main:** The model answer is “A defensible view is that every meal is both: it expresses taste and it participates in a system of production and power”. Rewrite it for a sceptical academic audience, keeping “food sovereignty”.
    **Personal:** What did you change: lexis, grammar, or tone?
-3. **Main:** Some people say “A defensible view is that every meal is both: it expresses taste and it participates in a system of production and power.”. Use “ultra-processed” or “provenance” to challenge the claim, then qualify your challenge.
+3. **Main:** Some people say “A defensible view is that every meal is both: it expresses taste and it participates in a system of production and power”. Use “ultra-processed” or “provenance” to challenge the claim, then qualify your challenge.
    **Personal:** What evidence would you need?
 4. **Main:** Tell a short case study about “Food, Identity & the Political Plate” using “conviviality”, “cultural hybridity”, and “scarcity”. End with a policy implication.
    **Personal:** Who would benefit from your proposal?
@@ -330,7 +330,7 @@ Self-check — tick the statements you can do:
 - I can argue a position on food, identity & the political plate with evidence and concession.
 - I can analyse: How is food both a private pleasure and a political act?
 - I can lead: debate a food policy.
-- I can use the target grammar: Subjunctive and formal stance: It is essential that..., Were I to....
+- I can use the target grammar: Subjunctive and formal stance: It is essential that..., Were I to...
 
 Exit ticket: write one word, one sentence and one question for next time.
 

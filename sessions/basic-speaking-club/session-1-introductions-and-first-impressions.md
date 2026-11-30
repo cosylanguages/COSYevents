@@ -96,8 +96,8 @@ rounds:
         personal: Which sentence was easier?
       - main: Explain “city” with three words. Your partner guesses the word. Then do “job”.
         personal: Which word was harder to guess?
-      - main: 'Read: “My family is small.”. Which word is it: “family” or “phone”?'
-        personal: Which word is in “My phone is new.”?
+      - main: 'Read: “My family is small”. Which word is it: “family” or “phone”?'
+        personal: Which word is in “My phone is new”?
       - main: Choose “hobby” or “photo” for “meet someone new”. Say it in a short sentence.
         personal: Which word will you use today?
   - round: 2
@@ -218,8 +218,8 @@ Say it: My name is Ana. / Nice to meet you.
    **Personal:** Which sentence was easier?
 3. **Main:** Explain “city” with three words. Your partner guesses the word. Then do “job”.
    **Personal:** Which word was harder to guess?
-4. **Main:** Read: “My family is small.”. Which word is it: “family” or “phone”?
-   **Personal:** Which word is in “My phone is new.”?
+4. **Main:** Read: “My family is small”. Which word is it: “family” or “phone”?
+   **Personal:** Which word is in “My phone is new”?
 5. **Main:** Choose “hobby” or “photo” for “meet someone new”. Say it in a short sentence.
    **Personal:** Which word will you use today?
 

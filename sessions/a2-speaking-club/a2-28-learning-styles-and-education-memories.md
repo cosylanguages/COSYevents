@@ -98,7 +98,7 @@ rounds:
         personal: Which word was easier to explain?
       - main: 'Which example sounds more natural: “I am a visual learner.” for “visual” or “I can see my progress.” for “progress”? Why?'
         personal: Which example can you use this week?
-      - main: Choose two words for “Student A wants to prepare for an exam. Student B is a study partner. Agree on a plan.”. Say why each one matters.
+      - main: Choose two words for “Student A wants to prepare for an exam. Student B is a study partner. Agree on a plan”. Say why each one matters.
         personal: Which word will you use first?
   - round: 2
     title: Discussion + opinion frames
@@ -108,9 +108,9 @@ rounds:
     items:
       - main: 'When do you learn better: alone or in a group? Use “review” and “explain” in your answer.'
         personal: Which word helped you answer?
-      - main: The model answer is “I would say a group helps because you can explain ideas to each other.”. Replace one word with “practise”. Does the meaning change?
+      - main: The model answer is “I would say a group helps because you can explain ideas to each other”. Replace one word with “practise”. Does the meaning change?
         personal: Which version sounds better?
-      - main: Some people say “I would say a group helps because you can explain ideas to each other.”. Use “mistake” or “teacher” to agree or disagree.
+      - main: Some people say “I would say a group helps because you can explain ideas to each other”. Use “mistake” or “teacher” to agree or disagree.
         personal: What is your reason?
       - main: Tell a short story about “How You Learn Best” using “subject”, “exam”, and “group”.
         personal: Which word was hardest to use?
@@ -220,7 +220,7 @@ Say it: I learn best when… / I find it easy to…
    **Personal:** Which word was easier to explain?
 4. **Main:** Which example sounds more natural: “I am a visual learner.” for “visual” or “I can see my progress.” for “progress”? Why?
    **Personal:** Which example can you use this week?
-5. **Main:** Choose two words for “Student A wants to prepare for an exam. Student B is a study partner. Agree on a plan.”. Say why each one matters.
+5. **Main:** Choose two words for “Student A wants to prepare for an exam. Student B is a study partner. Agree on a plan”. Say why each one matters.
    **Personal:** Which word will you use first?
 
 ## Round 2 — Discussion + opinion frames (10 min)
@@ -229,9 +229,9 @@ Frames: In my opinion… / I think… because… / For me… / I agree because�
 
 1. **Main:** When do you learn better: alone or in a group? Use “review” and “explain” in your answer.
    **Personal:** Which word helped you answer?
-2. **Main:** The model answer is “I would say a group helps because you can explain ideas to each other.”. Replace one word with “practise”. Does the meaning change?
+2. **Main:** The model answer is “I would say a group helps because you can explain ideas to each other”. Replace one word with “practise”. Does the meaning change?
    **Personal:** Which version sounds better?
-3. **Main:** Some people say “I would say a group helps because you can explain ideas to each other.”. Use “mistake” or “teacher” to agree or disagree.
+3. **Main:** Some people say “I would say a group helps because you can explain ideas to each other”. Use “mistake” or “teacher” to agree or disagree.
    **Personal:** What is your reason?
 4. **Main:** Tell a short story about “How You Learn Best” using “subject”, “exam”, and “group”.
    **Personal:** Which word was hardest to use?
