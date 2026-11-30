@@ -4,7 +4,6 @@ const yaml = require('js-yaml');
 
 const ROOT = path.join(__dirname, '..');
 const TAXONOMY_PATH = path.join(ROOT, 'taxonomy/themes.json');
-const OUTPUT_FILE = path.join(ROOT, 'data/vocab-export.json');
 const PUBLIC_OUTPUT_FILE = path.join(ROOT, 'public-events-vocab.json');
 
 const taxonomy = JSON.parse(fs.readFileSync(TAXONOMY_PATH, 'utf8'));
@@ -229,10 +228,9 @@ function exportVocab() {
 
   console.log(`[export-vocab] Extracted ${allExports.length} session export packages with ${totalTerms} vocabulary terms.`);
 
-  fs.writeFileSync(OUTPUT_FILE, JSON.stringify(allExports, null, 2) + '\n', 'utf8');
   fs.writeFileSync(PUBLIC_OUTPUT_FILE, JSON.stringify({ sessionsCount: allExports.length, totalTerms, sessions: allExports }, null, 2) + '\n', 'utf8');
 
-  console.log(`[export-vocab] Exported vocabulary data to ${OUTPUT_FILE} and ${PUBLIC_OUTPUT_FILE}`);
+  console.log(`[export-vocab] Exported vocabulary data to ${PUBLIC_OUTPUT_FILE}`);
   return { sessionsCount: allExports.length, totalTerms };
 }
 

@@ -6,7 +6,7 @@ const { exportVocab } = require('./export-vocab.js');
 
 const ROOT = path.join(__dirname, '..');
 const TAXONOMY_PATH = path.join(ROOT, 'taxonomy/themes.json');
-const VOCAB_EXPORT_PATH = path.join(ROOT, 'data/vocab-export.json');
+const VOCAB_EXPORT_PATH = path.join(ROOT, 'public-events-vocab.json');
 const SCHEMA_PATH = path.join(ROOT, 'templates/vocabulary-export.json');
 
 console.log('[test_vocab_export] Running export-vocab...');
@@ -16,11 +16,11 @@ assert.ok(sessionsCount > 0, 'No sessions were exported.');
 assert.ok(totalTerms > 0, 'No vocabulary terms were exported.');
 
 assert.ok(fs.existsSync(TAXONOMY_PATH), 'taxonomy/themes.json missing.');
-assert.ok(fs.existsSync(VOCAB_EXPORT_PATH), 'data/vocab-export.json missing.');
+assert.ok(fs.existsSync(VOCAB_EXPORT_PATH), 'public-events-vocab.json missing.');
 assert.ok(fs.existsSync(SCHEMA_PATH), 'templates/vocabulary-export.json schema missing.');
 
 const taxonomy = JSON.parse(fs.readFileSync(TAXONOMY_PATH, 'utf8'));
-const exportedSessions = JSON.parse(fs.readFileSync(VOCAB_EXPORT_PATH, 'utf8'));
+const exportedSessions = JSON.parse(fs.readFileSync(VOCAB_EXPORT_PATH, 'utf8')).sessions;
 const exportSchema = JSON.parse(fs.readFileSync(SCHEMA_PATH, 'utf8'));
 
 const ajv = new Ajv({ allErrors: true, strict: false });
