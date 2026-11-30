@@ -284,6 +284,7 @@ generators together, so it is a separate job.
 ```bash
 npm ci          # node_modules is not committed
 npm test
+npm run check-sitemap   # CI runs this; npm test does not
 npm run check-isolation
 npm run check-vendor
 node scripts/check_links.js
