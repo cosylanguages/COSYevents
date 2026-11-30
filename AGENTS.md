@@ -612,3 +612,10 @@ TV series are not part of Cinema Club. Retired series pages are `noindex`
 redirect stubs to `cinema-club.html`, and `scripts/verify_catalog.js` skips
 meta-refresh stubs when comparing `data/sessions.json` with the files on disk.
 
+GitHub Pages cannot serve 301s, so a moved page leaves a client-side stub behind.
+`scripts/check_redirects.js` now enforces three things about those 113 stubs: the
+target resolves, the stub carries `noindex` with a canonical pointing at that
+target, and the inventory still matches `data/redirect-stubs.json`. Eighteen
+legacy hub stubs (`cinema-club/index.html`, the old `events/...` paths) had no
+`noindex`, so a crawler could index a 900-byte redirect page as a duplicate.
+

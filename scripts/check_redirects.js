@@ -2,10 +2,12 @@
  * scripts/check_redirects.js
  *
  * Guards the client-side redirect stubs that keep legacy URLs alive on GitHub
- * Pages (which cannot serve real 301s). Two guarantees:
+ * Pages (which cannot serve real 301s). Three guarantees:
  *
  * 1. Every stub's refresh target resolves to a page that actually exists.
- * 2. The set of stubs matches `data/redirect-stubs.json`, so removing one is a
+ * 2. The stub is `noindex` and points its canonical at that target, so a crawler
+ *    does not index a 900-byte redirect page or treat it as a duplicate.
+ * 3. The set of stubs matches `data/redirect-stubs.json`, so removing one is a
  *    deliberate, reviewable baseline change instead of an accidental dead link.
  *
  * Usage:
@@ -99,8 +101,14 @@ function collectStubs() {
       problems.push(`${relPath}: redirect target "${target}" does not resolve to a page`);
     }
 
-    if (canonical && canonical !== target) {
+    if (!canonical) {
+      problems.push(`${relPath}: redirect stub has no canonical link`);
+    } else if (canonical !== target) {
       problems.push(`${relPath}: canonical "${canonical}" disagrees with redirect "${target}"`);
+    }
+
+    if (!/<meta\s+name\s*=\s*["']robots["'][^>]*noindex/i.test(html)) {
+      problems.push(`${relPath}: redirect stub is not noindex`);
     }
 
     stubs.push({ path: relPath, target, kind: 'internal' });
