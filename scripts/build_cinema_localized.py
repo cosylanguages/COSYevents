@@ -106,13 +106,13 @@ def render_page(film):
     final_ending = ui["final_ending_text"].format(ending=esc(final["ending"]))
     final_protagonist = ui["final_protagonist_text"].format(protagonist=esc(final["protagonist"]))
 
-    return f'''<script src="../../shared/js/cosy-theme.js"></script>
-<link rel="stylesheet" href="../../shared/css/tokens.css">
-  <link rel="stylesheet" href="../../shared/css/sessions.css">
-<link rel="stylesheet" href="../../shared/css/clubs/cinema-club.css">
-<!DOCTYPE html>
+    return f'''<!DOCTYPE html>
 <html lang="{lang}">
 <head>
+<script src="../../shared/js/cosy-theme.js"></script>
+<link rel="stylesheet" href="../../shared/css/tokens.css">
+<link rel="stylesheet" href="../../shared/css/sessions.css">
+<link rel="stylesheet" href="../../shared/css/clubs/cinema-club.css">
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>{title} ({level}) : COSYlanguages</title>

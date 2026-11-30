@@ -47,6 +47,18 @@ abstract A2+ title; do not copy it down. The hub is hand-maintained, so update
 `basic-speaking-club.html` and rerun `scripts/build_speaking_club_theme_bank.py`
 when a title changes.
 
+## Page head
+
+Every page must open with `<!DOCTYPE html>`. Nothing but comments may precede
+it: a `<script>` or `<link>` above the doctype — usually a theme-flash guard
+pasted at the top of the file — puts the browser in quirks mode, which changes
+box sizing, table metrics and line height for the whole document.
+
+Generators that emit a whole document must put the doctype first and the theme
+script plus stylesheets inside `<head>`. `node scripts/check_doctype.js` (part of
+`npm test`) fails on any page that does not. It skips `templates/`, whose files
+are fragments spliced into pages and therefore have no doctype of their own.
+
 ## Tooling with hardcoded paths
 
 Several scripts list asset paths literally. If you move a shared file, grep for
