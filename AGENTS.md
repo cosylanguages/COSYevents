@@ -166,6 +166,14 @@ those pages.
 
 ## Speaking clubs
 
+Only the A0–A1 Basic Speaking Club runs without a teacher. Every other event —
+A2, B1–B2 and C1–C2 decks, cinema, karaoke, games, long reads and special
+events — is teacher-led. `scripts/build_basic_speaking_club.js` carries this as
+`cfg.teacherLed`, which switches the run-sheet panel ("Run this session without
+a teacher" vs "Session plan for the teacher"), the card label (Host vs Teacher),
+and the `Format` line. `scripts/test_teacher_model.js` fails if a non-basic page
+claims self-run delivery, so do not copy self-run copy into another club.
+
 Every speaking-club session has six rounds: vocabulary, discussion, this-or-that,
 roleplay, future plans, reflection. The hub says "6 rounds"; do not reintroduce
 "2 discussion rounds".

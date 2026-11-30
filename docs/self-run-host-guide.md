@@ -1,6 +1,6 @@
 # Self-run host guide
 
-For adult speaking clubs where learners meet without a teacher. Use one deck per session.
+For the A0–A1 Basic Speaking Club, where learners meet without a teacher. Use one deck per session. A2, B1–B2 and C1–C2 sessions are teacher-led and do not use this guide.
 
 ## Before the session (5 minutes)
 

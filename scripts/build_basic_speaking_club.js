@@ -32,6 +32,7 @@ const LEVELS = [
     clubTag: 'Basic Speaking Club',
     levelLabel: 'Beginner (A0–A1)',
     levelRange: 'A0–A1',
+    teacherLed: false,
     themeClass: 'theme-basic-speaking',
     decorator: '🌱',
     duration: '60 minutes',
@@ -74,6 +75,7 @@ const LEVELS = [
     clubTag: 'A2 Speaking Club',
     levelLabel: 'Elementary (A2)',
     levelRange: 'A2',
+    teacherLed: true,
     themeClass: 'theme-a2-speaking',
     decorator: '🌿',
     duration: '60 minutes',
@@ -116,6 +118,7 @@ const LEVELS = [
     clubTag: 'B1–B2 Speaking Club',
     levelLabel: 'Intermediate (B1–B2)',
     levelRange: 'B1–B2',
+    teacherLed: true,
     themeClass: 'theme-b1-b2-speaking',
     decorator: '🚀',
     duration: '60 minutes',
@@ -158,6 +161,7 @@ const LEVELS = [
     clubTag: 'C1–C2 Speaking Club',
     levelLabel: 'Advanced (C1–C2)',
     levelRange: 'C1–C2',
+    teacherLed: true,
     themeClass: 'theme-c1-c2-speaking',
     decorator: '🧠',
     duration: '60 minutes',
@@ -714,48 +718,73 @@ ${rows}
 }
 
 function runSheetBody(cfg, skills, script) {
+  const led = cfg.teacherLed;
+  const leader = led ? 'teacher' : 'host';
+  const Leader = led ? 'Teacher' : 'Host';
+
   if (cfg.key === 'A0-A1') {
-    return `<p><strong>Before you start.</strong> Choose a host. Choose a timekeeper. Check your mic and chat. Speak English. Help each other. Do not interrupt. You can pass. Share only what you want.</p>
+    const open = led
+      ? `<p><strong>Before you start.</strong> The teacher leads. A volunteer keeps time. Check your mic and chat. Speak English. Help each other. Do not interrupt. You can pass. Share only what you want.</p>`
+      : `<p><strong>Before you start.</strong> Choose a host. Choose a timekeeper. Check your mic and chat. Speak English. Help each other. Do not interrupt. You can pass. Share only what you want.</p>`;
+    const close = led
+      ? `<p><strong>At the end.</strong> Do the self-check. Each person says two good things and one wish. Write one word, one sentence and one question for next time. The teacher notes one thing to carry into the next session.</p>`
+      : `<p><strong>At the end.</strong> Do the self-check. Each person says two good things and one wish. Write one word, one sentence and one question for next time. Choose a new host.</p>`;
+    return `${open}
             <p><strong>If you are online.</strong> Work in pairs. Use breakout rooms. 3 people: A and B speak, C listens and times, then swap. 4 people: two pairs. 6–10 people: rooms of 2. Alone: record a voice note. Camera off: type in the chat. Mute when you are not speaking.</p>
             <p><strong>If you get stuck.</strong> <em>Can you repeat that? · What does … mean? · How do you say …? · Can you speak more slowly? · I don't understand.</em></p>
             <p><strong>Round map and skills.</strong></p>
             <ul>${skills}</ul>
-            <p><strong>Host script.</strong> The host reads the round goal. The host starts the timer. The host brings everyone back. <strong>Grammar challenge:</strong> use the Round 2 grammar focus two times in Round 2 or Round 5.</p>
+            <p><strong>${Leader} script.</strong> The ${leader} reads the round goal. The ${leader} starts the timer. The ${leader} brings everyone back. <strong>Grammar challenge:</strong> use the Round 2 grammar focus two times in Round 2 or Round 5.</p>
             <ul>${script}</ul>
-            <p><strong>At the end.</strong> Do the self-check. Each person says two good things and one wish. Write one word, one sentence and one question for next time. Choose a new host.</p>`;
+            ${close}`;
   }
   if (cfg.key === 'A2') {
-    return `<p><strong>Before you start.</strong> Choose a host and a timekeeper. Check your mic and chat. Agree: English only, help each other, no interrupting, keep time, you can pass. The host invites each person to speak. The timekeeper gives a one-minute warning.</p>
+    const open = led
+      ? `<p><strong>Before you start.</strong> The teacher leads, with a volunteer timekeeper. Check your mic and chat. Agree: English only, help each other, no interrupting, keep time, you can pass. The teacher invites each person to speak. The timekeeper gives a one-minute warning.</p>`
+      : `<p><strong>Before you start.</strong> Choose a host and a timekeeper. Check your mic and chat. Agree: English only, help each other, no interrupting, keep time, you can pass. The host invites each person to speak. The timekeeper gives a one-minute warning.</p>`;
+    const close = led
+      ? `<p><strong>At the end.</strong> Do the self-check. Each person says two good things and one wish. Write one word, one sentence and one question for next time. The teacher notes one thing to carry into the next session.</p>`
+      : `<p><strong>At the end.</strong> Do the self-check. Each person says two good things and one wish. Write one word, one sentence and one question for next time. Choose a new host.</p>`;
+    return `${open}
             <p><strong>If you are online.</strong> Work in pairs in breakout rooms. 3 people: A and B speak, C listens and times, then swap. 4 people: two pairs. 6–10 people: rooms of 2. Alone: record a voice note. Camera off: type in the chat. Mute when you are not speaking.</p>
             <p><strong>If you get stuck.</strong> <em>Can you repeat that? · What does … mean? · How do you say …? · Can you speak more slowly? · I don't understand.</em></p>
             <p><strong>Round map and skills.</strong></p>
             <ul>${skills}</ul>
-            <p><strong>Host script.</strong> The host reads the round goal. The host starts the timer. The host brings everyone back. <strong>Grammar challenge:</strong> use the Round 2 grammar focus at least twice in Round 2 or Round 5.</p>
+            <p><strong>${Leader} script.</strong> The ${leader} reads the round goal. The ${leader} starts the timer. The ${leader} brings everyone back. <strong>Grammar challenge:</strong> use the Round 2 grammar focus at least twice in Round 2 or Round 5.</p>
             <ul>${script}</ul>
-            <p><strong>At the end.</strong> Do the self-check. Each person says two good things and one wish. Write one word, one sentence and one question for next time. Choose a new host.</p>`;
+            ${close}`;
   }
-  return `<p><strong>Before you start.</strong> Choose a host and a timekeeper. Check your mic, camera (optional), chat and breakout rooms. Agree: English only, help each other, no interrupting, keep time, you can pass, share only what you are comfortable with. The host invites each person to speak, quieter voices first. Pair a more confident speaker with a quieter speaker, and rotate partners each round. The timekeeper gives a one-minute warning.</p>
-            <p><strong>If you are online.</strong> Use breakout rooms of 2. Platforms: Zoom Breakout Rooms · Teams Rooms · Meet Breakout rooms. With 3 people, C observes and times, then swap. With 4, make two pairs. With 6–10, make 3–5 rooms of 2; the host visits one room and the timekeeper keeps the main timer. With 10+, split into two groups, each with a host and a timekeeper; compare one idea at the end. If you cannot create breakout rooms, use the main room: one pair speaks, the others listen and note one sentence, then swap. If you are alone, record a voice note or use the chat, then join another room. If your camera is off, type your answer in the chat or describe instead of showing. Vote in the poll or type A/B/C in the chat — do not move around. Camera optional; mute when not speaking. Type HOST in the chat if your room needs help. Do not record without everyone's consent. Use captions if available.</p>
+  const open = led
+    ? `<p><strong>Before you start.</strong> The teacher leads, with a volunteer timekeeper. Check your mic, camera (optional), chat and breakout rooms. Agree: English only, help each other, no interrupting, keep time, you can pass, share only what you are comfortable with. The teacher invites each person to speak, quieter voices first, and pairs a more confident speaker with a quieter one. Rotate partners each round. The timekeeper gives a one-minute warning.</p>`
+    : `<p><strong>Before you start.</strong> Choose a host and a timekeeper. Check your mic, camera (optional), chat and breakout rooms. Agree: English only, help each other, no interrupting, keep time, you can pass, share only what you are comfortable with. The host invites each person to speak, quieter voices first. Pair a more confident speaker with a quieter speaker, and rotate partners each round. The timekeeper gives a one-minute warning.</p>`;
+  const online = led
+    ? `<p><strong>If you are online.</strong> Use breakout rooms of 2. Platforms: Zoom Breakout Rooms · Teams Rooms · Meet Breakout rooms. With 3 people, C observes and times, then swap. With 4, make two pairs. With 6–10, make 3–5 rooms of 2; the teacher visits one room and the timekeeper keeps the main timer. With 10+, split into two groups, each with a teacher and a timekeeper; compare one idea at the end. If you cannot create breakout rooms, use the main room: one pair speaks, the others listen and note one sentence, then swap. If you are alone, record a voice note or use the chat, then join another room. If your camera is off, type your answer in the chat or describe instead of showing. Vote in the poll or type A/B/C in the chat — do not move around. Camera optional; mute when not speaking. Type HELP in the chat if your room needs help. Do not record without everyone's consent. Use captions if available.</p>`
+    : `<p><strong>If you are online.</strong> Use breakout rooms of 2. Platforms: Zoom Breakout Rooms · Teams Rooms · Meet Breakout rooms. With 3 people, C observes and times, then swap. With 4, make two pairs. With 6–10, make 3–5 rooms of 2; the host visits one room and the timekeeper keeps the main timer. With 10+, split into two groups, each with a host and a timekeeper; compare one idea at the end. If you cannot create breakout rooms, use the main room: one pair speaks, the others listen and note one sentence, then swap. If you are alone, record a voice note or use the chat, then join another room. If your camera is off, type your answer in the chat or describe instead of showing. Vote in the poll or type A/B/C in the chat — do not move around. Camera optional; mute when not speaking. Type HOST in the chat if your room needs help. Do not record without everyone's consent. Use captions if available.</p>`;
+  const close = led
+    ? `<p><strong>At the end.</strong> Do the self-check. Then each person gives <strong>two stars and a wish</strong>: two things they did well and one thing they will try next time. Keep a notebook: one word, one sentence and one question for next time. The teacher notes one thing to carry into the next session.</p>`
+    : `<p><strong>At the end.</strong> Do the self-check. Then each person gives <strong>two stars and a wish</strong>: two things they did well and one thing they will try next time. Keep a notebook: one word, one sentence and one question for next time. Choose a different host for the next session.</p>`;
+  return `${open}
+            ${online}
             <p><strong>Repair kit.</strong> Use these when you get stuck: <em>Can you repeat that? · What does … mean? · How do you say …? · Can you speak more slowly? · I don't understand.</em></p>
             <p><strong>Round map and skills.</strong></p>
             <ul>${skills}</ul>
-            <p><strong>Host script.</strong> The host reads the round goal, starts the timer, and brings everyone back. <strong>Grammar challenge:</strong> use the Round 2 grammar focus at least twice in Round 2 or Round 5.</p>
+            <p><strong>${Leader} script.</strong> The ${leader} reads the round goal, starts the timer, and brings everyone back. <strong>Grammar challenge:</strong> use the Round 2 grammar focus at least twice in Round 2 or Round 5.</p>
             <ul>${script}</ul>
-            <p><strong>At the end.</strong> Do the self-check. Then each person gives <strong>two stars and a wish</strong>: two things they did well and one thing they will try next time. Keep a notebook: one word, one sentence and one question for next time. Choose a different host for the next session.</p>`;
+            ${close}`;
 }
 
 function contentHtml(s, cfg) {
   const skills = (ROUND_SKILLS[cfg.key] || []).map((x, i) => `<li><strong>Round ${i + 1}:</strong> ${esc(x)}</li>`).join('');
   const script = (HOST_SCRIPTS[cfg.key] || []).map((x, i) => `<li><strong>Round ${i + 1}:</strong> ${esc(x)}</li>`).join('');
   return `        <details class="run-sheet">
-          <summary>▶ Run this session without a teacher (click to open)</summary>
+          <summary>${cfg.teacherLed ? '▶ Session plan for the teacher (click to open)' : '▶ Run this session without a teacher (click to open)'}</summary>
           <div class="run-sheet-body">
             ${runSheetBody(cfg, skills, script)}
           </div>
         </details>
 
         <div class="frame-box host-card">
-          <p><strong>Host card.</strong> ${esc(HOST_CARDS[cfg.key] || '')}</p>
+          <p><strong>${cfg.teacherLed ? 'Teacher card' : 'Host card'}.</strong> ${esc(HOST_CARDS[cfg.key] || '')}</p>
           <p><strong>If you are stuck:</strong> "Can you repeat that?" · "What does … mean?" · "How do you say …?" · "I don't understand."</p>
           <p><strong>Online:</strong> pairs in rooms · 3 people = C times · vote in the chat. Personal stories are optional. Use captions; ask for repeats; use the chat if speaking is hard.</p>
         </div>
@@ -763,6 +792,7 @@ function contentHtml(s, cfg) {
         <p class="session-lead">${esc(s.lead)}</p>
 
         <div class="frame-box session-meta">
+          <p><strong>Format:</strong> ${cfg.teacherLed ? 'Teacher-led · max 10 people' : 'Self-run · max 10 people'}</p>
           <p><strong>By the end:</strong> ${esc(s.can_do || '')}</p>
           <p><strong>Grammar focus (target):</strong> ${esc(s.grammar_focus || '')} — e.g. ${esc(s.grammar_example || '')} ${sayBtn(s.grammar_example || '')}</p>
           <p><strong>Pronunciation:</strong> ${esc(s.pronunciation || '')}</p>
@@ -791,7 +821,8 @@ function renderHtml(s, cfg, template) {
   const html = template
     .replace(/{{PAGE_TITLE}}/g, () => attr(pageTitle(s, cfg)))
     .replace(/{{CANONICAL_URL}}/g, () => `${SITE}/${cfg.out}/${s.slug}.html`)
-    .replace(/{{DESCRIPTION}}/g, () => attr(`${sessionHeading(s)} — ${s.date}. ${cfg.clubTag} (${cfg.levelRange}) session with vocabulary, discussion questions and free materials.`))
+    .replace(/{{DESCRIPTION}}/g, () => attr(`${sessionHeading(s)} — ${s.date}. ${cfg.clubTag} (${cfg.levelRange}) ${cfg.teacherLed ? 'teacher-led' : 'self-run'} session with vocabulary, discussion questions and free materials.`))
+    .replace(/{{FORMAT}}/g, () => esc(cfg.teacherLed ? 'Teacher-led' : 'Self-run'))
     .replace(/{{TITLE}}/g, () => esc(sessionHeading(s)))
     .replace(/{{DATE}}/g, () => esc(s.date))
     .replace(/{{LEVEL}}/g, () => esc(cfg.levelLabel))

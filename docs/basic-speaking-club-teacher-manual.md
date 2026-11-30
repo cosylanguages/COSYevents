@@ -1,4 +1,4 @@
-# COSYlanguages Speaking Club Teacher & Host Manual (A0–C2)
+# COSYlanguages Basic Speaking Club Teacher & Host Manual (A0–A1)
 
 ## Part 1. Teaching Philosophy, Classroom Management & Lesson Delivery System
 
@@ -196,7 +196,7 @@ A0 rung is always a shorter version of the same frame (for example `I want…` b
 
 ## Part 4. Self-run and online mode
 
-The decks can be used without a teacher. Each page opens with a collapsible **Run this session without a teacher** panel and a visible **Host card**.
+A0–A1 decks can be used without a teacher; A2, B1–B2 and C1–C2 are teacher-led. Each A0–A1 page opens with a collapsible **Run this session without a teacher** panel and a visible **Host card**; teacher-led pages show a **Session plan for the teacher** panel and a **Teacher card** instead.
 
 ### Before the session
 
