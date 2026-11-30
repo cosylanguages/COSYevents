@@ -1,9 +1,14 @@
 {
   "note": "Redirect stubs keep legacy URLs working on GitHub Pages, which cannot serve 301s. Run `npm run check-redirects -- --update` after intentionally adding or removing one.",
-  "count": 60,
+  "count": 61,
   "stubs": [
     {
       "path": "cinema-club/index.html",
+      "target": "../cinema-club.html",
+      "kind": "internal"
+    },
+    {
+      "path": "cinema-nights/index.html",
       "target": "../cinema-club.html",
       "kind": "internal"
     },

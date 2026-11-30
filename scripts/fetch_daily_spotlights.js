@@ -537,8 +537,8 @@ async function fetchFilmTvEvent() {
     year: enYear,
     badge: 'Cinema & Screen',
     description: enDesc,
-    clubLink: 'cinema-nights/index.html',
-    clubName: 'Cinema Nights',
+    clubLink: 'cinema-club.html',
+    clubName: 'Cinema Club',
     source: 'On This Day - Today in Film & TV',
     sourceUrl: foundUrl,
     i18n: {

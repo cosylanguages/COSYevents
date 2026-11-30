@@ -129,7 +129,7 @@
     card.append(text);
 
     const link = document.createElement('a');
-    link.href = '../index.html#calendar-controls';
+    link.href = new URL('../../index.html#calendar-controls', scriptUrl).href;
     link.className = 'btn-outline';
     link.textContent = 'View the full calendar';
     card.append(link);

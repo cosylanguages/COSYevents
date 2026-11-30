@@ -148,25 +148,29 @@ assert.ok(scienceB2.every(s => s.club === 'Keeping Up with Science' && /\bB2\b/.
 
 // 6. Scoped directories: each event page embeds the directory pinned to one format.
 // A scoped directory must never show another format, even if the URL asks for one.
+// Hubs that embed the scoped widget. Cinema Club keeps its hand-curated card
+// grid instead, so it is covered by the data-level assertions below only.
 const SCOPES = {
   'Speaking Club': 'speaking-clubs/index.html',
-  'Cinema Club': 'cinema-nights/index.html',
   'Karaoke Club': 'karaoke-club.html',
   'Games': 'game-evenings.html',
   'Long Read': 'long-reads.html'
 };
+const FORMATS = ['Speaking Club', 'Karaoke Club', 'Cinema Club', 'Games', 'Long Read'];
 
 const fs2 = require('fs');
 const path2 = require('path');
 
-for (const [format, page] of Object.entries(SCOPES)) {
+for (const format of FORMATS) {
   const scoped = filterSessions(sessions, { selectedType: format });
   assert.ok(scoped.length > 0, `Scoped "${format}" should have sessions`);
   assert.ok(
     scoped.every(s => s.format === format),
     `Scoped "${format}" must only contain ${format} sessions`
   );
+}
 
+for (const [format, page] of Object.entries(SCOPES)) {
   // The page must declare its scope so the type filter can be hidden.
   const html = fs2.readFileSync(path2.join(__dirname, '..', page), 'utf8');
   assert.ok(

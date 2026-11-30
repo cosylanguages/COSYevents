@@ -331,8 +331,8 @@
 
 .event-card-item {
   min-width: 0;
-  background: var(--cosy-surface, #ffffff);
-  border: 1px solid var(--cosy-border, rgba(74, 107, 80, 0.12));
+  background: var(--warm-white, #ffffff);
+  border: 1px solid var(--border, rgba(74, 107, 80, 0.12));
   border-radius: var(--cosy-radius, 16px);
   padding: 1.5rem;
   display: flex;
@@ -393,19 +393,19 @@
   gap: 0.5rem;
   font-size: 0.875rem;
   font-weight: 600;
-  color: var(--cosy-color-sage-ink, #3C6344);
+  color: var(--sage-dark, #3C6344);
   margin-bottom: 0.75rem;
 }
 
 .event-host-info {
   font-size: 0.85rem;
-  color: var(--cosy-text-muted, #5c5957);
+  color: var(--muted, #5c5957);
   margin-bottom: 0.75rem;
 }
 
 .event-card-desc {
   font-size: 0.92rem;
-  color: var(--cosy-text-soft, #4a4a4a);
+  color: var(--ink-soft, #4a4a4a);
   margin-bottom: 1.25rem;
   flex-grow: 1;
   line-height: 1.5;

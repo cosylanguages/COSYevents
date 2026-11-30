@@ -7,7 +7,7 @@ const ROOT = path.join(__dirname, '..');
 const EVENTS = require('../shared/calendar-data/events.json');
 const HUBS = [
   { route: '/speaking-clubs/', type: 'speaking-club' },
-  { route: '/cinema-nights/', type: 'cinema-night' },
+  { route: '/cinema-club.html', type: 'cinema-night' },
   { route: '/special-events/', type: 'special-event' },
 ];
 const VIEWPORTS = [
