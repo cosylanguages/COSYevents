@@ -252,6 +252,16 @@
   color: var(--ce-lang-border);
 }
 
+/* The sticky header is a two-child flex row; a third child without wrapping
+   spills over the breadcrumbs instead of taking its own line. */
+.sd-header-inner {
+  flex-wrap: wrap;
+}
+
+.sd-header-inner .ce-also-available {
+  margin: 0.35rem 0 0;
+}
+
 /* --- Not Available Notice Banner --- */
 .ce-not-available-notice {
   background: #FFF8E7;
