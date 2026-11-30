@@ -67,6 +67,11 @@ as an icon or a small brand mark: it is 334 KB for a 30 px slot. Use
 for the nav and footer mark. Templates and generators carry the same paths, so
 regenerating a deck keeps them.
 
+Session posters in `shared/images/wonder/` render at about 300 px inside the
+polaroid frame, so they are capped at 768 px and re-encoded at quality 82; a
+fresh poster straight out of the image generator is 100–150 KB and three times
+the pixels anything on the page can use.
+
 Indexable pages carry Open Graph and Twitter Card tags after their description:
 title, description and URL are the page's own, `og:image` is
 `shared/assets/og-image.png`, and `og:locale` follows `<html lang>`. Sessions
