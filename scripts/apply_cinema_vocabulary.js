@@ -21,9 +21,12 @@ function renderUnit(unit) {
   const definition = unit.antonym && unit.antonym_definition
     ? `(${esc(unit.pos)}) ${esc(unit.definition)} ≠ ${esc(unit.antonym_definition)}`
     : `(${esc(unit.pos)}) ${esc(unit.definition)}`;
+  const sourceLabel = unit.source === 'script'
+    ? '<span class="vocab-source">Script line</span>'
+    : '<span class="vocab-source">Film context</span>';
   const example = unit.source === 'script'
-    ? `“${esc(unit.example)}”${unit.scene ? ` — ${esc(unit.scene)}` : ''}`
-    : esc(unit.example);
+    ? `${sourceLabel} “${esc(unit.example)}”${unit.scene ? ` — ${esc(unit.scene)}` : ''}`
+    : `${sourceLabel} ${esc(unit.example)}`;
   return `      <div class="vocab-card"><div class="vocab-word">${term}</div>
 <div class="vocab-def">${definition}</div>
 <div class="vocab-example">${example}</div>
