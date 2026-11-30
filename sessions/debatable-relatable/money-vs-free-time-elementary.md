@@ -18,9 +18,36 @@ debate_duel:
   side_b: Free time brings genuine happiness.
   thematic_symbol: 💵 Wallet &amp; Gold Coins vs. ⏳ Hourglass &amp; Sleep
 vocabulary:
-  - word: Salary
-    definition: a fixed regular payment made by an employer to an employee.
-    example: She receives a very good monthly salary from her bank job.
+  - word: 'Salary'
+    definition: 'A fixed regular payment made by an employer to an employee.'
+    example: 'She receives a very good monthly salary from her bank job.'
+  - word: 'Free time'
+    definition: 'Time available for hobbies and other activities that you enjoy.'
+    example: 'How do you usually spend your precious free time?'
+  - word: 'Rich ≠ Poor people'
+    definition: 'People who have possessions and wealth (considered as a group).'
+    example: 'Do you wish to be very rich, or do you prefer a simple life?'
+  - word: 'Hobby'
+    definition: 'An auxiliary activity.'
+    example: 'What is your favorite creative hobby today?'
+  - word: 'Important ≠ Unimportant'
+    definition: 'Of great significance or value.'
+    example: 'Is a big bank account the most important thing for you?'
+  - word: 'Happiness ≠ Unhappiness'
+    definition: 'State of well-being characterized by emotions ranging from contentment to intense joy.'
+    example: 'What brings you more happiness : buying a product or sleeping?'
+  - word: 'Poor ≠ Rich people'
+    definition: 'People without possessions or wealth (considered as a group).'
+    example: 'The urban poor need assistance.'
+  - word: 'Earn'
+    definition: 'Earn on some commercial or business transaction; earn as salary or wages.'
+    example: 'Do you have to work on weekends to earn extra money?'
+  - word: 'Relaxed ≠ Tense'
+    definition: 'Become less tense, rest, or take one''s ease.'
+    example: 'Do you feel completely relaxed when you are at home alone?'
+  - word: 'Afford'
+    definition: 'Be able to spare or give up.'
+    example: 'What is one expensive thing you want to afford soon?'
 warm_up:
   instruction: ''
   questions:

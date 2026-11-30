@@ -13,9 +13,36 @@ theme: Travel, Flights, &amp; Holidays
 hero_background: 'linear-gradient(135deg, #BA7517, #5c390b);'
 description: <p>Celebrate Cheap Flight Day at Starter (A1) level. Learn basic vocabulary for airports, cheap tickets, planes, luggage, and holiday destinations.</p>
 vocabulary:
-  - word: Flight ≠ train ride
-    definition: a journey made by air in a plane.
-    example: I booked a cheap flight to Rome.
+  - word: 'Flight ≠ train ride'
+    definition: 'A journey made by air in a plane.'
+    example: 'I booked a cheap flight to Rome.'
+  - word: 'Plane'
+    definition: 'An aircraft that has a fixed wing and is powered by propellers or jets.'
+    example: 'Taking a fast plane is always better than taking a slow night train.'
+  - word: 'Seat'
+    definition: 'A space reserved for sitting (as in a theater or on a train or airplane).'
+    example: 'A window seat is always better than an aisle seat on long flights.'
+  - word: 'City'
+    definition: 'A large and densely populated urban area; may include several independent administrative districts.'
+    example: 'Visiting a big capital city is more exciting than visiting a quiet village.'
+  - word: 'Airport'
+    definition: 'An airfield equipped with control tower and hangars as well as accommodations for passengers and cargo.'
+    example: 'Every modern airport should offer free high-speed Internet and rest areas.'
+  - word: 'Luggage'
+    definition: 'Cases used to carry belongings when traveling.'
+    example: 'Checking extra luggage should always be free for travelers.'
+  - word: 'Ticket'
+    definition: 'A commercial document showing that the holder is entitled to something (as to ride on public transportation or to enter a public entertainment).'
+    example: 'Buying a cheap ticket early is better than booking last-minute.'
+  - word: 'Travel'
+    definition: 'The act of going from one place to another.'
+    example: 'Flying is the best way to travel long distances.'
+  - word: 'Visit'
+    definition: 'The act of going to see some person or place or thing for a short time.'
+    example: 'What new city would you like to visit next?'
+  - word: 'Cheap ≠ Expensive'
+    definition: 'Relatively low in price or charging low prices.'
+    example: 'Cheap flights make international holidays possible for everyone.'
 warm_up:
   instruction: ''
   questions:

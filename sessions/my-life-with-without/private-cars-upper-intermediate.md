@@ -19,9 +19,36 @@ life_ledger:
   without_title: Absence (Without)
   without_content: • Unprecedented municipal pedestrianization, clean air, and green spaces.<br>• Freedom from vehicle devaluation, fuel pricing volatility, and parking limits.<br>• Critical dependence on municipal transit system efficiency and route limits.
 vocabulary:
-  - word: Automotive dominance
-    definition: the absolute dominance of cars in determining city layouts and transportation options.
-    example: Cities are trying to break free from decades of automotive dominance by investing in bike lanes.
+  - word: 'Automotive dominance'
+    definition: 'The absolute dominance of cars in determining city layouts and transportation options.'
+    example: 'Cities are trying to break free from decades of automotive dominance by investing in bike lanes.'
+  - word: 'Gridlock'
+    definition: 'Traffic that cannot move.'
+    example: 'We recommend that city leaders charge a congestion tax; is this the only way to resolve permanent downtown gridlock?'
+  - word: 'Sustainable'
+    definition: 'Capable of being sustained.'
+    example: 'We propose that governments subsidize electric transport, but is that a truly sustainable solution or just marketing mitigation?'
+  - word: 'Sovereignty'
+    definition: 'The authority to govern oneself.'
+    example: 'Is it crucial that drivers maintain personal sovereignty over travel plans, even if it harms the global climate?'
+  - word: 'Dependence'
+    definition: 'The state of relying on or being controlled by someone or something else.'
+    example: 'Does an absolute reliance on rigid transit schedules create a frustrating feeling of dependence?'
+  - word: 'Mitigation'
+    definition: 'The act of reducing harm or damage.'
+    example: 'We propose that governments subsidize electric transport, but is that a truly sustainable solution or just marketing mitigation?'
+  - word: 'Urban sprawl'
+    definition: 'The uncontrolled spread of a city into surrounding land.'
+    example: 'If horizontal urban sprawl continues to expand, is it inevitable that families purchase multiple private vehicles?'
+  - word: 'Devaluation'
+    definition: 'A reduction in the value or importance of something.'
+    example: 'If you buy a luxury car, is it vital that you accept its rapid financial devaluation without any regret?'
+  - word: 'Fuel'
+    definition: 'A substance that can be consumed to produce energy.'
+    example: 'Freedom from vehicle devaluation, fuel pricing volatility, and parking limits.'
+  - word: 'Parking'
+    definition: 'Space in which vehicles can be parked.'
+    example: 'Would you support transforming downtown parking structures into public green parks?'
 warm_up:
   instruction: ''
   questions:

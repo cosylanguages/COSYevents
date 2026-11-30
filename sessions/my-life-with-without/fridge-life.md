@@ -18,9 +18,36 @@ life_ledger:
   without_title: Absence (Without)
   without_content: • Forced daily shopping driving high reliance on local fresh markets.<br>• Mastery of traditional preservation methods (salting, pickling, fermenting).<br>• High vulnerability of fresh ingredients to immediate seasonal spoiling.
 vocabulary:
-  - word: Preserve
-    definition: to keep food fresh for a longer time.
-    example: A fridge helps preserve meat and vegetables.
+  - word: 'Preserve'
+    definition: 'To keep food fresh for a longer time.'
+    example: 'A fridge helps preserve meat and vegetables.'
+  - word: 'Spoil'
+    definition: '(usually plural) valuables taken by violence (especially in war).'
+    example: 'Without refrigeration, many fresh ingredients would quickly spoil on shelves.'
+  - word: 'Storage'
+    definition: 'The act of storing something.'
+    example: 'Perishable ingredients start to spoil immediately, whereas cold storage slows bacterial decay; is artificial cold therefore an absolute requirement for urban survival?'
+  - word: 'Freshness ≠ Staleness'
+    definition: 'The property of being pure and fresh (as if newly made); not stale or deteriorated.'
+    example: 'A refrigerator maintains the freshness of ingredients throughout the week, on the other hand, does it lower the nutritional value of what we eat compared to fresh-picked food?'
+  - word: 'Waste'
+    definition: 'Any materials unused and rejected as worthless or unwanted.'
+    example: 'While keeping food cold reduces daily kitchen waste, on the other hand, do stocked shelves make us blind to our global footprint?'
+  - word: 'Leftovers'
+    definition: 'Food remaining from a previous meal.'
+    example: 'Our parents used to throw away excess food, whereas modern busy professionals rely heavily on cold leftovers to survive the workweek; is this a healthy shift?'
+  - word: 'Temperature'
+    definition: 'The degree of hotness or coldness of a body or environment (corresponding to its molecular activity).'
+    example: 'While controlling the exact temperature of our larders is a modern standard, on the other hand, does it make us vulnerable to sudden power grid failures?'
+  - word: 'Convenience ≠ Inconvenience'
+    definition: 'The state of being suitable or opportune.'
+    example: 'What everyday convenience would disappear without your fridge?'
+  - word: 'Hygiene'
+    definition: 'A condition promoting sanitary practices.'
+    example: 'While the refrigerator is a pillar of domestic food hygiene, does it also make our immune systems weaker by protecting us too much from natural bacteria?'
+  - word: 'Shelf life'
+    definition: 'The length of time food or a product stays usable.'
+    example: 'Check the shelf life before you buy fresh food.'
 warm_up:
   instruction: ''
   questions:

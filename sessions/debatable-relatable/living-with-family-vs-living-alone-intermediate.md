@@ -13,9 +13,36 @@ theme: Housing &amp; Personal Independence
 hero_background: 'linear-gradient(135deg, #2E7D32, #1B5E20);'
 description: <p>Debate the pros and cons of living with family versus living alone at B1 level. Examine financial savings, privacy, independence, loneliness, and household boundaries.</p>
 vocabulary:
-  - word: Independence ≠ reliance
-    definition: freedom from outside control or support.
-    example: Living alone fosters rapid personal independence.
+  - word: 'Independence ≠ reliance'
+    definition: 'Freedom from outside control or support.'
+    example: 'Living alone fosters rapid personal independence.'
+  - word: 'Autonomy ≠ Dependence'
+    definition: 'Immunity from arbitrary exercise of authority: political independence.'
+    example: 'Remote work gives employees more autonomy over their day.'
+  - word: 'Privacy ≠ Exposure'
+    definition: 'The quality of being secluded from the presence or view of others.'
+    example: 'Privacy matters when you share personal data online.'
+  - word: 'Companionship'
+    definition: 'The state of being with someone.'
+    example: 'Constant companionship at home reduces stress and prevents depression.'
+  - word: 'Solitude'
+    definition: 'A state of social isolation.'
+    example: 'Embracing regular solitude leads to greater self-awareness and emotional maturity.'
+  - word: 'Boundaries'
+    definition: 'The line or plane indicating the limit or extent of something.'
+    example: 'Establishing healthy boundaries with relatives becomes easier after moving out.'
+  - word: 'Adaptability ≠ Unadaptability'
+    definition: 'The ability to change (or be changed) to fit changed circumstances.'
+    example: 'Domestic adaptability is a key indicator of long-term relationship success.'
+  - word: 'Rent'
+    definition: 'A payment or series of payments made by the lessee to an owner for use of some property, facility, equipment, or service.'
+    example: 'The rent is too high for a small flat.'
+  - word: 'Household'
+    definition: 'A social unit living together.'
+    example: 'Protecting your personal privacy is more difficult in a family household than in solo living.'
+  - word: 'Chores'
+    definition: 'A specific piece of work required to be done as a duty or for a specific fee.'
+    example: 'Splitting household chores strictly fifty-fifty is essential for domestic harmony.'
 warm_up:
   instruction: ''
   questions:

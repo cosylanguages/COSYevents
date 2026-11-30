@@ -18,9 +18,36 @@ life_ledger:
   without_title: Absence (Without)
   without_content: • Superior mental focus, higher attention span, and deeper quiet periods.<br>• Face-to-face, fully present conversations and authentic social connections.<br>• Risk of missing out on immediate viral trends or professional updates.
 vocabulary:
-  - word: Doomscrolling
-    definition: spending excessive time scrolling through bad news online.
-    example: I spent the whole evening doomscrolling instead of sleeping.
+  - word: 'Doomscrolling'
+    definition: 'Spending excessive time scrolling through bad news online.'
+    example: 'I spent the whole evening doomscrolling instead of sleeping.'
+  - word: 'Detox'
+    definition: 'The hospital ward or clinic in which patients are detoxified.'
+    example: 'Does taking a voluntary digital detox always result in a significant boost in mental clarity and focus?'
+  - word: 'Validation'
+    definition: 'The act of validating; finding or testing the truth of something.'
+    example: 'Do modern careers and personal branding heavily depend on social media likes for psychological validation?'
+  - word: 'Engagement'
+    definition: 'A hostile meeting of opposing military forces in the course of a war.'
+    example: 'Do toxic social habits often stem from algorithms optimized purely for high user engagement?'
+  - word: 'Anonymous ≠ Onymous'
+    definition: 'Having no known name or identity or known source.'
+    example: 'Does posting on an anonymous forum frequently lead to uninhibited, hostile behavior among users?'
+  - word: 'Echo chamber'
+    definition: 'An environment where people only hear opinions they already agree with.'
+    example: 'Does extreme political polarization directly stem from the algorithmic echo chamber on popular networks?'
+  - word: 'Comparison'
+    definition: 'The act of examining resemblances.'
+    example: 'Does the constant, unhealthy comparison of our daily lives with curated profiles always result in low self-esteem?'
+  - word: 'Authentic'
+    definition: 'Conforming to fact and therefore worthy of belief.'
+    example: 'Can an online user project a truly authentic persona, or does the medium naturally lead to a superficial mask?'
+  - word: 'Influencer'
+    definition: 'A person who or a thing which influences.'
+    example: 'Does the entire financial livelihood of a digital influencer directly result in biased or insincere recommendations?'
+  - word: 'Algorithm ≠ Intuition'
+    definition: 'A precise rule (or set of rules) specifying how to solve some problem.'
+    example: 'The algorithm decides which posts appear in your feed.'
 warm_up:
   instruction: ''
   questions:

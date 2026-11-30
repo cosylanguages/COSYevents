@@ -17,9 +17,36 @@ philosophers_ledger:
   quote: ''
   button_text: ''
 vocabulary:
-  - word: Audacity
-    definition: a willingness to take bold risks.
-    example: His artistic audacity pushed him to paint a massive mural across the city hall.
+  - word: 'Audacity'
+    definition: 'A willingness to take bold risks.'
+    example: 'His artistic audacity pushed him to paint a massive mural across the city hall.'
+  - word: 'Heuristics'
+    definition: 'A commonsense rule (or set of rules) intended to increase the probability of solving some problem.'
+    example: 'Relying on predictive market heuristics will result in a decade of repetitive, risk-free pop music.'
+  - word: 'Mechanical ≠ Nonmechanical'
+    definition: 'Using (or as if using) mechanisms or tools or devices.'
+    example: 'Audiences have become too comfortable with mechanical perfection to appreciate unscripted, flawed live art.'
+  - word: 'Subversive'
+    definition: 'A radical supporter of political or social revolution.'
+    example: 'True subversive provocations will disappear because streaming platforms immediately censor risky content.'
+  - word: 'Ingenuity'
+    definition: 'The power of creative imagination.'
+    example: 'Human ingenuity will always invent new ways to mock and subvert AI-generated pop culture.'
+  - word: 'Standardization'
+    definition: 'The condition in which a standard has been successfully established.'
+    example: 'The standardization of music by algorithms will trigger a violent cultural backlash toward raw punk energy.'
+  - word: 'Expressiveness'
+    definition: 'The quality of being expressive.'
+    example: 'Synthetic vocal expressiveness will soon replace real singers in major theatrical and cinematic productions.'
+  - word: 'Genuineness ≠ Spuriousness'
+    definition: 'The state of being genuine.'
+    example: 'Raw genuineness and willingness to suffer public backlash are the only things AI can never simulate.'
+  - word: 'Serendipity'
+    definition: 'Good luck in making unexpected and fortunate discoveries.'
+    example: 'An era dominated by algorithmic choices makes true artistic serendipity nearly impossible to experience.'
+  - word: 'Artisanal'
+    definition: 'Of or pertaining to artisans or the work of artisans.'
+    example: 'Handcrafted artisanal music will become an expensive luxury product for a small elite of connoisseurs.'
 warm_up:
   instruction: Short introduction to modern art.
   questions:

@@ -19,9 +19,36 @@ perspective_mirror:
   col2_content: A tactile, spatial landscape built on sound orientation, footstep feedback, fragrant boundaries, and listening for emotional resonance.
   anchor: ''
 vocabulary:
-  - word: Acoustic
-    definition: Relating to sound or the sense of hearing.
-    example: We designed the new theater with excellent acoustic panels.
+  - word: 'Acoustic'
+    definition: 'Relating to sound or the sense of hearing.'
+    example: 'We designed the new theater with excellent acoustic panels.'
+  - word: 'Intimacy ≠ Distance'
+    definition: 'Close or warm friendship.'
+    example: 'If you couldn''t see your partner or friends, how would you cultivate true emotional intimacy?'
+  - word: 'Orientation'
+    definition: 'The act of orienting.'
+    example: 'A physical environment that is not accessible for non-visual orientation is a failed design, regardless of how beautiful it looks.'
+  - word: 'Vulnerable ≠ Invulnerable'
+    definition: 'Susceptible to attack.'
+    example: 'Would you feel more vulnerable in public spaces, or would your trust in human compassion increase?'
+  - word: 'Compassion ≠ Indifference'
+    definition: 'A deep awareness of and sympathy for another''s suffering.'
+    example: 'If you were blind, you would find it much easier to trust the compassion of humanity.'
+  - word: 'Sensation'
+    definition: 'An unelaborated elementary awareness of stimulation.'
+    example: 'The sensation of eating in total darkness makes the flavor of food infinitely more intense and memorable.'
+  - word: 'Tactile'
+    definition: 'Of or relating to or proceeding from the sense of touch.'
+    example: 'In a blind-majority society, architecture would focus entirely on tactile walls, fragrant gardens, and specific acoustic chambers.'
+  - word: 'Superficial ≠ Profound'
+    definition: 'Concerned with or comprehending only what is apparent or obvious; not deep or penetrating emotionally or intellectually.'
+    example: 'Our dependency on screens has made us emotionally superficial and unable to listen to each other.'
+  - word: 'Symphony'
+    definition: 'A long and complex sonata for symphony orchestra.'
+    example: 'How would you appreciate a crowded market if it sounded like a chaotic symphony of voices, steps, and clinking plates?'
+  - word: 'Symphonies'
+    definition: 'A long and complex sonata for symphony orchestra.'
+    example: 'If you were blind, your dreams would consist of rich, overlapping symphonies and textures that sight cannot comprehend.'
 warm_up:
   instruction: ''
   questions:

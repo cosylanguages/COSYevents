@@ -18,9 +18,36 @@ debate_duel:
   side_b: Structured lecture transmission is the most cognitive-efficient way to master foundations.
   thematic_symbol: 🧩 Interactive Project vs. 📋 Structured Lecture
 vocabulary:
-  - word: Scaffolding
-    definition: instructional techniques used to move students toward stronger understanding.
-    example: The teacher provided scaffolding by giving the students a list of useful phrases before the debate.
+  - word: 'Scaffolding'
+    definition: 'Instructional techniques used to move students toward stronger understanding.'
+    example: 'The teacher provided scaffolding by giving the students a list of useful phrases before the debate.'
+  - word: 'Pedagogy'
+    definition: 'The method and practice of teaching.'
+    example: 'Her pedagogy combines group work with clear feedback.'
+  - word: 'Fossilization'
+    definition: 'The process in which a learner''s error becomes permanent.'
+    example: 'Do you have a persistent grammar mistake that has undergone complete fossilization in your speech?'
+  - word: 'Interlanguage'
+    definition: 'The developing language system of a learner.'
+    example: 'Do you feel comfortable speaking in your target language even when your interlanguage (e.g.'
+  - word: 'Comprehensible input'
+    definition: 'Language that learners can understand even when it is slightly above their level.'
+    example: 'Do you acquire vocabulary faster through reading comprehensible input or memorizing word lists?'
+  - word: 'Formative assessment'
+    definition: 'Feedback used during learning to improve progress.'
+    example: 'Do you prefer ongoing formative assessment or a single high-stakes final exam?'
+  - word: 'Metacognition'
+    definition: 'Thinking about one''s own thinking and learning.'
+    example: 'How often do you reflect on your own learning strategies, practicing active metacognition?'
+  - word: 'Total physical response'
+    definition: 'A teaching method that uses physical movement to teach language.'
+    example: 'Have you ever used physical movement or total physical response methods to learn a language?'
+  - word: 'Task-based learning'
+    definition: 'A teaching approach in which learners complete meaningful tasks.'
+    example: 'Do you find task-based learning projects more engaging than standard grammar lectures?'
+  - word: 'Affective filter'
+    definition: 'The emotional barrier that can block language learning.'
+    example: 'What factors in a classroom help to lower your personal affective filter (e.g.'
 warm_up:
   instruction: Think about your own language journey.
   questions:

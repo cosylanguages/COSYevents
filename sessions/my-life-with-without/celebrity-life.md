@@ -18,9 +18,36 @@ life_ledger:
   without_title: Absence (Without)
   without_content: • Absolute freedom of anonymity and simple, unmonitored public movement.<br>• Stronger, genuine relationships grounded in real, personal connections.<br>• Lack of massive systemic platforms to easily advocate for global causes.
 vocabulary:
-  - word: Public figure
-    definition: a well-known person in society or media.
-    example: Being a public figure means constantly attracting attention.
+  - word: 'Public figure'
+    definition: 'A well-known person in society or media.'
+    example: 'Being a public figure means constantly attracting attention.'
+  - word: 'Fandom'
+    definition: 'The fans of a sport or famous person.'
+    example: 'If a famous singer had no global fandom, would their cultural relevance disappear overnight?'
+  - word: 'Influence'
+    definition: 'A power to affect persons or events especially power based on prestige etc.'
+    example: 'If popular artists did not possess such massive influence, would political debates become more rational?'
+  - word: 'Paparazzi'
+    definition: 'A freelance photographer who pursues celebrities trying to take candid photographs of them to sell to newspapers or magazines.'
+    example: 'If you were chased by paparazzi every day, would you choose to live in complete isolation?'
+  - word: 'Role model'
+    definition: 'Someone worthy of imitation.'
+    example: 'Who was a role model for you when you were younger?'
+  - word: 'Tabloid'
+    definition: 'Sensationalist journalism.'
+    example: 'If tabloid media were completely outlawed, where would people satisfy their curiosity for gossip?'
+  - word: 'Fame ≠ Infamy'
+    definition: 'The state or quality of being widely honored and acclaimed.'
+    example: 'If you achieved global fame tomorrow, how would you handle the sudden loss of your normal routines?'
+  - word: 'Privacy ≠ Exposure'
+    definition: 'The quality of being secluded from the presence or view of others.'
+    example: 'Privacy matters when you share personal data online.'
+  - word: 'Endorsement'
+    definition: 'A promotional statement (as found on the dust jackets of books).'
+    example: 'If a brand did not buy a celebrity endorsement, would you still trust the quality of their products?'
+  - word: 'Fan'
+    definition: 'A device for creating a current of air by movement of a surface or surfaces.'
+    example: 'Have you ever joined a fandom or online fan community?'
 warm_up:
   instruction: ''
   questions:

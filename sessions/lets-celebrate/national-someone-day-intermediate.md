@@ -18,9 +18,36 @@ celebrate_theme:
   signature_treat: Warm cinnamon rolls
   linguistic_focus: Relative Clauses &amp; Infinitive of Purpose
 vocabulary:
-  - word: Gratitude
-    definition: the feeling of being thankful and showing appreciation.
-    example: Showing sincere gratitude can make a huge difference in your relationships.
+  - word: 'Gratitude'
+    definition: 'The feeling of being thankful and showing appreciation.'
+    example: 'Showing sincere gratitude can make a huge difference in your relationships.'
+  - word: 'Letter'
+    definition: 'A written message addressed to a person or organization.'
+    example: 'The act of sending a physical letter, which requires time and effort to write, will become completely extinct.'
+  - word: 'Gift'
+    definition: 'Something acquired without compensation.'
+    example: 'Virtual reality will allow us to send a digital gift that uses sensory feedback to simulate a real hug.'
+  - word: 'Holiday'
+    definition: 'Leisure time away from work devoted to rest or pleasure.'
+    example: 'A global holiday that is designed to force people to be kind will backfire, making kindness feel fake.'
+  - word: 'Gesture'
+    definition: 'Motion of hands or body to emphasize or help to express a thought or feeling.'
+    example: 'A simple gesture that is captured on video will become a form of social currency to buy popularity.'
+  - word: 'Hero'
+    definition: 'A man distinguished by exceptional courage and nobility and strength.'
+    example: 'We will have a robotic hero that performs dangerous tasks to protect human lives in emergencies.'
+  - word: 'Tradition ≠ Innovation'
+    definition: 'An inherited pattern of thought or action.'
+    example: 'The ancient tradition of family gatherings, which people use to bond, will be replaced by neural connections.'
+  - word: 'Kindness ≠ Unkindness'
+    definition: 'The quality of being warmhearted and considerate and humane and sympathetic.'
+    example: 'A global holiday that is designed to force people to be kind will backfire, making kindness feel fake.'
+  - word: 'Teacher'
+    definition: 'A person whose occupation is teaching.'
+    example: 'A digital teacher that is programmed to understand your emotions will replace human educators.'
+  - word: 'Appreciation ≠ Indifference'
+    definition: 'Understanding of the nature or meaning or quality or magnitude of something.'
+    example: 'In the future, we will use AI systems that analyze our relationships to schedule mandatory appreciation days.'
 warm_up:
   instruction: ''
   questions:

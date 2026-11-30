@@ -19,9 +19,36 @@ life_ledger:
   without_title: Absence (Without)
   without_content: • Unmatched systematic streamlining, safety, and rapid public service.<br>• Elimination of hazardous manual labor and predictable operational overheads.<br>• Severe social alienation, mechanical public interfaces, and workforce redundancy.
 vocabulary:
-  - word: Anachronistic
-    definition: belonging or appropriate to a period other than that in which it exists, especially old-fashioned.
-    example: In our digital age, manual switchboards seem completely anachronistic.
+  - word: 'Anachronistic'
+    definition: 'Belonging or appropriate to a period other than that in which it exists, especially old-fashioned.'
+    example: 'In our digital age, manual switchboards seem completely anachronistic.'
+  - word: 'Mechanization'
+    definition: 'The use of machines to replace human work.'
+    example: 'Not only did the mechanization of agriculture displace thousands of manual laborers, but it also permanently altered the demographic structure of metropolises; was this transformation necessary?'
+  - word: 'Sentimentality'
+    definition: 'Falsely emotional in a maudlin way.'
+    example: 'Not only does uncritical sentimentality for old crafts blind us to their harsh conditions, but it also creates a false narrative of the past; how can we appreciate defunct jobs objectively?'
+  - word: 'Superfluity'
+    definition: 'An amount that is more than necessary.'
+    example: 'Not only is systematic corporate streamlining rendering human administrative cashiers a sad superfluity, but it is also making public spaces completely cold; can we reverse this?'
+  - word: 'Omnipresent'
+    definition: 'Present everywhere at the same time.'
+    example: 'Not only did old manual jobs protect absolute personal privacy, but they also prevented the rise of omnipresent screens; is a digit-free career still viable?'
+  - word: 'Predecessor'
+    definition: 'One who precedes you in time (as in holding a position or office).'
+    example: 'Not only did manual switchboard operators act as the historic predecessor to automated networks, but they also kept human communication warm; was their redundancy inevitable?'
+  - word: 'Marginalize'
+    definition: 'To treat someone or something as unimportant.'
+    example: 'Not only do automated systems marginalize mature manual workers, but they also accelerate social alienation; should businesses preserve manual tasks as a matter of social health?'
+  - word: 'Streamlining'
+    definition: 'Making a process simpler and more efficient.'
+    example: 'Not only is systematic corporate streamlining rendering human administrative cashiers a sad superfluity, but it is also making public spaces completely cold; can we reverse this?'
+  - word: 'Eradicate'
+    definition: 'Kill in large numbers.'
+    example: 'Not only did modern news feeds completely eradicate the theatrical town crier, but they also replaced human projection with algorithms; is modern public communication superior?'
+  - word: 'Automation'
+    definition: 'The use of machines or software to do work without human control.'
+    example: 'Automation can save time but may replace some jobs.'
 warm_up:
   instruction: ''
   questions:

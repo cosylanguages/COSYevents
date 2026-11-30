@@ -16,6 +16,7 @@ const path = require('path');
 const targetDirs = ['sessions', 'fr/sessions', 'ru/sessions'];
 const failures = [];
 let totalScanned = 0;
+let skippedRedirects = 0;
 
 function scanDirectory(dirPath) {
   if (!fs.existsSync(dirPath)) return;
@@ -35,6 +36,12 @@ function scanDirectory(dirPath) {
 
 function checkFileStructure(filePath) {
   const content = fs.readFileSync(filePath, 'utf8');
+
+  // Retired sessions are redirect stubs, not content pages.
+  if (/<meta[^>]+http-equiv=["']refresh["'][^>]*>/i.test(content)) {
+    skippedRedirects++;
+    return;
+  }
 
   // Count <h1> tags
   const h1Matches = content.match(/<h1[\s>]/gi) || [];
@@ -69,6 +76,9 @@ console.log('Running session page structure check...');
 targetDirs.forEach(dir => scanDirectory(path.join(__dirname, '..', dir)));
 
 console.log(`Scanned ${totalScanned} session pages.`);
+if (skippedRedirects > 0) {
+  console.log(`Skipped ${skippedRedirects} retired-session redirect stub(s).`);
+}
 
 if (failures.length > 0) {
   console.error(`\n❌ Structure check failed for ${failures.length} page(s):\n`);

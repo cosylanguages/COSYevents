@@ -18,9 +18,36 @@ life_ledger:
   without_title: Absence (Without)
   without_content: • Predictable, stable social norms and high cultural homogeneity.<br>• Simplified community organization and ease of local communication.<br>• Risk of creative stagnation, narrow worldviews, and echo-chamber thinking.
 vocabulary:
-  - word: Diversity ≠ Uniformity
-    definition: including people from a range of backgrounds ≠ the state of being entirely the same.
-    example: The school celebrated its cultural diversity, rejecting any form of forced uniformity.
+  - word: 'Diversity ≠ Uniformity'
+    definition: 'Including people from a range of backgrounds ≠ the state of being entirely the same.'
+    example: 'The school celebrated its cultural diversity, rejecting any form of forced uniformity.'
+  - word: 'Misunderstanding'
+    definition: 'Putting the wrong interpretation on.'
+    example: 'A misunderstanding can damage a friendship.'
+  - word: 'Stereotypes'
+    definition: 'A conventional or formulaic conception or image.'
+    example: 'Would greater diversity eventually reduce harmful stereotypes, or would people simply create new ones?'
+  - word: 'Culture'
+    definition: 'A particular society at a particular time and place.'
+    example: 'Food is a central part of every culture.'
+  - word: 'Inclusion ≠ Exclusion'
+    definition: 'The state of being included.'
+    example: 'Inclusion means everyone has a seat at the table.'
+  - word: 'Belonging ≠ Isolation'
+    definition: 'The feeling of being accepted as part of a group.'
+    example: 'A sense of belonging helps new students settle in.'
+  - word: 'Prejudice ≠ Fairness'
+    definition: 'A partiality that prevents objective consideration of an issue or situation.'
+    example: 'Prejudice can stop us from seeing people as individuals.'
+  - word: 'Identity ≠ Anonymity'
+    definition: 'The distinct personality of an individual regarded as a persisting entity.'
+    example: 'Her identity is shaped by family, language, and culture.'
+  - word: 'Tolerance ≠ Intolerance'
+    definition: 'The willingness to accept differences in people or ideas.'
+    example: 'Tolerance means accepting people whose views differ from your own.'
+  - word: 'Community ≠ Isolation'
+    definition: 'A group of people living in a particular local area.'
+    example: 'The community meets every Saturday in the local hall.'
 warm_up:
   instruction: ''
   questions:

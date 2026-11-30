@@ -13,9 +13,36 @@ theme: Nature, Hiking, &amp; Conservation
 hero_background: 'linear-gradient(135deg, #BA7517, #5c390b);'
 description: <p>Celebrate International Mountain Day. Explore high-altitude ecosystems, wilderness preservation, hiking endurance, and the tranquility of natural peaks.</p>
 vocabulary:
-  - word: Peak ≠ valley
-    definition: the pointed top of a mountain.
-    example: Reaching the mountain peak required hours of steep climbing.
+  - word: 'Peak ≠ valley'
+    definition: 'The pointed top of a mountain.'
+    example: 'Reaching the mountain peak required hours of steep climbing.'
+  - word: 'Summit'
+    definition: 'The highest level or degree attainable; the highest stage of development.'
+    example: 'Climbing to a mountain summit reveals a person''s true psychological strength.'
+  - word: 'Altitude'
+    definition: 'Elevation especially above sea level or above the earth''s surface.'
+    example: 'Extreme high altitude sports carry risks that outweigh their personal rewards.'
+  - word: 'Expedition'
+    definition: 'A military campaign designed to achieve a specific objective in a foreign country.'
+    example: 'Organizing a high-altitude expedition builds unmatched leadership and teamwork skills.'
+  - word: 'Wilderness'
+    definition: '(politics) a state of disfavor.'
+    example: 'Protecting remote wilderness regions should be prioritized over resource extraction.'
+  - word: 'Endurance'
+    definition: 'The power to withstand hardship or stress.'
+    example: 'Building mental endurance in nature is more valuable than gym training.'
+  - word: 'Biodiversity'
+    definition: 'The diversity of plant and animal life in a particular habitat (or in the world as a whole).'
+    example: 'Preserving mountain biodiversity requires stricter global environmental regulations.'
+  - word: 'Terrain'
+    definition: 'A piece of ground having specific characteristics or military potential.'
+    example: 'Navigating rough terrain teaches humans adaptability and resilience.'
+  - word: 'Conservation'
+    definition: 'An occurrence of improvement by virtue of preventing loss or injury or other change.'
+    example: 'Strict habitat conservation laws are essential to save endangered mountain species.'
+  - word: 'Tranquility'
+    definition: 'A disposition free from stress or emotion.'
+    example: 'Experiencing mountain tranquility is the most effective cure for modern urban stress.'
 warm_up:
   instruction: ''
   questions:

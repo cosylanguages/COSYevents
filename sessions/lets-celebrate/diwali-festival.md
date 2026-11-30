@@ -17,9 +17,36 @@ celebrate_theme:
   signature_treat: Kaju Katli (rich festive cashew fudge sweets)
   linguistic_focus: Narrative Past Tenses
 vocabulary:
-  - word: Diyas
-    definition: small oil lamps made of clay, traditionally used during Diwali.
-    example: Lighting diyas symbolizes the victory of light over darkness.
+  - word: 'Diyas'
+    definition: 'Small oil lamps made of clay, traditionally used during Diwali.'
+    example: 'Lighting diyas symbolizes the victory of light over darkness.'
+  - word: 'Prosperity'
+    definition: 'An economic state of growth with rising profits and full employment.'
+    example: 'Wishing friends prosperity via instant messaging will replace the traditional act of sending physical greeting cards that families had cherished.'
+  - word: 'Festivity'
+    definition: 'Any joyous diversion.'
+    example: 'Cultural fusion will become so prominent that traditional holidays will merge, creating globally shared moments of festivity that were developing slowly.'
+  - word: 'Firecrackers'
+    definition: 'Firework consisting of a small explosive charge and fuse in a heavy paper casing.'
+    example: 'Traditional firecrackers will eventually be banned globally, which is what many environmentalists had predicted years ago.'
+  - word: 'Hospitality ≠ Inhospitality'
+    definition: 'Kindness in welcoming guests or strangers.'
+    example: 'In an increasingly individualistic world, extreme family hospitality that had characterized old communities will survive only as a paid professional service.'
+  - word: 'Mythology'
+    definition: 'Myths collectively; the body of stories associated with a culture or institution or person.'
+    example: 'The intense commercialization of cultural holidays will eventually overshadow the ancient spiritual and mythology meanings that had guided previous generations.'
+  - word: 'Feast'
+    definition: 'A ceremonial dinner party for many people.'
+    example: 'In the future, virtual celebrations will replace the physical feast with family, which was taking place in-person for centuries.'
+  - word: 'Symbolism'
+    definition: 'A system of symbols and symbolic representations.'
+    example: 'Global migration will lead to a world where different traditions merge, creating a new universal symbolism for light and hope that no one had anticipated.'
+  - word: 'Cleanse'
+    definition: 'Clean one''s body or parts thereof, as by washing.'
+    example: 'The traditional practice to cleanse and prepare the home before holidays will be fully automated by domestic robots, replacing the manual effort we were doing.'
+  - word: 'Rangoli'
+    definition: 'A decorative pattern made on the floor during Diwali.'
+    example: 'Synthetic, mass-produced plastic decorations will eventually be outlawed, making people appreciate handmade art forms like rangoli that they had forgotten.'
 warm_up:
   instruction: Festival of Light
   questions:

@@ -17,9 +17,36 @@ celebrate_theme:
   signature_treat: Soothing chamomile herbal tea with honey
   linguistic_focus: Modal Verbs of Obligation
 vocabulary:
-  - word: Balance
-    definition: a state where different things are equal.
-    example: A good balance between work and sleep is important.
+  - word: 'Balance'
+    definition: 'A state where different things are equal.'
+    example: 'A good balance between work and sleep is important.'
+  - word: 'Must'
+    definition: 'A necessary or essential thing.'
+    example: 'In the future, we must have a good balance between work and rest.'
+  - word: 'Career'
+    definition: 'The particular occupation for which you are trained.'
+    example: 'A good career should also allow you to have a family.'
+  - word: 'Overtime ≠ Leisure'
+    definition: 'Work done in addition to regular working hours.'
+    example: 'She worked overtime to finish the project.'
+  - word: 'Relaxation ≠ Stress'
+    definition: '(physiology) the gradual lengthening of inactive muscle or muscle fibers.'
+    example: 'We have to get more time for relaxation when machines do our work.'
+  - word: 'Stress ≠ Calm'
+    definition: 'The relative prominence of a syllable or musical note (especially with regard to stress or pitch).'
+    example: 'Bosses must help workers reduce stress and take more breaks.'
+  - word: 'Holiday'
+    definition: 'Leisure time away from work devoted to rest or pleasure.'
+    example: 'Older people must stop working sooner so they can enjoy a long holiday.'
+  - word: 'Free time'
+    definition: 'Time available for hobbies and other activities that you enjoy.'
+    example: 'We should look at how people enjoy their free time, not just their jobs.'
+  - word: 'Office'
+    definition: 'Place of business where professional or clerical duties are performed.'
+    example: 'We will not need a physical office, so we must learn to work from home.'
+  - word: 'Task'
+    definition: 'Any piece of work that is undertaken or attempted.'
+    example: 'When robots do every difficult task, humans should learn to rest more.'
 warm_up:
   instruction: Introduce your job.
   questions:

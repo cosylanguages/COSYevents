@@ -18,9 +18,36 @@ debate_duel:
   side_b: Duplicating human genetics violates organic human dignity and individuality.
   thematic_symbol: 🧬 Genetic Double Helix vs. ⚖️ Scales of Ethics
 vocabulary:
-  - word: Cloning
-    definition: the process of producing genetically identical copies of an organism.
-    example: Therapeutic cloning could help us cure various degenerative diseases.
+  - word: 'Cloning'
+    definition: 'The process of producing genetically identical copies of an organism.'
+    example: 'Therapeutic cloning could help us cure various degenerative diseases.'
+  - word: 'Duplicate'
+    definition: 'Something additional of the same kind.'
+    example: 'He always carried extras in case of an emergency.'
+  - word: 'Bioethics'
+    definition: 'The branch of ethics that studies moral values in the biomedical sciences.'
+    example: 'Bioethics asks how far medicine should go.'
+  - word: 'Controversial ≠ Uncontroversial'
+    definition: 'Marked by or capable of arousing controversy.'
+    example: 'Do you believe cloning animals is a controversial issue in your country?'
+  - word: 'Genetic'
+    definition: 'Occurring among members of a family usually by heredity.'
+    example: 'How important is genetic relation compared to emotional bonding in a family, in your view?'
+  - word: 'Progress'
+    definition: 'Gradual improvement or growth or development.'
+    example: 'Do you think cloning represents real medical progress?'
+  - word: 'Limits'
+    definition: 'The greatest possible degree of something.'
+    example: 'Participants will express their views on scientific progress and the limits of biotechnology.'
+  - word: 'Biotechnology'
+    definition: 'The branch of molecular biology that studies the use of microorganisms to perform specific industrial processes.'
+    example: 'Participants will express their views on scientific progress and the limits of biotechnology.'
+  - word: 'Embryo'
+    definition: '(botany) a minute rudimentary plant contained within a seed or an archegonium.'
+    example: 'The embryo develops in the first weeks of pregnancy.'
+  - word: 'Limit'
+    definition: 'The greatest possible degree of something.'
+    example: 'Do you think we should put a strict legal limit on human cloning?'
 warm_up:
   instruction: Short introduction to science fiction and reality.
   questions:

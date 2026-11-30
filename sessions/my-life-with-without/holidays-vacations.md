@@ -19,9 +19,36 @@ life_ledger:
   without_title: Absence (Without)
   without_content: • High uninterrupted momentum and continuous task progression.<br>• Absence of post-vacation workplace stress and planning logistics.<br>• Severe risk of chronic fatigue, physical exhaustion, and low creativity.
 vocabulary:
-  - word: Disconnect
-    definition: break the connection of; detach oneself from work or digital devices.
-    example: It is incredibly hard to completely disconnect from office emails during a summer holiday.
+  - word: 'Disconnect'
+    definition: 'Break the connection of; detach oneself from work or digital devices.'
+    example: 'It is incredibly hard to completely disconnect from office emails during a summer holiday.'
+  - word: 'Restorative ≠ Exhausting'
+    definition: 'A medicine that strengthens and invigorates.'
+    example: 'Why can''t most people stay healthy unless they take regular, quiet, and restorative weekend trips?'
+  - word: 'Leisure ≠ Work'
+    definition: 'Time available for ease and relaxation.'
+    example: 'Can someone truly enjoy leisure activities unless they have designated, uninterrupted holiday time?'
+  - word: 'Productivity ≠ Unproductiveness'
+    definition: 'The quality of being productive or having the power to produce.'
+    example: 'Do you agree that you cannot maintain high long-term productivity at work unless you take regular vacations?'
+  - word: 'Obligation'
+    definition: 'The social force that binds you to the courses of action demanded by that force; ; - John D.Rockefeller Jr.'
+    example: 'Why do employees feel a constant obligation to check work emails unless their employer enforces a strict ''offline'' policy?'
+  - word: 'Guilt ≠ Innocence'
+    definition: 'The state of having committed an offense.'
+    example: 'Why are professionals unable to rest without a deep sense of guilt unless they know their entire team is also on holiday?'
+  - word: 'Detrimental'
+    definition: '(sometimes followed by `to'') causing harm or injury.'
+    example: 'Is working non-stop without holidays extremely detrimental to your health, even if you enjoy your job?'
+  - word: 'Well-being'
+    definition: 'The state of being healthy, comfortable, and happy.'
+    example: 'Sleep and exercise support your well-being.'
+  - word: 'Rejuvenate'
+    definition: 'Cause (a stream or river) to erode, as by an uplift of the land.'
+    example: 'Can a tired mind completely rejuvenate unless it is given several consecutive days of absolute rest?'
+  - word: 'Unless ≠ If'
+    definition: 'Except on a specified condition; if not.'
+    example: 'Why is it nearly impossible to completely disconnect from office stress unless you physically leave your city?'
 warm_up:
   instruction: ''
   questions:

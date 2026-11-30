@@ -19,9 +19,36 @@ life_ledger:
   without_title: Absence (Without)
   without_content: • Exceptional social cohesion and horizontal neighborhood community warmth.<br>• Direct access to outdoor grounds and gardens without high elevator wait times.<br>• Unchecked horizontal urban sprawl and massive, inefficient infrastructure costs.
 vocabulary:
-  - word: Verticality
-    definition: the state of being vertical or towering in height.
-    example: The verticality of Manhattan forces residents to live high above the noisy streets.
+  - word: 'Verticality'
+    definition: 'The state of being vertical or towering in height.'
+    example: 'The verticality of Manhattan forces residents to live high above the noisy streets.'
+  - word: 'Congestion'
+    definition: 'Excessive accumulation of blood or other fluid in a body part.'
+    example: 'If developers had been constructing lower buildings, would urban congestion around office blocks have been far less intense?'
+  - word: 'Alienation'
+    definition: 'The feeling of being alienated from other people.'
+    example: 'If massive tower complexes had not been isolating residents, would the feeling of social alienation be less common in modern metropolises?'
+  - word: 'Cohesion ≠ Incoherence'
+    definition: 'The state of cohering or sticking together.'
+    example: 'If physical communities had been focusing on ground-level interactions, would we have built superior social cohesion?'
+  - word: 'Metropolitan'
+    definition: 'In the Eastern Orthodox Church this title is given to a position between bishop and patriarch; equivalent to archbishop in western Christianity.'
+    example: 'If your metropolitan area had restricted building heights decades ago, would you still have moved there?'
+  - word: 'Sprawl'
+    definition: 'An aggregation or continuous network of urban communities.'
+    example: 'If city planners had not been embracing extreme verticality, would horizontal suburban sprawl have destroyed all surrounding woodlands?'
+  - word: 'Amenity ≠ Disagreeableness'
+    definition: 'Pleasantness resulting from agreeable conditions.'
+    example: 'If luxury high-rises had not been integrating every modern amenity, would vertical living still be attractive?'
+  - word: 'Serenity'
+    definition: 'A disposition free from stress or emotion.'
+    example: 'If you had been living on the noisy ground floor, would you have lost your sense of absolute serenity?'
+  - word: 'Ascent ≠ Descent'
+    definition: 'An upward slope or grade (as in a road).'
+    example: 'If high-speed lifts had not been facilitating rapid ascent, would vertical towers have become completely obsolete?'
+  - word: 'Amenities'
+    definition: 'Things that make you comfortable and at ease.'
+    example: 'Without private building amenities, would citizens invest more effort in developing outstanding public parks?'
 warm_up:
   instruction: ''
   questions:

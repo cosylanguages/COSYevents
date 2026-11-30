@@ -17,9 +17,36 @@ debate_duel:
   side_b: Machine replication lacks human soul, lived emotional experience, and intellectual intent.
   thematic_symbol: 🤖 Generative AI Brain vs. 🎨 Paintbrush &amp; Canvas
 vocabulary:
-  - word: Originality
-    definition: the ability to think independently and creatively.
-    example: The designer's work is known for its originality.
+  - word: 'Originality'
+    definition: 'The ability to think independently and creatively.'
+    example: 'The designer''s work is known for its originality.'
+  - word: 'Aesthetic'
+    definition: '(philosophy) a philosophical theory as to what is beautiful.'
+    example: 'What kind of visual aesthetic appeals to you the most in modern design?'
+  - word: 'Canvas'
+    definition: 'A heavy, closely woven fabric (used for clothing or chairs or sails or tents).'
+    example: 'Do you prefer digital illustrations or traditional paintings on a physical canvas?'
+  - word: 'Masterpiece'
+    definition: 'The most outstanding work of a creative artist or craftsman.'
+    example: 'Have you ever stood in front of a famous masterpiece and felt deep emotion?'
+  - word: 'Inspiration'
+    definition: 'Arousal of the mind to special unusual activity or creativity.'
+    example: 'Where do you find your greatest creative inspiration?'
+  - word: 'Generative ≠ Consumptive'
+    definition: 'Having the ability to produce or originate.'
+    example: 'Have you ever experimented with any generative AI tools to create images or text?'
+  - word: 'Subjective ≠ Objective'
+    definition: 'Taking place within the mind and modified by individual bias.'
+    example: 'Do you agree that the value of any artwork is entirely subjective?'
+  - word: 'Craftsmanship'
+    definition: 'Skill in an occupation or trade.'
+    example: 'Do you value technical craftsmanship or the underlying concept more in art?'
+  - word: 'Copyright'
+    definition: 'A document granting exclusive right to publish and sell literary or musical or artistic work.'
+    example: 'Do you think AI companies should pay royalties for using copyright material in their training?'
+  - word: 'Provocative ≠ Unprovocative'
+    definition: 'Serving or tending to provoke, excite, or stimulate; stimulating discussion or exciting controversy; ; ; - Anthony Trollope.'
+    example: 'What is the most provocative or challenging artwork you have ever seen?'
 warm_up:
   instruction: Creativity Definitions
   questions:

@@ -17,9 +17,36 @@ celebrate_theme:
   signature_treat: Fresh pure spring water with organic lemon slices
   linguistic_focus: Simple Present Structure
 vocabulary:
-  - word: Simple ≠ Difficult
-    definition: easy to do or understand ≠ not easy to do; needing effort.
-    example: The basic idea is simple and easy to understand.
+  - word: 'Simple ≠ Difficult'
+    definition: 'Easy to do or understand ≠ not easy to do; needing effort.'
+    example: 'The basic idea is simple and easy to understand.'
+  - word: 'Quiet'
+    definition: 'A period of calm weather.'
+    example: 'Why is it important to spend time in a quiet place, and what does it change?'
+  - word: 'Nature ≠ Technology'
+    definition: 'The essential qualities or characteristics by which something is recognized.'
+    example: 'Why do people feel more relaxed when they are in nature?'
+  - word: 'Routine ≠ Novelty'
+    definition: 'An unvarying or habitual method or procedure.'
+    example: 'What is your morning routine and how does it help you?'
+  - word: 'Tidy'
+    definition: 'Receptacle that holds odds and ends (as sewing materials).'
+    example: 'Why does it feel satisfying when you tidy your wardrobe?'
+  - word: 'Peaceful ≠ Unpeaceful'
+    definition: 'Not disturbed by strife or turmoil or war.'
+    example: 'What makes a neighborhood feel peaceful and calm?'
+  - word: 'Hobby'
+    definition: 'An auxiliary activity.'
+    example: 'Does a physical hobby feel better than a digital one?'
+  - word: 'Thankful ≠ Ungrateful'
+    definition: 'Feeling or showing gratitude.'
+    example: 'Why do we feel thankful for simple things like fresh coffee?'
+  - word: 'Hobbies'
+    definition: 'An auxiliary activity.'
+    example: 'What hobbies do you practice in your free time?'
+  - word: 'Reduce'
+    definition: 'Cut down on; make a reduction in.'
+    example: 'How do we reduce our monthly expenses easily?'
 warm_up:
   instruction: Short introduction to daily schedules.
   questions:

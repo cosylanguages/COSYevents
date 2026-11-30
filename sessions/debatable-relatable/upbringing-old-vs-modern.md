@@ -18,9 +18,36 @@ debate_duel:
   side_b: Gentle child-led parenting nurtures high self-esteem, deep emotional security, and trust.
   thematic_symbol: 🦁 Authoritarian Lion vs. 🌱 Nurturing Seedling
 vocabulary:
-  - word: Resilience ≠ Fragility
-    definition: the capacity to recover quickly from difficulties ≠ the quality of being easily broken or damaged.
-    example: True resilience is forged by understanding and accepting our own emotional fragility.
+  - word: 'Resilience ≠ Fragility'
+    definition: 'The capacity to recover quickly from difficulties ≠ the quality of being easily broken or damaged.'
+    example: 'True resilience is forged by understanding and accepting our own emotional fragility.'
+  - word: 'Independence ≠ Dependence'
+    definition: 'Freedom from control or influence of another or others.'
+    example: 'Did your upbringing focus more on early independence or close family dependency?'
+  - word: 'Adaptability ≠ Unadaptability'
+    definition: 'The ability to change (or be changed) to fit changed circumstances.'
+    example: 'How has your childhood shaped your personal adaptability to new life challenges?'
+  - word: 'Discipline ≠ Indulgence'
+    definition: 'A branch of knowledge.'
+    example: 'Was strict discipline a major part of your personal upbringing?'
+  - word: 'Perspective'
+    definition: 'A way of regarding situations or topics etc.'
+    example: 'How has your childhood shaped your current perspective on family values?'
+  - word: 'Community ≠ Isolation'
+    definition: 'A group of people living in a particular local area.'
+    example: 'The community meets every Saturday in the local hall.'
+  - word: 'Self-expression'
+    definition: 'The expression of one''s individuality (usually through creative activities).'
+    example: 'Was creative self-expression encouraged when you were growing up?'
+  - word: 'Resourcefulness'
+    definition: 'The quality of being able to cope with a difficult situation.'
+    example: 'Can you share an example of your personal resourcefulness when handling an unexpected issue?'
+  - word: 'Guidance'
+    definition: 'Something that provides direction or advice as to a decision or course of action.'
+    example: 'What is the best piece of life guidance you received from an elder?'
+  - word: 'Empathy ≠ Apathy'
+    definition: 'Understanding and entering into another''s feelings.'
+    example: 'Empathy helps us understand another person''s feelings.'
 warm_up:
   instruction: Think about your own upbringing.
   questions:

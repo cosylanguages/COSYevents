@@ -13,9 +13,36 @@ theme: Food, Health, &amp; Modern Habits
 hero_background: 'linear-gradient(135deg, #D32F2F, #8E0000);'
 description: <p>Compare a life reliant on quick fast food with a life centered on fresh home cooking. Explore convenience, nutrition, budget, and physical health.</p>
 vocabulary:
-  - word: Convenience ≠ hassle
-    definition: the state of being useful, easy, or quick to do.
-    example: Fast food offers unparalleled convenience during busy workdays.
+  - word: 'Convenience ≠ hassle'
+    definition: 'The state of being useful, easy, or quick to do.'
+    example: 'Fast food offers unparalleled convenience during busy workdays.'
+  - word: 'Processing'
+    definition: 'Preparing or putting through a prescribed procedure.'
+    example: 'Heavy industrial processing makes commercial fast food harmful to human health.'
+  - word: 'Craving'
+    definition: 'An intense desire for some particular thing.'
+    example: 'Resisting a strong sugar or salt craving is a matter of self-discipline and awareness.'
+  - word: 'Calorie'
+    definition: 'A unit of heat equal to the amount of heat required to raise the temperature of one kilogram of water by one degree at one atmosphere pressure; used by nutritionists to characterize the energy-producing potential in food.'
+    example: 'Food packaging should display clear warning labels showing total calorie count.'
+  - word: 'Addictive ≠ Nonaddictive'
+    definition: 'Causing or characterized by addiction.'
+    example: 'Fast food recipes are scientifically engineered to be hyper-palatable and addictive.'
+  - word: 'Moderation ≠ Immoderation'
+    definition: 'Quality of being moderate and avoiding extremes.'
+    example: 'Enjoying fast food in strict moderation is completely compatible with a healthy lifestyle.'
+  - word: 'Substitutes'
+    definition: 'A person or thing that takes or can take the place of another.'
+    example: 'Creating tasty home substitutes for fast food is easier than most people think.'
+  - word: 'Obesity'
+    definition: 'More than average fatness.'
+    example: 'Combating rising childhood obesity requires taxing high-sugar fast food items heavily.'
+  - word: 'Nutrition'
+    definition: '(physiology) the organic process of nourishing or being nourished; the processes by which an organism assimilates food and uses it for growth and maintenance.'
+    example: 'Public schools should eliminate all fast food options to guarantee proper student nutrition.'
+  - word: 'Affordability'
+    definition: 'The extent to which something is affordable, as measured by its cost relative to the amount that the purchaser is able to pay.'
+    example: 'The high affordability of fast food makes it the only accessible option for low-income families.'
 warm_up:
   instruction: ''
   questions:

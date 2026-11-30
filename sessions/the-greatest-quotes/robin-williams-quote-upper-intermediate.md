@@ -17,9 +17,36 @@ philosophers_ledger:
   quote: ''
   button_text: ''
 vocabulary:
-  - word: Pretense
-    definition: an attempt to make something that is not the case appear true.
-    example: He abandoned all pretense of being interested in the conversation.
+  - word: 'Pretense'
+    definition: 'An attempt to make something that is not the case appear true.'
+    example: 'He abandoned all pretense of being interested in the conversation.'
+  - word: 'Detrimental'
+    definition: '(sometimes followed by `to'') causing harm or injury.'
+    example: 'Future generations will look back at our current emotional stigmas as highly detrimental historical mistakes.'
+  - word: 'Shroud'
+    definition: 'A line that suspends the harness from the canopy of a parachute.'
+    example: 'To protect their privacy, humans will pay for advanced neuro-shields to shroud their thoughts from public networks.'
+  - word: 'Melancholy'
+    definition: 'A feeling of thoughtful sadness.'
+    example: 'The constant pressure of digital optimization will cause a widespread rise in chronic melancholy.'
+  - word: 'Compassion ≠ Indifference'
+    definition: 'A deep awareness of and sympathy for another''s suffering.'
+    example: 'Artificial intelligence will be able to perfectly simulate human empathy and compassion.'
+  - word: 'Grapple'
+    definition: 'A tool consisting of several hooks for grasping and holding; often thrown with a rope.'
+    example: 'Humans will completely lose the ability to grapple with complex real-world relationships, preferring digital companions.'
+  - word: 'Candor ≠ Unfairness'
+    definition: 'Ability to make judgments free from discrimination or dishonesty.'
+    example: 'Corporate environments will reward absolute candor, making office politics and fake smiles obsolete.'
+  - word: 'Camouflage'
+    definition: 'An outward semblance that misrepresents the true nature of something.'
+    example: 'We will develop advanced holographic masks to camouflage our physical and emotional states in real-time.'
+  - word: 'Fragility'
+    definition: 'Quality of being easily damaged or destroyed.'
+    example: 'Accepting human fragility will replace the hyper-masculine obsession with absolute invulnerability.'
+  - word: 'Simulate'
+    definition: 'Reproduce someone''s behavior or looks.'
+    example: 'Artificial intelligence will be able to perfectly simulate human empathy and compassion.'
 warm_up:
   instruction: Short introduction to our emotional responses.
   questions:

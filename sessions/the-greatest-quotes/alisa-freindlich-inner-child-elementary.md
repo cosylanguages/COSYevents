@@ -18,9 +18,36 @@ philosophers_ledger:
   quote: '"The longer we keep our inner child alive, the longer we keep the natural gifts we were born with." : Alisa Freindlich'
   button_text: Next Page in Ledger 📖
 vocabulary:
-  - word: Inner child
-    definition: a person's childhood self, especially regarded as an active part of their adult personality.
-    example: Playing with blocks helps adults connect with their inner child.
+  - word: 'Inner child'
+    definition: 'A person''s childhood self, especially regarded as an active part of their adult personality.'
+    example: 'Playing with blocks helps adults connect with their inner child.'
+  - word: 'Natural'
+    definition: 'Someone regarded as certain to succeed.'
+    example: 'Modern high-tech cities will eventually destroy our connection with natural forests.'
+  - word: 'Talent'
+    definition: 'Natural abilities or qualities.'
+    example: 'Future schools will test babies at birth to identify their genetic talent.'
+  - word: 'Alive ≠ Dead'
+    definition: 'Possessing life.'
+    example: 'Without art and creative hobbies, human beings are not truly alive.'
+  - word: 'Gift'
+    definition: 'Something acquired without compensation.'
+    example: 'A natural gift will always be more valuable than computer-calculated skills.'
+  - word: 'Preserve'
+    definition: 'A domain that seems to be specially reserved for someone.'
+    example: 'It is impossible to preserve your childhood personality when you have a busy desk job.'
+  - word: 'Curiosity ≠ Indifference'
+    definition: 'A state in which you want to learn more about something.'
+    example: 'As we grow older, our natural curiosity is replaced by social duties.'
+  - word: 'Sincerity'
+    definition: 'An earnest and sincere feeling.'
+    example: 'Social media makes it very difficult to speak with absolute sincerity online.'
+  - word: 'Imagination ≠ Reality'
+    definition: 'The formation of a mental image of something that is not perceived as real and is not present to the senses.'
+    example: 'Artificial intelligence will eventually replace the human imagination in writing books.'
+  - word: 'Wonder ≠ Boredom'
+    definition: 'The feeling aroused by something strange and surprising.'
+    example: 'A world fully governed by logic will have no space left for the wonder of mystery.'
 warm_up:
   instruction: ''
   questions:

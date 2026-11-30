@@ -18,9 +18,36 @@ debate_duel:
   side_b: Genuine education requires empathetic human role models, physical communities, and shared values.
   thematic_symbol: 📱 AI Tutor Screen vs. 🏫 Empathetic Classroom
 vocabulary:
-  - word: AI Literacy
-    definition: the ability to understand, use, and critically evaluate AI technologies.
-    example: Teachers need to develop AI literacy to guide students in the ethical use of large language models.
+  - word: 'AI Literacy'
+    definition: 'The ability to understand, use, and critically evaluate AI technologies.'
+    example: 'Teachers need to develop AI literacy to guide students in the ethical use of large language models.'
+  - word: 'Neurodiversity'
+    definition: 'The variety of configurations of the brain, especially with regard to autism.'
+    example: 'How can modern educational systems show greater respect and support for neurodiversity?'
+  - word: 'Automation'
+    definition: 'The use of machines or software to do work without human control.'
+    example: 'Automation can save time but may replace some jobs.'
+  - word: 'Ethics'
+    definition: 'Moral principles that guide behaviour.'
+    example: 'Ethics should guide how companies use AI.'
+  - word: 'Accessibility'
+    definition: 'The quality of being easy to reach, use, or understand.'
+    example: 'Accessibility makes public spaces usable for everyone.'
+  - word: 'Assessment'
+    definition: 'The process of judging knowledge, ability, or progress.'
+    example: 'The teacher used assessment to check progress.'
+  - word: 'Curriculum'
+    definition: 'The subjects and content taught in a course.'
+    example: 'The curriculum includes both theory and practice.'
+  - word: 'Pedagogy'
+    definition: 'The method and practice of teaching.'
+    example: 'Her pedagogy combines group work with clear feedback.'
+  - word: 'Critical thinking'
+    definition: 'The ability to analyse information and judge it carefully.'
+    example: 'Critical thinking helps you question what you read.'
+  - word: 'Personalization'
+    definition: 'The act of adapting something to an individual learner or user.'
+    example: 'Personalization makes the lesson fit each learner.'
 warm_up:
   instruction: Think about the modern classroom.
   questions:

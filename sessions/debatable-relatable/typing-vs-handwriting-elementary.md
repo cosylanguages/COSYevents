@@ -18,9 +18,36 @@ debate_duel:
   side_b: Typing is very fast and easy.
   thematic_symbol: ✍️ Pen &amp; Notebook vs. 💻 Laptop Keyboard
 vocabulary:
-  - word: Handwriting
-    definition: writing with a pen or pencil in your hand.
-    example: His handwriting is very neat and clean.
+  - word: 'Handwriting'
+    definition: 'Writing with a pen or pencil in your hand.'
+    example: 'His handwriting is very neat and clean.'
+  - word: 'Typing'
+    definition: 'Writing done with a typewriter.'
+    example: 'Does typing on phones make you tired?'
+  - word: 'Keyboard'
+    definition: 'Device consisting of a set of keys on a piano or organ or typewriter or typesetting machine or computer or the like.'
+    example: 'What computer keyboard do you use?'
+  - word: 'Pen'
+    definition: 'A writing implement with a point from which ink flows.'
+    example: 'Do you write with a blue pen?'
+  - word: 'Paper'
+    definition: 'A material made of cellulose pulp derived mainly from wood or rags or certain grasses.'
+    example: 'Do you have a paper notebook?'
+  - word: 'Fast'
+    definition: 'Abstaining from food.'
+    example: 'Is it more important to type fast?'
+  - word: 'Notebook'
+    definition: 'A book with blank pages for recording notes or memoranda.'
+    example: 'Do you have a paper notebook?'
+  - word: 'Comfortable ≠ Uncomfortable'
+    definition: 'Providing or experiencing physical well-being or relief (`comfy'' is informal).'
+    example: 'Is your study chair comfortable?'
+  - word: 'Mistake'
+    definition: 'A wrong action attributable to bad judgment or ignorance or inattention.'
+    example: 'Share a funny mistake you made.'
+  - word: 'Slow ≠ Accelerate'
+    definition: 'Lose velocity; move more slowly.'
+    example: 'The car decelerated.'
 warm_up:
   instruction: ''
   questions:

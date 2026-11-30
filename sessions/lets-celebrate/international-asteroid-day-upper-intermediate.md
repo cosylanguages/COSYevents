@@ -18,9 +18,36 @@ celebrate_theme:
   signature_treat: Star-shaped vanilla biscuits
   linguistic_focus: Speculative Future Predictions
 vocabulary:
-  - word: Asteroid
-    definition: a small rocky object that travels around the Sun.
-    example: Astronomers are tracking a massive asteroid that will pass relatively close to Earth next decade.
+  - word: 'Asteroid'
+    definition: 'A small rocky object that travels around the Sun.'
+    example: 'Astronomers are tracking a massive asteroid that will pass relatively close to Earth next decade.'
+  - word: 'Will'
+    definition: 'The capability of conscious choice and decision and intention; - George Meredith.'
+    example: 'By 2075, private space conglomerates will have monopolized resource extraction on every mineral-rich asteroid.'
+  - word: 'Impact'
+    definition: 'The striking of one body against another.'
+    example: 'A catastrophic impact could well have erased all digital data servers, forcing a return to physical archives.'
+  - word: 'Threat'
+    definition: 'Something that is a source of danger.'
+    example: 'In the next decade, international coalitions will be deploying laser defense platforms in orbit to eliminate any space threat.'
+  - word: 'Orbit'
+    definition: 'The (usually elliptical) path described by one celestial body in its revolution about another.'
+    example: 'In the next decade, international coalitions will be deploying laser defense platforms in orbit to eliminate any space threat.'
+  - word: 'Spaces'
+    definition: 'The unlimited expanse in which everything is located.'
+    example: 'By 2060, will astronauts have constructed emergency survival spaces inside hollowed-out lunar craters?'
+  - word: 'Scientist'
+    definition: 'A person with advanced knowledge of one or more sciences.'
+    example: 'By the end of the century, a planetary defense scientist will have been appointed to the security council of every major nation.'
+  - word: 'Safe'
+    definition: 'Strongbox where valuables can be safely kept.'
+    example: 'To survive cosmic radiation, future generations will be constructing subterranean cities to keep citizens safe.'
+  - word: 'Detect'
+    definition: 'Discover or determine the existence, presence, or fact of.'
+    example: 'Advanced quantum sensors will be monitoring deep space, allowing us to detect anomalies instantly.'
+  - word: 'Protect'
+    definition: 'Shield from danger, injury, destruction, or damage.'
+    example: 'By the turn of the next century, humans will have abandoned fragile ecosystems to protect them from industrial decay.'
 warm_up:
   instruction: ''
   questions:

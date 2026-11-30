@@ -18,9 +18,36 @@ celebrate_theme:
   signature_treat: Star-shaped vanilla biscuits
   linguistic_focus: Speculative Future Predictions
 vocabulary:
-  - word: Asteroid
-    definition: a small, rocky object that travels around the Sun.
-    example: We can use strong telescopes to watch a distant asteroid move across the sky.
+  - word: 'Asteroid'
+    definition: 'A small, rocky object that travels around the Sun.'
+    example: 'We can use strong telescopes to watch a distant asteroid move across the sky.'
+  - word: 'Will'
+    definition: 'The capability of conscious choice and decision and intention; - George Meredith.'
+    example: 'In the future, a private corporate monopoly will claim ownership of every valuable asteroid in orbit.'
+  - word: 'Might'
+    definition: 'Physical strength.'
+    example: 'We might build a giant laser deflection shield in space to vaporize minor objects before they breach the atmosphere.'
+  - word: 'Impact'
+    definition: 'The striking of one body against another.'
+    example: 'A major asteroid impact is likely to erase all online data servers, forcing a return to physical archives.'
+  - word: 'Threat'
+    definition: 'Something that is a source of danger.'
+    example: 'A sudden orbital threat is likely to force competing superpower nations to completely merge their space programs.'
+  - word: 'Orbit'
+    definition: 'The (usually elliptical) path described by one celestial body in its revolution about another.'
+    example: 'In the future, a private corporate monopoly will claim ownership of every valuable asteroid in orbit.'
+  - word: 'Space'
+    definition: 'The unlimited expanse in which everything is located.'
+    example: 'We might build a giant laser deflection shield in space to vaporize minor objects before they breach the atmosphere.'
+  - word: 'Can'
+    definition: 'Airtight sealed metal container for food or drink or paint etc.'
+    example: 'Supercomputers will calculate space debris trajectories so accurately they can predict impacts down to the second.'
+  - word: 'Scientist'
+    definition: 'A person with advanced knowledge of one or more sciences.'
+    example: 'Every country will establish its own dedicated scientist division to collaborate on planetary defense.'
+  - word: 'Safe'
+    definition: 'Strongbox where valuables can be safely kept.'
+    example: 'Future cities might construct massive subterranean shelters to keep the population completely safe.'
 warm_up:
   instruction: ''
   questions:

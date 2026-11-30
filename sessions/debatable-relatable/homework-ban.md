@@ -18,9 +18,36 @@ debate_duel:
   side_b: Daily home study reinforces classroom lessons and instills lifelong personal discipline.
   thematic_symbol: 🎒 Heavy Schoolbag vs. ⚽ Outdoor Play
 vocabulary:
-  - word: Mandatory ≠ Voluntary
-    definition: required by law or rules ≠ done, given, or acting of one's own free will.
-    example: School attendance is mandatory, but participating in extracurricular sports is completely voluntary.
+  - word: 'Mandatory ≠ Voluntary'
+    definition: 'Required by law or rules ≠ done, given, or acting of one''s own free will.'
+    example: 'School attendance is mandatory, but participating in extracurricular sports is completely voluntary.'
+  - word: 'Autonomy ≠ Dependence'
+    definition: 'Immunity from arbitrary exercise of authority: political independence.'
+    example: 'Remote work gives employees more autonomy over their day.'
+  - word: 'Academic'
+    definition: 'An educator who works at a college or university.'
+    example: 'This session examines the arguments for and against banning mandatory assignments outside of school hours, focusing on the balance between academic achievement and personal growth.'
+  - word: 'Workload'
+    definition: 'Work that a person is expected to do in a specified time.'
+    example: 'A heavy workload can leave students exhausted.'
+  - word: 'Extracurricular'
+    definition: 'Activities outside the normal school curriculum.'
+    example: 'School attendance is mandatory, but participating in extracurricular sports is completely voluntary.'
+  - word: 'Well-being'
+    definition: 'The state of being healthy, comfortable, and happy.'
+    example: 'Sleep and exercise support your well-being.'
+  - word: 'Rote learning'
+    definition: 'Learning by repetition without deep understanding.'
+    example: 'Rote learning helps with facts but not with deep understanding.'
+  - word: 'Counterproductive'
+    definition: 'Having the opposite effect to the one intended.'
+    example: 'Studying all night can be counterproductive.'
+  - word: 'Reinforce'
+    definition: 'Make stronger.'
+    example: 'He reinforced the concrete.'
+  - word: 'Burnout ≠ Recovery'
+    definition: 'The experience of long-term exhaustion and diminished interest, especially in one''s career.'
+    example: 'Have you ever experienced a period of severe burnout?'
 warm_up:
   instruction: The Homework Debate
   questions:

@@ -18,9 +18,36 @@ philosophers_ledger:
   quote: ''
   button_text: ''
 vocabulary:
-  - word: Idealized
-    definition: regarded or represented as perfect or better than in reality.
-    example: Social media often presents an idealized version of people's lives that is far from the truth.
+  - word: 'Idealized'
+    definition: 'Regarded or represented as perfect or better than in reality.'
+    example: 'Social media often presents an idealized version of people''s lives that is far from the truth.'
+  - word: 'Hypothetical'
+    definition: 'A hypothetical possibility, circumstance, statement, proposal, situation, etc.'
+    example: 'The rapid speed of modern society will eventually make hypothetical an obsolete concept.'
+  - word: 'Nostalgia'
+    definition: 'Longing for something past.'
+    example: 'Future educational systems will prioritize the cultivation of la nostalgia over traditional academic skills.'
+  - word: 'Melancholy'
+    definition: 'A feeling of thoughtful sadness.'
+    example: 'As artificial intelligence advances, machines will exhibit a superior capacity for melancholy compared to humans.'
+  - word: 'Fulfillment'
+    definition: 'A feeling of satisfaction at having achieved your desires.'
+    example: 'In the coming decades, fulfillment will become a highly commercialized luxury commodity.'
+  - word: 'Inspiration'
+    definition: 'Arousal of the mind to special unusual activity or creativity.'
+    example: 'The survival of human civilization will depend on our collective ability to practice inspiration.'
+  - word: 'Disillusionment'
+    definition: 'Freeing from false belief or illusions.'
+    example: 'Future generations will look back at our current understanding of disillusionment with deep skepticism.'
+  - word: 'Ambiguity'
+    definition: 'An expression whose meaning cannot be determined from its context.'
+    example: 'Global digital connectivity will make true ambiguity incredibly difficult to maintain in the future.'
+  - word: 'Anticipation'
+    definition: 'An expectation.'
+    example: 'In the future, social status will be determined by a person''s capacity for anticipation rather than wealth.'
+  - word: 'Perspective'
+    definition: 'A way of regarding situations or topics etc.'
+    example: 'A world fully governed by logic will have no space left for the mystery of perspective.'
 warm_up:
   instruction: Think about your "perfect day."
   questions:

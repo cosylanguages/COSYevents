@@ -13,9 +13,36 @@ theme: Technology &amp; Daily Life
 hero_background: 'linear-gradient(135deg, #D32F2F, #8E0000);'
 description: <p>A comparative B1 session on living with vs without artificial intelligence. Explore efficiency, cognitive skills, digital dependency, and human originality.</p>
 vocabulary:
-  - word: Automation ≠ manual labor
-    definition: the use of automatic equipment in a process.
-    example: AI automation speeds up administrative paperwork.
+  - word: 'Automation ≠ manual labor'
+    definition: 'The use of automatic equipment in a process.'
+    example: 'AI automation speeds up administrative paperwork.'
+  - word: 'Efficiency'
+    definition: 'The ratio of the output to the input of any system.'
+    example: 'Using AI tools to maximize personal work efficiency will become mandatory for all professionals.'
+  - word: 'Creativity ≠ Uncreativeness'
+    definition: 'The ability to create.'
+    example: 'True artistic creativity can only originate from human emotional experience.'
+  - word: 'Dependency'
+    definition: 'The state of relying on or being controlled by someone or something else.'
+    example: 'Over-reliance on AI will cause psychological dependency and diminish human critical thinking.'
+  - word: 'Algorithm ≠ Intuition'
+    definition: 'A precise rule (or set of rules) specifying how to solve some problem.'
+    example: 'The algorithm decides which posts appear in your feed.'
+  - word: 'Originality ≠ Imitation'
+    definition: 'The ability to think and act independently.'
+    example: 'AI-generated content lacks genuine emotional originality and cultural depth.'
+  - word: 'Productivity ≠ Unproductiveness'
+    definition: 'The quality of being productive or having the power to produce.'
+    example: 'Integrating AI into daily workflows raises overall national productivity significantly.'
+  - word: 'Cognitive'
+    definition: 'Of or being or relating to or involving cognition.'
+    example: 'Human cognitive flexibility will always stay superior to artificial intelligence systems.'
+  - word: 'Outsource'
+    definition: 'Obtain goods or services from an outside supplier; to contract work out.'
+    example: 'It is safe to outsource routine administrative decisions to automated algorithms.'
+  - word: 'Unplug ≠ Plug in'
+    definition: 'Pull the plug of (electrical appliances) and render inoperable.'
+    example: 'Learning to unplug regularly is necessary to maintain mental health in the digital age.'
 warm_up:
   instruction: ''
   questions:

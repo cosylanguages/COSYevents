@@ -18,9 +18,36 @@ debate_duel:
   side_b: Only a multi-week immersion completely resets your biological clock and disconnects you from work.
   thematic_symbol: 📅 Micro Dot Calendars vs. 🗓️ Macro Restorative Blocks
 vocabulary:
-  - word: Restorative
-    definition: having the ability to restore health, strength, or well-being.
-    example: A silent weekend in the mountains offers a highly restorative escape from office stress.
+  - word: 'Restorative'
+    definition: 'Having the ability to restore health, strength, or well-being.'
+    example: 'A silent weekend in the mountains offers a highly restorative escape from office stress.'
+  - word: 'Frequency'
+    definition: 'The number of occurrences within a given time period.'
+    example: 'How does the frequency of your breaks affect your work-life balance?'
+  - word: 'Fatigue'
+    definition: 'Temporary loss of strength and energy resulting from hard physical or mental work.'
+    example: 'How do you combat physical or mental fatigue during long-distance trips?'
+  - word: 'Logistics'
+    definition: 'Handling an operation that involves providing labor and materials be supplied as needed.'
+    example: 'Personal angle: How do you handle stressful logistics or unexpected delays when traveling?'
+  - word: 'Itinerary'
+    definition: 'An established line of travel or access.'
+    example: 'Do you prefer a packed itinerary or a completely spontaneous travel experience?'
+  - word: 'Leisure ≠ Work'
+    definition: 'Time available for ease and relaxation.'
+    example: 'What is your favorite leisure activity when you are not traveling?'
+  - word: 'Beneficial'
+    definition: 'Promoting or enhancing well-being.'
+    example: 'Do you think flying frequently is not beneficial enough to be justified for holidays?'
+  - word: 'Recuperate'
+    definition: 'Regain or make up for.'
+    example: 'How many days of rest do you usually need to fully recuperate your energy?'
+  - word: 'Immersive'
+    definition: 'Tending to immerse.'
+    example: 'Personal angle: Do you find immersive travel more rewarding than standard sightseeing?'
+  - word: 'Burnout ≠ Recovery'
+    definition: 'The experience of long-term exhaustion and diminished interest, especially in one''s career.'
+    example: 'Have you ever experienced professional burnout, and did holiday rest resolve it?'
 warm_up:
   instruction: ''
   questions:

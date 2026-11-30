@@ -12,9 +12,36 @@ level: Beginner / Starter (A2)
 hero_background: 'linear-gradient(135deg, #BA7517, #5c390b);'
 description: <p>This session celebrates National Aunt and Uncle Day, a heartwarming day to appreciate the special relatives in our lives. We will discuss our favorite childhood memories, family gatherings, and the important role aunts and uncles play in our lives. Join us to learn simple English words to describe your relatives and share cozy family stories.</p>
 vocabulary:
-  - word: Uncle
-    definition: the brother of one's father or mother, or the husband of one's aunt.
-    example: My uncle John took me to my very first baseball game when I was ten.
+  - word: 'Uncle'
+    definition: 'The brother of one''s father or mother, or the husband of one''s aunt.'
+    example: 'My uncle John took me to my very first baseball game when I was ten.'
+  - word: 'Aunt ≠ Uncle'
+    definition: 'The sister of your father or mother; the wife of your uncle.'
+    example: 'The role of an uncle or aunt is less important today than it was in traditional societies.'
+  - word: 'Nephew ≠ Niece'
+    definition: 'A son of your brother or sister.'
+    example: 'A niece or nephew should always help their elderly relatives with technology and physical work.'
+  - word: 'Niece ≠ Nephew'
+    definition: 'A daughter of your brother or sister.'
+    example: 'A niece or nephew should always help their elderly relatives with technology and physical work.'
+  - word: 'Relative'
+    definition: 'A person related by blood or marriage.'
+    example: 'A distant relative has absolutely no right to give advice regarding a child''s education or career choices.'
+  - word: 'Generation'
+    definition: 'All the people living at the same time or of approximately the same age.'
+    example: 'Showing gratitude is a skill that is slowly disappearing in the younger generation.'
+  - word: 'Gratitude ≠ Ingratitude'
+    definition: 'A feeling of thankfulness and appreciation.'
+    example: 'Showing gratitude is a skill that is slowly disappearing in the younger generation.'
+  - word: 'Gatherings'
+    definition: 'A group of persons together in one place.'
+    example: 'In the future, digital communication will replace physical family gatherings entirely, leaving us isolated.'
+  - word: 'Traditional ≠ Nontraditional'
+    definition: 'Consisting of or derived from tradition.'
+    example: 'The role of an uncle or aunt is less important today than it was in traditional societies.'
+  - word: 'Childhood'
+    definition: 'The time of person''s life when they are a child.'
+    example: 'Children who spend their childhood near many relatives grow up to be more confident and resilient.'
 warm_up:
   instruction: ''
   questions:

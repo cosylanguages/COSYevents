@@ -18,9 +18,36 @@ debate_duel:
   side_b: Paid tiers create a digital class divide where privacy becomes a luxury for elites.
   thematic_symbol: 💸 Subscription Coin vs. 🔒 Security Lock
 vocabulary:
-  - word: Subscription
-    definition: a regular payment to access a service or content.
-    example: Many platforms now use subscription models instead of free access.
+  - word: 'Subscription'
+    definition: 'A regular payment to access a service or content.'
+    example: 'Many platforms now use subscription models instead of free access.'
+  - word: 'Privacy ≠ Exposure'
+    definition: 'The quality of being secluded from the presence or view of others.'
+    example: 'Privacy matters when you share personal data online.'
+  - word: 'Revenue'
+    definition: 'The entire amount of income before any deductions are made.'
+    example: 'Do you think tech companies earn too much revenue from selling user data?'
+  - word: 'Creator'
+    definition: 'Terms referring to the Judeo-Christian God.'
+    example: 'Have you ever financially supported an independent content creator?'
+  - word: 'Bot'
+    definition: 'Botfly larva; typically develops inside the body of a horse or sheep or human.'
+    example: 'How often do you spot an automated bot while browsing social networks?'
+  - word: 'Innovation ≠ Tradition'
+    definition: 'A creation (a new device or process) resulting from study and experimentation.'
+    example: 'What is the most exciting technological innovation you have seen recently?'
+  - word: 'Engagement'
+    definition: 'A hostile meeting of opposing military forces in the course of a war.'
+    example: 'How has your level of social media engagement changed over the years?'
+  - word: 'Personalization'
+    definition: 'The act of adapting something to an individual learner or user.'
+    example: 'Personalization makes the lesson fit each learner.'
+  - word: 'Customization'
+    definition: 'The act of customizing something.'
+    example: 'Is visual customization of your device or apps important to you?'
+  - word: 'Digital divide'
+    definition: 'The gap between those with regular, effective access to digital technologies and those without.'
+    example: 'Do you see a widening digital divide in your city or country?'
 warm_up:
   instruction: Paid vs Free
   questions:

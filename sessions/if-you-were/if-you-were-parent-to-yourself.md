@@ -19,9 +19,36 @@ perspective_mirror:
   col2_content: Stepping back to observe your past self with adult wisdom, offering validation, correcting destructive habits, and holding space for grief.
   anchor: ''
 vocabulary:
-  - word: Nurture
-    definition: Care for and encourage the growth or development of.
-    example: We must nurture our creative ideas before sharing them with critics.
+  - word: 'Nurture'
+    definition: 'Care for and encourage the growth or development of.'
+    example: 'We must nurture our creative ideas before sharing them with critics.'
+  - word: 'Validation'
+    definition: 'The act of validating; finding or testing the truth of something.'
+    example: 'Unconditional validation is dangerous because it prevents a child from recognizing their own toxic traits.'
+  - word: 'Discipline ≠ Indulgence'
+    definition: 'A branch of knowledge.'
+    example: 'Modern parenting has become too soft, failing to teach children the cold self- discipline required to survive in a competitive world.'
+  - word: 'Generational'
+    definition: 'Of or relating to a generation.'
+    example: 'The concept of generational trauma is often used as an excuse for bad adult behavior.'
+  - word: 'Unconditional ≠ Conditional'
+    definition: 'Not conditional.'
+    example: 'Unconditional validation is dangerous because it prevents a child from recognizing their own toxic traits.'
+  - word: 'Forgiveness ≠ Resentment'
+    definition: 'Compassionate feelings that support a willingness to forgive.'
+    example: 'She offered forgiveness after they talked honestly.'
+  - word: 'Vulnerability ≠ Invulnerability'
+    definition: 'The state of being vulnerable or exposed.'
+    example: 'How would you teach your past self to handle emotional vulnerability without hiding behind a protective wall?'
+  - word: 'Trauma'
+    definition: 'Any physical damage to the body caused by violence or accident or fracture etc.'
+    example: 'The concept of generational trauma is often used as an excuse for bad adult behavior.'
+  - word: 'Resilience ≠ Fragility'
+    definition: 'The physical property of a material that can return to its original shape or position after deformation that does not exceed its elastic limit.'
+    example: 'If you had parented yourself, you would have grown up with much more resilience but less creative hunger.'
+  - word: 'Compassionate'
+    definition: 'Share the suffering of.'
+    example: 'The ultimate act of self-care is learning to become a compassionate parent to your own inner child.'
 warm_up:
   instruction: ''
   questions:

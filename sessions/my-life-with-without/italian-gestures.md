@@ -18,9 +18,36 @@ life_ledger:
   without_title: Absence (Without)
   without_content: • Highly focused, precise verbal communication without physical distractions.<br>• Reserved, calm body posture suited to formal business settings.<br>• Risk of looking flat, emotionally detached, or difficult to read.
 vocabulary:
-  - word: Gesture
-    definition: a movement of part of the body, especially a hand or the head, to express an idea.
-    example: Using a hand gesture can sometimes convey meaning faster than a whole sentence.
+  - word: 'Gesture'
+    definition: 'A movement of part of the body, especially a hand or the head, to express an idea.'
+    example: 'Using a hand gesture can sometimes convey meaning faster than a whole sentence.'
+  - word: 'Emphasis'
+    definition: 'Special importance or significance.'
+    example: 'Without physical emphasis, standard public speeches would lose most of their persuasive power.'
+  - word: 'Subtlety'
+    definition: 'A subtle difference in meaning or opinion or attitude.'
+    example: 'Our current online communication tools lack the necessary subtlety to replace in-person interactions.'
+  - word: 'Mannerism'
+    definition: 'A behavioral attribute that is distinctive and peculiar to an individual.'
+    example: 'Have you noticed any unique physical mannerism that you have adopted from people around you?'
+  - word: 'Universality'
+    definition: 'The quality of being universal; existing everywhere.'
+    example: 'If gestures had true universality, we would not need to learn foreign languages for basic travel.'
+  - word: 'Spontaneous ≠ Induced'
+    definition: 'Happening or arising without apparent external cause.'
+    example: 'Suppressing spontaneous physical reactions during public debates should be a standard requirement for politicians.'
+  - word: 'Misinterpretation'
+    definition: 'Putting the wrong interpretation on.'
+    example: 'The risk of international misinterpretation is so high that tourists should avoid using hand signs altogether.'
+  - word: 'Expressiveness'
+    definition: 'The quality of being expressive.'
+    example: 'A culture''s verbal richness increases when its physical expressiveness is restricted.'
+  - word: 'Mimicry'
+    definition: 'The act of mimicking; imitative behavior.'
+    example: 'Without structural mimicry, children would develop completely isolated and unique communication behaviors.'
+  - word: 'Mannerisms'
+    definition: 'A behavioral attribute that is distinctive and peculiar to an individual.'
+    example: 'Eliminating personal physical mannerisms would make human beings feel like cold, uniform machines.'
 warm_up:
   instruction: ''
   questions:

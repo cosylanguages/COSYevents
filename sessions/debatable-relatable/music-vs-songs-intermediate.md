@@ -13,9 +13,36 @@ topic: Music Preferences and Emotional Response
 hero_background: 'linear-gradient(135deg, #993C1D, #4d1e0f);'
 description: <p>This session hosts a lively debate on how we experience and process musical sounds. We contrast purely instrumental compositions-which rely on instruments alone to convey meaning-with songs that incorporate explicit lyrics and human vocals. We will debate whether words restrict our creative imagination and explore how different soundscapes alter our mental focus.</p>
 vocabulary:
-  - word: Instrumental
-    definition: music enacted without human vocals or lyrics.
-    example: Purely instrumental tracks are highly effective for maintaining deep study focus.
+  - word: 'Instrumental'
+    definition: 'Music enacted without human vocals or lyrics.'
+    example: 'Purely instrumental tracks are highly effective for maintaining deep study focus.'
+  - word: 'Lyrics'
+    definition: 'The text of a popular song or musical-comedy number.'
+    example: 'Artificial intelligence will soon write more poetic lyrics than any human lyricist.'
+  - word: 'Vocalist'
+    definition: 'A person who sings.'
+    example: 'A holographic vocalist will host the most popular live concerts of the next decade.'
+  - word: 'Melody'
+    definition: 'A succession of notes forming a distinctive sequence.'
+    example: 'A complex, unstructured melody is superior to a simple, repetitive pop chorus.'
+  - word: 'Evocative'
+    definition: 'Serving to bring to mind; - Wilder Hobson.'
+    example: 'Future cities will use highly evocative natural soundscapes to calm road rage and traffic stress.'
+  - word: 'Lyricist'
+    definition: 'A person who writes the words for songs.'
+    example: 'Artificial intelligence will soon write more poetic lyrics than any human lyricist.'
+  - word: 'Ambient'
+    definition: 'Completely enveloping.'
+    example: 'Our homes will automatically play personalized ambient music based on our physical fatigue levels.'
+  - word: 'Composition'
+    definition: 'The spatial property resulting from the arrangement of parts in relation to each other and to the whole.'
+    example: 'Classical composition techniques will become completely obsolete due to automated music generators.'
+  - word: 'Resonance'
+    definition: 'An excited state of a stable particle causing a sharp maximum in the probability of absorption of electromagnetic radiation.'
+    example: 'The emotional resonance of live acoustic music can never be replicated by digital headphones.'
+  - word: 'Interpretation'
+    definition: 'A mental representation of the meaning or significance of something.'
+    example: 'A listener''s subjective interpretation is more important than the original intention of the composer.'
 warm_up:
   instruction: ''
   questions:

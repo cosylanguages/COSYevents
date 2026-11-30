@@ -18,9 +18,36 @@ celebrate_theme:
   signature_treat: Spicy street food delicacies
   linguistic_focus: Speculative Conditional Clauses
 vocabulary:
-  - word: Chaos ≠ order
-    definition: complete disorder and confusion; a total lack of organization.
-    example: When we try to celebrate Pandemonium Day without plans, delightful chaos fills our home.
+  - word: 'Chaos ≠ order'
+    definition: 'Complete disorder and confusion; a total lack of organization.'
+    example: 'When we try to celebrate Pandemonium Day without plans, delightful chaos fills our home.'
+  - word: 'Predictable ≠ Unpredictable'
+    definition: 'Capable of being foretold.'
+    example: 'If modern cities became completely predictable and sterile, citizens would intentionally break harmless rules to feel alive.'
+  - word: 'Spontaneous ≠ Induced'
+    definition: 'Happening or arising without apparent external cause.'
+    example: 'If schools replaced strict grades with spontaneous play, children would grow up to be much more confident and happy.'
+  - word: 'Energetic ≠ Lethargic'
+    definition: 'Possessing or exerting or displaying energy.'
+    example: 'If communities built giant, chaotic playgrounds for adults, neighborhoods would feel much more energetic and united.'
+  - word: 'Routine ≠ Novelty'
+    definition: 'An unvarying or habitual method or procedure.'
+    example: 'If families spent one day a week without making any plans, breaking every routine, they would enjoy each other''s company more.'
+  - word: 'Confusion'
+    definition: 'Disorder resulting from a failure to behave predictably.'
+    example: 'If a sudden computer glitch changed everyone''s job titles for a day, the initial confusion would lead to hilarious memories.'
+  - word: 'Organization'
+    definition: 'A group of people who work together.'
+    example: 'If society completely abandoned strict organization for a week, we would discover that humans are naturally cooperative.'
+  - word: 'Messy'
+    definition: 'Dirty and disorderly.'
+    example: 'If everyone intentionally kept a messy, unstructured desk, productivity would actually increase due to high creative flow.'
+  - word: 'Unexpected ≠ Expected'
+    definition: 'Not expected or anticipated.'
+    example: 'If we embraced unexpected changes of plans as blessings, daily stress levels in modern cities would drop to zero.'
+  - word: 'Received'
+    definition: 'Get something; come into possession of.'
+    example: 'If you received a mysterious letter in a language you don''t speak, would you feel absolute confusion or excitement?'
 warm_up:
   instruction: ''
   questions:

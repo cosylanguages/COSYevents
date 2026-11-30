@@ -19,9 +19,36 @@ life_ledger:
   without_title: Absence (Without)
   without_content: • Cozy horizontal neighborhoods with superior local community connections.<br>• Absolute ease of walking directly onto the grass or streets without lifts.<br>• Uncontrolled suburban sprawl and long, exhausting commutes to city centers.
 vocabulary:
-  - word: Skyscraper
-    definition: a very tall building of many stories.
-    example: The city skyline is dominated by a newly built glass skyscraper.
+  - word: 'Skyscraper'
+    definition: 'A very tall building of many stories.'
+    example: 'The city skyline is dominated by a newly built glass skyscraper.'
+  - word: 'High-rise'
+    definition: 'Tower consisting of a multistoried building of offices or apartments.'
+    example: 'Would you rather buy a small high-rise studio apartment with a view or a spacious ground-floor townhouse?'
+  - word: 'Panoramic'
+    definition: 'As from an altitude or distance.'
+    example: 'Would you rather have a panoramic city view with high wind noise or a ground-floor patio with street noise?'
+  - word: 'Density'
+    definition: 'The amount per unit size.'
+    example: 'Does extreme vertical population density force you to behave more politely to neighbors?'
+  - word: 'Isolation'
+    definition: 'A state of separation between persons or groups.'
+    example: 'Why do skyscraper residents struggle with social isolation?'
+  - word: 'Connection ≠ Unconnectedness'
+    definition: 'A relation between things or events (as in the case of one causing the other or sharing features with it).'
+    example: 'Would you rather build a strong connection with your floor neighbors or with the local shopkeepers downstairs?'
+  - word: 'Urbanization'
+    definition: 'The condition of being urbanized.'
+    example: 'Does rapid urbanization require that cities build vertical towers to prevent massive agricultural loss?'
+  - word: 'Infrastructure'
+    definition: 'The basic structure or features of a system or organization.'
+    example: 'Would you rather manage municipal water infrastructure for a vertical tower or for 100 separate houses?'
+  - word: 'Community ≠ Isolation'
+    definition: 'A group of people living in a particular local area.'
+    example: 'The community meets every Saturday in the local hall.'
+  - word: 'Tranquility'
+    definition: 'A disposition free from stress or emotion.'
+    example: 'Would you rather find emotional tranquility on a high-rise rooftop or by a quiet forest lake?'
 warm_up:
   instruction: ''
   questions:

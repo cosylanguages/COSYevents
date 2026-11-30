@@ -17,9 +17,36 @@ celebrate_theme:
   signature_treat: Traditional family home-cooked recipes
   linguistic_focus: Expressing Support &amp; Subjunctive Wishes
 vocabulary:
-  - word: Remittance
-    definition: money sent to family in another country.
-    example: Many workers send remittances to support their parents back home.
+  - word: 'Remittance'
+    definition: 'Money sent to family in another country.'
+    example: 'Many workers send remittances to support their parents back home.'
+  - word: 'Financial support'
+    definition: 'Financial resources provided to make some project possible.'
+    example: 'We hope that receiving direct financial support assists children in securing a better education.'
+  - word: 'Fee'
+    definition: 'Money paid for a service.'
+    example: 'There is a small fee for the workshop.'
+  - word: 'Developing country'
+    definition: 'A country that is poor and whose citizens are mostly agricultural workers but that wants to become more advanced socially and economically.'
+    example: 'It is vital that a developing country invest remittance inflows into local schools and infrastructure.'
+  - word: 'Implement'
+    definition: 'To put a plan or system into action.'
+    example: 'The school will implement the new policy next term.'
+  - word: 'Invest'
+    definition: 'To put money or effort into something to get a benefit.'
+    example: 'They decided to invest in clean energy.'
+  - word: 'Promote'
+    definition: 'To support or encourage something.'
+    example: 'The campaign aims to promote healthier eating.'
+  - word: 'Manage ≠ Fail'
+    definition: 'Be successful; achieve a goal.'
+    example: 'It is vital that AI algorithms manage the economic impact of remittances to prevent sudden inflation.'
+  - word: 'Protect'
+    definition: 'Shield from danger, injury, destruction, or damage.'
+    example: 'It is important that citizens protect their privacy as states seek to control financial inclusion.'
+  - word: 'Migrant worker'
+    definition: 'A person who moves to another country or region for work.'
+    example: 'The migrant worker sent money home every month.'
 warm_up:
   instruction: Have you ever sent money to another city or country?
   questions:

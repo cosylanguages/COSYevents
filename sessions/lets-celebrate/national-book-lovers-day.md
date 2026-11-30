@@ -13,9 +13,36 @@ theme: Books &amp; Reading Habits
 hero_background: 'linear-gradient(135deg, #BA7517, #5c390b);'
 description: <p>Celebrate National Book Lovers Day with basic A1 vocabulary. Learn simple phrases to discuss favorite books, reading places, and peaceful stories.</p>
 vocabulary:
-  - word: Book ≠ screen
-    definition: a written work printed on paper or shown online.
-    example: I read a book every night before sleep.
+  - word: 'Book ≠ screen'
+    definition: 'A written work printed on paper or shown online.'
+    example: 'I read a book every night before sleep.'
+  - word: 'Quiet'
+    definition: 'A period of calm weather.'
+    example: 'Reading in a quiet environment is essential for deep focus.'
+  - word: 'Author'
+    definition: 'Writes (books or stories or articles or the like) professionally (for pay).'
+    example: 'A famous author has a duty to teach moral lessons in their books.'
+  - word: 'Library'
+    definition: 'A room where books are kept.'
+    example: 'Public library buildings will always remain important community centers.'
+  - word: 'Bookmark'
+    definition: 'A marker (a piece of paper or ribbon) placed between the pages of a book to mark the reader''s place.'
+    example: 'Using a proper bookmark shows respect for physical books.'
+  - word: 'Cover'
+    definition: 'A covering that serves to conceal or shelter something.'
+    example: 'Designing a striking book cover is as important as writing good text.'
+  - word: 'Story'
+    definition: 'A message that tells the particulars of an act or occurrence or course of events; presented in writing or drama or cinema or as a radio or television program.'
+    example: 'A compelling story in a book is always better than its movie adaptation.'
+  - word: 'Pages'
+    definition: 'One side of one leaf (of a book or magazine or newspaper or letter etc.) or the written or pictorial matter it contains.'
+    example: 'Reading 10 pages every single day can change a person''s habits.'
+  - word: 'Free'
+    definition: 'People who are free.'
+    example: 'What kind of book do you like to read in your free time?'
+  - word: 'Paper'
+    definition: 'A material made of cellulose pulp derived mainly from wood or rags or certain grasses.'
+    example: 'Paper books are much better than digital e-readers.'
 warm_up:
   instruction: ''
   questions:

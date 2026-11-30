@@ -19,9 +19,36 @@ perspective_mirror:
   col2_content: A deeply focused reality mapped by facial micro-expressions, rich hand gestures, physical vibrations, peripheral alertness, and profound spatial stillness.
   anchor: ''
 vocabulary:
-  - word: Vibrant
-    definition: Full of energy, life, or color.
-    example: She has a vibrant personality that brightens any room.
+  - word: 'Vibrant'
+    definition: 'Full of energy, life, or color.'
+    example: 'She has a vibrant personality that brightens any room.'
+  - word: 'Vibration'
+    definition: 'The act of vibrating.'
+    example: 'How would you navigate your morning routine if you had to perceive your alarms through physical vibration rather than sound?'
+  - word: 'Nuance'
+    definition: 'A subtle difference in meaning or opinion or attitude.'
+    example: 'If you had to rely purely on sign language, how would you convey subtle nuance in an emotional conversation?'
+  - word: 'Barriers'
+    definition: 'A structure or object that impedes free movement.'
+    example: 'In what ways would your professional life suffer from communication barriers, and how would you bypass them?'
+  - word: 'Isolation'
+    definition: 'A state of separation between persons or groups.'
+    example: 'The internet has completely eliminated the social isolation historically felt by deaf communities.'
+  - word: 'Kinetic'
+    definition: 'Relating to the motion of material bodies and the forces associated therewith.'
+    example: 'In the future, cities will replace all sound-based warnings with smart, kinetic lighting systems designed for deaf citizens.'
+  - word: 'Insightful'
+    definition: 'Exhibiting insight or clear and deep perception; ; -R.C.Angell.'
+    example: 'If you were a deaf architect, your designs would offer deep insightful physical spaces focusing on light, angles, and textures.'
+  - word: 'Friction'
+    definition: 'A state of conflict between persons.'
+    example: 'If most of humanity became deaf tomorrow, our global corporate culture would experience much less daily friction and fewer empty meetings.'
+  - word: 'Barrier'
+    definition: 'A structure or object that impedes free movement.'
+    example: 'Within fifty years, smart glasses will translate sign language into spoken text in real-time, removing every communicative barrier.'
+  - word: 'Perceive'
+    definition: 'To become aware of through the senses.'
+    example: 'We perceive only a tiny fraction of our surroundings because our hearing constantly distracts us from seeing what is real.'
 warm_up:
   instruction: ''
   questions:

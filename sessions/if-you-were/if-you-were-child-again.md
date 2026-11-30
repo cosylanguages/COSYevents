@@ -19,9 +19,36 @@ perspective_mirror:
   col2_content: Searching for bugs in the grass, building cushions fort castles, and feeling that an afternoon lasts an entire, boundless week.
   anchor: ''
 vocabulary:
-  - word: Carefree ≠ anxious
-    definition: Free from anxiety or responsibility.
-    example: Summer vacations should be a happy, carefree time for young kids.
+  - word: 'Carefree ≠ anxious'
+    definition: 'Free from anxiety or responsibility.'
+    example: 'Summer vacations should be a happy, carefree time for young kids.'
+  - word: 'Imaginative'
+    definition: '(used of persons or artifacts) marked by independence and creativity in thought or action; ; - Lewis Mumford.'
+    example: 'Modern toys and video games are too structured, destroying a child''s natural imaginative instincts.'
+  - word: 'Trivial'
+    definition: '(informal) small and of little importance.'
+    example: 'What was a trivial childhood worry that felt like the absolute end of the world to you back then?'
+  - word: 'Innocent'
+    definition: 'A person who lacks knowledge of evil.'
+    example: 'Being innocent is a luxury that only rich societies can afford for their children.'
+  - word: 'Spontaneous ≠ Induced'
+    definition: 'Happening or arising without apparent external cause.'
+    example: 'If adults spent one hour a day acting like a spontaneous child, global stress and anxiety levels would drop by half.'
+  - word: 'Wander'
+    definition: 'Move about aimlessly or without any destination, often in search of food or employment.'
+    example: 'If you had a whole afternoon with no chores or responsibilities, where would you choose to wander?'
+  - word: 'Fascinated'
+    definition: 'Cause to be interested or curious.'
+    example: 'Do you remember what it felt like to be completely fascinated by something as simple as an ant hill or a puddle?'
+  - word: 'Reclaim'
+    definition: 'Claim back.'
+    example: 'The best way to reclaim our creativity is to throw away our phones and sit in boredom like we used to do.'
+  - word: 'Unburdened'
+    definition: 'Free or relieve (someone) of a burden.'
+    example: 'Adults are deeply jealous of children because kids live in a state of constant unburdened presence.'
+  - word: 'Naïve'
+    definition: 'A naive person; a greenhorn.'
+    example: 'We should let children stay naïve about global crises and politics for as long as possible.'
 warm_up:
   instruction: ''
   questions:

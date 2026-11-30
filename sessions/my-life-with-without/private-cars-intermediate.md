@@ -19,9 +19,36 @@ life_ledger:
   without_title: Absence (Without)
   without_content: • High cost savings and zero car maintenance stress.<br>• Active, healthy transit habits (walking, cycling, clean trains).<br>• Vulnerability to rigid timetables and delayed connections.
 vocabulary:
-  - word: Mobility
-    definition: the ability to move or be moved freely and easily.
-    example: Owning a private car offers unparalleled personal mobility.
+  - word: 'Mobility'
+    definition: 'The ability to move or be moved freely and easily.'
+    example: 'Owning a private car offers unparalleled personal mobility.'
+  - word: 'Infrastructure'
+    definition: 'The basic structure or features of a system or organization.'
+    example: 'If city authorities built more bike lanes, would you continue supporting massive road infrastructure for private cars?'
+  - word: 'Public transport'
+    definition: 'Conveyance for passengers or mail or freight.'
+    example: 'If your local public transport system were completely free, would you sell your personal car immediately?'
+  - word: 'Congestion'
+    definition: 'Excessive accumulation of blood or other fluid in a body part.'
+    example: 'If your city banned private vehicles, would the total lack of traffic congestion reduce your daily stress?'
+  - word: 'Autonomy ≠ Dependence'
+    definition: 'Immunity from arbitrary exercise of authority: political independence.'
+    example: 'Remote work gives employees more autonomy over their day.'
+  - word: 'Commute'
+    definition: 'A regular journey of some distance to and from your place of work.'
+    example: 'If your office were 15 miles away, would you still try to walk or cycle your morning commute?'
+  - word: 'Depreciation ≠ Appreciation'
+    definition: 'A decrease in price or value.'
+    example: 'If you bought a brand-new car today, would you feel frustrated by its rapid financial depreciation?'
+  - word: 'Maintenance'
+    definition: 'Activity involved in maintaining something in good working order.'
+    example: 'Have you ever paid too much for a car repair or regular maintenance?'
+  - word: 'Carbon footprint'
+    definition: 'A measure of the amount of carbon dioxide produced by a person, organization or state in a given time.'
+    example: 'If everyone used carpooling services, would our collective carbon footprint decrease dramatically?'
+  - word: 'Fuel'
+    definition: 'A substance that can be consumed to produce energy.'
+    example: 'What would you buy with the money saved from fuel and maintenance?'
 warm_up:
   instruction: ''
   questions:

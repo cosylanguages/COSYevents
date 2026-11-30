@@ -18,9 +18,36 @@ life_ledger:
   without_title: Absence (Without)
   without_content: • Drastic reduction in household overheads and zero depreciation stress.<br>• Healthier lifestyle driven by active transport (cycling, walking).<br>• Vulnerability to transit schedules, delays, and last-mile connectivity gaps.
 vocabulary:
-  - word: Mobility
-    definition: the ability to move or be moved freely and easily.
-    example: Owning a car provides a great sense of personal mobility.
+  - word: 'Mobility'
+    definition: 'The ability to move or be moved freely and easily.'
+    example: 'Owning a car provides a great sense of personal mobility.'
+  - word: 'Infrastructure'
+    definition: 'The basic structure or features of a system or organization.'
+    example: 'Is a city''s road infrastructure an absolute necessity, or does it exist because societies used to prioritize cars over pedestrian life?'
+  - word: 'Public transport'
+    definition: 'Conveyance for passengers or mail or freight.'
+    example: 'Why do car owners refuse to use public transport even if the network is faster than driving?'
+  - word: 'Congestion'
+    definition: 'Excessive accumulation of blood or other fluid in a body part.'
+    example: 'Can someone maintain good mental health if they have to sit in traffic congestion on their daily commute?'
+  - word: 'Maintenance'
+    definition: 'Activity involved in maintaining something in good working order.'
+    example: 'Does the financial cost of regular car maintenance feel like a reasonable price for comfort, or does it feel like a burden?'
+  - word: 'Autonomy ≠ Dependence'
+    definition: 'Immunity from arbitrary exercise of authority: political independence.'
+    example: 'Remote work gives employees more autonomy over their day.'
+  - word: 'Commute'
+    definition: 'A regular journey of some distance to and from your place of work.'
+    example: 'Can someone maintain good mental health if they have to sit in traffic congestion on their daily commute?'
+  - word: 'Depreciation ≠ Appreciation'
+    definition: 'A decrease in price or value.'
+    example: 'Why do millions of buyers accept the rapid financial depreciation of a new vehicle just to own a private cabin?'
+  - word: 'Carbon footprint'
+    definition: 'A measure of the amount of carbon dioxide produced by a person, organization or state in a given time.'
+    example: 'Is selling your car the only realistic way for a citizen to drastically lower their personal carbon footprint?'
+  - word: 'Fuel'
+    definition: 'A substance that can be consumed to produce energy.'
+    example: 'How would a massive increase in fuel prices change your lifestyle?'
 warm_up:
   instruction: ''
   questions:

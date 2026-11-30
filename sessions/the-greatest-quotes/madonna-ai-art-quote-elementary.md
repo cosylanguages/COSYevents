@@ -17,9 +17,36 @@ philosophers_ledger:
   quote: ''
   button_text: ''
 vocabulary:
-  - word: Opposite
-    definition: completely different from something else.
-    example: Happy is the natural opposite of sad.
+  - word: 'Opposite'
+    definition: 'Completely different from something else.'
+    example: 'Happy is the natural opposite of sad.'
+  - word: 'Risk ≠ Safety'
+    definition: 'A source of danger; a possibility of incurring loss or misfortune.'
+    example: 'The rapid speed of modern society will eventually make risk an obsolete concept.'
+  - word: 'Art'
+    definition: 'The products of human creativity; works of art collectively.'
+    example: 'Future educational systems will prioritize the cultivation of art over traditional academic skills.'
+  - word: 'Computer'
+    definition: 'A machine for performing calculations automatically.'
+    example: 'As artificial intelligence advances, machines will exhibit a superior capacity for computer compared to humans.'
+  - word: 'Rule'
+    definition: 'A principle or condition that customarily governs behavior.'
+    example: 'In the coming decades, rule will become a highly commercialized luxury commodity.'
+  - word: 'Song'
+    definition: 'A short musical composition with words.'
+    example: 'The survival of human civilization will depend on our collective ability to practice song.'
+  - word: 'Creative ≠ Uncreative'
+    definition: 'Having the ability or power to create.'
+    example: 'Future generations will look back at our current understanding of creative with deep skepticism.'
+  - word: 'Different ≠ Same'
+    definition: 'Unlike in nature or quality or form or degree.'
+    example: 'Global digital connectivity will make true different incredibly difficult to maintain in the future.'
+  - word: 'Feeling'
+    definition: 'The experiencing of affective and emotional states.'
+    example: 'In the future, social status will be determined by a person''s capacity for feeling rather than wealth.'
+  - word: 'Simple'
+    definition: 'Any herbaceous plant having medicinal properties.'
+    example: 'A world fully governed by logic will have no space left for the mystery of simple.'
 warm_up:
   instruction: Short introduction to music.
   questions:

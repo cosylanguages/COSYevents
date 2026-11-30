@@ -13,9 +13,36 @@ topic: Music Preferences
 hero_background: 'linear-gradient(135deg, #993C1D, #4d1e0f);'
 description: <p>This session is an exciting debate about how we listen to music. We compare instrumental music (without words) to popular songs with singing and lyrics. We will talk about which one helps us study better, which one makes us feel happier, and share our favorite musicians.</p>
 vocabulary:
-  - word: Instrument
-    definition: a tool used to make music sounds (like a piano or guitar).
-    example: Playing a physical instrument is a highly rewarding hobby.
+  - word: 'Instrument'
+    definition: 'A tool used to make music sounds (like a piano or guitar).'
+    example: 'Playing a physical instrument is a highly rewarding hobby.'
+  - word: 'Lyrics'
+    definition: 'The text of a popular song or musical-comedy number.'
+    example: 'Computers will write better song lyrics than human poets in the coming years.'
+  - word: 'Voice'
+    definition: 'The distinctive quality or pitch or condition of a person''s speech.'
+    example: 'An AI voice will soon sound more emotional than any human singer.'
+  - word: 'Melody'
+    definition: 'A succession of notes forming a distinctive sequence.'
+    example: 'A song with no repeating melody is not real music.'
+  - word: 'Song'
+    definition: 'A short musical composition with words.'
+    example: 'Computers will write better song lyrics than human poets in the coming years.'
+  - word: 'Background'
+    definition: 'A person''s social heritage: previous experience or training.'
+    example: 'In the future, smart offices will automatically play personalized background music to make us work faster.'
+  - word: 'Singer'
+    definition: 'A person who sings.'
+    example: 'An AI voice will soon sound more emotional than any human singer.'
+  - word: 'Beautiful ≠ Ugly'
+    definition: 'Delighting the senses or exciting intellectual or emotional admiration.'
+    example: 'A beautiful song is the fastest way to learn the culture of another country.'
+  - word: 'Favorite'
+    definition: 'Something regarded with special favor or liking.'
+    example: 'We should only share our favorite songs with our closest friends.'
+  - word: 'Instruments'
+    definition: 'A device that requires skill for proper use.'
+    example: 'In the future, physical instruments will disappear because computers will make all sounds.'
 warm_up:
   instruction: ''
   questions:

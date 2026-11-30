@@ -18,9 +18,36 @@ life_ledger:
   without_title: Absence (Without)
   without_content: • Complete travel flexibility and zero domestic cleaning overheads.<br>• Clean, silent home environment with absolute personal freedom.<br>• Potential lack of physical touch and higher risk of domestic isolation.
 vocabulary:
-  - word: Emotional support
-    definition: help that makes someone feel calmer or happier emotionally.
-    example: Pets often give emotional support when people feel stressed.
+  - word: 'Emotional support'
+    definition: 'Help that makes someone feel calmer or happier emotionally.'
+    example: 'Pets often give emotional support when people feel stressed.'
+  - word: 'Must'
+    definition: 'A necessary or essential thing.'
+    example: 'Why do many people feel they must have animals around them to receive authentic, non-judgmental emotional support?'
+  - word: 'Companionship'
+    definition: 'The state of being with someone.'
+    example: 'Do isolated people have to rely on pet companionship because human friendships are too temporary?'
+  - word: 'Responsibility ≠ Irresponsibility'
+    definition: 'The social force that binds you to the courses of action demanded by that force; ; - John D.Rockefeller Jr.'
+    example: 'Why must parents teach their children the daily responsibility of feeding an animal at a young age?'
+  - word: 'Loneliness ≠ Companionship'
+    definition: 'The state of being alone in solitary isolation.'
+    example: 'Does an active dog-owner have to exercise regularly, thus curing their own loneliness and physical stagnation?'
+  - word: 'Routine ≠ Novelty'
+    definition: 'An unvarying or habitual method or procedure.'
+    example: 'Do you agree that a pet owner must adhere strictly to their animal''s morning feeding routine?'
+  - word: 'Affection'
+    definition: 'A positive feeling of liking.'
+    example: 'Why do people feel they don''t have to hide their pure affection when interacting with dogs or cats?'
+  - word: 'Adoption'
+    definition: 'The act of accepting with approval; favorable reception.'
+    example: 'Why must a rescue animal''s adoption process be strictly supervised to ensure its safety?'
+  - word: 'Training'
+    definition: 'Activity leading to skilled behavior.'
+    example: 'Does a handler have to show extreme empathy during the training of an energetic, stubborn puppy?'
+  - word: 'Allergy'
+    definition: 'Hypersensitivity reaction to a particular allergen; symptoms can vary greatly in intensity.'
+    example: 'If a child has a pet allergy, does the family have to completely ban animals from the household?'
 warm_up:
   instruction: ''
   questions:

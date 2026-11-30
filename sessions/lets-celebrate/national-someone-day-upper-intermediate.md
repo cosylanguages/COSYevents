@@ -18,9 +18,36 @@ celebrate_theme:
   signature_treat: Warm cinnamon rolls
   linguistic_focus: Relative Clauses &amp; Infinitive of Purpose
 vocabulary:
-  - word: Gratitude
-    definition: the feeling of being thankful and showing appreciation.
-    example: Cultivating deep gratitude in our daily lives has been shown to improve mental well-being.
+  - word: 'Gratitude'
+    definition: 'The feeling of being thankful and showing appreciation.'
+    example: 'Cultivating deep gratitude in our daily lives has been shown to improve mental well-being.'
+  - word: 'Letter'
+    definition: 'A written message addressed to a person or organization.'
+    example: 'The tradition of writing a physical letter, which has historically preserved human history, will disappear completely so as to conserve resources.'
+  - word: 'Gift'
+    definition: 'Something acquired without compensation.'
+    example: 'Virtual reality will enable us to deliver a sensory gift that simulates real touch in order to bridge the physical gap between distant relatives.'
+  - word: 'Holiday'
+    definition: 'Leisure time away from work devoted to rest or pleasure.'
+    example: 'A federally mandated appreciation holiday, the parameters of which are strictly enforced, will make emotional expression feel entirely superficial.'
+  - word: 'Gesture'
+    definition: 'Motion of hands or body to emphasize or help to express a thought or feeling.'
+    example: 'A simple altruistic gesture, which is captured and broadcasted on decentralized feeds, will be leveraged to accumulate social credit.'
+  - word: 'Hero'
+    definition: 'A man distinguished by exceptional courage and nobility and strength.'
+    example: 'Who is a contemporary hero, for whom you have immense respect, and what did they sacrifice so as to defend their principles?'
+  - word: 'Tradition ≠ Innovation'
+    definition: 'An inherited pattern of thought or action.'
+    example: 'The tradition of writing a physical letter, which has historically preserved human history, will disappear completely so as to conserve resources.'
+  - word: 'Kindness ≠ Unkindness'
+    definition: 'The quality of being warmhearted and considerate and humane and sympathetic.'
+    example: 'We will establish municipal departments that deploy professional actors in order to perform random acts of kindness in public spaces.'
+  - word: 'Teacher'
+    definition: 'A person whose occupation is teaching.'
+    example: 'An interactive digital teacher, whose database contains all human knowledge, will replace human educators so as to standardize learning.'
+  - word: 'Appreciation ≠ Indifference'
+    definition: 'Understanding of the nature or meaning or quality or magnitude of something.'
+    example: 'In the future, we will utilize neural monitors that analyze our relationships in order to mandate appreciation intervals.'
 warm_up:
   instruction: ''
   questions:

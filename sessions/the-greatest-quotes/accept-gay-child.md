@@ -18,9 +18,36 @@ philosophers_ledger:
   quote: ''
   button_text: ''
 vocabulary:
-  - word: Unconditional
-    definition: not subject to any conditions; absolute.
-    example: Unconditional love from parents is crucial for a child's well-being.
+  - word: 'Unconditional'
+    definition: 'Not subject to any conditions; absolute.'
+    example: 'Unconditional love from parents is crucial for a child''s well-being.'
+  - word: 'Acceptance ≠ Rejection'
+    definition: 'The mental attitude that something is believable and should be accepted as true.'
+    example: 'Future social credit systems will make the acceptance of human differences mandatory for career success.'
+  - word: 'Prejudice ≠ Fairness'
+    definition: 'A partiality that prevents objective consideration of an issue or situation.'
+    example: 'Prejudice can stop us from seeing people as individuals.'
+  - word: 'Traditional ≠ Nontraditional'
+    definition: 'Consisting of or derived from tradition.'
+    example: 'By 2050, traditional prejudice will be completely eradicated through global virtual education.'
+  - word: 'Autonomy ≠ Dependence'
+    definition: 'Immunity from arbitrary exercise of authority: political independence.'
+    example: 'Remote work gives employees more autonomy over their day.'
+  - word: 'Empathy ≠ Apathy'
+    definition: 'Understanding and entering into another''s feelings.'
+    example: 'Empathy helps us understand another person''s feelings.'
+  - word: 'Conflict ≠ Harmony'
+    definition: 'An open clash between two opposing groups (or individuals); --Thomas Paine.'
+    example: 'A future world free of family conflict will also be a world devoid of individual original thinking.'
+  - word: 'Validation'
+    definition: 'The act of validating; finding or testing the truth of something.'
+    example: 'In the coming decades, seeking parental validation will be treated as an obsolete psychological dependency.'
+  - word: 'Diversity ≠ Uniformity'
+    definition: 'Noticeable heterogeneity.'
+    example: 'Global digital uniformity will destroy the beautiful diversity of human lifestyles and choices.'
+  - word: 'Reconciliation'
+    definition: 'The reestablishing of cordial relations.'
+    example: 'Future courts will use virtual reality simulations to force the reconciliation of broken families.'
 warm_up:
   instruction: Think about the concept of family loyalty.
   questions:

@@ -18,9 +18,36 @@ celebrate_theme:
   signature_treat: Sweet honey on bread
   linguistic_focus: Simple Present &amp; Singular/Plural Nouns
 vocabulary:
-  - word: Bee
-    definition: a small yellow and black insect that makes honey.
-    example: I see a small bee on a flower.
+  - word: 'Bee'
+    definition: 'A small yellow and black insect that makes honey.'
+    example: 'I see a small bee on a flower.'
+  - word: 'Flowers'
+    definition: 'A plant cultivated for its blooms or blossoms.'
+    example: 'In the future, every house in the city has a small green roof with flowers to attract bees.'
+  - word: 'Honey'
+    definition: 'A sweet yellow liquid produced by bees.'
+    example: 'People do not buy sugar, they only use sweet honey as a healthy alternative.'
+  - word: 'Garden'
+    definition: 'A plot of ground where plants are cultivated.'
+    example: 'Every school has a beautiful garden with fruit trees to teach kids about pollination.'
+  - word: 'Flower'
+    definition: 'A plant cultivated for its blooms or blossoms.'
+    example: 'Every urban balcony has a red flower to create a massive corridor for bees.'
+  - word: 'Tree'
+    definition: 'A tall perennial woody plant having a main trunk and branches forming a distinct elevated crown; includes both gymnosperms and angiosperms.'
+    example: 'Robots protect every green tree in the urban forest from destruction.'
+  - word: 'Sweet'
+    definition: 'English phonetician; one of the founders of modern phonetics (1845-1912).'
+    example: 'People do not buy sugar, they only use sweet honey as a healthy alternative.'
+  - word: 'City'
+    definition: 'A large and densely populated urban area; may include several independent administrative districts.'
+    example: 'In the future, every house in the city has a small green roof with flowers to attract bees.'
+  - word: 'House'
+    definition: 'A dwelling that serves as living quarters for one or more families.'
+    example: 'In the future, every house in the city has a small green roof with flowers to attract bees.'
+  - word: 'Insect'
+    definition: 'Small air-breathing arthropod.'
+    example: 'Children learn about every insect from real observation, not from computer screens.'
 warm_up:
   instruction: ''
   questions:

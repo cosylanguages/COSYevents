@@ -17,9 +17,36 @@ celebrate_theme:
   signature_treat: Sweet sticky rice cakes (Nian Gao)
   linguistic_focus: Zodiac Descriptions &amp; Cultural Prepositions
 vocabulary:
-  - word: Prosperity ≠ poverty
-    definition: the state of being successful and flourishing.
-    example: The red colour symbolizes prosperity.
+  - word: 'Prosperity ≠ poverty'
+    definition: 'The state of being successful and flourishing.'
+    example: 'The red colour symbolizes prosperity.'
+  - word: 'On ≠ Off'
+    definition: 'In operation or operational.'
+    example: 'As families disperse globally, we will rely on virtual reunion dinners rather than physical reunions.'
+  - word: 'Tradition ≠ Innovation'
+    definition: 'An inherited pattern of thought or action.'
+    example: 'Keeping any ancient family tradition, celebrated in modern times, will be viewed as a toxic burden.'
+  - word: 'Ritual'
+    definition: 'Any customary observance or practice.'
+    example: 'In the future, young generations will completely lose connection to family ritual practices, celebrated on traditional days.'
+  - word: 'In'
+    definition: 'A unit of length equal to one twelfth of a foot.'
+    example: 'In the future, young generations will completely lose connection to family ritual practices, celebrated on traditional days.'
+  - word: 'Ancestors ≠ Descendant'
+    definition: 'Someone from whom you are descended (but usually more remote than a grandparent).'
+    example: 'Why is honoring one''s ancestors, which is famous for bringing blessings, a central pillar of Lunar New Year?'
+  - word: 'Festival'
+    definition: 'A day or period of time set aside for feasting and celebration.'
+    example: 'Major holidays will become purely commercial events driven by shopping festival sales, famous for huge discounts.'
+  - word: 'Lunar'
+    definition: 'Of or relating to or associated with the moon.'
+    example: 'In the future, the globalized world will rely on a single calendar, making any traditional lunar calendar obsolete.'
+  - word: 'Zodiac'
+    definition: 'A belt-shaped region in the heavens on either side to the ecliptic; divided into 12 constellations or signs for astrological purposes.'
+    example: 'The psychological belief in zodiac signs, associated with ancient astrology, will be treated as a cognitive bias.'
+  - word: 'Reunion'
+    definition: 'A party of former associates who have come together again.'
+    example: 'As families disperse globally, we will rely on virtual reunion dinners rather than physical reunions.'
 warm_up:
   instruction: New Year Symbols
   questions:

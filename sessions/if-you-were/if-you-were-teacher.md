@@ -19,9 +19,36 @@ perspective_mirror:
   col2_content: Sparking critical debates, managing fragile student egos, fostering curious questions, and empowering students to challenge your authority.
   anchor: ''
 vocabulary:
-  - word: Inspire
-    definition: Fill someone with the urge or ability to do or feel something.
-    example: A great story can inspire children to write their own poems.
+  - word: 'Inspire'
+    definition: 'Fill someone with the urge or ability to do or feel something.'
+    example: 'A great story can inspire children to write their own poems.'
+  - word: 'Rebellion'
+    definition: 'Refusal to accept some authority or code or convention.'
+    example: 'If your students started a small rebellion against a boring assignment, how would you handle the situation?'
+  - word: 'Boundary'
+    definition: 'The line or plane indicating the limit or extent of something.'
+    example: 'How would you maintain a clear professional boundary when a student shares a deep, personal problem with you?'
+  - word: 'Patience ≠ Impatience'
+    definition: 'Good-natured tolerance of delay or incompetence.'
+    example: 'What is your strategy to keep your patience when dealing with a student who is constantly trying to disrupt the class?'
+  - word: 'Chaos'
+    definition: 'A state of extreme confusion and disorder.'
+    example: 'The most successful classrooms are those where a controlled amount of chaos is allowed.'
+  - word: 'Curiosity ≠ Indifference'
+    definition: 'A state in which you want to learn more about something.'
+    example: 'The ultimate test of an educational system is whether its graduates retain their childhood curiosity as adults.'
+  - word: 'Authority'
+    definition: 'The power or right to give orders or make decisions.'
+    example: 'If you were a teacher, your primary goal would be to empower students to question your own authority.'
+  - word: 'Friction'
+    definition: 'A state of conflict between persons.'
+    example: 'Parents are often the biggest obstacle to a child''s education, causing constant friction for teachers.'
+  - word: 'Exhausting'
+    definition: 'Wear out completely.'
+    example: 'The profession of teaching is so exhausting because society expects schools to fix every family and social problem.'
+  - word: 'Empower'
+    definition: 'Give or delegate power or authority to.'
+    example: 'If you were a teacher, your primary goal would be to empower students to question your own authority.'
 warm_up:
   instruction: ''
   questions:

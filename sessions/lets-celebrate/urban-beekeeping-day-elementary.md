@@ -18,9 +18,36 @@ celebrate_theme:
   signature_treat: Fresh wildflower honey on warm toast
   linguistic_focus: Adverbs of Frequency &amp; Prepositions of Place
 vocabulary:
-  - word: Urban
-    definition: relating to a town or city.
-    example: We need to build more green parks in urban areas.
+  - word: 'Urban'
+    definition: 'Relating to a town or city.'
+    example: 'We need to build more green parks in urban areas.'
+  - word: 'Hive'
+    definition: 'A teeming multitude.'
+    example: 'In the future, every urban school will always have a honey hive on its roof.'
+  - word: 'Environment'
+    definition: 'The totality of surrounding conditions.'
+    example: 'Humans will never destroy the natural environment completely to live in underground cities.'
+  - word: 'Community ≠ Isolation'
+    definition: 'A group of people living in a particular local area.'
+    example: 'The community meets every Saturday in the local hall.'
+  - word: 'Wild'
+    definition: 'A wild primitive state untouched by civilization.'
+    example: 'Governments will sometimes pay citizens to protect rare wild flowers on balconies.'
+  - word: 'Beekeeper'
+    definition: 'A farmer who keeps bees for their honey.'
+    example: 'Being a beekeeper will often become the most fashionable outdoor hobby for young adults.'
+  - word: 'Hobby'
+    definition: 'An auxiliary activity.'
+    example: 'Being a beekeeper will often become the most fashionable outdoor hobby for young adults.'
+  - word: 'Plant'
+    definition: 'Buildings for carrying on industrial labor.'
+    example: 'A robotic plant will always clean the dust inside our apartments.'
+  - word: 'Useful ≠ Useless'
+    definition: 'Being of use or service.'
+    example: 'Why are insects like honey bees always incredibly useful for our city''s food supply?'
+  - word: 'Usually ≠ Remarkably'
+    definition: 'Under normal conditions.'
+    example: 'Every local community will usually grow its own organic food in vertical gardens.'
 warm_up:
   instruction: ''
   questions:

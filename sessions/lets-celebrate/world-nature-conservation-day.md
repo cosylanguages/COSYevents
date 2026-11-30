@@ -17,9 +17,36 @@ celebrate_theme:
   signature_treat: Fresh organic apple cider or herbal mint tea
   linguistic_focus: Environmental verbs and passive voice
 vocabulary:
-  - word: Conservation
-    definition: the action of protecting and conserving the natural environment.
-    example: Nature conservation is necessary to guarantee clean drinking water for the future.
+  - word: 'Conservation'
+    definition: 'The action of protecting and conserving the natural environment.'
+    example: 'Nature conservation is necessary to guarantee clean drinking water for the future.'
+  - word: 'Ecosystem'
+    definition: 'A system formed by the interaction of a community of organisms with their physical environment.'
+    example: 'Why is every animal and plant species essential to maintain a stable ecosystem?'
+  - word: 'Biodiversity'
+    definition: 'The diversity of plant and animal life in a particular habitat (or in the world as a whole).'
+    example: 'How does global warming affect biological biodiversity in cold mountain environments?'
+  - word: 'Sustainability'
+    definition: 'The property of being sustainable.'
+    example: 'What does agricultural sustainability look like in countries with very limited rain?'
+  - word: 'Habitat'
+    definition: 'The type of environment in which an organism or group normally lives or occurs.'
+    example: 'How can urban development be planned to protect wild habitat corridors?'
+  - word: 'Pollution'
+    definition: 'Undesirable state of the natural environment being contaminated with harmful substances as a consequence of human activities.'
+    example: 'How does chemical and industrial pollution alter the temperature of our atmosphere?'
+  - word: 'Restoration'
+    definition: 'The reign of Charles II in England; 1660-1685.'
+    example: 'What is required to achieve complete ecological restoration after a major forest fire?'
+  - word: 'Responsibility ≠ Irresponsibility'
+    definition: 'The social force that binds you to the courses of action demanded by that force; ; - John D.Rockefeller Jr.'
+    example: 'Why is protecting natural resources a shared global responsibility rather than a local one?'
+  - word: 'Endangered'
+    definition: 'Pose a threat to; present a danger to.'
+    example: 'What is the main biological threat facing an endangered mammal species?'
+  - word: 'Primary'
+    definition: 'A preliminary election where delegates or nominees are chosen.'
+    example: 'What is the primary goal of World Nature conservation, and why was this global day established?'
 warm_up:
   instruction: ''
   questions:

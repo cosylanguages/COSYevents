@@ -18,9 +18,36 @@ debate_duel:
   side_b: Compressing hours increases daily exhaustion and is economically unfeasible for key services.
   thematic_symbol: 📆 4-Day Cal Block vs. ⏰ Standard Clockwork
 vocabulary:
-  - word: Burnout
-    definition: physical or mental collapse caused by overwork or stress.
-    example: Many employees are suffering from burnout due to long hours.
+  - word: 'Burnout'
+    definition: 'Physical or mental collapse caused by overwork or stress.'
+    example: 'Many employees are suffering from burnout due to long hours.'
+  - word: 'Productivity ≠ Unproductiveness'
+    definition: 'The quality of being productive or having the power to produce.'
+    example: 'Do you feel your personal productivity is higher when you have a structured schedule?'
+  - word: 'Well-being'
+    definition: 'The state of being healthy, comfortable, and happy.'
+    example: 'Sleep and exercise support your well-being.'
+  - word: 'Retention'
+    definition: 'The act of retaining something.'
+    example: 'Would the promise of a 4-day week influence your choice to stay with a company, affecting employee retention?'
+  - word: 'Overhead'
+    definition: 'The expense of maintaining property (e.g., paying property taxes and utilities and insurance); it does not include depreciation or the cost of financing or income taxes.'
+    example: 'Do you think cutting corporate overhead is a good enough reason to work from home?'
+  - word: 'Flexibility ≠ Inflexibility'
+    definition: 'The property of being flexible; easily bent or shaped.'
+    example: 'How much flexibility do you currently have in your working hours?'
+  - word: 'Trial'
+    definition: 'The act of testing something.'
+    example: 'Would you like to participate in a temporary trial of a shorter work week?'
+  - word: 'Output'
+    definition: 'Final product; the things produced.'
+    example: 'Is your job performance measured by your physical hours or by your actual output?'
+  - word: 'Commute'
+    definition: 'A regular journey of some distance to and from your place of work.'
+    example: 'How long is your daily commute, and does it drain your energy?'
+  - word: 'Implementation'
+    definition: 'The act of accomplishing some aim or executing some order.'
+    example: 'What challenges would you expect during the implementation of a 4-day schedule in your workplace?'
 warm_up:
   instruction: The 5th Day
   questions:

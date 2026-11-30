@@ -19,9 +19,36 @@ life_ledger:
   without_title: Absence (Without)
   without_content: • Superior system efficiency, speed, and massive cost savings via automation.<br>• Safe working conditions and elimination of dangerous manual routines.<br>• Severe risk of sudden worker redundancy and cold, automated public service.
 vocabulary:
-  - word: Obsolete ≠ Current
-    definition: no longer produced or used; out of date ≠ belonging to the present time; happening or being used now.
-    example: While physical switchboards are completely obsolete today, smartphones remain current and ubiquitous.
+  - word: 'Obsolete ≠ Current'
+    definition: 'No longer produced or used; out of date ≠ belonging to the present time; happening or being used now.'
+    example: 'While physical switchboards are completely obsolete today, smartphones remain current and ubiquitous.'
+  - word: 'Ubiquitous'
+    definition: 'Being present everywhere at once.'
+    example: 'While the knocker-up is now completely obsolete, digital alarms are ubiquitous ; how did people used to organize their morning cycles when relying on a human?'
+  - word: 'Nostalgia'
+    definition: 'Longing for something past.'
+    example: 'Does learning about extinct trades fill you with historical nostalgia, or do you prefer the convenience of progress?'
+  - word: 'Efficiency'
+    definition: 'The ratio of the output to the input of any system.'
+    example: 'Is high industrial efficiency an absolute necessity, even if it directly leads to sudden worker redundancy?'
+  - word: 'Redundancy ≠ Employment'
+    definition: 'Repetition of messages to reduce the probability of errors in transmission.'
+    example: 'Is high industrial efficiency an absolute necessity, even if it directly leads to sudden worker redundancy?'
+  - word: 'Pervasive'
+    definition: 'Spreading or spread throughout.'
+    example: 'When the pervasive noise of machinery filled old factories, how did workers used to protect their sanity without modern ear defense?'
+  - word: 'Predecessor'
+    definition: 'One who precedes you in time (as in holding a position or office).'
+    example: 'Phone operators served as the predecessor to networks; how did callers used to handle urgent emergencies when lines were manually connected?'
+  - word: 'Aesthetic'
+    definition: '(philosophy) a philosophical theory as to what is beautiful.'
+    example: 'Does an automated smart light lack the romantic aesthetic that old gas lamps used to bring to dark streets?'
+  - word: 'Automate'
+    definition: 'Make automatic or control or operate automatically.'
+    example: 'If we completely automate every service sector job, do we lose the valuable social connections we used to build in local neighborhoods?'
+  - word: 'Displace'
+    definition: 'Cause to move, usually with force or pressure.'
+    example: 'Why did modern refrigeration completely displace ice cutters?'
 warm_up:
   instruction: ''
   questions:

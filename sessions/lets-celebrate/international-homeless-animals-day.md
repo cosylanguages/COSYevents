@@ -13,9 +13,36 @@ theme: Animal Welfare &amp; Care
 hero_background: 'linear-gradient(135deg, #BA7517, #5c390b);'
 description: <p>Celebrate International Homeless Animals Day at Starter (A1) level. Practice simple vocabulary for pets, shelters, feeding, adoption, and kindness to street animals.</p>
 vocabulary:
-  - word: Dog ≠ cat
-    definition: a common domestic animal kept as a pet.
-    example: He feeds his dog every morning.
+  - word: 'Dog ≠ cat'
+    definition: 'A common domestic animal kept as a pet.'
+    example: 'He feeds his dog every morning.'
+  - word: 'Care ≠ Neglect'
+    definition: 'The work of providing treatment for or attending to someone or something.'
+    example: 'Cities should provide free food and medical care for stray street animals.'
+  - word: 'Feed'
+    definition: 'Food for domestic livestock.'
+    example: 'It is better to feed stray animals regularly than to ignore them.'
+  - word: 'Home'
+    definition: 'Where you live at a particular time.'
+    example: 'Finding a safe home for every stray pet is an achievable global goal.'
+  - word: 'Cat'
+    definition: 'Feline mammal usually having thick soft fur and no ability to roar: domestic cats; wildcats.'
+    example: 'A domestic dog requires more daily exercise and attention than a cat.'
+  - word: 'Shelter'
+    definition: 'A structure that provides privacy and protection from danger.'
+    example: 'Every neighborhood animal shelter should receive state funding.'
+  - word: 'Kind'
+    definition: 'A category of things distinguished by some common characteristic or quality.'
+    example: 'Being kind to animals reflects the moral strength of a society.'
+  - word: 'Water'
+    definition: 'Binary compound that occurs at room temperature as a clear colorless odorless tasteless liquid; freezes into ice below 0 degrees centigrade and boils above 100 degrees centigrade; widely used as a solvent.'
+    example: 'Leaving fresh water outside for homeless animals should be a civic habit.'
+  - word: 'Pet'
+    definition: 'A domesticated animal kept for companionship or amusement.'
+    example: 'Taking good care of a pet teaches children empathy and discipline.'
+  - word: 'Adopt'
+    definition: 'Choose and follow; as of theories, ideas, policies, strategies or plans.'
+    example: 'People should always adopt pets from shelters instead of buying from breeders.'
 warm_up:
   instruction: ''
   questions:

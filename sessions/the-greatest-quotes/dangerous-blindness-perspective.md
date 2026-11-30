@@ -18,9 +18,36 @@ philosophers_ledger:
   quote: ''
   button_text: ''
 vocabulary:
-  - word: Perspective
-    definition: a particular attitude toward or way of regarding something.
-    example: Traveling abroad gives you a completely new perspective on your own culture.
+  - word: 'Perspective'
+    definition: 'A particular attitude toward or way of regarding something.'
+    example: 'Traveling abroad gives you a completely new perspective on your own culture.'
+  - word: 'Blindness'
+    definition: 'The state of being blind or lacking sight.'
+    example: 'It is said that ideological blindness limits human perspective.'
+  - word: 'Bias ≠ Fairness'
+    definition: 'A partiality that prevents objective consideration of an issue or situation.'
+    example: 'Future social platforms will warn users whenever their personal bias is influencing their comments.'
+  - word: 'Insular'
+    definition: 'Relating to or characteristic of or situated on an island.'
+    example: 'Global digital networks will make insular communities impossible to maintain in tomorrow''s world.'
+  - word: 'Fallacy'
+    definition: 'A misconception resulting from incorrect reasoning.'
+    example: 'Tell us about a popular argument in the news that feels like a fallacy to you.'
+  - word: 'Echo chamber'
+    definition: 'An environment where people only hear opinions they already agree with.'
+    example: 'Escaping your digital echo chamber will become an expensive luxury rather than a simple choice.'
+  - word: 'Intellectual'
+    definition: 'A person who uses the mind creatively.'
+    example: 'As artificial intelligence advances, human intellectual blindness will be completely eliminated by objective machine analysis.'
+  - word: 'Dogma'
+    definition: 'A religious doctrine that is proclaimed as true without proof.'
+    example: 'If future generations reject all forms of flexible thinking, they will experience a profound crisis of dogma.'
+  - word: 'Empathy ≠ Apathy'
+    definition: 'Understanding and entering into another''s feelings.'
+    example: 'Empathy helps us understand another person''s feelings.'
+  - word: 'Reinforce'
+    definition: 'Make stronger.'
+    example: 'Educational systems in 100 years will completely ban algorithms that reinforce individual opinions.'
 warm_up:
   instruction: Think about a time you were completely wrong about something.
   questions:

@@ -13,9 +13,36 @@ topic: Aviation and Slow Travel
 hero_background: 'linear-gradient(135deg, #FF9A8B, #FF6A88);'
 description: <p>This session explores how aviation has completely transformed our sense of distance, geographical boundaries, and leisure. We will contrast the fast, modern lifestyle of frequent flying with the nostalgic, grounding philosophy of slow travel via trains and ships. Join us for a fascinating conversation about our lives with and without airplanes, and how fast transit impacts our mental well-being.</p>
 vocabulary:
-  - word: Aviation
-    definition: the flying or operating of aircraft.
-    example: Modern aviation has made it possible to travel across continents in just a few hours.
+  - word: 'Aviation'
+    definition: 'The flying or operating of aircraft.'
+    example: 'Modern aviation has made it possible to travel across continents in just a few hours.'
+  - word: 'Passenger'
+    definition: 'A traveler riding in a vehicle (a boat or bus or car or plane or train etc) who is not operating it.'
+    example: 'Without planes, every international passenger would have to spend weeks traveling on ocean liners and trans-continental trains.'
+  - word: 'Destination'
+    definition: 'The place designated as the end (as of a race or journey).'
+    example: 'Reaching a distant destination would become a rare, once-in-a-lifetime achievement rather than a quick weekend plan.'
+  - word: 'Jet lag'
+    definition: 'Tiredness caused by travelling across time zones.'
+    example: 'The complete absence of planes would mean the end of physical jet lag, aligning our bodies with local geographic time.'
+  - word: 'Layover'
+    definition: 'A wait between flights at an airport.'
+    example: 'Instead of a quick airport layover, travelers would spend days resting in beautiful, historic train station hotels.'
+  - word: 'Long-haul'
+    definition: 'A long time; the long term; an extended period.'
+    example: 'Instead of booking quick weekend splurges, long-haul journeys would require deep, careful planning and months of free time.'
+  - word: 'Flight'
+    definition: 'A formation of aircraft in flight.'
+    example: 'What is the most common complaint of a long-haul flight passenger regarding comfort and service?'
+  - word: 'Airport'
+    definition: 'An airfield equipped with control tower and hangars as well as accommodations for passengers and cargo.'
+    example: 'Without strict airport security and baggage allowance fees, packing would become much more relaxed and comfortable.'
+  - word: 'Pilot'
+    definition: 'Someone who is licensed to operate an aircraft in flight.'
+    example: 'The pilot explained the delay to the passengers.'
+  - word: 'Route'
+    definition: 'An established line of travel or access.'
+    example: 'Work as a group to design a slow travel route from London to Beijing using only trains, ships, and cars.'
 warm_up:
   instruction: ''
   questions:

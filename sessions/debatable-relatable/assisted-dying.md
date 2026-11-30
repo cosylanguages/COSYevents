@@ -17,9 +17,36 @@ debate_duel:
   side_b: Legalizing euthanasia devalues dependency, risking subtle social coercion of frail citizens.
   thematic_symbol: 🕊️ Flight of Freedom vs. 🏥 Palliative Medical Care
 vocabulary:
-  - word: Autonomy ≠ Subjugation
-    definition: the right of self-government or independence ≠ the act of bringing under complete control.
-    example: The artificial intelligence fought for complete autonomy, rejecting any form of human subjugation.
+  - word: 'Autonomy ≠ Subjugation'
+    definition: 'The right of self-government or independence ≠ the act of bringing under complete control.'
+    example: 'The artificial intelligence fought for complete autonomy, rejecting any form of human subjugation.'
+  - word: 'Incurable'
+    definition: 'A person whose disease is incurable.'
+    example: 'Participants will debate the responsibilities of society towards those suffering from incurable illnesses while reflecting on their own values regarding dignity and choice.'
+  - word: 'Euthanasia'
+    definition: 'The act of killing someone painlessly (especially someone suffering from an incurable illness).'
+    example: 'The debate about euthanasia raises difficult ethical questions.'
+  - word: 'Compassion ≠ Indifference'
+    definition: 'A deep awareness of and sympathy for another''s suffering.'
+    example: 'Personal angle: What does "compassion" look like to you in daily family or community relationships?'
+  - word: 'Legislation'
+    definition: 'Law enacted by a legislative body.'
+    example: 'New legislation may change the rules on data privacy.'
+  - word: 'Safeguard'
+    definition: 'A precautionary measure warding off impending danger or damage or injury etc.'
+    example: 'He put an ice pack on the injury as a precaution.'
+  - word: 'Terminal'
+    definition: 'Station where transport vehicles load or unload passengers or goods.'
+    example: 'Terminal illness can change a family''s priorities.'
+  - word: 'Palliative'
+    definition: 'Remedy that alleviates pain without curing.'
+    example: '🏥 Palliative Medical Care 📖 Session Vocabulary Autonomy ≠ Subjugation the right of self-government or independence ≠ the act of bringing under complete control.'
+  - word: 'Dignity'
+    definition: 'The quality of being worthy of esteem or respect.'
+    example: 'Feeling that life has lost all meaning and dignity).'
+  - word: 'Consent'
+    definition: 'Permission to do something.'
+    example: 'He indicated his consent.'
 warm_up:
   instruction: Short introduction to the debate on active assistance in dying.
   questions:

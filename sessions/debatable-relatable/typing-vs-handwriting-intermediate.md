@@ -18,9 +18,36 @@ debate_duel:
   side_b: Typing on a modern keyboard yields incredible speed, searchable folders, and workspace efficiency.
   thematic_symbol: ✍️ Tactile Pen &amp; Notebook vs. 💻 Sleek Laptop Keyboard
 vocabulary:
-  - word: Handwriting
-    definition: writing with a pen or pencil in the hand.
-    example: Many people believe that beautiful handwriting is a lost art.
+  - word: 'Handwriting'
+    definition: 'Writing with a pen or pencil in the hand.'
+    example: 'Many people believe that beautiful handwriting is a lost art.'
+  - word: 'Typing'
+    definition: 'Writing done with a typewriter.'
+    example: 'Have you ever taken a speed test to measure your typing words per minute?'
+  - word: 'Keyboard'
+    definition: 'Device consisting of a set of keys on a piano or organ or typewriter or typesetting machine or computer or the like.'
+    example: 'Do you care about the design and tactile feel of your keyboard?'
+  - word: 'Cognitive'
+    definition: 'Of or being or relating to or involving cognition.'
+    example: 'Do you agree that typing requires less cognitive effort than writing by hand?'
+  - word: 'Retention'
+    definition: 'The act of retaining something.'
+    example: 'Do you remember information better when you write it down on paper, improving retention?'
+  - word: 'Connectivity'
+    definition: 'The property of being connected or the degree to which something has connections.'
+    example: 'Is connectivity with others your main goal when taking digital notes?'
+  - word: 'Tactile'
+    definition: 'Of or relating to or proceeding from the sense of touch.'
+    example: 'Do you care about the design and tactile feel of your keyboard?'
+  - word: 'Digital'
+    definition: 'Displaying numbers rather than scale positions.'
+    example: 'Is connectivity with others your main goal when taking digital notes?'
+  - word: 'Device'
+    definition: 'An instrumentality invented for a particular purpose.'
+    example: 'What is your most essential electronic device for daily productivity?'
+  - word: 'Efficiency'
+    definition: 'The ratio of the output to the input of any system.'
+    example: 'Do you prioritize absolute speed and efficiency when choosing how to take notes?'
 warm_up:
   instruction: Short introduction to writing.
   questions:

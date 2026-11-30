@@ -13,9 +13,36 @@ theme: Retirement &amp; Future Planning
 hero_background: 'linear-gradient(135deg, #2E7D32, #1B5E20);'
 description: <p>Explore the question of retirement from an Elementary (A2) perspective. Discuss saving money, pensions, staying active, and life after work.</p>
 vocabulary:
-  - word: Retirement ≠ career
-    definition: the period of life after stopping official work.
-    example: Many people plan their retirement carefully.
+  - word: 'Retirement ≠ career'
+    definition: 'The period of life after stopping official work.'
+    example: 'Many people plan their retirement carefully.'
+  - word: 'Pension'
+    definition: 'A regular payment to a person that is intended to allow them to subsist without working.'
+    example: 'A government pension should provide enough money for a comfortable life.'
+  - word: 'Save'
+    definition: '(sports) the act of preventing the opposition from scoring.'
+    example: 'Learning to save early in your career is more important than earning a high salary.'
+  - word: 'Workplace'
+    definition: 'A place where work is done.'
+    example: 'Leaving a long-term workplace causes emotional stress for many older workers.'
+  - word: 'Freedom ≠ Constraint'
+    definition: 'The condition of being free; the power to act or speak or think without externally imposed restraints.'
+    example: 'Total personal freedom without work obligations can feel overwhelming after a while.'
+  - word: 'Routine ≠ Novelty'
+    definition: 'An unvarying or habitual method or procedure.'
+    example: 'Maintaining a structured routine is vital for mental health at any age.'
+  - word: 'Boredom'
+    definition: 'The feeling of being bored by something tedious.'
+    example: 'Feeling boredom after retiring is a sign that a person needs new hobbies.'
+  - word: 'Budget'
+    definition: 'A sum of money allocated for a particular purpose.'
+    example: 'Following a careful monthly budget allows retirees to travel stress-free.'
+  - word: 'Schedule'
+    definition: 'A temporally organized plan for matters to be attended to.'
+    example: 'Having a fixed daily schedule keeps older adults healthier and happier.'
+  - word: 'Active'
+    definition: 'Chemical agent capable of activity.'
+    example: 'Staying physically active after work ends extends life expectancy significantly.'
 warm_up:
   instruction: ''
   questions:

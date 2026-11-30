@@ -17,9 +17,36 @@ philosophers_ledger:
   quote: ''
   button_text: ''
 vocabulary:
-  - word: Algorithm
-    definition: a process or set of rules to be followed in calculations or other problem-solving operations, especially by a computer.
-    example: Streaming platforms use an advanced algorithm to suggest new songs.
+  - word: 'Algorithm'
+    definition: 'A process or set of rules to be followed in calculations or other problem-solving operations, especially by a computer.'
+    example: 'Streaming platforms use an advanced algorithm to suggest new songs.'
+  - word: 'Opposite ≠ Synonym'
+    definition: 'A word that expresses a meaning opposed to the meaning of another word, in which case the two words are antonyms of each other.'
+    example: 'We will develop a completely opposite appreciation for machine perfection, valuing error and human limits much more.'
+  - word: 'Risk ≠ Safety'
+    definition: 'A source of danger; a possibility of incurring loss or misfortune.'
+    example: 'A future world fully run by safety rules will leave no room for the necessary risk of creative experimentation.'
+  - word: 'Art'
+    definition: 'The products of human creativity; works of art collectively.'
+    example: 'In the future, a highly advanced algorithm will predict the success of every piece of art before it is created.'
+  - word: 'Predictable ≠ Unpredictable'
+    definition: 'Capable of being foretold.'
+    example: 'Entertainment will become so highly predictable that people will pay to experience completely random, chaotic events.'
+  - word: 'Vulnerability ≠ Invulnerability'
+    definition: 'The state of being vulnerable or exposed.'
+    example: 'Admitting our human vulnerability will be the only way to distinguish ourselves from completely resilient machines.'
+  - word: 'Authenticity'
+    definition: 'Undisputed credibility.'
+    example: 'A person''s raw authenticity will become their most valued social trait in a world filled with digital filters.'
+  - word: 'Formulaic'
+    definition: 'Characterized by or in accordance with some formula.'
+    example: 'We will see a total decline in mainstream culture because most content will be produced using formulaic recipes.'
+  - word: 'Imperfection ≠ Perfection'
+    definition: 'The state or an instance of being imperfect.'
+    example: 'A world governed completely by logic will have no appreciation left for the unique beauty of imperfection.'
+  - word: 'Automate'
+    definition: 'Make automatic or control or operate automatically.'
+    example: 'The complete pressure to automate labor will eventually free all humans to pursue pure, non-commercial hobbies.'
 warm_up:
   instruction: Short introduction to modern art.
   questions:

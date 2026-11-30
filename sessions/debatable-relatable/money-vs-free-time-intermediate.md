@@ -18,9 +18,36 @@ debate_duel:
   side_b: Personal fulfillment requires open schedules.
   thematic_symbol: 💵 Credit Card &amp; Investments vs. 🧘‍♂️ Yoga Mat &amp; Books
 vocabulary:
-  - word: Income
-    definition: money received, especially on a regular basis, for work or through investments.
-    example: Getting a secondary source of income dramatically reduced her monthly stress.
+  - word: 'Income'
+    definition: 'Money received, especially on a regular basis, for work or through investments.'
+    example: 'Getting a secondary source of income dramatically reduced her monthly stress.'
+  - word: 'Leisure time'
+    definition: 'Time available for ease and relaxation.'
+    example: 'How do you protect your precious leisure time from office emails?'
+  - word: 'Affluence'
+    definition: 'Abundant wealth.'
+    example: 'They studied forerunners of richness or poverty.'
+  - word: 'Fulfillment'
+    definition: 'A feeling of satisfaction at having achieved your desires.'
+    example: 'Where do you find more genuine fulfillment : in your career or hobbies?'
+  - word: 'Workaholism'
+    definition: 'An inability to stop working excessively.'
+    example: 'Do you consider yourself a victim of mild workaholism?'
+  - word: 'Gratification'
+    definition: 'State of being gratified or satisfied.'
+    example: 'Are you good at delaying gratification for long-term goals?'
+  - word: 'Accumulate'
+    definition: 'Get or gather together.'
+    example: 'Are you actively trying to accumulate assets, or do you prefer spending?'
+  - word: 'Burnout ≠ Recovery'
+    definition: 'The experience of long-term exhaustion and diminished interest, especially in one''s career.'
+    example: 'Have you ever experienced professional burnout?'
+  - word: 'Overtime ≠ Leisure'
+    definition: 'Work done in addition to regular working hours.'
+    example: 'She worked overtime to finish the project.'
+  - word: 'Trade-off'
+    definition: 'A situation in which gaining one thing means losing another.'
+    example: 'There is a trade-off between price and quality.'
 warm_up:
   instruction: ''
   questions:

@@ -17,9 +17,36 @@ philosophers_ledger:
   quote: ''
   button_text: ''
 vocabulary:
-  - word: Knowledge
-    definition: information, skills, and understanding that you get through learning.
-    example: Reading books is an excellent way to get new knowledge.
+  - word: 'Knowledge'
+    definition: 'Information, skills, and understanding that you get through learning.'
+    example: 'Reading books is an excellent way to get new knowledge.'
+  - word: 'Attention ≠ Inattention'
+    definition: 'The process whereby a person concentrates on some features of the environment to the (relative) exclusion of others.'
+    example: 'The rapid speed of modern society will eventually make attention an obsolete concept.'
+  - word: 'Free'
+    definition: 'People who are free.'
+    example: 'Future educational systems will prioritize the cultivation of free over traditional academic skills.'
+  - word: 'Simple'
+    definition: 'Any herbaceous plant having medicinal properties.'
+    example: 'Future generations will look back at our current understanding of simple with deep skepticism.'
+  - word: 'Mind'
+    definition: 'That which is responsible for one''s thoughts and feelings; the seat of the faculty of reason.'
+    example: 'Global digital connectivity will make true mind incredibly difficult to maintain in the future.'
+  - word: 'Share'
+    definition: 'Assets belonging to or due to or contributed by an individual person or group.'
+    example: 'In the future, technology will enable us to digitize and share our experience of knowledge directly.'
+  - word: 'Difficult ≠ Easy'
+    definition: 'Not easy; requiring great physical or mental effort to accomplish or comprehend or endure.'
+    example: 'Global digital connectivity will make true mind incredibly difficult to maintain in the future.'
+  - word: 'Best ≠ Worst'
+    definition: 'The supreme effort one can make.'
+    example: 'What is the best way to get knowledge?'
+  - word: 'Difference ≠ Sameness'
+    definition: 'The quality of being unlike or dissimilar.'
+    example: 'What is the difference between a free course and a paid course?'
+  - word: 'Course'
+    definition: 'Education imparted in a series of lessons or meetings.'
+    example: 'What is the difference between a free course and a paid course?'
 warm_up:
   instruction: Short introduction to paying attention.
   questions:

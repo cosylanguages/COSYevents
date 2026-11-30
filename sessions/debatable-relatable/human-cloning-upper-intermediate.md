@@ -18,9 +18,36 @@ debate_duel:
   side_b: Duplicating human genetics violates organic human dignity and individuality.
   thematic_symbol: 🧬 Genetic Double Helix vs. ⚖️ Scales of Ethics
 vocabulary:
-  - word: Cloning
-    definition: the scientific replication of biological entities to create genetically identical individuals.
-    example: Therapeutic cloning allows researchers to grow personalized replacement tissues.
+  - word: 'Cloning'
+    definition: 'The scientific replication of biological entities to create genetically identical individuals.'
+    example: 'Therapeutic cloning allows researchers to grow personalized replacement tissues.'
+  - word: 'Replication'
+    definition: 'The act of making copies.'
+    example: 'We will debate whether therapeutic research justifies embryo replication and genomic manipulation to cure genetic defects.'
+  - word: 'Bioethics'
+    definition: 'The branch of ethics that studies moral values in the biomedical sciences.'
+    example: 'Bioethics asks how far medicine should go.'
+  - word: 'Contentious'
+    definition: 'Inclined or showing an inclination to dispute or disagree, even to engage in law suits.'
+    example: 'Why do you think biological engineering remains such a contentious topic in popular media?'
+  - word: 'Advancement'
+    definition: 'Encouragement of the progress or growth or acceptance of something.'
+    example: 'Do you agree that cellular cloning is a genuine advancement for medicine?'
+  - word: 'Constraints'
+    definition: 'The state of being physically constrained.'
+    example: 'Should there be absolute global constraints on replicating human cells?'
+  - word: 'Biotechnology'
+    definition: 'The branch of molecular biology that studies the use of microorganisms to perform specific industrial processes.'
+    example: 'If biotechnology could perfectly replicate a vital organ to prolong your life, would you proceed?'
+  - word: 'Embryo'
+    definition: '(botany) a minute rudimentary plant contained within a seed or an archegonium.'
+    example: 'The embryo develops in the first weeks of pregnancy.'
+  - word: 'Constraint'
+    definition: 'The state of being physically constrained.'
+    example: 'Dogs should be kept under restraint.'
+  - word: 'Manipulate'
+    definition: 'Influence or control shrewdly or deviously.'
+    example: 'In what areas of life do you believe humans should never attempt to manipulate natural processes?'
 warm_up:
   instruction: Short introduction to science fiction and reality.
   questions:

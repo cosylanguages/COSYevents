@@ -18,9 +18,36 @@ celebrate_theme:
   signature_treat: Heart-shaped butter cookies
   linguistic_focus: Phrasal Verbs of Connection
 vocabulary:
-  - word: Harmony ≠ discord
-    definition: the state of being in agreement or concord.
-    example: Music has the unique power to bring people together in harmony.
+  - word: 'Harmony ≠ discord'
+    definition: 'The state of being in agreement or concord.'
+    example: 'Music has the unique power to bring people together in harmony.'
+  - word: 'Empathy ≠ Apathy'
+    definition: 'Understanding and entering into another''s feelings.'
+    example: 'Empathy helps us understand another person''s feelings.'
+  - word: 'Kindness ≠ Unkindness'
+    definition: 'The quality of being warmhearted and considerate and humane and sympathetic.'
+    example: 'Intelligent counseling systems will teach children how to reach out to isolated peers and demonstrate proactive kindness.'
+  - word: 'Compassion ≠ Indifference'
+    definition: 'A deep awareness of and sympathy for another''s suffering.'
+    example: 'Biometric feedback devices will be introduced in workplaces to help colleagues bond with teammates and experience deep compassion.'
+  - word: 'Community ≠ Isolation'
+    definition: 'A group of people living in a particular local area.'
+    example: 'The community meets every Saturday in the local hall.'
+  - word: 'Celebration ≠ Mourning'
+    definition: 'A joyful occasion for special festivities to mark some happy event.'
+    example: 'Why do individuals so rapidly bond with peers during a shared artistic celebration?'
+  - word: 'Affection'
+    definition: 'A positive feeling of liking.'
+    example: 'Immersive holographic hubs will bring together global citizens, allowing them to express simulated affection across oceans.'
+  - word: 'Reconciliation'
+    definition: 'The reestablishing of cordial relations.'
+    example: 'We will witness the establishment of automated diplomatic portals designed to help historic rivals open up to dialogue and achieve reconciliation.'
+  - word: 'Peaceful ≠ Unpeaceful'
+    definition: 'Not disturbed by strife or turmoil or war.'
+    example: 'To guarantee a stable and peaceful future, global networks of citizens will stand up for environmental justice.'
+  - word: 'Goodwill'
+    definition: '(accounting) an intangible asset valued according to the advantage or reputation a business has acquired (over and above its tangible assets).'
+    example: 'To prevent geopolitical conflicts, international organizations will reach out to youth leaders to build sustainable goodwill.'
 warm_up:
   instruction: ''
   questions:

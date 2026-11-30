@@ -18,9 +18,36 @@ debate_duel:
   side_b: Long holidays let you completely relax.
   thematic_symbol: 📅 Many short weekends vs. 🗓️ One long trip
 vocabulary:
-  - word: Holiday
-    definition: a day of festivity or recreation when no work is done.
-    example: I love to go to the beach during my summer holiday.
+  - word: 'Holiday'
+    definition: 'A day of festivity or recreation when no work is done.'
+    example: 'I love to go to the beach during my summer holiday.'
+  - word: 'Travel'
+    definition: 'The act of going from one place to another.'
+    example: 'Do you like to travel by train or by plane?'
+  - word: 'Short'
+    definition: 'The location on a baseball field where the shortstop is stationed.'
+    example: 'How often do you take a short holiday to rest?'
+  - word: 'Vacation'
+    definition: 'Leisure time away from work devoted to rest or pleasure.'
+    example: 'What is your favorite season to take a vacation?'
+  - word: 'Destination'
+    definition: 'The place designated as the end (as of a race or journey).'
+    example: 'What is the most beautiful destination you have ever visited?'
+  - word: 'Plan'
+    definition: 'A series of steps to be carried out or goals to be accomplished.'
+    example: 'Do you like to plan every detail of your trip?'
+  - word: 'Pack'
+    definition: 'A large indefinite number.'
+    example: 'Is it hard for you to pack your bags?'
+  - word: 'Active'
+    definition: 'Chemical agent capable of activity.'
+    example: 'Do you prefer an active holiday or a lazy one?'
+  - word: 'Relax ≠ Tense'
+    definition: 'Become less tense, rest, or take one''s ease.'
+    example: 'How do you usually relax after a busy day?'
+  - word: 'Choose'
+    definition: 'Pick out, select, or choose from a number of alternatives.'
+    example: 'How do you choose your travel destinations?'
 warm_up:
   instruction: ''
   questions:

@@ -18,9 +18,36 @@ philosophers_ledger:
   quote: '"The longer we keep our inner child alive, the longer we keep the natural gifts we were born with." : Alisa Freindlich'
   button_text: Next Page in Ledger 📖
 vocabulary:
-  - word: Inner child
-    definition: a person's childhood self, especially regarded as an active part of their adult personality.
-    example: Connecting with your inner child can provide deep insights during emotional therapy.
+  - word: 'Inner child'
+    definition: 'A person''s childhood self, especially regarded as an active part of their adult personality.'
+    example: 'Connecting with your inner child can provide deep insights during emotional therapy.'
+  - word: 'Natural'
+    definition: 'Someone regarded as certain to succeed.'
+    example: 'The rapid speed of modern urbanization will eventually destroy our connection with the natural world.'
+  - word: 'Talent'
+    definition: 'Natural abilities or qualities.'
+    example: 'Future educational systems will prioritize the cultivation of individual talent over traditional academic skills.'
+  - word: 'Alive ≠ Dead'
+    definition: 'Possessing life.'
+    example: 'As artificial intelligence advances, machines will exhibit a superior capacity to make humans feel fully alive.'
+  - word: 'Gift'
+    definition: 'Something acquired without compensation.'
+    example: 'In the coming decades, possessing a natural gift will become a highly commercialized luxury commodity.'
+  - word: 'Preserve'
+    definition: 'A domain that seems to be specially reserved for someone.'
+    example: 'The survival of human civilization will depend on our collective ability to preserve our emotional authenticity.'
+  - word: 'Curiosity ≠ Indifference'
+    definition: 'A state in which you want to learn more about something.'
+    example: 'Future generations will look back at our current suppression of childhood curiosity with deep skepticism.'
+  - word: 'Sincerity'
+    definition: 'An earnest and sincere feeling.'
+    example: 'Global digital connectivity will make true sincerity incredibly difficult to maintain in the future.'
+  - word: 'Imagination ≠ Reality'
+    definition: 'The formation of a mental image of something that is not perceived as real and is not present to the senses.'
+    example: 'In the future, social status will be determined by a person''s capacity for creative imagination rather than wealth.'
+  - word: 'Wonder ≠ Boredom'
+    definition: 'The feeling aroused by something strange and surprising.'
+    example: 'A world fully governed by logic will have no space left for the mystery of wonder.'
 warm_up:
   instruction: ''
   questions:

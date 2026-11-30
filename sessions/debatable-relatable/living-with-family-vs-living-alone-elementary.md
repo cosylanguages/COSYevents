@@ -13,9 +13,36 @@ theme: Home &amp; Daily Habits
 hero_background: 'linear-gradient(135deg, #2E7D32, #1B5E20);'
 description: <p>An Elementary (A2) conversation comparing living with family versus living alone. Practice comparative adjectives, simple household vocabulary, and daily routines.</p>
 vocabulary:
-  - word: Alone ≠ together
-    definition: without other people around.
-    example: She lives alone in a small apartment.
+  - word: 'Alone ≠ together'
+    definition: 'Without other people around.'
+    example: 'She lives alone in a small apartment.'
+  - word: 'Rent'
+    definition: 'A payment or series of payments made by the lessee to an owner for use of some property, facility, equipment, or service.'
+    example: 'The rent is too high for a small flat.'
+  - word: 'Quiet'
+    definition: 'A period of calm weather.'
+    example: 'Living in a quiet home environment improves daily mental health.'
+  - word: 'Share'
+    definition: 'Assets belonging to or due to or contributed by an individual person or group.'
+    example: 'Family members should always share household chores equally.'
+  - word: 'Clean'
+    definition: 'A weightlift in which the barbell is lifted to shoulder height and then jerked overhead.'
+    example: 'Learning to clean and manage a home is a necessary life skill for everyone.'
+  - word: 'Cook'
+    definition: 'Someone who cooks food.'
+    example: 'Learning how to cook healthy meals saves money and improves health.'
+  - word: 'Free'
+    definition: 'People who are free.'
+    example: 'Having your own free time without interruption is essential for happiness.'
+  - word: 'Space'
+    definition: 'The unlimited expanse in which everything is located.'
+    example: 'Every adult needs personal space that nobody else can enter without asking.'
+  - word: 'Family'
+    definition: 'A social unit living together.'
+    example: 'Sharing a home with family is much better than renting an apartment with strangers.'
+  - word: 'House'
+    definition: 'A dwelling that serves as living quarters for one or more families.'
+    example: 'How do you split monthly house rent and utility bills with flatmates?'
 warm_up:
   instruction: ''
   questions:

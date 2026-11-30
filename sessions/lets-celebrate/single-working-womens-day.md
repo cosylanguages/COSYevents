@@ -12,9 +12,36 @@ level: Intermediate (B1)
 hero_background: 'linear-gradient(135deg, #BA7517, #5c390b);'
 description: <p>This session celebrates Single Working Women's Day, focusing on the achievements, independence, and unique journeys of unmarried women in the modern workforce. We will discuss the positive shift toward self-sufficiency and the social supports necessary to help single working women thrive. Join us for an inspiring discussion about career ambitions, balancing life alone, and breaking old social stereotypes.</p>
 vocabulary:
-  - word: Independence ≠ dependence
-    definition: the state of being free from outside control ≠ relying on others for support.
-    example: Living alone taught her the value of financial independence over domestic dependence.
+  - word: 'Independence ≠ dependence'
+    definition: 'The state of being free from outside control ≠ relying on others for support.'
+    example: 'Living alone taught her the value of financial independence over domestic dependence.'
+  - word: 'Empowerment'
+    definition: 'The act of conferring legality or sanction or formal warrant.'
+    example: 'True empowerment in the corporate world is impossible as long as success is measured solely by the number of hours spent at a desk.'
+  - word: 'Self-sufficiency'
+    definition: 'The ability to meet one''s own needs without help.'
+    example: 'The rise of extreme self-sufficiency is slowly destroying traditional family values and creating a lonely, disconnected society.'
+  - word: 'Glass ceiling'
+    definition: 'An invisible barrier that stops some people from advancing at work.'
+    example: 'The invisible glass ceiling exists primarily because of historic, unconscious bias rather than a lack of qualified female candidates.'
+  - word: 'Solidarity'
+    definition: 'A union of interests or purposes or sympathies among members of a group.'
+    example: 'Genuine solidarity among coworkers is impossible in highly competitive, bonus-driven corporate environments.'
+  - word: 'Stereotype'
+    definition: 'A conventional or formulaic conception or image.'
+    example: 'Media representation still reinforces the harmful stereotype that successful working women are cold and unemotional.'
+  - word: 'Work-life balance'
+    definition: 'The relative importance of, or time taken by, work and personal life to a particular individual.'
+    example: 'Achieving a perfect work-life balance is a complete myth created by marketing departments to sell productivity apps.'
+  - word: 'Maternity leave'
+    definition: 'A leave of absence from a job for a mother to care of a baby.'
+    example: 'Providing generous, paid maternity leave should be treated as an essential societal investment rather than an expense for businesses.'
+  - word: 'Equality ≠ Inequality'
+    definition: 'The quality of being the same in quantity or measure or value or status.'
+    example: 'The team works for equality at work and at home.'
+  - word: 'Career'
+    definition: 'The particular occupation for which you are trained.'
+    example: 'In the future, the concept of a "lifetime career" will disappear, making professional independence a basic survival skill for everyone.'
 warm_up:
   instruction: ''
   questions:

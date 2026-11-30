@@ -18,9 +18,36 @@ celebrate_theme:
   signature_treat: Spicy street food delicacies
   linguistic_focus: Speculative Conditional Clauses
 vocabulary:
-  - word: Pandemonium
-    definition: wild and noisy disorder or confusion; uproar.
-    example: Total pandemonium broke out when the participants of Pandemonium Day began greeting strangers with songs.
+  - word: 'Pandemonium'
+    definition: 'Wild and noisy disorder or confusion; uproar.'
+    example: 'Total pandemonium broke out when the participants of Pandemonium Day began greeting strangers with songs.'
+  - word: 'Chaos'
+    definition: 'A state of extreme confusion and disorder.'
+    example: 'If urban planners had prioritized sterile efficiency, our neighborhoods would have lost the happy accidents that thrive in creative chaos.'
+  - word: 'Order'
+    definition: '(often plural) a command given by a superior (e.g., a military or law enforcement officer) that must be obeyed.'
+    example: 'If our ancestors had lived in absolute chaos without any social order, how would modern civilization have developed differently?'
+  - word: 'Spontaneous ≠ Induced'
+    definition: 'Happening or arising without apparent external cause.'
+    example: 'If society had not forced us into rigid schedules, we would be living far more spontaneous, stress-free lives today.'
+  - word: 'Unpredictable ≠ Predictable'
+    definition: 'Not capable of being foretold.'
+    example: 'If calendar systems had never been invented, our daily interactions would have remained delightfully unpredictable and adventurous.'
+  - word: 'Disorder'
+    definition: 'A physical condition in which there is a disturbance of normal functioning.'
+    example: 'If the world''s most successful startups had been obsessed with cleanliness, their creative disorder would never have produced revolutionary ideas.'
+  - word: 'Friction'
+    definition: 'A state of conflict between persons.'
+    example: 'If team members had never clashed or experienced creative friction, the final product would have been incredibly boring and predictable.'
+  - word: 'Spontaneity'
+    definition: 'The quality of being spontaneous and coming from natural feelings without constraint.'
+    example: 'If school systems had incorporated weekly classes dedicated to pure spontaneity, children would have grown up much more resilient.'
+  - word: 'Structure'
+    definition: 'A thing constructed; a complex entity constructed of many parts.'
+    example: 'If early humans had refused to build any hierarchical structure, we would still be living in small cooperative bands without states.'
+  - word: 'Hectic'
+    definition: 'Marked by intense agitation or emotion.'
+    example: 'If families had not abandoned their hectic routines during holidays, they would have missed the true joy of doing absolutely nothing.'
 warm_up:
   instruction: ''
   questions:

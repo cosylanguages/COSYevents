@@ -13,9 +13,36 @@ theme: Economics &amp; Aging
 hero_background: 'linear-gradient(135deg, #2E7D32, #1B5E20);'
 description: <p>A balanced B1 debate on retirement. We analyze financial security, identity loss, pension systems, inflation risks, and finding purpose after a career.</p>
 vocabulary:
-  - word: Retirement ≠ career
-    definition: the act of leaving one's job and ceasing to work permanently.
-    example: Early retirement requires disciplined financial planning.
+  - word: 'Retirement ≠ career'
+    definition: 'The act of leaving one''s job and ceasing to work permanently.'
+    example: 'Early retirement requires disciplined financial planning.'
+  - word: 'Pension plan'
+    definition: 'A plan for setting aside money to be spent after retirement.'
+    example: 'Relying solely on a state pension plan is a risky financial decision today.'
+  - word: 'Inflation ≠ Deflation'
+    definition: 'A general and progressive increase in prices.'
+    example: 'Persistent global inflation will force future generations to work past seventy.'
+  - word: 'Identity ≠ Anonymity'
+    definition: 'The distinct personality of an individual regarded as a persisting entity.'
+    example: 'Her identity is shaped by family, language, and culture.'
+  - word: 'Purpose'
+    definition: 'An anticipated outcome that is intended or that guides your planned actions.'
+    example: 'Discovering a strong personal purpose is more important than accumulating wealth.'
+  - word: 'Anxiety'
+    definition: '(psychiatry) a relatively permanent state of worry and nervousness occurring in a variety of mental disorders, usually accompanied by compulsive behavior or attacks of panic.'
+    example: 'Overcoming retirement anxiety requires careful psychological preparation before leaving work.'
+  - word: 'Longevity'
+    definition: 'Duration of service.'
+    example: 'Extended human longevity will make traditional full-stop retirement obsolete.'
+  - word: 'Contributions'
+    definition: 'The part played by a person in bringing about a result.'
+    example: 'Older adults make more significant civic contributions through mentoring than young workers.'
+  - word: 'Lifestyle'
+    definition: 'A manner of living that reflects the person''s values and attitudes.'
+    example: 'Maintaining an active social lifestyle protects seniors against cognitive decline.'
+  - word: 'Savings ≠ Debt'
+    definition: 'A fund of money put by as a reserve.'
+    example: 'He used his savings to pay for the course.'
 warm_up:
   instruction: ''
   questions:
