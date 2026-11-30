@@ -23,6 +23,7 @@ KARAOKE_CHALLENGES = KARAOKE / "challenges"
 CHALLENGE_MARKER = "<!-- karaoke-challenge-themes:v1 -->"
 CHALLENGE_LOCALIZED_MARKER = "<!-- karaoke-challenge-themes-localized:v1 -->"
 KARAOKE_ROOT_LOCALIZED_MARKER = "<!-- karaoke-root-themes-localized:v1 -->"
+CINEMA_MARKER = "<!-- cinema-themes:v1 -->"
 
 SPEAKING_GENERIC = [
     "important in everyday life",
@@ -280,6 +281,45 @@ def check_karaoke_roots_localized() -> list[str]:
     return problems
 
 
+def cinema_section(page: str, start_id: str) -> str:
+    start = page.find(f'id="{start_id}"')
+    if start < 0:
+        return ""
+    following = re.search(r'id="s-[^"]+"', page[start + 1:])
+    end = start + 1 + following.start() if following else len(page)
+    return page[start:end]
+
+
+def check_cinema_themes() -> list[str]:
+    problems = []
+    for path in sorted((ROOT / "sessions" / "cinema-club").glob("*.html")):
+        page = path.read_text(encoding="utf-8")
+        theme_match = re.search(r"<h4[^>]*>Thematic Focus</h4>\s*<p[^>]*>(.*?)</p>", page, re.S)
+        if not theme_match:
+            continue
+        theme = text(theme_match.group(1)).rstrip(" .;:")
+        if CINEMA_MARKER not in page:
+            problems.append(f"{path.relative_to(ROOT)}: missing cinema theme marker")
+            continue
+        r1 = cinema_section(page, "s-r1")
+        r2 = cinema_section(page, "s-r2")
+        if not r1 or not r2:
+            problems.append(f"{path.relative_to(ROOT)}: missing cinema rounds")
+            continue
+        if theme.lower() not in text(r1).lower():
+            problems.append(f"{path.relative_to(ROOT)} Round 1: thematic focus missing")
+        if theme.lower() not in text(r2).lower():
+            problems.append(f"{path.relative_to(ROOT)} Round 2: thematic focus missing")
+        words = vocab_words(page)[:10]
+        if not has_vocab(r1, words):
+            problems.append(f"{path.relative_to(ROOT)} Round 1: fewer than 5 target words")
+        if not has_vocab(r2, words):
+            problems.append(f"{path.relative_to(ROOT)} Round 2: fewer than 5 target words")
+        if "the film's themes" in page:
+            problems.append(f"{path.relative_to(ROOT)}: generic “the film's themes” phrase")
+    return problems
+
+
 def check_generic() -> list[str]:
     problems = []
     for directory, phrases in ((d, SPEAKING_GENERIC) for d in SPEAKING):
@@ -309,7 +349,7 @@ def check_generic() -> list[str]:
 
 
 def main() -> int:
-    problems = check_speaking() + check_cinema() + check_karaoke() + check_karaoke_challenges() + check_karaoke_challenges_localized() + check_karaoke_roots_localized() + check_generic()
+    problems = check_speaking() + check_cinema() + check_karaoke() + check_karaoke_challenges() + check_karaoke_challenges_localized() + check_karaoke_roots_localized() + check_cinema_themes() + check_generic()
     if problems:
         print("Round quality check failed:")
         for problem in problems:

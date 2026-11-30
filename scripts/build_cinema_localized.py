@@ -7,6 +7,7 @@ import sys
 from pathlib import Path
 
 from cinema_localized_data import PROMPTS, UI
+from rewrite_cinema_themes import APPEND_R1, APPEND_R2
 
 ROOT = Path(__file__).resolve().parent.parent
 DATA = ROOT / "data" / "cinema-localized.json"
@@ -47,11 +48,18 @@ def render_part(part, film, ui, label, instruction, badge):
         protagonist=esc(film["protagonist"]), conflict=esc(film["conflict"]),
         secondary=esc(film["secondary"]),
     )
+    theme = esc(film["thematic_focus"].rstrip(" .;:"))
+    prompts = PROMPTS[film["lang"]][part]
     rows = []
-    for i, (main, personal) in enumerate(PROMPTS[film["lang"]][part]):
+    for i, (main, personal) in enumerate(prompts):
         ctx["theme"] = esc(film["vocab"][i]["term"])
         ctx["slang"] = esc(film["vocab"][i]["term"])
-        rows.append(prompt_item(main.format(**ctx), personal.format(**ctx)))
+        main_text = main.format(**ctx)
+        if part == "part1" and i == len(prompts) - 1:
+            main_text += " " + APPEND_R1[film["lang"]].format(theme=theme)
+        elif part == "part2" and i == 0:
+            main_text += " " + APPEND_R2[film["lang"]].format(theme=theme)
+        rows.append(prompt_item(main_text, personal.format(**ctx)))
     rid = "r1" if part == "part1" else "r2"
     block = "round-1" if part == "part1" else "round-2"
     bg = "#E1F5EE" if part == "part1" else "#EAF3DE"
@@ -100,6 +108,7 @@ def render_page(film):
 <meta name="description" content="{title} — {variety} • {level}. {ui['club']}. {ui['meta_description']}"/>
 <link rel="icon" href="../../shared/images/logo.png">
 <link rel="stylesheet" href="../../shared/css/dark-fixes.css">
+<!-- cinema-themes:v1 -->
 </head>
 <body class="theme-cinema" data-product="social">
 <nav id="cosy-nav"></nav>
