@@ -334,6 +334,14 @@ Session pages still carry flag emoji in their "Languages" metadata because that
 text comes from session data. Converting it means changing the data and the
 generators together, so it is a separate job.
 
+The switcher is built by script and its stylesheet is injected by the same
+script, so a visitor without JavaScript saw an empty box and no way to change
+language. The thirteen pages that carry `[data-ce-lang-switcher]` hold a
+`<noscript>` sibling with plain links and their own inline `<style>`: the
+stylesheet has to travel with the markup, because `lang.css` only arrives with
+the script. Add the block when a new page gains a switcher, and keep the link
+prefix right for the page's depth.
+
 ## Headings
 
 Headings describe structure only. A session deck nests as `h1` (session title)
