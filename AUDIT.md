@@ -5,6 +5,11 @@
 **Repository:** COSYevents (`cosylanguages/COSYevents`)
 **Status:** REMEDIATED — all identified defects are fixed; 11 unsupported citations were removed and their claims still need editorial re-sourcing
 
+> The counts below describe the tree on the audit date. Content has grown since
+> (the session folders alone now hold 796 pages against the 642 recorded here),
+> so treat the structural findings as the record and take numbers from the live
+> sources: `data/sessions.json` and `node scripts/verify_catalog.js`.
+
 ---
 
 ## Executive Summary
