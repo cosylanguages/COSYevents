@@ -40,7 +40,7 @@
         celebration: "Let's Celebrate",
         science: 'Keeping Up with Science',
         music: 'Karaoke Club',
-        film: 'Cinema Nights'
+        film: 'Cinema Club'
       }
     },
     fr: {
@@ -66,7 +66,7 @@
         celebration: 'Let\'s Celebrate',
         science: 'Keeping Up with Science',
         music: 'Karaoke Club',
-        film: 'Cinema Nights'
+        film: 'Club Cinéma'
       }
     },
     it: {
@@ -92,7 +92,7 @@
         celebration: 'Let\'s Celebrate',
         science: 'Keeping Up with Science',
         music: 'Karaoke Club',
-        film: 'Cinema Nights'
+        film: 'Club Cinema'
       }
     },
     ru: {
@@ -118,7 +118,7 @@
         celebration: 'Let\'s Celebrate',
         science: 'Keeping Up with Science',
         music: 'Karaoke Club',
-        film: 'Cinema Nights'
+        film: 'Киноклуб'
       }
     },
     el: {
@@ -144,7 +144,7 @@
         celebration: 'Let\'s Celebrate',
         science: 'Keeping Up with Science',
         music: 'Karaoke Club',
-        film: 'Cinema Nights'
+        film: 'Κινηματογραφική Λέσχη'
       }
     }
   };
