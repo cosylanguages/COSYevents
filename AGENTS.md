@@ -250,6 +250,11 @@ and the event cards print that field verbatim. The feed does not trust it: it
 converts from `Europe/Paris` and writes UTC. `DTSTAMP` is the latest event
 start, not the build time, so an unchanged data file produces an unchanged feed.
 
+`available_seats` and `max_capacity` are in the data but nothing renders them.
+Showing "6 of 10 seats free" means keeping that number true after every session,
+which is exactly how the old hand-written banner went stale; render them only
+alongside a live source.
+
 ## Method page
 
 `how-we-teach.html` states the pedagogy the decks already implement: one
