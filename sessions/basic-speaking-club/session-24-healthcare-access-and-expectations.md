@@ -90,16 +90,16 @@ rounds:
     goal: Recognise and say ten core words.
     frame: I want an appointment. / I have a pain here.
     items:
-      - main: 'Which word is more useful for you: "doctor" or "appointment"? Say why.'
-        personal: When did you last use "doctor" in a real conversation?
-      - main: Use "hospital" in a true sentence about your week.
-        personal: What makes "hospital" easy or hard for you to remember?
-      - main: 'Finish the statement: "pharmacy" matters because ...'
-        personal: Who in your life would use "pharmacy" most often?
-      - main: Which two words in this round are easiest to confuse? Explain the difference.
-        personal: Which word would you like to use more confidently?
-      - main: 'Do you agree or disagree: you can learn "wait" without translating it.'
-        personal: What memory or picture helps you remember "wait"?
+      - main: In “Healthcare Access & Expectations”, do “doctor” and “appointment” belong in the same category? Use the definitions (“The person who helps sick people.” / “A time you agree for a visit.”) to explain your answer.
+        personal: Which of the two would you use first in “book an appointment”?
+      - main: Put “hospital” and “pharmacy” into one sentence about “How easy is it to see a doctor where you live? Why”. Then say which word does more work.
+        personal: 'Which word is easier to pronounce: “hospital” or “pharmacy”?'
+      - main: Explain “wait” without saying the word. Your partner guesses. Then do the same with “medicine”.
+        personal: 'Which definition was harder to explain: “wait” or “medicine”? Why?'
+      - main: The examples are “Are you open on Sunday?” for “open” and “My back hurts.” for “hurt”. Which one sounds more like real speech? Replace “closed” with “help” in one of them and say what changes.
+        personal: What picture or memory helps you remember “open”?
+      - main: Choose three words from today that you would need in “Student A works at a clinic. Student B calls to book a visit.”. Say why each one matters.
+        personal: Which word from the ten would you like to use more confidently?
   - round: 2
     title: Discussion + opinion chunks
     minutes: 10
@@ -107,62 +107,62 @@ rounds:
     frame: I think… / For me… / It is good. / It is bad.
     items:
       - main: How easy is it to see a doctor where you live? Why?
-        personal: What is your own experience with healthcare access & expectations?
-      - main: Why is healthcare access & expectations important in everyday life?
-        personal: Who do you talk to about healthcare access & expectations?
-      - main: 'Do you agree or disagree: Healthcare Access & Expectations is mostly a matter of habit.'
-        personal: Which habit would you like to change?
-      - main: 'Finish the statement: "For me, healthcare access & expectations is ..."'
-        personal: What would you change about your own healthcare access & expectations?
-      - main: 'Discuss this view: "I feel it is difficult because the doctor is very busy." Do you agree?'
-        personal: What is one small thing you could try this week?
+        personal: 'Which word from today helps you answer: “doctor”, “appointment”, or “hospital”? Use it in your answer.'
+      - main: The model answer is “I feel it is difficult because the doctor is very busy.”. Replace one word in it with “pharmacy” or “wait”. Does the meaning change?
+        personal: Which version sounds more like you?
+      - main: Some people say “I feel it is difficult because the doctor is very busy.”. Which word from today (“medicine” or “open”) would you use to challenge or support that view?
+        personal: What would change your mind?
+      - main: Tell a short story about “Healthcare Access & Expectations” using “closed”, “hurt”, and “help”. It can be real or invented.
+        personal: Which word was hardest to fit into the story?
+      - main: Which of the ten words is the most controversial in a discussion about “Healthcare Access & Expectations”? Choose one and explain why.
+        personal: Who would disagree with you?
   - round: 3
     title: This or that + preference chunks
     minutes: 8
     goal: Choose between two options and say why.
     frame: I prefer… / I like [A] more than [B]. / [A] is better for me.
     items:
-      - main: 'Which do you prefer: a doctor near home or a big hospital? Why?'
-        personal: What does that choice say about your personality?
-      - main: 'Which do you prefer: a morning appointment or an evening appointment? Why?'
-        personal: Has that preference changed in the last five years?
-      - main: 'Which do you prefer: call first or go in person? Why?'
-        personal: Who in your life would choose differently?
-      - main: 'Finish the statement: "I would choose ... because ..."'
-        personal: What would make you change your mind?
-      - main: 'Do you agree or disagree: Healthcare Access & Expectations is a matter of personal taste.'
-        personal: How would you explain your choice to a friend?
+      - main: 'Which do you prefer: a doctor near home or a big hospital? Use “doctor” and “appointment” in your reason.'
+        personal: What would someone who chose the opposite say about “doctor”?
+      - main: 'Which do you prefer: a morning appointment or an evening appointment? Use “hospital” in your reason.'
+        personal: Has “hospital” always been important to you?
+      - main: 'Which do you prefer: call first or go in person? Use “pharmacy” and “wait” to compare the two sides.'
+        personal: Which side would matter more in “book an appointment”?
+      - main: Rank the three choices by how much “medicine” matters to you. Explain your ranking with “open”.
+        personal: What would change your ranking?
+      - main: If you had to give up “closed” or “hurt” for a month, which would you keep? Use “help” in your answer.
+        personal: What would you miss most?
   - round: 4
     title: Real-life mini-action
     minutes: 15
     goal: Complete a short real-life exchange.
     frame: Hello. I want an appointment.
     items:
-      - main: 'Roleplay: Student A works at a clinic. Student B calls to book a visit.'
+      - main: 'Roleplay: Student A works at a clinic. Student B calls to book a visit. Before you start, choose two words your character would definitely use from “doctor”, “appointment”, “hospital”, “pharmacy”. Say why.'
         personal: Have you ever been in a similar situation?
-      - main: What would you say first in this situation?
-        personal: What is easy or difficult for you in this role?
-      - main: Which phrase from the frame box fits best? Why?
-        personal: Which phrase would you really use?
-      - main: How would you ask a follow-up question?
-        personal: How do you feel when you have to do this in English?
-      - main: What could go wrong, and how would you repair it?
-        personal: What will you say next time?
+      - main: In this roleplay, when would you use “wait”? Give the exact line.
+        personal: Which frame from the box fits that line?
+      - main: Your partner uses “medicine” in a way you did not expect. How do you respond with “open”?
+        personal: How do you feel when you have to improvise in English?
+      - main: 'After the roleplay, which word was most useful: “closed” or “hurt”? Explain with an example from your conversation.'
+        personal: What would you say differently next time?
+      - main: Rewrite the scenario so that “help” becomes the main problem. How does the conversation change?
+        personal: Which version was more interesting?
   - round: 5
     title: Looking ahead
     minutes: 8
     goal: Say one simple plan.
     frame: Next week, I will… / Tomorrow, I want to…
     items:
-      - main: When will you go to the doctor next?
+      - main: Use the future prompt “When will you go to the doctor next?” and include “doctor” and “appointment” in your answer.
         personal: What are you looking forward to?
-      - main: What do you want to ask about?
+      - main: Use “What do you want to ask about?” and include “hospital”. Then add one condition with “pharmacy”.
         personal: What might get in the way?
-      - main: What is one thing you will not do next week? Why?
-        personal: Who can help you?
-      - main: 'Finish the statement: "Next month, I hope ..."'
-        personal: How will you feel when you finish?
-      - main: 'Do you agree or disagree: small plans are better than big plans.'
+      - main: What will you avoid next week so that “wait” does not become a problem? Use “medicine” in your reason.
+        personal: Who can help you keep that boundary?
+      - main: 'Imagine “Healthcare Access & Expectations” in five years. Which of these words will still matter: “open”, “closed”, “hurt”? Why?'
+        personal: Which word might disappear?
+      - main: 'Finish this sentence with “help”: “Next month, I hope ... because ...”'
         personal: What is your first step?
   - round: 6
     title: Outro & takeaway
@@ -170,15 +170,15 @@ rounds:
     goal: Keep one word and one small goal.
     frame: One word + one appointment you need this month.
     items:
-      - main: Which self-check statement is easiest? Which is hardest?
+      - main: 'Which of the ten words was easiest to use today: “doctor”, “appointment”, or “hospital”? Say a sentence with it.'
         personal: How do you feel about your speaking today?
-      - main: What is one sentence you are proud of from today?
+      - main: 'Which word was hardest: “pharmacy”, “wait”, or “medicine”? What will you do to remember it?'
         personal: What helped you most?
-      - main: Which word or phrase will you keep?
+      - main: Use “open” and “closed” in one sentence you are proud of from today.
+        personal: What made that sentence work?
+      - main: Look at the self-check. Which statement can you now do because of “hurt”? Which one still needs “help”?
         personal: What will you practise before the next session?
-      - main: What will you do differently next time?
-        personal: Who can you practise with?
-      - main: 'Finish the statement: "Today I learned ..."'
+      - main: 'Finish the statement: “Today I learned ... and I will use “doctor” when ...”'
         personal: What is your one small goal?
 mistakes: []
 ---
@@ -212,31 +212,31 @@ Warm-up: Point to the body words: head, stomach, throat, back. Say them with you
 
 Say it: I want an appointment. / I have a pain here.
 
-1. **Main:** Which word is more useful for you: "doctor" or "appointment"? Say why.
-   **Personal:** When did you last use "doctor" in a real conversation?
-2. **Main:** Use "hospital" in a true sentence about your week.
-   **Personal:** What makes "hospital" easy or hard for you to remember?
-3. **Main:** Finish the statement: "pharmacy" matters because ...
-   **Personal:** Who in your life would use "pharmacy" most often?
-4. **Main:** Which two words in this round are easiest to confuse? Explain the difference.
-   **Personal:** Which word would you like to use more confidently?
-5. **Main:** Do you agree or disagree: you can learn "wait" without translating it.
-   **Personal:** What memory or picture helps you remember "wait"?
+1. **Main:** In “Healthcare Access & Expectations”, do “doctor” and “appointment” belong in the same category? Use the definitions (“The person who helps sick people.” / “A time you agree for a visit.”) to explain your answer.
+   **Personal:** Which of the two would you use first in “book an appointment”?
+2. **Main:** Put “hospital” and “pharmacy” into one sentence about “How easy is it to see a doctor where you live? Why”. Then say which word does more work.
+   **Personal:** Which word is easier to pronounce: “hospital” or “pharmacy”?
+3. **Main:** Explain “wait” without saying the word. Your partner guesses. Then do the same with “medicine”.
+   **Personal:** Which definition was harder to explain: “wait” or “medicine”? Why?
+4. **Main:** The examples are “Are you open on Sunday?” for “open” and “My back hurts.” for “hurt”. Which one sounds more like real speech? Replace “closed” with “help” in one of them and say what changes.
+   **Personal:** What picture or memory helps you remember “open”?
+5. **Main:** Choose three words from today that you would need in “Student A works at a clinic. Student B calls to book a visit.”. Say why each one matters.
+   **Personal:** Which word from the ten would you like to use more confidently?
 
 ## Round 2 — Discussion + opinion chunks (10 min)
 
 Frames: I think… / For me… / It is good. / It is bad.
 
 1. **Main:** How easy is it to see a doctor where you live? Why?
-   **Personal:** What is your own experience with healthcare access & expectations?
-2. **Main:** Why is healthcare access & expectations important in everyday life?
-   **Personal:** Who do you talk to about healthcare access & expectations?
-3. **Main:** Do you agree or disagree: Healthcare Access & Expectations is mostly a matter of habit.
-   **Personal:** Which habit would you like to change?
-4. **Main:** Finish the statement: "For me, healthcare access & expectations is ..."
-   **Personal:** What would you change about your own healthcare access & expectations?
-5. **Main:** Discuss this view: "I feel it is difficult because the doctor is very busy." Do you agree?
-   **Personal:** What is one small thing you could try this week?
+   **Personal:** Which word from today helps you answer: “doctor”, “appointment”, or “hospital”? Use it in your answer.
+2. **Main:** The model answer is “I feel it is difficult because the doctor is very busy.”. Replace one word in it with “pharmacy” or “wait”. Does the meaning change?
+   **Personal:** Which version sounds more like you?
+3. **Main:** Some people say “I feel it is difficult because the doctor is very busy.”. Which word from today (“medicine” or “open”) would you use to challenge or support that view?
+   **Personal:** What would change your mind?
+4. **Main:** Tell a short story about “Healthcare Access & Expectations” using “closed”, “hurt”, and “help”. It can be real or invented.
+   **Personal:** Which word was hardest to fit into the story?
+5. **Main:** Which of the ten words is the most controversial in a discussion about “Healthcare Access & Expectations”? Choose one and explain why.
+   **Personal:** Who would disagree with you?
 
 Model: I feel it is difficult because the doctor is very busy.
 
@@ -246,16 +246,16 @@ Care note: Personal stories are optional. You can pass or use a fictional exampl
 
 Frames: I prefer… / I like [A] more than [B]. / [A] is better for me.
 
-1. **Main:** Which do you prefer: a doctor near home or a big hospital? Why?
-   **Personal:** What does that choice say about your personality?
-2. **Main:** Which do you prefer: a morning appointment or an evening appointment? Why?
-   **Personal:** Has that preference changed in the last five years?
-3. **Main:** Which do you prefer: call first or go in person? Why?
-   **Personal:** Who in your life would choose differently?
-4. **Main:** Finish the statement: "I would choose ... because ..."
-   **Personal:** What would make you change your mind?
-5. **Main:** Do you agree or disagree: Healthcare Access & Expectations is a matter of personal taste.
-   **Personal:** How would you explain your choice to a friend?
+1. **Main:** Which do you prefer: a doctor near home or a big hospital? Use “doctor” and “appointment” in your reason.
+   **Personal:** What would someone who chose the opposite say about “doctor”?
+2. **Main:** Which do you prefer: a morning appointment or an evening appointment? Use “hospital” in your reason.
+   **Personal:** Has “hospital” always been important to you?
+3. **Main:** Which do you prefer: call first or go in person? Use “pharmacy” and “wait” to compare the two sides.
+   **Personal:** Which side would matter more in “book an appointment”?
+4. **Main:** Rank the three choices by how much “medicine” matters to you. Explain your ranking with “open”.
+   **Personal:** What would change your ranking?
+5. **Main:** If you had to give up “closed” or “hurt” for a month, which would you keep? Use “help” in your answer.
+   **Personal:** What would you miss most?
 
 Example: I prefer a morning appointment because I work in the evening.
 
@@ -263,16 +263,16 @@ Quick play: Two truths and a lie about Healthcare Access & Expectations. Your gr
 
 ## Round 4 — Real-life mini-action: book an appointment (15 min)
 
-1. **Main:** Roleplay: Student A works at a clinic. Student B calls to book a visit.
+1. **Main:** Roleplay: Student A works at a clinic. Student B calls to book a visit. Before you start, choose two words your character would definitely use from “doctor”, “appointment”, “hospital”, “pharmacy”. Say why.
    **Personal:** Have you ever been in a similar situation?
-2. **Main:** What would you say first in this situation?
-   **Personal:** What is easy or difficult for you in this role?
-3. **Main:** Which phrase from the frame box fits best? Why?
-   **Personal:** Which phrase would you really use?
-4. **Main:** How would you ask a follow-up question?
-   **Personal:** How do you feel when you have to do this in English?
-5. **Main:** What could go wrong, and how would you repair it?
-   **Personal:** What will you say next time?
+2. **Main:** In this roleplay, when would you use “wait”? Give the exact line.
+   **Personal:** Which frame from the box fits that line?
+3. **Main:** Your partner uses “medicine” in a way you did not expect. How do you respond with “open”?
+   **Personal:** How do you feel when you have to improvise in English?
+4. **Main:** After the roleplay, which word was most useful: “closed” or “hurt”? Explain with an example from your conversation.
+   **Personal:** What would you say differently next time?
+5. **Main:** Rewrite the scenario so that “help” becomes the main problem. How does the conversation change?
+   **Personal:** Which version was more interesting?
 
 Useful frames:
 - Hello. I want an appointment.
@@ -288,15 +288,15 @@ Host script: Show the model with one pair (2 min). Breakout rooms of 2 (5 min). 
 
 Frames: Next week, I will… / Tomorrow, I want to…
 
-1. **Main:** When will you go to the doctor next?
+1. **Main:** Use the future prompt “When will you go to the doctor next?” and include “doctor” and “appointment” in your answer.
    **Personal:** What are you looking forward to?
-2. **Main:** What do you want to ask about?
+2. **Main:** Use “What do you want to ask about?” and include “hospital”. Then add one condition with “pharmacy”.
    **Personal:** What might get in the way?
-3. **Main:** What is one thing you will not do next week? Why?
-   **Personal:** Who can help you?
-4. **Main:** Finish the statement: "Next month, I hope ..."
-   **Personal:** How will you feel when you finish?
-5. **Main:** Do you agree or disagree: small plans are better than big plans.
+3. **Main:** What will you avoid next week so that “wait” does not become a problem? Use “medicine” in your reason.
+   **Personal:** Who can help you keep that boundary?
+4. **Main:** Imagine “Healthcare Access & Expectations” in five years. Which of these words will still matter: “open”, “closed”, “hurt”? Why?
+   **Personal:** Which word might disappear?
+5. **Main:** Finish this sentence with “help”: “Next month, I hope ... because ...”
    **Personal:** What is your first step?
 
 Model: Next week I will go to the pharmacy and then to the doctor.
@@ -305,15 +305,15 @@ Model: Next week I will go to the pharmacy and then to the doctor.
 
 One word + one appointment you need this month.
 
-1. **Main:** Which self-check statement is easiest? Which is hardest?
+1. **Main:** Which of the ten words was easiest to use today: “doctor”, “appointment”, or “hospital”? Say a sentence with it.
    **Personal:** How do you feel about your speaking today?
-2. **Main:** What is one sentence you are proud of from today?
+2. **Main:** Which word was hardest: “pharmacy”, “wait”, or “medicine”? What will you do to remember it?
    **Personal:** What helped you most?
-3. **Main:** Which word or phrase will you keep?
+3. **Main:** Use “open” and “closed” in one sentence you are proud of from today.
+   **Personal:** What made that sentence work?
+4. **Main:** Look at the self-check. Which statement can you now do because of “hurt”? Which one still needs “help”?
    **Personal:** What will you practise before the next session?
-4. **Main:** What will you do differently next time?
-   **Personal:** Who can you practise with?
-5. **Main:** Finish the statement: "Today I learned ..."
+5. **Main:** Finish the statement: “Today I learned ... and I will use “doctor” when ...”
    **Personal:** What is your one small goal?
 
 Self-check — tick the statements you can do:

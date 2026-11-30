@@ -90,16 +90,16 @@ rounds:
     goal: Use ten nuanced items with precision.
     frame: One could argue that…
     items:
-      - main: 'Which word is more useful for you: "autonomy" or "recognition"? Say why.'
-        personal: When did you last use "autonomy" in a real conversation?
-      - main: Use "purpose" in a true sentence about your week.
-        personal: What makes "purpose" easy or hard for you to remember?
-      - main: 'Finish the statement: "micromanagement" matters because ...'
-        personal: Who in your life would use "micromanagement" most often?
-      - main: Which two words in this round are easiest to confuse? Explain the difference.
-        personal: Which word would you like to use more confidently?
-      - main: 'Do you agree or disagree: you can learn "career capital" without translating it.'
-        personal: What memory or picture helps you remember "career capital"?
+      - main: In “Engagement, Autonomy & the Managerial Ideal”, do “autonomy” and “recognition” belong in the same category? Use the definitions (“Freedom to decide.” / “Being noticed for good work.”) to explain your answer.
+        personal: Which of the two would you use first in “challenge an engagement survey”?
+      - main: Put “purpose” and “micromanagement” into one sentence about “When is engagement a meaningful ideal, and when is it a managerial demand”. Then say which word does more work.
+        personal: 'Which word is easier to pronounce: “purpose” or “micromanagement”?'
+      - main: Explain “career capital” without saying the word. Your partner guesses. Then do the same with “feedback”.
+        personal: 'Which definition was harder to explain: “career capital” or “feedback”? Why?'
+      - main: The examples are “Intrinsic motivation is fragile.” for “intrinsic motivation” and “Quiet quitting is a symptom.” for “quiet quitting”. Which one sounds more like real speech? Replace “work culture” with “engagement” in one of them and say what changes.
+        personal: What picture or memory helps you remember “intrinsic motivation”?
+      - main: Choose three words from today that you would need in “Student A is an HR director. Student B is an employee representative. Debate an engagement survey.”. Say why each one matters.
+        personal: Which word from the ten would you like to use more confidently?
   - round: 2
     title: Debate + rhetorical frames
     minutes: 12
@@ -107,62 +107,62 @@ rounds:
     frame: It is worth considering… / One could argue… / The way I see it… / That may be true up to a point, but…
     items:
       - main: When is engagement a meaningful ideal, and when is it a managerial demand?
-        personal: What is your own experience with engagement, autonomy & the managerial ideal?
-      - main: Why is engagement, autonomy & the managerial ideal important in everyday life?
-        personal: Who do you talk to about engagement, autonomy & the managerial ideal?
-      - main: 'Do you agree or disagree: Engagement, Autonomy & the Managerial Ideal is mostly a matter of habit.'
-        personal: Which habit would you like to change?
-      - main: 'Finish the statement: "For me, engagement, autonomy & the managerial ideal is ..."'
-        personal: What would you change about your own engagement, autonomy & the managerial ideal?
-      - main: 'Discuss this view: "It could be contended that engagement discourse often shifts responsibility onto workers while leaving structures intact." Do you agree?'
-        personal: What is one small thing you could try this week?
+        personal: 'Which word from today helps you answer: “autonomy”, “recognition”, or “purpose”? Use it in your answer.'
+      - main: The model answer is “It could be contended that engagement discourse often shifts responsibility onto workers while leaving structures intact.”. Replace one word in it with “micromanagement” or “career capital”. Does the meaning change?
+        personal: Which version sounds more like you?
+      - main: Some people say “It could be contended that engagement discourse often shifts responsibility onto workers while leaving structures intact.”. Which word from today (“feedback” or “intrinsic motivation”) would you use to challenge or support that view?
+        personal: What would change your mind?
+      - main: Tell a short story about “Engagement, Autonomy & the Managerial Ideal” using “work culture”, “quiet quitting”, and “engagement”. It can be real or invented.
+        personal: Which word was hardest to fit into the story?
+      - main: Which of the ten words is the most controversial in a discussion about “Engagement, Autonomy & the Managerial Ideal”? Choose one and explain why.
+        personal: Who would disagree with you?
   - round: 3
     title: Position choice + concession
     minutes: 10
     goal: Defend a position and concede a point.
     frame: I would favour… / I am inclined to… because… / On balance, … seems preferable because…
     items:
-      - main: 'Which do you prefer: autonomy or control? Why?'
-        personal: What does that choice say about your personality?
-      - main: 'Which do you prefer: purpose or pay? Why?'
-        personal: Has that preference changed in the last five years?
-      - main: 'Which do you prefer: engagement or compliance? Why?'
-        personal: Who in your life would choose differently?
-      - main: 'Finish the statement: "I would choose ... because ..."'
-        personal: What would make you change your mind?
-      - main: 'Do you agree or disagree: Engagement, Autonomy & the Managerial Ideal is a matter of personal taste.'
-        personal: How would you explain your choice to a friend?
+      - main: 'Which do you prefer: autonomy or control? Use “autonomy” and “recognition” in your reason.'
+        personal: What would someone who chose the opposite say about “autonomy”?
+      - main: 'Which do you prefer: purpose or pay? Use “purpose” in your reason.'
+        personal: Has “purpose” always been important to you?
+      - main: 'Which do you prefer: engagement or compliance? Use “micromanagement” and “career capital” to compare the two sides.'
+        personal: Which side would matter more in “challenge an engagement survey”?
+      - main: Rank the three choices by how much “feedback” matters to you. Explain your ranking with “intrinsic motivation”.
+        personal: What would change your ranking?
+      - main: If you had to give up “work culture” or “quiet quitting” for a month, which would you keep? Use “engagement” in your answer.
+        personal: What would you miss most?
   - round: 4
     title: Scenario / roleplay
     minutes: 15
     goal: Handle a complex scenario.
     frame: The data shows…
     items:
-      - main: 'Roleplay: Student A is an HR director. Student B is an employee representative. Debate an engagement survey.'
+      - main: 'Roleplay: Student A is an HR director. Student B is an employee representative. Debate an engagement survey. Before you start, choose two words your character would definitely use from “autonomy”, “recognition”, “purpose”, “micromanagement”. Say why.'
         personal: Have you ever been in a similar situation?
-      - main: What would you say first in this situation?
-        personal: What is easy or difficult for you in this role?
-      - main: Which phrase from the frame box fits best? Why?
-        personal: Which phrase would you really use?
-      - main: How would you ask a follow-up question?
-        personal: How do you feel when you have to do this in English?
-      - main: What could go wrong, and how would you repair it?
-        personal: What will you say next time?
+      - main: In this roleplay, when would you use “career capital”? Give the exact line.
+        personal: Which frame from the box fits that line?
+      - main: Your partner uses “feedback” in a way you did not expect. How do you respond with “intrinsic motivation”?
+        personal: How do you feel when you have to improvise in English?
+      - main: 'After the roleplay, which word was most useful: “work culture” or “quiet quitting”? Explain with an example from your conversation.'
+        personal: What would you say differently next time?
+      - main: Rewrite the scenario so that “engagement” becomes the main problem. How does the conversation change?
+        personal: Which version was more interesting?
   - round: 5
     title: Projection & implications
     minutes: 8
     goal: Project consequences and implications.
     frame: This may well… / The likely upshot is…
     items:
-      - main: How will work motivation change?
+      - main: Use the future prompt “How will work motivation change?” and include “autonomy” and “recognition” in your answer.
         personal: What are you looking forward to?
-      - main: What would you redesign?
+      - main: Use “What would you redesign?” and include “purpose”. Then add one condition with “micromanagement”.
         personal: What might get in the way?
-      - main: What is one thing you will not do next week? Why?
-        personal: Who can help you?
-      - main: 'Finish the statement: "Next month, I hope ..."'
-        personal: How will you feel when you finish?
-      - main: 'Do you agree or disagree: small plans are better than big plans.'
+      - main: What will you avoid next week so that “career capital” does not become a problem? Use “feedback” in your reason.
+        personal: Who can help you keep that boundary?
+      - main: 'Imagine “Engagement, Autonomy & the Managerial Ideal” in five years. Which of these words will still matter: “intrinsic motivation”, “work culture”, “quiet quitting”? Why?'
+        personal: Which word might disappear?
+      - main: 'Finish this sentence with “engagement”: “Next month, I hope ... because ...”'
         personal: What is your first step?
   - round: 6
     title: Outro & takeaway
@@ -170,15 +170,15 @@ rounds:
     goal: Refine register and repair one error.
     frame: Name one genuine motivator and one managerial slogan.
     items:
-      - main: Which self-check statement is easiest? Which is hardest?
+      - main: 'Which of the ten words was easiest to use today: “autonomy”, “recognition”, or “purpose”? Say a sentence with it.'
         personal: How do you feel about your speaking today?
-      - main: What is one sentence you are proud of from today?
+      - main: 'Which word was hardest: “micromanagement”, “career capital”, or “feedback”? What will you do to remember it?'
         personal: What helped you most?
-      - main: Which word or phrase will you keep?
+      - main: Use “intrinsic motivation” and “work culture” in one sentence you are proud of from today.
+        personal: What made that sentence work?
+      - main: Look at the self-check. Which statement can you now do because of “quiet quitting”? Which one still needs “engagement”?
         personal: What will you practise before the next session?
-      - main: What will you do differently next time?
-        personal: Who can you practise with?
-      - main: 'Finish the statement: "Today I learned ..."'
+      - main: 'Finish the statement: “Today I learned ... and I will use “autonomy” when ...”'
         personal: What is your one small goal?
 mistakes: []
 ---
@@ -214,33 +214,33 @@ Say it: One could argue that…
 
 Synonyms / antonyms: help = facilitate ≠ obstruct · think = contend ≠ dismiss · need = necessitate ≠ forgo · get = acquire ≠ forfeit · use = utilise ≠ squander · show = illustrate ≠ conceal
 
-1. **Main:** Which word is more useful for you: "autonomy" or "recognition"? Say why.
-   **Personal:** When did you last use "autonomy" in a real conversation?
-2. **Main:** Use "purpose" in a true sentence about your week.
-   **Personal:** What makes "purpose" easy or hard for you to remember?
-3. **Main:** Finish the statement: "micromanagement" matters because ...
-   **Personal:** Who in your life would use "micromanagement" most often?
-4. **Main:** Which two words in this round are easiest to confuse? Explain the difference.
-   **Personal:** Which word would you like to use more confidently?
-5. **Main:** Do you agree or disagree: you can learn "career capital" without translating it.
-   **Personal:** What memory or picture helps you remember "career capital"?
+1. **Main:** In “Engagement, Autonomy & the Managerial Ideal”, do “autonomy” and “recognition” belong in the same category? Use the definitions (“Freedom to decide.” / “Being noticed for good work.”) to explain your answer.
+   **Personal:** Which of the two would you use first in “challenge an engagement survey”?
+2. **Main:** Put “purpose” and “micromanagement” into one sentence about “When is engagement a meaningful ideal, and when is it a managerial demand”. Then say which word does more work.
+   **Personal:** Which word is easier to pronounce: “purpose” or “micromanagement”?
+3. **Main:** Explain “career capital” without saying the word. Your partner guesses. Then do the same with “feedback”.
+   **Personal:** Which definition was harder to explain: “career capital” or “feedback”? Why?
+4. **Main:** The examples are “Intrinsic motivation is fragile.” for “intrinsic motivation” and “Quiet quitting is a symptom.” for “quiet quitting”. Which one sounds more like real speech? Replace “work culture” with “engagement” in one of them and say what changes.
+   **Personal:** What picture or memory helps you remember “intrinsic motivation”?
+5. **Main:** Choose three words from today that you would need in “Student A is an HR director. Student B is an employee representative. Debate an engagement survey.”. Say why each one matters.
+   **Personal:** Which word from the ten would you like to use more confidently?
 
 ## Round 2 — Debate + rhetorical frames (12 min)
 
 Frames: It is worth considering… / One could argue… / The way I see it… / That may be true up to a point, but…
 
-Synonyms / antonyms: help = facilitate ≠ obstruct · think = contend ≠ dismiss · need = necessitate ≠ forgo · get = acquire ≠ forfeit · use = utilise ≠ squander · show = illustrate ≠ conceal
+Synonyms / antonyms: use = utilise ≠ squander · choose = opt for ≠ repudiate · say = assert ≠ suppress · change = transform ≠ perpetuate · often = with frequency ≠ infrequently
 
 1. **Main:** When is engagement a meaningful ideal, and when is it a managerial demand?
-   **Personal:** What is your own experience with engagement, autonomy & the managerial ideal?
-2. **Main:** Why is engagement, autonomy & the managerial ideal important in everyday life?
-   **Personal:** Who do you talk to about engagement, autonomy & the managerial ideal?
-3. **Main:** Do you agree or disagree: Engagement, Autonomy & the Managerial Ideal is mostly a matter of habit.
-   **Personal:** Which habit would you like to change?
-4. **Main:** Finish the statement: "For me, engagement, autonomy & the managerial ideal is ..."
-   **Personal:** What would you change about your own engagement, autonomy & the managerial ideal?
-5. **Main:** Discuss this view: "It could be contended that engagement discourse often shifts responsibility onto workers while leaving structures intact." Do you agree?
-   **Personal:** What is one small thing you could try this week?
+   **Personal:** Which word from today helps you answer: “autonomy”, “recognition”, or “purpose”? Use it in your answer.
+2. **Main:** The model answer is “It could be contended that engagement discourse often shifts responsibility onto workers while leaving structures intact.”. Replace one word in it with “micromanagement” or “career capital”. Does the meaning change?
+   **Personal:** Which version sounds more like you?
+3. **Main:** Some people say “It could be contended that engagement discourse often shifts responsibility onto workers while leaving structures intact.”. Which word from today (“feedback” or “intrinsic motivation”) would you use to challenge or support that view?
+   **Personal:** What would change your mind?
+4. **Main:** Tell a short story about “Engagement, Autonomy & the Managerial Ideal” using “work culture”, “quiet quitting”, and “engagement”. It can be real or invented.
+   **Personal:** Which word was hardest to fit into the story?
+5. **Main:** Which of the ten words is the most controversial in a discussion about “Engagement, Autonomy & the Managerial Ideal”? Choose one and explain why.
+   **Personal:** Who would disagree with you?
 
 Model: It could be contended that engagement discourse often shifts responsibility onto workers while leaving structures intact.
 
@@ -252,16 +252,16 @@ Frames: I would favour… / I am inclined to… because… / On balance, … see
 
 Synonyms / antonyms: help = facilitate ≠ obstruct · think = contend ≠ dismiss · need = necessitate ≠ forgo · get = acquire ≠ forfeit · use = utilise ≠ squander · show = illustrate ≠ conceal
 
-1. **Main:** Which do you prefer: autonomy or control? Why?
-   **Personal:** What does that choice say about your personality?
-2. **Main:** Which do you prefer: purpose or pay? Why?
-   **Personal:** Has that preference changed in the last five years?
-3. **Main:** Which do you prefer: engagement or compliance? Why?
-   **Personal:** Who in your life would choose differently?
-4. **Main:** Finish the statement: "I would choose ... because ..."
-   **Personal:** What would make you change your mind?
-5. **Main:** Do you agree or disagree: Engagement, Autonomy & the Managerial Ideal is a matter of personal taste.
-   **Personal:** How would you explain your choice to a friend?
+1. **Main:** Which do you prefer: autonomy or control? Use “autonomy” and “recognition” in your reason.
+   **Personal:** What would someone who chose the opposite say about “autonomy”?
+2. **Main:** Which do you prefer: purpose or pay? Use “purpose” in your reason.
+   **Personal:** Has “purpose” always been important to you?
+3. **Main:** Which do you prefer: engagement or compliance? Use “micromanagement” and “career capital” to compare the two sides.
+   **Personal:** Which side would matter more in “challenge an engagement survey”?
+4. **Main:** Rank the three choices by how much “feedback” matters to you. Explain your ranking with “intrinsic motivation”.
+   **Personal:** What would change your ranking?
+5. **Main:** If you had to give up “work culture” or “quiet quitting” for a month, which would you keep? Use “engagement” in your answer.
+   **Personal:** What would you miss most?
 
 Example: I am inclined to favour autonomy because it is more honest than enforced enthusiasm.
 
@@ -269,18 +269,18 @@ Quick play: Pitch a deliberately bad policy on Engagement, Autonomy & the Manage
 
 ## Round 4 — Scenario / roleplay: challenge an engagement survey (15 min)
 
-Synonyms / antonyms: help = facilitate ≠ obstruct · think = contend ≠ dismiss · need = necessitate ≠ forgo · get = acquire ≠ forfeit · use = utilise ≠ squander · show = illustrate ≠ conceal
+Synonyms / antonyms: use = utilise ≠ squander · problem = predicament ≠ solution · choose = opt for ≠ repudiate · start = initiate ≠ terminate · say = assert ≠ suppress · change = transform ≠ perpetuate
 
-1. **Main:** Roleplay: Student A is an HR director. Student B is an employee representative. Debate an engagement survey.
+1. **Main:** Roleplay: Student A is an HR director. Student B is an employee representative. Debate an engagement survey. Before you start, choose two words your character would definitely use from “autonomy”, “recognition”, “purpose”, “micromanagement”. Say why.
    **Personal:** Have you ever been in a similar situation?
-2. **Main:** What would you say first in this situation?
-   **Personal:** What is easy or difficult for you in this role?
-3. **Main:** Which phrase from the frame box fits best? Why?
-   **Personal:** Which phrase would you really use?
-4. **Main:** How would you ask a follow-up question?
-   **Personal:** How do you feel when you have to do this in English?
-5. **Main:** What could go wrong, and how would you repair it?
-   **Personal:** What will you say next time?
+2. **Main:** In this roleplay, when would you use “career capital”? Give the exact line.
+   **Personal:** Which frame from the box fits that line?
+3. **Main:** Your partner uses “feedback” in a way you did not expect. How do you respond with “intrinsic motivation”?
+   **Personal:** How do you feel when you have to improvise in English?
+4. **Main:** After the roleplay, which word was most useful: “work culture” or “quiet quitting”? Explain with an example from your conversation.
+   **Personal:** What would you say differently next time?
+5. **Main:** Rewrite the scenario so that “engagement” becomes the main problem. How does the conversation change?
+   **Personal:** Which version was more interesting?
 
 Useful frames:
 - The data shows…
@@ -294,17 +294,17 @@ Host script: Model one position (2 min). Breakout rooms of 2–3 (5 min). Swap r
 
 Frames: This may well… / The likely upshot is…
 
-Synonyms / antonyms: help = facilitate ≠ obstruct · think = contend ≠ dismiss · need = necessitate ≠ forgo · get = acquire ≠ forfeit · use = utilise ≠ squander · show = illustrate ≠ conceal
+Synonyms / antonyms: help = facilitate ≠ obstruct · get = acquire ≠ forfeit · use = utilise ≠ squander · problem = predicament ≠ solution · change = transform ≠ perpetuate
 
-1. **Main:** How will work motivation change?
+1. **Main:** Use the future prompt “How will work motivation change?” and include “autonomy” and “recognition” in your answer.
    **Personal:** What are you looking forward to?
-2. **Main:** What would you redesign?
+2. **Main:** Use “What would you redesign?” and include “purpose”. Then add one condition with “micromanagement”.
    **Personal:** What might get in the way?
-3. **Main:** What is one thing you will not do next week? Why?
-   **Personal:** Who can help you?
-4. **Main:** Finish the statement: "Next month, I hope ..."
-   **Personal:** How will you feel when you finish?
-5. **Main:** Do you agree or disagree: small plans are better than big plans.
+3. **Main:** What will you avoid next week so that “career capital” does not become a problem? Use “feedback” in your reason.
+   **Personal:** Who can help you keep that boundary?
+4. **Main:** Imagine “Engagement, Autonomy & the Managerial Ideal” in five years. Which of these words will still matter: “intrinsic motivation”, “work culture”, “quiet quitting”? Why?
+   **Personal:** Which word might disappear?
+5. **Main:** Finish this sentence with “engagement”: “Next month, I hope ... because ...”
    **Personal:** What is your first step?
 
 Model: The likely upshot is that autonomy and flexibility will matter more than perks.
@@ -315,15 +315,15 @@ Name one genuine motivator and one managerial slogan.
 
 Synonyms / antonyms: help = facilitate ≠ obstruct · think = contend ≠ dismiss · need = necessitate ≠ forgo · get = acquire ≠ forfeit · use = utilise ≠ squander · show = illustrate ≠ conceal
 
-1. **Main:** Which self-check statement is easiest? Which is hardest?
+1. **Main:** Which of the ten words was easiest to use today: “autonomy”, “recognition”, or “purpose”? Say a sentence with it.
    **Personal:** How do you feel about your speaking today?
-2. **Main:** What is one sentence you are proud of from today?
+2. **Main:** Which word was hardest: “micromanagement”, “career capital”, or “feedback”? What will you do to remember it?
    **Personal:** What helped you most?
-3. **Main:** Which word or phrase will you keep?
+3. **Main:** Use “intrinsic motivation” and “work culture” in one sentence you are proud of from today.
+   **Personal:** What made that sentence work?
+4. **Main:** Look at the self-check. Which statement can you now do because of “quiet quitting”? Which one still needs “engagement”?
    **Personal:** What will you practise before the next session?
-4. **Main:** What will you do differently next time?
-   **Personal:** Who can you practise with?
-5. **Main:** Finish the statement: "Today I learned ..."
+5. **Main:** Finish the statement: “Today I learned ... and I will use “autonomy” when ...”
    **Personal:** What is your one small goal?
 
 Self-check — tick the statements you can do:

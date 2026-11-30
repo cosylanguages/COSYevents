@@ -90,16 +90,16 @@ rounds:
     goal: Use ten key words in short sentences.
     frame: I learn best when… / I find it easy to…
     items:
-      - main: 'Which word is more useful for you: "review" or "explain"? Say why.'
-        personal: When did you last use "review" in a real conversation?
-      - main: Use "practise" in a true sentence about your week.
-        personal: What makes "practise" easy or hard for you to remember?
-      - main: 'Finish the statement: "mistake" matters because ...'
-        personal: Who in your life would use "mistake" most often?
-      - main: Which two words in this round are easiest to confuse? Explain the difference.
-        personal: Which word would you like to use more confidently?
-      - main: 'Do you agree or disagree: you can learn "teacher" without translating it.'
-        personal: What memory or picture helps you remember "teacher"?
+      - main: In “How You Learn Best”, do “review” and “explain” belong in the same category? Use the definitions (“To look at something again to learn it.” / “To make something clear.”) to explain your answer.
+        personal: Which of the two would you use first in “plan a study session”?
+      - main: 'Put “practise” and “mistake” into one sentence about “When do you learn better: alone or in a group”. Then say which word does more work.'
+        personal: 'Which word is easier to pronounce: “practise” or “mistake”?'
+      - main: Explain “teacher” without saying the word. Your partner guesses. Then do the same with “subject”.
+        personal: 'Which definition was harder to explain: “teacher” or “subject”? Why?'
+      - main: The examples are “The exam is on Friday.” for “exam” and “I am a visual learner.” for “visual”. Which one sounds more like real speech? Replace “group” with “progress” in one of them and say what changes.
+        personal: What picture or memory helps you remember “exam”?
+      - main: Choose three words from today that you would need in “Student A wants to prepare for an exam. Student B is a study partner. Agree on a plan.”. Say why each one matters.
+        personal: Which word from the ten would you like to use more confidently?
   - round: 2
     title: Discussion + opinion frames
     minutes: 10
@@ -107,62 +107,62 @@ rounds:
     frame: In my opinion… / I think… because… / For me… / I agree because…
     items:
       - main: 'When do you learn better: alone or in a group?'
-        personal: What is your own experience with how you learn best?
-      - main: Why is how you learn best important in everyday life?
-        personal: Who do you talk to about how you learn best?
-      - main: 'Do you agree or disagree: How You Learn Best is mostly a matter of habit.'
-        personal: Which habit would you like to change?
-      - main: 'Finish the statement: "For me, how you learn best is ..."'
-        personal: What would you change about your own how you learn best?
-      - main: 'Discuss this view: "I would say a group helps because you can explain ideas to each other." Do you agree?'
-        personal: What is one small thing you could try this week?
+        personal: 'Which word from today helps you answer: “review”, “explain”, or “practise”? Use it in your answer.'
+      - main: The model answer is “I would say a group helps because you can explain ideas to each other.”. Replace one word in it with “mistake” or “teacher”. Does the meaning change?
+        personal: Which version sounds more like you?
+      - main: Some people say “I would say a group helps because you can explain ideas to each other.”. Which word from today (“subject” or “exam”) would you use to challenge or support that view?
+        personal: What would change your mind?
+      - main: Tell a short story about “How You Learn Best” using “group”, “visual”, and “progress”. It can be real or invented.
+        personal: Which word was hardest to fit into the story?
+      - main: Which of the ten words is the most controversial in a discussion about “How You Learn Best”? Choose one and explain why.
+        personal: Who would disagree with you?
   - round: 3
     title: This or that + preference frames
     minutes: 10
     goal: Compare two options and choose.
     frame: I would rather… / I prefer… because… / … is better for me because…
     items:
-      - main: 'Which do you prefer: study alone or in a group? Why?'
-        personal: What does that choice say about your personality?
-      - main: 'Which do you prefer: learn by reading or by listening? Why?'
-        personal: Has that preference changed in the last five years?
-      - main: 'Which do you prefer: practise daily or weekly? Why?'
-        personal: Who in your life would choose differently?
-      - main: 'Finish the statement: "I would choose ... because ..."'
-        personal: What would make you change your mind?
-      - main: 'Do you agree or disagree: How You Learn Best is a matter of personal taste.'
-        personal: How would you explain your choice to a friend?
+      - main: 'Which do you prefer: study alone or in a group? Use “review” and “explain” in your reason.'
+        personal: What would someone who chose the opposite say about “review”?
+      - main: 'Which do you prefer: learn by reading or by listening? Use “practise” in your reason.'
+        personal: Has “practise” always been important to you?
+      - main: 'Which do you prefer: practise daily or weekly? Use “mistake” and “teacher” to compare the two sides.'
+        personal: Which side would matter more in “plan a study session”?
+      - main: Rank the three choices by how much “subject” matters to you. Explain your ranking with “exam”.
+        personal: What would change your ranking?
+      - main: If you had to give up “group” or “visual” for a month, which would you keep? Use “progress” in your answer.
+        personal: What would you miss most?
   - round: 4
     title: Real-life task
     minutes: 15
     goal: Complete a practical everyday task.
     frame: What do you need to practise?
     items:
-      - main: 'Roleplay: Student A wants to prepare for an exam. Student B is a study partner. Agree on a plan.'
+      - main: 'Roleplay: Student A wants to prepare for an exam. Student B is a study partner. Agree on a plan. Before you start, choose two words your character would definitely use from “review”, “explain”, “practise”, “mistake”. Say why.'
         personal: Have you ever been in a similar situation?
-      - main: What would you say first in this situation?
-        personal: What is easy or difficult for you in this role?
-      - main: Which phrase from the frame box fits best? Why?
-        personal: Which phrase would you really use?
-      - main: How would you ask a follow-up question?
-        personal: How do you feel when you have to do this in English?
-      - main: What could go wrong, and how would you repair it?
-        personal: What will you say next time?
+      - main: In this roleplay, when would you use “teacher”? Give the exact line.
+        personal: Which frame from the box fits that line?
+      - main: Your partner uses “subject” in a way you did not expect. How do you respond with “exam”?
+        personal: How do you feel when you have to improvise in English?
+      - main: 'After the roleplay, which word was most useful: “group” or “visual”? Explain with an example from your conversation.'
+        personal: What would you say differently next time?
+      - main: Rewrite the scenario so that “progress” becomes the main problem. How does the conversation change?
+        personal: Which version was more interesting?
   - round: 5
     title: Plans & predictions
     minutes: 8
     goal: Talk about plans and predictions.
     frame: Next week I am going to… / I will…
     items:
-      - main: What will you study next week?
+      - main: Use the future prompt “What will you study next week?” and include “review” and “explain” in your answer.
         personal: What are you looking forward to?
-      - main: How will you practise?
+      - main: Use “How will you practise?” and include “practise”. Then add one condition with “mistake”.
         personal: What might get in the way?
-      - main: What is one thing you will not do next week? Why?
-        personal: Who can help you?
-      - main: 'Finish the statement: "Next month, I hope ..."'
-        personal: How will you feel when you finish?
-      - main: 'Do you agree or disagree: small plans are better than big plans.'
+      - main: What will you avoid next week so that “teacher” does not become a problem? Use “subject” in your reason.
+        personal: Who can help you keep that boundary?
+      - main: 'Imagine “How You Learn Best” in five years. Which of these words will still matter: “exam”, “group”, “visual”? Why?'
+        personal: Which word might disappear?
+      - main: 'Finish this sentence with “progress”: “Next month, I hope ... because ...”'
         personal: What is your first step?
   - round: 6
     title: Outro & takeaway
@@ -170,15 +170,15 @@ rounds:
     goal: Review one phrase and one next step.
     frame: Say one learning word and one study habit you will try.
     items:
-      - main: Which self-check statement is easiest? Which is hardest?
+      - main: 'Which of the ten words was easiest to use today: “review”, “explain”, or “practise”? Say a sentence with it.'
         personal: How do you feel about your speaking today?
-      - main: What is one sentence you are proud of from today?
+      - main: 'Which word was hardest: “mistake”, “teacher”, or “subject”? What will you do to remember it?'
         personal: What helped you most?
-      - main: Which word or phrase will you keep?
+      - main: Use “exam” and “group” in one sentence you are proud of from today.
+        personal: What made that sentence work?
+      - main: Look at the self-check. Which statement can you now do because of “visual”? Which one still needs “progress”?
         personal: What will you practise before the next session?
-      - main: What will you do differently next time?
-        personal: Who can you practise with?
-      - main: 'Finish the statement: "Today I learned ..."'
+      - main: 'Finish the statement: “Today I learned ... and I will use “review” when ...”'
         personal: What is your one small goal?
 mistakes: []
 ---
@@ -212,31 +212,31 @@ Warm-up: What helps you remember new words?
 
 Say it: I learn best when… / I find it easy to…
 
-1. **Main:** Which word is more useful for you: "review" or "explain"? Say why.
-   **Personal:** When did you last use "review" in a real conversation?
-2. **Main:** Use "practise" in a true sentence about your week.
-   **Personal:** What makes "practise" easy or hard for you to remember?
-3. **Main:** Finish the statement: "mistake" matters because ...
-   **Personal:** Who in your life would use "mistake" most often?
-4. **Main:** Which two words in this round are easiest to confuse? Explain the difference.
-   **Personal:** Which word would you like to use more confidently?
-5. **Main:** Do you agree or disagree: you can learn "teacher" without translating it.
-   **Personal:** What memory or picture helps you remember "teacher"?
+1. **Main:** In “How You Learn Best”, do “review” and “explain” belong in the same category? Use the definitions (“To look at something again to learn it.” / “To make something clear.”) to explain your answer.
+   **Personal:** Which of the two would you use first in “plan a study session”?
+2. **Main:** Put “practise” and “mistake” into one sentence about “When do you learn better: alone or in a group”. Then say which word does more work.
+   **Personal:** Which word is easier to pronounce: “practise” or “mistake”?
+3. **Main:** Explain “teacher” without saying the word. Your partner guesses. Then do the same with “subject”.
+   **Personal:** Which definition was harder to explain: “teacher” or “subject”? Why?
+4. **Main:** The examples are “The exam is on Friday.” for “exam” and “I am a visual learner.” for “visual”. Which one sounds more like real speech? Replace “group” with “progress” in one of them and say what changes.
+   **Personal:** What picture or memory helps you remember “exam”?
+5. **Main:** Choose three words from today that you would need in “Student A wants to prepare for an exam. Student B is a study partner. Agree on a plan.”. Say why each one matters.
+   **Personal:** Which word from the ten would you like to use more confidently?
 
 ## Round 2 — Discussion + opinion frames (10 min)
 
 Frames: In my opinion… / I think… because… / For me… / I agree because…
 
 1. **Main:** When do you learn better: alone or in a group?
-   **Personal:** What is your own experience with how you learn best?
-2. **Main:** Why is how you learn best important in everyday life?
-   **Personal:** Who do you talk to about how you learn best?
-3. **Main:** Do you agree or disagree: How You Learn Best is mostly a matter of habit.
-   **Personal:** Which habit would you like to change?
-4. **Main:** Finish the statement: "For me, how you learn best is ..."
-   **Personal:** What would you change about your own how you learn best?
-5. **Main:** Discuss this view: "I would say a group helps because you can explain ideas to each other." Do you agree?
-   **Personal:** What is one small thing you could try this week?
+   **Personal:** Which word from today helps you answer: “review”, “explain”, or “practise”? Use it in your answer.
+2. **Main:** The model answer is “I would say a group helps because you can explain ideas to each other.”. Replace one word in it with “mistake” or “teacher”. Does the meaning change?
+   **Personal:** Which version sounds more like you?
+3. **Main:** Some people say “I would say a group helps because you can explain ideas to each other.”. Which word from today (“subject” or “exam”) would you use to challenge or support that view?
+   **Personal:** What would change your mind?
+4. **Main:** Tell a short story about “How You Learn Best” using “group”, “visual”, and “progress”. It can be real or invented.
+   **Personal:** Which word was hardest to fit into the story?
+5. **Main:** Which of the ten words is the most controversial in a discussion about “How You Learn Best”? Choose one and explain why.
+   **Personal:** Who would disagree with you?
 
 Model: I would say a group helps because you can explain ideas to each other.
 
@@ -246,16 +246,16 @@ Care note: Personal stories are optional. You can pass or use a fictional exampl
 
 Frames: I would rather… / I prefer… because… / … is better for me because…
 
-1. **Main:** Which do you prefer: study alone or in a group? Why?
-   **Personal:** What does that choice say about your personality?
-2. **Main:** Which do you prefer: learn by reading or by listening? Why?
-   **Personal:** Has that preference changed in the last five years?
-3. **Main:** Which do you prefer: practise daily or weekly? Why?
-   **Personal:** Who in your life would choose differently?
-4. **Main:** Finish the statement: "I would choose ... because ..."
-   **Personal:** What would make you change your mind?
-5. **Main:** Do you agree or disagree: How You Learn Best is a matter of personal taste.
-   **Personal:** How would you explain your choice to a friend?
+1. **Main:** Which do you prefer: study alone or in a group? Use “review” and “explain” in your reason.
+   **Personal:** What would someone who chose the opposite say about “review”?
+2. **Main:** Which do you prefer: learn by reading or by listening? Use “practise” in your reason.
+   **Personal:** Has “practise” always been important to you?
+3. **Main:** Which do you prefer: practise daily or weekly? Use “mistake” and “teacher” to compare the two sides.
+   **Personal:** Which side would matter more in “plan a study session”?
+4. **Main:** Rank the three choices by how much “subject” matters to you. Explain your ranking with “exam”.
+   **Personal:** What would change your ranking?
+5. **Main:** If you had to give up “group” or “visual” for a month, which would you keep? Use “progress” in your answer.
+   **Personal:** What would you miss most?
 
 Example: I would rather learn in a group because I stay motivated.
 
@@ -263,16 +263,16 @@ Quick play: Rank the three options. Then try to change your partner's order.
 
 ## Round 4 — Real-life task: plan a study session (15 min)
 
-1. **Main:** Roleplay: Student A wants to prepare for an exam. Student B is a study partner. Agree on a plan.
+1. **Main:** Roleplay: Student A wants to prepare for an exam. Student B is a study partner. Agree on a plan. Before you start, choose two words your character would definitely use from “review”, “explain”, “practise”, “mistake”. Say why.
    **Personal:** Have you ever been in a similar situation?
-2. **Main:** What would you say first in this situation?
-   **Personal:** What is easy or difficult for you in this role?
-3. **Main:** Which phrase from the frame box fits best? Why?
-   **Personal:** Which phrase would you really use?
-4. **Main:** How would you ask a follow-up question?
-   **Personal:** How do you feel when you have to do this in English?
-5. **Main:** What could go wrong, and how would you repair it?
-   **Personal:** What will you say next time?
+2. **Main:** In this roleplay, when would you use “teacher”? Give the exact line.
+   **Personal:** Which frame from the box fits that line?
+3. **Main:** Your partner uses “subject” in a way you did not expect. How do you respond with “exam”?
+   **Personal:** How do you feel when you have to improvise in English?
+4. **Main:** After the roleplay, which word was most useful: “group” or “visual”? Explain with an example from your conversation.
+   **Personal:** What would you say differently next time?
+5. **Main:** Rewrite the scenario so that “progress” becomes the main problem. How does the conversation change?
+   **Personal:** Which version was more interesting?
 
 Useful frames:
 - What do you need to practise?
@@ -286,15 +286,15 @@ Host script: Show the model with one pair (2 min). Breakout rooms of 2 (5 min). 
 
 Frames: Next week I am going to… / I will…
 
-1. **Main:** What will you study next week?
+1. **Main:** Use the future prompt “What will you study next week?” and include “review” and “explain” in your answer.
    **Personal:** What are you looking forward to?
-2. **Main:** How will you practise?
+2. **Main:** Use “How will you practise?” and include “practise”. Then add one condition with “mistake”.
    **Personal:** What might get in the way?
-3. **Main:** What is one thing you will not do next week? Why?
-   **Personal:** Who can help you?
-4. **Main:** Finish the statement: "Next month, I hope ..."
-   **Personal:** How will you feel when you finish?
-5. **Main:** Do you agree or disagree: small plans are better than big plans.
+3. **Main:** What will you avoid next week so that “teacher” does not become a problem? Use “subject” in your reason.
+   **Personal:** Who can help you keep that boundary?
+4. **Main:** Imagine “How You Learn Best” in five years. Which of these words will still matter: “exam”, “group”, “visual”? Why?
+   **Personal:** Which word might disappear?
+5. **Main:** Finish this sentence with “progress”: “Next month, I hope ... because ...”
    **Personal:** What is your first step?
 
 Model: Next week I am going to practise speaking with a study partner.
@@ -303,15 +303,15 @@ Model: Next week I am going to practise speaking with a study partner.
 
 Say one learning word and one study habit you will try.
 
-1. **Main:** Which self-check statement is easiest? Which is hardest?
+1. **Main:** Which of the ten words was easiest to use today: “review”, “explain”, or “practise”? Say a sentence with it.
    **Personal:** How do you feel about your speaking today?
-2. **Main:** What is one sentence you are proud of from today?
+2. **Main:** Which word was hardest: “mistake”, “teacher”, or “subject”? What will you do to remember it?
    **Personal:** What helped you most?
-3. **Main:** Which word or phrase will you keep?
+3. **Main:** Use “exam” and “group” in one sentence you are proud of from today.
+   **Personal:** What made that sentence work?
+4. **Main:** Look at the self-check. Which statement can you now do because of “visual”? Which one still needs “progress”?
    **Personal:** What will you practise before the next session?
-4. **Main:** What will you do differently next time?
-   **Personal:** Who can you practise with?
-5. **Main:** Finish the statement: "Today I learned ..."
+5. **Main:** Finish the statement: “Today I learned ... and I will use “review” when ...”
    **Personal:** What is your one small goal?
 
 Self-check — tick the statements you can do:

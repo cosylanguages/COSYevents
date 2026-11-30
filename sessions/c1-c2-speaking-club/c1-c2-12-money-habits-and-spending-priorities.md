@@ -90,16 +90,16 @@ rounds:
     goal: Use ten nuanced items with precision.
     frame: It could be contended that…
     items:
-      - main: 'Which word is more useful for you: "financialisation" or "precarity"? Say why.'
-        personal: When did you last use "financialisation" in a real conversation?
-      - main: Use "conspicuous consumption" in a true sentence about your week.
-        personal: What makes "conspicuous consumption" easy or hard for you to remember?
-      - main: 'Finish the statement: "inflation" matters because ...'
-        personal: Who in your life would use "inflation" most often?
-      - main: Which two words in this round are easiest to confuse? Explain the difference.
-        personal: Which word would you like to use more confidently?
-      - main: 'Do you agree or disagree: you can learn "debt" without translating it.'
-        personal: What memory or picture helps you remember "debt"?
+      - main: In “Financialisation, Precarity & the Limits of Advice”, do “financialisation” and “precarity” belong in the same category? Use the definitions (“The growing role of finance in life.” / “Insecure conditions.”) to explain your answer.
+        personal: Which of the two would you use first in “interview a debt counsellor”?
+      - main: Put “conspicuous consumption” and “inflation” into one sentence about “Why is personal finance advice not a substitute for structural change”. Then say which word does more work.
+        personal: 'Which word is easier to pronounce: “conspicuous consumption” or “inflation”?'
+      - main: Explain “debt” without saying the word. Your partner guesses. Then do the same with “savings rate”.
+        personal: 'Which definition was harder to explain: “debt” or “savings rate”? Why?'
+      - main: The examples are “Investment carries risk.” for “investment” and “Subjective value explains why prices feel arbitrary.” for “subjective value”. Which one sounds more like real speech? Replace “inequality” with “safety net” in one of them and say what changes.
+        personal: What picture or memory helps you remember “investment”?
+      - main: Choose three words from today that you would need in “Student A is a journalist. Student B is a debt counsellor. Ask about precarity, shame and the limits of personal finance advice.”. Say why each one matters.
+        personal: Which word from the ten would you like to use more confidently?
   - round: 2
     title: Debate + rhetorical frames
     minutes: 12
@@ -107,62 +107,62 @@ rounds:
     frame: It is worth considering… / One could argue… / The way I see it… / That may be true up to a point, but…
     items:
       - main: Why is personal finance advice not a substitute for structural change?
-        personal: What is your own experience with financialisation, precarity & the limits of advice?
-      - main: Why is financialisation, precarity & the limits of advice important in everyday life?
-        personal: Who do you talk to about financialisation, precarity & the limits of advice?
-      - main: 'Do you agree or disagree: Financialisation, Precarity & the Limits of Advice is mostly a matter of habit.'
-        personal: Which habit would you like to change?
-      - main: 'Finish the statement: "For me, financialisation, precarity & the limits of advice is ..."'
-        personal: What would you change about your own financialisation, precarity & the limits of advice?
-      - main: 'Discuss this view: "My own view is that budgeting helps individuals cope, but it cannot fix wages, housing or healthcare." Do you agree?'
-        personal: What is one small thing you could try this week?
+        personal: 'Which word from today helps you answer: “financialisation”, “precarity”, or “conspicuous consumption”? Use it in your answer.'
+      - main: The model answer is “My own view is that budgeting helps individuals cope, but it cannot fix wages, housing or healthcare.”. Replace one word in it with “inflation” or “debt”. Does the meaning change?
+        personal: Which version sounds more like you?
+      - main: Some people say “My own view is that budgeting helps individuals cope, but it cannot fix wages, housing or healthcare.”. Which word from today (“savings rate” or “investment”) would you use to challenge or support that view?
+        personal: What would change your mind?
+      - main: Tell a short story about “Financialisation, Precarity & the Limits of Advice” using “inequality”, “subjective value”, and “safety net”. It can be real or invented.
+        personal: Which word was hardest to fit into the story?
+      - main: Which of the ten words is the most controversial in a discussion about “Financialisation, Precarity & the Limits of Advice”? Choose one and explain why.
+        personal: Who would disagree with you?
   - round: 3
     title: Position choice + concession
     minutes: 10
     goal: Defend a position and concede a point.
     frame: I would favour… / I am inclined to… because… / On balance, … seems preferable because…
     items:
-      - main: 'Which do you prefer: save or spend? Why?'
-        personal: What does that choice say about your personality?
-      - main: 'Which do you prefer: individual advice or structural reform? Why?'
-        personal: Has that preference changed in the last five years?
-      - main: 'Which do you prefer: security or status? Why?'
-        personal: Who in your life would choose differently?
-      - main: 'Finish the statement: "I would choose ... because ..."'
-        personal: What would make you change your mind?
-      - main: 'Do you agree or disagree: Financialisation, Precarity & the Limits of Advice is a matter of personal taste.'
-        personal: How would you explain your choice to a friend?
+      - main: 'Which do you prefer: save or spend? Use “financialisation” and “precarity” in your reason.'
+        personal: What would someone who chose the opposite say about “financialisation”?
+      - main: 'Which do you prefer: individual advice or structural reform? Use “conspicuous consumption” in your reason.'
+        personal: Has “conspicuous consumption” always been important to you?
+      - main: 'Which do you prefer: security or status? Use “inflation” and “debt” to compare the two sides.'
+        personal: Which side would matter more in “interview a debt counsellor”?
+      - main: Rank the three choices by how much “savings rate” matters to you. Explain your ranking with “investment”.
+        personal: What would change your ranking?
+      - main: If you had to give up “inequality” or “subjective value” for a month, which would you keep? Use “safety net” in your answer.
+        personal: What would you miss most?
   - round: 4
     title: Scenario / roleplay
     minutes: 15
     goal: Handle a complex scenario.
     frame: What do people misunderstand about debt?
     items:
-      - main: 'Roleplay: Student A is a journalist. Student B is a debt counsellor. Ask about precarity, shame and the limits of personal finance advice.'
+      - main: 'Roleplay: Student A is a journalist. Student B is a debt counsellor. Ask about precarity, shame and the limits of personal finance advice. Before you start, choose two words your character would definitely use from “financialisation”, “precarity”, “conspicuous consumption”, “inflation”. Say why.'
         personal: Have you ever been in a similar situation?
-      - main: What would you say first in this situation?
-        personal: What is easy or difficult for you in this role?
-      - main: Which phrase from the frame box fits best? Why?
-        personal: Which phrase would you really use?
-      - main: How would you ask a follow-up question?
-        personal: How do you feel when you have to do this in English?
-      - main: What could go wrong, and how would you repair it?
-        personal: What will you say next time?
+      - main: In this roleplay, when would you use “debt”? Give the exact line.
+        personal: Which frame from the box fits that line?
+      - main: Your partner uses “savings rate” in a way you did not expect. How do you respond with “investment”?
+        personal: How do you feel when you have to improvise in English?
+      - main: 'After the roleplay, which word was most useful: “inequality” or “subjective value”? Explain with an example from your conversation.'
+        personal: What would you say differently next time?
+      - main: Rewrite the scenario so that “safety net” becomes the main problem. How does the conversation change?
+        personal: Which version was more interesting?
   - round: 5
     title: Projection & implications
     minutes: 8
     goal: Project consequences and implications.
     frame: This may well… / The likely upshot is…
     items:
-      - main: How will money habits change?
+      - main: Use the future prompt “How will money habits change?” and include “financialisation” and “precarity” in your answer.
         personal: What are you looking forward to?
-      - main: What would you reform?
+      - main: Use “What would you reform?” and include “conspicuous consumption”. Then add one condition with “inflation”.
         personal: What might get in the way?
-      - main: What is one thing you will not do next week? Why?
-        personal: Who can help you?
-      - main: 'Finish the statement: "Next month, I hope ..."'
-        personal: How will you feel when you finish?
-      - main: 'Do you agree or disagree: small plans are better than big plans.'
+      - main: What will you avoid next week so that “debt” does not become a problem? Use “savings rate” in your reason.
+        personal: Who can help you keep that boundary?
+      - main: 'Imagine “Financialisation, Precarity & the Limits of Advice” in five years. Which of these words will still matter: “investment”, “inequality”, “subjective value”? Why?'
+        personal: Which word might disappear?
+      - main: 'Finish this sentence with “safety net”: “Next month, I hope ... because ...”'
         personal: What is your first step?
   - round: 6
     title: Outro & takeaway
@@ -170,15 +170,15 @@ rounds:
     goal: Refine register and repair one error.
     frame: Name one financial pressure and one structural cause.
     items:
-      - main: Which self-check statement is easiest? Which is hardest?
+      - main: 'Which of the ten words was easiest to use today: “financialisation”, “precarity”, or “conspicuous consumption”? Say a sentence with it.'
         personal: How do you feel about your speaking today?
-      - main: What is one sentence you are proud of from today?
+      - main: 'Which word was hardest: “inflation”, “debt”, or “savings rate”? What will you do to remember it?'
         personal: What helped you most?
-      - main: Which word or phrase will you keep?
+      - main: Use “investment” and “inequality” in one sentence you are proud of from today.
+        personal: What made that sentence work?
+      - main: Look at the self-check. Which statement can you now do because of “subjective value”? Which one still needs “safety net”?
         personal: What will you practise before the next session?
-      - main: What will you do differently next time?
-        personal: Who can you practise with?
-      - main: 'Finish the statement: "Today I learned ..."'
+      - main: 'Finish the statement: “Today I learned ... and I will use “financialisation” when ...”'
         personal: What is your one small goal?
 mistakes: []
 ---
@@ -212,18 +212,18 @@ Warm-up: Is saving a virtue, a privilege, or a form of complicity?
 
 Say it: It could be contended that…
 
-Synonyms / antonyms: help = facilitate ≠ obstruct · think = contend ≠ dismiss · need = necessitate ≠ forgo · get = acquire ≠ forfeit · use = utilise ≠ squander · show = illustrate ≠ conceal
+Synonyms / antonyms: need = necessitate ≠ forgo · use = utilise ≠ squander · choose = opt for ≠ repudiate · say = assert ≠ suppress · change = transform ≠ perpetuate
 
-1. **Main:** Which word is more useful for you: "financialisation" or "precarity"? Say why.
-   **Personal:** When did you last use "financialisation" in a real conversation?
-2. **Main:** Use "conspicuous consumption" in a true sentence about your week.
-   **Personal:** What makes "conspicuous consumption" easy or hard for you to remember?
-3. **Main:** Finish the statement: "inflation" matters because ...
-   **Personal:** Who in your life would use "inflation" most often?
-4. **Main:** Which two words in this round are easiest to confuse? Explain the difference.
-   **Personal:** Which word would you like to use more confidently?
-5. **Main:** Do you agree or disagree: you can learn "debt" without translating it.
-   **Personal:** What memory or picture helps you remember "debt"?
+1. **Main:** In “Financialisation, Precarity & the Limits of Advice”, do “financialisation” and “precarity” belong in the same category? Use the definitions (“The growing role of finance in life.” / “Insecure conditions.”) to explain your answer.
+   **Personal:** Which of the two would you use first in “interview a debt counsellor”?
+2. **Main:** Put “conspicuous consumption” and “inflation” into one sentence about “Why is personal finance advice not a substitute for structural change”. Then say which word does more work.
+   **Personal:** Which word is easier to pronounce: “conspicuous consumption” or “inflation”?
+3. **Main:** Explain “debt” without saying the word. Your partner guesses. Then do the same with “savings rate”.
+   **Personal:** Which definition was harder to explain: “debt” or “savings rate”? Why?
+4. **Main:** The examples are “Investment carries risk.” for “investment” and “Subjective value explains why prices feel arbitrary.” for “subjective value”. Which one sounds more like real speech? Replace “inequality” with “safety net” in one of them and say what changes.
+   **Personal:** What picture or memory helps you remember “investment”?
+5. **Main:** Choose three words from today that you would need in “Student A is a journalist. Student B is a debt counsellor. Ask about precarity, shame and the limits of personal finance advice.”. Say why each one matters.
+   **Personal:** Which word from the ten would you like to use more confidently?
 
 ## Round 2 — Debate + rhetorical frames (12 min)
 
@@ -232,15 +232,15 @@ Frames: It is worth considering… / One could argue… / The way I see it… / 
 Synonyms / antonyms: help = facilitate ≠ obstruct · think = contend ≠ dismiss · need = necessitate ≠ forgo · get = acquire ≠ forfeit · use = utilise ≠ squander · show = illustrate ≠ conceal
 
 1. **Main:** Why is personal finance advice not a substitute for structural change?
-   **Personal:** What is your own experience with financialisation, precarity & the limits of advice?
-2. **Main:** Why is financialisation, precarity & the limits of advice important in everyday life?
-   **Personal:** Who do you talk to about financialisation, precarity & the limits of advice?
-3. **Main:** Do you agree or disagree: Financialisation, Precarity & the Limits of Advice is mostly a matter of habit.
-   **Personal:** Which habit would you like to change?
-4. **Main:** Finish the statement: "For me, financialisation, precarity & the limits of advice is ..."
-   **Personal:** What would you change about your own financialisation, precarity & the limits of advice?
-5. **Main:** Discuss this view: "My own view is that budgeting helps individuals cope, but it cannot fix wages, housing or healthcare." Do you agree?
-   **Personal:** What is one small thing you could try this week?
+   **Personal:** Which word from today helps you answer: “financialisation”, “precarity”, or “conspicuous consumption”? Use it in your answer.
+2. **Main:** The model answer is “My own view is that budgeting helps individuals cope, but it cannot fix wages, housing or healthcare.”. Replace one word in it with “inflation” or “debt”. Does the meaning change?
+   **Personal:** Which version sounds more like you?
+3. **Main:** Some people say “My own view is that budgeting helps individuals cope, but it cannot fix wages, housing or healthcare.”. Which word from today (“savings rate” or “investment”) would you use to challenge or support that view?
+   **Personal:** What would change your mind?
+4. **Main:** Tell a short story about “Financialisation, Precarity & the Limits of Advice” using “inequality”, “subjective value”, and “safety net”. It can be real or invented.
+   **Personal:** Which word was hardest to fit into the story?
+5. **Main:** Which of the ten words is the most controversial in a discussion about “Financialisation, Precarity & the Limits of Advice”? Choose one and explain why.
+   **Personal:** Who would disagree with you?
 
 Model: My own view is that budgeting helps individuals cope, but it cannot fix wages, housing or healthcare.
 
@@ -252,16 +252,16 @@ Frames: I would favour… / I am inclined to… because… / On balance, … see
 
 Synonyms / antonyms: help = facilitate ≠ obstruct · think = contend ≠ dismiss · need = necessitate ≠ forgo · get = acquire ≠ forfeit · use = utilise ≠ squander · show = illustrate ≠ conceal
 
-1. **Main:** Which do you prefer: save or spend? Why?
-   **Personal:** What does that choice say about your personality?
-2. **Main:** Which do you prefer: individual advice or structural reform? Why?
-   **Personal:** Has that preference changed in the last five years?
-3. **Main:** Which do you prefer: security or status? Why?
-   **Personal:** Who in your life would choose differently?
-4. **Main:** Finish the statement: "I would choose ... because ..."
-   **Personal:** What would make you change your mind?
-5. **Main:** Do you agree or disagree: Financialisation, Precarity & the Limits of Advice is a matter of personal taste.
-   **Personal:** How would you explain your choice to a friend?
+1. **Main:** Which do you prefer: save or spend? Use “financialisation” and “precarity” in your reason.
+   **Personal:** What would someone who chose the opposite say about “financialisation”?
+2. **Main:** Which do you prefer: individual advice or structural reform? Use “conspicuous consumption” in your reason.
+   **Personal:** Has “conspicuous consumption” always been important to you?
+3. **Main:** Which do you prefer: security or status? Use “inflation” and “debt” to compare the two sides.
+   **Personal:** Which side would matter more in “interview a debt counsellor”?
+4. **Main:** Rank the three choices by how much “savings rate” matters to you. Explain your ranking with “investment”.
+   **Personal:** What would change your ranking?
+5. **Main:** If you had to give up “inequality” or “subjective value” for a month, which would you keep? Use “safety net” in your answer.
+   **Personal:** What would you miss most?
 
 Example: I am inclined to favour structural reform because individual discipline has limits.
 
@@ -269,18 +269,18 @@ Quick play: Play 'two truths and a lie' about Financialisation, Precarity & the 
 
 ## Round 4 — Scenario / roleplay: interview a debt counsellor (15 min)
 
-Synonyms / antonyms: help = facilitate ≠ obstruct · think = contend ≠ dismiss · need = necessitate ≠ forgo · get = acquire ≠ forfeit · use = utilise ≠ squander · show = illustrate ≠ conceal
+Synonyms / antonyms: use = utilise ≠ squander · problem = predicament ≠ solution · choose = opt for ≠ repudiate · start = initiate ≠ terminate · say = assert ≠ suppress · change = transform ≠ perpetuate
 
-1. **Main:** Roleplay: Student A is a journalist. Student B is a debt counsellor. Ask about precarity, shame and the limits of personal finance advice.
+1. **Main:** Roleplay: Student A is a journalist. Student B is a debt counsellor. Ask about precarity, shame and the limits of personal finance advice. Before you start, choose two words your character would definitely use from “financialisation”, “precarity”, “conspicuous consumption”, “inflation”. Say why.
    **Personal:** Have you ever been in a similar situation?
-2. **Main:** What would you say first in this situation?
-   **Personal:** What is easy or difficult for you in this role?
-3. **Main:** Which phrase from the frame box fits best? Why?
-   **Personal:** Which phrase would you really use?
-4. **Main:** How would you ask a follow-up question?
-   **Personal:** How do you feel when you have to do this in English?
-5. **Main:** What could go wrong, and how would you repair it?
-   **Personal:** What will you say next time?
+2. **Main:** In this roleplay, when would you use “debt”? Give the exact line.
+   **Personal:** Which frame from the box fits that line?
+3. **Main:** Your partner uses “savings rate” in a way you did not expect. How do you respond with “investment”?
+   **Personal:** How do you feel when you have to improvise in English?
+4. **Main:** After the roleplay, which word was most useful: “inequality” or “subjective value”? Explain with an example from your conversation.
+   **Personal:** What would you say differently next time?
+5. **Main:** Rewrite the scenario so that “safety net” becomes the main problem. How does the conversation change?
+   **Personal:** Which version was more interesting?
 
 Useful frames:
 - What do people misunderstand about debt?
@@ -295,17 +295,17 @@ Host script: Model one position (2 min). Breakout rooms of 2–3 (5 min). Swap r
 
 Frames: This may well… / The likely upshot is…
 
-Synonyms / antonyms: help = facilitate ≠ obstruct · think = contend ≠ dismiss · need = necessitate ≠ forgo · get = acquire ≠ forfeit · use = utilise ≠ squander · show = illustrate ≠ conceal
+Synonyms / antonyms: help = facilitate ≠ obstruct · get = acquire ≠ forfeit · use = utilise ≠ squander · problem = predicament ≠ solution · change = transform ≠ perpetuate
 
-1. **Main:** How will money habits change?
+1. **Main:** Use the future prompt “How will money habits change?” and include “financialisation” and “precarity” in your answer.
    **Personal:** What are you looking forward to?
-2. **Main:** What would you reform?
+2. **Main:** Use “What would you reform?” and include “conspicuous consumption”. Then add one condition with “inflation”.
    **Personal:** What might get in the way?
-3. **Main:** What is one thing you will not do next week? Why?
-   **Personal:** Who can help you?
-4. **Main:** Finish the statement: "Next month, I hope ..."
-   **Personal:** How will you feel when you finish?
-5. **Main:** Do you agree or disagree: small plans are better than big plans.
+3. **Main:** What will you avoid next week so that “debt” does not become a problem? Use “savings rate” in your reason.
+   **Personal:** Who can help you keep that boundary?
+4. **Main:** Imagine “Financialisation, Precarity & the Limits of Advice” in five years. Which of these words will still matter: “investment”, “inequality”, “subjective value”? Why?
+   **Personal:** Which word might disappear?
+5. **Main:** Finish this sentence with “safety net”: “Next month, I hope ... because ...”
    **Personal:** What is your first step?
 
 Model: The likely upshot is that financial advice will grow while wages stagnate.
@@ -316,15 +316,15 @@ Name one financial pressure and one structural cause.
 
 Synonyms / antonyms: help = facilitate ≠ obstruct · think = contend ≠ dismiss · need = necessitate ≠ forgo · get = acquire ≠ forfeit · use = utilise ≠ squander · show = illustrate ≠ conceal
 
-1. **Main:** Which self-check statement is easiest? Which is hardest?
+1. **Main:** Which of the ten words was easiest to use today: “financialisation”, “precarity”, or “conspicuous consumption”? Say a sentence with it.
    **Personal:** How do you feel about your speaking today?
-2. **Main:** What is one sentence you are proud of from today?
+2. **Main:** Which word was hardest: “inflation”, “debt”, or “savings rate”? What will you do to remember it?
    **Personal:** What helped you most?
-3. **Main:** Which word or phrase will you keep?
+3. **Main:** Use “investment” and “inequality” in one sentence you are proud of from today.
+   **Personal:** What made that sentence work?
+4. **Main:** Look at the self-check. Which statement can you now do because of “subjective value”? Which one still needs “safety net”?
    **Personal:** What will you practise before the next session?
-4. **Main:** What will you do differently next time?
-   **Personal:** Who can you practise with?
-5. **Main:** Finish the statement: "Today I learned ..."
+5. **Main:** Finish the statement: “Today I learned ... and I will use “financialisation” when ...”
    **Personal:** What is your one small goal?
 
 Self-check — tick the statements you can do:

@@ -90,16 +90,16 @@ rounds:
     goal: Recognise and say ten core words.
     frame: This year was good. / Next year I want to change my job.
     items:
-      - main: 'Which word is more useful for you: "year" or "change"? Say why.'
-        personal: When did you last use "year" in a real conversation?
-      - main: Use "home" in a true sentence about your week.
-        personal: What makes "home" easy or hard for you to remember?
-      - main: 'Finish the statement: "job" matters because ...'
-        personal: Who in your life would use "job" most often?
-      - main: Which two words in this round are easiest to confuse? Explain the difference.
-        personal: Which word would you like to use more confidently?
-      - main: 'Do you agree or disagree: you can learn "family" without translating it.'
-        personal: What memory or picture helps you remember "family"?
+      - main: In “Life Reflections & Future Hopes”, do “year” and “change” belong in the same category? Use the definitions (“Twelve months.” / “Something different.”) to explain your answer.
+        personal: Which of the two would you use first in “tell a friend your plan”?
+      - main: Put “home” and “job” into one sentence about “What was good this year”. Then say which word does more work.
+        personal: 'Which word is easier to pronounce: “home” or “job”?'
+      - main: Explain “family” without saying the word. Your partner guesses. Then do the same with “learn”.
+        personal: 'Which definition was harder to explain: “family” or “learn”? Why?'
+      - main: The examples are “I am happy here.” for “happy” and “Next year I will move.” for “next”. Which one sounds more like real speech? Replace “plan” with “hope” in one of them and say what changes.
+        personal: What picture or memory helps you remember “happy”?
+      - main: Choose three words from today that you would need in “Two friends talk about next year. A asks questions, B answers.”. Say why each one matters.
+        personal: Which word from the ten would you like to use more confidently?
   - round: 2
     title: Discussion + opinion chunks
     minutes: 10
@@ -107,62 +107,62 @@ rounds:
     frame: I think… / For me… / It is good. / It is bad.
     items:
       - main: What was good this year?
-        personal: What is your own experience with life reflections & future hopes?
-      - main: Why is life reflections & future hopes important in everyday life?
-        personal: Who do you talk to about life reflections & future hopes?
-      - main: 'Do you agree or disagree: Life Reflections & Future Hopes is mostly a matter of habit.'
-        personal: Which habit would you like to change?
-      - main: 'Finish the statement: "For me, life reflections & future hopes is ..."'
-        personal: What would you change about your own life reflections & future hopes?
-      - main: 'Discuss this view: "I would say this year was good because I met new people." Do you agree?'
-        personal: What is one small thing you could try this week?
+        personal: 'Which word from today helps you answer: “year”, “change”, or “home”? Use it in your answer.'
+      - main: The model answer is “I would say this year was good because I met new people.”. Replace one word in it with “job” or “family”. Does the meaning change?
+        personal: Which version sounds more like you?
+      - main: Some people say “I would say this year was good because I met new people.”. Which word from today (“learn” or “happy”) would you use to challenge or support that view?
+        personal: What would change your mind?
+      - main: Tell a short story about “Life Reflections & Future Hopes” using “plan”, “next”, and “hope”. It can be real or invented.
+        personal: Which word was hardest to fit into the story?
+      - main: Which of the ten words is the most controversial in a discussion about “Life Reflections & Future Hopes”? Choose one and explain why.
+        personal: Who would disagree with you?
   - round: 3
     title: This or that + preference chunks
     minutes: 8
     goal: Choose between two options and say why.
     frame: I prefer… / I like [A] more than [B]. / [A] is better for me.
     items:
-      - main: 'Which do you prefer: the same life or a new life? Why?'
-        personal: What does that choice say about your personality?
-      - main: 'Which do you prefer: stay in this city or move? Why?'
-        personal: Has that preference changed in the last five years?
-      - main: 'Which do you prefer: learn something now or learn later? Why?'
-        personal: Who in your life would choose differently?
-      - main: 'Finish the statement: "I would choose ... because ..."'
-        personal: What would make you change your mind?
-      - main: 'Do you agree or disagree: Life Reflections & Future Hopes is a matter of personal taste.'
-        personal: How would you explain your choice to a friend?
+      - main: 'Which do you prefer: the same life or a new life? Use “year” and “change” in your reason.'
+        personal: What would someone who chose the opposite say about “year”?
+      - main: 'Which do you prefer: stay in this city or move? Use “home” in your reason.'
+        personal: Has “home” always been important to you?
+      - main: 'Which do you prefer: learn something now or learn later? Use “job” and “family” to compare the two sides.'
+        personal: Which side would matter more in “tell a friend your plan”?
+      - main: Rank the three choices by how much “learn” matters to you. Explain your ranking with “happy”.
+        personal: What would change your ranking?
+      - main: If you had to give up “plan” or “next” for a month, which would you keep? Use “hope” in your answer.
+        personal: What would you miss most?
   - round: 4
     title: Real-life mini-action
     minutes: 15
     goal: Complete a short real-life exchange.
     frame: What do you want to do next year?
     items:
-      - main: 'Roleplay: Two friends talk about next year. A asks questions, B answers.'
+      - main: 'Roleplay: Two friends talk about next year. A asks questions, B answers. Before you start, choose two words your character would definitely use from “year”, “change”, “home”, “job”. Say why.'
         personal: Have you ever been in a similar situation?
-      - main: What would you say first in this situation?
-        personal: What is easy or difficult for you in this role?
-      - main: Which phrase from the frame box fits best? Why?
-        personal: Which phrase would you really use?
-      - main: How would you ask a follow-up question?
-        personal: How do you feel when you have to do this in English?
-      - main: What could go wrong, and how would you repair it?
-        personal: What will you say next time?
+      - main: In this roleplay, when would you use “family”? Give the exact line.
+        personal: Which frame from the box fits that line?
+      - main: Your partner uses “learn” in a way you did not expect. How do you respond with “happy”?
+        personal: How do you feel when you have to improvise in English?
+      - main: 'After the roleplay, which word was most useful: “plan” or “next”? Explain with an example from your conversation.'
+        personal: What would you say differently next time?
+      - main: Rewrite the scenario so that “hope” becomes the main problem. How does the conversation change?
+        personal: Which version was more interesting?
   - round: 5
     title: Looking ahead
     minutes: 8
     goal: Say one simple plan.
     frame: Next year, I will… / In five years, I want to…
     items:
-      - main: What will you do next year?
+      - main: Use the future prompt “What will you do next year?” and include “year” and “change” in your answer.
         personal: What are you looking forward to?
-      - main: Where do you want to be in five years?
+      - main: Use “Where do you want to be in five years?” and include “home”. Then add one condition with “job”.
         personal: What might get in the way?
-      - main: What is one thing you will not do next week? Why?
-        personal: Who can help you?
-      - main: 'Finish the statement: "Next month, I hope ..."'
-        personal: How will you feel when you finish?
-      - main: 'Do you agree or disagree: small plans are better than big plans.'
+      - main: What will you avoid next week so that “family” does not become a problem? Use “learn” in your reason.
+        personal: Who can help you keep that boundary?
+      - main: 'Imagine “Life Reflections & Future Hopes” in five years. Which of these words will still matter: “happy”, “plan”, “next”? Why?'
+        personal: Which word might disappear?
+      - main: 'Finish this sentence with “hope”: “Next month, I hope ... because ...”'
         personal: What is your first step?
   - round: 6
     title: Outro & takeaway
@@ -170,15 +170,15 @@ rounds:
     goal: Keep one word and one small goal.
     frame: One word from the course + one thing you will do next year.
     items:
-      - main: Which self-check statement is easiest? Which is hardest?
+      - main: 'Which of the ten words was easiest to use today: “year”, “change”, or “home”? Say a sentence with it.'
         personal: How do you feel about your speaking today?
-      - main: What is one sentence you are proud of from today?
+      - main: 'Which word was hardest: “job”, “family”, or “learn”? What will you do to remember it?'
         personal: What helped you most?
-      - main: Which word or phrase will you keep?
+      - main: Use “happy” and “plan” in one sentence you are proud of from today.
+        personal: What made that sentence work?
+      - main: Look at the self-check. Which statement can you now do because of “next”? Which one still needs “hope”?
         personal: What will you practise before the next session?
-      - main: What will you do differently next time?
-        personal: Who can you practise with?
-      - main: 'Finish the statement: "Today I learned ..."'
+      - main: 'Finish the statement: “Today I learned ... and I will use “year” when ...”'
         personal: What is your one small goal?
 mistakes: []
 ---
@@ -212,31 +212,31 @@ Warm-up: Say one good thing about this year. One word is enough.
 
 Say it: This year was good. / Next year I want to change my job.
 
-1. **Main:** Which word is more useful for you: "year" or "change"? Say why.
-   **Personal:** When did you last use "year" in a real conversation?
-2. **Main:** Use "home" in a true sentence about your week.
-   **Personal:** What makes "home" easy or hard for you to remember?
-3. **Main:** Finish the statement: "job" matters because ...
-   **Personal:** Who in your life would use "job" most often?
-4. **Main:** Which two words in this round are easiest to confuse? Explain the difference.
-   **Personal:** Which word would you like to use more confidently?
-5. **Main:** Do you agree or disagree: you can learn "family" without translating it.
-   **Personal:** What memory or picture helps you remember "family"?
+1. **Main:** In “Life Reflections & Future Hopes”, do “year” and “change” belong in the same category? Use the definitions (“Twelve months.” / “Something different.”) to explain your answer.
+   **Personal:** Which of the two would you use first in “tell a friend your plan”?
+2. **Main:** Put “home” and “job” into one sentence about “What was good this year”. Then say which word does more work.
+   **Personal:** Which word is easier to pronounce: “home” or “job”?
+3. **Main:** Explain “family” without saying the word. Your partner guesses. Then do the same with “learn”.
+   **Personal:** Which definition was harder to explain: “family” or “learn”? Why?
+4. **Main:** The examples are “I am happy here.” for “happy” and “Next year I will move.” for “next”. Which one sounds more like real speech? Replace “plan” with “hope” in one of them and say what changes.
+   **Personal:** What picture or memory helps you remember “happy”?
+5. **Main:** Choose three words from today that you would need in “Two friends talk about next year. A asks questions, B answers.”. Say why each one matters.
+   **Personal:** Which word from the ten would you like to use more confidently?
 
 ## Round 2 — Discussion + opinion chunks (10 min)
 
 Frames: I think… / For me… / It is good. / It is bad.
 
 1. **Main:** What was good this year?
-   **Personal:** What is your own experience with life reflections & future hopes?
-2. **Main:** Why is life reflections & future hopes important in everyday life?
-   **Personal:** Who do you talk to about life reflections & future hopes?
-3. **Main:** Do you agree or disagree: Life Reflections & Future Hopes is mostly a matter of habit.
-   **Personal:** Which habit would you like to change?
-4. **Main:** Finish the statement: "For me, life reflections & future hopes is ..."
-   **Personal:** What would you change about your own life reflections & future hopes?
-5. **Main:** Discuss this view: "I would say this year was good because I met new people." Do you agree?
-   **Personal:** What is one small thing you could try this week?
+   **Personal:** Which word from today helps you answer: “year”, “change”, or “home”? Use it in your answer.
+2. **Main:** The model answer is “I would say this year was good because I met new people.”. Replace one word in it with “job” or “family”. Does the meaning change?
+   **Personal:** Which version sounds more like you?
+3. **Main:** Some people say “I would say this year was good because I met new people.”. Which word from today (“learn” or “happy”) would you use to challenge or support that view?
+   **Personal:** What would change your mind?
+4. **Main:** Tell a short story about “Life Reflections & Future Hopes” using “plan”, “next”, and “hope”. It can be real or invented.
+   **Personal:** Which word was hardest to fit into the story?
+5. **Main:** Which of the ten words is the most controversial in a discussion about “Life Reflections & Future Hopes”? Choose one and explain why.
+   **Personal:** Who would disagree with you?
 
 Model: I would say this year was good because I met new people.
 
@@ -246,16 +246,16 @@ Care note: Personal stories are optional. You can pass or use a fictional exampl
 
 Frames: I prefer… / I like [A] more than [B]. / [A] is better for me.
 
-1. **Main:** Which do you prefer: the same life or a new life? Why?
-   **Personal:** What does that choice say about your personality?
-2. **Main:** Which do you prefer: stay in this city or move? Why?
-   **Personal:** Has that preference changed in the last five years?
-3. **Main:** Which do you prefer: learn something now or learn later? Why?
-   **Personal:** Who in your life would choose differently?
-4. **Main:** Finish the statement: "I would choose ... because ..."
-   **Personal:** What would make you change your mind?
-5. **Main:** Do you agree or disagree: Life Reflections & Future Hopes is a matter of personal taste.
-   **Personal:** How would you explain your choice to a friend?
+1. **Main:** Which do you prefer: the same life or a new life? Use “year” and “change” in your reason.
+   **Personal:** What would someone who chose the opposite say about “year”?
+2. **Main:** Which do you prefer: stay in this city or move? Use “home” in your reason.
+   **Personal:** Has “home” always been important to you?
+3. **Main:** Which do you prefer: learn something now or learn later? Use “job” and “family” to compare the two sides.
+   **Personal:** Which side would matter more in “tell a friend your plan”?
+4. **Main:** Rank the three choices by how much “learn” matters to you. Explain your ranking with “happy”.
+   **Personal:** What would change your ranking?
+5. **Main:** If you had to give up “plan” or “next” for a month, which would you keep? Use “hope” in your answer.
+   **Personal:** What would you miss most?
 
 Example: I prefer to learn now because I have time.
 
@@ -263,16 +263,16 @@ Quick play: Rank the three choices from best to worst. Compare with your partner
 
 ## Round 4 — Real-life mini-action: tell a friend your plan (15 min)
 
-1. **Main:** Roleplay: Two friends talk about next year. A asks questions, B answers.
+1. **Main:** Roleplay: Two friends talk about next year. A asks questions, B answers. Before you start, choose two words your character would definitely use from “year”, “change”, “home”, “job”. Say why.
    **Personal:** Have you ever been in a similar situation?
-2. **Main:** What would you say first in this situation?
-   **Personal:** What is easy or difficult for you in this role?
-3. **Main:** Which phrase from the frame box fits best? Why?
-   **Personal:** Which phrase would you really use?
-4. **Main:** How would you ask a follow-up question?
-   **Personal:** How do you feel when you have to do this in English?
-5. **Main:** What could go wrong, and how would you repair it?
-   **Personal:** What will you say next time?
+2. **Main:** In this roleplay, when would you use “family”? Give the exact line.
+   **Personal:** Which frame from the box fits that line?
+3. **Main:** Your partner uses “learn” in a way you did not expect. How do you respond with “happy”?
+   **Personal:** How do you feel when you have to improvise in English?
+4. **Main:** After the roleplay, which word was most useful: “plan” or “next”? Explain with an example from your conversation.
+   **Personal:** What would you say differently next time?
+5. **Main:** Rewrite the scenario so that “hope” becomes the main problem. How does the conversation change?
+   **Personal:** Which version was more interesting?
 
 Useful frames:
 - What do you want to do next year?
@@ -288,15 +288,15 @@ Host script: Show the model with one pair (2 min). Breakout rooms of 2 (5 min). 
 
 Frames: Next year, I will… / In five years, I want to…
 
-1. **Main:** What will you do next year?
+1. **Main:** Use the future prompt “What will you do next year?” and include “year” and “change” in your answer.
    **Personal:** What are you looking forward to?
-2. **Main:** Where do you want to be in five years?
+2. **Main:** Use “Where do you want to be in five years?” and include “home”. Then add one condition with “job”.
    **Personal:** What might get in the way?
-3. **Main:** What is one thing you will not do next week? Why?
-   **Personal:** Who can help you?
-4. **Main:** Finish the statement: "Next month, I hope ..."
-   **Personal:** How will you feel when you finish?
-5. **Main:** Do you agree or disagree: small plans are better than big plans.
+3. **Main:** What will you avoid next week so that “family” does not become a problem? Use “learn” in your reason.
+   **Personal:** Who can help you keep that boundary?
+4. **Main:** Imagine “Life Reflections & Future Hopes” in five years. Which of these words will still matter: “happy”, “plan”, “next”? Why?
+   **Personal:** Which word might disappear?
+5. **Main:** Finish this sentence with “hope”: “Next month, I hope ... because ...”
    **Personal:** What is your first step?
 
 Model: Next year I will start an English course, and in five years I want to work in another country.
@@ -305,15 +305,15 @@ Model: Next year I will start an English course, and in five years I want to wor
 
 One word from the course + one thing you will do next year.
 
-1. **Main:** Which self-check statement is easiest? Which is hardest?
+1. **Main:** Which of the ten words was easiest to use today: “year”, “change”, or “home”? Say a sentence with it.
    **Personal:** How do you feel about your speaking today?
-2. **Main:** What is one sentence you are proud of from today?
+2. **Main:** Which word was hardest: “job”, “family”, or “learn”? What will you do to remember it?
    **Personal:** What helped you most?
-3. **Main:** Which word or phrase will you keep?
+3. **Main:** Use “happy” and “plan” in one sentence you are proud of from today.
+   **Personal:** What made that sentence work?
+4. **Main:** Look at the self-check. Which statement can you now do because of “next”? Which one still needs “hope”?
    **Personal:** What will you practise before the next session?
-4. **Main:** What will you do differently next time?
-   **Personal:** Who can you practise with?
-5. **Main:** Finish the statement: "Today I learned ..."
+5. **Main:** Finish the statement: “Today I learned ... and I will use “year” when ...”
    **Personal:** What is your one small goal?
 
 Self-check — tick the statements you can do:

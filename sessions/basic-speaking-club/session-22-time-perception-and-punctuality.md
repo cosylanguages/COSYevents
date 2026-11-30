@@ -90,16 +90,16 @@ rounds:
     goal: Recognise and say ten core words.
     frame: I am sorry I am late. / The bus was late.
     items:
-      - main: 'Which word is more useful for you: "minute" or "hour"? Say why.'
-        personal: When did you last use "minute" in a real conversation?
-      - main: Use "early" in a true sentence about your week.
-        personal: What makes "early" easy or hard for you to remember?
-      - main: 'Finish the statement: "late" matters because ...'
-        personal: Who in your life would use "late" most often?
-      - main: Which two words in this round are easiest to confuse? Explain the difference.
-        personal: Which word would you like to use more confidently?
-      - main: 'Do you agree or disagree: you can learn "wait" without translating it.'
-        personal: What memory or picture helps you remember "wait"?
+      - main: In “Time Perception & Punctuality”, do “minute” and “hour” belong in the same category? Use the definitions (“Sixty seconds.” / “Sixty minutes.”) to explain your answer.
+        personal: Which of the two would you use first in “you are late for a meeting”?
+      - main: Put “early” and “late” into one sentence about “Are you usually early or late? Give an example”. Then say which word does more work.
+        personal: 'Which word is easier to pronounce: “early” or “late”?'
+      - main: Explain “wait” without saying the word. Your partner guesses. Then do the same with “clock”.
+        personal: 'Which definition was harder to explain: “wait” or “clock”? Why?'
+      - main: The examples are “The meeting starts at nine.” for “meeting” and “Sorry, I am late.” for “sorry”. Which one sounds more like real speech? Replace “hurry” with “on time” in one of them and say what changes.
+        personal: What picture or memory helps you remember “meeting”?
+      - main: Choose three words from today that you would need in “Student B arrives late. Student A is waiting.”. Say why each one matters.
+        personal: Which word from the ten would you like to use more confidently?
   - round: 2
     title: Discussion + opinion chunks
     minutes: 10
@@ -107,62 +107,62 @@ rounds:
     frame: I think… / For me… / It is good. / It is bad.
     items:
       - main: Are you usually early or late? Give an example.
-        personal: What is your own experience with time perception & punctuality?
-      - main: Why is time perception & punctuality important in everyday life?
-        personal: Who do you talk to about time perception & punctuality?
-      - main: 'Do you agree or disagree: Time Perception & Punctuality is mostly a matter of habit.'
-        personal: Which habit would you like to change?
-      - main: 'Finish the statement: "For me, time perception & punctuality is ..."'
-        personal: What would you change about your own time perception & punctuality?
-      - main: 'Discuss this view: "In my opinion, I am usually early because I don''t like to hurry." Do you agree?'
-        personal: What is one small thing you could try this week?
+        personal: 'Which word from today helps you answer: “minute”, “hour”, or “early”? Use it in your answer.'
+      - main: The model answer is “In my opinion, I am usually early because I don't like to hurry.”. Replace one word in it with “late” or “wait”. Does the meaning change?
+        personal: Which version sounds more like you?
+      - main: Some people say “In my opinion, I am usually early because I don't like to hurry.”. Which word from today (“clock” or “meeting”) would you use to challenge or support that view?
+        personal: What would change your mind?
+      - main: Tell a short story about “Time Perception & Punctuality” using “hurry”, “sorry”, and “on time”. It can be real or invented.
+        personal: Which word was hardest to fit into the story?
+      - main: Which of the ten words is the most controversial in a discussion about “Time Perception & Punctuality”? Choose one and explain why.
+        personal: Who would disagree with you?
   - round: 3
     title: This or that + preference chunks
     minutes: 8
     goal: Choose between two options and say why.
     frame: I prefer… / I like [A] more than [B]. / [A] is better for me.
     items:
-      - main: 'Which do you prefer: arrive early or arrive on time? Why?'
-        personal: What does that choice say about your personality?
-      - main: 'Which do you prefer: wait ten minutes or leave? Why?'
-        personal: Has that preference changed in the last five years?
-      - main: 'Which do you prefer: use a clock or use your phone? Why?'
-        personal: Who in your life would choose differently?
-      - main: 'Finish the statement: "I would choose ... because ..."'
-        personal: What would make you change your mind?
-      - main: 'Do you agree or disagree: Time Perception & Punctuality is a matter of personal taste.'
-        personal: How would you explain your choice to a friend?
+      - main: 'Which do you prefer: arrive early or arrive on time? Use “minute” and “hour” in your reason.'
+        personal: What would someone who chose the opposite say about “minute”?
+      - main: 'Which do you prefer: wait ten minutes or leave? Use “early” in your reason.'
+        personal: Has “early” always been important to you?
+      - main: 'Which do you prefer: use a clock or use your phone? Use “late” and “wait” to compare the two sides.'
+        personal: Which side would matter more in “you are late for a meeting”?
+      - main: Rank the three choices by how much “clock” matters to you. Explain your ranking with “meeting”.
+        personal: What would change your ranking?
+      - main: If you had to give up “hurry” or “sorry” for a month, which would you keep? Use “on time” in your answer.
+        personal: What would you miss most?
   - round: 4
     title: Real-life mini-action
     minutes: 15
     goal: Complete a short real-life exchange.
     frame: Sorry I am late.
     items:
-      - main: 'Roleplay: Student B arrives late. Student A is waiting.'
+      - main: 'Roleplay: Student B arrives late. Student A is waiting. Before you start, choose two words your character would definitely use from “minute”, “hour”, “early”, “late”. Say why.'
         personal: Have you ever been in a similar situation?
-      - main: What would you say first in this situation?
-        personal: What is easy or difficult for you in this role?
-      - main: Which phrase from the frame box fits best? Why?
-        personal: Which phrase would you really use?
-      - main: How would you ask a follow-up question?
-        personal: How do you feel when you have to do this in English?
-      - main: What could go wrong, and how would you repair it?
-        personal: What will you say next time?
+      - main: In this roleplay, when would you use “wait”? Give the exact line.
+        personal: Which frame from the box fits that line?
+      - main: Your partner uses “clock” in a way you did not expect. How do you respond with “meeting”?
+        personal: How do you feel when you have to improvise in English?
+      - main: 'After the roleplay, which word was most useful: “hurry” or “sorry”? Explain with an example from your conversation.'
+        personal: What would you say differently next time?
+      - main: Rewrite the scenario so that “on time” becomes the main problem. How does the conversation change?
+        personal: Which version was more interesting?
   - round: 5
     title: Looking ahead
     minutes: 8
     goal: Say one simple plan.
     frame: Tomorrow, I will leave… / Next week, I want to…
     items:
-      - main: What time will you leave tomorrow?
+      - main: Use the future prompt “What time will you leave tomorrow?” and include “minute” and “hour” in your answer.
         personal: What are you looking forward to?
-      - main: What do you want to change about your mornings?
+      - main: Use “What do you want to change about your mornings?” and include “early”. Then add one condition with “late”.
         personal: What might get in the way?
-      - main: What is one thing you will not do next week? Why?
-        personal: Who can help you?
-      - main: 'Finish the statement: "Next month, I hope ..."'
-        personal: How will you feel when you finish?
-      - main: 'Do you agree or disagree: small plans are better than big plans.'
+      - main: What will you avoid next week so that “wait” does not become a problem? Use “clock” in your reason.
+        personal: Who can help you keep that boundary?
+      - main: 'Imagine “Time Perception & Punctuality” in five years. Which of these words will still matter: “meeting”, “hurry”, “sorry”? Why?'
+        personal: Which word might disappear?
+      - main: 'Finish this sentence with “on time”: “Next month, I hope ... because ...”'
         personal: What is your first step?
   - round: 6
     title: Outro & takeaway
@@ -170,15 +170,15 @@ rounds:
     goal: Keep one word and one small goal.
     frame: One time word + one time you will arrive tomorrow.
     items:
-      - main: Which self-check statement is easiest? Which is hardest?
+      - main: 'Which of the ten words was easiest to use today: “minute”, “hour”, or “early”? Say a sentence with it.'
         personal: How do you feel about your speaking today?
-      - main: What is one sentence you are proud of from today?
+      - main: 'Which word was hardest: “late”, “wait”, or “clock”? What will you do to remember it?'
         personal: What helped you most?
-      - main: Which word or phrase will you keep?
+      - main: Use “meeting” and “hurry” in one sentence you are proud of from today.
+        personal: What made that sentence work?
+      - main: Look at the self-check. Which statement can you now do because of “sorry”? Which one still needs “on time”?
         personal: What will you practise before the next session?
-      - main: What will you do differently next time?
-        personal: Who can you practise with?
-      - main: 'Finish the statement: "Today I learned ..."'
+      - main: 'Finish the statement: “Today I learned ... and I will use “minute” when ...”'
         personal: What is your one small goal?
 mistakes: []
 ---
@@ -212,31 +212,31 @@ Warm-up: Look at your phone. Say the time. Now say a time you are usually busy.
 
 Say it: I am sorry I am late. / The bus was late.
 
-1. **Main:** Which word is more useful for you: "minute" or "hour"? Say why.
-   **Personal:** When did you last use "minute" in a real conversation?
-2. **Main:** Use "early" in a true sentence about your week.
-   **Personal:** What makes "early" easy or hard for you to remember?
-3. **Main:** Finish the statement: "late" matters because ...
-   **Personal:** Who in your life would use "late" most often?
-4. **Main:** Which two words in this round are easiest to confuse? Explain the difference.
-   **Personal:** Which word would you like to use more confidently?
-5. **Main:** Do you agree or disagree: you can learn "wait" without translating it.
-   **Personal:** What memory or picture helps you remember "wait"?
+1. **Main:** In “Time Perception & Punctuality”, do “minute” and “hour” belong in the same category? Use the definitions (“Sixty seconds.” / “Sixty minutes.”) to explain your answer.
+   **Personal:** Which of the two would you use first in “you are late for a meeting”?
+2. **Main:** Put “early” and “late” into one sentence about “Are you usually early or late? Give an example”. Then say which word does more work.
+   **Personal:** Which word is easier to pronounce: “early” or “late”?
+3. **Main:** Explain “wait” without saying the word. Your partner guesses. Then do the same with “clock”.
+   **Personal:** Which definition was harder to explain: “wait” or “clock”? Why?
+4. **Main:** The examples are “The meeting starts at nine.” for “meeting” and “Sorry, I am late.” for “sorry”. Which one sounds more like real speech? Replace “hurry” with “on time” in one of them and say what changes.
+   **Personal:** What picture or memory helps you remember “meeting”?
+5. **Main:** Choose three words from today that you would need in “Student B arrives late. Student A is waiting.”. Say why each one matters.
+   **Personal:** Which word from the ten would you like to use more confidently?
 
 ## Round 2 — Discussion + opinion chunks (10 min)
 
 Frames: I think… / For me… / It is good. / It is bad.
 
 1. **Main:** Are you usually early or late? Give an example.
-   **Personal:** What is your own experience with time perception & punctuality?
-2. **Main:** Why is time perception & punctuality important in everyday life?
-   **Personal:** Who do you talk to about time perception & punctuality?
-3. **Main:** Do you agree or disagree: Time Perception & Punctuality is mostly a matter of habit.
-   **Personal:** Which habit would you like to change?
-4. **Main:** Finish the statement: "For me, time perception & punctuality is ..."
-   **Personal:** What would you change about your own time perception & punctuality?
-5. **Main:** Discuss this view: "In my opinion, I am usually early because I don't like to hurry." Do you agree?
-   **Personal:** What is one small thing you could try this week?
+   **Personal:** Which word from today helps you answer: “minute”, “hour”, or “early”? Use it in your answer.
+2. **Main:** The model answer is “In my opinion, I am usually early because I don't like to hurry.”. Replace one word in it with “late” or “wait”. Does the meaning change?
+   **Personal:** Which version sounds more like you?
+3. **Main:** Some people say “In my opinion, I am usually early because I don't like to hurry.”. Which word from today (“clock” or “meeting”) would you use to challenge or support that view?
+   **Personal:** What would change your mind?
+4. **Main:** Tell a short story about “Time Perception & Punctuality” using “hurry”, “sorry”, and “on time”. It can be real or invented.
+   **Personal:** Which word was hardest to fit into the story?
+5. **Main:** Which of the ten words is the most controversial in a discussion about “Time Perception & Punctuality”? Choose one and explain why.
+   **Personal:** Who would disagree with you?
 
 Model: In my opinion, I am usually early because I don't like to hurry.
 
@@ -246,16 +246,16 @@ Care note: Personal stories are optional. You can pass or use a fictional exampl
 
 Frames: I prefer… / I like [A] more than [B]. / [A] is better for me.
 
-1. **Main:** Which do you prefer: arrive early or arrive on time? Why?
-   **Personal:** What does that choice say about your personality?
-2. **Main:** Which do you prefer: wait ten minutes or leave? Why?
-   **Personal:** Has that preference changed in the last five years?
-3. **Main:** Which do you prefer: use a clock or use your phone? Why?
-   **Personal:** Who in your life would choose differently?
-4. **Main:** Finish the statement: "I would choose ... because ..."
-   **Personal:** What would make you change your mind?
-5. **Main:** Do you agree or disagree: Time Perception & Punctuality is a matter of personal taste.
-   **Personal:** How would you explain your choice to a friend?
+1. **Main:** Which do you prefer: arrive early or arrive on time? Use “minute” and “hour” in your reason.
+   **Personal:** What would someone who chose the opposite say about “minute”?
+2. **Main:** Which do you prefer: wait ten minutes or leave? Use “early” in your reason.
+   **Personal:** Has “early” always been important to you?
+3. **Main:** Which do you prefer: use a clock or use your phone? Use “late” and “wait” to compare the two sides.
+   **Personal:** Which side would matter more in “you are late for a meeting”?
+4. **Main:** Rank the three choices by how much “clock” matters to you. Explain your ranking with “meeting”.
+   **Personal:** What would change your ranking?
+5. **Main:** If you had to give up “hurry” or “sorry” for a month, which would you keep? Use “on time” in your answer.
+   **Personal:** What would you miss most?
 
 Example: I prefer to arrive early because I can relax.
 
@@ -263,16 +263,16 @@ Quick play: Play 'guess the word': mime one of the ten words. Your partner has 3
 
 ## Round 4 — Real-life mini-action: you are late for a meeting (15 min)
 
-1. **Main:** Roleplay: Student B arrives late. Student A is waiting.
+1. **Main:** Roleplay: Student B arrives late. Student A is waiting. Before you start, choose two words your character would definitely use from “minute”, “hour”, “early”, “late”. Say why.
    **Personal:** Have you ever been in a similar situation?
-2. **Main:** What would you say first in this situation?
-   **Personal:** What is easy or difficult for you in this role?
-3. **Main:** Which phrase from the frame box fits best? Why?
-   **Personal:** Which phrase would you really use?
-4. **Main:** How would you ask a follow-up question?
-   **Personal:** How do you feel when you have to do this in English?
-5. **Main:** What could go wrong, and how would you repair it?
-   **Personal:** What will you say next time?
+2. **Main:** In this roleplay, when would you use “wait”? Give the exact line.
+   **Personal:** Which frame from the box fits that line?
+3. **Main:** Your partner uses “clock” in a way you did not expect. How do you respond with “meeting”?
+   **Personal:** How do you feel when you have to improvise in English?
+4. **Main:** After the roleplay, which word was most useful: “hurry” or “sorry”? Explain with an example from your conversation.
+   **Personal:** What would you say differently next time?
+5. **Main:** Rewrite the scenario so that “on time” becomes the main problem. How does the conversation change?
+   **Personal:** Which version was more interesting?
 
 Useful frames:
 - Sorry I am late.
@@ -287,15 +287,15 @@ Host script: Show the model with one pair (2 min). Breakout rooms of 2 (5 min). 
 
 Frames: Tomorrow, I will leave… / Next week, I want to…
 
-1. **Main:** What time will you leave tomorrow?
+1. **Main:** Use the future prompt “What time will you leave tomorrow?” and include “minute” and “hour” in your answer.
    **Personal:** What are you looking forward to?
-2. **Main:** What do you want to change about your mornings?
+2. **Main:** Use “What do you want to change about your mornings?” and include “early”. Then add one condition with “late”.
    **Personal:** What might get in the way?
-3. **Main:** What is one thing you will not do next week? Why?
-   **Personal:** Who can help you?
-4. **Main:** Finish the statement: "Next month, I hope ..."
-   **Personal:** How will you feel when you finish?
-5. **Main:** Do you agree or disagree: small plans are better than big plans.
+3. **Main:** What will you avoid next week so that “wait” does not become a problem? Use “clock” in your reason.
+   **Personal:** Who can help you keep that boundary?
+4. **Main:** Imagine “Time Perception & Punctuality” in five years. Which of these words will still matter: “meeting”, “hurry”, “sorry”? Why?
+   **Personal:** Which word might disappear?
+5. **Main:** Finish this sentence with “on time”: “Next month, I hope ... because ...”
    **Personal:** What is your first step?
 
 Model: Tomorrow I will leave at eight and arrive on time.
@@ -304,15 +304,15 @@ Model: Tomorrow I will leave at eight and arrive on time.
 
 One time word + one time you will arrive tomorrow.
 
-1. **Main:** Which self-check statement is easiest? Which is hardest?
+1. **Main:** Which of the ten words was easiest to use today: “minute”, “hour”, or “early”? Say a sentence with it.
    **Personal:** How do you feel about your speaking today?
-2. **Main:** What is one sentence you are proud of from today?
+2. **Main:** Which word was hardest: “late”, “wait”, or “clock”? What will you do to remember it?
    **Personal:** What helped you most?
-3. **Main:** Which word or phrase will you keep?
+3. **Main:** Use “meeting” and “hurry” in one sentence you are proud of from today.
+   **Personal:** What made that sentence work?
+4. **Main:** Look at the self-check. Which statement can you now do because of “sorry”? Which one still needs “on time”?
    **Personal:** What will you practise before the next session?
-4. **Main:** What will you do differently next time?
-   **Personal:** Who can you practise with?
-5. **Main:** Finish the statement: "Today I learned ..."
+5. **Main:** Finish the statement: “Today I learned ... and I will use “minute” when ...”
    **Personal:** What is your one small goal?
 
 Self-check — tick the statements you can do:

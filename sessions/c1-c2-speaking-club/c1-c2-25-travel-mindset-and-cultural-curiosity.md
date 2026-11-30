@@ -90,16 +90,16 @@ rounds:
     goal: Use ten nuanced items with precision.
     frame: One could argue that…
     items:
-      - main: 'Which word is more useful for you: "overtourism" or "cultural appropriation"? Say why.'
-        personal: When did you last use "overtourism" in a real conversation?
-      - main: Use "authenticity" in a true sentence about your week.
-        personal: What makes "authenticity" easy or hard for you to remember?
-      - main: 'Finish the statement: "eco-tourism" matters because ...'
-        personal: Who in your life would use "eco-tourism" most often?
-      - main: Which two words in this round are easiest to confuse? Explain the difference.
-        personal: Which word would you like to use more confidently?
-      - main: 'Do you agree or disagree: you can learn "political economy" without translating it.'
-        personal: What memory or picture helps you remember "political economy"?
+      - main: In “Overtourism, Authenticity & the Host Community”, do “overtourism” and “cultural appropriation” belong in the same category? Use the definitions (“Too many tourists in one place.” / “Using another culture without respect.”) to explain your answer.
+        personal: Which of the two would you use first in “chair a tourism consultation”?
+      - main: Put “authenticity” and “eco-tourism” into one sentence about “What would truly ethical tourism require”. Then say which word does more work.
+        personal: 'Which word is easier to pronounce: “authenticity” or “eco-tourism”?'
+      - main: Explain “political economy” without saying the word. Your partner guesses. Then do the same with “language barrier”.
+        personal: 'Which definition was harder to explain: “political economy” or “language barrier”? Why?'
+      - main: The examples are “Cultural relativism requires humility.” for “cultural relativism” and “Homestays spread income.” for “homestay”. Which one sounds more like real speech? Replace “commodification” with “responsible travel” in one of them and say what changes.
+        personal: What picture or memory helps you remember “cultural relativism”?
+      - main: Choose three words from today that you would need in “Student A is a tourism minister. Student B is a local resident. Debate an overtourism strategy.”. Say why each one matters.
+        personal: Which word from the ten would you like to use more confidently?
   - round: 2
     title: Debate + rhetorical frames
     minutes: 12
@@ -107,62 +107,62 @@ rounds:
     frame: It is worth considering… / One could argue… / The way I see it… / That may be true up to a point, but…
     items:
       - main: What would truly ethical tourism require?
-        personal: What is your own experience with overtourism, authenticity & the host community?
-      - main: Why is overtourism, authenticity & the host community important in everyday life?
-        personal: Who do you talk to about overtourism, authenticity & the host community?
-      - main: 'Do you agree or disagree: Overtourism, Authenticity & the Host Community is mostly a matter of habit.'
-        personal: Which habit would you like to change?
-      - main: 'Finish the statement: "For me, overtourism, authenticity & the host community is ..."'
-        personal: What would you change about your own overtourism, authenticity & the host community?
-      - main: 'Discuss this view: "It could be contended that tourism always has costs, so the ethical question is who bears them and who benefits." Do you agree?'
-        personal: What is one small thing you could try this week?
+        personal: 'Which word from today helps you answer: “overtourism”, “cultural appropriation”, or “authenticity”? Use it in your answer.'
+      - main: The model answer is “It could be contended that tourism always has costs, so the ethical question is who bears them and who benefits.”. Replace one word in it with “eco-tourism” or “political economy”. Does the meaning change?
+        personal: Which version sounds more like you?
+      - main: Some people say “It could be contended that tourism always has costs, so the ethical question is who bears them and who benefits.”. Which word from today (“language barrier” or “cultural relativism”) would you use to challenge or support that view?
+        personal: What would change your mind?
+      - main: Tell a short story about “Overtourism, Authenticity & the Host Community” using “commodification”, “homestay”, and “responsible travel”. It can be real or invented.
+        personal: Which word was hardest to fit into the story?
+      - main: Which of the ten words is the most controversial in a discussion about “Overtourism, Authenticity & the Host Community”? Choose one and explain why.
+        personal: Who would disagree with you?
   - round: 3
     title: Position choice + concession
     minutes: 10
     goal: Defend a position and concede a point.
     frame: I would favour… / I am inclined to… because… / On balance, … seems preferable because…
     items:
-      - main: 'Which do you prefer: more tourism or fewer visitors? Why?'
-        personal: What does that choice say about your personality?
-      - main: 'Which do you prefer: authenticity or comfort? Why?'
-        personal: Has that preference changed in the last five years?
-      - main: 'Which do you prefer: local control or global markets? Why?'
-        personal: Who in your life would choose differently?
-      - main: 'Finish the statement: "I would choose ... because ..."'
-        personal: What would make you change your mind?
-      - main: 'Do you agree or disagree: Overtourism, Authenticity & the Host Community is a matter of personal taste.'
-        personal: How would you explain your choice to a friend?
+      - main: 'Which do you prefer: more tourism or fewer visitors? Use “overtourism” and “cultural appropriation” in your reason.'
+        personal: What would someone who chose the opposite say about “overtourism”?
+      - main: 'Which do you prefer: authenticity or comfort? Use “authenticity” in your reason.'
+        personal: Has “authenticity” always been important to you?
+      - main: 'Which do you prefer: local control or global markets? Use “eco-tourism” and “political economy” to compare the two sides.'
+        personal: Which side would matter more in “chair a tourism consultation”?
+      - main: Rank the three choices by how much “language barrier” matters to you. Explain your ranking with “cultural relativism”.
+        personal: What would change your ranking?
+      - main: If you had to give up “commodification” or “homestay” for a month, which would you keep? Use “responsible travel” in your answer.
+        personal: What would you miss most?
   - round: 4
     title: Scenario / roleplay
     minutes: 15
     goal: Handle a complex scenario.
     frame: The revenue would…
     items:
-      - main: 'Roleplay: Student A is a tourism minister. Student B is a local resident. Debate an overtourism strategy.'
+      - main: 'Roleplay: Student A is a tourism minister. Student B is a local resident. Debate an overtourism strategy. Before you start, choose two words your character would definitely use from “overtourism”, “cultural appropriation”, “authenticity”, “eco-tourism”. Say why.'
         personal: Have you ever been in a similar situation?
-      - main: What would you say first in this situation?
-        personal: What is easy or difficult for you in this role?
-      - main: Which phrase from the frame box fits best? Why?
-        personal: Which phrase would you really use?
-      - main: How would you ask a follow-up question?
-        personal: How do you feel when you have to do this in English?
-      - main: What could go wrong, and how would you repair it?
-        personal: What will you say next time?
+      - main: In this roleplay, when would you use “political economy”? Give the exact line.
+        personal: Which frame from the box fits that line?
+      - main: Your partner uses “language barrier” in a way you did not expect. How do you respond with “cultural relativism”?
+        personal: How do you feel when you have to improvise in English?
+      - main: 'After the roleplay, which word was most useful: “commodification” or “homestay”? Explain with an example from your conversation.'
+        personal: What would you say differently next time?
+      - main: Rewrite the scenario so that “responsible travel” becomes the main problem. How does the conversation change?
+        personal: Which version was more interesting?
   - round: 5
     title: Projection & implications
     minutes: 8
     goal: Project consequences and implications.
     frame: This may well… / The likely upshot is…
     items:
-      - main: How will travel change?
+      - main: Use the future prompt “How will travel change?” and include “overtourism” and “cultural appropriation” in your answer.
         personal: What are you looking forward to?
-      - main: What would you protect?
+      - main: Use “What would you protect?” and include “authenticity”. Then add one condition with “eco-tourism”.
         personal: What might get in the way?
-      - main: What is one thing you will not do next week? Why?
-        personal: Who can help you?
-      - main: 'Finish the statement: "Next month, I hope ..."'
-        personal: How will you feel when you finish?
-      - main: 'Do you agree or disagree: small plans are better than big plans.'
+      - main: What will you avoid next week so that “political economy” does not become a problem? Use “language barrier” in your reason.
+        personal: Who can help you keep that boundary?
+      - main: 'Imagine “Overtourism, Authenticity & the Host Community” in five years. Which of these words will still matter: “cultural relativism”, “commodification”, “homestay”? Why?'
+        personal: Which word might disappear?
+      - main: 'Finish this sentence with “responsible travel”: “Next month, I hope ... because ...”'
         personal: What is your first step?
   - round: 6
     title: Outro & takeaway
@@ -170,15 +170,15 @@ rounds:
     goal: Refine register and repair one error.
     frame: Name one tourism benefit and one hidden cost.
     items:
-      - main: Which self-check statement is easiest? Which is hardest?
+      - main: 'Which of the ten words was easiest to use today: “overtourism”, “cultural appropriation”, or “authenticity”? Say a sentence with it.'
         personal: How do you feel about your speaking today?
-      - main: What is one sentence you are proud of from today?
+      - main: 'Which word was hardest: “eco-tourism”, “political economy”, or “language barrier”? What will you do to remember it?'
         personal: What helped you most?
-      - main: Which word or phrase will you keep?
+      - main: Use “cultural relativism” and “commodification” in one sentence you are proud of from today.
+        personal: What made that sentence work?
+      - main: Look at the self-check. Which statement can you now do because of “homestay”? Which one still needs “responsible travel”?
         personal: What will you practise before the next session?
-      - main: What will you do differently next time?
-        personal: Who can you practise with?
-      - main: 'Finish the statement: "Today I learned ..."'
+      - main: 'Finish the statement: “Today I learned ... and I will use “overtourism” when ...”'
         personal: What is your one small goal?
 mistakes: []
 ---
@@ -212,18 +212,18 @@ Warm-up: Think of a place you visited that changed you. What changed?
 
 Say it: One could argue that…
 
-Synonyms / antonyms: help = facilitate ≠ obstruct · think = contend ≠ dismiss · need = necessitate ≠ forgo · get = acquire ≠ forfeit · use = utilise ≠ squander · show = illustrate ≠ conceal
+Synonyms / antonyms: need = necessitate ≠ forgo · use = utilise ≠ squander · choose = opt for ≠ repudiate · say = assert ≠ suppress · many = a multiplicity of ≠ a dearth of
 
-1. **Main:** Which word is more useful for you: "overtourism" or "cultural appropriation"? Say why.
-   **Personal:** When did you last use "overtourism" in a real conversation?
-2. **Main:** Use "authenticity" in a true sentence about your week.
-   **Personal:** What makes "authenticity" easy or hard for you to remember?
-3. **Main:** Finish the statement: "eco-tourism" matters because ...
-   **Personal:** Who in your life would use "eco-tourism" most often?
-4. **Main:** Which two words in this round are easiest to confuse? Explain the difference.
-   **Personal:** Which word would you like to use more confidently?
-5. **Main:** Do you agree or disagree: you can learn "political economy" without translating it.
-   **Personal:** What memory or picture helps you remember "political economy"?
+1. **Main:** In “Overtourism, Authenticity & the Host Community”, do “overtourism” and “cultural appropriation” belong in the same category? Use the definitions (“Too many tourists in one place.” / “Using another culture without respect.”) to explain your answer.
+   **Personal:** Which of the two would you use first in “chair a tourism consultation”?
+2. **Main:** Put “authenticity” and “eco-tourism” into one sentence about “What would truly ethical tourism require”. Then say which word does more work.
+   **Personal:** Which word is easier to pronounce: “authenticity” or “eco-tourism”?
+3. **Main:** Explain “political economy” without saying the word. Your partner guesses. Then do the same with “language barrier”.
+   **Personal:** Which definition was harder to explain: “political economy” or “language barrier”? Why?
+4. **Main:** The examples are “Cultural relativism requires humility.” for “cultural relativism” and “Homestays spread income.” for “homestay”. Which one sounds more like real speech? Replace “commodification” with “responsible travel” in one of them and say what changes.
+   **Personal:** What picture or memory helps you remember “cultural relativism”?
+5. **Main:** Choose three words from today that you would need in “Student A is a tourism minister. Student B is a local resident. Debate an overtourism strategy.”. Say why each one matters.
+   **Personal:** Which word from the ten would you like to use more confidently?
 
 ## Round 2 — Debate + rhetorical frames (12 min)
 
@@ -232,15 +232,15 @@ Frames: It is worth considering… / One could argue… / The way I see it… / 
 Synonyms / antonyms: help = facilitate ≠ obstruct · think = contend ≠ dismiss · need = necessitate ≠ forgo · get = acquire ≠ forfeit · use = utilise ≠ squander · show = illustrate ≠ conceal
 
 1. **Main:** What would truly ethical tourism require?
-   **Personal:** What is your own experience with overtourism, authenticity & the host community?
-2. **Main:** Why is overtourism, authenticity & the host community important in everyday life?
-   **Personal:** Who do you talk to about overtourism, authenticity & the host community?
-3. **Main:** Do you agree or disagree: Overtourism, Authenticity & the Host Community is mostly a matter of habit.
-   **Personal:** Which habit would you like to change?
-4. **Main:** Finish the statement: "For me, overtourism, authenticity & the host community is ..."
-   **Personal:** What would you change about your own overtourism, authenticity & the host community?
-5. **Main:** Discuss this view: "It could be contended that tourism always has costs, so the ethical question is who bears them and who benefits." Do you agree?
-   **Personal:** What is one small thing you could try this week?
+   **Personal:** Which word from today helps you answer: “overtourism”, “cultural appropriation”, or “authenticity”? Use it in your answer.
+2. **Main:** The model answer is “It could be contended that tourism always has costs, so the ethical question is who bears them and who benefits.”. Replace one word in it with “eco-tourism” or “political economy”. Does the meaning change?
+   **Personal:** Which version sounds more like you?
+3. **Main:** Some people say “It could be contended that tourism always has costs, so the ethical question is who bears them and who benefits.”. Which word from today (“language barrier” or “cultural relativism”) would you use to challenge or support that view?
+   **Personal:** What would change your mind?
+4. **Main:** Tell a short story about “Overtourism, Authenticity & the Host Community” using “commodification”, “homestay”, and “responsible travel”. It can be real or invented.
+   **Personal:** Which word was hardest to fit into the story?
+5. **Main:** Which of the ten words is the most controversial in a discussion about “Overtourism, Authenticity & the Host Community”? Choose one and explain why.
+   **Personal:** Who would disagree with you?
 
 Model: It could be contended that tourism always has costs, so the ethical question is who bears them and who benefits.
 
@@ -252,16 +252,16 @@ Frames: I would favour… / I am inclined to… because… / On balance, … see
 
 Synonyms / antonyms: help = facilitate ≠ obstruct · think = contend ≠ dismiss · need = necessitate ≠ forgo · get = acquire ≠ forfeit · use = utilise ≠ squander · show = illustrate ≠ conceal
 
-1. **Main:** Which do you prefer: more tourism or fewer visitors? Why?
-   **Personal:** What does that choice say about your personality?
-2. **Main:** Which do you prefer: authenticity or comfort? Why?
-   **Personal:** Has that preference changed in the last five years?
-3. **Main:** Which do you prefer: local control or global markets? Why?
-   **Personal:** Who in your life would choose differently?
-4. **Main:** Finish the statement: "I would choose ... because ..."
-   **Personal:** What would make you change your mind?
-5. **Main:** Do you agree or disagree: Overtourism, Authenticity & the Host Community is a matter of personal taste.
-   **Personal:** How would you explain your choice to a friend?
+1. **Main:** Which do you prefer: more tourism or fewer visitors? Use “overtourism” and “cultural appropriation” in your reason.
+   **Personal:** What would someone who chose the opposite say about “overtourism”?
+2. **Main:** Which do you prefer: authenticity or comfort? Use “authenticity” in your reason.
+   **Personal:** Has “authenticity” always been important to you?
+3. **Main:** Which do you prefer: local control or global markets? Use “eco-tourism” and “political economy” to compare the two sides.
+   **Personal:** Which side would matter more in “chair a tourism consultation”?
+4. **Main:** Rank the three choices by how much “language barrier” matters to you. Explain your ranking with “cultural relativism”.
+   **Personal:** What would change your ranking?
+5. **Main:** If you had to give up “commodification” or “homestay” for a month, which would you keep? Use “responsible travel” in your answer.
+   **Personal:** What would you miss most?
 
 Example: On balance, I favour local control because communities should decide what tourism means.
 
@@ -269,18 +269,18 @@ Quick play: Story chain: build a case study about Overtourism, Authenticity & th
 
 ## Round 4 — Scenario / roleplay: chair a tourism consultation (15 min)
 
-Synonyms / antonyms: help = facilitate ≠ obstruct · think = contend ≠ dismiss · need = necessitate ≠ forgo · get = acquire ≠ forfeit · use = utilise ≠ squander · show = illustrate ≠ conceal
+Synonyms / antonyms: use = utilise ≠ squander · problem = predicament ≠ solution · choose = opt for ≠ repudiate · start = initiate ≠ terminate · say = assert ≠ suppress · change = transform ≠ perpetuate
 
-1. **Main:** Roleplay: Student A is a tourism minister. Student B is a local resident. Debate an overtourism strategy.
+1. **Main:** Roleplay: Student A is a tourism minister. Student B is a local resident. Debate an overtourism strategy. Before you start, choose two words your character would definitely use from “overtourism”, “cultural appropriation”, “authenticity”, “eco-tourism”. Say why.
    **Personal:** Have you ever been in a similar situation?
-2. **Main:** What would you say first in this situation?
-   **Personal:** What is easy or difficult for you in this role?
-3. **Main:** Which phrase from the frame box fits best? Why?
-   **Personal:** Which phrase would you really use?
-4. **Main:** How would you ask a follow-up question?
-   **Personal:** How do you feel when you have to do this in English?
-5. **Main:** What could go wrong, and how would you repair it?
-   **Personal:** What will you say next time?
+2. **Main:** In this roleplay, when would you use “political economy”? Give the exact line.
+   **Personal:** Which frame from the box fits that line?
+3. **Main:** Your partner uses “language barrier” in a way you did not expect. How do you respond with “cultural relativism”?
+   **Personal:** How do you feel when you have to improvise in English?
+4. **Main:** After the roleplay, which word was most useful: “commodification” or “homestay”? Explain with an example from your conversation.
+   **Personal:** What would you say differently next time?
+5. **Main:** Rewrite the scenario so that “responsible travel” becomes the main problem. How does the conversation change?
+   **Personal:** Which version was more interesting?
 
 Useful frames:
 - The revenue would…
@@ -294,17 +294,17 @@ Host script: Model one position (2 min). Breakout rooms of 2–3 (5 min). Swap r
 
 Frames: This may well… / The likely upshot is…
 
-Synonyms / antonyms: help = facilitate ≠ obstruct · think = contend ≠ dismiss · need = necessitate ≠ forgo · get = acquire ≠ forfeit · use = utilise ≠ squander · show = illustrate ≠ conceal
+Synonyms / antonyms: help = facilitate ≠ obstruct · get = acquire ≠ forfeit · use = utilise ≠ squander · problem = predicament ≠ solution · change = transform ≠ perpetuate
 
-1. **Main:** How will travel change?
+1. **Main:** Use the future prompt “How will travel change?” and include “overtourism” and “cultural appropriation” in your answer.
    **Personal:** What are you looking forward to?
-2. **Main:** What would you protect?
+2. **Main:** Use “What would you protect?” and include “authenticity”. Then add one condition with “eco-tourism”.
    **Personal:** What might get in the way?
-3. **Main:** What is one thing you will not do next week? Why?
-   **Personal:** Who can help you?
-4. **Main:** Finish the statement: "Next month, I hope ..."
-   **Personal:** How will you feel when you finish?
-5. **Main:** Do you agree or disagree: small plans are better than big plans.
+3. **Main:** What will you avoid next week so that “political economy” does not become a problem? Use “language barrier” in your reason.
+   **Personal:** Who can help you keep that boundary?
+4. **Main:** Imagine “Overtourism, Authenticity & the Host Community” in five years. Which of these words will still matter: “cultural relativism”, “commodification”, “homestay”? Why?
+   **Personal:** Which word might disappear?
+5. **Main:** Finish this sentence with “responsible travel”: “Next month, I hope ... because ...”
    **Personal:** What is your first step?
 
 Model: The likely upshot is that tourist numbers will be capped in fragile places.
@@ -315,15 +315,15 @@ Name one tourism benefit and one hidden cost.
 
 Synonyms / antonyms: help = facilitate ≠ obstruct · think = contend ≠ dismiss · need = necessitate ≠ forgo · get = acquire ≠ forfeit · use = utilise ≠ squander · show = illustrate ≠ conceal
 
-1. **Main:** Which self-check statement is easiest? Which is hardest?
+1. **Main:** Which of the ten words was easiest to use today: “overtourism”, “cultural appropriation”, or “authenticity”? Say a sentence with it.
    **Personal:** How do you feel about your speaking today?
-2. **Main:** What is one sentence you are proud of from today?
+2. **Main:** Which word was hardest: “eco-tourism”, “political economy”, or “language barrier”? What will you do to remember it?
    **Personal:** What helped you most?
-3. **Main:** Which word or phrase will you keep?
+3. **Main:** Use “cultural relativism” and “commodification” in one sentence you are proud of from today.
+   **Personal:** What made that sentence work?
+4. **Main:** Look at the self-check. Which statement can you now do because of “homestay”? Which one still needs “responsible travel”?
    **Personal:** What will you practise before the next session?
-4. **Main:** What will you do differently next time?
-   **Personal:** Who can you practise with?
-5. **Main:** Finish the statement: "Today I learned ..."
+5. **Main:** Finish the statement: “Today I learned ... and I will use “overtourism” when ...”
    **Personal:** What is your one small goal?
 
 Self-check — tick the statements you can do:

@@ -90,16 +90,16 @@ rounds:
     goal: Use ten nuanced items with precision.
     frame: One could argue that…
     items:
-      - main: 'Which word is more useful for you: "deadline" or "time pressure"? Say why.'
-        personal: When did you last use "deadline" in a real conversation?
-      - main: Use "procrastination" in a true sentence about your week.
-        personal: What makes "procrastination" easy or hard for you to remember?
-      - main: 'Finish the statement: "time discipline" matters because ...'
-        personal: Who in your life would use "time discipline" most often?
-      - main: Which two words in this round are easiest to confuse? Explain the difference.
-        personal: Which word would you like to use more confidently?
-      - main: 'Do you agree or disagree: you can learn "temporal flexibility" without translating it.'
-        personal: What memory or picture helps you remember "temporal flexibility"?
+      - main: In “Time Discipline, Power & Temporal Flexibility”, do “deadline” and “time pressure” belong in the same category? Use the definitions (“The time when work must finish.” / “The feeling of not having enough time.”) to explain your answer.
+        personal: Which of the two would you use first in “mediate a cross-cultural conflict”?
+      - main: Put “procrastination” and “time discipline” into one sentence about “How does punctuality function as a form of power”. Then say which word does more work.
+        personal: 'Which word is easier to pronounce: “procrastination” or “time discipline”?'
+      - main: Explain “temporal flexibility” without saying the word. Your partner guesses. Then do the same with “flexible hours”.
+        personal: 'Which definition was harder to explain: “temporal flexibility” or “flexible hours”? Why?'
+      - main: The examples are “Urgency is often manufactured.” for “urgency” and “Scheduling is a political act.” for “scheduling”. Which one sounds more like real speech? Replace “attention span” with “temporality” in one of them and say what changes.
+        personal: What picture or memory helps you remember “urgency”?
+      - main: Choose three words from today that you would need in “Student A manages a diverse team. Student B raises a conflict about time norms. Mediate and propose a policy.”. Say why each one matters.
+        personal: Which word from the ten would you like to use more confidently?
   - round: 2
     title: Debate + rhetorical frames
     minutes: 12
@@ -107,62 +107,62 @@ rounds:
     frame: It is worth considering… / One could argue… / The way I see it… / That may be true up to a point, but…
     items:
       - main: How does punctuality function as a form of power?
-        personal: What is your own experience with time discipline, power & temporal flexibility?
-      - main: Why is time discipline, power & temporal flexibility important in everyday life?
-        personal: Who do you talk to about time discipline, power & temporal flexibility?
-      - main: 'Do you agree or disagree: Time Discipline, Power & Temporal Flexibility is mostly a matter of habit.'
-        personal: Which habit would you like to change?
-      - main: 'Finish the statement: "For me, time discipline, power & temporal flexibility is ..."'
-        personal: What would you change about your own time discipline, power & temporal flexibility?
-      - main: 'Discuss this view: "A defensible view is that punctuality is presented as neutral, but it encodes particular cultural and economic assumptions." Do you agree?'
-        personal: What is one small thing you could try this week?
+        personal: 'Which word from today helps you answer: “deadline”, “time pressure”, or “procrastination”? Use it in your answer.'
+      - main: The model answer is “A defensible view is that punctuality is presented as neutral, but it encodes particular cultural and economic assumptions.”. Replace one word in it with “time discipline” or “temporal flexibility”. Does the meaning change?
+        personal: Which version sounds more like you?
+      - main: Some people say “A defensible view is that punctuality is presented as neutral, but it encodes particular cultural and economic assumptions.”. Which word from today (“flexible hours” or “urgency”) would you use to challenge or support that view?
+        personal: What would change your mind?
+      - main: Tell a short story about “Time Discipline, Power & Temporal Flexibility” using “attention span”, “scheduling”, and “temporality”. It can be real or invented.
+        personal: Which word was hardest to fit into the story?
+      - main: Which of the ten words is the most controversial in a discussion about “Time Discipline, Power & Temporal Flexibility”? Choose one and explain why.
+        personal: Who would disagree with you?
   - round: 3
     title: Position choice + concession
     minutes: 10
     goal: Defend a position and concede a point.
     frame: I would favour… / I am inclined to… because… / On balance, … seems preferable because…
     items:
-      - main: 'Which do you prefer: strict time or flexible time? Why?'
-        personal: What does that choice say about your personality?
-      - main: 'Which do you prefer: individual schedules or shared rhythms? Why?'
-        personal: Has that preference changed in the last five years?
-      - main: 'Which do you prefer: speed or quality? Why?'
-        personal: Who in your life would choose differently?
-      - main: 'Finish the statement: "I would choose ... because ..."'
-        personal: What would make you change your mind?
-      - main: 'Do you agree or disagree: Time Discipline, Power & Temporal Flexibility is a matter of personal taste.'
-        personal: How would you explain your choice to a friend?
+      - main: 'Which do you prefer: strict time or flexible time? Use “deadline” and “time pressure” in your reason.'
+        personal: What would someone who chose the opposite say about “deadline”?
+      - main: 'Which do you prefer: individual schedules or shared rhythms? Use “procrastination” in your reason.'
+        personal: Has “procrastination” always been important to you?
+      - main: 'Which do you prefer: speed or quality? Use “time discipline” and “temporal flexibility” to compare the two sides.'
+        personal: Which side would matter more in “mediate a cross-cultural conflict”?
+      - main: Rank the three choices by how much “flexible hours” matters to you. Explain your ranking with “urgency”.
+        personal: What would change your ranking?
+      - main: If you had to give up “attention span” or “scheduling” for a month, which would you keep? Use “temporality” in your answer.
+        personal: What would you miss most?
   - round: 4
     title: Scenario / roleplay
     minutes: 15
     goal: Handle a complex scenario.
     frame: The expectation is…
     items:
-      - main: 'Roleplay: Student A manages a diverse team. Student B raises a conflict about time norms. Mediate and propose a policy.'
+      - main: 'Roleplay: Student A manages a diverse team. Student B raises a conflict about time norms. Mediate and propose a policy. Before you start, choose two words your character would definitely use from “deadline”, “time pressure”, “procrastination”, “time discipline”. Say why.'
         personal: Have you ever been in a similar situation?
-      - main: What would you say first in this situation?
-        personal: What is easy or difficult for you in this role?
-      - main: Which phrase from the frame box fits best? Why?
-        personal: Which phrase would you really use?
-      - main: How would you ask a follow-up question?
-        personal: How do you feel when you have to do this in English?
-      - main: What could go wrong, and how would you repair it?
-        personal: What will you say next time?
+      - main: In this roleplay, when would you use “temporal flexibility”? Give the exact line.
+        personal: Which frame from the box fits that line?
+      - main: Your partner uses “flexible hours” in a way you did not expect. How do you respond with “urgency”?
+        personal: How do you feel when you have to improvise in English?
+      - main: 'After the roleplay, which word was most useful: “attention span” or “scheduling”? Explain with an example from your conversation.'
+        personal: What would you say differently next time?
+      - main: Rewrite the scenario so that “temporality” becomes the main problem. How does the conversation change?
+        personal: Which version was more interesting?
   - round: 5
     title: Projection & implications
     minutes: 8
     goal: Project consequences and implications.
     frame: This may well… / The likely upshot is…
     items:
-      - main: How will time norms change?
+      - main: Use the future prompt “How will time norms change?” and include “deadline” and “time pressure” in your answer.
         personal: What are you looking forward to?
-      - main: What would you protect?
+      - main: Use “What would you protect?” and include “procrastination”. Then add one condition with “time discipline”.
         personal: What might get in the way?
-      - main: What is one thing you will not do next week? Why?
-        personal: Who can help you?
-      - main: 'Finish the statement: "Next month, I hope ..."'
-        personal: How will you feel when you finish?
-      - main: 'Do you agree or disagree: small plans are better than big plans.'
+      - main: What will you avoid next week so that “temporal flexibility” does not become a problem? Use “flexible hours” in your reason.
+        personal: Who can help you keep that boundary?
+      - main: 'Imagine “Time Discipline, Power & Temporal Flexibility” in five years. Which of these words will still matter: “urgency”, “attention span”, “scheduling”? Why?'
+        personal: Which word might disappear?
+      - main: 'Finish this sentence with “temporality”: “Next month, I hope ... because ...”'
         personal: What is your first step?
   - round: 6
     title: Outro & takeaway
@@ -170,15 +170,15 @@ rounds:
     goal: Refine register and repair one error.
     frame: Name one time norm and one way it exercises power.
     items:
-      - main: Which self-check statement is easiest? Which is hardest?
+      - main: 'Which of the ten words was easiest to use today: “deadline”, “time pressure”, or “procrastination”? Say a sentence with it.'
         personal: How do you feel about your speaking today?
-      - main: What is one sentence you are proud of from today?
+      - main: 'Which word was hardest: “time discipline”, “temporal flexibility”, or “flexible hours”? What will you do to remember it?'
         personal: What helped you most?
-      - main: Which word or phrase will you keep?
+      - main: Use “urgency” and “attention span” in one sentence you are proud of from today.
+        personal: What made that sentence work?
+      - main: Look at the self-check. Which statement can you now do because of “scheduling”? Which one still needs “temporality”?
         personal: What will you practise before the next session?
-      - main: What will you do differently next time?
-        personal: Who can you practise with?
-      - main: 'Finish the statement: "Today I learned ..."'
+      - main: 'Finish the statement: “Today I learned ... and I will use “deadline” when ...”'
         personal: What is your one small goal?
 mistakes: []
 ---
@@ -212,18 +212,18 @@ Warm-up: Think of someone who is always late. What do you assume about them?
 
 Say it: One could argue that…
 
-Synonyms / antonyms: help = facilitate ≠ obstruct · think = contend ≠ dismiss · need = necessitate ≠ forgo · get = acquire ≠ forfeit · use = utilise ≠ squander · show = illustrate ≠ conceal
+Synonyms / antonyms: need = necessitate ≠ forgo · use = utilise ≠ squander · choose = opt for ≠ repudiate · say = assert ≠ suppress · often = with frequency ≠ infrequently
 
-1. **Main:** Which word is more useful for you: "deadline" or "time pressure"? Say why.
-   **Personal:** When did you last use "deadline" in a real conversation?
-2. **Main:** Use "procrastination" in a true sentence about your week.
-   **Personal:** What makes "procrastination" easy or hard for you to remember?
-3. **Main:** Finish the statement: "time discipline" matters because ...
-   **Personal:** Who in your life would use "time discipline" most often?
-4. **Main:** Which two words in this round are easiest to confuse? Explain the difference.
-   **Personal:** Which word would you like to use more confidently?
-5. **Main:** Do you agree or disagree: you can learn "temporal flexibility" without translating it.
-   **Personal:** What memory or picture helps you remember "temporal flexibility"?
+1. **Main:** In “Time Discipline, Power & Temporal Flexibility”, do “deadline” and “time pressure” belong in the same category? Use the definitions (“The time when work must finish.” / “The feeling of not having enough time.”) to explain your answer.
+   **Personal:** Which of the two would you use first in “mediate a cross-cultural conflict”?
+2. **Main:** Put “procrastination” and “time discipline” into one sentence about “How does punctuality function as a form of power”. Then say which word does more work.
+   **Personal:** Which word is easier to pronounce: “procrastination” or “time discipline”?
+3. **Main:** Explain “temporal flexibility” without saying the word. Your partner guesses. Then do the same with “flexible hours”.
+   **Personal:** Which definition was harder to explain: “temporal flexibility” or “flexible hours”? Why?
+4. **Main:** The examples are “Urgency is often manufactured.” for “urgency” and “Scheduling is a political act.” for “scheduling”. Which one sounds more like real speech? Replace “attention span” with “temporality” in one of them and say what changes.
+   **Personal:** What picture or memory helps you remember “urgency”?
+5. **Main:** Choose three words from today that you would need in “Student A manages a diverse team. Student B raises a conflict about time norms. Mediate and propose a policy.”. Say why each one matters.
+   **Personal:** Which word from the ten would you like to use more confidently?
 
 ## Round 2 — Debate + rhetorical frames (12 min)
 
@@ -232,15 +232,15 @@ Frames: It is worth considering… / One could argue… / The way I see it… / 
 Synonyms / antonyms: help = facilitate ≠ obstruct · think = contend ≠ dismiss · need = necessitate ≠ forgo · get = acquire ≠ forfeit · use = utilise ≠ squander · show = illustrate ≠ conceal
 
 1. **Main:** How does punctuality function as a form of power?
-   **Personal:** What is your own experience with time discipline, power & temporal flexibility?
-2. **Main:** Why is time discipline, power & temporal flexibility important in everyday life?
-   **Personal:** Who do you talk to about time discipline, power & temporal flexibility?
-3. **Main:** Do you agree or disagree: Time Discipline, Power & Temporal Flexibility is mostly a matter of habit.
-   **Personal:** Which habit would you like to change?
-4. **Main:** Finish the statement: "For me, time discipline, power & temporal flexibility is ..."
-   **Personal:** What would you change about your own time discipline, power & temporal flexibility?
-5. **Main:** Discuss this view: "A defensible view is that punctuality is presented as neutral, but it encodes particular cultural and economic assumptions." Do you agree?
-   **Personal:** What is one small thing you could try this week?
+   **Personal:** Which word from today helps you answer: “deadline”, “time pressure”, or “procrastination”? Use it in your answer.
+2. **Main:** The model answer is “A defensible view is that punctuality is presented as neutral, but it encodes particular cultural and economic assumptions.”. Replace one word in it with “time discipline” or “temporal flexibility”. Does the meaning change?
+   **Personal:** Which version sounds more like you?
+3. **Main:** Some people say “A defensible view is that punctuality is presented as neutral, but it encodes particular cultural and economic assumptions.”. Which word from today (“flexible hours” or “urgency”) would you use to challenge or support that view?
+   **Personal:** What would change your mind?
+4. **Main:** Tell a short story about “Time Discipline, Power & Temporal Flexibility” using “attention span”, “scheduling”, and “temporality”. It can be real or invented.
+   **Personal:** Which word was hardest to fit into the story?
+5. **Main:** Which of the ten words is the most controversial in a discussion about “Time Discipline, Power & Temporal Flexibility”? Choose one and explain why.
+   **Personal:** Who would disagree with you?
 
 Model: A defensible view is that punctuality is presented as neutral, but it encodes particular cultural and economic assumptions.
 
@@ -252,16 +252,16 @@ Frames: I would favour… / I am inclined to… because… / On balance, … see
 
 Synonyms / antonyms: help = facilitate ≠ obstruct · think = contend ≠ dismiss · need = necessitate ≠ forgo · get = acquire ≠ forfeit · use = utilise ≠ squander · show = illustrate ≠ conceal
 
-1. **Main:** Which do you prefer: strict time or flexible time? Why?
-   **Personal:** What does that choice say about your personality?
-2. **Main:** Which do you prefer: individual schedules or shared rhythms? Why?
-   **Personal:** Has that preference changed in the last five years?
-3. **Main:** Which do you prefer: speed or quality? Why?
-   **Personal:** Who in your life would choose differently?
-4. **Main:** Finish the statement: "I would choose ... because ..."
-   **Personal:** What would make you change your mind?
-5. **Main:** Do you agree or disagree: Time Discipline, Power & Temporal Flexibility is a matter of personal taste.
-   **Personal:** How would you explain your choice to a friend?
+1. **Main:** Which do you prefer: strict time or flexible time? Use “deadline” and “time pressure” in your reason.
+   **Personal:** What would someone who chose the opposite say about “deadline”?
+2. **Main:** Which do you prefer: individual schedules or shared rhythms? Use “procrastination” in your reason.
+   **Personal:** Has “procrastination” always been important to you?
+3. **Main:** Which do you prefer: speed or quality? Use “time discipline” and “temporal flexibility” to compare the two sides.
+   **Personal:** Which side would matter more in “mediate a cross-cultural conflict”?
+4. **Main:** Rank the three choices by how much “flexible hours” matters to you. Explain your ranking with “urgency”.
+   **Personal:** What would change your ranking?
+5. **Main:** If you had to give up “attention span” or “scheduling” for a month, which would you keep? Use “temporality” in your answer.
+   **Personal:** What would you miss most?
 
 Example: I am inclined to favour flexibility because it accommodates different lives.
 
@@ -269,18 +269,18 @@ Quick play: Play 'two truths and a lie' about Time Discipline, Power & Temporal 
 
 ## Round 4 — Scenario / roleplay: mediate a cross-cultural conflict (15 min)
 
-Synonyms / antonyms: help = facilitate ≠ obstruct · think = contend ≠ dismiss · need = necessitate ≠ forgo · get = acquire ≠ forfeit · use = utilise ≠ squander · show = illustrate ≠ conceal
+Synonyms / antonyms: use = utilise ≠ squander · problem = predicament ≠ solution · choose = opt for ≠ repudiate · start = initiate ≠ terminate · say = assert ≠ suppress · change = transform ≠ perpetuate
 
-1. **Main:** Roleplay: Student A manages a diverse team. Student B raises a conflict about time norms. Mediate and propose a policy.
+1. **Main:** Roleplay: Student A manages a diverse team. Student B raises a conflict about time norms. Mediate and propose a policy. Before you start, choose two words your character would definitely use from “deadline”, “time pressure”, “procrastination”, “time discipline”. Say why.
    **Personal:** Have you ever been in a similar situation?
-2. **Main:** What would you say first in this situation?
-   **Personal:** What is easy or difficult for you in this role?
-3. **Main:** Which phrase from the frame box fits best? Why?
-   **Personal:** Which phrase would you really use?
-4. **Main:** How would you ask a follow-up question?
-   **Personal:** How do you feel when you have to do this in English?
-5. **Main:** What could go wrong, and how would you repair it?
-   **Personal:** What will you say next time?
+2. **Main:** In this roleplay, when would you use “temporal flexibility”? Give the exact line.
+   **Personal:** Which frame from the box fits that line?
+3. **Main:** Your partner uses “flexible hours” in a way you did not expect. How do you respond with “urgency”?
+   **Personal:** How do you feel when you have to improvise in English?
+4. **Main:** After the roleplay, which word was most useful: “attention span” or “scheduling”? Explain with an example from your conversation.
+   **Personal:** What would you say differently next time?
+5. **Main:** Rewrite the scenario so that “temporality” becomes the main problem. How does the conversation change?
+   **Personal:** Which version was more interesting?
 
 Useful frames:
 - The expectation is…
@@ -294,17 +294,17 @@ Host script: Model one position (2 min). Breakout rooms of 2–3 (5 min). Swap r
 
 Frames: This may well… / The likely upshot is…
 
-Synonyms / antonyms: help = facilitate ≠ obstruct · think = contend ≠ dismiss · need = necessitate ≠ forgo · get = acquire ≠ forfeit · use = utilise ≠ squander · show = illustrate ≠ conceal
+Synonyms / antonyms: help = facilitate ≠ obstruct · get = acquire ≠ forfeit · use = utilise ≠ squander · problem = predicament ≠ solution · change = transform ≠ perpetuate
 
-1. **Main:** How will time norms change?
+1. **Main:** Use the future prompt “How will time norms change?” and include “deadline” and “time pressure” in your answer.
    **Personal:** What are you looking forward to?
-2. **Main:** What would you protect?
+2. **Main:** Use “What would you protect?” and include “procrastination”. Then add one condition with “time discipline”.
    **Personal:** What might get in the way?
-3. **Main:** What is one thing you will not do next week? Why?
-   **Personal:** Who can help you?
-4. **Main:** Finish the statement: "Next month, I hope ..."
-   **Personal:** How will you feel when you finish?
-5. **Main:** Do you agree or disagree: small plans are better than big plans.
+3. **Main:** What will you avoid next week so that “temporal flexibility” does not become a problem? Use “flexible hours” in your reason.
+   **Personal:** Who can help you keep that boundary?
+4. **Main:** Imagine “Time Discipline, Power & Temporal Flexibility” in five years. Which of these words will still matter: “urgency”, “attention span”, “scheduling”? Why?
+   **Personal:** Which word might disappear?
+5. **Main:** Finish this sentence with “temporality”: “Next month, I hope ... because ...”
    **Personal:** What is your first step?
 
 Model: The likely upshot is that asynchronous work will loosen shared time norms.
@@ -315,15 +315,15 @@ Name one time norm and one way it exercises power.
 
 Synonyms / antonyms: help = facilitate ≠ obstruct · think = contend ≠ dismiss · need = necessitate ≠ forgo · get = acquire ≠ forfeit · use = utilise ≠ squander · show = illustrate ≠ conceal
 
-1. **Main:** Which self-check statement is easiest? Which is hardest?
+1. **Main:** Which of the ten words was easiest to use today: “deadline”, “time pressure”, or “procrastination”? Say a sentence with it.
    **Personal:** How do you feel about your speaking today?
-2. **Main:** What is one sentence you are proud of from today?
+2. **Main:** Which word was hardest: “time discipline”, “temporal flexibility”, or “flexible hours”? What will you do to remember it?
    **Personal:** What helped you most?
-3. **Main:** Which word or phrase will you keep?
+3. **Main:** Use “urgency” and “attention span” in one sentence you are proud of from today.
+   **Personal:** What made that sentence work?
+4. **Main:** Look at the self-check. Which statement can you now do because of “scheduling”? Which one still needs “temporality”?
    **Personal:** What will you practise before the next session?
-4. **Main:** What will you do differently next time?
-   **Personal:** Who can you practise with?
-5. **Main:** Finish the statement: "Today I learned ..."
+5. **Main:** Finish the statement: “Today I learned ... and I will use “deadline” when ...”
    **Personal:** What is your one small goal?
 
 Self-check — tick the statements you can do:

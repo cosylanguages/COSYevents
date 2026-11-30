@@ -7,3 +7,5 @@ protected-export/
 *.log
 verification/
 test-results/
+__pycache__/
+*.pyc

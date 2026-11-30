@@ -90,16 +90,16 @@ rounds:
     goal: Use ten nuanced items with precision.
     frame: It could be contended that…
     items:
-      - main: 'Which word is more useful for you: "universal healthcare" or "waiting times"? Say why.'
-        personal: When did you last use "universal healthcare" in a real conversation?
-      - main: Use "two-tier care" in a true sentence about your week.
-        personal: What makes "two-tier care" easy or hard for you to remember?
-      - main: 'Finish the statement: "insurance" matters because ...'
-        personal: Who in your life would use "insurance" most often?
-      - main: Which two words in this round are easiest to confuse? Explain the difference.
-        personal: Which word would you like to use more confidently?
-      - main: 'Do you agree or disagree: you can learn "triage" without translating it.'
-        personal: What memory or picture helps you remember "triage"?
+      - main: In “Rationing, Triage & the Ethics of Care”, do “universal healthcare” and “waiting times” belong in the same category? Use the definitions (“Care available to everyone.” / “How long patients wait.”) to explain your answer.
+        personal: Which of the two would you use first in “sit on a health prioritisation panel”?
+      - main: Put “two-tier care” and “insurance” into one sentence about “Why is rationing in healthcare inevitable, and how should it be decided”. Then say which word does more work.
+        personal: 'Which word is easier to pronounce: “two-tier care” or “insurance”?'
+      - main: Explain “triage” without saying the word. Your partner guesses. Then do the same with “primary care”.
+        personal: 'Which definition was harder to explain: “triage” or “primary care”? Why?'
+      - main: The examples are “Mental health services are rationed.” for “mental health services” and “Medical debt deepens inequality.” for “medical debt”. Which one sounds more like real speech? Replace “ageing population” with “rationing” in one of them and say what changes.
+        personal: What picture or memory helps you remember “mental health services”?
+      - main: Choose three words from today that you would need in “Student A is a clinician. Student B is a patient advocate. Decide how to allocate a scarce treatment.”. Say why each one matters.
+        personal: Which word from the ten would you like to use more confidently?
   - round: 2
     title: Debate + rhetorical frames
     minutes: 12
@@ -107,62 +107,62 @@ rounds:
     frame: It is worth considering… / One could argue… / The way I see it… / That may be true up to a point, but…
     items:
       - main: Why is rationing in healthcare inevitable, and how should it be decided?
-        personal: What is your own experience with rationing, triage & the ethics of care?
-      - main: Why is rationing, triage & the ethics of care important in everyday life?
-        personal: Who do you talk to about rationing, triage & the ethics of care?
-      - main: 'Do you agree or disagree: Rationing, Triage & the Ethics of Care is mostly a matter of habit.'
-        personal: Which habit would you like to change?
-      - main: 'Finish the statement: "For me, rationing, triage & the ethics of care is ..."'
-        personal: What would you change about your own rationing, triage & the ethics of care?
-      - main: 'Discuss this view: "My own view is that rationing is inevitable, but the real question is whether it is explicit, fair and democratic." Do you agree?'
-        personal: What is one small thing you could try this week?
+        personal: 'Which word from today helps you answer: “universal healthcare”, “waiting times”, or “two-tier care”? Use it in your answer.'
+      - main: The model answer is “My own view is that rationing is inevitable, but the real question is whether it is explicit, fair and democratic.”. Replace one word in it with “insurance” or “triage”. Does the meaning change?
+        personal: Which version sounds more like you?
+      - main: Some people say “My own view is that rationing is inevitable, but the real question is whether it is explicit, fair and democratic.”. Which word from today (“primary care” or “mental health services”) would you use to challenge or support that view?
+        personal: What would change your mind?
+      - main: Tell a short story about “Rationing, Triage & the Ethics of Care” using “ageing population”, “medical debt”, and “rationing”. It can be real or invented.
+        personal: Which word was hardest to fit into the story?
+      - main: Which of the ten words is the most controversial in a discussion about “Rationing, Triage & the Ethics of Care”? Choose one and explain why.
+        personal: Who would disagree with you?
   - round: 3
     title: Position choice + concession
     minutes: 10
     goal: Defend a position and concede a point.
     frame: I would favour… / I am inclined to… because… / On balance, … seems preferable because…
     items:
-      - main: 'Which do you prefer: free care or private insurance? Why?'
-        personal: What does that choice say about your personality?
-      - main: 'Which do you prefer: wait longer or pay more? Why?'
-        personal: Has that preference changed in the last five years?
-      - main: 'Which do you prefer: explicit rationing or hidden rationing? Why?'
-        personal: Who in your life would choose differently?
-      - main: 'Finish the statement: "I would choose ... because ..."'
-        personal: What would make you change your mind?
-      - main: 'Do you agree or disagree: Rationing, Triage & the Ethics of Care is a matter of personal taste.'
-        personal: How would you explain your choice to a friend?
+      - main: 'Which do you prefer: free care or private insurance? Use “universal healthcare” and “waiting times” in your reason.'
+        personal: What would someone who chose the opposite say about “universal healthcare”?
+      - main: 'Which do you prefer: wait longer or pay more? Use “two-tier care” in your reason.'
+        personal: Has “two-tier care” always been important to you?
+      - main: 'Which do you prefer: explicit rationing or hidden rationing? Use “insurance” and “triage” to compare the two sides.'
+        personal: Which side would matter more in “sit on a health prioritisation panel”?
+      - main: Rank the three choices by how much “primary care” matters to you. Explain your ranking with “mental health services”.
+        personal: What would change your ranking?
+      - main: If you had to give up “ageing population” or “medical debt” for a month, which would you keep? Use “rationing” in your answer.
+        personal: What would you miss most?
   - round: 4
     title: Scenario / roleplay
     minutes: 15
     goal: Handle a complex scenario.
     frame: The clinical evidence suggests…
     items:
-      - main: 'Roleplay: Student A is a clinician. Student B is a patient advocate. Decide how to allocate a scarce treatment.'
+      - main: 'Roleplay: Student A is a clinician. Student B is a patient advocate. Decide how to allocate a scarce treatment. Before you start, choose two words your character would definitely use from “universal healthcare”, “waiting times”, “two-tier care”, “insurance”. Say why.'
         personal: Have you ever been in a similar situation?
-      - main: What would you say first in this situation?
-        personal: What is easy or difficult for you in this role?
-      - main: Which phrase from the frame box fits best? Why?
-        personal: Which phrase would you really use?
-      - main: How would you ask a follow-up question?
-        personal: How do you feel when you have to do this in English?
-      - main: What could go wrong, and how would you repair it?
-        personal: What will you say next time?
+      - main: In this roleplay, when would you use “triage”? Give the exact line.
+        personal: Which frame from the box fits that line?
+      - main: Your partner uses “primary care” in a way you did not expect. How do you respond with “mental health services”?
+        personal: How do you feel when you have to improvise in English?
+      - main: 'After the roleplay, which word was most useful: “ageing population” or “medical debt”? Explain with an example from your conversation.'
+        personal: What would you say differently next time?
+      - main: Rewrite the scenario so that “rationing” becomes the main problem. How does the conversation change?
+        personal: Which version was more interesting?
   - round: 5
     title: Projection & implications
     minutes: 8
     goal: Project consequences and implications.
     frame: This may well… / The likely upshot is…
     items:
-      - main: How will healthcare be rationed in the future?
+      - main: Use the future prompt “How will healthcare be rationed in the future?” and include “universal healthcare” and “waiting times” in your answer.
         personal: What are you looking forward to?
-      - main: What would be fair?
+      - main: Use “What would be fair?” and include “two-tier care”. Then add one condition with “insurance”.
         personal: What might get in the way?
-      - main: What is one thing you will not do next week? Why?
-        personal: Who can help you?
-      - main: 'Finish the statement: "Next month, I hope ..."'
-        personal: How will you feel when you finish?
-      - main: 'Do you agree or disagree: small plans are better than big plans.'
+      - main: What will you avoid next week so that “triage” does not become a problem? Use “primary care” in your reason.
+        personal: Who can help you keep that boundary?
+      - main: 'Imagine “Rationing, Triage & the Ethics of Care” in five years. Which of these words will still matter: “mental health services”, “ageing population”, “medical debt”? Why?'
+        personal: Which word might disappear?
+      - main: 'Finish this sentence with “rationing”: “Next month, I hope ... because ...”'
         personal: What is your first step?
   - round: 6
     title: Outro & takeaway
@@ -170,15 +170,15 @@ rounds:
     goal: Refine register and repair one error.
     frame: Name one form of rationing and one fairness principle.
     items:
-      - main: Which self-check statement is easiest? Which is hardest?
+      - main: 'Which of the ten words was easiest to use today: “universal healthcare”, “waiting times”, or “two-tier care”? Say a sentence with it.'
         personal: How do you feel about your speaking today?
-      - main: What is one sentence you are proud of from today?
+      - main: 'Which word was hardest: “insurance”, “triage”, or “primary care”? What will you do to remember it?'
         personal: What helped you most?
-      - main: Which word or phrase will you keep?
+      - main: Use “mental health services” and “ageing population” in one sentence you are proud of from today.
+        personal: What made that sentence work?
+      - main: Look at the self-check. Which statement can you now do because of “medical debt”? Which one still needs “rationing”?
         personal: What will you practise before the next session?
-      - main: What will you do differently next time?
-        personal: Who can you practise with?
-      - main: 'Finish the statement: "Today I learned ..."'
+      - main: 'Finish the statement: “Today I learned ... and I will use “universal healthcare” when ...”'
         personal: What is your one small goal?
 mistakes: []
 ---
@@ -214,16 +214,16 @@ Say it: It could be contended that…
 
 Synonyms / antonyms: help = facilitate ≠ obstruct · think = contend ≠ dismiss · need = necessitate ≠ forgo · get = acquire ≠ forfeit · use = utilise ≠ squander · show = illustrate ≠ conceal
 
-1. **Main:** Which word is more useful for you: "universal healthcare" or "waiting times"? Say why.
-   **Personal:** When did you last use "universal healthcare" in a real conversation?
-2. **Main:** Use "two-tier care" in a true sentence about your week.
-   **Personal:** What makes "two-tier care" easy or hard for you to remember?
-3. **Main:** Finish the statement: "insurance" matters because ...
-   **Personal:** Who in your life would use "insurance" most often?
-4. **Main:** Which two words in this round are easiest to confuse? Explain the difference.
-   **Personal:** Which word would you like to use more confidently?
-5. **Main:** Do you agree or disagree: you can learn "triage" without translating it.
-   **Personal:** What memory or picture helps you remember "triage"?
+1. **Main:** In “Rationing, Triage & the Ethics of Care”, do “universal healthcare” and “waiting times” belong in the same category? Use the definitions (“Care available to everyone.” / “How long patients wait.”) to explain your answer.
+   **Personal:** Which of the two would you use first in “sit on a health prioritisation panel”?
+2. **Main:** Put “two-tier care” and “insurance” into one sentence about “Why is rationing in healthcare inevitable, and how should it be decided”. Then say which word does more work.
+   **Personal:** Which word is easier to pronounce: “two-tier care” or “insurance”?
+3. **Main:** Explain “triage” without saying the word. Your partner guesses. Then do the same with “primary care”.
+   **Personal:** Which definition was harder to explain: “triage” or “primary care”? Why?
+4. **Main:** The examples are “Mental health services are rationed.” for “mental health services” and “Medical debt deepens inequality.” for “medical debt”. Which one sounds more like real speech? Replace “ageing population” with “rationing” in one of them and say what changes.
+   **Personal:** What picture or memory helps you remember “mental health services”?
+5. **Main:** Choose three words from today that you would need in “Student A is a clinician. Student B is a patient advocate. Decide how to allocate a scarce treatment.”. Say why each one matters.
+   **Personal:** Which word from the ten would you like to use more confidently?
 
 ## Round 2 — Debate + rhetorical frames (12 min)
 
@@ -232,15 +232,15 @@ Frames: It is worth considering… / One could argue… / The way I see it… / 
 Synonyms / antonyms: help = facilitate ≠ obstruct · think = contend ≠ dismiss · need = necessitate ≠ forgo · get = acquire ≠ forfeit · use = utilise ≠ squander · show = illustrate ≠ conceal
 
 1. **Main:** Why is rationing in healthcare inevitable, and how should it be decided?
-   **Personal:** What is your own experience with rationing, triage & the ethics of care?
-2. **Main:** Why is rationing, triage & the ethics of care important in everyday life?
-   **Personal:** Who do you talk to about rationing, triage & the ethics of care?
-3. **Main:** Do you agree or disagree: Rationing, Triage & the Ethics of Care is mostly a matter of habit.
-   **Personal:** Which habit would you like to change?
-4. **Main:** Finish the statement: "For me, rationing, triage & the ethics of care is ..."
-   **Personal:** What would you change about your own rationing, triage & the ethics of care?
-5. **Main:** Discuss this view: "My own view is that rationing is inevitable, but the real question is whether it is explicit, fair and democratic." Do you agree?
-   **Personal:** What is one small thing you could try this week?
+   **Personal:** Which word from today helps you answer: “universal healthcare”, “waiting times”, or “two-tier care”? Use it in your answer.
+2. **Main:** The model answer is “My own view is that rationing is inevitable, but the real question is whether it is explicit, fair and democratic.”. Replace one word in it with “insurance” or “triage”. Does the meaning change?
+   **Personal:** Which version sounds more like you?
+3. **Main:** Some people say “My own view is that rationing is inevitable, but the real question is whether it is explicit, fair and democratic.”. Which word from today (“primary care” or “mental health services”) would you use to challenge or support that view?
+   **Personal:** What would change your mind?
+4. **Main:** Tell a short story about “Rationing, Triage & the Ethics of Care” using “ageing population”, “medical debt”, and “rationing”. It can be real or invented.
+   **Personal:** Which word was hardest to fit into the story?
+5. **Main:** Which of the ten words is the most controversial in a discussion about “Rationing, Triage & the Ethics of Care”? Choose one and explain why.
+   **Personal:** Who would disagree with you?
 
 Model: My own view is that rationing is inevitable, but the real question is whether it is explicit, fair and democratic.
 
@@ -252,16 +252,16 @@ Frames: I would favour… / I am inclined to… because… / On balance, … see
 
 Synonyms / antonyms: help = facilitate ≠ obstruct · think = contend ≠ dismiss · need = necessitate ≠ forgo · get = acquire ≠ forfeit · use = utilise ≠ squander · show = illustrate ≠ conceal
 
-1. **Main:** Which do you prefer: free care or private insurance? Why?
-   **Personal:** What does that choice say about your personality?
-2. **Main:** Which do you prefer: wait longer or pay more? Why?
-   **Personal:** Has that preference changed in the last five years?
-3. **Main:** Which do you prefer: explicit rationing or hidden rationing? Why?
-   **Personal:** Who in your life would choose differently?
-4. **Main:** Finish the statement: "I would choose ... because ..."
-   **Personal:** What would make you change your mind?
-5. **Main:** Do you agree or disagree: Rationing, Triage & the Ethics of Care is a matter of personal taste.
-   **Personal:** How would you explain your choice to a friend?
+1. **Main:** Which do you prefer: free care or private insurance? Use “universal healthcare” and “waiting times” in your reason.
+   **Personal:** What would someone who chose the opposite say about “universal healthcare”?
+2. **Main:** Which do you prefer: wait longer or pay more? Use “two-tier care” in your reason.
+   **Personal:** Has “two-tier care” always been important to you?
+3. **Main:** Which do you prefer: explicit rationing or hidden rationing? Use “insurance” and “triage” to compare the two sides.
+   **Personal:** Which side would matter more in “sit on a health prioritisation panel”?
+4. **Main:** Rank the three choices by how much “primary care” matters to you. Explain your ranking with “mental health services”.
+   **Personal:** What would change your ranking?
+5. **Main:** If you had to give up “ageing population” or “medical debt” for a month, which would you keep? Use “rationing” in your answer.
+   **Personal:** What would you miss most?
 
 Example: I am inclined to favour explicit rationing because hidden rationing is unjust.
 
@@ -269,18 +269,18 @@ Quick play: Pitch a deliberately bad policy on Rationing, Triage & the Ethics of
 
 ## Round 4 — Scenario / roleplay: sit on a health prioritisation panel (15 min)
 
-Synonyms / antonyms: help = facilitate ≠ obstruct · think = contend ≠ dismiss · need = necessitate ≠ forgo · get = acquire ≠ forfeit · use = utilise ≠ squander · show = illustrate ≠ conceal
+Synonyms / antonyms: use = utilise ≠ squander · problem = predicament ≠ solution · choose = opt for ≠ repudiate · start = initiate ≠ terminate · say = assert ≠ suppress · change = transform ≠ perpetuate
 
-1. **Main:** Roleplay: Student A is a clinician. Student B is a patient advocate. Decide how to allocate a scarce treatment.
+1. **Main:** Roleplay: Student A is a clinician. Student B is a patient advocate. Decide how to allocate a scarce treatment. Before you start, choose two words your character would definitely use from “universal healthcare”, “waiting times”, “two-tier care”, “insurance”. Say why.
    **Personal:** Have you ever been in a similar situation?
-2. **Main:** What would you say first in this situation?
-   **Personal:** What is easy or difficult for you in this role?
-3. **Main:** Which phrase from the frame box fits best? Why?
-   **Personal:** Which phrase would you really use?
-4. **Main:** How would you ask a follow-up question?
-   **Personal:** How do you feel when you have to do this in English?
-5. **Main:** What could go wrong, and how would you repair it?
-   **Personal:** What will you say next time?
+2. **Main:** In this roleplay, when would you use “triage”? Give the exact line.
+   **Personal:** Which frame from the box fits that line?
+3. **Main:** Your partner uses “primary care” in a way you did not expect. How do you respond with “mental health services”?
+   **Personal:** How do you feel when you have to improvise in English?
+4. **Main:** After the roleplay, which word was most useful: “ageing population” or “medical debt”? Explain with an example from your conversation.
+   **Personal:** What would you say differently next time?
+5. **Main:** Rewrite the scenario so that “rationing” becomes the main problem. How does the conversation change?
+   **Personal:** Which version was more interesting?
 
 Useful frames:
 - The clinical evidence suggests…
@@ -296,15 +296,15 @@ Frames: This may well… / The likely upshot is…
 
 Synonyms / antonyms: help = facilitate ≠ obstruct · think = contend ≠ dismiss · need = necessitate ≠ forgo · get = acquire ≠ forfeit · use = utilise ≠ squander · show = illustrate ≠ conceal
 
-1. **Main:** How will healthcare be rationed in the future?
+1. **Main:** Use the future prompt “How will healthcare be rationed in the future?” and include “universal healthcare” and “waiting times” in your answer.
    **Personal:** What are you looking forward to?
-2. **Main:** What would be fair?
+2. **Main:** Use “What would be fair?” and include “two-tier care”. Then add one condition with “insurance”.
    **Personal:** What might get in the way?
-3. **Main:** What is one thing you will not do next week? Why?
-   **Personal:** Who can help you?
-4. **Main:** Finish the statement: "Next month, I hope ..."
-   **Personal:** How will you feel when you finish?
-5. **Main:** Do you agree or disagree: small plans are better than big plans.
+3. **Main:** What will you avoid next week so that “triage” does not become a problem? Use “primary care” in your reason.
+   **Personal:** Who can help you keep that boundary?
+4. **Main:** Imagine “Rationing, Triage & the Ethics of Care” in five years. Which of these words will still matter: “mental health services”, “ageing population”, “medical debt”? Why?
+   **Personal:** Which word might disappear?
+5. **Main:** Finish this sentence with “rationing”: “Next month, I hope ... because ...”
    **Personal:** What is your first step?
 
 Model: The likely upshot is that ageing populations will force explicit rationing debates.
@@ -315,15 +315,15 @@ Name one form of rationing and one fairness principle.
 
 Synonyms / antonyms: help = facilitate ≠ obstruct · think = contend ≠ dismiss · need = necessitate ≠ forgo · get = acquire ≠ forfeit · use = utilise ≠ squander · show = illustrate ≠ conceal
 
-1. **Main:** Which self-check statement is easiest? Which is hardest?
+1. **Main:** Which of the ten words was easiest to use today: “universal healthcare”, “waiting times”, or “two-tier care”? Say a sentence with it.
    **Personal:** How do you feel about your speaking today?
-2. **Main:** What is one sentence you are proud of from today?
+2. **Main:** Which word was hardest: “insurance”, “triage”, or “primary care”? What will you do to remember it?
    **Personal:** What helped you most?
-3. **Main:** Which word or phrase will you keep?
+3. **Main:** Use “mental health services” and “ageing population” in one sentence you are proud of from today.
+   **Personal:** What made that sentence work?
+4. **Main:** Look at the self-check. Which statement can you now do because of “medical debt”? Which one still needs “rationing”?
    **Personal:** What will you practise before the next session?
-4. **Main:** What will you do differently next time?
-   **Personal:** Who can you practise with?
-5. **Main:** Finish the statement: "Today I learned ..."
+5. **Main:** Finish the statement: “Today I learned ... and I will use “universal healthcare” when ...”
    **Personal:** What is your one small goal?
 
 Self-check — tick the statements you can do:

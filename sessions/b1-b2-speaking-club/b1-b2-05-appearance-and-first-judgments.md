@@ -90,16 +90,16 @@ rounds:
     goal: Use ten target words accurately.
     frame: I think… because…
     items:
-      - main: 'Which word is more useful for you: "stereotype" or "bias"? Say why.'
-        personal: When did you last use "stereotype" in a real conversation?
-      - main: Use "grooming" in a true sentence about your week.
-        personal: What makes "grooming" easy or hard for you to remember?
-      - main: 'Finish the statement: "self-expression" matters because ...'
-        personal: Who in your life would use "self-expression" most often?
-      - main: Which two words in this round are easiest to confuse? Explain the difference.
-        personal: Which word would you like to use more confidently?
-      - main: 'Do you agree or disagree: you can learn "professional" without translating it.'
-        personal: What memory or picture helps you remember "professional"?
+      - main: In “Dress Codes, Bias & Self-Expression”, do “stereotype” and “bias” belong in the same category? Use the definitions (“A fixed, too-simple idea about a group.” / “An unfair preference.”) to explain your answer.
+        personal: Which of the two would you use first in “host a workplace podcast”?
+      - main: Put “grooming” and “self-expression” into one sentence about “What dress codes, if any, should workplaces have”. Then say which word does more work.
+        personal: 'Which word is easier to pronounce: “grooming” or “self-expression”?'
+      - main: Explain “professional” without saying the word. Your partner guesses. Then do the same with “judgement”.
+        personal: 'Which definition was harder to explain: “professional” or “judgement”? Why?'
+      - main: The examples are “Clothes can affect confidence.” for “confidence” and “Perception is not reality.” for “perception”. Which one sounds more like real speech? Replace “identity” with “impression” in one of them and say what changes.
+        personal: What picture or memory helps you remember “confidence”?
+      - main: Choose three words from today that you would need in “Student A hosts a podcast about dress codes. Student B is a workplace researcher. Discuss bias, professionalism and self-expression.”. Say why each one matters.
+        personal: Which word from the ten would you like to use more confidently?
   - round: 2
     title: Discussion + hedging language
     minutes: 12
@@ -107,62 +107,62 @@ rounds:
     frame: From my point of view… / It seems to me… / I would argue that… / I take your point, but…
     items:
       - main: What dress codes, if any, should workplaces have?
-        personal: What is your own experience with dress codes, bias & self-expression?
-      - main: Why is dress codes, bias & self-expression important in everyday life?
-        personal: Who do you talk to about dress codes, bias & self-expression?
-      - main: 'Do you agree or disagree: Dress Codes, Bias & Self-Expression is mostly a matter of habit.'
-        personal: Which habit would you like to change?
-      - main: 'Finish the statement: "For me, dress codes, bias & self-expression is ..."'
-        personal: What would you change about your own dress codes, bias & self-expression?
-      - main: 'Discuss this view: "From where I stand, a dress code is reasonable when it serves safety or clients, but not when it polices identity." Do you agree?'
-        personal: What is one small thing you could try this week?
+        personal: 'Which word from today helps you answer: “stereotype”, “bias”, or “grooming”? Use it in your answer.'
+      - main: The model answer is “From where I stand, a dress code is reasonable when it serves safety or clients, but not when it polices identity.”. Replace one word in it with “self-expression” or “professional”. Does the meaning change?
+        personal: Which version sounds more like you?
+      - main: Some people say “From where I stand, a dress code is reasonable when it serves safety or clients, but not when it polices identity.”. Which word from today (“judgement” or “confidence”) would you use to challenge or support that view?
+        personal: What would change your mind?
+      - main: Tell a short story about “Dress Codes, Bias & Self-Expression” using “identity”, “perception”, and “impression”. It can be real or invented.
+        personal: Which word was hardest to fit into the story?
+      - main: Which of the ten words is the most controversial in a discussion about “Dress Codes, Bias & Self-Expression”? Choose one and explain why.
+        personal: Who would disagree with you?
   - round: 3
     title: Dilemma + stance frames
     minutes: 10
     goal: Take a stance on a dilemma.
     frame: I would opt for… / I lean towards… because… / … appeals to me because…
     items:
-      - main: 'Which do you prefer: strict dress code or free choice? Why?'
-        personal: What does that choice say about your personality?
-      - main: 'Which do you prefer: judge by appearance or delay judgement? Why?'
-        personal: Has that preference changed in the last five years?
-      - main: 'Which do you prefer: uniform or personal style? Why?'
-        personal: Who in your life would choose differently?
-      - main: 'Finish the statement: "I would choose ... because ..."'
-        personal: What would make you change your mind?
-      - main: 'Do you agree or disagree: Dress Codes, Bias & Self-Expression is a matter of personal taste.'
-        personal: How would you explain your choice to a friend?
+      - main: 'Which do you prefer: strict dress code or free choice? Use “stereotype” and “bias” in your reason.'
+        personal: What would someone who chose the opposite say about “stereotype”?
+      - main: 'Which do you prefer: judge by appearance or delay judgement? Use “grooming” in your reason.'
+        personal: Has “grooming” always been important to you?
+      - main: 'Which do you prefer: uniform or personal style? Use “self-expression” and “professional” to compare the two sides.'
+        personal: Which side would matter more in “host a workplace podcast”?
+      - main: Rank the three choices by how much “judgement” matters to you. Explain your ranking with “confidence”.
+        personal: What would change your ranking?
+      - main: If you had to give up “identity” or “perception” for a month, which would you keep? Use “impression” in your answer.
+        personal: What would you miss most?
   - round: 4
     title: Scenario task
     minutes: 15
     goal: Negotiate a realistic scenario.
     frame: What does the research show?
     items:
-      - main: 'Roleplay: Student A hosts a podcast about dress codes. Student B is a workplace researcher. Discuss bias, professionalism and self-expression.'
+      - main: 'Roleplay: Student A hosts a podcast about dress codes. Student B is a workplace researcher. Discuss bias, professionalism and self-expression. Before you start, choose two words your character would definitely use from “stereotype”, “bias”, “grooming”, “self-expression”. Say why.'
         personal: Have you ever been in a similar situation?
-      - main: What would you say first in this situation?
-        personal: What is easy or difficult for you in this role?
-      - main: Which phrase from the frame box fits best? Why?
-        personal: Which phrase would you really use?
-      - main: How would you ask a follow-up question?
-        personal: How do you feel when you have to do this in English?
-      - main: What could go wrong, and how would you repair it?
-        personal: What will you say next time?
+      - main: In this roleplay, when would you use “professional”? Give the exact line.
+        personal: Which frame from the box fits that line?
+      - main: Your partner uses “judgement” in a way you did not expect. How do you respond with “confidence”?
+        personal: How do you feel when you have to improvise in English?
+      - main: 'After the roleplay, which word was most useful: “identity” or “perception”? Explain with an example from your conversation.'
+        personal: What would you say differently next time?
+      - main: Rewrite the scenario so that “impression” becomes the main problem. How does the conversation change?
+        personal: Which version was more interesting?
   - round: 5
     title: Speculation & projection
     minutes: 8
     goal: Speculate about causes and effects.
     frame: It is likely that… / I suspect…
     items:
-      - main: Will dress codes change in the next ten years?
+      - main: Use the future prompt “Will dress codes change in the next ten years?” and include “stereotype” and “bias” in your answer.
         personal: What are you looking forward to?
-      - main: How?
+      - main: Use “How?” and include “grooming”. Then add one condition with “self-expression”.
         personal: What might get in the way?
-      - main: What is one thing you will not do next week? Why?
-        personal: Who can help you?
-      - main: 'Finish the statement: "Next month, I hope ..."'
-        personal: How will you feel when you finish?
-      - main: 'Do you agree or disagree: small plans are better than big plans.'
+      - main: What will you avoid next week so that “professional” does not become a problem? Use “judgement” in your reason.
+        personal: Who can help you keep that boundary?
+      - main: 'Imagine “Dress Codes, Bias & Self-Expression” in five years. Which of these words will still matter: “confidence”, “identity”, “perception”? Why?'
+        personal: Which word might disappear?
+      - main: 'Finish this sentence with “impression”: “Next month, I hope ... because ...”'
         personal: What is your first step?
   - round: 6
     title: Outro & takeaway
@@ -170,15 +170,15 @@ rounds:
     goal: Consolidate one structure and one correction.
     frame: Name one form of appearance bias and one way to reduce it.
     items:
-      - main: Which self-check statement is easiest? Which is hardest?
+      - main: 'Which of the ten words was easiest to use today: “stereotype”, “bias”, or “grooming”? Say a sentence with it.'
         personal: How do you feel about your speaking today?
-      - main: What is one sentence you are proud of from today?
+      - main: 'Which word was hardest: “self-expression”, “professional”, or “judgement”? What will you do to remember it?'
         personal: What helped you most?
-      - main: Which word or phrase will you keep?
+      - main: Use “confidence” and “identity” in one sentence you are proud of from today.
+        personal: What made that sentence work?
+      - main: Look at the self-check. Which statement can you now do because of “perception”? Which one still needs “impression”?
         personal: What will you practise before the next session?
-      - main: What will you do differently next time?
-        personal: Who can you practise with?
-      - main: 'Finish the statement: "Today I learned ..."'
+      - main: 'Finish the statement: “Today I learned ... and I will use “stereotype” when ...”'
         personal: What is your one small goal?
 mistakes: []
 ---
@@ -214,16 +214,16 @@ Say it: I think… because…
 
 Synonyms / antonyms: help = assist ≠ hinder · think = believe ≠ doubt · need = require ≠ have · get = obtain ≠ lose · use = employ ≠ waste · show = demonstrate ≠ hide
 
-1. **Main:** Which word is more useful for you: "stereotype" or "bias"? Say why.
-   **Personal:** When did you last use "stereotype" in a real conversation?
-2. **Main:** Use "grooming" in a true sentence about your week.
-   **Personal:** What makes "grooming" easy or hard for you to remember?
-3. **Main:** Finish the statement: "self-expression" matters because ...
-   **Personal:** Who in your life would use "self-expression" most often?
-4. **Main:** Which two words in this round are easiest to confuse? Explain the difference.
-   **Personal:** Which word would you like to use more confidently?
-5. **Main:** Do you agree or disagree: you can learn "professional" without translating it.
-   **Personal:** What memory or picture helps you remember "professional"?
+1. **Main:** In “Dress Codes, Bias & Self-Expression”, do “stereotype” and “bias” belong in the same category? Use the definitions (“A fixed, too-simple idea about a group.” / “An unfair preference.”) to explain your answer.
+   **Personal:** Which of the two would you use first in “host a workplace podcast”?
+2. **Main:** Put “grooming” and “self-expression” into one sentence about “What dress codes, if any, should workplaces have”. Then say which word does more work.
+   **Personal:** Which word is easier to pronounce: “grooming” or “self-expression”?
+3. **Main:** Explain “professional” without saying the word. Your partner guesses. Then do the same with “judgement”.
+   **Personal:** Which definition was harder to explain: “professional” or “judgement”? Why?
+4. **Main:** The examples are “Clothes can affect confidence.” for “confidence” and “Perception is not reality.” for “perception”. Which one sounds more like real speech? Replace “identity” with “impression” in one of them and say what changes.
+   **Personal:** What picture or memory helps you remember “confidence”?
+5. **Main:** Choose three words from today that you would need in “Student A hosts a podcast about dress codes. Student B is a workplace researcher. Discuss bias, professionalism and self-expression.”. Say why each one matters.
+   **Personal:** Which word from the ten would you like to use more confidently?
 
 ## Round 2 — Discussion + hedging language (12 min)
 
@@ -232,15 +232,15 @@ Frames: From my point of view… / It seems to me… / I would argue that… / I
 Synonyms / antonyms: help = assist ≠ hinder · think = believe ≠ doubt · need = require ≠ have · get = obtain ≠ lose · use = employ ≠ waste · show = demonstrate ≠ hide
 
 1. **Main:** What dress codes, if any, should workplaces have?
-   **Personal:** What is your own experience with dress codes, bias & self-expression?
-2. **Main:** Why is dress codes, bias & self-expression important in everyday life?
-   **Personal:** Who do you talk to about dress codes, bias & self-expression?
-3. **Main:** Do you agree or disagree: Dress Codes, Bias & Self-Expression is mostly a matter of habit.
-   **Personal:** Which habit would you like to change?
-4. **Main:** Finish the statement: "For me, dress codes, bias & self-expression is ..."
-   **Personal:** What would you change about your own dress codes, bias & self-expression?
-5. **Main:** Discuss this view: "From where I stand, a dress code is reasonable when it serves safety or clients, but not when it polices identity." Do you agree?
-   **Personal:** What is one small thing you could try this week?
+   **Personal:** Which word from today helps you answer: “stereotype”, “bias”, or “grooming”? Use it in your answer.
+2. **Main:** The model answer is “From where I stand, a dress code is reasonable when it serves safety or clients, but not when it polices identity.”. Replace one word in it with “self-expression” or “professional”. Does the meaning change?
+   **Personal:** Which version sounds more like you?
+3. **Main:** Some people say “From where I stand, a dress code is reasonable when it serves safety or clients, but not when it polices identity.”. Which word from today (“judgement” or “confidence”) would you use to challenge or support that view?
+   **Personal:** What would change your mind?
+4. **Main:** Tell a short story about “Dress Codes, Bias & Self-Expression” using “identity”, “perception”, and “impression”. It can be real or invented.
+   **Personal:** Which word was hardest to fit into the story?
+5. **Main:** Which of the ten words is the most controversial in a discussion about “Dress Codes, Bias & Self-Expression”? Choose one and explain why.
+   **Personal:** Who would disagree with you?
 
 Model: From where I stand, a dress code is reasonable when it serves safety or clients, but not when it polices identity.
 
@@ -252,16 +252,16 @@ Frames: I would opt for… / I lean towards… because… / … appeals to me be
 
 Synonyms / antonyms: help = assist ≠ hinder · think = believe ≠ doubt · need = require ≠ have · get = obtain ≠ lose · use = employ ≠ waste · show = demonstrate ≠ hide
 
-1. **Main:** Which do you prefer: strict dress code or free choice? Why?
-   **Personal:** What does that choice say about your personality?
-2. **Main:** Which do you prefer: judge by appearance or delay judgement? Why?
-   **Personal:** Has that preference changed in the last five years?
-3. **Main:** Which do you prefer: uniform or personal style? Why?
-   **Personal:** Who in your life would choose differently?
-4. **Main:** Finish the statement: "I would choose ... because ..."
-   **Personal:** What would make you change your mind?
-5. **Main:** Do you agree or disagree: Dress Codes, Bias & Self-Expression is a matter of personal taste.
-   **Personal:** How would you explain your choice to a friend?
+1. **Main:** Which do you prefer: strict dress code or free choice? Use “stereotype” and “bias” in your reason.
+   **Personal:** What would someone who chose the opposite say about “stereotype”?
+2. **Main:** Which do you prefer: judge by appearance or delay judgement? Use “grooming” in your reason.
+   **Personal:** Has “grooming” always been important to you?
+3. **Main:** Which do you prefer: uniform or personal style? Use “self-expression” and “professional” to compare the two sides.
+   **Personal:** Which side would matter more in “host a workplace podcast”?
+4. **Main:** Rank the three choices by how much “judgement” matters to you. Explain your ranking with “confidence”.
+   **Personal:** What would change your ranking?
+5. **Main:** If you had to give up “identity” or “perception” for a month, which would you keep? Use “impression” in your answer.
+   **Personal:** What would you miss most?
 
 Example: I would opt for free choice because it respects identity.
 
@@ -269,18 +269,18 @@ Quick play: Story chain: build a story about Dress Codes, Bias & Self-Expression
 
 ## Round 4 — Scenario task: host a workplace podcast (15 min)
 
-Synonyms / antonyms: help = assist ≠ hinder · think = believe ≠ doubt · need = require ≠ have · get = obtain ≠ lose · use = employ ≠ waste · show = demonstrate ≠ hide
+Synonyms / antonyms: use = employ ≠ waste · problem = issue ≠ solution · choose = select ≠ reject · start = begin ≠ finish · say = state ≠ withhold · change = alter ≠ preserve
 
-1. **Main:** Roleplay: Student A hosts a podcast about dress codes. Student B is a workplace researcher. Discuss bias, professionalism and self-expression.
+1. **Main:** Roleplay: Student A hosts a podcast about dress codes. Student B is a workplace researcher. Discuss bias, professionalism and self-expression. Before you start, choose two words your character would definitely use from “stereotype”, “bias”, “grooming”, “self-expression”. Say why.
    **Personal:** Have you ever been in a similar situation?
-2. **Main:** What would you say first in this situation?
-   **Personal:** What is easy or difficult for you in this role?
-3. **Main:** Which phrase from the frame box fits best? Why?
-   **Personal:** Which phrase would you really use?
-4. **Main:** How would you ask a follow-up question?
-   **Personal:** How do you feel when you have to do this in English?
-5. **Main:** What could go wrong, and how would you repair it?
-   **Personal:** What will you say next time?
+2. **Main:** In this roleplay, when would you use “professional”? Give the exact line.
+   **Personal:** Which frame from the box fits that line?
+3. **Main:** Your partner uses “judgement” in a way you did not expect. How do you respond with “confidence”?
+   **Personal:** How do you feel when you have to improvise in English?
+4. **Main:** After the roleplay, which word was most useful: “identity” or “perception”? Explain with an example from your conversation.
+   **Personal:** What would you say differently next time?
+5. **Main:** Rewrite the scenario so that “impression” becomes the main problem. How does the conversation change?
+   **Personal:** Which version was more interesting?
 
 Useful frames:
 - What does the research show?
@@ -295,17 +295,17 @@ Host script: Model one exchange (2 min). Breakout rooms of 2–3 (5 min). Swap r
 
 Frames: It is likely that… / I suspect…
 
-Synonyms / antonyms: help = assist ≠ hinder · think = believe ≠ doubt · need = require ≠ have · get = obtain ≠ lose · use = employ ≠ waste · show = demonstrate ≠ hide
+Synonyms / antonyms: help = assist ≠ hinder · get = obtain ≠ lose · use = employ ≠ waste · problem = issue ≠ solution · change = alter ≠ preserve
 
-1. **Main:** Will dress codes change in the next ten years?
+1. **Main:** Use the future prompt “Will dress codes change in the next ten years?” and include “stereotype” and “bias” in your answer.
    **Personal:** What are you looking forward to?
-2. **Main:** How?
+2. **Main:** Use “How?” and include “grooming”. Then add one condition with “self-expression”.
    **Personal:** What might get in the way?
-3. **Main:** What is one thing you will not do next week? Why?
-   **Personal:** Who can help you?
-4. **Main:** Finish the statement: "Next month, I hope ..."
-   **Personal:** How will you feel when you finish?
-5. **Main:** Do you agree or disagree: small plans are better than big plans.
+3. **Main:** What will you avoid next week so that “professional” does not become a problem? Use “judgement” in your reason.
+   **Personal:** Who can help you keep that boundary?
+4. **Main:** Imagine “Dress Codes, Bias & Self-Expression” in five years. Which of these words will still matter: “confidence”, “identity”, “perception”? Why?
+   **Personal:** Which word might disappear?
+5. **Main:** Finish this sentence with “impression”: “Next month, I hope ... because ...”
    **Personal:** What is your first step?
 
 Model: It is likely that dress codes will become more flexible.
@@ -316,15 +316,15 @@ Name one form of appearance bias and one way to reduce it.
 
 Synonyms / antonyms: help = assist ≠ hinder · think = believe ≠ doubt · need = require ≠ have · get = obtain ≠ lose · use = employ ≠ waste · show = demonstrate ≠ hide
 
-1. **Main:** Which self-check statement is easiest? Which is hardest?
+1. **Main:** Which of the ten words was easiest to use today: “stereotype”, “bias”, or “grooming”? Say a sentence with it.
    **Personal:** How do you feel about your speaking today?
-2. **Main:** What is one sentence you are proud of from today?
+2. **Main:** Which word was hardest: “self-expression”, “professional”, or “judgement”? What will you do to remember it?
    **Personal:** What helped you most?
-3. **Main:** Which word or phrase will you keep?
+3. **Main:** Use “confidence” and “identity” in one sentence you are proud of from today.
+   **Personal:** What made that sentence work?
+4. **Main:** Look at the self-check. Which statement can you now do because of “perception”? Which one still needs “impression”?
    **Personal:** What will you practise before the next session?
-4. **Main:** What will you do differently next time?
-   **Personal:** Who can you practise with?
-5. **Main:** Finish the statement: "Today I learned ..."
+5. **Main:** Finish the statement: “Today I learned ... and I will use “stereotype” when ...”
    **Personal:** What is your one small goal?
 
 Self-check — tick the statements you can do:

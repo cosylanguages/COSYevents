@@ -90,16 +90,16 @@ rounds:
     goal: Use ten target words accurately.
     frame: I should… because…
     items:
-      - main: 'Which word is more useful for you: "preventive care" or "screening"? Say why.'
-        personal: When did you last use "preventive care" in a real conversation?
-      - main: Use "lifestyle" in a true sentence about your week.
-        personal: What makes "lifestyle" easy or hard for you to remember?
-      - main: 'Finish the statement: "chronic" matters because ...'
-        personal: Who in your life would use "chronic" most often?
-      - main: Which two words in this round are easiest to confuse? Explain the difference.
-        personal: Which word would you like to use more confidently?
-      - main: 'Do you agree or disagree: you can learn "vaccination" without translating it.'
-        personal: What memory or picture helps you remember "vaccination"?
+      - main: In “Prevention, Regulation & Public Health”, do “preventive care” and “screening” belong in the same category? Use the definitions (“Healthcare that stops illness before it starts.” / “A test to find illness early.”) to explain your answer.
+        personal: Which of the two would you use first in “interview a public health doctor”?
+      - main: Put “lifestyle” and “chronic” into one sentence about “What should governments do to prevent illness rather than treat it”. Then say which word does more work.
+        personal: 'Which word is easier to pronounce: “lifestyle” or “chronic”?'
+      - main: Explain “vaccination” without saying the word. Your partner guesses. Then do the same with “nutrition”.
+        personal: 'Which definition was harder to explain: “vaccination” or “nutrition”? Why?'
+      - main: The examples are “A sedentary lifestyle is risky.” for “sedentary” and “Public health needs funding.” for “public health”. Which one sounds more like real speech? Replace “sleep hygiene” with “misinformation” in one of them and say what changes.
+        personal: What picture or memory helps you remember “sedentary”?
+      - main: Choose three words from today that you would need in “Student A is a journalist. Student B is a public health doctor. Discuss prevention, regulation and misinformation.”. Say why each one matters.
+        personal: Which word from the ten would you like to use more confidently?
   - round: 2
     title: Discussion + hedging language
     minutes: 12
@@ -107,62 +107,62 @@ rounds:
     frame: From my point of view… / It seems to me… / I would argue that… / I take your point, but…
     items:
       - main: What should governments do to prevent illness rather than treat it?
-        personal: What is your own experience with prevention, regulation & public health?
-      - main: Why is prevention, regulation & public health important in everyday life?
-        personal: Who do you talk to about prevention, regulation & public health?
-      - main: 'Do you agree or disagree: Prevention, Regulation & Public Health is mostly a matter of habit.'
-        personal: Which habit would you like to change?
-      - main: 'Finish the statement: "For me, prevention, regulation & public health is ..."'
-        personal: What would you change about your own prevention, regulation & public health?
-      - main: 'Discuss this view: "My sense is that prevention is cheaper in the long run, but it requires policies that people actually follow." Do you agree?'
-        personal: What is one small thing you could try this week?
+        personal: 'Which word from today helps you answer: “preventive care”, “screening”, or “lifestyle”? Use it in your answer.'
+      - main: The model answer is “My sense is that prevention is cheaper in the long run, but it requires policies that people actually follow.”. Replace one word in it with “chronic” or “vaccination”. Does the meaning change?
+        personal: Which version sounds more like you?
+      - main: Some people say “My sense is that prevention is cheaper in the long run, but it requires policies that people actually follow.”. Which word from today (“nutrition” or “sedentary”) would you use to challenge or support that view?
+        personal: What would change your mind?
+      - main: Tell a short story about “Prevention, Regulation & Public Health” using “sleep hygiene”, “public health”, and “misinformation”. It can be real or invented.
+        personal: Which word was hardest to fit into the story?
+      - main: Which of the ten words is the most controversial in a discussion about “Prevention, Regulation & Public Health”? Choose one and explain why.
+        personal: Who would disagree with you?
   - round: 3
     title: Dilemma + stance frames
     minutes: 10
     goal: Take a stance on a dilemma.
     frame: I would opt for… / I lean towards… because… / … appeals to me because…
     items:
-      - main: 'Which do you prefer: prevention or treatment? Why?'
-        personal: What does that choice say about your personality?
-      - main: 'Which do you prefer: individual responsibility or government policy? Why?'
-        personal: Has that preference changed in the last five years?
-      - main: 'Which do you prefer: screening or lifestyle education? Why?'
-        personal: Who in your life would choose differently?
-      - main: 'Finish the statement: "I would choose ... because ..."'
-        personal: What would make you change your mind?
-      - main: 'Do you agree or disagree: Prevention, Regulation & Public Health is a matter of personal taste.'
-        personal: How would you explain your choice to a friend?
+      - main: 'Which do you prefer: prevention or treatment? Use “preventive care” and “screening” in your reason.'
+        personal: What would someone who chose the opposite say about “preventive care”?
+      - main: 'Which do you prefer: individual responsibility or government policy? Use “lifestyle” in your reason.'
+        personal: Has “lifestyle” always been important to you?
+      - main: 'Which do you prefer: screening or lifestyle education? Use “chronic” and “vaccination” to compare the two sides.'
+        personal: Which side would matter more in “interview a public health doctor”?
+      - main: Rank the three choices by how much “nutrition” matters to you. Explain your ranking with “sedentary”.
+        personal: What would change your ranking?
+      - main: If you had to give up “sleep hygiene” or “public health” for a month, which would you keep? Use “misinformation” in your answer.
+        personal: What would you miss most?
   - round: 4
     title: Scenario task
     minutes: 15
     goal: Negotiate a realistic scenario.
     frame: What works in prevention?
     items:
-      - main: 'Roleplay: Student A is a journalist. Student B is a public health doctor. Discuss prevention, regulation and misinformation.'
+      - main: 'Roleplay: Student A is a journalist. Student B is a public health doctor. Discuss prevention, regulation and misinformation. Before you start, choose two words your character would definitely use from “preventive care”, “screening”, “lifestyle”, “chronic”. Say why.'
         personal: Have you ever been in a similar situation?
-      - main: What would you say first in this situation?
-        personal: What is easy or difficult for you in this role?
-      - main: Which phrase from the frame box fits best? Why?
-        personal: Which phrase would you really use?
-      - main: How would you ask a follow-up question?
-        personal: How do you feel when you have to do this in English?
-      - main: What could go wrong, and how would you repair it?
-        personal: What will you say next time?
+      - main: In this roleplay, when would you use “vaccination”? Give the exact line.
+        personal: Which frame from the box fits that line?
+      - main: Your partner uses “nutrition” in a way you did not expect. How do you respond with “sedentary”?
+        personal: How do you feel when you have to improvise in English?
+      - main: 'After the roleplay, which word was most useful: “sleep hygiene” or “public health”? Explain with an example from your conversation.'
+        personal: What would you say differently next time?
+      - main: Rewrite the scenario so that “misinformation” becomes the main problem. How does the conversation change?
+        personal: Which version was more interesting?
   - round: 5
     title: Speculation & projection
     minutes: 8
     goal: Speculate about causes and effects.
     frame: It is likely that… / I suspect…
     items:
-      - main: What will you change for your health next year?
+      - main: Use the future prompt “What will you change for your health next year?” and include “preventive care” and “screening” in your answer.
         personal: What are you looking forward to?
-      - main: What should the government do?
+      - main: Use “What should the government do?” and include “lifestyle”. Then add one condition with “chronic”.
         personal: What might get in the way?
-      - main: What is one thing you will not do next week? Why?
-        personal: Who can help you?
-      - main: 'Finish the statement: "Next month, I hope ..."'
-        personal: How will you feel when you finish?
-      - main: 'Do you agree or disagree: small plans are better than big plans.'
+      - main: What will you avoid next week so that “vaccination” does not become a problem? Use “nutrition” in your reason.
+        personal: Who can help you keep that boundary?
+      - main: 'Imagine “Prevention, Regulation & Public Health” in five years. Which of these words will still matter: “sedentary”, “sleep hygiene”, “public health”? Why?'
+        personal: Which word might disappear?
+      - main: 'Finish this sentence with “misinformation”: “Next month, I hope ... because ...”'
         personal: What is your first step?
   - round: 6
     title: Outro & takeaway
@@ -170,15 +170,15 @@ rounds:
     goal: Consolidate one structure and one correction.
     frame: Name one prevention measure and one barrier to it.
     items:
-      - main: Which self-check statement is easiest? Which is hardest?
+      - main: 'Which of the ten words was easiest to use today: “preventive care”, “screening”, or “lifestyle”? Say a sentence with it.'
         personal: How do you feel about your speaking today?
-      - main: What is one sentence you are proud of from today?
+      - main: 'Which word was hardest: “chronic”, “vaccination”, or “nutrition”? What will you do to remember it?'
         personal: What helped you most?
-      - main: Which word or phrase will you keep?
+      - main: Use “sedentary” and “sleep hygiene” in one sentence you are proud of from today.
+        personal: What made that sentence work?
+      - main: Look at the self-check. Which statement can you now do because of “public health”? Which one still needs “misinformation”?
         personal: What will you practise before the next session?
-      - main: What will you do differently next time?
-        personal: Who can you practise with?
-      - main: 'Finish the statement: "Today I learned ..."'
+      - main: 'Finish the statement: “Today I learned ... and I will use “preventive care” when ...”'
         personal: What is your one small goal?
 mistakes: []
 ---
@@ -214,16 +214,16 @@ Say it: I should… because…
 
 Synonyms / antonyms: help = assist ≠ hinder · think = believe ≠ doubt · need = require ≠ have · get = obtain ≠ lose · use = employ ≠ waste · show = demonstrate ≠ hide
 
-1. **Main:** Which word is more useful for you: "preventive care" or "screening"? Say why.
-   **Personal:** When did you last use "preventive care" in a real conversation?
-2. **Main:** Use "lifestyle" in a true sentence about your week.
-   **Personal:** What makes "lifestyle" easy or hard for you to remember?
-3. **Main:** Finish the statement: "chronic" matters because ...
-   **Personal:** Who in your life would use "chronic" most often?
-4. **Main:** Which two words in this round are easiest to confuse? Explain the difference.
-   **Personal:** Which word would you like to use more confidently?
-5. **Main:** Do you agree or disagree: you can learn "vaccination" without translating it.
-   **Personal:** What memory or picture helps you remember "vaccination"?
+1. **Main:** In “Prevention, Regulation & Public Health”, do “preventive care” and “screening” belong in the same category? Use the definitions (“Healthcare that stops illness before it starts.” / “A test to find illness early.”) to explain your answer.
+   **Personal:** Which of the two would you use first in “interview a public health doctor”?
+2. **Main:** Put “lifestyle” and “chronic” into one sentence about “What should governments do to prevent illness rather than treat it”. Then say which word does more work.
+   **Personal:** Which word is easier to pronounce: “lifestyle” or “chronic”?
+3. **Main:** Explain “vaccination” without saying the word. Your partner guesses. Then do the same with “nutrition”.
+   **Personal:** Which definition was harder to explain: “vaccination” or “nutrition”? Why?
+4. **Main:** The examples are “A sedentary lifestyle is risky.” for “sedentary” and “Public health needs funding.” for “public health”. Which one sounds more like real speech? Replace “sleep hygiene” with “misinformation” in one of them and say what changes.
+   **Personal:** What picture or memory helps you remember “sedentary”?
+5. **Main:** Choose three words from today that you would need in “Student A is a journalist. Student B is a public health doctor. Discuss prevention, regulation and misinformation.”. Say why each one matters.
+   **Personal:** Which word from the ten would you like to use more confidently?
 
 ## Round 2 — Discussion + hedging language (12 min)
 
@@ -232,15 +232,15 @@ Frames: From my point of view… / It seems to me… / I would argue that… / I
 Synonyms / antonyms: help = assist ≠ hinder · think = believe ≠ doubt · need = require ≠ have · get = obtain ≠ lose · use = employ ≠ waste · show = demonstrate ≠ hide
 
 1. **Main:** What should governments do to prevent illness rather than treat it?
-   **Personal:** What is your own experience with prevention, regulation & public health?
-2. **Main:** Why is prevention, regulation & public health important in everyday life?
-   **Personal:** Who do you talk to about prevention, regulation & public health?
-3. **Main:** Do you agree or disagree: Prevention, Regulation & Public Health is mostly a matter of habit.
-   **Personal:** Which habit would you like to change?
-4. **Main:** Finish the statement: "For me, prevention, regulation & public health is ..."
-   **Personal:** What would you change about your own prevention, regulation & public health?
-5. **Main:** Discuss this view: "My sense is that prevention is cheaper in the long run, but it requires policies that people actually follow." Do you agree?
-   **Personal:** What is one small thing you could try this week?
+   **Personal:** Which word from today helps you answer: “preventive care”, “screening”, or “lifestyle”? Use it in your answer.
+2. **Main:** The model answer is “My sense is that prevention is cheaper in the long run, but it requires policies that people actually follow.”. Replace one word in it with “chronic” or “vaccination”. Does the meaning change?
+   **Personal:** Which version sounds more like you?
+3. **Main:** Some people say “My sense is that prevention is cheaper in the long run, but it requires policies that people actually follow.”. Which word from today (“nutrition” or “sedentary”) would you use to challenge or support that view?
+   **Personal:** What would change your mind?
+4. **Main:** Tell a short story about “Prevention, Regulation & Public Health” using “sleep hygiene”, “public health”, and “misinformation”. It can be real or invented.
+   **Personal:** Which word was hardest to fit into the story?
+5. **Main:** Which of the ten words is the most controversial in a discussion about “Prevention, Regulation & Public Health”? Choose one and explain why.
+   **Personal:** Who would disagree with you?
 
 Model: My sense is that prevention is cheaper in the long run, but it requires policies that people actually follow.
 
@@ -252,16 +252,16 @@ Frames: I would opt for… / I lean towards… because… / … appeals to me be
 
 Synonyms / antonyms: help = assist ≠ hinder · think = believe ≠ doubt · need = require ≠ have · get = obtain ≠ lose · use = employ ≠ waste · show = demonstrate ≠ hide
 
-1. **Main:** Which do you prefer: prevention or treatment? Why?
-   **Personal:** What does that choice say about your personality?
-2. **Main:** Which do you prefer: individual responsibility or government policy? Why?
-   **Personal:** Has that preference changed in the last five years?
-3. **Main:** Which do you prefer: screening or lifestyle education? Why?
-   **Personal:** Who in your life would choose differently?
-4. **Main:** Finish the statement: "I would choose ... because ..."
-   **Personal:** What would make you change your mind?
-5. **Main:** Do you agree or disagree: Prevention, Regulation & Public Health is a matter of personal taste.
-   **Personal:** How would you explain your choice to a friend?
+1. **Main:** Which do you prefer: prevention or treatment? Use “preventive care” and “screening” in your reason.
+   **Personal:** What would someone who chose the opposite say about “preventive care”?
+2. **Main:** Which do you prefer: individual responsibility or government policy? Use “lifestyle” in your reason.
+   **Personal:** Has “lifestyle” always been important to you?
+3. **Main:** Which do you prefer: screening or lifestyle education? Use “chronic” and “vaccination” to compare the two sides.
+   **Personal:** Which side would matter more in “interview a public health doctor”?
+4. **Main:** Rank the three choices by how much “nutrition” matters to you. Explain your ranking with “sedentary”.
+   **Personal:** What would change your ranking?
+5. **Main:** If you had to give up “sleep hygiene” or “public health” for a month, which would you keep? Use “misinformation” in your answer.
+   **Personal:** What would you miss most?
 
 Example: I would opt for prevention because it improves life before illness starts.
 
@@ -269,18 +269,18 @@ Quick play: This or that: prevention or treatment. Which do you choose? Defend y
 
 ## Round 4 — Scenario task: interview a public health doctor (15 min)
 
-Synonyms / antonyms: help = assist ≠ hinder · think = believe ≠ doubt · need = require ≠ have · get = obtain ≠ lose · use = employ ≠ waste · show = demonstrate ≠ hide
+Synonyms / antonyms: use = employ ≠ waste · problem = issue ≠ solution · choose = select ≠ reject · start = begin ≠ finish · say = state ≠ withhold · change = alter ≠ preserve
 
-1. **Main:** Roleplay: Student A is a journalist. Student B is a public health doctor. Discuss prevention, regulation and misinformation.
+1. **Main:** Roleplay: Student A is a journalist. Student B is a public health doctor. Discuss prevention, regulation and misinformation. Before you start, choose two words your character would definitely use from “preventive care”, “screening”, “lifestyle”, “chronic”. Say why.
    **Personal:** Have you ever been in a similar situation?
-2. **Main:** What would you say first in this situation?
-   **Personal:** What is easy or difficult for you in this role?
-3. **Main:** Which phrase from the frame box fits best? Why?
-   **Personal:** Which phrase would you really use?
-4. **Main:** How would you ask a follow-up question?
-   **Personal:** How do you feel when you have to do this in English?
-5. **Main:** What could go wrong, and how would you repair it?
-   **Personal:** What will you say next time?
+2. **Main:** In this roleplay, when would you use “vaccination”? Give the exact line.
+   **Personal:** Which frame from the box fits that line?
+3. **Main:** Your partner uses “nutrition” in a way you did not expect. How do you respond with “sedentary”?
+   **Personal:** How do you feel when you have to improvise in English?
+4. **Main:** After the roleplay, which word was most useful: “sleep hygiene” or “public health”? Explain with an example from your conversation.
+   **Personal:** What would you say differently next time?
+5. **Main:** Rewrite the scenario so that “misinformation” becomes the main problem. How does the conversation change?
+   **Personal:** Which version was more interesting?
 
 Useful frames:
 - What works in prevention?
@@ -295,17 +295,17 @@ Host script: Model one exchange (2 min). Breakout rooms of 2–3 (5 min). Swap r
 
 Frames: It is likely that… / I suspect…
 
-Synonyms / antonyms: help = assist ≠ hinder · think = believe ≠ doubt · need = require ≠ have · get = obtain ≠ lose · use = employ ≠ waste · show = demonstrate ≠ hide
+Synonyms / antonyms: help = assist ≠ hinder · get = obtain ≠ lose · use = employ ≠ waste · problem = issue ≠ solution · change = alter ≠ preserve
 
-1. **Main:** What will you change for your health next year?
+1. **Main:** Use the future prompt “What will you change for your health next year?” and include “preventive care” and “screening” in your answer.
    **Personal:** What are you looking forward to?
-2. **Main:** What should the government do?
+2. **Main:** Use “What should the government do?” and include “lifestyle”. Then add one condition with “chronic”.
    **Personal:** What might get in the way?
-3. **Main:** What is one thing you will not do next week? Why?
-   **Personal:** Who can help you?
-4. **Main:** Finish the statement: "Next month, I hope ..."
-   **Personal:** How will you feel when you finish?
-5. **Main:** Do you agree or disagree: small plans are better than big plans.
+3. **Main:** What will you avoid next week so that “vaccination” does not become a problem? Use “nutrition” in your reason.
+   **Personal:** Who can help you keep that boundary?
+4. **Main:** Imagine “Prevention, Regulation & Public Health” in five years. Which of these words will still matter: “sedentary”, “sleep hygiene”, “public health”? Why?
+   **Personal:** Which word might disappear?
+5. **Main:** Finish this sentence with “misinformation”: “Next month, I hope ... because ...”
    **Personal:** What is your first step?
 
 Model: It is likely that I will book a screening next year.
@@ -316,15 +316,15 @@ Name one prevention measure and one barrier to it.
 
 Synonyms / antonyms: help = assist ≠ hinder · think = believe ≠ doubt · need = require ≠ have · get = obtain ≠ lose · use = employ ≠ waste · show = demonstrate ≠ hide
 
-1. **Main:** Which self-check statement is easiest? Which is hardest?
+1. **Main:** Which of the ten words was easiest to use today: “preventive care”, “screening”, or “lifestyle”? Say a sentence with it.
    **Personal:** How do you feel about your speaking today?
-2. **Main:** What is one sentence you are proud of from today?
+2. **Main:** Which word was hardest: “chronic”, “vaccination”, or “nutrition”? What will you do to remember it?
    **Personal:** What helped you most?
-3. **Main:** Which word or phrase will you keep?
+3. **Main:** Use “sedentary” and “sleep hygiene” in one sentence you are proud of from today.
+   **Personal:** What made that sentence work?
+4. **Main:** Look at the self-check. Which statement can you now do because of “public health”? Which one still needs “misinformation”?
    **Personal:** What will you practise before the next session?
-4. **Main:** What will you do differently next time?
-   **Personal:** Who can you practise with?
-5. **Main:** Finish the statement: "Today I learned ..."
+5. **Main:** Finish the statement: “Today I learned ... and I will use “preventive care” when ...”
    **Personal:** What is your one small goal?
 
 Self-check — tick the statements you can do:

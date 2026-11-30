@@ -90,16 +90,16 @@ rounds:
     goal: Use ten target words accurately.
     frame: … taught me… because…
     items:
-      - main: 'Which word is more useful for you: "side project" or "mastery"? Say why.'
-        personal: When did you last use "side project" in a real conversation?
-      - main: Use "deliberate practice" in a true sentence about your week.
-        personal: What makes "deliberate practice" easy or hard for you to remember?
-      - main: 'Finish the statement: "burnout" matters because ...'
-        personal: Who in your life would use "burnout" most often?
-      - main: Which two words in this round are easiest to confuse? Explain the difference.
-        personal: Which word would you like to use more confidently?
-      - main: 'Do you agree or disagree: you can learn "community" without translating it.'
-        personal: What memory or picture helps you remember "community"?
+      - main: In “Mastery, Flow & the Meaning of Leisure”, do “side project” and “mastery” belong in the same category? Use the definitions (“A personal project outside work.” / “A high level of skill.”) to explain your answer.
+        personal: Which of the two would you use first in “pitch a side project”?
+      - main: Put “deliberate practice” and “burnout” into one sentence about “How productive should a hobby be”. Then say which word does more work.
+        personal: 'Which word is easier to pronounce: “deliberate practice” or “burnout”?'
+      - main: Explain “community” without saying the word. Your partner guesses. Then do the same with “creative outlet”.
+        personal: 'Which definition was harder to explain: “community” or “creative outlet”? Why?'
+      - main: The examples are “Writing is a transferable skill.” for “transferable skill” and “My motivation drops in winter.” for “motivation”. Which one sounds more like real speech? Replace “flow” with “plateau” in one of them and say what changes.
+        personal: What picture or memory helps you remember “transferable skill”?
+      - main: Choose three words from today that you would need in “Student A is an investor. Student B pitches a side project. Test the idea, the time and the money.”. Say why each one matters.
+        personal: Which word from the ten would you like to use more confidently?
   - round: 2
     title: Discussion + hedging language
     minutes: 12
@@ -107,62 +107,62 @@ rounds:
     frame: From my point of view… / It seems to me… / I would argue that… / I take your point, but…
     items:
       - main: How productive should a hobby be?
-        personal: What is your own experience with mastery, flow & the meaning of leisure?
-      - main: Why is mastery, flow & the meaning of leisure important in everyday life?
-        personal: Who do you talk to about mastery, flow & the meaning of leisure?
-      - main: 'Do you agree or disagree: Mastery, Flow & the Meaning of Leisure is mostly a matter of habit.'
-        personal: Which habit would you like to change?
-      - main: 'Finish the statement: "For me, mastery, flow & the meaning of leisure is ..."'
-        personal: What would you change about your own mastery, flow & the meaning of leisure?
-      - main: 'Discuss this view: "As I see it, a hobby can be both, but its first job is to give you energy, not another deadline." Do you agree?'
-        personal: What is one small thing you could try this week?
+        personal: 'Which word from today helps you answer: “side project”, “mastery”, or “deliberate practice”? Use it in your answer.'
+      - main: The model answer is “As I see it, a hobby can be both, but its first job is to give you energy, not another deadline.”. Replace one word in it with “burnout” or “community”. Does the meaning change?
+        personal: Which version sounds more like you?
+      - main: Some people say “As I see it, a hobby can be both, but its first job is to give you energy, not another deadline.”. Which word from today (“creative outlet” or “transferable skill”) would you use to challenge or support that view?
+        personal: What would change your mind?
+      - main: Tell a short story about “Mastery, Flow & the Meaning of Leisure” using “flow”, “motivation”, and “plateau”. It can be real or invented.
+        personal: Which word was hardest to fit into the story?
+      - main: Which of the ten words is the most controversial in a discussion about “Mastery, Flow & the Meaning of Leisure”? Choose one and explain why.
+        personal: Who would disagree with you?
   - round: 3
     title: Dilemma + stance frames
     minutes: 10
     goal: Take a stance on a dilemma.
     frame: I would opt for… / I lean towards… because… / … appeals to me because…
     items:
-      - main: 'Which do you prefer: a productive hobby or a relaxing one? Why?'
-        personal: What does that choice say about your personality?
-      - main: 'Which do you prefer: practise alone or join a group? Why?'
-        personal: Has that preference changed in the last five years?
-      - main: 'Which do you prefer: focus on mastery or enjoy the process? Why?'
-        personal: Who in your life would choose differently?
-      - main: 'Finish the statement: "I would choose ... because ..."'
-        personal: What would make you change your mind?
-      - main: 'Do you agree or disagree: Mastery, Flow & the Meaning of Leisure is a matter of personal taste.'
-        personal: How would you explain your choice to a friend?
+      - main: 'Which do you prefer: a productive hobby or a relaxing one? Use “side project” and “mastery” in your reason.'
+        personal: What would someone who chose the opposite say about “side project”?
+      - main: 'Which do you prefer: practise alone or join a group? Use “deliberate practice” in your reason.'
+        personal: Has “deliberate practice” always been important to you?
+      - main: 'Which do you prefer: focus on mastery or enjoy the process? Use “burnout” and “community” to compare the two sides.'
+        personal: Which side would matter more in “pitch a side project”?
+      - main: Rank the three choices by how much “creative outlet” matters to you. Explain your ranking with “transferable skill”.
+        personal: What would change your ranking?
+      - main: If you had to give up “flow” or “motivation” for a month, which would you keep? Use “plateau” in your answer.
+        personal: What would you miss most?
   - round: 4
     title: Scenario task
     minutes: 15
     goal: Negotiate a realistic scenario.
     frame: What is the idea?
     items:
-      - main: 'Roleplay: Student A is an investor. Student B pitches a side project. Test the idea, the time and the money.'
+      - main: 'Roleplay: Student A is an investor. Student B pitches a side project. Test the idea, the time and the money. Before you start, choose two words your character would definitely use from “side project”, “mastery”, “deliberate practice”, “burnout”. Say why.'
         personal: Have you ever been in a similar situation?
-      - main: What would you say first in this situation?
-        personal: What is easy or difficult for you in this role?
-      - main: Which phrase from the frame box fits best? Why?
-        personal: Which phrase would you really use?
-      - main: How would you ask a follow-up question?
-        personal: How do you feel when you have to do this in English?
-      - main: What could go wrong, and how would you repair it?
-        personal: What will you say next time?
+      - main: In this roleplay, when would you use “community”? Give the exact line.
+        personal: Which frame from the box fits that line?
+      - main: Your partner uses “creative outlet” in a way you did not expect. How do you respond with “transferable skill”?
+        personal: How do you feel when you have to improvise in English?
+      - main: 'After the roleplay, which word was most useful: “flow” or “motivation”? Explain with an example from your conversation.'
+        personal: What would you say differently next time?
+      - main: Rewrite the scenario so that “plateau” becomes the main problem. How does the conversation change?
+        personal: Which version was more interesting?
   - round: 5
     title: Speculation & projection
     minutes: 8
     goal: Speculate about causes and effects.
     frame: I suspect… / It is likely that…
     items:
-      - main: What will you start next month?
+      - main: Use the future prompt “What will you start next month?” and include “side project” and “mastery” in your answer.
         personal: What are you looking forward to?
-      - main: How will you keep it fun?
+      - main: Use “How will you keep it fun?” and include “deliberate practice”. Then add one condition with “burnout”.
         personal: What might get in the way?
-      - main: What is one thing you will not do next week? Why?
-        personal: Who can help you?
-      - main: 'Finish the statement: "Next month, I hope ..."'
-        personal: How will you feel when you finish?
-      - main: 'Do you agree or disagree: small plans are better than big plans.'
+      - main: What will you avoid next week so that “community” does not become a problem? Use “creative outlet” in your reason.
+        personal: Who can help you keep that boundary?
+      - main: 'Imagine “Mastery, Flow & the Meaning of Leisure” in five years. Which of these words will still matter: “transferable skill”, “flow”, “motivation”? Why?'
+        personal: Which word might disappear?
+      - main: 'Finish this sentence with “plateau”: “Next month, I hope ... because ...”'
         personal: What is your first step?
   - round: 6
     title: Outro & takeaway
@@ -170,15 +170,15 @@ rounds:
     goal: Consolidate one structure and one correction.
     frame: Name one hobby and one way to avoid turning it into a chore.
     items:
-      - main: Which self-check statement is easiest? Which is hardest?
+      - main: 'Which of the ten words was easiest to use today: “side project”, “mastery”, or “deliberate practice”? Say a sentence with it.'
         personal: How do you feel about your speaking today?
-      - main: What is one sentence you are proud of from today?
+      - main: 'Which word was hardest: “burnout”, “community”, or “creative outlet”? What will you do to remember it?'
         personal: What helped you most?
-      - main: Which word or phrase will you keep?
+      - main: Use “transferable skill” and “flow” in one sentence you are proud of from today.
+        personal: What made that sentence work?
+      - main: Look at the self-check. Which statement can you now do because of “motivation”? Which one still needs “plateau”?
         personal: What will you practise before the next session?
-      - main: What will you do differently next time?
-        personal: Who can you practise with?
-      - main: 'Finish the statement: "Today I learned ..."'
+      - main: 'Finish the statement: “Today I learned ... and I will use “side project” when ...”'
         personal: What is your one small goal?
 mistakes: []
 ---
@@ -214,16 +214,16 @@ Say it: … taught me… because…
 
 Synonyms / antonyms: help = assist ≠ hinder · think = believe ≠ doubt · need = require ≠ have · get = obtain ≠ lose · use = employ ≠ waste · show = demonstrate ≠ hide
 
-1. **Main:** Which word is more useful for you: "side project" or "mastery"? Say why.
-   **Personal:** When did you last use "side project" in a real conversation?
-2. **Main:** Use "deliberate practice" in a true sentence about your week.
-   **Personal:** What makes "deliberate practice" easy or hard for you to remember?
-3. **Main:** Finish the statement: "burnout" matters because ...
-   **Personal:** Who in your life would use "burnout" most often?
-4. **Main:** Which two words in this round are easiest to confuse? Explain the difference.
-   **Personal:** Which word would you like to use more confidently?
-5. **Main:** Do you agree or disagree: you can learn "community" without translating it.
-   **Personal:** What memory or picture helps you remember "community"?
+1. **Main:** In “Mastery, Flow & the Meaning of Leisure”, do “side project” and “mastery” belong in the same category? Use the definitions (“A personal project outside work.” / “A high level of skill.”) to explain your answer.
+   **Personal:** Which of the two would you use first in “pitch a side project”?
+2. **Main:** Put “deliberate practice” and “burnout” into one sentence about “How productive should a hobby be”. Then say which word does more work.
+   **Personal:** Which word is easier to pronounce: “deliberate practice” or “burnout”?
+3. **Main:** Explain “community” without saying the word. Your partner guesses. Then do the same with “creative outlet”.
+   **Personal:** Which definition was harder to explain: “community” or “creative outlet”? Why?
+4. **Main:** The examples are “Writing is a transferable skill.” for “transferable skill” and “My motivation drops in winter.” for “motivation”. Which one sounds more like real speech? Replace “flow” with “plateau” in one of them and say what changes.
+   **Personal:** What picture or memory helps you remember “transferable skill”?
+5. **Main:** Choose three words from today that you would need in “Student A is an investor. Student B pitches a side project. Test the idea, the time and the money.”. Say why each one matters.
+   **Personal:** Which word from the ten would you like to use more confidently?
 
 ## Round 2 — Discussion + hedging language (12 min)
 
@@ -232,15 +232,15 @@ Frames: From my point of view… / It seems to me… / I would argue that… / I
 Synonyms / antonyms: help = assist ≠ hinder · think = believe ≠ doubt · need = require ≠ have · get = obtain ≠ lose · use = employ ≠ waste · show = demonstrate ≠ hide
 
 1. **Main:** How productive should a hobby be?
-   **Personal:** What is your own experience with mastery, flow & the meaning of leisure?
-2. **Main:** Why is mastery, flow & the meaning of leisure important in everyday life?
-   **Personal:** Who do you talk to about mastery, flow & the meaning of leisure?
-3. **Main:** Do you agree or disagree: Mastery, Flow & the Meaning of Leisure is mostly a matter of habit.
-   **Personal:** Which habit would you like to change?
-4. **Main:** Finish the statement: "For me, mastery, flow & the meaning of leisure is ..."
-   **Personal:** What would you change about your own mastery, flow & the meaning of leisure?
-5. **Main:** Discuss this view: "As I see it, a hobby can be both, but its first job is to give you energy, not another deadline." Do you agree?
-   **Personal:** What is one small thing you could try this week?
+   **Personal:** Which word from today helps you answer: “side project”, “mastery”, or “deliberate practice”? Use it in your answer.
+2. **Main:** The model answer is “As I see it, a hobby can be both, but its first job is to give you energy, not another deadline.”. Replace one word in it with “burnout” or “community”. Does the meaning change?
+   **Personal:** Which version sounds more like you?
+3. **Main:** Some people say “As I see it, a hobby can be both, but its first job is to give you energy, not another deadline.”. Which word from today (“creative outlet” or “transferable skill”) would you use to challenge or support that view?
+   **Personal:** What would change your mind?
+4. **Main:** Tell a short story about “Mastery, Flow & the Meaning of Leisure” using “flow”, “motivation”, and “plateau”. It can be real or invented.
+   **Personal:** Which word was hardest to fit into the story?
+5. **Main:** Which of the ten words is the most controversial in a discussion about “Mastery, Flow & the Meaning of Leisure”? Choose one and explain why.
+   **Personal:** Who would disagree with you?
 
 Model: As I see it, a hobby can be both, but its first job is to give you energy, not another deadline.
 
@@ -252,16 +252,16 @@ Frames: I would opt for… / I lean towards… because… / … appeals to me be
 
 Synonyms / antonyms: help = assist ≠ hinder · think = believe ≠ doubt · need = require ≠ have · get = obtain ≠ lose · use = employ ≠ waste · show = demonstrate ≠ hide
 
-1. **Main:** Which do you prefer: a productive hobby or a relaxing one? Why?
-   **Personal:** What does that choice say about your personality?
-2. **Main:** Which do you prefer: practise alone or join a group? Why?
-   **Personal:** Has that preference changed in the last five years?
-3. **Main:** Which do you prefer: focus on mastery or enjoy the process? Why?
-   **Personal:** Who in your life would choose differently?
-4. **Main:** Finish the statement: "I would choose ... because ..."
-   **Personal:** What would make you change your mind?
-5. **Main:** Do you agree or disagree: Mastery, Flow & the Meaning of Leisure is a matter of personal taste.
-   **Personal:** How would you explain your choice to a friend?
+1. **Main:** Which do you prefer: a productive hobby or a relaxing one? Use “side project” and “mastery” in your reason.
+   **Personal:** What would someone who chose the opposite say about “side project”?
+2. **Main:** Which do you prefer: practise alone or join a group? Use “deliberate practice” in your reason.
+   **Personal:** Has “deliberate practice” always been important to you?
+3. **Main:** Which do you prefer: focus on mastery or enjoy the process? Use “burnout” and “community” to compare the two sides.
+   **Personal:** Which side would matter more in “pitch a side project”?
+4. **Main:** Rank the three choices by how much “creative outlet” matters to you. Explain your ranking with “transferable skill”.
+   **Personal:** What would change your ranking?
+5. **Main:** If you had to give up “flow” or “motivation” for a month, which would you keep? Use “plateau” in your answer.
+   **Personal:** What would you miss most?
 
 Example: I would opt for enjoying the process because pressure kills the pleasure.
 
@@ -269,18 +269,18 @@ Quick play: Story chain: build a story about Mastery, Flow & the Meaning of Leis
 
 ## Round 4 — Scenario task: pitch a side project (15 min)
 
-Synonyms / antonyms: help = assist ≠ hinder · think = believe ≠ doubt · need = require ≠ have · get = obtain ≠ lose · use = employ ≠ waste · show = demonstrate ≠ hide
+Synonyms / antonyms: use = employ ≠ waste · problem = issue ≠ solution · choose = select ≠ reject · start = begin ≠ finish · say = state ≠ withhold · change = alter ≠ preserve
 
-1. **Main:** Roleplay: Student A is an investor. Student B pitches a side project. Test the idea, the time and the money.
+1. **Main:** Roleplay: Student A is an investor. Student B pitches a side project. Test the idea, the time and the money. Before you start, choose two words your character would definitely use from “side project”, “mastery”, “deliberate practice”, “burnout”. Say why.
    **Personal:** Have you ever been in a similar situation?
-2. **Main:** What would you say first in this situation?
-   **Personal:** What is easy or difficult for you in this role?
-3. **Main:** Which phrase from the frame box fits best? Why?
-   **Personal:** Which phrase would you really use?
-4. **Main:** How would you ask a follow-up question?
-   **Personal:** How do you feel when you have to do this in English?
-5. **Main:** What could go wrong, and how would you repair it?
-   **Personal:** What will you say next time?
+2. **Main:** In this roleplay, when would you use “community”? Give the exact line.
+   **Personal:** Which frame from the box fits that line?
+3. **Main:** Your partner uses “creative outlet” in a way you did not expect. How do you respond with “transferable skill”?
+   **Personal:** How do you feel when you have to improvise in English?
+4. **Main:** After the roleplay, which word was most useful: “flow” or “motivation”? Explain with an example from your conversation.
+   **Personal:** What would you say differently next time?
+5. **Main:** Rewrite the scenario so that “plateau” becomes the main problem. How does the conversation change?
+   **Personal:** Which version was more interesting?
 
 Useful frames:
 - What is the idea?
@@ -295,17 +295,17 @@ Host script: Model one exchange (2 min). Breakout rooms of 2–3 (5 min). Swap r
 
 Frames: I suspect… / It is likely that…
 
-Synonyms / antonyms: help = assist ≠ hinder · think = believe ≠ doubt · need = require ≠ have · get = obtain ≠ lose · use = employ ≠ waste · show = demonstrate ≠ hide
+Synonyms / antonyms: help = assist ≠ hinder · get = obtain ≠ lose · use = employ ≠ waste · problem = issue ≠ solution · start = begin ≠ finish
 
-1. **Main:** What will you start next month?
+1. **Main:** Use the future prompt “What will you start next month?” and include “side project” and “mastery” in your answer.
    **Personal:** What are you looking forward to?
-2. **Main:** How will you keep it fun?
+2. **Main:** Use “How will you keep it fun?” and include “deliberate practice”. Then add one condition with “burnout”.
    **Personal:** What might get in the way?
-3. **Main:** What is one thing you will not do next week? Why?
-   **Personal:** Who can help you?
-4. **Main:** Finish the statement: "Next month, I hope ..."
-   **Personal:** How will you feel when you finish?
-5. **Main:** Do you agree or disagree: small plans are better than big plans.
+3. **Main:** What will you avoid next week so that “community” does not become a problem? Use “creative outlet” in your reason.
+   **Personal:** Who can help you keep that boundary?
+4. **Main:** Imagine “Mastery, Flow & the Meaning of Leisure” in five years. Which of these words will still matter: “transferable skill”, “flow”, “motivation”? Why?
+   **Personal:** Which word might disappear?
+5. **Main:** Finish this sentence with “plateau”: “Next month, I hope ... because ...”
    **Personal:** What is your first step?
 
 Model: I suspect I will start a small writing project next month.
@@ -316,15 +316,15 @@ Name one hobby and one way to avoid turning it into a chore.
 
 Synonyms / antonyms: help = assist ≠ hinder · think = believe ≠ doubt · need = require ≠ have · get = obtain ≠ lose · use = employ ≠ waste · show = demonstrate ≠ hide
 
-1. **Main:** Which self-check statement is easiest? Which is hardest?
+1. **Main:** Which of the ten words was easiest to use today: “side project”, “mastery”, or “deliberate practice”? Say a sentence with it.
    **Personal:** How do you feel about your speaking today?
-2. **Main:** What is one sentence you are proud of from today?
+2. **Main:** Which word was hardest: “burnout”, “community”, or “creative outlet”? What will you do to remember it?
    **Personal:** What helped you most?
-3. **Main:** Which word or phrase will you keep?
+3. **Main:** Use “transferable skill” and “flow” in one sentence you are proud of from today.
+   **Personal:** What made that sentence work?
+4. **Main:** Look at the self-check. Which statement can you now do because of “motivation”? Which one still needs “plateau”?
    **Personal:** What will you practise before the next session?
-4. **Main:** What will you do differently next time?
-   **Personal:** Who can you practise with?
-5. **Main:** Finish the statement: "Today I learned ..."
+5. **Main:** Finish the statement: “Today I learned ... and I will use “side project” when ...”
    **Personal:** What is your one small goal?
 
 Self-check — tick the statements you can do:

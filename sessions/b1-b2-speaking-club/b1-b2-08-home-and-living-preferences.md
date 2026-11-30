@@ -90,16 +90,16 @@ rounds:
     goal: Use ten target words accurately.
     frame: I would trade… for… because…
     items:
-      - main: 'Which word is more useful for you: "affordable" or "mortgage"? Say why.'
-        personal: When did you last use "affordable" in a real conversation?
-      - main: Use "neighbourhood" in a true sentence about your week.
-        personal: What makes "neighbourhood" easy or hard for you to remember?
-      - main: 'Finish the statement: "amenities" matters because ...'
-        personal: Who in your life would use "amenities" most often?
-      - main: Which two words in this round are easiest to confuse? Explain the difference.
-        personal: Which word would you like to use more confidently?
-      - main: 'Do you agree or disagree: you can learn "commute" without translating it.'
-        personal: What memory or picture helps you remember "commute"?
+      - main: In “Housing, Density & the Cost of Belonging”, do “affordable” and “mortgage” belong in the same category? Use the definitions (“Cheap enough to pay for.” / “A loan to buy a home.”) to explain your answer.
+        personal: Which of the two would you use first in “advise a home buyer”?
+      - main: 'Put “neighbourhood” and “amenities” into one sentence about “Which is the better trade-off: renting in the city or buying further out”. Then say which word does more work.'
+        personal: 'Which word is easier to pronounce: “neighbourhood” or “amenities”?'
+      - main: Explain “commute” without saying the word. Your partner guesses. Then do the same with “space”.
+        personal: 'Which definition was harder to explain: “commute” or “space”? Why?'
+      - main: The examples are “The flat is small but cosy.” for “cosy” and “The housing market is expensive.” for “housing market”. Which one sounds more like real speech? Replace “minimalist” with “trade-off” in one of them and say what changes.
+        personal: What picture or memory helps you remember “cosy”?
+      - main: Choose three words from today that you would need in “Student A is deciding where to live. Student B is a friend. Compare two options and make a recommendation.”. Say why each one matters.
+        personal: Which word from the ten would you like to use more confidently?
   - round: 2
     title: Discussion + hedging language
     minutes: 12
@@ -107,62 +107,62 @@ rounds:
     frame: From my point of view… / It seems to me… / I would argue that… / I take your point, but…
     items:
       - main: 'Which is the better trade-off: renting in the city or buying further out?'
-        personal: What is your own experience with housing, density & the cost of belonging?
-      - main: Why is housing, density & the cost of belonging important in everyday life?
-        personal: Who do you talk to about housing, density & the cost of belonging?
-      - main: 'Do you agree or disagree: Housing, Density & the Cost of Belonging is mostly a matter of habit.'
-        personal: Which habit would you like to change?
-      - main: 'Finish the statement: "For me, housing, density & the cost of belonging is ..."'
-        personal: What would you change about your own housing, density & the cost of belonging?
-      - main: 'Discuss this view: "From where I stand, it depends on your stage of life; renting buys flexibility, buying buys stability." Do you agree?'
-        personal: What is one small thing you could try this week?
+        personal: 'Which word from today helps you answer: “affordable”, “mortgage”, or “neighbourhood”? Use it in your answer.'
+      - main: The model answer is “From where I stand, it depends on your stage of life; renting buys flexibility, buying buys stability.”. Replace one word in it with “amenities” or “commute”. Does the meaning change?
+        personal: Which version sounds more like you?
+      - main: Some people say “From where I stand, it depends on your stage of life; renting buys flexibility, buying buys stability.”. Which word from today (“space” or “cosy”) would you use to challenge or support that view?
+        personal: What would change your mind?
+      - main: Tell a short story about “Housing, Density & the Cost of Belonging” using “minimalist”, “housing market”, and “trade-off”. It can be real or invented.
+        personal: Which word was hardest to fit into the story?
+      - main: Which of the ten words is the most controversial in a discussion about “Housing, Density & the Cost of Belonging”? Choose one and explain why.
+        personal: Who would disagree with you?
   - round: 3
     title: Dilemma + stance frames
     minutes: 10
     goal: Take a stance on a dilemma.
     frame: I would opt for… / I lean towards… because… / … appeals to me because…
     items:
-      - main: 'Which do you prefer: rent or buy? Why?'
-        personal: What does that choice say about your personality?
-      - main: 'Which do you prefer: space or a short commute? Why?'
-        personal: Has that preference changed in the last five years?
-      - main: 'Which do you prefer: city amenities or quiet? Why?'
-        personal: Who in your life would choose differently?
-      - main: 'Finish the statement: "I would choose ... because ..."'
-        personal: What would make you change your mind?
-      - main: 'Do you agree or disagree: Housing, Density & the Cost of Belonging is a matter of personal taste.'
-        personal: How would you explain your choice to a friend?
+      - main: 'Which do you prefer: rent or buy? Use “affordable” and “mortgage” in your reason.'
+        personal: What would someone who chose the opposite say about “affordable”?
+      - main: 'Which do you prefer: space or a short commute? Use “neighbourhood” in your reason.'
+        personal: Has “neighbourhood” always been important to you?
+      - main: 'Which do you prefer: city amenities or quiet? Use “amenities” and “commute” to compare the two sides.'
+        personal: Which side would matter more in “advise a home buyer”?
+      - main: Rank the three choices by how much “space” matters to you. Explain your ranking with “cosy”.
+        personal: What would change your ranking?
+      - main: If you had to give up “minimalist” or “housing market” for a month, which would you keep? Use “trade-off” in your answer.
+        personal: What would you miss most?
   - round: 4
     title: Scenario task
     minutes: 15
     goal: Negotiate a realistic scenario.
     frame: The advantage of… is…
     items:
-      - main: 'Roleplay: Student A is deciding where to live. Student B is a friend. Compare two options and make a recommendation.'
+      - main: 'Roleplay: Student A is deciding where to live. Student B is a friend. Compare two options and make a recommendation. Before you start, choose two words your character would definitely use from “affordable”, “mortgage”, “neighbourhood”, “amenities”. Say why.'
         personal: Have you ever been in a similar situation?
-      - main: What would you say first in this situation?
-        personal: What is easy or difficult for you in this role?
-      - main: Which phrase from the frame box fits best? Why?
-        personal: Which phrase would you really use?
-      - main: How would you ask a follow-up question?
-        personal: How do you feel when you have to do this in English?
-      - main: What could go wrong, and how would you repair it?
-        personal: What will you say next time?
+      - main: In this roleplay, when would you use “commute”? Give the exact line.
+        personal: Which frame from the box fits that line?
+      - main: Your partner uses “space” in a way you did not expect. How do you respond with “cosy”?
+        personal: How do you feel when you have to improvise in English?
+      - main: 'After the roleplay, which word was most useful: “minimalist” or “housing market”? Explain with an example from your conversation.'
+        personal: What would you say differently next time?
+      - main: Rewrite the scenario so that “trade-off” becomes the main problem. How does the conversation change?
+        personal: Which version was more interesting?
   - round: 5
     title: Speculation & projection
     minutes: 8
     goal: Speculate about causes and effects.
     frame: I suspect… / It is likely that…
     items:
-      - main: Where will you live in five years?
+      - main: Use the future prompt “Where will you live in five years?” and include “affordable” and “mortgage” in your answer.
         personal: What are you looking forward to?
-      - main: What will you prioritise?
+      - main: Use “What will you prioritise?” and include “neighbourhood”. Then add one condition with “amenities”.
         personal: What might get in the way?
-      - main: What is one thing you will not do next week? Why?
-        personal: Who can help you?
-      - main: 'Finish the statement: "Next month, I hope ..."'
-        personal: How will you feel when you finish?
-      - main: 'Do you agree or disagree: small plans are better than big plans.'
+      - main: What will you avoid next week so that “commute” does not become a problem? Use “space” in your reason.
+        personal: Who can help you keep that boundary?
+      - main: 'Imagine “Housing, Density & the Cost of Belonging” in five years. Which of these words will still matter: “cosy”, “minimalist”, “housing market”? Why?'
+        personal: Which word might disappear?
+      - main: 'Finish this sentence with “trade-off”: “Next month, I hope ... because ...”'
         personal: What is your first step?
   - round: 6
     title: Outro & takeaway
@@ -170,15 +170,15 @@ rounds:
     goal: Consolidate one structure and one correction.
     frame: Name one housing trade-off and your priority.
     items:
-      - main: Which self-check statement is easiest? Which is hardest?
+      - main: 'Which of the ten words was easiest to use today: “affordable”, “mortgage”, or “neighbourhood”? Say a sentence with it.'
         personal: How do you feel about your speaking today?
-      - main: What is one sentence you are proud of from today?
+      - main: 'Which word was hardest: “amenities”, “commute”, or “space”? What will you do to remember it?'
         personal: What helped you most?
-      - main: Which word or phrase will you keep?
+      - main: Use “cosy” and “minimalist” in one sentence you are proud of from today.
+        personal: What made that sentence work?
+      - main: Look at the self-check. Which statement can you now do because of “housing market”? Which one still needs “trade-off”?
         personal: What will you practise before the next session?
-      - main: What will you do differently next time?
-        personal: Who can you practise with?
-      - main: 'Finish the statement: "Today I learned ..."'
+      - main: 'Finish the statement: “Today I learned ... and I will use “affordable” when ...”'
         personal: What is your one small goal?
 mistakes: []
 ---
@@ -214,16 +214,16 @@ Say it: I would trade… for… because…
 
 Synonyms / antonyms: help = assist ≠ hinder · think = believe ≠ doubt · need = require ≠ have · get = obtain ≠ lose · use = employ ≠ waste · show = demonstrate ≠ hide
 
-1. **Main:** Which word is more useful for you: "affordable" or "mortgage"? Say why.
-   **Personal:** When did you last use "affordable" in a real conversation?
-2. **Main:** Use "neighbourhood" in a true sentence about your week.
-   **Personal:** What makes "neighbourhood" easy or hard for you to remember?
-3. **Main:** Finish the statement: "amenities" matters because ...
-   **Personal:** Who in your life would use "amenities" most often?
-4. **Main:** Which two words in this round are easiest to confuse? Explain the difference.
-   **Personal:** Which word would you like to use more confidently?
-5. **Main:** Do you agree or disagree: you can learn "commute" without translating it.
-   **Personal:** What memory or picture helps you remember "commute"?
+1. **Main:** In “Housing, Density & the Cost of Belonging”, do “affordable” and “mortgage” belong in the same category? Use the definitions (“Cheap enough to pay for.” / “A loan to buy a home.”) to explain your answer.
+   **Personal:** Which of the two would you use first in “advise a home buyer”?
+2. **Main:** Put “neighbourhood” and “amenities” into one sentence about “Which is the better trade-off: renting in the city or buying further out”. Then say which word does more work.
+   **Personal:** Which word is easier to pronounce: “neighbourhood” or “amenities”?
+3. **Main:** Explain “commute” without saying the word. Your partner guesses. Then do the same with “space”.
+   **Personal:** Which definition was harder to explain: “commute” or “space”? Why?
+4. **Main:** The examples are “The flat is small but cosy.” for “cosy” and “The housing market is expensive.” for “housing market”. Which one sounds more like real speech? Replace “minimalist” with “trade-off” in one of them and say what changes.
+   **Personal:** What picture or memory helps you remember “cosy”?
+5. **Main:** Choose three words from today that you would need in “Student A is deciding where to live. Student B is a friend. Compare two options and make a recommendation.”. Say why each one matters.
+   **Personal:** Which word from the ten would you like to use more confidently?
 
 ## Round 2 — Discussion + hedging language (12 min)
 
@@ -232,15 +232,15 @@ Frames: From my point of view… / It seems to me… / I would argue that… / I
 Synonyms / antonyms: help = assist ≠ hinder · think = believe ≠ doubt · need = require ≠ have · get = obtain ≠ lose · use = employ ≠ waste · show = demonstrate ≠ hide
 
 1. **Main:** Which is the better trade-off: renting in the city or buying further out?
-   **Personal:** What is your own experience with housing, density & the cost of belonging?
-2. **Main:** Why is housing, density & the cost of belonging important in everyday life?
-   **Personal:** Who do you talk to about housing, density & the cost of belonging?
-3. **Main:** Do you agree or disagree: Housing, Density & the Cost of Belonging is mostly a matter of habit.
-   **Personal:** Which habit would you like to change?
-4. **Main:** Finish the statement: "For me, housing, density & the cost of belonging is ..."
-   **Personal:** What would you change about your own housing, density & the cost of belonging?
-5. **Main:** Discuss this view: "From where I stand, it depends on your stage of life; renting buys flexibility, buying buys stability." Do you agree?
-   **Personal:** What is one small thing you could try this week?
+   **Personal:** Which word from today helps you answer: “affordable”, “mortgage”, or “neighbourhood”? Use it in your answer.
+2. **Main:** The model answer is “From where I stand, it depends on your stage of life; renting buys flexibility, buying buys stability.”. Replace one word in it with “amenities” or “commute”. Does the meaning change?
+   **Personal:** Which version sounds more like you?
+3. **Main:** Some people say “From where I stand, it depends on your stage of life; renting buys flexibility, buying buys stability.”. Which word from today (“space” or “cosy”) would you use to challenge or support that view?
+   **Personal:** What would change your mind?
+4. **Main:** Tell a short story about “Housing, Density & the Cost of Belonging” using “minimalist”, “housing market”, and “trade-off”. It can be real or invented.
+   **Personal:** Which word was hardest to fit into the story?
+5. **Main:** Which of the ten words is the most controversial in a discussion about “Housing, Density & the Cost of Belonging”? Choose one and explain why.
+   **Personal:** Who would disagree with you?
 
 Model: From where I stand, it depends on your stage of life; renting buys flexibility, buying buys stability.
 
@@ -252,16 +252,16 @@ Frames: I would opt for… / I lean towards… because… / … appeals to me be
 
 Synonyms / antonyms: help = assist ≠ hinder · think = believe ≠ doubt · need = require ≠ have · get = obtain ≠ lose · use = employ ≠ waste · show = demonstrate ≠ hide
 
-1. **Main:** Which do you prefer: rent or buy? Why?
-   **Personal:** What does that choice say about your personality?
-2. **Main:** Which do you prefer: space or a short commute? Why?
-   **Personal:** Has that preference changed in the last five years?
-3. **Main:** Which do you prefer: city amenities or quiet? Why?
-   **Personal:** Who in your life would choose differently?
-4. **Main:** Finish the statement: "I would choose ... because ..."
-   **Personal:** What would make you change your mind?
-5. **Main:** Do you agree or disagree: Housing, Density & the Cost of Belonging is a matter of personal taste.
-   **Personal:** How would you explain your choice to a friend?
+1. **Main:** Which do you prefer: rent or buy? Use “affordable” and “mortgage” in your reason.
+   **Personal:** What would someone who chose the opposite say about “affordable”?
+2. **Main:** Which do you prefer: space or a short commute? Use “neighbourhood” in your reason.
+   **Personal:** Has “neighbourhood” always been important to you?
+3. **Main:** Which do you prefer: city amenities or quiet? Use “amenities” and “commute” to compare the two sides.
+   **Personal:** Which side would matter more in “advise a home buyer”?
+4. **Main:** Rank the three choices by how much “space” matters to you. Explain your ranking with “cosy”.
+   **Personal:** What would change your ranking?
+5. **Main:** If you had to give up “minimalist” or “housing market” for a month, which would you keep? Use “trade-off” in your answer.
+   **Personal:** What would you miss most?
 
 Example: I lean towards a short commute because time is the one thing you cannot buy back.
 
@@ -269,18 +269,18 @@ Quick play: Rank the three options, then argue for the option you ranked last.
 
 ## Round 4 — Scenario task: advise a home buyer (15 min)
 
-Synonyms / antonyms: help = assist ≠ hinder · think = believe ≠ doubt · need = require ≠ have · get = obtain ≠ lose · use = employ ≠ waste · show = demonstrate ≠ hide
+Synonyms / antonyms: use = employ ≠ waste · problem = issue ≠ solution · choose = select ≠ reject · start = begin ≠ finish · say = state ≠ withhold · change = alter ≠ preserve
 
-1. **Main:** Roleplay: Student A is deciding where to live. Student B is a friend. Compare two options and make a recommendation.
+1. **Main:** Roleplay: Student A is deciding where to live. Student B is a friend. Compare two options and make a recommendation. Before you start, choose two words your character would definitely use from “affordable”, “mortgage”, “neighbourhood”, “amenities”. Say why.
    **Personal:** Have you ever been in a similar situation?
-2. **Main:** What would you say first in this situation?
-   **Personal:** What is easy or difficult for you in this role?
-3. **Main:** Which phrase from the frame box fits best? Why?
-   **Personal:** Which phrase would you really use?
-4. **Main:** How would you ask a follow-up question?
-   **Personal:** How do you feel when you have to do this in English?
-5. **Main:** What could go wrong, and how would you repair it?
-   **Personal:** What will you say next time?
+2. **Main:** In this roleplay, when would you use “commute”? Give the exact line.
+   **Personal:** Which frame from the box fits that line?
+3. **Main:** Your partner uses “space” in a way you did not expect. How do you respond with “cosy”?
+   **Personal:** How do you feel when you have to improvise in English?
+4. **Main:** After the roleplay, which word was most useful: “minimalist” or “housing market”? Explain with an example from your conversation.
+   **Personal:** What would you say differently next time?
+5. **Main:** Rewrite the scenario so that “trade-off” becomes the main problem. How does the conversation change?
+   **Personal:** Which version was more interesting?
 
 Useful frames:
 - The advantage of… is…
@@ -296,15 +296,15 @@ Frames: I suspect… / It is likely that…
 
 Synonyms / antonyms: help = assist ≠ hinder · think = believe ≠ doubt · need = require ≠ have · get = obtain ≠ lose · use = employ ≠ waste · show = demonstrate ≠ hide
 
-1. **Main:** Where will you live in five years?
+1. **Main:** Use the future prompt “Where will you live in five years?” and include “affordable” and “mortgage” in your answer.
    **Personal:** What are you looking forward to?
-2. **Main:** What will you prioritise?
+2. **Main:** Use “What will you prioritise?” and include “neighbourhood”. Then add one condition with “amenities”.
    **Personal:** What might get in the way?
-3. **Main:** What is one thing you will not do next week? Why?
-   **Personal:** Who can help you?
-4. **Main:** Finish the statement: "Next month, I hope ..."
-   **Personal:** How will you feel when you finish?
-5. **Main:** Do you agree or disagree: small plans are better than big plans.
+3. **Main:** What will you avoid next week so that “commute” does not become a problem? Use “space” in your reason.
+   **Personal:** Who can help you keep that boundary?
+4. **Main:** Imagine “Housing, Density & the Cost of Belonging” in five years. Which of these words will still matter: “cosy”, “minimalist”, “housing market”? Why?
+   **Personal:** Which word might disappear?
+5. **Main:** Finish this sentence with “trade-off”: “Next month, I hope ... because ...”
    **Personal:** What is your first step?
 
 Model: It is likely that I will move further out for more space.
@@ -315,15 +315,15 @@ Name one housing trade-off and your priority.
 
 Synonyms / antonyms: help = assist ≠ hinder · think = believe ≠ doubt · need = require ≠ have · get = obtain ≠ lose · use = employ ≠ waste · show = demonstrate ≠ hide
 
-1. **Main:** Which self-check statement is easiest? Which is hardest?
+1. **Main:** Which of the ten words was easiest to use today: “affordable”, “mortgage”, or “neighbourhood”? Say a sentence with it.
    **Personal:** How do you feel about your speaking today?
-2. **Main:** What is one sentence you are proud of from today?
+2. **Main:** Which word was hardest: “amenities”, “commute”, or “space”? What will you do to remember it?
    **Personal:** What helped you most?
-3. **Main:** Which word or phrase will you keep?
+3. **Main:** Use “cosy” and “minimalist” in one sentence you are proud of from today.
+   **Personal:** What made that sentence work?
+4. **Main:** Look at the self-check. Which statement can you now do because of “housing market”? Which one still needs “trade-off”?
    **Personal:** What will you practise before the next session?
-4. **Main:** What will you do differently next time?
-   **Personal:** Who can you practise with?
-5. **Main:** Finish the statement: "Today I learned ..."
+5. **Main:** Finish the statement: “Today I learned ... and I will use “affordable” when ...”
    **Personal:** What is your one small goal?
 
 Self-check — tick the statements you can do:

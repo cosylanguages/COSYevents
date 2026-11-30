@@ -90,16 +90,16 @@ rounds:
     goal: Use ten key words in short sentences.
     frame: I live in… / It has…
     items:
-      - main: 'Which word is more useful for you: "flat" or "rent"? Say why.'
-        personal: When did you last use "flat" in a real conversation?
-      - main: Use "landlord" in a true sentence about your week.
-        personal: What makes "landlord" easy or hard for you to remember?
-      - main: 'Finish the statement: "neighbourhood" matters because ...'
-        personal: Who in your life would use "neighbourhood" most often?
-      - main: Which two words in this round are easiest to confuse? Explain the difference.
-        personal: Which word would you like to use more confidently?
-      - main: 'Do you agree or disagree: you can learn "furniture" without translating it.'
-        personal: What memory or picture helps you remember "furniture"?
+      - main: In “Renting, Buying & Feeling at Home”, do “flat” and “rent” belong in the same category? Use the definitions (“A home on one floor.” / “Money paid to live somewhere.”) to explain your answer.
+        personal: Which of the two would you use first in “ask about a flat”?
+      - main: 'Put “landlord” and “neighbourhood” into one sentence about “Which is better where you live: renting or buying? Why”. Then say which word does more work.'
+        personal: 'Which word is easier to pronounce: “landlord” or “neighbourhood”?'
+      - main: Explain “furniture” without saying the word. Your partner guesses. Then do the same with “balcony”.
+        personal: 'Which definition was harder to explain: “furniture” or “balcony”? Why?'
+      - main: The examples are “The living room is cosy.” for “cosy” and “We move next month.” for “move”. Which one sounds more like real speech? Replace “spacious” with “deposit” in one of them and say what changes.
+        personal: What picture or memory helps you remember “cosy”?
+      - main: Choose three words from today that you would need in “Student A is looking for a flat. Student B is the landlord. Ask about rent, furniture and the neighbourhood.”. Say why each one matters.
+        personal: Which word from the ten would you like to use more confidently?
   - round: 2
     title: Discussion + opinion frames
     minutes: 10
@@ -107,62 +107,62 @@ rounds:
     frame: In my opinion… / I think… because… / For me… / I agree because…
     items:
       - main: 'Which is better where you live: renting or buying? Why?'
-        personal: What is your own experience with renting, buying & feeling at home?
-      - main: Why is renting, buying & feeling at home important in everyday life?
-        personal: Who do you talk to about renting, buying & feeling at home?
-      - main: 'Do you agree or disagree: Renting, Buying & Feeling at Home is mostly a matter of habit.'
-        personal: Which habit would you like to change?
-      - main: 'Finish the statement: "For me, renting, buying & feeling at home is ..."'
-        personal: What would you change about your own renting, buying & feeling at home?
-      - main: 'Discuss this view: "I think renting is better for me because I can move easily for work." Do you agree?'
-        personal: What is one small thing you could try this week?
+        personal: 'Which word from today helps you answer: “flat”, “rent”, or “landlord”? Use it in your answer.'
+      - main: The model answer is “I think renting is better for me because I can move easily for work.”. Replace one word in it with “neighbourhood” or “furniture”. Does the meaning change?
+        personal: Which version sounds more like you?
+      - main: Some people say “I think renting is better for me because I can move easily for work.”. Which word from today (“balcony” or “cosy”) would you use to challenge or support that view?
+        personal: What would change your mind?
+      - main: Tell a short story about “Renting, Buying & Feeling at Home” using “spacious”, “move”, and “deposit”. It can be real or invented.
+        personal: Which word was hardest to fit into the story?
+      - main: Which of the ten words is the most controversial in a discussion about “Renting, Buying & Feeling at Home”? Choose one and explain why.
+        personal: Who would disagree with you?
   - round: 3
     title: This or that + preference frames
     minutes: 10
     goal: Compare two options and choose.
     frame: I would rather… / I prefer… because… / … is better for me because…
     items:
-      - main: 'Which do you prefer: rent or buy? Why?'
-        personal: What does that choice say about your personality?
-      - main: 'Which do you prefer: a city flat or a house outside the city? Why?'
-        personal: Has that preference changed in the last five years?
-      - main: 'Which do you prefer: furnished or unfurnished? Why?'
-        personal: Who in your life would choose differently?
-      - main: 'Finish the statement: "I would choose ... because ..."'
-        personal: What would make you change your mind?
-      - main: 'Do you agree or disagree: Renting, Buying & Feeling at Home is a matter of personal taste.'
-        personal: How would you explain your choice to a friend?
+      - main: 'Which do you prefer: rent or buy? Use “flat” and “rent” in your reason.'
+        personal: What would someone who chose the opposite say about “flat”?
+      - main: 'Which do you prefer: a city flat or a house outside the city? Use “landlord” in your reason.'
+        personal: Has “landlord” always been important to you?
+      - main: 'Which do you prefer: furnished or unfurnished? Use “neighbourhood” and “furniture” to compare the two sides.'
+        personal: Which side would matter more in “ask about a flat”?
+      - main: Rank the three choices by how much “balcony” matters to you. Explain your ranking with “cosy”.
+        personal: What would change your ranking?
+      - main: If you had to give up “spacious” or “move” for a month, which would you keep? Use “deposit” in your answer.
+        personal: What would you miss most?
   - round: 4
     title: Real-life task
     minutes: 15
     goal: Complete a practical everyday task.
     frame: How much is the rent?
     items:
-      - main: 'Roleplay: Student A is looking for a flat. Student B is the landlord. Ask about rent, furniture and the neighbourhood.'
+      - main: 'Roleplay: Student A is looking for a flat. Student B is the landlord. Ask about rent, furniture and the neighbourhood. Before you start, choose two words your character would definitely use from “flat”, “rent”, “landlord”, “neighbourhood”. Say why.'
         personal: Have you ever been in a similar situation?
-      - main: What would you say first in this situation?
-        personal: What is easy or difficult for you in this role?
-      - main: Which phrase from the frame box fits best? Why?
-        personal: Which phrase would you really use?
-      - main: How would you ask a follow-up question?
-        personal: How do you feel when you have to do this in English?
-      - main: What could go wrong, and how would you repair it?
-        personal: What will you say next time?
+      - main: In this roleplay, when would you use “furniture”? Give the exact line.
+        personal: Which frame from the box fits that line?
+      - main: Your partner uses “balcony” in a way you did not expect. How do you respond with “cosy”?
+        personal: How do you feel when you have to improvise in English?
+      - main: 'After the roleplay, which word was most useful: “spacious” or “move”? Explain with an example from your conversation.'
+        personal: What would you say differently next time?
+      - main: Rewrite the scenario so that “deposit” becomes the main problem. How does the conversation change?
+        personal: Which version was more interesting?
   - round: 5
     title: Plans & predictions
     minutes: 8
     goal: Talk about plans and predictions.
     frame: Next year I want to… / I am going to…
     items:
-      - main: Where will you live next year?
+      - main: Use the future prompt “Where will you live next year?” and include “flat” and “rent” in your answer.
         personal: What are you looking forward to?
-      - main: What will your home have?
+      - main: Use “What will your home have?” and include “landlord”. Then add one condition with “neighbourhood”.
         personal: What might get in the way?
-      - main: What is one thing you will not do next week? Why?
-        personal: Who can help you?
-      - main: 'Finish the statement: "Next month, I hope ..."'
-        personal: How will you feel when you finish?
-      - main: 'Do you agree or disagree: small plans are better than big plans.'
+      - main: What will you avoid next week so that “furniture” does not become a problem? Use “balcony” in your reason.
+        personal: Who can help you keep that boundary?
+      - main: 'Imagine “Renting, Buying & Feeling at Home” in five years. Which of these words will still matter: “cosy”, “spacious”, “move”? Why?'
+        personal: Which word might disappear?
+      - main: 'Finish this sentence with “deposit”: “Next month, I hope ... because ...”'
         personal: What is your first step?
   - round: 6
     title: Outro & takeaway
@@ -170,15 +170,15 @@ rounds:
     goal: Review one phrase and one next step.
     frame: Say one home word and one thing your ideal home has.
     items:
-      - main: Which self-check statement is easiest? Which is hardest?
+      - main: 'Which of the ten words was easiest to use today: “flat”, “rent”, or “landlord”? Say a sentence with it.'
         personal: How do you feel about your speaking today?
-      - main: What is one sentence you are proud of from today?
+      - main: 'Which word was hardest: “neighbourhood”, “furniture”, or “balcony”? What will you do to remember it?'
         personal: What helped you most?
-      - main: Which word or phrase will you keep?
+      - main: Use “cosy” and “spacious” in one sentence you are proud of from today.
+        personal: What made that sentence work?
+      - main: Look at the self-check. Which statement can you now do because of “move”? Which one still needs “deposit”?
         personal: What will you practise before the next session?
-      - main: What will you do differently next time?
-        personal: Who can you practise with?
-      - main: 'Finish the statement: "Today I learned ..."'
+      - main: 'Finish the statement: “Today I learned ... and I will use “flat” when ...”'
         personal: What is your one small goal?
 mistakes: []
 ---
@@ -212,31 +212,31 @@ Warm-up: Describe your home in three words.
 
 Say it: I live in… / It has…
 
-1. **Main:** Which word is more useful for you: "flat" or "rent"? Say why.
-   **Personal:** When did you last use "flat" in a real conversation?
-2. **Main:** Use "landlord" in a true sentence about your week.
-   **Personal:** What makes "landlord" easy or hard for you to remember?
-3. **Main:** Finish the statement: "neighbourhood" matters because ...
-   **Personal:** Who in your life would use "neighbourhood" most often?
-4. **Main:** Which two words in this round are easiest to confuse? Explain the difference.
-   **Personal:** Which word would you like to use more confidently?
-5. **Main:** Do you agree or disagree: you can learn "furniture" without translating it.
-   **Personal:** What memory or picture helps you remember "furniture"?
+1. **Main:** In “Renting, Buying & Feeling at Home”, do “flat” and “rent” belong in the same category? Use the definitions (“A home on one floor.” / “Money paid to live somewhere.”) to explain your answer.
+   **Personal:** Which of the two would you use first in “ask about a flat”?
+2. **Main:** Put “landlord” and “neighbourhood” into one sentence about “Which is better where you live: renting or buying? Why”. Then say which word does more work.
+   **Personal:** Which word is easier to pronounce: “landlord” or “neighbourhood”?
+3. **Main:** Explain “furniture” without saying the word. Your partner guesses. Then do the same with “balcony”.
+   **Personal:** Which definition was harder to explain: “furniture” or “balcony”? Why?
+4. **Main:** The examples are “The living room is cosy.” for “cosy” and “We move next month.” for “move”. Which one sounds more like real speech? Replace “spacious” with “deposit” in one of them and say what changes.
+   **Personal:** What picture or memory helps you remember “cosy”?
+5. **Main:** Choose three words from today that you would need in “Student A is looking for a flat. Student B is the landlord. Ask about rent, furniture and the neighbourhood.”. Say why each one matters.
+   **Personal:** Which word from the ten would you like to use more confidently?
 
 ## Round 2 — Discussion + opinion frames (10 min)
 
 Frames: In my opinion… / I think… because… / For me… / I agree because…
 
 1. **Main:** Which is better where you live: renting or buying? Why?
-   **Personal:** What is your own experience with renting, buying & feeling at home?
-2. **Main:** Why is renting, buying & feeling at home important in everyday life?
-   **Personal:** Who do you talk to about renting, buying & feeling at home?
-3. **Main:** Do you agree or disagree: Renting, Buying & Feeling at Home is mostly a matter of habit.
-   **Personal:** Which habit would you like to change?
-4. **Main:** Finish the statement: "For me, renting, buying & feeling at home is ..."
-   **Personal:** What would you change about your own renting, buying & feeling at home?
-5. **Main:** Discuss this view: "I think renting is better for me because I can move easily for work." Do you agree?
-   **Personal:** What is one small thing you could try this week?
+   **Personal:** Which word from today helps you answer: “flat”, “rent”, or “landlord”? Use it in your answer.
+2. **Main:** The model answer is “I think renting is better for me because I can move easily for work.”. Replace one word in it with “neighbourhood” or “furniture”. Does the meaning change?
+   **Personal:** Which version sounds more like you?
+3. **Main:** Some people say “I think renting is better for me because I can move easily for work.”. Which word from today (“balcony” or “cosy”) would you use to challenge or support that view?
+   **Personal:** What would change your mind?
+4. **Main:** Tell a short story about “Renting, Buying & Feeling at Home” using “spacious”, “move”, and “deposit”. It can be real or invented.
+   **Personal:** Which word was hardest to fit into the story?
+5. **Main:** Which of the ten words is the most controversial in a discussion about “Renting, Buying & Feeling at Home”? Choose one and explain why.
+   **Personal:** Who would disagree with you?
 
 Model: I think renting is better for me because I can move easily for work.
 
@@ -246,16 +246,16 @@ Care note: Personal stories are optional. You can pass or use a fictional exampl
 
 Frames: I would rather… / I prefer… because… / … is better for me because…
 
-1. **Main:** Which do you prefer: rent or buy? Why?
-   **Personal:** What does that choice say about your personality?
-2. **Main:** Which do you prefer: a city flat or a house outside the city? Why?
-   **Personal:** Has that preference changed in the last five years?
-3. **Main:** Which do you prefer: furnished or unfurnished? Why?
-   **Personal:** Who in your life would choose differently?
-4. **Main:** Finish the statement: "I would choose ... because ..."
-   **Personal:** What would make you change your mind?
-5. **Main:** Do you agree or disagree: Renting, Buying & Feeling at Home is a matter of personal taste.
-   **Personal:** How would you explain your choice to a friend?
+1. **Main:** Which do you prefer: rent or buy? Use “flat” and “rent” in your reason.
+   **Personal:** What would someone who chose the opposite say about “flat”?
+2. **Main:** Which do you prefer: a city flat or a house outside the city? Use “landlord” in your reason.
+   **Personal:** Has “landlord” always been important to you?
+3. **Main:** Which do you prefer: furnished or unfurnished? Use “neighbourhood” and “furniture” to compare the two sides.
+   **Personal:** Which side would matter more in “ask about a flat”?
+4. **Main:** Rank the three choices by how much “balcony” matters to you. Explain your ranking with “cosy”.
+   **Personal:** What would change your ranking?
+5. **Main:** If you had to give up “spacious” or “move” for a month, which would you keep? Use “deposit” in your answer.
+   **Personal:** What would you miss most?
 
 Example: I would rather live outside the city because it is quieter and cheaper.
 
@@ -263,16 +263,16 @@ Quick play: Rank the three options. Then try to change your partner's order.
 
 ## Round 4 — Real-life task: ask about a flat (15 min)
 
-1. **Main:** Roleplay: Student A is looking for a flat. Student B is the landlord. Ask about rent, furniture and the neighbourhood.
+1. **Main:** Roleplay: Student A is looking for a flat. Student B is the landlord. Ask about rent, furniture and the neighbourhood. Before you start, choose two words your character would definitely use from “flat”, “rent”, “landlord”, “neighbourhood”. Say why.
    **Personal:** Have you ever been in a similar situation?
-2. **Main:** What would you say first in this situation?
-   **Personal:** What is easy or difficult for you in this role?
-3. **Main:** Which phrase from the frame box fits best? Why?
-   **Personal:** Which phrase would you really use?
-4. **Main:** How would you ask a follow-up question?
-   **Personal:** How do you feel when you have to do this in English?
-5. **Main:** What could go wrong, and how would you repair it?
-   **Personal:** What will you say next time?
+2. **Main:** In this roleplay, when would you use “furniture”? Give the exact line.
+   **Personal:** Which frame from the box fits that line?
+3. **Main:** Your partner uses “balcony” in a way you did not expect. How do you respond with “cosy”?
+   **Personal:** How do you feel when you have to improvise in English?
+4. **Main:** After the roleplay, which word was most useful: “spacious” or “move”? Explain with an example from your conversation.
+   **Personal:** What would you say differently next time?
+5. **Main:** Rewrite the scenario so that “deposit” becomes the main problem. How does the conversation change?
+   **Personal:** Which version was more interesting?
 
 Useful frames:
 - How much is the rent?
@@ -286,15 +286,15 @@ Host script: Show the model with one pair (2 min). Breakout rooms of 2 (5 min). 
 
 Frames: Next year I want to… / I am going to…
 
-1. **Main:** Where will you live next year?
+1. **Main:** Use the future prompt “Where will you live next year?” and include “flat” and “rent” in your answer.
    **Personal:** What are you looking forward to?
-2. **Main:** What will your home have?
+2. **Main:** Use “What will your home have?” and include “landlord”. Then add one condition with “neighbourhood”.
    **Personal:** What might get in the way?
-3. **Main:** What is one thing you will not do next week? Why?
-   **Personal:** Who can help you?
-4. **Main:** Finish the statement: "Next month, I hope ..."
-   **Personal:** How will you feel when you finish?
-5. **Main:** Do you agree or disagree: small plans are better than big plans.
+3. **Main:** What will you avoid next week so that “furniture” does not become a problem? Use “balcony” in your reason.
+   **Personal:** Who can help you keep that boundary?
+4. **Main:** Imagine “Renting, Buying & Feeling at Home” in five years. Which of these words will still matter: “cosy”, “spacious”, “move”? Why?
+   **Personal:** Which word might disappear?
+5. **Main:** Finish this sentence with “deposit”: “Next month, I hope ... because ...”
    **Personal:** What is your first step?
 
 Model: Next year I am going to look for a flat with a balcony.
@@ -303,15 +303,15 @@ Model: Next year I am going to look for a flat with a balcony.
 
 Say one home word and one thing your ideal home has.
 
-1. **Main:** Which self-check statement is easiest? Which is hardest?
+1. **Main:** Which of the ten words was easiest to use today: “flat”, “rent”, or “landlord”? Say a sentence with it.
    **Personal:** How do you feel about your speaking today?
-2. **Main:** What is one sentence you are proud of from today?
+2. **Main:** Which word was hardest: “neighbourhood”, “furniture”, or “balcony”? What will you do to remember it?
    **Personal:** What helped you most?
-3. **Main:** Which word or phrase will you keep?
+3. **Main:** Use “cosy” and “spacious” in one sentence you are proud of from today.
+   **Personal:** What made that sentence work?
+4. **Main:** Look at the self-check. Which statement can you now do because of “move”? Which one still needs “deposit”?
    **Personal:** What will you practise before the next session?
-4. **Main:** What will you do differently next time?
-   **Personal:** Who can you practise with?
-5. **Main:** Finish the statement: "Today I learned ..."
+5. **Main:** Finish the statement: “Today I learned ... and I will use “flat” when ...”
    **Personal:** What is your one small goal?
 
 Self-check — tick the statements you can do:

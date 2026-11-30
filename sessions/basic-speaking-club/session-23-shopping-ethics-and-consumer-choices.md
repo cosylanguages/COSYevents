@@ -90,16 +90,16 @@ rounds:
     goal: Recognise and say ten core words.
     frame: It is from Spain. / I buy local food.
     items:
-      - main: 'Which word is more useful for you: "shop" or "buy"? Say why.'
-        personal: When did you last use "shop" in a real conversation?
-      - main: Use "local" in a true sentence about your week.
-        personal: What makes "local" easy or hard for you to remember?
-      - main: 'Finish the statement: "cheap" matters because ...'
-        personal: Who in your life would use "cheap" most often?
-      - main: Which two words in this round are easiest to confuse? Explain the difference.
-        personal: Which word would you like to use more confidently?
-      - main: 'Do you agree or disagree: you can learn "expensive" without translating it.'
-        personal: What memory or picture helps you remember "expensive"?
+      - main: In “Shopping Ethics & Consumer Choices”, do “shop” and “buy” belong in the same category? Use the definitions (“A place where you buy things.” / “To get something with money.”) to explain your answer.
+        personal: Which of the two would you use first in “ask where food is from”?
+      - main: Put “local” and “cheap” into one sentence about “How often do you buy local food? Why”. Then say which word does more work.
+        personal: 'Which word is easier to pronounce: “local” or “cheap”?'
+      - main: Explain “expensive” without saying the word. Your partner guesses. Then do the same with “plastic bag”.
+        personal: 'Which definition was harder to explain: “expensive” or “plastic bag”? Why?'
+      - main: The examples are “The workers are friendly.” for “worker” and “I want to return this.” for “return”. Which one sounds more like real speech? Replace “receipt” with “choose” in one of them and say what changes.
+        personal: What picture or memory helps you remember “worker”?
+      - main: Choose three words from today that you would need in “Student A works in a small shop. Student B asks about the food and then returns something.”. Say why each one matters.
+        personal: Which word from the ten would you like to use more confidently?
   - round: 2
     title: Discussion + opinion chunks
     minutes: 10
@@ -107,62 +107,62 @@ rounds:
     frame: I think… / For me… / It is good. / It is bad.
     items:
       - main: How often do you buy local food? Why?
-        personal: What is your own experience with shopping ethics & consumer choices?
-      - main: Why is shopping ethics & consumer choices important in everyday life?
-        personal: Who do you talk to about shopping ethics & consumer choices?
-      - main: 'Do you agree or disagree: Shopping Ethics & Consumer Choices is mostly a matter of habit.'
-        personal: Which habit would you like to change?
-      - main: 'Finish the statement: "For me, shopping ethics & consumer choices is ..."'
-        personal: What would you change about your own shopping ethics & consumer choices?
-      - main: 'Discuss this view: "For me, I buy local food because it is fresh." Do you agree?'
-        personal: What is one small thing you could try this week?
+        personal: 'Which word from today helps you answer: “shop”, “buy”, or “local”? Use it in your answer.'
+      - main: The model answer is “For me, I buy local food because it is fresh.”. Replace one word in it with “cheap” or “expensive”. Does the meaning change?
+        personal: Which version sounds more like you?
+      - main: Some people say “For me, I buy local food because it is fresh.”. Which word from today (“plastic bag” or “worker”) would you use to challenge or support that view?
+        personal: What would change your mind?
+      - main: Tell a short story about “Shopping Ethics & Consumer Choices” using “receipt”, “return”, and “choose”. It can be real or invented.
+        personal: Which word was hardest to fit into the story?
+      - main: Which of the ten words is the most controversial in a discussion about “Shopping Ethics & Consumer Choices”? Choose one and explain why.
+        personal: Who would disagree with you?
   - round: 3
     title: This or that + preference chunks
     minutes: 8
     goal: Choose between two options and say why.
     frame: I prefer… / I like [A] more than [B]. / [A] is better for me.
     items:
-      - main: 'Which do you prefer: a local shop or a big supermarket? Why?'
-        personal: What does that choice say about your personality?
-      - main: 'Which do you prefer: cheap things or good things? Why?'
-        personal: Has that preference changed in the last five years?
-      - main: 'Which do you prefer: a new phone or the old phone? Why?'
-        personal: Who in your life would choose differently?
-      - main: 'Finish the statement: "I would choose ... because ..."'
-        personal: What would make you change your mind?
-      - main: 'Do you agree or disagree: Shopping Ethics & Consumer Choices is a matter of personal taste.'
-        personal: How would you explain your choice to a friend?
+      - main: 'Which do you prefer: a local shop or a big supermarket? Use “shop” and “buy” in your reason.'
+        personal: What would someone who chose the opposite say about “shop”?
+      - main: 'Which do you prefer: cheap things or good things? Use “local” in your reason.'
+        personal: Has “local” always been important to you?
+      - main: 'Which do you prefer: a new phone or the old phone? Use “cheap” and “expensive” to compare the two sides.'
+        personal: Which side would matter more in “ask where food is from”?
+      - main: Rank the three choices by how much “plastic bag” matters to you. Explain your ranking with “worker”.
+        personal: What would change your ranking?
+      - main: If you had to give up “receipt” or “return” for a month, which would you keep? Use “choose” in your answer.
+        personal: What would you miss most?
   - round: 4
     title: Real-life mini-action
     minutes: 15
     goal: Complete a short real-life exchange.
     frame: Where is this from?
     items:
-      - main: 'Roleplay: Student A works in a small shop. Student B asks about the food and then returns something.'
+      - main: 'Roleplay: Student A works in a small shop. Student B asks about the food and then returns something. Before you start, choose two words your character would definitely use from “shop”, “buy”, “local”, “cheap”. Say why.'
         personal: Have you ever been in a similar situation?
-      - main: What would you say first in this situation?
-        personal: What is easy or difficult for you in this role?
-      - main: Which phrase from the frame box fits best? Why?
-        personal: Which phrase would you really use?
-      - main: How would you ask a follow-up question?
-        personal: How do you feel when you have to do this in English?
-      - main: What could go wrong, and how would you repair it?
-        personal: What will you say next time?
+      - main: In this roleplay, when would you use “expensive”? Give the exact line.
+        personal: Which frame from the box fits that line?
+      - main: Your partner uses “plastic bag” in a way you did not expect. How do you respond with “worker”?
+        personal: How do you feel when you have to improvise in English?
+      - main: 'After the roleplay, which word was most useful: “receipt” or “return”? Explain with an example from your conversation.'
+        personal: What would you say differently next time?
+      - main: Rewrite the scenario so that “choose” becomes the main problem. How does the conversation change?
+        personal: Which version was more interesting?
   - round: 5
     title: Looking ahead
     minutes: 8
     goal: Say one simple plan.
     frame: Next month, I want to buy… / This weekend, I will…
     items:
-      - main: What do you want to buy local next month?
+      - main: Use the future prompt “What do you want to buy local next month?” and include “shop” and “buy” in your answer.
         personal: What are you looking forward to?
-      - main: What will you do with old things at home?
+      - main: Use “What will you do with old things at home?” and include “local”. Then add one condition with “cheap”.
         personal: What might get in the way?
-      - main: What is one thing you will not do next week? Why?
-        personal: Who can help you?
-      - main: 'Finish the statement: "Next month, I hope ..."'
-        personal: How will you feel when you finish?
-      - main: 'Do you agree or disagree: small plans are better than big plans.'
+      - main: What will you avoid next week so that “expensive” does not become a problem? Use “plastic bag” in your reason.
+        personal: Who can help you keep that boundary?
+      - main: 'Imagine “Shopping Ethics & Consumer Choices” in five years. Which of these words will still matter: “worker”, “receipt”, “return”? Why?'
+        personal: Which word might disappear?
+      - main: 'Finish this sentence with “choose”: “Next month, I hope ... because ...”'
         personal: What is your first step?
   - round: 6
     title: Outro & takeaway
@@ -170,15 +170,15 @@ rounds:
     goal: Keep one word and one small goal.
     frame: One word + one thing you will buy locally.
     items:
-      - main: Which self-check statement is easiest? Which is hardest?
+      - main: 'Which of the ten words was easiest to use today: “shop”, “buy”, or “local”? Say a sentence with it.'
         personal: How do you feel about your speaking today?
-      - main: What is one sentence you are proud of from today?
+      - main: 'Which word was hardest: “cheap”, “expensive”, or “plastic bag”? What will you do to remember it?'
         personal: What helped you most?
-      - main: Which word or phrase will you keep?
+      - main: Use “worker” and “receipt” in one sentence you are proud of from today.
+        personal: What made that sentence work?
+      - main: Look at the self-check. Which statement can you now do because of “return”? Which one still needs “choose”?
         personal: What will you practise before the next session?
-      - main: What will you do differently next time?
-        personal: Who can you practise with?
-      - main: 'Finish the statement: "Today I learned ..."'
+      - main: 'Finish the statement: “Today I learned ... and I will use “shop” when ...”'
         personal: What is your one small goal?
 mistakes: []
 ---
@@ -212,31 +212,31 @@ Warm-up: Look at one thing on your desk or in your bag. Where is it from?
 
 Say it: It is from Spain. / I buy local food.
 
-1. **Main:** Which word is more useful for you: "shop" or "buy"? Say why.
-   **Personal:** When did you last use "shop" in a real conversation?
-2. **Main:** Use "local" in a true sentence about your week.
-   **Personal:** What makes "local" easy or hard for you to remember?
-3. **Main:** Finish the statement: "cheap" matters because ...
-   **Personal:** Who in your life would use "cheap" most often?
-4. **Main:** Which two words in this round are easiest to confuse? Explain the difference.
-   **Personal:** Which word would you like to use more confidently?
-5. **Main:** Do you agree or disagree: you can learn "expensive" without translating it.
-   **Personal:** What memory or picture helps you remember "expensive"?
+1. **Main:** In “Shopping Ethics & Consumer Choices”, do “shop” and “buy” belong in the same category? Use the definitions (“A place where you buy things.” / “To get something with money.”) to explain your answer.
+   **Personal:** Which of the two would you use first in “ask where food is from”?
+2. **Main:** Put “local” and “cheap” into one sentence about “How often do you buy local food? Why”. Then say which word does more work.
+   **Personal:** Which word is easier to pronounce: “local” or “cheap”?
+3. **Main:** Explain “expensive” without saying the word. Your partner guesses. Then do the same with “plastic bag”.
+   **Personal:** Which definition was harder to explain: “expensive” or “plastic bag”? Why?
+4. **Main:** The examples are “The workers are friendly.” for “worker” and “I want to return this.” for “return”. Which one sounds more like real speech? Replace “receipt” with “choose” in one of them and say what changes.
+   **Personal:** What picture or memory helps you remember “worker”?
+5. **Main:** Choose three words from today that you would need in “Student A works in a small shop. Student B asks about the food and then returns something.”. Say why each one matters.
+   **Personal:** Which word from the ten would you like to use more confidently?
 
 ## Round 2 — Discussion + opinion chunks (10 min)
 
 Frames: I think… / For me… / It is good. / It is bad.
 
 1. **Main:** How often do you buy local food? Why?
-   **Personal:** What is your own experience with shopping ethics & consumer choices?
-2. **Main:** Why is shopping ethics & consumer choices important in everyday life?
-   **Personal:** Who do you talk to about shopping ethics & consumer choices?
-3. **Main:** Do you agree or disagree: Shopping Ethics & Consumer Choices is mostly a matter of habit.
-   **Personal:** Which habit would you like to change?
-4. **Main:** Finish the statement: "For me, shopping ethics & consumer choices is ..."
-   **Personal:** What would you change about your own shopping ethics & consumer choices?
-5. **Main:** Discuss this view: "For me, I buy local food because it is fresh." Do you agree?
-   **Personal:** What is one small thing you could try this week?
+   **Personal:** Which word from today helps you answer: “shop”, “buy”, or “local”? Use it in your answer.
+2. **Main:** The model answer is “For me, I buy local food because it is fresh.”. Replace one word in it with “cheap” or “expensive”. Does the meaning change?
+   **Personal:** Which version sounds more like you?
+3. **Main:** Some people say “For me, I buy local food because it is fresh.”. Which word from today (“plastic bag” or “worker”) would you use to challenge or support that view?
+   **Personal:** What would change your mind?
+4. **Main:** Tell a short story about “Shopping Ethics & Consumer Choices” using “receipt”, “return”, and “choose”. It can be real or invented.
+   **Personal:** Which word was hardest to fit into the story?
+5. **Main:** Which of the ten words is the most controversial in a discussion about “Shopping Ethics & Consumer Choices”? Choose one and explain why.
+   **Personal:** Who would disagree with you?
 
 Model: For me, I buy local food because it is fresh.
 
@@ -246,16 +246,16 @@ Care note: Personal stories are optional. You can pass or use a fictional exampl
 
 Frames: I prefer… / I like [A] more than [B]. / [A] is better for me.
 
-1. **Main:** Which do you prefer: a local shop or a big supermarket? Why?
-   **Personal:** What does that choice say about your personality?
-2. **Main:** Which do you prefer: cheap things or good things? Why?
-   **Personal:** Has that preference changed in the last five years?
-3. **Main:** Which do you prefer: a new phone or the old phone? Why?
-   **Personal:** Who in your life would choose differently?
-4. **Main:** Finish the statement: "I would choose ... because ..."
-   **Personal:** What would make you change your mind?
-5. **Main:** Do you agree or disagree: Shopping Ethics & Consumer Choices is a matter of personal taste.
-   **Personal:** How would you explain your choice to a friend?
+1. **Main:** Which do you prefer: a local shop or a big supermarket? Use “shop” and “buy” in your reason.
+   **Personal:** What would someone who chose the opposite say about “shop”?
+2. **Main:** Which do you prefer: cheap things or good things? Use “local” in your reason.
+   **Personal:** Has “local” always been important to you?
+3. **Main:** Which do you prefer: a new phone or the old phone? Use “cheap” and “expensive” to compare the two sides.
+   **Personal:** Which side would matter more in “ask where food is from”?
+4. **Main:** Rank the three choices by how much “plastic bag” matters to you. Explain your ranking with “worker”.
+   **Personal:** What would change your ranking?
+5. **Main:** If you had to give up “receipt” or “return” for a month, which would you keep? Use “choose” in your answer.
+   **Personal:** What would you miss most?
 
 Example: I prefer the local shop because the people know me.
 
@@ -263,16 +263,16 @@ Quick play: Poll: a local shop or a big supermarket; cheap things or good things
 
 ## Round 4 — Real-life mini-action: ask where food is from (15 min)
 
-1. **Main:** Roleplay: Student A works in a small shop. Student B asks about the food and then returns something.
+1. **Main:** Roleplay: Student A works in a small shop. Student B asks about the food and then returns something. Before you start, choose two words your character would definitely use from “shop”, “buy”, “local”, “cheap”. Say why.
    **Personal:** Have you ever been in a similar situation?
-2. **Main:** What would you say first in this situation?
-   **Personal:** What is easy or difficult for you in this role?
-3. **Main:** Which phrase from the frame box fits best? Why?
-   **Personal:** Which phrase would you really use?
-4. **Main:** How would you ask a follow-up question?
-   **Personal:** How do you feel when you have to do this in English?
-5. **Main:** What could go wrong, and how would you repair it?
-   **Personal:** What will you say next time?
+2. **Main:** In this roleplay, when would you use “expensive”? Give the exact line.
+   **Personal:** Which frame from the box fits that line?
+3. **Main:** Your partner uses “plastic bag” in a way you did not expect. How do you respond with “worker”?
+   **Personal:** How do you feel when you have to improvise in English?
+4. **Main:** After the roleplay, which word was most useful: “receipt” or “return”? Explain with an example from your conversation.
+   **Personal:** What would you say differently next time?
+5. **Main:** Rewrite the scenario so that “choose” becomes the main problem. How does the conversation change?
+   **Personal:** Which version was more interesting?
 
 Useful frames:
 - Where is this from?
@@ -288,15 +288,15 @@ Host script: Show the model with one pair (2 min). Breakout rooms of 2 (5 min). 
 
 Frames: Next month, I want to buy… / This weekend, I will…
 
-1. **Main:** What do you want to buy local next month?
+1. **Main:** Use the future prompt “What do you want to buy local next month?” and include “shop” and “buy” in your answer.
    **Personal:** What are you looking forward to?
-2. **Main:** What will you do with old things at home?
+2. **Main:** Use “What will you do with old things at home?” and include “local”. Then add one condition with “cheap”.
    **Personal:** What might get in the way?
-3. **Main:** What is one thing you will not do next week? Why?
-   **Personal:** Who can help you?
-4. **Main:** Finish the statement: "Next month, I hope ..."
-   **Personal:** How will you feel when you finish?
-5. **Main:** Do you agree or disagree: small plans are better than big plans.
+3. **Main:** What will you avoid next week so that “expensive” does not become a problem? Use “plastic bag” in your reason.
+   **Personal:** Who can help you keep that boundary?
+4. **Main:** Imagine “Shopping Ethics & Consumer Choices” in five years. Which of these words will still matter: “worker”, “receipt”, “return”? Why?
+   **Personal:** Which word might disappear?
+5. **Main:** Finish this sentence with “choose”: “Next month, I hope ... because ...”
    **Personal:** What is your first step?
 
 Model: Next month I want to buy local vegetables at the market.
@@ -305,15 +305,15 @@ Model: Next month I want to buy local vegetables at the market.
 
 One word + one thing you will buy locally.
 
-1. **Main:** Which self-check statement is easiest? Which is hardest?
+1. **Main:** Which of the ten words was easiest to use today: “shop”, “buy”, or “local”? Say a sentence with it.
    **Personal:** How do you feel about your speaking today?
-2. **Main:** What is one sentence you are proud of from today?
+2. **Main:** Which word was hardest: “cheap”, “expensive”, or “plastic bag”? What will you do to remember it?
    **Personal:** What helped you most?
-3. **Main:** Which word or phrase will you keep?
+3. **Main:** Use “worker” and “receipt” in one sentence you are proud of from today.
+   **Personal:** What made that sentence work?
+4. **Main:** Look at the self-check. Which statement can you now do because of “return”? Which one still needs “choose”?
    **Personal:** What will you practise before the next session?
-4. **Main:** What will you do differently next time?
-   **Personal:** Who can you practise with?
-5. **Main:** Finish the statement: "Today I learned ..."
+5. **Main:** Finish the statement: “Today I learned ... and I will use “shop” when ...”
    **Personal:** What is your one small goal?
 
 Self-check — tick the statements you can do:

@@ -90,16 +90,16 @@ rounds:
     goal: Use ten nuanced items with precision.
     frame: I would argue that… because…
     items:
-      - main: 'Which word is more useful for you: "circadian rhythm" or "chronotype"? Say why.'
-        personal: When did you last use "circadian rhythm" in a real conversation?
-      - main: Use "cognitive peak" in a true sentence about your week.
-        personal: What makes "cognitive peak" easy or hard for you to remember?
-      - main: 'Finish the statement: "ritual" matters because ...'
-        personal: Who in your life would use "ritual" most often?
-      - main: Which two words in this round are easiest to confuse? Explain the difference.
-        personal: Which word would you like to use more confidently?
-      - main: 'Do you agree or disagree: you can learn "friction" without translating it.'
-        personal: What memory or picture helps you remember "friction"?
+      - main: In “The Cult of the Morning Routine”, do “circadian rhythm” and “chronotype” belong in the same category? Use the definitions (“The body''s internal clock.” / “Your natural sleep pattern.”) to explain your answer.
+        personal: Which of the two would you use first in “interrogate a productivity guru”?
+      - main: Put “cognitive peak” and “ritual” into one sentence about “How has the pursuit of the perfect morning routine become counterproductive”. Then say which word does more work.
+        personal: 'Which word is easier to pronounce: “cognitive peak” or “ritual”?'
+      - main: Explain “friction” without saying the word. Your partner guesses. Then do the same with “automation”.
+        personal: 'Which definition was harder to explain: “friction” or “automation”? Why?'
+      - main: The examples are “Attention residue slows switching.” for “attention residue” and “Optimisation can become obsessive.” for “optimisation”. Which one sounds more like real speech? Replace “sleep inertia” with “routine” in one of them and say what changes.
+        personal: What picture or memory helps you remember “attention residue”?
+      - main: Choose three words from today that you would need in “Student A sells a morning routine. Student B is a sceptical journalist. Question the evidence and the assumptions.”. Say why each one matters.
+        personal: Which word from the ten would you like to use more confidently?
   - round: 2
     title: Debate + rhetorical frames
     minutes: 12
@@ -107,62 +107,62 @@ rounds:
     frame: It is worth considering… / One could argue… / The way I see it… / That may be true up to a point, but…
     items:
       - main: How has the pursuit of the perfect morning routine become counterproductive?
-        personal: What is your own experience with the cult of the morning routine?
-      - main: Why is the cult of the morning routine important in everyday life?
-        personal: Who do you talk to about the cult of the morning routine?
-      - main: 'Do you agree or disagree: The Cult of the Morning Routine is mostly a matter of habit.'
-        personal: Which habit would you like to change?
-      - main: 'Finish the statement: "For me, the cult of the morning routine is ..."'
-        personal: What would you change about your own the cult of the morning routine?
-      - main: 'Discuss this view: "My own view is that the optimisation of mornings is another form of work, and that rest resists being optimised." Do you agree?'
-        personal: What is one small thing you could try this week?
+        personal: 'Which word from today helps you answer: “circadian rhythm”, “chronotype”, or “cognitive peak”? Use it in your answer.'
+      - main: The model answer is “My own view is that the optimisation of mornings is another form of work, and that rest resists being optimised.”. Replace one word in it with “ritual” or “friction”. Does the meaning change?
+        personal: Which version sounds more like you?
+      - main: Some people say “My own view is that the optimisation of mornings is another form of work, and that rest resists being optimised.”. Which word from today (“automation” or “attention residue”) would you use to challenge or support that view?
+        personal: What would change your mind?
+      - main: Tell a short story about “The Cult of the Morning Routine” using “sleep inertia”, “optimisation”, and “routine”. It can be real or invented.
+        personal: Which word was hardest to fit into the story?
+      - main: Which of the ten words is the most controversial in a discussion about “The Cult of the Morning Routine”? Choose one and explain why.
+        personal: Who would disagree with you?
   - round: 3
     title: Position choice + concession
     minutes: 10
     goal: Defend a position and concede a point.
     frame: I would favour… / I am inclined to… because… / On balance, … seems preferable because…
     items:
-      - main: 'Which do you prefer: optimise the morning or protect sleep? Why?'
-        personal: What does that choice say about your personality?
-      - main: 'Which do you prefer: follow a ritual or stay flexible? Why?'
-        personal: Has that preference changed in the last five years?
-      - main: 'Which do you prefer: automate decisions or make them consciously? Why?'
-        personal: Who in your life would choose differently?
-      - main: 'Finish the statement: "I would choose ... because ..."'
-        personal: What would make you change your mind?
-      - main: 'Do you agree or disagree: The Cult of the Morning Routine is a matter of personal taste.'
-        personal: How would you explain your choice to a friend?
+      - main: 'Which do you prefer: optimise the morning or protect sleep? Use “circadian rhythm” and “chronotype” in your reason.'
+        personal: What would someone who chose the opposite say about “circadian rhythm”?
+      - main: 'Which do you prefer: follow a ritual or stay flexible? Use “cognitive peak” in your reason.'
+        personal: Has “cognitive peak” always been important to you?
+      - main: 'Which do you prefer: automate decisions or make them consciously? Use “ritual” and “friction” to compare the two sides.'
+        personal: Which side would matter more in “interrogate a productivity guru”?
+      - main: Rank the three choices by how much “automation” matters to you. Explain your ranking with “attention residue”.
+        personal: What would change your ranking?
+      - main: If you had to give up “sleep inertia” or “optimisation” for a month, which would you keep? Use “routine” in your answer.
+        personal: What would you miss most?
   - round: 4
     title: Scenario / roleplay
     minutes: 15
     goal: Handle a complex scenario.
     frame: What evidence supports…?
     items:
-      - main: 'Roleplay: Student A sells a morning routine. Student B is a sceptical journalist. Question the evidence and the assumptions.'
+      - main: 'Roleplay: Student A sells a morning routine. Student B is a sceptical journalist. Question the evidence and the assumptions. Before you start, choose two words your character would definitely use from “circadian rhythm”, “chronotype”, “cognitive peak”, “ritual”. Say why.'
         personal: Have you ever been in a similar situation?
-      - main: What would you say first in this situation?
-        personal: What is easy or difficult for you in this role?
-      - main: Which phrase from the frame box fits best? Why?
-        personal: Which phrase would you really use?
-      - main: How would you ask a follow-up question?
-        personal: How do you feel when you have to do this in English?
-      - main: What could go wrong, and how would you repair it?
-        personal: What will you say next time?
+      - main: In this roleplay, when would you use “friction”? Give the exact line.
+        personal: Which frame from the box fits that line?
+      - main: Your partner uses “automation” in a way you did not expect. How do you respond with “attention residue”?
+        personal: How do you feel when you have to improvise in English?
+      - main: 'After the roleplay, which word was most useful: “sleep inertia” or “optimisation”? Explain with an example from your conversation.'
+        personal: What would you say differently next time?
+      - main: Rewrite the scenario so that “routine” becomes the main problem. How does the conversation change?
+        personal: Which version was more interesting?
   - round: 5
     title: Projection & implications
     minutes: 8
     goal: Project consequences and implications.
     frame: This may well… / The likely upshot is…
     items:
-      - main: How will work rhythms change?
+      - main: Use the future prompt “How will work rhythms change?” and include “circadian rhythm” and “chronotype” in your answer.
         personal: What are you looking forward to?
-      - main: What will you refuse to optimise?
+      - main: Use “What will you refuse to optimise?” and include “cognitive peak”. Then add one condition with “ritual”.
         personal: What might get in the way?
-      - main: What is one thing you will not do next week? Why?
-        personal: Who can help you?
-      - main: 'Finish the statement: "Next month, I hope ..."'
-        personal: How will you feel when you finish?
-      - main: 'Do you agree or disagree: small plans are better than big plans.'
+      - main: What will you avoid next week so that “friction” does not become a problem? Use “automation” in your reason.
+        personal: Who can help you keep that boundary?
+      - main: 'Imagine “The Cult of the Morning Routine” in five years. Which of these words will still matter: “attention residue”, “sleep inertia”, “optimisation”? Why?'
+        personal: Which word might disappear?
+      - main: 'Finish this sentence with “routine”: “Next month, I hope ... because ...”'
         personal: What is your first step?
   - round: 6
     title: Outro & takeaway
@@ -170,15 +170,15 @@ rounds:
     goal: Refine register and repair one error.
     frame: Name one ritual you value and one thing you refuse to optimise.
     items:
-      - main: Which self-check statement is easiest? Which is hardest?
+      - main: 'Which of the ten words was easiest to use today: “circadian rhythm”, “chronotype”, or “cognitive peak”? Say a sentence with it.'
         personal: How do you feel about your speaking today?
-      - main: What is one sentence you are proud of from today?
+      - main: 'Which word was hardest: “ritual”, “friction”, or “automation”? What will you do to remember it?'
         personal: What helped you most?
-      - main: Which word or phrase will you keep?
+      - main: Use “attention residue” and “sleep inertia” in one sentence you are proud of from today.
+        personal: What made that sentence work?
+      - main: Look at the self-check. Which statement can you now do because of “optimisation”? Which one still needs “routine”?
         personal: What will you practise before the next session?
-      - main: What will you do differently next time?
-        personal: Who can you practise with?
-      - main: 'Finish the statement: "Today I learned ..."'
+      - main: 'Finish the statement: “Today I learned ... and I will use “circadian rhythm” when ...”'
         personal: What is your one small goal?
 mistakes: []
 ---
@@ -214,16 +214,16 @@ Say it: I would argue that… because…
 
 Synonyms / antonyms: help = facilitate ≠ obstruct · think = contend ≠ dismiss · need = necessitate ≠ forgo · get = acquire ≠ forfeit · use = utilise ≠ squander · show = illustrate ≠ conceal
 
-1. **Main:** Which word is more useful for you: "circadian rhythm" or "chronotype"? Say why.
-   **Personal:** When did you last use "circadian rhythm" in a real conversation?
-2. **Main:** Use "cognitive peak" in a true sentence about your week.
-   **Personal:** What makes "cognitive peak" easy or hard for you to remember?
-3. **Main:** Finish the statement: "ritual" matters because ...
-   **Personal:** Who in your life would use "ritual" most often?
-4. **Main:** Which two words in this round are easiest to confuse? Explain the difference.
-   **Personal:** Which word would you like to use more confidently?
-5. **Main:** Do you agree or disagree: you can learn "friction" without translating it.
-   **Personal:** What memory or picture helps you remember "friction"?
+1. **Main:** In “The Cult of the Morning Routine”, do “circadian rhythm” and “chronotype” belong in the same category? Use the definitions (“The body''s internal clock.” / “Your natural sleep pattern.”) to explain your answer.
+   **Personal:** Which of the two would you use first in “interrogate a productivity guru”?
+2. **Main:** Put “cognitive peak” and “ritual” into one sentence about “How has the pursuit of the perfect morning routine become counterproductive”. Then say which word does more work.
+   **Personal:** Which word is easier to pronounce: “cognitive peak” or “ritual”?
+3. **Main:** Explain “friction” without saying the word. Your partner guesses. Then do the same with “automation”.
+   **Personal:** Which definition was harder to explain: “friction” or “automation”? Why?
+4. **Main:** The examples are “Attention residue slows switching.” for “attention residue” and “Optimisation can become obsessive.” for “optimisation”. Which one sounds more like real speech? Replace “sleep inertia” with “routine” in one of them and say what changes.
+   **Personal:** What picture or memory helps you remember “attention residue”?
+5. **Main:** Choose three words from today that you would need in “Student A sells a morning routine. Student B is a sceptical journalist. Question the evidence and the assumptions.”. Say why each one matters.
+   **Personal:** Which word from the ten would you like to use more confidently?
 
 ## Round 2 — Debate + rhetorical frames (12 min)
 
@@ -232,15 +232,15 @@ Frames: It is worth considering… / One could argue… / The way I see it… / 
 Synonyms / antonyms: help = facilitate ≠ obstruct · think = contend ≠ dismiss · need = necessitate ≠ forgo · get = acquire ≠ forfeit · use = utilise ≠ squander · show = illustrate ≠ conceal
 
 1. **Main:** How has the pursuit of the perfect morning routine become counterproductive?
-   **Personal:** What is your own experience with the cult of the morning routine?
-2. **Main:** Why is the cult of the morning routine important in everyday life?
-   **Personal:** Who do you talk to about the cult of the morning routine?
-3. **Main:** Do you agree or disagree: The Cult of the Morning Routine is mostly a matter of habit.
-   **Personal:** Which habit would you like to change?
-4. **Main:** Finish the statement: "For me, the cult of the morning routine is ..."
-   **Personal:** What would you change about your own the cult of the morning routine?
-5. **Main:** Discuss this view: "My own view is that the optimisation of mornings is another form of work, and that rest resists being optimised." Do you agree?
-   **Personal:** What is one small thing you could try this week?
+   **Personal:** Which word from today helps you answer: “circadian rhythm”, “chronotype”, or “cognitive peak”? Use it in your answer.
+2. **Main:** The model answer is “My own view is that the optimisation of mornings is another form of work, and that rest resists being optimised.”. Replace one word in it with “ritual” or “friction”. Does the meaning change?
+   **Personal:** Which version sounds more like you?
+3. **Main:** Some people say “My own view is that the optimisation of mornings is another form of work, and that rest resists being optimised.”. Which word from today (“automation” or “attention residue”) would you use to challenge or support that view?
+   **Personal:** What would change your mind?
+4. **Main:** Tell a short story about “The Cult of the Morning Routine” using “sleep inertia”, “optimisation”, and “routine”. It can be real or invented.
+   **Personal:** Which word was hardest to fit into the story?
+5. **Main:** Which of the ten words is the most controversial in a discussion about “The Cult of the Morning Routine”? Choose one and explain why.
+   **Personal:** Who would disagree with you?
 
 Model: My own view is that the optimisation of mornings is another form of work, and that rest resists being optimised.
 
@@ -252,16 +252,16 @@ Frames: I would favour… / I am inclined to… because… / On balance, … see
 
 Synonyms / antonyms: help = facilitate ≠ obstruct · think = contend ≠ dismiss · need = necessitate ≠ forgo · get = acquire ≠ forfeit · use = utilise ≠ squander · show = illustrate ≠ conceal
 
-1. **Main:** Which do you prefer: optimise the morning or protect sleep? Why?
-   **Personal:** What does that choice say about your personality?
-2. **Main:** Which do you prefer: follow a ritual or stay flexible? Why?
-   **Personal:** Has that preference changed in the last five years?
-3. **Main:** Which do you prefer: automate decisions or make them consciously? Why?
-   **Personal:** Who in your life would choose differently?
-4. **Main:** Finish the statement: "I would choose ... because ..."
-   **Personal:** What would make you change your mind?
-5. **Main:** Do you agree or disagree: The Cult of the Morning Routine is a matter of personal taste.
-   **Personal:** How would you explain your choice to a friend?
+1. **Main:** Which do you prefer: optimise the morning or protect sleep? Use “circadian rhythm” and “chronotype” in your reason.
+   **Personal:** What would someone who chose the opposite say about “circadian rhythm”?
+2. **Main:** Which do you prefer: follow a ritual or stay flexible? Use “cognitive peak” in your reason.
+   **Personal:** Has “cognitive peak” always been important to you?
+3. **Main:** Which do you prefer: automate decisions or make them consciously? Use “ritual” and “friction” to compare the two sides.
+   **Personal:** Which side would matter more in “interrogate a productivity guru”?
+4. **Main:** Rank the three choices by how much “automation” matters to you. Explain your ranking with “attention residue”.
+   **Personal:** What would change your ranking?
+5. **Main:** If you had to give up “sleep inertia” or “optimisation” for a month, which would you keep? Use “routine” in your answer.
+   **Personal:** What would you miss most?
 
 Example: On balance, I favour protecting sleep over perfecting a routine.
 
@@ -269,18 +269,18 @@ Quick play: This or that: optimise the morning or protect sleep. Which do you ch
 
 ## Round 4 — Scenario / roleplay: interrogate a productivity guru (15 min)
 
-Synonyms / antonyms: help = facilitate ≠ obstruct · think = contend ≠ dismiss · need = necessitate ≠ forgo · get = acquire ≠ forfeit · use = utilise ≠ squander · show = illustrate ≠ conceal
+Synonyms / antonyms: use = utilise ≠ squander · problem = predicament ≠ solution · choose = opt for ≠ repudiate · start = initiate ≠ terminate · say = assert ≠ suppress · change = transform ≠ perpetuate
 
-1. **Main:** Roleplay: Student A sells a morning routine. Student B is a sceptical journalist. Question the evidence and the assumptions.
+1. **Main:** Roleplay: Student A sells a morning routine. Student B is a sceptical journalist. Question the evidence and the assumptions. Before you start, choose two words your character would definitely use from “circadian rhythm”, “chronotype”, “cognitive peak”, “ritual”. Say why.
    **Personal:** Have you ever been in a similar situation?
-2. **Main:** What would you say first in this situation?
-   **Personal:** What is easy or difficult for you in this role?
-3. **Main:** Which phrase from the frame box fits best? Why?
-   **Personal:** Which phrase would you really use?
-4. **Main:** How would you ask a follow-up question?
-   **Personal:** How do you feel when you have to do this in English?
-5. **Main:** What could go wrong, and how would you repair it?
-   **Personal:** What will you say next time?
+2. **Main:** In this roleplay, when would you use “friction”? Give the exact line.
+   **Personal:** Which frame from the box fits that line?
+3. **Main:** Your partner uses “automation” in a way you did not expect. How do you respond with “attention residue”?
+   **Personal:** How do you feel when you have to improvise in English?
+4. **Main:** After the roleplay, which word was most useful: “sleep inertia” or “optimisation”? Explain with an example from your conversation.
+   **Personal:** What would you say differently next time?
+5. **Main:** Rewrite the scenario so that “routine” becomes the main problem. How does the conversation change?
+   **Personal:** Which version was more interesting?
 
 Useful frames:
 - What evidence supports…?
@@ -294,17 +294,17 @@ Host script: Model one position (2 min). Breakout rooms of 2–3 (5 min). Swap r
 
 Frames: This may well… / The likely upshot is…
 
-Synonyms / antonyms: help = facilitate ≠ obstruct · think = contend ≠ dismiss · need = necessitate ≠ forgo · get = acquire ≠ forfeit · use = utilise ≠ squander · show = illustrate ≠ conceal
+Synonyms / antonyms: help = facilitate ≠ obstruct · get = acquire ≠ forfeit · use = utilise ≠ squander · problem = predicament ≠ solution · change = transform ≠ perpetuate
 
-1. **Main:** How will work rhythms change?
+1. **Main:** Use the future prompt “How will work rhythms change?” and include “circadian rhythm” and “chronotype” in your answer.
    **Personal:** What are you looking forward to?
-2. **Main:** What will you refuse to optimise?
+2. **Main:** Use “What will you refuse to optimise?” and include “cognitive peak”. Then add one condition with “ritual”.
    **Personal:** What might get in the way?
-3. **Main:** What is one thing you will not do next week? Why?
-   **Personal:** Who can help you?
-4. **Main:** Finish the statement: "Next month, I hope ..."
-   **Personal:** How will you feel when you finish?
-5. **Main:** Do you agree or disagree: small plans are better than big plans.
+3. **Main:** What will you avoid next week so that “friction” does not become a problem? Use “automation” in your reason.
+   **Personal:** Who can help you keep that boundary?
+4. **Main:** Imagine “The Cult of the Morning Routine” in five years. Which of these words will still matter: “attention residue”, “sleep inertia”, “optimisation”? Why?
+   **Personal:** Which word might disappear?
+5. **Main:** Finish this sentence with “routine”: “Next month, I hope ... because ...”
    **Personal:** What is your first step?
 
 Model: The likely upshot is that chronotype-aware scheduling will become more common.
@@ -315,15 +315,15 @@ Name one ritual you value and one thing you refuse to optimise.
 
 Synonyms / antonyms: help = facilitate ≠ obstruct · think = contend ≠ dismiss · need = necessitate ≠ forgo · get = acquire ≠ forfeit · use = utilise ≠ squander · show = illustrate ≠ conceal
 
-1. **Main:** Which self-check statement is easiest? Which is hardest?
+1. **Main:** Which of the ten words was easiest to use today: “circadian rhythm”, “chronotype”, or “cognitive peak”? Say a sentence with it.
    **Personal:** How do you feel about your speaking today?
-2. **Main:** What is one sentence you are proud of from today?
+2. **Main:** Which word was hardest: “ritual”, “friction”, or “automation”? What will you do to remember it?
    **Personal:** What helped you most?
-3. **Main:** Which word or phrase will you keep?
+3. **Main:** Use “attention residue” and “sleep inertia” in one sentence you are proud of from today.
+   **Personal:** What made that sentence work?
+4. **Main:** Look at the self-check. Which statement can you now do because of “optimisation”? Which one still needs “routine”?
    **Personal:** What will you practise before the next session?
-4. **Main:** What will you do differently next time?
-   **Personal:** Who can you practise with?
-5. **Main:** Finish the statement: "Today I learned ..."
+5. **Main:** Finish the statement: “Today I learned ... and I will use “circadian rhythm” when ...”
    **Personal:** What is your one small goal?
 
 Self-check — tick the statements you can do:

@@ -90,16 +90,16 @@ rounds:
     goal: Use ten target words accurately.
     frame: When the weather is…, I…
     items:
-      - main: 'Which word is more useful for you: "climate" or "heatwave"? Say why.'
-        personal: When did you last use "climate" in a real conversation?
-      - main: Use "adaptation" in a true sentence about your week.
-        personal: What makes "adaptation" easy or hard for you to remember?
-      - main: 'Finish the statement: "outdoor lifestyle" matters because ...'
-        personal: Who in your life would use "outdoor lifestyle" most often?
-      - main: Which two words in this round are easiest to confuse? Explain the difference.
-        personal: Which word would you like to use more confidently?
-      - main: 'Do you agree or disagree: you can learn "forecast" without translating it.'
-        personal: What memory or picture helps you remember "forecast"?
+      - main: In “Climate, Adaptation & Everyday Choices”, do “climate” and “heatwave” belong in the same category? Use the definitions (“The usual weather of a place.” / “A long period of very hot weather.”) to explain your answer.
+        personal: Which of the two would you use first in “plan for extreme weather”?
+      - main: Put “adaptation” and “outdoor lifestyle” into one sentence about “How does climate shape the way a country lives”. Then say which word does more work.
+        personal: 'Which word is easier to pronounce: “adaptation” or “outdoor lifestyle”?'
+      - main: Explain “forecast” without saying the word. Your partner guesses. Then do the same with “extreme weather”.
+        personal: 'Which definition was harder to explain: “forecast” or “extreme weather”? Why?'
+      - main: The examples are “My wardrobe changes with the season.” for “wardrobe” and “Climate migration is increasing.” for “migration”. Which one sounds more like real speech? Replace “mood” with “seasonal” in one of them and say what changes.
+        personal: What picture or memory helps you remember “wardrobe”?
+      - main: Choose three words from today that you would need in “Student A is a city planner. Student B is a resident. Agree on three measures for a heatwave.”. Say why each one matters.
+        personal: Which word from the ten would you like to use more confidently?
   - round: 2
     title: Discussion + hedging language
     minutes: 12
@@ -107,62 +107,62 @@ rounds:
     frame: From my point of view… / It seems to me… / I would argue that… / I take your point, but…
     items:
       - main: How does climate shape the way a country lives?
-        personal: What is your own experience with climate, adaptation & everyday choices?
-      - main: Why is climate, adaptation & everyday choices important in everyday life?
-        personal: Who do you talk to about climate, adaptation & everyday choices?
-      - main: 'Do you agree or disagree: Climate, Adaptation & Everyday Choices is mostly a matter of habit.'
-        personal: Which habit would you like to change?
-      - main: 'Finish the statement: "For me, climate, adaptation & everyday choices is ..."'
-        personal: What would you change about your own climate, adaptation & everyday choices?
-      - main: 'Discuss this view: "It seems to me that climate shapes everything from architecture to daily routines, so a changing climate will change how we live." Do you agree?'
-        personal: What is one small thing you could try this week?
+        personal: 'Which word from today helps you answer: “climate”, “heatwave”, or “adaptation”? Use it in your answer.'
+      - main: The model answer is “It seems to me that climate shapes everything from architecture to daily routines, so a changing climate will change how we live.”. Replace one word in it with “outdoor lifestyle” or “forecast”. Does the meaning change?
+        personal: Which version sounds more like you?
+      - main: Some people say “It seems to me that climate shapes everything from architecture to daily routines, so a changing climate will change how we live.”. Which word from today (“extreme weather” or “wardrobe”) would you use to challenge or support that view?
+        personal: What would change your mind?
+      - main: Tell a short story about “Climate, Adaptation & Everyday Choices” using “mood”, “migration”, and “seasonal”. It can be real or invented.
+        personal: Which word was hardest to fit into the story?
+      - main: Which of the ten words is the most controversial in a discussion about “Climate, Adaptation & Everyday Choices”? Choose one and explain why.
+        personal: Who would disagree with you?
   - round: 3
     title: Dilemma + stance frames
     minutes: 10
     goal: Take a stance on a dilemma.
     frame: I would opt for… / I lean towards… because… / … appeals to me because…
     items:
-      - main: 'Which do you prefer: adapt to the climate or fight it? Why?'
-        personal: What does that choice say about your personality?
-      - main: 'Which do you prefer: an outdoor life or an indoor life? Why?'
-        personal: Has that preference changed in the last five years?
-      - main: 'Which do you prefer: stay in one place or move? Why?'
-        personal: Who in your life would choose differently?
-      - main: 'Finish the statement: "I would choose ... because ..."'
-        personal: What would make you change your mind?
-      - main: 'Do you agree or disagree: Climate, Adaptation & Everyday Choices is a matter of personal taste.'
-        personal: How would you explain your choice to a friend?
+      - main: 'Which do you prefer: adapt to the climate or fight it? Use “climate” and “heatwave” in your reason.'
+        personal: What would someone who chose the opposite say about “climate”?
+      - main: 'Which do you prefer: an outdoor life or an indoor life? Use “adaptation” in your reason.'
+        personal: Has “adaptation” always been important to you?
+      - main: 'Which do you prefer: stay in one place or move? Use “outdoor lifestyle” and “forecast” to compare the two sides.'
+        personal: Which side would matter more in “plan for extreme weather”?
+      - main: Rank the three choices by how much “extreme weather” matters to you. Explain your ranking with “wardrobe”.
+        personal: What would change your ranking?
+      - main: If you had to give up “mood” or “migration” for a month, which would you keep? Use “seasonal” in your answer.
+        personal: What would you miss most?
   - round: 4
     title: Scenario task
     minutes: 15
     goal: Negotiate a realistic scenario.
     frame: The forecast says…
     items:
-      - main: 'Roleplay: Student A is a city planner. Student B is a resident. Agree on three measures for a heatwave.'
+      - main: 'Roleplay: Student A is a city planner. Student B is a resident. Agree on three measures for a heatwave. Before you start, choose two words your character would definitely use from “climate”, “heatwave”, “adaptation”, “outdoor lifestyle”. Say why.'
         personal: Have you ever been in a similar situation?
-      - main: What would you say first in this situation?
-        personal: What is easy or difficult for you in this role?
-      - main: Which phrase from the frame box fits best? Why?
-        personal: Which phrase would you really use?
-      - main: How would you ask a follow-up question?
-        personal: How do you feel when you have to do this in English?
-      - main: What could go wrong, and how would you repair it?
-        personal: What will you say next time?
+      - main: In this roleplay, when would you use “forecast”? Give the exact line.
+        personal: Which frame from the box fits that line?
+      - main: Your partner uses “extreme weather” in a way you did not expect. How do you respond with “wardrobe”?
+        personal: How do you feel when you have to improvise in English?
+      - main: 'After the roleplay, which word was most useful: “mood” or “migration”? Explain with an example from your conversation.'
+        personal: What would you say differently next time?
+      - main: Rewrite the scenario so that “seasonal” becomes the main problem. How does the conversation change?
+        personal: Which version was more interesting?
   - round: 5
     title: Speculation & projection
     minutes: 8
     goal: Speculate about causes and effects.
     frame: It is likely that… / I suspect…
     items:
-      - main: How will your city change in ten years?
+      - main: Use the future prompt “How will your city change in ten years?” and include “climate” and “heatwave” in your answer.
         personal: What are you looking forward to?
-      - main: What will you do?
+      - main: Use “What will you do?” and include “adaptation”. Then add one condition with “outdoor lifestyle”.
         personal: What might get in the way?
-      - main: What is one thing you will not do next week? Why?
-        personal: Who can help you?
-      - main: 'Finish the statement: "Next month, I hope ..."'
-        personal: How will you feel when you finish?
-      - main: 'Do you agree or disagree: small plans are better than big plans.'
+      - main: What will you avoid next week so that “forecast” does not become a problem? Use “extreme weather” in your reason.
+        personal: Who can help you keep that boundary?
+      - main: 'Imagine “Climate, Adaptation & Everyday Choices” in five years. Which of these words will still matter: “wardrobe”, “mood”, “migration”? Why?'
+        personal: Which word might disappear?
+      - main: 'Finish this sentence with “seasonal”: “Next month, I hope ... because ...”'
         personal: What is your first step?
   - round: 6
     title: Outro & takeaway
@@ -170,15 +170,15 @@ rounds:
     goal: Consolidate one structure and one correction.
     frame: Name one climate effect and one adaptation.
     items:
-      - main: Which self-check statement is easiest? Which is hardest?
+      - main: 'Which of the ten words was easiest to use today: “climate”, “heatwave”, or “adaptation”? Say a sentence with it.'
         personal: How do you feel about your speaking today?
-      - main: What is one sentence you are proud of from today?
+      - main: 'Which word was hardest: “outdoor lifestyle”, “forecast”, or “extreme weather”? What will you do to remember it?'
         personal: What helped you most?
-      - main: Which word or phrase will you keep?
+      - main: Use “wardrobe” and “mood” in one sentence you are proud of from today.
+        personal: What made that sentence work?
+      - main: Look at the self-check. Which statement can you now do because of “migration”? Which one still needs “seasonal”?
         personal: What will you practise before the next session?
-      - main: What will you do differently next time?
-        personal: Who can you practise with?
-      - main: 'Finish the statement: "Today I learned ..."'
+      - main: 'Finish the statement: “Today I learned ... and I will use “climate” when ...”'
         personal: What is your one small goal?
 mistakes: []
 ---
@@ -214,16 +214,16 @@ Say it: When the weather is…, I…
 
 Synonyms / antonyms: help = assist ≠ hinder · think = believe ≠ doubt · need = require ≠ have · get = obtain ≠ lose · use = employ ≠ waste · show = demonstrate ≠ hide
 
-1. **Main:** Which word is more useful for you: "climate" or "heatwave"? Say why.
-   **Personal:** When did you last use "climate" in a real conversation?
-2. **Main:** Use "adaptation" in a true sentence about your week.
-   **Personal:** What makes "adaptation" easy or hard for you to remember?
-3. **Main:** Finish the statement: "outdoor lifestyle" matters because ...
-   **Personal:** Who in your life would use "outdoor lifestyle" most often?
-4. **Main:** Which two words in this round are easiest to confuse? Explain the difference.
-   **Personal:** Which word would you like to use more confidently?
-5. **Main:** Do you agree or disagree: you can learn "forecast" without translating it.
-   **Personal:** What memory or picture helps you remember "forecast"?
+1. **Main:** In “Climate, Adaptation & Everyday Choices”, do “climate” and “heatwave” belong in the same category? Use the definitions (“The usual weather of a place.” / “A long period of very hot weather.”) to explain your answer.
+   **Personal:** Which of the two would you use first in “plan for extreme weather”?
+2. **Main:** Put “adaptation” and “outdoor lifestyle” into one sentence about “How does climate shape the way a country lives”. Then say which word does more work.
+   **Personal:** Which word is easier to pronounce: “adaptation” or “outdoor lifestyle”?
+3. **Main:** Explain “forecast” without saying the word. Your partner guesses. Then do the same with “extreme weather”.
+   **Personal:** Which definition was harder to explain: “forecast” or “extreme weather”? Why?
+4. **Main:** The examples are “My wardrobe changes with the season.” for “wardrobe” and “Climate migration is increasing.” for “migration”. Which one sounds more like real speech? Replace “mood” with “seasonal” in one of them and say what changes.
+   **Personal:** What picture or memory helps you remember “wardrobe”?
+5. **Main:** Choose three words from today that you would need in “Student A is a city planner. Student B is a resident. Agree on three measures for a heatwave.”. Say why each one matters.
+   **Personal:** Which word from the ten would you like to use more confidently?
 
 ## Round 2 — Discussion + hedging language (12 min)
 
@@ -232,15 +232,15 @@ Frames: From my point of view… / It seems to me… / I would argue that… / I
 Synonyms / antonyms: help = assist ≠ hinder · think = believe ≠ doubt · need = require ≠ have · get = obtain ≠ lose · use = employ ≠ waste · show = demonstrate ≠ hide
 
 1. **Main:** How does climate shape the way a country lives?
-   **Personal:** What is your own experience with climate, adaptation & everyday choices?
-2. **Main:** Why is climate, adaptation & everyday choices important in everyday life?
-   **Personal:** Who do you talk to about climate, adaptation & everyday choices?
-3. **Main:** Do you agree or disagree: Climate, Adaptation & Everyday Choices is mostly a matter of habit.
-   **Personal:** Which habit would you like to change?
-4. **Main:** Finish the statement: "For me, climate, adaptation & everyday choices is ..."
-   **Personal:** What would you change about your own climate, adaptation & everyday choices?
-5. **Main:** Discuss this view: "It seems to me that climate shapes everything from architecture to daily routines, so a changing climate will change how we live." Do you agree?
-   **Personal:** What is one small thing you could try this week?
+   **Personal:** Which word from today helps you answer: “climate”, “heatwave”, or “adaptation”? Use it in your answer.
+2. **Main:** The model answer is “It seems to me that climate shapes everything from architecture to daily routines, so a changing climate will change how we live.”. Replace one word in it with “outdoor lifestyle” or “forecast”. Does the meaning change?
+   **Personal:** Which version sounds more like you?
+3. **Main:** Some people say “It seems to me that climate shapes everything from architecture to daily routines, so a changing climate will change how we live.”. Which word from today (“extreme weather” or “wardrobe”) would you use to challenge or support that view?
+   **Personal:** What would change your mind?
+4. **Main:** Tell a short story about “Climate, Adaptation & Everyday Choices” using “mood”, “migration”, and “seasonal”. It can be real or invented.
+   **Personal:** Which word was hardest to fit into the story?
+5. **Main:** Which of the ten words is the most controversial in a discussion about “Climate, Adaptation & Everyday Choices”? Choose one and explain why.
+   **Personal:** Who would disagree with you?
 
 Model: It seems to me that climate shapes everything from architecture to daily routines, so a changing climate will change how we live.
 
@@ -252,16 +252,16 @@ Frames: I would opt for… / I lean towards… because… / … appeals to me be
 
 Synonyms / antonyms: help = assist ≠ hinder · think = believe ≠ doubt · need = require ≠ have · get = obtain ≠ lose · use = employ ≠ waste · show = demonstrate ≠ hide
 
-1. **Main:** Which do you prefer: adapt to the climate or fight it? Why?
-   **Personal:** What does that choice say about your personality?
-2. **Main:** Which do you prefer: an outdoor life or an indoor life? Why?
-   **Personal:** Has that preference changed in the last five years?
-3. **Main:** Which do you prefer: stay in one place or move? Why?
-   **Personal:** Who in your life would choose differently?
-4. **Main:** Finish the statement: "I would choose ... because ..."
-   **Personal:** What would make you change your mind?
-5. **Main:** Do you agree or disagree: Climate, Adaptation & Everyday Choices is a matter of personal taste.
-   **Personal:** How would you explain your choice to a friend?
+1. **Main:** Which do you prefer: adapt to the climate or fight it? Use “climate” and “heatwave” in your reason.
+   **Personal:** What would someone who chose the opposite say about “climate”?
+2. **Main:** Which do you prefer: an outdoor life or an indoor life? Use “adaptation” in your reason.
+   **Personal:** Has “adaptation” always been important to you?
+3. **Main:** Which do you prefer: stay in one place or move? Use “outdoor lifestyle” and “forecast” to compare the two sides.
+   **Personal:** Which side would matter more in “plan for extreme weather”?
+4. **Main:** Rank the three choices by how much “extreme weather” matters to you. Explain your ranking with “wardrobe”.
+   **Personal:** What would change your ranking?
+5. **Main:** If you had to give up “mood” or “migration” for a month, which would you keep? Use “seasonal” in your answer.
+   **Personal:** What would you miss most?
 
 Example: I would opt for adapting our cities because moving is not possible for everyone.
 
@@ -269,18 +269,18 @@ Quick play: Pitch a deliberately bad solution to Climate, Adaptation & Everyday 
 
 ## Round 4 — Scenario task: plan for extreme weather (15 min)
 
-Synonyms / antonyms: help = assist ≠ hinder · think = believe ≠ doubt · need = require ≠ have · get = obtain ≠ lose · use = employ ≠ waste · show = demonstrate ≠ hide
+Synonyms / antonyms: use = employ ≠ waste · problem = issue ≠ solution · choose = select ≠ reject · start = begin ≠ finish · say = state ≠ withhold · change = alter ≠ preserve
 
-1. **Main:** Roleplay: Student A is a city planner. Student B is a resident. Agree on three measures for a heatwave.
+1. **Main:** Roleplay: Student A is a city planner. Student B is a resident. Agree on three measures for a heatwave. Before you start, choose two words your character would definitely use from “climate”, “heatwave”, “adaptation”, “outdoor lifestyle”. Say why.
    **Personal:** Have you ever been in a similar situation?
-2. **Main:** What would you say first in this situation?
-   **Personal:** What is easy or difficult for you in this role?
-3. **Main:** Which phrase from the frame box fits best? Why?
-   **Personal:** Which phrase would you really use?
-4. **Main:** How would you ask a follow-up question?
-   **Personal:** How do you feel when you have to do this in English?
-5. **Main:** What could go wrong, and how would you repair it?
-   **Personal:** What will you say next time?
+2. **Main:** In this roleplay, when would you use “forecast”? Give the exact line.
+   **Personal:** Which frame from the box fits that line?
+3. **Main:** Your partner uses “extreme weather” in a way you did not expect. How do you respond with “wardrobe”?
+   **Personal:** How do you feel when you have to improvise in English?
+4. **Main:** After the roleplay, which word was most useful: “mood” or “migration”? Explain with an example from your conversation.
+   **Personal:** What would you say differently next time?
+5. **Main:** Rewrite the scenario so that “seasonal” becomes the main problem. How does the conversation change?
+   **Personal:** Which version was more interesting?
 
 Useful frames:
 - The forecast says…
@@ -294,17 +294,17 @@ Host script: Model one exchange (2 min). Breakout rooms of 2–3 (5 min). Swap r
 
 Frames: It is likely that… / I suspect…
 
-Synonyms / antonyms: help = assist ≠ hinder · think = believe ≠ doubt · need = require ≠ have · get = obtain ≠ lose · use = employ ≠ waste · show = demonstrate ≠ hide
+Synonyms / antonyms: help = assist ≠ hinder · get = obtain ≠ lose · use = employ ≠ waste · problem = issue ≠ solution · change = alter ≠ preserve
 
-1. **Main:** How will your city change in ten years?
+1. **Main:** Use the future prompt “How will your city change in ten years?” and include “climate” and “heatwave” in your answer.
    **Personal:** What are you looking forward to?
-2. **Main:** What will you do?
+2. **Main:** Use “What will you do?” and include “adaptation”. Then add one condition with “outdoor lifestyle”.
    **Personal:** What might get in the way?
-3. **Main:** What is one thing you will not do next week? Why?
-   **Personal:** Who can help you?
-4. **Main:** Finish the statement: "Next month, I hope ..."
-   **Personal:** How will you feel when you finish?
-5. **Main:** Do you agree or disagree: small plans are better than big plans.
+3. **Main:** What will you avoid next week so that “forecast” does not become a problem? Use “extreme weather” in your reason.
+   **Personal:** Who can help you keep that boundary?
+4. **Main:** Imagine “Climate, Adaptation & Everyday Choices” in five years. Which of these words will still matter: “wardrobe”, “mood”, “migration”? Why?
+   **Personal:** Which word might disappear?
+5. **Main:** Finish this sentence with “seasonal”: “Next month, I hope ... because ...”
    **Personal:** What is your first step?
 
 Model: It is likely that we will see more heatwaves and need more shade.
@@ -315,15 +315,15 @@ Name one climate effect and one adaptation.
 
 Synonyms / antonyms: help = assist ≠ hinder · think = believe ≠ doubt · need = require ≠ have · get = obtain ≠ lose · use = employ ≠ waste · show = demonstrate ≠ hide
 
-1. **Main:** Which self-check statement is easiest? Which is hardest?
+1. **Main:** Which of the ten words was easiest to use today: “climate”, “heatwave”, or “adaptation”? Say a sentence with it.
    **Personal:** How do you feel about your speaking today?
-2. **Main:** What is one sentence you are proud of from today?
+2. **Main:** Which word was hardest: “outdoor lifestyle”, “forecast”, or “extreme weather”? What will you do to remember it?
    **Personal:** What helped you most?
-3. **Main:** Which word or phrase will you keep?
+3. **Main:** Use “wardrobe” and “mood” in one sentence you are proud of from today.
+   **Personal:** What made that sentence work?
+4. **Main:** Look at the self-check. Which statement can you now do because of “migration”? Which one still needs “seasonal”?
    **Personal:** What will you practise before the next session?
-4. **Main:** What will you do differently next time?
-   **Personal:** Who can you practise with?
-5. **Main:** Finish the statement: "Today I learned ..."
+5. **Main:** Finish the statement: “Today I learned ... and I will use “climate” when ...”
    **Personal:** What is your one small goal?
 
 Self-check — tick the statements you can do:

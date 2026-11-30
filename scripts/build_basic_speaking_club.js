@@ -317,66 +317,71 @@ function splitQuestions(text) {
 
 function roundItems(s, cfg, n) {
   const words = s.words.map(w => w[0]);
+  const defs = s.words.map(w => w[4]);
+  const examples = s.words.map(w => w[5]);
   const theme = themeName(s);
   const lower = themeLower(s);
+  const w = i => words[i % words.length];
+  const d = i => defs[i % defs.length];
+  const ex = i => examples[i % examples.length];
+  const question = String(s.question || '').replace(/[?.!]+$/, '');
+  const roleTitle = s.roleplay && s.roleplay.title ? s.roleplay.title : lower;
+  const roleScenario = s.roleplay && s.roleplay.scenario ? s.roleplay.scenario : s.question;
   if (n === 1) {
     return [
-      { main: `Which word is more useful for you: "${words[0]}" or "${words[1]}"? Say why.`, personal: `When did you last use "${words[0]}" in a real conversation?` },
-      { main: `Use "${words[2]}" in a true sentence about your week.`, personal: `What makes "${words[2]}" easy or hard for you to remember?` },
-      { main: `Finish the statement: "${words[3]}" matters because ...`, personal: `Who in your life would use "${words[3]}" most often?` },
-      { main: `Which two words in this round are easiest to confuse? Explain the difference.`, personal: `Which word would you like to use more confidently?` },
-      { main: `Do you agree or disagree: you can learn "${words[4]}" without translating it.`, personal: `What memory or picture helps you remember "${words[4]}"?` }
+      { main: `In “${theme}”, do “${w(0)}” and “${w(1)}” belong in the same category? Use the definitions (“${d(0)}” / “${d(1)}”) to explain your answer.`, personal: `Which of the two would you use first in “${roleTitle}”?` },
+      { main: `Put “${w(2)}” and “${w(3)}” into one sentence about “${question}”. Then say which word does more work.`, personal: `Which word is easier to pronounce: “${w(2)}” or “${w(3)}”?` },
+      { main: `Explain “${w(4)}” without saying the word. Your partner guesses. Then do the same with “${w(5)}”.`, personal: `Which definition was harder to explain: “${w(4)}” or “${w(5)}”? Why?` },
+      { main: `The examples are “${ex(6)}” for “${w(6)}” and “${ex(8)}” for “${w(8)}”. Which one sounds more like real speech? Replace “${w(7)}” with “${w(9)}” in one of them and say what changes.`, personal: `What picture or memory helps you remember “${w(6)}”?` },
+      { main: `Choose three words from today that you would need in “${roleScenario}”. Say why each one matters.`, personal: `Which word from the ten would you like to use more confidently?` }
     ];
   }
   if (n === 2) {
     return [
-      { main: s.question, personal: `What is your own experience with ${lower}?` },
-      { main: `Why is ${lower} important in everyday life?`, personal: `Who do you talk to about ${lower}?` },
-      { main: `Do you agree or disagree: ${theme} is mostly a matter of habit.`, personal: `Which habit would you like to change?` },
-      { main: `Finish the statement: "For me, ${lower} is ..."`, personal: `What would you change about your own ${lower}?` },
-      { main: `Discuss this view: "${s.model}" Do you agree?`, personal: `What is one small thing you could try this week?` }
+      { main: s.question, personal: `Which word from today helps you answer: “${w(0)}”, “${w(1)}”, or “${w(2)}”? Use it in your answer.` },
+      { main: `The model answer is “${s.model}”. Replace one word in it with “${w(3)}” or “${w(4)}”. Does the meaning change?`, personal: `Which version sounds more like you?` },
+      { main: `Some people say “${s.model}”. Which word from today (“${w(5)}” or “${w(6)}”) would you use to challenge or support that view?`, personal: `What would change your mind?` },
+      { main: `Tell a short story about “${theme}” using “${w(7)}”, “${w(8)}”, and “${w(9)}”. It can be real or invented.`, personal: `Which word was hardest to fit into the story?` },
+      { main: `Which of the ten words is the most controversial in a discussion about “${theme}”? Choose one and explain why.`, personal: `Who would disagree with you?` }
     ];
   }
   if (n === 3) {
-    const choiceItems = s.choices.slice(0, 3).map((choice, i) => ({
-      main: `Which do you prefer: ${choice}? Why?`,
-      personal: [
-        `What does that choice say about your personality?`,
-        `Has that preference changed in the last five years?`,
-        `Who in your life would choose differently?`
-      ][i]
-    }));
-    return choiceItems.concat([
-      { main: `Finish the statement: "I would choose ... because ..."`, personal: `What would make you change your mind?` },
-      { main: `Do you agree or disagree: ${theme} is a matter of personal taste.`, personal: `How would you explain your choice to a friend?` }
-    ]);
+    const choices = (s.choices || []).slice(0, 3);
+    const choice = i => choices[i % Math.max(choices.length, 1)] || lower;
+    return [
+      { main: `Which do you prefer: ${choice(0)}? Use “${w(0)}” and “${w(1)}” in your reason.`, personal: `What would someone who chose the opposite say about “${w(0)}”?` },
+      { main: `Which do you prefer: ${choice(1)}? Use “${w(2)}” in your reason.`, personal: `Has “${w(2)}” always been important to you?` },
+      { main: `Which do you prefer: ${choice(2)}? Use “${w(3)}” and “${w(4)}” to compare the two sides.`, personal: `Which side would matter more in “${roleTitle}”?` },
+      { main: `Rank the three choices by how much “${w(5)}” matters to you. Explain your ranking with “${w(6)}”.`, personal: `What would change your ranking?` },
+      { main: `If you had to give up “${w(7)}” or “${w(8)}” for a month, which would you keep? Use “${w(9)}” in your answer.`, personal: `What would you miss most?` }
+    ];
   }
   if (n === 4) {
     return [
-      { main: `Roleplay: ${s.roleplay.scenario}`, personal: `Have you ever been in a similar situation?` },
-      { main: `What would you say first in this situation?`, personal: `What is easy or difficult for you in this role?` },
-      { main: `Which phrase from the frame box fits best? Why?`, personal: `Which phrase would you really use?` },
-      { main: `How would you ask a follow-up question?`, personal: `How do you feel when you have to do this in English?` },
-      { main: `What could go wrong, and how would you repair it?`, personal: `What will you say next time?` }
+      { main: `Roleplay: ${roleScenario} Before you start, choose two words your character would definitely use from “${w(0)}”, “${w(1)}”, “${w(2)}”, “${w(3)}”. Say why.`, personal: `Have you ever been in a similar situation?` },
+      { main: `In this roleplay, when would you use “${w(4)}”? Give the exact line.`, personal: `Which frame from the box fits that line?` },
+      { main: `Your partner uses “${w(5)}” in a way you did not expect. How do you respond with “${w(6)}”?`, personal: `How do you feel when you have to improvise in English?` },
+      { main: `After the roleplay, which word was most useful: “${w(7)}” or “${w(8)}”? Explain with an example from your conversation.`, personal: `What would you say differently next time?` },
+      { main: `Rewrite the scenario so that “${w(9)}” becomes the main problem. How does the conversation change?`, personal: `Which version was more interesting?` }
     ];
   }
   if (n === 5) {
-    const prompts = splitQuestions(s.future.prompts).slice(0, 2);
+    const prompts = splitQuestions(s.future && s.future.prompts).slice(0, 2);
     while (prompts.length < 2) prompts.push(`What will you do next week?`);
     return [
-      { main: prompts[0], personal: `What are you looking forward to?` },
-      { main: prompts[1], personal: `What might get in the way?` },
-      { main: `What is one thing you will not do next week? Why?`, personal: `Who can help you?` },
-      { main: `Finish the statement: "Next month, I hope ..."`, personal: `How will you feel when you finish?` },
-      { main: `Do you agree or disagree: small plans are better than big plans.`, personal: `What is your first step?` }
+      { main: `Use the future prompt “${prompts[0]}” and include “${w(0)}” and “${w(1)}” in your answer.`, personal: `What are you looking forward to?` },
+      { main: `Use “${prompts[1]}” and include “${w(2)}”. Then add one condition with “${w(3)}”.`, personal: `What might get in the way?` },
+      { main: `What will you avoid next week so that “${w(4)}” does not become a problem? Use “${w(5)}” in your reason.`, personal: `Who can help you keep that boundary?` },
+      { main: `Imagine “${theme}” in five years. Which of these words will still matter: “${w(6)}”, “${w(7)}”, “${w(8)}”? Why?`, personal: `Which word might disappear?` },
+      { main: `Finish this sentence with “${w(9)}”: “Next month, I hope ... because ...”`, personal: `What is your first step?` }
     ];
   }
   return [
-    { main: `Which self-check statement is easiest? Which is hardest?`, personal: `How do you feel about your speaking today?` },
-    { main: `What is one sentence you are proud of from today?`, personal: `What helped you most?` },
-    { main: `Which word or phrase will you keep?`, personal: `What will you practise before the next session?` },
-    { main: `What will you do differently next time?`, personal: `Who can you practise with?` },
-    { main: `Finish the statement: "Today I learned ..."`, personal: `What is your one small goal?` }
+    { main: `Which of the ten words was easiest to use today: “${w(0)}”, “${w(1)}”, or “${w(2)}”? Say a sentence with it.`, personal: `How do you feel about your speaking today?` },
+    { main: `Which word was hardest: “${w(3)}”, “${w(4)}”, or “${w(5)}”? What will you do to remember it?`, personal: `What helped you most?` },
+    { main: `Use “${w(6)}” and “${w(7)}” in one sentence you are proud of from today.`, personal: `What made that sentence work?` },
+    { main: `Look at the self-check. Which statement can you now do because of “${w(8)}”? Which one still needs “${w(9)}”?`, personal: `What will you practise before the next session?` },
+    { main: `Finish the statement: “Today I learned ... and I will use “${w(0)}” when ...”`, personal: `What is your one small goal?` }
   ];
 }
 
@@ -389,15 +394,21 @@ ${items.map(item => `              <div class="round-item">
             </div>`;
 }
 
-function synonymBox(cfg, items) {
+function synonymBox(cfg, items, s) {
   const pairs = SYNONYM_PAIRS[cfg.key];
   if (!pairs) return '';
   const text = items.map(item => `${item.main} ${item.personal}`).join(' ').toLowerCase();
   const present = pairs.filter(([word]) => new RegExp(`\\b${word}\\b`).test(text));
   const selected = (present.length >= 5 ? present : pairs).slice(0, 6);
   const list = selected.map(([word, synonym, antonym]) => `${word} = ${synonym} ≠ ${antonym}`).join(' · ');
+  const sessionWords = s && Array.isArray(s.words)
+    ? s.words.slice(0, 6).map(word => `${word[0]} — ${word[4]}`).join(' · ')
+    : '';
+  const sessionLine = sessionWords
+    ? `<br><strong>Precise words from today:</strong> <code>${esc(sessionWords)}</code>`
+    : '';
   return `            <div class="frame-box synonym-box">
-              <strong>Synonyms / antonyms to stretch your answer:</strong> <code>${esc(list)}</code>
+              <strong>Synonyms / antonyms to stretch your answer:</strong> <code>${esc(list)}</code>${sessionLine}
             </div>`;
 }
 
@@ -415,7 +426,7 @@ ${roundHead(cfg, 1)}
             <div class="vocab-grid">
 ${items}
             </div>
-${synonymBox(cfg, prompts)}
+${synonymBox(cfg, prompts, s)}
             <div class="question-card">
               <p><strong>Warm-up:</strong> ${esc(s.warmup)}</p>
             </div>
@@ -434,7 +445,7 @@ ${roundHead(cfg, 2)}
             <div class="frame-box">
               <strong>Opinion frames:</strong> <code>${esc(cfg.opinionChunks)}</code>
             </div>
-${synonymBox(cfg, prompts)}
+${synonymBox(cfg, prompts, s)}
 ${roundItemsHtml(prompts)}
             <div class="frame-box">
               <strong>Model answer:</strong> ${esc(s.model)} ${sayBtn(s.model)}
@@ -451,7 +462,7 @@ ${roundHead(cfg, 3)}
             <div class="frame-box">
               <strong>Preference frames:</strong> <code>${esc(cfg.preferenceChunks)}</code>
             </div>
-${synonymBox(cfg, prompts)}
+${synonymBox(cfg, prompts, s)}
 ${roundItemsHtml(prompts)}
             <p><strong>Example:</strong> ${esc(s.pref_example)}</p>
 ${s.play ? `            <div class="question-card">
@@ -466,7 +477,7 @@ function round4(s, cfg) {
   return `          <section class="card">
 ${roundHead(cfg, 4, s.roleplay.title)}
             <p>${esc(s.roleplay.scenario)}</p>
-${synonymBox(cfg, prompts)}
+${synonymBox(cfg, prompts, s)}
 ${roundItemsHtml(prompts)}
             <div class="frame-box">
               <strong>Useful frames:</strong>
@@ -485,7 +496,7 @@ ${roundHead(cfg, 5)}
             <div class="frame-box">
               <strong>Future frames:</strong> <code>${esc(s.future.chunks)}</code>
             </div>
-${synonymBox(cfg, prompts)}
+${synonymBox(cfg, prompts, s)}
 ${roundItemsHtml(prompts)}
             <div class="frame-box">
               <strong>Model answer:</strong> ${esc(s.future.model)} ${sayBtn(s.future.model)}
@@ -498,7 +509,7 @@ function round6(s, cfg) {
   return `          <section class="card">
 ${roundHead(cfg, 6)}
             <p><strong>Wrap-up:</strong> ${esc(s.takeaway)}</p>
-${synonymBox(cfg, prompts)}
+${synonymBox(cfg, prompts, s)}
 ${roundItemsHtml(prompts)}
 ${Array.isArray(s.self_check) && s.self_check.length ? `            <div class="question-card">
               <p><strong>Self-check:</strong> tick the statements you can do.</p>

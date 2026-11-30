@@ -90,16 +90,16 @@ rounds:
     goal: Use ten target words accurately.
     frame: I regret… because…
     items:
-      - main: 'Which word is more useful for you: "disposable income" or "impulse purchase"? Say why.'
-        personal: When did you last use "disposable income" in a real conversation?
-      - main: Use "savings rate" in a true sentence about your week.
-        personal: What makes "savings rate" easy or hard for you to remember?
-      - main: 'Finish the statement: "inflation" matters because ...'
-        personal: Who in your life would use "inflation" most often?
-      - main: Which two words in this round are easiest to confuse? Explain the difference.
-        personal: Which word would you like to use more confidently?
-      - main: 'Do you agree or disagree: you can learn "debt" without translating it.'
-        personal: What memory or picture helps you remember "debt"?
+      - main: In “Saving, Status & Financial Precarity”, do “disposable income” and “impulse purchase” belong in the same category? Use the definitions (“Money left after essential costs.” / “Something bought without planning.”) to explain your answer.
+        personal: Which of the two would you use first in “coach a friend in debt”?
+      - main: Put “savings rate” and “inflation” into one sentence about “How do you enjoy life and still save money”. Then say which word does more work.
+        personal: 'Which word is easier to pronounce: “savings rate” or “inflation”?'
+      - main: Explain “debt” without saying the word. Your partner guesses. Then do the same with “subscription”.
+        personal: 'Which definition was harder to explain: “debt” or “subscription”? Why?'
+      - main: The examples are “Budgeting helps me save.” for “budgeting” and “An emergency fund reduces stress.” for “emergency fund”. Which one sounds more like real speech? Replace “financial goal” with “value for money” in one of them and say what changes.
+        personal: What picture or memory helps you remember “budgeting”?
+      - main: Choose three words from today that you would need in “Student A is a money coach. Student B is in debt and ashamed. Diagnose the problem and agree on one step.”. Say why each one matters.
+        personal: Which word from the ten would you like to use more confidently?
   - round: 2
     title: Discussion + hedging language
     minutes: 12
@@ -107,62 +107,62 @@ rounds:
     frame: From my point of view… / It seems to me… / I would argue that… / I take your point, but…
     items:
       - main: How do you enjoy life and still save money?
-        personal: What is your own experience with saving, status & financial precarity?
-      - main: Why is saving, status & financial precarity important in everyday life?
-        personal: Who do you talk to about saving, status & financial precarity?
-      - main: 'Do you agree or disagree: Saving, Status & Financial Precarity is mostly a matter of habit.'
-        personal: Which habit would you like to change?
-      - main: 'Finish the statement: "For me, saving, status & financial precarity is ..."'
-        personal: What would you change about your own saving, status & financial precarity?
-      - main: 'Discuss this view: "It seems to me that saving works best when it is automatic and small, so you do not feel deprived." Do you agree?'
-        personal: What is one small thing you could try this week?
+        personal: 'Which word from today helps you answer: “disposable income”, “impulse purchase”, or “savings rate”? Use it in your answer.'
+      - main: The model answer is “It seems to me that saving works best when it is automatic and small, so you do not feel deprived.”. Replace one word in it with “inflation” or “debt”. Does the meaning change?
+        personal: Which version sounds more like you?
+      - main: Some people say “It seems to me that saving works best when it is automatic and small, so you do not feel deprived.”. Which word from today (“subscription” or “budgeting”) would you use to challenge or support that view?
+        personal: What would change your mind?
+      - main: Tell a short story about “Saving, Status & Financial Precarity” using “financial goal”, “emergency fund”, and “value for money”. It can be real or invented.
+        personal: Which word was hardest to fit into the story?
+      - main: Which of the ten words is the most controversial in a discussion about “Saving, Status & Financial Precarity”? Choose one and explain why.
+        personal: Who would disagree with you?
   - round: 3
     title: Dilemma + stance frames
     minutes: 10
     goal: Take a stance on a dilemma.
     frame: I would opt for… / I lean towards… because… / … appeals to me because…
     items:
-      - main: 'Which do you prefer: save a fixed amount or save what is left? Why?'
-        personal: What does that choice say about your personality?
-      - main: 'Which do you prefer: pay off debt or invest? Why?'
-        personal: Has that preference changed in the last five years?
-      - main: 'Which do you prefer: cash or card? Why?'
-        personal: Who in your life would choose differently?
-      - main: 'Finish the statement: "I would choose ... because ..."'
-        personal: What would make you change your mind?
-      - main: 'Do you agree or disagree: Saving, Status & Financial Precarity is a matter of personal taste.'
-        personal: How would you explain your choice to a friend?
+      - main: 'Which do you prefer: save a fixed amount or save what is left? Use “disposable income” and “impulse purchase” in your reason.'
+        personal: What would someone who chose the opposite say about “disposable income”?
+      - main: 'Which do you prefer: pay off debt or invest? Use “savings rate” in your reason.'
+        personal: Has “savings rate” always been important to you?
+      - main: 'Which do you prefer: cash or card? Use “inflation” and “debt” to compare the two sides.'
+        personal: Which side would matter more in “coach a friend in debt”?
+      - main: Rank the three choices by how much “subscription” matters to you. Explain your ranking with “budgeting”.
+        personal: What would change your ranking?
+      - main: If you had to give up “financial goal” or “emergency fund” for a month, which would you keep? Use “value for money” in your answer.
+        personal: What would you miss most?
   - round: 4
     title: Scenario task
     minutes: 15
     goal: Negotiate a realistic scenario.
     frame: When did the debt start?
     items:
-      - main: 'Roleplay: Student A is a money coach. Student B is in debt and ashamed. Diagnose the problem and agree on one step.'
+      - main: 'Roleplay: Student A is a money coach. Student B is in debt and ashamed. Diagnose the problem and agree on one step. Before you start, choose two words your character would definitely use from “disposable income”, “impulse purchase”, “savings rate”, “inflation”. Say why.'
         personal: Have you ever been in a similar situation?
-      - main: What would you say first in this situation?
-        personal: What is easy or difficult for you in this role?
-      - main: Which phrase from the frame box fits best? Why?
-        personal: Which phrase would you really use?
-      - main: How would you ask a follow-up question?
-        personal: How do you feel when you have to do this in English?
-      - main: What could go wrong, and how would you repair it?
-        personal: What will you say next time?
+      - main: In this roleplay, when would you use “debt”? Give the exact line.
+        personal: Which frame from the box fits that line?
+      - main: Your partner uses “subscription” in a way you did not expect. How do you respond with “budgeting”?
+        personal: How do you feel when you have to improvise in English?
+      - main: 'After the roleplay, which word was most useful: “financial goal” or “emergency fund”? Explain with an example from your conversation.'
+        personal: What would you say differently next time?
+      - main: Rewrite the scenario so that “value for money” becomes the main problem. How does the conversation change?
+        personal: Which version was more interesting?
   - round: 5
     title: Speculation & projection
     minutes: 8
     goal: Speculate about causes and effects.
     frame: It is likely that… / I suspect…
     items:
-      - main: What will you save for next year?
+      - main: Use the future prompt “What will you save for next year?” and include “disposable income” and “impulse purchase” in your answer.
         personal: What are you looking forward to?
-      - main: What will you cut?
+      - main: Use “What will you cut?” and include “savings rate”. Then add one condition with “inflation”.
         personal: What might get in the way?
-      - main: What is one thing you will not do next week? Why?
-        personal: Who can help you?
-      - main: 'Finish the statement: "Next month, I hope ..."'
-        personal: How will you feel when you finish?
-      - main: 'Do you agree or disagree: small plans are better than big plans.'
+      - main: What will you avoid next week so that “debt” does not become a problem? Use “subscription” in your reason.
+        personal: Who can help you keep that boundary?
+      - main: 'Imagine “Saving, Status & Financial Precarity” in five years. Which of these words will still matter: “budgeting”, “financial goal”, “emergency fund”? Why?'
+        personal: Which word might disappear?
+      - main: 'Finish this sentence with “value for money”: “Next month, I hope ... because ...”'
         personal: What is your first step?
   - round: 6
     title: Outro & takeaway
@@ -170,15 +170,15 @@ rounds:
     goal: Consolidate one structure and one correction.
     frame: Name one spending leak and one saving goal.
     items:
-      - main: Which self-check statement is easiest? Which is hardest?
+      - main: 'Which of the ten words was easiest to use today: “disposable income”, “impulse purchase”, or “savings rate”? Say a sentence with it.'
         personal: How do you feel about your speaking today?
-      - main: What is one sentence you are proud of from today?
+      - main: 'Which word was hardest: “inflation”, “debt”, or “subscription”? What will you do to remember it?'
         personal: What helped you most?
-      - main: Which word or phrase will you keep?
+      - main: Use “budgeting” and “financial goal” in one sentence you are proud of from today.
+        personal: What made that sentence work?
+      - main: Look at the self-check. Which statement can you now do because of “emergency fund”? Which one still needs “value for money”?
         personal: What will you practise before the next session?
-      - main: What will you do differently next time?
-        personal: Who can you practise with?
-      - main: 'Finish the statement: "Today I learned ..."'
+      - main: 'Finish the statement: “Today I learned ... and I will use “disposable income” when ...”'
         personal: What is your one small goal?
 mistakes: []
 ---
@@ -212,18 +212,18 @@ Warm-up: What is the last purchase you regretted, and why?
 
 Say it: I regret… because…
 
-Synonyms / antonyms: help = assist ≠ hinder · think = believe ≠ doubt · need = require ≠ have · get = obtain ≠ lose · use = employ ≠ waste · show = demonstrate ≠ hide
+Synonyms / antonyms: need = require ≠ have · use = employ ≠ waste · problem = issue ≠ solution · choose = select ≠ reject · say = state ≠ withhold
 
-1. **Main:** Which word is more useful for you: "disposable income" or "impulse purchase"? Say why.
-   **Personal:** When did you last use "disposable income" in a real conversation?
-2. **Main:** Use "savings rate" in a true sentence about your week.
-   **Personal:** What makes "savings rate" easy or hard for you to remember?
-3. **Main:** Finish the statement: "inflation" matters because ...
-   **Personal:** Who in your life would use "inflation" most often?
-4. **Main:** Which two words in this round are easiest to confuse? Explain the difference.
-   **Personal:** Which word would you like to use more confidently?
-5. **Main:** Do you agree or disagree: you can learn "debt" without translating it.
-   **Personal:** What memory or picture helps you remember "debt"?
+1. **Main:** In “Saving, Status & Financial Precarity”, do “disposable income” and “impulse purchase” belong in the same category? Use the definitions (“Money left after essential costs.” / “Something bought without planning.”) to explain your answer.
+   **Personal:** Which of the two would you use first in “coach a friend in debt”?
+2. **Main:** Put “savings rate” and “inflation” into one sentence about “How do you enjoy life and still save money”. Then say which word does more work.
+   **Personal:** Which word is easier to pronounce: “savings rate” or “inflation”?
+3. **Main:** Explain “debt” without saying the word. Your partner guesses. Then do the same with “subscription”.
+   **Personal:** Which definition was harder to explain: “debt” or “subscription”? Why?
+4. **Main:** The examples are “Budgeting helps me save.” for “budgeting” and “An emergency fund reduces stress.” for “emergency fund”. Which one sounds more like real speech? Replace “financial goal” with “value for money” in one of them and say what changes.
+   **Personal:** What picture or memory helps you remember “budgeting”?
+5. **Main:** Choose three words from today that you would need in “Student A is a money coach. Student B is in debt and ashamed. Diagnose the problem and agree on one step.”. Say why each one matters.
+   **Personal:** Which word from the ten would you like to use more confidently?
 
 ## Round 2 — Discussion + hedging language (12 min)
 
@@ -232,15 +232,15 @@ Frames: From my point of view… / It seems to me… / I would argue that… / I
 Synonyms / antonyms: help = assist ≠ hinder · think = believe ≠ doubt · need = require ≠ have · get = obtain ≠ lose · use = employ ≠ waste · show = demonstrate ≠ hide
 
 1. **Main:** How do you enjoy life and still save money?
-   **Personal:** What is your own experience with saving, status & financial precarity?
-2. **Main:** Why is saving, status & financial precarity important in everyday life?
-   **Personal:** Who do you talk to about saving, status & financial precarity?
-3. **Main:** Do you agree or disagree: Saving, Status & Financial Precarity is mostly a matter of habit.
-   **Personal:** Which habit would you like to change?
-4. **Main:** Finish the statement: "For me, saving, status & financial precarity is ..."
-   **Personal:** What would you change about your own saving, status & financial precarity?
-5. **Main:** Discuss this view: "It seems to me that saving works best when it is automatic and small, so you do not feel deprived." Do you agree?
-   **Personal:** What is one small thing you could try this week?
+   **Personal:** Which word from today helps you answer: “disposable income”, “impulse purchase”, or “savings rate”? Use it in your answer.
+2. **Main:** The model answer is “It seems to me that saving works best when it is automatic and small, so you do not feel deprived.”. Replace one word in it with “inflation” or “debt”. Does the meaning change?
+   **Personal:** Which version sounds more like you?
+3. **Main:** Some people say “It seems to me that saving works best when it is automatic and small, so you do not feel deprived.”. Which word from today (“subscription” or “budgeting”) would you use to challenge or support that view?
+   **Personal:** What would change your mind?
+4. **Main:** Tell a short story about “Saving, Status & Financial Precarity” using “financial goal”, “emergency fund”, and “value for money”. It can be real or invented.
+   **Personal:** Which word was hardest to fit into the story?
+5. **Main:** Which of the ten words is the most controversial in a discussion about “Saving, Status & Financial Precarity”? Choose one and explain why.
+   **Personal:** Who would disagree with you?
 
 Model: It seems to me that saving works best when it is automatic and small, so you do not feel deprived.
 
@@ -252,16 +252,16 @@ Frames: I would opt for… / I lean towards… because… / … appeals to me be
 
 Synonyms / antonyms: help = assist ≠ hinder · think = believe ≠ doubt · need = require ≠ have · get = obtain ≠ lose · use = employ ≠ waste · show = demonstrate ≠ hide
 
-1. **Main:** Which do you prefer: save a fixed amount or save what is left? Why?
-   **Personal:** What does that choice say about your personality?
-2. **Main:** Which do you prefer: pay off debt or invest? Why?
-   **Personal:** Has that preference changed in the last five years?
-3. **Main:** Which do you prefer: cash or card? Why?
-   **Personal:** Who in your life would choose differently?
-4. **Main:** Finish the statement: "I would choose ... because ..."
-   **Personal:** What would make you change your mind?
-5. **Main:** Do you agree or disagree: Saving, Status & Financial Precarity is a matter of personal taste.
-   **Personal:** How would you explain your choice to a friend?
+1. **Main:** Which do you prefer: save a fixed amount or save what is left? Use “disposable income” and “impulse purchase” in your reason.
+   **Personal:** What would someone who chose the opposite say about “disposable income”?
+2. **Main:** Which do you prefer: pay off debt or invest? Use “savings rate” in your reason.
+   **Personal:** Has “savings rate” always been important to you?
+3. **Main:** Which do you prefer: cash or card? Use “inflation” and “debt” to compare the two sides.
+   **Personal:** Which side would matter more in “coach a friend in debt”?
+4. **Main:** Rank the three choices by how much “subscription” matters to you. Explain your ranking with “budgeting”.
+   **Personal:** What would change your ranking?
+5. **Main:** If you had to give up “financial goal” or “emergency fund” for a month, which would you keep? Use “value for money” in your answer.
+   **Personal:** What would you miss most?
 
 Example: I would opt for automatic saving because it removes the decision.
 
@@ -269,18 +269,18 @@ Quick play: Play 'two truths and a lie' about Saving, Status & Financial Precari
 
 ## Round 4 — Scenario task: coach a friend in debt (15 min)
 
-Synonyms / antonyms: use = employ ≠ waste · problem = issue ≠ solution · say = state ≠ withhold · difficult = challenging ≠ easy · really = genuinely ≠ barely
+Synonyms / antonyms: use = employ ≠ waste · problem = issue ≠ solution · choose = select ≠ reject · start = begin ≠ finish · say = state ≠ withhold · change = alter ≠ preserve
 
-1. **Main:** Roleplay: Student A is a money coach. Student B is in debt and ashamed. Diagnose the problem and agree on one step.
+1. **Main:** Roleplay: Student A is a money coach. Student B is in debt and ashamed. Diagnose the problem and agree on one step. Before you start, choose two words your character would definitely use from “disposable income”, “impulse purchase”, “savings rate”, “inflation”. Say why.
    **Personal:** Have you ever been in a similar situation?
-2. **Main:** What would you say first in this situation?
-   **Personal:** What is easy or difficult for you in this role?
-3. **Main:** Which phrase from the frame box fits best? Why?
-   **Personal:** Which phrase would you really use?
-4. **Main:** How would you ask a follow-up question?
-   **Personal:** How do you feel when you have to do this in English?
-5. **Main:** What could go wrong, and how would you repair it?
-   **Personal:** What will you say next time?
+2. **Main:** In this roleplay, when would you use “debt”? Give the exact line.
+   **Personal:** Which frame from the box fits that line?
+3. **Main:** Your partner uses “subscription” in a way you did not expect. How do you respond with “budgeting”?
+   **Personal:** How do you feel when you have to improvise in English?
+4. **Main:** After the roleplay, which word was most useful: “financial goal” or “emergency fund”? Explain with an example from your conversation.
+   **Personal:** What would you say differently next time?
+5. **Main:** Rewrite the scenario so that “value for money” becomes the main problem. How does the conversation change?
+   **Personal:** Which version was more interesting?
 
 Useful frames:
 - When did the debt start?
@@ -297,15 +297,15 @@ Frames: It is likely that… / I suspect…
 
 Synonyms / antonyms: help = assist ≠ hinder · think = believe ≠ doubt · need = require ≠ have · get = obtain ≠ lose · use = employ ≠ waste · show = demonstrate ≠ hide
 
-1. **Main:** What will you save for next year?
+1. **Main:** Use the future prompt “What will you save for next year?” and include “disposable income” and “impulse purchase” in your answer.
    **Personal:** What are you looking forward to?
-2. **Main:** What will you cut?
+2. **Main:** Use “What will you cut?” and include “savings rate”. Then add one condition with “inflation”.
    **Personal:** What might get in the way?
-3. **Main:** What is one thing you will not do next week? Why?
-   **Personal:** Who can help you?
-4. **Main:** Finish the statement: "Next month, I hope ..."
-   **Personal:** How will you feel when you finish?
-5. **Main:** Do you agree or disagree: small plans are better than big plans.
+3. **Main:** What will you avoid next week so that “debt” does not become a problem? Use “subscription” in your reason.
+   **Personal:** Who can help you keep that boundary?
+4. **Main:** Imagine “Saving, Status & Financial Precarity” in five years. Which of these words will still matter: “budgeting”, “financial goal”, “emergency fund”? Why?
+   **Personal:** Which word might disappear?
+5. **Main:** Finish this sentence with “value for money”: “Next month, I hope ... because ...”
    **Personal:** What is your first step?
 
 Model: It is likely that I will cancel two subscriptions and save the difference.
@@ -316,15 +316,15 @@ Name one spending leak and one saving goal.
 
 Synonyms / antonyms: help = assist ≠ hinder · think = believe ≠ doubt · need = require ≠ have · get = obtain ≠ lose · use = employ ≠ waste · show = demonstrate ≠ hide
 
-1. **Main:** Which self-check statement is easiest? Which is hardest?
+1. **Main:** Which of the ten words was easiest to use today: “disposable income”, “impulse purchase”, or “savings rate”? Say a sentence with it.
    **Personal:** How do you feel about your speaking today?
-2. **Main:** What is one sentence you are proud of from today?
+2. **Main:** Which word was hardest: “inflation”, “debt”, or “subscription”? What will you do to remember it?
    **Personal:** What helped you most?
-3. **Main:** Which word or phrase will you keep?
+3. **Main:** Use “budgeting” and “financial goal” in one sentence you are proud of from today.
+   **Personal:** What made that sentence work?
+4. **Main:** Look at the self-check. Which statement can you now do because of “emergency fund”? Which one still needs “value for money”?
    **Personal:** What will you practise before the next session?
-4. **Main:** What will you do differently next time?
-   **Personal:** Who can you practise with?
-5. **Main:** Finish the statement: "Today I learned ..."
+5. **Main:** Finish the statement: “Today I learned ... and I will use “disposable income” when ...”
    **Personal:** What is your one small goal?
 
 Self-check — tick the statements you can do:

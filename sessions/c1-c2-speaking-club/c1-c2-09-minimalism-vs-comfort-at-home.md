@@ -90,16 +90,16 @@ rounds:
     goal: Use ten nuanced items with precision.
     frame: It could be contended that…
     items:
-      - main: 'Which word is more useful for you: "asceticism" or "curation"? Say why.'
-        personal: When did you last use "asceticism" in a real conversation?
-      - main: Use "consumerism" in a true sentence about your week.
-        personal: What makes "consumerism" easy or hard for you to remember?
-      - main: 'Finish the statement: "sentimental value" matters because ...'
-        personal: Who in your life would use "sentimental value" most often?
-      - main: Which two words in this round are easiest to confuse? Explain the difference.
-        personal: Which word would you like to use more confidently?
-      - main: 'Do you agree or disagree: you can learn "aesthetic" without translating it.'
-        personal: What memory or picture helps you remember "aesthetic"?
+      - main: 'In “Minimalism: Philosophy, Aesthetic or Privilege?”, do “asceticism” and “curation” belong in the same category? Use the definitions (“A life of deliberate simplicity.” / “Selecting and arranging things.”) to explain your answer.'
+        personal: Which of the two would you use first in “pitch a minimalism documentary”?
+      - main: Put “consumerism” and “sentimental value” into one sentence about “When is minimalism a philosophy, and when is it a luxury aesthetic”. Then say which word does more work.
+        personal: 'Which word is easier to pronounce: “consumerism” or “sentimental value”?'
+      - main: Explain “aesthetic” without saying the word. Your partner guesses. Then do the same with “functionality”.
+        personal: 'Which definition was harder to explain: “aesthetic” or “functionality”? Why?'
+      - main: The examples are “Abundance can feel overwhelming.” for “abundance” and “Materiality matters in a digital age.” for “materiality”. Which one sounds more like real speech? Replace “sufficiency” with “wellbeing” in one of them and say what changes.
+        personal: What picture or memory helps you remember “abundance”?
+      - main: Choose three words from today that you would need in “Student A is a documentary producer. Student B pitches a film about minimalism. Decide whether to fund it.”. Say why each one matters.
+        personal: Which word from the ten would you like to use more confidently?
   - round: 2
     title: Debate + rhetorical frames
     minutes: 12
@@ -107,62 +107,62 @@ rounds:
     frame: It is worth considering… / One could argue… / The way I see it… / That may be true up to a point, but…
     items:
       - main: When is minimalism a philosophy, and when is it a luxury aesthetic?
-        personal: 'What is your own experience with minimalism: philosophy, aesthetic or privilege??'
-      - main: 'Why is minimalism: philosophy, aesthetic or privilege? important in everyday life?'
-        personal: 'Who do you talk to about minimalism: philosophy, aesthetic or privilege??'
-      - main: 'Do you agree or disagree: Minimalism: Philosophy, Aesthetic or Privilege? is mostly a matter of habit.'
-        personal: Which habit would you like to change?
-      - main: 'Finish the statement: "For me, minimalism: philosophy, aesthetic or privilege? is ..."'
-        personal: 'What would you change about your own minimalism: philosophy, aesthetic or privilege??'
-      - main: 'Discuss this view: "It seems to me that minimalism is only radical when it is about sufficiency, not when it is a costly look." Do you agree?'
-        personal: What is one small thing you could try this week?
+        personal: 'Which word from today helps you answer: “asceticism”, “curation”, or “consumerism”? Use it in your answer.'
+      - main: The model answer is “It seems to me that minimalism is only radical when it is about sufficiency, not when it is a costly look.”. Replace one word in it with “sentimental value” or “aesthetic”. Does the meaning change?
+        personal: Which version sounds more like you?
+      - main: Some people say “It seems to me that minimalism is only radical when it is about sufficiency, not when it is a costly look.”. Which word from today (“functionality” or “abundance”) would you use to challenge or support that view?
+        personal: What would change your mind?
+      - main: 'Tell a short story about “Minimalism: Philosophy, Aesthetic or Privilege?” using “sufficiency”, “materiality”, and “wellbeing”. It can be real or invented.'
+        personal: Which word was hardest to fit into the story?
+      - main: 'Which of the ten words is the most controversial in a discussion about “Minimalism: Philosophy, Aesthetic or Privilege?”? Choose one and explain why.'
+        personal: Who would disagree with you?
   - round: 3
     title: Position choice + concession
     minutes: 10
     goal: Defend a position and concede a point.
     frame: I would favour… / I am inclined to… because… / On balance, … seems preferable because…
     items:
-      - main: 'Which do you prefer: simplicity or abundance? Why?'
-        personal: What does that choice say about your personality?
-      - main: 'Which do you prefer: curate or accumulate? Why?'
-        personal: Has that preference changed in the last five years?
-      - main: 'Which do you prefer: comfort or discipline? Why?'
-        personal: Who in your life would choose differently?
-      - main: 'Finish the statement: "I would choose ... because ..."'
-        personal: What would make you change your mind?
-      - main: 'Do you agree or disagree: Minimalism: Philosophy, Aesthetic or Privilege? is a matter of personal taste.'
-        personal: How would you explain your choice to a friend?
+      - main: 'Which do you prefer: simplicity or abundance? Use “asceticism” and “curation” in your reason.'
+        personal: What would someone who chose the opposite say about “asceticism”?
+      - main: 'Which do you prefer: curate or accumulate? Use “consumerism” in your reason.'
+        personal: Has “consumerism” always been important to you?
+      - main: 'Which do you prefer: comfort or discipline? Use “sentimental value” and “aesthetic” to compare the two sides.'
+        personal: Which side would matter more in “pitch a minimalism documentary”?
+      - main: Rank the three choices by how much “functionality” matters to you. Explain your ranking with “abundance”.
+        personal: What would change your ranking?
+      - main: If you had to give up “sufficiency” or “materiality” for a month, which would you keep? Use “wellbeing” in your answer.
+        personal: What would you miss most?
   - round: 4
     title: Scenario / roleplay
     minutes: 15
     goal: Handle a complex scenario.
     frame: What is the hook?
     items:
-      - main: 'Roleplay: Student A is a documentary producer. Student B pitches a film about minimalism. Decide whether to fund it.'
+      - main: 'Roleplay: Student A is a documentary producer. Student B pitches a film about minimalism. Decide whether to fund it. Before you start, choose two words your character would definitely use from “asceticism”, “curation”, “consumerism”, “sentimental value”. Say why.'
         personal: Have you ever been in a similar situation?
-      - main: What would you say first in this situation?
-        personal: What is easy or difficult for you in this role?
-      - main: Which phrase from the frame box fits best? Why?
-        personal: Which phrase would you really use?
-      - main: How would you ask a follow-up question?
-        personal: How do you feel when you have to do this in English?
-      - main: What could go wrong, and how would you repair it?
-        personal: What will you say next time?
+      - main: In this roleplay, when would you use “aesthetic”? Give the exact line.
+        personal: Which frame from the box fits that line?
+      - main: Your partner uses “functionality” in a way you did not expect. How do you respond with “abundance”?
+        personal: How do you feel when you have to improvise in English?
+      - main: 'After the roleplay, which word was most useful: “sufficiency” or “materiality”? Explain with an example from your conversation.'
+        personal: What would you say differently next time?
+      - main: Rewrite the scenario so that “wellbeing” becomes the main problem. How does the conversation change?
+        personal: Which version was more interesting?
   - round: 5
     title: Projection & implications
     minutes: 8
     goal: Project consequences and implications.
     frame: This may well… / The likely upshot is…
     items:
-      - main: How will consumption change?
+      - main: Use the future prompt “How will consumption change?” and include “asceticism” and “curation” in your answer.
         personal: What are you looking forward to?
-      - main: What will you keep?
+      - main: Use “What will you keep?” and include “consumerism”. Then add one condition with “sentimental value”.
         personal: What might get in the way?
-      - main: What is one thing you will not do next week? Why?
-        personal: Who can help you?
-      - main: 'Finish the statement: "Next month, I hope ..."'
-        personal: How will you feel when you finish?
-      - main: 'Do you agree or disagree: small plans are better than big plans.'
+      - main: What will you avoid next week so that “aesthetic” does not become a problem? Use “functionality” in your reason.
+        personal: Who can help you keep that boundary?
+      - main: 'Imagine “Minimalism: Philosophy, Aesthetic or Privilege?” in five years. Which of these words will still matter: “abundance”, “sufficiency”, “materiality”? Why?'
+        personal: Which word might disappear?
+      - main: 'Finish this sentence with “wellbeing”: “Next month, I hope ... because ...”'
         personal: What is your first step?
   - round: 6
     title: Outro & takeaway
@@ -170,15 +170,15 @@ rounds:
     goal: Refine register and repair one error.
     frame: Name one thing you keep for meaning and one limit of minimalism.
     items:
-      - main: Which self-check statement is easiest? Which is hardest?
+      - main: 'Which of the ten words was easiest to use today: “asceticism”, “curation”, or “consumerism”? Say a sentence with it.'
         personal: How do you feel about your speaking today?
-      - main: What is one sentence you are proud of from today?
+      - main: 'Which word was hardest: “sentimental value”, “aesthetic”, or “functionality”? What will you do to remember it?'
         personal: What helped you most?
-      - main: Which word or phrase will you keep?
+      - main: Use “abundance” and “sufficiency” in one sentence you are proud of from today.
+        personal: What made that sentence work?
+      - main: Look at the self-check. Which statement can you now do because of “materiality”? Which one still needs “wellbeing”?
         personal: What will you practise before the next session?
-      - main: What will you do differently next time?
-        personal: Who can you practise with?
-      - main: 'Finish the statement: "Today I learned ..."'
+      - main: 'Finish the statement: “Today I learned ... and I will use “asceticism” when ...”'
         personal: What is your one small goal?
 mistakes: []
 ---
@@ -214,16 +214,16 @@ Say it: It could be contended that…
 
 Synonyms / antonyms: help = facilitate ≠ obstruct · think = contend ≠ dismiss · need = necessitate ≠ forgo · get = acquire ≠ forfeit · use = utilise ≠ squander · show = illustrate ≠ conceal
 
-1. **Main:** Which word is more useful for you: "asceticism" or "curation"? Say why.
-   **Personal:** When did you last use "asceticism" in a real conversation?
-2. **Main:** Use "consumerism" in a true sentence about your week.
-   **Personal:** What makes "consumerism" easy or hard for you to remember?
-3. **Main:** Finish the statement: "sentimental value" matters because ...
-   **Personal:** Who in your life would use "sentimental value" most often?
-4. **Main:** Which two words in this round are easiest to confuse? Explain the difference.
-   **Personal:** Which word would you like to use more confidently?
-5. **Main:** Do you agree or disagree: you can learn "aesthetic" without translating it.
-   **Personal:** What memory or picture helps you remember "aesthetic"?
+1. **Main:** In “Minimalism: Philosophy, Aesthetic or Privilege?”, do “asceticism” and “curation” belong in the same category? Use the definitions (“A life of deliberate simplicity.” / “Selecting and arranging things.”) to explain your answer.
+   **Personal:** Which of the two would you use first in “pitch a minimalism documentary”?
+2. **Main:** Put “consumerism” and “sentimental value” into one sentence about “When is minimalism a philosophy, and when is it a luxury aesthetic”. Then say which word does more work.
+   **Personal:** Which word is easier to pronounce: “consumerism” or “sentimental value”?
+3. **Main:** Explain “aesthetic” without saying the word. Your partner guesses. Then do the same with “functionality”.
+   **Personal:** Which definition was harder to explain: “aesthetic” or “functionality”? Why?
+4. **Main:** The examples are “Abundance can feel overwhelming.” for “abundance” and “Materiality matters in a digital age.” for “materiality”. Which one sounds more like real speech? Replace “sufficiency” with “wellbeing” in one of them and say what changes.
+   **Personal:** What picture or memory helps you remember “abundance”?
+5. **Main:** Choose three words from today that you would need in “Student A is a documentary producer. Student B pitches a film about minimalism. Decide whether to fund it.”. Say why each one matters.
+   **Personal:** Which word from the ten would you like to use more confidently?
 
 ## Round 2 — Debate + rhetorical frames (12 min)
 
@@ -232,15 +232,15 @@ Frames: It is worth considering… / One could argue… / The way I see it… / 
 Synonyms / antonyms: help = facilitate ≠ obstruct · think = contend ≠ dismiss · need = necessitate ≠ forgo · get = acquire ≠ forfeit · use = utilise ≠ squander · show = illustrate ≠ conceal
 
 1. **Main:** When is minimalism a philosophy, and when is it a luxury aesthetic?
-   **Personal:** What is your own experience with minimalism: philosophy, aesthetic or privilege??
-2. **Main:** Why is minimalism: philosophy, aesthetic or privilege? important in everyday life?
-   **Personal:** Who do you talk to about minimalism: philosophy, aesthetic or privilege??
-3. **Main:** Do you agree or disagree: Minimalism: Philosophy, Aesthetic or Privilege? is mostly a matter of habit.
-   **Personal:** Which habit would you like to change?
-4. **Main:** Finish the statement: "For me, minimalism: philosophy, aesthetic or privilege? is ..."
-   **Personal:** What would you change about your own minimalism: philosophy, aesthetic or privilege??
-5. **Main:** Discuss this view: "It seems to me that minimalism is only radical when it is about sufficiency, not when it is a costly look." Do you agree?
-   **Personal:** What is one small thing you could try this week?
+   **Personal:** Which word from today helps you answer: “asceticism”, “curation”, or “consumerism”? Use it in your answer.
+2. **Main:** The model answer is “It seems to me that minimalism is only radical when it is about sufficiency, not when it is a costly look.”. Replace one word in it with “sentimental value” or “aesthetic”. Does the meaning change?
+   **Personal:** Which version sounds more like you?
+3. **Main:** Some people say “It seems to me that minimalism is only radical when it is about sufficiency, not when it is a costly look.”. Which word from today (“functionality” or “abundance”) would you use to challenge or support that view?
+   **Personal:** What would change your mind?
+4. **Main:** Tell a short story about “Minimalism: Philosophy, Aesthetic or Privilege?” using “sufficiency”, “materiality”, and “wellbeing”. It can be real or invented.
+   **Personal:** Which word was hardest to fit into the story?
+5. **Main:** Which of the ten words is the most controversial in a discussion about “Minimalism: Philosophy, Aesthetic or Privilege?”? Choose one and explain why.
+   **Personal:** Who would disagree with you?
 
 Model: It seems to me that minimalism is only radical when it is about sufficiency, not when it is a costly look.
 
@@ -252,16 +252,16 @@ Frames: I would favour… / I am inclined to… because… / On balance, … see
 
 Synonyms / antonyms: help = facilitate ≠ obstruct · think = contend ≠ dismiss · need = necessitate ≠ forgo · get = acquire ≠ forfeit · use = utilise ≠ squander · show = illustrate ≠ conceal
 
-1. **Main:** Which do you prefer: simplicity or abundance? Why?
-   **Personal:** What does that choice say about your personality?
-2. **Main:** Which do you prefer: curate or accumulate? Why?
-   **Personal:** Has that preference changed in the last five years?
-3. **Main:** Which do you prefer: comfort or discipline? Why?
-   **Personal:** Who in your life would choose differently?
-4. **Main:** Finish the statement: "I would choose ... because ..."
-   **Personal:** What would make you change your mind?
-5. **Main:** Do you agree or disagree: Minimalism: Philosophy, Aesthetic or Privilege? is a matter of personal taste.
-   **Personal:** How would you explain your choice to a friend?
+1. **Main:** Which do you prefer: simplicity or abundance? Use “asceticism” and “curation” in your reason.
+   **Personal:** What would someone who chose the opposite say about “asceticism”?
+2. **Main:** Which do you prefer: curate or accumulate? Use “consumerism” in your reason.
+   **Personal:** Has “consumerism” always been important to you?
+3. **Main:** Which do you prefer: comfort or discipline? Use “sentimental value” and “aesthetic” to compare the two sides.
+   **Personal:** Which side would matter more in “pitch a minimalism documentary”?
+4. **Main:** Rank the three choices by how much “functionality” matters to you. Explain your ranking with “abundance”.
+   **Personal:** What would change your ranking?
+5. **Main:** If you had to give up “sufficiency” or “materiality” for a month, which would you keep? Use “wellbeing” in your answer.
+   **Personal:** What would you miss most?
 
 Example: I am inclined to favour sufficiency, because it is more achievable than perfection.
 
@@ -269,18 +269,18 @@ Quick play: Pitch a deliberately bad policy on Minimalism. The group votes for t
 
 ## Round 4 — Scenario / roleplay: pitch a minimalism documentary (15 min)
 
-Synonyms / antonyms: help = facilitate ≠ obstruct · think = contend ≠ dismiss · need = necessitate ≠ forgo · get = acquire ≠ forfeit · use = utilise ≠ squander · show = illustrate ≠ conceal
+Synonyms / antonyms: use = utilise ≠ squander · problem = predicament ≠ solution · choose = opt for ≠ repudiate · start = initiate ≠ terminate · say = assert ≠ suppress · change = transform ≠ perpetuate
 
-1. **Main:** Roleplay: Student A is a documentary producer. Student B pitches a film about minimalism. Decide whether to fund it.
+1. **Main:** Roleplay: Student A is a documentary producer. Student B pitches a film about minimalism. Decide whether to fund it. Before you start, choose two words your character would definitely use from “asceticism”, “curation”, “consumerism”, “sentimental value”. Say why.
    **Personal:** Have you ever been in a similar situation?
-2. **Main:** What would you say first in this situation?
-   **Personal:** What is easy or difficult for you in this role?
-3. **Main:** Which phrase from the frame box fits best? Why?
-   **Personal:** Which phrase would you really use?
-4. **Main:** How would you ask a follow-up question?
-   **Personal:** How do you feel when you have to do this in English?
-5. **Main:** What could go wrong, and how would you repair it?
-   **Personal:** What will you say next time?
+2. **Main:** In this roleplay, when would you use “aesthetic”? Give the exact line.
+   **Personal:** Which frame from the box fits that line?
+3. **Main:** Your partner uses “functionality” in a way you did not expect. How do you respond with “abundance”?
+   **Personal:** How do you feel when you have to improvise in English?
+4. **Main:** After the roleplay, which word was most useful: “sufficiency” or “materiality”? Explain with an example from your conversation.
+   **Personal:** What would you say differently next time?
+5. **Main:** Rewrite the scenario so that “wellbeing” becomes the main problem. How does the conversation change?
+   **Personal:** Which version was more interesting?
 
 Useful frames:
 - What is the hook?
@@ -295,17 +295,17 @@ Host script: Model one position (2 min). Breakout rooms of 2–3 (5 min). Swap r
 
 Frames: This may well… / The likely upshot is…
 
-Synonyms / antonyms: help = facilitate ≠ obstruct · think = contend ≠ dismiss · need = necessitate ≠ forgo · get = acquire ≠ forfeit · use = utilise ≠ squander · show = illustrate ≠ conceal
+Synonyms / antonyms: help = facilitate ≠ obstruct · get = acquire ≠ forfeit · use = utilise ≠ squander · problem = predicament ≠ solution · change = transform ≠ perpetuate
 
-1. **Main:** How will consumption change?
+1. **Main:** Use the future prompt “How will consumption change?” and include “asceticism” and “curation” in your answer.
    **Personal:** What are you looking forward to?
-2. **Main:** What will you keep?
+2. **Main:** Use “What will you keep?” and include “consumerism”. Then add one condition with “sentimental value”.
    **Personal:** What might get in the way?
-3. **Main:** What is one thing you will not do next week? Why?
-   **Personal:** Who can help you?
-4. **Main:** Finish the statement: "Next month, I hope ..."
-   **Personal:** How will you feel when you finish?
-5. **Main:** Do you agree or disagree: small plans are better than big plans.
+3. **Main:** What will you avoid next week so that “aesthetic” does not become a problem? Use “functionality” in your reason.
+   **Personal:** Who can help you keep that boundary?
+4. **Main:** Imagine “Minimalism: Philosophy, Aesthetic or Privilege?” in five years. Which of these words will still matter: “abundance”, “sufficiency”, “materiality”? Why?
+   **Personal:** Which word might disappear?
+5. **Main:** Finish this sentence with “wellbeing”: “Next month, I hope ... because ...”
    **Personal:** What is your first step?
 
 Model: The likely upshot is that repair and reuse will become status symbols.
@@ -316,15 +316,15 @@ Name one thing you keep for meaning and one limit of minimalism.
 
 Synonyms / antonyms: help = facilitate ≠ obstruct · think = contend ≠ dismiss · need = necessitate ≠ forgo · get = acquire ≠ forfeit · use = utilise ≠ squander · show = illustrate ≠ conceal
 
-1. **Main:** Which self-check statement is easiest? Which is hardest?
+1. **Main:** Which of the ten words was easiest to use today: “asceticism”, “curation”, or “consumerism”? Say a sentence with it.
    **Personal:** How do you feel about your speaking today?
-2. **Main:** What is one sentence you are proud of from today?
+2. **Main:** Which word was hardest: “sentimental value”, “aesthetic”, or “functionality”? What will you do to remember it?
    **Personal:** What helped you most?
-3. **Main:** Which word or phrase will you keep?
+3. **Main:** Use “abundance” and “sufficiency” in one sentence you are proud of from today.
+   **Personal:** What made that sentence work?
+4. **Main:** Look at the self-check. Which statement can you now do because of “materiality”? Which one still needs “wellbeing”?
    **Personal:** What will you practise before the next session?
-4. **Main:** What will you do differently next time?
-   **Personal:** Who can you practise with?
-5. **Main:** Finish the statement: "Today I learned ..."
+5. **Main:** Finish the statement: “Today I learned ... and I will use “asceticism” when ...”
    **Personal:** What is your one small goal?
 
 Self-check — tick the statements you can do:

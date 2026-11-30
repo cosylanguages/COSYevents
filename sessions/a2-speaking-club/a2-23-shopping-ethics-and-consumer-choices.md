@@ -90,16 +90,16 @@ rounds:
     goal: Use ten key words in short sentences.
     frame: I usually buy… / I would pay more for…
     items:
-      - main: 'Which word is more useful for you: "ethical" or "local"? Say why.'
-        personal: When did you last use "ethical" in a real conversation?
-      - main: Use "fair trade" in a true sentence about your week.
-        personal: What makes "fair trade" easy or hard for you to remember?
-      - main: 'Finish the statement: "packaging" matters because ...'
-        personal: Who in your life would use "packaging" most often?
-      - main: Which two words in this round are easiest to confuse? Explain the difference.
-        personal: Which word would you like to use more confidently?
-      - main: 'Do you agree or disagree: you can learn "waste" without translating it.'
-        personal: What memory or picture helps you remember "waste"?
+      - main: In “Price, Quality & Ethical Shopping”, do “ethical” and “local” belong in the same category? Use the definitions (“Morally right.” / “From the area.”) to explain your answer.
+        personal: Which of the two would you use first in “choose a product”?
+      - main: Put “fair trade” and “packaging” into one sentence about “How much do shoppers really care about ethics”. Then say which word does more work.
+        personal: 'Which word is easier to pronounce: “fair trade” or “packaging”?'
+      - main: Explain “waste” without saying the word. Your partner guesses. Then do the same with “second-hand”.
+        personal: 'Which definition was harder to explain: “waste” or “second-hand”? Why?'
+      - main: The examples are “The quality is excellent.” for “quality” and “I do not follow brands.” for “brand”. Which one sounds more like real speech? Replace “cheap” with “choice” in one of them and say what changes.
+        personal: What picture or memory helps you remember “quality”?
+      - main: Choose three words from today that you would need in “Student A wants to buy a jacket. Student B asks questions about price, quality and ethics.”. Say why each one matters.
+        personal: Which word from the ten would you like to use more confidently?
   - round: 2
     title: Discussion + opinion frames
     minutes: 10
@@ -107,62 +107,62 @@ rounds:
     frame: In my opinion… / I think… because… / For me… / I agree because…
     items:
       - main: How much do shoppers really care about ethics?
-        personal: What is your own experience with price, quality & ethical shopping?
-      - main: Why is price, quality & ethical shopping important in everyday life?
-        personal: Who do you talk to about price, quality & ethical shopping?
-      - main: 'Do you agree or disagree: Price, Quality & Ethical Shopping is mostly a matter of habit.'
-        personal: Which habit would you like to change?
-      - main: 'Finish the statement: "For me, price, quality & ethical shopping is ..."'
-        personal: What would you change about your own price, quality & ethical shopping?
-      - main: 'Discuss this view: "The way I see it, more shoppers care, but price is still the biggest factor." Do you agree?'
-        personal: What is one small thing you could try this week?
+        personal: 'Which word from today helps you answer: “ethical”, “local”, or “fair trade”? Use it in your answer.'
+      - main: The model answer is “The way I see it, more shoppers care, but price is still the biggest factor.”. Replace one word in it with “packaging” or “waste”. Does the meaning change?
+        personal: Which version sounds more like you?
+      - main: Some people say “The way I see it, more shoppers care, but price is still the biggest factor.”. Which word from today (“second-hand” or “quality”) would you use to challenge or support that view?
+        personal: What would change your mind?
+      - main: Tell a short story about “Price, Quality & Ethical Shopping” using “cheap”, “brand”, and “choice”. It can be real or invented.
+        personal: Which word was hardest to fit into the story?
+      - main: Which of the ten words is the most controversial in a discussion about “Price, Quality & Ethical Shopping”? Choose one and explain why.
+        personal: Who would disagree with you?
   - round: 3
     title: This or that + preference frames
     minutes: 10
     goal: Compare two options and choose.
     frame: I would rather… / I prefer… because… / … is better for me because…
     items:
-      - main: 'Which do you prefer: buy local or buy cheap? Why?'
-        personal: What does that choice say about your personality?
-      - main: 'Which do you prefer: new or second-hand? Why?'
-        personal: Has that preference changed in the last five years?
-      - main: 'Which do you prefer: pay more for quality or pay less? Why?'
-        personal: Who in your life would choose differently?
-      - main: 'Finish the statement: "I would choose ... because ..."'
-        personal: What would make you change your mind?
-      - main: 'Do you agree or disagree: Price, Quality & Ethical Shopping is a matter of personal taste.'
-        personal: How would you explain your choice to a friend?
+      - main: 'Which do you prefer: buy local or buy cheap? Use “ethical” and “local” in your reason.'
+        personal: What would someone who chose the opposite say about “ethical”?
+      - main: 'Which do you prefer: new or second-hand? Use “fair trade” in your reason.'
+        personal: Has “fair trade” always been important to you?
+      - main: 'Which do you prefer: pay more for quality or pay less? Use “packaging” and “waste” to compare the two sides.'
+        personal: Which side would matter more in “choose a product”?
+      - main: Rank the three choices by how much “second-hand” matters to you. Explain your ranking with “quality”.
+        personal: What would change your ranking?
+      - main: If you had to give up “cheap” or “brand” for a month, which would you keep? Use “choice” in your answer.
+        personal: What would you miss most?
   - round: 4
     title: Real-life task
     minutes: 15
     goal: Complete a practical everyday task.
     frame: Where was it made?
     items:
-      - main: 'Roleplay: Student A wants to buy a jacket. Student B asks questions about price, quality and ethics.'
+      - main: 'Roleplay: Student A wants to buy a jacket. Student B asks questions about price, quality and ethics. Before you start, choose two words your character would definitely use from “ethical”, “local”, “fair trade”, “packaging”. Say why.'
         personal: Have you ever been in a similar situation?
-      - main: What would you say first in this situation?
-        personal: What is easy or difficult for you in this role?
-      - main: Which phrase from the frame box fits best? Why?
-        personal: Which phrase would you really use?
-      - main: How would you ask a follow-up question?
-        personal: How do you feel when you have to do this in English?
-      - main: What could go wrong, and how would you repair it?
-        personal: What will you say next time?
+      - main: In this roleplay, when would you use “waste”? Give the exact line.
+        personal: Which frame from the box fits that line?
+      - main: Your partner uses “second-hand” in a way you did not expect. How do you respond with “quality”?
+        personal: How do you feel when you have to improvise in English?
+      - main: 'After the roleplay, which word was most useful: “cheap” or “brand”? Explain with an example from your conversation.'
+        personal: What would you say differently next time?
+      - main: Rewrite the scenario so that “choice” becomes the main problem. How does the conversation change?
+        personal: Which version was more interesting?
   - round: 5
     title: Plans & predictions
     minutes: 8
     goal: Talk about plans and predictions.
     frame: Next month I am going to… / I will buy…
     items:
-      - main: What will you buy more ethically next month?
+      - main: Use the future prompt “What will you buy more ethically next month?” and include “ethical” and “local” in your answer.
         personal: What are you looking forward to?
-      - main: How?
+      - main: Use “How?” and include “fair trade”. Then add one condition with “packaging”.
         personal: What might get in the way?
-      - main: What is one thing you will not do next week? Why?
-        personal: Who can help you?
-      - main: 'Finish the statement: "Next month, I hope ..."'
-        personal: How will you feel when you finish?
-      - main: 'Do you agree or disagree: small plans are better than big plans.'
+      - main: What will you avoid next week so that “waste” does not become a problem? Use “second-hand” in your reason.
+        personal: Who can help you keep that boundary?
+      - main: 'Imagine “Price, Quality & Ethical Shopping” in five years. Which of these words will still matter: “quality”, “cheap”, “brand”? Why?'
+        personal: Which word might disappear?
+      - main: 'Finish this sentence with “choice”: “Next month, I hope ... because ...”'
         personal: What is your first step?
   - round: 6
     title: Outro & takeaway
@@ -170,15 +170,15 @@ rounds:
     goal: Review one phrase and one next step.
     frame: Say one shopping word and one ethical choice you will make.
     items:
-      - main: Which self-check statement is easiest? Which is hardest?
+      - main: 'Which of the ten words was easiest to use today: “ethical”, “local”, or “fair trade”? Say a sentence with it.'
         personal: How do you feel about your speaking today?
-      - main: What is one sentence you are proud of from today?
+      - main: 'Which word was hardest: “packaging”, “waste”, or “second-hand”? What will you do to remember it?'
         personal: What helped you most?
-      - main: Which word or phrase will you keep?
+      - main: Use “quality” and “cheap” in one sentence you are proud of from today.
+        personal: What made that sentence work?
+      - main: Look at the self-check. Which statement can you now do because of “brand”? Which one still needs “choice”?
         personal: What will you practise before the next session?
-      - main: What will you do differently next time?
-        personal: Who can you practise with?
-      - main: 'Finish the statement: "Today I learned ..."'
+      - main: 'Finish the statement: “Today I learned ... and I will use “ethical” when ...”'
         personal: What is your one small goal?
 mistakes: []
 ---
@@ -212,31 +212,31 @@ Warm-up: Do you think about where a product comes from before you buy it?
 
 Say it: I usually buy… / I would pay more for…
 
-1. **Main:** Which word is more useful for you: "ethical" or "local"? Say why.
-   **Personal:** When did you last use "ethical" in a real conversation?
-2. **Main:** Use "fair trade" in a true sentence about your week.
-   **Personal:** What makes "fair trade" easy or hard for you to remember?
-3. **Main:** Finish the statement: "packaging" matters because ...
-   **Personal:** Who in your life would use "packaging" most often?
-4. **Main:** Which two words in this round are easiest to confuse? Explain the difference.
-   **Personal:** Which word would you like to use more confidently?
-5. **Main:** Do you agree or disagree: you can learn "waste" without translating it.
-   **Personal:** What memory or picture helps you remember "waste"?
+1. **Main:** In “Price, Quality & Ethical Shopping”, do “ethical” and “local” belong in the same category? Use the definitions (“Morally right.” / “From the area.”) to explain your answer.
+   **Personal:** Which of the two would you use first in “choose a product”?
+2. **Main:** Put “fair trade” and “packaging” into one sentence about “How much do shoppers really care about ethics”. Then say which word does more work.
+   **Personal:** Which word is easier to pronounce: “fair trade” or “packaging”?
+3. **Main:** Explain “waste” without saying the word. Your partner guesses. Then do the same with “second-hand”.
+   **Personal:** Which definition was harder to explain: “waste” or “second-hand”? Why?
+4. **Main:** The examples are “The quality is excellent.” for “quality” and “I do not follow brands.” for “brand”. Which one sounds more like real speech? Replace “cheap” with “choice” in one of them and say what changes.
+   **Personal:** What picture or memory helps you remember “quality”?
+5. **Main:** Choose three words from today that you would need in “Student A wants to buy a jacket. Student B asks questions about price, quality and ethics.”. Say why each one matters.
+   **Personal:** Which word from the ten would you like to use more confidently?
 
 ## Round 2 — Discussion + opinion frames (10 min)
 
 Frames: In my opinion… / I think… because… / For me… / I agree because…
 
 1. **Main:** How much do shoppers really care about ethics?
-   **Personal:** What is your own experience with price, quality & ethical shopping?
-2. **Main:** Why is price, quality & ethical shopping important in everyday life?
-   **Personal:** Who do you talk to about price, quality & ethical shopping?
-3. **Main:** Do you agree or disagree: Price, Quality & Ethical Shopping is mostly a matter of habit.
-   **Personal:** Which habit would you like to change?
-4. **Main:** Finish the statement: "For me, price, quality & ethical shopping is ..."
-   **Personal:** What would you change about your own price, quality & ethical shopping?
-5. **Main:** Discuss this view: "The way I see it, more shoppers care, but price is still the biggest factor." Do you agree?
-   **Personal:** What is one small thing you could try this week?
+   **Personal:** Which word from today helps you answer: “ethical”, “local”, or “fair trade”? Use it in your answer.
+2. **Main:** The model answer is “The way I see it, more shoppers care, but price is still the biggest factor.”. Replace one word in it with “packaging” or “waste”. Does the meaning change?
+   **Personal:** Which version sounds more like you?
+3. **Main:** Some people say “The way I see it, more shoppers care, but price is still the biggest factor.”. Which word from today (“second-hand” or “quality”) would you use to challenge or support that view?
+   **Personal:** What would change your mind?
+4. **Main:** Tell a short story about “Price, Quality & Ethical Shopping” using “cheap”, “brand”, and “choice”. It can be real or invented.
+   **Personal:** Which word was hardest to fit into the story?
+5. **Main:** Which of the ten words is the most controversial in a discussion about “Price, Quality & Ethical Shopping”? Choose one and explain why.
+   **Personal:** Who would disagree with you?
 
 Model: The way I see it, more shoppers care, but price is still the biggest factor.
 
@@ -246,16 +246,16 @@ Care note: Personal stories are optional. You can pass or use a fictional exampl
 
 Frames: I would rather… / I prefer… because… / … is better for me because…
 
-1. **Main:** Which do you prefer: buy local or buy cheap? Why?
-   **Personal:** What does that choice say about your personality?
-2. **Main:** Which do you prefer: new or second-hand? Why?
-   **Personal:** Has that preference changed in the last five years?
-3. **Main:** Which do you prefer: pay more for quality or pay less? Why?
-   **Personal:** Who in your life would choose differently?
-4. **Main:** Finish the statement: "I would choose ... because ..."
-   **Personal:** What would make you change your mind?
-5. **Main:** Do you agree or disagree: Price, Quality & Ethical Shopping is a matter of personal taste.
-   **Personal:** How would you explain your choice to a friend?
+1. **Main:** Which do you prefer: buy local or buy cheap? Use “ethical” and “local” in your reason.
+   **Personal:** What would someone who chose the opposite say about “ethical”?
+2. **Main:** Which do you prefer: new or second-hand? Use “fair trade” in your reason.
+   **Personal:** Has “fair trade” always been important to you?
+3. **Main:** Which do you prefer: pay more for quality or pay less? Use “packaging” and “waste” to compare the two sides.
+   **Personal:** Which side would matter more in “choose a product”?
+4. **Main:** Rank the three choices by how much “second-hand” matters to you. Explain your ranking with “quality”.
+   **Personal:** What would change your ranking?
+5. **Main:** If you had to give up “cheap” or “brand” for a month, which would you keep? Use “choice” in your answer.
+   **Personal:** What would you miss most?
 
 Example: I would rather pay more for quality because it lasts longer.
 
@@ -263,16 +263,16 @@ Quick play: Rank the three options. Then try to change your partner's order.
 
 ## Round 4 — Real-life task: choose a product (15 min)
 
-1. **Main:** Roleplay: Student A wants to buy a jacket. Student B asks questions about price, quality and ethics.
+1. **Main:** Roleplay: Student A wants to buy a jacket. Student B asks questions about price, quality and ethics. Before you start, choose two words your character would definitely use from “ethical”, “local”, “fair trade”, “packaging”. Say why.
    **Personal:** Have you ever been in a similar situation?
-2. **Main:** What would you say first in this situation?
-   **Personal:** What is easy or difficult for you in this role?
-3. **Main:** Which phrase from the frame box fits best? Why?
-   **Personal:** Which phrase would you really use?
-4. **Main:** How would you ask a follow-up question?
-   **Personal:** How do you feel when you have to do this in English?
-5. **Main:** What could go wrong, and how would you repair it?
-   **Personal:** What will you say next time?
+2. **Main:** In this roleplay, when would you use “waste”? Give the exact line.
+   **Personal:** Which frame from the box fits that line?
+3. **Main:** Your partner uses “second-hand” in a way you did not expect. How do you respond with “quality”?
+   **Personal:** How do you feel when you have to improvise in English?
+4. **Main:** After the roleplay, which word was most useful: “cheap” or “brand”? Explain with an example from your conversation.
+   **Personal:** What would you say differently next time?
+5. **Main:** Rewrite the scenario so that “choice” becomes the main problem. How does the conversation change?
+   **Personal:** Which version was more interesting?
 
 Useful frames:
 - Where was it made?
@@ -286,15 +286,15 @@ Host script: Show the model with one pair (2 min). Breakout rooms of 2 (5 min). 
 
 Frames: Next month I am going to… / I will buy…
 
-1. **Main:** What will you buy more ethically next month?
+1. **Main:** Use the future prompt “What will you buy more ethically next month?” and include “ethical” and “local” in your answer.
    **Personal:** What are you looking forward to?
-2. **Main:** How?
+2. **Main:** Use “How?” and include “fair trade”. Then add one condition with “packaging”.
    **Personal:** What might get in the way?
-3. **Main:** What is one thing you will not do next week? Why?
-   **Personal:** Who can help you?
-4. **Main:** Finish the statement: "Next month, I hope ..."
-   **Personal:** How will you feel when you finish?
-5. **Main:** Do you agree or disagree: small plans are better than big plans.
+3. **Main:** What will you avoid next week so that “waste” does not become a problem? Use “second-hand” in your reason.
+   **Personal:** Who can help you keep that boundary?
+4. **Main:** Imagine “Price, Quality & Ethical Shopping” in five years. Which of these words will still matter: “quality”, “cheap”, “brand”? Why?
+   **Personal:** Which word might disappear?
+5. **Main:** Finish this sentence with “choice”: “Next month, I hope ... because ...”
    **Personal:** What is your first step?
 
 Model: Next month I am going to buy second-hand clothes.
@@ -303,15 +303,15 @@ Model: Next month I am going to buy second-hand clothes.
 
 Say one shopping word and one ethical choice you will make.
 
-1. **Main:** Which self-check statement is easiest? Which is hardest?
+1. **Main:** Which of the ten words was easiest to use today: “ethical”, “local”, or “fair trade”? Say a sentence with it.
    **Personal:** How do you feel about your speaking today?
-2. **Main:** What is one sentence you are proud of from today?
+2. **Main:** Which word was hardest: “packaging”, “waste”, or “second-hand”? What will you do to remember it?
    **Personal:** What helped you most?
-3. **Main:** Which word or phrase will you keep?
+3. **Main:** Use “quality” and “cheap” in one sentence you are proud of from today.
+   **Personal:** What made that sentence work?
+4. **Main:** Look at the self-check. Which statement can you now do because of “brand”? Which one still needs “choice”?
    **Personal:** What will you practise before the next session?
-4. **Main:** What will you do differently next time?
-   **Personal:** Who can you practise with?
-5. **Main:** Finish the statement: "Today I learned ..."
+5. **Main:** Finish the statement: “Today I learned ... and I will use “ethical” when ...”
    **Personal:** What is your one small goal?
 
 Self-check — tick the statements you can do:

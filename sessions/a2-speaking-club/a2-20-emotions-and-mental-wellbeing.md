@@ -90,16 +90,16 @@ rounds:
     goal: Use ten key words in short sentences.
     frame: I feel… because…
     items:
-      - main: 'Which word is more useful for you: "stress" or "anxious"? Say why.'
-        personal: When did you last use "stress" in a real conversation?
-      - main: Use "calm" in a true sentence about your week.
-        personal: What makes "calm" easy or hard for you to remember?
-      - main: 'Finish the statement: "mood" matters because ...'
-        personal: Who in your life would use "mood" most often?
-      - main: Which two words in this round are easiest to confuse? Explain the difference.
-        personal: Which word would you like to use more confidently?
-      - main: 'Do you agree or disagree: you can learn "support" without translating it.'
-        personal: What memory or picture helps you remember "support"?
+      - main: In “Stress, Calm & Talking It Through”, do “stress” and “anxious” belong in the same category? Use the definitions (“Worry from pressure.” / “Worried and nervous.”) to explain your answer.
+        personal: Which of the two would you use first in “coach a stressed friend”?
+      - main: Put “calm” and “mood” into one sentence about “How comfortable are you talking about stress at work”. Then say which word does more work.
+        personal: 'Which word is easier to pronounce: “calm” or “mood”?'
+      - main: Explain “support” without saying the word. Your partner guesses. Then do the same with “lonely”.
+        personal: 'Which definition was harder to explain: “support” or “lonely”? Why?'
+      - main: The examples are “I am grateful for my family.” for “grateful” and “Breathe slowly and relax.” for “breathe”. Which one sounds more like real speech? Replace “pressure” with “balance” in one of them and say what changes.
+        personal: What picture or memory helps you remember “grateful”?
+      - main: Choose three words from today that you would need in “Student A is a friend. Student B is stressed. Listen and give simple advice.”. Say why each one matters.
+        personal: Which word from the ten would you like to use more confidently?
   - round: 2
     title: Discussion + opinion frames
     minutes: 10
@@ -107,62 +107,62 @@ rounds:
     frame: In my opinion… / I think… because… / For me… / I agree because…
     items:
       - main: How comfortable are you talking about stress at work?
-        personal: What is your own experience with stress, calm & talking it through?
-      - main: Why is stress, calm & talking it through important in everyday life?
-        personal: Who do you talk to about stress, calm & talking it through?
-      - main: 'Do you agree or disagree: Stress, Calm & Talking It Through is mostly a matter of habit.'
-        personal: Which habit would you like to change?
-      - main: 'Finish the statement: "For me, stress, calm & talking it through is ..."'
-        personal: What would you change about your own stress, calm & talking it through?
-      - main: 'Discuss this view: "For me, it is important to talk about stress because silence makes it worse." Do you agree?'
-        personal: What is one small thing you could try this week?
+        personal: 'Which word from today helps you answer: “stress”, “anxious”, or “calm”? Use it in your answer.'
+      - main: The model answer is “For me, it is important to talk about stress because silence makes it worse.”. Replace one word in it with “mood” or “support”. Does the meaning change?
+        personal: Which version sounds more like you?
+      - main: Some people say “For me, it is important to talk about stress because silence makes it worse.”. Which word from today (“lonely” or “grateful”) would you use to challenge or support that view?
+        personal: What would change your mind?
+      - main: Tell a short story about “Stress, Calm & Talking It Through” using “pressure”, “breathe”, and “balance”. It can be real or invented.
+        personal: Which word was hardest to fit into the story?
+      - main: Which of the ten words is the most controversial in a discussion about “Stress, Calm & Talking It Through”? Choose one and explain why.
+        personal: Who would disagree with you?
   - round: 3
     title: This or that + preference frames
     minutes: 10
     goal: Compare two options and choose.
     frame: I would rather… / I prefer… because… / … is better for me because…
     items:
-      - main: 'Which do you prefer: talk about feelings or keep them private? Why?'
-        personal: What does that choice say about your personality?
-      - main: 'Which do you prefer: ask for help or solve it alone? Why?'
-        personal: Has that preference changed in the last five years?
-      - main: 'Which do you prefer: exercise or rest? Why?'
-        personal: Who in your life would choose differently?
-      - main: 'Finish the statement: "I would choose ... because ..."'
-        personal: What would make you change your mind?
-      - main: 'Do you agree or disagree: Stress, Calm & Talking It Through is a matter of personal taste.'
-        personal: How would you explain your choice to a friend?
+      - main: 'Which do you prefer: talk about feelings or keep them private? Use “stress” and “anxious” in your reason.'
+        personal: What would someone who chose the opposite say about “stress”?
+      - main: 'Which do you prefer: ask for help or solve it alone? Use “calm” in your reason.'
+        personal: Has “calm” always been important to you?
+      - main: 'Which do you prefer: exercise or rest? Use “mood” and “support” to compare the two sides.'
+        personal: Which side would matter more in “coach a stressed friend”?
+      - main: Rank the three choices by how much “lonely” matters to you. Explain your ranking with “grateful”.
+        personal: What would change your ranking?
+      - main: If you had to give up “pressure” or “breathe” for a month, which would you keep? Use “balance” in your answer.
+        personal: What would you miss most?
   - round: 4
     title: Real-life task
     minutes: 15
     goal: Complete a practical everyday task.
     frame: What is making you stressed?
     items:
-      - main: 'Roleplay: Student A is a friend. Student B is stressed. Listen and give simple advice.'
+      - main: 'Roleplay: Student A is a friend. Student B is stressed. Listen and give simple advice. Before you start, choose two words your character would definitely use from “stress”, “anxious”, “calm”, “mood”. Say why.'
         personal: Have you ever been in a similar situation?
-      - main: What would you say first in this situation?
-        personal: What is easy or difficult for you in this role?
-      - main: Which phrase from the frame box fits best? Why?
-        personal: Which phrase would you really use?
-      - main: How would you ask a follow-up question?
-        personal: How do you feel when you have to do this in English?
-      - main: What could go wrong, and how would you repair it?
-        personal: What will you say next time?
+      - main: In this roleplay, when would you use “support”? Give the exact line.
+        personal: Which frame from the box fits that line?
+      - main: Your partner uses “lonely” in a way you did not expect. How do you respond with “grateful”?
+        personal: How do you feel when you have to improvise in English?
+      - main: 'After the roleplay, which word was most useful: “pressure” or “breathe”? Explain with an example from your conversation.'
+        personal: What would you say differently next time?
+      - main: Rewrite the scenario so that “balance” becomes the main problem. How does the conversation change?
+        personal: Which version was more interesting?
   - round: 5
     title: Plans & predictions
     minutes: 8
     goal: Talk about plans and predictions.
     frame: Tomorrow I am going to… / I will try…
     items:
-      - main: What will you do tomorrow to feel calmer?
+      - main: Use the future prompt “What will you do tomorrow to feel calmer?” and include “stress” and “anxious” in your answer.
         personal: What are you looking forward to?
-      - main: Who will you talk to?
+      - main: Use “Who will you talk to?” and include “calm”. Then add one condition with “mood”.
         personal: What might get in the way?
-      - main: What is one thing you will not do next week? Why?
-        personal: Who can help you?
-      - main: 'Finish the statement: "Next month, I hope ..."'
-        personal: How will you feel when you finish?
-      - main: 'Do you agree or disagree: small plans are better than big plans.'
+      - main: What will you avoid next week so that “support” does not become a problem? Use “lonely” in your reason.
+        personal: Who can help you keep that boundary?
+      - main: 'Imagine “Stress, Calm & Talking It Through” in five years. Which of these words will still matter: “grateful”, “pressure”, “breathe”? Why?'
+        personal: Which word might disappear?
+      - main: 'Finish this sentence with “balance”: “Next month, I hope ... because ...”'
         personal: What is your first step?
   - round: 6
     title: Outro & takeaway
@@ -170,15 +170,15 @@ rounds:
     goal: Review one phrase and one next step.
     frame: Say one feeling word and one thing that helps you feel calm.
     items:
-      - main: Which self-check statement is easiest? Which is hardest?
+      - main: 'Which of the ten words was easiest to use today: “stress”, “anxious”, or “calm”? Say a sentence with it.'
         personal: How do you feel about your speaking today?
-      - main: What is one sentence you are proud of from today?
+      - main: 'Which word was hardest: “mood”, “support”, or “lonely”? What will you do to remember it?'
         personal: What helped you most?
-      - main: Which word or phrase will you keep?
+      - main: Use “grateful” and “pressure” in one sentence you are proud of from today.
+        personal: What made that sentence work?
+      - main: Look at the self-check. Which statement can you now do because of “breathe”? Which one still needs “balance”?
         personal: What will you practise before the next session?
-      - main: What will you do differently next time?
-        personal: Who can you practise with?
-      - main: 'Finish the statement: "Today I learned ..."'
+      - main: 'Finish the statement: “Today I learned ... and I will use “stress” when ...”'
         personal: What is your one small goal?
 mistakes: []
 ---
@@ -212,31 +212,31 @@ Warm-up: How are you feeling today, in one word?
 
 Say it: I feel… because…
 
-1. **Main:** Which word is more useful for you: "stress" or "anxious"? Say why.
-   **Personal:** When did you last use "stress" in a real conversation?
-2. **Main:** Use "calm" in a true sentence about your week.
-   **Personal:** What makes "calm" easy or hard for you to remember?
-3. **Main:** Finish the statement: "mood" matters because ...
-   **Personal:** Who in your life would use "mood" most often?
-4. **Main:** Which two words in this round are easiest to confuse? Explain the difference.
-   **Personal:** Which word would you like to use more confidently?
-5. **Main:** Do you agree or disagree: you can learn "support" without translating it.
-   **Personal:** What memory or picture helps you remember "support"?
+1. **Main:** In “Stress, Calm & Talking It Through”, do “stress” and “anxious” belong in the same category? Use the definitions (“Worry from pressure.” / “Worried and nervous.”) to explain your answer.
+   **Personal:** Which of the two would you use first in “coach a stressed friend”?
+2. **Main:** Put “calm” and “mood” into one sentence about “How comfortable are you talking about stress at work”. Then say which word does more work.
+   **Personal:** Which word is easier to pronounce: “calm” or “mood”?
+3. **Main:** Explain “support” without saying the word. Your partner guesses. Then do the same with “lonely”.
+   **Personal:** Which definition was harder to explain: “support” or “lonely”? Why?
+4. **Main:** The examples are “I am grateful for my family.” for “grateful” and “Breathe slowly and relax.” for “breathe”. Which one sounds more like real speech? Replace “pressure” with “balance” in one of them and say what changes.
+   **Personal:** What picture or memory helps you remember “grateful”?
+5. **Main:** Choose three words from today that you would need in “Student A is a friend. Student B is stressed. Listen and give simple advice.”. Say why each one matters.
+   **Personal:** Which word from the ten would you like to use more confidently?
 
 ## Round 2 — Discussion + opinion frames (10 min)
 
 Frames: In my opinion… / I think… because… / For me… / I agree because…
 
 1. **Main:** How comfortable are you talking about stress at work?
-   **Personal:** What is your own experience with stress, calm & talking it through?
-2. **Main:** Why is stress, calm & talking it through important in everyday life?
-   **Personal:** Who do you talk to about stress, calm & talking it through?
-3. **Main:** Do you agree or disagree: Stress, Calm & Talking It Through is mostly a matter of habit.
-   **Personal:** Which habit would you like to change?
-4. **Main:** Finish the statement: "For me, stress, calm & talking it through is ..."
-   **Personal:** What would you change about your own stress, calm & talking it through?
-5. **Main:** Discuss this view: "For me, it is important to talk about stress because silence makes it worse." Do you agree?
-   **Personal:** What is one small thing you could try this week?
+   **Personal:** Which word from today helps you answer: “stress”, “anxious”, or “calm”? Use it in your answer.
+2. **Main:** The model answer is “For me, it is important to talk about stress because silence makes it worse.”. Replace one word in it with “mood” or “support”. Does the meaning change?
+   **Personal:** Which version sounds more like you?
+3. **Main:** Some people say “For me, it is important to talk about stress because silence makes it worse.”. Which word from today (“lonely” or “grateful”) would you use to challenge or support that view?
+   **Personal:** What would change your mind?
+4. **Main:** Tell a short story about “Stress, Calm & Talking It Through” using “pressure”, “breathe”, and “balance”. It can be real or invented.
+   **Personal:** Which word was hardest to fit into the story?
+5. **Main:** Which of the ten words is the most controversial in a discussion about “Stress, Calm & Talking It Through”? Choose one and explain why.
+   **Personal:** Who would disagree with you?
 
 Model: For me, it is important to talk about stress because silence makes it worse.
 
@@ -246,16 +246,16 @@ Care note: Personal stories are optional. You can pass or use a fictional exampl
 
 Frames: I would rather… / I prefer… because… / … is better for me because…
 
-1. **Main:** Which do you prefer: talk about feelings or keep them private? Why?
-   **Personal:** What does that choice say about your personality?
-2. **Main:** Which do you prefer: ask for help or solve it alone? Why?
-   **Personal:** Has that preference changed in the last five years?
-3. **Main:** Which do you prefer: exercise or rest? Why?
-   **Personal:** Who in your life would choose differently?
-4. **Main:** Finish the statement: "I would choose ... because ..."
-   **Personal:** What would make you change your mind?
-5. **Main:** Do you agree or disagree: Stress, Calm & Talking It Through is a matter of personal taste.
-   **Personal:** How would you explain your choice to a friend?
+1. **Main:** Which do you prefer: talk about feelings or keep them private? Use “stress” and “anxious” in your reason.
+   **Personal:** What would someone who chose the opposite say about “stress”?
+2. **Main:** Which do you prefer: ask for help or solve it alone? Use “calm” in your reason.
+   **Personal:** Has “calm” always been important to you?
+3. **Main:** Which do you prefer: exercise or rest? Use “mood” and “support” to compare the two sides.
+   **Personal:** Which side would matter more in “coach a stressed friend”?
+4. **Main:** Rank the three choices by how much “lonely” matters to you. Explain your ranking with “grateful”.
+   **Personal:** What would change your ranking?
+5. **Main:** If you had to give up “pressure” or “breathe” for a month, which would you keep? Use “balance” in your answer.
+   **Personal:** What would you miss most?
 
 Example: I would rather talk to a friend than keep my feelings private.
 
@@ -263,16 +263,16 @@ Quick play: Story chain: start a story about Stress, Calm & Talking It Through. 
 
 ## Round 4 — Real-life task: coach a stressed friend (15 min)
 
-1. **Main:** Roleplay: Student A is a friend. Student B is stressed. Listen and give simple advice.
+1. **Main:** Roleplay: Student A is a friend. Student B is stressed. Listen and give simple advice. Before you start, choose two words your character would definitely use from “stress”, “anxious”, “calm”, “mood”. Say why.
    **Personal:** Have you ever been in a similar situation?
-2. **Main:** What would you say first in this situation?
-   **Personal:** What is easy or difficult for you in this role?
-3. **Main:** Which phrase from the frame box fits best? Why?
-   **Personal:** Which phrase would you really use?
-4. **Main:** How would you ask a follow-up question?
-   **Personal:** How do you feel when you have to do this in English?
-5. **Main:** What could go wrong, and how would you repair it?
-   **Personal:** What will you say next time?
+2. **Main:** In this roleplay, when would you use “support”? Give the exact line.
+   **Personal:** Which frame from the box fits that line?
+3. **Main:** Your partner uses “lonely” in a way you did not expect. How do you respond with “grateful”?
+   **Personal:** How do you feel when you have to improvise in English?
+4. **Main:** After the roleplay, which word was most useful: “pressure” or “breathe”? Explain with an example from your conversation.
+   **Personal:** What would you say differently next time?
+5. **Main:** Rewrite the scenario so that “balance” becomes the main problem. How does the conversation change?
+   **Personal:** Which version was more interesting?
 
 Useful frames:
 - What is making you stressed?
@@ -287,15 +287,15 @@ Host script: Show the model with one pair (2 min). Breakout rooms of 2 (5 min). 
 
 Frames: Tomorrow I am going to… / I will try…
 
-1. **Main:** What will you do tomorrow to feel calmer?
+1. **Main:** Use the future prompt “What will you do tomorrow to feel calmer?” and include “stress” and “anxious” in your answer.
    **Personal:** What are you looking forward to?
-2. **Main:** Who will you talk to?
+2. **Main:** Use “Who will you talk to?” and include “calm”. Then add one condition with “mood”.
    **Personal:** What might get in the way?
-3. **Main:** What is one thing you will not do next week? Why?
-   **Personal:** Who can help you?
-4. **Main:** Finish the statement: "Next month, I hope ..."
-   **Personal:** How will you feel when you finish?
-5. **Main:** Do you agree or disagree: small plans are better than big plans.
+3. **Main:** What will you avoid next week so that “support” does not become a problem? Use “lonely” in your reason.
+   **Personal:** Who can help you keep that boundary?
+4. **Main:** Imagine “Stress, Calm & Talking It Through” in five years. Which of these words will still matter: “grateful”, “pressure”, “breathe”? Why?
+   **Personal:** Which word might disappear?
+5. **Main:** Finish this sentence with “balance”: “Next month, I hope ... because ...”
    **Personal:** What is your first step?
 
 Model: Tomorrow I am going to take a walk and call a friend.
@@ -304,15 +304,15 @@ Model: Tomorrow I am going to take a walk and call a friend.
 
 Say one feeling word and one thing that helps you feel calm.
 
-1. **Main:** Which self-check statement is easiest? Which is hardest?
+1. **Main:** Which of the ten words was easiest to use today: “stress”, “anxious”, or “calm”? Say a sentence with it.
    **Personal:** How do you feel about your speaking today?
-2. **Main:** What is one sentence you are proud of from today?
+2. **Main:** Which word was hardest: “mood”, “support”, or “lonely”? What will you do to remember it?
    **Personal:** What helped you most?
-3. **Main:** Which word or phrase will you keep?
+3. **Main:** Use “grateful” and “pressure” in one sentence you are proud of from today.
+   **Personal:** What made that sentence work?
+4. **Main:** Look at the self-check. Which statement can you now do because of “breathe”? Which one still needs “balance”?
    **Personal:** What will you practise before the next session?
-4. **Main:** What will you do differently next time?
-   **Personal:** Who can you practise with?
-5. **Main:** Finish the statement: "Today I learned ..."
+5. **Main:** Finish the statement: “Today I learned ... and I will use “stress” when ...”
    **Personal:** What is your one small goal?
 
 Self-check — tick the statements you can do:

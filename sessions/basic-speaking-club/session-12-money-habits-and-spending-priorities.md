@@ -90,16 +90,16 @@ rounds:
     goal: Recognise and say ten core words.
     frame: It is five euros. / I pay by card.
     items:
-      - main: 'Which word is more useful for you: "money" or "price"? Say why.'
-        personal: When did you last use "money" in a real conversation?
-      - main: Use "cheap" in a true sentence about your week.
-        personal: What makes "cheap" easy or hard for you to remember?
-      - main: 'Finish the statement: "expensive" matters because ...'
-        personal: Who in your life would use "expensive" most often?
-      - main: Which two words in this round are easiest to confuse? Explain the difference.
-        personal: Which word would you like to use more confidently?
-      - main: 'Do you agree or disagree: you can learn "pay" without translating it.'
-        personal: What memory or picture helps you remember "pay"?
+      - main: In “Money Habits & Spending Priorities”, do “money” and “price” belong in the same category? Use the definitions (“What you pay with.” / “How much something costs.”) to explain your answer.
+        personal: Which of the two would you use first in “pay in a shop”?
+      - main: Put “cheap” and “expensive” into one sentence about “How easy is it to save money where you live? What makes it hard”. Then say which word does more work.
+        personal: 'Which word is easier to pronounce: “cheap” or “expensive”?'
+      - main: Explain “pay” without saying the word. Your partner guesses. Then do the same with “card”.
+        personal: 'Which definition was harder to explain: “pay” or “card”? Why?'
+      - main: The examples are “I have cash.” for “cash” and “I spend too much on coffee.” for “spend”. Which one sounds more like real speech? Replace “save” with “bank” in one of them and say what changes.
+        personal: What picture or memory helps you remember “cash”?
+      - main: Choose three words from today that you would need in “Student A works in a shop. Student B buys one thing and pays.”. Say why each one matters.
+        personal: Which word from the ten would you like to use more confidently?
   - round: 2
     title: Discussion + opinion chunks
     minutes: 10
@@ -107,62 +107,62 @@ rounds:
     frame: I think… / For me… / It is good. / It is bad.
     items:
       - main: How easy is it to save money where you live? What makes it hard?
-        personal: What is your own experience with money habits & spending priorities?
-      - main: Why is money habits & spending priorities important in everyday life?
-        personal: Who do you talk to about money habits & spending priorities?
-      - main: 'Do you agree or disagree: Money Habits & Spending Priorities is mostly a matter of habit.'
-        personal: Which habit would you like to change?
-      - main: 'Finish the statement: "For me, money habits & spending priorities is ..."'
-        personal: What would you change about your own money habits & spending priorities?
-      - main: 'Discuss this view: "In my opinion, it is difficult because the city is expensive." Do you agree?'
-        personal: What is one small thing you could try this week?
+        personal: 'Which word from today helps you answer: “money”, “price”, or “cheap”? Use it in your answer.'
+      - main: The model answer is “In my opinion, it is difficult because the city is expensive.”. Replace one word in it with “expensive” or “pay”. Does the meaning change?
+        personal: Which version sounds more like you?
+      - main: Some people say “In my opinion, it is difficult because the city is expensive.”. Which word from today (“card” or “cash”) would you use to challenge or support that view?
+        personal: What would change your mind?
+      - main: Tell a short story about “Money Habits & Spending Priorities” using “save”, “spend”, and “bank”. It can be real or invented.
+        personal: Which word was hardest to fit into the story?
+      - main: Which of the ten words is the most controversial in a discussion about “Money Habits & Spending Priorities”? Choose one and explain why.
+        personal: Who would disagree with you?
   - round: 3
     title: This or that + preference chunks
     minutes: 8
     goal: Choose between two options and say why.
     frame: I prefer… / I like [A] more than [B]. / [A] is better for me.
     items:
-      - main: 'Which do you prefer: pay by card or pay cash? Why?'
-        personal: What does that choice say about your personality?
-      - main: 'Which do you prefer: save the money or spend it? Why?'
-        personal: Has that preference changed in the last five years?
-      - main: 'Which do you prefer: buy the cheap one or buy the good one? Why?'
-        personal: Who in your life would choose differently?
-      - main: 'Finish the statement: "I would choose ... because ..."'
-        personal: What would make you change your mind?
-      - main: 'Do you agree or disagree: Money Habits & Spending Priorities is a matter of personal taste.'
-        personal: How would you explain your choice to a friend?
+      - main: 'Which do you prefer: pay by card or pay cash? Use “money” and “price” in your reason.'
+        personal: What would someone who chose the opposite say about “money”?
+      - main: 'Which do you prefer: save the money or spend it? Use “cheap” in your reason.'
+        personal: Has “cheap” always been important to you?
+      - main: 'Which do you prefer: buy the cheap one or buy the good one? Use “expensive” and “pay” to compare the two sides.'
+        personal: Which side would matter more in “pay in a shop”?
+      - main: Rank the three choices by how much “card” matters to you. Explain your ranking with “cash”.
+        personal: What would change your ranking?
+      - main: If you had to give up “save” or “spend” for a month, which would you keep? Use “bank” in your answer.
+        personal: What would you miss most?
   - round: 4
     title: Real-life mini-action
     minutes: 15
     goal: Complete a short real-life exchange.
     frame: Hello. How much is this?
     items:
-      - main: 'Roleplay: Student A works in a shop. Student B buys one thing and pays.'
+      - main: 'Roleplay: Student A works in a shop. Student B buys one thing and pays. Before you start, choose two words your character would definitely use from “money”, “price”, “cheap”, “expensive”. Say why.'
         personal: Have you ever been in a similar situation?
-      - main: What would you say first in this situation?
-        personal: What is easy or difficult for you in this role?
-      - main: Which phrase from the frame box fits best? Why?
-        personal: Which phrase would you really use?
-      - main: How would you ask a follow-up question?
-        personal: How do you feel when you have to do this in English?
-      - main: What could go wrong, and how would you repair it?
-        personal: What will you say next time?
+      - main: In this roleplay, when would you use “pay”? Give the exact line.
+        personal: Which frame from the box fits that line?
+      - main: Your partner uses “card” in a way you did not expect. How do you respond with “cash”?
+        personal: How do you feel when you have to improvise in English?
+      - main: 'After the roleplay, which word was most useful: “save” or “spend”? Explain with an example from your conversation.'
+        personal: What would you say differently next time?
+      - main: Rewrite the scenario so that “bank” becomes the main problem. How does the conversation change?
+        personal: Which version was more interesting?
   - round: 5
     title: Looking ahead
     minutes: 8
     goal: Say one simple plan.
     frame: Next month, I will… / This year, I want to…
     items:
-      - main: What will you save for next month?
+      - main: Use the future prompt “What will you save for next month?” and include “money” and “price” in your answer.
         personal: What are you looking forward to?
-      - main: What do you want to buy this year?
+      - main: Use “What do you want to buy this year?” and include “cheap”. Then add one condition with “expensive”.
         personal: What might get in the way?
-      - main: What is one thing you will not do next week? Why?
-        personal: Who can help you?
-      - main: 'Finish the statement: "Next month, I hope ..."'
-        personal: How will you feel when you finish?
-      - main: 'Do you agree or disagree: small plans are better than big plans.'
+      - main: What will you avoid next week so that “pay” does not become a problem? Use “card” in your reason.
+        personal: Who can help you keep that boundary?
+      - main: 'Imagine “Money Habits & Spending Priorities” in five years. Which of these words will still matter: “cash”, “save”, “spend”? Why?'
+        personal: Which word might disappear?
+      - main: 'Finish this sentence with “bank”: “Next month, I hope ... because ...”'
         personal: What is your first step?
   - round: 6
     title: Outro & takeaway
@@ -170,15 +170,15 @@ rounds:
     goal: Keep one word and one small goal.
     frame: One word + one thing you will not buy this month.
     items:
-      - main: Which self-check statement is easiest? Which is hardest?
+      - main: 'Which of the ten words was easiest to use today: “money”, “price”, or “cheap”? Say a sentence with it.'
         personal: How do you feel about your speaking today?
-      - main: What is one sentence you are proud of from today?
+      - main: 'Which word was hardest: “expensive”, “pay”, or “card”? What will you do to remember it?'
         personal: What helped you most?
-      - main: Which word or phrase will you keep?
+      - main: Use “cash” and “save” in one sentence you are proud of from today.
+        personal: What made that sentence work?
+      - main: Look at the self-check. Which statement can you now do because of “spend”? Which one still needs “bank”?
         personal: What will you practise before the next session?
-      - main: What will you do differently next time?
-        personal: Who can you practise with?
-      - main: 'Finish the statement: "Today I learned ..."'
+      - main: 'Finish the statement: “Today I learned ... and I will use “money” when ...”'
         personal: What is your one small goal?
 mistakes: []
 ---
@@ -212,31 +212,31 @@ Warm-up: Take out a coin or a note. Say how much it is.
 
 Say it: It is five euros. / I pay by card.
 
-1. **Main:** Which word is more useful for you: "money" or "price"? Say why.
-   **Personal:** When did you last use "money" in a real conversation?
-2. **Main:** Use "cheap" in a true sentence about your week.
-   **Personal:** What makes "cheap" easy or hard for you to remember?
-3. **Main:** Finish the statement: "expensive" matters because ...
-   **Personal:** Who in your life would use "expensive" most often?
-4. **Main:** Which two words in this round are easiest to confuse? Explain the difference.
-   **Personal:** Which word would you like to use more confidently?
-5. **Main:** Do you agree or disagree: you can learn "pay" without translating it.
-   **Personal:** What memory or picture helps you remember "pay"?
+1. **Main:** In “Money Habits & Spending Priorities”, do “money” and “price” belong in the same category? Use the definitions (“What you pay with.” / “How much something costs.”) to explain your answer.
+   **Personal:** Which of the two would you use first in “pay in a shop”?
+2. **Main:** Put “cheap” and “expensive” into one sentence about “How easy is it to save money where you live? What makes it hard”. Then say which word does more work.
+   **Personal:** Which word is easier to pronounce: “cheap” or “expensive”?
+3. **Main:** Explain “pay” without saying the word. Your partner guesses. Then do the same with “card”.
+   **Personal:** Which definition was harder to explain: “pay” or “card”? Why?
+4. **Main:** The examples are “I have cash.” for “cash” and “I spend too much on coffee.” for “spend”. Which one sounds more like real speech? Replace “save” with “bank” in one of them and say what changes.
+   **Personal:** What picture or memory helps you remember “cash”?
+5. **Main:** Choose three words from today that you would need in “Student A works in a shop. Student B buys one thing and pays.”. Say why each one matters.
+   **Personal:** Which word from the ten would you like to use more confidently?
 
 ## Round 2 — Discussion + opinion chunks (10 min)
 
 Frames: I think… / For me… / It is good. / It is bad.
 
 1. **Main:** How easy is it to save money where you live? What makes it hard?
-   **Personal:** What is your own experience with money habits & spending priorities?
-2. **Main:** Why is money habits & spending priorities important in everyday life?
-   **Personal:** Who do you talk to about money habits & spending priorities?
-3. **Main:** Do you agree or disagree: Money Habits & Spending Priorities is mostly a matter of habit.
-   **Personal:** Which habit would you like to change?
-4. **Main:** Finish the statement: "For me, money habits & spending priorities is ..."
-   **Personal:** What would you change about your own money habits & spending priorities?
-5. **Main:** Discuss this view: "In my opinion, it is difficult because the city is expensive." Do you agree?
-   **Personal:** What is one small thing you could try this week?
+   **Personal:** Which word from today helps you answer: “money”, “price”, or “cheap”? Use it in your answer.
+2. **Main:** The model answer is “In my opinion, it is difficult because the city is expensive.”. Replace one word in it with “expensive” or “pay”. Does the meaning change?
+   **Personal:** Which version sounds more like you?
+3. **Main:** Some people say “In my opinion, it is difficult because the city is expensive.”. Which word from today (“card” or “cash”) would you use to challenge or support that view?
+   **Personal:** What would change your mind?
+4. **Main:** Tell a short story about “Money Habits & Spending Priorities” using “save”, “spend”, and “bank”. It can be real or invented.
+   **Personal:** Which word was hardest to fit into the story?
+5. **Main:** Which of the ten words is the most controversial in a discussion about “Money Habits & Spending Priorities”? Choose one and explain why.
+   **Personal:** Who would disagree with you?
 
 Model: In my opinion, it is difficult because the city is expensive.
 
@@ -246,16 +246,16 @@ Care note: Personal stories are optional. You can pass or use a fictional exampl
 
 Frames: I prefer… / I like [A] more than [B]. / [A] is better for me.
 
-1. **Main:** Which do you prefer: pay by card or pay cash? Why?
-   **Personal:** What does that choice say about your personality?
-2. **Main:** Which do you prefer: save the money or spend it? Why?
-   **Personal:** Has that preference changed in the last five years?
-3. **Main:** Which do you prefer: buy the cheap one or buy the good one? Why?
-   **Personal:** Who in your life would choose differently?
-4. **Main:** Finish the statement: "I would choose ... because ..."
-   **Personal:** What would make you change your mind?
-5. **Main:** Do you agree or disagree: Money Habits & Spending Priorities is a matter of personal taste.
-   **Personal:** How would you explain your choice to a friend?
+1. **Main:** Which do you prefer: pay by card or pay cash? Use “money” and “price” in your reason.
+   **Personal:** What would someone who chose the opposite say about “money”?
+2. **Main:** Which do you prefer: save the money or spend it? Use “cheap” in your reason.
+   **Personal:** Has “cheap” always been important to you?
+3. **Main:** Which do you prefer: buy the cheap one or buy the good one? Use “expensive” and “pay” to compare the two sides.
+   **Personal:** Which side would matter more in “pay in a shop”?
+4. **Main:** Rank the three choices by how much “card” matters to you. Explain your ranking with “cash”.
+   **Personal:** What would change your ranking?
+5. **Main:** If you had to give up “save” or “spend” for a month, which would you keep? Use “bank” in your answer.
+   **Personal:** What would you miss most?
 
 Example: I prefer cash because I spend less.
 
@@ -263,16 +263,16 @@ Quick play: Play 'guess the word': mime one of the ten words. Your partner has 3
 
 ## Round 4 — Real-life mini-action: pay in a shop (15 min)
 
-1. **Main:** Roleplay: Student A works in a shop. Student B buys one thing and pays.
+1. **Main:** Roleplay: Student A works in a shop. Student B buys one thing and pays. Before you start, choose two words your character would definitely use from “money”, “price”, “cheap”, “expensive”. Say why.
    **Personal:** Have you ever been in a similar situation?
-2. **Main:** What would you say first in this situation?
-   **Personal:** What is easy or difficult for you in this role?
-3. **Main:** Which phrase from the frame box fits best? Why?
-   **Personal:** Which phrase would you really use?
-4. **Main:** How would you ask a follow-up question?
-   **Personal:** How do you feel when you have to do this in English?
-5. **Main:** What could go wrong, and how would you repair it?
-   **Personal:** What will you say next time?
+2. **Main:** In this roleplay, when would you use “pay”? Give the exact line.
+   **Personal:** Which frame from the box fits that line?
+3. **Main:** Your partner uses “card” in a way you did not expect. How do you respond with “cash”?
+   **Personal:** How do you feel when you have to improvise in English?
+4. **Main:** After the roleplay, which word was most useful: “save” or “spend”? Explain with an example from your conversation.
+   **Personal:** What would you say differently next time?
+5. **Main:** Rewrite the scenario so that “bank” becomes the main problem. How does the conversation change?
+   **Personal:** Which version was more interesting?
 
 Useful frames:
 - Hello. How much is this?
@@ -288,15 +288,15 @@ Host script: Show the model with one pair (2 min). Breakout rooms of 2 (5 min). 
 
 Frames: Next month, I will… / This year, I want to…
 
-1. **Main:** What will you save for next month?
+1. **Main:** Use the future prompt “What will you save for next month?” and include “money” and “price” in your answer.
    **Personal:** What are you looking forward to?
-2. **Main:** What do you want to buy this year?
+2. **Main:** Use “What do you want to buy this year?” and include “cheap”. Then add one condition with “expensive”.
    **Personal:** What might get in the way?
-3. **Main:** What is one thing you will not do next week? Why?
-   **Personal:** Who can help you?
-4. **Main:** Finish the statement: "Next month, I hope ..."
-   **Personal:** How will you feel when you finish?
-5. **Main:** Do you agree or disagree: small plans are better than big plans.
+3. **Main:** What will you avoid next week so that “pay” does not become a problem? Use “card” in your reason.
+   **Personal:** Who can help you keep that boundary?
+4. **Main:** Imagine “Money Habits & Spending Priorities” in five years. Which of these words will still matter: “cash”, “save”, “spend”? Why?
+   **Personal:** Which word might disappear?
+5. **Main:** Finish this sentence with “bank”: “Next month, I hope ... because ...”
    **Personal:** What is your first step?
 
 Model: Next month I will save fifty euros for a new phone.
@@ -305,15 +305,15 @@ Model: Next month I will save fifty euros for a new phone.
 
 One word + one thing you will not buy this month.
 
-1. **Main:** Which self-check statement is easiest? Which is hardest?
+1. **Main:** Which of the ten words was easiest to use today: “money”, “price”, or “cheap”? Say a sentence with it.
    **Personal:** How do you feel about your speaking today?
-2. **Main:** What is one sentence you are proud of from today?
+2. **Main:** Which word was hardest: “expensive”, “pay”, or “card”? What will you do to remember it?
    **Personal:** What helped you most?
-3. **Main:** Which word or phrase will you keep?
+3. **Main:** Use “cash” and “save” in one sentence you are proud of from today.
+   **Personal:** What made that sentence work?
+4. **Main:** Look at the self-check. Which statement can you now do because of “spend”? Which one still needs “bank”?
    **Personal:** What will you practise before the next session?
-4. **Main:** What will you do differently next time?
-   **Personal:** Who can you practise with?
-5. **Main:** Finish the statement: "Today I learned ..."
+5. **Main:** Finish the statement: “Today I learned ... and I will use “money” when ...”
    **Personal:** What is your one small goal?
 
 Self-check — tick the statements you can do:

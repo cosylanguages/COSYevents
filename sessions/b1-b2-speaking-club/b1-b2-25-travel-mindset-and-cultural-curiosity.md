@@ -90,16 +90,16 @@ rounds:
     goal: Use ten target words accurately.
     frame: A traveller… while a tourist…
     items:
-      - main: 'Which word is more useful for you: "mass tourism" or "cultural appropriation"? Say why.'
-        personal: When did you last use "mass tourism" in a real conversation?
-      - main: Use "authenticity" in a true sentence about your week.
-        personal: What makes "authenticity" easy or hard for you to remember?
-      - main: 'Finish the statement: "eco-tourism" matters because ...'
-        personal: Who in your life would use "eco-tourism" most often?
-      - main: Which two words in this round are easiest to confuse? Explain the difference.
-        personal: Which word would you like to use more confidently?
-      - main: 'Do you agree or disagree: you can learn "local economy" without translating it.'
-        personal: What memory or picture helps you remember "local economy"?
+      - main: In “Tourism, Authenticity & the Host Community”, do “mass tourism” and “cultural appropriation” belong in the same category? Use the definitions (“Very large numbers of tourists.” / “Using another culture without respect.”) to explain your answer.
+        personal: Which of the two would you use first in “plan a responsible trip”?
+      - main: Put “authenticity” and “eco-tourism” into one sentence about “How can tourism be a force for good”. Then say which word does more work.
+        personal: 'Which word is easier to pronounce: “authenticity” or “eco-tourism”?'
+      - main: Explain “local economy” without saying the word. Your partner guesses. Then do the same with “language barrier”.
+        personal: 'Which definition was harder to explain: “local economy” or “language barrier”? Why?'
+      - main: The examples are “Cultural relativism requires humility.” for “cultural relativism” and “A homestay teaches more than a hotel.” for “homestay”. Which one sounds more like real speech? Replace “souvenir” with “responsible travel” in one of them and say what changes.
+        personal: What picture or memory helps you remember “cultural relativism”?
+      - main: Choose three words from today that you would need in “Student A is planning a trip. Student B is a local guide. Agree on three responsible choices.”. Say why each one matters.
+        personal: Which word from the ten would you like to use more confidently?
   - round: 2
     title: Discussion + hedging language
     minutes: 12
@@ -107,62 +107,62 @@ rounds:
     frame: From my point of view… / It seems to me… / I would argue that… / I take your point, but…
     items:
       - main: How can tourism be a force for good?
-        personal: What is your own experience with tourism, authenticity & the host community?
-      - main: Why is tourism, authenticity & the host community important in everyday life?
-        personal: Who do you talk to about tourism, authenticity & the host community?
-      - main: 'Do you agree or disagree: Tourism, Authenticity & the Host Community is mostly a matter of habit.'
-        personal: Which habit would you like to change?
-      - main: 'Finish the statement: "For me, tourism, authenticity & the host community is ..."'
-        personal: What would you change about your own tourism, authenticity & the host community?
-      - main: 'Discuss this view: "It strikes me that tourism can fund conservation and local jobs, but only if it is managed and the money stays local." Do you agree?'
-        personal: What is one small thing you could try this week?
+        personal: 'Which word from today helps you answer: “mass tourism”, “cultural appropriation”, or “authenticity”? Use it in your answer.'
+      - main: The model answer is “It strikes me that tourism can fund conservation and local jobs, but only if it is managed and the money stays local.”. Replace one word in it with “eco-tourism” or “local economy”. Does the meaning change?
+        personal: Which version sounds more like you?
+      - main: Some people say “It strikes me that tourism can fund conservation and local jobs, but only if it is managed and the money stays local.”. Which word from today (“language barrier” or “cultural relativism”) would you use to challenge or support that view?
+        personal: What would change your mind?
+      - main: Tell a short story about “Tourism, Authenticity & the Host Community” using “souvenir”, “homestay”, and “responsible travel”. It can be real or invented.
+        personal: Which word was hardest to fit into the story?
+      - main: Which of the ten words is the most controversial in a discussion about “Tourism, Authenticity & the Host Community”? Choose one and explain why.
+        personal: Who would disagree with you?
   - round: 3
     title: Dilemma + stance frames
     minutes: 10
     goal: Take a stance on a dilemma.
     frame: I would opt for… / I lean towards… because… / … appeals to me because…
     items:
-      - main: 'Which do you prefer: more tourism or fewer visitors? Why?'
-        personal: What does that choice say about your personality?
-      - main: 'Which do you prefer: hotels or homestays? Why?'
-        personal: Has that preference changed in the last five years?
-      - main: 'Which do you prefer: authentic experiences or comfortable ones? Why?'
-        personal: Who in your life would choose differently?
-      - main: 'Finish the statement: "I would choose ... because ..."'
-        personal: What would make you change your mind?
-      - main: 'Do you agree or disagree: Tourism, Authenticity & the Host Community is a matter of personal taste.'
-        personal: How would you explain your choice to a friend?
+      - main: 'Which do you prefer: more tourism or fewer visitors? Use “mass tourism” and “cultural appropriation” in your reason.'
+        personal: What would someone who chose the opposite say about “mass tourism”?
+      - main: 'Which do you prefer: hotels or homestays? Use “authenticity” in your reason.'
+        personal: Has “authenticity” always been important to you?
+      - main: 'Which do you prefer: authentic experiences or comfortable ones? Use “eco-tourism” and “local economy” to compare the two sides.'
+        personal: Which side would matter more in “plan a responsible trip”?
+      - main: Rank the three choices by how much “language barrier” matters to you. Explain your ranking with “cultural relativism”.
+        personal: What would change your ranking?
+      - main: If you had to give up “souvenir” or “homestay” for a month, which would you keep? Use “responsible travel” in your answer.
+        personal: What would you miss most?
   - round: 4
     title: Scenario task
     minutes: 15
     goal: Negotiate a realistic scenario.
     frame: Where does the money go?
     items:
-      - main: 'Roleplay: Student A is planning a trip. Student B is a local guide. Agree on three responsible choices.'
+      - main: 'Roleplay: Student A is planning a trip. Student B is a local guide. Agree on three responsible choices. Before you start, choose two words your character would definitely use from “mass tourism”, “cultural appropriation”, “authenticity”, “eco-tourism”. Say why.'
         personal: Have you ever been in a similar situation?
-      - main: What would you say first in this situation?
-        personal: What is easy or difficult for you in this role?
-      - main: Which phrase from the frame box fits best? Why?
-        personal: Which phrase would you really use?
-      - main: How would you ask a follow-up question?
-        personal: How do you feel when you have to do this in English?
-      - main: What could go wrong, and how would you repair it?
-        personal: What will you say next time?
+      - main: In this roleplay, when would you use “local economy”? Give the exact line.
+        personal: Which frame from the box fits that line?
+      - main: Your partner uses “language barrier” in a way you did not expect. How do you respond with “cultural relativism”?
+        personal: How do you feel when you have to improvise in English?
+      - main: 'After the roleplay, which word was most useful: “souvenir” or “homestay”? Explain with an example from your conversation.'
+        personal: What would you say differently next time?
+      - main: Rewrite the scenario so that “responsible travel” becomes the main problem. How does the conversation change?
+        personal: Which version was more interesting?
   - round: 5
     title: Speculation & projection
     minutes: 8
     goal: Speculate about causes and effects.
     frame: I suspect… / It is likely that…
     items:
-      - main: Where will you travel next?
+      - main: Use the future prompt “Where will you travel next?” and include “mass tourism” and “cultural appropriation” in your answer.
         personal: What are you looking forward to?
-      - main: How will you travel responsibly?
+      - main: Use “How will you travel responsibly?” and include “authenticity”. Then add one condition with “eco-tourism”.
         personal: What might get in the way?
-      - main: What is one thing you will not do next week? Why?
-        personal: Who can help you?
-      - main: 'Finish the statement: "Next month, I hope ..."'
-        personal: How will you feel when you finish?
-      - main: 'Do you agree or disagree: small plans are better than big plans.'
+      - main: What will you avoid next week so that “local economy” does not become a problem? Use “language barrier” in your reason.
+        personal: Who can help you keep that boundary?
+      - main: 'Imagine “Tourism, Authenticity & the Host Community” in five years. Which of these words will still matter: “cultural relativism”, “souvenir”, “homestay”? Why?'
+        personal: Which word might disappear?
+      - main: 'Finish this sentence with “responsible travel”: “Next month, I hope ... because ...”'
         personal: What is your first step?
   - round: 6
     title: Outro & takeaway
@@ -170,15 +170,15 @@ rounds:
     goal: Consolidate one structure and one correction.
     frame: Name one benefit and one danger of tourism.
     items:
-      - main: Which self-check statement is easiest? Which is hardest?
+      - main: 'Which of the ten words was easiest to use today: “mass tourism”, “cultural appropriation”, or “authenticity”? Say a sentence with it.'
         personal: How do you feel about your speaking today?
-      - main: What is one sentence you are proud of from today?
+      - main: 'Which word was hardest: “eco-tourism”, “local economy”, or “language barrier”? What will you do to remember it?'
         personal: What helped you most?
-      - main: Which word or phrase will you keep?
+      - main: Use “cultural relativism” and “souvenir” in one sentence you are proud of from today.
+        personal: What made that sentence work?
+      - main: Look at the self-check. Which statement can you now do because of “homestay”? Which one still needs “responsible travel”?
         personal: What will you practise before the next session?
-      - main: What will you do differently next time?
-        personal: Who can you practise with?
-      - main: 'Finish the statement: "Today I learned ..."'
+      - main: 'Finish the statement: “Today I learned ... and I will use “mass tourism” when ...”'
         personal: What is your one small goal?
 mistakes: []
 ---
@@ -214,16 +214,16 @@ Say it: A traveller… while a tourist…
 
 Synonyms / antonyms: help = assist ≠ hinder · think = believe ≠ doubt · need = require ≠ have · get = obtain ≠ lose · use = employ ≠ waste · show = demonstrate ≠ hide
 
-1. **Main:** Which word is more useful for you: "mass tourism" or "cultural appropriation"? Say why.
-   **Personal:** When did you last use "mass tourism" in a real conversation?
-2. **Main:** Use "authenticity" in a true sentence about your week.
-   **Personal:** What makes "authenticity" easy or hard for you to remember?
-3. **Main:** Finish the statement: "eco-tourism" matters because ...
-   **Personal:** Who in your life would use "eco-tourism" most often?
-4. **Main:** Which two words in this round are easiest to confuse? Explain the difference.
-   **Personal:** Which word would you like to use more confidently?
-5. **Main:** Do you agree or disagree: you can learn "local economy" without translating it.
-   **Personal:** What memory or picture helps you remember "local economy"?
+1. **Main:** In “Tourism, Authenticity & the Host Community”, do “mass tourism” and “cultural appropriation” belong in the same category? Use the definitions (“Very large numbers of tourists.” / “Using another culture without respect.”) to explain your answer.
+   **Personal:** Which of the two would you use first in “plan a responsible trip”?
+2. **Main:** Put “authenticity” and “eco-tourism” into one sentence about “How can tourism be a force for good”. Then say which word does more work.
+   **Personal:** Which word is easier to pronounce: “authenticity” or “eco-tourism”?
+3. **Main:** Explain “local economy” without saying the word. Your partner guesses. Then do the same with “language barrier”.
+   **Personal:** Which definition was harder to explain: “local economy” or “language barrier”? Why?
+4. **Main:** The examples are “Cultural relativism requires humility.” for “cultural relativism” and “A homestay teaches more than a hotel.” for “homestay”. Which one sounds more like real speech? Replace “souvenir” with “responsible travel” in one of them and say what changes.
+   **Personal:** What picture or memory helps you remember “cultural relativism”?
+5. **Main:** Choose three words from today that you would need in “Student A is planning a trip. Student B is a local guide. Agree on three responsible choices.”. Say why each one matters.
+   **Personal:** Which word from the ten would you like to use more confidently?
 
 ## Round 2 — Discussion + hedging language (12 min)
 
@@ -232,15 +232,15 @@ Frames: From my point of view… / It seems to me… / I would argue that… / I
 Synonyms / antonyms: help = assist ≠ hinder · think = believe ≠ doubt · need = require ≠ have · get = obtain ≠ lose · use = employ ≠ waste · show = demonstrate ≠ hide
 
 1. **Main:** How can tourism be a force for good?
-   **Personal:** What is your own experience with tourism, authenticity & the host community?
-2. **Main:** Why is tourism, authenticity & the host community important in everyday life?
-   **Personal:** Who do you talk to about tourism, authenticity & the host community?
-3. **Main:** Do you agree or disagree: Tourism, Authenticity & the Host Community is mostly a matter of habit.
-   **Personal:** Which habit would you like to change?
-4. **Main:** Finish the statement: "For me, tourism, authenticity & the host community is ..."
-   **Personal:** What would you change about your own tourism, authenticity & the host community?
-5. **Main:** Discuss this view: "It strikes me that tourism can fund conservation and local jobs, but only if it is managed and the money stays local." Do you agree?
-   **Personal:** What is one small thing you could try this week?
+   **Personal:** Which word from today helps you answer: “mass tourism”, “cultural appropriation”, or “authenticity”? Use it in your answer.
+2. **Main:** The model answer is “It strikes me that tourism can fund conservation and local jobs, but only if it is managed and the money stays local.”. Replace one word in it with “eco-tourism” or “local economy”. Does the meaning change?
+   **Personal:** Which version sounds more like you?
+3. **Main:** Some people say “It strikes me that tourism can fund conservation and local jobs, but only if it is managed and the money stays local.”. Which word from today (“language barrier” or “cultural relativism”) would you use to challenge or support that view?
+   **Personal:** What would change your mind?
+4. **Main:** Tell a short story about “Tourism, Authenticity & the Host Community” using “souvenir”, “homestay”, and “responsible travel”. It can be real or invented.
+   **Personal:** Which word was hardest to fit into the story?
+5. **Main:** Which of the ten words is the most controversial in a discussion about “Tourism, Authenticity & the Host Community”? Choose one and explain why.
+   **Personal:** Who would disagree with you?
 
 Model: It strikes me that tourism can fund conservation and local jobs, but only if it is managed and the money stays local.
 
@@ -252,16 +252,16 @@ Frames: I would opt for… / I lean towards… because… / … appeals to me be
 
 Synonyms / antonyms: help = assist ≠ hinder · think = believe ≠ doubt · need = require ≠ have · get = obtain ≠ lose · use = employ ≠ waste · show = demonstrate ≠ hide
 
-1. **Main:** Which do you prefer: more tourism or fewer visitors? Why?
-   **Personal:** What does that choice say about your personality?
-2. **Main:** Which do you prefer: hotels or homestays? Why?
-   **Personal:** Has that preference changed in the last five years?
-3. **Main:** Which do you prefer: authentic experiences or comfortable ones? Why?
-   **Personal:** Who in your life would choose differently?
-4. **Main:** Finish the statement: "I would choose ... because ..."
-   **Personal:** What would make you change your mind?
-5. **Main:** Do you agree or disagree: Tourism, Authenticity & the Host Community is a matter of personal taste.
-   **Personal:** How would you explain your choice to a friend?
+1. **Main:** Which do you prefer: more tourism or fewer visitors? Use “mass tourism” and “cultural appropriation” in your reason.
+   **Personal:** What would someone who chose the opposite say about “mass tourism”?
+2. **Main:** Which do you prefer: hotels or homestays? Use “authenticity” in your reason.
+   **Personal:** Has “authenticity” always been important to you?
+3. **Main:** Which do you prefer: authentic experiences or comfortable ones? Use “eco-tourism” and “local economy” to compare the two sides.
+   **Personal:** Which side would matter more in “plan a responsible trip”?
+4. **Main:** Rank the three choices by how much “language barrier” matters to you. Explain your ranking with “cultural relativism”.
+   **Personal:** What would change your ranking?
+5. **Main:** If you had to give up “souvenir” or “homestay” for a month, which would you keep? Use “responsible travel” in your answer.
+   **Personal:** What would you miss most?
 
 Example: I would opt for homestays because the money stays in the community.
 
@@ -269,18 +269,18 @@ Quick play: Story chain: build a story about Tourism, Authenticity & the Host Co
 
 ## Round 4 — Scenario task: plan a responsible trip (15 min)
 
-Synonyms / antonyms: help = assist ≠ hinder · think = believe ≠ doubt · need = require ≠ have · get = obtain ≠ lose · use = employ ≠ waste · show = demonstrate ≠ hide
+Synonyms / antonyms: use = employ ≠ waste · problem = issue ≠ solution · choose = select ≠ reject · start = begin ≠ finish · say = state ≠ withhold · change = alter ≠ preserve
 
-1. **Main:** Roleplay: Student A is planning a trip. Student B is a local guide. Agree on three responsible choices.
+1. **Main:** Roleplay: Student A is planning a trip. Student B is a local guide. Agree on three responsible choices. Before you start, choose two words your character would definitely use from “mass tourism”, “cultural appropriation”, “authenticity”, “eco-tourism”. Say why.
    **Personal:** Have you ever been in a similar situation?
-2. **Main:** What would you say first in this situation?
-   **Personal:** What is easy or difficult for you in this role?
-3. **Main:** Which phrase from the frame box fits best? Why?
-   **Personal:** Which phrase would you really use?
-4. **Main:** How would you ask a follow-up question?
-   **Personal:** How do you feel when you have to do this in English?
-5. **Main:** What could go wrong, and how would you repair it?
-   **Personal:** What will you say next time?
+2. **Main:** In this roleplay, when would you use “local economy”? Give the exact line.
+   **Personal:** Which frame from the box fits that line?
+3. **Main:** Your partner uses “language barrier” in a way you did not expect. How do you respond with “cultural relativism”?
+   **Personal:** How do you feel when you have to improvise in English?
+4. **Main:** After the roleplay, which word was most useful: “souvenir” or “homestay”? Explain with an example from your conversation.
+   **Personal:** What would you say differently next time?
+5. **Main:** Rewrite the scenario so that “responsible travel” becomes the main problem. How does the conversation change?
+   **Personal:** Which version was more interesting?
 
 Useful frames:
 - Where does the money go?
@@ -296,15 +296,15 @@ Frames: I suspect… / It is likely that…
 
 Synonyms / antonyms: help = assist ≠ hinder · think = believe ≠ doubt · need = require ≠ have · get = obtain ≠ lose · use = employ ≠ waste · show = demonstrate ≠ hide
 
-1. **Main:** Where will you travel next?
+1. **Main:** Use the future prompt “Where will you travel next?” and include “mass tourism” and “cultural appropriation” in your answer.
    **Personal:** What are you looking forward to?
-2. **Main:** How will you travel responsibly?
+2. **Main:** Use “How will you travel responsibly?” and include “authenticity”. Then add one condition with “eco-tourism”.
    **Personal:** What might get in the way?
-3. **Main:** What is one thing you will not do next week? Why?
-   **Personal:** Who can help you?
-4. **Main:** Finish the statement: "Next month, I hope ..."
-   **Personal:** How will you feel when you finish?
-5. **Main:** Do you agree or disagree: small plans are better than big plans.
+3. **Main:** What will you avoid next week so that “local economy” does not become a problem? Use “language barrier” in your reason.
+   **Personal:** Who can help you keep that boundary?
+4. **Main:** Imagine “Tourism, Authenticity & the Host Community” in five years. Which of these words will still matter: “cultural relativism”, “souvenir”, “homestay”? Why?
+   **Personal:** Which word might disappear?
+5. **Main:** Finish this sentence with “responsible travel”: “Next month, I hope ... because ...”
    **Personal:** What is your first step?
 
 Model: I suspect I will choose a homestay and local guides next year.
@@ -315,15 +315,15 @@ Name one benefit and one danger of tourism.
 
 Synonyms / antonyms: help = assist ≠ hinder · think = believe ≠ doubt · need = require ≠ have · get = obtain ≠ lose · use = employ ≠ waste · show = demonstrate ≠ hide
 
-1. **Main:** Which self-check statement is easiest? Which is hardest?
+1. **Main:** Which of the ten words was easiest to use today: “mass tourism”, “cultural appropriation”, or “authenticity”? Say a sentence with it.
    **Personal:** How do you feel about your speaking today?
-2. **Main:** What is one sentence you are proud of from today?
+2. **Main:** Which word was hardest: “eco-tourism”, “local economy”, or “language barrier”? What will you do to remember it?
    **Personal:** What helped you most?
-3. **Main:** Which word or phrase will you keep?
+3. **Main:** Use “cultural relativism” and “souvenir” in one sentence you are proud of from today.
+   **Personal:** What made that sentence work?
+4. **Main:** Look at the self-check. Which statement can you now do because of “homestay”? Which one still needs “responsible travel”?
    **Personal:** What will you practise before the next session?
-4. **Main:** What will you do differently next time?
-   **Personal:** Who can you practise with?
-5. **Main:** Finish the statement: "Today I learned ..."
+5. **Main:** Finish the statement: “Today I learned ... and I will use “mass tourism” when ...”
    **Personal:** What is your one small goal?
 
 Self-check — tick the statements you can do:

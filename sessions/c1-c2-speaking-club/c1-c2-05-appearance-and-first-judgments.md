@@ -90,16 +90,16 @@ rounds:
     goal: Use ten nuanced items with precision.
     frame: I would argue that… because…
     items:
-      - main: 'Which word is more useful for you: "implicit bias" or "aesthetic judgement"? Say why.'
-        personal: When did you last use "implicit bias" in a real conversation?
-      - main: Use "self-presentation" in a true sentence about your week.
-        personal: What makes "self-presentation" easy or hard for you to remember?
-      - main: 'Finish the statement: "objectification" matters because ...'
-        personal: Who in your life would use "objectification" most often?
-      - main: Which two words in this round are easiest to confuse? Explain the difference.
-        personal: Which word would you like to use more confidently?
-      - main: 'Do you agree or disagree: you can learn "conformity" without translating it.'
-        personal: What memory or picture helps you remember "conformity"?
+      - main: In “Appearance Bias, Objectification & the Politics of Dress”, do “implicit bias” and “aesthetic judgement” belong in the same category? Use the definitions (“An automatic, unconscious preference.” / “An opinion about beauty or style.”) to explain your answer.
+        personal: Which of the two would you use first in “debate a dress code”?
+      - main: Put “self-presentation” and “objectification” into one sentence about “What would fair judgment of appearance require”. Then say which word does more work.
+        personal: 'Which word is easier to pronounce: “self-presentation” or “objectification”?'
+      - main: Explain “conformity” without saying the word. Your partner guesses. Then do the same with “subversion”.
+        personal: 'Which definition was harder to explain: “conformity” or “subversion”? Why?'
+      - main: The examples are “Dress codes encode power.” for “dress code” and “Privilege shapes perception.” for “privilege”. Which one sounds more like real speech? Replace “identity performance” with “perception” in one of them and say what changes.
+        personal: What picture or memory helps you remember “dress code”?
+      - main: Choose three words from today that you would need in “Student A defends a strict dress code. Student B argues it is discriminatory. Debate with evidence and concession.”. Say why each one matters.
+        personal: Which word from the ten would you like to use more confidently?
   - round: 2
     title: Debate + rhetorical frames
     minutes: 12
@@ -107,62 +107,62 @@ rounds:
     frame: It is worth considering… / One could argue… / The way I see it… / That may be true up to a point, but…
     items:
       - main: What would fair judgment of appearance require?
-        personal: What is your own experience with appearance bias, objectification & the politics of dress?
-      - main: Why is appearance bias, objectification & the politics of dress important in everyday life?
-        personal: Who do you talk to about appearance bias, objectification & the politics of dress?
-      - main: 'Do you agree or disagree: Appearance Bias, Objectification & the Politics of Dress is mostly a matter of habit.'
-        personal: Which habit would you like to change?
-      - main: 'Finish the statement: "For me, appearance bias, objectification & the politics of dress is ..."'
-        personal: What would you change about your own appearance bias, objectification & the politics of dress?
-      - main: 'Discuss this view: "The stronger argument is that judgement is unavoidable, but fairness requires awareness of the biases that shape it." Do you agree?'
-        personal: What is one small thing you could try this week?
+        personal: 'Which word from today helps you answer: “implicit bias”, “aesthetic judgement”, or “self-presentation”? Use it in your answer.'
+      - main: The model answer is “The stronger argument is that judgement is unavoidable, but fairness requires awareness of the biases that shape it.”. Replace one word in it with “objectification” or “conformity”. Does the meaning change?
+        personal: Which version sounds more like you?
+      - main: Some people say “The stronger argument is that judgement is unavoidable, but fairness requires awareness of the biases that shape it.”. Which word from today (“subversion” or “dress code”) would you use to challenge or support that view?
+        personal: What would change your mind?
+      - main: Tell a short story about “Appearance Bias, Objectification & the Politics of Dress” using “identity performance”, “privilege”, and “perception”. It can be real or invented.
+        personal: Which word was hardest to fit into the story?
+      - main: Which of the ten words is the most controversial in a discussion about “Appearance Bias, Objectification & the Politics of Dress”? Choose one and explain why.
+        personal: Who would disagree with you?
   - round: 3
     title: Position choice + concession
     minutes: 10
     goal: Defend a position and concede a point.
     frame: I would favour… / I am inclined to… because… / On balance, … seems preferable because…
     items:
-      - main: 'Which do you prefer: ignore appearance or examine bias? Why?'
-        personal: What does that choice say about your personality?
-      - main: 'Which do you prefer: conform or subvert? Why?'
-        personal: Has that preference changed in the last five years?
-      - main: 'Which do you prefer: dress codes or free expression? Why?'
-        personal: Who in your life would choose differently?
-      - main: 'Finish the statement: "I would choose ... because ..."'
-        personal: What would make you change your mind?
-      - main: 'Do you agree or disagree: Appearance Bias, Objectification & the Politics of Dress is a matter of personal taste.'
-        personal: How would you explain your choice to a friend?
+      - main: 'Which do you prefer: ignore appearance or examine bias? Use “implicit bias” and “aesthetic judgement” in your reason.'
+        personal: What would someone who chose the opposite say about “implicit bias”?
+      - main: 'Which do you prefer: conform or subvert? Use “self-presentation” in your reason.'
+        personal: Has “self-presentation” always been important to you?
+      - main: 'Which do you prefer: dress codes or free expression? Use “objectification” and “conformity” to compare the two sides.'
+        personal: Which side would matter more in “debate a dress code”?
+      - main: Rank the three choices by how much “subversion” matters to you. Explain your ranking with “dress code”.
+        personal: What would change your ranking?
+      - main: If you had to give up “identity performance” or “privilege” for a month, which would you keep? Use “perception” in your answer.
+        personal: What would you miss most?
   - round: 4
     title: Scenario / roleplay
     minutes: 15
     goal: Handle a complex scenario.
     frame: It could be argued that…
     items:
-      - main: 'Roleplay: Student A defends a strict dress code. Student B argues it is discriminatory. Debate with evidence and concession.'
+      - main: 'Roleplay: Student A defends a strict dress code. Student B argues it is discriminatory. Debate with evidence and concession. Before you start, choose two words your character would definitely use from “implicit bias”, “aesthetic judgement”, “self-presentation”, “objectification”. Say why.'
         personal: Have you ever been in a similar situation?
-      - main: What would you say first in this situation?
-        personal: What is easy or difficult for you in this role?
-      - main: Which phrase from the frame box fits best? Why?
-        personal: Which phrase would you really use?
-      - main: How would you ask a follow-up question?
-        personal: How do you feel when you have to do this in English?
-      - main: What could go wrong, and how would you repair it?
-        personal: What will you say next time?
+      - main: In this roleplay, when would you use “conformity”? Give the exact line.
+        personal: Which frame from the box fits that line?
+      - main: Your partner uses “subversion” in a way you did not expect. How do you respond with “dress code”?
+        personal: How do you feel when you have to improvise in English?
+      - main: 'After the roleplay, which word was most useful: “identity performance” or “privilege”? Explain with an example from your conversation.'
+        personal: What would you say differently next time?
+      - main: Rewrite the scenario so that “perception” becomes the main problem. How does the conversation change?
+        personal: Which version was more interesting?
   - round: 5
     title: Projection & implications
     minutes: 8
     goal: Project consequences and implications.
     frame: This may well… / The likely upshot is…
     items:
-      - main: How will appearance norms change?
+      - main: Use the future prompt “How will appearance norms change?” and include “implicit bias” and “aesthetic judgement” in your answer.
         personal: What are you looking forward to?
-      - main: What should remain a choice?
+      - main: Use “What should remain a choice?” and include “self-presentation”. Then add one condition with “objectification”.
         personal: What might get in the way?
-      - main: What is one thing you will not do next week? Why?
-        personal: Who can help you?
-      - main: 'Finish the statement: "Next month, I hope ..."'
-        personal: How will you feel when you finish?
-      - main: 'Do you agree or disagree: small plans are better than big plans.'
+      - main: What will you avoid next week so that “conformity” does not become a problem? Use “subversion” in your reason.
+        personal: Who can help you keep that boundary?
+      - main: 'Imagine “Appearance Bias, Objectification & the Politics of Dress” in five years. Which of these words will still matter: “dress code”, “identity performance”, “privilege”? Why?'
+        personal: Which word might disappear?
+      - main: 'Finish this sentence with “perception”: “Next month, I hope ... because ...”'
         personal: What is your first step?
   - round: 6
     title: Outro & takeaway
@@ -170,15 +170,15 @@ rounds:
     goal: Refine register and repair one error.
     frame: Name one form of appearance bias and one way to counter it.
     items:
-      - main: Which self-check statement is easiest? Which is hardest?
+      - main: 'Which of the ten words was easiest to use today: “implicit bias”, “aesthetic judgement”, or “self-presentation”? Say a sentence with it.'
         personal: How do you feel about your speaking today?
-      - main: What is one sentence you are proud of from today?
+      - main: 'Which word was hardest: “objectification”, “conformity”, or “subversion”? What will you do to remember it?'
         personal: What helped you most?
-      - main: Which word or phrase will you keep?
+      - main: Use “dress code” and “identity performance” in one sentence you are proud of from today.
+        personal: What made that sentence work?
+      - main: Look at the self-check. Which statement can you now do because of “privilege”? Which one still needs “perception”?
         personal: What will you practise before the next session?
-      - main: What will you do differently next time?
-        personal: Who can you practise with?
-      - main: 'Finish the statement: "Today I learned ..."'
+      - main: 'Finish the statement: “Today I learned ... and I will use “implicit bias” when ...”'
         personal: What is your one small goal?
 mistakes: []
 ---
@@ -214,16 +214,16 @@ Say it: I would argue that… because…
 
 Synonyms / antonyms: help = facilitate ≠ obstruct · think = contend ≠ dismiss · need = necessitate ≠ forgo · get = acquire ≠ forfeit · use = utilise ≠ squander · show = illustrate ≠ conceal
 
-1. **Main:** Which word is more useful for you: "implicit bias" or "aesthetic judgement"? Say why.
-   **Personal:** When did you last use "implicit bias" in a real conversation?
-2. **Main:** Use "self-presentation" in a true sentence about your week.
-   **Personal:** What makes "self-presentation" easy or hard for you to remember?
-3. **Main:** Finish the statement: "objectification" matters because ...
-   **Personal:** Who in your life would use "objectification" most often?
-4. **Main:** Which two words in this round are easiest to confuse? Explain the difference.
-   **Personal:** Which word would you like to use more confidently?
-5. **Main:** Do you agree or disagree: you can learn "conformity" without translating it.
-   **Personal:** What memory or picture helps you remember "conformity"?
+1. **Main:** In “Appearance Bias, Objectification & the Politics of Dress”, do “implicit bias” and “aesthetic judgement” belong in the same category? Use the definitions (“An automatic, unconscious preference.” / “An opinion about beauty or style.”) to explain your answer.
+   **Personal:** Which of the two would you use first in “debate a dress code”?
+2. **Main:** Put “self-presentation” and “objectification” into one sentence about “What would fair judgment of appearance require”. Then say which word does more work.
+   **Personal:** Which word is easier to pronounce: “self-presentation” or “objectification”?
+3. **Main:** Explain “conformity” without saying the word. Your partner guesses. Then do the same with “subversion”.
+   **Personal:** Which definition was harder to explain: “conformity” or “subversion”? Why?
+4. **Main:** The examples are “Dress codes encode power.” for “dress code” and “Privilege shapes perception.” for “privilege”. Which one sounds more like real speech? Replace “identity performance” with “perception” in one of them and say what changes.
+   **Personal:** What picture or memory helps you remember “dress code”?
+5. **Main:** Choose three words from today that you would need in “Student A defends a strict dress code. Student B argues it is discriminatory. Debate with evidence and concession.”. Say why each one matters.
+   **Personal:** Which word from the ten would you like to use more confidently?
 
 ## Round 2 — Debate + rhetorical frames (12 min)
 
@@ -232,15 +232,15 @@ Frames: It is worth considering… / One could argue… / The way I see it… / 
 Synonyms / antonyms: help = facilitate ≠ obstruct · think = contend ≠ dismiss · need = necessitate ≠ forgo · get = acquire ≠ forfeit · use = utilise ≠ squander · show = illustrate ≠ conceal
 
 1. **Main:** What would fair judgment of appearance require?
-   **Personal:** What is your own experience with appearance bias, objectification & the politics of dress?
-2. **Main:** Why is appearance bias, objectification & the politics of dress important in everyday life?
-   **Personal:** Who do you talk to about appearance bias, objectification & the politics of dress?
-3. **Main:** Do you agree or disagree: Appearance Bias, Objectification & the Politics of Dress is mostly a matter of habit.
-   **Personal:** Which habit would you like to change?
-4. **Main:** Finish the statement: "For me, appearance bias, objectification & the politics of dress is ..."
-   **Personal:** What would you change about your own appearance bias, objectification & the politics of dress?
-5. **Main:** Discuss this view: "The stronger argument is that judgement is unavoidable, but fairness requires awareness of the biases that shape it." Do you agree?
-   **Personal:** What is one small thing you could try this week?
+   **Personal:** Which word from today helps you answer: “implicit bias”, “aesthetic judgement”, or “self-presentation”? Use it in your answer.
+2. **Main:** The model answer is “The stronger argument is that judgement is unavoidable, but fairness requires awareness of the biases that shape it.”. Replace one word in it with “objectification” or “conformity”. Does the meaning change?
+   **Personal:** Which version sounds more like you?
+3. **Main:** Some people say “The stronger argument is that judgement is unavoidable, but fairness requires awareness of the biases that shape it.”. Which word from today (“subversion” or “dress code”) would you use to challenge or support that view?
+   **Personal:** What would change your mind?
+4. **Main:** Tell a short story about “Appearance Bias, Objectification & the Politics of Dress” using “identity performance”, “privilege”, and “perception”. It can be real or invented.
+   **Personal:** Which word was hardest to fit into the story?
+5. **Main:** Which of the ten words is the most controversial in a discussion about “Appearance Bias, Objectification & the Politics of Dress”? Choose one and explain why.
+   **Personal:** Who would disagree with you?
 
 Model: The stronger argument is that judgement is unavoidable, but fairness requires awareness of the biases that shape it.
 
@@ -252,16 +252,16 @@ Frames: I would favour… / I am inclined to… because… / On balance, … see
 
 Synonyms / antonyms: help = facilitate ≠ obstruct · think = contend ≠ dismiss · need = necessitate ≠ forgo · get = acquire ≠ forfeit · use = utilise ≠ squander · show = illustrate ≠ conceal
 
-1. **Main:** Which do you prefer: ignore appearance or examine bias? Why?
-   **Personal:** What does that choice say about your personality?
-2. **Main:** Which do you prefer: conform or subvert? Why?
-   **Personal:** Has that preference changed in the last five years?
-3. **Main:** Which do you prefer: dress codes or free expression? Why?
-   **Personal:** Who in your life would choose differently?
-4. **Main:** Finish the statement: "I would choose ... because ..."
-   **Personal:** What would make you change your mind?
-5. **Main:** Do you agree or disagree: Appearance Bias, Objectification & the Politics of Dress is a matter of personal taste.
-   **Personal:** How would you explain your choice to a friend?
+1. **Main:** Which do you prefer: ignore appearance or examine bias? Use “implicit bias” and “aesthetic judgement” in your reason.
+   **Personal:** What would someone who chose the opposite say about “implicit bias”?
+2. **Main:** Which do you prefer: conform or subvert? Use “self-presentation” in your reason.
+   **Personal:** Has “self-presentation” always been important to you?
+3. **Main:** Which do you prefer: dress codes or free expression? Use “objectification” and “conformity” to compare the two sides.
+   **Personal:** Which side would matter more in “debate a dress code”?
+4. **Main:** Rank the three choices by how much “subversion” matters to you. Explain your ranking with “dress code”.
+   **Personal:** What would change your ranking?
+5. **Main:** If you had to give up “identity performance” or “privilege” for a month, which would you keep? Use “perception” in your answer.
+   **Personal:** What would you miss most?
 
 Example: On balance, I favour examining bias because denial does not remove it.
 
@@ -269,18 +269,18 @@ Quick play: Story chain: build a case study about Appearance Bias, Objectificati
 
 ## Round 4 — Scenario / roleplay: debate a dress code (15 min)
 
-Synonyms / antonyms: help = facilitate ≠ obstruct · think = contend ≠ dismiss · need = necessitate ≠ forgo · get = acquire ≠ forfeit · use = utilise ≠ squander · show = illustrate ≠ conceal
+Synonyms / antonyms: use = utilise ≠ squander · problem = predicament ≠ solution · choose = opt for ≠ repudiate · start = initiate ≠ terminate · say = assert ≠ suppress · change = transform ≠ perpetuate
 
-1. **Main:** Roleplay: Student A defends a strict dress code. Student B argues it is discriminatory. Debate with evidence and concession.
+1. **Main:** Roleplay: Student A defends a strict dress code. Student B argues it is discriminatory. Debate with evidence and concession. Before you start, choose two words your character would definitely use from “implicit bias”, “aesthetic judgement”, “self-presentation”, “objectification”. Say why.
    **Personal:** Have you ever been in a similar situation?
-2. **Main:** What would you say first in this situation?
-   **Personal:** What is easy or difficult for you in this role?
-3. **Main:** Which phrase from the frame box fits best? Why?
-   **Personal:** Which phrase would you really use?
-4. **Main:** How would you ask a follow-up question?
-   **Personal:** How do you feel when you have to do this in English?
-5. **Main:** What could go wrong, and how would you repair it?
-   **Personal:** What will you say next time?
+2. **Main:** In this roleplay, when would you use “conformity”? Give the exact line.
+   **Personal:** Which frame from the box fits that line?
+3. **Main:** Your partner uses “subversion” in a way you did not expect. How do you respond with “dress code”?
+   **Personal:** How do you feel when you have to improvise in English?
+4. **Main:** After the roleplay, which word was most useful: “identity performance” or “privilege”? Explain with an example from your conversation.
+   **Personal:** What would you say differently next time?
+5. **Main:** Rewrite the scenario so that “perception” becomes the main problem. How does the conversation change?
+   **Personal:** Which version was more interesting?
 
 Useful frames:
 - It could be argued that…
@@ -294,17 +294,17 @@ Host script: Model one position (2 min). Breakout rooms of 2–3 (5 min). Swap r
 
 Frames: This may well… / The likely upshot is…
 
-Synonyms / antonyms: help = facilitate ≠ obstruct · think = contend ≠ dismiss · need = necessitate ≠ forgo · get = acquire ≠ forfeit · use = utilise ≠ squander · show = illustrate ≠ conceal
+Synonyms / antonyms: help = facilitate ≠ obstruct · get = acquire ≠ forfeit · use = utilise ≠ squander · problem = predicament ≠ solution · change = transform ≠ perpetuate
 
-1. **Main:** How will appearance norms change?
+1. **Main:** Use the future prompt “How will appearance norms change?” and include “implicit bias” and “aesthetic judgement” in your answer.
    **Personal:** What are you looking forward to?
-2. **Main:** What should remain a choice?
+2. **Main:** Use “What should remain a choice?” and include “self-presentation”. Then add one condition with “objectification”.
    **Personal:** What might get in the way?
-3. **Main:** What is one thing you will not do next week? Why?
-   **Personal:** Who can help you?
-4. **Main:** Finish the statement: "Next month, I hope ..."
-   **Personal:** How will you feel when you finish?
-5. **Main:** Do you agree or disagree: small plans are better than big plans.
+3. **Main:** What will you avoid next week so that “conformity” does not become a problem? Use “subversion” in your reason.
+   **Personal:** Who can help you keep that boundary?
+4. **Main:** Imagine “Appearance Bias, Objectification & the Politics of Dress” in five years. Which of these words will still matter: “dress code”, “identity performance”, “privilege”? Why?
+   **Personal:** Which word might disappear?
+5. **Main:** Finish this sentence with “perception”: “Next month, I hope ... because ...”
    **Personal:** What is your first step?
 
 Model: The likely upshot is that dress codes will loosen, but appearance bias will persist.
@@ -315,15 +315,15 @@ Name one form of appearance bias and one way to counter it.
 
 Synonyms / antonyms: help = facilitate ≠ obstruct · think = contend ≠ dismiss · need = necessitate ≠ forgo · get = acquire ≠ forfeit · use = utilise ≠ squander · show = illustrate ≠ conceal
 
-1. **Main:** Which self-check statement is easiest? Which is hardest?
+1. **Main:** Which of the ten words was easiest to use today: “implicit bias”, “aesthetic judgement”, or “self-presentation”? Say a sentence with it.
    **Personal:** How do you feel about your speaking today?
-2. **Main:** What is one sentence you are proud of from today?
+2. **Main:** Which word was hardest: “objectification”, “conformity”, or “subversion”? What will you do to remember it?
    **Personal:** What helped you most?
-3. **Main:** Which word or phrase will you keep?
+3. **Main:** Use “dress code” and “identity performance” in one sentence you are proud of from today.
+   **Personal:** What made that sentence work?
+4. **Main:** Look at the self-check. Which statement can you now do because of “privilege”? Which one still needs “perception”?
    **Personal:** What will you practise before the next session?
-4. **Main:** What will you do differently next time?
-   **Personal:** Who can you practise with?
-5. **Main:** Finish the statement: "Today I learned ..."
+5. **Main:** Finish the statement: “Today I learned ... and I will use “implicit bias” when ...”
    **Personal:** What is your one small goal?
 
 Self-check — tick the statements you can do:

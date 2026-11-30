@@ -90,16 +90,16 @@ rounds:
     goal: Use ten nuanced items with precision.
     frame: It could be contended that…
     items:
-      - main: 'Which word is more useful for you: "congestion" or "emissions"? Say why.'
-        personal: When did you last use "congestion" in a real conversation?
-      - main: Use "infrastructure" in a true sentence about your week.
-        personal: What makes "infrastructure" easy or hard for you to remember?
-      - main: 'Finish the statement: "subsidy" matters because ...'
-        personal: Who in your life would use "subsidy" most often?
-      - main: Which two words in this round are easiest to confuse? Explain the difference.
-        personal: Which word would you like to use more confidently?
-      - main: 'Do you agree or disagree: you can learn "electric vehicle" without translating it.'
-        personal: What memory or picture helps you remember "electric vehicle"?
+      - main: In “Transport Policy, Behaviour & the Politics of Mobility”, do “congestion” and “emissions” belong in the same category? Use the definitions (“Roads full of traffic.” / “Gases released into the air.”) to explain your answer.
+        personal: Which of the two would you use first in “defend a congestion charge”?
+      - main: Put “infrastructure” and “subsidy” into one sentence about “How do transport policy and behaviour shape each other”. Then say which word does more work.
+        personal: 'Which word is easier to pronounce: “infrastructure” or “subsidy”?'
+      - main: Explain “electric vehicle” without saying the word. Your partner guesses. Then do the same with “urban planning”.
+        personal: 'Which definition was harder to explain: “electric vehicle” or “urban planning”? Why?'
+      - main: The examples are “The last mile is the hardest.” for “last mile” and “Transport equity matters.” for “equity”. Which one sounds more like real speech? Replace “active travel” with “behaviour change” in one of them and say what changes.
+        personal: What picture or memory helps you remember “last mile”?
+      - main: Choose three words from today that you would need in “Student A proposes a congestion charge. Student B is a small business owner. Debate the impact.”. Say why each one matters.
+        personal: Which word from the ten would you like to use more confidently?
   - round: 2
     title: Debate + rhetorical frames
     minutes: 12
@@ -107,62 +107,62 @@ rounds:
     frame: It is worth considering… / One could argue… / The way I see it… / That may be true up to a point, but…
     items:
       - main: How do transport policy and behaviour shape each other?
-        personal: What is your own experience with transport policy, behaviour & the politics of mobility?
-      - main: Why is transport policy, behaviour & the politics of mobility important in everyday life?
-        personal: Who do you talk to about transport policy, behaviour & the politics of mobility?
-      - main: 'Do you agree or disagree: Transport Policy, Behaviour & the Politics of Mobility is mostly a matter of habit.'
-        personal: Which habit would you like to change?
-      - main: 'Finish the statement: "For me, transport policy, behaviour & the politics of mobility is ..."'
-        personal: What would you change about your own transport policy, behaviour & the politics of mobility?
-      - main: 'Discuss this view: "My own view is that infrastructure shapes behaviour more reliably than persuasion, so policy must lead." Do you agree?'
-        personal: What is one small thing you could try this week?
+        personal: 'Which word from today helps you answer: “congestion”, “emissions”, or “infrastructure”? Use it in your answer.'
+      - main: The model answer is “My own view is that infrastructure shapes behaviour more reliably than persuasion, so policy must lead.”. Replace one word in it with “subsidy” or “electric vehicle”. Does the meaning change?
+        personal: Which version sounds more like you?
+      - main: Some people say “My own view is that infrastructure shapes behaviour more reliably than persuasion, so policy must lead.”. Which word from today (“urban planning” or “last mile”) would you use to challenge or support that view?
+        personal: What would change your mind?
+      - main: Tell a short story about “Transport Policy, Behaviour & the Politics of Mobility” using “active travel”, “equity”, and “behaviour change”. It can be real or invented.
+        personal: Which word was hardest to fit into the story?
+      - main: Which of the ten words is the most controversial in a discussion about “Transport Policy, Behaviour & the Politics of Mobility”? Choose one and explain why.
+        personal: Who would disagree with you?
   - round: 3
     title: Position choice + concession
     minutes: 10
     goal: Defend a position and concede a point.
     frame: I would favour… / I am inclined to… because… / On balance, … seems preferable because…
     items:
-      - main: 'Which do you prefer: ban cars or price them? Why?'
-        personal: What does that choice say about your personality?
-      - main: 'Which do you prefer: subsidise public transport or build roads? Why?'
-        personal: Has that preference changed in the last five years?
-      - main: 'Which do you prefer: electric cars or fewer cars? Why?'
-        personal: Who in your life would choose differently?
-      - main: 'Finish the statement: "I would choose ... because ..."'
-        personal: What would make you change your mind?
-      - main: 'Do you agree or disagree: Transport Policy, Behaviour & the Politics of Mobility is a matter of personal taste.'
-        personal: How would you explain your choice to a friend?
+      - main: 'Which do you prefer: ban cars or price them? Use “congestion” and “emissions” in your reason.'
+        personal: What would someone who chose the opposite say about “congestion”?
+      - main: 'Which do you prefer: subsidise public transport or build roads? Use “infrastructure” in your reason.'
+        personal: Has “infrastructure” always been important to you?
+      - main: 'Which do you prefer: electric cars or fewer cars? Use “subsidy” and “electric vehicle” to compare the two sides.'
+        personal: Which side would matter more in “defend a congestion charge”?
+      - main: Rank the three choices by how much “urban planning” matters to you. Explain your ranking with “last mile”.
+        personal: What would change your ranking?
+      - main: If you had to give up “active travel” or “equity” for a month, which would you keep? Use “behaviour change” in your answer.
+        personal: What would you miss most?
   - round: 4
     title: Scenario / roleplay
     minutes: 15
     goal: Handle a complex scenario.
     frame: The revenue would fund…
     items:
-      - main: 'Roleplay: Student A proposes a congestion charge. Student B is a small business owner. Debate the impact.'
+      - main: 'Roleplay: Student A proposes a congestion charge. Student B is a small business owner. Debate the impact. Before you start, choose two words your character would definitely use from “congestion”, “emissions”, “infrastructure”, “subsidy”. Say why.'
         personal: Have you ever been in a similar situation?
-      - main: What would you say first in this situation?
-        personal: What is easy or difficult for you in this role?
-      - main: Which phrase from the frame box fits best? Why?
-        personal: Which phrase would you really use?
-      - main: How would you ask a follow-up question?
-        personal: How do you feel when you have to do this in English?
-      - main: What could go wrong, and how would you repair it?
-        personal: What will you say next time?
+      - main: In this roleplay, when would you use “electric vehicle”? Give the exact line.
+        personal: Which frame from the box fits that line?
+      - main: Your partner uses “urban planning” in a way you did not expect. How do you respond with “last mile”?
+        personal: How do you feel when you have to improvise in English?
+      - main: 'After the roleplay, which word was most useful: “active travel” or “equity”? Explain with an example from your conversation.'
+        personal: What would you say differently next time?
+      - main: Rewrite the scenario so that “behaviour change” becomes the main problem. How does the conversation change?
+        personal: Which version was more interesting?
   - round: 5
     title: Projection & implications
     minutes: 8
     goal: Project consequences and implications.
     frame: This may well… / The likely upshot is…
     items:
-      - main: How will cities move people in 2050?
+      - main: Use the future prompt “How will cities move people in 2050?” and include “congestion” and “emissions” in your answer.
         personal: What are you looking forward to?
-      - main: What should be prioritised?
+      - main: Use “What should be prioritised?” and include “infrastructure”. Then add one condition with “subsidy”.
         personal: What might get in the way?
-      - main: What is one thing you will not do next week? Why?
-        personal: Who can help you?
-      - main: 'Finish the statement: "Next month, I hope ..."'
-        personal: How will you feel when you finish?
-      - main: 'Do you agree or disagree: small plans are better than big plans.'
+      - main: What will you avoid next week so that “electric vehicle” does not become a problem? Use “urban planning” in your reason.
+        personal: Who can help you keep that boundary?
+      - main: 'Imagine “Transport Policy, Behaviour & the Politics of Mobility” in five years. Which of these words will still matter: “last mile”, “active travel”, “equity”? Why?'
+        personal: Which word might disappear?
+      - main: 'Finish this sentence with “behaviour change”: “Next month, I hope ... because ...”'
         personal: What is your first step?
   - round: 6
     title: Outro & takeaway
@@ -170,15 +170,15 @@ rounds:
     goal: Refine register and repair one error.
     frame: Name one transport externality and one policy response.
     items:
-      - main: Which self-check statement is easiest? Which is hardest?
+      - main: 'Which of the ten words was easiest to use today: “congestion”, “emissions”, or “infrastructure”? Say a sentence with it.'
         personal: How do you feel about your speaking today?
-      - main: What is one sentence you are proud of from today?
+      - main: 'Which word was hardest: “subsidy”, “electric vehicle”, or “urban planning”? What will you do to remember it?'
         personal: What helped you most?
-      - main: Which word or phrase will you keep?
+      - main: Use “last mile” and “active travel” in one sentence you are proud of from today.
+        personal: What made that sentence work?
+      - main: Look at the self-check. Which statement can you now do because of “equity”? Which one still needs “behaviour change”?
         personal: What will you practise before the next session?
-      - main: What will you do differently next time?
-        personal: Who can you practise with?
-      - main: 'Finish the statement: "Today I learned ..."'
+      - main: 'Finish the statement: “Today I learned ... and I will use “congestion” when ...”'
         personal: What is your one small goal?
 mistakes: []
 ---
@@ -212,18 +212,18 @@ Warm-up: How did you travel here today? What would make that trip better?
 
 Say it: It could be contended that…
 
-Synonyms / antonyms: help = facilitate ≠ obstruct · think = contend ≠ dismiss · need = necessitate ≠ forgo · get = acquire ≠ forfeit · use = utilise ≠ squander · show = illustrate ≠ conceal
+Synonyms / antonyms: need = necessitate ≠ forgo · use = utilise ≠ squander · choose = opt for ≠ repudiate · say = assert ≠ suppress · change = transform ≠ perpetuate
 
-1. **Main:** Which word is more useful for you: "congestion" or "emissions"? Say why.
-   **Personal:** When did you last use "congestion" in a real conversation?
-2. **Main:** Use "infrastructure" in a true sentence about your week.
-   **Personal:** What makes "infrastructure" easy or hard for you to remember?
-3. **Main:** Finish the statement: "subsidy" matters because ...
-   **Personal:** Who in your life would use "subsidy" most often?
-4. **Main:** Which two words in this round are easiest to confuse? Explain the difference.
-   **Personal:** Which word would you like to use more confidently?
-5. **Main:** Do you agree or disagree: you can learn "electric vehicle" without translating it.
-   **Personal:** What memory or picture helps you remember "electric vehicle"?
+1. **Main:** In “Transport Policy, Behaviour & the Politics of Mobility”, do “congestion” and “emissions” belong in the same category? Use the definitions (“Roads full of traffic.” / “Gases released into the air.”) to explain your answer.
+   **Personal:** Which of the two would you use first in “defend a congestion charge”?
+2. **Main:** Put “infrastructure” and “subsidy” into one sentence about “How do transport policy and behaviour shape each other”. Then say which word does more work.
+   **Personal:** Which word is easier to pronounce: “infrastructure” or “subsidy”?
+3. **Main:** Explain “electric vehicle” without saying the word. Your partner guesses. Then do the same with “urban planning”.
+   **Personal:** Which definition was harder to explain: “electric vehicle” or “urban planning”? Why?
+4. **Main:** The examples are “The last mile is the hardest.” for “last mile” and “Transport equity matters.” for “equity”. Which one sounds more like real speech? Replace “active travel” with “behaviour change” in one of them and say what changes.
+   **Personal:** What picture or memory helps you remember “last mile”?
+5. **Main:** Choose three words from today that you would need in “Student A proposes a congestion charge. Student B is a small business owner. Debate the impact.”. Say why each one matters.
+   **Personal:** Which word from the ten would you like to use more confidently?
 
 ## Round 2 — Debate + rhetorical frames (12 min)
 
@@ -232,15 +232,15 @@ Frames: It is worth considering… / One could argue… / The way I see it… / 
 Synonyms / antonyms: help = facilitate ≠ obstruct · think = contend ≠ dismiss · need = necessitate ≠ forgo · get = acquire ≠ forfeit · use = utilise ≠ squander · show = illustrate ≠ conceal
 
 1. **Main:** How do transport policy and behaviour shape each other?
-   **Personal:** What is your own experience with transport policy, behaviour & the politics of mobility?
-2. **Main:** Why is transport policy, behaviour & the politics of mobility important in everyday life?
-   **Personal:** Who do you talk to about transport policy, behaviour & the politics of mobility?
-3. **Main:** Do you agree or disagree: Transport Policy, Behaviour & the Politics of Mobility is mostly a matter of habit.
-   **Personal:** Which habit would you like to change?
-4. **Main:** Finish the statement: "For me, transport policy, behaviour & the politics of mobility is ..."
-   **Personal:** What would you change about your own transport policy, behaviour & the politics of mobility?
-5. **Main:** Discuss this view: "My own view is that infrastructure shapes behaviour more reliably than persuasion, so policy must lead." Do you agree?
-   **Personal:** What is one small thing you could try this week?
+   **Personal:** Which word from today helps you answer: “congestion”, “emissions”, or “infrastructure”? Use it in your answer.
+2. **Main:** The model answer is “My own view is that infrastructure shapes behaviour more reliably than persuasion, so policy must lead.”. Replace one word in it with “subsidy” or “electric vehicle”. Does the meaning change?
+   **Personal:** Which version sounds more like you?
+3. **Main:** Some people say “My own view is that infrastructure shapes behaviour more reliably than persuasion, so policy must lead.”. Which word from today (“urban planning” or “last mile”) would you use to challenge or support that view?
+   **Personal:** What would change your mind?
+4. **Main:** Tell a short story about “Transport Policy, Behaviour & the Politics of Mobility” using “active travel”, “equity”, and “behaviour change”. It can be real or invented.
+   **Personal:** Which word was hardest to fit into the story?
+5. **Main:** Which of the ten words is the most controversial in a discussion about “Transport Policy, Behaviour & the Politics of Mobility”? Choose one and explain why.
+   **Personal:** Who would disagree with you?
 
 Model: My own view is that infrastructure shapes behaviour more reliably than persuasion, so policy must lead.
 
@@ -252,16 +252,16 @@ Frames: I would favour… / I am inclined to… because… / On balance, … see
 
 Synonyms / antonyms: help = facilitate ≠ obstruct · think = contend ≠ dismiss · need = necessitate ≠ forgo · get = acquire ≠ forfeit · use = utilise ≠ squander · show = illustrate ≠ conceal
 
-1. **Main:** Which do you prefer: ban cars or price them? Why?
-   **Personal:** What does that choice say about your personality?
-2. **Main:** Which do you prefer: subsidise public transport or build roads? Why?
-   **Personal:** Has that preference changed in the last five years?
-3. **Main:** Which do you prefer: electric cars or fewer cars? Why?
-   **Personal:** Who in your life would choose differently?
-4. **Main:** Finish the statement: "I would choose ... because ..."
-   **Personal:** What would make you change your mind?
-5. **Main:** Do you agree or disagree: Transport Policy, Behaviour & the Politics of Mobility is a matter of personal taste.
-   **Personal:** How would you explain your choice to a friend?
+1. **Main:** Which do you prefer: ban cars or price them? Use “congestion” and “emissions” in your reason.
+   **Personal:** What would someone who chose the opposite say about “congestion”?
+2. **Main:** Which do you prefer: subsidise public transport or build roads? Use “infrastructure” in your reason.
+   **Personal:** Has “infrastructure” always been important to you?
+3. **Main:** Which do you prefer: electric cars or fewer cars? Use “subsidy” and “electric vehicle” to compare the two sides.
+   **Personal:** Which side would matter more in “defend a congestion charge”?
+4. **Main:** Rank the three choices by how much “urban planning” matters to you. Explain your ranking with “last mile”.
+   **Personal:** What would change your ranking?
+5. **Main:** If you had to give up “active travel” or “equity” for a month, which would you keep? Use “behaviour change” in your answer.
+   **Personal:** What would you miss most?
 
 Example: On balance, I favour investing in public transport because it is more equitable.
 
@@ -269,18 +269,18 @@ Quick play: Rank the three options, then argue for the one you ranked lowest.
 
 ## Round 4 — Scenario / roleplay: defend a congestion charge (15 min)
 
-Synonyms / antonyms: help = facilitate ≠ obstruct · think = contend ≠ dismiss · need = necessitate ≠ forgo · get = acquire ≠ forfeit · use = utilise ≠ squander · show = illustrate ≠ conceal
+Synonyms / antonyms: use = utilise ≠ squander · problem = predicament ≠ solution · choose = opt for ≠ repudiate · start = initiate ≠ terminate · say = assert ≠ suppress · change = transform ≠ perpetuate
 
-1. **Main:** Roleplay: Student A proposes a congestion charge. Student B is a small business owner. Debate the impact.
+1. **Main:** Roleplay: Student A proposes a congestion charge. Student B is a small business owner. Debate the impact. Before you start, choose two words your character would definitely use from “congestion”, “emissions”, “infrastructure”, “subsidy”. Say why.
    **Personal:** Have you ever been in a similar situation?
-2. **Main:** What would you say first in this situation?
-   **Personal:** What is easy or difficult for you in this role?
-3. **Main:** Which phrase from the frame box fits best? Why?
-   **Personal:** Which phrase would you really use?
-4. **Main:** How would you ask a follow-up question?
-   **Personal:** How do you feel when you have to do this in English?
-5. **Main:** What could go wrong, and how would you repair it?
-   **Personal:** What will you say next time?
+2. **Main:** In this roleplay, when would you use “electric vehicle”? Give the exact line.
+   **Personal:** Which frame from the box fits that line?
+3. **Main:** Your partner uses “urban planning” in a way you did not expect. How do you respond with “last mile”?
+   **Personal:** How do you feel when you have to improvise in English?
+4. **Main:** After the roleplay, which word was most useful: “active travel” or “equity”? Explain with an example from your conversation.
+   **Personal:** What would you say differently next time?
+5. **Main:** Rewrite the scenario so that “behaviour change” becomes the main problem. How does the conversation change?
+   **Personal:** Which version was more interesting?
 
 Useful frames:
 - The revenue would fund…
@@ -294,17 +294,17 @@ Host script: Model one position (2 min). Breakout rooms of 2–3 (5 min). Swap r
 
 Frames: This may well… / The likely upshot is…
 
-Synonyms / antonyms: help = facilitate ≠ obstruct · think = contend ≠ dismiss · need = necessitate ≠ forgo · get = acquire ≠ forfeit · use = utilise ≠ squander · show = illustrate ≠ conceal
+Synonyms / antonyms: help = facilitate ≠ obstruct · get = acquire ≠ forfeit · use = utilise ≠ squander · problem = predicament ≠ solution · change = transform ≠ perpetuate
 
-1. **Main:** How will cities move people in 2050?
+1. **Main:** Use the future prompt “How will cities move people in 2050?” and include “congestion” and “emissions” in your answer.
    **Personal:** What are you looking forward to?
-2. **Main:** What should be prioritised?
+2. **Main:** Use “What should be prioritised?” and include “infrastructure”. Then add one condition with “subsidy”.
    **Personal:** What might get in the way?
-3. **Main:** What is one thing you will not do next week? Why?
-   **Personal:** Who can help you?
-4. **Main:** Finish the statement: "Next month, I hope ..."
-   **Personal:** How will you feel when you finish?
-5. **Main:** Do you agree or disagree: small plans are better than big plans.
+3. **Main:** What will you avoid next week so that “electric vehicle” does not become a problem? Use “urban planning” in your reason.
+   **Personal:** Who can help you keep that boundary?
+4. **Main:** Imagine “Transport Policy, Behaviour & the Politics of Mobility” in five years. Which of these words will still matter: “last mile”, “active travel”, “equity”? Why?
+   **Personal:** Which word might disappear?
+5. **Main:** Finish this sentence with “behaviour change”: “Next month, I hope ... because ...”
    **Personal:** What is your first step?
 
 Model: The likely upshot is that car use will be priced and public transport will expand.
@@ -315,15 +315,15 @@ Name one transport externality and one policy response.
 
 Synonyms / antonyms: help = facilitate ≠ obstruct · think = contend ≠ dismiss · need = necessitate ≠ forgo · get = acquire ≠ forfeit · use = utilise ≠ squander · show = illustrate ≠ conceal
 
-1. **Main:** Which self-check statement is easiest? Which is hardest?
+1. **Main:** Which of the ten words was easiest to use today: “congestion”, “emissions”, or “infrastructure”? Say a sentence with it.
    **Personal:** How do you feel about your speaking today?
-2. **Main:** What is one sentence you are proud of from today?
+2. **Main:** Which word was hardest: “subsidy”, “electric vehicle”, or “urban planning”? What will you do to remember it?
    **Personal:** What helped you most?
-3. **Main:** Which word or phrase will you keep?
+3. **Main:** Use “last mile” and “active travel” in one sentence you are proud of from today.
+   **Personal:** What made that sentence work?
+4. **Main:** Look at the self-check. Which statement can you now do because of “equity”? Which one still needs “behaviour change”?
    **Personal:** What will you practise before the next session?
-4. **Main:** What will you do differently next time?
-   **Personal:** Who can you practise with?
-5. **Main:** Finish the statement: "Today I learned ..."
+5. **Main:** Finish the statement: “Today I learned ... and I will use “congestion” when ...”
    **Personal:** What is your one small goal?
 
 Self-check — tick the statements you can do:

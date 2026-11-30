@@ -49,10 +49,8 @@ def render_part(part, film, ui, label, instruction, badge):
     )
     rows = []
     for i, (main, personal) in enumerate(PROMPTS[film["lang"]][part]):
-        if i < 5:
-            ctx["theme"] = esc(film["themes"][i])
-        else:
-            ctx["slang"] = esc(film["slang"][i - 5])
+        ctx["theme"] = esc(film["vocab"][i]["term"])
+        ctx["slang"] = esc(film["vocab"][i]["term"])
         rows.append(prompt_item(main.format(**ctx), personal.format(**ctx)))
     rid = "r1" if part == "part1" else "r2"
     block = "round-1" if part == "part1" else "round-2"
@@ -82,8 +80,8 @@ def render_page(film):
         f'          <div class="mistake-item"><span class="mistake-wrong">{esc(c["wrong"])}</span><span class="mistake-arrow">→</span><span class="mistake-right">{esc(c["right"])}</span><span class="mistake-note-text">{esc(c["note"])}</span></div>'
         for c in film["corrections"]
     )
-    warm_q1 = ui["warm_q1"].format(title=title)
-    warm_q2 = ui["warm_q2"].format(title=title)
+    warm_q1 = ui["warm_q1"].format(title=title, setting=esc(final["setting"]), protagonist=esc(film["protagonist"]))
+    warm_q2 = ui["warm_q2"].format(title=title, setting=esc(final["setting"]), protagonist=esc(film["protagonist"]))
     final_setting = ui["final_setting_text"].format(setting=esc(final["setting"]))
     final_ending = ui["final_ending_text"].format(ending=esc(final["ending"]))
     final_protagonist = ui["final_protagonist_text"].format(protagonist=esc(final["protagonist"]))

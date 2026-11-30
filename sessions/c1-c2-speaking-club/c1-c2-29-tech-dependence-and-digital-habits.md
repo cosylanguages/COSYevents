@@ -90,16 +90,16 @@ rounds:
     goal: Use ten nuanced items with precision.
     frame: It could be contended that…
     items:
-      - main: 'Which word is more useful for you: "attention economy" or "algorithmic curation"? Say why.'
-        personal: When did you last use "attention economy" in a real conversation?
-      - main: Use "digital minimalism" in a true sentence about your week.
-        personal: What makes "digital minimalism" easy or hard for you to remember?
-      - main: 'Finish the statement: "notification" matters because ...'
-        personal: Who in your life would use "notification" most often?
-      - main: Which two words in this round are easiest to confuse? Explain the difference.
-        personal: Which word would you like to use more confidently?
-      - main: 'Do you agree or disagree: you can learn "multitasking" without translating it.'
-        personal: What memory or picture helps you remember "multitasking"?
+      - main: In “Attention Economies, Algorithms & Digital Minimalism”, do “attention economy” and “algorithmic curation” belong in the same category? Use the definitions (“An economy based on capturing attention.” / “Content chosen by an algorithm.”) to explain your answer.
+        personal: Which of the two would you use first in “testify before a tech committee”?
+      - main: Put “digital minimalism” and “notification” into one sentence about “When is digital minimalism a solution, and when is it a retreat”. Then say which word does more work.
+        personal: 'Which word is easier to pronounce: “digital minimalism” or “notification”?'
+      - main: Explain “multitasking” without saying the word. Your partner guesses. Then do the same with “sleep debt”.
+        personal: 'Which definition was harder to explain: “multitasking” or “sleep debt”? Why?'
+      - main: The examples are “Privacy is eroded by design.” for “privacy” and “Screen time is a crude measure.” for “screen time”. Which one sounds more like real speech? Replace “online identity” with “deep focus” in one of them and say what changes.
+        personal: What picture or memory helps you remember “privacy”?
+      - main: Choose three words from today that you would need in “Student A is a platform executive. Student B is a legislator. Debate algorithmic transparency.”. Say why each one matters.
+        personal: Which word from the ten would you like to use more confidently?
   - round: 2
     title: Debate + rhetorical frames
     minutes: 12
@@ -107,62 +107,62 @@ rounds:
     frame: It is worth considering… / One could argue… / The way I see it… / That may be true up to a point, but…
     items:
       - main: When is digital minimalism a solution, and when is it a retreat?
-        personal: What is your own experience with attention economies, algorithms & digital minimalism?
-      - main: Why is attention economies, algorithms & digital minimalism important in everyday life?
-        personal: Who do you talk to about attention economies, algorithms & digital minimalism?
-      - main: 'Do you agree or disagree: Attention Economies, Algorithms & Digital Minimalism is mostly a matter of habit.'
-        personal: Which habit would you like to change?
-      - main: 'Finish the statement: "For me, attention economies, algorithms & digital minimalism is ..."'
-        personal: What would you change about your own attention economies, algorithms & digital minimalism?
-      - main: 'Discuss this view: "The stronger argument is that digital minimalism helps individuals cope but leaves the attention economy untouched." Do you agree?'
-        personal: What is one small thing you could try this week?
+        personal: 'Which word from today helps you answer: “attention economy”, “algorithmic curation”, or “digital minimalism”? Use it in your answer.'
+      - main: The model answer is “The stronger argument is that digital minimalism helps individuals cope but leaves the attention economy untouched.”. Replace one word in it with “notification” or “multitasking”. Does the meaning change?
+        personal: Which version sounds more like you?
+      - main: Some people say “The stronger argument is that digital minimalism helps individuals cope but leaves the attention economy untouched.”. Which word from today (“sleep debt” or “privacy”) would you use to challenge or support that view?
+        personal: What would change your mind?
+      - main: Tell a short story about “Attention Economies, Algorithms & Digital Minimalism” using “online identity”, “screen time”, and “deep focus”. It can be real or invented.
+        personal: Which word was hardest to fit into the story?
+      - main: Which of the ten words is the most controversial in a discussion about “Attention Economies, Algorithms & Digital Minimalism”? Choose one and explain why.
+        personal: Who would disagree with you?
   - round: 3
     title: Position choice + concession
     minutes: 10
     goal: Defend a position and concede a point.
     frame: I would favour… / I am inclined to… because… / On balance, … seems preferable because…
     items:
-      - main: 'Which do you prefer: delete apps or regulate platforms? Why?'
-        personal: What does that choice say about your personality?
-      - main: 'Which do you prefer: individual discipline or collective action? Why?'
-        personal: Has that preference changed in the last five years?
-      - main: 'Which do you prefer: speed or depth? Why?'
-        personal: Who in your life would choose differently?
-      - main: 'Finish the statement: "I would choose ... because ..."'
-        personal: What would make you change your mind?
-      - main: 'Do you agree or disagree: Attention Economies, Algorithms & Digital Minimalism is a matter of personal taste.'
-        personal: How would you explain your choice to a friend?
+      - main: 'Which do you prefer: delete apps or regulate platforms? Use “attention economy” and “algorithmic curation” in your reason.'
+        personal: What would someone who chose the opposite say about “attention economy”?
+      - main: 'Which do you prefer: individual discipline or collective action? Use “digital minimalism” in your reason.'
+        personal: Has “digital minimalism” always been important to you?
+      - main: 'Which do you prefer: speed or depth? Use “notification” and “multitasking” to compare the two sides.'
+        personal: Which side would matter more in “testify before a tech committee”?
+      - main: Rank the three choices by how much “sleep debt” matters to you. Explain your ranking with “privacy”.
+        personal: What would change your ranking?
+      - main: If you had to give up “online identity” or “screen time” for a month, which would you keep? Use “deep focus” in your answer.
+        personal: What would you miss most?
   - round: 4
     title: Scenario / roleplay
     minutes: 15
     goal: Handle a complex scenario.
     frame: The design choice was…
     items:
-      - main: 'Roleplay: Student A is a platform executive. Student B is a legislator. Debate algorithmic transparency.'
+      - main: 'Roleplay: Student A is a platform executive. Student B is a legislator. Debate algorithmic transparency. Before you start, choose two words your character would definitely use from “attention economy”, “algorithmic curation”, “digital minimalism”, “notification”. Say why.'
         personal: Have you ever been in a similar situation?
-      - main: What would you say first in this situation?
-        personal: What is easy or difficult for you in this role?
-      - main: Which phrase from the frame box fits best? Why?
-        personal: Which phrase would you really use?
-      - main: How would you ask a follow-up question?
-        personal: How do you feel when you have to do this in English?
-      - main: What could go wrong, and how would you repair it?
-        personal: What will you say next time?
+      - main: In this roleplay, when would you use “multitasking”? Give the exact line.
+        personal: Which frame from the box fits that line?
+      - main: Your partner uses “sleep debt” in a way you did not expect. How do you respond with “privacy”?
+        personal: How do you feel when you have to improvise in English?
+      - main: 'After the roleplay, which word was most useful: “online identity” or “screen time”? Explain with an example from your conversation.'
+        personal: What would you say differently next time?
+      - main: Rewrite the scenario so that “deep focus” becomes the main problem. How does the conversation change?
+        personal: Which version was more interesting?
   - round: 5
     title: Projection & implications
     minutes: 8
     goal: Project consequences and implications.
     frame: This may well… / The likely upshot is…
     items:
-      - main: How will digital life change?
+      - main: Use the future prompt “How will digital life change?” and include “attention economy” and “algorithmic curation” in your answer.
         personal: What are you looking forward to?
-      - main: What would you regulate?
+      - main: Use “What would you regulate?” and include “digital minimalism”. Then add one condition with “notification”.
         personal: What might get in the way?
-      - main: What is one thing you will not do next week? Why?
-        personal: Who can help you?
-      - main: 'Finish the statement: "Next month, I hope ..."'
-        personal: How will you feel when you finish?
-      - main: 'Do you agree or disagree: small plans are better than big plans.'
+      - main: What will you avoid next week so that “multitasking” does not become a problem? Use “sleep debt” in your reason.
+        personal: Who can help you keep that boundary?
+      - main: 'Imagine “Attention Economies, Algorithms & Digital Minimalism” in five years. Which of these words will still matter: “privacy”, “online identity”, “screen time”? Why?'
+        personal: Which word might disappear?
+      - main: 'Finish this sentence with “deep focus”: “Next month, I hope ... because ...”'
         personal: What is your first step?
   - round: 6
     title: Outro & takeaway
@@ -170,15 +170,15 @@ rounds:
     goal: Refine register and repair one error.
     frame: Name one design harm and one possible remedy.
     items:
-      - main: Which self-check statement is easiest? Which is hardest?
+      - main: 'Which of the ten words was easiest to use today: “attention economy”, “algorithmic curation”, or “digital minimalism”? Say a sentence with it.'
         personal: How do you feel about your speaking today?
-      - main: What is one sentence you are proud of from today?
+      - main: 'Which word was hardest: “notification”, “multitasking”, or “sleep debt”? What will you do to remember it?'
         personal: What helped you most?
-      - main: Which word or phrase will you keep?
+      - main: Use “privacy” and “online identity” in one sentence you are proud of from today.
+        personal: What made that sentence work?
+      - main: Look at the self-check. Which statement can you now do because of “screen time”? Which one still needs “deep focus”?
         personal: What will you practise before the next session?
-      - main: What will you do differently next time?
-        personal: Who can you practise with?
-      - main: 'Finish the statement: "Today I learned ..."'
+      - main: 'Finish the statement: “Today I learned ... and I will use “attention economy” when ...”'
         personal: What is your one small goal?
 mistakes: []
 ---
@@ -214,16 +214,16 @@ Say it: It could be contended that…
 
 Synonyms / antonyms: help = facilitate ≠ obstruct · think = contend ≠ dismiss · need = necessitate ≠ forgo · get = acquire ≠ forfeit · use = utilise ≠ squander · show = illustrate ≠ conceal
 
-1. **Main:** Which word is more useful for you: "attention economy" or "algorithmic curation"? Say why.
-   **Personal:** When did you last use "attention economy" in a real conversation?
-2. **Main:** Use "digital minimalism" in a true sentence about your week.
-   **Personal:** What makes "digital minimalism" easy or hard for you to remember?
-3. **Main:** Finish the statement: "notification" matters because ...
-   **Personal:** Who in your life would use "notification" most often?
-4. **Main:** Which two words in this round are easiest to confuse? Explain the difference.
-   **Personal:** Which word would you like to use more confidently?
-5. **Main:** Do you agree or disagree: you can learn "multitasking" without translating it.
-   **Personal:** What memory or picture helps you remember "multitasking"?
+1. **Main:** In “Attention Economies, Algorithms & Digital Minimalism”, do “attention economy” and “algorithmic curation” belong in the same category? Use the definitions (“An economy based on capturing attention.” / “Content chosen by an algorithm.”) to explain your answer.
+   **Personal:** Which of the two would you use first in “testify before a tech committee”?
+2. **Main:** Put “digital minimalism” and “notification” into one sentence about “When is digital minimalism a solution, and when is it a retreat”. Then say which word does more work.
+   **Personal:** Which word is easier to pronounce: “digital minimalism” or “notification”?
+3. **Main:** Explain “multitasking” without saying the word. Your partner guesses. Then do the same with “sleep debt”.
+   **Personal:** Which definition was harder to explain: “multitasking” or “sleep debt”? Why?
+4. **Main:** The examples are “Privacy is eroded by design.” for “privacy” and “Screen time is a crude measure.” for “screen time”. Which one sounds more like real speech? Replace “online identity” with “deep focus” in one of them and say what changes.
+   **Personal:** What picture or memory helps you remember “privacy”?
+5. **Main:** Choose three words from today that you would need in “Student A is a platform executive. Student B is a legislator. Debate algorithmic transparency.”. Say why each one matters.
+   **Personal:** Which word from the ten would you like to use more confidently?
 
 ## Round 2 — Debate + rhetorical frames (12 min)
 
@@ -232,15 +232,15 @@ Frames: It is worth considering… / One could argue… / The way I see it… / 
 Synonyms / antonyms: help = facilitate ≠ obstruct · think = contend ≠ dismiss · need = necessitate ≠ forgo · get = acquire ≠ forfeit · use = utilise ≠ squander · show = illustrate ≠ conceal
 
 1. **Main:** When is digital minimalism a solution, and when is it a retreat?
-   **Personal:** What is your own experience with attention economies, algorithms & digital minimalism?
-2. **Main:** Why is attention economies, algorithms & digital minimalism important in everyday life?
-   **Personal:** Who do you talk to about attention economies, algorithms & digital minimalism?
-3. **Main:** Do you agree or disagree: Attention Economies, Algorithms & Digital Minimalism is mostly a matter of habit.
-   **Personal:** Which habit would you like to change?
-4. **Main:** Finish the statement: "For me, attention economies, algorithms & digital minimalism is ..."
-   **Personal:** What would you change about your own attention economies, algorithms & digital minimalism?
-5. **Main:** Discuss this view: "The stronger argument is that digital minimalism helps individuals cope but leaves the attention economy untouched." Do you agree?
-   **Personal:** What is one small thing you could try this week?
+   **Personal:** Which word from today helps you answer: “attention economy”, “algorithmic curation”, or “digital minimalism”? Use it in your answer.
+2. **Main:** The model answer is “The stronger argument is that digital minimalism helps individuals cope but leaves the attention economy untouched.”. Replace one word in it with “notification” or “multitasking”. Does the meaning change?
+   **Personal:** Which version sounds more like you?
+3. **Main:** Some people say “The stronger argument is that digital minimalism helps individuals cope but leaves the attention economy untouched.”. Which word from today (“sleep debt” or “privacy”) would you use to challenge or support that view?
+   **Personal:** What would change your mind?
+4. **Main:** Tell a short story about “Attention Economies, Algorithms & Digital Minimalism” using “online identity”, “screen time”, and “deep focus”. It can be real or invented.
+   **Personal:** Which word was hardest to fit into the story?
+5. **Main:** Which of the ten words is the most controversial in a discussion about “Attention Economies, Algorithms & Digital Minimalism”? Choose one and explain why.
+   **Personal:** Who would disagree with you?
 
 Model: The stronger argument is that digital minimalism helps individuals cope but leaves the attention economy untouched.
 
@@ -252,16 +252,16 @@ Frames: I would favour… / I am inclined to… because… / On balance, … see
 
 Synonyms / antonyms: help = facilitate ≠ obstruct · think = contend ≠ dismiss · need = necessitate ≠ forgo · get = acquire ≠ forfeit · use = utilise ≠ squander · show = illustrate ≠ conceal
 
-1. **Main:** Which do you prefer: delete apps or regulate platforms? Why?
-   **Personal:** What does that choice say about your personality?
-2. **Main:** Which do you prefer: individual discipline or collective action? Why?
-   **Personal:** Has that preference changed in the last five years?
-3. **Main:** Which do you prefer: speed or depth? Why?
-   **Personal:** Who in your life would choose differently?
-4. **Main:** Finish the statement: "I would choose ... because ..."
-   **Personal:** What would make you change your mind?
-5. **Main:** Do you agree or disagree: Attention Economies, Algorithms & Digital Minimalism is a matter of personal taste.
-   **Personal:** How would you explain your choice to a friend?
+1. **Main:** Which do you prefer: delete apps or regulate platforms? Use “attention economy” and “algorithmic curation” in your reason.
+   **Personal:** What would someone who chose the opposite say about “attention economy”?
+2. **Main:** Which do you prefer: individual discipline or collective action? Use “digital minimalism” in your reason.
+   **Personal:** Has “digital minimalism” always been important to you?
+3. **Main:** Which do you prefer: speed or depth? Use “notification” and “multitasking” to compare the two sides.
+   **Personal:** Which side would matter more in “testify before a tech committee”?
+4. **Main:** Rank the three choices by how much “sleep debt” matters to you. Explain your ranking with “privacy”.
+   **Personal:** What would change your ranking?
+5. **Main:** If you had to give up “online identity” or “screen time” for a month, which would you keep? Use “deep focus” in your answer.
+   **Personal:** What would you miss most?
 
 Example: I am inclined to favour regulation because individual retreat cannot scale.
 
@@ -269,18 +269,18 @@ Quick play: Pitch a deliberately bad policy on Attention Economies, Algorithms &
 
 ## Round 4 — Scenario / roleplay: testify before a tech committee (15 min)
 
-Synonyms / antonyms: help = facilitate ≠ obstruct · think = contend ≠ dismiss · need = necessitate ≠ forgo · get = acquire ≠ forfeit · use = utilise ≠ squander · show = illustrate ≠ conceal
+Synonyms / antonyms: use = utilise ≠ squander · problem = predicament ≠ solution · choose = opt for ≠ repudiate · start = initiate ≠ terminate · say = assert ≠ suppress · change = transform ≠ perpetuate
 
-1. **Main:** Roleplay: Student A is a platform executive. Student B is a legislator. Debate algorithmic transparency.
+1. **Main:** Roleplay: Student A is a platform executive. Student B is a legislator. Debate algorithmic transparency. Before you start, choose two words your character would definitely use from “attention economy”, “algorithmic curation”, “digital minimalism”, “notification”. Say why.
    **Personal:** Have you ever been in a similar situation?
-2. **Main:** What would you say first in this situation?
-   **Personal:** What is easy or difficult for you in this role?
-3. **Main:** Which phrase from the frame box fits best? Why?
-   **Personal:** Which phrase would you really use?
-4. **Main:** How would you ask a follow-up question?
-   **Personal:** How do you feel when you have to do this in English?
-5. **Main:** What could go wrong, and how would you repair it?
-   **Personal:** What will you say next time?
+2. **Main:** In this roleplay, when would you use “multitasking”? Give the exact line.
+   **Personal:** Which frame from the box fits that line?
+3. **Main:** Your partner uses “sleep debt” in a way you did not expect. How do you respond with “privacy”?
+   **Personal:** How do you feel when you have to improvise in English?
+4. **Main:** After the roleplay, which word was most useful: “online identity” or “screen time”? Explain with an example from your conversation.
+   **Personal:** What would you say differently next time?
+5. **Main:** Rewrite the scenario so that “deep focus” becomes the main problem. How does the conversation change?
+   **Personal:** Which version was more interesting?
 
 Useful frames:
 - The design choice was…
@@ -294,17 +294,17 @@ Host script: Model one position (2 min). Breakout rooms of 2–3 (5 min). Swap r
 
 Frames: This may well… / The likely upshot is…
 
-Synonyms / antonyms: help = facilitate ≠ obstruct · think = contend ≠ dismiss · need = necessitate ≠ forgo · get = acquire ≠ forfeit · use = utilise ≠ squander · show = illustrate ≠ conceal
+Synonyms / antonyms: help = facilitate ≠ obstruct · get = acquire ≠ forfeit · use = utilise ≠ squander · problem = predicament ≠ solution · change = transform ≠ perpetuate
 
-1. **Main:** How will digital life change?
+1. **Main:** Use the future prompt “How will digital life change?” and include “attention economy” and “algorithmic curation” in your answer.
    **Personal:** What are you looking forward to?
-2. **Main:** What would you regulate?
+2. **Main:** Use “What would you regulate?” and include “digital minimalism”. Then add one condition with “notification”.
    **Personal:** What might get in the way?
-3. **Main:** What is one thing you will not do next week? Why?
-   **Personal:** Who can help you?
-4. **Main:** Finish the statement: "Next month, I hope ..."
-   **Personal:** How will you feel when you finish?
-5. **Main:** Do you agree or disagree: small plans are better than big plans.
+3. **Main:** What will you avoid next week so that “multitasking” does not become a problem? Use “sleep debt” in your reason.
+   **Personal:** Who can help you keep that boundary?
+4. **Main:** Imagine “Attention Economies, Algorithms & Digital Minimalism” in five years. Which of these words will still matter: “privacy”, “online identity”, “screen time”? Why?
+   **Personal:** Which word might disappear?
+5. **Main:** Finish this sentence with “deep focus”: “Next month, I hope ... because ...”
    **Personal:** What is your first step?
 
 Model: The likely upshot is that attention capture will face more regulation.
@@ -315,15 +315,15 @@ Name one design harm and one possible remedy.
 
 Synonyms / antonyms: help = facilitate ≠ obstruct · think = contend ≠ dismiss · need = necessitate ≠ forgo · get = acquire ≠ forfeit · use = utilise ≠ squander · show = illustrate ≠ conceal
 
-1. **Main:** Which self-check statement is easiest? Which is hardest?
+1. **Main:** Which of the ten words was easiest to use today: “attention economy”, “algorithmic curation”, or “digital minimalism”? Say a sentence with it.
    **Personal:** How do you feel about your speaking today?
-2. **Main:** What is one sentence you are proud of from today?
+2. **Main:** Which word was hardest: “notification”, “multitasking”, or “sleep debt”? What will you do to remember it?
    **Personal:** What helped you most?
-3. **Main:** Which word or phrase will you keep?
+3. **Main:** Use “privacy” and “online identity” in one sentence you are proud of from today.
+   **Personal:** What made that sentence work?
+4. **Main:** Look at the self-check. Which statement can you now do because of “screen time”? Which one still needs “deep focus”?
    **Personal:** What will you practise before the next session?
-4. **Main:** What will you do differently next time?
-   **Personal:** Who can you practise with?
-5. **Main:** Finish the statement: "Today I learned ..."
+5. **Main:** Finish the statement: “Today I learned ... and I will use “attention economy” when ...”
    **Personal:** What is your one small goal?
 
 Self-check — tick the statements you can do:

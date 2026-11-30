@@ -90,16 +90,16 @@ rounds:
     goal: Use ten nuanced items with precision.
     frame: I would argue that… because…
     items:
-      - main: 'Which word is more useful for you: "impression management" or "self-presentation"? Say why.'
-        personal: When did you last use "impression management" in a real conversation?
-      - main: Use "social capital" in a true sentence about your week.
-        personal: What makes "social capital" easy or hard for you to remember?
-      - main: 'Finish the statement: "micro-expression" matters because ...'
-        personal: Who in your life would use "micro-expression" most often?
-      - main: Which two words in this round are easiest to confuse? Explain the difference.
-        personal: Which word would you like to use more confidently?
-      - main: 'Do you agree or disagree: you can learn "charisma" without translating it.'
-        personal: What memory or picture helps you remember "charisma"?
+      - main: In “Impression Management & the Performance of Authenticity”, do “impression management” and “self-presentation” belong in the same category? Use the definitions (“Controlling how others perceive you.” / “The way you present yourself.”) to explain your answer.
+        personal: Which of the two would you use first in “host a podcast on charisma”?
+      - main: Put “social capital” and “micro-expression” into one sentence about “To what extent can authenticity coexist with impression management”. Then say which word does more work.
+        personal: 'Which word is easier to pronounce: “social capital” or “micro-expression”?'
+      - main: Explain “charisma” without saying the word. Your partner guesses. Then do the same with “authenticity”.
+        personal: 'Which definition was harder to explain: “charisma” or “authenticity”? Why?'
+      - main: The examples are “Performative kindness is hollow.” for “performative” and “Status signalling drives luxury sales.” for “signalling”. Which one sounds more like real speech? Replace “rapport” with “ambiguity” in one of them and say what changes.
+        personal: What picture or memory helps you remember “performative”?
+      - main: Choose three words from today that you would need in “Student A hosts a podcast on charisma. Student B is a charisma coach. Interview them about authenticity, impression management and the cost of performance.”. Say why each one matters.
+        personal: Which word from the ten would you like to use more confidently?
   - round: 2
     title: Debate + rhetorical frames
     minutes: 12
@@ -107,62 +107,62 @@ rounds:
     frame: It is worth considering… / One could argue… / The way I see it… / That may be true up to a point, but…
     items:
       - main: To what extent can authenticity coexist with impression management?
-        personal: What is your own experience with impression management & the performance of authenticity?
-      - main: Why is impression management & the performance of authenticity important in everyday life?
-        personal: Who do you talk to about impression management & the performance of authenticity?
-      - main: 'Do you agree or disagree: Impression Management & the Performance of Authenticity is mostly a matter of habit.'
-        personal: Which habit would you like to change?
-      - main: 'Finish the statement: "For me, impression management & the performance of authenticity is ..."'
-        personal: What would you change about your own impression management & the performance of authenticity?
-      - main: 'Discuss this view: "It could be contended that all social life involves impression management; authenticity lies in choosing which true parts of yourself to show." Do you agree?'
-        personal: What is one small thing you could try this week?
+        personal: 'Which word from today helps you answer: “impression management”, “self-presentation”, or “social capital”? Use it in your answer.'
+      - main: The model answer is “It could be contended that all social life involves impression management; authenticity lies in choosing which true parts of yourself to show.”. Replace one word in it with “micro-expression” or “charisma”. Does the meaning change?
+        personal: Which version sounds more like you?
+      - main: Some people say “It could be contended that all social life involves impression management; authenticity lies in choosing which true parts of yourself to show.”. Which word from today (“authenticity” or “performative”) would you use to challenge or support that view?
+        personal: What would change your mind?
+      - main: Tell a short story about “Impression Management & the Performance of Authenticity” using “rapport”, “signalling”, and “ambiguity”. It can be real or invented.
+        personal: Which word was hardest to fit into the story?
+      - main: Which of the ten words is the most controversial in a discussion about “Impression Management & the Performance of Authenticity”? Choose one and explain why.
+        personal: Who would disagree with you?
   - round: 3
     title: Position choice + concession
     minutes: 10
     goal: Defend a position and concede a point.
     frame: I would favour… / I am inclined to… because… / On balance, … seems preferable because…
     items:
-      - main: 'Which do you prefer: manage impressions or be spontaneous? Why?'
-        personal: What does that choice say about your personality?
-      - main: 'Which do you prefer: build social capital or ignore it? Why?'
-        personal: Has that preference changed in the last five years?
-      - main: 'Which do you prefer: read micro-expressions or trust words? Why?'
-        personal: Who in your life would choose differently?
-      - main: 'Finish the statement: "I would choose ... because ..."'
-        personal: What would make you change your mind?
-      - main: 'Do you agree or disagree: Impression Management & the Performance of Authenticity is a matter of personal taste.'
-        personal: How would you explain your choice to a friend?
+      - main: 'Which do you prefer: manage impressions or be spontaneous? Use “impression management” and “self-presentation” in your reason.'
+        personal: What would someone who chose the opposite say about “impression management”?
+      - main: 'Which do you prefer: build social capital or ignore it? Use “social capital” in your reason.'
+        personal: Has “social capital” always been important to you?
+      - main: 'Which do you prefer: read micro-expressions or trust words? Use “micro-expression” and “charisma” to compare the two sides.'
+        personal: Which side would matter more in “host a podcast on charisma”?
+      - main: Rank the three choices by how much “authenticity” matters to you. Explain your ranking with “performative”.
+        personal: What would change your ranking?
+      - main: If you had to give up “rapport” or “signalling” for a month, which would you keep? Use “ambiguity” in your answer.
+        personal: What would you miss most?
   - round: 4
     title: Scenario / roleplay
     minutes: 15
     goal: Handle a complex scenario.
     frame: What does charisma actually mean?
     items:
-      - main: 'Roleplay: Student A hosts a podcast on charisma. Student B is a charisma coach. Interview them about authenticity, impression management and the cost of performance.'
+      - main: 'Roleplay: Student A hosts a podcast on charisma. Student B is a charisma coach. Interview them about authenticity, impression management and the cost of performance. Before you start, choose two words your character would definitely use from “impression management”, “self-presentation”, “social capital”, “micro-expression”. Say why.'
         personal: Have you ever been in a similar situation?
-      - main: What would you say first in this situation?
-        personal: What is easy or difficult for you in this role?
-      - main: Which phrase from the frame box fits best? Why?
-        personal: Which phrase would you really use?
-      - main: How would you ask a follow-up question?
-        personal: How do you feel when you have to do this in English?
-      - main: What could go wrong, and how would you repair it?
-        personal: What will you say next time?
+      - main: In this roleplay, when would you use “charisma”? Give the exact line.
+        personal: Which frame from the box fits that line?
+      - main: Your partner uses “authenticity” in a way you did not expect. How do you respond with “performative”?
+        personal: How do you feel when you have to improvise in English?
+      - main: 'After the roleplay, which word was most useful: “rapport” or “signalling”? Explain with an example from your conversation.'
+        personal: What would you say differently next time?
+      - main: Rewrite the scenario so that “ambiguity” becomes the main problem. How does the conversation change?
+        personal: Which version was more interesting?
   - round: 5
     title: Projection & implications
     minutes: 8
     goal: Project consequences and implications.
     frame: This may well… / The likely upshot is…
     items:
-      - main: How will social media change self-presentation?
+      - main: Use the future prompt “How will social media change self-presentation?” and include “impression management” and “self-presentation” in your answer.
         personal: What are you looking forward to?
-      - main: What will remain authentic?
+      - main: Use “What will remain authentic?” and include “social capital”. Then add one condition with “micro-expression”.
         personal: What might get in the way?
-      - main: What is one thing you will not do next week? Why?
-        personal: Who can help you?
-      - main: 'Finish the statement: "Next month, I hope ..."'
-        personal: How will you feel when you finish?
-      - main: 'Do you agree or disagree: small plans are better than big plans.'
+      - main: What will you avoid next week so that “charisma” does not become a problem? Use “authenticity” in your reason.
+        personal: Who can help you keep that boundary?
+      - main: 'Imagine “Impression Management & the Performance of Authenticity” in five years. Which of these words will still matter: “performative”, “rapport”, “signalling”? Why?'
+        personal: Which word might disappear?
+      - main: 'Finish this sentence with “ambiguity”: “Next month, I hope ... because ...”'
         personal: What is your first step?
   - round: 6
     title: Outro & takeaway
@@ -170,15 +170,15 @@ rounds:
     goal: Refine register and repair one error.
     frame: Name one impression-management strategy and one limit of it.
     items:
-      - main: Which self-check statement is easiest? Which is hardest?
+      - main: 'Which of the ten words was easiest to use today: “impression management”, “self-presentation”, or “social capital”? Say a sentence with it.'
         personal: How do you feel about your speaking today?
-      - main: What is one sentence you are proud of from today?
+      - main: 'Which word was hardest: “micro-expression”, “charisma”, or “authenticity”? What will you do to remember it?'
         personal: What helped you most?
-      - main: Which word or phrase will you keep?
+      - main: Use “performative” and “rapport” in one sentence you are proud of from today.
+        personal: What made that sentence work?
+      - main: Look at the self-check. Which statement can you now do because of “signalling”? Which one still needs “ambiguity”?
         personal: What will you practise before the next session?
-      - main: What will you do differently next time?
-        personal: Who can you practise with?
-      - main: 'Finish the statement: "Today I learned ..."'
+      - main: 'Finish the statement: “Today I learned ... and I will use “impression management” when ...”'
         personal: What is your one small goal?
 mistakes: []
 ---
@@ -214,33 +214,33 @@ Say it: I would argue that… because…
 
 Synonyms / antonyms: help = facilitate ≠ obstruct · think = contend ≠ dismiss · need = necessitate ≠ forgo · get = acquire ≠ forfeit · use = utilise ≠ squander · show = illustrate ≠ conceal
 
-1. **Main:** Which word is more useful for you: "impression management" or "self-presentation"? Say why.
-   **Personal:** When did you last use "impression management" in a real conversation?
-2. **Main:** Use "social capital" in a true sentence about your week.
-   **Personal:** What makes "social capital" easy or hard for you to remember?
-3. **Main:** Finish the statement: "micro-expression" matters because ...
-   **Personal:** Who in your life would use "micro-expression" most often?
-4. **Main:** Which two words in this round are easiest to confuse? Explain the difference.
-   **Personal:** Which word would you like to use more confidently?
-5. **Main:** Do you agree or disagree: you can learn "charisma" without translating it.
-   **Personal:** What memory or picture helps you remember "charisma"?
+1. **Main:** In “Impression Management & the Performance of Authenticity”, do “impression management” and “self-presentation” belong in the same category? Use the definitions (“Controlling how others perceive you.” / “The way you present yourself.”) to explain your answer.
+   **Personal:** Which of the two would you use first in “host a podcast on charisma”?
+2. **Main:** Put “social capital” and “micro-expression” into one sentence about “To what extent can authenticity coexist with impression management”. Then say which word does more work.
+   **Personal:** Which word is easier to pronounce: “social capital” or “micro-expression”?
+3. **Main:** Explain “charisma” without saying the word. Your partner guesses. Then do the same with “authenticity”.
+   **Personal:** Which definition was harder to explain: “charisma” or “authenticity”? Why?
+4. **Main:** The examples are “Performative kindness is hollow.” for “performative” and “Status signalling drives luxury sales.” for “signalling”. Which one sounds more like real speech? Replace “rapport” with “ambiguity” in one of them and say what changes.
+   **Personal:** What picture or memory helps you remember “performative”?
+5. **Main:** Choose three words from today that you would need in “Student A hosts a podcast on charisma. Student B is a charisma coach. Interview them about authenticity, impression management and the cost of performance.”. Say why each one matters.
+   **Personal:** Which word from the ten would you like to use more confidently?
 
 ## Round 2 — Debate + rhetorical frames (12 min)
 
 Frames: It is worth considering… / One could argue… / The way I see it… / That may be true up to a point, but…
 
-Synonyms / antonyms: help = facilitate ≠ obstruct · think = contend ≠ dismiss · need = necessitate ≠ forgo · get = acquire ≠ forfeit · use = utilise ≠ squander · show = illustrate ≠ conceal
+Synonyms / antonyms: use = utilise ≠ squander · show = illustrate ≠ conceal · choose = opt for ≠ repudiate · say = assert ≠ suppress · change = transform ≠ perpetuate
 
 1. **Main:** To what extent can authenticity coexist with impression management?
-   **Personal:** What is your own experience with impression management & the performance of authenticity?
-2. **Main:** Why is impression management & the performance of authenticity important in everyday life?
-   **Personal:** Who do you talk to about impression management & the performance of authenticity?
-3. **Main:** Do you agree or disagree: Impression Management & the Performance of Authenticity is mostly a matter of habit.
-   **Personal:** Which habit would you like to change?
-4. **Main:** Finish the statement: "For me, impression management & the performance of authenticity is ..."
-   **Personal:** What would you change about your own impression management & the performance of authenticity?
-5. **Main:** Discuss this view: "It could be contended that all social life involves impression management; authenticity lies in choosing which true parts of yourself to show." Do you agree?
-   **Personal:** What is one small thing you could try this week?
+   **Personal:** Which word from today helps you answer: “impression management”, “self-presentation”, or “social capital”? Use it in your answer.
+2. **Main:** The model answer is “It could be contended that all social life involves impression management; authenticity lies in choosing which true parts of yourself to show.”. Replace one word in it with “micro-expression” or “charisma”. Does the meaning change?
+   **Personal:** Which version sounds more like you?
+3. **Main:** Some people say “It could be contended that all social life involves impression management; authenticity lies in choosing which true parts of yourself to show.”. Which word from today (“authenticity” or “performative”) would you use to challenge or support that view?
+   **Personal:** What would change your mind?
+4. **Main:** Tell a short story about “Impression Management & the Performance of Authenticity” using “rapport”, “signalling”, and “ambiguity”. It can be real or invented.
+   **Personal:** Which word was hardest to fit into the story?
+5. **Main:** Which of the ten words is the most controversial in a discussion about “Impression Management & the Performance of Authenticity”? Choose one and explain why.
+   **Personal:** Who would disagree with you?
 
 Model: It could be contended that all social life involves impression management; authenticity lies in choosing which true parts of yourself to show.
 
@@ -252,16 +252,16 @@ Frames: I would favour… / I am inclined to… because… / On balance, … see
 
 Synonyms / antonyms: help = facilitate ≠ obstruct · think = contend ≠ dismiss · need = necessitate ≠ forgo · get = acquire ≠ forfeit · use = utilise ≠ squander · show = illustrate ≠ conceal
 
-1. **Main:** Which do you prefer: manage impressions or be spontaneous? Why?
-   **Personal:** What does that choice say about your personality?
-2. **Main:** Which do you prefer: build social capital or ignore it? Why?
-   **Personal:** Has that preference changed in the last five years?
-3. **Main:** Which do you prefer: read micro-expressions or trust words? Why?
-   **Personal:** Who in your life would choose differently?
-4. **Main:** Finish the statement: "I would choose ... because ..."
-   **Personal:** What would make you change your mind?
-5. **Main:** Do you agree or disagree: Impression Management & the Performance of Authenticity is a matter of personal taste.
-   **Personal:** How would you explain your choice to a friend?
+1. **Main:** Which do you prefer: manage impressions or be spontaneous? Use “impression management” and “self-presentation” in your reason.
+   **Personal:** What would someone who chose the opposite say about “impression management”?
+2. **Main:** Which do you prefer: build social capital or ignore it? Use “social capital” in your reason.
+   **Personal:** Has “social capital” always been important to you?
+3. **Main:** Which do you prefer: read micro-expressions or trust words? Use “micro-expression” and “charisma” to compare the two sides.
+   **Personal:** Which side would matter more in “host a podcast on charisma”?
+4. **Main:** Rank the three choices by how much “authenticity” matters to you. Explain your ranking with “performative”.
+   **Personal:** What would change your ranking?
+5. **Main:** If you had to give up “rapport” or “signalling” for a month, which would you keep? Use “ambiguity” in your answer.
+   **Personal:** What would you miss most?
 
 Example: On balance, I favour deliberate self-presentation because it is honest about the fact that context matters.
 
@@ -269,18 +269,18 @@ Quick play: This or that: manage impressions or be spontaneous. Which do you cho
 
 ## Round 4 — Scenario / roleplay: host a podcast on charisma (15 min)
 
-Synonyms / antonyms: help = facilitate ≠ obstruct · think = contend ≠ dismiss · need = necessitate ≠ forgo · get = acquire ≠ forfeit · use = utilise ≠ squander · show = illustrate ≠ conceal
+Synonyms / antonyms: use = utilise ≠ squander · problem = predicament ≠ solution · choose = opt for ≠ repudiate · start = initiate ≠ terminate · say = assert ≠ suppress · change = transform ≠ perpetuate
 
-1. **Main:** Roleplay: Student A hosts a podcast on charisma. Student B is a charisma coach. Interview them about authenticity, impression management and the cost of performance.
+1. **Main:** Roleplay: Student A hosts a podcast on charisma. Student B is a charisma coach. Interview them about authenticity, impression management and the cost of performance. Before you start, choose two words your character would definitely use from “impression management”, “self-presentation”, “social capital”, “micro-expression”. Say why.
    **Personal:** Have you ever been in a similar situation?
-2. **Main:** What would you say first in this situation?
-   **Personal:** What is easy or difficult for you in this role?
-3. **Main:** Which phrase from the frame box fits best? Why?
-   **Personal:** Which phrase would you really use?
-4. **Main:** How would you ask a follow-up question?
-   **Personal:** How do you feel when you have to do this in English?
-5. **Main:** What could go wrong, and how would you repair it?
-   **Personal:** What will you say next time?
+2. **Main:** In this roleplay, when would you use “charisma”? Give the exact line.
+   **Personal:** Which frame from the box fits that line?
+3. **Main:** Your partner uses “authenticity” in a way you did not expect. How do you respond with “performative”?
+   **Personal:** How do you feel when you have to improvise in English?
+4. **Main:** After the roleplay, which word was most useful: “rapport” or “signalling”? Explain with an example from your conversation.
+   **Personal:** What would you say differently next time?
+5. **Main:** Rewrite the scenario so that “ambiguity” becomes the main problem. How does the conversation change?
+   **Personal:** Which version was more interesting?
 
 Useful frames:
 - What does charisma actually mean?
@@ -295,17 +295,17 @@ Host script: Model one position (2 min). Breakout rooms of 2–3 (5 min). Swap r
 
 Frames: This may well… / The likely upshot is…
 
-Synonyms / antonyms: help = facilitate ≠ obstruct · think = contend ≠ dismiss · need = necessitate ≠ forgo · get = acquire ≠ forfeit · use = utilise ≠ squander · show = illustrate ≠ conceal
+Synonyms / antonyms: help = facilitate ≠ obstruct · get = acquire ≠ forfeit · use = utilise ≠ squander · problem = predicament ≠ solution · change = transform ≠ perpetuate
 
-1. **Main:** How will social media change self-presentation?
+1. **Main:** Use the future prompt “How will social media change self-presentation?” and include “impression management” and “self-presentation” in your answer.
    **Personal:** What are you looking forward to?
-2. **Main:** What will remain authentic?
+2. **Main:** Use “What will remain authentic?” and include “social capital”. Then add one condition with “micro-expression”.
    **Personal:** What might get in the way?
-3. **Main:** What is one thing you will not do next week? Why?
-   **Personal:** Who can help you?
-4. **Main:** Finish the statement: "Next month, I hope ..."
-   **Personal:** How will you feel when you finish?
-5. **Main:** Do you agree or disagree: small plans are better than big plans.
+3. **Main:** What will you avoid next week so that “charisma” does not become a problem? Use “authenticity” in your reason.
+   **Personal:** Who can help you keep that boundary?
+4. **Main:** Imagine “Impression Management & the Performance of Authenticity” in five years. Which of these words will still matter: “performative”, “rapport”, “signalling”? Why?
+   **Personal:** Which word might disappear?
+5. **Main:** Finish this sentence with “ambiguity”: “Next month, I hope ... because ...”
    **Personal:** What is your first step?
 
 Model: The likely upshot is that self-presentation will become more curated and more distrusted.
@@ -316,15 +316,15 @@ Name one impression-management strategy and one limit of it.
 
 Synonyms / antonyms: help = facilitate ≠ obstruct · think = contend ≠ dismiss · need = necessitate ≠ forgo · get = acquire ≠ forfeit · use = utilise ≠ squander · show = illustrate ≠ conceal
 
-1. **Main:** Which self-check statement is easiest? Which is hardest?
+1. **Main:** Which of the ten words was easiest to use today: “impression management”, “self-presentation”, or “social capital”? Say a sentence with it.
    **Personal:** How do you feel about your speaking today?
-2. **Main:** What is one sentence you are proud of from today?
+2. **Main:** Which word was hardest: “micro-expression”, “charisma”, or “authenticity”? What will you do to remember it?
    **Personal:** What helped you most?
-3. **Main:** Which word or phrase will you keep?
+3. **Main:** Use “performative” and “rapport” in one sentence you are proud of from today.
+   **Personal:** What made that sentence work?
+4. **Main:** Look at the self-check. Which statement can you now do because of “signalling”? Which one still needs “ambiguity”?
    **Personal:** What will you practise before the next session?
-4. **Main:** What will you do differently next time?
-   **Personal:** Who can you practise with?
-5. **Main:** Finish the statement: "Today I learned ..."
+5. **Main:** Finish the statement: “Today I learned ... and I will use “impression management” when ...”
    **Personal:** What is your one small goal?
 
 Self-check — tick the statements you can do:

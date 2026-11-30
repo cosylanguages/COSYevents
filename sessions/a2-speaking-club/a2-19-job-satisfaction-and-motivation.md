@@ -90,16 +90,16 @@ rounds:
     goal: Use ten key words in short sentences.
     frame: I feel good when… / I would like…
     items:
-      - main: 'Which word is more useful for you: "motivation" or "reward"? Say why.'
-        personal: When did you last use "motivation" in a real conversation?
-      - main: Use "manager" in a true sentence about your week.
-        personal: What makes "manager" easy or hard for you to remember?
-      - main: 'Finish the statement: "meaningful" matters because ...'
-        personal: Who in your life would use "meaningful" most often?
-      - main: Which two words in this round are easiest to confuse? Explain the difference.
-        personal: Which word would you like to use more confidently?
-      - main: 'Do you agree or disagree: you can learn "stressful" without translating it.'
-        personal: What memory or picture helps you remember "stressful"?
+      - main: In “What Makes Work Worth It”, do “motivation” and “reward” belong in the same category? Use the definitions (“The reason you want to do something.” / “Something good you get for effort.”) to explain your answer.
+        personal: Which of the two would you use first in “host a work podcast”?
+      - main: 'Put “manager” and “meaningful” into one sentence about “What matters more: a good salary or meaningful work”. Then say which word does more work.'
+        personal: 'Which word is easier to pronounce: “manager” or “meaningful”?'
+      - main: Explain “stressful” without saying the word. Your partner guesses. Then do the same with “feedback”.
+        personal: 'Which definition was harder to explain: “stressful” or “feedback”? Why?'
+      - main: The examples are “I want a secure job.” for “secure” and “I am proud of my team.” for “proud”. Which one sounds more like real speech? Replace “boring” with “team” in one of them and say what changes.
+        personal: What picture or memory helps you remember “secure”?
+      - main: Choose three words from today that you would need in “Student A hosts a podcast about jobs. Student B talks about what makes work good or bad.”. Say why each one matters.
+        personal: Which word from the ten would you like to use more confidently?
   - round: 2
     title: Discussion + opinion frames
     minutes: 10
@@ -107,62 +107,62 @@ rounds:
     frame: In my opinion… / I think… because… / For me… / I agree because…
     items:
       - main: 'What matters more: a good salary or meaningful work?'
-        personal: What is your own experience with what makes work worth it?
-      - main: Why is what makes work worth it important in everyday life?
-        personal: Who do you talk to about what makes work worth it?
-      - main: 'Do you agree or disagree: What Makes Work Worth It is mostly a matter of habit.'
-        personal: Which habit would you like to change?
-      - main: 'Finish the statement: "For me, what makes work worth it is ..."'
-        personal: What would you change about your own what makes work worth it?
-      - main: 'Discuss this view: "In my experience, meaningful work matters more because I spend so much time at work." Do you agree?'
-        personal: What is one small thing you could try this week?
+        personal: 'Which word from today helps you answer: “motivation”, “reward”, or “manager”? Use it in your answer.'
+      - main: The model answer is “In my experience, meaningful work matters more because I spend so much time at work.”. Replace one word in it with “meaningful” or “stressful”. Does the meaning change?
+        personal: Which version sounds more like you?
+      - main: Some people say “In my experience, meaningful work matters more because I spend so much time at work.”. Which word from today (“feedback” or “secure”) would you use to challenge or support that view?
+        personal: What would change your mind?
+      - main: Tell a short story about “What Makes Work Worth It” using “boring”, “proud”, and “team”. It can be real or invented.
+        personal: Which word was hardest to fit into the story?
+      - main: Which of the ten words is the most controversial in a discussion about “What Makes Work Worth It”? Choose one and explain why.
+        personal: Who would disagree with you?
   - round: 3
     title: This or that + preference frames
     minutes: 10
     goal: Compare two options and choose.
     frame: I would rather… / I prefer… because… / … is better for me because…
     items:
-      - main: 'Which do you prefer: a high salary or meaningful work? Why?'
-        personal: What does that choice say about your personality?
-      - main: 'Which do you prefer: a big team or a small team? Why?'
-        personal: Has that preference changed in the last five years?
-      - main: 'Which do you prefer: feedback or freedom? Why?'
-        personal: Who in your life would choose differently?
-      - main: 'Finish the statement: "I would choose ... because ..."'
-        personal: What would make you change your mind?
-      - main: 'Do you agree or disagree: What Makes Work Worth It is a matter of personal taste.'
-        personal: How would you explain your choice to a friend?
+      - main: 'Which do you prefer: a high salary or meaningful work? Use “motivation” and “reward” in your reason.'
+        personal: What would someone who chose the opposite say about “motivation”?
+      - main: 'Which do you prefer: a big team or a small team? Use “manager” in your reason.'
+        personal: Has “manager” always been important to you?
+      - main: 'Which do you prefer: feedback or freedom? Use “meaningful” and “stressful” to compare the two sides.'
+        personal: Which side would matter more in “host a work podcast”?
+      - main: Rank the three choices by how much “feedback” matters to you. Explain your ranking with “secure”.
+        personal: What would change your ranking?
+      - main: If you had to give up “boring” or “proud” for a month, which would you keep? Use “team” in your answer.
+        personal: What would you miss most?
   - round: 4
     title: Real-life task
     minutes: 15
     goal: Complete a practical everyday task.
     frame: What do you like about your job?
     items:
-      - main: 'Roleplay: Student A hosts a podcast about jobs. Student B talks about what makes work good or bad.'
+      - main: 'Roleplay: Student A hosts a podcast about jobs. Student B talks about what makes work good or bad. Before you start, choose two words your character would definitely use from “motivation”, “reward”, “manager”, “meaningful”. Say why.'
         personal: Have you ever been in a similar situation?
-      - main: What would you say first in this situation?
-        personal: What is easy or difficult for you in this role?
-      - main: Which phrase from the frame box fits best? Why?
-        personal: Which phrase would you really use?
-      - main: How would you ask a follow-up question?
-        personal: How do you feel when you have to do this in English?
-      - main: What could go wrong, and how would you repair it?
-        personal: What will you say next time?
+      - main: In this roleplay, when would you use “stressful”? Give the exact line.
+        personal: Which frame from the box fits that line?
+      - main: Your partner uses “feedback” in a way you did not expect. How do you respond with “secure”?
+        personal: How do you feel when you have to improvise in English?
+      - main: 'After the roleplay, which word was most useful: “boring” or “proud”? Explain with an example from your conversation.'
+        personal: What would you say differently next time?
+      - main: Rewrite the scenario so that “team” becomes the main problem. How does the conversation change?
+        personal: Which version was more interesting?
   - round: 5
     title: Plans & predictions
     minutes: 8
     goal: Talk about plans and predictions.
     frame: Next year I want to… / I am going to…
     items:
-      - main: What will you change about your work next year?
+      - main: Use the future prompt “What will you change about your work next year?” and include “motivation” and “reward” in your answer.
         personal: What are you looking forward to?
-      - main: What motivates you?
+      - main: Use “What motivates you?” and include “manager”. Then add one condition with “meaningful”.
         personal: What might get in the way?
-      - main: What is one thing you will not do next week? Why?
-        personal: Who can help you?
-      - main: 'Finish the statement: "Next month, I hope ..."'
-        personal: How will you feel when you finish?
-      - main: 'Do you agree or disagree: small plans are better than big plans.'
+      - main: What will you avoid next week so that “stressful” does not become a problem? Use “feedback” in your reason.
+        personal: Who can help you keep that boundary?
+      - main: 'Imagine “What Makes Work Worth It” in five years. Which of these words will still matter: “secure”, “boring”, “proud”? Why?'
+        personal: Which word might disappear?
+      - main: 'Finish this sentence with “team”: “Next month, I hope ... because ...”'
         personal: What is your first step?
   - round: 6
     title: Outro & takeaway
@@ -170,15 +170,15 @@ rounds:
     goal: Review one phrase and one next step.
     frame: Say one work word and one thing that motivates you.
     items:
-      - main: Which self-check statement is easiest? Which is hardest?
+      - main: 'Which of the ten words was easiest to use today: “motivation”, “reward”, or “manager”? Say a sentence with it.'
         personal: How do you feel about your speaking today?
-      - main: What is one sentence you are proud of from today?
+      - main: 'Which word was hardest: “meaningful”, “stressful”, or “feedback”? What will you do to remember it?'
         personal: What helped you most?
-      - main: Which word or phrase will you keep?
+      - main: Use “secure” and “boring” in one sentence you are proud of from today.
+        personal: What made that sentence work?
+      - main: Look at the self-check. Which statement can you now do because of “proud”? Which one still needs “team”?
         personal: What will you practise before the next session?
-      - main: What will you do differently next time?
-        personal: Who can you practise with?
-      - main: 'Finish the statement: "Today I learned ..."'
+      - main: 'Finish the statement: “Today I learned ... and I will use “motivation” when ...”'
         personal: What is your one small goal?
 mistakes: []
 ---
@@ -212,31 +212,31 @@ Warm-up: What makes you feel good at work or study?
 
 Say it: I feel good when… / I would like…
 
-1. **Main:** Which word is more useful for you: "motivation" or "reward"? Say why.
-   **Personal:** When did you last use "motivation" in a real conversation?
-2. **Main:** Use "manager" in a true sentence about your week.
-   **Personal:** What makes "manager" easy or hard for you to remember?
-3. **Main:** Finish the statement: "meaningful" matters because ...
-   **Personal:** Who in your life would use "meaningful" most often?
-4. **Main:** Which two words in this round are easiest to confuse? Explain the difference.
-   **Personal:** Which word would you like to use more confidently?
-5. **Main:** Do you agree or disagree: you can learn "stressful" without translating it.
-   **Personal:** What memory or picture helps you remember "stressful"?
+1. **Main:** In “What Makes Work Worth It”, do “motivation” and “reward” belong in the same category? Use the definitions (“The reason you want to do something.” / “Something good you get for effort.”) to explain your answer.
+   **Personal:** Which of the two would you use first in “host a work podcast”?
+2. **Main:** Put “manager” and “meaningful” into one sentence about “What matters more: a good salary or meaningful work”. Then say which word does more work.
+   **Personal:** Which word is easier to pronounce: “manager” or “meaningful”?
+3. **Main:** Explain “stressful” without saying the word. Your partner guesses. Then do the same with “feedback”.
+   **Personal:** Which definition was harder to explain: “stressful” or “feedback”? Why?
+4. **Main:** The examples are “I want a secure job.” for “secure” and “I am proud of my team.” for “proud”. Which one sounds more like real speech? Replace “boring” with “team” in one of them and say what changes.
+   **Personal:** What picture or memory helps you remember “secure”?
+5. **Main:** Choose three words from today that you would need in “Student A hosts a podcast about jobs. Student B talks about what makes work good or bad.”. Say why each one matters.
+   **Personal:** Which word from the ten would you like to use more confidently?
 
 ## Round 2 — Discussion + opinion frames (10 min)
 
 Frames: In my opinion… / I think… because… / For me… / I agree because…
 
 1. **Main:** What matters more: a good salary or meaningful work?
-   **Personal:** What is your own experience with what makes work worth it?
-2. **Main:** Why is what makes work worth it important in everyday life?
-   **Personal:** Who do you talk to about what makes work worth it?
-3. **Main:** Do you agree or disagree: What Makes Work Worth It is mostly a matter of habit.
-   **Personal:** Which habit would you like to change?
-4. **Main:** Finish the statement: "For me, what makes work worth it is ..."
-   **Personal:** What would you change about your own what makes work worth it?
-5. **Main:** Discuss this view: "In my experience, meaningful work matters more because I spend so much time at work." Do you agree?
-   **Personal:** What is one small thing you could try this week?
+   **Personal:** Which word from today helps you answer: “motivation”, “reward”, or “manager”? Use it in your answer.
+2. **Main:** The model answer is “In my experience, meaningful work matters more because I spend so much time at work.”. Replace one word in it with “meaningful” or “stressful”. Does the meaning change?
+   **Personal:** Which version sounds more like you?
+3. **Main:** Some people say “In my experience, meaningful work matters more because I spend so much time at work.”. Which word from today (“feedback” or “secure”) would you use to challenge or support that view?
+   **Personal:** What would change your mind?
+4. **Main:** Tell a short story about “What Makes Work Worth It” using “boring”, “proud”, and “team”. It can be real or invented.
+   **Personal:** Which word was hardest to fit into the story?
+5. **Main:** Which of the ten words is the most controversial in a discussion about “What Makes Work Worth It”? Choose one and explain why.
+   **Personal:** Who would disagree with you?
 
 Model: In my experience, meaningful work matters more because I spend so much time at work.
 
@@ -246,16 +246,16 @@ Care note: Personal stories are optional. You can pass or use a fictional exampl
 
 Frames: I would rather… / I prefer… because… / … is better for me because…
 
-1. **Main:** Which do you prefer: a high salary or meaningful work? Why?
-   **Personal:** What does that choice say about your personality?
-2. **Main:** Which do you prefer: a big team or a small team? Why?
-   **Personal:** Has that preference changed in the last five years?
-3. **Main:** Which do you prefer: feedback or freedom? Why?
-   **Personal:** Who in your life would choose differently?
-4. **Main:** Finish the statement: "I would choose ... because ..."
-   **Personal:** What would make you change your mind?
-5. **Main:** Do you agree or disagree: What Makes Work Worth It is a matter of personal taste.
-   **Personal:** How would you explain your choice to a friend?
+1. **Main:** Which do you prefer: a high salary or meaningful work? Use “motivation” and “reward” in your reason.
+   **Personal:** What would someone who chose the opposite say about “motivation”?
+2. **Main:** Which do you prefer: a big team or a small team? Use “manager” in your reason.
+   **Personal:** Has “manager” always been important to you?
+3. **Main:** Which do you prefer: feedback or freedom? Use “meaningful” and “stressful” to compare the two sides.
+   **Personal:** Which side would matter more in “host a work podcast”?
+4. **Main:** Rank the three choices by how much “feedback” matters to you. Explain your ranking with “secure”.
+   **Personal:** What would change your ranking?
+5. **Main:** If you had to give up “boring” or “proud” for a month, which would you keep? Use “team” in your answer.
+   **Personal:** What would you miss most?
 
 Example: I would rather have a supportive manager than a higher salary.
 
@@ -263,16 +263,16 @@ Quick play: Pitch a terrible idea about What Makes Work Worth It. The group vote
 
 ## Round 4 — Real-life task: host a work podcast (15 min)
 
-1. **Main:** Roleplay: Student A hosts a podcast about jobs. Student B talks about what makes work good or bad.
+1. **Main:** Roleplay: Student A hosts a podcast about jobs. Student B talks about what makes work good or bad. Before you start, choose two words your character would definitely use from “motivation”, “reward”, “manager”, “meaningful”. Say why.
    **Personal:** Have you ever been in a similar situation?
-2. **Main:** What would you say first in this situation?
-   **Personal:** What is easy or difficult for you in this role?
-3. **Main:** Which phrase from the frame box fits best? Why?
-   **Personal:** Which phrase would you really use?
-4. **Main:** How would you ask a follow-up question?
-   **Personal:** How do you feel when you have to do this in English?
-5. **Main:** What could go wrong, and how would you repair it?
-   **Personal:** What will you say next time?
+2. **Main:** In this roleplay, when would you use “stressful”? Give the exact line.
+   **Personal:** Which frame from the box fits that line?
+3. **Main:** Your partner uses “feedback” in a way you did not expect. How do you respond with “secure”?
+   **Personal:** How do you feel when you have to improvise in English?
+4. **Main:** After the roleplay, which word was most useful: “boring” or “proud”? Explain with an example from your conversation.
+   **Personal:** What would you say differently next time?
+5. **Main:** Rewrite the scenario so that “team” becomes the main problem. How does the conversation change?
+   **Personal:** Which version was more interesting?
 
 Useful frames:
 - What do you like about your job?
@@ -287,15 +287,15 @@ Host script: Show the model with one pair (2 min). Breakout rooms of 2 (5 min). 
 
 Frames: Next year I want to… / I am going to…
 
-1. **Main:** What will you change about your work next year?
+1. **Main:** Use the future prompt “What will you change about your work next year?” and include “motivation” and “reward” in your answer.
    **Personal:** What are you looking forward to?
-2. **Main:** What motivates you?
+2. **Main:** Use “What motivates you?” and include “manager”. Then add one condition with “meaningful”.
    **Personal:** What might get in the way?
-3. **Main:** What is one thing you will not do next week? Why?
-   **Personal:** Who can help you?
-4. **Main:** Finish the statement: "Next month, I hope ..."
-   **Personal:** How will you feel when you finish?
-5. **Main:** Do you agree or disagree: small plans are better than big plans.
+3. **Main:** What will you avoid next week so that “stressful” does not become a problem? Use “feedback” in your reason.
+   **Personal:** Who can help you keep that boundary?
+4. **Main:** Imagine “What Makes Work Worth It” in five years. Which of these words will still matter: “secure”, “boring”, “proud”? Why?
+   **Personal:** Which word might disappear?
+5. **Main:** Finish this sentence with “team”: “Next month, I hope ... because ...”
    **Personal:** What is your first step?
 
 Model: Next year I am going to look for more meaningful projects.
@@ -304,15 +304,15 @@ Model: Next year I am going to look for more meaningful projects.
 
 Say one work word and one thing that motivates you.
 
-1. **Main:** Which self-check statement is easiest? Which is hardest?
+1. **Main:** Which of the ten words was easiest to use today: “motivation”, “reward”, or “manager”? Say a sentence with it.
    **Personal:** How do you feel about your speaking today?
-2. **Main:** What is one sentence you are proud of from today?
+2. **Main:** Which word was hardest: “meaningful”, “stressful”, or “feedback”? What will you do to remember it?
    **Personal:** What helped you most?
-3. **Main:** Which word or phrase will you keep?
+3. **Main:** Use “secure” and “boring” in one sentence you are proud of from today.
+   **Personal:** What made that sentence work?
+4. **Main:** Look at the self-check. Which statement can you now do because of “proud”? Which one still needs “team”?
    **Personal:** What will you practise before the next session?
-4. **Main:** What will you do differently next time?
-   **Personal:** Who can you practise with?
-5. **Main:** Finish the statement: "Today I learned ..."
+5. **Main:** Finish the statement: “Today I learned ... and I will use “motivation” when ...”
    **Personal:** What is your one small goal?
 
 Self-check — tick the statements you can do:

@@ -90,16 +90,16 @@ rounds:
     goal: Use ten target words accurately.
     frame: I try to… because…
     items:
-      - main: 'Which word is more useful for you: "first impression" or "small talk"? Say why.'
-        personal: When did you last use "first impression" in a real conversation?
-      - main: Use "rapport" in a true sentence about your week.
-        personal: What makes "rapport" easy or hard for you to remember?
-      - main: 'Finish the statement: "self-deprecating" matters because ...'
-        personal: Who in your life would use "self-deprecating" most often?
-      - main: Which two words in this round are easiest to confuse? Explain the difference.
-        personal: Which word would you like to use more confidently?
-      - main: 'Do you agree or disagree: you can learn "approachable" without translating it.'
-        personal: What memory or picture helps you remember "approachable"?
+      - main: In “Rapport, Small Talk & Professional Networking”, do “first impression” and “small talk” belong in the same category? Use the definitions (“The opinion you form when you first meet someone.” / “Light conversation about unimportant topics.”) to explain your answer.
+        personal: Which of the two would you use first in “network at an event”?
+      - main: Put “rapport” and “self-deprecating” into one sentence about “How much can you really learn about someone in the first five minutes”. Then say which word does more work.
+        personal: 'Which word is easier to pronounce: “rapport” or “self-deprecating”?'
+      - main: Explain “approachable” without saying the word. Your partner guesses. Then do the same with “perception”.
+        personal: 'Which definition was harder to explain: “approachable” or “perception”? Why?'
+      - main: The examples are “Try to suspend judgement.” for “judgement” and “Networking works best when you listen.” for “networking”. Which one sounds more like real speech? Replace “authentic” with “follow-up” in one of them and say what changes.
+        personal: What picture or memory helps you remember “judgement”?
+      - main: Choose three words from today that you would need in “Student A is at a professional event. Student B is a stranger. Introduce yourself, find common ground and end the conversation politely.”. Say why each one matters.
+        personal: Which word from the ten would you like to use more confidently?
   - round: 2
     title: Discussion + hedging language
     minutes: 12
@@ -107,62 +107,62 @@ rounds:
     frame: From my point of view… / It seems to me… / I would argue that… / I take your point, but…
     items:
       - main: How much can you really learn about someone in the first five minutes?
-        personal: What is your own experience with rapport, small talk & professional networking?
-      - main: Why is rapport, small talk & professional networking important in everyday life?
-        personal: Who do you talk to about rapport, small talk & professional networking?
-      - main: 'Do you agree or disagree: Rapport, Small Talk & Professional Networking is mostly a matter of habit.'
-        personal: Which habit would you like to change?
-      - main: 'Finish the statement: "For me, rapport, small talk & professional networking is ..."'
-        personal: What would you change about your own rapport, small talk & professional networking?
-      - main: 'Discuss this view: "From my point of view, five minutes shows you style, not substance; you need a real conversation to learn anything important." Do you agree?'
-        personal: What is one small thing you could try this week?
+        personal: 'Which word from today helps you answer: “first impression”, “small talk”, or “rapport”? Use it in your answer.'
+      - main: The model answer is “From my point of view, five minutes shows you style, not substance; you need a real conversation to learn anything important.”. Replace one word in it with “self-deprecating” or “approachable”. Does the meaning change?
+        personal: Which version sounds more like you?
+      - main: Some people say “From my point of view, five minutes shows you style, not substance; you need a real conversation to learn anything important.”. Which word from today (“perception” or “judgement”) would you use to challenge or support that view?
+        personal: What would change your mind?
+      - main: Tell a short story about “Rapport, Small Talk & Professional Networking” using “authentic”, “networking”, and “follow-up”. It can be real or invented.
+        personal: Which word was hardest to fit into the story?
+      - main: Which of the ten words is the most controversial in a discussion about “Rapport, Small Talk & Professional Networking”? Choose one and explain why.
+        personal: Who would disagree with you?
   - round: 3
     title: Dilemma + stance frames
     minutes: 10
     goal: Take a stance on a dilemma.
     frame: I would opt for… / I lean towards… because… / … appeals to me because…
     items:
-      - main: 'Which do you prefer: trust first impressions or question them? Why?'
-        personal: What does that choice say about your personality?
-      - main: 'Which do you prefer: prepare small talk or improvise? Why?'
-        personal: Has that preference changed in the last five years?
-      - main: 'Which do you prefer: network widely or build a few deep relationships? Why?'
-        personal: Who in your life would choose differently?
-      - main: 'Finish the statement: "I would choose ... because ..."'
-        personal: What would make you change your mind?
-      - main: 'Do you agree or disagree: Rapport, Small Talk & Professional Networking is a matter of personal taste.'
-        personal: How would you explain your choice to a friend?
+      - main: 'Which do you prefer: trust first impressions or question them? Use “first impression” and “small talk” in your reason.'
+        personal: What would someone who chose the opposite say about “first impression”?
+      - main: 'Which do you prefer: prepare small talk or improvise? Use “rapport” in your reason.'
+        personal: Has “rapport” always been important to you?
+      - main: 'Which do you prefer: network widely or build a few deep relationships? Use “self-deprecating” and “approachable” to compare the two sides.'
+        personal: Which side would matter more in “network at an event”?
+      - main: Rank the three choices by how much “perception” matters to you. Explain your ranking with “judgement”.
+        personal: What would change your ranking?
+      - main: If you had to give up “authentic” or “networking” for a month, which would you keep? Use “follow-up” in your answer.
+        personal: What would you miss most?
   - round: 4
     title: Scenario task
     minutes: 15
     goal: Negotiate a realistic scenario.
     frame: I do not think we have met. I am…
     items:
-      - main: 'Roleplay: Student A is at a professional event. Student B is a stranger. Introduce yourself, find common ground and end the conversation politely.'
+      - main: 'Roleplay: Student A is at a professional event. Student B is a stranger. Introduce yourself, find common ground and end the conversation politely. Before you start, choose two words your character would definitely use from “first impression”, “small talk”, “rapport”, “self-deprecating”. Say why.'
         personal: Have you ever been in a similar situation?
-      - main: What would you say first in this situation?
-        personal: What is easy or difficult for you in this role?
-      - main: Which phrase from the frame box fits best? Why?
-        personal: Which phrase would you really use?
-      - main: How would you ask a follow-up question?
-        personal: How do you feel when you have to do this in English?
-      - main: What could go wrong, and how would you repair it?
-        personal: What will you say next time?
+      - main: In this roleplay, when would you use “approachable”? Give the exact line.
+        personal: Which frame from the box fits that line?
+      - main: Your partner uses “perception” in a way you did not expect. How do you respond with “judgement”?
+        personal: How do you feel when you have to improvise in English?
+      - main: 'After the roleplay, which word was most useful: “authentic” or “networking”? Explain with an example from your conversation.'
+        personal: What would you say differently next time?
+      - main: Rewrite the scenario so that “follow-up” becomes the main problem. How does the conversation change?
+        personal: Which version was more interesting?
   - round: 5
     title: Speculation & projection
     minutes: 8
     goal: Speculate about causes and effects.
     frame: I suspect… / It is likely that…
     items:
-      - main: Who will you contact after today?
+      - main: Use the future prompt “Who will you contact after today?” and include “first impression” and “small talk” in your answer.
         personal: What are you looking forward to?
-      - main: What will you say?
+      - main: Use “What will you say?” and include “rapport”. Then add one condition with “self-deprecating”.
         personal: What might get in the way?
-      - main: What is one thing you will not do next week? Why?
-        personal: Who can help you?
-      - main: 'Finish the statement: "Next month, I hope ..."'
-        personal: How will you feel when you finish?
-      - main: 'Do you agree or disagree: small plans are better than big plans.'
+      - main: What will you avoid next week so that “approachable” does not become a problem? Use “perception” in your reason.
+        personal: Who can help you keep that boundary?
+      - main: 'Imagine “Rapport, Small Talk & Professional Networking” in five years. Which of these words will still matter: “judgement”, “authentic”, “networking”? Why?'
+        personal: Which word might disappear?
+      - main: 'Finish this sentence with “follow-up”: “Next month, I hope ... because ...”'
         personal: What is your first step?
   - round: 6
     title: Outro & takeaway
@@ -170,15 +170,15 @@ rounds:
     goal: Consolidate one structure and one correction.
     frame: Name one first-impression signal and one way to go beyond it.
     items:
-      - main: Which self-check statement is easiest? Which is hardest?
+      - main: 'Which of the ten words was easiest to use today: “first impression”, “small talk”, or “rapport”? Say a sentence with it.'
         personal: How do you feel about your speaking today?
-      - main: What is one sentence you are proud of from today?
+      - main: 'Which word was hardest: “self-deprecating”, “approachable”, or “perception”? What will you do to remember it?'
         personal: What helped you most?
-      - main: Which word or phrase will you keep?
+      - main: Use “judgement” and “authentic” in one sentence you are proud of from today.
+        personal: What made that sentence work?
+      - main: Look at the self-check. Which statement can you now do because of “networking”? Which one still needs “follow-up”?
         personal: What will you practise before the next session?
-      - main: What will you do differently next time?
-        personal: Who can you practise with?
-      - main: 'Finish the statement: "Today I learned ..."'
+      - main: 'Finish the statement: “Today I learned ... and I will use “first impression” when ...”'
         personal: What is your one small goal?
 mistakes: []
 ---
@@ -212,35 +212,35 @@ Warm-up: What is your usual strategy when you meet someone new at a professional
 
 Say it: I try to… because…
 
-Synonyms / antonyms: help = assist ≠ hinder · think = believe ≠ doubt · need = require ≠ have · get = obtain ≠ lose · use = employ ≠ waste · show = demonstrate ≠ hide
+Synonyms / antonyms: need = require ≠ have · use = employ ≠ waste · choose = select ≠ reject · say = state ≠ withhold · really = genuinely ≠ barely
 
-1. **Main:** Which word is more useful for you: "first impression" or "small talk"? Say why.
-   **Personal:** When did you last use "first impression" in a real conversation?
-2. **Main:** Use "rapport" in a true sentence about your week.
-   **Personal:** What makes "rapport" easy or hard for you to remember?
-3. **Main:** Finish the statement: "self-deprecating" matters because ...
-   **Personal:** Who in your life would use "self-deprecating" most often?
-4. **Main:** Which two words in this round are easiest to confuse? Explain the difference.
-   **Personal:** Which word would you like to use more confidently?
-5. **Main:** Do you agree or disagree: you can learn "approachable" without translating it.
-   **Personal:** What memory or picture helps you remember "approachable"?
+1. **Main:** In “Rapport, Small Talk & Professional Networking”, do “first impression” and “small talk” belong in the same category? Use the definitions (“The opinion you form when you first meet someone.” / “Light conversation about unimportant topics.”) to explain your answer.
+   **Personal:** Which of the two would you use first in “network at an event”?
+2. **Main:** Put “rapport” and “self-deprecating” into one sentence about “How much can you really learn about someone in the first five minutes”. Then say which word does more work.
+   **Personal:** Which word is easier to pronounce: “rapport” or “self-deprecating”?
+3. **Main:** Explain “approachable” without saying the word. Your partner guesses. Then do the same with “perception”.
+   **Personal:** Which definition was harder to explain: “approachable” or “perception”? Why?
+4. **Main:** The examples are “Try to suspend judgement.” for “judgement” and “Networking works best when you listen.” for “networking”. Which one sounds more like real speech? Replace “authentic” with “follow-up” in one of them and say what changes.
+   **Personal:** What picture or memory helps you remember “judgement”?
+5. **Main:** Choose three words from today that you would need in “Student A is at a professional event. Student B is a stranger. Introduce yourself, find common ground and end the conversation politely.”. Say why each one matters.
+   **Personal:** Which word from the ten would you like to use more confidently?
 
 ## Round 2 — Discussion + hedging language (12 min)
 
 Frames: From my point of view… / It seems to me… / I would argue that… / I take your point, but…
 
-Synonyms / antonyms: help = assist ≠ hinder · think = believe ≠ doubt · need = require ≠ have · get = obtain ≠ lose · use = employ ≠ waste · show = demonstrate ≠ hide
+Synonyms / antonyms: need = require ≠ have · use = employ ≠ waste · important = crucial ≠ trivial · choose = select ≠ reject · say = state ≠ withhold · change = alter ≠ preserve
 
 1. **Main:** How much can you really learn about someone in the first five minutes?
-   **Personal:** What is your own experience with rapport, small talk & professional networking?
-2. **Main:** Why is rapport, small talk & professional networking important in everyday life?
-   **Personal:** Who do you talk to about rapport, small talk & professional networking?
-3. **Main:** Do you agree or disagree: Rapport, Small Talk & Professional Networking is mostly a matter of habit.
-   **Personal:** Which habit would you like to change?
-4. **Main:** Finish the statement: "For me, rapport, small talk & professional networking is ..."
-   **Personal:** What would you change about your own rapport, small talk & professional networking?
-5. **Main:** Discuss this view: "From my point of view, five minutes shows you style, not substance; you need a real conversation to learn anything important." Do you agree?
-   **Personal:** What is one small thing you could try this week?
+   **Personal:** Which word from today helps you answer: “first impression”, “small talk”, or “rapport”? Use it in your answer.
+2. **Main:** The model answer is “From my point of view, five minutes shows you style, not substance; you need a real conversation to learn anything important.”. Replace one word in it with “self-deprecating” or “approachable”. Does the meaning change?
+   **Personal:** Which version sounds more like you?
+3. **Main:** Some people say “From my point of view, five minutes shows you style, not substance; you need a real conversation to learn anything important.”. Which word from today (“perception” or “judgement”) would you use to challenge or support that view?
+   **Personal:** What would change your mind?
+4. **Main:** Tell a short story about “Rapport, Small Talk & Professional Networking” using “authentic”, “networking”, and “follow-up”. It can be real or invented.
+   **Personal:** Which word was hardest to fit into the story?
+5. **Main:** Which of the ten words is the most controversial in a discussion about “Rapport, Small Talk & Professional Networking”? Choose one and explain why.
+   **Personal:** Who would disagree with you?
 
 Model: From my point of view, five minutes shows you style, not substance; you need a real conversation to learn anything important.
 
@@ -252,16 +252,16 @@ Frames: I would opt for… / I lean towards… because… / … appeals to me be
 
 Synonyms / antonyms: help = assist ≠ hinder · think = believe ≠ doubt · need = require ≠ have · get = obtain ≠ lose · use = employ ≠ waste · show = demonstrate ≠ hide
 
-1. **Main:** Which do you prefer: trust first impressions or question them? Why?
-   **Personal:** What does that choice say about your personality?
-2. **Main:** Which do you prefer: prepare small talk or improvise? Why?
-   **Personal:** Has that preference changed in the last five years?
-3. **Main:** Which do you prefer: network widely or build a few deep relationships? Why?
-   **Personal:** Who in your life would choose differently?
-4. **Main:** Finish the statement: "I would choose ... because ..."
-   **Personal:** What would make you change your mind?
-5. **Main:** Do you agree or disagree: Rapport, Small Talk & Professional Networking is a matter of personal taste.
-   **Personal:** How would you explain your choice to a friend?
+1. **Main:** Which do you prefer: trust first impressions or question them? Use “first impression” and “small talk” in your reason.
+   **Personal:** What would someone who chose the opposite say about “first impression”?
+2. **Main:** Which do you prefer: prepare small talk or improvise? Use “rapport” in your reason.
+   **Personal:** Has “rapport” always been important to you?
+3. **Main:** Which do you prefer: network widely or build a few deep relationships? Use “self-deprecating” and “approachable” to compare the two sides.
+   **Personal:** Which side would matter more in “network at an event”?
+4. **Main:** Rank the three choices by how much “perception” matters to you. Explain your ranking with “judgement”.
+   **Personal:** What would change your ranking?
+5. **Main:** If you had to give up “authentic” or “networking” for a month, which would you keep? Use “follow-up” in your answer.
+   **Personal:** What would you miss most?
 
 Example: I would opt for a few deep relationships because they are more rewarding.
 
@@ -269,18 +269,18 @@ Quick play: This or that: trust first impressions or question them. Which do you
 
 ## Round 4 — Scenario task: network at an event (15 min)
 
-Synonyms / antonyms: help = assist ≠ hinder · think = believe ≠ doubt · need = require ≠ have · get = obtain ≠ lose · use = employ ≠ waste · show = demonstrate ≠ hide
+Synonyms / antonyms: use = employ ≠ waste · problem = issue ≠ solution · choose = select ≠ reject · start = begin ≠ finish · say = state ≠ withhold · change = alter ≠ preserve
 
-1. **Main:** Roleplay: Student A is at a professional event. Student B is a stranger. Introduce yourself, find common ground and end the conversation politely.
+1. **Main:** Roleplay: Student A is at a professional event. Student B is a stranger. Introduce yourself, find common ground and end the conversation politely. Before you start, choose two words your character would definitely use from “first impression”, “small talk”, “rapport”, “self-deprecating”. Say why.
    **Personal:** Have you ever been in a similar situation?
-2. **Main:** What would you say first in this situation?
-   **Personal:** What is easy or difficult for you in this role?
-3. **Main:** Which phrase from the frame box fits best? Why?
-   **Personal:** Which phrase would you really use?
-4. **Main:** How would you ask a follow-up question?
-   **Personal:** How do you feel when you have to do this in English?
-5. **Main:** What could go wrong, and how would you repair it?
-   **Personal:** What will you say next time?
+2. **Main:** In this roleplay, when would you use “approachable”? Give the exact line.
+   **Personal:** Which frame from the box fits that line?
+3. **Main:** Your partner uses “perception” in a way you did not expect. How do you respond with “judgement”?
+   **Personal:** How do you feel when you have to improvise in English?
+4. **Main:** After the roleplay, which word was most useful: “authentic” or “networking”? Explain with an example from your conversation.
+   **Personal:** What would you say differently next time?
+5. **Main:** Rewrite the scenario so that “follow-up” becomes the main problem. How does the conversation change?
+   **Personal:** Which version was more interesting?
 
 Useful frames:
 - I do not think we have met. I am…
@@ -294,17 +294,17 @@ Host script: Model one exchange (2 min). Breakout rooms of 2–3 (5 min). Swap r
 
 Frames: I suspect… / It is likely that…
 
-Synonyms / antonyms: help = assist ≠ hinder · think = believe ≠ doubt · need = require ≠ have · get = obtain ≠ lose · use = employ ≠ waste · show = demonstrate ≠ hide
+Synonyms / antonyms: help = assist ≠ hinder · get = obtain ≠ lose · use = employ ≠ waste · problem = issue ≠ solution · say = state ≠ withhold
 
-1. **Main:** Who will you contact after today?
+1. **Main:** Use the future prompt “Who will you contact after today?” and include “first impression” and “small talk” in your answer.
    **Personal:** What are you looking forward to?
-2. **Main:** What will you say?
+2. **Main:** Use “What will you say?” and include “rapport”. Then add one condition with “self-deprecating”.
    **Personal:** What might get in the way?
-3. **Main:** What is one thing you will not do next week? Why?
-   **Personal:** Who can help you?
-4. **Main:** Finish the statement: "Next month, I hope ..."
-   **Personal:** How will you feel when you finish?
-5. **Main:** Do you agree or disagree: small plans are better than big plans.
+3. **Main:** What will you avoid next week so that “approachable” does not become a problem? Use “perception” in your reason.
+   **Personal:** Who can help you keep that boundary?
+4. **Main:** Imagine “Rapport, Small Talk & Professional Networking” in five years. Which of these words will still matter: “judgement”, “authentic”, “networking”? Why?
+   **Personal:** Which word might disappear?
+5. **Main:** Finish this sentence with “follow-up”: “Next month, I hope ... because ...”
    **Personal:** What is your first step?
 
 Model: I suspect I will follow up with two people this week.
@@ -315,15 +315,15 @@ Name one first-impression signal and one way to go beyond it.
 
 Synonyms / antonyms: help = assist ≠ hinder · think = believe ≠ doubt · need = require ≠ have · get = obtain ≠ lose · use = employ ≠ waste · show = demonstrate ≠ hide
 
-1. **Main:** Which self-check statement is easiest? Which is hardest?
+1. **Main:** Which of the ten words was easiest to use today: “first impression”, “small talk”, or “rapport”? Say a sentence with it.
    **Personal:** How do you feel about your speaking today?
-2. **Main:** What is one sentence you are proud of from today?
+2. **Main:** Which word was hardest: “self-deprecating”, “approachable”, or “perception”? What will you do to remember it?
    **Personal:** What helped you most?
-3. **Main:** Which word or phrase will you keep?
+3. **Main:** Use “judgement” and “authentic” in one sentence you are proud of from today.
+   **Personal:** What made that sentence work?
+4. **Main:** Look at the self-check. Which statement can you now do because of “networking”? Which one still needs “follow-up”?
    **Personal:** What will you practise before the next session?
-4. **Main:** What will you do differently next time?
-   **Personal:** Who can you practise with?
-5. **Main:** Finish the statement: "Today I learned ..."
+5. **Main:** Finish the statement: “Today I learned ... and I will use “first impression” when ...”
    **Personal:** What is your one small goal?
 
 Self-check — tick the statements you can do:

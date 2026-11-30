@@ -90,16 +90,16 @@ rounds:
     goal: Use ten target words accurately.
     frame: Sport teaches… because…
     items:
-      - main: 'Which word is more useful for you: "performance" or "recovery"? Say why.'
-        personal: When did you last use "performance" in a real conversation?
-      - main: Use "sponsorship" in a true sentence about your week.
-        personal: What makes "sponsorship" easy or hard for you to remember?
-      - main: 'Finish the statement: "fair play" matters because ...'
-        personal: Who in your life would use "fair play" most often?
-      - main: Which two words in this round are easiest to confuse? Explain the difference.
-        personal: Which word would you like to use more confidently?
-      - main: 'Do you agree or disagree: you can learn "doping" without translating it.'
-        personal: What memory or picture helps you remember "doping"?
+      - main: In “Elite Sport, Grassroots & the Price of Winning”, do “performance” and “recovery” belong in the same category? Use the definitions (“How well someone does.” / “Time to rest and heal.”) to explain your answer.
+        personal: Which of the two would you use first in “discuss a sponsorship deal”?
+      - main: Put “sponsorship” and “fair play” into one sentence about “What does elite sport give society, and what does it cost”. Then say which word does more work.
+        personal: 'Which word is easier to pronounce: “sponsorship” or “fair play”?'
+      - main: Explain “doping” without saying the word. Your partner guesses. Then do the same with “grassroots”.
+        personal: 'Which definition was harder to explain: “doping” or “grassroots”? Why?'
+      - main: The examples are “Accessibility in sport is improving.” for “accessibility” and “Teamwork wins matches.” for “teamwork”. Which one sounds more like real speech? Replace “mental health” with “pressure” in one of them and say what changes.
+        personal: What picture or memory helps you remember “accessibility”?
+      - main: Choose three words from today that you would need in “Student A is a team manager. Student B represents a sponsor with ethical concerns. Negotiate the deal.”. Say why each one matters.
+        personal: Which word from the ten would you like to use more confidently?
   - round: 2
     title: Discussion + hedging language
     minutes: 12
@@ -107,62 +107,62 @@ rounds:
     frame: From my point of view… / It seems to me… / I would argue that… / I take your point, but…
     items:
       - main: What does elite sport give society, and what does it cost?
-        personal: What is your own experience with elite sport, grassroots & the price of winning?
-      - main: Why is elite sport, grassroots & the price of winning important in everyday life?
-        personal: Who do you talk to about elite sport, grassroots & the price of winning?
-      - main: 'Do you agree or disagree: Elite Sport, Grassroots & the Price of Winning is mostly a matter of habit.'
-        personal: Which habit would you like to change?
-      - main: 'Finish the statement: "For me, elite sport, grassroots & the price of winning is ..."'
-        personal: What would you change about your own elite sport, grassroots & the price of winning?
-      - main: 'Discuss this view: "It seems to me that elite sport inspires people, but its value depends on whether the money reaches grassroots sport too." Do you agree?'
-        personal: What is one small thing you could try this week?
+        personal: 'Which word from today helps you answer: “performance”, “recovery”, or “sponsorship”? Use it in your answer.'
+      - main: The model answer is “It seems to me that elite sport inspires people, but its value depends on whether the money reaches grassroots sport too.”. Replace one word in it with “fair play” or “doping”. Does the meaning change?
+        personal: Which version sounds more like you?
+      - main: Some people say “It seems to me that elite sport inspires people, but its value depends on whether the money reaches grassroots sport too.”. Which word from today (“grassroots” or “accessibility”) would you use to challenge or support that view?
+        personal: What would change your mind?
+      - main: Tell a short story about “Elite Sport, Grassroots & the Price of Winning” using “mental health”, “teamwork”, and “pressure”. It can be real or invented.
+        personal: Which word was hardest to fit into the story?
+      - main: Which of the ten words is the most controversial in a discussion about “Elite Sport, Grassroots & the Price of Winning”? Choose one and explain why.
+        personal: Who would disagree with you?
   - round: 3
     title: Dilemma + stance frames
     minutes: 10
     goal: Take a stance on a dilemma.
     frame: I would opt for… / I lean towards… because… / … appeals to me because…
     items:
-      - main: 'Which do you prefer: win at all costs or fair play? Why?'
-        personal: What does that choice say about your personality?
-      - main: 'Which do you prefer: elite funding or grassroots funding? Why?'
-        personal: Has that preference changed in the last five years?
-      - main: 'Which do you prefer: competition or participation? Why?'
-        personal: Who in your life would choose differently?
-      - main: 'Finish the statement: "I would choose ... because ..."'
-        personal: What would make you change your mind?
-      - main: 'Do you agree or disagree: Elite Sport, Grassroots & the Price of Winning is a matter of personal taste.'
-        personal: How would you explain your choice to a friend?
+      - main: 'Which do you prefer: win at all costs or fair play? Use “performance” and “recovery” in your reason.'
+        personal: What would someone who chose the opposite say about “performance”?
+      - main: 'Which do you prefer: elite funding or grassroots funding? Use “sponsorship” in your reason.'
+        personal: Has “sponsorship” always been important to you?
+      - main: 'Which do you prefer: competition or participation? Use “fair play” and “doping” to compare the two sides.'
+        personal: Which side would matter more in “discuss a sponsorship deal”?
+      - main: Rank the three choices by how much “grassroots” matters to you. Explain your ranking with “accessibility”.
+        personal: What would change your ranking?
+      - main: If you had to give up “mental health” or “teamwork” for a month, which would you keep? Use “pressure” in your answer.
+        personal: What would you miss most?
   - round: 4
     title: Scenario task
     minutes: 15
     goal: Negotiate a realistic scenario.
     frame: The sponsorship would cover…
     items:
-      - main: 'Roleplay: Student A is a team manager. Student B represents a sponsor with ethical concerns. Negotiate the deal.'
+      - main: 'Roleplay: Student A is a team manager. Student B represents a sponsor with ethical concerns. Negotiate the deal. Before you start, choose two words your character would definitely use from “performance”, “recovery”, “sponsorship”, “fair play”. Say why.'
         personal: Have you ever been in a similar situation?
-      - main: What would you say first in this situation?
-        personal: What is easy or difficult for you in this role?
-      - main: Which phrase from the frame box fits best? Why?
-        personal: Which phrase would you really use?
-      - main: How would you ask a follow-up question?
-        personal: How do you feel when you have to do this in English?
-      - main: What could go wrong, and how would you repair it?
-        personal: What will you say next time?
+      - main: In this roleplay, when would you use “doping”? Give the exact line.
+        personal: Which frame from the box fits that line?
+      - main: Your partner uses “grassroots” in a way you did not expect. How do you respond with “accessibility”?
+        personal: How do you feel when you have to improvise in English?
+      - main: 'After the roleplay, which word was most useful: “mental health” or “teamwork”? Explain with an example from your conversation.'
+        personal: What would you say differently next time?
+      - main: Rewrite the scenario so that “pressure” becomes the main problem. How does the conversation change?
+        personal: Which version was more interesting?
   - round: 5
     title: Speculation & projection
     minutes: 8
     goal: Speculate about causes and effects.
     frame: It is likely that… / I suspect…
     items:
-      - main: How will sport change in ten years?
+      - main: Use the future prompt “How will sport change in ten years?” and include “performance” and “recovery” in your answer.
         personal: What are you looking forward to?
-      - main: What should stay the same?
+      - main: Use “What should stay the same?” and include “sponsorship”. Then add one condition with “fair play”.
         personal: What might get in the way?
-      - main: What is one thing you will not do next week? Why?
-        personal: Who can help you?
-      - main: 'Finish the statement: "Next month, I hope ..."'
-        personal: How will you feel when you finish?
-      - main: 'Do you agree or disagree: small plans are better than big plans.'
+      - main: What will you avoid next week so that “doping” does not become a problem? Use “grassroots” in your reason.
+        personal: Who can help you keep that boundary?
+      - main: 'Imagine “Elite Sport, Grassroots & the Price of Winning” in five years. Which of these words will still matter: “accessibility”, “mental health”, “teamwork”? Why?'
+        personal: Which word might disappear?
+      - main: 'Finish this sentence with “pressure”: “Next month, I hope ... because ...”'
         personal: What is your first step?
   - round: 6
     title: Outro & takeaway
@@ -170,15 +170,15 @@ rounds:
     goal: Consolidate one structure and one correction.
     frame: Name one benefit and one risk of elite sport.
     items:
-      - main: Which self-check statement is easiest? Which is hardest?
+      - main: 'Which of the ten words was easiest to use today: “performance”, “recovery”, or “sponsorship”? Say a sentence with it.'
         personal: How do you feel about your speaking today?
-      - main: What is one sentence you are proud of from today?
+      - main: 'Which word was hardest: “fair play”, “doping”, or “grassroots”? What will you do to remember it?'
         personal: What helped you most?
-      - main: Which word or phrase will you keep?
+      - main: Use “accessibility” and “mental health” in one sentence you are proud of from today.
+        personal: What made that sentence work?
+      - main: Look at the self-check. Which statement can you now do because of “teamwork”? Which one still needs “pressure”?
         personal: What will you practise before the next session?
-      - main: What will you do differently next time?
-        personal: Who can you practise with?
-      - main: 'Finish the statement: "Today I learned ..."'
+      - main: 'Finish the statement: “Today I learned ... and I will use “performance” when ...”'
         personal: What is your one small goal?
 mistakes: []
 ---
@@ -214,16 +214,16 @@ Say it: Sport teaches… because…
 
 Synonyms / antonyms: help = assist ≠ hinder · think = believe ≠ doubt · need = require ≠ have · get = obtain ≠ lose · use = employ ≠ waste · show = demonstrate ≠ hide
 
-1. **Main:** Which word is more useful for you: "performance" or "recovery"? Say why.
-   **Personal:** When did you last use "performance" in a real conversation?
-2. **Main:** Use "sponsorship" in a true sentence about your week.
-   **Personal:** What makes "sponsorship" easy or hard for you to remember?
-3. **Main:** Finish the statement: "fair play" matters because ...
-   **Personal:** Who in your life would use "fair play" most often?
-4. **Main:** Which two words in this round are easiest to confuse? Explain the difference.
-   **Personal:** Which word would you like to use more confidently?
-5. **Main:** Do you agree or disagree: you can learn "doping" without translating it.
-   **Personal:** What memory or picture helps you remember "doping"?
+1. **Main:** In “Elite Sport, Grassroots & the Price of Winning”, do “performance” and “recovery” belong in the same category? Use the definitions (“How well someone does.” / “Time to rest and heal.”) to explain your answer.
+   **Personal:** Which of the two would you use first in “discuss a sponsorship deal”?
+2. **Main:** Put “sponsorship” and “fair play” into one sentence about “What does elite sport give society, and what does it cost”. Then say which word does more work.
+   **Personal:** Which word is easier to pronounce: “sponsorship” or “fair play”?
+3. **Main:** Explain “doping” without saying the word. Your partner guesses. Then do the same with “grassroots”.
+   **Personal:** Which definition was harder to explain: “doping” or “grassroots”? Why?
+4. **Main:** The examples are “Accessibility in sport is improving.” for “accessibility” and “Teamwork wins matches.” for “teamwork”. Which one sounds more like real speech? Replace “mental health” with “pressure” in one of them and say what changes.
+   **Personal:** What picture or memory helps you remember “accessibility”?
+5. **Main:** Choose three words from today that you would need in “Student A is a team manager. Student B represents a sponsor with ethical concerns. Negotiate the deal.”. Say why each one matters.
+   **Personal:** Which word from the ten would you like to use more confidently?
 
 ## Round 2 — Discussion + hedging language (12 min)
 
@@ -232,15 +232,15 @@ Frames: From my point of view… / It seems to me… / I would argue that… / I
 Synonyms / antonyms: help = assist ≠ hinder · think = believe ≠ doubt · need = require ≠ have · get = obtain ≠ lose · use = employ ≠ waste · show = demonstrate ≠ hide
 
 1. **Main:** What does elite sport give society, and what does it cost?
-   **Personal:** What is your own experience with elite sport, grassroots & the price of winning?
-2. **Main:** Why is elite sport, grassroots & the price of winning important in everyday life?
-   **Personal:** Who do you talk to about elite sport, grassroots & the price of winning?
-3. **Main:** Do you agree or disagree: Elite Sport, Grassroots & the Price of Winning is mostly a matter of habit.
-   **Personal:** Which habit would you like to change?
-4. **Main:** Finish the statement: "For me, elite sport, grassroots & the price of winning is ..."
-   **Personal:** What would you change about your own elite sport, grassroots & the price of winning?
-5. **Main:** Discuss this view: "It seems to me that elite sport inspires people, but its value depends on whether the money reaches grassroots sport too." Do you agree?
-   **Personal:** What is one small thing you could try this week?
+   **Personal:** Which word from today helps you answer: “performance”, “recovery”, or “sponsorship”? Use it in your answer.
+2. **Main:** The model answer is “It seems to me that elite sport inspires people, but its value depends on whether the money reaches grassroots sport too.”. Replace one word in it with “fair play” or “doping”. Does the meaning change?
+   **Personal:** Which version sounds more like you?
+3. **Main:** Some people say “It seems to me that elite sport inspires people, but its value depends on whether the money reaches grassroots sport too.”. Which word from today (“grassroots” or “accessibility”) would you use to challenge or support that view?
+   **Personal:** What would change your mind?
+4. **Main:** Tell a short story about “Elite Sport, Grassroots & the Price of Winning” using “mental health”, “teamwork”, and “pressure”. It can be real or invented.
+   **Personal:** Which word was hardest to fit into the story?
+5. **Main:** Which of the ten words is the most controversial in a discussion about “Elite Sport, Grassroots & the Price of Winning”? Choose one and explain why.
+   **Personal:** Who would disagree with you?
 
 Model: It seems to me that elite sport inspires people, but its value depends on whether the money reaches grassroots sport too.
 
@@ -252,16 +252,16 @@ Frames: I would opt for… / I lean towards… because… / … appeals to me be
 
 Synonyms / antonyms: help = assist ≠ hinder · think = believe ≠ doubt · need = require ≠ have · get = obtain ≠ lose · use = employ ≠ waste · show = demonstrate ≠ hide
 
-1. **Main:** Which do you prefer: win at all costs or fair play? Why?
-   **Personal:** What does that choice say about your personality?
-2. **Main:** Which do you prefer: elite funding or grassroots funding? Why?
-   **Personal:** Has that preference changed in the last five years?
-3. **Main:** Which do you prefer: competition or participation? Why?
-   **Personal:** Who in your life would choose differently?
-4. **Main:** Finish the statement: "I would choose ... because ..."
-   **Personal:** What would make you change your mind?
-5. **Main:** Do you agree or disagree: Elite Sport, Grassroots & the Price of Winning is a matter of personal taste.
-   **Personal:** How would you explain your choice to a friend?
+1. **Main:** Which do you prefer: win at all costs or fair play? Use “performance” and “recovery” in your reason.
+   **Personal:** What would someone who chose the opposite say about “performance”?
+2. **Main:** Which do you prefer: elite funding or grassroots funding? Use “sponsorship” in your reason.
+   **Personal:** Has “sponsorship” always been important to you?
+3. **Main:** Which do you prefer: competition or participation? Use “fair play” and “doping” to compare the two sides.
+   **Personal:** Which side would matter more in “discuss a sponsorship deal”?
+4. **Main:** Rank the three choices by how much “grassroots” matters to you. Explain your ranking with “accessibility”.
+   **Personal:** What would change your ranking?
+5. **Main:** If you had to give up “mental health” or “teamwork” for a month, which would you keep? Use “pressure” in your answer.
+   **Personal:** What would you miss most?
 
 Example: I would opt for more grassroots funding because that is where most people play.
 
@@ -269,18 +269,18 @@ Quick play: This or that: win at all costs or fair play. Which do you choose? De
 
 ## Round 4 — Scenario task: discuss a sponsorship deal (15 min)
 
-Synonyms / antonyms: help = assist ≠ hinder · think = believe ≠ doubt · need = require ≠ have · get = obtain ≠ lose · use = employ ≠ waste · show = demonstrate ≠ hide
+Synonyms / antonyms: use = employ ≠ waste · problem = issue ≠ solution · choose = select ≠ reject · start = begin ≠ finish · say = state ≠ withhold · change = alter ≠ preserve
 
-1. **Main:** Roleplay: Student A is a team manager. Student B represents a sponsor with ethical concerns. Negotiate the deal.
+1. **Main:** Roleplay: Student A is a team manager. Student B represents a sponsor with ethical concerns. Negotiate the deal. Before you start, choose two words your character would definitely use from “performance”, “recovery”, “sponsorship”, “fair play”. Say why.
    **Personal:** Have you ever been in a similar situation?
-2. **Main:** What would you say first in this situation?
-   **Personal:** What is easy or difficult for you in this role?
-3. **Main:** Which phrase from the frame box fits best? Why?
-   **Personal:** Which phrase would you really use?
-4. **Main:** How would you ask a follow-up question?
-   **Personal:** How do you feel when you have to do this in English?
-5. **Main:** What could go wrong, and how would you repair it?
-   **Personal:** What will you say next time?
+2. **Main:** In this roleplay, when would you use “doping”? Give the exact line.
+   **Personal:** Which frame from the box fits that line?
+3. **Main:** Your partner uses “grassroots” in a way you did not expect. How do you respond with “accessibility”?
+   **Personal:** How do you feel when you have to improvise in English?
+4. **Main:** After the roleplay, which word was most useful: “mental health” or “teamwork”? Explain with an example from your conversation.
+   **Personal:** What would you say differently next time?
+5. **Main:** Rewrite the scenario so that “pressure” becomes the main problem. How does the conversation change?
+   **Personal:** Which version was more interesting?
 
 Useful frames:
 - The sponsorship would cover…
@@ -294,17 +294,17 @@ Host script: Model one exchange (2 min). Breakout rooms of 2–3 (5 min). Swap r
 
 Frames: It is likely that… / I suspect…
 
-Synonyms / antonyms: help = assist ≠ hinder · think = believe ≠ doubt · need = require ≠ have · get = obtain ≠ lose · use = employ ≠ waste · show = demonstrate ≠ hide
+Synonyms / antonyms: help = assist ≠ hinder · get = obtain ≠ lose · use = employ ≠ waste · problem = issue ≠ solution · change = alter ≠ preserve
 
-1. **Main:** How will sport change in ten years?
+1. **Main:** Use the future prompt “How will sport change in ten years?” and include “performance” and “recovery” in your answer.
    **Personal:** What are you looking forward to?
-2. **Main:** What should stay the same?
+2. **Main:** Use “What should stay the same?” and include “sponsorship”. Then add one condition with “fair play”.
    **Personal:** What might get in the way?
-3. **Main:** What is one thing you will not do next week? Why?
-   **Personal:** Who can help you?
-4. **Main:** Finish the statement: "Next month, I hope ..."
-   **Personal:** How will you feel when you finish?
-5. **Main:** Do you agree or disagree: small plans are better than big plans.
+3. **Main:** What will you avoid next week so that “doping” does not become a problem? Use “grassroots” in your reason.
+   **Personal:** Who can help you keep that boundary?
+4. **Main:** Imagine “Elite Sport, Grassroots & the Price of Winning” in five years. Which of these words will still matter: “accessibility”, “mental health”, “teamwork”? Why?
+   **Personal:** Which word might disappear?
+5. **Main:** Finish this sentence with “pressure”: “Next month, I hope ... because ...”
    **Personal:** What is your first step?
 
 Model: It is likely that sponsorship will grow, but fair play must stay.
@@ -315,15 +315,15 @@ Name one benefit and one risk of elite sport.
 
 Synonyms / antonyms: help = assist ≠ hinder · think = believe ≠ doubt · need = require ≠ have · get = obtain ≠ lose · use = employ ≠ waste · show = demonstrate ≠ hide
 
-1. **Main:** Which self-check statement is easiest? Which is hardest?
+1. **Main:** Which of the ten words was easiest to use today: “performance”, “recovery”, or “sponsorship”? Say a sentence with it.
    **Personal:** How do you feel about your speaking today?
-2. **Main:** What is one sentence you are proud of from today?
+2. **Main:** Which word was hardest: “fair play”, “doping”, or “grassroots”? What will you do to remember it?
    **Personal:** What helped you most?
-3. **Main:** Which word or phrase will you keep?
+3. **Main:** Use “accessibility” and “mental health” in one sentence you are proud of from today.
+   **Personal:** What made that sentence work?
+4. **Main:** Look at the self-check. Which statement can you now do because of “teamwork”? Which one still needs “pressure”?
    **Personal:** What will you practise before the next session?
-4. **Main:** What will you do differently next time?
-   **Personal:** Who can you practise with?
-5. **Main:** Finish the statement: "Today I learned ..."
+5. **Main:** Finish the statement: “Today I learned ... and I will use “performance” when ...”
    **Personal:** What is your one small goal?
 
 Self-check — tick the statements you can do:
