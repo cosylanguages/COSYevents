@@ -142,7 +142,7 @@ rounds:
         personal: Have you done this before?
       - main: In the roleplay, use “busy” in one sentence.
         personal: Was it easy to use?
-      - main: Your partner says “hello”. Answer with “dinner” or “cinema”.
+      - main: Your partner says “Tell me about you.” Answer with “dinner” or “cinema”.
         personal: How do you feel?
       - main: 'Which word was useful: “time” or “yes”? Use it in a sentence.'
         personal: What will you say next time?
@@ -267,7 +267,7 @@ Quick play: This or that: say yes always or say no sometimes. Which do you choos
    **Personal:** Have you done this before?
 2. **Main:** In the roleplay, use “busy” in one sentence.
    **Personal:** Was it easy to use?
-3. **Main:** Your partner says “hello”. Answer with “dinner” or “cinema”.
+3. **Main:** Your partner says “Tell me about you.” Answer with “dinner” or “cinema”.
    **Personal:** How do you feel?
 4. **Main:** Which word was useful: “time” or “yes”? Use it in a sentence.
    **Personal:** What will you say next time?

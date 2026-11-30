@@ -130,7 +130,7 @@ rounds:
         personal: Which side matters more in “pitch a new hobby to a friend”?
       - main: Rank the three choices. Which one matters most because of “club”?
         personal: What would change your ranking?
-      - main: Choose “challenge” or “progress” for one month. Use “relax” in your answer.
+      - main: Choose “challenge” or “progress”. Which word is more important for “Starting a New Hobby”? Use “relax” in your answer.
         personal: What would you miss most?
   - round: 4
     title: Real-life task
@@ -146,7 +146,7 @@ rounds:
         personal: How do you feel when you improvise in English?
       - main: 'After the roleplay, which word was more useful: “challenge” or “progress”? Give an example.'
         personal: What would you say differently next time?
-      - main: Change the scenario so that “relax” is the main problem. What changes?
+      - main: Change the scenario so that using “relax” becomes the focus. What changes?
         personal: Which version was more interesting?
   - round: 5
     title: Plans & predictions
@@ -254,7 +254,7 @@ Frames: I would rather… / I prefer… because… / … is better for me becaus
    **Personal:** Which side matters more in “pitch a new hobby to a friend”?
 4. **Main:** Rank the three choices. Which one matters most because of “club”?
    **Personal:** What would change your ranking?
-5. **Main:** Choose “challenge” or “progress” for one month. Use “relax” in your answer.
+5. **Main:** Choose “challenge” or “progress”. Which word is more important for “Starting a New Hobby”? Use “relax” in your answer.
    **Personal:** What would you miss most?
 
 Example: I would rather join a club because I meet people and stay motivated.
@@ -271,7 +271,7 @@ Quick play: Story chain: start a story about Starting a New Hobby. Each person a
    **Personal:** How do you feel when you improvise in English?
 4. **Main:** After the roleplay, which word was more useful: “challenge” or “progress”? Give an example.
    **Personal:** What would you say differently next time?
-5. **Main:** Change the scenario so that “relax” is the main problem. What changes?
+5. **Main:** Change the scenario so that using “relax” becomes the focus. What changes?
    **Personal:** Which version was more interesting?
 
 Useful frames:

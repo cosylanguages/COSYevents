@@ -142,7 +142,7 @@ rounds:
         personal: Have you done this before?
       - main: In the roleplay, use “team” in one sentence.
         personal: Was it easy to use?
-      - main: Your partner says “hello”. Answer with “win” or “lose”.
+      - main: Your partner says “Tell me about you.” Answer with “win” or “lose”.
         personal: How do you feel?
       - main: 'Which word was useful: “tired” or “strong”? Use it in a sentence.'
         personal: What will you say next time?
@@ -267,7 +267,7 @@ Quick play: This or that: play a sport or watch a sport. Which do you choose? Te
    **Personal:** Have you done this before?
 2. **Main:** In the roleplay, use “team” in one sentence.
    **Personal:** Was it easy to use?
-3. **Main:** Your partner says “hello”. Answer with “win” or “lose”.
+3. **Main:** Your partner says “Tell me about you.” Answer with “win” or “lose”.
    **Personal:** How do you feel?
 4. **Main:** Which word was useful: “tired” or “strong”? Use it in a sentence.
    **Personal:** What will you say next time?

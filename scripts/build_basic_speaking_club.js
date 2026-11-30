@@ -418,7 +418,7 @@ function roundItems(s, cfg, n) {
         { main: `Choose one: ${choice(1)}. Use “${w(2)}” in your reason.`, personal: `Has “${w(2)}” always been important to you?` },
         { main: `Choose one: ${choice(2)}. Compare the two sides with “${w(3)}” and “${w(4)}”.`, personal: `Which side matters more in “${roleTitle}”?` },
         { main: `Rank the three choices. Which one matters most because of “${w(5)}”?`, personal: `What would change your ranking?` },
-        { main: `Choose “${w(7)}” or “${w(8)}” for one month. Use “${w(9)}” in your answer.`, personal: `What would you miss most?` }
+        { main: `Choose “${w(7)}” or “${w(8)}”. Which word is more important for “${theme}”? Use “${w(9)}” in your answer.`, personal: `What would you miss most?` }
       ];
     }
     if (cfg.key === 'C1-C2') {
@@ -427,7 +427,7 @@ function roundItems(s, cfg, n) {
         { main: `Choose one: ${choice(1)}. Argue for one side, then concede one point to the other. Use “${w(2)}”.`, personal: `What would make you switch sides?` },
         { main: `Choose one: ${choice(2)}. Compare the two sides in terms of “${w(3)}” and “${w(4)}”. Which trade-off is more defensible?`, personal: `Which side would matter more in “${roleTitle}”?` },
         { main: `Rank the three choices by how much “${w(5)}” should shape the decision. Justify the ranking with “${w(6)}”.`, personal: `What evidence would change your ranking?` },
-        { main: `If you had to sacrifice “${w(7)}” or “${w(8)}” for a month, which would you protect, and at what cost? Use “${w(9)}”.`, personal: `What would you miss most, and why does that matter?` }
+        { main: `Choose “${w(7)}” or “${w(8)}”. Which word is more important for “${theme}”? Use “${w(9)}” to justify your choice.`, personal: `What would you miss most, and why does that matter?` }
       ];
     }
     return [
@@ -435,7 +435,7 @@ function roundItems(s, cfg, n) {
       { main: `Which do you prefer: ${choice(1)}? Use “${w(2)}” in your reason.`, personal: `Has “${w(2)}” always been important to you?` },
       { main: `Which do you prefer: ${choice(2)}? Use “${w(3)}” and “${w(4)}” to compare the two sides.`, personal: `Which side would matter more in “${roleTitle}”?` },
       { main: `Rank the three choices by how much “${w(5)}” matters to you. Explain your ranking with “${w(6)}”.`, personal: `What would change your ranking?` },
-      { main: `If you had to give up “${w(7)}” or “${w(8)}” for a month, which would you keep? Use “${w(9)}” in your answer.`, personal: `What would you miss most?` }
+      { main: `Choose “${w(7)}” or “${w(8)}”. Which word is more important for “${theme}”? Use “${w(9)}” in your answer.`, personal: `What would you miss most?` }
     ];
   }
   if (n === 4) {
@@ -443,7 +443,7 @@ function roundItems(s, cfg, n) {
       return [
         { main: `Roleplay: ${roleTitle}. Start with “hello”.`, personal: `Have you done this before?` },
         { main: `In the roleplay, use “${w(4)}” in one sentence.`, personal: `Was it easy to use?` },
-        { main: `Your partner says “hello”. Answer with “${w(5)}” or “${w(6)}”.`, personal: `How do you feel?` },
+        { main: `Your partner says “Tell me about you.” Answer with “${w(5)}” or “${w(6)}”.`, personal: `How do you feel?` },
         { main: `Which word was useful: “${w(7)}” or “${w(8)}”? Use it in a sentence.`, personal: `What will you say next time?` },
         { main: `Say the roleplay again. Use “${w(9)}” one time.`, personal: `Which version was better?` }
       ];
@@ -454,7 +454,7 @@ function roundItems(s, cfg, n) {
         { main: `In this roleplay, when would you use “${w(4)}”? Give the exact line.`, personal: `Which phrase from the box fits that line?` },
         { main: `Your partner uses “${w(5)}” in an unexpected way. Respond with “${w(6)}”.`, personal: `How do you feel when you improvise in English?` },
         { main: `After the roleplay, which word was more useful: “${w(7)}” or “${w(8)}”? Give an example.`, personal: `What would you say differently next time?` },
-        { main: `Change the scenario so that “${w(9)}” is the main problem. What changes?`, personal: `Which version was more interesting?` }
+        { main: `Change the scenario so that using “${w(9)}” becomes the focus. What changes?`, personal: `Which version was more interesting?` }
       ];
     }
     if (cfg.key === 'C1-C2') {
@@ -463,7 +463,7 @@ function roundItems(s, cfg, n) {
         { main: `In this roleplay, use “${w(4)}” to reframe the conversation. Give the exact line and explain the rhetorical effect.`, personal: `Which frame from the box best supports that move?` },
         { main: `Your partner uses “${w(5)}” to challenge you. Respond with “${w(6)}”, then soften or harden your position.`, personal: `What does that response reveal about your character?` },
         { main: `After the roleplay, which word did more work: “${w(7)}” or “${w(8)}”? Analyse the power dynamic.`, personal: `What would you say differently to change the outcome?` },
-        { main: `Rewrite the scenario so that “${w(9)}” becomes the central conflict. How does the negotiation change?`, personal: `Which version is more realistic, and why?` }
+        { main: `Rewrite the scenario so that using “${w(9)}” becomes the focus. How does the negotiation change?`, personal: `Which version is more realistic, and why?` }
       ];
     }
     return [
@@ -471,7 +471,7 @@ function roundItems(s, cfg, n) {
       { main: `In this roleplay, when would you use “${w(4)}”? Give the exact line.`, personal: `Which frame from the box fits that line?` },
       { main: `Your partner uses “${w(5)}” in a way you did not expect. How do you respond with “${w(6)}”?`, personal: `How do you feel when you have to improvise in English?` },
       { main: `After the roleplay, which word was most useful: “${w(7)}” or “${w(8)}”? Explain with an example from your conversation.`, personal: `What would you say differently next time?` },
-      { main: `Rewrite the scenario so that “${w(9)}” becomes the main problem. How does the conversation change?`, personal: `Which version was more interesting?` }
+      { main: `Rewrite the scenario so that using “${w(9)}” becomes the focus. How does the conversation change?`, personal: `Which version was more interesting?` }
     ];
   }
   if (n === 5) {

@@ -130,7 +130,7 @@ rounds:
         personal: Which side would matter more in “cross-examine a fashion brand”?
       - main: Rank the three choices by how much “vintage” matters to you. Explain your ranking with “trend cycle”.
         personal: What would change your ranking?
-      - main: If you had to give up “ethical production” or “uniform” for a month, which would you keep? Use “confidence” in your answer.
+      - main: Choose “ethical production” or “uniform”. Which word is more important for “Ethical Fashion & the Supply Chain”? Use “confidence” in your answer.
         personal: What would you miss most?
   - round: 4
     title: Scenario task
@@ -146,7 +146,7 @@ rounds:
         personal: How do you feel when you have to improvise in English?
       - main: 'After the roleplay, which word was most useful: “ethical production” or “uniform”? Explain with an example from your conversation.'
         personal: What would you say differently next time?
-      - main: Rewrite the scenario so that “confidence” becomes the main problem. How does the conversation change?
+      - main: Rewrite the scenario so that using “confidence” becomes the focus. How does the conversation change?
         personal: Which version was more interesting?
   - round: 5
     title: Speculation & projection
@@ -250,7 +250,7 @@ Care note: Personal stories are optional. You can pass or use a fictional exampl
 
 Frames: I would opt for… / I lean towards… because… / … appeals to me because…
 
-Synonyms / antonyms: help = assist ≠ hinder · think = believe ≠ doubt · need = require ≠ have · get = obtain ≠ lose · use = employ ≠ waste · show = demonstrate ≠ hide
+Synonyms / antonyms: use = employ ≠ waste · important = crucial ≠ trivial · choose = select ≠ reject · say = state ≠ withhold · change = alter ≠ preserve
 
 1. **Main:** Which do you prefer: buy less or buy cheap? Use “fast fashion” and “sustainable” in your reason.
    **Personal:** What would someone who chose the opposite say about “fast fashion”?
@@ -260,7 +260,7 @@ Synonyms / antonyms: help = assist ≠ hinder · think = believe ≠ doubt · ne
    **Personal:** Which side would matter more in “cross-examine a fashion brand”?
 4. **Main:** Rank the three choices by how much “vintage” matters to you. Explain your ranking with “trend cycle”.
    **Personal:** What would change your ranking?
-5. **Main:** If you had to give up “ethical production” or “uniform” for a month, which would you keep? Use “confidence” in your answer.
+5. **Main:** Choose “ethical production” or “uniform”. Which word is more important for “Ethical Fashion & the Supply Chain”? Use “confidence” in your answer.
    **Personal:** What would you miss most?
 
 Example: I would opt for buying less and choosing better because it is more sustainable.
@@ -269,7 +269,7 @@ Quick play: Rank the three options, then argue for the option you ranked last.
 
 ## Round 4 — Scenario task: cross-examine a fashion brand (15 min)
 
-Synonyms / antonyms: use = employ ≠ waste · problem = issue ≠ solution · choose = select ≠ reject · start = begin ≠ finish · say = state ≠ withhold · change = alter ≠ preserve
+Synonyms / antonyms: use = employ ≠ waste · choose = select ≠ reject · start = begin ≠ finish · say = state ≠ withhold · change = alter ≠ preserve
 
 1. **Main:** Roleplay: Student A is a journalist. Student B is a fashion brand spokesperson. Test the claims about ethics and supply chains. Before you start, choose two words your character would definitely use from “fast fashion”, “sustainable”, “capsule wardrobe”, “self-expression”. Say why.
    **Personal:** Have you ever been in a similar situation?
@@ -279,7 +279,7 @@ Synonyms / antonyms: use = employ ≠ waste · problem = issue ≠ solution · c
    **Personal:** How do you feel when you have to improvise in English?
 4. **Main:** After the roleplay, which word was most useful: “ethical production” or “uniform”? Explain with an example from your conversation.
    **Personal:** What would you say differently next time?
-5. **Main:** Rewrite the scenario so that “confidence” becomes the main problem. How does the conversation change?
+5. **Main:** Rewrite the scenario so that using “confidence” becomes the focus. How does the conversation change?
    **Personal:** Which version was more interesting?
 
 Useful frames:

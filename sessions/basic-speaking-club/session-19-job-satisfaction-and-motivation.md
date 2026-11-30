@@ -142,7 +142,7 @@ rounds:
         personal: Have you done this before?
       - main: In the roleplay, use “money” in one sentence.
         personal: Was it easy to use?
-      - main: Your partner says “hello”. Answer with “help” or “learn”.
+      - main: Your partner says “Tell me about you.” Answer with “help” or “learn”.
         personal: How do you feel?
       - main: 'Which word was useful: “change” or “day off”? Use it in a sentence.'
         personal: What will you say next time?
@@ -267,7 +267,7 @@ Quick play: Two truths and a lie about Job Satisfaction & Motivation. Your group
    **Personal:** Have you done this before?
 2. **Main:** In the roleplay, use “money” in one sentence.
    **Personal:** Was it easy to use?
-3. **Main:** Your partner says “hello”. Answer with “help” or “learn”.
+3. **Main:** Your partner says “Tell me about you.” Answer with “help” or “learn”.
    **Personal:** How do you feel?
 4. **Main:** Which word was useful: “change” or “day off”? Use it in a sentence.
    **Personal:** What will you say next time?

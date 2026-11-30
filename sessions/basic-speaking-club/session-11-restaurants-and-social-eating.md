@@ -142,7 +142,7 @@ rounds:
         personal: Have you done this before?
       - main: In the roleplay, use “order” in one sentence.
         personal: Was it easy to use?
-      - main: Your partner says “hello”. Answer with “bill” or “tip”.
+      - main: Your partner says “Tell me about you.” Answer with “bill” or “tip”.
         personal: How do you feel?
       - main: 'Which word was useful: “cheap” or “expensive”? Use it in a sentence.'
         personal: What will you say next time?
@@ -267,7 +267,7 @@ Quick play: This or that: eat at home or eat in a restaurant. Which do you choos
    **Personal:** Have you done this before?
 2. **Main:** In the roleplay, use “order” in one sentence.
    **Personal:** Was it easy to use?
-3. **Main:** Your partner says “hello”. Answer with “bill” or “tip”.
+3. **Main:** Your partner says “Tell me about you.” Answer with “bill” or “tip”.
    **Personal:** How do you feel?
 4. **Main:** Which word was useful: “cheap” or “expensive”? Use it in a sentence.
    **Personal:** What will you say next time?

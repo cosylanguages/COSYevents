@@ -130,7 +130,7 @@ rounds:
         personal: Which side matters more in “set a digital rule”?
       - main: Rank the three choices. Which one matters most because of “offline”?
         personal: What would change your ranking?
-      - main: Choose “device” or “habit” for one month. Use “focus” in your answer.
+      - main: Choose “device” or “habit”. Which word is more important for “Phones, Apps & Screen Time”? Use “focus” in your answer.
         personal: What would you miss most?
   - round: 4
     title: Real-life task
@@ -146,7 +146,7 @@ rounds:
         personal: How do you feel when you improvise in English?
       - main: 'After the roleplay, which word was more useful: “device” or “habit”? Give an example.'
         personal: What would you say differently next time?
-      - main: Change the scenario so that “focus” is the main problem. What changes?
+      - main: Change the scenario so that using “focus” becomes the focus. What changes?
         personal: Which version was more interesting?
   - round: 5
     title: Plans & predictions
@@ -254,7 +254,7 @@ Frames: I would rather… / I prefer… because… / … is better for me becaus
    **Personal:** Which side matters more in “set a digital rule”?
 4. **Main:** Rank the three choices. Which one matters most because of “offline”?
    **Personal:** What would change your ranking?
-5. **Main:** Choose “device” or “habit” for one month. Use “focus” in your answer.
+5. **Main:** Choose “device” or “habit”. Which word is more important for “Phones, Apps & Screen Time”? Use “focus” in your answer.
    **Personal:** What would you miss most?
 
 Example: I would rather have one phone-free hour a day than delete all my apps.
@@ -271,7 +271,7 @@ Quick play: Pitch a terrible idea about Phones, Apps & Screen Time. The group vo
    **Personal:** How do you feel when you improvise in English?
 4. **Main:** After the roleplay, which word was more useful: “device” or “habit”? Give an example.
    **Personal:** What would you say differently next time?
-5. **Main:** Change the scenario so that “focus” is the main problem. What changes?
+5. **Main:** Change the scenario so that using “focus” becomes the focus. What changes?
    **Personal:** Which version was more interesting?
 
 Useful frames:

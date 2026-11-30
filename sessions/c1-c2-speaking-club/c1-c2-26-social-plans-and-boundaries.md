@@ -130,7 +130,7 @@ rounds:
         personal: Which side would matter more in “coach a people-pleaser”?
       - main: Rank the three choices by how much “reciprocity” should shape the decision. Justify the ranking with “ghosting”.
         personal: What evidence would change your ranking?
-      - main: If you had to sacrifice “social battery” or “undivided attention” for a month, which would you protect, and at what cost? Use “decline”.
+      - main: Choose “social battery” or “undivided attention”. Which word is more important for “Boundaries, Assertiveness & the Social Contract”? Use “decline” to justify your choice.
         personal: What would you miss most, and why does that matter?
   - round: 4
     title: Scenario / roleplay
@@ -146,7 +146,7 @@ rounds:
         personal: What does that response reveal about your character?
       - main: 'After the roleplay, which word did more work: “social battery” or “undivided attention”? Analyse the power dynamic.'
         personal: What would you say differently to change the outcome?
-      - main: Rewrite the scenario so that “decline” becomes the central conflict. How does the negotiation change?
+      - main: Rewrite the scenario so that using “decline” becomes the focus. How does the negotiation change?
         personal: Which version is more realistic, and why?
   - round: 5
     title: Projection & implications
@@ -250,7 +250,7 @@ Care note: Personal stories are optional. You can pass or use a fictional exampl
 
 Frames: I would favour… / I am inclined to… because… / On balance, … seems preferable because…
 
-Synonyms / antonyms: help = facilitate ≠ obstruct · think = contend ≠ dismiss · need = necessitate ≠ forgo · get = acquire ≠ forfeit · use = utilise ≠ squander · show = illustrate ≠ conceal
+Synonyms / antonyms: use = utilise ≠ squander · important = pivotal ≠ inconsequential · choose = opt for ≠ repudiate · say = assert ≠ suppress · change = transform ≠ perpetuate
 
 1. **Main:** Choose one: say yes or protect your time. Take a position and use “boundary” and “FOMO” to justify it.
    **Personal:** What is the strongest objection to your position?
@@ -260,7 +260,7 @@ Synonyms / antonyms: help = facilitate ≠ obstruct · think = contend ≠ dismi
    **Personal:** Which side would matter more in “coach a people-pleaser”?
 4. **Main:** Rank the three choices by how much “reciprocity” should shape the decision. Justify the ranking with “ghosting”.
    **Personal:** What evidence would change your ranking?
-5. **Main:** If you had to sacrifice “social battery” or “undivided attention” for a month, which would you protect, and at what cost? Use “decline”.
+5. **Main:** Choose “social battery” or “undivided attention”. Which word is more important for “Boundaries, Assertiveness & the Social Contract”? Use “decline” to justify your choice.
    **Personal:** What would you miss most, and why does that matter?
 
 Example: On balance, I favour collective norms because individual boundary-setting cannot fix structural overload.
@@ -279,7 +279,7 @@ Synonyms / antonyms: help = facilitate ≠ obstruct · think = contend ≠ dismi
    **Personal:** What does that response reveal about your character?
 4. **Main:** After the roleplay, which word did more work: “social battery” or “undivided attention”? Analyse the power dynamic.
    **Personal:** What would you say differently to change the outcome?
-5. **Main:** Rewrite the scenario so that “decline” becomes the central conflict. How does the negotiation change?
+5. **Main:** Rewrite the scenario so that using “decline” becomes the focus. How does the negotiation change?
    **Personal:** Which version is more realistic, and why?
 
 Useful frames:

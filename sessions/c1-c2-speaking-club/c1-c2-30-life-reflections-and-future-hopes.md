@@ -130,7 +130,7 @@ rounds:
         personal: Which side would matter more in “give a commencement speech”?
       - main: Rank the three choices by how much “ambition” should shape the decision. Justify the ranking with “uncertainty”.
         personal: What evidence would change your ranking?
-      - main: If you had to sacrifice “fulfilment” or “values” for a month, which would you protect, and at what cost? Use “transformation”.
+      - main: Choose “fulfilment” or “values”. Which word is more important for “Meaning, Agency & the Limits of Choice”? Use “transformation” to justify your choice.
         personal: What would you miss most, and why does that matter?
   - round: 4
     title: Scenario / roleplay
@@ -146,7 +146,7 @@ rounds:
         personal: What does that response reveal about your character?
       - main: 'After the roleplay, which word did more work: “fulfilment” or “values”? Analyse the power dynamic.'
         personal: What would you say differently to change the outcome?
-      - main: Rewrite the scenario so that “transformation” becomes the central conflict. How does the negotiation change?
+      - main: Rewrite the scenario so that using “transformation” becomes the focus. How does the negotiation change?
         personal: Which version is more realistic, and why?
   - round: 5
     title: Projection & implications
@@ -260,7 +260,7 @@ Synonyms / antonyms: help = facilitate ≠ obstruct · think = contend ≠ dismi
    **Personal:** Which side would matter more in “give a commencement speech”?
 4. **Main:** Rank the three choices by how much “ambition” should shape the decision. Justify the ranking with “uncertainty”.
    **Personal:** What evidence would change your ranking?
-5. **Main:** If you had to sacrifice “fulfilment” or “values” for a month, which would you protect, and at what cost? Use “transformation”.
+5. **Main:** Choose “fulfilment” or “values”. Which word is more important for “Meaning, Agency & the Limits of Choice”? Use “transformation” to justify your choice.
    **Personal:** What would you miss most, and why does that matter?
 
 Example: On balance, I favour fulfilment because achievement alone is fragile.
@@ -279,7 +279,7 @@ Synonyms / antonyms: help = facilitate ≠ obstruct · think = contend ≠ dismi
    **Personal:** What does that response reveal about your character?
 4. **Main:** After the roleplay, which word did more work: “fulfilment” or “values”? Analyse the power dynamic.
    **Personal:** What would you say differently to change the outcome?
-5. **Main:** Rewrite the scenario so that “transformation” becomes the central conflict. How does the negotiation change?
+5. **Main:** Rewrite the scenario so that using “transformation” becomes the focus. How does the negotiation change?
    **Personal:** Which version is more realistic, and why?
 
 Useful frames:

@@ -130,7 +130,7 @@ rounds:
         personal: Which side matters more in “plan for the weather”?
       - main: Rank the three choices. Which one matters most because of “season”?
         personal: What would change your ranking?
-      - main: Choose “sunshine” or “layer” for one month. Use “climate” in your answer.
+      - main: Choose “sunshine” or “layer”. Which word is more important for “Weather, Mood & Daily Plans”? Use “climate” in your answer.
         personal: What would you miss most?
   - round: 4
     title: Real-life task
@@ -146,7 +146,7 @@ rounds:
         personal: How do you feel when you improvise in English?
       - main: 'After the roleplay, which word was more useful: “sunshine” or “layer”? Give an example.'
         personal: What would you say differently next time?
-      - main: Change the scenario so that “climate” is the main problem. What changes?
+      - main: Change the scenario so that using “climate” becomes the focus. What changes?
         personal: Which version was more interesting?
   - round: 5
     title: Plans & predictions
@@ -254,7 +254,7 @@ Frames: I would rather… / I prefer… because… / … is better for me becaus
    **Personal:** Which side matters more in “plan for the weather”?
 4. **Main:** Rank the three choices. Which one matters most because of “season”?
    **Personal:** What would change your ranking?
-5. **Main:** Choose “sunshine” or “layer” for one month. Use “climate” in your answer.
+5. **Main:** Choose “sunshine” or “layer”. Which word is more important for “Weather, Mood & Daily Plans”? Use “climate” in your answer.
    **Personal:** What would you miss most?
 
 Example: I would rather live in a mild climate because extreme weather is tiring.
@@ -271,7 +271,7 @@ Quick play: Pitch a terrible idea about Weather, Mood & Daily Plans. The group v
    **Personal:** How do you feel when you improvise in English?
 4. **Main:** After the roleplay, which word was more useful: “sunshine” or “layer”? Give an example.
    **Personal:** What would you say differently next time?
-5. **Main:** Change the scenario so that “climate” is the main problem. What changes?
+5. **Main:** Change the scenario so that using “climate” becomes the focus. What changes?
    **Personal:** Which version was more interesting?
 
 Useful frames:

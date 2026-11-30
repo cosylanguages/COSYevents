@@ -142,7 +142,7 @@ rounds:
         personal: Have you done this before?
       - main: In the roleplay, use “near” in one sentence.
         personal: Was it easy to use?
-      - main: Your partner says “hello”. Answer with “far” or “street”.
+      - main: Your partner says “Tell me about you.” Answer with “far” or “street”.
         personal: How do you feel?
       - main: 'Which word was useful: “bus stop” or “ask”? Use it in a sentence.'
         personal: What will you say next time?
@@ -267,7 +267,7 @@ Quick play: Play 'guess the word': mime one of the ten words. Your partner has 3
    **Personal:** Have you done this before?
 2. **Main:** In the roleplay, use “near” in one sentence.
    **Personal:** Was it easy to use?
-3. **Main:** Your partner says “hello”. Answer with “far” or “street”.
+3. **Main:** Your partner says “Tell me about you.” Answer with “far” or “street”.
    **Personal:** How do you feel?
 4. **Main:** Which word was useful: “bus stop” or “ask”? Use it in a sentence.
    **Personal:** What will you say next time?

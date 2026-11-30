@@ -130,7 +130,7 @@ rounds:
         personal: Which side would matter more in “renegotiate a deadline”?
       - main: Rank the three choices by how much “delegate” matters to you. Explain your ranking with “take on too much”.
         personal: What would change your ranking?
-      - main: If you had to give up “buffer” or “productivity” for a month, which would you keep? Use “boundary” in your answer.
+      - main: Choose “buffer” or “productivity”. Which word is more important for “Priorities, Deadlines & Saying No”? Use “boundary” in your answer.
         personal: What would you miss most?
   - round: 4
     title: Scenario task
@@ -146,7 +146,7 @@ rounds:
         personal: How do you feel when you have to improvise in English?
       - main: 'After the roleplay, which word was most useful: “buffer” or “productivity”? Explain with an example from your conversation.'
         personal: What would you say differently next time?
-      - main: Rewrite the scenario so that “boundary” becomes the main problem. How does the conversation change?
+      - main: Rewrite the scenario so that using “boundary” becomes the focus. How does the conversation change?
         personal: Which version was more interesting?
   - round: 5
     title: Speculation & projection
@@ -250,7 +250,7 @@ Care note: Personal stories are optional. You can pass or use a fictional exampl
 
 Frames: I would opt for… / I lean towards… because… / … appeals to me because…
 
-Synonyms / antonyms: use = employ ≠ waste · important = crucial ≠ trivial · say = state ≠ withhold · change = alter ≠ preserve · many = numerous ≠ few
+Synonyms / antonyms: use = employ ≠ waste · important = crucial ≠ trivial · choose = select ≠ reject · say = state ≠ withhold · change = alter ≠ preserve · many = numerous ≠ few
 
 1. **Main:** Which do you prefer: plan every hour or leave space? Use “procrastinate” and “prioritise” in your reason.
    **Personal:** What would someone who chose the opposite say about “procrastinate”?
@@ -260,7 +260,7 @@ Synonyms / antonyms: use = employ ≠ waste · important = crucial ≠ trivial �
    **Personal:** Which side would matter more in “renegotiate a deadline”?
 4. **Main:** Rank the three choices by how much “delegate” matters to you. Explain your ranking with “take on too much”.
    **Personal:** What would change your ranking?
-5. **Main:** If you had to give up “buffer” or “productivity” for a month, which would you keep? Use “boundary” in your answer.
+5. **Main:** Choose “buffer” or “productivity”. Which word is more important for “Priorities, Deadlines & Saying No”? Use “boundary” in your answer.
    **Personal:** What would you miss most?
 
 Example: I would opt for doing one thing well because quality matters more.
@@ -269,7 +269,7 @@ Quick play: Rank the three options, then argue for the option you ranked last.
 
 ## Round 4 — Scenario task: renegotiate a deadline (15 min)
 
-Synonyms / antonyms: use = employ ≠ waste · problem = issue ≠ solution · choose = select ≠ reject · start = begin ≠ finish · say = state ≠ withhold · change = alter ≠ preserve
+Synonyms / antonyms: use = employ ≠ waste · choose = select ≠ reject · start = begin ≠ finish · say = state ≠ withhold · change = alter ≠ preserve
 
 1. **Main:** Roleplay: Student A has too much work before a deadline. Student B is a manager. Agree on what to prioritise, delegate or delay. Before you start, choose two words your character would definitely use from “procrastinate”, “prioritise”, “deadline”, “multitask”. Say why.
    **Personal:** Have you ever been in a similar situation?
@@ -279,7 +279,7 @@ Synonyms / antonyms: use = employ ≠ waste · problem = issue ≠ solution · c
    **Personal:** How do you feel when you have to improvise in English?
 4. **Main:** After the roleplay, which word was most useful: “buffer” or “productivity”? Explain with an example from your conversation.
    **Personal:** What would you say differently next time?
-5. **Main:** Rewrite the scenario so that “boundary” becomes the main problem. How does the conversation change?
+5. **Main:** Rewrite the scenario so that using “boundary” becomes the focus. How does the conversation change?
    **Personal:** Which version was more interesting?
 
 Useful frames:

@@ -130,7 +130,7 @@ rounds:
         personal: Which side would matter more in “redesign a lesson”?
       - main: Rank the three choices by how much “feedback” matters to you. Explain your ranking with “motivation”.
         personal: What would change your ranking?
-      - main: If you had to give up “critical thinking” or “lifelong learning” for a month, which would you keep? Use “failure” in your answer.
+      - main: Choose “critical thinking” or “lifelong learning”. Which word is more important for “Memory, Assessment & the Education System”? Use “failure” in your answer.
         personal: What would you miss most?
   - round: 4
     title: Scenario task
@@ -146,7 +146,7 @@ rounds:
         personal: How do you feel when you have to improvise in English?
       - main: 'After the roleplay, which word was most useful: “critical thinking” or “lifelong learning”? Explain with an example from your conversation.'
         personal: What would you say differently next time?
-      - main: Rewrite the scenario so that “failure” becomes the main problem. How does the conversation change?
+      - main: Rewrite the scenario so that using “failure” becomes the focus. How does the conversation change?
         personal: Which version was more interesting?
   - round: 5
     title: Speculation & projection
@@ -250,7 +250,7 @@ Care note: Personal stories are optional. You can pass or use a fictional exampl
 
 Frames: I would opt for… / I lean towards… because… / … appeals to me because…
 
-Synonyms / antonyms: help = assist ≠ hinder · think = believe ≠ doubt · need = require ≠ have · get = obtain ≠ lose · use = employ ≠ waste · show = demonstrate ≠ hide
+Synonyms / antonyms: use = employ ≠ waste · important = crucial ≠ trivial · choose = select ≠ reject · say = state ≠ withhold · change = alter ≠ preserve
 
 1. **Main:** Which do you prefer: memorise or understand? Use “learning strategies” and “retrieval practice” in your reason.
    **Personal:** What would someone who chose the opposite say about “learning strategies”?
@@ -260,7 +260,7 @@ Synonyms / antonyms: help = assist ≠ hinder · think = believe ≠ doubt · ne
    **Personal:** Which side would matter more in “redesign a lesson”?
 4. **Main:** Rank the three choices by how much “feedback” matters to you. Explain your ranking with “motivation”.
    **Personal:** What would change your ranking?
-5. **Main:** If you had to give up “critical thinking” or “lifelong learning” for a month, which would you keep? Use “failure” in your answer.
+5. **Main:** Choose “critical thinking” or “lifelong learning”. Which word is more important for “Memory, Assessment & the Education System”? Use “failure” in your answer.
    **Personal:** What would you miss most?
 
 Example: I would opt for teaching learning skills because they last longer.
@@ -269,7 +269,7 @@ Quick play: Rank the three options, then argue for the option you ranked last.
 
 ## Round 4 — Scenario task: redesign a lesson (15 min)
 
-Synonyms / antonyms: use = employ ≠ waste · problem = issue ≠ solution · choose = select ≠ reject · start = begin ≠ finish · say = state ≠ withhold · change = alter ≠ preserve
+Synonyms / antonyms: use = employ ≠ waste · choose = select ≠ reject · start = begin ≠ finish · say = state ≠ withhold · change = alter ≠ preserve
 
 1. **Main:** Roleplay: Student A is a teacher. Student B is a student. Redesign one lesson to make it more memorable. Before you start, choose two words your character would definitely use from “learning strategies”, “retrieval practice”, “spaced repetition”, “rote learning”. Say why.
    **Personal:** Have you ever been in a similar situation?
@@ -279,7 +279,7 @@ Synonyms / antonyms: use = employ ≠ waste · problem = issue ≠ solution · c
    **Personal:** How do you feel when you have to improvise in English?
 4. **Main:** After the roleplay, which word was most useful: “critical thinking” or “lifelong learning”? Explain with an example from your conversation.
    **Personal:** What would you say differently next time?
-5. **Main:** Rewrite the scenario so that “failure” becomes the main problem. How does the conversation change?
+5. **Main:** Rewrite the scenario so that using “failure” becomes the focus. How does the conversation change?
    **Personal:** Which version was more interesting?
 
 Useful frames:

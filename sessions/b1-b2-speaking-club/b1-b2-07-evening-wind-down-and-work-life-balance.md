@@ -130,7 +130,7 @@ rounds:
         personal: Which side would matter more in “negotiate an after-hours policy”?
       - main: Rank the three choices by how much “burnout” matters to you. Explain your ranking with “recharge”.
         personal: What would change your ranking?
-      - main: If you had to give up “digital detox” or “bedtime” for a month, which would you keep? Use “restorative” in your answer.
+      - main: Choose “digital detox” or “bedtime”. Which word is more important for “Always-On Work & the Right to Disconnect”? Use “restorative” in your answer.
         personal: What would you miss most?
   - round: 4
     title: Scenario task
@@ -146,7 +146,7 @@ rounds:
         personal: How do you feel when you have to improvise in English?
       - main: 'After the roleplay, which word was most useful: “digital detox” or “bedtime”? Explain with an example from your conversation.'
         personal: What would you say differently next time?
-      - main: Rewrite the scenario so that “restorative” becomes the main problem. How does the conversation change?
+      - main: Rewrite the scenario so that using “restorative” becomes the focus. How does the conversation change?
         personal: Which version was more interesting?
   - round: 5
     title: Speculation & projection
@@ -250,7 +250,7 @@ Care note: Personal stories are optional. You can pass or use a fictional exampl
 
 Frames: I would opt for… / I lean towards… because… / … appeals to me because…
 
-Synonyms / antonyms: help = assist ≠ hinder · think = believe ≠ doubt · need = require ≠ have · get = obtain ≠ lose · use = employ ≠ waste · show = demonstrate ≠ hide
+Synonyms / antonyms: use = employ ≠ waste · important = crucial ≠ trivial · choose = select ≠ reject · say = state ≠ withhold · change = alter ≠ preserve
 
 1. **Main:** Which do you prefer: switch off at a fixed time or stay available? Use “decompress” and “screen time” in your reason.
    **Personal:** What would someone who chose the opposite say about “decompress”?
@@ -260,7 +260,7 @@ Synonyms / antonyms: help = assist ≠ hinder · think = believe ≠ doubt · ne
    **Personal:** Which side would matter more in “negotiate an after-hours policy”?
 4. **Main:** Rank the three choices by how much “burnout” matters to you. Explain your ranking with “recharge”.
    **Personal:** What would change your ranking?
-5. **Main:** If you had to give up “digital detox” or “bedtime” for a month, which would you keep? Use “restorative” in your answer.
+5. **Main:** Choose “digital detox” or “bedtime”. Which word is more important for “Always-On Work & the Right to Disconnect”? Use “restorative” in your answer.
    **Personal:** What would you miss most?
 
 Example: I would opt for a fixed switch-off time because it protects sleep.
@@ -269,7 +269,7 @@ Quick play: Play 'two truths and a lie' about Always-On Work & the Right to Disc
 
 ## Round 4 — Scenario task: negotiate an after-hours policy (15 min)
 
-Synonyms / antonyms: use = employ ≠ waste · problem = issue ≠ solution · choose = select ≠ reject · start = begin ≠ finish · say = state ≠ withhold · change = alter ≠ preserve
+Synonyms / antonyms: use = employ ≠ waste · choose = select ≠ reject · start = begin ≠ finish · say = state ≠ withhold · change = alter ≠ preserve
 
 1. **Main:** Roleplay: Student A is an employee. Student B is a manager. Negotiate a team policy on after-hours messages. Before you start, choose two words your character would definitely use from “decompress”, “screen time”, “wind down”, “boundary”. Say why.
    **Personal:** Have you ever been in a similar situation?
@@ -279,7 +279,7 @@ Synonyms / antonyms: use = employ ≠ waste · problem = issue ≠ solution · c
    **Personal:** How do you feel when you have to improvise in English?
 4. **Main:** After the roleplay, which word was most useful: “digital detox” or “bedtime”? Explain with an example from your conversation.
    **Personal:** What would you say differently next time?
-5. **Main:** Rewrite the scenario so that “restorative” becomes the main problem. How does the conversation change?
+5. **Main:** Rewrite the scenario so that using “restorative” becomes the focus. How does the conversation change?
    **Personal:** Which version was more interesting?
 
 Useful frames:

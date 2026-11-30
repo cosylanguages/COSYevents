@@ -130,7 +130,7 @@ rounds:
         personal: Which side would matter more in “testify before a tech committee”?
       - main: Rank the three choices by how much “sleep debt” should shape the decision. Justify the ranking with “privacy”.
         personal: What evidence would change your ranking?
-      - main: If you had to sacrifice “online identity” or “screen time” for a month, which would you protect, and at what cost? Use “deep focus”.
+      - main: Choose “online identity” or “screen time”. Which word is more important for “Attention Economies, Algorithms & Digital Minimalism”? Use “deep focus” to justify your choice.
         personal: What would you miss most, and why does that matter?
   - round: 4
     title: Scenario / roleplay
@@ -146,7 +146,7 @@ rounds:
         personal: What does that response reveal about your character?
       - main: 'After the roleplay, which word did more work: “online identity” or “screen time”? Analyse the power dynamic.'
         personal: What would you say differently to change the outcome?
-      - main: Rewrite the scenario so that “deep focus” becomes the central conflict. How does the negotiation change?
+      - main: Rewrite the scenario so that using “deep focus” becomes the focus. How does the negotiation change?
         personal: Which version is more realistic, and why?
   - round: 5
     title: Projection & implications
@@ -260,7 +260,7 @@ Synonyms / antonyms: help = facilitate ≠ obstruct · think = contend ≠ dismi
    **Personal:** Which side would matter more in “testify before a tech committee”?
 4. **Main:** Rank the three choices by how much “sleep debt” should shape the decision. Justify the ranking with “privacy”.
    **Personal:** What evidence would change your ranking?
-5. **Main:** If you had to sacrifice “online identity” or “screen time” for a month, which would you protect, and at what cost? Use “deep focus”.
+5. **Main:** Choose “online identity” or “screen time”. Which word is more important for “Attention Economies, Algorithms & Digital Minimalism”? Use “deep focus” to justify your choice.
    **Personal:** What would you miss most, and why does that matter?
 
 Example: I am inclined to favour regulation because individual retreat cannot scale.
@@ -279,7 +279,7 @@ Synonyms / antonyms: help = facilitate ≠ obstruct · think = contend ≠ dismi
    **Personal:** What does that response reveal about your character?
 4. **Main:** After the roleplay, which word did more work: “online identity” or “screen time”? Analyse the power dynamic.
    **Personal:** What would you say differently to change the outcome?
-5. **Main:** Rewrite the scenario so that “deep focus” becomes the central conflict. How does the negotiation change?
+5. **Main:** Rewrite the scenario so that using “deep focus” becomes the focus. How does the negotiation change?
    **Personal:** Which version is more realistic, and why?
 
 Useful frames:

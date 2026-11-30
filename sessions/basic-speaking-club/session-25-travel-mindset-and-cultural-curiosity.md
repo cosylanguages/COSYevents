@@ -142,7 +142,7 @@ rounds:
         personal: Have you done this before?
       - main: In the roleplay, use “food” in one sentence.
         personal: Was it easy to use?
-      - main: Your partner says “hello”. Answer with “photo” or “language”.
+      - main: Your partner says “Tell me about you.” Answer with “photo” or “language”.
         personal: How do you feel?
       - main: 'Which word was useful: “ask” or “city”? Use it in a sentence.'
         personal: What will you say next time?
@@ -267,7 +267,7 @@ Quick play: Rank the three choices from best to worst. Compare with your partner
    **Personal:** Have you done this before?
 2. **Main:** In the roleplay, use “food” in one sentence.
    **Personal:** Was it easy to use?
-3. **Main:** Your partner says “hello”. Answer with “photo” or “language”.
+3. **Main:** Your partner says “Tell me about you.” Answer with “photo” or “language”.
    **Personal:** How do you feel?
 4. **Main:** Which word was useful: “ask” or “city”? Use it in a sentence.
    **Personal:** What will you say next time?

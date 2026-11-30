@@ -142,7 +142,7 @@ rounds:
         personal: Have you done this before?
       - main: In the roleplay, use “wind” in one sentence.
         personal: Was it easy to use?
-      - main: Your partner says “hello”. Answer with “snow” or “coat”.
+      - main: Your partner says “Tell me about you.” Answer with “snow” or “coat”.
         personal: How do you feel?
       - main: 'Which word was useful: “umbrella” or “summer”? Use it in a sentence.'
         personal: What will you say next time?
@@ -267,7 +267,7 @@ Quick play: Two truths and a lie about Weather & Lifestyle Choices. Your group g
    **Personal:** Have you done this before?
 2. **Main:** In the roleplay, use “wind” in one sentence.
    **Personal:** Was it easy to use?
-3. **Main:** Your partner says “hello”. Answer with “snow” or “coat”.
+3. **Main:** Your partner says “Tell me about you.” Answer with “snow” or “coat”.
    **Personal:** How do you feel?
 4. **Main:** Which word was useful: “umbrella” or “summer”? Use it in a sentence.
    **Personal:** What will you say next time?

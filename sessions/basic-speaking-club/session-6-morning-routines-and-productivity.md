@@ -142,7 +142,7 @@ rounds:
         personal: Have you done this before?
       - main: In the roleplay, use “bus” in one sentence.
         personal: Was it easy to use?
-      - main: Your partner says “hello”. Answer with “hurry” or “brush”.
+      - main: Your partner says “Tell me about you.” Answer with “hurry” or “brush”.
         personal: How do you feel?
       - main: 'Which word was useful: “work” or “early”? Use it in a sentence.'
         personal: What will you say next time?
@@ -267,7 +267,7 @@ Quick play: This or that: early morning or late night. Which do you choose? Tell
    **Personal:** Have you done this before?
 2. **Main:** In the roleplay, use “bus” in one sentence.
    **Personal:** Was it easy to use?
-3. **Main:** Your partner says “hello”. Answer with “hurry” or “brush”.
+3. **Main:** Your partner says “Tell me about you.” Answer with “hurry” or “brush”.
    **Personal:** How do you feel?
 4. **Main:** Which word was useful: “work” or “early”? Use it in a sentence.
    **Personal:** What will you say next time?

@@ -130,7 +130,7 @@ rounds:
         personal: Which side matters more in “test a navigation app”?
       - main: Rank the three choices. Which one matters most because of “sign”?
         personal: What would change your ranking?
-      - main: Choose “ask” or “confident” for one month. Use “explore” in your answer.
+      - main: Choose “ask” or “confident”. Which word is more important for “Maps, Landmarks & Finding Your Way”? Use “explore” in your answer.
         personal: What would you miss most?
   - round: 4
     title: Real-life task
@@ -146,7 +146,7 @@ rounds:
         personal: How do you feel when you improvise in English?
       - main: 'After the roleplay, which word was more useful: “ask” or “confident”? Give an example.'
         personal: What would you say differently next time?
-      - main: Change the scenario so that “explore” is the main problem. What changes?
+      - main: Change the scenario so that using “explore” becomes the focus. What changes?
         personal: Which version was more interesting?
   - round: 5
     title: Plans & predictions
@@ -254,7 +254,7 @@ Frames: I would rather… / I prefer… because… / … is better for me becaus
    **Personal:** Which side matters more in “test a navigation app”?
 4. **Main:** Rank the three choices. Which one matters most because of “sign”?
    **Personal:** What would change your ranking?
-5. **Main:** Choose “ask” or “confident” for one month. Use “explore” in your answer.
+5. **Main:** Choose “ask” or “confident”. Which word is more important for “Maps, Landmarks & Finding Your Way”? Use “explore” in your answer.
    **Personal:** What would you miss most?
 
 Example: I would rather explore without a plan because I discover more.
@@ -271,7 +271,7 @@ Quick play: Play 'two truths and a lie' about Maps, Landmarks & Finding Your Way
    **Personal:** How do you feel when you improvise in English?
 4. **Main:** After the roleplay, which word was more useful: “ask” or “confident”? Give an example.
    **Personal:** What would you say differently next time?
-5. **Main:** Change the scenario so that “explore” is the main problem. What changes?
+5. **Main:** Change the scenario so that using “explore” becomes the focus. What changes?
    **Personal:** Which version was more interesting?
 
 Useful frames:

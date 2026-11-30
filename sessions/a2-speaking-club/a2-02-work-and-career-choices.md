@@ -130,7 +130,7 @@ rounds:
         personal: Which side matters more in “interview for a weekend job”?
       - main: Rank the three choices. Which one matters most because of “training”?
         personal: What would change your ranking?
-      - main: Choose “deadline” or “colleague” for one month. Use “promotion” in your answer.
+      - main: Choose “deadline” or “colleague”. Which word is more important for “Jobs, Hours & Remote Work”? Use “promotion” in your answer.
         personal: What would you miss most?
   - round: 4
     title: Real-life task
@@ -146,7 +146,7 @@ rounds:
         personal: How do you feel when you improvise in English?
       - main: 'After the roleplay, which word was more useful: “deadline” or “colleague”? Give an example.'
         personal: What would you say differently next time?
-      - main: Change the scenario so that “promotion” is the main problem. What changes?
+      - main: Change the scenario so that using “promotion” becomes the focus. What changes?
         personal: Which version was more interesting?
   - round: 5
     title: Plans & predictions
@@ -254,7 +254,7 @@ Frames: I would rather… / I prefer… because… / … is better for me becaus
    **Personal:** Which side matters more in “interview for a weekend job”?
 4. **Main:** Rank the three choices. Which one matters most because of “training”?
    **Personal:** What would change your ranking?
-5. **Main:** Choose “deadline” or “colleague” for one month. Use “promotion” in your answer.
+5. **Main:** Choose “deadline” or “colleague”. Which word is more important for “Jobs, Hours & Remote Work”? Use “promotion” in your answer.
    **Personal:** What would you miss most?
 
 Example: I would rather work remotely because I save time on my commute.
@@ -271,7 +271,7 @@ Quick play: Play 'two truths and a lie' about Jobs, Hours & Remote Work. The gro
    **Personal:** How do you feel when you improvise in English?
 4. **Main:** After the roleplay, which word was more useful: “deadline” or “colleague”? Give an example.
    **Personal:** What would you say differently next time?
-5. **Main:** Change the scenario so that “promotion” is the main problem. What changes?
+5. **Main:** Change the scenario so that using “promotion” becomes the focus. What changes?
    **Personal:** Which version was more interesting?
 
 Useful frames:

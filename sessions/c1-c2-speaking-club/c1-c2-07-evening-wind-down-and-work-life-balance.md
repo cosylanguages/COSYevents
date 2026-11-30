@@ -130,7 +130,7 @@ rounds:
         personal: Which side would matter more in “mediate an always-on dispute”?
       - main: Rank the three choices by how much “sleep hygiene” should shape the decision. Justify the ranking with “compartmentalise”.
         personal: What evidence would change your ranking?
-      - main: If you had to sacrifice “sustainable performance” or “leisure” for a month, which would you protect, and at what cost? Use “boundary”.
+      - main: Choose “sustainable performance” or “leisure”. Which word is more important for “Work-Life Balance in an Always-On Economy”? Use “boundary” to justify your choice.
         personal: What would you miss most, and why does that matter?
   - round: 4
     title: Scenario / roleplay
@@ -146,7 +146,7 @@ rounds:
         personal: What does that response reveal about your character?
       - main: 'After the roleplay, which word did more work: “sustainable performance” or “leisure”? Analyse the power dynamic.'
         personal: What would you say differently to change the outcome?
-      - main: Rewrite the scenario so that “boundary” becomes the central conflict. How does the negotiation change?
+      - main: Rewrite the scenario so that using “boundary” becomes the focus. How does the negotiation change?
         personal: Which version is more realistic, and why?
   - round: 5
     title: Projection & implications
@@ -260,7 +260,7 @@ Synonyms / antonyms: help = facilitate ≠ obstruct · think = contend ≠ dismi
    **Personal:** Which side would matter more in “mediate an always-on dispute”?
 4. **Main:** Rank the three choices by how much “sleep hygiene” should shape the decision. Justify the ranking with “compartmentalise”.
    **Personal:** What evidence would change your ranking?
-5. **Main:** If you had to sacrifice “sustainable performance” or “leisure” for a month, which would you protect, and at what cost? Use “boundary”.
+5. **Main:** Choose “sustainable performance” or “leisure”. Which word is more important for “Work-Life Balance in an Always-On Economy”? Use “boundary” to justify your choice.
    **Personal:** What would you miss most, and why does that matter?
 
 Example: I am inclined to favour structural change over individual willpower.
@@ -279,7 +279,7 @@ Synonyms / antonyms: help = facilitate ≠ obstruct · think = contend ≠ dismi
    **Personal:** What does that response reveal about your character?
 4. **Main:** After the roleplay, which word did more work: “sustainable performance” or “leisure”? Analyse the power dynamic.
    **Personal:** What would you say differently to change the outcome?
-5. **Main:** Rewrite the scenario so that “boundary” becomes the central conflict. How does the negotiation change?
+5. **Main:** Rewrite the scenario so that using “boundary” becomes the focus. How does the negotiation change?
    **Personal:** Which version is more realistic, and why?
 
 Useful frames:

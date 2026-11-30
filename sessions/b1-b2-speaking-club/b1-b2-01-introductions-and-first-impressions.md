@@ -130,7 +130,7 @@ rounds:
         personal: Which side would matter more in “network at an event”?
       - main: Rank the three choices by how much “perception” matters to you. Explain your ranking with “judgement”.
         personal: What would change your ranking?
-      - main: If you had to give up “authentic” or “networking” for a month, which would you keep? Use “follow-up” in your answer.
+      - main: Choose “authentic” or “networking”. Which word is more important for “Rapport, Small Talk & Professional Networking”? Use “follow-up” in your answer.
         personal: What would you miss most?
   - round: 4
     title: Scenario task
@@ -146,7 +146,7 @@ rounds:
         personal: How do you feel when you have to improvise in English?
       - main: 'After the roleplay, which word was most useful: “authentic” or “networking”? Explain with an example from your conversation.'
         personal: What would you say differently next time?
-      - main: Rewrite the scenario so that “follow-up” becomes the main problem. How does the conversation change?
+      - main: Rewrite the scenario so that using “follow-up” becomes the focus. How does the conversation change?
         personal: Which version was more interesting?
   - round: 5
     title: Speculation & projection
@@ -250,7 +250,7 @@ Care note: Personal stories are optional. You can pass or use a fictional exampl
 
 Frames: I would opt for… / I lean towards… because… / … appeals to me because…
 
-Synonyms / antonyms: help = assist ≠ hinder · think = believe ≠ doubt · need = require ≠ have · get = obtain ≠ lose · use = employ ≠ waste · show = demonstrate ≠ hide
+Synonyms / antonyms: use = employ ≠ waste · important = crucial ≠ trivial · choose = select ≠ reject · say = state ≠ withhold · change = alter ≠ preserve
 
 1. **Main:** Which do you prefer: trust first impressions or question them? Use “first impression” and “small talk” in your reason.
    **Personal:** What would someone who chose the opposite say about “first impression”?
@@ -260,7 +260,7 @@ Synonyms / antonyms: help = assist ≠ hinder · think = believe ≠ doubt · ne
    **Personal:** Which side would matter more in “network at an event”?
 4. **Main:** Rank the three choices by how much “perception” matters to you. Explain your ranking with “judgement”.
    **Personal:** What would change your ranking?
-5. **Main:** If you had to give up “authentic” or “networking” for a month, which would you keep? Use “follow-up” in your answer.
+5. **Main:** Choose “authentic” or “networking”. Which word is more important for “Rapport, Small Talk & Professional Networking”? Use “follow-up” in your answer.
    **Personal:** What would you miss most?
 
 Example: I would opt for a few deep relationships because they are more rewarding.
@@ -269,7 +269,7 @@ Quick play: This or that: trust first impressions or question them. Which do you
 
 ## Round 4 — Scenario task: network at an event (15 min)
 
-Synonyms / antonyms: use = employ ≠ waste · problem = issue ≠ solution · choose = select ≠ reject · start = begin ≠ finish · say = state ≠ withhold · change = alter ≠ preserve
+Synonyms / antonyms: use = employ ≠ waste · choose = select ≠ reject · start = begin ≠ finish · say = state ≠ withhold · change = alter ≠ preserve
 
 1. **Main:** Roleplay: Student A is at a professional event. Student B is a stranger. Introduce yourself, find common ground and end the conversation politely. Before you start, choose two words your character would definitely use from “first impression”, “small talk”, “rapport”, “self-deprecating”. Say why.
    **Personal:** Have you ever been in a similar situation?
@@ -279,7 +279,7 @@ Synonyms / antonyms: use = employ ≠ waste · problem = issue ≠ solution · c
    **Personal:** How do you feel when you have to improvise in English?
 4. **Main:** After the roleplay, which word was most useful: “authentic” or “networking”? Explain with an example from your conversation.
    **Personal:** What would you say differently next time?
-5. **Main:** Rewrite the scenario so that “follow-up” becomes the main problem. How does the conversation change?
+5. **Main:** Rewrite the scenario so that using “follow-up” becomes the focus. How does the conversation change?
    **Personal:** Which version was more interesting?
 
 Useful frames:

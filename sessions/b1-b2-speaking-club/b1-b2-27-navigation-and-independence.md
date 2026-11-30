@@ -130,7 +130,7 @@ rounds:
         personal: Which side would matter more in “navigate without a phone”?
       - main: Rank the three choices by how much “public transport” matters to you. Explain your ranking with “mobility”.
         personal: What would change your ranking?
-      - main: If you had to give up “confidence” or “risk” for a month, which would you keep? Use “exploration” in your answer.
+      - main: Choose “confidence” or “risk”. Which word is more important for “Navigation, Access & Independence”? Use “exploration” in your answer.
         personal: What would you miss most?
   - round: 4
     title: Scenario task
@@ -146,7 +146,7 @@ rounds:
         personal: How do you feel when you have to improvise in English?
       - main: 'After the roleplay, which word was most useful: “confidence” or “risk”? Explain with an example from your conversation.'
         personal: What would you say differently next time?
-      - main: Rewrite the scenario so that “exploration” becomes the main problem. How does the conversation change?
+      - main: Rewrite the scenario so that using “exploration” becomes the focus. How does the conversation change?
         personal: Which version was more interesting?
   - round: 5
     title: Speculation & projection
@@ -250,7 +250,7 @@ Care note: Personal stories are optional. You can pass or use a fictional exampl
 
 Frames: I would opt for… / I lean towards… because… / … appeals to me because…
 
-Synonyms / antonyms: help = assist ≠ hinder · use = employ ≠ waste · important = crucial ≠ trivial · say = state ≠ withhold · change = alter ≠ preserve
+Synonyms / antonyms: help = assist ≠ hinder · use = employ ≠ waste · important = crucial ≠ trivial · choose = select ≠ reject · say = state ≠ withhold · change = alter ≠ preserve
 
 1. **Main:** Which do you prefer: follow GPS or learn the route? Use “sense of direction” and “autonomy” in your reason.
    **Personal:** What would someone who chose the opposite say about “sense of direction”?
@@ -260,7 +260,7 @@ Synonyms / antonyms: help = assist ≠ hinder · use = employ ≠ waste · impor
    **Personal:** Which side would matter more in “navigate without a phone”?
 4. **Main:** Rank the three choices by how much “public transport” matters to you. Explain your ranking with “mobility”.
    **Personal:** What would change your ranking?
-5. **Main:** If you had to give up “confidence” or “risk” for a month, which would you keep? Use “exploration” in your answer.
+5. **Main:** Choose “confidence” or “risk”. Which word is more important for “Navigation, Access & Independence”? Use “exploration” in your answer.
    **Personal:** What would you miss most?
 
 Example: I would opt for learning the route because it makes me feel free.
@@ -269,7 +269,7 @@ Quick play: Play 'two truths and a lie' about Navigation, Access & Independence.
 
 ## Round 4 — Scenario task: navigate without a phone (15 min)
 
-Synonyms / antonyms: use = employ ≠ waste · problem = issue ≠ solution · choose = select ≠ reject · start = begin ≠ finish · say = state ≠ withhold · change = alter ≠ preserve
+Synonyms / antonyms: use = employ ≠ waste · choose = select ≠ reject · start = begin ≠ finish · say = state ≠ withhold · change = alter ≠ preserve
 
 1. **Main:** Roleplay: Student A has no phone. Student B is a local. Ask for directions and repeat them back to check. Before you start, choose two words your character would definitely use from “sense of direction”, “autonomy”, “spatial awareness”, “GPS dependence”. Say why.
    **Personal:** Have you ever been in a similar situation?
@@ -279,7 +279,7 @@ Synonyms / antonyms: use = employ ≠ waste · problem = issue ≠ solution · c
    **Personal:** How do you feel when you have to improvise in English?
 4. **Main:** After the roleplay, which word was most useful: “confidence” or “risk”? Explain with an example from your conversation.
    **Personal:** What would you say differently next time?
-5. **Main:** Rewrite the scenario so that “exploration” becomes the main problem. How does the conversation change?
+5. **Main:** Rewrite the scenario so that using “exploration” becomes the focus. How does the conversation change?
    **Personal:** Which version was more interesting?
 
 Useful frames:

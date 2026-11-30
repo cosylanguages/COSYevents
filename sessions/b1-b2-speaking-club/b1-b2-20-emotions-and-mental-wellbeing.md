@@ -130,7 +130,7 @@ rounds:
         personal: Which side would matter more in “support a colleague”?
       - main: Rank the three choices by how much “mindfulness” matters to you. Explain your ranking with “support network”.
         personal: What would change your ranking?
-      - main: If you had to give up “emotional literacy” or “boundaries” for a month, which would you keep? Use “balance” in your answer.
+      - main: Choose “emotional literacy” or “boundaries”. Which word is more important for “Resilience, Burnout & the Politics of Wellbeing”? Use “balance” in your answer.
         personal: What would you miss most?
   - round: 4
     title: Scenario task
@@ -146,7 +146,7 @@ rounds:
         personal: How do you feel when you have to improvise in English?
       - main: 'After the roleplay, which word was most useful: “emotional literacy” or “boundaries”? Explain with an example from your conversation.'
         personal: What would you say differently next time?
-      - main: Rewrite the scenario so that “balance” becomes the main problem. How does the conversation change?
+      - main: Rewrite the scenario so that using “balance” becomes the focus. How does the conversation change?
         personal: Which version was more interesting?
   - round: 5
     title: Speculation & projection
@@ -250,7 +250,7 @@ Care note: Personal stories are optional. You can pass or use a fictional exampl
 
 Frames: I would opt for… / I lean towards… because… / … appeals to me because…
 
-Synonyms / antonyms: help = assist ≠ hinder · use = employ ≠ waste · important = crucial ≠ trivial · say = state ≠ withhold · change = alter ≠ preserve
+Synonyms / antonyms: help = assist ≠ hinder · use = employ ≠ waste · important = crucial ≠ trivial · choose = select ≠ reject · say = state ≠ withhold · change = alter ≠ preserve
 
 1. **Main:** Which do you prefer: talk openly or keep feelings private? Use “resilience” and “anxiety” in your reason.
    **Personal:** What would someone who chose the opposite say about “resilience”?
@@ -260,7 +260,7 @@ Synonyms / antonyms: help = assist ≠ hinder · use = employ ≠ waste · impor
    **Personal:** Which side would matter more in “support a colleague”?
 4. **Main:** Rank the three choices by how much “mindfulness” matters to you. Explain your ranking with “support network”.
    **Personal:** What would change your ranking?
-5. **Main:** If you had to give up “emotional literacy” or “boundaries” for a month, which would you keep? Use “balance” in your answer.
+5. **Main:** Choose “emotional literacy” or “boundaries”. Which word is more important for “Resilience, Burnout & the Politics of Wellbeing”? Use “balance” in your answer.
    **Personal:** What would you miss most?
 
 Example: I would opt for professional support when needed because it is more effective.
@@ -269,7 +269,7 @@ Quick play: Story chain: build a story about Resilience, Burnout & the Politics 
 
 ## Round 4 — Scenario task: support a colleague (15 min)
 
-Synonyms / antonyms: use = employ ≠ waste · problem = issue ≠ solution · choose = select ≠ reject · start = begin ≠ finish · say = state ≠ withhold · change = alter ≠ preserve
+Synonyms / antonyms: use = employ ≠ waste · choose = select ≠ reject · start = begin ≠ finish · say = state ≠ withhold · change = alter ≠ preserve
 
 1. **Main:** Roleplay: Student A is showing signs of burnout. Student B is a manager. Discuss the situation and agree on support. Before you start, choose two words your character would definitely use from “resilience”, “anxiety”, “therapy”, “stigma”. Say why.
    **Personal:** Have you ever been in a similar situation?
@@ -279,7 +279,7 @@ Synonyms / antonyms: use = employ ≠ waste · problem = issue ≠ solution · c
    **Personal:** How do you feel when you have to improvise in English?
 4. **Main:** After the roleplay, which word was most useful: “emotional literacy” or “boundaries”? Explain with an example from your conversation.
    **Personal:** What would you say differently next time?
-5. **Main:** Rewrite the scenario so that “balance” becomes the main problem. How does the conversation change?
+5. **Main:** Rewrite the scenario so that using “balance” becomes the focus. How does the conversation change?
    **Personal:** Which version was more interesting?
 
 Useful frames:

@@ -130,7 +130,7 @@ rounds:
         personal: Which side would matter more in “mediate a social-energy conflict”?
       - main: Rank the three choices by how much “reciprocity” matters to you. Explain your ranking with “ghosting”.
         personal: What would change your ranking?
-      - main: If you had to give up “social battery” or “quality time” for a month, which would you keep? Use “decline” in your answer.
+      - main: Choose “social battery” or “quality time”. Which word is more important for “Boundaries, Reciprocity & Social Energy”? Use “decline” in your answer.
         personal: What would you miss most?
   - round: 4
     title: Scenario task
@@ -146,7 +146,7 @@ rounds:
         personal: How do you feel when you have to improvise in English?
       - main: 'After the roleplay, which word was most useful: “social battery” or “quality time”? Explain with an example from your conversation.'
         personal: What would you say differently next time?
-      - main: Rewrite the scenario so that “decline” becomes the main problem. How does the conversation change?
+      - main: Rewrite the scenario so that using “decline” becomes the focus. How does the conversation change?
         personal: Which version was more interesting?
   - round: 5
     title: Speculation & projection
@@ -250,7 +250,7 @@ Care note: Personal stories are optional. You can pass or use a fictional exampl
 
 Frames: I would opt for… / I lean towards… because… / … appeals to me because…
 
-Synonyms / antonyms: use = employ ≠ waste · important = crucial ≠ trivial · say = state ≠ withhold · change = alter ≠ preserve · many = numerous ≠ few
+Synonyms / antonyms: use = employ ≠ waste · important = crucial ≠ trivial · choose = select ≠ reject · say = state ≠ withhold · change = alter ≠ preserve · many = numerous ≠ few
 
 1. **Main:** Which do you prefer: say yes or protect your time? Use “boundary” and “FOMO” in your reason.
    **Personal:** What would someone who chose the opposite say about “boundary”?
@@ -260,7 +260,7 @@ Synonyms / antonyms: use = employ ≠ waste · important = crucial ≠ trivial �
    **Personal:** Which side would matter more in “mediate a social-energy conflict”?
 4. **Main:** Rank the three choices by how much “reciprocity” matters to you. Explain your ranking with “ghosting”.
    **Personal:** What would change your ranking?
-5. **Main:** If you had to give up “social battery” or “quality time” for a month, which would you keep? Use “decline” in your answer.
+5. **Main:** Choose “social battery” or “quality time”. Which word is more important for “Boundaries, Reciprocity & Social Energy”? Use “decline” in your answer.
    **Personal:** What would you miss most?
 
 Example: I would opt for honest decline because it respects both people.
@@ -269,7 +269,7 @@ Quick play: This or that: say yes or protect your time. Which do you choose? Def
 
 ## Round 4 — Scenario task: mediate a social-energy conflict (15 min)
 
-Synonyms / antonyms: use = employ ≠ waste · problem = issue ≠ solution · choose = select ≠ reject · start = begin ≠ finish · say = state ≠ withhold · change = alter ≠ preserve
+Synonyms / antonyms: use = employ ≠ waste · choose = select ≠ reject · start = begin ≠ finish · say = state ≠ withhold · change = alter ≠ preserve
 
 1. **Main:** Roleplay: Student A and Student B are friends and flatmates. One needs quiet time, the other feels rejected. Mediate a plan. Before you start, choose two words your character would definitely use from “boundary”, “FOMO”, “commitment”, “burnout”. Say why.
    **Personal:** Have you ever been in a similar situation?
@@ -279,7 +279,7 @@ Synonyms / antonyms: use = employ ≠ waste · problem = issue ≠ solution · c
    **Personal:** How do you feel when you have to improvise in English?
 4. **Main:** After the roleplay, which word was most useful: “social battery” or “quality time”? Explain with an example from your conversation.
    **Personal:** What would you say differently next time?
-5. **Main:** Rewrite the scenario so that “decline” becomes the main problem. How does the conversation change?
+5. **Main:** Rewrite the scenario so that using “decline” becomes the focus. How does the conversation change?
    **Personal:** Which version was more interesting?
 
 Useful frames:

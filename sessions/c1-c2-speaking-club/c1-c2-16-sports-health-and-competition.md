@@ -130,7 +130,7 @@ rounds:
         personal: Which side would matter more in “testify at a sports funding inquiry”?
       - main: Rank the three choices by how much “grassroots” should shape the decision. Justify the ranking with “accessibility”.
         personal: What evidence would change your ranking?
-      - main: If you had to sacrifice “mental health” or “teamwork” for a month, which would you protect, and at what cost? Use “strain”.
+      - main: Choose “mental health” or “teamwork”. Which word is more important for “Elite Sport, Public Money & Private Spectacle”? Use “strain” to justify your choice.
         personal: What would you miss most, and why does that matter?
   - round: 4
     title: Scenario / roleplay
@@ -146,7 +146,7 @@ rounds:
         personal: What does that response reveal about your character?
       - main: 'After the roleplay, which word did more work: “mental health” or “teamwork”? Analyse the power dynamic.'
         personal: What would you say differently to change the outcome?
-      - main: Rewrite the scenario so that “strain” becomes the central conflict. How does the negotiation change?
+      - main: Rewrite the scenario so that using “strain” becomes the focus. How does the negotiation change?
         personal: Which version is more realistic, and why?
   - round: 5
     title: Projection & implications
@@ -260,7 +260,7 @@ Synonyms / antonyms: help = facilitate ≠ obstruct · think = contend ≠ dismi
    **Personal:** Which side would matter more in “testify at a sports funding inquiry”?
 4. **Main:** Rank the three choices by how much “grassroots” should shape the decision. Justify the ranking with “accessibility”.
    **Personal:** What evidence would change your ranking?
-5. **Main:** If you had to sacrifice “mental health” or “teamwork” for a month, which would you protect, and at what cost? Use “strain”.
+5. **Main:** Choose “mental health” or “teamwork”. Which word is more important for “Elite Sport, Public Money & Private Spectacle”? Use “strain” to justify your choice.
    **Personal:** What would you miss most, and why does that matter?
 
 Example: On balance, I favour grassroots funding because participation matters more than medals.
@@ -279,7 +279,7 @@ Synonyms / antonyms: help = facilitate ≠ obstruct · think = contend ≠ dismi
    **Personal:** What does that response reveal about your character?
 4. **Main:** After the roleplay, which word did more work: “mental health” or “teamwork”? Analyse the power dynamic.
    **Personal:** What would you say differently to change the outcome?
-5. **Main:** Rewrite the scenario so that “strain” becomes the central conflict. How does the negotiation change?
+5. **Main:** Rewrite the scenario so that using “strain” becomes the focus. How does the negotiation change?
    **Personal:** Which version is more realistic, and why?
 
 Useful frames:

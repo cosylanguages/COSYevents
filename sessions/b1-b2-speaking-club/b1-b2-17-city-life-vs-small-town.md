@@ -130,7 +130,7 @@ rounds:
         personal: Which side would matter more in “debate a city plan”?
       - main: Rank the three choices by how much “public transport” matters to you. Explain your ranking with “green space”.
         personal: What would change your ranking?
-      - main: If you had to give up “remote work” or “gentrification” for a month, which would you keep? Use “quality of life” in your answer.
+      - main: Choose “remote work” or “gentrification”. Which word is more important for “Cities, Towns & the Geography of Opportunity”? Use “quality of life” in your answer.
         personal: What would you miss most?
   - round: 4
     title: Scenario task
@@ -146,7 +146,7 @@ rounds:
         personal: How do you feel when you have to improvise in English?
       - main: 'After the roleplay, which word was most useful: “remote work” or “gentrification”? Explain with an example from your conversation.'
         personal: What would you say differently next time?
-      - main: Rewrite the scenario so that “quality of life” becomes the main problem. How does the conversation change?
+      - main: Rewrite the scenario so that using “quality of life” becomes the focus. How does the conversation change?
         personal: Which version was more interesting?
   - round: 5
     title: Speculation & projection
@@ -250,7 +250,7 @@ Care note: Personal stories are optional. You can pass or use a fictional exampl
 
 Frames: I would opt for… / I lean towards… because… / … appeals to me because…
 
-Synonyms / antonyms: help = assist ≠ hinder · think = believe ≠ doubt · need = require ≠ have · get = obtain ≠ lose · use = employ ≠ waste · show = demonstrate ≠ hide
+Synonyms / antonyms: use = employ ≠ waste · important = crucial ≠ trivial · choose = select ≠ reject · say = state ≠ withhold · change = alter ≠ preserve
 
 1. **Main:** Which do you prefer: grow the city or protect green space? Use “urbanisation” and “cost of living” in your reason.
    **Personal:** What would someone who chose the opposite say about “urbanisation”?
@@ -260,7 +260,7 @@ Synonyms / antonyms: help = assist ≠ hinder · think = believe ≠ doubt · ne
    **Personal:** Which side would matter more in “debate a city plan”?
 4. **Main:** Rank the three choices by how much “public transport” matters to you. Explain your ranking with “green space”.
    **Personal:** What would change your ranking?
-5. **Main:** If you had to give up “remote work” or “gentrification” for a month, which would you keep? Use “quality of life” in your answer.
+5. **Main:** Choose “remote work” or “gentrification”. Which word is more important for “Cities, Towns & the Geography of Opportunity”? Use “quality of life” in your answer.
    **Personal:** What would you miss most?
 
 Example: I would opt for investing in housing because people cannot live without it.
@@ -269,7 +269,7 @@ Quick play: Play 'two truths and a lie' about Cities, Towns & the Geography of O
 
 ## Round 4 — Scenario task: debate a city plan (15 min)
 
-Synonyms / antonyms: use = employ ≠ waste · problem = issue ≠ solution · choose = select ≠ reject · start = begin ≠ finish · say = state ≠ withhold · change = alter ≠ preserve
+Synonyms / antonyms: use = employ ≠ waste · choose = select ≠ reject · start = begin ≠ finish · say = state ≠ withhold · change = alter ≠ preserve
 
 1. **Main:** Roleplay: Student A wants to build new offices. Student B wants affordable housing. Debate the plan and propose a compromise. Before you start, choose two words your character would definitely use from “urbanisation”, “cost of living”, “infrastructure”, “community”. Say why.
    **Personal:** Have you ever been in a similar situation?
@@ -279,7 +279,7 @@ Synonyms / antonyms: use = employ ≠ waste · problem = issue ≠ solution · c
    **Personal:** How do you feel when you have to improvise in English?
 4. **Main:** After the roleplay, which word was most useful: “remote work” or “gentrification”? Explain with an example from your conversation.
    **Personal:** What would you say differently next time?
-5. **Main:** Rewrite the scenario so that “quality of life” becomes the main problem. How does the conversation change?
+5. **Main:** Rewrite the scenario so that using “quality of life” becomes the focus. How does the conversation change?
    **Personal:** Which version was more interesting?
 
 Useful frames:

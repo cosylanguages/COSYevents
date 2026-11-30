@@ -130,7 +130,7 @@ rounds:
         personal: Which side would matter more in “discuss a motivation problem”?
       - main: Rank the three choices by how much “feedback” matters to you. Explain your ranking with “intrinsic motivation”.
         personal: What would change your ranking?
-      - main: If you had to give up “work culture” or “quiet quitting” for a month, which would you keep? Use “engagement” in your answer.
+      - main: Choose “work culture” or “quiet quitting”. Which word is more important for “Engagement, Autonomy & the Meaning of Work”? Use “engagement” in your answer.
         personal: What would you miss most?
   - round: 4
     title: Scenario task
@@ -146,7 +146,7 @@ rounds:
         personal: How do you feel when you have to improvise in English?
       - main: 'After the roleplay, which word was most useful: “work culture” or “quiet quitting”? Explain with an example from your conversation.'
         personal: What would you say differently next time?
-      - main: Rewrite the scenario so that “engagement” becomes the main problem. How does the conversation change?
+      - main: Rewrite the scenario so that using “engagement” becomes the focus. How does the conversation change?
         personal: Which version was more interesting?
   - round: 5
     title: Speculation & projection
@@ -250,7 +250,7 @@ Care note: Personal stories are optional. You can pass or use a fictional exampl
 
 Frames: I would opt for… / I lean towards… because… / … appeals to me because…
 
-Synonyms / antonyms: use = employ ≠ waste · important = crucial ≠ trivial · problem = issue ≠ solution · say = state ≠ withhold · change = alter ≠ preserve
+Synonyms / antonyms: use = employ ≠ waste · important = crucial ≠ trivial · problem = issue ≠ solution · choose = select ≠ reject · say = state ≠ withhold · change = alter ≠ preserve
 
 1. **Main:** Which do you prefer: a high salary or meaningful work? Use “autonomy” and “recognition” in your reason.
    **Personal:** What would someone who chose the opposite say about “autonomy”?
@@ -260,7 +260,7 @@ Synonyms / antonyms: use = employ ≠ waste · important = crucial ≠ trivial �
    **Personal:** Which side would matter more in “discuss a motivation problem”?
 4. **Main:** Rank the three choices by how much “feedback” matters to you. Explain your ranking with “intrinsic motivation”.
    **Personal:** What would change your ranking?
-5. **Main:** If you had to give up “work culture” or “quiet quitting” for a month, which would you keep? Use “engagement” in your answer.
+5. **Main:** Choose “work culture” or “quiet quitting”. Which word is more important for “Engagement, Autonomy & the Meaning of Work”? Use “engagement” in your answer.
    **Personal:** What would you miss most?
 
 Example: I would opt for autonomy because trust makes work feel adult.
@@ -279,7 +279,7 @@ Synonyms / antonyms: use = employ ≠ waste · problem = issue ≠ solution · c
    **Personal:** How do you feel when you have to improvise in English?
 4. **Main:** After the roleplay, which word was most useful: “work culture” or “quiet quitting”? Explain with an example from your conversation.
    **Personal:** What would you say differently next time?
-5. **Main:** Rewrite the scenario so that “engagement” becomes the main problem. How does the conversation change?
+5. **Main:** Rewrite the scenario so that using “engagement” becomes the focus. How does the conversation change?
    **Personal:** Which version was more interesting?
 
 Useful frames:

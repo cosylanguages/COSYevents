@@ -130,7 +130,7 @@ rounds:
         personal: Which side would matter more in “mediate a freelance contract dispute”?
       - main: Rank the three choices by how much “downshifting” should shape the decision. Justify the ranking with “quiet ambition”.
         personal: What evidence would change your ranking?
-      - main: If you had to sacrifice “leverage” or “burnout” for a month, which would you protect, and at what cost? Use “purpose”.
+      - main: Choose “leverage” or “burnout”. Which word is more important for “Portfolio Careers, Precarity & the Future of Work”? Use “purpose” to justify your choice.
         personal: What would you miss most, and why does that matter?
   - round: 4
     title: Scenario / roleplay
@@ -146,7 +146,7 @@ rounds:
         personal: What does that response reveal about your character?
       - main: 'After the roleplay, which word did more work: “leverage” or “burnout”? Analyse the power dynamic.'
         personal: What would you say differently to change the outcome?
-      - main: Rewrite the scenario so that “purpose” becomes the central conflict. How does the negotiation change?
+      - main: Rewrite the scenario so that using “purpose” becomes the focus. How does the negotiation change?
         personal: Which version is more realistic, and why?
   - round: 5
     title: Projection & implications
@@ -250,7 +250,7 @@ Care note: Personal stories are optional. You can pass or use a fictional exampl
 
 Frames: I would favour… / I am inclined to… because… / On balance, … seems preferable because…
 
-Synonyms / antonyms: help = facilitate ≠ obstruct · think = contend ≠ dismiss · need = necessitate ≠ forgo · get = acquire ≠ forfeit · use = utilise ≠ squander · show = illustrate ≠ conceal
+Synonyms / antonyms: use = utilise ≠ squander · important = pivotal ≠ inconsequential · choose = opt for ≠ repudiate · change = transform ≠ perpetuate · many = a multiplicity of ≠ a dearth of
 
 1. **Main:** Choose one: security or autonomy. Take a position and use “precarity” and “portfolio career” to justify it.
    **Personal:** What is the strongest objection to your position?
@@ -260,7 +260,7 @@ Synonyms / antonyms: help = facilitate ≠ obstruct · think = contend ≠ dismi
    **Personal:** Which side would matter more in “mediate a freelance contract dispute”?
 4. **Main:** Rank the three choices by how much “downshifting” should shape the decision. Justify the ranking with “quiet ambition”.
    **Personal:** What evidence would change your ranking?
-5. **Main:** If you had to sacrifice “leverage” or “burnout” for a month, which would you protect, and at what cost? Use “purpose”.
+5. **Main:** Choose “leverage” or “burnout”. Which word is more important for “Portfolio Careers, Precarity & the Future of Work”? Use “purpose” to justify your choice.
    **Personal:** What would you miss most, and why does that matter?
 
 Example: I am inclined to favour autonomy, provided there is a financial buffer.
@@ -279,7 +279,7 @@ Synonyms / antonyms: help = facilitate ≠ obstruct · think = contend ≠ dismi
    **Personal:** What does that response reveal about your character?
 4. **Main:** After the roleplay, which word did more work: “leverage” or “burnout”? Analyse the power dynamic.
    **Personal:** What would you say differently to change the outcome?
-5. **Main:** Rewrite the scenario so that “purpose” becomes the central conflict. How does the negotiation change?
+5. **Main:** Rewrite the scenario so that using “purpose” becomes the focus. How does the negotiation change?
    **Personal:** Which version is more realistic, and why?
 
 Useful frames:

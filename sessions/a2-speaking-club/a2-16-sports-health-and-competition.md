@@ -130,7 +130,7 @@ rounds:
         personal: Which side matters more in “interview a club coach”?
       - main: Rank the three choices. Which one matters most because of “training”?
         personal: What would change your ranking?
-      - main: Choose “score” or “routine” for one month. Use “energy” in your answer.
+      - main: Choose “score” or “routine”. Which word is more important for “Competition, Teamwork & Health”? Use “energy” in your answer.
         personal: What would you miss most?
   - round: 4
     title: Real-life task
@@ -146,7 +146,7 @@ rounds:
         personal: How do you feel when you improvise in English?
       - main: 'After the roleplay, which word was more useful: “score” or “routine”? Give an example.'
         personal: What would you say differently next time?
-      - main: Change the scenario so that “energy” is the main problem. What changes?
+      - main: Change the scenario so that using “energy” becomes the focus. What changes?
         personal: Which version was more interesting?
   - round: 5
     title: Plans & predictions
@@ -254,7 +254,7 @@ Frames: I would rather… / I prefer… because… / … is better for me becaus
    **Personal:** Which side matters more in “interview a club coach”?
 4. **Main:** Rank the three choices. Which one matters most because of “training”?
    **Personal:** What would change your ranking?
-5. **Main:** Choose “score” or “routine” for one month. Use “energy” in your answer.
+5. **Main:** Choose “score” or “routine”. Which word is more important for “Competition, Teamwork & Health”? Use “energy” in your answer.
    **Personal:** What would you miss most?
 
 Example: I would rather exercise for fun because competition makes me nervous.
@@ -271,7 +271,7 @@ Quick play: This or that: compete or exercise for fun. Which do you choose? Give
    **Personal:** How do you feel when you improvise in English?
 4. **Main:** After the roleplay, which word was more useful: “score” or “routine”? Give an example.
    **Personal:** What would you say differently next time?
-5. **Main:** Change the scenario so that “energy” is the main problem. What changes?
+5. **Main:** Change the scenario so that using “energy” becomes the focus. What changes?
    **Personal:** Which version was more interesting?
 
 Useful frames:

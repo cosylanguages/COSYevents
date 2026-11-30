@@ -130,7 +130,7 @@ rounds:
         personal: Which side would matter more in “host a workplace podcast”?
       - main: Rank the three choices by how much “judgement” matters to you. Explain your ranking with “confidence”.
         personal: What would change your ranking?
-      - main: If you had to give up “identity” or “perception” for a month, which would you keep? Use “impression” in your answer.
+      - main: Choose “identity” or “perception”. Which word is more important for “Dress Codes, Bias & Self-Expression”? Use “impression” in your answer.
         personal: What would you miss most?
   - round: 4
     title: Scenario task
@@ -146,7 +146,7 @@ rounds:
         personal: How do you feel when you have to improvise in English?
       - main: 'After the roleplay, which word was most useful: “identity” or “perception”? Explain with an example from your conversation.'
         personal: What would you say differently next time?
-      - main: Rewrite the scenario so that “impression” becomes the main problem. How does the conversation change?
+      - main: Rewrite the scenario so that using “impression” becomes the focus. How does the conversation change?
         personal: Which version was more interesting?
   - round: 5
     title: Speculation & projection
@@ -250,7 +250,7 @@ Care note: Personal stories are optional. You can pass or use a fictional exampl
 
 Frames: I would opt for… / I lean towards… because… / … appeals to me because…
 
-Synonyms / antonyms: help = assist ≠ hinder · think = believe ≠ doubt · need = require ≠ have · get = obtain ≠ lose · use = employ ≠ waste · show = demonstrate ≠ hide
+Synonyms / antonyms: use = employ ≠ waste · important = crucial ≠ trivial · choose = select ≠ reject · say = state ≠ withhold · change = alter ≠ preserve
 
 1. **Main:** Which do you prefer: strict dress code or free choice? Use “stereotype” and “bias” in your reason.
    **Personal:** What would someone who chose the opposite say about “stereotype”?
@@ -260,7 +260,7 @@ Synonyms / antonyms: help = assist ≠ hinder · think = believe ≠ doubt · ne
    **Personal:** Which side would matter more in “host a workplace podcast”?
 4. **Main:** Rank the three choices by how much “judgement” matters to you. Explain your ranking with “confidence”.
    **Personal:** What would change your ranking?
-5. **Main:** If you had to give up “identity” or “perception” for a month, which would you keep? Use “impression” in your answer.
+5. **Main:** Choose “identity” or “perception”. Which word is more important for “Dress Codes, Bias & Self-Expression”? Use “impression” in your answer.
    **Personal:** What would you miss most?
 
 Example: I would opt for free choice because it respects identity.
@@ -269,7 +269,7 @@ Quick play: Story chain: build a story about Dress Codes, Bias & Self-Expression
 
 ## Round 4 — Scenario task: host a workplace podcast (15 min)
 
-Synonyms / antonyms: use = employ ≠ waste · problem = issue ≠ solution · choose = select ≠ reject · start = begin ≠ finish · say = state ≠ withhold · change = alter ≠ preserve
+Synonyms / antonyms: use = employ ≠ waste · choose = select ≠ reject · start = begin ≠ finish · say = state ≠ withhold · change = alter ≠ preserve
 
 1. **Main:** Roleplay: Student A hosts a podcast about dress codes. Student B is a workplace researcher. Discuss bias, professionalism and self-expression. Before you start, choose two words your character would definitely use from “stereotype”, “bias”, “grooming”, “self-expression”. Say why.
    **Personal:** Have you ever been in a similar situation?
@@ -279,7 +279,7 @@ Synonyms / antonyms: use = employ ≠ waste · problem = issue ≠ solution · c
    **Personal:** How do you feel when you have to improvise in English?
 4. **Main:** After the roleplay, which word was most useful: “identity” or “perception”? Explain with an example from your conversation.
    **Personal:** What would you say differently next time?
-5. **Main:** Rewrite the scenario so that “impression” becomes the main problem. How does the conversation change?
+5. **Main:** Rewrite the scenario so that using “impression” becomes the focus. How does the conversation change?
    **Personal:** Which version was more interesting?
 
 Useful frames:

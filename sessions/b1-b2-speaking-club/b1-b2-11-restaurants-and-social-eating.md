@@ -130,7 +130,7 @@ rounds:
         personal: Which side would matter more in “handle a restaurant problem”?
       - main: Rank the three choices by how much “split the bill” matters to you. Explain your ranking with “wine pairing”.
         personal: What would change your ranking?
-      - main: If you had to give up “local speciality” or “no-show” for a month, which would you keep? Use “hospitality” in your answer.
+      - main: 'Choose “local speciality” or “no-show”. Which word is more important for “Eating Out: Food, Service & Experience”? Use “hospitality” in your answer.'
         personal: What would you miss most?
   - round: 4
     title: Scenario task
@@ -146,7 +146,7 @@ rounds:
         personal: How do you feel when you have to improvise in English?
       - main: 'After the roleplay, which word was most useful: “local speciality” or “no-show”? Explain with an example from your conversation.'
         personal: What would you say differently next time?
-      - main: Rewrite the scenario so that “hospitality” becomes the main problem. How does the conversation change?
+      - main: Rewrite the scenario so that using “hospitality” becomes the focus. How does the conversation change?
         personal: Which version was more interesting?
   - round: 5
     title: Speculation & projection
@@ -250,7 +250,7 @@ Care note: Personal stories are optional. You can pass or use a fictional exampl
 
 Frames: I would opt for… / I lean towards… because… / … appeals to me because…
 
-Synonyms / antonyms: use = employ ≠ waste · show = demonstrate ≠ hide · important = crucial ≠ trivial · problem = issue ≠ solution · say = state ≠ withhold · change = alter ≠ preserve
+Synonyms / antonyms: use = employ ≠ waste · show = demonstrate ≠ hide · important = crucial ≠ trivial · problem = issue ≠ solution · choose = select ≠ reject · say = state ≠ withhold
 
 1. **Main:** Which do you prefer: a tasting menu or a simple local dish? Use “reservation” and “ambience” in your reason.
    **Personal:** What would someone who chose the opposite say about “reservation”?
@@ -260,7 +260,7 @@ Synonyms / antonyms: use = employ ≠ waste · show = demonstrate ≠ hide · im
    **Personal:** Which side would matter more in “handle a restaurant problem”?
 4. **Main:** Rank the three choices by how much “split the bill” matters to you. Explain your ranking with “wine pairing”.
    **Personal:** What would change your ranking?
-5. **Main:** If you had to give up “local speciality” or “no-show” for a month, which would you keep? Use “hospitality” in your answer.
+5. **Main:** Choose “local speciality” or “no-show”. Which word is more important for “Eating Out: Food, Service & Experience”? Use “hospitality” in your answer.
    **Personal:** What would you miss most?
 
 Example: I would opt for a simple local dish because it tells you more about a place.
@@ -269,7 +269,7 @@ Quick play: This or that: a tasting menu or a simple local dish. Which do you ch
 
 ## Round 4 — Scenario task: handle a restaurant problem (15 min)
 
-Synonyms / antonyms: use = employ ≠ waste · show = demonstrate ≠ hide · problem = issue ≠ solution · choose = select ≠ reject · start = begin ≠ finish · say = state ≠ withhold
+Synonyms / antonyms: use = employ ≠ waste · show = demonstrate ≠ hide · choose = select ≠ reject · start = begin ≠ finish · say = state ≠ withhold · change = alter ≠ preserve
 
 1. **Main:** Roleplay: Student A is a customer with a dietary requirement. Student B is the manager. Resolve the issue politely. Before you start, choose two words your character would definitely use from “reservation”, “ambience”, “tasting menu”, “dietary requirement”. Say why.
    **Personal:** Have you ever been in a similar situation?
@@ -279,7 +279,7 @@ Synonyms / antonyms: use = employ ≠ waste · show = demonstrate ≠ hide · pr
    **Personal:** How do you feel when you have to improvise in English?
 4. **Main:** After the roleplay, which word was most useful: “local speciality” or “no-show”? Explain with an example from your conversation.
    **Personal:** What would you say differently next time?
-5. **Main:** Rewrite the scenario so that “hospitality” becomes the main problem. How does the conversation change?
+5. **Main:** Rewrite the scenario so that using “hospitality” becomes the focus. How does the conversation change?
    **Personal:** Which version was more interesting?
 
 Useful frames:

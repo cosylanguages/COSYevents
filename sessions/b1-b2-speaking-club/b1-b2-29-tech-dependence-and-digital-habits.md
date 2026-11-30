@@ -130,7 +130,7 @@ rounds:
         personal: Which side would matter more in “audit your phone”?
       - main: Rank the three choices by how much “sleep” matters to you. Explain your ranking with “privacy”.
         personal: What would change your ranking?
-      - main: If you had to give up “online identity” or “screen time” for a month, which would you keep? Use “focus” in your answer.
+      - main: Choose “online identity” or “screen time”. Which word is more important for “Attention, Algorithms & Digital Habits”? Use “focus” in your answer.
         personal: What would you miss most?
   - round: 4
     title: Scenario task
@@ -146,7 +146,7 @@ rounds:
         personal: How do you feel when you have to improvise in English?
       - main: 'After the roleplay, which word was most useful: “online identity” or “screen time”? Explain with an example from your conversation.'
         personal: What would you say differently next time?
-      - main: Rewrite the scenario so that “focus” becomes the main problem. How does the conversation change?
+      - main: Rewrite the scenario so that using “focus” becomes the focus. How does the conversation change?
         personal: Which version was more interesting?
   - round: 5
     title: Speculation & projection
@@ -250,7 +250,7 @@ Care note: Personal stories are optional. You can pass or use a fictional exampl
 
 Frames: I would opt for… / I lean towards… because… / … appeals to me because…
 
-Synonyms / antonyms: help = assist ≠ hinder · think = believe ≠ doubt · need = require ≠ have · get = obtain ≠ lose · use = employ ≠ waste · show = demonstrate ≠ hide
+Synonyms / antonyms: use = employ ≠ waste · important = crucial ≠ trivial · choose = select ≠ reject · say = state ≠ withhold · change = alter ≠ preserve
 
 1. **Main:** Which do you prefer: keep apps or delete them? Use “attention economy” and “algorithmic feed” in your reason.
    **Personal:** What would someone who chose the opposite say about “attention economy”?
@@ -260,7 +260,7 @@ Synonyms / antonyms: help = assist ≠ hinder · think = believe ≠ doubt · ne
    **Personal:** Which side would matter more in “audit your phone”?
 4. **Main:** Rank the three choices by how much “sleep” matters to you. Explain your ranking with “privacy”.
    **Personal:** What would change your ranking?
-5. **Main:** If you had to give up “online identity” or “screen time” for a month, which would you keep? Use “focus” in your answer.
+5. **Main:** Choose “online identity” or “screen time”. Which word is more important for “Attention, Algorithms & Digital Habits”? Use “focus” in your answer.
    **Personal:** What would you miss most?
 
 Example: I would opt for conscious use because the problem is design, not technology itself.
@@ -269,7 +269,7 @@ Quick play: Pitch a deliberately bad solution to Attention, Algorithms & Digital
 
 ## Round 4 — Scenario task: audit your phone (15 min)
 
-Synonyms / antonyms: use = employ ≠ waste · problem = issue ≠ solution · choose = select ≠ reject · start = begin ≠ finish · say = state ≠ withhold · change = alter ≠ preserve
+Synonyms / antonyms: use = employ ≠ waste · choose = select ≠ reject · start = begin ≠ finish · say = state ≠ withhold · change = alter ≠ preserve
 
 1. **Main:** Roleplay: Student A wants to reduce screen time. Student B is a coach. Review three apps and agree on changes. Before you start, choose two words your character would definitely use from “attention economy”, “algorithmic feed”, “digital minimalism”, “notification”. Say why.
    **Personal:** Have you ever been in a similar situation?
@@ -279,7 +279,7 @@ Synonyms / antonyms: use = employ ≠ waste · problem = issue ≠ solution · c
    **Personal:** How do you feel when you have to improvise in English?
 4. **Main:** After the roleplay, which word was most useful: “online identity” or “screen time”? Explain with an example from your conversation.
    **Personal:** What would you say differently next time?
-5. **Main:** Rewrite the scenario so that “focus” becomes the main problem. How does the conversation change?
+5. **Main:** Rewrite the scenario so that using “focus” becomes the focus. How does the conversation change?
    **Personal:** Which version was more interesting?
 
 Useful frames:

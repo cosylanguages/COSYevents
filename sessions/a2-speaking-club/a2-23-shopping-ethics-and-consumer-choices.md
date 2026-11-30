@@ -130,7 +130,7 @@ rounds:
         personal: Which side matters more in “choose a product”?
       - main: Rank the three choices. Which one matters most because of “second-hand”?
         personal: What would change your ranking?
-      - main: Choose “cheap” or “brand” for one month. Use “choice” in your answer.
+      - main: Choose “cheap” or “brand”. Which word is more important for “Price, Quality & Ethical Shopping”? Use “choice” in your answer.
         personal: What would you miss most?
   - round: 4
     title: Real-life task
@@ -146,7 +146,7 @@ rounds:
         personal: How do you feel when you improvise in English?
       - main: 'After the roleplay, which word was more useful: “cheap” or “brand”? Give an example.'
         personal: What would you say differently next time?
-      - main: Change the scenario so that “choice” is the main problem. What changes?
+      - main: Change the scenario so that using “choice” becomes the focus. What changes?
         personal: Which version was more interesting?
   - round: 5
     title: Plans & predictions
@@ -254,7 +254,7 @@ Frames: I would rather… / I prefer… because… / … is better for me becaus
    **Personal:** Which side matters more in “choose a product”?
 4. **Main:** Rank the three choices. Which one matters most because of “second-hand”?
    **Personal:** What would change your ranking?
-5. **Main:** Choose “cheap” or “brand” for one month. Use “choice” in your answer.
+5. **Main:** Choose “cheap” or “brand”. Which word is more important for “Price, Quality & Ethical Shopping”? Use “choice” in your answer.
    **Personal:** What would you miss most?
 
 Example: I would rather pay more for quality because it lasts longer.
@@ -271,7 +271,7 @@ Quick play: Rank the three options. Then try to change your partner's order.
    **Personal:** How do you feel when you improvise in English?
 4. **Main:** After the roleplay, which word was more useful: “cheap” or “brand”? Give an example.
    **Personal:** What would you say differently next time?
-5. **Main:** Change the scenario so that “choice” is the main problem. What changes?
+5. **Main:** Change the scenario so that using “choice” becomes the focus. What changes?
    **Personal:** Which version was more interesting?
 
 Useful frames:

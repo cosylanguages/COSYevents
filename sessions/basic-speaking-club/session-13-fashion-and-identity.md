@@ -142,7 +142,7 @@ rounds:
         personal: Have you done this before?
       - main: In the roleplay, use “size” in one sentence.
         personal: Was it easy to use?
-      - main: Your partner says “hello”. Answer with “colour” or “wear”.
+      - main: Your partner says “Tell me about you.” Answer with “colour” or “wear”.
         personal: How do you feel?
       - main: 'Which word was useful: “buy” or “old”? Use it in a sentence.'
         personal: What will you say next time?
@@ -267,7 +267,7 @@ Quick play: Poll: new clothes or old clothes; bright colours or dark colours; co
    **Personal:** Have you done this before?
 2. **Main:** In the roleplay, use “size” in one sentence.
    **Personal:** Was it easy to use?
-3. **Main:** Your partner says “hello”. Answer with “colour” or “wear”.
+3. **Main:** Your partner says “Tell me about you.” Answer with “colour” or “wear”.
    **Personal:** How do you feel?
 4. **Main:** Which word was useful: “buy” or “old”? Use it in a sentence.
    **Personal:** What will you say next time?

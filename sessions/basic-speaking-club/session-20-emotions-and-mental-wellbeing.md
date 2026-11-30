@@ -142,7 +142,7 @@ rounds:
         personal: Have you done this before?
       - main: In the roleplay, use “worried” in one sentence.
         personal: Was it easy to use?
-      - main: Your partner says “hello”. Answer with “calm” or “good”.
+      - main: Your partner says “Tell me about you.” Answer with “calm” or “good”.
         personal: How do you feel?
       - main: 'Which word was useful: “bad” or “talk”? Use it in a sentence.'
         personal: What will you say next time?
@@ -267,7 +267,7 @@ Quick play: Rank the three choices from best to worst. Compare with your partner
    **Personal:** Have you done this before?
 2. **Main:** In the roleplay, use “worried” in one sentence.
    **Personal:** Was it easy to use?
-3. **Main:** Your partner says “hello”. Answer with “calm” or “good”.
+3. **Main:** Your partner says “Tell me about you.” Answer with “calm” or “good”.
    **Personal:** How do you feel?
 4. **Main:** Which word was useful: “bad” or “talk”? Use it in a sentence.
    **Personal:** What will you say next time?

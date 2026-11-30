@@ -130,7 +130,7 @@ rounds:
         personal: Which side would matter more in “plan a responsible trip”?
       - main: Rank the three choices by how much “language barrier” matters to you. Explain your ranking with “cultural relativism”.
         personal: What would change your ranking?
-      - main: If you had to give up “souvenir” or “homestay” for a month, which would you keep? Use “responsible travel” in your answer.
+      - main: Choose “souvenir” or “homestay”. Which word is more important for “Tourism, Authenticity & the Host Community”? Use “responsible travel” in your answer.
         personal: What would you miss most?
   - round: 4
     title: Scenario task
@@ -146,7 +146,7 @@ rounds:
         personal: How do you feel when you have to improvise in English?
       - main: 'After the roleplay, which word was most useful: “souvenir” or “homestay”? Explain with an example from your conversation.'
         personal: What would you say differently next time?
-      - main: Rewrite the scenario so that “responsible travel” becomes the main problem. How does the conversation change?
+      - main: Rewrite the scenario so that using “responsible travel” becomes the focus. How does the conversation change?
         personal: Which version was more interesting?
   - round: 5
     title: Speculation & projection
@@ -250,7 +250,7 @@ Care note: Personal stories are optional. You can pass or use a fictional exampl
 
 Frames: I would opt for… / I lean towards… because… / … appeals to me because…
 
-Synonyms / antonyms: help = assist ≠ hinder · think = believe ≠ doubt · need = require ≠ have · get = obtain ≠ lose · use = employ ≠ waste · show = demonstrate ≠ hide
+Synonyms / antonyms: use = employ ≠ waste · important = crucial ≠ trivial · choose = select ≠ reject · say = state ≠ withhold · change = alter ≠ preserve
 
 1. **Main:** Which do you prefer: more tourism or fewer visitors? Use “mass tourism” and “cultural appropriation” in your reason.
    **Personal:** What would someone who chose the opposite say about “mass tourism”?
@@ -260,7 +260,7 @@ Synonyms / antonyms: help = assist ≠ hinder · think = believe ≠ doubt · ne
    **Personal:** Which side would matter more in “plan a responsible trip”?
 4. **Main:** Rank the three choices by how much “language barrier” matters to you. Explain your ranking with “cultural relativism”.
    **Personal:** What would change your ranking?
-5. **Main:** If you had to give up “souvenir” or “homestay” for a month, which would you keep? Use “responsible travel” in your answer.
+5. **Main:** Choose “souvenir” or “homestay”. Which word is more important for “Tourism, Authenticity & the Host Community”? Use “responsible travel” in your answer.
    **Personal:** What would you miss most?
 
 Example: I would opt for homestays because the money stays in the community.
@@ -269,7 +269,7 @@ Quick play: Story chain: build a story about Tourism, Authenticity & the Host Co
 
 ## Round 4 — Scenario task: plan a responsible trip (15 min)
 
-Synonyms / antonyms: use = employ ≠ waste · problem = issue ≠ solution · choose = select ≠ reject · start = begin ≠ finish · say = state ≠ withhold · change = alter ≠ preserve
+Synonyms / antonyms: use = employ ≠ waste · choose = select ≠ reject · start = begin ≠ finish · say = state ≠ withhold · change = alter ≠ preserve
 
 1. **Main:** Roleplay: Student A is planning a trip. Student B is a local guide. Agree on three responsible choices. Before you start, choose two words your character would definitely use from “mass tourism”, “cultural appropriation”, “authenticity”, “eco-tourism”. Say why.
    **Personal:** Have you ever been in a similar situation?
@@ -279,7 +279,7 @@ Synonyms / antonyms: use = employ ≠ waste · problem = issue ≠ solution · c
    **Personal:** How do you feel when you have to improvise in English?
 4. **Main:** After the roleplay, which word was most useful: “souvenir” or “homestay”? Explain with an example from your conversation.
    **Personal:** What would you say differently next time?
-5. **Main:** Rewrite the scenario so that “responsible travel” becomes the main problem. How does the conversation change?
+5. **Main:** Rewrite the scenario so that using “responsible travel” becomes the focus. How does the conversation change?
    **Personal:** Which version was more interesting?
 
 Useful frames:

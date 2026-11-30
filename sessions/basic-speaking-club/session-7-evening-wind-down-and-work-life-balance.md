@@ -142,7 +142,7 @@ rounds:
         personal: Have you done this before?
       - main: In the roleplay, use “relax” in one sentence.
         personal: Was it easy to use?
-      - main: Your partner says “hello”. Answer with “tired” or “book”.
+      - main: Your partner says “Tell me about you.” Answer with “tired” or “book”.
         personal: How do you feel?
       - main: 'Which word was useful: “tea” or “music”? Use it in a sentence.'
         personal: What will you say next time?
@@ -267,7 +267,7 @@ Quick play: Play 'guess the word': mime one of the ten words. Your partner has 3
    **Personal:** Have you done this before?
 2. **Main:** In the roleplay, use “relax” in one sentence.
    **Personal:** Was it easy to use?
-3. **Main:** Your partner says “hello”. Answer with “tired” or “book”.
+3. **Main:** Your partner says “Tell me about you.” Answer with “tired” or “book”.
    **Personal:** How do you feel?
 4. **Main:** Which word was useful: “tea” or “music”? Use it in a sentence.
    **Personal:** What will you say next time?

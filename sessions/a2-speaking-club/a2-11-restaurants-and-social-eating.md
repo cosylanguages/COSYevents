@@ -130,7 +130,7 @@ rounds:
         personal: Which side matters more in “review a restaurant visit”?
       - main: Rank the three choices. Which one matters most because of “waiter”?
         personal: What would change your ranking?
-      - main: Choose “main course” or “share” for one month. Use “split” in your answer.
+      - main: Choose “main course” or “share”. Which word is more important for “Sharing Dishes & Splitting the Bill”? Use “split” in your answer.
         personal: What would you miss most?
   - round: 4
     title: Real-life task
@@ -146,7 +146,7 @@ rounds:
         personal: How do you feel when you improvise in English?
       - main: 'After the roleplay, which word was more useful: “main course” or “share”? Give an example.'
         personal: What would you say differently next time?
-      - main: Change the scenario so that “split” is the main problem. What changes?
+      - main: Change the scenario so that using “split” becomes the focus. What changes?
         personal: Which version was more interesting?
   - round: 5
     title: Plans & predictions
@@ -254,7 +254,7 @@ Frames: I would rather… / I prefer… because… / … is better for me becaus
    **Personal:** Which side matters more in “review a restaurant visit”?
 4. **Main:** Rank the three choices. Which one matters most because of “waiter”?
    **Personal:** What would change your ranking?
-5. **Main:** Choose “main course” or “share” for one month. Use “split” in your answer.
+5. **Main:** Choose “main course” or “share”. Which word is more important for “Sharing Dishes & Splitting the Bill”? Use “split” in your answer.
    **Personal:** What would you miss most?
 
 Example: I would rather split the bill because it feels fair.
@@ -271,7 +271,7 @@ Quick play: This or that: share dishes or order separately. Which do you choose?
    **Personal:** How do you feel when you improvise in English?
 4. **Main:** After the roleplay, which word was more useful: “main course” or “share”? Give an example.
    **Personal:** What would you say differently next time?
-5. **Main:** Change the scenario so that “split” is the main problem. What changes?
+5. **Main:** Change the scenario so that using “split” becomes the focus. What changes?
    **Personal:** Which version was more interesting?
 
 Useful frames:

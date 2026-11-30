@@ -130,7 +130,7 @@ rounds:
         personal: Which side matters more in “coach a friend with a money problem”?
       - main: Rank the three choices. Which one matters most because of “discount”?
         personal: What would change your ranking?
-      - main: Choose “loan” or “cash” for one month. Use “value” in your answer.
+      - main: Choose “loan” or “cash”. Which word is more important for “Saving, Spending & Enjoying Money”? Use “value” in your answer.
         personal: What would you miss most?
   - round: 4
     title: Real-life task
@@ -146,7 +146,7 @@ rounds:
         personal: How do you feel when you improvise in English?
       - main: 'After the roleplay, which word was more useful: “loan” or “cash”? Give an example.'
         personal: What would you say differently next time?
-      - main: Change the scenario so that “value” is the main problem. What changes?
+      - main: Change the scenario so that using “value” becomes the focus. What changes?
         personal: Which version was more interesting?
   - round: 5
     title: Plans & predictions
@@ -254,7 +254,7 @@ Frames: I would rather… / I prefer… because… / … is better for me becaus
    **Personal:** Which side matters more in “coach a friend with a money problem”?
 4. **Main:** Rank the three choices. Which one matters most because of “discount”?
    **Personal:** What would change your ranking?
-5. **Main:** Choose “loan” or “cash” for one month. Use “value” in your answer.
+5. **Main:** Choose “loan” or “cash”. Which word is more important for “Saving, Spending & Enjoying Money”? Use “value” in your answer.
    **Personal:** What would you miss most?
 
 Example: I would rather pay in cash for small things because I see how much I spend.
@@ -271,7 +271,7 @@ Quick play: Play 'two truths and a lie' about Saving, Spending & Enjoying Money.
    **Personal:** How do you feel when you improvise in English?
 4. **Main:** After the roleplay, which word was more useful: “loan” or “cash”? Give an example.
    **Personal:** What would you say differently next time?
-5. **Main:** Change the scenario so that “value” is the main problem. What changes?
+5. **Main:** Change the scenario so that using “value” becomes the focus. What changes?
    **Personal:** Which version was more interesting?
 
 Useful frames:

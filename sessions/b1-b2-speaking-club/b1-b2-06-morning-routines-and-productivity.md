@@ -130,7 +130,7 @@ rounds:
         personal: Which side would matter more in “redesign a morning”?
       - main: Rank the three choices by how much “deep work” matters to you. Explain your ranking with “habit stacking”.
         personal: What would change your ranking?
-      - main: If you had to give up “screen” or “energised” for a month, which would you keep? Use “routine” in your answer.
+      - main: 'Choose “screen” or “energised”. Which word is more important for “Morning Routines: Tool or Trend?”? Use “routine” in your answer.'
         personal: What would you miss most?
   - round: 4
     title: Scenario task
@@ -146,7 +146,7 @@ rounds:
         personal: How do you feel when you have to improvise in English?
       - main: 'After the roleplay, which word was most useful: “screen” or “energised”? Explain with an example from your conversation.'
         personal: What would you say differently next time?
-      - main: Rewrite the scenario so that “routine” becomes the main problem. How does the conversation change?
+      - main: Rewrite the scenario so that using “routine” becomes the focus. How does the conversation change?
         personal: Which version was more interesting?
   - round: 5
     title: Speculation & projection
@@ -250,7 +250,7 @@ Care note: Personal stories are optional. You can pass or use a fictional exampl
 
 Frames: I would opt for… / I lean towards… because… / … appeals to me because…
 
-Synonyms / antonyms: help = assist ≠ hinder · think = believe ≠ doubt · need = require ≠ have · get = obtain ≠ lose · use = employ ≠ waste · show = demonstrate ≠ hide
+Synonyms / antonyms: use = employ ≠ waste · important = crucial ≠ trivial · choose = select ≠ reject · say = state ≠ withhold · change = alter ≠ preserve
 
 1. **Main:** Which do you prefer: wake early or wake late? Use “cortisol” and “sleep debt” in your reason.
    **Personal:** What would someone who chose the opposite say about “cortisol”?
@@ -260,7 +260,7 @@ Synonyms / antonyms: help = assist ≠ hinder · think = believe ≠ doubt · ne
    **Personal:** Which side would matter more in “redesign a morning”?
 4. **Main:** Rank the three choices by how much “deep work” matters to you. Explain your ranking with “habit stacking”.
    **Personal:** What would change your ranking?
-5. **Main:** If you had to give up “screen” or “energised” for a month, which would you keep? Use “routine” in your answer.
+5. **Main:** Choose “screen” or “energised”. Which word is more important for “Morning Routines: Tool or Trend?”? Use “routine” in your answer.
    **Personal:** What would you miss most?
 
 Example: I would opt for deep work first because my attention is best early.
@@ -279,7 +279,7 @@ Synonyms / antonyms: use = employ ≠ waste · problem = issue ≠ solution · c
    **Personal:** How do you feel when you have to improvise in English?
 4. **Main:** After the roleplay, which word was most useful: “screen” or “energised”? Explain with an example from your conversation.
    **Personal:** What would you say differently next time?
-5. **Main:** Rewrite the scenario so that “routine” becomes the main problem. How does the conversation change?
+5. **Main:** Rewrite the scenario so that using “routine” becomes the focus. How does the conversation change?
    **Personal:** Which version was more interesting?
 
 Useful frames:

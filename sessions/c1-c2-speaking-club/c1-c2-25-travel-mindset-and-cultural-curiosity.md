@@ -130,7 +130,7 @@ rounds:
         personal: Which side would matter more in “chair a tourism consultation”?
       - main: Rank the three choices by how much “language barrier” should shape the decision. Justify the ranking with “cultural relativism”.
         personal: What evidence would change your ranking?
-      - main: If you had to sacrifice “commodification” or “homestay” for a month, which would you protect, and at what cost? Use “responsible travel”.
+      - main: Choose “commodification” or “homestay”. Which word is more important for “Overtourism, Authenticity & the Host Community”? Use “responsible travel” to justify your choice.
         personal: What would you miss most, and why does that matter?
   - round: 4
     title: Scenario / roleplay
@@ -146,7 +146,7 @@ rounds:
         personal: What does that response reveal about your character?
       - main: 'After the roleplay, which word did more work: “commodification” or “homestay”? Analyse the power dynamic.'
         personal: What would you say differently to change the outcome?
-      - main: Rewrite the scenario so that “responsible travel” becomes the central conflict. How does the negotiation change?
+      - main: Rewrite the scenario so that using “responsible travel” becomes the focus. How does the negotiation change?
         personal: Which version is more realistic, and why?
   - round: 5
     title: Projection & implications
@@ -260,7 +260,7 @@ Synonyms / antonyms: help = facilitate ≠ obstruct · think = contend ≠ dismi
    **Personal:** Which side would matter more in “chair a tourism consultation”?
 4. **Main:** Rank the three choices by how much “language barrier” should shape the decision. Justify the ranking with “cultural relativism”.
    **Personal:** What evidence would change your ranking?
-5. **Main:** If you had to sacrifice “commodification” or “homestay” for a month, which would you protect, and at what cost? Use “responsible travel”.
+5. **Main:** Choose “commodification” or “homestay”. Which word is more important for “Overtourism, Authenticity & the Host Community”? Use “responsible travel” to justify your choice.
    **Personal:** What would you miss most, and why does that matter?
 
 Example: On balance, I favour local control because communities should decide what tourism means.
@@ -279,7 +279,7 @@ Synonyms / antonyms: help = facilitate ≠ obstruct · think = contend ≠ dismi
    **Personal:** What does that response reveal about your character?
 4. **Main:** After the roleplay, which word did more work: “commodification” or “homestay”? Analyse the power dynamic.
    **Personal:** What would you say differently to change the outcome?
-5. **Main:** Rewrite the scenario so that “responsible travel” becomes the central conflict. How does the negotiation change?
+5. **Main:** Rewrite the scenario so that using “responsible travel” becomes the focus. How does the negotiation change?
    **Personal:** Which version is more realistic, and why?
 
 Useful frames:

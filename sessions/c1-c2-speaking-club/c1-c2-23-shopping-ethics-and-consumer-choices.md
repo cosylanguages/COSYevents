@@ -130,7 +130,7 @@ rounds:
         personal: Which side would matter more in “cross-examine a brand”?
       - main: Rank the three choices by how much “durability” should shape the decision. Justify the ranking with “consumer power”.
         personal: What evidence would change your ranking?
-      - main: If you had to sacrifice “boycott” or “transparency” for a month, which would you protect, and at what cost? Use “externalities”.
+      - main: Choose “boycott” or “transparency”. Which word is more important for “Ethical Consumption, Externalities & Collective Action”? Use “externalities” to justify your choice.
         personal: What would you miss most, and why does that matter?
   - round: 4
     title: Scenario / roleplay
@@ -146,7 +146,7 @@ rounds:
         personal: What does that response reveal about your character?
       - main: 'After the roleplay, which word did more work: “boycott” or “transparency”? Analyse the power dynamic.'
         personal: What would you say differently to change the outcome?
-      - main: Rewrite the scenario so that “externalities” becomes the central conflict. How does the negotiation change?
+      - main: Rewrite the scenario so that using “externalities” becomes the focus. How does the negotiation change?
         personal: Which version is more realistic, and why?
   - round: 5
     title: Projection & implications
@@ -260,7 +260,7 @@ Synonyms / antonyms: help = facilitate ≠ obstruct · think = contend ≠ dismi
    **Personal:** Which side would matter more in “cross-examine a brand”?
 4. **Main:** Rank the three choices by how much “durability” should shape the decision. Justify the ranking with “consumer power”.
    **Personal:** What evidence would change your ranking?
-5. **Main:** If you had to sacrifice “boycott” or “transparency” for a month, which would you protect, and at what cost? Use “externalities”.
+5. **Main:** Choose “boycott” or “transparency”. Which word is more important for “Ethical Consumption, Externalities & Collective Action”? Use “externalities” to justify your choice.
    **Personal:** What would you miss most, and why does that matter?
 
 Example: On balance, I favour collective action because individual choices are too weak alone.
@@ -279,7 +279,7 @@ Synonyms / antonyms: help = facilitate ≠ obstruct · think = contend ≠ dismi
    **Personal:** What does that response reveal about your character?
 4. **Main:** After the roleplay, which word did more work: “boycott” or “transparency”? Analyse the power dynamic.
    **Personal:** What would you say differently to change the outcome?
-5. **Main:** Rewrite the scenario so that “externalities” becomes the central conflict. How does the negotiation change?
+5. **Main:** Rewrite the scenario so that using “externalities” becomes the focus. How does the negotiation change?
    **Personal:** Which version is more realistic, and why?
 
 Useful frames:
