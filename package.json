@@ -18,6 +18,7 @@
     "check-structure": "node scripts/check_page_structure.js",
     "check-links": "node scripts/check_links.js",
     "check-session-slugs": "node scripts/check_session_slugs.js",
+    "report:css-drift": "node scripts/report_inline_css_drift.js",
     "check-isolation": "node scripts/check_isolation.js",
     "audit-isolation": "node scripts/check_isolation.js --update",
     "vendor:cosylanguages": "node scripts/vendor_cosylanguages.js",

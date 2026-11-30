@@ -209,6 +209,17 @@ than content. When a finding appears, the printed `in=` value names the painted
 ancestor to scope the fix to, which is how the dark club rows and the celebration
 cards were fixed without touching the same hex on white cards.
 
+`npm run report:css-drift` is the companion worklist. It renders nothing: it
+compares each page's `<style>` blocks with the stylesheets that page actually
+links, following `@import`, and skips `@keyframes` steps, which are not
+selectors. `duplicate` means byte-identical to a shared rule and is always safe to
+delete; `drift` means the same selector is declared inline with a different body,
+so the inline block wins and shared fixes never reach it. Drift is legitimate
+when the page really is a different component (the speaking-club deck's
+`.vocab-item` card grid versus the session page's list row), so the report is a
+review queue, not a gate. Twelve duplicates on `speaking-clubs.html` were what hid
+the dark `.club-card-*` variants; deleting duplicates is the cheap half.
+
 Inline inks are the recurring dark-mode trap. A page can carry
 `style="color: #3F2B96"` on a card that turns dark, and no token remap reaches it.
 Those are fixed per container in `shared/css/dark-fixes.css` (`.history-session`,

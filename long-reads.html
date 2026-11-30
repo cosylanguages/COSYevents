@@ -55,24 +55,12 @@
     position: relative;
     overflow-y: auto;
   }
-  .ledger-cursor {
-    display: inline-block;
-    width: 8px;
-    height: 1.2rem;
-    background: #7A1C1C;
-    margin-left: 2px;
-    animation: ledger-blink 1s step-end infinite;
-    vertical-align: middle;
-  }
+
   @keyframes ledger-blink {
     from, to { background-color: transparent }
     50% { background-color: #7A1C1C }
   }
-  .ledger-input-wrapper {
-    margin-top: 1rem;
-    display: flex;
-    gap: 10px;
-  }
+
   .ledger-input {
     flex-grow: 1;
     background: #FFF;
@@ -83,11 +71,7 @@
     font-family: 'DM Sans', sans-serif;
     font-size: 0.9rem;
   }
-  .ledger-input:focus {
-    outline: none;
-    border-color: #A34E4E;
-    box-shadow: 0 0 8px rgba(163, 78, 78, 0.4);
-  }
+
   .ledger-btn {
     background: #7A1C1C;
     color: #FFFEFB;
@@ -100,10 +84,7 @@
     cursor: pointer;
     transition: all 0.2s;
   }
-  .ledger-btn:hover {
-    background: #A34E4E;
-    transform: translateY(-1px);
-  }
+
   .ledger-hint {
     font-size: 0.72rem;
     font-family: 'DM Sans', sans-serif;

@@ -257,7 +257,7 @@ html[data-theme="dark"] .life-balance-card [style*="color: #1A7A4A" i],
 html[data-theme="dark"] .life-balance-card [style*="color:#1A7A4A" i],
 body.theme-dark .history-session [style*="color: #1A7A4A" i],
 body.theme-dark .life-balance-card [style*="color: #1A7A4A" i] {
-  color: #2CCE7D !important;
+  color: #4DE39A !important; /* 5.4:1 on the mint chip over a dark card */
 }
 
 /* .club-tag chips in those rows keep their mint fill inline, which the rule
