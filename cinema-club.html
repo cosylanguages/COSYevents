@@ -81,11 +81,11 @@
 <h2 data-cms-id="h2-2-75dd6c" style="font-size: 1.5rem; margin: 0;">🕒 Past Sessions</h2>
 </div><div class="sticky-filter-bar" style="position: sticky; top: 0; background: var(--warm-white, #FAF7F2); border-bottom: 2px solid var(--border); padding: 1rem 0; z-index: 100; margin-bottom: 2rem;">
   <div style="display: flex; gap: 1rem; flex-wrap: wrap; align-items: center; justify-content: space-between;">
-    <h3 data-cms-id="h3-1-aad977" style="margin: 0; font-size: 1.1rem; color: #3D2B1F; font-family: 'Playfair Display', serif;">🍿 Past Sessions Filter</h3>
+    <h3 data-cms-id="h3-1-aad977" style="margin: 0; font-size: 1.1rem; color: var(--ink); font-family: 'Playfair Display', serif;">🍿 Past Sessions Filter</h3>
 
     <!-- Search Input -->
     <div style="flex: 1; min-width: 220px; max-width: 340px;">
-      <input type="text" id="cinema-search-input" placeholder="🔍 Search films, themes, or directors..." style="padding: 0.5rem 1rem; border-radius: 20px; border: 1px solid var(--border); background: var(--cream, #FAF7F2); font-size: 0.85rem; width: 100%; box-sizing: border-box;">
+      <input type="text" id="cinema-search-input" aria-label="Search films, themes, or directors" placeholder="🔍 Search films, themes, or directors..." style="padding: 0.5rem 1rem; border-radius: 20px; border: 1px solid var(--border); background: var(--cream, #FAF7F2); font-size: 0.85rem; width: 100%; box-sizing: border-box;">
     </div>
 
     <div style="display: flex; gap: 1.25rem; flex-wrap: wrap; align-items: center;">
@@ -134,7 +134,7 @@
 <!-- LEVEL FILTERS -->
 <!-- 📌 PINNED FILM SERIES CHALLENGES -->
 <div class="pinned-challenges-section" style="margin-bottom: 3.5rem; background: rgba(61, 43, 31, 0.03); border: 2px dashed #3D2B1F; border-radius: 28px; padding: 2rem;">
-<h3 data-cms-id="h3-2-8d8026" style="margin-top: 0; margin-bottom: 1.5rem; font-family: 'Playfair Display', serif; font-size: 1.5rem; display: flex; align-items: center; gap: 0.75rem; color: #3D2B1F;">
+<h3 data-cms-id="h3-2-8d8026" style="margin-top: 0; margin-bottom: 1.5rem; font-family: 'Playfair Display', serif; font-size: 1.5rem; display: flex; align-items: center; gap: 0.75rem; color: var(--ink);">
 <span>📌</span> Pinned Film Collection Challenges (90 min)
             </h3>
 <div style="display: grid; grid-template-columns: 1fr; gap: 1rem;">
@@ -1896,18 +1896,34 @@
 <script>
 (function () {
   var cards = Array.prototype.slice.call(document.querySelectorAll('.history-session'));
+  var pinnedSections = Array.prototype.slice.call(document.querySelectorAll('.pinned-challenges-section'));
   var levelButtons = Array.prototype.slice.call(document.querySelectorAll('[data-level-filter]'));
   var langButtons = Array.prototype.slice.call(document.querySelectorAll('[data-lang-filter]'));
+  var searchInput = document.getElementById('cinema-search-input');
+  var sensitiveToggle = document.getElementById('cinema-sensitive-toggle');
   var level = 'all';
   var lang = 'all';
+  var query = '';
+  var hideSensitive = false;
   function apply() {
     var visible = 0;
     cards.forEach(function (card) {
       var levels = (card.getAttribute('data-level') || '').split(/\s+/);
       var cardLang = card.getAttribute('data-lang') || '';
-      var show = (level === 'all' || levels.indexOf(level) !== -1) && (lang === 'all' || cardLang === lang);
-      card.style.display = show ? '' : 'none';
+      var sensitive = card.getAttribute('data-sensitive') === 'true';
+      var text = (card.textContent || '').toLowerCase();
+      var show = (level === 'all' || levels.indexOf(level) !== -1) &&
+        (lang === 'all' || cardLang === lang) &&
+        (!hideSensitive || !sensitive) &&
+        (query === '' || text.indexOf(query) !== -1);
+      card.classList.toggle('is-filtered-out', !show);
       if (show) visible += 1;
+    });
+    pinnedSections.forEach(function (section) {
+      var any = Array.prototype.some.call(section.querySelectorAll('.history-session'), function (card) {
+        return !card.classList.contains('is-filtered-out');
+      });
+      section.classList.toggle('is-filtered-out', !any);
     });
     var count = document.getElementById('cinema-result-count');
     if (count) count.textContent = 'Showing ' + visible + ' session' + (visible === 1 ? '' : 's');
@@ -1928,6 +1944,18 @@
       apply();
     });
   });
+  if (searchInput) {
+    searchInput.addEventListener('input', function () {
+      query = this.value.trim().toLowerCase();
+      apply();
+    });
+  }
+  if (sensitiveToggle) {
+    sensitiveToggle.addEventListener('change', function () {
+      hideSensitive = this.checked;
+      apply();
+    });
+  }
   apply();
 })();
 </script>

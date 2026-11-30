@@ -5729,6 +5729,12 @@ html[data-theme="dark"] .debate-duel-item span {
   height: 100%;
 }
 
+/* Filtering must beat the !important display above; setting style.display from JS cannot. */
+.history-session.is-filtered-out,
+.pinned-challenges-section.is-filtered-out {
+  display: none !important;
+}
+
 .history-session:hover {
   transform: translateY(-4px) !important;
   box-shadow: var(--shadow) !important;

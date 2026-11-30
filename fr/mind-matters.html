@@ -411,9 +411,9 @@ document.addEventListener('DOMContentLoaded', () => {
       sessions.forEach(sess => {
         const levels = (sess.getAttribute('data-level') || '').split(' ');
         if (selectedLevel === 'all' || levels.includes(selectedLevel)) {
-          sess.style.display = 'flex';
+          sess.classList.remove('is-filtered-out');
         } else {
-          sess.style.display = 'none';
+          sess.classList.add('is-filtered-out');
         }
       });
     });

@@ -198,6 +198,14 @@ Round 6; keep it natural and tied to the session's words. Vocabulary cards rende
 Quoted models and examples do not take an extra terminal period; the generator
 strips it before wrapping the quote.
 
+## Filtering cards on hub pages
+
+`.history-session` is declared `display: flex !important` in `shared/css/sessions.css`,
+so `element.style.display = 'none'` from a filter never hides a card. Toggle
+`.is-filtered-out` instead: the matching `display: none !important` rule sits next to
+`.history-session`. `.pinned-challenges-section` accepts the same class, which stops an
+emptied pinned block from showing its dashed frame with no cards in it.
+
 ## Verification
 
 ```bash
