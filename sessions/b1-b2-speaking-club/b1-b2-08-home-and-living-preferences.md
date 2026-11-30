@@ -1,6 +1,6 @@
 ---
 title: 'Session 8: Housing, Density & the Cost of Belonging'
-page_title: 'Session 8: Housing, Density & the Cost of Belonging — B1–B2 Speaking Club (B1–B2)'
+page_title: 'Session 8: Housing, Density & the Cost of Belonging — B1–B2 Speaking Club'
 breadcrumbs_current: 'Session 8: Housing, Density & the Cost of Belonging'
 club_tag: B1–B2 Speaking Club
 date: 5 April 2027

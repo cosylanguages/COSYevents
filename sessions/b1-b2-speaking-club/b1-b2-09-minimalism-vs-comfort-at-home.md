@@ -1,6 +1,6 @@
 ---
 title: 'Session 9: Minimalism: Philosophy or Luxury?'
-page_title: 'Session 9: Minimalism: Philosophy or Luxury? — B1–B2 Speaking Club (B1–B2)'
+page_title: 'Session 9: Minimalism: Philosophy or Luxury? — B1–B2 Speaking Club'
 breadcrumbs_current: 'Session 9: Minimalism: Philosophy or Luxury?'
 club_tag: B1–B2 Speaking Club
 date: 12 April 2027

@@ -1,6 +1,6 @@
 ---
 title: 'Session 3: Planning a Busy Week'
-page_title: 'Session 3: Planning a Busy Week — A2 Speaking Club (A2)'
+page_title: 'Session 3: Planning a Busy Week — A2 Speaking Club'
 breadcrumbs_current: 'Session 3: Planning a Busy Week'
 club_tag: A2 Speaking Club
 date: 29 January 2027

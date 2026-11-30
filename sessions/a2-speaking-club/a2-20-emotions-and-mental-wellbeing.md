@@ -1,6 +1,6 @@
 ---
 title: 'Session 20: Stress, Calm & Talking It Through'
-page_title: 'Session 20: Stress, Calm & Talking It Through — A2 Speaking Club (A2)'
+page_title: 'Session 20: Stress, Calm & Talking It Through — A2 Speaking Club'
 breadcrumbs_current: 'Session 20: Stress, Calm & Talking It Through'
 club_tag: A2 Speaking Club
 date: 28 May 2027

@@ -1,6 +1,6 @@
 ---
 title: 'Session 17: Urban Freedom, Inequality & the Public Realm'
-page_title: 'Session 17: Urban Freedom, Inequality & the Public Realm — C1–C2 Speaking Club (C1–C2)'
+page_title: 'Session 17: Urban Freedom, Inequality & the Public Realm — C1–C2 Speaking Club'
 breadcrumbs_current: 'Session 17: Urban Freedom, Inequality & the Public Realm'
 club_tag: C1–C2 Speaking Club
 date: 5 July 2027

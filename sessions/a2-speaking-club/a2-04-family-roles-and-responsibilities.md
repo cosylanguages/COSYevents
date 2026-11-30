@@ -1,6 +1,6 @@
 ---
 title: 'Session 4: Sharing the Chores at Home'
-page_title: 'Session 4: Sharing the Chores at Home — A2 Speaking Club (A2)'
+page_title: 'Session 4: Sharing the Chores at Home — A2 Speaking Club'
 breadcrumbs_current: 'Session 4: Sharing the Chores at Home'
 club_tag: A2 Speaking Club
 date: 5 February 2027

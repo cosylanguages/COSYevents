@@ -1,6 +1,6 @@
 ---
 title: 'Session 21: Small Habits, Better Health'
-page_title: 'Session 21: Small Habits, Better Health — A2 Speaking Club (A2)'
+page_title: 'Session 21: Small Habits, Better Health — A2 Speaking Club'
 breadcrumbs_current: 'Session 21: Small Habits, Better Health'
 club_tag: A2 Speaking Club
 date: 4 June 2027

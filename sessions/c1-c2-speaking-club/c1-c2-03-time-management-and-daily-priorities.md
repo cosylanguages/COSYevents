@@ -1,6 +1,6 @@
 ---
 title: 'Session 3: Time, Attention & the Politics of Productivity'
-page_title: 'Session 3: Time, Attention & the Politics of Productivity — C1–C2 Speaking Club (C1–C2)'
+page_title: 'Session 3: Time, Attention & the Politics of Productivity — C1–C2 Speaking Club'
 breadcrumbs_current: 'Session 3: Time, Attention & the Politics of Productivity'
 club_tag: C1–C2 Speaking Club
 date: 29 March 2027

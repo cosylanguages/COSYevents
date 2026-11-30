@@ -1,6 +1,6 @@
 ---
 title: 'Session 25: Tourism, Authenticity & the Host Community'
-page_title: 'Session 25: Tourism, Authenticity & the Host Community — B1–B2 Speaking Club (B1–B2)'
+page_title: 'Session 25: Tourism, Authenticity & the Host Community — B1–B2 Speaking Club'
 breadcrumbs_current: 'Session 25: Tourism, Authenticity & the Host Community'
 club_tag: B1–B2 Speaking Club
 date: 2 August 2027

@@ -1,6 +1,6 @@
 ---
 title: 'Session 17: Cities, Towns & the Geography of Opportunity'
-page_title: 'Session 17: Cities, Towns & the Geography of Opportunity — B1–B2 Speaking Club (B1–B2)'
+page_title: 'Session 17: Cities, Towns & the Geography of Opportunity — B1–B2 Speaking Club'
 breadcrumbs_current: 'Session 17: Cities, Towns & the Geography of Opportunity'
 club_tag: B1–B2 Speaking Club
 date: 7 June 2027

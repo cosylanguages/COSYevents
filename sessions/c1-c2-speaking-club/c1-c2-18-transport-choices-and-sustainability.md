@@ -1,6 +1,6 @@
 ---
 title: 'Session 18: Transport Policy, Behaviour & the Politics of Mobility'
-page_title: 'Session 18: Transport Policy, Behaviour & the Politics of Mobility — C1–C2 Speaking Club (C1–C2)'
+page_title: 'Session 18: Transport Policy, Behaviour & the Politics of Mobility — C1–C2 Speaking Club'
 breadcrumbs_current: 'Session 18: Transport Policy, Behaviour & the Politics of Mobility'
 club_tag: C1–C2 Speaking Club
 date: 12 July 2027

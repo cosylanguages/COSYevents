@@ -1,6 +1,6 @@
 ---
 title: 'Session 2: Portfolio Careers, Precarity & the Future of Work'
-page_title: 'Session 2: Portfolio Careers, Precarity & the Future of Work — C1–C2 Speaking Club (C1–C2)'
+page_title: 'Session 2: Portfolio Careers, Precarity & the Future of Work — C1–C2 Speaking Club'
 breadcrumbs_current: 'Session 2: Portfolio Careers, Precarity & the Future of Work'
 club_tag: C1–C2 Speaking Club
 date: 22 March 2027

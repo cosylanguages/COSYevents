@@ -1,6 +1,6 @@
 ---
 title: 'Session 3: Priorities, Deadlines & Saying No'
-page_title: 'Session 3: Priorities, Deadlines & Saying No — B1–B2 Speaking Club (B1–B2)'
+page_title: 'Session 3: Priorities, Deadlines & Saying No — B1–B2 Speaking Club'
 breadcrumbs_current: 'Session 3: Priorities, Deadlines & Saying No'
 club_tag: B1–B2 Speaking Club
 date: 1 March 2027

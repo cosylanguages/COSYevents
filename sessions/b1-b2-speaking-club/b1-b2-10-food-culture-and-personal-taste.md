@@ -1,6 +1,6 @@
 ---
 title: 'Session 10: Cuisine, Heritage & the Cost of Food'
-page_title: 'Session 10: Cuisine, Heritage & the Cost of Food — B1–B2 Speaking Club (B1–B2)'
+page_title: 'Session 10: Cuisine, Heritage & the Cost of Food — B1–B2 Speaking Club'
 breadcrumbs_current: 'Session 10: Cuisine, Heritage & the Cost of Food'
 club_tag: B1–B2 Speaking Club
 date: 19 April 2027

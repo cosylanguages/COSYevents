@@ -1,6 +1,6 @@
 ---
 title: 'Session 9: Tidy Homes, Clear Minds'
-page_title: 'Session 9: Tidy Homes, Clear Minds — A2 Speaking Club (A2)'
+page_title: 'Session 9: Tidy Homes, Clear Minds — A2 Speaking Club'
 breadcrumbs_current: 'Session 9: Tidy Homes, Clear Minds'
 club_tag: A2 Speaking Club
 date: 12 March 2027

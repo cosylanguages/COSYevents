@@ -1,6 +1,6 @@
 ---
 title: 'Session 23: Ethical Consumption, Externalities & Collective Action'
-page_title: 'Session 23: Ethical Consumption, Externalities & Collective Action — C1–C2 Speaking Club (C1–C2)'
+page_title: 'Session 23: Ethical Consumption, Externalities & Collective Action — C1–C2 Speaking Club'
 breadcrumbs_current: 'Session 23: Ethical Consumption, Externalities & Collective Action'
 club_tag: C1–C2 Speaking Club
 date: 16 August 2027

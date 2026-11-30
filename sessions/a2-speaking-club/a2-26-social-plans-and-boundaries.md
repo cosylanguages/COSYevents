@@ -1,6 +1,6 @@
 ---
 title: 'Session 26: Invitations, Energy & Saying No'
-page_title: 'Session 26: Invitations, Energy & Saying No — A2 Speaking Club (A2)'
+page_title: 'Session 26: Invitations, Energy & Saying No — A2 Speaking Club'
 breadcrumbs_current: 'Session 26: Invitations, Energy & Saying No'
 club_tag: A2 Speaking Club
 date: 9 July 2027

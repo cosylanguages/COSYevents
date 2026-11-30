@@ -1,6 +1,6 @@
 ---
 title: 'Session 26: Boundaries, Assertiveness & the Social Contract'
-page_title: 'Session 26: Boundaries, Assertiveness & the Social Contract — C1–C2 Speaking Club (C1–C2)'
+page_title: 'Session 26: Boundaries, Assertiveness & the Social Contract — C1–C2 Speaking Club'
 breadcrumbs_current: 'Session 26: Boundaries, Assertiveness & the Social Contract'
 club_tag: C1–C2 Speaking Club
 date: 6 September 2027

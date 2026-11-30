@@ -1,6 +1,6 @@
 ---
 title: 'Session 5: Dress Codes, Bias & Self-Expression'
-page_title: 'Session 5: Dress Codes, Bias & Self-Expression — B1–B2 Speaking Club (B1–B2)'
+page_title: 'Session 5: Dress Codes, Bias & Self-Expression — B1–B2 Speaking Club'
 breadcrumbs_current: 'Session 5: Dress Codes, Bias & Self-Expression'
 club_tag: B1–B2 Speaking Club
 date: 15 March 2027

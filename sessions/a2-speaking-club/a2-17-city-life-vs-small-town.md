@@ -1,6 +1,6 @@
 ---
 title: 'Session 17: City Comforts & Small-Town Calm'
-page_title: 'Session 17: City Comforts & Small-Town Calm — A2 Speaking Club (A2)'
+page_title: 'Session 17: City Comforts & Small-Town Calm — A2 Speaking Club'
 breadcrumbs_current: 'Session 17: City Comforts & Small-Town Calm'
 club_tag: A2 Speaking Club
 date: 7 May 2027

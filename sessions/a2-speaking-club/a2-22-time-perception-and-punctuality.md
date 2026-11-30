@@ -1,6 +1,6 @@
 ---
 title: 'Session 22: Early, Late & Always Rushing'
-page_title: 'Session 22: Early, Late & Always Rushing — A2 Speaking Club (A2)'
+page_title: 'Session 22: Early, Late & Always Rushing — A2 Speaking Club'
 breadcrumbs_current: 'Session 22: Early, Late & Always Rushing'
 club_tag: A2 Speaking Club
 date: 11 June 2027

@@ -1,6 +1,6 @@
 ---
 title: 'Session 13: What Your Clothes Say'
-page_title: 'Session 13: What Your Clothes Say — A2 Speaking Club (A2)'
+page_title: 'Session 13: What Your Clothes Say — A2 Speaking Club'
 breadcrumbs_current: 'Session 13: What Your Clothes Say'
 club_tag: A2 Speaking Club
 date: 9 April 2027

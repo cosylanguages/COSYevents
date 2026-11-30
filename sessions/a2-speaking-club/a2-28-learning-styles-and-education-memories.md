@@ -1,6 +1,6 @@
 ---
 title: 'Session 28: How You Learn Best'
-page_title: 'Session 28: How You Learn Best — A2 Speaking Club (A2)'
+page_title: 'Session 28: How You Learn Best — A2 Speaking Club'
 breadcrumbs_current: 'Session 28: How You Learn Best'
 club_tag: A2 Speaking Club
 date: 23 July 2027

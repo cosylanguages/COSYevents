@@ -372,7 +372,7 @@
     },
     {
       "id": "a2-speaking-club",
-      "title": "A2 Speaking Club (A2)",
+      "title": "A2 Speaking Club",
       "description": "Everyday confidence for elementary adults: work, home, food, money and travel, with ten key words and a practical task in every deck.",
       "level_range": "A2",
       "prompts": [
@@ -738,7 +738,7 @@
     },
     {
       "id": "b1-b2-speaking-club",
-      "title": "B1–B2 Speaking Club (B1–B2)",
+      "title": "B1–B2 Speaking Club",
       "description": "Active, level-calibrated sessions for adult intermediate learners: expand idiomatic range, debate real-world dilemmas, and express nuanced opinions.",
       "level_range": "B1–B2",
       "prompts": [
@@ -1108,7 +1108,7 @@
     },
     {
       "id": "c1-c2-speaking-club",
-      "title": "C1–C2 Speaking Club (C1–C2)",
+      "title": "C1–C2 Speaking Club",
       "description": "Thirty six-round decks for advanced adults: ten nuanced items, rhetorical frames and complex scenarios that move from position to implication.",
       "level_range": "C1–C2",
       "prompts": [

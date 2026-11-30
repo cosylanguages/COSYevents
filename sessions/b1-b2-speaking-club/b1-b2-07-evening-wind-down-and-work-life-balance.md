@@ -1,6 +1,6 @@
 ---
 title: 'Session 7: Always-On Work & the Right to Disconnect'
-page_title: 'Session 7: Always-On Work & the Right to Disconnect — B1–B2 Speaking Club (B1–B2)'
+page_title: 'Session 7: Always-On Work & the Right to Disconnect — B1–B2 Speaking Club'
 breadcrumbs_current: 'Session 7: Always-On Work & the Right to Disconnect'
 club_tag: B1–B2 Speaking Club
 date: 29 March 2027

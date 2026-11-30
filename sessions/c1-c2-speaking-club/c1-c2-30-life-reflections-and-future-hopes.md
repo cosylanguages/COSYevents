@@ -1,6 +1,6 @@
 ---
 title: 'Session 30: Meaning, Agency & the Limits of Choice'
-page_title: 'Session 30: Meaning, Agency & the Limits of Choice — C1–C2 Speaking Club (C1–C2)'
+page_title: 'Session 30: Meaning, Agency & the Limits of Choice — C1–C2 Speaking Club'
 breadcrumbs_current: 'Session 30: Meaning, Agency & the Limits of Choice'
 club_tag: C1–C2 Speaking Club
 date: 4 October 2027

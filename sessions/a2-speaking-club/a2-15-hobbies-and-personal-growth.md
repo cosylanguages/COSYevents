@@ -1,6 +1,6 @@
 ---
 title: 'Session 15: Starting a New Hobby'
-page_title: 'Session 15: Starting a New Hobby — A2 Speaking Club (A2)'
+page_title: 'Session 15: Starting a New Hobby — A2 Speaking Club'
 breadcrumbs_current: 'Session 15: Starting a New Hobby'
 club_tag: A2 Speaking Club
 date: 23 April 2027

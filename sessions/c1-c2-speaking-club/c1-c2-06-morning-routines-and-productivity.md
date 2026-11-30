@@ -1,6 +1,6 @@
 ---
 title: 'Session 6: The Cult of the Morning Routine'
-page_title: 'Session 6: The Cult of the Morning Routine — C1–C2 Speaking Club (C1–C2)'
+page_title: 'Session 6: The Cult of the Morning Routine — C1–C2 Speaking Club'
 breadcrumbs_current: 'Session 6: The Cult of the Morning Routine'
 club_tag: C1–C2 Speaking Club
 date: 19 April 2027

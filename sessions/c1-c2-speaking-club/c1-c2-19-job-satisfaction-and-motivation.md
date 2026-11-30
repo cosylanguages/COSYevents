@@ -1,6 +1,6 @@
 ---
 title: 'Session 19: Engagement, Autonomy & the Managerial Ideal'
-page_title: 'Session 19: Engagement, Autonomy & the Managerial Ideal — C1–C2 Speaking Club (C1–C2)'
+page_title: 'Session 19: Engagement, Autonomy & the Managerial Ideal — C1–C2 Speaking Club'
 breadcrumbs_current: 'Session 19: Engagement, Autonomy & the Managerial Ideal'
 club_tag: C1–C2 Speaking Club
 date: 19 July 2027

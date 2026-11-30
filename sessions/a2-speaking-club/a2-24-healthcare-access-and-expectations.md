@@ -1,6 +1,6 @@
 ---
 title: 'Session 24: Getting Care When You Need It'
-page_title: 'Session 24: Getting Care When You Need It — A2 Speaking Club (A2)'
+page_title: 'Session 24: Getting Care When You Need It — A2 Speaking Club'
 breadcrumbs_current: 'Session 24: Getting Care When You Need It'
 club_tag: A2 Speaking Club
 date: 25 June 2027

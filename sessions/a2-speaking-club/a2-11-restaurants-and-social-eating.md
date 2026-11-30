@@ -1,6 +1,6 @@
 ---
 title: 'Session 11: Sharing Dishes & Splitting the Bill'
-page_title: 'Session 11: Sharing Dishes & Splitting the Bill — A2 Speaking Club (A2)'
+page_title: 'Session 11: Sharing Dishes & Splitting the Bill — A2 Speaking Club'
 breadcrumbs_current: 'Session 11: Sharing Dishes & Splitting the Bill'
 club_tag: A2 Speaking Club
 date: 26 March 2027

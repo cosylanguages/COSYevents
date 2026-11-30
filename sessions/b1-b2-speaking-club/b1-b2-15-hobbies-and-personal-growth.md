@@ -1,6 +1,6 @@
 ---
 title: 'Session 15: Mastery, Flow & the Meaning of Leisure'
-page_title: 'Session 15: Mastery, Flow & the Meaning of Leisure — B1–B2 Speaking Club (B1–B2)'
+page_title: 'Session 15: Mastery, Flow & the Meaning of Leisure — B1–B2 Speaking Club'
 breadcrumbs_current: 'Session 15: Mastery, Flow & the Meaning of Leisure'
 club_tag: B1–B2 Speaking Club
 date: 24 May 2027

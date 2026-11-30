@@ -1,6 +1,6 @@
 ---
 title: 'Session 18: Getting Around Without a Car'
-page_title: 'Session 18: Getting Around Without a Car — A2 Speaking Club (A2)'
+page_title: 'Session 18: Getting Around Without a Car — A2 Speaking Club'
 breadcrumbs_current: 'Session 18: Getting Around Without a Car'
 club_tag: A2 Speaking Club
 date: 14 May 2027

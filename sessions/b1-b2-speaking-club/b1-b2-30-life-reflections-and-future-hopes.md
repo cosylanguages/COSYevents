@@ -1,6 +1,6 @@
 ---
 title: 'Session 30: Purpose, Regret & the Good Life'
-page_title: 'Session 30: Purpose, Regret & the Good Life — B1–B2 Speaking Club (B1–B2)'
+page_title: 'Session 30: Purpose, Regret & the Good Life — B1–B2 Speaking Club'
 breadcrumbs_current: 'Session 30: Purpose, Regret & the Good Life'
 club_tag: B1–B2 Speaking Club
 date: 6 September 2027

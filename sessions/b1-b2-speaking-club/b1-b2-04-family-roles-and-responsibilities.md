@@ -1,6 +1,6 @@
 ---
 title: 'Session 4: Care, Duty & the Family Contract'
-page_title: 'Session 4: Care, Duty & the Family Contract — B1–B2 Speaking Club (B1–B2)'
+page_title: 'Session 4: Care, Duty & the Family Contract — B1–B2 Speaking Club'
 breadcrumbs_current: 'Session 4: Care, Duty & the Family Contract'
 club_tag: B1–B2 Speaking Club
 date: 8 March 2027

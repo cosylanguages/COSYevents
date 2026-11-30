@@ -1,6 +1,6 @@
 ---
 title: 'Session 16: Competition, Teamwork & Health'
-page_title: 'Session 16: Competition, Teamwork & Health — A2 Speaking Club (A2)'
+page_title: 'Session 16: Competition, Teamwork & Health — A2 Speaking Club'
 breadcrumbs_current: 'Session 16: Competition, Teamwork & Health'
 club_tag: A2 Speaking Club
 date: 30 April 2027

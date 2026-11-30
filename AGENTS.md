@@ -352,6 +352,17 @@ deck list changes. `speaking-clubs.html` links all four level hubs.
 `data/events/speaking-clubs.json` mirrors the four level clubs with 30 sessions
 each; keep it in sync when decks change.
 
+`intermediate-speaking-club.html` is a retired stub pointing at the B1–B2 hub.
+It used to be a fifth, unlinked B1–B2 page: two URLs for one club, both
+indexable. Its reviews in `data/club-reviews.json` keep the old slug, which only
+feeds the club name on the carousel, so they still render.
+
+In the builder, `clubTag` is the badge on the session page and `clubLabel` is
+what goes into titles, `og:title` and descriptions. They differ only for
+A0–A1, where the label adds the range: the other three already carry their
+level in the name, so appending `levelRange` again produced "A2 Speaking Club
+(A2)" on 90 pages.
+
 ## Karaoke Club vocabulary
 
 Every individual song page carries ten core vocabulary units, including words,

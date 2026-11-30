@@ -1,6 +1,6 @@
 ---
 title: 'Session 1: Rapport, Small Talk & Professional Networking'
-page_title: 'Session 1: Rapport, Small Talk & Professional Networking — B1–B2 Speaking Club (B1–B2)'
+page_title: 'Session 1: Rapport, Small Talk & Professional Networking — B1–B2 Speaking Club'
 breadcrumbs_current: 'Session 1: Rapport, Small Talk & Professional Networking'
 club_tag: B1–B2 Speaking Club
 date: 15 February 2027

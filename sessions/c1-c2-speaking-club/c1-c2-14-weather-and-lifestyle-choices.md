@@ -1,6 +1,6 @@
 ---
 title: 'Session 14: Climate Adaptation, Vulnerability & Justice'
-page_title: 'Session 14: Climate Adaptation, Vulnerability & Justice — C1–C2 Speaking Club (C1–C2)'
+page_title: 'Session 14: Climate Adaptation, Vulnerability & Justice — C1–C2 Speaking Club'
 breadcrumbs_current: 'Session 14: Climate Adaptation, Vulnerability & Justice'
 club_tag: C1–C2 Speaking Club
 date: 14 June 2027

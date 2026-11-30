@@ -1,6 +1,6 @@
 ---
 title: 'Session 25: Overtourism, Authenticity & the Host Community'
-page_title: 'Session 25: Overtourism, Authenticity & the Host Community — C1–C2 Speaking Club (C1–C2)'
+page_title: 'Session 25: Overtourism, Authenticity & the Host Community — C1–C2 Speaking Club'
 breadcrumbs_current: 'Session 25: Overtourism, Authenticity & the Host Community'
 club_tag: C1–C2 Speaking Club
 date: 30 August 2027

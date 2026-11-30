@@ -1,6 +1,6 @@
 ---
 title: 'Session 1: First Impressions & Small Talk'
-page_title: 'Session 1: First Impressions & Small Talk — A2 Speaking Club (A2)'
+page_title: 'Session 1: First Impressions & Small Talk — A2 Speaking Club'
 breadcrumbs_current: 'Session 1: First Impressions & Small Talk'
 club_tag: A2 Speaking Club
 date: 15 January 2027

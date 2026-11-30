@@ -1,6 +1,6 @@
 ---
 title: 'Session 4: Filial Piety, Care & the Family Burden'
-page_title: 'Session 4: Filial Piety, Care & the Family Burden — C1–C2 Speaking Club (C1–C2)'
+page_title: 'Session 4: Filial Piety, Care & the Family Burden — C1–C2 Speaking Club'
 breadcrumbs_current: 'Session 4: Filial Piety, Care & the Family Burden'
 club_tag: C1–C2 Speaking Club
 date: 5 April 2027

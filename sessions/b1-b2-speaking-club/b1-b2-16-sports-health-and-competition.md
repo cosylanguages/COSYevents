@@ -1,6 +1,6 @@
 ---
 title: 'Session 16: Elite Sport, Grassroots & the Price of Winning'
-page_title: 'Session 16: Elite Sport, Grassroots & the Price of Winning — B1–B2 Speaking Club (B1–B2)'
+page_title: 'Session 16: Elite Sport, Grassroots & the Price of Winning — B1–B2 Speaking Club'
 breadcrumbs_current: 'Session 16: Elite Sport, Grassroots & the Price of Winning'
 club_tag: B1–B2 Speaking Club
 date: 31 May 2027

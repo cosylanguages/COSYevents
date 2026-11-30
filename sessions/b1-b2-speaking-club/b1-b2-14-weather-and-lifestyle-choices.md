@@ -1,6 +1,6 @@
 ---
 title: 'Session 14: Climate, Adaptation & Everyday Choices'
-page_title: 'Session 14: Climate, Adaptation & Everyday Choices — B1–B2 Speaking Club (B1–B2)'
+page_title: 'Session 14: Climate, Adaptation & Everyday Choices — B1–B2 Speaking Club'
 breadcrumbs_current: 'Session 14: Climate, Adaptation & Everyday Choices'
 club_tag: B1–B2 Speaking Club
 date: 17 May 2027

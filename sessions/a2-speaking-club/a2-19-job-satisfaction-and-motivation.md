@@ -1,6 +1,6 @@
 ---
 title: 'Session 19: What Makes Work Worth It'
-page_title: 'Session 19: What Makes Work Worth It — A2 Speaking Club (A2)'
+page_title: 'Session 19: What Makes Work Worth It — A2 Speaking Club'
 breadcrumbs_current: 'Session 19: What Makes Work Worth It'
 club_tag: A2 Speaking Club
 date: 21 May 2027

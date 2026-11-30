@@ -1,6 +1,6 @@
 ---
 title: 'Session 27: Maps, Landmarks & Finding Your Way'
-page_title: 'Session 27: Maps, Landmarks & Finding Your Way — A2 Speaking Club (A2)'
+page_title: 'Session 27: Maps, Landmarks & Finding Your Way — A2 Speaking Club'
 breadcrumbs_current: 'Session 27: Maps, Landmarks & Finding Your Way'
 club_tag: A2 Speaking Club
 date: 16 July 2027

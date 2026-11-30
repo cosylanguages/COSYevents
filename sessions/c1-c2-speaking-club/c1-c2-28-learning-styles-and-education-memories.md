@@ -1,6 +1,6 @@
 ---
 title: 'Session 28: Metacognition, Assessment & the Reproduction of Inequality'
-page_title: 'Session 28: Metacognition, Assessment & the Reproduction of Inequality — C1–C2 Speaking Club (C1–C2)'
+page_title: 'Session 28: Metacognition, Assessment & the Reproduction of Inequality — C1–C2 Speaking Club'
 breadcrumbs_current: 'Session 28: Metacognition, Assessment & the Reproduction of Inequality'
 club_tag: C1–C2 Speaking Club
 date: 20 September 2027

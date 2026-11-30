@@ -1,6 +1,6 @@
 ---
 title: 'Session 19: Engagement, Autonomy & the Meaning of Work'
-page_title: 'Session 19: Engagement, Autonomy & the Meaning of Work — B1–B2 Speaking Club (B1–B2)'
+page_title: 'Session 19: Engagement, Autonomy & the Meaning of Work — B1–B2 Speaking Club'
 breadcrumbs_current: 'Session 19: Engagement, Autonomy & the Meaning of Work'
 club_tag: B1–B2 Speaking Club
 date: 21 June 2027

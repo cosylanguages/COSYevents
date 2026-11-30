@@ -1,6 +1,6 @@
 ---
 title: 'Session 25: Travelling with Curiosity'
-page_title: 'Session 25: Travelling with Curiosity — A2 Speaking Club (A2)'
+page_title: 'Session 25: Travelling with Curiosity — A2 Speaking Club'
 breadcrumbs_current: 'Session 25: Travelling with Curiosity'
 club_tag: A2 Speaking Club
 date: 2 July 2027

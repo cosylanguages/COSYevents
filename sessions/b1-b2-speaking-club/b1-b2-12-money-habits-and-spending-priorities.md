@@ -1,6 +1,6 @@
 ---
 title: 'Session 12: Saving, Status & Financial Precarity'
-page_title: 'Session 12: Saving, Status & Financial Precarity — B1–B2 Speaking Club (B1–B2)'
+page_title: 'Session 12: Saving, Status & Financial Precarity — B1–B2 Speaking Club'
 breadcrumbs_current: 'Session 12: Saving, Status & Financial Precarity'
 club_tag: B1–B2 Speaking Club
 date: 3 May 2027

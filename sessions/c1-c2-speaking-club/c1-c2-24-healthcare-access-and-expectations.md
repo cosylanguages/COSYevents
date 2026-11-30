@@ -1,6 +1,6 @@
 ---
 title: 'Session 24: Rationing, Triage & the Ethics of Care'
-page_title: 'Session 24: Rationing, Triage & the Ethics of Care — C1–C2 Speaking Club (C1–C2)'
+page_title: 'Session 24: Rationing, Triage & the Ethics of Care — C1–C2 Speaking Club'
 breadcrumbs_current: 'Session 24: Rationing, Triage & the Ethics of Care'
 club_tag: C1–C2 Speaking Club
 date: 23 August 2027

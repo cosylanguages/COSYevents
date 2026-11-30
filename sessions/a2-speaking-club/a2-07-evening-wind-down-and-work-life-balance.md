@@ -1,6 +1,6 @@
 ---
 title: 'Session 7: Switching Off After Work'
-page_title: 'Session 7: Switching Off After Work — A2 Speaking Club (A2)'
+page_title: 'Session 7: Switching Off After Work — A2 Speaking Club'
 breadcrumbs_current: 'Session 7: Switching Off After Work'
 club_tag: A2 Speaking Club
 date: 26 February 2027

@@ -30,6 +30,7 @@ const LEVELS = [
     out: 'sessions/basic-speaking-club',
     hub: 'basic-speaking-club',
     clubTag: 'Basic Speaking Club',
+    clubLabel: 'Basic Speaking Club (A0–A1)',
     levelLabel: 'Beginner (A0–A1)',
     levelRange: 'A0–A1',
     teacherLed: false,
@@ -73,6 +74,7 @@ const LEVELS = [
     out: 'sessions/a2-speaking-club',
     hub: 'a2-speaking-club',
     clubTag: 'A2 Speaking Club',
+    clubLabel: 'A2 Speaking Club',
     levelLabel: 'Elementary (A2)',
     levelRange: 'A2',
     teacherLed: true,
@@ -116,6 +118,7 @@ const LEVELS = [
     out: 'sessions/b1-b2-speaking-club',
     hub: 'b1-b2-speaking-club',
     clubTag: 'B1–B2 Speaking Club',
+    clubLabel: 'B1–B2 Speaking Club',
     levelLabel: 'Intermediate (B1–B2)',
     levelRange: 'B1–B2',
     teacherLed: true,
@@ -159,6 +162,7 @@ const LEVELS = [
     out: 'sessions/c1-c2-speaking-club',
     hub: 'c1-c2-speaking-club',
     clubTag: 'C1–C2 Speaking Club',
+    clubLabel: 'C1–C2 Speaking Club',
     levelLabel: 'Advanced (C1–C2)',
     levelRange: 'C1–C2',
     teacherLed: true,
@@ -267,7 +271,7 @@ function sessionHeading(s) {
 }
 
 function pageTitle(s, cfg) {
-  return `${sessionHeading(s)} — ${cfg.clubTag} (${cfg.levelRange})`;
+  return `${sessionHeading(s)} — ${cfg.clubLabel}`;
 }
 
 function roundHead(cfg, n, extra) {
@@ -821,7 +825,7 @@ function renderHtml(s, cfg, template) {
   const html = template
     .replace(/{{PAGE_TITLE}}/g, () => attr(pageTitle(s, cfg)))
     .replace(/{{CANONICAL_URL}}/g, () => `${SITE}/${cfg.out}/${s.slug}.html`)
-    .replace(/{{DESCRIPTION}}/g, () => attr(`${sessionHeading(s)} — ${s.date}. ${cfg.clubTag} (${cfg.levelRange}) ${cfg.teacherLed ? 'teacher-led' : 'self-run'} session with vocabulary, discussion questions and free materials.`))
+    .replace(/{{DESCRIPTION}}/g, () => attr(`${sessionHeading(s)} — ${s.date}. ${cfg.clubLabel} ${cfg.teacherLed ? 'teacher-led' : 'self-run'} session with vocabulary, discussion questions and free materials.`))
     .replace(/{{FORMAT}}/g, () => esc(cfg.teacherLed ? 'Teacher-led' : 'Self-run'))
     .replace(/{{TITLE}}/g, () => esc(sessionHeading(s)))
     .replace(/{{DATE}}/g, () => esc(s.date))

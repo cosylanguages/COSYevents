@@ -1,6 +1,6 @@
 ---
 title: 'Session 21: Prevention, Regulation & Public Health'
-page_title: 'Session 21: Prevention, Regulation & Public Health — B1–B2 Speaking Club (B1–B2)'
+page_title: 'Session 21: Prevention, Regulation & Public Health — B1–B2 Speaking Club'
 breadcrumbs_current: 'Session 21: Prevention, Regulation & Public Health'
 club_tag: B1–B2 Speaking Club
 date: 5 July 2027

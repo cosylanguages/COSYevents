@@ -1,6 +1,6 @@
 ---
 title: 'Session 30: Looking Back, Looking Forward'
-page_title: 'Session 30: Looking Back, Looking Forward — A2 Speaking Club (A2)'
+page_title: 'Session 30: Looking Back, Looking Forward — A2 Speaking Club'
 breadcrumbs_current: 'Session 30: Looking Back, Looking Forward'
 club_tag: A2 Speaking Club
 date: 6 August 2027

@@ -1,6 +1,6 @@
 ---
 title: 'Session 29: Phones, Apps & Screen Time'
-page_title: 'Session 29: Phones, Apps & Screen Time — A2 Speaking Club (A2)'
+page_title: 'Session 29: Phones, Apps & Screen Time — A2 Speaking Club'
 breadcrumbs_current: 'Session 29: Phones, Apps & Screen Time'
 club_tag: A2 Speaking Club
 date: 30 July 2027

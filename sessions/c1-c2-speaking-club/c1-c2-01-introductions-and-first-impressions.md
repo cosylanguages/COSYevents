@@ -1,6 +1,6 @@
 ---
 title: 'Session 1: Impression Management & the Performance of Authenticity'
-page_title: 'Session 1: Impression Management & the Performance of Authenticity — C1–C2 Speaking Club (C1–C2)'
+page_title: 'Session 1: Impression Management & the Performance of Authenticity — C1–C2 Speaking Club'
 breadcrumbs_current: 'Session 1: Impression Management & the Performance of Authenticity'
 club_tag: C1–C2 Speaking Club
 date: 15 March 2027
