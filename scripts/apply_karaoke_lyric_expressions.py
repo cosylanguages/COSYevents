@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """Render lyric-expression cards from data/karaoke-lyric-expressions.json."""
-import argparse, html, json, os, re, sys
+import argparse, glob, html, json, os, re, sys
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 DATA = os.path.join(ROOT, 'data', 'karaoke-lyric-expressions.json')
@@ -70,13 +70,22 @@ def apply_to_grid(page, grid_start, expressions):
     page = update_word_bank(page, grid_end, terms_in(page[grid_start:grid_end]))
     return page, True
 
-def challenge_index(page_path):
-    if '/challenges/' not in page_path:
-        return None, None
-    parent = os.path.dirname(page_path)
-    index = os.path.join(parent, 'index.html')
-    slug = os.path.splitext(os.path.basename(page_path))[0]
-    return (index, f'id="vocabulary-{slug}"') if os.path.exists(index) else (None, None)
+def check_challenge_hubs():
+    failures = []
+    pattern = os.path.join(ROOT, 'sessions', 'karaoke-club', 'challenges', '**', 'index.html')
+    for index_path in sorted(glob.glob(pattern, recursive=True)):
+        rel = os.path.relpath(index_path, ROOT)
+        page = open(index_path, encoding='utf-8').read()
+        if '<!-- karaoke-challenge-hub -->' not in page:
+            failures.append(f'{rel}: challenge index is not a session hub')
+        if 'vocab-grid-10' in page or 'vim-choice' in page:
+            failures.append(f'{rel}: challenge index still combines multiple songs')
+        directory = os.path.dirname(index_path)
+        for song in sorted(glob.glob(os.path.join(directory, '*.html'))):
+            name = os.path.basename(song)
+            if name != 'index.html' and f'href="{name}"' not in page:
+                failures.append(f'{rel}: missing link to {name}')
+    return failures
 
 def main():
     parser = argparse.ArgumentParser()
@@ -100,36 +109,12 @@ def main():
                 failures.append(f'{rel}: missing {HEADING!r} or terms {missing}')
             elif len(terms) != 15 or len(set(terms)) != 15:
                 failures.append(f'{rel}: expected 15 unique vocabulary cards, found {len(terms)} ({len(set(terms))} unique)')
-            index_path, marker = challenge_index(page_path)
-            if index_path:
-                index = open(index_path, encoding='utf-8').read()
-                pos = index.find(marker)
-                start = index.find('<div class="vocab-grid-10">', pos) if pos != -1 else -1
-                if start == -1:
-                    failures.append(f'{rel}: no challenge grid')
-                else:
-                    end = find_div_end(index, start)
-                    section = index[start:end]
-                    missing = [e['term'] for e in expressions if esc(e['term']) not in section]
-                    terms = terms_in(section)
-                    if HEADING not in section or missing:
-                        failures.append(f'{rel}: challenge index missing {missing}')
-                    elif len(terms) != 15 or len(set(terms)) != 15:
-                        failures.append(f'{rel}: challenge index expected 15 unique vocabulary cards, found {len(terms)} ({len(set(terms))} unique)')
             continue
         page, changed = apply_to_grid(page, grid_start, expressions)
         if changed:
             open(page_path, 'w', encoding='utf-8').write(page)
-        index_path, marker = challenge_index(page_path)
-        if index_path:
-            index = open(index_path, encoding='utf-8').read()
-            pos = index.find(marker)
-            start = index.find('<div class="vocab-grid-10">', pos) if pos != -1 else -1
-            if start != -1:
-                index, changed = apply_to_grid(index, start, expressions)
-                if changed:
-                    open(index_path, 'w', encoding='utf-8').write(index)
     if args.check:
+        failures.extend(check_challenge_hubs())
         if failures:
             print('\n'.join(failures))
             print(f'{len(failures)} karaoke lyric-expression checks failed')

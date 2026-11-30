@@ -10,7 +10,7 @@ const sampleHrefs = {
   cinema: 'sessions/cinema-club/101-and-102-dalmatians.html',
   speaking: 'sessions/debatable-relatable/ai-and-art.html',
   longRead: 'sessions/long-reads/changing-our-brains.html',
-  karaoke: 'sessions/karaoke-club/challenges/abba-challenge/index.html',
+  karaoke: 'sessions/karaoke-club/challenges/abba-challenge/me-and-i.html',
   gastronomy: 'sessions/lets-celebrate/italian-gastronomy.html'
 };
 
