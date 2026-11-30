@@ -128,7 +128,9 @@ async function run() {
 
   console.log(`Found ${allPages.length} session pages to test.`);
 
-  const browser = await chromium.launch({ headless: true });
+  const launchOpts = { headless: true, args: ['--no-sandbox'] };
+  if (process.env.CHROMIUM_PATH) launchOpts.executablePath = process.env.CHROMIUM_PATH;
+  const browser = await chromium.launch(launchOpts);
 
   const modes = ['light', 'dark'];
   let failingPages = [];
