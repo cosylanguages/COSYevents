@@ -352,6 +352,17 @@ deck list changes. `speaking-clubs.html` links all four level hubs.
 `data/events/speaking-clubs.json` mirrors the four level clubs with 30 sessions
 each; keep it in sync when decks change.
 
+A slug must name its own session: `scripts/check_session_slugs.js` (in
+`npm test`) fails when a slug shares no word with its title. The 51 slugs that
+carried the abstract theme instead were renamed to follow their titles, so
+`session-29-tech-dependence-and-digital-habits.html` is now
+`session-29-phones-and-help.html`. Renaming one means editing the data file,
+regenerating, and leaving a `noindex` redirect stub at the old path: run
+`scripts/check_redirects.js --update` to re-record `data/redirect-stubs.json`
+and `scripts/generate-sitemap.js` to drop the stub from the sitemap. Scripts
+that walk a session folder must skip meta-refresh stubs, as
+`verify_catalog.js`, `check_page_structure.js` and `test_teacher_model.js` do.
+
 `intermediate-speaking-club.html` is a retired stub pointing at the B1–B2 hub.
 It used to be a fifth, unlinked B1–B2 page: two URLs for one club, both
 indexable. Its reviews in `data/club-reviews.json` keep the old slug, which only

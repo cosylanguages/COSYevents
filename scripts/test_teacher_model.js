@@ -28,7 +28,10 @@ function read(file) {
 }
 
 function decks(dir) {
-  return fs.readdirSync(path.join(ROOT, dir)).filter(name => name.endsWith('.html')).map(name => `${dir}/${name}`);
+  return fs.readdirSync(path.join(ROOT, dir))
+    .filter(name => name.endsWith('.html'))
+    .map(name => `${dir}/${name}`)
+    .filter(file => !/<meta[^>]+http-equiv=["']refresh["']/i.test(read(file)));
 }
 
 let checks = 0;

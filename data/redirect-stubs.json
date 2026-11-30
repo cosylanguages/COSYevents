@@ -1,6 +1,6 @@
 {
   "note": "Redirect stubs keep legacy URLs working on GitHub Pages, which cannot serve 301s. Run `npm run check-redirects -- --update` after intentionally adding or removing one.",
-  "count": 62,
+  "count": 113,
   "stubs": [
     {
       "path": "cinema-club/index.html",
@@ -106,6 +106,261 @@
       "path": "practice/index.html",
       "target": "https://cosylanguages.github.io/COSYlanguages/",
       "kind": "external"
+    },
+    {
+      "path": "sessions/a2-speaking-club/a2-03-time-management-and-daily-priorities.html",
+      "target": "a2-03-planning-a-busy-week.html",
+      "kind": "internal"
+    },
+    {
+      "path": "sessions/a2-speaking-club/a2-04-family-roles-and-responsibilities.html",
+      "target": "a2-04-sharing-the-chores-at-home.html",
+      "kind": "internal"
+    },
+    {
+      "path": "sessions/a2-speaking-club/a2-09-minimalism-vs-comfort-at-home.html",
+      "target": "a2-09-tidy-homes-clear-minds.html",
+      "kind": "internal"
+    },
+    {
+      "path": "sessions/a2-speaking-club/a2-11-restaurants-and-social-eating.html",
+      "target": "a2-11-sharing-dishes-and-splitting-the-bill.html",
+      "kind": "internal"
+    },
+    {
+      "path": "sessions/a2-speaking-club/a2-13-fashion-and-identity.html",
+      "target": "a2-13-what-your-clothes-say.html",
+      "kind": "internal"
+    },
+    {
+      "path": "sessions/a2-speaking-club/a2-15-hobbies-and-personal-growth.html",
+      "target": "a2-15-starting-a-new-hobby.html",
+      "kind": "internal"
+    },
+    {
+      "path": "sessions/a2-speaking-club/a2-18-transport-choices-and-sustainability.html",
+      "target": "a2-18-getting-around-without-a-car.html",
+      "kind": "internal"
+    },
+    {
+      "path": "sessions/a2-speaking-club/a2-19-job-satisfaction-and-motivation.html",
+      "target": "a2-19-what-makes-work-worth-it.html",
+      "kind": "internal"
+    },
+    {
+      "path": "sessions/a2-speaking-club/a2-20-emotions-and-mental-wellbeing.html",
+      "target": "a2-20-stress-calm-and-talking-it-through.html",
+      "kind": "internal"
+    },
+    {
+      "path": "sessions/a2-speaking-club/a2-22-time-perception-and-punctuality.html",
+      "target": "a2-22-early-late-and-always-rushing.html",
+      "kind": "internal"
+    },
+    {
+      "path": "sessions/a2-speaking-club/a2-24-healthcare-access-and-expectations.html",
+      "target": "a2-24-getting-care-when-you-need-it.html",
+      "kind": "internal"
+    },
+    {
+      "path": "sessions/a2-speaking-club/a2-26-social-plans-and-boundaries.html",
+      "target": "a2-26-invitations-energy-and-saying-no.html",
+      "kind": "internal"
+    },
+    {
+      "path": "sessions/a2-speaking-club/a2-27-navigation-and-independence.html",
+      "target": "a2-27-maps-landmarks-and-finding-your-way.html",
+      "kind": "internal"
+    },
+    {
+      "path": "sessions/a2-speaking-club/a2-28-learning-styles-and-education-memories.html",
+      "target": "a2-28-how-you-learn-best.html",
+      "kind": "internal"
+    },
+    {
+      "path": "sessions/a2-speaking-club/a2-29-tech-dependence-and-digital-habits.html",
+      "target": "a2-29-phones-apps-and-screen-time.html",
+      "kind": "internal"
+    },
+    {
+      "path": "sessions/a2-speaking-club/a2-30-life-reflections-and-future-hopes.html",
+      "target": "a2-30-looking-back-looking-forward.html",
+      "kind": "internal"
+    },
+    {
+      "path": "sessions/b1-b2-speaking-club/b1-b2-01-introductions-and-first-impressions.html",
+      "target": "b1-b2-01-rapport-small-talk-and-professional-networking.html",
+      "kind": "internal"
+    },
+    {
+      "path": "sessions/b1-b2-speaking-club/b1-b2-05-appearance-and-first-judgments.html",
+      "target": "b1-b2-05-dress-codes-bias-and-self-expression.html",
+      "kind": "internal"
+    },
+    {
+      "path": "sessions/b1-b2-speaking-club/b1-b2-08-home-and-living-preferences.html",
+      "target": "b1-b2-08-housing-density-and-the-cost-of-belonging.html",
+      "kind": "internal"
+    },
+    {
+      "path": "sessions/b1-b2-speaking-club/b1-b2-12-money-habits-and-spending-priorities.html",
+      "target": "b1-b2-12-saving-status-and-financial-precarity.html",
+      "kind": "internal"
+    },
+    {
+      "path": "sessions/b1-b2-speaking-club/b1-b2-15-hobbies-and-personal-growth.html",
+      "target": "b1-b2-15-mastery-flow-and-the-meaning-of-leisure.html",
+      "kind": "internal"
+    },
+    {
+      "path": "sessions/b1-b2-speaking-club/b1-b2-16-sports-health-and-competition.html",
+      "target": "b1-b2-16-elite-sport-grassroots-and-the-price-of-winning.html",
+      "kind": "internal"
+    },
+    {
+      "path": "sessions/b1-b2-speaking-club/b1-b2-17-city-life-vs-small-town.html",
+      "target": "b1-b2-17-cities-towns-and-the-geography-of-opportunity.html",
+      "kind": "internal"
+    },
+    {
+      "path": "sessions/b1-b2-speaking-club/b1-b2-19-job-satisfaction-and-motivation.html",
+      "target": "b1-b2-19-engagement-autonomy-and-the-meaning-of-work.html",
+      "kind": "internal"
+    },
+    {
+      "path": "sessions/b1-b2-speaking-club/b1-b2-25-travel-mindset-and-cultural-curiosity.html",
+      "target": "b1-b2-25-tourism-authenticity-and-the-host-community.html",
+      "kind": "internal"
+    },
+    {
+      "path": "sessions/basic-speaking-club/session-1-introductions-and-first-impressions.html",
+      "target": "session-1-meeting-people.html",
+      "kind": "internal"
+    },
+    {
+      "path": "sessions/basic-speaking-club/session-13-fashion-and-identity.html",
+      "target": "session-13-clothes.html",
+      "kind": "internal"
+    },
+    {
+      "path": "sessions/basic-speaking-club/session-17-city-life-vs-small-town.html",
+      "target": "session-17-places-to-live.html",
+      "kind": "internal"
+    },
+    {
+      "path": "sessions/basic-speaking-club/session-19-job-satisfaction-and-motivation.html",
+      "target": "session-19-good-days-at-work.html",
+      "kind": "internal"
+    },
+    {
+      "path": "sessions/basic-speaking-club/session-2-work-and-career-choices.html",
+      "target": "session-2-jobs.html",
+      "kind": "internal"
+    },
+    {
+      "path": "sessions/basic-speaking-club/session-20-emotions-and-mental-wellbeing.html",
+      "target": "session-20-feelings.html",
+      "kind": "internal"
+    },
+    {
+      "path": "sessions/basic-speaking-club/session-24-healthcare-access-and-expectations.html",
+      "target": "session-24-the-doctor.html",
+      "kind": "internal"
+    },
+    {
+      "path": "sessions/basic-speaking-club/session-27-navigation-and-independence.html",
+      "target": "session-27-finding-places.html",
+      "kind": "internal"
+    },
+    {
+      "path": "sessions/basic-speaking-club/session-29-tech-dependence-and-digital-habits.html",
+      "target": "session-29-phones-and-help.html",
+      "kind": "internal"
+    },
+    {
+      "path": "sessions/basic-speaking-club/session-5-appearance-and-first-judgments.html",
+      "target": "session-5-looks-and-glasses.html",
+      "kind": "internal"
+    },
+    {
+      "path": "sessions/basic-speaking-club/session-7-evening-wind-down-and-work-life-balance.html",
+      "target": "session-7-evenings-and-rest.html",
+      "kind": "internal"
+    },
+    {
+      "path": "sessions/basic-speaking-club/session-8-home-and-living-preferences.html",
+      "target": "session-8-homes.html",
+      "kind": "internal"
+    },
+    {
+      "path": "sessions/c1-c2-speaking-club/c1-c2-01-introductions-and-first-impressions.html",
+      "target": "c1-c2-01-impression-management-and-the-performance-of-authenticity.html",
+      "kind": "internal"
+    },
+    {
+      "path": "sessions/c1-c2-speaking-club/c1-c2-08-home-and-living-preferences.html",
+      "target": "c1-c2-08-gentrification-displacement-and-the-right-to-the-city.html",
+      "kind": "internal"
+    },
+    {
+      "path": "sessions/c1-c2-speaking-club/c1-c2-11-restaurants-and-social-eating.html",
+      "target": "c1-c2-11-tipping-service-and-the-ethics-of-hospitality.html",
+      "kind": "internal"
+    },
+    {
+      "path": "sessions/c1-c2-speaking-club/c1-c2-12-money-habits-and-spending-priorities.html",
+      "target": "c1-c2-12-financialisation-precarity-and-the-limits-of-advice.html",
+      "kind": "internal"
+    },
+    {
+      "path": "sessions/c1-c2-speaking-club/c1-c2-14-weather-and-lifestyle-choices.html",
+      "target": "c1-c2-14-climate-adaptation-vulnerability-and-justice.html",
+      "kind": "internal"
+    },
+    {
+      "path": "sessions/c1-c2-speaking-club/c1-c2-15-hobbies-and-personal-growth.html",
+      "target": "c1-c2-15-leisure-productivity-and-the-instrumentalisation-of-play.html",
+      "kind": "internal"
+    },
+    {
+      "path": "sessions/c1-c2-speaking-club/c1-c2-16-sports-health-and-competition.html",
+      "target": "c1-c2-16-elite-sport-public-money-and-private-spectacle.html",
+      "kind": "internal"
+    },
+    {
+      "path": "sessions/c1-c2-speaking-club/c1-c2-17-city-life-vs-small-town.html",
+      "target": "c1-c2-17-urban-freedom-inequality-and-the-public-realm.html",
+      "kind": "internal"
+    },
+    {
+      "path": "sessions/c1-c2-speaking-club/c1-c2-19-job-satisfaction-and-motivation.html",
+      "target": "c1-c2-19-engagement-autonomy-and-the-managerial-ideal.html",
+      "kind": "internal"
+    },
+    {
+      "path": "sessions/c1-c2-speaking-club/c1-c2-23-shopping-ethics-and-consumer-choices.html",
+      "target": "c1-c2-23-ethical-consumption-externalities-and-collective-action.html",
+      "kind": "internal"
+    },
+    {
+      "path": "sessions/c1-c2-speaking-club/c1-c2-24-healthcare-access-and-expectations.html",
+      "target": "c1-c2-24-rationing-triage-and-the-ethics-of-care.html",
+      "kind": "internal"
+    },
+    {
+      "path": "sessions/c1-c2-speaking-club/c1-c2-25-travel-mindset-and-cultural-curiosity.html",
+      "target": "c1-c2-25-overtourism-authenticity-and-the-host-community.html",
+      "kind": "internal"
+    },
+    {
+      "path": "sessions/c1-c2-speaking-club/c1-c2-28-learning-styles-and-education-memories.html",
+      "target": "c1-c2-28-metacognition-assessment-and-the-reproduction-of-inequality.html",
+      "kind": "internal"
+    },
+    {
+      "path": "sessions/c1-c2-speaking-club/c1-c2-30-life-reflections-and-future-hopes.html",
+      "target": "c1-c2-30-meaning-agency-and-the-limits-of-choice.html",
+      "kind": "internal"
     },
     {
       "path": "sessions/cinema-club/adolescence.html",

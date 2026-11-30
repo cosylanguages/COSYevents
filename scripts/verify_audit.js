@@ -94,7 +94,7 @@ function calculateContrastRatio(color1, color2) {
 
 const testPages = [
   // 2 per club in sessions/ (22 pages)
-  'sessions/basic-speaking-club/session-1-introductions-and-first-impressions.html',
+  'sessions/basic-speaking-club/session-1-meeting-people.html',
   'sessions/basic-speaking-club/session-10-food-culture-and-personal-taste.html',
   'sessions/cinema-club/gone-girl.html',
   'sessions/cinema-club/the-substance.html',

@@ -36,11 +36,11 @@
           "sessions": [
             {
               "title": "Session 1: Introductions & First Impressions (A0–A1)",
-              "href": "../sessions/basic-speaking-club/session-1-introductions-and-first-impressions.html"
+              "href": "../sessions/basic-speaking-club/session-1-meeting-people.html"
             },
             {
               "title": "Session 2: Work & Career Choices (A0–A1)",
-              "href": "../sessions/basic-speaking-club/session-2-work-and-career-choices.html"
+              "href": "../sessions/basic-speaking-club/session-2-jobs.html"
             },
             {
               "title": "Session 3: Time Management & Daily Priorities (A0–A1)",
@@ -52,7 +52,7 @@
             },
             {
               "title": "Session 5: Appearance & First Judgments (A0–A1)",
-              "href": "../sessions/basic-speaking-club/session-5-appearance-and-first-judgments.html"
+              "href": "../sessions/basic-speaking-club/session-5-looks-and-glasses.html"
             },
             {
               "title": "Session 6: Morning Routines & Productivity (A0–A1)",
@@ -60,11 +60,11 @@
             },
             {
               "title": "Session 7: Evening Wind-Down & Work-Life Balance (A0–A1)",
-              "href": "../sessions/basic-speaking-club/session-7-evening-wind-down-and-work-life-balance.html"
+              "href": "../sessions/basic-speaking-club/session-7-evenings-and-rest.html"
             },
             {
               "title": "Session 8: Home & Living Preferences (A0–A1)",
-              "href": "../sessions/basic-speaking-club/session-8-home-and-living-preferences.html"
+              "href": "../sessions/basic-speaking-club/session-8-homes.html"
             },
             {
               "title": "Session 9: Minimalism vs Comfort at Home (A0–A1)",
@@ -84,7 +84,7 @@
             },
             {
               "title": "Session 13: Fashion & Identity (A0–A1)",
-              "href": "../sessions/basic-speaking-club/session-13-fashion-and-identity.html"
+              "href": "../sessions/basic-speaking-club/session-13-clothes.html"
             },
             {
               "title": "Session 14: Weather & Lifestyle Choices (A0–A1)",
@@ -100,7 +100,7 @@
             },
             {
               "title": "Session 17: City Life vs Small Town (A0–A1)",
-              "href": "../sessions/basic-speaking-club/session-17-city-life-vs-small-town.html"
+              "href": "../sessions/basic-speaking-club/session-17-places-to-live.html"
             },
             {
               "title": "Session 18: Transport Choices & Sustainability (A0–A1)",
@@ -108,11 +108,11 @@
             },
             {
               "title": "Session 19: Job Satisfaction & Motivation (A0–A1)",
-              "href": "../sessions/basic-speaking-club/session-19-job-satisfaction-and-motivation.html"
+              "href": "../sessions/basic-speaking-club/session-19-good-days-at-work.html"
             },
             {
               "title": "Session 20: Emotions & Mental Wellbeing (A0–A1)",
-              "href": "../sessions/basic-speaking-club/session-20-emotions-and-mental-wellbeing.html"
+              "href": "../sessions/basic-speaking-club/session-20-feelings.html"
             },
             {
               "title": "Session 21: Health Choices & Prevention (A0–A1)",
@@ -128,7 +128,7 @@
             },
             {
               "title": "Session 24: Healthcare Access & Expectations (A0–A1)",
-              "href": "../sessions/basic-speaking-club/session-24-healthcare-access-and-expectations.html"
+              "href": "../sessions/basic-speaking-club/session-24-the-doctor.html"
             },
             {
               "title": "Session 25: Travel Mindset & Cultural Curiosity (A0–A1)",
@@ -140,7 +140,7 @@
             },
             {
               "title": "Session 27: Navigation & Independence (A0–A1)",
-              "href": "../sessions/basic-speaking-club/session-27-navigation-and-independence.html"
+              "href": "../sessions/basic-speaking-club/session-27-finding-places.html"
             },
             {
               "title": "Session 28: Learning Styles & Education Memories (A0–A1)",
@@ -148,7 +148,7 @@
             },
             {
               "title": "Session 29: Tech Dependence & Digital Habits (A0–A1)",
-              "href": "../sessions/basic-speaking-club/session-29-tech-dependence-and-digital-habits.html"
+              "href": "../sessions/basic-speaking-club/session-29-phones-and-help.html"
             },
             {
               "title": "Session 30: Life Reflections & Future Hopes (A0–A1)",
@@ -163,14 +163,14 @@
           "title": "Introductions & First Impressions",
           "date": "15 January 2027",
           "topic": "Introductions & First Impressions",
-          "url": "sessions/basic-speaking-club/session-1-introductions-and-first-impressions.html"
+          "url": "sessions/basic-speaking-club/session-1-meeting-people.html"
         },
         {
           "id": "bsc-2",
           "title": "Work & Career Choices",
           "date": "22 January 2027",
           "topic": "Work & Career Choices",
-          "url": "sessions/basic-speaking-club/session-2-work-and-career-choices.html"
+          "url": "sessions/basic-speaking-club/session-2-jobs.html"
         },
         {
           "id": "bsc-3",
@@ -191,7 +191,7 @@
           "title": "Appearance & First Judgments",
           "date": "12 February 2027",
           "topic": "Appearance & First Judgments",
-          "url": "sessions/basic-speaking-club/session-5-appearance-and-first-judgments.html"
+          "url": "sessions/basic-speaking-club/session-5-looks-and-glasses.html"
         },
         {
           "id": "bsc-6",
@@ -205,14 +205,14 @@
           "title": "Evening Wind-Down & Work-Life Balance",
           "date": "26 February 2027",
           "topic": "Evening Wind-Down & Work-Life Balance",
-          "url": "sessions/basic-speaking-club/session-7-evening-wind-down-and-work-life-balance.html"
+          "url": "sessions/basic-speaking-club/session-7-evenings-and-rest.html"
         },
         {
           "id": "bsc-8",
           "title": "Home & Living Preferences",
           "date": "5 March 2027",
           "topic": "Home & Living Preferences",
-          "url": "sessions/basic-speaking-club/session-8-home-and-living-preferences.html"
+          "url": "sessions/basic-speaking-club/session-8-homes.html"
         },
         {
           "id": "bsc-9",
@@ -247,7 +247,7 @@
           "title": "Fashion & Identity",
           "date": "9 April 2027",
           "topic": "Fashion & Identity",
-          "url": "sessions/basic-speaking-club/session-13-fashion-and-identity.html"
+          "url": "sessions/basic-speaking-club/session-13-clothes.html"
         },
         {
           "id": "bsc-14",
@@ -275,7 +275,7 @@
           "title": "City Life vs Small Town",
           "date": "7 May 2027",
           "topic": "City Life vs Small Town",
-          "url": "sessions/basic-speaking-club/session-17-city-life-vs-small-town.html"
+          "url": "sessions/basic-speaking-club/session-17-places-to-live.html"
         },
         {
           "id": "bsc-18",
@@ -289,14 +289,14 @@
           "title": "Job Satisfaction & Motivation",
           "date": "21 May 2027",
           "topic": "Job Satisfaction & Motivation",
-          "url": "sessions/basic-speaking-club/session-19-job-satisfaction-and-motivation.html"
+          "url": "sessions/basic-speaking-club/session-19-good-days-at-work.html"
         },
         {
           "id": "bsc-20",
           "title": "Emotions & Mental Wellbeing",
           "date": "28 May 2027",
           "topic": "Emotions & Mental Wellbeing",
-          "url": "sessions/basic-speaking-club/session-20-emotions-and-mental-wellbeing.html"
+          "url": "sessions/basic-speaking-club/session-20-feelings.html"
         },
         {
           "id": "bsc-21",
@@ -324,7 +324,7 @@
           "title": "Healthcare Access & Expectations",
           "date": "25 June 2027",
           "topic": "Healthcare Access & Expectations",
-          "url": "sessions/basic-speaking-club/session-24-healthcare-access-and-expectations.html"
+          "url": "sessions/basic-speaking-club/session-24-the-doctor.html"
         },
         {
           "id": "bsc-25",
@@ -345,7 +345,7 @@
           "title": "Navigation & Independence",
           "date": "16 July 2027",
           "topic": "Navigation & Independence",
-          "url": "sessions/basic-speaking-club/session-27-navigation-and-independence.html"
+          "url": "sessions/basic-speaking-club/session-27-finding-places.html"
         },
         {
           "id": "bsc-28",
@@ -359,7 +359,7 @@
           "title": "Tech Dependence & Digital Habits",
           "date": "30 July 2027",
           "topic": "Tech Dependence & Digital Habits",
-          "url": "sessions/basic-speaking-club/session-29-tech-dependence-and-digital-habits.html"
+          "url": "sessions/basic-speaking-club/session-29-phones-and-help.html"
         },
         {
           "id": "bsc-30",
@@ -410,11 +410,11 @@
             },
             {
               "title": "Session 3: Planning a Busy Week (A2)",
-              "href": "../sessions/a2-speaking-club/a2-03-time-management-and-daily-priorities.html"
+              "href": "../sessions/a2-speaking-club/a2-03-planning-a-busy-week.html"
             },
             {
               "title": "Session 4: Sharing the Chores at Home (A2)",
-              "href": "../sessions/a2-speaking-club/a2-04-family-roles-and-responsibilities.html"
+              "href": "../sessions/a2-speaking-club/a2-04-sharing-the-chores-at-home.html"
             },
             {
               "title": "Session 5: Clothes, Style & First Judgments (A2)",
@@ -434,7 +434,7 @@
             },
             {
               "title": "Session 9: Tidy Homes, Clear Minds (A2)",
-              "href": "../sessions/a2-speaking-club/a2-09-minimalism-vs-comfort-at-home.html"
+              "href": "../sessions/a2-speaking-club/a2-09-tidy-homes-clear-minds.html"
             },
             {
               "title": "Session 10: Flavours, Ingredients & Family Food (A2)",
@@ -442,7 +442,7 @@
             },
             {
               "title": "Session 11: Sharing Dishes & Splitting the Bill (A2)",
-              "href": "../sessions/a2-speaking-club/a2-11-restaurants-and-social-eating.html"
+              "href": "../sessions/a2-speaking-club/a2-11-sharing-dishes-and-splitting-the-bill.html"
             },
             {
               "title": "Session 12: Saving, Spending & Enjoying Money (A2)",
@@ -450,7 +450,7 @@
             },
             {
               "title": "Session 13: What Your Clothes Say (A2)",
-              "href": "../sessions/a2-speaking-club/a2-13-fashion-and-identity.html"
+              "href": "../sessions/a2-speaking-club/a2-13-what-your-clothes-say.html"
             },
             {
               "title": "Session 14: Weather, Mood & Daily Plans (A2)",
@@ -458,7 +458,7 @@
             },
             {
               "title": "Session 15: Starting a New Hobby (A2)",
-              "href": "../sessions/a2-speaking-club/a2-15-hobbies-and-personal-growth.html"
+              "href": "../sessions/a2-speaking-club/a2-15-starting-a-new-hobby.html"
             },
             {
               "title": "Session 16: Competition, Teamwork & Health (A2)",
@@ -470,15 +470,15 @@
             },
             {
               "title": "Session 18: Getting Around Without a Car (A2)",
-              "href": "../sessions/a2-speaking-club/a2-18-transport-choices-and-sustainability.html"
+              "href": "../sessions/a2-speaking-club/a2-18-getting-around-without-a-car.html"
             },
             {
               "title": "Session 19: What Makes Work Worth It (A2)",
-              "href": "../sessions/a2-speaking-club/a2-19-job-satisfaction-and-motivation.html"
+              "href": "../sessions/a2-speaking-club/a2-19-what-makes-work-worth-it.html"
             },
             {
               "title": "Session 20: Stress, Calm & Talking It Through (A2)",
-              "href": "../sessions/a2-speaking-club/a2-20-emotions-and-mental-wellbeing.html"
+              "href": "../sessions/a2-speaking-club/a2-20-stress-calm-and-talking-it-through.html"
             },
             {
               "title": "Session 21: Small Habits, Better Health (A2)",
@@ -486,7 +486,7 @@
             },
             {
               "title": "Session 22: Early, Late & Always Rushing (A2)",
-              "href": "../sessions/a2-speaking-club/a2-22-time-perception-and-punctuality.html"
+              "href": "../sessions/a2-speaking-club/a2-22-early-late-and-always-rushing.html"
             },
             {
               "title": "Session 23: Price, Quality & Ethical Shopping (A2)",
@@ -494,7 +494,7 @@
             },
             {
               "title": "Session 24: Getting Care When You Need It (A2)",
-              "href": "../sessions/a2-speaking-club/a2-24-healthcare-access-and-expectations.html"
+              "href": "../sessions/a2-speaking-club/a2-24-getting-care-when-you-need-it.html"
             },
             {
               "title": "Session 25: Travelling with Curiosity (A2)",
@@ -502,23 +502,23 @@
             },
             {
               "title": "Session 26: Invitations, Energy & Saying No (A2)",
-              "href": "../sessions/a2-speaking-club/a2-26-social-plans-and-boundaries.html"
+              "href": "../sessions/a2-speaking-club/a2-26-invitations-energy-and-saying-no.html"
             },
             {
               "title": "Session 27: Maps, Landmarks & Finding Your Way (A2)",
-              "href": "../sessions/a2-speaking-club/a2-27-navigation-and-independence.html"
+              "href": "../sessions/a2-speaking-club/a2-27-maps-landmarks-and-finding-your-way.html"
             },
             {
               "title": "Session 28: How You Learn Best (A2)",
-              "href": "../sessions/a2-speaking-club/a2-28-learning-styles-and-education-memories.html"
+              "href": "../sessions/a2-speaking-club/a2-28-how-you-learn-best.html"
             },
             {
               "title": "Session 29: Phones, Apps & Screen Time (A2)",
-              "href": "../sessions/a2-speaking-club/a2-29-tech-dependence-and-digital-habits.html"
+              "href": "../sessions/a2-speaking-club/a2-29-phones-apps-and-screen-time.html"
             },
             {
               "title": "Session 30: Looking Back, Looking Forward (A2)",
-              "href": "../sessions/a2-speaking-club/a2-30-life-reflections-and-future-hopes.html"
+              "href": "../sessions/a2-speaking-club/a2-30-looking-back-looking-forward.html"
             }
           ]
         }
@@ -543,14 +543,14 @@
           "title": "Planning a Busy Week",
           "date": "29 January 2027",
           "topic": "Planning a Busy Week",
-          "url": "sessions/a2-speaking-club/a2-03-time-management-and-daily-priorities.html"
+          "url": "sessions/a2-speaking-club/a2-03-planning-a-busy-week.html"
         },
         {
           "id": "a2-4",
           "title": "Sharing the Chores at Home",
           "date": "5 February 2027",
           "topic": "Sharing the Chores at Home",
-          "url": "sessions/a2-speaking-club/a2-04-family-roles-and-responsibilities.html"
+          "url": "sessions/a2-speaking-club/a2-04-sharing-the-chores-at-home.html"
         },
         {
           "id": "a2-5",
@@ -585,7 +585,7 @@
           "title": "Tidy Homes, Clear Minds",
           "date": "12 March 2027",
           "topic": "Tidy Homes, Clear Minds",
-          "url": "sessions/a2-speaking-club/a2-09-minimalism-vs-comfort-at-home.html"
+          "url": "sessions/a2-speaking-club/a2-09-tidy-homes-clear-minds.html"
         },
         {
           "id": "a2-10",
@@ -599,7 +599,7 @@
           "title": "Sharing Dishes & Splitting the Bill",
           "date": "26 March 2027",
           "topic": "Sharing Dishes & Splitting the Bill",
-          "url": "sessions/a2-speaking-club/a2-11-restaurants-and-social-eating.html"
+          "url": "sessions/a2-speaking-club/a2-11-sharing-dishes-and-splitting-the-bill.html"
         },
         {
           "id": "a2-12",
@@ -613,7 +613,7 @@
           "title": "What Your Clothes Say",
           "date": "9 April 2027",
           "topic": "What Your Clothes Say",
-          "url": "sessions/a2-speaking-club/a2-13-fashion-and-identity.html"
+          "url": "sessions/a2-speaking-club/a2-13-what-your-clothes-say.html"
         },
         {
           "id": "a2-14",
@@ -627,7 +627,7 @@
           "title": "Starting a New Hobby",
           "date": "23 April 2027",
           "topic": "Starting a New Hobby",
-          "url": "sessions/a2-speaking-club/a2-15-hobbies-and-personal-growth.html"
+          "url": "sessions/a2-speaking-club/a2-15-starting-a-new-hobby.html"
         },
         {
           "id": "a2-16",
@@ -648,21 +648,21 @@
           "title": "Getting Around Without a Car",
           "date": "14 May 2027",
           "topic": "Getting Around Without a Car",
-          "url": "sessions/a2-speaking-club/a2-18-transport-choices-and-sustainability.html"
+          "url": "sessions/a2-speaking-club/a2-18-getting-around-without-a-car.html"
         },
         {
           "id": "a2-19",
           "title": "What Makes Work Worth It",
           "date": "21 May 2027",
           "topic": "What Makes Work Worth It",
-          "url": "sessions/a2-speaking-club/a2-19-job-satisfaction-and-motivation.html"
+          "url": "sessions/a2-speaking-club/a2-19-what-makes-work-worth-it.html"
         },
         {
           "id": "a2-20",
           "title": "Stress, Calm & Talking It Through",
           "date": "28 May 2027",
           "topic": "Stress, Calm & Talking It Through",
-          "url": "sessions/a2-speaking-club/a2-20-emotions-and-mental-wellbeing.html"
+          "url": "sessions/a2-speaking-club/a2-20-stress-calm-and-talking-it-through.html"
         },
         {
           "id": "a2-21",
@@ -676,7 +676,7 @@
           "title": "Early, Late & Always Rushing",
           "date": "11 June 2027",
           "topic": "Early, Late & Always Rushing",
-          "url": "sessions/a2-speaking-club/a2-22-time-perception-and-punctuality.html"
+          "url": "sessions/a2-speaking-club/a2-22-early-late-and-always-rushing.html"
         },
         {
           "id": "a2-23",
@@ -690,7 +690,7 @@
           "title": "Getting Care When You Need It",
           "date": "25 June 2027",
           "topic": "Getting Care When You Need It",
-          "url": "sessions/a2-speaking-club/a2-24-healthcare-access-and-expectations.html"
+          "url": "sessions/a2-speaking-club/a2-24-getting-care-when-you-need-it.html"
         },
         {
           "id": "a2-25",
@@ -704,35 +704,35 @@
           "title": "Invitations, Energy & Saying No",
           "date": "9 July 2027",
           "topic": "Invitations, Energy & Saying No",
-          "url": "sessions/a2-speaking-club/a2-26-social-plans-and-boundaries.html"
+          "url": "sessions/a2-speaking-club/a2-26-invitations-energy-and-saying-no.html"
         },
         {
           "id": "a2-27",
           "title": "Maps, Landmarks & Finding Your Way",
           "date": "16 July 2027",
           "topic": "Maps, Landmarks & Finding Your Way",
-          "url": "sessions/a2-speaking-club/a2-27-navigation-and-independence.html"
+          "url": "sessions/a2-speaking-club/a2-27-maps-landmarks-and-finding-your-way.html"
         },
         {
           "id": "a2-28",
           "title": "How You Learn Best",
           "date": "23 July 2027",
           "topic": "How You Learn Best",
-          "url": "sessions/a2-speaking-club/a2-28-learning-styles-and-education-memories.html"
+          "url": "sessions/a2-speaking-club/a2-28-how-you-learn-best.html"
         },
         {
           "id": "a2-29",
           "title": "Phones, Apps & Screen Time",
           "date": "30 July 2027",
           "topic": "Phones, Apps & Screen Time",
-          "url": "sessions/a2-speaking-club/a2-29-tech-dependence-and-digital-habits.html"
+          "url": "sessions/a2-speaking-club/a2-29-phones-apps-and-screen-time.html"
         },
         {
           "id": "a2-30",
           "title": "Looking Back, Looking Forward",
           "date": "6 August 2027",
           "topic": "Looking Back, Looking Forward",
-          "url": "sessions/a2-speaking-club/a2-30-life-reflections-and-future-hopes.html"
+          "url": "sessions/a2-speaking-club/a2-30-looking-back-looking-forward.html"
         }
       ]
     },
@@ -769,7 +769,7 @@
           "sessions": [
             {
               "title": "Session 1: Rapport, Small Talk & Professional Networking (B1–B2)",
-              "href": "../sessions/b1-b2-speaking-club/b1-b2-01-introductions-and-first-impressions.html"
+              "href": "../sessions/b1-b2-speaking-club/b1-b2-01-rapport-small-talk-and-professional-networking.html"
             },
             {
               "title": "Session 2: Salary, Security & the Shape of a Career (B1–B2)",
@@ -785,7 +785,7 @@
             },
             {
               "title": "Session 5: Dress Codes, Bias & Self-Expression (B1–B2)",
-              "href": "../sessions/b1-b2-speaking-club/b1-b2-05-appearance-and-first-judgments.html"
+              "href": "../sessions/b1-b2-speaking-club/b1-b2-05-dress-codes-bias-and-self-expression.html"
             },
             {
               "title": "Session 6: Morning Routines: Tool or Trend? (B1–B2)",
@@ -797,7 +797,7 @@
             },
             {
               "title": "Session 8: Housing, Density & the Cost of Belonging (B1–B2)",
-              "href": "../sessions/b1-b2-speaking-club/b1-b2-08-home-and-living-preferences.html"
+              "href": "../sessions/b1-b2-speaking-club/b1-b2-08-housing-density-and-the-cost-of-belonging.html"
             },
             {
               "title": "Session 9: Minimalism: Philosophy or Luxury? (B1–B2)",
@@ -813,7 +813,7 @@
             },
             {
               "title": "Session 12: Saving, Status & Financial Precarity (B1–B2)",
-              "href": "../sessions/b1-b2-speaking-club/b1-b2-12-money-habits-and-spending-priorities.html"
+              "href": "../sessions/b1-b2-speaking-club/b1-b2-12-saving-status-and-financial-precarity.html"
             },
             {
               "title": "Session 13: Ethical Fashion & the Supply Chain (B1–B2)",
@@ -825,15 +825,15 @@
             },
             {
               "title": "Session 15: Mastery, Flow & the Meaning of Leisure (B1–B2)",
-              "href": "../sessions/b1-b2-speaking-club/b1-b2-15-hobbies-and-personal-growth.html"
+              "href": "../sessions/b1-b2-speaking-club/b1-b2-15-mastery-flow-and-the-meaning-of-leisure.html"
             },
             {
               "title": "Session 16: Elite Sport, Grassroots & the Price of Winning (B1–B2)",
-              "href": "../sessions/b1-b2-speaking-club/b1-b2-16-sports-health-and-competition.html"
+              "href": "../sessions/b1-b2-speaking-club/b1-b2-16-elite-sport-grassroots-and-the-price-of-winning.html"
             },
             {
               "title": "Session 17: Cities, Towns & the Geography of Opportunity (B1–B2)",
-              "href": "../sessions/b1-b2-speaking-club/b1-b2-17-city-life-vs-small-town.html"
+              "href": "../sessions/b1-b2-speaking-club/b1-b2-17-cities-towns-and-the-geography-of-opportunity.html"
             },
             {
               "title": "Session 18: Cars, Public Transport & the Right to Move (B1–B2)",
@@ -841,7 +841,7 @@
             },
             {
               "title": "Session 19: Engagement, Autonomy & the Meaning of Work (B1–B2)",
-              "href": "../sessions/b1-b2-speaking-club/b1-b2-19-job-satisfaction-and-motivation.html"
+              "href": "../sessions/b1-b2-speaking-club/b1-b2-19-engagement-autonomy-and-the-meaning-of-work.html"
             },
             {
               "title": "Session 20: Resilience, Burnout & the Politics of Wellbeing (B1–B2)",
@@ -865,7 +865,7 @@
             },
             {
               "title": "Session 25: Tourism, Authenticity & the Host Community (B1–B2)",
-              "href": "../sessions/b1-b2-speaking-club/b1-b2-25-travel-mindset-and-cultural-curiosity.html"
+              "href": "../sessions/b1-b2-speaking-club/b1-b2-25-tourism-authenticity-and-the-host-community.html"
             },
             {
               "title": "Session 26: Boundaries, Reciprocity & Social Energy (B1–B2)",
@@ -896,7 +896,7 @@
           "title": "Rapport, Small Talk & Professional Networking",
           "date": "15 February 2027",
           "topic": "Rapport, Small Talk & Professional Networking",
-          "url": "sessions/b1-b2-speaking-club/b1-b2-01-introductions-and-first-impressions.html"
+          "url": "sessions/b1-b2-speaking-club/b1-b2-01-rapport-small-talk-and-professional-networking.html"
         },
         {
           "id": "b1b2-2",
@@ -924,7 +924,7 @@
           "title": "Dress Codes, Bias & Self-Expression",
           "date": "15 March 2027",
           "topic": "Dress Codes, Bias & Self-Expression",
-          "url": "sessions/b1-b2-speaking-club/b1-b2-05-appearance-and-first-judgments.html"
+          "url": "sessions/b1-b2-speaking-club/b1-b2-05-dress-codes-bias-and-self-expression.html"
         },
         {
           "id": "b1b2-6",
@@ -945,7 +945,7 @@
           "title": "Housing, Density & the Cost of Belonging",
           "date": "5 April 2027",
           "topic": "Housing, Density & the Cost of Belonging",
-          "url": "sessions/b1-b2-speaking-club/b1-b2-08-home-and-living-preferences.html"
+          "url": "sessions/b1-b2-speaking-club/b1-b2-08-housing-density-and-the-cost-of-belonging.html"
         },
         {
           "id": "b1b2-9",
@@ -973,7 +973,7 @@
           "title": "Saving, Status & Financial Precarity",
           "date": "3 May 2027",
           "topic": "Saving, Status & Financial Precarity",
-          "url": "sessions/b1-b2-speaking-club/b1-b2-12-money-habits-and-spending-priorities.html"
+          "url": "sessions/b1-b2-speaking-club/b1-b2-12-saving-status-and-financial-precarity.html"
         },
         {
           "id": "b1b2-13",
@@ -994,21 +994,21 @@
           "title": "Mastery, Flow & the Meaning of Leisure",
           "date": "24 May 2027",
           "topic": "Mastery, Flow & the Meaning of Leisure",
-          "url": "sessions/b1-b2-speaking-club/b1-b2-15-hobbies-and-personal-growth.html"
+          "url": "sessions/b1-b2-speaking-club/b1-b2-15-mastery-flow-and-the-meaning-of-leisure.html"
         },
         {
           "id": "b1b2-16",
           "title": "Elite Sport, Grassroots & the Price of Winning",
           "date": "31 May 2027",
           "topic": "Elite Sport, Grassroots & the Price of Winning",
-          "url": "sessions/b1-b2-speaking-club/b1-b2-16-sports-health-and-competition.html"
+          "url": "sessions/b1-b2-speaking-club/b1-b2-16-elite-sport-grassroots-and-the-price-of-winning.html"
         },
         {
           "id": "b1b2-17",
           "title": "Cities, Towns & the Geography of Opportunity",
           "date": "7 June 2027",
           "topic": "Cities, Towns & the Geography of Opportunity",
-          "url": "sessions/b1-b2-speaking-club/b1-b2-17-city-life-vs-small-town.html"
+          "url": "sessions/b1-b2-speaking-club/b1-b2-17-cities-towns-and-the-geography-of-opportunity.html"
         },
         {
           "id": "b1b2-18",
@@ -1022,7 +1022,7 @@
           "title": "Engagement, Autonomy & the Meaning of Work",
           "date": "21 June 2027",
           "topic": "Engagement, Autonomy & the Meaning of Work",
-          "url": "sessions/b1-b2-speaking-club/b1-b2-19-job-satisfaction-and-motivation.html"
+          "url": "sessions/b1-b2-speaking-club/b1-b2-19-engagement-autonomy-and-the-meaning-of-work.html"
         },
         {
           "id": "b1b2-20",
@@ -1064,7 +1064,7 @@
           "title": "Tourism, Authenticity & the Host Community",
           "date": "2 August 2027",
           "topic": "Tourism, Authenticity & the Host Community",
-          "url": "sessions/b1-b2-speaking-club/b1-b2-25-travel-mindset-and-cultural-curiosity.html"
+          "url": "sessions/b1-b2-speaking-club/b1-b2-25-tourism-authenticity-and-the-host-community.html"
         },
         {
           "id": "b1b2-26",
@@ -1139,7 +1139,7 @@
           "sessions": [
             {
               "title": "Session 1: Impression Management & the Performance of Authenticity (C1–C2)",
-              "href": "../sessions/c1-c2-speaking-club/c1-c2-01-introductions-and-first-impressions.html"
+              "href": "../sessions/c1-c2-speaking-club/c1-c2-01-impression-management-and-the-performance-of-authenticity.html"
             },
             {
               "title": "Session 2: Portfolio Careers, Precarity & the Future of Work (C1–C2)",
@@ -1167,7 +1167,7 @@
             },
             {
               "title": "Session 8: Gentrification, Displacement & the Right to the City (C1–C2)",
-              "href": "../sessions/c1-c2-speaking-club/c1-c2-08-home-and-living-preferences.html"
+              "href": "../sessions/c1-c2-speaking-club/c1-c2-08-gentrification-displacement-and-the-right-to-the-city.html"
             },
             {
               "title": "Session 9: Minimalism: Philosophy, Aesthetic or Privilege? (C1–C2)",
@@ -1179,11 +1179,11 @@
             },
             {
               "title": "Session 11: Tipping, Service & the Ethics of Hospitality (C1–C2)",
-              "href": "../sessions/c1-c2-speaking-club/c1-c2-11-restaurants-and-social-eating.html"
+              "href": "../sessions/c1-c2-speaking-club/c1-c2-11-tipping-service-and-the-ethics-of-hospitality.html"
             },
             {
               "title": "Session 12: Financialisation, Precarity & the Limits of Advice (C1–C2)",
-              "href": "../sessions/c1-c2-speaking-club/c1-c2-12-money-habits-and-spending-priorities.html"
+              "href": "../sessions/c1-c2-speaking-club/c1-c2-12-financialisation-precarity-and-the-limits-of-advice.html"
             },
             {
               "title": "Session 13: Ethical Fashion & the Contradictions of Capitalism (C1–C2)",
@@ -1191,19 +1191,19 @@
             },
             {
               "title": "Session 14: Climate Adaptation, Vulnerability & Justice (C1–C2)",
-              "href": "../sessions/c1-c2-speaking-club/c1-c2-14-weather-and-lifestyle-choices.html"
+              "href": "../sessions/c1-c2-speaking-club/c1-c2-14-climate-adaptation-vulnerability-and-justice.html"
             },
             {
               "title": "Session 15: Leisure, Productivity & the Instrumentalisation of Play (C1–C2)",
-              "href": "../sessions/c1-c2-speaking-club/c1-c2-15-hobbies-and-personal-growth.html"
+              "href": "../sessions/c1-c2-speaking-club/c1-c2-15-leisure-productivity-and-the-instrumentalisation-of-play.html"
             },
             {
               "title": "Session 16: Elite Sport, Public Money & Private Spectacle (C1–C2)",
-              "href": "../sessions/c1-c2-speaking-club/c1-c2-16-sports-health-and-competition.html"
+              "href": "../sessions/c1-c2-speaking-club/c1-c2-16-elite-sport-public-money-and-private-spectacle.html"
             },
             {
               "title": "Session 17: Urban Freedom, Inequality & the Public Realm (C1–C2)",
-              "href": "../sessions/c1-c2-speaking-club/c1-c2-17-city-life-vs-small-town.html"
+              "href": "../sessions/c1-c2-speaking-club/c1-c2-17-urban-freedom-inequality-and-the-public-realm.html"
             },
             {
               "title": "Session 18: Transport Policy, Behaviour & the Politics of Mobility (C1–C2)",
@@ -1211,7 +1211,7 @@
             },
             {
               "title": "Session 19: Engagement, Autonomy & the Managerial Ideal (C1–C2)",
-              "href": "../sessions/c1-c2-speaking-club/c1-c2-19-job-satisfaction-and-motivation.html"
+              "href": "../sessions/c1-c2-speaking-club/c1-c2-19-engagement-autonomy-and-the-managerial-ideal.html"
             },
             {
               "title": "Session 20: Resilience, Stigma & the Politics of Mental Health (C1–C2)",
@@ -1227,15 +1227,15 @@
             },
             {
               "title": "Session 23: Ethical Consumption, Externalities & Collective Action (C1–C2)",
-              "href": "../sessions/c1-c2-speaking-club/c1-c2-23-shopping-ethics-and-consumer-choices.html"
+              "href": "../sessions/c1-c2-speaking-club/c1-c2-23-ethical-consumption-externalities-and-collective-action.html"
             },
             {
               "title": "Session 24: Rationing, Triage & the Ethics of Care (C1–C2)",
-              "href": "../sessions/c1-c2-speaking-club/c1-c2-24-healthcare-access-and-expectations.html"
+              "href": "../sessions/c1-c2-speaking-club/c1-c2-24-rationing-triage-and-the-ethics-of-care.html"
             },
             {
               "title": "Session 25: Overtourism, Authenticity & the Host Community (C1–C2)",
-              "href": "../sessions/c1-c2-speaking-club/c1-c2-25-travel-mindset-and-cultural-curiosity.html"
+              "href": "../sessions/c1-c2-speaking-club/c1-c2-25-overtourism-authenticity-and-the-host-community.html"
             },
             {
               "title": "Session 26: Boundaries, Assertiveness & the Social Contract (C1–C2)",
@@ -1247,7 +1247,7 @@
             },
             {
               "title": "Session 28: Metacognition, Assessment & the Reproduction of Inequality (C1–C2)",
-              "href": "../sessions/c1-c2-speaking-club/c1-c2-28-learning-styles-and-education-memories.html"
+              "href": "../sessions/c1-c2-speaking-club/c1-c2-28-metacognition-assessment-and-the-reproduction-of-inequality.html"
             },
             {
               "title": "Session 29: Attention Economies, Algorithms & Digital Minimalism (C1–C2)",
@@ -1255,7 +1255,7 @@
             },
             {
               "title": "Session 30: Meaning, Agency & the Limits of Choice (C1–C2)",
-              "href": "../sessions/c1-c2-speaking-club/c1-c2-30-life-reflections-and-future-hopes.html"
+              "href": "../sessions/c1-c2-speaking-club/c1-c2-30-meaning-agency-and-the-limits-of-choice.html"
             }
           ]
         }
@@ -1266,7 +1266,7 @@
           "title": "Impression Management & the Performance of Authenticity",
           "date": "15 March 2027",
           "topic": "Impression Management & the Performance of Authenticity",
-          "url": "sessions/c1-c2-speaking-club/c1-c2-01-introductions-and-first-impressions.html"
+          "url": "sessions/c1-c2-speaking-club/c1-c2-01-impression-management-and-the-performance-of-authenticity.html"
         },
         {
           "id": "c1c2-2",
@@ -1315,7 +1315,7 @@
           "title": "Gentrification, Displacement & the Right to the City",
           "date": "3 May 2027",
           "topic": "Gentrification, Displacement & the Right to the City",
-          "url": "sessions/c1-c2-speaking-club/c1-c2-08-home-and-living-preferences.html"
+          "url": "sessions/c1-c2-speaking-club/c1-c2-08-gentrification-displacement-and-the-right-to-the-city.html"
         },
         {
           "id": "c1c2-9",
@@ -1336,14 +1336,14 @@
           "title": "Tipping, Service & the Ethics of Hospitality",
           "date": "24 May 2027",
           "topic": "Tipping, Service & the Ethics of Hospitality",
-          "url": "sessions/c1-c2-speaking-club/c1-c2-11-restaurants-and-social-eating.html"
+          "url": "sessions/c1-c2-speaking-club/c1-c2-11-tipping-service-and-the-ethics-of-hospitality.html"
         },
         {
           "id": "c1c2-12",
           "title": "Financialisation, Precarity & the Limits of Advice",
           "date": "31 May 2027",
           "topic": "Financialisation, Precarity & the Limits of Advice",
-          "url": "sessions/c1-c2-speaking-club/c1-c2-12-money-habits-and-spending-priorities.html"
+          "url": "sessions/c1-c2-speaking-club/c1-c2-12-financialisation-precarity-and-the-limits-of-advice.html"
         },
         {
           "id": "c1c2-13",
@@ -1357,28 +1357,28 @@
           "title": "Climate Adaptation, Vulnerability & Justice",
           "date": "14 June 2027",
           "topic": "Climate Adaptation, Vulnerability & Justice",
-          "url": "sessions/c1-c2-speaking-club/c1-c2-14-weather-and-lifestyle-choices.html"
+          "url": "sessions/c1-c2-speaking-club/c1-c2-14-climate-adaptation-vulnerability-and-justice.html"
         },
         {
           "id": "c1c2-15",
           "title": "Leisure, Productivity & the Instrumentalisation of Play",
           "date": "21 June 2027",
           "topic": "Leisure, Productivity & the Instrumentalisation of Play",
-          "url": "sessions/c1-c2-speaking-club/c1-c2-15-hobbies-and-personal-growth.html"
+          "url": "sessions/c1-c2-speaking-club/c1-c2-15-leisure-productivity-and-the-instrumentalisation-of-play.html"
         },
         {
           "id": "c1c2-16",
           "title": "Elite Sport, Public Money & Private Spectacle",
           "date": "28 June 2027",
           "topic": "Elite Sport, Public Money & Private Spectacle",
-          "url": "sessions/c1-c2-speaking-club/c1-c2-16-sports-health-and-competition.html"
+          "url": "sessions/c1-c2-speaking-club/c1-c2-16-elite-sport-public-money-and-private-spectacle.html"
         },
         {
           "id": "c1c2-17",
           "title": "Urban Freedom, Inequality & the Public Realm",
           "date": "5 July 2027",
           "topic": "Urban Freedom, Inequality & the Public Realm",
-          "url": "sessions/c1-c2-speaking-club/c1-c2-17-city-life-vs-small-town.html"
+          "url": "sessions/c1-c2-speaking-club/c1-c2-17-urban-freedom-inequality-and-the-public-realm.html"
         },
         {
           "id": "c1c2-18",
@@ -1392,7 +1392,7 @@
           "title": "Engagement, Autonomy & the Managerial Ideal",
           "date": "19 July 2027",
           "topic": "Engagement, Autonomy & the Managerial Ideal",
-          "url": "sessions/c1-c2-speaking-club/c1-c2-19-job-satisfaction-and-motivation.html"
+          "url": "sessions/c1-c2-speaking-club/c1-c2-19-engagement-autonomy-and-the-managerial-ideal.html"
         },
         {
           "id": "c1c2-20",
@@ -1420,21 +1420,21 @@
           "title": "Ethical Consumption, Externalities & Collective Action",
           "date": "16 August 2027",
           "topic": "Ethical Consumption, Externalities & Collective Action",
-          "url": "sessions/c1-c2-speaking-club/c1-c2-23-shopping-ethics-and-consumer-choices.html"
+          "url": "sessions/c1-c2-speaking-club/c1-c2-23-ethical-consumption-externalities-and-collective-action.html"
         },
         {
           "id": "c1c2-24",
           "title": "Rationing, Triage & the Ethics of Care",
           "date": "23 August 2027",
           "topic": "Rationing, Triage & the Ethics of Care",
-          "url": "sessions/c1-c2-speaking-club/c1-c2-24-healthcare-access-and-expectations.html"
+          "url": "sessions/c1-c2-speaking-club/c1-c2-24-rationing-triage-and-the-ethics-of-care.html"
         },
         {
           "id": "c1c2-25",
           "title": "Overtourism, Authenticity & the Host Community",
           "date": "30 August 2027",
           "topic": "Overtourism, Authenticity & the Host Community",
-          "url": "sessions/c1-c2-speaking-club/c1-c2-25-travel-mindset-and-cultural-curiosity.html"
+          "url": "sessions/c1-c2-speaking-club/c1-c2-25-overtourism-authenticity-and-the-host-community.html"
         },
         {
           "id": "c1c2-26",
@@ -1455,7 +1455,7 @@
           "title": "Metacognition, Assessment & the Reproduction of Inequality",
           "date": "20 September 2027",
           "topic": "Metacognition, Assessment & the Reproduction of Inequality",
-          "url": "sessions/c1-c2-speaking-club/c1-c2-28-learning-styles-and-education-memories.html"
+          "url": "sessions/c1-c2-speaking-club/c1-c2-28-metacognition-assessment-and-the-reproduction-of-inequality.html"
         },
         {
           "id": "c1c2-29",
@@ -1469,7 +1469,7 @@
           "title": "Meaning, Agency & the Limits of Choice",
           "date": "4 October 2027",
           "topic": "Meaning, Agency & the Limits of Choice",
-          "url": "sessions/c1-c2-speaking-club/c1-c2-30-life-reflections-and-future-hopes.html"
+          "url": "sessions/c1-c2-speaking-club/c1-c2-30-meaning-agency-and-the-limits-of-choice.html"
         }
       ]
     },
