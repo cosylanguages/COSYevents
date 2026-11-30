@@ -189,7 +189,7 @@ The last session of the course, so the language looks backwards and forwards: wh
 
 **By the end:** you can tell a friend your plan and ask about their plan.
 
-**Grammar focus (target):** Would like + noun; polite requests — e.g. I would like a fresh start, please. Would you like to hear my plan?
+**Grammar focus (target):** Would like + noun; polite requests — e.g. I would like a new job, please. Would you like to hear my plan?
 
 **Pronunciation:** Stress practice: yeer, chayn, hohm. Say each word, then use it in a sentence.
 
