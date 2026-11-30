@@ -582,6 +582,7 @@ function round1(s, cfg) {
   const items = s.words.map(w => `              <div class="vocab-item">
                 <span class="vocab-word">${esc(w[0])} ${sayBtn(w[0])}</span>
                 <span class="vocab-cue">${esc(w[1])}</span>
+                <span class="vocab-def">${esc(w[4])}</span>
                 <span class="vocab-pron">${esc(w[2])}</span>
               </div>`).join('\n');
   const prompts = roundItems(s, cfg, 1);
