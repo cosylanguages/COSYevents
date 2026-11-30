@@ -276,7 +276,9 @@
     ['Karaoke Club', 'karaoke-club.html'],
     ['Long Reads', 'long-reads.html'],
     ['Basic Speaking Club', 'basic-speaking-club.html'],
-    ['Intermediate Speaking Club', 'intermediate-speaking-club.html'],
+    ['A2 Speaking Club', 'a2-speaking-club.html'],
+    ['B1–B2 Speaking Club', 'b1-b2-speaking-club.html'],
+    ['C1–C2 Speaking Club', 'c1-c2-speaking-club.html'],
   ];
 
   var nav = document.getElementById('cosy-nav');
