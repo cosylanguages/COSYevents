@@ -706,20 +706,34 @@ ${rows}
           </section>`;
 }
 
-function contentHtml(s, cfg) {
-  const skills = (ROUND_SKILLS[cfg.key] || []).map((x, i) => `<li><strong>Round ${i + 1}:</strong> ${esc(x)}</li>`).join('');
-  const script = (HOST_SCRIPTS[cfg.key] || []).map((x, i) => `<li><strong>Round ${i + 1}:</strong> ${esc(x)}</li>`).join('');
-  return `        <details class="run-sheet">
-          <summary>▶ Run this session without a teacher (click to open)</summary>
-          <div class="run-sheet-body">
-            <p><strong>Before you start.</strong> Choose a host and a timekeeper. Check your mic, camera (optional), chat and breakout rooms. Agree: English only, help each other, no interrupting, keep time, you can pass, share only what you are comfortable with. The host invites each person to speak, quieter voices first. Pair a more confident speaker with a quieter speaker, and rotate partners each round. The timekeeper gives a one-minute warning.</p>
+function runSheetBody(cfg, skills, script) {
+  if (cfg.key === 'A0-A1') {
+    return `<p><strong>Before you start.</strong> Choose a host. Choose a timekeeper. Check your mic and chat. Speak English. Help each other. Do not interrupt. You can pass. Share only what you want.</p>
+            <p><strong>If you are online.</strong> Work in pairs. Use breakout rooms. 3 people: A and B speak, C listens and times, then swap. 4 people: two pairs. 6–10 people: rooms of 2. Alone: record a voice note. Camera off: type in the chat. Mute when you are not speaking.</p>
+            <p><strong>If you get stuck.</strong> <em>Can you repeat that? · What does … mean? · How do you say …? · Can you speak more slowly? · I don't understand.</em></p>
+            <p><strong>Round map and skills.</strong></p>
+            <ul>${skills}</ul>
+            <p><strong>Host script.</strong> The host reads the round goal. The host starts the timer. The host brings everyone back. <strong>Grammar challenge:</strong> use the target structure two times in Round 2 or Round 5.</p>
+            <ul>${script}</ul>
+            <p><strong>At the end.</strong> Do the self-check. Each person says two good things and one wish. Write one word, one sentence and one question for next time. Choose a new host.</p>`;
+  }
+  return `<p><strong>Before you start.</strong> Choose a host and a timekeeper. Check your mic, camera (optional), chat and breakout rooms. Agree: English only, help each other, no interrupting, keep time, you can pass, share only what you are comfortable with. The host invites each person to speak, quieter voices first. Pair a more confident speaker with a quieter speaker, and rotate partners each round. The timekeeper gives a one-minute warning.</p>
             <p><strong>If you are online.</strong> Use breakout rooms of 2. Platforms: Zoom Breakout Rooms · Teams Rooms · Meet Breakout rooms. With 3 people, C observes and times, then swap. With 4, make two pairs. With 6–10, make 3–5 rooms of 2; the host visits one room and the timekeeper keeps the main timer. With 10+, split into two groups, each with a host and a timekeeper; compare one idea at the end. If you cannot create breakout rooms, use the main room: one pair speaks, the others listen and note one sentence, then swap. If you are alone, record a voice note or use the chat, then join another room. If your camera is off, type your answer in the chat or describe instead of showing. Vote in the poll or type A/B/C in the chat — do not move around. Camera optional; mute when not speaking. Type HOST in the chat if your room needs help. Do not record without everyone's consent. Use captions if available.</p>
             <p><strong>Repair kit.</strong> Use these when you get stuck: <em>Can you repeat that? · What does … mean? · How do you say …? · Can you speak more slowly? · I don't understand.</em></p>
             <p><strong>Round map and skills.</strong></p>
             <ul>${skills}</ul>
             <p><strong>Host script.</strong> The host reads the round goal, starts the timer, and brings everyone back. <strong>Grammar challenge:</strong> use the target structure at least twice in Round 2 or Round 5.</p>
             <ul>${script}</ul>
-            <p><strong>At the end.</strong> Do the self-check. Then each person gives <strong>two stars and a wish</strong>: two things they did well and one thing they will try next time. Keep a notebook: one word, one sentence and one question for next time. Choose a different host for the next session.</p>
+            <p><strong>At the end.</strong> Do the self-check. Then each person gives <strong>two stars and a wish</strong>: two things they did well and one thing they will try next time. Keep a notebook: one word, one sentence and one question for next time. Choose a different host for the next session.</p>`;
+}
+
+function contentHtml(s, cfg) {
+  const skills = (ROUND_SKILLS[cfg.key] || []).map((x, i) => `<li><strong>Round ${i + 1}:</strong> ${esc(x)}</li>`).join('');
+  const script = (HOST_SCRIPTS[cfg.key] || []).map((x, i) => `<li><strong>Round ${i + 1}:</strong> ${esc(x)}</li>`).join('');
+  return `        <details class="run-sheet">
+          <summary>▶ Run this session without a teacher (click to open)</summary>
+          <div class="run-sheet-body">
+            ${runSheetBody(cfg, skills, script)}
           </div>
         </details>
 
