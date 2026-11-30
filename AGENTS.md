@@ -269,6 +269,20 @@ Showing "6 of 10 seats free" means keeping that number true after every session,
 which is exactly how the old hand-written banner went stale; render them only
 alongside a live source.
 
+## Past events archive
+
+`past-events/index.html` renders its cards from
+`shared/calendar-data/past-events.json` between the `cosy-archive` markers:
+`node scripts/build_past_events.js`, with `--check` in `npm test`. The page had
+three hand-written cards against eighteen archived sessions, so the search box
+searched almost nothing.
+
+Cards take their `data-cms-id` from the event id (`h3-evt-2025-001`) instead of
+the positional keys the stamper assigns, so adding a session never renumbers
+the others. Ids must be unique; the build fails rather than emit two cards that
+edit as one. Finished calendar events arrive here through
+`scripts/prune_past_events.py`.
+
 ## Method page
 
 `how-we-teach.html` states the pedagogy the decks already implement: one
