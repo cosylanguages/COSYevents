@@ -192,9 +192,10 @@ also names any target word its prompt would otherwise miss, so every round stays
 vocabulary-driven. After either change, run `node scripts/stamp_cms_ids.js` and
 `npm test`. `npm test` also runs `scripts/check_cinema_vocabulary.js`, which
 keeps the rendered vocabulary grid in sync with `data/cinema-vocabulary.json`.
-Do not run `scripts/verify_cinema_scripts.py` without the script cache in
-`/tmp/cinema-scripts`: it downgrades `source: "script"` to `source: "context"`
-and strips the quoted examples when it cannot verify them.
+`scripts/verify_cinema_scripts.py` now skips a film when its cached script is
+missing, so it no longer downgrades verified units. It still rewrites units for
+films whose scripts are cached, so review `data/cinema-vocabulary.json` before
+committing.
 
 ## Speaking-club decks
 
