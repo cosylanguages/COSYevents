@@ -77,7 +77,7 @@ body.theme-cinema {
 .clapper-meta-label {
   display: block;
   font-size: 0.6rem;
-  color: #BA7517;
+  color: #A5650F;
   font-weight: 700;
   letter-spacing: 0.05em;
   margin-bottom: 0.15rem;
@@ -127,7 +127,7 @@ body.theme-cinema {
 .cinema-slate-box h3,
 .cinema-slate-box .box-title {
   font-family: var(--cosy-font-serif, 'Fraunces', Georgia, serif), serif;
-  color: #BA7517;
+  color: #A5650F;
   margin-top: 0;
   margin-bottom: 1rem;
   display: flex;
@@ -151,7 +151,7 @@ body.theme-cinema {
   flex-direction: column;
 }
 .cinema-slate-item strong {
-  color: #BA7517;
+  color: #A5650F;
   font-weight: 700;
   margin-bottom: 0.25rem;
   font-size: 0.75rem;

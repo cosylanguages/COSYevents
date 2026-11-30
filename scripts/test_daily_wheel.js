@@ -110,7 +110,9 @@ for (const w of WHEELS) {
     assert(html.includes(`data-daily-wheel="${w.id}"`), `${w.page}: must mount the ${w.id} wheel`);
     assert(html.includes('data-src="data/wheels/'), `${w.page}: must point at its data file`);
     assert(html.includes('shared/js/daily-wheel.js'), `${w.page}: must load the wheel component`);
-    assert(new RegExp(`<header class="club-hero">[\\s\\S]*?data-daily-wheel="${w.id}"[\\s\\S]*?</header>`).test(html),
+    // The hero is a <header> on pages where it is the only banner and a
+    // <section> where the page also has a site header, so accept both.
+    assert(new RegExp(`<(?:header|section) class="club-hero[^"]*"[^>]*>[\\s\\S]*?data-daily-wheel="${w.id}"[\\s\\S]*?</(?:header|section)>`).test(html),
         `${w.page}: the wheel must sit inside the club hero`);
     assert(html.includes('data-chrome="compact"'), `${w.page}: hero wheel uses the compact card`);
 }

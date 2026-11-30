@@ -132,7 +132,7 @@
         var style = document.createElement('style');
         style.id = 'dw-styles';
         style.textContent = [
-            '.dw{--dw-surface:#FAF7F2;--dw-surface-2:#fff;--dw-border:#e5e0d8;--dw-card:#fff;--dw-ink:#2a2a2a;--dw-muted:#6b6560;--dw-chip:#F4EFE7;--dw-chip-ink:#4a443e;--dw-accent:#993556;--dw-machine-1:#fff;--dw-machine-2:#f4efe7;--dw-machine-shadow:0 14px 30px rgba(0,0,0,.07);--dw-machine-glow:rgba(255,255,255,.5);--dw-window:#26221f;--dw-rel-ant:#087a80;background:var(--dw-surface);border:1px solid var(--dw-border);border-radius:28px;padding:2rem;margin:0 0 2.5rem;color:var(--dw-ink);}',
+            '.dw{--dw-surface:#FAF7F2;--dw-surface-2:#fff;--dw-border:#e5e0d8;--dw-card:#fff;--dw-ink:#2a2a2a;--dw-muted:#5c5957;--dw-chip:#F4EFE7;--dw-chip-ink:#4a443e;--dw-accent:#993556;--dw-machine-1:#fff;--dw-machine-2:#f4efe7;--dw-machine-shadow:0 14px 30px rgba(0,0,0,.07);--dw-machine-glow:rgba(255,255,255,.5);--dw-window:#26221f;--dw-rel-ant:#087a80;background:var(--dw-surface);border:1px solid var(--dw-border);border-radius:28px;padding:2rem;margin:0 0 2.5rem;color:var(--dw-ink);}',
             'html[data-theme="dark"] .dw,body.theme-dark .dw{--dw-surface:#151e19;--dw-surface-2:#22302a;--dw-border:#33463d;--dw-card:#1c2621;--dw-ink:#e4f3ef;--dw-muted:#a3b8ad;--dw-chip:#22302a;--dw-chip-ink:#d9ece4;--dw-accent:#f2aec2;--dw-machine-1:#1d2621;--dw-machine-2:#151c18;--dw-machine-shadow:0 14px 30px rgba(0,0,0,.35);--dw-machine-glow:rgba(255,255,255,.07);--dw-window:#0f1612;--dw-rel-ant:#3fd6ce;}',
             '.dw--embed{padding:1.5rem;}',
             '.dw-head h2{margin:0 0 .35rem;font-family:"Playfair Display",serif;font-size:1.5rem;}',
@@ -299,7 +299,7 @@
                     '<div class="dw-window" aria-hidden="true">' +
                         '<span class="dw-window-text is-idle">PULL</span>' +
                     '</div>' +
-                    '<button type="button" class="dw-lever" aria-label="Pull the lever for a random prompt">' +
+                    '<button type="button" class="dw-lever" aria-label="SPIN: pull the lever for a random prompt">' +
                         '<span class="dw-lever-pivot" aria-hidden="true">' +
                             '<span class="dw-lever-arm" aria-hidden="true">' +
                                 '<span class="dw-lever-knob" aria-hidden="true">SPIN</span>' +

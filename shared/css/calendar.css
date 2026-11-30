@@ -286,8 +286,11 @@
   background-color: var(--cosy-bg, #fdfcf8);
 }
 
+/* Adjacent-month dates are dimmed by colour, not opacity: 0.4 opacity put them
+   at 1.84:1, which a low-vision reader cannot resolve at all. */
 .day-cell.other-month .day-number {
-  opacity: 0.4;
+  color: #6f6c68;
+  opacity: 1;
 }
 
 .day-cell.today {

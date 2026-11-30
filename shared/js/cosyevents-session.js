@@ -543,7 +543,8 @@
     var clubsLabel = t('clubs');
 
     var html =
-      '<header class="ce-session-nav">' +
+      // A second <header> is a duplicate banner landmark; this bar is navigation.
+      '<nav class="ce-session-nav" aria-label="' + pageLang.toUpperCase() + ' session navigation">' +
         '<a class="ce-nav-brand" href="' + root + 'index.html">' +
           '<img src="' + root + 'shared/images/logo-96.png" alt="COSYlanguages logo" />' +
           '<span>COSYevents</span>' +
@@ -571,7 +572,7 @@
           '<div class="ce-nav-right-switcher" data-ce-lang-switcher></div>' +
           '<button class="ce-theme-btn" type="button" data-cosy-theme-toggle aria-label="Switch theme"></button>' +
         '</div>' +
-      '</header>';
+      '</nav>';
 
     nav.innerHTML = html;
 

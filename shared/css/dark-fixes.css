@@ -238,3 +238,162 @@ body.theme-dark .club-tag[style*="EFFCFB" i] {
   background: rgba(111, 209, 180, 0.16) !important;
   border-color: rgba(111, 209, 180, 0.28) !important;
 }
+
+/* .cta-section paints an ink panel; --ink flips to a light ink in dark mode, so
+   the panel became near-white with white text. Keep the panel a dark fill. */
+html[data-theme="dark"] .cta-section,
+body.theme-dark .cta-section {
+  background: #0A3B3D;
+}
+
+/* ── Inline inks inside cards that are dark in both themes ────────────────
+   These cards (club history rows, film slates, wonder panels, ledgers) hold
+   inline colours picked for a white card. The card never turns light, so in
+   dark mode the ink has to be re-pointed per container rather than globally:
+   the same hex is correct on a white card elsewhere on the site. */
+html[data-theme="dark"] .history-session [style*="color: #1A7A4A" i],
+html[data-theme="dark"] .history-session [style*="color:#1A7A4A" i],
+html[data-theme="dark"] .life-balance-card [style*="color: #1A7A4A" i],
+html[data-theme="dark"] .life-balance-card [style*="color:#1A7A4A" i],
+body.theme-dark .history-session [style*="color: #1A7A4A" i],
+body.theme-dark .life-balance-card [style*="color: #1A7A4A" i] {
+  color: #2CCE7D !important;
+}
+
+/* .club-tag chips in those rows keep their mint fill inline, which the rule
+   above turns dark; the label keeps the level colour but lightened. */
+html[data-theme="dark"] .history-session .club-tag[style*="color" i],
+body.theme-dark .history-session .club-tag[style*="color" i] {
+  border-color: currentColor !important;
+}
+
+html[data-theme="dark"] .history-session [style*="color: #C0392B" i],
+html[data-theme="dark"] .history-session [style*="color:#C0392B" i],
+html[data-theme="dark"] .life-balance-card [style*="color: #C0392B" i],
+html[data-theme="dark"] .life-balance-card [style*="color:#C0392B" i],
+body.theme-dark .history-session [style*="color: #C0392B" i],
+body.theme-dark .life-balance-card [style*="color: #C0392B" i] {
+  color: #E9A39C !important;
+}
+
+html[data-theme="dark"] .history-session [style*="color: #7A1C1C" i],
+html[data-theme="dark"] .history-session [style*="color:#7A1C1C" i],
+html[data-theme="dark"] .quotes-card [style*="color: #7A1C1C" i],
+html[data-theme="dark"] .quotes-card [style*="color:#7A1C1C" i],
+html[data-theme="dark"] .parlor-ledger [style*="color: #7A1C1C" i],
+html[data-theme="dark"] .parlor-ledger [style*="color:#7A1C1C" i],
+body.theme-dark .history-session [style*="color: #7A1C1C" i],
+body.theme-dark .quotes-card [style*="color: #7A1C1C" i],
+body.theme-dark .parlor-ledger [style*="color: #7A1C1C" i] {
+  color: #E9A1A1 !important;
+}
+
+html[data-theme="dark"] .history-session [style*="color: #3F2B96" i],
+html[data-theme="dark"] .history-session [style*="color:#3F2B96" i],
+html[data-theme="dark"] .wonder-about-card [style*="color: #3F2B96" i],
+html[data-theme="dark"] .wonder-about-card [style*="color:#3F2B96" i],
+html[data-theme="dark"] .wonder-about-card [style*="color: #1F104D" i],
+html[data-theme="dark"] .wonder-about-card [style*="color:#1F104D" i],
+body.theme-dark .history-session [style*="color: #3F2B96" i],
+body.theme-dark .wonder-about-card [style*="color: #3F2B96" i],
+body.theme-dark .wonder-about-card [style*="color: #1F104D" i] {
+  color: #B9AEE8 !important;
+}
+
+html[data-theme="dark"] .periodic-element [style*="color: #0F6E56" i],
+html[data-theme="dark"] .periodic-element [style*="color:#0F6E56" i],
+body.theme-dark .periodic-element [style*="color: #0F6E56" i],
+body.theme-dark .periodic-element [style*="color:#0F6E56" i] {
+  color: #1CCDA0 !important;
+}
+
+html[data-theme="dark"] .auth-card [style*="color: #3C6344" i],
+html[data-theme="dark"] .auth-card [style*="color:#3C6344" i],
+html[data-theme="dark"] .daily-spotlight-card [style*="color: #3C6344" i],
+html[data-theme="dark"] .daily-spotlight-card [style*="color:#3C6344" i],
+html[data-theme="dark"] .daily-spotlights-container [style*="color: #3C6344" i],
+html[data-theme="dark"] .daily-spotlights-container [style*="color:#3C6344" i],
+body.theme-dark .auth-card [style*="color: #3C6344" i],
+body.theme-dark .daily-spotlight-card [style*="color: #3C6344" i],
+body.theme-dark .daily-spotlights-container [style*="color: #3C6344" i] {
+  color: #94BE9D !important;
+}
+
+html[data-theme="dark"] .life-balance-footer [style*="color: #4F46E5" i],
+html[data-theme="dark"] .life-balance-card [style*="color: #4F46E5" i],
+html[data-theme="dark"] .life-balance-view,
+body.theme-dark .life-balance-footer [style*="color: #4F46E5" i],
+body.theme-dark .life-balance-card [style*="color: #4F46E5" i],
+body.theme-dark .life-balance-view {
+  color: #B2AEF4 !important;
+}
+
+/* Muted body ink inside the dark history rows (the --muted token stays light-mode
+   grey, which is unreadable on #2A322B). */
+html[data-theme="dark"] .history-session,
+body.theme-dark .history-session {
+  --muted: rgba(232, 240, 233, 0.88);
+}
+
+/* Adjacent-month calendar dates: readable grey in light mode, too dark here. */
+html[data-theme="dark"] .day-cell.other-month .day-number,
+body.theme-dark .day-cell.other-month .day-number {
+  color: #B6B4B1;
+}
+
+/* Studio's teal text and save button sit on dark surfaces in dark mode. */
+html[data-theme="dark"] .sidebar-add-card-btn,
+html[data-theme="dark"] .center-tab-btn.is-active,
+body.theme-dark .sidebar-add-card-btn,
+body.theme-dark .center-tab-btn.is-active {
+  color: #6FD3D8;
+}
+
+/* Remaining links inside the dark club history rows and wonder cards. */
+html[data-theme="dark"] .history-session [style*="color: #993556" i],
+html[data-theme="dark"] .history-session [style*="color:#993556" i],
+html[data-theme="dark"] .history-session [style*="color: #3B6D11" i],
+html[data-theme="dark"] .history-session [style*="color:#3B6D11" i],
+html[data-theme="dark"] .history-session [style*="color: #A5650F" i],
+html[data-theme="dark"] .history-session [style*="color:#A5650F" i],
+html[data-theme="dark"] .history-session [style*="color: #087A80" i],
+html[data-theme="dark"] .history-session [style*="color:#087A80" i],
+body.theme-dark .history-session [style*="color: #993556" i],
+body.theme-dark .history-session [style*="color: #3B6D11" i],
+body.theme-dark .history-session [style*="color: #A5650F" i],
+body.theme-dark .history-session [style*="color: #087A80" i] {
+  color: #E8F5F6 !important;
+}
+
+/* These inks come from CSS, not inline, so the containers are targeted. */
+html[data-theme="dark"] .wonder-card-draft-tag,
+body.theme-dark .wonder-card-draft-tag { color: #0CB3BC; }
+
+html[data-theme="dark"] .elem-symbol,
+body.theme-dark .elem-symbol { color: #19B990; }
+
+html[data-theme="dark"] .explore-card-cta,
+html[data-theme="dark"] .daily-spotlights-tag,
+html[data-theme="dark"] .daily-spotlight-card span,
+html[data-theme="dark"] .auth-btn-secondary,
+html[data-theme="dark"] .auth-back-link,
+body.theme-dark .explore-card-cta,
+body.theme-dark .daily-spotlights-tag,
+body.theme-dark .daily-spotlight-card span,
+body.theme-dark .auth-btn-secondary,
+body.theme-dark .auth-back-link { color: #7AAE84; }
+
+html[data-theme="dark"] .parlor-ledger span,
+body.theme-dark .parlor-ledger span { color: #E48A8A; }
+
+/* Home footer link ink is a sage chosen for the light page. */
+html[data-theme="dark"] .past-events-footer-link a,
+body.theme-dark .past-events-footer-link a { color: #7AAE84; }
+
+/* Celebration cards carry a gold link that also sits on the dark row. */
+html[data-theme="dark"] .celebrate-card-view,
+body.theme-dark .celebrate-card-view { color: #E88E15; }
+
+/* The localized homepages put the card CTA in a footer span, not the anchor. */
+html[data-theme="dark"] .explore-card-footer span,
+body.theme-dark .explore-card-footer span { color: #7AAE84; }

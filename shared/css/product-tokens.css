@@ -92,6 +92,15 @@
 
 .cosy-ecosystem-strip.cosy-ecosystem-strip {
     --cosy-strip-bg: var(--cosy-signal-800);
+    /* The vendored accent follows --cosy-color-lamp, a 4.42:1 gold on this
+       background. One step lighter clears 4.5:1 for the 11.5px bold label. */
+    --cosy-strip-accent: #EDCB75;
+}
+
+/* The vendored rule dims this label to 0.95 opacity, which drops the gold to
+   4.43:1 on the strip. The dimming buys nothing visually, so it goes. */
+.cosy-ecosystem-strip .cosy-strip-brand {
+    opacity: 1;
 }
 
 html[data-theme="dark"] .cosy-ecosystem-strip.cosy-ecosystem-strip,

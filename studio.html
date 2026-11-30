@@ -25,8 +25,8 @@
   <header class="studio-header">
     <div class="studio-header-left">
       <a class="studio-brand" href="index.html" title="Back to COSYevents Hub">
-        <span class="studio-brand-icon">🎭</span>
-        <span>COSYevents <span class="studio-brand-tag">Studio</span></span>
+        <span class="studio-brand-icon" aria-hidden="true">🎭</span>
+        <h1 class="studio-brand-title">COSYevents <span class="studio-brand-tag">Studio</span></h1>
       </a>
       <span class="studio-header-sep" aria-hidden="true"></span>
       <nav class="studio-crumbs" aria-label="Current session">
@@ -131,7 +131,7 @@
   </header>
 
   <!-- Lock Notice Banner for non-founders -->
-  <div id="lock-banner" class="lock-banner" hidden>
+  <div id="lock-banner" class="lock-banner" role="region" aria-label="Studio access notice" hidden>
     <div class="lock-banner-text">
       <span>🔒</span>
       <span><strong>Founder Mode Required:</strong> Only founders can create, edit, modify, or save sessions. Studio is in read-only mode.</span>

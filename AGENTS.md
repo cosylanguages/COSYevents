@@ -180,6 +180,12 @@ answer 200, which `check_links.js` cannot see because it reads the files on disk
 It needs network access and paces requests, since GitHub Pages answers 503 under
 a fast crawl, so it is not in CI.
 
+Landmarks: a page has one `<header>` banner. Page-level heroes that co-exist with
+a site header are `<section aria-labelledby>` pointing at the hero `h1`, and the
+injected session bar is a `<nav aria-label>` rather than a second `<header>`.
+`studio.html` carries its `h1` as the brand wordmark, styled by `.studio-brand-title`
+so the type does not move.
+
 Heading order is guarded but not yet fixed: `check_heading_order.js` compares each
 page against `reports/heading-order-baseline.json` (1203 skipped levels across 728
 pages) and fails when a page gets worse or a new page arrives with the defect.
@@ -193,6 +199,28 @@ against the element's own background. It needs a browser (set `CHROMIUM_PATH`
 for a system Chromium) and a served copy of the site (`AUDIT_BASE`), so it is
 not in CI. Run it after any palette change; it is what found the dark-mode
 fill/ink mismatches that token checks cannot see.
+
+The audit walks up to the first painted ancestor and composites translucent
+layers, so it reads the colour that is actually behind the glyph, not the one the
+rule declares. Two exemptions keep the report honest: inactive controls
+(`[disabled]`, `[aria-disabled="true"]`) fade their label by design and are exempt
+from WCAG 1.4.3, and punctuation-only crumbs (`/`, `·`) are separators rather
+than content. When a finding appears, the printed `in=` value names the painted
+ancestor to scope the fix to, which is how the dark club rows and the celebration
+cards were fixed without touching the same hex on white cards.
+
+Inline inks are the recurring dark-mode trap. A page can carry
+`style="color: #3F2B96"` on a card that turns dark, and no token remap reaches it.
+Those are fixed per container in `shared/css/dark-fixes.css` (`.history-session`,
+`.quotes-card`, `.parlor-ledger`, `.explore-card-footer`, …) rather than by hex,
+because the same hex is correct on a white card elsewhere. The card variant rule
+for `.club-card-*` gradients lives in `shared/css/sessions.css`; a page must not
+re-declare the base `.club-card` inline or the gradient variants stop applying and
+the white title lands on a white card.
+
+Fills that carry white text start at step 800: `--cosy-event-accent` (#087A80) is
+4.16:1 with white and was used for `.ce-slide-tab.active` and studio's save
+button before this was checked.
 
 Semantic greens are allowed and must stay: `#0f6b35`/`#25d366` for WhatsApp,
 greens for success and correct-answer states.

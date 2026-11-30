@@ -4483,7 +4483,7 @@ vim-choice { margin-bottom: 1.5rem; }
 .clapper-meta-label {
   display: block;
   font-size: 0.6rem;
-  color: #8A5200; /* Slate-gold label */
+  color: #D89A3F; /* Slate-gold label; the darker gold was 2.8:1 on the slate */
   font-weight: 700;
   letter-spacing: 0.05em;
   margin-bottom: 0.15rem;
@@ -4523,7 +4523,7 @@ vim-choice { margin-bottom: 1.5rem; }
 }
 
 .clapper-pass-label {
-  color: #BA7517;
+  color: #D89A3F;
   letter-spacing: 0.05em;
   text-transform: uppercase;
   font-weight: 700;
@@ -4571,9 +4571,13 @@ vim-choice { margin-bottom: 1.5rem; }
 }
 
 .cinema-slate-box h3,
+/* Gold on the slate must beat the inline #A5650F that films pages carry for
+   their white cards, otherwise the label drops to 3.9:1. */
+.cinema-slate-box .box-title,
+.cinema-slate-item strong {color: #D89A3F !important;}
 .cinema-slate-box .box-title {
   font-family: var(--cosy-font-serif, 'Fraunces', Georgia, serif), serif;
-  color: #BA7517; /* Accent gold */
+  color: #D89A3F; /* Accent gold, light enough for the slate */
   margin-top: 0;
   margin-bottom: 1rem;
   display: flex;
@@ -4600,7 +4604,7 @@ vim-choice { margin-bottom: 1.5rem; }
 }
 
 .cinema-slate-item strong {
-  color: #BA7517;
+  color: #D89A3F;
   font-weight: 700;
   margin-bottom: 0.25rem;
   font-size: 0.75rem;
@@ -5761,6 +5765,21 @@ html[data-theme="dark"] .debate-duel-item span {
   height: 100%;
 }
 
+/* Archived films on cinema-club.html carry both classes. The generic white
+   card background erased the slate and left every cream title, description and
+   "Admit One" link at 1.05:1 - effectively invisible - while its !important
+   padding also cut the clapper strip short. */
+.history-session.cinema-clapperboard-card {
+  background: #1c140e !important;
+  border-color: #3D2B1F !important;
+  border-radius: 12px !important;
+  padding: 0 !important;
+}
+
+.history-session.cinema-clapperboard-card:hover {
+  border-color: #FAF7F2 !important;
+}
+
 /* Filtering must beat the !important display above; setting style.display from JS cannot. */
 .history-session.is-filtered-out,
 .pinned-challenges-section.is-filtered-out {
@@ -6130,42 +6149,6 @@ body.theme-dark .session-jump-link.active {
   text-align: right;
 }
 
-.club-card-science {
-  background: linear-gradient(135deg, #0F6E56, #073b2d);
-  color: white;
-}
-.club-card-celebrate {
-  background: linear-gradient(135deg, #BA7517, #5c390b);
-  color: white;
-}
-.club-card-quotes {
-  background: linear-gradient(135deg, #5D4037, #3E2723);
-  color: white;
-}
-.club-card-mind {
-  background: linear-gradient(135deg, #993556, #4d1a2b);
-  color: white;
-}
-.club-card-life {
-  background: linear-gradient(135deg, #3B6D11, #1d3608);
-  color: white;
-}
-.club-card-debate {
-  background: linear-gradient(135deg, #0B4749, #4d1e0f);
-  color: white;
-}
-.club-card-wonder {
-  background: linear-gradient(135deg, #087A80, #0B4749);
-  color: white;
-}
-.club-card-ifyouwere {
-  background: linear-gradient(135deg, #4F46E5, #1e1b4b);
-  color: white;
-}
-.club-card-longreads {
-  background: linear-gradient(135deg, #7A1C1C, #3E0F0F);
-  color: white;
-}
 .club-tag-on-dark {
   background: rgba(255,255,255,0.15);
   color: white;
@@ -6244,7 +6227,7 @@ body.theme-dark .session-jump-link.active {
   margin-bottom: 0.25rem;
   font-weight: 700;
 }
-.guide-tag-gold { color: #BA7517; }
+.guide-tag-gold { color: #A5650F; } /* 4.66:1 on the white guide card */
 .guide-tag-rose { color: #993556; }
 .guide-tag-teal { color: #0F6E56; }
 .guide-card-p {
@@ -6345,6 +6328,93 @@ body.theme-dark .session-jump-link.active {
 .club-meta { display: flex; flex-wrap: wrap; gap: 0.4rem; margin-bottom: 1rem; }
 .club-tag { font-size: 0.7rem; padding: 0.2rem 0.5rem; border-radius: 6px; font-weight: 700; border: 1px solid; text-transform: uppercase; letter-spacing: 0.03em; }
 .club-desc { font-size: 0.88rem; color: var(--muted); line-height: 1.6; margin-bottom: 1rem; flex-grow: 1; }
+
+.club-card-basic {
+  background: linear-gradient(135deg, #0F6E56, #0A5F63);
+  color: white;
+}
+.club-card-science {
+  background: linear-gradient(135deg, #0F6E56, #073b2d);
+  color: white;
+}
+.club-card-celebrate {
+  background: linear-gradient(135deg, #BA7517, #5c390b);
+  color: white;
+}
+.club-card-quotes {
+  background: linear-gradient(135deg, #5D4037, #3E2723);
+  color: white;
+}
+.club-card-mind {
+  background: linear-gradient(135deg, #993556, #4d1a2b);
+  color: white;
+}
+.club-card-life {
+  background: linear-gradient(135deg, #3B6D11, #1d3608);
+  color: white;
+}
+.club-card-debate {
+  background: linear-gradient(135deg, #0B4749, #4d1e0f);
+  color: white;
+}
+.club-card-wonder {
+  background: linear-gradient(135deg, #087A80, #0B4749);
+  color: white;
+}
+.club-card-ifyouwere {
+  background: linear-gradient(135deg, #4F46E5, #1e1b4b);
+  color: white;
+}
+.club-card-longreads {
+  background: linear-gradient(135deg, #7A1C1C, #3E0F0F);
+  color: white;
+}
+
+/* These cards are dark, so --muted (their description ink) has to turn light;
+   the variants used to sit above the .club-card base rule, which reset their
+   gradient to the warm-white card and left white titles on a white card. */
+.club-card-basic,
+.club-card-inter,
+.club-card-science,
+.club-card-celebrate,
+.club-card-quotes,
+.club-card-mind,
+.club-card-life,
+.club-card-debate,
+.club-card-wonder,
+.club-card-ifyouwere,
+.club-card-longreads {
+  --muted: rgba(255, 255, 255, 0.85);
+}
+
+/* Same reason: the teal .club-link is invisible on these fills. */
+.club-card-basic .club-link,
+.club-card-inter .club-link,
+.club-card-science .club-link,
+.club-card-celebrate .club-link,
+.club-card-quotes .club-link,
+.club-card-mind .club-link,
+.club-card-life .club-link,
+.club-card-debate .club-link,
+.club-card-wonder .club-link,
+.club-card-ifyouwere .club-link,
+.club-card-longreads .club-link {
+  color: #ffffff;
+}
+.club-card-basic .club-link:hover,
+.club-card-inter .club-link:hover,
+.club-card-science .club-link:hover,
+.club-card-celebrate .club-link:hover,
+.club-card-quotes .club-link:hover,
+.club-card-mind .club-link:hover,
+.club-card-life .club-link:hover,
+.club-card-debate .club-link:hover,
+.club-card-wonder .club-link:hover,
+.club-card-ifyouwere .club-link:hover,
+.club-card-longreads .club-link:hover {
+  color: #E8F5F6;
+}
+
 
 /* Keyword tags */
 .keyword-tag {
@@ -6627,8 +6697,9 @@ body.theme-dark .session-jump-link.active {
 }
 
 .ce-slide-tab.active {
-  background: var(--cosy-event-accent, #087A80);
-  border-color: var(--cosy-event-accent, #087A80);
+  /* White label, so the fill starts at step 800: 4.2:1 was too close to call. */
+  background: var(--cosy-signal-800, #0A5F63);
+  border-color: var(--cosy-signal-800, #0A5F63);
   color: #ffffff;
   font-weight: 700;
 }

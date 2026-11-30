@@ -12,9 +12,12 @@
  * change. By default it walks every top-level page; pass page paths to check
  * a subset.
  *
- * It measures text against a solid background-color only. Text over a gradient
- * or an image, and text on a translucent fill, is not measured — those need a
- * human or a pixel-level check.
+ * It walks up from each text node to the first opaque background and composites
+ * the translucent layers in between, and it folds inherited opacity into the
+ * ink. Skipping elements whose own background was transparent is how the film
+ * cards stayed at 1.05:1 (cream text, white card) while this audit said the
+ * site was clean. Text over a gradient or an image is still skipped: that needs
+ * a human or a pixel-level check.
  *
  *   node scripts/audit_page_contrast.js [page.html ...]
  *
@@ -47,22 +50,60 @@ const auditFn = () => {
     return (Math.max(l1, l2) + 0.05) / (Math.min(l1, l2) + 0.05);
   };
 
+  const over = (top, bottom) => ({
+    r: top.r * top.a + bottom.r * (1 - top.a),
+    g: top.g * top.a + bottom.g * (1 - top.a),
+    b: top.b * top.a + bottom.b * (1 - top.a),
+    a: 1,
+  });
+
+  // The effective background behind `el`: composite every translucent layer up
+  // to the first opaque one. null means it cannot be measured (a gradient or an
+  // image sits in between).
+  const backdrop = el => {
+    let acc = null;
+    for (let n = el; n && n.nodeType === 1; n = n.parentElement) {
+      const st = getComputedStyle(n);
+      if (st.backgroundImage && st.backgroundImage !== 'none') return null;
+      const layer = parse(st.backgroundColor);
+      if (!layer || layer.a === 0) continue;
+      acc = acc ? over(acc, layer) : layer;
+      if (layer.a >= 0.999) return acc;
+    }
+    const root = getComputedStyle(document.documentElement);
+    const base = parse(root.backgroundColor);
+    if (!acc) return base && base.a >= 0.999 ? base : { r: 255, g: 255, b: 255, a: 1 };
+    return base ? over(acc, base) : over(acc, { r: 255, g: 255, b: 255, a: 1 });
+  };
+
+  const inheritedOpacity = el => {
+    let o = 1;
+    for (let n = el; n && n.nodeType === 1; n = n.parentElement) o *= parseFloat(getComputedStyle(n).opacity);
+    return o;
+  };
+
   const out = [];
   document.querySelectorAll('a,button,[role="button"],span,strong,em,li,td,th,p,h1,h2,h3,h4,label,div').forEach(el => {
     const text = (el.textContent || '').trim();
     if (!text || text.length > 60) return;
+    // Punctuation-only crumbs ("/", "·") are separators, not content.
+    if (!/[\p{L}\p{N}]/u.test(text)) return;
     if (el.children.length) return;
     const cs = getComputedStyle(el);
-    if (cs.display === 'none' || cs.visibility === 'hidden' || parseFloat(cs.opacity) < 0.5) return;
+    if (cs.display === 'none' || cs.visibility === 'hidden') return;
+    // Inactive controls are exempt from 1.4.3: they fade the label on purpose.
+    if (el.closest('[disabled]') || el.closest('[aria-disabled="true"]')) return;
     // .cosy-icon paints its glyph with background-color over a mask, so its
     // colour always equals its fill by design.
     if ((cs.maskImage && cs.maskImage !== 'none') || (cs.webkitMaskImage && cs.webkitMaskImage !== 'none')) return;
     const rect = el.getBoundingClientRect();
     if (!rect.width || !rect.height) return;
-    const bg = parse(cs.backgroundColor);
-    if (!bg || bg.a < 0.9) return;
-    const fg = parse(cs.color);
-    if (!fg || fg.a < 0.9) return;
+    const bg = backdrop(el);
+    if (!bg) return;
+    const fgRaw = parse(cs.color);
+    if (!fgRaw) return;
+    const alpha = fgRaw.a * inheritedOpacity(el);
+    const fg = over(Object.assign({}, fgRaw, { a: alpha }), bg);
 
     const size = parseFloat(cs.fontSize);
     const bold = parseInt(cs.fontWeight, 10) >= 700;
@@ -74,9 +115,19 @@ const auditFn = () => {
         ratio: +r.toFixed(2),
         need,
         fg: cs.color,
-        bg: cs.backgroundColor,
+        bg: `rgb(${Math.round(bg.r)}, ${Math.round(bg.g)}, ${Math.round(bg.b)})`,
         cls: (el.className || '').toString().slice(0, 40),
         tag: el.tagName,
+        // Nearest painted ancestor: the surface the ink actually sits on, so a
+        // fix can be scoped to that container instead of guessed.
+        sur: (() => {
+          for (let n = el.parentElement; n && n.nodeType === 1; n = n.parentElement) {
+            const st = getComputedStyle(n);
+            const c = parse(st.backgroundColor);
+            if (c && c.a > 0.5) return (n.className || n.tagName).toString().slice(0, 40);
+          }
+          return 'body';
+        })(),
       });
     }
   });
@@ -120,7 +171,7 @@ const auditFn = () => {
       if (bad.length) {
         console.log(`\n${theme.toUpperCase()} ${p} — ${bad.length} low-contrast`);
         bad.slice(0, 8).forEach(b =>
-          console.log(`   ${b.ratio}:1 (need ${b.need}) ${b.tag}.${b.cls} "${b.text}" fg=${b.fg} bg=${b.bg}`));
+          console.log(`   ${b.ratio}:1 (need ${b.need}) ${b.tag}.${b.cls} "${b.text}" fg=${b.fg} bg=${b.bg} in=${b.sur}`));
         total += bad.length;
       }
     }

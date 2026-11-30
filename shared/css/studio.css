@@ -144,6 +144,16 @@ body.studio-body {
   font-size: 1.25rem;
 }
 
+/* The brand carries the page's only h1; keep it typographically identical to
+   the surrounding wordmark. */
+.studio-brand-title {
+  font: inherit;
+  margin: 0;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+}
+
 .studio-brand-tag {
   background: var(--st-primary-soft);
   color: var(--st-primary-ink);
@@ -259,7 +269,8 @@ body.studio-body {
 }
 
 .btn-save {
-  background-color: var(--st-primary, #087A80);
+  /* White on the light teal primary is 2.4:1; the save action uses step 900. */
+  background-color: var(--cosy-signal-900, #0B4749);
   color: #ffffff;
   border-color: #0369a1;
   font-weight: 700;
