@@ -249,7 +249,7 @@ def render_page(film):
 <footer>
 <div class="footer-inner">
 <div class="footer-brand">
-<div class="fb-logo"><img alt="COSYlanguages logo" src="../../shared/images/logo-96.png"/><span class="fb-name">COSYlanguages</span></div>
+<div class="fb-logo"><img width="96" height="96" alt="COSYlanguages logo" src="../../shared/images/logo-96.png"/><span class="fb-name">COSYlanguages</span></div>
 <p>{ui['footer_blurb']}</p>
 </div>
 <div class="footer-links-col">
