@@ -198,8 +198,8 @@
           "term": "fur coat",
           "part_of_speech": "noun",
           "definition": "a coat made from animal fur.",
-          "example": "Cruella wants to make a fur coat from the puppies.",
-          "source": "context"
+          "example": "She spreads her fur coat and sits down.",
+          "source": "script"
         },
         {
           "term": "kidnap",
@@ -508,13 +508,13 @@
           "source": "script"
         },
         {
-          "term": "absolute silence",
-          "part_of_speech": "noun phrase",
-          "definition": "a complete absence of sound.",
-          "example": "The Abbott family must maintain absolute silence to avoid the creatures that hunt by sound.",
+          "term": "silence",
+          "part_of_speech": "noun",
+          "definition": "a complete lack of sound.",
+          "example": "An unnatural silence hangs in the air.",
           "antonym": "constant noise",
           "antonym_definition": "sound that never stops.",
-          "source": "context"
+          "source": "script"
         },
         {
           "term": "soundproof",
@@ -2347,7 +2347,7 @@
           "term": "destiny",
           "part_of_speech": "noun",
           "definition": "the idea that events are meant to happen.",
-          "example": "The film explores the theme of destiny.",
+          "example": "The dancer cannot escape her destiny as the clock hands turn.",
           "antonym": "free will",
           "antonym_definition": "the ability to choose your own actions.",
           "source": "context"
@@ -4779,10 +4779,10 @@
           "term": "dwarf",
           "part_of_speech": "noun",
           "definition": "a small magical person in fairy tales.",
-          "example": "The story follows a boy who is turned into a dwarf.",
+          "example": "I'm a crazy dwarf.",
           "antonym": "giant",
           "antonym_definition": "a very large person.",
-          "source": "context"
+          "source": "script"
         },
         {
           "term": "curse",
@@ -4825,10 +4825,10 @@
           "term": "kindness",
           "part_of_speech": "noun",
           "definition": "the quality of being kind.",
-          "example": "Jacob's kindness helps him break the curse.",
+          "example": "Your kindness, everything is ready.",
           "antonym": "cruelty",
           "antonym_definition": "behaviour that causes pain to others.",
-          "source": "context"
+          "source": "script"
         },
         {
           "term": "appearance",
@@ -5203,7 +5203,7 @@
           "term": "early",
           "part_of_speech": "adverb",
           "definition": "before the expected time.",
-          "example": "Early is an important idea in L'attente.",
+          "example": "She arrives early and waits alone at the station.",
           "antonym": "late",
           "antonym_definition": "after the expected time.",
           "source": "context"
@@ -5212,7 +5212,7 @@
           "term": "waiting",
           "part_of_speech": "noun",
           "definition": "the act of waiting (remaining inactive in one place while expecting something).",
-          "example": "Waiting is an important idea in L'attente.",
+          "example": "The long waiting makes every sound feel louder.",
           "antonym": "action",
           "antonym_definition": "the process of doing something.",
           "source": "context"
@@ -5221,7 +5221,7 @@
           "term": "memory",
           "part_of_speech": "noun",
           "definition": "something that is remembered.",
-          "example": "Memory is an important idea in L'attente.",
+          "example": "A familiar song brings back a memory of the person she lost.",
           "antonym": "forgetfulness",
           "antonym_definition": "the habit of forgetting things.",
           "source": "context"
@@ -5230,7 +5230,7 @@
           "term": "silence",
           "part_of_speech": "noun",
           "definition": "a complete lack of sound.",
-          "example": "Silence is an important idea in L'attente.",
+          "example": "The silence in the empty room makes her anxiety worse.",
           "antonym": "noise",
           "antonym_definition": "sound, especially a loud or unpleasant sound.",
           "source": "context"
@@ -5239,7 +5239,7 @@
           "term": "anxiety",
           "part_of_speech": "noun",
           "definition": "a vague unpleasant emotion that is experienced in anticipation of some (usually ill-defined) misfortune.",
-          "example": "Anxiety is an important idea in L'attente.",
+          "example": "Her anxiety grows as the hours pass without a message.",
           "antonym": "calm",
           "antonym_definition": "a peaceful state without worry.",
           "source": "context"
@@ -5248,7 +5248,7 @@
           "term": "absence",
           "part_of_speech": "noun",
           "definition": "the state of being absent.",
-          "example": "Absence is an important idea in L'attente.",
+          "example": "The absence of one person fills the whole apartment.",
           "antonym": "presence",
           "antonym_definition": "the state of being there.",
           "source": "context"
@@ -5257,7 +5257,7 @@
           "term": "patience",
           "part_of_speech": "noun",
           "definition": "good-natured tolerance of delay or incompetence.",
-          "example": "Patience is an important idea in L'attente.",
+          "example": "She needs patience to wait through the night.",
           "antonym": "impatience",
           "antonym_definition": "the feeling of being annoyed when you have to wait.",
           "source": "context"
@@ -5266,14 +5266,16 @@
           "term": "expectation",
           "part_of_speech": "noun",
           "definition": "belief about (or mental picture of) the future.",
-          "example": "Expectation is an important idea in L'attente.",
+          "example": "Every sound at the door raises her expectation that he has come.",
+          "antonym": "surprise",
+          "antonym_definition": "something you did not expect to happen.",
           "source": "context"
         },
         {
           "term": "reunion",
           "part_of_speech": "noun",
           "definition": "a party of former associates who have come together again.",
-          "example": "Reunion is an important idea in L'attente.",
+          "example": "The reunion she imagines is different from what happens.",
           "antonym": "separation",
           "antonym_definition": "the state of being apart.",
           "source": "context"
@@ -5282,7 +5284,7 @@
           "term": "longing",
           "part_of_speech": "noun",
           "definition": "prolonged unfulfilled desire or need.",
-          "example": "Longing is an important idea in L'attente.",
+          "example": "Her longing for an answer keeps her at the window.",
           "antonym": "indifference",
           "antonym_definition": "a lack of interest or feeling.",
           "source": "context"
@@ -5493,7 +5495,7 @@
           "term": "trust",
           "part_of_speech": "noun",
           "definition": "the belief that someone is honest and reliable.",
-          "example": "Trust is an important idea in Lending My Wings.",
+          "example": "The client learns to trust the therapist with painful memories.",
           "antonym": "distrust",
           "antonym_definition": "a lack of trust.",
           "source": "context"
@@ -5502,7 +5504,7 @@
           "term": "connection",
           "part_of_speech": "noun",
           "definition": "a feeling of being close to someone.",
-          "example": "Connection is an important idea in Lending My Wings.",
+          "example": "An honest conversation creates a connection between them.",
           "antonym": "separation",
           "antonym_definition": "the act of being apart.",
           "source": "context"
@@ -5511,7 +5513,7 @@
           "term": "listening",
           "part_of_speech": "noun",
           "definition": "the act of hearing attentively.",
-          "example": "Listening is an important idea in Lending My Wings.",
+          "example": "Active listening helps the client feel understood.",
           "antonym": "speaking",
           "antonym_definition": "the act of saying words.",
           "source": "context"
@@ -5520,7 +5522,7 @@
           "term": "recovery",
           "part_of_speech": "noun",
           "definition": "the process of getting better.",
-          "example": "Recovery is an important idea in Lending My Wings.",
+          "example": "Recovery is slow, but each small step matters.",
           "antonym": "relapse",
           "antonym_definition": "a return of an illness after improvement.",
           "source": "context"
@@ -5529,21 +5531,21 @@
           "term": "therapy",
           "part_of_speech": "noun",
           "definition": "treatment for a health problem.",
-          "example": "Therapy is an important idea in Lending My Wings.",
+          "example": "Therapy gives him a safe place to talk about his fear.",
           "source": "context"
         },
         {
           "term": "wings",
           "part_of_speech": "noun",
           "definition": "a means of flight or ascent.",
-          "example": "Wings is an important idea in Lending My Wings.",
+          "example": "The image of wings suggests the freedom he wants.",
           "source": "context"
         },
         {
           "term": "courage",
           "part_of_speech": "noun",
           "definition": "a quality of spirit that enables you to face danger or pain without showing fear.",
-          "example": "Courage is an important idea in Lending My Wings.",
+          "example": "It takes courage to say the thing he has hidden for years.",
           "antonym": "fear",
           "antonym_definition": "the feeling you get when you are afraid.",
           "source": "context"
@@ -5552,7 +5554,7 @@
           "term": "psychological",
           "part_of_speech": "adjective",
           "definition": "relating to the mind.",
-          "example": "Psychological is an important idea in Lending My Wings.",
+          "example": "The film looks at the psychological effects of trauma.",
           "antonym": "physical",
           "antonym_definition": "relating to the body.",
           "source": "context"
@@ -5561,7 +5563,7 @@
           "term": "healing",
           "part_of_speech": "noun",
           "definition": "the natural process by which the body repairs itself.",
-          "example": "Healing is an important idea in Lending My Wings.",
+          "example": "Healing begins when he stops blaming himself.",
           "antonym": "harm",
           "antonym_definition": "damage or injury.",
           "source": "context"
@@ -5570,7 +5572,7 @@
           "term": "trauma",
           "part_of_speech": "noun",
           "definition": "deep emotional pain after a difficult experience.",
-          "example": "Trauma is an important idea in Lending My Wings.",
+          "example": "The trauma from his past still shapes his daily life.",
           "antonym": "peace",
           "antonym_definition": "a state of calm and quiet.",
           "source": "context"
@@ -7408,7 +7410,7 @@
           "term": "personality clash",
           "part_of_speech": "noun phrase",
           "definition": "a strong disagreement between people with different characters.",
-          "example": "Personality clash is an important idea in Once and Forever.",
+          "example": "The actress and the designer have a personality clash during rehearsals.",
           "antonym": "harmony",
           "antonym_definition": "a state of peaceful agreement.",
           "source": "context"
@@ -7417,7 +7419,7 @@
           "term": "elegance",
           "part_of_speech": "noun",
           "definition": "graceful and stylish beauty.",
-          "example": "Elegance is an important idea in Once and Forever.",
+          "example": "The designer's elegance shows in every detail of the dress.",
           "antonym": "vulgarity",
           "antonym_definition": "the quality of being crude or tasteless.",
           "source": "context"
@@ -7426,7 +7428,7 @@
           "term": "first",
           "part_of_speech": "noun",
           "definition": "the first or highest in an ordering or series.",
-          "example": "First is an important idea in Once and Forever.",
+          "example": "Her first day on set is full of mistakes and pressure.",
           "antonym": "last",
           "antonym_definition": "coming after all others.",
           "source": "context"
@@ -7435,28 +7437,28 @@
           "term": "performance",
           "part_of_speech": "noun",
           "definition": "an act of entertaining an audience.",
-          "example": "Performance is an important idea in Once and Forever.",
+          "example": "The performance must feel real even after many takes.",
           "source": "context"
         },
         {
           "term": "role",
           "part_of_speech": "noun",
           "definition": "the actions and activities assigned to or required or expected of a person or group.",
-          "example": "Role is an important idea in Once and Forever.",
+          "example": "She prepares for the role by studying old photographs.",
           "source": "context"
         },
         {
           "term": "acting",
           "part_of_speech": "noun",
           "definition": "the performance of a part or role in a drama.",
-          "example": "Acting is an important idea in Once and Forever.",
+          "example": "Acting is not just speaking lines; it is listening too.",
           "source": "context"
         },
         {
           "term": "forever",
           "part_of_speech": "noun",
           "definition": "for a limitless time.",
-          "example": "Forever is an important idea in Once and Forever.",
+          "example": "The word forever sounds romantic until it becomes a trap.",
           "antonym": "never",
           "antonym_definition": "not at any time.",
           "source": "context"
@@ -7465,7 +7467,7 @@
           "term": "identity",
           "part_of_speech": "noun",
           "definition": "the distinct personality of an individual regarded as a persisting entity.",
-          "example": "Identity is an important idea in Once and Forever.",
+          "example": "Playing another person makes her question her own identity.",
           "antonym": "anonymity",
           "antonym_definition": "the state of being unnamed or unknown.",
           "source": "context"
@@ -7962,7 +7964,7 @@
           "term": "greed",
           "part_of_speech": "noun",
           "definition": "a strong desire for more money or things.",
-          "example": "The main character’s greed drives the comedy.",
+          "example": "Patrick's greed turns every family meal into a fight about money.",
           "antonym": "generosity",
           "antonym_definition": "the habit of giving freely to others.",
           "source": "context"
@@ -7987,10 +7989,10 @@
           "term": "save",
           "part_of_speech": "verb",
           "definition": "to keep money for later.",
-          "example": "He tries to save by reusing tea bags and turning off the lights.",
+          "example": "You dumped me the day before my birthday to save on a gift.",
           "antonym": "spend",
           "antonym_definition": "to use money to buy things.",
-          "source": "context"
+          "source": "script"
         },
         {
           "term": "spend",
@@ -8039,10 +8041,10 @@
           "term": "cash",
           "part_of_speech": "noun",
           "definition": "money in notes and coins.",
-          "example": "The family argues about cash at every meal.",
+          "example": "But I found envelopes with cash inside.",
           "antonym": "credit",
           "antonym_definition": "money borrowed and paid back later.",
-          "source": "context"
+          "source": "script"
         }
       ],
       "prompts": [
@@ -8704,7 +8706,7 @@
           "term": "class differences",
           "part_of_speech": "noun",
           "definition": "the gap between social groups.",
-          "example": "The film shows the class differences in 19th-century St Petersburg.",
+          "example": "The class differences separate Matvey's poor friends from Alisa's rich family.",
           "antonym": "equality",
           "antonym_definition": "the state of being equal.",
           "source": "context"
@@ -10403,7 +10405,7 @@
           "term": "hostile takeover",
           "part_of_speech": "noun phrase",
           "definition": "the act of taking control of a company against its wishes.",
-          "example": "Hostile takeover is an important idea in The Invasion.",
+          "example": "The alien takes over human bodies in a hostile takeover of the mind.",
           "antonym": "friendly merger",
           "antonym_definition": "a merger agreed by both companies.",
           "source": "context"
@@ -10412,16 +10414,16 @@
           "term": "epidemic",
           "part_of_speech": "noun",
           "definition": "a fast spread of a disease.",
-          "example": "Epidemic is an important idea in The Invasion.",
+          "example": "They began considering epidemic protocols.",
           "antonym": "health",
           "antonym_definition": "the state of being well.",
-          "source": "context"
+          "source": "script"
         },
         {
           "term": "silence",
           "part_of_speech": "word",
           "definition": "a complete lack of sound.",
-          "example": "Silence is an important idea in The Invasion.",
+          "example": "The silence between the characters hides their fear.",
           "antonym": "noise",
           "antonym_definition": "sound, especially a loud or unpleasant sound.",
           "source": "context"
@@ -10430,7 +10432,7 @@
           "term": "first",
           "part_of_speech": "noun",
           "definition": "the first or highest in an ordering or series.",
-          "example": "First is an important idea in The Invasion.",
+          "example": "The first sign of the epidemic is a strange change in behaviour.",
           "antonym": "last",
           "antonym_definition": "coming after all others.",
           "source": "context"
@@ -10457,7 +10459,7 @@
           "term": "science",
           "part_of_speech": "noun",
           "definition": "a particular branch of scientific knowledge.",
-          "example": "Science is an important idea in The Invasion.",
+          "example": "The science in the film tries to explain the epidemic.",
           "antonym": "superstition",
           "antonym_definition": "a belief not based on evidence or reason.",
           "source": "context"
@@ -10466,7 +10468,7 @@
           "term": "fear",
           "part_of_speech": "noun",
           "definition": "an anxious feeling.",
-          "example": "Fear is an important idea in The Invasion.",
+          "example": "Fear spreads faster than the virus.",
           "antonym": "courage",
           "antonym_definition": "the ability to face danger without fear.",
           "source": "context"
@@ -11268,7 +11270,7 @@
           "term": "odd couple",
           "part_of_speech": "noun phrase",
           "definition": "two very different people who are together.",
-          "example": "Odd couple is an important idea in The Owl and the Pussycat.",
+          "example": "The odd couple argue about books, class and sex.",
           "antonym": "perfect match",
           "antonym_definition": "two people who suit each other very well.",
           "source": "context"
@@ -11277,7 +11279,7 @@
           "term": "pretentious",
           "part_of_speech": "adjective",
           "definition": "trying to seem more important than you are.",
-          "example": "Pretentious is an important idea in The Owl and the Pussycat.",
+          "example": "Felix calls Doris pretentious because she corrects his grammar.",
           "antonym": "modest",
           "antonym_definition": "not trying to seem more important than you are.",
           "source": "context"
@@ -11295,23 +11297,23 @@
           "term": "first",
           "part_of_speech": "noun",
           "definition": "the first or highest in an ordering or series.",
-          "example": "Doris and I meet for the first time.",
+          "example": "I wasn't ready the first time.",
           "antonym": "last",
           "antonym_definition": "coming after all others.",
-          "source": "context"
+          "source": "script"
         },
         {
           "term": "class",
           "part_of_speech": "noun",
           "definition": "a collection of things sharing a common attribute.",
-          "example": "Class is an important idea in The Owl and the Pussycat.",
+          "example": "Their class is different: she is a model, he is a writer.",
           "source": "context"
         },
         {
           "term": "couple",
           "part_of_speech": "noun",
           "definition": "a pair who associate with one another.",
-          "example": "Couple is an important idea in The Owl and the Pussycat.",
+          "example": "The couple spend the night talking instead of sleeping.",
           "antonym": "individual",
           "antonym_definition": "one person alone.",
           "source": "context"
@@ -11320,7 +11322,7 @@
           "term": "difference",
           "part_of_speech": "noun",
           "definition": "the quality of being unlike or dissimilar.",
-          "example": "Difference is an important idea in The Owl and the Pussycat.",
+          "example": "The difference between them is also what attracts them.",
           "antonym": "similarity",
           "antonym_definition": "the state of being almost the same.",
           "source": "context"
@@ -11329,7 +11331,7 @@
           "term": "independence",
           "part_of_speech": "noun",
           "definition": "freedom from control or influence of another or others.",
-          "example": "Independence is an important idea in The Owl and the Pussycat.",
+          "example": "Doris wants independence, not a man who controls her.",
           "antonym": "dependence",
           "antonym_definition": "the state of needing someone or something.",
           "source": "context"
@@ -11338,7 +11340,9 @@
           "term": "romance",
           "part_of_speech": "noun",
           "definition": "a relationship between two lovers.",
-          "example": "Romance is an important idea in The Owl and the Pussycat.",
+          "example": "Their romance begins with an argument in a bookstore.",
+          "antonym": "friendship",
+          "antonym_definition": "a close relationship without romance.",
           "source": "context"
         }
       ],
@@ -11870,11 +11874,11 @@
           "source": "script"
         },
         {
-          "term": "sorcerer",
+          "term": "spell",
           "part_of_speech": "noun",
-          "definition": "a person who uses magic.",
-          "example": "The sorcerer Rothbart casts the curse.",
-          "source": "context"
+          "definition": "words or actions that use magic.",
+          "example": "You know that I am under a spell.",
+          "source": "script"
         },
         {
           "term": "true love",

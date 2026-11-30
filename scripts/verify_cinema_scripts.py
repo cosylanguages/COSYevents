@@ -504,6 +504,8 @@ EXTRA_ANTONYM_PAIRS = [
     ('islands', 'mainland', 'the main area of land.'),
     ('sisterhood', 'brotherhood', 'a group of men or boys.'),
     ('pregnant', 'not pregnant', 'not carrying a baby.'),
+    ('expectation', 'surprise', 'something you did not expect to happen.'),
+    ('romance', 'friendship', 'a close relationship without romance.'),
 ]
 MANUAL_ANTONYMS.update({term: (antonym, definition) for term, antonym, definition in EXTRA_ANTONYM_PAIRS})
 
@@ -789,6 +791,41 @@ FILM_UNIT_OVERRIDES = {
     },
     'mamma-mia': {
         'chance': {'definition': 'a risk you take.'},
+    },
+    'radin': {
+        'save': {'example': 'You dumped me the day before my birthday to save on a gift.', 'source': 'script'},
+        'cash': {'example': 'But I found envelopes with cash inside.', 'source': 'script'},
+    },
+    'karlik-nos-dwarf-nose': {
+        'dwarf': {'example': "I'm a crazy dwarf.", 'source': 'script'},
+        'kindness': {'example': 'Your kindness, everything is ready.', 'source': 'script'},
+    },
+    'the-owl-and-the-pussycat': {
+        'first': {'example': "I wasn't ready the first time.", 'source': 'script'},
+    },
+    'the-invasion': {
+        'epidemic': {'example': 'They began considering epidemic protocols.', 'source': 'script'},
+    },
+    'a-quiet-place': {
+        'absolute silence': {
+            'term': 'silence',
+            'pos': 'noun',
+            'definition': 'a complete lack of sound.',
+            'example': 'An unnatural silence hangs in the air.',
+            'source': 'script',
+        },
+    },
+    '101-and-102-dalmatians': {
+        'fur coat': {'example': 'She spreads her fur coat and sits down.', 'source': 'script'},
+    },
+    'the-swan-princess': {
+        'sorcerer': {
+            'term': 'spell',
+            'pos': 'noun',
+            'definition': 'words or actions that use magic.',
+            'example': 'You know that I am under a spell.',
+            'source': 'script',
+        },
     },
 }
 
