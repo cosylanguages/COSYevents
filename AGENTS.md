@@ -234,15 +234,21 @@ emptied pinned block from showing its dashed frame with no cards in it.
 ## Calendar feed
 
 `shared/calendar-data/events.json` is the source of truth for the public
-calendar. `python3 scripts/build_calendar_feed.py` writes two things from it:
-`events.ics` at the repository root, and the `ItemList` of `Event` objects in the
-`<!-- cosy-calendar-schema:start -->` block of `index.html`. Run it after editing
-events; `--check` runs in `npm test`.
+calendar. `python3 scripts/build_calendar_feed.py` writes six feeds —
+`events.ics` plus `events-{en,fr,it,ru,el}.ics` — and the `ItemList` of `Event`
+objects in the `<!-- cosy-calendar-schema:start -->` block of `index.html`. Run
+it after editing events; `--check` runs in `npm test`.
 
-Times in the data are local Brussels/Paris wall-clock with the label `CET`, which
-is wrong for the summer half of the year, so the generator converts from
-`Europe/Paris` and writes UTC in the feed. `DTSTAMP` is the latest event start,
-not the build time, so an unchanged data file produces an unchanged feed.
+A language feed is written even when that language has no events yet, so a
+learner subscribes once and later sessions appear on their own. The Subscribe
+control on `index.html` is a `<details>` menu over those six files; add a
+language to `LANGUAGES` and to that menu together.
+
+Times in the data are Paris wall-clock, and `timezone` must match the date
+(`CEST` from late March to late October, `CET` otherwise) because the hero card
+and the event cards print that field verbatim. The feed does not trust it: it
+converts from `Europe/Paris` and writes UTC. `DTSTAMP` is the latest event
+start, not the build time, so an unchanged data file produces an unchanged feed.
 
 ## Verification
 

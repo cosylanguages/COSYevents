@@ -1,0 +1,32 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//COSYevents//Calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:COSYevents — French
+X-WR-CALDESC:French language events from COSYevents.
+X-WR-TIMEZONE:Europe/Paris
+BEGIN:VEVENT
+UID:evt-2025-006@cosyevents
+DTSTAMP:20260910T170000Z
+DTSTART:20250522T160000Z
+DTEND:20250522T170000Z
+SUMMARY:Ratatouille (French Audio Edition)
+DESCRIPTION:Culinary French vocabulary primer\, scene study\, and animat
+ ed cinema discussion. · French · A2 · Host: JY DM
+URL:https://cosylanguages.github.io/COSYevents/sessions/cinema-club/ratatouille-french.html
+CATEGORIES:cinema-night
+END:VEVENT
+BEGIN:VEVENT
+UID:evt-2026-002@cosyevents
+DTSTAMP:20260910T170000Z
+DTSTART:20260910T170000Z
+DTEND:20260910T180000Z
+SUMMARY:Amélie - Paris Cinema & Vocabulary Study
+DESCRIPTION:Watch key scenes of Amélie in French with French subtitles\
+ , followed by guided vocabulary breakdown and Parisian conversation. · 
+ French · A2 · Host: JY DM
+URL:https://cosylanguages.github.io/COSYevents/cinema-club.html
+CATEGORIES:cinema-night
+END:VEVENT
+END:VCALENDAR

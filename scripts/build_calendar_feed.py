@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Build events.ics and the calendar's JSON-LD block from events.json."""
+"""Build the .ics feeds and the calendar's JSON-LD block from events.json."""
 import json
 import re
 import sys
@@ -11,6 +11,10 @@ ROOT = Path(__file__).resolve().parent.parent
 EVENTS = ROOT / "shared" / "calendar-data" / "events.json"
 ICS = ROOT / "events.ics"
 INDEX = ROOT / "index.html"
+
+# Every feed is written even when a language has no events yet, so a calendar
+# app can subscribe once and pick sessions up as they are added.
+LANGUAGES = {"en": "English", "fr": "French", "it": "Italian", "ru": "Russian", "el": "Greek"}
 
 SITE = "https://cosylanguages.github.io/COSYevents/"
 SOURCE_TZ = ZoneInfo("Europe/Paris")
@@ -57,11 +61,13 @@ def fold(line):
     return "\r\n ".join(parts)
 
 
-def build_ics(events):
+def build_ics(events, calendar_name="COSYevents", description="Language events: speaking clubs, cinema, karaoke and specials."):
     # A wall-clock stamp would make every run rewrite the file; the latest event
     # start is stable and still a truthful "last modified" for the feed.
-    stamp = max(e["_start"] for e in events).astimezone(ZoneInfo("UTC")).strftime(
-        "%Y%m%dT%H%M%SZ"
+    stamp = (
+        max(e["_start"] for e in events).astimezone(ZoneInfo("UTC")).strftime("%Y%m%dT%H%M%SZ")
+        if events
+        else None
     )
     lines = [
         "BEGIN:VCALENDAR",
@@ -69,14 +75,14 @@ def build_ics(events):
         "PRODID:-//COSYevents//Calendar//EN",
         "CALSCALE:GREGORIAN",
         "METHOD:PUBLISH",
-        "X-WR-CALNAME:COSYevents",
-        "X-WR-CALDESC:Language events: speaking clubs, cinema, karaoke and specials.",
+        f"X-WR-CALNAME:{calendar_name}",
+        f"X-WR-CALDESC:{description}",
         "X-WR-TIMEZONE:Europe/Paris",
     ]
     for event in events:
         start = event["_start"].astimezone(ZoneInfo("UTC"))
         end = (event["_start"] + SESSION).astimezone(ZoneInfo("UTC"))
-        description = " · ".join(
+        body = " · ".join(
             part
             for part in (
                 event.get("description", ""),
@@ -92,7 +98,7 @@ def build_ics(events):
             f"DTSTART:{start.strftime('%Y%m%dT%H%M%SZ')}",
             f"DTEND:{end.strftime('%Y%m%dT%H%M%SZ')}",
             fold(f"SUMMARY:{escape_text(event['title'])}"),
-            fold(f"DESCRIPTION:{escape_text(description)}"),
+            fold(f"DESCRIPTION:{escape_text(body)}"),
             f"URL:{register_url(event)}",
             fold(f"CATEGORIES:{escape_text(event.get('type', 'event'))}"),
             "END:VEVENT",
@@ -134,10 +140,22 @@ def build_schema(events):
     return f'{START}\n<script type="application/ld+json">\n{payload}\n</script>\n{END}'
 
 
+def feeds(events):
+    """Map output path to feed text: one combined feed plus one per language."""
+    out = {ICS: build_ics(events)}
+    for code, name in LANGUAGES.items():
+        language_events = [e for e in events if e.get("language") == name]
+        out[ROOT / f"events-{code}.ics"] = build_ics(
+            language_events,
+            calendar_name=f"COSYevents — {name}",
+            description=f"{name} language events from COSYevents.",
+        )
+    return out
+
+
 def main():
     check = "--check" in sys.argv
     events = load()
-    ics = build_ics(events)
     index = INDEX.read_text(encoding="utf-8")
     block = build_schema(events)
     if START in index:
@@ -149,20 +167,25 @@ def main():
         if anchor not in index:
             sys.exit("index.html no longer links the manifest; cannot place the schema")
         updated = index.replace(anchor, anchor + "\n" + block, 1)
-    stale = []
-    if (ICS.read_bytes().decode("utf-8") if ICS.exists() else "") != ics:
-        stale.append("events.ics")
+
+    outputs = feeds(events)
+    stale = [
+        path.name
+        for path, text in outputs.items()
+        if (path.read_bytes().decode("utf-8") if path.exists() else "") != text
+    ]
     if updated != index:
         stale.append("index.html schema")
     if check:
         if stale:
             print(f"Calendar feed is out of date: {', '.join(stale)}", file=sys.stderr)
             sys.exit(1)
-        print(f"Calendar feed is up to date ({len(events)} events).")
+        print(f"Calendar feed is up to date ({len(events)} events, {len(outputs)} feeds).")
         return
-    ICS.write_bytes(ics.encode("utf-8"))
+    for path, text in outputs.items():
+        path.write_bytes(text.encode("utf-8"))
     INDEX.write_text(updated, encoding="utf-8")
-    print(f"Wrote events.ics and calendar schema from {len(events)} events.")
+    print(f"Wrote {len(outputs)} feeds and calendar schema from {len(events)} events.")
 
 
 if __name__ == "__main__":
