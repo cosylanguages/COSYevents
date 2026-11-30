@@ -318,7 +318,7 @@ One time word + one time you will arrive tomorrow.
 Self-check — tick the statements you can do:
 - I can say the ten words for being on time.
 - I can ask and answer: Are you usually early or late? Give an example.
-- I can complete the task: you are late for a meeting.
+- I can complete the task: say sorry for being late.
 - I can use: Past simple: was / were.
 
 Exit ticket: write one word, one sentence and one question for next time.

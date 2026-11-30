@@ -319,7 +319,7 @@ One word + one person you will see this week.
 Self-check — tick the statements you can do:
 - I can say the ten words for family.
 - I can ask and answer: Who cooks in your home?
-- I can complete the task: ask about a family.
+- I can complete the task: talk about your family and ask about a friend's family.
 - I can use: Past simple: was / were.
 
 Exit ticket: write one word, one sentence and one question for next time.

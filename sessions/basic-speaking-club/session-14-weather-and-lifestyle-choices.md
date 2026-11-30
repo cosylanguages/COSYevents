@@ -318,7 +318,7 @@ One weather word + one plan for the weekend.
 Self-check — tick the statements you can do:
 - I can say the ten words for weather.
 - I can ask and answer: What is the weather today? Do you like it?
-- I can complete the task: make a plan about the weather.
+- I can complete the task: talk about the weather and choose a plan.
 - I can use: Can for ability and requests.
 
 Exit ticket: write one word, one sentence and one question for next time.
