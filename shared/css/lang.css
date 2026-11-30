@@ -85,11 +85,6 @@
   border-color: var(--ce-lang-active-bg);
 }
 
-.ce-chip-flag {
-  font-size: 1rem;
-  line-height: 1;
-}
-
 .ce-chip-code {
   letter-spacing: 0.03em;
 }
@@ -184,10 +179,6 @@
   font-size: 0.88rem;
 }
 
-.ce-menu-flag {
-  font-size: 1.1rem;
-}
-
 .ce-menu-badge {
   font-size: 0.95rem;
   font-weight: 800;
@@ -250,6 +241,16 @@
 
 .ce-aa-sep {
   color: var(--ce-lang-border);
+}
+
+/* The sticky header is a two-child flex row; a third child without wrapping
+   spills over the breadcrumbs instead of taking its own line. */
+.sd-header-inner {
+  flex-wrap: wrap;
+}
+
+.sd-header-inner .ce-also-available {
+  margin: 0.35rem 0 0;
 }
 
 /* --- Not Available Notice Banner --- */

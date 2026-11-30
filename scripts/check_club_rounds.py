@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Check the speaking-club round contract.
 
-Six-round sessions: 10 vocabulary units, a teacher-free run sheet, and
+Six-round sessions: 10 vocabulary units, a run sheet (self-run or teacher-led), and
 5 main prompts + 5 personal follow-ups per round.
 Two-round sessions: 10 main prompts + 10 personal follow-ups per round.
 B1+ sessions: every discussion round carries a synonym/antonym box.
@@ -24,7 +24,10 @@ ITEM_MAIN = re.compile(r'class="round-item-main"')
 ITEM_PERSONAL = re.compile(r'class="round-item-personal"')
 ITEM_TEXT = re.compile(r'class="round-item-main">(.*?)</div>', re.S)
 VOCAB_ITEM = re.compile(r'class="vocab-item"')
-TEACHER_FREE_RUN_SHEET = "Run this session without a teacher"
+RUN_SHEET_MARKERS = (
+    "Run this session without a teacher",  # A0–A1 self-run decks
+    "Session plan for the teacher",  # A2 and above, teacher-led
+)
 
 
 def level_from_html(source: str) -> str:
@@ -64,8 +67,8 @@ def check_six_round(source: str, level: str) -> list[str]:
     vocab = len(VOCAB_ITEM.findall(source))
     if vocab != 10:
         errors.append(f"expected 10 vocabulary units, found {vocab}")
-    if TEACHER_FREE_RUN_SHEET not in source:
-        errors.append("missing teacher-free run sheet")
+    if not any(marker in source for marker in RUN_SHEET_MARKERS):
+        errors.append("missing run sheet")
     heads = [(match.start(), int(match.group(1)))
              for match in re.finditer(r"Round\s+(\d+)\s*—", source)]
     if len(heads) != 6:

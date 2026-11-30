@@ -1,7 +1,7 @@
 [
   {
     "number": 1,
-    "slug": "session-1-introductions-and-first-impressions",
+    "slug": "session-1-meeting-people",
     "title": "Meeting People",
     "date": "15 January 2027",
     "topic": "Everyday Life",
@@ -136,7 +136,7 @@
   },
   {
     "number": 2,
-    "slug": "session-2-work-and-career-choices",
+    "slug": "session-2-jobs",
     "title": "Jobs",
     "date": "22 January 2027",
     "topic": "Work & Career",
@@ -541,7 +541,7 @@
   },
   {
     "number": 5,
-    "slug": "session-5-appearance-and-first-judgments",
+    "slug": "session-5-looks-and-glasses",
     "title": "Looks and Glasses",
     "date": "12 February 2027",
     "topic": "Everyday Life",
@@ -811,7 +811,7 @@
   },
   {
     "number": 7,
-    "slug": "session-7-evening-wind-down-and-work-life-balance",
+    "slug": "session-7-evenings-and-rest",
     "title": "Evenings and Rest",
     "date": "26 February 2027",
     "topic": "Everyday Life",
@@ -945,7 +945,7 @@
   },
   {
     "number": 8,
-    "slug": "session-8-home-and-living-preferences",
+    "slug": "session-8-homes",
     "title": "Homes",
     "date": "5 March 2027",
     "topic": "Everyday Life",
@@ -1619,7 +1619,7 @@
   },
   {
     "number": 13,
-    "slug": "session-13-fashion-and-identity",
+    "slug": "session-13-clothes",
     "title": "Clothes",
     "date": "9 April 2027",
     "topic": "Everyday Life",
@@ -2158,7 +2158,7 @@
   },
   {
     "number": 17,
-    "slug": "session-17-city-life-vs-small-town",
+    "slug": "session-17-places-to-live",
     "title": "Places to Live",
     "date": "7 May 2027",
     "topic": "Culture & Society",
@@ -2428,7 +2428,7 @@
   },
   {
     "number": 19,
-    "slug": "session-19-job-satisfaction-and-motivation",
+    "slug": "session-19-good-days-at-work",
     "title": "Good Days at Work",
     "date": "21 May 2027",
     "topic": "Work & Career",
@@ -2562,7 +2562,7 @@
   },
   {
     "number": 20,
-    "slug": "session-20-emotions-and-mental-wellbeing",
+    "slug": "session-20-feelings",
     "title": "Feelings",
     "date": "28 May 2027",
     "topic": "Psychology & Mind",
@@ -3101,7 +3101,7 @@
   },
   {
     "number": 24,
-    "slug": "session-24-healthcare-access-and-expectations",
+    "slug": "session-24-the-doctor",
     "title": "The Doctor",
     "date": "25 June 2027",
     "topic": "Everyday Life",
@@ -3506,7 +3506,7 @@
   },
   {
     "number": 27,
-    "slug": "session-27-navigation-and-independence",
+    "slug": "session-27-finding-places",
     "title": "Finding Places",
     "date": "16 July 2027",
     "topic": "Everyday Life",
@@ -3776,7 +3776,7 @@
   },
   {
     "number": 29,
-    "slug": "session-29-tech-dependence-and-digital-habits",
+    "slug": "session-29-phones-and-help",
     "title": "Phones and Help",
     "date": "30 July 2027",
     "topic": "Technology & AI",

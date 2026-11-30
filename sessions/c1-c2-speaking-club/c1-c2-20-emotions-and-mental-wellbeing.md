@@ -1,6 +1,6 @@
 ---
 title: 'Session 20: Resilience, Stigma & the Politics of Mental Health'
-page_title: 'Session 20: Resilience, Stigma & the Politics of Mental Health — C1–C2 Speaking Club (C1–C2)'
+page_title: 'Session 20: Resilience, Stigma & the Politics of Mental Health — C1–C2 Speaking Club'
 breadcrumbs_current: 'Session 20: Resilience, Stigma & the Politics of Mental Health'
 club_tag: C1–C2 Speaking Club
 date: 26 July 2027

@@ -1,6 +1,6 @@
 ---
 title: 'Session 6: Building a Better Morning'
-page_title: 'Session 6: Building a Better Morning — A2 Speaking Club (A2)'
+page_title: 'Session 6: Building a Better Morning — A2 Speaking Club'
 breadcrumbs_current: 'Session 6: Building a Better Morning'
 club_tag: A2 Speaking Club
 date: 19 February 2027

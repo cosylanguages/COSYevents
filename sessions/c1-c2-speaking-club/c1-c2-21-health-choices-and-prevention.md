@@ -1,6 +1,6 @@
 ---
 title: 'Session 21: Prevention, Responsibility & the State'
-page_title: 'Session 21: Prevention, Responsibility & the State — C1–C2 Speaking Club (C1–C2)'
+page_title: 'Session 21: Prevention, Responsibility & the State — C1–C2 Speaking Club'
 breadcrumbs_current: 'Session 21: Prevention, Responsibility & the State'
 club_tag: C1–C2 Speaking Club
 date: 2 August 2027

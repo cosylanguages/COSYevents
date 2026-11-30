@@ -1,6 +1,6 @@
 ---
 title: 'Session 13: Ethical Fashion & the Contradictions of Capitalism'
-page_title: 'Session 13: Ethical Fashion & the Contradictions of Capitalism — C1–C2 Speaking Club (C1–C2)'
+page_title: 'Session 13: Ethical Fashion & the Contradictions of Capitalism — C1–C2 Speaking Club'
 breadcrumbs_current: 'Session 13: Ethical Fashion & the Contradictions of Capitalism'
 club_tag: C1–C2 Speaking Club
 date: 7 June 2027

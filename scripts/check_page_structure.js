@@ -17,6 +17,7 @@ const targetDirs = ['sessions', 'fr/sessions', 'ru/sessions'];
 const failures = [];
 let totalScanned = 0;
 let skippedRedirects = 0;
+let skippedPlaceholders = 0;
 
 function scanDirectory(dirPath) {
   if (!fs.existsSync(dirPath)) return;
@@ -40,6 +41,12 @@ function checkFileStructure(filePath) {
   // Retired sessions are redirect stubs, not content pages.
   if (/<meta[^>]+http-equiv=["']refresh["'][^>]*>/i.test(content)) {
     skippedRedirects++;
+    return;
+  }
+
+  // A session that is not translated yet is a notice, not a deck.
+  if (/<main[^>]+class=["'][^"']*translation-notice/i.test(content)) {
+    skippedPlaceholders++;
     return;
   }
 
@@ -78,6 +85,9 @@ targetDirs.forEach(dir => scanDirectory(path.join(__dirname, '..', dir)));
 console.log(`Scanned ${totalScanned} session pages.`);
 if (skippedRedirects > 0) {
   console.log(`Skipped ${skippedRedirects} retired-session redirect stub(s).`);
+}
+if (skippedPlaceholders > 0) {
+  console.log(`Skipped ${skippedPlaceholders} untranslated-session notice(s).`);
 }
 
 if (failures.length > 0) {

@@ -15,7 +15,7 @@ def run_cuj(page):
     page.wait_for_timeout(1000)
 
     # On basic-speaking-club.html, open session 1
-    page.locator("a[href='sessions/basic-speaking-club/session-1-introductions-and-first-impressions.html']").first.click()
+    page.locator("a[href='sessions/basic-speaking-club/session-1-meeting-people.html']").first.click()
     page.wait_for_timeout(1000)
 
     # Take screenshot of session 1

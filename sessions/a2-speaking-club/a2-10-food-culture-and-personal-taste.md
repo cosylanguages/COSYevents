@@ -1,6 +1,6 @@
 ---
 title: 'Session 10: Flavours, Ingredients & Family Food'
-page_title: 'Session 10: Flavours, Ingredients & Family Food — A2 Speaking Club (A2)'
+page_title: 'Session 10: Flavours, Ingredients & Family Food — A2 Speaking Club'
 breadcrumbs_current: 'Session 10: Flavours, Ingredients & Family Food'
 club_tag: A2 Speaking Club
 date: 19 March 2027

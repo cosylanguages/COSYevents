@@ -1,6 +1,6 @@
 ---
 title: 'Session 24: Rationing, Fairness & the Healthcare Queue'
-page_title: 'Session 24: Rationing, Fairness & the Healthcare Queue — B1–B2 Speaking Club (B1–B2)'
+page_title: 'Session 24: Rationing, Fairness & the Healthcare Queue — B1–B2 Speaking Club'
 breadcrumbs_current: 'Session 24: Rationing, Fairness & the Healthcare Queue'
 club_tag: B1–B2 Speaking Club
 date: 26 July 2027

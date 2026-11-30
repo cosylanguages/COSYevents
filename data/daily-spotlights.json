@@ -114,8 +114,8 @@
       "year": "1939",
       "badge": "Cinema & Screen",
       "description": "Paul Osborn's \"Mornings at 7\" premieres in New York City",
-      "clubLink": "cinema-nights/index.html",
-      "clubName": "Cinema Nights",
+      "clubLink": "cinema-club.html",
+      "clubName": "Cinema Club",
       "source": "On This Day - Today in Film & TV",
       "sourceUrl": "https://www.onthisday.com/film-tv/",
       "i18n": {
@@ -332,8 +332,8 @@
           "year": "1939",
           "badge": "Cinema & Screen",
           "description": "Paul Osborn's \"Mornings at 7\" premieres in New York City",
-          "clubLink": "cinema-nights/index.html",
-          "clubName": "Cinema Nights",
+          "clubLink": "cinema-club.html",
+          "clubName": "Cinema Club",
           "source": "On This Day - Today in Film & TV",
           "sourceUrl": "https://www.onthisday.com/film-tv/",
           "i18n": {

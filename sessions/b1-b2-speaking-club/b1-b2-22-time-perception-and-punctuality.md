@@ -1,6 +1,6 @@
 ---
 title: 'Session 22: Punctuality, Power & Cultural Time'
-page_title: 'Session 22: Punctuality, Power & Cultural Time — B1–B2 Speaking Club (B1–B2)'
+page_title: 'Session 22: Punctuality, Power & Cultural Time — B1–B2 Speaking Club'
 breadcrumbs_current: 'Session 22: Punctuality, Power & Cultural Time'
 club_tag: B1–B2 Speaking Club
 date: 12 July 2027

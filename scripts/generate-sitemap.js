@@ -25,7 +25,6 @@ const HUB_INDEXES = [
   'el/index.html',
   'events/index.html',
   'speaking-clubs/index.html',
-  'cinema-nights/index.html',
   'special-events/index.html'
 ];
 

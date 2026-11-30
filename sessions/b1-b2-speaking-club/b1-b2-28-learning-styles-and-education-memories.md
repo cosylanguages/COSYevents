@@ -1,6 +1,6 @@
 ---
 title: 'Session 28: Memory, Assessment & the Education System'
-page_title: 'Session 28: Memory, Assessment & the Education System — B1–B2 Speaking Club (B1–B2)'
+page_title: 'Session 28: Memory, Assessment & the Education System — B1–B2 Speaking Club'
 breadcrumbs_current: 'Session 28: Memory, Assessment & the Education System'
 club_tag: B1–B2 Speaking Club
 date: 23 August 2027

@@ -1,6 +1,6 @@
 ---
 title: 'Session 13: Ethical Fashion & the Supply Chain'
-page_title: 'Session 13: Ethical Fashion & the Supply Chain — B1–B2 Speaking Club (B1–B2)'
+page_title: 'Session 13: Ethical Fashion & the Supply Chain — B1–B2 Speaking Club'
 breadcrumbs_current: 'Session 13: Ethical Fashion & the Supply Chain'
 club_tag: B1–B2 Speaking Club
 date: 10 May 2027

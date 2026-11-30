@@ -289,7 +289,7 @@
     var html =
       '<header class="ce-session-nav">' +
         '<a class="ce-nav-brand" href="' + root + 'index.html">' +
-          '<img src="' + root + 'shared/images/logo.png" alt="COSYlanguages logo" />' +
+          '<img src="' + root + 'shared/images/logo-96.png" alt="COSYlanguages logo" />' +
           '<span>COSY Events</span>' +
         '</a>' +
         '<div class="ce-clubs-disclosure">' +

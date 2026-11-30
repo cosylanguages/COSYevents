@@ -1,12 +1,11 @@
-<!-- DEVELOPER ALERT: Refer to templates/karaoke-session-template.html before creating new sessions in the future! -->
 <!DOCTYPE html>
-
+<!-- DEVELOPER ALERT: Refer to templates/karaoke-session-template.html before creating new sessions in the future! -->
 <html lang="en">
 <head>
 <meta charset="utf-8"/>
 <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
 <title>Karaoke Club 🎤 : COSYlanguages</title>
-<link href="shared/images/logo.png" rel="icon"/>
+<link href="shared/assets/favicon-32.png" rel="icon"/>
 <script src="shared/js/cosy-theme.js"></script>
 <link rel="stylesheet" href="shared/css/tokens.css">
   <link rel="stylesheet" href="shared/css/sessions.css">
@@ -56,6 +55,8 @@
 <div data-ecosystem-strip data-self="events"></div>
 
 <nav id="cosy-nav"></nav>
+
+<main>
 <header class="club-hero">
 <div class="club-hero-inner">
 <div class="club-hero-copy">
@@ -96,70 +97,12 @@
 <div class="section-header" style="margin-bottom: 1.5rem; display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 1rem;">
 <h2 data-i18n="events.pastSessions" style="font-size: 1.5rem; margin: 0;">🕒 Past Sessions</h2>
 </div>
-<div class="sticky-filter-bar" style="position: sticky; top: 0; background: var(--warm-white); border-bottom: 2px solid var(--border); padding: 1rem 0; z-index: 100; margin-bottom: 1.5rem;">
-<div style="display: flex; gap: 1.5rem; flex-wrap: wrap; align-items: center; justify-content: space-between;">
-<h3 data-i18n="karaoke.stickyTitle" style="margin: 0; font-size: 1.1rem; color: #4A154B;">🎵 Past Sessions Filter</h3>
-<!-- Search input -->
-<div style="flex: 1; min-width: 240px; max-width: 360px; margin: 0 1rem;">
-  <input type="text" id="karaoke-search-input" placeholder="🔍 Search songs, artists or descriptions..." style="padding: 0.5rem 1rem; border-radius: 20px; border: 1px solid var(--border); background: var(--cream, #FAF7F2); font-size: 0.85rem; width: 100%; box-sizing: border-box;">
-</div>
-<div style="display: flex; gap: 1.5rem; flex-wrap: wrap; align-items: center;">
-<!-- Content Language Filter -->
-<div style="display: flex; align-items: center; gap: 0.5rem;">
-<span data-i18n="karaoke.filterContentLanguage" style="font-weight: bold; font-size: 0.85rem;">Song Language:</span>
-<div class="lang-filter-buttons" style="display: flex; gap: 0.25rem;">
-<button class="filter-btn active" data-i18n="option.all" data-lang-filter="all">All</button>
-<button class="filter-btn" data-lang-filter="en">🇬🇧</button>
-<button class="filter-btn" data-lang-filter="fr">🇫🇷</button>
-<button class="filter-btn" data-lang-filter="it">🇮🇹</button>
-<button class="filter-btn" data-lang-filter="ru">🇷🇺</button>
-<button class="filter-btn" data-lang-filter="el">🇬🇷</button>
-<button class="filter-btn" data-lang-filter="es">🇪🇸</button>
-</div>
-</div>
-<!-- Level Filter -->
-<div style="display: flex; align-items: center; gap: 0.5rem;">
-<span data-i18n="karaoke.filterLevel" style="font-weight: bold; font-size: 0.85rem;">Target Level:</span>
-<div class="level-filter-buttons" style="display: flex; gap: 0.25rem;">
-<button class="filter-btn active" data-i18n="option.all" data-level-filter="all">All</button>
-<button class="filter-btn" data-level-filter="a1">A1</button>
-<button class="filter-btn" data-level-filter="a2">A2</button>
-<button class="filter-btn" data-level-filter="b1">B1</button>
-<button class="filter-btn" data-level-filter="b2">B2</button>
-<button class="filter-btn" data-level-filter="c1">C1</button>
-<button class="filter-btn" data-level-filter="c2">C2</button>
-</div>
-</div>
-<!-- Type Filter -->
-<div style="display: flex; align-items: center; gap: 0.5rem;">
-<span data-i18n="karaoke.filterType" style="font-weight: bold; font-size: 0.85rem;">Format Type:</span>
-<div class="type-filter-buttons" style="display: flex; gap: 0.25rem;">
-<button class="filter-btn active" data-i18n="option.all" data-type-filter="all">All</button>
-<button class="filter-btn" data-i18n="option.challenge" data-type-filter="challenge">Challenge</button>
-<button class="filter-btn" data-i18n="option.standalone" data-type-filter="standalone">Standalone</button>
-</div>
-</div>
-
-<!-- Sensitivity Toggle -->
-<div style="display: flex; align-items: center; gap: 0.5rem;">
-  <label style="display: inline-flex; align-items: center; gap: 0.4rem; font-size: 0.85rem; font-weight: 600; cursor: pointer; user-select: none;">
-    <input type="checkbox" id="karaoke-sensitive-toggle">
-    <span>Hide 18+ / Sensitive</span>
-  </label>
-</div>
-
-<!-- Result Counter -->
-<div>
-  <span id="karaoke-result-count" style="font-size: 0.85rem; font-weight: 700; color: var(--muted);">Showing 122 songs</span>
-</div>
-</div>
-</div>
-</div>
+<p style="margin: 0 0 1.5rem; font-size: 0.9rem; color: var(--muted);">Looking for one song? <a href="#all-karaoke-sessions" style="color: var(--cosy-primary); font-weight: 600;">Search and filter every karaoke session</a> further down this page.</p>
 <!-- LEVEL FILTERS -->
 <div class="history-body" style="display: block; padding: 0; border: none;">
           <!-- 📌 PINNED ARTIST CHALLENGES -->
           <div class="pinned-challenges-section" style="margin-bottom: 3.5rem; background: rgba(74, 21, 75, 0.03); border: 2px dashed #4A154B; border-radius: 28px; padding: 2rem;">
-            <h3 data-cms-id="h3-1-0706dc" style="margin-top: 0; margin-bottom: 1.5rem; font-family: 'Playfair Display', serif; font-size: 1.5rem; display: flex; align-items: center; gap: 0.75rem; color: #4A154B;">
+            <h3 data-cms-id="h3-1-0706dc" style="margin-top: 0; margin-bottom: 1.5rem; font-family: 'Playfair Display', serif; font-size: 1.5rem; display: flex; align-items: center; gap: 0.75rem; color: var(--ink);">
               <span>📌</span> Pinned Artist Challenges (90 min)
             </h3>
             <div class="karaoke-grid">
@@ -916,16 +859,18 @@
 </section>
     <!-- Scoped session archive (only this event type) -->
     <section class="calendar-section" id="session-archive">
-      <h2 data-cms-id="h2-1-3576a0" class="section-title">All Karaoke Sessions</h2>
+      <h2 id="all-karaoke-sessions" data-cms-id="h2-1-3576a0" class="section-title">All Karaoke Sessions</h2>
       <p data-cms-id="p-39-4b0f71" style="color: var(--ink-soft, #5f5e58); margin-bottom: 1.5rem;">Search and filter every karaoke session by song language and target CEFR level.</p>
       <div id="session-directory-root" data-format="Karaoke Club" data-base-path=""></div>
     </section>
+
+</main>
 
 <footer>
 <div class="footer-inner">
 <div class="footer-brand">
 <div class="fb-logo">
-<img alt="COSYlanguages logo" src="shared/images/logo.png" loading="lazy" decoding="async">
+<img alt="COSYlanguages logo" src="shared/images/logo-96.png" loading="lazy" decoding="async">
 <span class="fb-name">COSYlanguages</span>
 </div>
 <p data-cms-id="p-40-1bb45f" data-translate-key="footer_fb_p">Your friendly corner to master new languages and connect with the world. 🌍</p>

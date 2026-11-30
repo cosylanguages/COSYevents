@@ -5729,6 +5729,12 @@ html[data-theme="dark"] .debate-duel-item span {
   height: 100%;
 }
 
+/* Filtering must beat the !important display above; setting style.display from JS cannot. */
+.history-session.is-filtered-out,
+.pinned-challenges-section.is-filtered-out {
+  display: none !important;
+}
+
 .history-session:hover {
   transform: translateY(-4px) !important;
   box-shadow: var(--shadow) !important;
@@ -7283,4 +7289,13 @@ html[data-theme="dark"] .hybrid-badge { color: #f0c36b !important; }
 }
 @media (max-width: 600px) {
   .lang-filter-buttons, .level-filter-buttons, .type-filter-buttons { flex-wrap: wrap; }
+}
+
+/* Sidebar promo cards set their own colours inline; links inside them still
+   need to look like links, in both themes. */
+.sidebar-promo a {
+  color: var(--product-signal-text);
+  font-weight: 600;
+  text-decoration: underline;
+  text-underline-offset: 2px;
 }

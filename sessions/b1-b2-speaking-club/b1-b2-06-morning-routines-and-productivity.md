@@ -1,6 +1,6 @@
 ---
 title: 'Session 6: Morning Routines: Tool or Trend?'
-page_title: 'Session 6: Morning Routines: Tool or Trend? — B1–B2 Speaking Club (B1–B2)'
+page_title: 'Session 6: Morning Routines: Tool or Trend? — B1–B2 Speaking Club'
 breadcrumbs_current: 'Session 6: Morning Routines: Tool or Trend?'
 club_tag: B1–B2 Speaking Club
 date: 22 March 2027

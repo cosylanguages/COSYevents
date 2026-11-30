@@ -1,6 +1,6 @@
 ---
 title: 'Session 12: Saving, Spending & Enjoying Money'
-page_title: 'Session 12: Saving, Spending & Enjoying Money — A2 Speaking Club (A2)'
+page_title: 'Session 12: Saving, Spending & Enjoying Money — A2 Speaking Club'
 breadcrumbs_current: 'Session 12: Saving, Spending & Enjoying Money'
 club_tag: A2 Speaking Club
 date: 2 April 2027

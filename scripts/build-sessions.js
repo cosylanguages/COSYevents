@@ -476,7 +476,8 @@ ${item.personal ? `<div class="round-item-personal">${item.personal}</div>` : ''
 <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
 <title>${pageTitle}</title>
 <link rel="canonical" href="${canonicalUrl}"/>
-<link href="../../shared/images/logo.png" rel="icon"/>
+<link href="../../shared/assets/favicon-32.png" rel="icon"/>
+<link rel="apple-touch-icon" href="../../shared/assets/apple-touch-icon.png">
 <script src="../../shared/js/cosy-theme.js"></script>
 <link rel="stylesheet" href="../../shared/css/tokens.css">
   <link rel="stylesheet" href="../../shared/css/sessions.css">
@@ -567,7 +568,7 @@ ${round2Instruction}${round2ItemsHtml}
 <div class="footer-inner">
 <div class="footer-brand">
 <div class="fb-logo">
-<img alt="COSYlanguages logo" src="../../shared/images/logo.png"/>
+<img alt="COSYlanguages logo" src="../../shared/images/logo-96.png"/>
 <span class="fb-name">COSYlanguages</span>
 </div>
 <p data-translate-key="footer_fb_p">Your friendly corner to master new languages and connect with the world. 🌍</p>

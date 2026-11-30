@@ -55,6 +55,57 @@
   box-shadow: var(--cosy-shadow-sm, 0 2px 8px rgba(65, 107, 73, 0.25));
 }
 
+.calendar-subscribe {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  margin-left: auto;
+}
+
+.calendar-subscribe > summary {
+  list-style: none;
+  cursor: pointer;
+}
+
+.calendar-subscribe > summary::-webkit-details-marker {
+  display: none;
+}
+
+.calendar-subscribe[open] > summary {
+  border-color: var(--cosy-primary-soft, #0ca2b0);
+  color: var(--cosy-primary-dark, #062b2d);
+}
+
+.calendar-subscribe-menu {
+  position: absolute;
+  top: calc(100% + 0.4rem);
+  right: 0;
+  z-index: 40;
+  min-width: 11rem;
+  display: flex;
+  flex-direction: column;
+  padding: 0.35rem;
+  background: var(--cosy-surface, #ffffff);
+  border: 1px solid var(--cosy-border, rgba(74, 107, 80, 0.2));
+  border-radius: var(--cosy-radius, 16px);
+  box-shadow: var(--cosy-shadow-sm, 0 8px 24px rgba(46, 74, 51, 0.14));
+}
+
+.calendar-subscribe-menu a {
+  padding: 0.45rem 0.75rem;
+  border-radius: 10px;
+  color: var(--cosy-text, #2a2a2a);
+  font-size: 0.875rem;
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.calendar-subscribe-menu a:hover,
+.calendar-subscribe-menu a:focus-visible {
+  background: var(--cosy-primary-light, #d6f7f5);
+  color: var(--cosy-primary-dark, #062b2d);
+}
+
 .language-filters-group {
   display: flex;
   align-items: center;
@@ -331,8 +382,8 @@
 
 .event-card-item {
   min-width: 0;
-  background: var(--cosy-surface, #ffffff);
-  border: 1px solid var(--cosy-border, rgba(74, 107, 80, 0.12));
+  background: var(--warm-white, #ffffff);
+  border: 1px solid var(--border, rgba(74, 107, 80, 0.12));
   border-radius: var(--cosy-radius, 16px);
   padding: 1.5rem;
   display: flex;
@@ -393,19 +444,19 @@
   gap: 0.5rem;
   font-size: 0.875rem;
   font-weight: 600;
-  color: var(--cosy-color-sage-ink, #3C6344);
+  color: var(--sage-dark, #3C6344);
   margin-bottom: 0.75rem;
 }
 
 .event-host-info {
   font-size: 0.85rem;
-  color: var(--cosy-text-muted, #5c5957);
+  color: var(--muted, #5c5957);
   margin-bottom: 0.75rem;
 }
 
 .event-card-desc {
   font-size: 0.92rem;
-  color: var(--cosy-text-soft, #4a4a4a);
+  color: var(--ink-soft, #4a4a4a);
   margin-bottom: 1.25rem;
   flex-grow: 1;
   line-height: 1.5;

@@ -1,6 +1,6 @@
 ---
 title: 'Session 29: Attention Economies, Algorithms & Digital Minimalism'
-page_title: 'Session 29: Attention Economies, Algorithms & Digital Minimalism — C1–C2 Speaking Club (C1–C2)'
+page_title: 'Session 29: Attention Economies, Algorithms & Digital Minimalism — C1–C2 Speaking Club'
 breadcrumbs_current: 'Session 29: Attention Economies, Algorithms & Digital Minimalism'
 club_tag: C1–C2 Speaking Club
 date: 27 September 2027

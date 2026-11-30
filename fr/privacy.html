@@ -55,10 +55,10 @@
         <h2 style="font-size: 1.4rem; color: var(--cosy-primary-dark); margin-bottom: 0.75rem; border-bottom: 2px solid var(--cosy-primary-light); padding-bottom: 0.4rem;">1. Qui sommes-nous (Responsable du traitement)</h2>
         <p style="margin-bottom: 0.5rem;">Le site web <strong>COSYevents</strong> est édité et exploité par :</p>
         <ul style="list-style-type: disc; padding-left: 1.5rem; display: flex; flex-direction: column; gap: 0.3rem;">
-          <li><strong>Responsable du traitement :</strong> &lt;legal name of the person or business running the site&gt;</li>
-          <li><strong>Statut juridique :</strong> &lt;e.g. "individual, auto-entrepreneur, SIRET 123 456 789 00012" or "COSYlanguages SAS, RCS ..."&gt;</li>
-          <li><strong>Localisation :</strong> &lt;city and country, e.g. "Brest, France"&gt;</li>
-          <li><strong>Courriel de contact :</strong> &lt;contact email for privacy requests&gt;</li>
+          <li><strong>Responsable du traitement :</strong> James, exerçant sous le nom COSYlanguages</li>
+          <li><strong>Statut juridique :</strong> Enseignant de langues indépendant, enregistré comme travailleur indépendant (<em lang="ru">самозанятый</em>) en Fédération de Russie</li>
+          <li><strong>Localisation :</strong> Fédération de Russie</li>
+          <li><strong>Courriel de contact :</strong> <a href="mailto:cosylanguages@gmail.com" style="color: var(--cosy-primary);">cosylanguages@gmail.com</a></li>
         </ul>
       </section>
 
@@ -75,7 +75,20 @@
       </section>
 
       <section>
-        <h2 style="font-size: 1.4rem; color: var(--cosy-primary-dark); margin-bottom: 0.75rem; border-bottom: 2px solid var(--cosy-primary-light); padding-bottom: 0.4rem;">3. Comptes optionnels</h2>
+        <h2 style="font-size: 1.4rem; color: var(--cosy-primary-dark); margin-bottom: 0.75rem; border-bottom: 2px solid var(--cosy-primary-light); padding-bottom: 0.4rem;">3. Liens magiques des participants et requêtes techniques</h2>
+        <p style="margin-bottom: 0.75rem;">Les participants aux sessions en direct reçoivent un lien magique unique contenant un fragment de jeton d'accès temporaire. Lorsque vous ouvrez un lien magique sur COSYevents, une requête technique est transmise à Supabase Inc. (base de données située dans la région UE) afin de débloquer les supports de la session.</p>
+        <p style="margin-bottom: 0.5rem;">Pendant cette requête :</p>
+        <ul style="list-style-type: disc; padding-left: 1.5rem; display: flex; flex-direction: column; gap: 0.3rem; margin-bottom: 0.75rem;">
+          <li>Votre adresse IP et l'agent utilisateur de votre navigateur sont visibles dans les journaux de l'infrastructure Supabase, dans le cadre de l'acheminement HTTPS standard.</li>
+          <li>La base de données incrémente un compteur d'utilisation non personnel (<code>use_count</code>) et met à jour un horodatage (<code>last_used_at</code>) sur l'enregistrement du lien, afin de prévenir les abus et de gérer l'expiration.</li>
+          <li>Aucun compte personnel, mot de passe ni profil d'apprenant n'est créé ni requis pour les participants utilisant un lien magique.</li>
+        </ul>
+        <p style="margin-bottom: 0.5rem;"><strong>Conservation des données liées à l'utilisation des liens :</strong></p>
+        <p style="margin-bottom: 0.75rem;">Les mesures d'utilisation des liens (<code>use_count</code> et <code>last_used_at</code>) sont conservées uniquement tant que le lien est actif et pendant la période nécessaire pour prévenir les abus et gérer l'expiration. Les enregistrements de liens expirés peuvent être supprimés sur demande.</p>
+      </section>
+
+      <section>
+        <h2 style="font-size: 1.4rem; color: var(--cosy-primary-dark); margin-bottom: 0.75rem; border-bottom: 2px solid var(--cosy-primary-light); padding-bottom: 0.4rem;">4. Comptes optionnels</h2>
         <p style="margin-bottom: 0.75rem;">Un système de compte partagé optionnel permet aux élèves inscrits et aux facilitateurs d'accéder aux contenus privés sur les différents sites de l'écosystème COSY.</p>
         <p style="margin-bottom: 0.5rem;">Lorsqu'un compte est activé, il conserve :</p>
         <ul style="list-style-type: disc; padding-left: 1.5rem; display: flex; flex-direction: column; gap: 0.3rem; margin-bottom: 0.75rem;">
@@ -88,7 +101,7 @@
       </section>
 
       <section>
-        <h2 style="font-size: 1.4rem; color: var(--cosy-primary-dark); margin-bottom: 0.75rem; border-bottom: 2px solid var(--cosy-primary-light); padding-bottom: 0.4rem;">4. Inscription et contacts via messagerie</h2>
+        <h2 style="font-size: 1.4rem; color: var(--cosy-primary-dark); margin-bottom: 0.75rem; border-bottom: 2px solid var(--cosy-primary-light); padding-bottom: 0.4rem;">5. Inscription et contacts via messagerie</h2>
         <p style="margin-bottom: 0.75rem;">Les inscriptions aux événements, les pass et les demandes de renseignements s'effectuent directement via des liens vers des messageries instantanées tierces :</p>
         <ul style="list-style-type: disc; padding-left: 1.5rem; display: flex; flex-direction: column; gap: 0.3rem; margin-bottom: 0.75rem;">
           <li><strong>WhatsApp</strong> (WhatsApp Ireland Limited / Meta Platforms, Inc.)</li>
@@ -100,19 +113,19 @@
       </section>
 
       <section>
-        <h2 style="font-size: 1.4rem; color: var(--cosy-primary-dark); margin-bottom: 0.75rem; border-bottom: 2px solid var(--cosy-primary-light); padding-bottom: 0.4rem;">5. Hébergement, données techniques &amp; contenus intégrés</h2>
+        <h2 style="font-size: 1.4rem; color: var(--cosy-primary-dark); margin-bottom: 0.75rem; border-bottom: 2px solid var(--cosy-primary-light); padding-bottom: 0.4rem;">6. Hébergement, données techniques &amp; contenus intégrés</h2>
         <p style="margin-bottom: 0.75rem;"><strong>Hébergement :</strong> Ce site est hébergé par <strong>GitHub Pages</strong> (GitHub, Inc., 88 Colin P. Kelly Jr. Street, San Francisco, CA 94107, États-Unis). Lors de votre visite sur COSYevents, les serveurs de GitHub traitent automatiquement des données techniques de requête (telles que votre adresse IP, votre type de navigateur, l'URL référente, ainsi que la date et l'heure) nécessaires au service et à la sécurité de l'infrastructure.</p>
         <p style="margin-bottom: 0.75rem;"><strong>Polices de caractères :</strong> Toutes les polices (Fraunces, Literata et Commissioner, sous licence SIL Open Font License) sont auto-hébergées et servies depuis le domaine de ce site. Leur chargement n'effectue aucune requête vers Google ni vers un autre tiers, et aucun tiers ne reçoit votre adresse IP à ce titre.</p>
         <p><strong>Médias intégrés &amp; Vidéos :</strong> Certaines pages de session (notamment les soirées Karaoké et Cinéma) intègrent des lecteurs vidéo YouTube (<code>youtube.com/embed/...</code>) ou des liens vers YouTube. L'interaction avec ces lecteurs intégrés permet à YouTube (Google LLC) de recevoir votre adresse IP et de traiter des données de visionnage conformément à la politique de confidentialité de Google.</p>
       </section>
 
       <section>
-        <h2 style="font-size: 1.4rem; color: var(--cosy-primary-dark); margin-bottom: 0.75rem; border-bottom: 2px solid var(--cosy-primary-light); padding-bottom: 0.4rem;">6. Liens externes</h2>
+        <h2 style="font-size: 1.4rem; color: var(--cosy-primary-dark); margin-bottom: 0.75rem; border-bottom: 2px solid var(--cosy-primary-light); padding-bottom: 0.4rem;">7. Liens externes</h2>
         <p>COSYevents contient des liens vers des sites et services externes, notamment WhatsApp, Telegram, YouTube, COSYplatform et d'autres produits de l'écosystème COSY. Nous n'exerçons aucun contrôle sur ces plateformes tierces dont les activités sont régies par leurs propres politiques de confidentialité.</p>
       </section>
 
       <section>
-        <h2 style="font-size: 1.4rem; color: var(--cosy-primary-dark); margin-bottom: 0.75rem; border-bottom: 2px solid var(--cosy-primary-light); padding-bottom: 0.4rem;">7. Vos droits au titre du RGPD</h2>
+        <h2 style="font-size: 1.4rem; color: var(--cosy-primary-dark); margin-bottom: 0.75rem; border-bottom: 2px solid var(--cosy-primary-light); padding-bottom: 0.4rem;">8. Vos droits au titre du RGPD</h2>
         <p style="margin-bottom: 0.75rem;">Conformément au Règlement Général sur la Protection des Données (RGPD), vous disposez des droits suivants concernant les données personnelles que vous nous transmettez via nos canaux de communication :</p>
         <ul style="list-style-type: disc; padding-left: 1.5rem; display: flex; flex-direction: column; gap: 0.3rem; margin-bottom: 0.75rem;">
           <li>Droit d'accès (art. 15 du RGPD)</li>
@@ -123,23 +136,23 @@
           <li>Droit d'opposition (art. 21 du RGPD)</li>
           <li>Droit de retirer votre consentement à tout moment (art. 7, § 3 du RGPD)</li>
         </ul>
-        <p style="margin-bottom: 0.75rem;">Pour exercer l'un de ces droits, veuillez nous contacter par courriel à l'adresse : <strong>&lt;contact email for privacy requests&gt;</strong>.</p>
+        <p style="margin-bottom: 0.75rem;">Pour exercer l'un de ces droits, veuillez nous contacter par courriel à l'adresse : <a href="mailto:cosylanguages@gmail.com" style="color: var(--cosy-primary);">cosylanguages@gmail.com</a>.</p>
         <p>Vous disposez également du droit d'introduire une réclamation auprès d'une autorité de contrôle compétente. En France, l'autorité de contrôle est la <strong>CNIL</strong> (Commission Nationale de l'Informatique et des Libertés, <a href="https://www.cnil.fr" target="_blank" rel="noopener" style="color: var(--cosy-primary);">cnil.fr</a>).</p>
       </section>
 
       <section>
-        <h2 style="font-size: 1.4rem; color: var(--cosy-primary-dark); margin-bottom: 0.75rem; border-bottom: 2px solid var(--cosy-primary-light); padding-bottom: 0.4rem;">8. Mentions légales</h2>
+        <h2 style="font-size: 1.4rem; color: var(--cosy-primary-dark); margin-bottom: 0.75rem; border-bottom: 2px solid var(--cosy-primary-light); padding-bottom: 0.4rem;">9. Mentions légales</h2>
         <ul style="list-style-type: disc; padding-left: 1.5rem; display: flex; flex-direction: column; gap: 0.4rem;">
-          <li><strong>Éditeur du site &amp; Directeur de la publication :</strong> &lt;legal name of the person or business running the site&gt;</li>
-          <li><strong>Statut juridique :</strong> &lt;e.g. "individual, auto-entrepreneur, SIRET 123 456 789 00012" or "COSYlanguages SAS, RCS ..."&gt;</li>
-          <li><strong>Courriel de contact :</strong> &lt;contact email for privacy requests&gt;</li>
+          <li><strong>Éditeur du site &amp; Directeur de la publication :</strong> James, exerçant sous le nom COSYlanguages</li>
+          <li><strong>Statut juridique :</strong> Enseignant de langues indépendant, enregistré comme travailleur indépendant (<em lang="ru">самозанятый</em>) en Fédération de Russie</li>
+          <li><strong>Courriel de contact :</strong> <a href="mailto:cosylanguages@gmail.com" style="color: var(--cosy-primary);">cosylanguages@gmail.com</a></li>
           <li><strong>Hébergeur :</strong> GitHub, Inc., 88 Colin P. Kelly Jr. Street, San Francisco, CA 94107, États-Unis.</li>
         </ul>
       </section>
 
       <section style="border-top: 1px dashed var(--cosy-border); padding-top: 1rem; font-size: 0.88rem; color: var(--cosy-text-muted);">
-        <p style="margin-bottom: 0.25rem;"><strong>Dernière mise à jour :</strong> 1er octobre 2026</p>
-        <p><strong>Journal des modifications :</strong> Publication initiale de la Politique de confidentialité et des Mentions légales de COSYevents.</p>
+        <p style="margin-bottom: 0.25rem;"><strong>Dernière mise à jour :</strong> 30 novembre 2026</p>
+        <p><strong>Journal des modifications :</strong> Ajout de l'identification de l'exploitant et de ses coordonnées, ajout de la section sur les liens magiques, précision sur la conservation des mesures d'utilisation des liens.</p>
       </section>
 
     </article>

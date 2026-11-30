@@ -1,0 +1,335 @@
+---
+title: 'Session 3: Planning a Busy Week'
+page_title: 'Session 3: Planning a Busy Week — A2 Speaking Club'
+breadcrumbs_current: 'Session 3: Planning a Busy Week'
+club_tag: A2 Speaking Club
+date: 29 January 2027
+theme_class: theme-a2-speaking
+decorator_icon: 🌿
+duration: 60 minutes
+languages: 🇬🇧 English
+level: Elementary (A2)
+topic: Everyday Life
+vocabulary_theme: Planning a Busy Week
+description: 'Your task today: plan a busy week. What language do you need? Today, you will plan a week, name priorities and talk about what can wait.'
+vocabulary:
+  - word: schedule
+    pos: noun
+    definition: A plan of times and activities.
+    example: My schedule is full.
+    level: A2
+    primary_theme: everyday-life
+    sub_theme: routines
+  - word: calendar
+    pos: noun
+    definition: A tool that shows days and events.
+    example: I put it in my calendar.
+    level: A2
+    primary_theme: everyday-life
+    sub_theme: routines
+  - word: deadline
+    pos: noun
+    definition: The time when something must be finished.
+    example: The deadline is today.
+    level: A2
+    primary_theme: everyday-life
+    sub_theme: routines
+  - word: urgent
+    pos: adjective
+    definition: Needing attention now.
+    example: This email is urgent.
+    level: A2
+    primary_theme: everyday-life
+    sub_theme: routines
+  - word: task
+    pos: noun
+    definition: A small piece of work.
+    example: I have three tasks today.
+    level: A2
+    primary_theme: everyday-life
+    sub_theme: routines
+  - word: delay
+    pos: verb
+    definition: To make something happen later.
+    example: The train delay is 20 minutes.
+    level: A2
+    primary_theme: everyday-life
+    sub_theme: routines
+  - word: reminder
+    pos: noun
+    definition: A message that helps you remember.
+    example: I set a reminder for nine.
+    level: A2
+    primary_theme: everyday-life
+    sub_theme: routines
+  - word: priority
+    pos: noun
+    definition: The most important thing.
+    example: Health is my first priority.
+    level: A2
+    primary_theme: everyday-life
+    sub_theme: routines
+  - word: on time
+    pos: phrase
+    definition: Not early and not late.
+    example: The meeting started on time.
+    level: A2
+    primary_theme: everyday-life
+    sub_theme: routines
+  - word: free time
+    pos: noun
+    definition: Time when you are not working.
+    example: I read in my free time.
+    level: A2
+    primary_theme: everyday-life
+    sub_theme: routines
+rounds:
+  - round: 1
+    title: Vocabulary + 10 key words
+    minutes: 10
+    goal: Use ten key words in short sentences.
+    frame: First I… / After that I…
+    items:
+      - main: 'Which pair is easier to confuse: “schedule” / “calendar” or “deadline” / “urgent”? Use the definitions to explain.'
+        personal: Which pair would you use in “plan a busy week”?
+      - main: Use “task” and “delay” in one sentence about “How do you decide what to do first when everything feels urgent”.
+        personal: Which word was easier to use?
+      - main: Explain “reminder” in two simple sentences. Do not say the word. Then do “priority”.
+        personal: Which word was easier to explain?
+      - main: 'Which example sounds more natural: “The meeting started on time.” for “on time” or “I read in my free time.” for “free time”? Why?'
+        personal: Which example can you use this week?
+      - main: Choose two words for “Student A has five tasks this week. Student B is a coach. Agree on the order and explain why”. Say why each one matters.
+        personal: Which word will you use first?
+  - round: 2
+    title: Discussion + opinion frames
+    minutes: 10
+    goal: Give an opinion with a reason.
+    frame: In my opinion… / I think… because… / For me… / I agree because…
+    items:
+      - main: How do you decide what to do first when everything feels urgent? Use “schedule” and “calendar” in your answer.
+        personal: Which word helped you answer?
+      - main: The model answer is “Personally, I do the shortest urgent task first because it stops the stress”. Replace one word with “deadline”. Does the meaning change?
+        personal: Which version sounds better?
+      - main: Some people say “Personally, I do the shortest urgent task first because it stops the stress”. Use “urgent” or “task” to agree or disagree.
+        personal: What is your reason?
+      - main: Tell a short story about “Planning a Busy Week” using “delay”, “reminder”, and “priority”.
+        personal: Which word was hardest to use?
+      - main: Which of the ten words is most useful in “Planning a Busy Week”? Choose one and explain why.
+        personal: Who would disagree?
+  - round: 3
+    title: This or that + preference frames
+    minutes: 10
+    goal: Compare two options and choose.
+    frame: I would rather… / I prefer… because… / … is better for me because…
+    items:
+      - main: 'Choose one: a paper list or a phone calendar. Give one reason with “schedule”.'
+        personal: What would someone who chose the other option say?
+      - main: 'Choose one: do it now or plan it for later. Use “deadline” in your reason.'
+        personal: Has “deadline” always been important to you?
+      - main: 'Choose one: one big task or many small tasks. Compare the two sides with “urgent” and “task”.'
+        personal: Which side matters more in “plan a busy week”?
+      - main: Rank the three choices. Which one matters most because of “delay”?
+        personal: What would change your ranking?
+      - main: Choose “priority” or “on time”. Which word is more important for “Planning a Busy Week”? Use “free time” in your answer.
+        personal: What would you miss most?
+  - round: 4
+    title: Real-life task
+    minutes: 15
+    goal: Complete a practical everyday task.
+    frame: First, I need to…
+    items:
+      - main: 'Roleplay: Student A has five tasks this week. Student B is a coach. Agree on the order and explain why. Choose two words you will use: “schedule”, “calendar”, “deadline”, or “urgent”.'
+        personal: Have you ever been in a similar situation?
+      - main: In this roleplay, when would you use “task”? Give the exact line.
+        personal: Which phrase from the box fits that line?
+      - main: Your partner uses “delay” in an unexpected way. Respond with “reminder”.
+        personal: How do you feel when you improvise in English?
+      - main: 'After the roleplay, which word was more useful: “priority” or “on time”? Give an example.'
+        personal: What would you say differently next time?
+      - main: Change the scenario so that using “free time” becomes the focus. What changes?
+        personal: Which version was more interesting?
+  - round: 5
+    title: Plans & predictions
+    minutes: 8
+    goal: Talk about plans and predictions.
+    frame: Tomorrow I am going to… / By Friday I will have…
+    items:
+      - main: “What will you do first tomorrow?” Use “schedule” and “calendar” in your answer.
+        personal: What are you looking forward to?
+      - main: “What can you delay?” Use “deadline”. Add one condition with “urgent”.
+        personal: What might get in the way?
+      - main: What will you avoid next week so “task” is not a problem? Use “delay”.
+        personal: Who can help you?
+      - main: 'In five years, which words will still matter: “reminder”, “priority”, or “on time”? Why?'
+        personal: Which word might disappear?
+      - main: 'Finish: “Next month, I hope ... because ...” Use “free time”.'
+        personal: What is your first step?
+  - round: 6
+    title: Outro & takeaway
+    minutes: 5
+    goal: Review one phrase and one next step.
+    frame: Name one priority for tomorrow and one thing you can delay.
+    items:
+      - main: 'Which word was easiest today: “schedule”, “calendar”, or “deadline”? Say a sentence.'
+        personal: How do you feel about your speaking today?
+      - main: 'Which word was hardest: “urgent”, “task”, or “delay”? How will you remember it?'
+        personal: What helped you most?
+      - main: Use “reminder” and “priority” in one sentence you are proud of.
+        personal: What made that sentence work?
+      - main: Which statement can you now do because of “on time”? Which one still needs “free time”?
+        personal: What will you practise before next time?
+      - main: 'Finish: “Today I learned ... and I will use “schedule” when ...”'
+        personal: What is your one small goal?
+mistakes: []
+---
+
+# Session 3: Planning a Busy Week
+
+Your task today: plan a busy week. What language do you need? Today, you will plan a week, name priorities and talk about what can wait.
+
+**By the end:** you can handle "plan a busy week" and discuss planning a busy week in short turns.
+
+**Grammar focus (target):** Past simple for stories — e.g. Last week I planned my week. We finished the urgent tasks together.
+
+**Pronunciation:** Stress practice: SKED-yool, KAL-un-dur, DED-lyn. Say each word, then use it in a sentence.
+
+## Round 1 — Vocabulary + 10 key words (10 min)
+
+| Word | Picture cue | Say it |
+|---|---|---|
+| schedule | a weekly planner | SKED-yool |
+| calendar | a page with dates | KAL-un-dur |
+| deadline | a clock and a calendar | DED-lyn |
+| urgent | a red exclamation mark | UR-junt |
+| task | a checklist | task |
+| delay | a clock with a pause sign | di-LAY |
+| reminder | a bell on a phone | ri-MYN-dur |
+| priority | a star on a list | pry-OR-i-tee |
+| on time | a clock at nine | on tym |
+| free time | a hammock | free tym |
+
+Warm-up: What is the first thing you do when your day feels too busy?
+
+Say it: First I… / After that I…
+
+1. **Main:** Which pair is easier to confuse: “schedule” / “calendar” or “deadline” / “urgent”? Use the definitions to explain.
+   **Personal:** Which pair would you use in “plan a busy week”?
+2. **Main:** Use “task” and “delay” in one sentence about “How do you decide what to do first when everything feels urgent”.
+   **Personal:** Which word was easier to use?
+3. **Main:** Explain “reminder” in two simple sentences. Do not say the word. Then do “priority”.
+   **Personal:** Which word was easier to explain?
+4. **Main:** Which example sounds more natural: “The meeting started on time.” for “on time” or “I read in my free time.” for “free time”? Why?
+   **Personal:** Which example can you use this week?
+5. **Main:** Choose two words for “Student A has five tasks this week. Student B is a coach. Agree on the order and explain why”. Say why each one matters.
+   **Personal:** Which word will you use first?
+
+## Round 2 — Discussion + opinion frames (10 min)
+
+Frames: In my opinion… / I think… because… / For me… / I agree because…
+
+1. **Main:** How do you decide what to do first when everything feels urgent? Use “schedule” and “calendar” in your answer.
+   **Personal:** Which word helped you answer?
+2. **Main:** The model answer is “Personally, I do the shortest urgent task first because it stops the stress”. Replace one word with “deadline”. Does the meaning change?
+   **Personal:** Which version sounds better?
+3. **Main:** Some people say “Personally, I do the shortest urgent task first because it stops the stress”. Use “urgent” or “task” to agree or disagree.
+   **Personal:** What is your reason?
+4. **Main:** Tell a short story about “Planning a Busy Week” using “delay”, “reminder”, and “priority”.
+   **Personal:** Which word was hardest to use?
+5. **Main:** Which of the ten words is most useful in “Planning a Busy Week”? Choose one and explain why.
+   **Personal:** Who would disagree?
+
+Model: Personally, I do the shortest urgent task first because it stops the stress.
+
+Care note: Personal stories are optional. You can pass or use a fictional example.
+
+## Round 3 — This or that + preference frames (10 min)
+
+Frames: I would rather… / I prefer… because… / … is better for me because…
+
+1. **Main:** Choose one: a paper list or a phone calendar. Give one reason with “schedule”.
+   **Personal:** What would someone who chose the other option say?
+2. **Main:** Choose one: do it now or plan it for later. Use “deadline” in your reason.
+   **Personal:** Has “deadline” always been important to you?
+3. **Main:** Choose one: one big task or many small tasks. Compare the two sides with “urgent” and “task”.
+   **Personal:** Which side matters more in “plan a busy week”?
+4. **Main:** Rank the three choices. Which one matters most because of “delay”?
+   **Personal:** What would change your ranking?
+5. **Main:** Choose “priority” or “on time”. Which word is more important for “Planning a Busy Week”? Use “free time” in your answer.
+   **Personal:** What would you miss most?
+
+Example: I prefer a phone calendar because it sends me reminders.
+
+Quick play: Rank the three options. Then try to change your partner's order.
+
+## Round 4 — Real-life task: plan a busy week (15 min)
+
+1. **Main:** Roleplay: Student A has five tasks this week. Student B is a coach. Agree on the order and explain why. Choose two words you will use: “schedule”, “calendar”, “deadline”, or “urgent”.
+   **Personal:** Have you ever been in a similar situation?
+2. **Main:** In this roleplay, when would you use “task”? Give the exact line.
+   **Personal:** Which phrase from the box fits that line?
+3. **Main:** Your partner uses “delay” in an unexpected way. Respond with “reminder”.
+   **Personal:** How do you feel when you improvise in English?
+4. **Main:** After the roleplay, which word was more useful: “priority” or “on time”? Give an example.
+   **Personal:** What would you say differently next time?
+5. **Main:** Change the scenario so that using “free time” becomes the focus. What changes?
+   **Personal:** Which version was more interesting?
+
+Useful frames:
+- First, I need to…
+- This is urgent because…
+- I can delay… until…
+- Can you remind me to…?
+
+Host script: Show the model with one pair (2 min). Breakout rooms of 2 (5 min). Swap roles (5 min). Two pairs report one idea (3 min).
+
+## Round 5 — Plans & predictions (8 min)
+
+Frames: Tomorrow I am going to… / By Friday I will have…
+
+1. **Main:** “What will you do first tomorrow?” Use “schedule” and “calendar” in your answer.
+   **Personal:** What are you looking forward to?
+2. **Main:** “What can you delay?” Use “deadline”. Add one condition with “urgent”.
+   **Personal:** What might get in the way?
+3. **Main:** What will you avoid next week so “task” is not a problem? Use “delay”.
+   **Personal:** Who can help you?
+4. **Main:** In five years, which words will still matter: “reminder”, “priority”, or “on time”? Why?
+   **Personal:** Which word might disappear?
+5. **Main:** Finish: “Next month, I hope ... because ...” Use “free time”.
+   **Personal:** What is your first step?
+
+Model: Tomorrow I am going to finish the urgent task before lunch.
+
+## Round 6 — Outro & takeaway (5 min)
+
+Name one priority for tomorrow and one thing you can delay.
+
+1. **Main:** Which word was easiest today: “schedule”, “calendar”, or “deadline”? Say a sentence.
+   **Personal:** How do you feel about your speaking today?
+2. **Main:** Which word was hardest: “urgent”, “task”, or “delay”? How will you remember it?
+   **Personal:** What helped you most?
+3. **Main:** Use “reminder” and “priority” in one sentence you are proud of.
+   **Personal:** What made that sentence work?
+4. **Main:** Which statement can you now do because of “on time”? Which one still needs “free time”?
+   **Personal:** What will you practise before next time?
+5. **Main:** Finish: “Today I learned ... and I will use “schedule” when ...”
+   **Personal:** What is your one small goal?
+
+Self-check — tick the statements you can do:
+- I can use the ten words to talk about planning a busy week.
+- I can give my opinion on: How do you decide what to do first when everything feels urgent?
+- I can handle: plan a busy week.
+- I can use the target grammar: Past simple for stories.
+
+Exit ticket: write one word, one sentence and one question for next time.
+
+Host recap: ask each person for one sentence they are proud of. Type three good sentences in the chat. Then ask for one "we said / we can say" correction. Do not interrupt during the rounds.
+
+## Helper sheet — the language ladder
+
+| Function | A2 | A2+ | B1 |
+|---|---|---|---|
+| Opinion | I think… | I think… because… | Personally, I do the shortest urgent task first because it stops the stress. |
+| Preference | I prefer… | I would rather… because… | I prefer a phone calendar because it sends me reminders. |
+| Future | I am going to… | I think I will… | Tomorrow I am going to finish the urgent task before lunch. |
+
+Weaker group: choose only three tasks for the plan. Stronger group: add a reason with because and a time phrase.

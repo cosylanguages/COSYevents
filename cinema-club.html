@@ -1,15 +1,15 @@
-<script src="shared/js/cosy-theme.js"></script>
-<link rel="stylesheet" href="shared/css/tokens.css">
-  <link rel="stylesheet" href="shared/css/sessions.css">
-<!-- DEVELOPER ALERT: Refer to planning/notebook/cinema_club_brainstorm.md (or corresponding active templates in events/sessions/cinema-club/) before creating new sessions in the future! -->
 <!DOCTYPE html>
-
+<!-- DEVELOPER ALERT: Refer to planning/notebook/cinema_club_brainstorm.md (or corresponding active templates in events/sessions/cinema-club/) before creating new sessions in the future! -->
 <html lang="en">
 <head>
+<script src="shared/js/cosy-theme.js"></script>
+<link rel="stylesheet" href="shared/css/tokens.css">
+<link rel="stylesheet" href="shared/css/sessions.css">
+<link rel="stylesheet" href="shared/css/calendar.css">
 <meta charset="utf-8"/>
 <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
 <title>Cinema Club 🎬 : COSYlanguages</title>
-<link href="shared/images/logo.png" rel="icon"/>
+<link href="shared/assets/favicon-32.png" rel="icon"/>
 <meta name="description" content="Cinema Club — COSYevents: live language events in English, French, Russian, Italian and Greek.">
   <link rel="icon" href="shared/assets/favicon-32.png" type="image/png" sizes="32x32">
   <link rel="apple-touch-icon" href="shared/assets/apple-touch-icon.png">
@@ -29,6 +29,8 @@
 <div data-ecosystem-strip data-self="events"></div>
 
 <nav id="cosy-nav"></nav>
+
+<main>
 
 <!-- Sticky Top Navigation Header -->
 <header class="sd-sticky-header">
@@ -65,16 +67,10 @@
 <!-- UPCOMING SESSIONS -->
 <div>
 <div class="section-header" style="margin-bottom: 1.5rem;">
-<h2 data-cms-id="h2-1-e9a702" style="font-size: 1.5rem;">📅 Next Live Session</h2>
+<h2 data-cms-id="h2-1-e9a702" style="font-size: 1.5rem;">📅 Upcoming Film Screenings</h2>
 </div>
-<div class="session-info"><table>
-<tr><td data-cms-id="td-1-b9aec1" style="padding-right:1.25rem; white-space:nowrap;">Film</td><td data-cms-id="td-2-13b8cc">The Devil Wears Prada (American English)</td></tr>
-<tr><td data-cms-id="td-3-55f8eb" style="padding-right:1.25rem; white-space:nowrap;">Description</td><td data-cms-id="td-4-d3735d">Analyze the high-stress workplace slang and corporate culture in NYC's fashion scene.</td></tr>
-<tr><td data-cms-id="td-5-fe7f55" style="padding-right:1.25rem; white-space:nowrap;">Focus</td><td data-cms-id="td-6-4e6cbd">Business &amp; Fashion Slang</td></tr>
-<tr><td data-cms-id="td-7-0a8ada" style="padding-right:1.25rem; white-space:nowrap;">Schedule</td><td data-cms-id="td-8-ae5123">Planned : TBC</td></tr>
-<tr><td data-cms-id="td-9-137000" style="padding-right:1.25rem; white-space:nowrap;">Duration</td><td data-cms-id="td-10-2e57f7">90 min</td></tr>
-<tr><td data-cms-id="td-11-db07be" style="padding-right:1.25rem; white-space:nowrap;">Languages</td><td data-cms-id="td-12-65fbfb">English · French · Italian · Russian</td></tr>
-</table></div>
+<div class="upcoming-events-grid" data-upcoming-events data-event-type="cinema-night" aria-live="polite" hidden></div>
+<p data-cms-id="p-2-d9d6af" style="color: var(--muted); font-size: 0.9rem; margin: 0.85rem 0 1.25rem;">90 minutes, one film per session, in English · French · Italian · Russian.</p>
 <a class="join-btn" href="https://wa.me/330766784195?text=Hi!%20I%27d%20like%20to%20join%20Cinema%20Club." style="background: var(--cosy-primary-fill, #087a80); color: white;">💬 Register Interest</a>
 <!-- HISTORY (PAST SESSIONS) -->
 <div class="history-block" id="sc-hist" style="margin-top: 3.5rem;">
@@ -82,11 +78,11 @@
 <h2 data-cms-id="h2-2-75dd6c" style="font-size: 1.5rem; margin: 0;">🕒 Past Sessions</h2>
 </div><div class="sticky-filter-bar" style="position: sticky; top: 0; background: var(--warm-white, #FAF7F2); border-bottom: 2px solid var(--border); padding: 1rem 0; z-index: 100; margin-bottom: 2rem;">
   <div style="display: flex; gap: 1rem; flex-wrap: wrap; align-items: center; justify-content: space-between;">
-    <h3 data-cms-id="h3-1-aad977" style="margin: 0; font-size: 1.1rem; color: #3D2B1F; font-family: 'Playfair Display', serif;">🍿 Past Sessions Filter</h3>
+    <h3 data-cms-id="h3-1-aad977" style="margin: 0; font-size: 1.1rem; color: var(--ink); font-family: 'Playfair Display', serif;">🍿 Past Sessions Filter</h3>
 
     <!-- Search Input -->
     <div style="flex: 1; min-width: 220px; max-width: 340px;">
-      <input type="text" id="cinema-search-input" placeholder="🔍 Search films, themes, or directors..." style="padding: 0.5rem 1rem; border-radius: 20px; border: 1px solid var(--border); background: var(--cream, #FAF7F2); font-size: 0.85rem; width: 100%; box-sizing: border-box;">
+      <input type="text" id="cinema-search-input" aria-label="Search films, themes, or directors" placeholder="🔍 Search films, themes, or directors..." style="padding: 0.5rem 1rem; border-radius: 20px; border: 1px solid var(--border); background: var(--cream, #FAF7F2); font-size: 0.85rem; width: 100%; box-sizing: border-box;">
     </div>
 
     <div style="display: flex; gap: 1.25rem; flex-wrap: wrap; align-items: center;">
@@ -135,7 +131,7 @@
 <!-- LEVEL FILTERS -->
 <!-- 📌 PINNED FILM SERIES CHALLENGES -->
 <div class="pinned-challenges-section" style="margin-bottom: 3.5rem; background: rgba(61, 43, 31, 0.03); border: 2px dashed #3D2B1F; border-radius: 28px; padding: 2rem;">
-<h3 data-cms-id="h3-2-8d8026" style="margin-top: 0; margin-bottom: 1.5rem; font-family: 'Playfair Display', serif; font-size: 1.5rem; display: flex; align-items: center; gap: 0.75rem; color: #3D2B1F;">
+<h3 data-cms-id="h3-2-8d8026" style="margin-top: 0; margin-bottom: 1.5rem; font-family: 'Playfair Display', serif; font-size: 1.5rem; display: flex; align-items: center; gap: 0.75rem; color: var(--ink);">
 <span>📌</span> Pinned Film Collection Challenges (90 min)
             </h3>
 <div style="display: grid; grid-template-columns: 1fr; gap: 1rem;">
@@ -1853,11 +1849,13 @@
 </div><!-- /grid -->
 </section>
 
+</main>
+
 <footer>
 <div class="footer-inner">
 <div class="footer-brand">
 <div class="fb-logo">
-<img alt="COSYlanguages logo" src="shared/images/logo.png" loading="lazy" decoding="async">
+<img alt="COSYlanguages logo" src="shared/images/logo-96.png" loading="lazy" decoding="async">
 <span class="fb-name">COSYlanguages</span>
 </div>
 <p data-cms-id="p-111-1bb45f" data-translate-key="footer_fb_p">Your friendly corner to master new languages and connect with the world. 🌍</p>
@@ -1892,23 +1890,40 @@
 <div class="footer-bottom" data-translate-key="footer_copy">© 2026 COSYlanguages : All rights reserved</div>
 </footer>
 <script src="shared/js/cosyevents-session.js"></script>
+<script src="shared/js/upcoming-events.js" defer></script>
   <script src="shared/vendor/cosylanguages/js/ecosystem-strip.js" defer></script>
 <script src="shared/js/daily-wheel.js" defer></script>
 <script>
 (function () {
   var cards = Array.prototype.slice.call(document.querySelectorAll('.history-session'));
+  var pinnedSections = Array.prototype.slice.call(document.querySelectorAll('.pinned-challenges-section'));
   var levelButtons = Array.prototype.slice.call(document.querySelectorAll('[data-level-filter]'));
   var langButtons = Array.prototype.slice.call(document.querySelectorAll('[data-lang-filter]'));
+  var searchInput = document.getElementById('cinema-search-input');
+  var sensitiveToggle = document.getElementById('cinema-sensitive-toggle');
   var level = 'all';
   var lang = 'all';
+  var query = '';
+  var hideSensitive = false;
   function apply() {
     var visible = 0;
     cards.forEach(function (card) {
       var levels = (card.getAttribute('data-level') || '').split(/\s+/);
       var cardLang = card.getAttribute('data-lang') || '';
-      var show = (level === 'all' || levels.indexOf(level) !== -1) && (lang === 'all' || cardLang === lang);
-      card.style.display = show ? '' : 'none';
+      var sensitive = card.getAttribute('data-sensitive') === 'true';
+      var text = (card.textContent || '').toLowerCase();
+      var show = (level === 'all' || levels.indexOf(level) !== -1) &&
+        (lang === 'all' || cardLang === lang) &&
+        (!hideSensitive || !sensitive) &&
+        (query === '' || text.indexOf(query) !== -1);
+      card.classList.toggle('is-filtered-out', !show);
       if (show) visible += 1;
+    });
+    pinnedSections.forEach(function (section) {
+      var any = Array.prototype.some.call(section.querySelectorAll('.history-session'), function (card) {
+        return !card.classList.contains('is-filtered-out');
+      });
+      section.classList.toggle('is-filtered-out', !any);
     });
     var count = document.getElementById('cinema-result-count');
     if (count) count.textContent = 'Showing ' + visible + ' session' + (visible === 1 ? '' : 's');
@@ -1929,6 +1944,18 @@
       apply();
     });
   });
+  if (searchInput) {
+    searchInput.addEventListener('input', function () {
+      query = this.value.trim().toLowerCase();
+      apply();
+    });
+  }
+  if (sensitiveToggle) {
+    sensitiveToggle.addEventListener('change', function () {
+      hideSensitive = this.checked;
+      apply();
+    });
+  }
   apply();
 })();
 </script>

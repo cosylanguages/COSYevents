@@ -1,6 +1,6 @@
 ---
 title: 'Session 27: Navigation, Access & Independence'
-page_title: 'Session 27: Navigation, Access & Independence — B1–B2 Speaking Club (B1–B2)'
+page_title: 'Session 27: Navigation, Access & Independence — B1–B2 Speaking Club'
 breadcrumbs_current: 'Session 27: Navigation, Access & Independence'
 club_tag: B1–B2 Speaking Club
 date: 16 August 2027

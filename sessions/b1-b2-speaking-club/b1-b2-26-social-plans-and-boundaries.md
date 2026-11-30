@@ -1,6 +1,6 @@
 ---
 title: 'Session 26: Boundaries, Reciprocity & Social Energy'
-page_title: 'Session 26: Boundaries, Reciprocity & Social Energy — B1–B2 Speaking Club (B1–B2)'
+page_title: 'Session 26: Boundaries, Reciprocity & Social Energy — B1–B2 Speaking Club'
 breadcrumbs_current: 'Session 26: Boundaries, Reciprocity & Social Energy'
 club_tag: B1–B2 Speaking Club
 date: 9 August 2027

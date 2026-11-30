@@ -44,7 +44,7 @@
       <nav class="hub-nav-links" aria-label="Event Categories">
         <a href="../index.html" class="hub-nav-link">Calendar 📅</a>
         <a href="../speaking-clubs/index.html" class="hub-nav-link">Speaking Clubs 💬</a>
-        <a href="../cinema-nights/index.html" class="hub-nav-link">Cinema 🎬</a>
+        <a href="../cinema-club.html" class="hub-nav-link">Cinema 🎬</a>
         <a href="../karaoke-club.html" class="hub-nav-link">Karaoke 🎤</a>
         <a href="../game-evenings.html" class="hub-nav-link">Games 🎲</a>
         <a href="../long-reads.html" class="hub-nav-link">Long Reads 📚</a>
@@ -57,7 +57,7 @@
     <section class="calendar-controls">
       <div class="calendar-filters-row">
         <div class="select-filter-group" style="flex:1;">
-          <input type="text" id="archive-search" class="calendar-select" placeholder="🔍 Search past topics, titles, or hosts..." style="width:100%;">
+          <input type="text" id="archive-search" aria-label="Search past topics, titles, or hosts" class="calendar-select" placeholder="🔍 Search past topics, titles, or hosts..." style="width:100%;">
         </div>
         <div class="select-filter-group">
           <label for="archive-lang-filter" class="select-filter-label">Language:</label>
@@ -135,6 +135,7 @@
           </div>
         </div>
       </div>
+      <p id="archive-empty" style="display: none; padding: 1.5rem 0; color: var(--muted);">No past events match that search.</p>
     </section>
   </main>
 
@@ -149,5 +150,34 @@
   <script src="../shared/js/cosy-auth.js" defer></script>
   <script src="../shared/vendor/cosylanguages/js/ecosystem-strip.js" defer></script>
 <script src="../shared/js/cms-boot.js" defer></script>
+<script>
+(function () {
+  var cards = Array.prototype.slice.call(document.querySelectorAll('.event-card-item'));
+  var search = document.getElementById('archive-search');
+  var langSelect = document.getElementById('archive-lang-filter');
+  var empty = document.getElementById('archive-empty');
+  function apply() {
+    var query = search ? search.value.trim().toLowerCase() : '';
+    var lang = langSelect ? langSelect.value : 'all';
+    var visible = 0;
+    cards.forEach(function (card) {
+      var langs = Array.prototype.map.call(card.querySelectorAll('.lang-level-pills .pill-sm'), function (el) {
+        return el.textContent.trim();
+      });
+      var show = (query === '' || card.textContent.toLowerCase().indexOf(query) !== -1) &&
+        (lang === 'all' || langs.indexOf(lang) !== -1);
+      card.style.display = show ? '' : 'none';
+      if (show) visible += 1;
+    });
+    if (empty) empty.style.display = visible ? 'none' : '';
+  }
+  [search, langSelect].forEach(function (el) {
+    if (!el) return;
+    el.addEventListener('input', apply);
+    el.addEventListener('change', apply);
+  });
+  apply();
+})();
+</script>
 </body>
 </html>

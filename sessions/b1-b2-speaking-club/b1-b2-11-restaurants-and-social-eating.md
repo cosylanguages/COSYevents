@@ -1,6 +1,6 @@
 ---
 title: 'Session 11: Eating Out: Food, Service & Experience'
-page_title: 'Session 11: Eating Out: Food, Service & Experience — B1–B2 Speaking Club (B1–B2)'
+page_title: 'Session 11: Eating Out: Food, Service & Experience — B1–B2 Speaking Club'
 breadcrumbs_current: 'Session 11: Eating Out: Food, Service & Experience'
 club_tag: B1–B2 Speaking Club
 date: 26 April 2027

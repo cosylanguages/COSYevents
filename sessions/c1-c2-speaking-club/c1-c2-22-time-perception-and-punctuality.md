@@ -1,6 +1,6 @@
 ---
 title: 'Session 22: Time Discipline, Power & Temporal Flexibility'
-page_title: 'Session 22: Time Discipline, Power & Temporal Flexibility — C1–C2 Speaking Club (C1–C2)'
+page_title: 'Session 22: Time Discipline, Power & Temporal Flexibility — C1–C2 Speaking Club'
 breadcrumbs_current: 'Session 22: Time Discipline, Power & Temporal Flexibility'
 club_tag: C1–C2 Speaking Club
 date: 9 August 2027

@@ -1,6 +1,6 @@
 ---
 title: 'Session 29: Attention, Algorithms & Digital Habits'
-page_title: 'Session 29: Attention, Algorithms & Digital Habits — B1–B2 Speaking Club (B1–B2)'
+page_title: 'Session 29: Attention, Algorithms & Digital Habits — B1–B2 Speaking Club'
 breadcrumbs_current: 'Session 29: Attention, Algorithms & Digital Habits'
 club_tag: B1–B2 Speaking Club
 date: 30 August 2027

@@ -47,6 +47,43 @@ abstract A2+ title; do not copy it down. The hub is hand-maintained, so update
 `basic-speaking-club.html` and rerun `scripts/build_speaking_club_theme_bank.py`
 when a title changes.
 
+## Page head
+
+Every page must open with `<!DOCTYPE html>`. Nothing but comments may precede
+it: a `<script>` or `<link>` above the doctype — usually a theme-flash guard
+pasted at the top of the file — puts the browser in quirks mode, which changes
+box sizing, table metrics and line height for the whole document.
+
+Generators that emit a whole document must put the doctype first and the theme
+script plus stylesheets inside `<head>`. `node scripts/check_doctype.js` (part of
+`npm test`) fails on any page that does not. It skips `templates/`, whose files
+are fragments spliced into pages and therefore have no doctype of their own.
+
+### Icons and Open Graph
+
+`shared/images/logo.png` is the 1500×1500 brand master and must never be used
+as an icon or a small brand mark: it is 334 KB for a 30 px slot. Use
+`shared/assets/favicon-32.png` for `rel="icon"` and `shared/images/logo-96.png`
+for the nav and footer mark. Templates and generators carry the same paths, so
+regenerating a deck keeps them.
+
+Session posters in `shared/images/wonder/` render at about 300 px inside the
+polaroid frame, so they are capped at 768 px and re-encoded at quality 82; a
+fresh poster straight out of the image generator is 100–150 KB and three times
+the pixels anything on the page can use.
+
+Indexable pages carry Open Graph and Twitter Card tags after their description:
+title, description and URL are the page's own, `og:image` is
+`shared/assets/og-image.png`, and `og:locale` follows `<html lang>`. Sessions
+are shared mostly through WhatsApp and Telegram, so a page without them renders
+as a bare URL.
+
+### Untranslated sessions
+
+`ru/sessions/i-couldnt-help-but-wonder/` still carries the English rounds and
+grammar drill under a Russian hero and intro, on 20 pages. Translating those
+decks is content work, not a mechanical rewrite: do not machine-translate them.
+
 ## Tooling with hardcoded paths
 
 Several scripts list asset paths literally. If you move a shared file, grep for
@@ -166,6 +203,14 @@ those pages.
 
 ## Speaking clubs
 
+Only the A0–A1 Basic Speaking Club runs without a teacher. Every other event —
+A2, B1–B2 and C1–C2 decks, cinema, karaoke, games, long reads and special
+events — is teacher-led. `scripts/build_basic_speaking_club.js` carries this as
+`cfg.teacherLed`, which switches the run-sheet panel ("Run this session without
+a teacher" vs "Session plan for the teacher"), the card label (Host vs Teacher),
+and the `Format` line. `scripts/test_teacher_model.js` fails if a non-basic page
+claims self-run delivery, so do not copy self-run copy into another club.
+
 Every speaking-club session has six rounds: vocabulary, discussion, this-or-that,
 roleplay, future plans, reflection. The hub says "6 rounds"; do not reintroduce
 "2 discussion rounds".
@@ -178,11 +223,82 @@ Round 6; keep it natural and tied to the session's words. Vocabulary cards rende
 Quoted models and examples do not take an extra terminal period; the generator
 strips it before wrapping the quote.
 
+## Filtering cards on hub pages
+
+`.history-session` is declared `display: flex !important` in `shared/css/sessions.css`,
+so `element.style.display = 'none'` from a filter never hides a card. Toggle
+`.is-filtered-out` instead: the matching `display: none !important` rule sits next to
+`.history-session`. `.pinned-challenges-section` accepts the same class, which stops an
+emptied pinned block from showing its dashed frame with no cards in it.
+
+## Calendar feed
+
+`shared/calendar-data/events.json` is the source of truth for the public
+calendar. `python3 scripts/build_calendar_feed.py` writes six feeds —
+`events.ics` plus `events-{en,fr,it,ru,el}.ics` — and the `ItemList` of `Event`
+objects in the `<!-- cosy-calendar-schema:start -->` block of `index.html`. Run
+it after editing events; `--check` runs in `npm test`.
+
+A language feed is written even when that language has no events yet, so a
+learner subscribes once and later sessions appear on their own. The Subscribe
+control on `index.html` is a `<details>` menu over those six files; add a
+language to `LANGUAGES` and to that menu together.
+
+Times in the data are Paris wall-clock, and `timezone` must match the date
+(`CEST` from late March to late October, `CET` otherwise) because the hero card
+and the event cards print that field verbatim. The feed does not trust it: it
+converts from `Europe/Paris` and writes UTC. `DTSTAMP` is the latest event
+start, not the build time, so an unchanged data file produces an unchanged feed.
+
+`available_seats` and `max_capacity` are in the data but nothing renders them.
+Showing "6 of 10 seats free" means keeping that number true after every session,
+which is exactly how the old hand-written banner went stale; render them only
+alongside a live source.
+
+## Method page
+
+`how-we-teach.html` states the pedagogy the decks already implement: one
+language for the session, ten units per session explained in the target
+language, six rounds in a fixed order, small teacher-led groups, levels that
+describe the task. It is English-only and linked from the homepage chips, the
+homepage footer and the thematic clubs hero.
+
+Keep it true to `scripts/build_basic_speaking_club.js`: if a round name, a round
+count or a level range changes there, this page is wrong and nothing fails to
+tell you.
+
+## Accessibility
+
+`npm run check-a11y` parses every page and checks what markup alone can decide:
+`lang`, one `<main>` per page, an accessible name on every link and button, a
+label on every form field, duplicate ids and positive `tabindex`. CI runs it, and
+the rules in its `GUARDED` list must stay at zero. Contrast is separate
+(`check-contrast` plus the rendered audit); focus order and `aria-hidden` need
+computed styles and are checked in the browser.
+
+Heading order is reported but not guarded. Every generated session page jumps
+`h1` → `h4` in its metadata block and `h3` → `h5` in the footer columns, so the
+fix is a generator-wide pass (meta labels are really label/value pairs, not
+headings), not a per-page edit.
+
+## Language switcher
+
+`shared/js/cosyevents-lang.js` builds the switcher on every page. It shows
+native names in the menu and two-letter codes in the compact chips, never
+flags: a flag is a country rather than a language, and Windows, Linux and some
+Android builds render regional-indicator pairs as empty boxes or bare letters,
+so the control looked broken for a share of visitors.
+
+Session pages still carry flag emoji in their "Languages" metadata because that
+text comes from session data. Converting it means changing the data and the
+generators together, so it is a separate job.
+
 ## Verification
 
 ```bash
 npm ci          # node_modules is not committed
 npm test
+npm run check-sitemap   # CI runs this; npm test does not
 npm run check-isolation
 npm run check-vendor
 node scripts/check_links.js
@@ -235,6 +351,28 @@ The level hubs (`a2-speaking-club.html`, `b1-b2-speaking-club.html`,
 deck list changes. `speaking-clubs.html` links all four level hubs.
 `data/events/speaking-clubs.json` mirrors the four level clubs with 30 sessions
 each; keep it in sync when decks change.
+
+A slug must name its own session: `scripts/check_session_slugs.js` (in
+`npm test`) fails when a slug shares no word with its title. The 51 slugs that
+carried the abstract theme instead were renamed to follow their titles, so
+`session-29-tech-dependence-and-digital-habits.html` is now
+`session-29-phones-and-help.html`. Renaming one means editing the data file,
+regenerating, and leaving a `noindex` redirect stub at the old path: run
+`scripts/check_redirects.js --update` to re-record `data/redirect-stubs.json`
+and `scripts/generate-sitemap.js` to drop the stub from the sitemap. Scripts
+that walk a session folder must skip meta-refresh stubs, as
+`verify_catalog.js`, `check_page_structure.js` and `test_teacher_model.js` do.
+
+`intermediate-speaking-club.html` is a retired stub pointing at the B1–B2 hub.
+It used to be a fifth, unlinked B1–B2 page: two URLs for one club, both
+indexable. Its reviews in `data/club-reviews.json` keep the old slug, which only
+feeds the club name on the carousel, so they still render.
+
+In the builder, `clubTag` is the badge on the session page and `clubLabel` is
+what goes into titles, `og:title` and descriptions. They differ only for
+A0–A1, where the label adds the range: the other three already carry their
+level in the name, so appending `levelRange` again produced "A2 Speaking Club
+(A2)" on 90 pages.
 
 ## Karaoke Club vocabulary
 

@@ -1,6 +1,6 @@
 ---
 title: 'Session 10: Food, Identity & the Political Plate'
-page_title: 'Session 10: Food, Identity & the Political Plate — C1–C2 Speaking Club (C1–C2)'
+page_title: 'Session 10: Food, Identity & the Political Plate — C1–C2 Speaking Club'
 breadcrumbs_current: 'Session 10: Food, Identity & the Political Plate'
 club_tag: C1–C2 Speaking Club
 date: 17 May 2027

@@ -1,6 +1,6 @@
 ---
 title: 'Session 23: Supply Chains, Greenwashing & Consumer Power'
-page_title: 'Session 23: Supply Chains, Greenwashing & Consumer Power — B1–B2 Speaking Club (B1–B2)'
+page_title: 'Session 23: Supply Chains, Greenwashing & Consumer Power — B1–B2 Speaking Club'
 breadcrumbs_current: 'Session 23: Supply Chains, Greenwashing & Consumer Power'
 club_tag: B1–B2 Speaking Club
 date: 19 July 2027

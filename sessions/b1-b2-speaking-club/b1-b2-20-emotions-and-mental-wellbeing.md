@@ -1,6 +1,6 @@
 ---
 title: 'Session 20: Resilience, Burnout & the Politics of Wellbeing'
-page_title: 'Session 20: Resilience, Burnout & the Politics of Wellbeing — B1–B2 Speaking Club (B1–B2)'
+page_title: 'Session 20: Resilience, Burnout & the Politics of Wellbeing — B1–B2 Speaking Club'
 breadcrumbs_current: 'Session 20: Resilience, Burnout & the Politics of Wellbeing'
 club_tag: B1–B2 Speaking Club
 date: 28 June 2027

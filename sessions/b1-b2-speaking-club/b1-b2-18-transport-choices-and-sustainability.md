@@ -1,6 +1,6 @@
 ---
 title: 'Session 18: Cars, Public Transport & the Right to Move'
-page_title: 'Session 18: Cars, Public Transport & the Right to Move — B1–B2 Speaking Club (B1–B2)'
+page_title: 'Session 18: Cars, Public Transport & the Right to Move — B1–B2 Speaking Club'
 breadcrumbs_current: 'Session 18: Cars, Public Transport & the Right to Move'
 club_tag: B1–B2 Speaking Club
 date: 14 June 2027

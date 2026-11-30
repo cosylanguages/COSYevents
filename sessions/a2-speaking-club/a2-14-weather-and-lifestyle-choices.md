@@ -1,6 +1,6 @@
 ---
 title: 'Session 14: Weather, Mood & Daily Plans'
-page_title: 'Session 14: Weather, Mood & Daily Plans — A2 Speaking Club (A2)'
+page_title: 'Session 14: Weather, Mood & Daily Plans — A2 Speaking Club'
 breadcrumbs_current: 'Session 14: Weather, Mood & Daily Plans'
 club_tag: A2 Speaking Club
 date: 16 April 2027

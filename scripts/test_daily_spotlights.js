@@ -315,7 +315,7 @@ console.log('Test 6: Verifying fetch functions return valid structured objects..
   const flm = await fetchFilmTvEvent();
   assert.strictEqual(flm.category, 'film');
   assert(flm.title.length > 0);
-  assert(flm.clubLink.includes('cinema-nights'));
+  assert(flm.clubLink.includes('cinema-club'));
 
   console.log('  PASS: All extractor functions return valid structured objects.\n');
   console.log('🎉 All Daily Spotlights tests passed successfully!');

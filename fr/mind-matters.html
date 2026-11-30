@@ -1,6 +1,5 @@
-<!-- DEVELOPER ALERT: Refer to templates/mind-session-template.html before creating new sessions in the future! -->
 <!DOCTYPE html>
-
+<!-- DEVELOPER ALERT: Refer to templates/mind-session-template.html before creating new sessions in the future! -->
 <html lang="fr">
 <head>
 <meta charset="utf-8"/>
@@ -11,7 +10,7 @@
 <link rel="alternate" hreflang="fr" href="https://cosylanguages.github.io/COSYevents/fr/mind-matters.html"/>
 <link rel="alternate" hreflang="ru" href="https://cosylanguages.github.io/COSYevents/ru/mind-matters.html"/>
 <link rel="alternate" hreflang="x-default" href="https://cosylanguages.github.io/COSYevents/mind-matters.html"/>
-<link href="../shared/images/logo.png" rel="icon"/>
+<link href="../shared/assets/favicon-32.png" rel="icon"/>
 <script src="../shared/js/cosy-theme.js"></script>
 <link rel="stylesheet" href="../shared/css/tokens.css">
   <link rel="stylesheet" href="../shared/css/sessions.css">
@@ -57,6 +56,8 @@
 </head>
 <body data-product="social">
 <nav id="cosy-nav"></nav>
+
+<main>
 <header class="club-hero">
 <img alt="Mind logo" src="../shared/images/mindmatters.jpg" style="height: 100px; width: auto; margin-bottom: 1.5rem;"/>
 <h1 data-cms-id="h1-1-df67f2">Mind Matters</h1>
@@ -359,11 +360,13 @@
 </div>
 
 </section>
+</main>
+
 <footer>
 <div class="footer-inner">
 <div class="footer-brand">
 <div class="fb-logo">
-<img alt="COSYlanguages logo" src="../shared/images/logo.png" loading="lazy" decoding="async">
+<img alt="COSYlanguages logo" src="../shared/images/logo-96.png" loading="lazy" decoding="async">
 <span class="fb-name">COSYlanguages</span>
 </div>
 <p data-cms-id="p-15-1bb45f" data-translate-key="footer_fb_p">Your friendly corner to master new languages and connect with the world. 🌍</p>
@@ -412,9 +415,9 @@ document.addEventListener('DOMContentLoaded', () => {
       sessions.forEach(sess => {
         const levels = (sess.getAttribute('data-level') || '').split(' ');
         if (selectedLevel === 'all' || levels.includes(selectedLevel)) {
-          sess.style.display = 'flex';
+          sess.classList.remove('is-filtered-out');
         } else {
-          sess.style.display = 'none';
+          sess.classList.add('is-filtered-out');
         }
       });
     });

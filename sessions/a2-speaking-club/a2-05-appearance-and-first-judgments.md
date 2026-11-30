@@ -1,6 +1,6 @@
 ---
 title: 'Session 5: Clothes, Style & First Judgments'
-page_title: 'Session 5: Clothes, Style & First Judgments — A2 Speaking Club (A2)'
+page_title: 'Session 5: Clothes, Style & First Judgments — A2 Speaking Club'
 breadcrumbs_current: 'Session 5: Clothes, Style & First Judgments'
 club_tag: A2 Speaking Club
 date: 12 February 2027

@@ -1,6 +1,6 @@
 ---
 title: 'Session 2: Salary, Security & the Shape of a Career'
-page_title: 'Session 2: Salary, Security & the Shape of a Career — B1–B2 Speaking Club (B1–B2)'
+page_title: 'Session 2: Salary, Security & the Shape of a Career — B1–B2 Speaking Club'
 breadcrumbs_current: 'Session 2: Salary, Security & the Shape of a Career'
 club_tag: B1–B2 Speaking Club
 date: 22 February 2027

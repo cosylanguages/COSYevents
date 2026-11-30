@@ -1,6 +1,6 @@
 ---
 title: 'Session 9: Minimalism: Philosophy, Aesthetic or Privilege?'
-page_title: 'Session 9: Minimalism: Philosophy, Aesthetic or Privilege? — C1–C2 Speaking Club (C1–C2)'
+page_title: 'Session 9: Minimalism: Philosophy, Aesthetic or Privilege? — C1–C2 Speaking Club'
 breadcrumbs_current: 'Session 9: Minimalism: Philosophy, Aesthetic or Privilege?'
 club_tag: C1–C2 Speaking Club
 date: 10 May 2027

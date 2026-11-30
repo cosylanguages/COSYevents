@@ -147,6 +147,11 @@ body[class*="theme-quotes-"] .ledger-next-btn {
   color: #d6f7f5 !important;
   border-color: rgba(255, 255, 255, 0.14) !important;
 }
+/* Pinned collection headings carry each club's accent as a hex; on night surfaces they vanish. */
+:root[data-theme="dark"] .pinned-challenges-section > h3,
+html[data-theme="dark"] .pinned-challenges-section > h3,
+body.theme-dark .pinned-challenges-section > h3 { color: #d6f7f5 !important; }
+
 :root[data-theme="dark"] .history-session h4,
 :root[data-theme="dark"] .perspective-mirror-grid h4,
 :root[data-theme="dark"] .perspective-mirror-grid strong { color: #d6f7f5 !important; }

@@ -1,6 +1,6 @@
 ---
 title: 'Session 2: Jobs, Hours & Remote Work'
-page_title: 'Session 2: Jobs, Hours & Remote Work — A2 Speaking Club (A2)'
+page_title: 'Session 2: Jobs, Hours & Remote Work — A2 Speaking Club'
 breadcrumbs_current: 'Session 2: Jobs, Hours & Remote Work'
 club_tag: A2 Speaking Club
 date: 22 January 2027

@@ -1,6 +1,6 @@
 ---
 title: 'Session 23: Price, Quality & Ethical Shopping'
-page_title: 'Session 23: Price, Quality & Ethical Shopping — A2 Speaking Club (A2)'
+page_title: 'Session 23: Price, Quality & Ethical Shopping — A2 Speaking Club'
 breadcrumbs_current: 'Session 23: Price, Quality & Ethical Shopping'
 club_tag: A2 Speaking Club
 date: 18 June 2027

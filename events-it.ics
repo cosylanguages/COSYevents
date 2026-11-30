@@ -1,0 +1,56 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//COSYevents//Calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:COSYevents — Italian
+X-WR-CALDESC:Italian language events from COSYevents.
+X-WR-TIMEZONE:Europe/Paris
+BEGIN:VEVENT
+UID:evt-2025-002@cosyevents
+DTSTAMP:20261012T170000Z
+DTSTART:20250514T173000Z
+DTEND:20250514T183000Z
+SUMMARY:Roman Holiday - Classic Film Immersion
+DESCRIPTION:Watch selected scenes from Roman Holiday in Italian with Ita
+ lian subtitles\, followed by guided vocabulary breakdown and conversatio
+ nal debate. · Italian · B1 · Host: JY DM
+URL:https://cosylanguages.github.io/COSYevents/sessions/cinema-club/roman-holiday-intermediate.html
+CATEGORIES:cinema-night
+END:VEVENT
+BEGIN:VEVENT
+UID:evt-2025-009@cosyevents
+DTSTAMP:20261012T170000Z
+DTSTART:20250530T180000Z
+DTEND:20250530T190000Z
+SUMMARY:La Dolce Vita & Italian Gastronomy Evening
+DESCRIPTION:A cultural evening exploring Italian regional cuisine vocabu
+ lary\, wine tasting notes\, and social etiquette. · Italian · A2 · Ho
+ st: JY DM
+URL:https://cosylanguages.github.io/COSYevents/sessions/lets-celebrate/italian-gastronomy.html
+CATEGORIES:special-event
+END:VEVENT
+BEGIN:VEVENT
+UID:evt-2026-004@cosyevents
+DTSTAMP:20261012T170000Z
+DTSTART:20260918T180000Z
+DTEND:20260918T190000Z
+SUMMARY:Italian Gastronomy & Regional Etiquette
+DESCRIPTION:A immersive cultural evening exploring Italian regional cuis
+ ine vocabulary\, wine tasting notes\, and social conversation. · Italia
+ n · B1 · Host: JY DM
+URL:https://cosylanguages.github.io/COSYevents/sessions/lets-celebrate/italian-gastronomy.html
+CATEGORIES:special-event
+END:VEVENT
+BEGIN:VEVENT
+UID:evt-2026-008@cosyevents
+DTSTAMP:20261012T170000Z
+DTSTART:20261012T170000Z
+DTEND:20261012T180000Z
+SUMMARY:La Vita è Bella - Cinema Discussion Session
+DESCRIPTION:Italian film study session with dialogue analysis\, theme de
+ bate\, and vocabulary primer. · Italian · B1 · Host: JY DM
+URL:https://cosylanguages.github.io/COSYevents/sessions/cinema-club/roman-holiday-intermediate.html
+CATEGORIES:cinema-night
+END:VEVENT
+END:VCALENDAR

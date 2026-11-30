@@ -1,6 +1,6 @@
 ---
 title: 'Session 8: Renting, Buying & Feeling at Home'
-page_title: 'Session 8: Renting, Buying & Feeling at Home — A2 Speaking Club (A2)'
+page_title: 'Session 8: Renting, Buying & Feeling at Home — A2 Speaking Club'
 breadcrumbs_current: 'Session 8: Renting, Buying & Feeling at Home'
 club_tag: A2 Speaking Club
 date: 5 March 2027

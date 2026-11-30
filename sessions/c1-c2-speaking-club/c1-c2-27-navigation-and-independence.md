@@ -1,6 +1,6 @@
 ---
 title: 'Session 27: Wayfinding, Access & the Meaning of Independence'
-page_title: 'Session 27: Wayfinding, Access & the Meaning of Independence — C1–C2 Speaking Club (C1–C2)'
+page_title: 'Session 27: Wayfinding, Access & the Meaning of Independence — C1–C2 Speaking Club'
 breadcrumbs_current: 'Session 27: Wayfinding, Access & the Meaning of Independence'
 club_tag: C1–C2 Speaking Club
 date: 13 September 2027
