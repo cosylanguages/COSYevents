@@ -267,6 +267,18 @@ Keep it true to `scripts/build_basic_speaking_club.js`: if a round name, a round
 count or a level range changes there, this page is wrong and nothing fails to
 tell you.
 
+## Language switcher
+
+`shared/js/cosyevents-lang.js` builds the switcher on every page. It shows
+native names in the menu and two-letter codes in the compact chips, never
+flags: a flag is a country rather than a language, and Windows, Linux and some
+Android builds render regional-indicator pairs as empty boxes or bare letters,
+so the control looked broken for a share of visitors.
+
+Session pages still carry flag emoji in their "Languages" metadata because that
+text comes from session data. Converting it means changing the data and the
+generators together, so it is a separate job.
+
 ## Verification
 
 ```bash

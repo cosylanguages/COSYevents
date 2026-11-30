@@ -28,11 +28,11 @@
   'use strict';
 
   var LANG_CONFIG = {
-    en: { code: 'en', name: 'English', nativeName: 'English', flag: '🇬🇧' },
-    fr: { code: 'fr', name: 'French', nativeName: 'Français', flag: '🇫🇷' },
-    it: { code: 'it', name: 'Italian', nativeName: 'Italiano', flag: '🇮🇹' },
-    ru: { code: 'ru', name: 'Russian', nativeName: 'Русский', flag: '🇷🇺' },
-    el: { code: 'el', name: 'Greek', nativeName: 'Ελληνικά', flag: '🇬🇷' }
+    en: { code: 'en', name: 'English', nativeName: 'English' },
+    fr: { code: 'fr', name: 'French', nativeName: 'Français' },
+    it: { code: 'it', name: 'Italian', nativeName: 'Italiano' },
+    ru: { code: 'ru', name: 'Russian', nativeName: 'Русский' },
+    el: { code: 'el', name: 'Greek', nativeName: 'Ελληνικά' }
   };
 
   var LANG_ORDER = ['en', 'fr', 'it', 'ru', 'el'];
@@ -46,7 +46,7 @@
       remove_aria: "Remove {name} from My Languages",
       also_available: "Also available in:",
       in_your_langs: "In your languages",
-      resume_text: "Continue in {lang} {flag} →",
+      resume_text: "Continue in {lang} →",
       dismiss_aria: "Dismiss"
     },
     fr: {
@@ -57,7 +57,7 @@
       remove_aria: "Retirer {name} de Mes langues",
       also_available: "Aussi disponible en :",
       in_your_langs: "Dans vos langues",
-      resume_text: "Continuer en {lang} {flag} →",
+      resume_text: "Continuer en {lang} →",
       dismiss_aria: "Masquer"
     },
     it: {
@@ -68,7 +68,7 @@
       remove_aria: "Rimuovi {name} dalle Mie lingue",
       also_available: "Disponibile anche in:",
       in_your_langs: "Nelle tue lingue",
-      resume_text: "Continua in {lang} {flag} →",
+      resume_text: "Continua in {lang} →",
       dismiss_aria: "Ignora"
     },
     ru: {
@@ -79,7 +79,7 @@
       remove_aria: "Удалить {name} из Моих языков",
       also_available: "Также доступно на:",
       in_your_langs: "В ваших языках",
-      resume_text: "Продолжить на {lang} {flag} →",
+      resume_text: "Продолжить на {lang} →",
       dismiss_aria: "Скрыть"
     },
     el: {
@@ -90,7 +90,7 @@
       remove_aria: "Αφαίρεση {name} από τις Γλώσσες μου",
       also_available: "Διαθέσιμο επίσης σε:",
       in_your_langs: "Στις γλώσσες σας",
-      resume_text: "Συνέχεια στα {lang} {flag} →",
+      resume_text: "Συνέχεια στα {lang} →",
       dismiss_aria: "Απόκρυψη"
     }
   };
@@ -519,7 +519,6 @@
       html += '<a href="' + targetHref + '" class="ce-lang-chip' + (isCurrent ? ' active' : '') + '"' +
               (isCurrent ? ' aria-current="page"' : '') +
               ' data-lang="' + lCode + '">' +
-              '<span class="ce-chip-flag">' + cfg.flag + '</span>' +
               '<span class="ce-chip-code">' + lCode.toUpperCase() + '</span>' +
               '</a>';
     }
@@ -544,7 +543,6 @@
 
       html += '<div class="ce-menu-item' + (isCur ? ' is-current' : '') + '">';
       html += '<a href="' + tHref + '" class="ce-menu-link" role="menuitem" data-lang="' + code + '">' +
-              '<span class="ce-menu-flag">' + lCfg.flag + '</span> ' +
               '<span class="ce-menu-name">' + lCfg.nativeName + '</span>' +
               (showCheckBadge ? ' <span class="ce-menu-badge" aria-label="' + getUiString('in_your_langs', currentLang) + '">✓</span>' : '') +
               '</a>';
@@ -667,7 +665,7 @@
     var innerHtml = '<span class="ce-aa-label">' + getUiString('also_available', currentLang) + '</span> ';
     innerHtml += available.map(function (item) {
       return '<a href="' + item.href + '" class="ce-aa-link" data-lang="' + item.code + '">' +
-               item.config.flag + ' ' + item.config.nativeName +
+               item.config.nativeName +
              '</a>';
     }).join(' <span class="ce-aa-sep">·</span> ');
 
@@ -738,7 +736,7 @@
 
     var cfg = LANG_CONFIG[lastLang];
     var hubHref = relativeUrl(state.currentRelPath, hubFor(lastLang));
-    var resumeText = getUiString('resume_text', state.pageLang, { lang: cfg.nativeName, flag: cfg.flag });
+    var resumeText = getUiString('resume_text', state.pageLang, { lang: cfg.nativeName });
     var dismissAria = getUiString('dismiss_aria', state.pageLang);
 
     resumeElem.innerHTML =
