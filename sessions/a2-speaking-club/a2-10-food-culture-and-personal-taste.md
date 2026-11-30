@@ -90,32 +90,32 @@ rounds:
     goal: Use ten key words in short sentences.
     frame: It tastes… / We eat it with…
     items:
-      - main: In “Flavours, Ingredients & Family Food”, do “ingredient” and “recipe” belong in the same category? Use the definitions (“One food used in a recipe.” / “Instructions for cooking a dish.”) to explain your answer.
-        personal: Which of the two would you use first in “pitch a family menu”?
-      - main: Put “spicy” and “sweet” into one sentence about “How important is seasonal food to you? Why”. Then say which word does more work.
-        personal: 'Which word is easier to pronounce: “spicy” or “sweet”?'
-      - main: Explain “sour” without saying the word. Your partner guesses. Then do the same with “portion”.
-        personal: 'Which definition was harder to explain: “sour” or “portion”? Why?'
-      - main: The examples are “We buy seasonal vegetables.” for “seasonal” and “This dish is from my country.” for “dish”. Which one sounds more like real speech? Replace “taste” with “snack” in one of them and say what changes.
-        personal: What picture or memory helps you remember “seasonal”?
-      - main: Choose three words from today that you would need in “Student A pitches a menu for a family dinner. Student B is the family cook. Decide together.”. Say why each one matters.
-        personal: Which word from the ten would you like to use more confidently?
+      - main: 'Which pair is easier to confuse: “ingredient” / “recipe” or “spicy” / “sweet”? Use the definitions to explain.'
+        personal: Which pair would you use in “pitch a family menu”?
+      - main: Use “sour” and “portion” in one sentence about “How important is seasonal food to you? Why”.
+        personal: Which word was easier to use?
+      - main: Explain “seasonal” in two simple sentences. Do not say the word. Then do “taste”.
+        personal: Which word was easier to explain?
+      - main: 'Which example sounds more natural: “This dish is from my country.” for “dish” or “I have a snack at four.” for “snack”? Why?'
+        personal: Which example can you use this week?
+      - main: Choose two words for “Student A pitches a menu for a family dinner. Student B is the family cook. Decide together.”. Say why each one matters.
+        personal: Which word will you use first?
   - round: 2
     title: Discussion + opinion frames
     minutes: 10
     goal: Give an opinion with a reason.
     frame: In my opinion… / I think… because… / For me… / I agree because…
     items:
-      - main: How important is seasonal food to you? Why?
-        personal: 'Which word from today helps you answer: “ingredient”, “recipe”, or “spicy”? Use it in your answer.'
-      - main: The model answer is “I would say seasonal food tastes better and is often cheaper.”. Replace one word in it with “sweet” or “sour”. Does the meaning change?
-        personal: Which version sounds more like you?
-      - main: Some people say “I would say seasonal food tastes better and is often cheaper.”. Which word from today (“portion” or “seasonal”) would you use to challenge or support that view?
-        personal: What would change your mind?
-      - main: Tell a short story about “Flavours, Ingredients & Family Food” using “taste”, “dish”, and “snack”. It can be real or invented.
-        personal: Which word was hardest to fit into the story?
-      - main: Which of the ten words is the most controversial in a discussion about “Flavours, Ingredients & Family Food”? Choose one and explain why.
-        personal: Who would disagree with you?
+      - main: How important is seasonal food to you? Why? Use “ingredient” and “recipe” in your answer.
+        personal: Which word helped you answer?
+      - main: The model answer is “I would say seasonal food tastes better and is often cheaper.”. Replace one word with “spicy”. Does the meaning change?
+        personal: Which version sounds better?
+      - main: Some people say “I would say seasonal food tastes better and is often cheaper.”. Use “sweet” or “sour” to agree or disagree.
+        personal: What is your reason?
+      - main: Tell a short story about “Flavours, Ingredients & Family Food” using “portion”, “seasonal”, and “taste”.
+        personal: Which word was hardest to use?
+      - main: Which of the ten words is most useful in “Flavours, Ingredients & Family Food”? Choose one and explain why.
+        personal: Who would disagree?
   - round: 3
     title: This or that + preference frames
     minutes: 10
@@ -212,31 +212,31 @@ Warm-up: What food reminds you of your family?
 
 Say it: It tastes… / We eat it with…
 
-1. **Main:** In “Flavours, Ingredients & Family Food”, do “ingredient” and “recipe” belong in the same category? Use the definitions (“One food used in a recipe.” / “Instructions for cooking a dish.”) to explain your answer.
-   **Personal:** Which of the two would you use first in “pitch a family menu”?
-2. **Main:** Put “spicy” and “sweet” into one sentence about “How important is seasonal food to you? Why”. Then say which word does more work.
-   **Personal:** Which word is easier to pronounce: “spicy” or “sweet”?
-3. **Main:** Explain “sour” without saying the word. Your partner guesses. Then do the same with “portion”.
-   **Personal:** Which definition was harder to explain: “sour” or “portion”? Why?
-4. **Main:** The examples are “We buy seasonal vegetables.” for “seasonal” and “This dish is from my country.” for “dish”. Which one sounds more like real speech? Replace “taste” with “snack” in one of them and say what changes.
-   **Personal:** What picture or memory helps you remember “seasonal”?
-5. **Main:** Choose three words from today that you would need in “Student A pitches a menu for a family dinner. Student B is the family cook. Decide together.”. Say why each one matters.
-   **Personal:** Which word from the ten would you like to use more confidently?
+1. **Main:** Which pair is easier to confuse: “ingredient” / “recipe” or “spicy” / “sweet”? Use the definitions to explain.
+   **Personal:** Which pair would you use in “pitch a family menu”?
+2. **Main:** Use “sour” and “portion” in one sentence about “How important is seasonal food to you? Why”.
+   **Personal:** Which word was easier to use?
+3. **Main:** Explain “seasonal” in two simple sentences. Do not say the word. Then do “taste”.
+   **Personal:** Which word was easier to explain?
+4. **Main:** Which example sounds more natural: “This dish is from my country.” for “dish” or “I have a snack at four.” for “snack”? Why?
+   **Personal:** Which example can you use this week?
+5. **Main:** Choose two words for “Student A pitches a menu for a family dinner. Student B is the family cook. Decide together.”. Say why each one matters.
+   **Personal:** Which word will you use first?
 
 ## Round 2 — Discussion + opinion frames (10 min)
 
 Frames: In my opinion… / I think… because… / For me… / I agree because…
 
-1. **Main:** How important is seasonal food to you? Why?
-   **Personal:** Which word from today helps you answer: “ingredient”, “recipe”, or “spicy”? Use it in your answer.
-2. **Main:** The model answer is “I would say seasonal food tastes better and is often cheaper.”. Replace one word in it with “sweet” or “sour”. Does the meaning change?
-   **Personal:** Which version sounds more like you?
-3. **Main:** Some people say “I would say seasonal food tastes better and is often cheaper.”. Which word from today (“portion” or “seasonal”) would you use to challenge or support that view?
-   **Personal:** What would change your mind?
-4. **Main:** Tell a short story about “Flavours, Ingredients & Family Food” using “taste”, “dish”, and “snack”. It can be real or invented.
-   **Personal:** Which word was hardest to fit into the story?
-5. **Main:** Which of the ten words is the most controversial in a discussion about “Flavours, Ingredients & Family Food”? Choose one and explain why.
-   **Personal:** Who would disagree with you?
+1. **Main:** How important is seasonal food to you? Why? Use “ingredient” and “recipe” in your answer.
+   **Personal:** Which word helped you answer?
+2. **Main:** The model answer is “I would say seasonal food tastes better and is often cheaper.”. Replace one word with “spicy”. Does the meaning change?
+   **Personal:** Which version sounds better?
+3. **Main:** Some people say “I would say seasonal food tastes better and is often cheaper.”. Use “sweet” or “sour” to agree or disagree.
+   **Personal:** What is your reason?
+4. **Main:** Tell a short story about “Flavours, Ingredients & Family Food” using “portion”, “seasonal”, and “taste”.
+   **Personal:** Which word was hardest to use?
+5. **Main:** Which of the ten words is most useful in “Flavours, Ingredients & Family Food”? Choose one and explain why.
+   **Personal:** Who would disagree?
 
 Model: I would say seasonal food tastes better and is often cheaper.
 

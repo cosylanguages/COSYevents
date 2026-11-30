@@ -90,32 +90,32 @@ rounds:
     goal: Recognise and say ten core words.
     frame: My job is good. / The money is bad.
     items:
-      - main: In “Job Satisfaction & Motivation”, do “happy” and “tired” belong in the same category? Use the definitions (“Feeling good.” / “Needing rest.”) to explain your answer.
-        personal: Which of the two would you use first in “ask for a day off”?
-      - main: Put “boss” and “team” into one sentence about “What makes you happy or unhappy at work”. Then say which word does more work.
-        personal: 'Which word is easier to pronounce: “boss” or “team”?'
-      - main: Explain “money” without saying the word. Your partner guesses. Then do the same with “help”.
-        personal: 'Which definition was harder to explain: “money” or “help”? Why?'
-      - main: The examples are “I learn new things here.” for “learn” and “I want a day off.” for “day off”. Which one sounds more like real speech? Replace “change” with “start” in one of them and say what changes.
-        personal: What picture or memory helps you remember “learn”?
-      - main: Choose three words from today that you would need in “Student B wants a day off. Student A is the boss and needs a reason.”. Say why each one matters.
-        personal: Which word from the ten would you like to use more confidently?
+      - main: Say “happy”. Say “tired”. Which one do you like more?
+        personal: Why?
+      - main: Use “boss” in one short sentence. Then use “team” in one short sentence.
+        personal: Which sentence was easier?
+      - main: Explain “money” with three words. Your partner guesses the word. Then do “help”.
+        personal: Which word was harder to guess?
+      - main: 'Read: “I learn new things here.”. Which word is it: “learn” or “day off”?'
+        personal: Which word is in “I want a day off.”?
+      - main: Choose “change” or “start” for “ask for a day off”. Say it in a short sentence.
+        personal: Which word will you use today?
   - round: 2
     title: Discussion + opinion chunks
     minutes: 10
     goal: Give one opinion.
     frame: I think… / For me… / It is good. / It is bad.
     items:
-      - main: What makes you happy or unhappy at work?
-        personal: 'Which word from today helps you answer: “happy”, “tired”, or “boss”? Use it in your answer.'
-      - main: The model answer is “For me, I am happy at work because my team is friendly.”. Replace one word in it with “team” or “money”. Does the meaning change?
-        personal: Which version sounds more like you?
-      - main: Some people say “For me, I am happy at work because my team is friendly.”. Which word from today (“help” or “learn”) would you use to challenge or support that view?
-        personal: What would change your mind?
-      - main: Tell a short story about “Job Satisfaction & Motivation” using “change”, “day off”, and “start”. It can be real or invented.
-        personal: Which word was hardest to fit into the story?
-      - main: Which of the ten words is the most controversial in a discussion about “Job Satisfaction & Motivation”? Choose one and explain why.
-        personal: Who would disagree with you?
+      - main: What makes you happy or unhappy at work? Use one word from today. Then say which word.
+        personal: Why did you choose it?
+      - main: Read the model answer aloud. Then change one word.
+        personal: Which word did you change?
+      - main: Do you agree with the model answer? Say yes or no. Then say why.
+        personal: Which word helped you say why?
+      - main: Tell a short story about “Job Satisfaction & Motivation”. Use “change” and “day off”.
+        personal: Was your story real or invented?
+      - main: 'Which word is most important for “Job Satisfaction & Motivation”: “start” or “happy”? Say why.'
+        personal: Which word will you use again?
   - round: 3
     title: This or that + preference chunks
     minutes: 8
@@ -212,31 +212,31 @@ Warm-up: Say one good thing and one bad thing about your job. One word each.
 
 Say it: My job is good. / The money is bad.
 
-1. **Main:** In “Job Satisfaction & Motivation”, do “happy” and “tired” belong in the same category? Use the definitions (“Feeling good.” / “Needing rest.”) to explain your answer.
-   **Personal:** Which of the two would you use first in “ask for a day off”?
-2. **Main:** Put “boss” and “team” into one sentence about “What makes you happy or unhappy at work”. Then say which word does more work.
-   **Personal:** Which word is easier to pronounce: “boss” or “team”?
-3. **Main:** Explain “money” without saying the word. Your partner guesses. Then do the same with “help”.
-   **Personal:** Which definition was harder to explain: “money” or “help”? Why?
-4. **Main:** The examples are “I learn new things here.” for “learn” and “I want a day off.” for “day off”. Which one sounds more like real speech? Replace “change” with “start” in one of them and say what changes.
-   **Personal:** What picture or memory helps you remember “learn”?
-5. **Main:** Choose three words from today that you would need in “Student B wants a day off. Student A is the boss and needs a reason.”. Say why each one matters.
-   **Personal:** Which word from the ten would you like to use more confidently?
+1. **Main:** Say “happy”. Say “tired”. Which one do you like more?
+   **Personal:** Why?
+2. **Main:** Use “boss” in one short sentence. Then use “team” in one short sentence.
+   **Personal:** Which sentence was easier?
+3. **Main:** Explain “money” with three words. Your partner guesses the word. Then do “help”.
+   **Personal:** Which word was harder to guess?
+4. **Main:** Read: “I learn new things here.”. Which word is it: “learn” or “day off”?
+   **Personal:** Which word is in “I want a day off.”?
+5. **Main:** Choose “change” or “start” for “ask for a day off”. Say it in a short sentence.
+   **Personal:** Which word will you use today?
 
 ## Round 2 — Discussion + opinion chunks (10 min)
 
 Frames: I think… / For me… / It is good. / It is bad.
 
-1. **Main:** What makes you happy or unhappy at work?
-   **Personal:** Which word from today helps you answer: “happy”, “tired”, or “boss”? Use it in your answer.
-2. **Main:** The model answer is “For me, I am happy at work because my team is friendly.”. Replace one word in it with “team” or “money”. Does the meaning change?
-   **Personal:** Which version sounds more like you?
-3. **Main:** Some people say “For me, I am happy at work because my team is friendly.”. Which word from today (“help” or “learn”) would you use to challenge or support that view?
-   **Personal:** What would change your mind?
-4. **Main:** Tell a short story about “Job Satisfaction & Motivation” using “change”, “day off”, and “start”. It can be real or invented.
-   **Personal:** Which word was hardest to fit into the story?
-5. **Main:** Which of the ten words is the most controversial in a discussion about “Job Satisfaction & Motivation”? Choose one and explain why.
-   **Personal:** Who would disagree with you?
+1. **Main:** What makes you happy or unhappy at work? Use one word from today. Then say which word.
+   **Personal:** Why did you choose it?
+2. **Main:** Read the model answer aloud. Then change one word.
+   **Personal:** Which word did you change?
+3. **Main:** Do you agree with the model answer? Say yes or no. Then say why.
+   **Personal:** Which word helped you say why?
+4. **Main:** Tell a short story about “Job Satisfaction & Motivation”. Use “change” and “day off”.
+   **Personal:** Was your story real or invented?
+5. **Main:** Which word is most important for “Job Satisfaction & Motivation”: “start” or “happy”? Say why.
+   **Personal:** Which word will you use again?
 
 Model: For me, I am happy at work because my team is friendly.
 

@@ -90,32 +90,32 @@ rounds:
     goal: Use ten key words in short sentences.
     frame: I need to… / It takes…
     items:
-      - main: In “Getting Care When You Need It”, do “clinic” and “appointment” belong in the same category? Use the definitions (“A place for medical care.” / “A fixed time to see a doctor.”) to explain your answer.
-        personal: Which of the two would you use first in “call a clinic to change an appointment”?
-      - main: Put “waiting list” and “insurance” into one sentence about “What should healthcare cover for everyone”. Then say which word does more work.
-        personal: 'Which word is easier to pronounce: “waiting list” or “insurance”?'
-      - main: Explain “treatment” without saying the word. Your partner guesses. Then do the same with “prescription”.
-        personal: 'Which definition was harder to explain: “treatment” or “prescription”? Why?'
-      - main: The examples are “Call this number in an emergency.” for “emergency” and “The doctor is kind.” for “doctor”. Which one sounds more like real speech? Replace “cost” with “service” in one of them and say what changes.
-        personal: What picture or memory helps you remember “emergency”?
-      - main: Choose three words from today that you would need in “Student A is a patient. Student B is a receptionist. Change an appointment and explain the problem.”. Say why each one matters.
-        personal: Which word from the ten would you like to use more confidently?
+      - main: 'Which pair is easier to confuse: “clinic” / “appointment” or “waiting list” / “insurance”? Use the definitions to explain.'
+        personal: Which pair would you use in “call a clinic to change an appointment”?
+      - main: Use “treatment” and “prescription” in one sentence about “What should healthcare cover for everyone”.
+        personal: Which word was easier to use?
+      - main: Explain “emergency” in two simple sentences. Do not say the word. Then do “cost”.
+        personal: Which word was easier to explain?
+      - main: 'Which example sounds more natural: “The doctor is kind.” for “doctor” or “The service is slow.” for “service”? Why?'
+        personal: Which example can you use this week?
+      - main: Choose two words for “Student A is a patient. Student B is a receptionist. Change an appointment and explain the problem.”. Say why each one matters.
+        personal: Which word will you use first?
   - round: 2
     title: Discussion + opinion frames
     minutes: 10
     goal: Give an opinion with a reason.
     frame: In my opinion… / I think… because… / For me… / I agree because…
     items:
-      - main: What should healthcare cover for everyone?
-        personal: 'Which word from today helps you answer: “clinic”, “appointment”, or “waiting list”? Use it in your answer.'
-      - main: The model answer is “In my experience, basic healthcare should be free because health is not a luxury.”. Replace one word in it with “insurance” or “treatment”. Does the meaning change?
-        personal: Which version sounds more like you?
-      - main: Some people say “In my experience, basic healthcare should be free because health is not a luxury.”. Which word from today (“prescription” or “emergency”) would you use to challenge or support that view?
-        personal: What would change your mind?
-      - main: Tell a short story about “Getting Care When You Need It” using “cost”, “doctor”, and “service”. It can be real or invented.
-        personal: Which word was hardest to fit into the story?
-      - main: Which of the ten words is the most controversial in a discussion about “Getting Care When You Need It”? Choose one and explain why.
-        personal: Who would disagree with you?
+      - main: What should healthcare cover for everyone? Use “clinic” and “appointment” in your answer.
+        personal: Which word helped you answer?
+      - main: The model answer is “In my experience, basic healthcare should be free because health is not a luxury.”. Replace one word with “waiting list”. Does the meaning change?
+        personal: Which version sounds better?
+      - main: Some people say “In my experience, basic healthcare should be free because health is not a luxury.”. Use “insurance” or “treatment” to agree or disagree.
+        personal: What is your reason?
+      - main: Tell a short story about “Getting Care When You Need It” using “prescription”, “emergency”, and “cost”.
+        personal: Which word was hardest to use?
+      - main: Which of the ten words is most useful in “Getting Care When You Need It”? Choose one and explain why.
+        personal: Who would disagree?
   - round: 3
     title: This or that + preference frames
     minutes: 10
@@ -212,31 +212,31 @@ Warm-up: How easy is it to see a doctor where you live?
 
 Say it: I need to… / It takes…
 
-1. **Main:** In “Getting Care When You Need It”, do “clinic” and “appointment” belong in the same category? Use the definitions (“A place for medical care.” / “A fixed time to see a doctor.”) to explain your answer.
-   **Personal:** Which of the two would you use first in “call a clinic to change an appointment”?
-2. **Main:** Put “waiting list” and “insurance” into one sentence about “What should healthcare cover for everyone”. Then say which word does more work.
-   **Personal:** Which word is easier to pronounce: “waiting list” or “insurance”?
-3. **Main:** Explain “treatment” without saying the word. Your partner guesses. Then do the same with “prescription”.
-   **Personal:** Which definition was harder to explain: “treatment” or “prescription”? Why?
-4. **Main:** The examples are “Call this number in an emergency.” for “emergency” and “The doctor is kind.” for “doctor”. Which one sounds more like real speech? Replace “cost” with “service” in one of them and say what changes.
-   **Personal:** What picture or memory helps you remember “emergency”?
-5. **Main:** Choose three words from today that you would need in “Student A is a patient. Student B is a receptionist. Change an appointment and explain the problem.”. Say why each one matters.
-   **Personal:** Which word from the ten would you like to use more confidently?
+1. **Main:** Which pair is easier to confuse: “clinic” / “appointment” or “waiting list” / “insurance”? Use the definitions to explain.
+   **Personal:** Which pair would you use in “call a clinic to change an appointment”?
+2. **Main:** Use “treatment” and “prescription” in one sentence about “What should healthcare cover for everyone”.
+   **Personal:** Which word was easier to use?
+3. **Main:** Explain “emergency” in two simple sentences. Do not say the word. Then do “cost”.
+   **Personal:** Which word was easier to explain?
+4. **Main:** Which example sounds more natural: “The doctor is kind.” for “doctor” or “The service is slow.” for “service”? Why?
+   **Personal:** Which example can you use this week?
+5. **Main:** Choose two words for “Student A is a patient. Student B is a receptionist. Change an appointment and explain the problem.”. Say why each one matters.
+   **Personal:** Which word will you use first?
 
 ## Round 2 — Discussion + opinion frames (10 min)
 
 Frames: In my opinion… / I think… because… / For me… / I agree because…
 
-1. **Main:** What should healthcare cover for everyone?
-   **Personal:** Which word from today helps you answer: “clinic”, “appointment”, or “waiting list”? Use it in your answer.
-2. **Main:** The model answer is “In my experience, basic healthcare should be free because health is not a luxury.”. Replace one word in it with “insurance” or “treatment”. Does the meaning change?
-   **Personal:** Which version sounds more like you?
-3. **Main:** Some people say “In my experience, basic healthcare should be free because health is not a luxury.”. Which word from today (“prescription” or “emergency”) would you use to challenge or support that view?
-   **Personal:** What would change your mind?
-4. **Main:** Tell a short story about “Getting Care When You Need It” using “cost”, “doctor”, and “service”. It can be real or invented.
-   **Personal:** Which word was hardest to fit into the story?
-5. **Main:** Which of the ten words is the most controversial in a discussion about “Getting Care When You Need It”? Choose one and explain why.
-   **Personal:** Who would disagree with you?
+1. **Main:** What should healthcare cover for everyone? Use “clinic” and “appointment” in your answer.
+   **Personal:** Which word helped you answer?
+2. **Main:** The model answer is “In my experience, basic healthcare should be free because health is not a luxury.”. Replace one word with “waiting list”. Does the meaning change?
+   **Personal:** Which version sounds better?
+3. **Main:** Some people say “In my experience, basic healthcare should be free because health is not a luxury.”. Use “insurance” or “treatment” to agree or disagree.
+   **Personal:** What is your reason?
+4. **Main:** Tell a short story about “Getting Care When You Need It” using “prescription”, “emergency”, and “cost”.
+   **Personal:** Which word was hardest to use?
+5. **Main:** Which of the ten words is most useful in “Getting Care When You Need It”? Choose one and explain why.
+   **Personal:** Who would disagree?
 
 Model: In my experience, basic healthcare should be free because health is not a luxury.
 

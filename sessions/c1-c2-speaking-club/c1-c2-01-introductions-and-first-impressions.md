@@ -90,32 +90,32 @@ rounds:
     goal: Use ten nuanced items with precision.
     frame: I would argue that… because…
     items:
-      - main: In “Impression Management & the Performance of Authenticity”, do “impression management” and “self-presentation” belong in the same category? Use the definitions (“Controlling how others perceive you.” / “The way you present yourself.”) to explain your answer.
-        personal: Which of the two would you use first in “host a podcast on charisma”?
-      - main: Put “social capital” and “micro-expression” into one sentence about “To what extent can authenticity coexist with impression management”. Then say which word does more work.
-        personal: 'Which word is easier to pronounce: “social capital” or “micro-expression”?'
-      - main: Explain “charisma” without saying the word. Your partner guesses. Then do the same with “authenticity”.
-        personal: 'Which definition was harder to explain: “charisma” or “authenticity”? Why?'
-      - main: The examples are “Performative kindness is hollow.” for “performative” and “Status signalling drives luxury sales.” for “signalling”. Which one sounds more like real speech? Replace “rapport” with “ambiguity” in one of them and say what changes.
-        personal: What picture or memory helps you remember “performative”?
-      - main: Choose three words from today that you would need in “Student A hosts a podcast on charisma. Student B is a charisma coach. Interview them about authenticity, impression management and the cost of performance.”. Say why each one matters.
-        personal: Which word from the ten would you like to use more confidently?
+      - main: Which of “impression management” and “self-presentation” is more ideologically loaded in “Impression Management & the Performance of Authenticity”? Use the definitions to justify your choice.
+        personal: Which term would you avoid in a formal policy text, and why?
+      - main: Put “social capital” and “micro-expression” into a sentence that could appear in a policy debate about “To what extent can authenticity coexist with impression management”. Which word carries more rhetorical weight?
+        personal: What would an opponent say about your sentence?
+      - main: Define “charisma” without using its root or synonyms. Your partner guesses. Then do the same with “authenticity”.
+        personal: Which definition was more precise?
+      - main: The examples are “Performative kindness is hollow.” for “performative” and “Status signalling drives luxury sales.” for “signalling”. Which register do they belong to, and how would you rewrite one for a formal audience?
+        personal: Which example would persuade a sceptical reader?
+      - main: Choose “rapport” or “ambiguity” as the most persuasive word for “Student A hosts a podcast on charisma. Student B is a charisma coach. Interview them about authenticity, impression management and the cost of performance.”. Justify your choice.
+        personal: Which word would you cut first?
   - round: 2
     title: Debate + rhetorical frames
     minutes: 12
     goal: Build a structured argument.
     frame: It is worth considering… / One could argue… / The way I see it… / That may be true up to a point, but…
     items:
-      - main: To what extent can authenticity coexist with impression management?
-        personal: 'Which word from today helps you answer: “impression management”, “self-presentation”, or “social capital”? Use it in your answer.'
-      - main: The model answer is “It could be contended that all social life involves impression management; authenticity lies in choosing which true parts of yourself to show.”. Replace one word in it with “micro-expression” or “charisma”. Does the meaning change?
-        personal: Which version sounds more like you?
-      - main: Some people say “It could be contended that all social life involves impression management; authenticity lies in choosing which true parts of yourself to show.”. Which word from today (“authenticity” or “performative”) would you use to challenge or support that view?
-        personal: What would change your mind?
-      - main: Tell a short story about “Impression Management & the Performance of Authenticity” using “rapport”, “signalling”, and “ambiguity”. It can be real or invented.
-        personal: Which word was hardest to fit into the story?
-      - main: Which of the ten words is the most controversial in a discussion about “Impression Management & the Performance of Authenticity”? Choose one and explain why.
-        personal: Who would disagree with you?
+      - main: To what extent can authenticity coexist with impression management? Take a position and use “impression management” and “self-presentation” to defend it.
+        personal: What is the strongest counter-argument?
+      - main: The model answer is “It could be contended that all social life involves impression management; authenticity lies in choosing which true parts of yourself to show.”. Rewrite it for a sceptical academic audience, keeping “social capital”.
+        personal: 'What did you change: lexis, grammar, or tone?'
+      - main: Some people say “It could be contended that all social life involves impression management; authenticity lies in choosing which true parts of yourself to show.”. Use “micro-expression” or “charisma” to challenge the claim, then qualify your challenge.
+        personal: What evidence would you need?
+      - main: Tell a short case study about “Impression Management & the Performance of Authenticity” using “authenticity”, “performative”, and “rapport”. End with a policy implication.
+        personal: Who would benefit from your proposal?
+      - main: Which of the ten words is most contested in “Impression Management & the Performance of Authenticity”? Choose one and explain the disagreement.
+        personal: Which stakeholder would disagree most?
   - round: 3
     title: Position choice + concession
     minutes: 10
@@ -214,33 +214,33 @@ Say it: I would argue that… because…
 
 Synonyms / antonyms: help = facilitate ≠ obstruct · think = contend ≠ dismiss · need = necessitate ≠ forgo · get = acquire ≠ forfeit · use = utilise ≠ squander · show = illustrate ≠ conceal
 
-1. **Main:** In “Impression Management & the Performance of Authenticity”, do “impression management” and “self-presentation” belong in the same category? Use the definitions (“Controlling how others perceive you.” / “The way you present yourself.”) to explain your answer.
-   **Personal:** Which of the two would you use first in “host a podcast on charisma”?
-2. **Main:** Put “social capital” and “micro-expression” into one sentence about “To what extent can authenticity coexist with impression management”. Then say which word does more work.
-   **Personal:** Which word is easier to pronounce: “social capital” or “micro-expression”?
-3. **Main:** Explain “charisma” without saying the word. Your partner guesses. Then do the same with “authenticity”.
-   **Personal:** Which definition was harder to explain: “charisma” or “authenticity”? Why?
-4. **Main:** The examples are “Performative kindness is hollow.” for “performative” and “Status signalling drives luxury sales.” for “signalling”. Which one sounds more like real speech? Replace “rapport” with “ambiguity” in one of them and say what changes.
-   **Personal:** What picture or memory helps you remember “performative”?
-5. **Main:** Choose three words from today that you would need in “Student A hosts a podcast on charisma. Student B is a charisma coach. Interview them about authenticity, impression management and the cost of performance.”. Say why each one matters.
-   **Personal:** Which word from the ten would you like to use more confidently?
+1. **Main:** Which of “impression management” and “self-presentation” is more ideologically loaded in “Impression Management & the Performance of Authenticity”? Use the definitions to justify your choice.
+   **Personal:** Which term would you avoid in a formal policy text, and why?
+2. **Main:** Put “social capital” and “micro-expression” into a sentence that could appear in a policy debate about “To what extent can authenticity coexist with impression management”. Which word carries more rhetorical weight?
+   **Personal:** What would an opponent say about your sentence?
+3. **Main:** Define “charisma” without using its root or synonyms. Your partner guesses. Then do the same with “authenticity”.
+   **Personal:** Which definition was more precise?
+4. **Main:** The examples are “Performative kindness is hollow.” for “performative” and “Status signalling drives luxury sales.” for “signalling”. Which register do they belong to, and how would you rewrite one for a formal audience?
+   **Personal:** Which example would persuade a sceptical reader?
+5. **Main:** Choose “rapport” or “ambiguity” as the most persuasive word for “Student A hosts a podcast on charisma. Student B is a charisma coach. Interview them about authenticity, impression management and the cost of performance.”. Justify your choice.
+   **Personal:** Which word would you cut first?
 
 ## Round 2 — Debate + rhetorical frames (12 min)
 
 Frames: It is worth considering… / One could argue… / The way I see it… / That may be true up to a point, but…
 
-Synonyms / antonyms: use = utilise ≠ squander · show = illustrate ≠ conceal · choose = opt for ≠ repudiate · say = assert ≠ suppress · change = transform ≠ perpetuate
+Synonyms / antonyms: need = necessitate ≠ forgo · use = utilise ≠ squander · show = illustrate ≠ conceal · choose = opt for ≠ repudiate · say = assert ≠ suppress · change = transform ≠ perpetuate
 
-1. **Main:** To what extent can authenticity coexist with impression management?
-   **Personal:** Which word from today helps you answer: “impression management”, “self-presentation”, or “social capital”? Use it in your answer.
-2. **Main:** The model answer is “It could be contended that all social life involves impression management; authenticity lies in choosing which true parts of yourself to show.”. Replace one word in it with “micro-expression” or “charisma”. Does the meaning change?
-   **Personal:** Which version sounds more like you?
-3. **Main:** Some people say “It could be contended that all social life involves impression management; authenticity lies in choosing which true parts of yourself to show.”. Which word from today (“authenticity” or “performative”) would you use to challenge or support that view?
-   **Personal:** What would change your mind?
-4. **Main:** Tell a short story about “Impression Management & the Performance of Authenticity” using “rapport”, “signalling”, and “ambiguity”. It can be real or invented.
-   **Personal:** Which word was hardest to fit into the story?
-5. **Main:** Which of the ten words is the most controversial in a discussion about “Impression Management & the Performance of Authenticity”? Choose one and explain why.
-   **Personal:** Who would disagree with you?
+1. **Main:** To what extent can authenticity coexist with impression management? Take a position and use “impression management” and “self-presentation” to defend it.
+   **Personal:** What is the strongest counter-argument?
+2. **Main:** The model answer is “It could be contended that all social life involves impression management; authenticity lies in choosing which true parts of yourself to show.”. Rewrite it for a sceptical academic audience, keeping “social capital”.
+   **Personal:** What did you change: lexis, grammar, or tone?
+3. **Main:** Some people say “It could be contended that all social life involves impression management; authenticity lies in choosing which true parts of yourself to show.”. Use “micro-expression” or “charisma” to challenge the claim, then qualify your challenge.
+   **Personal:** What evidence would you need?
+4. **Main:** Tell a short case study about “Impression Management & the Performance of Authenticity” using “authenticity”, “performative”, and “rapport”. End with a policy implication.
+   **Personal:** Who would benefit from your proposal?
+5. **Main:** Which of the ten words is most contested in “Impression Management & the Performance of Authenticity”? Choose one and explain the disagreement.
+   **Personal:** Which stakeholder would disagree most?
 
 Model: It could be contended that all social life involves impression management; authenticity lies in choosing which true parts of yourself to show.
 

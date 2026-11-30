@@ -90,32 +90,32 @@ rounds:
     goal: Use ten nuanced items with precision.
     frame: I would argue that… because…
     items:
-      - main: In “Ethical Fashion & the Contradictions of Capitalism”, do “fast fashion” and “semiotics” belong in the same category? Use the definitions (“Cheap clothes produced quickly.” / “The study of signs and meaning.”) to explain your answer.
-        personal: Which of the two would you use first in “debate a fashion label”?
-      - main: Put “subculture” and “identity” into one sentence about “What would ethical fashion require of capitalism”. Then say which word does more work.
-        personal: 'Which word is easier to pronounce: “subculture” or “identity”?'
-      - main: Explain “objectification” without saying the word. Your partner guesses. Then do the same with “sustainability”.
-        personal: 'Which definition was harder to explain: “objectification” or “sustainability”? Why?'
-      - main: The examples are “Garment labour is often invisible.” for “labour” and “Dress can be a form of resistance.” for “resistance”. Which one sounds more like real speech? Replace “trend cycle” with “aesthetic” in one of them and say what changes.
-        personal: What picture or memory helps you remember “labour”?
-      - main: Choose three words from today that you would need in “Student A runs a sustainable label. Student B is an investigative journalist. Test the claims.”. Say why each one matters.
-        personal: Which word from the ten would you like to use more confidently?
+      - main: Which of “fast fashion” and “semiotics” is more ideologically loaded in “Ethical Fashion & the Contradictions of Capitalism”? Use the definitions to justify your choice.
+        personal: Which term would you avoid in a formal policy text, and why?
+      - main: Put “subculture” and “identity” into a sentence that could appear in a policy debate about “What would ethical fashion require of capitalism”. Which word carries more rhetorical weight?
+        personal: What would an opponent say about your sentence?
+      - main: Define “objectification” without using its root or synonyms. Your partner guesses. Then do the same with “sustainability”.
+        personal: Which definition was more precise?
+      - main: The examples are “Garment labour is often invisible.” for “labour” and “Dress can be a form of resistance.” for “resistance”. Which register do they belong to, and how would you rewrite one for a formal audience?
+        personal: Which example would persuade a sceptical reader?
+      - main: Choose “trend cycle” or “aesthetic” as the most persuasive word for “Student A runs a sustainable label. Student B is an investigative journalist. Test the claims.”. Justify your choice.
+        personal: Which word would you cut first?
   - round: 2
     title: Debate + rhetorical frames
     minutes: 12
     goal: Build a structured argument.
     frame: It is worth considering… / One could argue… / The way I see it… / That may be true up to a point, but…
     items:
-      - main: What would ethical fashion require of capitalism?
-        personal: 'Which word from today helps you answer: “fast fashion”, “semiotics”, or “subculture”? Use it in your answer.'
-      - main: The model answer is “It could be contended that ethical fashion can exist at the margins, but growth pressures push against it.”. Replace one word in it with “identity” or “objectification”. Does the meaning change?
-        personal: Which version sounds more like you?
-      - main: Some people say “It could be contended that ethical fashion can exist at the margins, but growth pressures push against it.”. Which word from today (“sustainability” or “labour”) would you use to challenge or support that view?
-        personal: What would change your mind?
-      - main: Tell a short story about “Ethical Fashion & the Contradictions of Capitalism” using “trend cycle”, “resistance”, and “aesthetic”. It can be real or invented.
-        personal: Which word was hardest to fit into the story?
-      - main: Which of the ten words is the most controversial in a discussion about “Ethical Fashion & the Contradictions of Capitalism”? Choose one and explain why.
-        personal: Who would disagree with you?
+      - main: What would ethical fashion require of capitalism? Take a position and use “fast fashion” and “semiotics” to defend it.
+        personal: What is the strongest counter-argument?
+      - main: The model answer is “It could be contended that ethical fashion can exist at the margins, but growth pressures push against it.”. Rewrite it for a sceptical academic audience, keeping “subculture”.
+        personal: 'What did you change: lexis, grammar, or tone?'
+      - main: Some people say “It could be contended that ethical fashion can exist at the margins, but growth pressures push against it.”. Use “identity” or “objectification” to challenge the claim, then qualify your challenge.
+        personal: What evidence would you need?
+      - main: Tell a short case study about “Ethical Fashion & the Contradictions of Capitalism” using “sustainability”, “labour”, and “trend cycle”. End with a policy implication.
+        personal: Who would benefit from your proposal?
+      - main: Which of the ten words is most contested in “Ethical Fashion & the Contradictions of Capitalism”? Choose one and explain the disagreement.
+        personal: Which stakeholder would disagree most?
   - round: 3
     title: Position choice + concession
     minutes: 10
@@ -212,35 +212,35 @@ Warm-up: Can clothing be political without being explicit?
 
 Say it: I would argue that… because…
 
-Synonyms / antonyms: need = necessitate ≠ forgo · use = utilise ≠ squander · choose = opt for ≠ repudiate · say = assert ≠ suppress · often = with frequency ≠ infrequently
+Synonyms / antonyms: help = facilitate ≠ obstruct · think = contend ≠ dismiss · need = necessitate ≠ forgo · get = acquire ≠ forfeit · use = utilise ≠ squander · show = illustrate ≠ conceal
 
-1. **Main:** In “Ethical Fashion & the Contradictions of Capitalism”, do “fast fashion” and “semiotics” belong in the same category? Use the definitions (“Cheap clothes produced quickly.” / “The study of signs and meaning.”) to explain your answer.
-   **Personal:** Which of the two would you use first in “debate a fashion label”?
-2. **Main:** Put “subculture” and “identity” into one sentence about “What would ethical fashion require of capitalism”. Then say which word does more work.
-   **Personal:** Which word is easier to pronounce: “subculture” or “identity”?
-3. **Main:** Explain “objectification” without saying the word. Your partner guesses. Then do the same with “sustainability”.
-   **Personal:** Which definition was harder to explain: “objectification” or “sustainability”? Why?
-4. **Main:** The examples are “Garment labour is often invisible.” for “labour” and “Dress can be a form of resistance.” for “resistance”. Which one sounds more like real speech? Replace “trend cycle” with “aesthetic” in one of them and say what changes.
-   **Personal:** What picture or memory helps you remember “labour”?
-5. **Main:** Choose three words from today that you would need in “Student A runs a sustainable label. Student B is an investigative journalist. Test the claims.”. Say why each one matters.
-   **Personal:** Which word from the ten would you like to use more confidently?
+1. **Main:** Which of “fast fashion” and “semiotics” is more ideologically loaded in “Ethical Fashion & the Contradictions of Capitalism”? Use the definitions to justify your choice.
+   **Personal:** Which term would you avoid in a formal policy text, and why?
+2. **Main:** Put “subculture” and “identity” into a sentence that could appear in a policy debate about “What would ethical fashion require of capitalism”. Which word carries more rhetorical weight?
+   **Personal:** What would an opponent say about your sentence?
+3. **Main:** Define “objectification” without using its root or synonyms. Your partner guesses. Then do the same with “sustainability”.
+   **Personal:** Which definition was more precise?
+4. **Main:** The examples are “Garment labour is often invisible.” for “labour” and “Dress can be a form of resistance.” for “resistance”. Which register do they belong to, and how would you rewrite one for a formal audience?
+   **Personal:** Which example would persuade a sceptical reader?
+5. **Main:** Choose “trend cycle” or “aesthetic” as the most persuasive word for “Student A runs a sustainable label. Student B is an investigative journalist. Test the claims.”. Justify your choice.
+   **Personal:** Which word would you cut first?
 
 ## Round 2 — Debate + rhetorical frames (12 min)
 
 Frames: It is worth considering… / One could argue… / The way I see it… / That may be true up to a point, but…
 
-Synonyms / antonyms: help = facilitate ≠ obstruct · think = contend ≠ dismiss · need = necessitate ≠ forgo · get = acquire ≠ forfeit · use = utilise ≠ squander · show = illustrate ≠ conceal
+Synonyms / antonyms: need = necessitate ≠ forgo · use = utilise ≠ squander · choose = opt for ≠ repudiate · say = assert ≠ suppress · change = transform ≠ perpetuate
 
-1. **Main:** What would ethical fashion require of capitalism?
-   **Personal:** Which word from today helps you answer: “fast fashion”, “semiotics”, or “subculture”? Use it in your answer.
-2. **Main:** The model answer is “It could be contended that ethical fashion can exist at the margins, but growth pressures push against it.”. Replace one word in it with “identity” or “objectification”. Does the meaning change?
-   **Personal:** Which version sounds more like you?
-3. **Main:** Some people say “It could be contended that ethical fashion can exist at the margins, but growth pressures push against it.”. Which word from today (“sustainability” or “labour”) would you use to challenge or support that view?
-   **Personal:** What would change your mind?
-4. **Main:** Tell a short story about “Ethical Fashion & the Contradictions of Capitalism” using “trend cycle”, “resistance”, and “aesthetic”. It can be real or invented.
-   **Personal:** Which word was hardest to fit into the story?
-5. **Main:** Which of the ten words is the most controversial in a discussion about “Ethical Fashion & the Contradictions of Capitalism”? Choose one and explain why.
-   **Personal:** Who would disagree with you?
+1. **Main:** What would ethical fashion require of capitalism? Take a position and use “fast fashion” and “semiotics” to defend it.
+   **Personal:** What is the strongest counter-argument?
+2. **Main:** The model answer is “It could be contended that ethical fashion can exist at the margins, but growth pressures push against it.”. Rewrite it for a sceptical academic audience, keeping “subculture”.
+   **Personal:** What did you change: lexis, grammar, or tone?
+3. **Main:** Some people say “It could be contended that ethical fashion can exist at the margins, but growth pressures push against it.”. Use “identity” or “objectification” to challenge the claim, then qualify your challenge.
+   **Personal:** What evidence would you need?
+4. **Main:** Tell a short case study about “Ethical Fashion & the Contradictions of Capitalism” using “sustainability”, “labour”, and “trend cycle”. End with a policy implication.
+   **Personal:** Who would benefit from your proposal?
+5. **Main:** Which of the ten words is most contested in “Ethical Fashion & the Contradictions of Capitalism”? Choose one and explain the disagreement.
+   **Personal:** Which stakeholder would disagree most?
 
 Model: It could be contended that ethical fashion can exist at the margins, but growth pressures push against it.
 

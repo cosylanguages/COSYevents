@@ -90,32 +90,32 @@ rounds:
     goal: Use ten key words in short sentences.
     frame: I would like to visit… / I am interested in…
     items:
-      - main: In “Travelling with Curiosity”, do “journey” and “souvenir” belong in the same category? Use the definitions (“Travel from one place to another.” / “Something you buy to remember a trip.”) to explain your answer.
-        personal: Which of the two would you use first in “ask a local for advice”?
-      - main: Put “local” and “custom” into one sentence about “How can a tourist respect local culture”. Then say which word does more work.
-        personal: 'Which word is easier to pronounce: “local” or “custom”?'
-      - main: Explain “map” without saying the word. Your partner guesses. Then do the same with “explore”.
-        personal: 'Which definition was harder to explain: “map” or “explore”? Why?'
-      - main: The examples are “Respect local traditions.” for “respect” and “The trip was a real adventure.” for “adventure”. Which one sounds more like real speech? Replace “language” with “tourist” in one of them and say what changes.
-        personal: What picture or memory helps you remember “respect”?
-      - main: Choose three words from today that you would need in “Student A is visiting Student Bs town. Ask for advice about food, customs and places to visit.”. Say why each one matters.
-        personal: Which word from the ten would you like to use more confidently?
+      - main: 'Which pair is easier to confuse: “journey” / “souvenir” or “local” / “custom”? Use the definitions to explain.'
+        personal: Which pair would you use in “ask a local for advice”?
+      - main: Use “map” and “explore” in one sentence about “How can a tourist respect local culture”.
+        personal: Which word was easier to use?
+      - main: Explain “respect” in two simple sentences. Do not say the word. Then do “language”.
+        personal: Which word was easier to explain?
+      - main: 'Which example sounds more natural: “The trip was a real adventure.” for “adventure” or “The town is full of tourists.” for “tourist”? Why?'
+        personal: Which example can you use this week?
+      - main: Choose two words for “Student A is visiting Student Bs town. Ask for advice about food, customs and places to visit.”. Say why each one matters.
+        personal: Which word will you use first?
   - round: 2
     title: Discussion + opinion frames
     minutes: 10
     goal: Give an opinion with a reason.
     frame: In my opinion… / I think… because… / For me… / I agree because…
     items:
-      - main: How can a tourist respect local culture?
-        personal: 'Which word from today helps you answer: “journey”, “souvenir”, or “local”? Use it in your answer.'
-      - main: The model answer is “I would say it is possible if you listen, ask questions and avoid treating the place as a photo set.”. Replace one word in it with “custom” or “map”. Does the meaning change?
-        personal: Which version sounds more like you?
-      - main: Some people say “I would say it is possible if you listen, ask questions and avoid treating the place as a photo set.”. Which word from today (“explore” or “respect”) would you use to challenge or support that view?
-        personal: What would change your mind?
-      - main: Tell a short story about “Travelling with Curiosity” using “language”, “adventure”, and “tourist”. It can be real or invented.
-        personal: Which word was hardest to fit into the story?
-      - main: Which of the ten words is the most controversial in a discussion about “Travelling with Curiosity”? Choose one and explain why.
-        personal: Who would disagree with you?
+      - main: How can a tourist respect local culture? Use “journey” and “souvenir” in your answer.
+        personal: Which word helped you answer?
+      - main: The model answer is “I would say it is possible if you listen, ask questions and avoid treating the place as a photo set.”. Replace one word with “local”. Does the meaning change?
+        personal: Which version sounds better?
+      - main: Some people say “I would say it is possible if you listen, ask questions and avoid treating the place as a photo set.”. Use “custom” or “map” to agree or disagree.
+        personal: What is your reason?
+      - main: Tell a short story about “Travelling with Curiosity” using “explore”, “respect”, and “language”.
+        personal: Which word was hardest to use?
+      - main: Which of the ten words is most useful in “Travelling with Curiosity”? Choose one and explain why.
+        personal: Who would disagree?
   - round: 3
     title: This or that + preference frames
     minutes: 10
@@ -212,31 +212,31 @@ Warm-up: What is the best place you have visited?
 
 Say it: I would like to visit… / I am interested in…
 
-1. **Main:** In “Travelling with Curiosity”, do “journey” and “souvenir” belong in the same category? Use the definitions (“Travel from one place to another.” / “Something you buy to remember a trip.”) to explain your answer.
-   **Personal:** Which of the two would you use first in “ask a local for advice”?
-2. **Main:** Put “local” and “custom” into one sentence about “How can a tourist respect local culture”. Then say which word does more work.
-   **Personal:** Which word is easier to pronounce: “local” or “custom”?
-3. **Main:** Explain “map” without saying the word. Your partner guesses. Then do the same with “explore”.
-   **Personal:** Which definition was harder to explain: “map” or “explore”? Why?
-4. **Main:** The examples are “Respect local traditions.” for “respect” and “The trip was a real adventure.” for “adventure”. Which one sounds more like real speech? Replace “language” with “tourist” in one of them and say what changes.
-   **Personal:** What picture or memory helps you remember “respect”?
-5. **Main:** Choose three words from today that you would need in “Student A is visiting Student Bs town. Ask for advice about food, customs and places to visit.”. Say why each one matters.
-   **Personal:** Which word from the ten would you like to use more confidently?
+1. **Main:** Which pair is easier to confuse: “journey” / “souvenir” or “local” / “custom”? Use the definitions to explain.
+   **Personal:** Which pair would you use in “ask a local for advice”?
+2. **Main:** Use “map” and “explore” in one sentence about “How can a tourist respect local culture”.
+   **Personal:** Which word was easier to use?
+3. **Main:** Explain “respect” in two simple sentences. Do not say the word. Then do “language”.
+   **Personal:** Which word was easier to explain?
+4. **Main:** Which example sounds more natural: “The trip was a real adventure.” for “adventure” or “The town is full of tourists.” for “tourist”? Why?
+   **Personal:** Which example can you use this week?
+5. **Main:** Choose two words for “Student A is visiting Student Bs town. Ask for advice about food, customs and places to visit.”. Say why each one matters.
+   **Personal:** Which word will you use first?
 
 ## Round 2 — Discussion + opinion frames (10 min)
 
 Frames: In my opinion… / I think… because… / For me… / I agree because…
 
-1. **Main:** How can a tourist respect local culture?
-   **Personal:** Which word from today helps you answer: “journey”, “souvenir”, or “local”? Use it in your answer.
-2. **Main:** The model answer is “I would say it is possible if you listen, ask questions and avoid treating the place as a photo set.”. Replace one word in it with “custom” or “map”. Does the meaning change?
-   **Personal:** Which version sounds more like you?
-3. **Main:** Some people say “I would say it is possible if you listen, ask questions and avoid treating the place as a photo set.”. Which word from today (“explore” or “respect”) would you use to challenge or support that view?
-   **Personal:** What would change your mind?
-4. **Main:** Tell a short story about “Travelling with Curiosity” using “language”, “adventure”, and “tourist”. It can be real or invented.
-   **Personal:** Which word was hardest to fit into the story?
-5. **Main:** Which of the ten words is the most controversial in a discussion about “Travelling with Curiosity”? Choose one and explain why.
-   **Personal:** Who would disagree with you?
+1. **Main:** How can a tourist respect local culture? Use “journey” and “souvenir” in your answer.
+   **Personal:** Which word helped you answer?
+2. **Main:** The model answer is “I would say it is possible if you listen, ask questions and avoid treating the place as a photo set.”. Replace one word with “local”. Does the meaning change?
+   **Personal:** Which version sounds better?
+3. **Main:** Some people say “I would say it is possible if you listen, ask questions and avoid treating the place as a photo set.”. Use “custom” or “map” to agree or disagree.
+   **Personal:** What is your reason?
+4. **Main:** Tell a short story about “Travelling with Curiosity” using “explore”, “respect”, and “language”.
+   **Personal:** Which word was hardest to use?
+5. **Main:** Which of the ten words is most useful in “Travelling with Curiosity”? Choose one and explain why.
+   **Personal:** Who would disagree?
 
 Model: I would say it is possible if you listen, ask questions and avoid treating the place as a photo set.
 

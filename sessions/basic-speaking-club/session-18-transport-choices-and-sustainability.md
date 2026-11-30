@@ -90,32 +90,32 @@ rounds:
     goal: Recognise and say ten core words.
     frame: I come by bus. / The bus is late.
     items:
-      - main: In “Transport Choices & Sustainability”, do “bus” and “train” belong in the same category? Use the definitions (“A big vehicle for many people.” / “A long vehicle for many people.”) to explain your answer.
-        personal: Which of the two would you use first in “buy a ticket”?
-      - main: Put “bike” and “taxi” into one sentence about “How do you travel to work? What is good or bad about it”. Then say which word does more work.
-        personal: 'Which word is easier to pronounce: “bike” or “taxi”?'
-      - main: Explain “ticket” without saying the word. Your partner guesses. Then do the same with “stop”.
-        personal: 'Which definition was harder to explain: “ticket” or “stop”? Why?'
-      - main: The examples are “I walk to the station.” for “walk” and “The train is fast.” for “fast”. Which one sounds more like real speech? Replace “cheap” with “late” in one of them and say what changes.
-        personal: What picture or memory helps you remember “walk”?
-      - main: Choose three words from today that you would need in “Student A works at the ticket office. Student B wants a ticket to the city centre.”. Say why each one matters.
-        personal: Which word from the ten would you like to use more confidently?
+      - main: Say “bus”. Say “train”. Which one do you like more?
+        personal: Why?
+      - main: Use “bike” in one short sentence. Then use “taxi” in one short sentence.
+        personal: Which sentence was easier?
+      - main: Explain “ticket” with three words. Your partner guesses the word. Then do “stop”.
+        personal: Which word was harder to guess?
+      - main: 'Read: “I walk to the station.”. Which word is it: “walk” or “fast”?'
+        personal: Which word is in “The train is fast.”?
+      - main: Choose “cheap” or “late” for “buy a ticket”. Say it in a short sentence.
+        personal: Which word will you use today?
   - round: 2
     title: Discussion + opinion chunks
     minutes: 10
     goal: Give one opinion.
     frame: I think… / For me… / It is good. / It is bad.
     items:
-      - main: How do you travel to work? What is good or bad about it?
-        personal: 'Which word from today helps you answer: “bus”, “train”, or “bike”? Use it in your answer.'
-      - main: The model answer is “For me, the bike is good because it is cheap and fast.”. Replace one word in it with “taxi” or “ticket”. Does the meaning change?
-        personal: Which version sounds more like you?
-      - main: Some people say “For me, the bike is good because it is cheap and fast.”. Which word from today (“stop” or “walk”) would you use to challenge or support that view?
-        personal: What would change your mind?
-      - main: Tell a short story about “Transport Choices & Sustainability” using “cheap”, “fast”, and “late”. It can be real or invented.
-        personal: Which word was hardest to fit into the story?
-      - main: Which of the ten words is the most controversial in a discussion about “Transport Choices & Sustainability”? Choose one and explain why.
-        personal: Who would disagree with you?
+      - main: How do you travel to work? What is good or bad about it? Use one word from today. Then say which word.
+        personal: Why did you choose it?
+      - main: Read the model answer aloud. Then change one word.
+        personal: Which word did you change?
+      - main: Do you agree with the model answer? Say yes or no. Then say why.
+        personal: Which word helped you say why?
+      - main: Tell a short story about “Transport Choices & Sustainability”. Use “cheap” and “fast”.
+        personal: Was your story real or invented?
+      - main: 'Which word is most important for “Transport Choices & Sustainability”: “late” or “bus”? Say why.'
+        personal: Which word will you use again?
   - round: 3
     title: This or that + preference chunks
     minutes: 8
@@ -212,31 +212,31 @@ Warm-up: Mime how you came here today. The group guesses: bus, bike, walk.
 
 Say it: I come by bus. / The bus is late.
 
-1. **Main:** In “Transport Choices & Sustainability”, do “bus” and “train” belong in the same category? Use the definitions (“A big vehicle for many people.” / “A long vehicle for many people.”) to explain your answer.
-   **Personal:** Which of the two would you use first in “buy a ticket”?
-2. **Main:** Put “bike” and “taxi” into one sentence about “How do you travel to work? What is good or bad about it”. Then say which word does more work.
-   **Personal:** Which word is easier to pronounce: “bike” or “taxi”?
-3. **Main:** Explain “ticket” without saying the word. Your partner guesses. Then do the same with “stop”.
-   **Personal:** Which definition was harder to explain: “ticket” or “stop”? Why?
-4. **Main:** The examples are “I walk to the station.” for “walk” and “The train is fast.” for “fast”. Which one sounds more like real speech? Replace “cheap” with “late” in one of them and say what changes.
-   **Personal:** What picture or memory helps you remember “walk”?
-5. **Main:** Choose three words from today that you would need in “Student A works at the ticket office. Student B wants a ticket to the city centre.”. Say why each one matters.
-   **Personal:** Which word from the ten would you like to use more confidently?
+1. **Main:** Say “bus”. Say “train”. Which one do you like more?
+   **Personal:** Why?
+2. **Main:** Use “bike” in one short sentence. Then use “taxi” in one short sentence.
+   **Personal:** Which sentence was easier?
+3. **Main:** Explain “ticket” with three words. Your partner guesses the word. Then do “stop”.
+   **Personal:** Which word was harder to guess?
+4. **Main:** Read: “I walk to the station.”. Which word is it: “walk” or “fast”?
+   **Personal:** Which word is in “The train is fast.”?
+5. **Main:** Choose “cheap” or “late” for “buy a ticket”. Say it in a short sentence.
+   **Personal:** Which word will you use today?
 
 ## Round 2 — Discussion + opinion chunks (10 min)
 
 Frames: I think… / For me… / It is good. / It is bad.
 
-1. **Main:** How do you travel to work? What is good or bad about it?
-   **Personal:** Which word from today helps you answer: “bus”, “train”, or “bike”? Use it in your answer.
-2. **Main:** The model answer is “For me, the bike is good because it is cheap and fast.”. Replace one word in it with “taxi” or “ticket”. Does the meaning change?
-   **Personal:** Which version sounds more like you?
-3. **Main:** Some people say “For me, the bike is good because it is cheap and fast.”. Which word from today (“stop” or “walk”) would you use to challenge or support that view?
-   **Personal:** What would change your mind?
-4. **Main:** Tell a short story about “Transport Choices & Sustainability” using “cheap”, “fast”, and “late”. It can be real or invented.
-   **Personal:** Which word was hardest to fit into the story?
-5. **Main:** Which of the ten words is the most controversial in a discussion about “Transport Choices & Sustainability”? Choose one and explain why.
-   **Personal:** Who would disagree with you?
+1. **Main:** How do you travel to work? What is good or bad about it? Use one word from today. Then say which word.
+   **Personal:** Why did you choose it?
+2. **Main:** Read the model answer aloud. Then change one word.
+   **Personal:** Which word did you change?
+3. **Main:** Do you agree with the model answer? Say yes or no. Then say why.
+   **Personal:** Which word helped you say why?
+4. **Main:** Tell a short story about “Transport Choices & Sustainability”. Use “cheap” and “fast”.
+   **Personal:** Was your story real or invented?
+5. **Main:** Which word is most important for “Transport Choices & Sustainability”: “late” or “bus”? Say why.
+   **Personal:** Which word will you use again?
 
 Model: For me, the bike is good because it is cheap and fast.
 

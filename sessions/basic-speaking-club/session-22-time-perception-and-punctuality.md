@@ -90,32 +90,32 @@ rounds:
     goal: Recognise and say ten core words.
     frame: I am sorry I am late. / The bus was late.
     items:
-      - main: In “Time Perception & Punctuality”, do “minute” and “hour” belong in the same category? Use the definitions (“Sixty seconds.” / “Sixty minutes.”) to explain your answer.
-        personal: Which of the two would you use first in “you are late for a meeting”?
-      - main: Put “early” and “late” into one sentence about “Are you usually early or late? Give an example”. Then say which word does more work.
-        personal: 'Which word is easier to pronounce: “early” or “late”?'
-      - main: Explain “wait” without saying the word. Your partner guesses. Then do the same with “clock”.
-        personal: 'Which definition was harder to explain: “wait” or “clock”? Why?'
-      - main: The examples are “The meeting starts at nine.” for “meeting” and “Sorry, I am late.” for “sorry”. Which one sounds more like real speech? Replace “hurry” with “on time” in one of them and say what changes.
-        personal: What picture or memory helps you remember “meeting”?
-      - main: Choose three words from today that you would need in “Student B arrives late. Student A is waiting.”. Say why each one matters.
-        personal: Which word from the ten would you like to use more confidently?
+      - main: Say “minute”. Say “hour”. Which one do you like more?
+        personal: Why?
+      - main: Use “early” in one short sentence. Then use “late” in one short sentence.
+        personal: Which sentence was easier?
+      - main: Explain “wait” with three words. Your partner guesses the word. Then do “clock”.
+        personal: Which word was harder to guess?
+      - main: 'Read: “The meeting starts at nine.”. Which word is it: “meeting” or “sorry”?'
+        personal: Which word is in “Sorry, I am late.”?
+      - main: Choose “hurry” or “on time” for “you are late for a meeting”. Say it in a short sentence.
+        personal: Which word will you use today?
   - round: 2
     title: Discussion + opinion chunks
     minutes: 10
     goal: Give one opinion.
     frame: I think… / For me… / It is good. / It is bad.
     items:
-      - main: Are you usually early or late? Give an example.
-        personal: 'Which word from today helps you answer: “minute”, “hour”, or “early”? Use it in your answer.'
-      - main: The model answer is “In my opinion, I am usually early because I don't like to hurry.”. Replace one word in it with “late” or “wait”. Does the meaning change?
-        personal: Which version sounds more like you?
-      - main: Some people say “In my opinion, I am usually early because I don't like to hurry.”. Which word from today (“clock” or “meeting”) would you use to challenge or support that view?
-        personal: What would change your mind?
-      - main: Tell a short story about “Time Perception & Punctuality” using “hurry”, “sorry”, and “on time”. It can be real or invented.
-        personal: Which word was hardest to fit into the story?
-      - main: Which of the ten words is the most controversial in a discussion about “Time Perception & Punctuality”? Choose one and explain why.
-        personal: Who would disagree with you?
+      - main: Are you usually early or late? Give an example. Use one word from today. Then say which word.
+        personal: Why did you choose it?
+      - main: Read the model answer aloud. Then change one word.
+        personal: Which word did you change?
+      - main: Do you agree with the model answer? Say yes or no. Then say why.
+        personal: Which word helped you say why?
+      - main: Tell a short story about “Time Perception & Punctuality”. Use “hurry” and “sorry”.
+        personal: Was your story real or invented?
+      - main: 'Which word is most important for “Time Perception & Punctuality”: “on time” or “minute”? Say why.'
+        personal: Which word will you use again?
   - round: 3
     title: This or that + preference chunks
     minutes: 8
@@ -212,31 +212,31 @@ Warm-up: Look at your phone. Say the time. Now say a time you are usually busy.
 
 Say it: I am sorry I am late. / The bus was late.
 
-1. **Main:** In “Time Perception & Punctuality”, do “minute” and “hour” belong in the same category? Use the definitions (“Sixty seconds.” / “Sixty minutes.”) to explain your answer.
-   **Personal:** Which of the two would you use first in “you are late for a meeting”?
-2. **Main:** Put “early” and “late” into one sentence about “Are you usually early or late? Give an example”. Then say which word does more work.
-   **Personal:** Which word is easier to pronounce: “early” or “late”?
-3. **Main:** Explain “wait” without saying the word. Your partner guesses. Then do the same with “clock”.
-   **Personal:** Which definition was harder to explain: “wait” or “clock”? Why?
-4. **Main:** The examples are “The meeting starts at nine.” for “meeting” and “Sorry, I am late.” for “sorry”. Which one sounds more like real speech? Replace “hurry” with “on time” in one of them and say what changes.
-   **Personal:** What picture or memory helps you remember “meeting”?
-5. **Main:** Choose three words from today that you would need in “Student B arrives late. Student A is waiting.”. Say why each one matters.
-   **Personal:** Which word from the ten would you like to use more confidently?
+1. **Main:** Say “minute”. Say “hour”. Which one do you like more?
+   **Personal:** Why?
+2. **Main:** Use “early” in one short sentence. Then use “late” in one short sentence.
+   **Personal:** Which sentence was easier?
+3. **Main:** Explain “wait” with three words. Your partner guesses the word. Then do “clock”.
+   **Personal:** Which word was harder to guess?
+4. **Main:** Read: “The meeting starts at nine.”. Which word is it: “meeting” or “sorry”?
+   **Personal:** Which word is in “Sorry, I am late.”?
+5. **Main:** Choose “hurry” or “on time” for “you are late for a meeting”. Say it in a short sentence.
+   **Personal:** Which word will you use today?
 
 ## Round 2 — Discussion + opinion chunks (10 min)
 
 Frames: I think… / For me… / It is good. / It is bad.
 
-1. **Main:** Are you usually early or late? Give an example.
-   **Personal:** Which word from today helps you answer: “minute”, “hour”, or “early”? Use it in your answer.
-2. **Main:** The model answer is “In my opinion, I am usually early because I don't like to hurry.”. Replace one word in it with “late” or “wait”. Does the meaning change?
-   **Personal:** Which version sounds more like you?
-3. **Main:** Some people say “In my opinion, I am usually early because I don't like to hurry.”. Which word from today (“clock” or “meeting”) would you use to challenge or support that view?
-   **Personal:** What would change your mind?
-4. **Main:** Tell a short story about “Time Perception & Punctuality” using “hurry”, “sorry”, and “on time”. It can be real or invented.
-   **Personal:** Which word was hardest to fit into the story?
-5. **Main:** Which of the ten words is the most controversial in a discussion about “Time Perception & Punctuality”? Choose one and explain why.
-   **Personal:** Who would disagree with you?
+1. **Main:** Are you usually early or late? Give an example. Use one word from today. Then say which word.
+   **Personal:** Why did you choose it?
+2. **Main:** Read the model answer aloud. Then change one word.
+   **Personal:** Which word did you change?
+3. **Main:** Do you agree with the model answer? Say yes or no. Then say why.
+   **Personal:** Which word helped you say why?
+4. **Main:** Tell a short story about “Time Perception & Punctuality”. Use “hurry” and “sorry”.
+   **Personal:** Was your story real or invented?
+5. **Main:** Which word is most important for “Time Perception & Punctuality”: “on time” or “minute”? Say why.
+   **Personal:** Which word will you use again?
 
 Model: In my opinion, I am usually early because I don't like to hurry.
 

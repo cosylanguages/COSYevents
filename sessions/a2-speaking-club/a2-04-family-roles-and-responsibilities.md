@@ -90,32 +90,32 @@ rounds:
     goal: Use ten key words in short sentences.
     frame: In my home, … / I am responsible for…
     items:
-      - main: In “Sharing the Chores at Home”, do “chores” and “look after” belong in the same category? Use the definitions (“Small jobs around the house.” / “To take care of a child.”) to explain your answer.
-        personal: Which of the two would you use first in “mediate a chores dispute”?
-      - main: Put “household” and “share” into one sentence about “What household chores should children do, and why”. Then say which word does more work.
-        personal: 'Which word is easier to pronounce: “household” or “share”?'
-      - main: Explain “responsibility” without saying the word. Your partner guesses. Then do the same with “grandparent”.
-        personal: 'Which definition was harder to explain: “responsibility” or “grandparent”? Why?'
-      - main: The examples are “My cousin visits in summer.” for “cousin” and “We have simple house rules.” for “rules”. Which one sounds more like real speech? Replace “support” with “allowance” in one of them and say what changes.
-        personal: What picture or memory helps you remember “cousin”?
-      - main: Choose three words from today that you would need in “Student A and Student B share a flat. They disagree about the chores. Find a fair plan.”. Say why each one matters.
-        personal: Which word from the ten would you like to use more confidently?
+      - main: 'Which pair is easier to confuse: “chores” / “look after” or “household” / “share”? Use the definitions to explain.'
+        personal: Which pair would you use in “mediate a chores dispute”?
+      - main: Use “responsibility” and “grandparent” in one sentence about “What household chores should children do, and why”.
+        personal: Which word was easier to use?
+      - main: Explain “cousin” in two simple sentences. Do not say the word. Then do “support”.
+        personal: Which word was easier to explain?
+      - main: 'Which example sounds more natural: “We have simple house rules.” for “rules” or “My son gets a small allowance.” for “allowance”? Why?'
+        personal: Which example can you use this week?
+      - main: Choose two words for “Student A and Student B share a flat. They disagree about the chores. Find a fair plan.”. Say why each one matters.
+        personal: Which word will you use first?
   - round: 2
     title: Discussion + opinion frames
     minutes: 10
     goal: Give an opinion with a reason.
     frame: In my opinion… / I think… because… / For me… / I agree because…
     items:
-      - main: What household chores should children do, and why?
-        personal: 'Which word from today helps you answer: “chores”, “look after”, or “household”? Use it in your answer.'
-      - main: The model answer is “I think children should help because chores teach responsibility and teamwork.”. Replace one word in it with “share” or “responsibility”. Does the meaning change?
-        personal: Which version sounds more like you?
-      - main: Some people say “I think children should help because chores teach responsibility and teamwork.”. Which word from today (“grandparent” or “cousin”) would you use to challenge or support that view?
-        personal: What would change your mind?
-      - main: Tell a short story about “Sharing the Chores at Home” using “support”, “rules”, and “allowance”. It can be real or invented.
-        personal: Which word was hardest to fit into the story?
-      - main: Which of the ten words is the most controversial in a discussion about “Sharing the Chores at Home”? Choose one and explain why.
-        personal: Who would disagree with you?
+      - main: What household chores should children do, and why? Use “chores” and “look after” in your answer.
+        personal: Which word helped you answer?
+      - main: The model answer is “I think children should help because chores teach responsibility and teamwork.”. Replace one word with “household”. Does the meaning change?
+        personal: Which version sounds better?
+      - main: Some people say “I think children should help because chores teach responsibility and teamwork.”. Use “share” or “responsibility” to agree or disagree.
+        personal: What is your reason?
+      - main: Tell a short story about “Sharing the Chores at Home” using “grandparent”, “cousin”, and “support”.
+        personal: Which word was hardest to use?
+      - main: Which of the ten words is most useful in “Sharing the Chores at Home”? Choose one and explain why.
+        personal: Who would disagree?
   - round: 3
     title: This or that + preference frames
     minutes: 10
@@ -212,31 +212,31 @@ Warm-up: Who does most of the cooking in your home?
 
 Say it: In my home, … / I am responsible for…
 
-1. **Main:** In “Sharing the Chores at Home”, do “chores” and “look after” belong in the same category? Use the definitions (“Small jobs around the house.” / “To take care of a child.”) to explain your answer.
-   **Personal:** Which of the two would you use first in “mediate a chores dispute”?
-2. **Main:** Put “household” and “share” into one sentence about “What household chores should children do, and why”. Then say which word does more work.
-   **Personal:** Which word is easier to pronounce: “household” or “share”?
-3. **Main:** Explain “responsibility” without saying the word. Your partner guesses. Then do the same with “grandparent”.
-   **Personal:** Which definition was harder to explain: “responsibility” or “grandparent”? Why?
-4. **Main:** The examples are “My cousin visits in summer.” for “cousin” and “We have simple house rules.” for “rules”. Which one sounds more like real speech? Replace “support” with “allowance” in one of them and say what changes.
-   **Personal:** What picture or memory helps you remember “cousin”?
-5. **Main:** Choose three words from today that you would need in “Student A and Student B share a flat. They disagree about the chores. Find a fair plan.”. Say why each one matters.
-   **Personal:** Which word from the ten would you like to use more confidently?
+1. **Main:** Which pair is easier to confuse: “chores” / “look after” or “household” / “share”? Use the definitions to explain.
+   **Personal:** Which pair would you use in “mediate a chores dispute”?
+2. **Main:** Use “responsibility” and “grandparent” in one sentence about “What household chores should children do, and why”.
+   **Personal:** Which word was easier to use?
+3. **Main:** Explain “cousin” in two simple sentences. Do not say the word. Then do “support”.
+   **Personal:** Which word was easier to explain?
+4. **Main:** Which example sounds more natural: “We have simple house rules.” for “rules” or “My son gets a small allowance.” for “allowance”? Why?
+   **Personal:** Which example can you use this week?
+5. **Main:** Choose two words for “Student A and Student B share a flat. They disagree about the chores. Find a fair plan.”. Say why each one matters.
+   **Personal:** Which word will you use first?
 
 ## Round 2 — Discussion + opinion frames (10 min)
 
 Frames: In my opinion… / I think… because… / For me… / I agree because…
 
-1. **Main:** What household chores should children do, and why?
-   **Personal:** Which word from today helps you answer: “chores”, “look after”, or “household”? Use it in your answer.
-2. **Main:** The model answer is “I think children should help because chores teach responsibility and teamwork.”. Replace one word in it with “share” or “responsibility”. Does the meaning change?
-   **Personal:** Which version sounds more like you?
-3. **Main:** Some people say “I think children should help because chores teach responsibility and teamwork.”. Which word from today (“grandparent” or “cousin”) would you use to challenge or support that view?
-   **Personal:** What would change your mind?
-4. **Main:** Tell a short story about “Sharing the Chores at Home” using “support”, “rules”, and “allowance”. It can be real or invented.
-   **Personal:** Which word was hardest to fit into the story?
-5. **Main:** Which of the ten words is the most controversial in a discussion about “Sharing the Chores at Home”? Choose one and explain why.
-   **Personal:** Who would disagree with you?
+1. **Main:** What household chores should children do, and why? Use “chores” and “look after” in your answer.
+   **Personal:** Which word helped you answer?
+2. **Main:** The model answer is “I think children should help because chores teach responsibility and teamwork.”. Replace one word with “household”. Does the meaning change?
+   **Personal:** Which version sounds better?
+3. **Main:** Some people say “I think children should help because chores teach responsibility and teamwork.”. Use “share” or “responsibility” to agree or disagree.
+   **Personal:** What is your reason?
+4. **Main:** Tell a short story about “Sharing the Chores at Home” using “grandparent”, “cousin”, and “support”.
+   **Personal:** Which word was hardest to use?
+5. **Main:** Which of the ten words is most useful in “Sharing the Chores at Home”? Choose one and explain why.
+   **Personal:** Who would disagree?
 
 Model: I think children should help because chores teach responsibility and teamwork.
 

@@ -90,32 +90,32 @@ rounds:
     goal: Recognise and say ten core words.
     frame: In the evening I watch TV. / I relax at home.
     items:
-      - main: In “Evening Wind-Down & Work-Life Balance”, do “evening” and “dinner” belong in the same category? Use the definitions (“The time after work, before night.” / “The meal in the evening.”) to explain your answer.
-        personal: Which of the two would you use first in “invite a friend for dinner”?
-      - main: Put “TV” and “walk” into one sentence about “What do you do in the evening? Is it good for you”. Then say which word does more work.
-        personal: 'Which word is easier to pronounce: “TV” or “walk”?'
-      - main: Explain “relax” without saying the word. Your partner guesses. Then do the same with “tired”.
-        personal: 'Which definition was harder to explain: “relax” or “tired”? Why?'
-      - main: The examples are “I read a book in bed.” for “book” and “I listen to music.” for “music”. Which one sounds more like real speech? Replace “tea” with “bed” in one of them and say what changes.
-        personal: What picture or memory helps you remember “book”?
-      - main: Choose three words from today that you would need in “Student A invites Student B for dinner. B says yes and asks what to bring.”. Say why each one matters.
-        personal: Which word from the ten would you like to use more confidently?
+      - main: Say “evening”. Say “dinner”. Which one do you like more?
+        personal: Why?
+      - main: Use “TV” in one short sentence. Then use “walk” in one short sentence.
+        personal: Which sentence was easier?
+      - main: Explain “relax” with three words. Your partner guesses the word. Then do “tired”.
+        personal: Which word was harder to guess?
+      - main: 'Read: “I read a book in bed.”. Which word is it: “book” or “music”?'
+        personal: Which word is in “I listen to music.”?
+      - main: Choose “tea” or “bed” for “invite a friend for dinner”. Say it in a short sentence.
+        personal: Which word will you use today?
   - round: 2
     title: Discussion + opinion chunks
     minutes: 10
     goal: Give one opinion.
     frame: I think… / For me… / It is good. / It is bad.
     items:
-      - main: What do you do in the evening? Is it good for you?
-        personal: 'Which word from today helps you answer: “evening”, “dinner”, or “TV”? Use it in your answer.'
-      - main: The model answer is “In my job, my evening is good because I walk and then relax.”. Replace one word in it with “walk” or “relax”. Does the meaning change?
-        personal: Which version sounds more like you?
-      - main: Some people say “In my job, my evening is good because I walk and then relax.”. Which word from today (“tired” or “book”) would you use to challenge or support that view?
-        personal: What would change your mind?
-      - main: Tell a short story about “Evening Wind-Down & Work-Life Balance” using “tea”, “music”, and “bed”. It can be real or invented.
-        personal: Which word was hardest to fit into the story?
-      - main: Which of the ten words is the most controversial in a discussion about “Evening Wind-Down & Work-Life Balance”? Choose one and explain why.
-        personal: Who would disagree with you?
+      - main: What do you do in the evening? Is it good for you? Use one word from today. Then say which word.
+        personal: Why did you choose it?
+      - main: Read the model answer aloud. Then change one word.
+        personal: Which word did you change?
+      - main: Do you agree with the model answer? Say yes or no. Then say why.
+        personal: Which word helped you say why?
+      - main: Tell a short story about “Evening Wind-Down & Work-Life Balance”. Use “tea” and “music”.
+        personal: Was your story real or invented?
+      - main: 'Which word is most important for “Evening Wind-Down & Work-Life Balance”: “bed” or “evening”? Say why.'
+        personal: Which word will you use again?
   - round: 3
     title: This or that + preference chunks
     minutes: 8
@@ -212,31 +212,31 @@ Warm-up: Mime one thing you do after work. Your partner says it.
 
 Say it: In the evening I watch TV. / I relax at home.
 
-1. **Main:** In “Evening Wind-Down & Work-Life Balance”, do “evening” and “dinner” belong in the same category? Use the definitions (“The time after work, before night.” / “The meal in the evening.”) to explain your answer.
-   **Personal:** Which of the two would you use first in “invite a friend for dinner”?
-2. **Main:** Put “TV” and “walk” into one sentence about “What do you do in the evening? Is it good for you”. Then say which word does more work.
-   **Personal:** Which word is easier to pronounce: “TV” or “walk”?
-3. **Main:** Explain “relax” without saying the word. Your partner guesses. Then do the same with “tired”.
-   **Personal:** Which definition was harder to explain: “relax” or “tired”? Why?
-4. **Main:** The examples are “I read a book in bed.” for “book” and “I listen to music.” for “music”. Which one sounds more like real speech? Replace “tea” with “bed” in one of them and say what changes.
-   **Personal:** What picture or memory helps you remember “book”?
-5. **Main:** Choose three words from today that you would need in “Student A invites Student B for dinner. B says yes and asks what to bring.”. Say why each one matters.
-   **Personal:** Which word from the ten would you like to use more confidently?
+1. **Main:** Say “evening”. Say “dinner”. Which one do you like more?
+   **Personal:** Why?
+2. **Main:** Use “TV” in one short sentence. Then use “walk” in one short sentence.
+   **Personal:** Which sentence was easier?
+3. **Main:** Explain “relax” with three words. Your partner guesses the word. Then do “tired”.
+   **Personal:** Which word was harder to guess?
+4. **Main:** Read: “I read a book in bed.”. Which word is it: “book” or “music”?
+   **Personal:** Which word is in “I listen to music.”?
+5. **Main:** Choose “tea” or “bed” for “invite a friend for dinner”. Say it in a short sentence.
+   **Personal:** Which word will you use today?
 
 ## Round 2 — Discussion + opinion chunks (10 min)
 
 Frames: I think… / For me… / It is good. / It is bad.
 
-1. **Main:** What do you do in the evening? Is it good for you?
-   **Personal:** Which word from today helps you answer: “evening”, “dinner”, or “TV”? Use it in your answer.
-2. **Main:** The model answer is “In my job, my evening is good because I walk and then relax.”. Replace one word in it with “walk” or “relax”. Does the meaning change?
-   **Personal:** Which version sounds more like you?
-3. **Main:** Some people say “In my job, my evening is good because I walk and then relax.”. Which word from today (“tired” or “book”) would you use to challenge or support that view?
-   **Personal:** What would change your mind?
-4. **Main:** Tell a short story about “Evening Wind-Down & Work-Life Balance” using “tea”, “music”, and “bed”. It can be real or invented.
-   **Personal:** Which word was hardest to fit into the story?
-5. **Main:** Which of the ten words is the most controversial in a discussion about “Evening Wind-Down & Work-Life Balance”? Choose one and explain why.
-   **Personal:** Who would disagree with you?
+1. **Main:** What do you do in the evening? Is it good for you? Use one word from today. Then say which word.
+   **Personal:** Why did you choose it?
+2. **Main:** Read the model answer aloud. Then change one word.
+   **Personal:** Which word did you change?
+3. **Main:** Do you agree with the model answer? Say yes or no. Then say why.
+   **Personal:** Which word helped you say why?
+4. **Main:** Tell a short story about “Evening Wind-Down & Work-Life Balance”. Use “tea” and “music”.
+   **Personal:** Was your story real or invented?
+5. **Main:** Which word is most important for “Evening Wind-Down & Work-Life Balance”: “bed” or “evening”? Say why.
+   **Personal:** Which word will you use again?
 
 Model: In my job, my evening is good because I walk and then relax.
 

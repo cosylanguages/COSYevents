@@ -90,32 +90,32 @@ rounds:
     goal: Use ten key words in short sentences.
     frame: I spend… on… / I save…
     items:
-      - main: In “Saving, Spending & Enjoying Money”, do “budget” and “save” belong in the same category? Use the definitions (“A plan for your money.” / “To keep money for later.”) to explain your answer.
-        personal: Which of the two would you use first in “coach a friend with a money problem”?
-      - main: Put “spend” and “bill” into one sentence about “How do you balance saving money and enjoying it now”. Then say which word does more work.
-        personal: 'Which word is easier to pronounce: “spend” or “bill”?'
-      - main: Explain “receipt” without saying the word. Your partner guesses. Then do the same with “discount”.
-        personal: 'Which definition was harder to explain: “receipt” or “discount”? Why?'
-      - main: The examples are “I cannot afford a new phone.” for “afford” and “I paid in cash.” for “cash”. Which one sounds more like real speech? Replace “loan” with “value” in one of them and say what changes.
-        personal: What picture or memory helps you remember “afford”?
-      - main: Choose three words from today that you would need in “Student A is a friend. Student B spends too much. Give simple advice.”. Say why each one matters.
-        personal: Which word from the ten would you like to use more confidently?
+      - main: 'Which pair is easier to confuse: “budget” / “save” or “spend” / “bill”? Use the definitions to explain.'
+        personal: Which pair would you use in “coach a friend with a money problem”?
+      - main: Use “receipt” and “discount” in one sentence about “How do you balance saving money and enjoying it now”.
+        personal: Which word was easier to use?
+      - main: Explain “afford” in two simple sentences. Do not say the word. Then do “loan”.
+        personal: Which word was easier to explain?
+      - main: 'Which example sounds more natural: “I paid in cash.” for “cash” or “This coat is good value.” for “value”? Why?'
+        personal: Which example can you use this week?
+      - main: Choose two words for “Student A is a friend. Student B spends too much. Give simple advice.”. Say why each one matters.
+        personal: Which word will you use first?
   - round: 2
     title: Discussion + opinion frames
     minutes: 10
     goal: Give an opinion with a reason.
     frame: In my opinion… / I think… because… / For me… / I agree because…
     items:
-      - main: How do you balance saving money and enjoying it now?
-        personal: 'Which word from today helps you answer: “budget”, “save”, or “spend”? Use it in your answer.'
-      - main: The model answer is “I think it is better to save some money and enjoy some now because both matter.”. Replace one word in it with “bill” or “receipt”. Does the meaning change?
-        personal: Which version sounds more like you?
-      - main: Some people say “I think it is better to save some money and enjoy some now because both matter.”. Which word from today (“discount” or “afford”) would you use to challenge or support that view?
-        personal: What would change your mind?
-      - main: Tell a short story about “Saving, Spending & Enjoying Money” using “loan”, “cash”, and “value”. It can be real or invented.
-        personal: Which word was hardest to fit into the story?
-      - main: Which of the ten words is the most controversial in a discussion about “Saving, Spending & Enjoying Money”? Choose one and explain why.
-        personal: Who would disagree with you?
+      - main: How do you balance saving money and enjoying it now? Use “budget” and “save” in your answer.
+        personal: Which word helped you answer?
+      - main: The model answer is “I think it is better to save some money and enjoy some now because both matter.”. Replace one word with “spend”. Does the meaning change?
+        personal: Which version sounds better?
+      - main: Some people say “I think it is better to save some money and enjoy some now because both matter.”. Use “bill” or “receipt” to agree or disagree.
+        personal: What is your reason?
+      - main: Tell a short story about “Saving, Spending & Enjoying Money” using “discount”, “afford”, and “loan”.
+        personal: Which word was hardest to use?
+      - main: Which of the ten words is most useful in “Saving, Spending & Enjoying Money”? Choose one and explain why.
+        personal: Who would disagree?
   - round: 3
     title: This or that + preference frames
     minutes: 10
@@ -212,31 +212,31 @@ Warm-up: What do you spend too much money on?
 
 Say it: I spend… on… / I save…
 
-1. **Main:** In “Saving, Spending & Enjoying Money”, do “budget” and “save” belong in the same category? Use the definitions (“A plan for your money.” / “To keep money for later.”) to explain your answer.
-   **Personal:** Which of the two would you use first in “coach a friend with a money problem”?
-2. **Main:** Put “spend” and “bill” into one sentence about “How do you balance saving money and enjoying it now”. Then say which word does more work.
-   **Personal:** Which word is easier to pronounce: “spend” or “bill”?
-3. **Main:** Explain “receipt” without saying the word. Your partner guesses. Then do the same with “discount”.
-   **Personal:** Which definition was harder to explain: “receipt” or “discount”? Why?
-4. **Main:** The examples are “I cannot afford a new phone.” for “afford” and “I paid in cash.” for “cash”. Which one sounds more like real speech? Replace “loan” with “value” in one of them and say what changes.
-   **Personal:** What picture or memory helps you remember “afford”?
-5. **Main:** Choose three words from today that you would need in “Student A is a friend. Student B spends too much. Give simple advice.”. Say why each one matters.
-   **Personal:** Which word from the ten would you like to use more confidently?
+1. **Main:** Which pair is easier to confuse: “budget” / “save” or “spend” / “bill”? Use the definitions to explain.
+   **Personal:** Which pair would you use in “coach a friend with a money problem”?
+2. **Main:** Use “receipt” and “discount” in one sentence about “How do you balance saving money and enjoying it now”.
+   **Personal:** Which word was easier to use?
+3. **Main:** Explain “afford” in two simple sentences. Do not say the word. Then do “loan”.
+   **Personal:** Which word was easier to explain?
+4. **Main:** Which example sounds more natural: “I paid in cash.” for “cash” or “This coat is good value.” for “value”? Why?
+   **Personal:** Which example can you use this week?
+5. **Main:** Choose two words for “Student A is a friend. Student B spends too much. Give simple advice.”. Say why each one matters.
+   **Personal:** Which word will you use first?
 
 ## Round 2 — Discussion + opinion frames (10 min)
 
 Frames: In my opinion… / I think… because… / For me… / I agree because…
 
-1. **Main:** How do you balance saving money and enjoying it now?
-   **Personal:** Which word from today helps you answer: “budget”, “save”, or “spend”? Use it in your answer.
-2. **Main:** The model answer is “I think it is better to save some money and enjoy some now because both matter.”. Replace one word in it with “bill” or “receipt”. Does the meaning change?
-   **Personal:** Which version sounds more like you?
-3. **Main:** Some people say “I think it is better to save some money and enjoy some now because both matter.”. Which word from today (“discount” or “afford”) would you use to challenge or support that view?
-   **Personal:** What would change your mind?
-4. **Main:** Tell a short story about “Saving, Spending & Enjoying Money” using “loan”, “cash”, and “value”. It can be real or invented.
-   **Personal:** Which word was hardest to fit into the story?
-5. **Main:** Which of the ten words is the most controversial in a discussion about “Saving, Spending & Enjoying Money”? Choose one and explain why.
-   **Personal:** Who would disagree with you?
+1. **Main:** How do you balance saving money and enjoying it now? Use “budget” and “save” in your answer.
+   **Personal:** Which word helped you answer?
+2. **Main:** The model answer is “I think it is better to save some money and enjoy some now because both matter.”. Replace one word with “spend”. Does the meaning change?
+   **Personal:** Which version sounds better?
+3. **Main:** Some people say “I think it is better to save some money and enjoy some now because both matter.”. Use “bill” or “receipt” to agree or disagree.
+   **Personal:** What is your reason?
+4. **Main:** Tell a short story about “Saving, Spending & Enjoying Money” using “discount”, “afford”, and “loan”.
+   **Personal:** Which word was hardest to use?
+5. **Main:** Which of the ten words is most useful in “Saving, Spending & Enjoying Money”? Choose one and explain why.
+   **Personal:** Who would disagree?
 
 Model: I think it is better to save some money and enjoy some now because both matter.
 

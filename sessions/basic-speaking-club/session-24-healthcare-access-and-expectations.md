@@ -90,32 +90,32 @@ rounds:
     goal: Recognise and say ten core words.
     frame: I want an appointment. / I have a pain here.
     items:
-      - main: In “Healthcare Access & Expectations”, do “doctor” and “appointment” belong in the same category? Use the definitions (“The person who helps sick people.” / “A time you agree for a visit.”) to explain your answer.
-        personal: Which of the two would you use first in “book an appointment”?
-      - main: Put “hospital” and “pharmacy” into one sentence about “How easy is it to see a doctor where you live? Why”. Then say which word does more work.
-        personal: 'Which word is easier to pronounce: “hospital” or “pharmacy”?'
-      - main: Explain “wait” without saying the word. Your partner guesses. Then do the same with “medicine”.
-        personal: 'Which definition was harder to explain: “wait” or “medicine”? Why?'
-      - main: The examples are “Are you open on Sunday?” for “open” and “My back hurts.” for “hurt”. Which one sounds more like real speech? Replace “closed” with “help” in one of them and say what changes.
-        personal: What picture or memory helps you remember “open”?
-      - main: Choose three words from today that you would need in “Student A works at a clinic. Student B calls to book a visit.”. Say why each one matters.
-        personal: Which word from the ten would you like to use more confidently?
+      - main: Say “doctor”. Say “appointment”. Which one do you like more?
+        personal: Why?
+      - main: Use “hospital” in one short sentence. Then use “pharmacy” in one short sentence.
+        personal: Which sentence was easier?
+      - main: Explain “wait” with three words. Your partner guesses the word. Then do “medicine”.
+        personal: Which word was harder to guess?
+      - main: 'Read: “Are you open on Sunday?”. Which word is it: “open” or “hurt”?'
+        personal: Which word is in “My back hurts.”?
+      - main: Choose “closed” or “help” for “book an appointment”. Say it in a short sentence.
+        personal: Which word will you use today?
   - round: 2
     title: Discussion + opinion chunks
     minutes: 10
     goal: Give one opinion.
     frame: I think… / For me… / It is good. / It is bad.
     items:
-      - main: How easy is it to see a doctor where you live? Why?
-        personal: 'Which word from today helps you answer: “doctor”, “appointment”, or “hospital”? Use it in your answer.'
-      - main: The model answer is “I feel it is difficult because the doctor is very busy.”. Replace one word in it with “pharmacy” or “wait”. Does the meaning change?
-        personal: Which version sounds more like you?
-      - main: Some people say “I feel it is difficult because the doctor is very busy.”. Which word from today (“medicine” or “open”) would you use to challenge or support that view?
-        personal: What would change your mind?
-      - main: Tell a short story about “Healthcare Access & Expectations” using “closed”, “hurt”, and “help”. It can be real or invented.
-        personal: Which word was hardest to fit into the story?
-      - main: Which of the ten words is the most controversial in a discussion about “Healthcare Access & Expectations”? Choose one and explain why.
-        personal: Who would disagree with you?
+      - main: How easy is it to see a doctor where you live? Why? Use one word from today. Then say which word.
+        personal: Why did you choose it?
+      - main: Read the model answer aloud. Then change one word.
+        personal: Which word did you change?
+      - main: Do you agree with the model answer? Say yes or no. Then say why.
+        personal: Which word helped you say why?
+      - main: Tell a short story about “Healthcare Access & Expectations”. Use “closed” and “hurt”.
+        personal: Was your story real or invented?
+      - main: 'Which word is most important for “Healthcare Access & Expectations”: “help” or “doctor”? Say why.'
+        personal: Which word will you use again?
   - round: 3
     title: This or that + preference chunks
     minutes: 8
@@ -212,31 +212,31 @@ Warm-up: Point to the body words: head, stomach, throat, back. Say them with you
 
 Say it: I want an appointment. / I have a pain here.
 
-1. **Main:** In “Healthcare Access & Expectations”, do “doctor” and “appointment” belong in the same category? Use the definitions (“The person who helps sick people.” / “A time you agree for a visit.”) to explain your answer.
-   **Personal:** Which of the two would you use first in “book an appointment”?
-2. **Main:** Put “hospital” and “pharmacy” into one sentence about “How easy is it to see a doctor where you live? Why”. Then say which word does more work.
-   **Personal:** Which word is easier to pronounce: “hospital” or “pharmacy”?
-3. **Main:** Explain “wait” without saying the word. Your partner guesses. Then do the same with “medicine”.
-   **Personal:** Which definition was harder to explain: “wait” or “medicine”? Why?
-4. **Main:** The examples are “Are you open on Sunday?” for “open” and “My back hurts.” for “hurt”. Which one sounds more like real speech? Replace “closed” with “help” in one of them and say what changes.
-   **Personal:** What picture or memory helps you remember “open”?
-5. **Main:** Choose three words from today that you would need in “Student A works at a clinic. Student B calls to book a visit.”. Say why each one matters.
-   **Personal:** Which word from the ten would you like to use more confidently?
+1. **Main:** Say “doctor”. Say “appointment”. Which one do you like more?
+   **Personal:** Why?
+2. **Main:** Use “hospital” in one short sentence. Then use “pharmacy” in one short sentence.
+   **Personal:** Which sentence was easier?
+3. **Main:** Explain “wait” with three words. Your partner guesses the word. Then do “medicine”.
+   **Personal:** Which word was harder to guess?
+4. **Main:** Read: “Are you open on Sunday?”. Which word is it: “open” or “hurt”?
+   **Personal:** Which word is in “My back hurts.”?
+5. **Main:** Choose “closed” or “help” for “book an appointment”. Say it in a short sentence.
+   **Personal:** Which word will you use today?
 
 ## Round 2 — Discussion + opinion chunks (10 min)
 
 Frames: I think… / For me… / It is good. / It is bad.
 
-1. **Main:** How easy is it to see a doctor where you live? Why?
-   **Personal:** Which word from today helps you answer: “doctor”, “appointment”, or “hospital”? Use it in your answer.
-2. **Main:** The model answer is “I feel it is difficult because the doctor is very busy.”. Replace one word in it with “pharmacy” or “wait”. Does the meaning change?
-   **Personal:** Which version sounds more like you?
-3. **Main:** Some people say “I feel it is difficult because the doctor is very busy.”. Which word from today (“medicine” or “open”) would you use to challenge or support that view?
-   **Personal:** What would change your mind?
-4. **Main:** Tell a short story about “Healthcare Access & Expectations” using “closed”, “hurt”, and “help”. It can be real or invented.
-   **Personal:** Which word was hardest to fit into the story?
-5. **Main:** Which of the ten words is the most controversial in a discussion about “Healthcare Access & Expectations”? Choose one and explain why.
-   **Personal:** Who would disagree with you?
+1. **Main:** How easy is it to see a doctor where you live? Why? Use one word from today. Then say which word.
+   **Personal:** Why did you choose it?
+2. **Main:** Read the model answer aloud. Then change one word.
+   **Personal:** Which word did you change?
+3. **Main:** Do you agree with the model answer? Say yes or no. Then say why.
+   **Personal:** Which word helped you say why?
+4. **Main:** Tell a short story about “Healthcare Access & Expectations”. Use “closed” and “hurt”.
+   **Personal:** Was your story real or invented?
+5. **Main:** Which word is most important for “Healthcare Access & Expectations”: “help” or “doctor”? Say why.
+   **Personal:** Which word will you use again?
 
 Model: I feel it is difficult because the doctor is very busy.
 

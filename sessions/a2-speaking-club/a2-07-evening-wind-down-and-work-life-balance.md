@@ -90,32 +90,32 @@ rounds:
     goal: Use ten key words in short sentences.
     frame: After work I… / I need to…
     items:
-      - main: In “Switching Off After Work”, do “rest” and “screen time” belong in the same category? Use the definitions (“To stop working and relax.” / “Time spent on devices.”) to explain your answer.
-        personal: Which of the two would you use first in “protect your evening”?
-      - main: Put “relax” and “balance” into one sentence about “What would a real work-life balance look like for you”. Then say which word does more work.
-        personal: 'Which word is easier to pronounce: “relax” or “balance”?'
-      - main: Explain “overtime” without saying the word. Your partner guesses. Then do the same with “switch off”.
-        personal: 'Which definition was harder to explain: “overtime” or “switch off”? Why?'
-      - main: The examples are “A warm bath helps me sleep.” for “bath” and “I am too tired to cook.” for “tired”. Which one sounds more like real speech? Replace “read” with “bedtime” in one of them and say what changes.
-        personal: What picture or memory helps you remember “bath”?
-      - main: Choose three words from today that you would need in “Student A keeps answering work messages at night. Student B is a coach. Agree on three evening rules.”. Say why each one matters.
-        personal: Which word from the ten would you like to use more confidently?
+      - main: 'Which pair is easier to confuse: “rest” / “screen time” or “relax” / “balance”? Use the definitions to explain.'
+        personal: Which pair would you use in “protect your evening”?
+      - main: Use “overtime” and “switch off” in one sentence about “What would a real work-life balance look like for you”.
+        personal: Which word was easier to use?
+      - main: Explain “bath” in two simple sentences. Do not say the word. Then do “read”.
+        personal: Which word was easier to explain?
+      - main: 'Which example sounds more natural: “I am too tired to cook.” for “tired” or “My bedtime is eleven.” for “bedtime”? Why?'
+        personal: Which example can you use this week?
+      - main: Choose two words for “Student A keeps answering work messages at night. Student B is a coach. Agree on three evening rules.”. Say why each one matters.
+        personal: Which word will you use first?
   - round: 2
     title: Discussion + opinion frames
     minutes: 10
     goal: Give an opinion with a reason.
     frame: In my opinion… / I think… because… / For me… / I agree because…
     items:
-      - main: What would a real work-life balance look like for you?
-        personal: 'Which word from today helps you answer: “rest”, “screen time”, or “relax”? Use it in your answer.'
-      - main: The model answer is “The way I see it, balance is possible if you switch off at a fixed time.”. Replace one word in it with “balance” or “overtime”. Does the meaning change?
-        personal: Which version sounds more like you?
-      - main: Some people say “The way I see it, balance is possible if you switch off at a fixed time.”. Which word from today (“switch off” or “bath”) would you use to challenge or support that view?
-        personal: What would change your mind?
-      - main: Tell a short story about “Switching Off After Work” using “read”, “tired”, and “bedtime”. It can be real or invented.
-        personal: Which word was hardest to fit into the story?
-      - main: Which of the ten words is the most controversial in a discussion about “Switching Off After Work”? Choose one and explain why.
-        personal: Who would disagree with you?
+      - main: What would a real work-life balance look like for you? Use “rest” and “screen time” in your answer.
+        personal: Which word helped you answer?
+      - main: The model answer is “The way I see it, balance is possible if you switch off at a fixed time.”. Replace one word with “relax”. Does the meaning change?
+        personal: Which version sounds better?
+      - main: Some people say “The way I see it, balance is possible if you switch off at a fixed time.”. Use “balance” or “overtime” to agree or disagree.
+        personal: What is your reason?
+      - main: Tell a short story about “Switching Off After Work” using “switch off”, “bath”, and “read”.
+        personal: Which word was hardest to use?
+      - main: Which of the ten words is most useful in “Switching Off After Work”? Choose one and explain why.
+        personal: Who would disagree?
   - round: 3
     title: This or that + preference frames
     minutes: 10
@@ -212,31 +212,31 @@ Warm-up: How do you feel at the end of a normal working day?
 
 Say it: After work I… / I need to…
 
-1. **Main:** In “Switching Off After Work”, do “rest” and “screen time” belong in the same category? Use the definitions (“To stop working and relax.” / “Time spent on devices.”) to explain your answer.
-   **Personal:** Which of the two would you use first in “protect your evening”?
-2. **Main:** Put “relax” and “balance” into one sentence about “What would a real work-life balance look like for you”. Then say which word does more work.
-   **Personal:** Which word is easier to pronounce: “relax” or “balance”?
-3. **Main:** Explain “overtime” without saying the word. Your partner guesses. Then do the same with “switch off”.
-   **Personal:** Which definition was harder to explain: “overtime” or “switch off”? Why?
-4. **Main:** The examples are “A warm bath helps me sleep.” for “bath” and “I am too tired to cook.” for “tired”. Which one sounds more like real speech? Replace “read” with “bedtime” in one of them and say what changes.
-   **Personal:** What picture or memory helps you remember “bath”?
-5. **Main:** Choose three words from today that you would need in “Student A keeps answering work messages at night. Student B is a coach. Agree on three evening rules.”. Say why each one matters.
-   **Personal:** Which word from the ten would you like to use more confidently?
+1. **Main:** Which pair is easier to confuse: “rest” / “screen time” or “relax” / “balance”? Use the definitions to explain.
+   **Personal:** Which pair would you use in “protect your evening”?
+2. **Main:** Use “overtime” and “switch off” in one sentence about “What would a real work-life balance look like for you”.
+   **Personal:** Which word was easier to use?
+3. **Main:** Explain “bath” in two simple sentences. Do not say the word. Then do “read”.
+   **Personal:** Which word was easier to explain?
+4. **Main:** Which example sounds more natural: “I am too tired to cook.” for “tired” or “My bedtime is eleven.” for “bedtime”? Why?
+   **Personal:** Which example can you use this week?
+5. **Main:** Choose two words for “Student A keeps answering work messages at night. Student B is a coach. Agree on three evening rules.”. Say why each one matters.
+   **Personal:** Which word will you use first?
 
 ## Round 2 — Discussion + opinion frames (10 min)
 
 Frames: In my opinion… / I think… because… / For me… / I agree because…
 
-1. **Main:** What would a real work-life balance look like for you?
-   **Personal:** Which word from today helps you answer: “rest”, “screen time”, or “relax”? Use it in your answer.
-2. **Main:** The model answer is “The way I see it, balance is possible if you switch off at a fixed time.”. Replace one word in it with “balance” or “overtime”. Does the meaning change?
-   **Personal:** Which version sounds more like you?
-3. **Main:** Some people say “The way I see it, balance is possible if you switch off at a fixed time.”. Which word from today (“switch off” or “bath”) would you use to challenge or support that view?
-   **Personal:** What would change your mind?
-4. **Main:** Tell a short story about “Switching Off After Work” using “read”, “tired”, and “bedtime”. It can be real or invented.
-   **Personal:** Which word was hardest to fit into the story?
-5. **Main:** Which of the ten words is the most controversial in a discussion about “Switching Off After Work”? Choose one and explain why.
-   **Personal:** Who would disagree with you?
+1. **Main:** What would a real work-life balance look like for you? Use “rest” and “screen time” in your answer.
+   **Personal:** Which word helped you answer?
+2. **Main:** The model answer is “The way I see it, balance is possible if you switch off at a fixed time.”. Replace one word with “relax”. Does the meaning change?
+   **Personal:** Which version sounds better?
+3. **Main:** Some people say “The way I see it, balance is possible if you switch off at a fixed time.”. Use “balance” or “overtime” to agree or disagree.
+   **Personal:** What is your reason?
+4. **Main:** Tell a short story about “Switching Off After Work” using “switch off”, “bath”, and “read”.
+   **Personal:** Which word was hardest to use?
+5. **Main:** Which of the ten words is most useful in “Switching Off After Work”? Choose one and explain why.
+   **Personal:** Who would disagree?
 
 Model: The way I see it, balance is possible if you switch off at a fixed time.
 

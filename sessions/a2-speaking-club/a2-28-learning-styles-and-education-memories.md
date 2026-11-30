@@ -90,32 +90,32 @@ rounds:
     goal: Use ten key words in short sentences.
     frame: I learn best when… / I find it easy to…
     items:
-      - main: In “How You Learn Best”, do “review” and “explain” belong in the same category? Use the definitions (“To look at something again to learn it.” / “To make something clear.”) to explain your answer.
-        personal: Which of the two would you use first in “plan a study session”?
-      - main: 'Put “practise” and “mistake” into one sentence about “When do you learn better: alone or in a group”. Then say which word does more work.'
-        personal: 'Which word is easier to pronounce: “practise” or “mistake”?'
-      - main: Explain “teacher” without saying the word. Your partner guesses. Then do the same with “subject”.
-        personal: 'Which definition was harder to explain: “teacher” or “subject”? Why?'
-      - main: The examples are “The exam is on Friday.” for “exam” and “I am a visual learner.” for “visual”. Which one sounds more like real speech? Replace “group” with “progress” in one of them and say what changes.
-        personal: What picture or memory helps you remember “exam”?
-      - main: Choose three words from today that you would need in “Student A wants to prepare for an exam. Student B is a study partner. Agree on a plan.”. Say why each one matters.
-        personal: Which word from the ten would you like to use more confidently?
+      - main: 'Which pair is easier to confuse: “review” / “explain” or “practise” / “mistake”? Use the definitions to explain.'
+        personal: Which pair would you use in “plan a study session”?
+      - main: 'Use “teacher” and “subject” in one sentence about “When do you learn better: alone or in a group”.'
+        personal: Which word was easier to use?
+      - main: Explain “exam” in two simple sentences. Do not say the word. Then do “group”.
+        personal: Which word was easier to explain?
+      - main: 'Which example sounds more natural: “I am a visual learner.” for “visual” or “I can see my progress.” for “progress”? Why?'
+        personal: Which example can you use this week?
+      - main: Choose two words for “Student A wants to prepare for an exam. Student B is a study partner. Agree on a plan.”. Say why each one matters.
+        personal: Which word will you use first?
   - round: 2
     title: Discussion + opinion frames
     minutes: 10
     goal: Give an opinion with a reason.
     frame: In my opinion… / I think… because… / For me… / I agree because…
     items:
-      - main: 'When do you learn better: alone or in a group?'
-        personal: 'Which word from today helps you answer: “review”, “explain”, or “practise”? Use it in your answer.'
-      - main: The model answer is “I would say a group helps because you can explain ideas to each other.”. Replace one word in it with “mistake” or “teacher”. Does the meaning change?
-        personal: Which version sounds more like you?
-      - main: Some people say “I would say a group helps because you can explain ideas to each other.”. Which word from today (“subject” or “exam”) would you use to challenge or support that view?
-        personal: What would change your mind?
-      - main: Tell a short story about “How You Learn Best” using “group”, “visual”, and “progress”. It can be real or invented.
-        personal: Which word was hardest to fit into the story?
-      - main: Which of the ten words is the most controversial in a discussion about “How You Learn Best”? Choose one and explain why.
-        personal: Who would disagree with you?
+      - main: 'When do you learn better: alone or in a group? Use “review” and “explain” in your answer.'
+        personal: Which word helped you answer?
+      - main: The model answer is “I would say a group helps because you can explain ideas to each other.”. Replace one word with “practise”. Does the meaning change?
+        personal: Which version sounds better?
+      - main: Some people say “I would say a group helps because you can explain ideas to each other.”. Use “mistake” or “teacher” to agree or disagree.
+        personal: What is your reason?
+      - main: Tell a short story about “How You Learn Best” using “subject”, “exam”, and “group”.
+        personal: Which word was hardest to use?
+      - main: Which of the ten words is most useful in “How You Learn Best”? Choose one and explain why.
+        personal: Who would disagree?
   - round: 3
     title: This or that + preference frames
     minutes: 10
@@ -212,31 +212,31 @@ Warm-up: What helps you remember new words?
 
 Say it: I learn best when… / I find it easy to…
 
-1. **Main:** In “How You Learn Best”, do “review” and “explain” belong in the same category? Use the definitions (“To look at something again to learn it.” / “To make something clear.”) to explain your answer.
-   **Personal:** Which of the two would you use first in “plan a study session”?
-2. **Main:** Put “practise” and “mistake” into one sentence about “When do you learn better: alone or in a group”. Then say which word does more work.
-   **Personal:** Which word is easier to pronounce: “practise” or “mistake”?
-3. **Main:** Explain “teacher” without saying the word. Your partner guesses. Then do the same with “subject”.
-   **Personal:** Which definition was harder to explain: “teacher” or “subject”? Why?
-4. **Main:** The examples are “The exam is on Friday.” for “exam” and “I am a visual learner.” for “visual”. Which one sounds more like real speech? Replace “group” with “progress” in one of them and say what changes.
-   **Personal:** What picture or memory helps you remember “exam”?
-5. **Main:** Choose three words from today that you would need in “Student A wants to prepare for an exam. Student B is a study partner. Agree on a plan.”. Say why each one matters.
-   **Personal:** Which word from the ten would you like to use more confidently?
+1. **Main:** Which pair is easier to confuse: “review” / “explain” or “practise” / “mistake”? Use the definitions to explain.
+   **Personal:** Which pair would you use in “plan a study session”?
+2. **Main:** Use “teacher” and “subject” in one sentence about “When do you learn better: alone or in a group”.
+   **Personal:** Which word was easier to use?
+3. **Main:** Explain “exam” in two simple sentences. Do not say the word. Then do “group”.
+   **Personal:** Which word was easier to explain?
+4. **Main:** Which example sounds more natural: “I am a visual learner.” for “visual” or “I can see my progress.” for “progress”? Why?
+   **Personal:** Which example can you use this week?
+5. **Main:** Choose two words for “Student A wants to prepare for an exam. Student B is a study partner. Agree on a plan.”. Say why each one matters.
+   **Personal:** Which word will you use first?
 
 ## Round 2 — Discussion + opinion frames (10 min)
 
 Frames: In my opinion… / I think… because… / For me… / I agree because…
 
-1. **Main:** When do you learn better: alone or in a group?
-   **Personal:** Which word from today helps you answer: “review”, “explain”, or “practise”? Use it in your answer.
-2. **Main:** The model answer is “I would say a group helps because you can explain ideas to each other.”. Replace one word in it with “mistake” or “teacher”. Does the meaning change?
-   **Personal:** Which version sounds more like you?
-3. **Main:** Some people say “I would say a group helps because you can explain ideas to each other.”. Which word from today (“subject” or “exam”) would you use to challenge or support that view?
-   **Personal:** What would change your mind?
-4. **Main:** Tell a short story about “How You Learn Best” using “group”, “visual”, and “progress”. It can be real or invented.
-   **Personal:** Which word was hardest to fit into the story?
-5. **Main:** Which of the ten words is the most controversial in a discussion about “How You Learn Best”? Choose one and explain why.
-   **Personal:** Who would disagree with you?
+1. **Main:** When do you learn better: alone or in a group? Use “review” and “explain” in your answer.
+   **Personal:** Which word helped you answer?
+2. **Main:** The model answer is “I would say a group helps because you can explain ideas to each other.”. Replace one word with “practise”. Does the meaning change?
+   **Personal:** Which version sounds better?
+3. **Main:** Some people say “I would say a group helps because you can explain ideas to each other.”. Use “mistake” or “teacher” to agree or disagree.
+   **Personal:** What is your reason?
+4. **Main:** Tell a short story about “How You Learn Best” using “subject”, “exam”, and “group”.
+   **Personal:** Which word was hardest to use?
+5. **Main:** Which of the ten words is most useful in “How You Learn Best”? Choose one and explain why.
+   **Personal:** Who would disagree?
 
 Model: I would say a group helps because you can explain ideas to each other.
 

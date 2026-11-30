@@ -90,32 +90,32 @@ rounds:
     goal: Use ten key words in short sentences.
     frame: I usually… / I was late because…
     items:
-      - main: In “Early, Late & Always Rushing”, do “on time” and “late” belong in the same category? Use the definitions (“At the agreed time.” / “After the agreed time.”) to explain your answer.
-        personal: Which of the two would you use first in “explain a delay”?
-      - main: Put “delay” and “wait” into one sentence about “What does punctuality signal in your culture”. Then say which word does more work.
-        personal: 'Which word is easier to pronounce: “delay” or “wait”?'
-      - main: Explain “rush” without saying the word. Your partner guesses. Then do the same with “deadline”.
-        personal: 'Which definition was harder to explain: “rush” or “deadline”? Why?'
-      - main: The examples are “My schedule is tight.” for “schedule” and “I arrived early.” for “early”. Which one sounds more like real speech? Replace “patient” with “excuse” in one of them and say what changes.
-        personal: What picture or memory helps you remember “schedule”?
-      - main: Choose three words from today that you would need in “Student A is late for a meeting. Student B is waiting. Explain the delay and apologise.”. Say why each one matters.
-        personal: Which word from the ten would you like to use more confidently?
+      - main: 'Which pair is easier to confuse: “on time” / “late” or “delay” / “wait”? Use the definitions to explain.'
+        personal: Which pair would you use in “explain a delay”?
+      - main: Use “rush” and “deadline” in one sentence about “What does punctuality signal in your culture”.
+        personal: Which word was easier to use?
+      - main: Explain “schedule” in two simple sentences. Do not say the word. Then do “patient”.
+        personal: Which word was easier to explain?
+      - main: 'Which example sounds more natural: “I arrived early.” for “early” or “That is a good excuse.” for “excuse”? Why?'
+        personal: Which example can you use this week?
+      - main: Choose two words for “Student A is late for a meeting. Student B is waiting. Explain the delay and apologise.”. Say why each one matters.
+        personal: Which word will you use first?
   - round: 2
     title: Discussion + opinion frames
     minutes: 10
     goal: Give an opinion with a reason.
     frame: In my opinion… / I think… because… / For me… / I agree because…
     items:
-      - main: What does punctuality signal in your culture?
-        personal: 'Which word from today helps you answer: “on time”, “late”, or “delay”? Use it in your answer.'
-      - main: The model answer is “I think punctuality shows respect because you value the other persons time.”. Replace one word in it with “wait” or “rush”. Does the meaning change?
-        personal: Which version sounds more like you?
-      - main: Some people say “I think punctuality shows respect because you value the other persons time.”. Which word from today (“deadline” or “schedule”) would you use to challenge or support that view?
-        personal: What would change your mind?
-      - main: Tell a short story about “Early, Late & Always Rushing” using “patient”, “early”, and “excuse”. It can be real or invented.
-        personal: Which word was hardest to fit into the story?
-      - main: Which of the ten words is the most controversial in a discussion about “Early, Late & Always Rushing”? Choose one and explain why.
-        personal: Who would disagree with you?
+      - main: What does punctuality signal in your culture? Use “on time” and “late” in your answer.
+        personal: Which word helped you answer?
+      - main: The model answer is “I think punctuality shows respect because you value the other persons time.”. Replace one word with “delay”. Does the meaning change?
+        personal: Which version sounds better?
+      - main: Some people say “I think punctuality shows respect because you value the other persons time.”. Use “wait” or “rush” to agree or disagree.
+        personal: What is your reason?
+      - main: Tell a short story about “Early, Late & Always Rushing” using “deadline”, “schedule”, and “patient”.
+        personal: Which word was hardest to use?
+      - main: Which of the ten words is most useful in “Early, Late & Always Rushing”? Choose one and explain why.
+        personal: Who would disagree?
   - round: 3
     title: This or that + preference frames
     minutes: 10
@@ -212,31 +212,31 @@ Warm-up: Are you usually early, on time or late?
 
 Say it: I usually… / I was late because…
 
-1. **Main:** In “Early, Late & Always Rushing”, do “on time” and “late” belong in the same category? Use the definitions (“At the agreed time.” / “After the agreed time.”) to explain your answer.
-   **Personal:** Which of the two would you use first in “explain a delay”?
-2. **Main:** Put “delay” and “wait” into one sentence about “What does punctuality signal in your culture”. Then say which word does more work.
-   **Personal:** Which word is easier to pronounce: “delay” or “wait”?
-3. **Main:** Explain “rush” without saying the word. Your partner guesses. Then do the same with “deadline”.
-   **Personal:** Which definition was harder to explain: “rush” or “deadline”? Why?
-4. **Main:** The examples are “My schedule is tight.” for “schedule” and “I arrived early.” for “early”. Which one sounds more like real speech? Replace “patient” with “excuse” in one of them and say what changes.
-   **Personal:** What picture or memory helps you remember “schedule”?
-5. **Main:** Choose three words from today that you would need in “Student A is late for a meeting. Student B is waiting. Explain the delay and apologise.”. Say why each one matters.
-   **Personal:** Which word from the ten would you like to use more confidently?
+1. **Main:** Which pair is easier to confuse: “on time” / “late” or “delay” / “wait”? Use the definitions to explain.
+   **Personal:** Which pair would you use in “explain a delay”?
+2. **Main:** Use “rush” and “deadline” in one sentence about “What does punctuality signal in your culture”.
+   **Personal:** Which word was easier to use?
+3. **Main:** Explain “schedule” in two simple sentences. Do not say the word. Then do “patient”.
+   **Personal:** Which word was easier to explain?
+4. **Main:** Which example sounds more natural: “I arrived early.” for “early” or “That is a good excuse.” for “excuse”? Why?
+   **Personal:** Which example can you use this week?
+5. **Main:** Choose two words for “Student A is late for a meeting. Student B is waiting. Explain the delay and apologise.”. Say why each one matters.
+   **Personal:** Which word will you use first?
 
 ## Round 2 — Discussion + opinion frames (10 min)
 
 Frames: In my opinion… / I think… because… / For me… / I agree because…
 
-1. **Main:** What does punctuality signal in your culture?
-   **Personal:** Which word from today helps you answer: “on time”, “late”, or “delay”? Use it in your answer.
-2. **Main:** The model answer is “I think punctuality shows respect because you value the other persons time.”. Replace one word in it with “wait” or “rush”. Does the meaning change?
-   **Personal:** Which version sounds more like you?
-3. **Main:** Some people say “I think punctuality shows respect because you value the other persons time.”. Which word from today (“deadline” or “schedule”) would you use to challenge or support that view?
-   **Personal:** What would change your mind?
-4. **Main:** Tell a short story about “Early, Late & Always Rushing” using “patient”, “early”, and “excuse”. It can be real or invented.
-   **Personal:** Which word was hardest to fit into the story?
-5. **Main:** Which of the ten words is the most controversial in a discussion about “Early, Late & Always Rushing”? Choose one and explain why.
-   **Personal:** Who would disagree with you?
+1. **Main:** What does punctuality signal in your culture? Use “on time” and “late” in your answer.
+   **Personal:** Which word helped you answer?
+2. **Main:** The model answer is “I think punctuality shows respect because you value the other persons time.”. Replace one word with “delay”. Does the meaning change?
+   **Personal:** Which version sounds better?
+3. **Main:** Some people say “I think punctuality shows respect because you value the other persons time.”. Use “wait” or “rush” to agree or disagree.
+   **Personal:** What is your reason?
+4. **Main:** Tell a short story about “Early, Late & Always Rushing” using “deadline”, “schedule”, and “patient”.
+   **Personal:** Which word was hardest to use?
+5. **Main:** Which of the ten words is most useful in “Early, Late & Always Rushing”? Choose one and explain why.
+   **Personal:** Who would disagree?
 
 Model: I think punctuality shows respect because you value the other persons time.
 

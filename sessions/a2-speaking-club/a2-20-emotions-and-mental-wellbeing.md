@@ -90,32 +90,32 @@ rounds:
     goal: Use ten key words in short sentences.
     frame: I feel… because…
     items:
-      - main: In “Stress, Calm & Talking It Through”, do “stress” and “anxious” belong in the same category? Use the definitions (“Worry from pressure.” / “Worried and nervous.”) to explain your answer.
-        personal: Which of the two would you use first in “coach a stressed friend”?
-      - main: Put “calm” and “mood” into one sentence about “How comfortable are you talking about stress at work”. Then say which word does more work.
-        personal: 'Which word is easier to pronounce: “calm” or “mood”?'
-      - main: Explain “support” without saying the word. Your partner guesses. Then do the same with “lonely”.
-        personal: 'Which definition was harder to explain: “support” or “lonely”? Why?'
-      - main: The examples are “I am grateful for my family.” for “grateful” and “Breathe slowly and relax.” for “breathe”. Which one sounds more like real speech? Replace “pressure” with “balance” in one of them and say what changes.
-        personal: What picture or memory helps you remember “grateful”?
-      - main: Choose three words from today that you would need in “Student A is a friend. Student B is stressed. Listen and give simple advice.”. Say why each one matters.
-        personal: Which word from the ten would you like to use more confidently?
+      - main: 'Which pair is easier to confuse: “stress” / “anxious” or “calm” / “mood”? Use the definitions to explain.'
+        personal: Which pair would you use in “coach a stressed friend”?
+      - main: Use “support” and “lonely” in one sentence about “How comfortable are you talking about stress at work”.
+        personal: Which word was easier to use?
+      - main: Explain “grateful” in two simple sentences. Do not say the word. Then do “pressure”.
+        personal: Which word was easier to explain?
+      - main: 'Which example sounds more natural: “Breathe slowly and relax.” for “breathe” or “I need more balance.” for “balance”? Why?'
+        personal: Which example can you use this week?
+      - main: Choose two words for “Student A is a friend. Student B is stressed. Listen and give simple advice.”. Say why each one matters.
+        personal: Which word will you use first?
   - round: 2
     title: Discussion + opinion frames
     minutes: 10
     goal: Give an opinion with a reason.
     frame: In my opinion… / I think… because… / For me… / I agree because…
     items:
-      - main: How comfortable are you talking about stress at work?
-        personal: 'Which word from today helps you answer: “stress”, “anxious”, or “calm”? Use it in your answer.'
-      - main: The model answer is “For me, it is important to talk about stress because silence makes it worse.”. Replace one word in it with “mood” or “support”. Does the meaning change?
-        personal: Which version sounds more like you?
-      - main: Some people say “For me, it is important to talk about stress because silence makes it worse.”. Which word from today (“lonely” or “grateful”) would you use to challenge or support that view?
-        personal: What would change your mind?
-      - main: Tell a short story about “Stress, Calm & Talking It Through” using “pressure”, “breathe”, and “balance”. It can be real or invented.
-        personal: Which word was hardest to fit into the story?
-      - main: Which of the ten words is the most controversial in a discussion about “Stress, Calm & Talking It Through”? Choose one and explain why.
-        personal: Who would disagree with you?
+      - main: How comfortable are you talking about stress at work? Use “stress” and “anxious” in your answer.
+        personal: Which word helped you answer?
+      - main: The model answer is “For me, it is important to talk about stress because silence makes it worse.”. Replace one word with “calm”. Does the meaning change?
+        personal: Which version sounds better?
+      - main: Some people say “For me, it is important to talk about stress because silence makes it worse.”. Use “mood” or “support” to agree or disagree.
+        personal: What is your reason?
+      - main: Tell a short story about “Stress, Calm & Talking It Through” using “lonely”, “grateful”, and “pressure”.
+        personal: Which word was hardest to use?
+      - main: Which of the ten words is most useful in “Stress, Calm & Talking It Through”? Choose one and explain why.
+        personal: Who would disagree?
   - round: 3
     title: This or that + preference frames
     minutes: 10
@@ -212,31 +212,31 @@ Warm-up: How are you feeling today, in one word?
 
 Say it: I feel… because…
 
-1. **Main:** In “Stress, Calm & Talking It Through”, do “stress” and “anxious” belong in the same category? Use the definitions (“Worry from pressure.” / “Worried and nervous.”) to explain your answer.
-   **Personal:** Which of the two would you use first in “coach a stressed friend”?
-2. **Main:** Put “calm” and “mood” into one sentence about “How comfortable are you talking about stress at work”. Then say which word does more work.
-   **Personal:** Which word is easier to pronounce: “calm” or “mood”?
-3. **Main:** Explain “support” without saying the word. Your partner guesses. Then do the same with “lonely”.
-   **Personal:** Which definition was harder to explain: “support” or “lonely”? Why?
-4. **Main:** The examples are “I am grateful for my family.” for “grateful” and “Breathe slowly and relax.” for “breathe”. Which one sounds more like real speech? Replace “pressure” with “balance” in one of them and say what changes.
-   **Personal:** What picture or memory helps you remember “grateful”?
-5. **Main:** Choose three words from today that you would need in “Student A is a friend. Student B is stressed. Listen and give simple advice.”. Say why each one matters.
-   **Personal:** Which word from the ten would you like to use more confidently?
+1. **Main:** Which pair is easier to confuse: “stress” / “anxious” or “calm” / “mood”? Use the definitions to explain.
+   **Personal:** Which pair would you use in “coach a stressed friend”?
+2. **Main:** Use “support” and “lonely” in one sentence about “How comfortable are you talking about stress at work”.
+   **Personal:** Which word was easier to use?
+3. **Main:** Explain “grateful” in two simple sentences. Do not say the word. Then do “pressure”.
+   **Personal:** Which word was easier to explain?
+4. **Main:** Which example sounds more natural: “Breathe slowly and relax.” for “breathe” or “I need more balance.” for “balance”? Why?
+   **Personal:** Which example can you use this week?
+5. **Main:** Choose two words for “Student A is a friend. Student B is stressed. Listen and give simple advice.”. Say why each one matters.
+   **Personal:** Which word will you use first?
 
 ## Round 2 — Discussion + opinion frames (10 min)
 
 Frames: In my opinion… / I think… because… / For me… / I agree because…
 
-1. **Main:** How comfortable are you talking about stress at work?
-   **Personal:** Which word from today helps you answer: “stress”, “anxious”, or “calm”? Use it in your answer.
-2. **Main:** The model answer is “For me, it is important to talk about stress because silence makes it worse.”. Replace one word in it with “mood” or “support”. Does the meaning change?
-   **Personal:** Which version sounds more like you?
-3. **Main:** Some people say “For me, it is important to talk about stress because silence makes it worse.”. Which word from today (“lonely” or “grateful”) would you use to challenge or support that view?
-   **Personal:** What would change your mind?
-4. **Main:** Tell a short story about “Stress, Calm & Talking It Through” using “pressure”, “breathe”, and “balance”. It can be real or invented.
-   **Personal:** Which word was hardest to fit into the story?
-5. **Main:** Which of the ten words is the most controversial in a discussion about “Stress, Calm & Talking It Through”? Choose one and explain why.
-   **Personal:** Who would disagree with you?
+1. **Main:** How comfortable are you talking about stress at work? Use “stress” and “anxious” in your answer.
+   **Personal:** Which word helped you answer?
+2. **Main:** The model answer is “For me, it is important to talk about stress because silence makes it worse.”. Replace one word with “calm”. Does the meaning change?
+   **Personal:** Which version sounds better?
+3. **Main:** Some people say “For me, it is important to talk about stress because silence makes it worse.”. Use “mood” or “support” to agree or disagree.
+   **Personal:** What is your reason?
+4. **Main:** Tell a short story about “Stress, Calm & Talking It Through” using “lonely”, “grateful”, and “pressure”.
+   **Personal:** Which word was hardest to use?
+5. **Main:** Which of the ten words is most useful in “Stress, Calm & Talking It Through”? Choose one and explain why.
+   **Personal:** Who would disagree?
 
 Model: For me, it is important to talk about stress because silence makes it worse.
 

@@ -90,32 +90,32 @@ rounds:
     goal: Use ten key words in short sentences.
     frame: I enjoy… / I would like to learn…
     items:
-      - main: In “Starting a New Hobby”, do “hobby” and “skill” belong in the same category? Use the definitions (“Something you do for fun.” / “Something you can do well.”) to explain your answer.
-        personal: Which of the two would you use first in “pitch a new hobby to a friend”?
-      - main: Put “practice” and “improve” into one sentence about “How important is it for a hobby to challenge you”. Then say which word does more work.
-        personal: 'Which word is easier to pronounce: “practice” or “improve”?'
-      - main: Explain “join” without saying the word. Your partner guesses. Then do the same with “club”.
-        personal: 'Which definition was harder to explain: “join” or “club”? Why?'
-      - main: The examples are “Writing is creative work.” for “creative” and “I can see my progress.” for “progress”. Which one sounds more like real speech? Replace “challenge” with “relax” in one of them and say what changes.
-        personal: What picture or memory helps you remember “creative”?
-      - main: Choose three words from today that you would need in “Student A wants to start a hobby. Student B is not sure. Pitch the hobby and answer questions.”. Say why each one matters.
-        personal: Which word from the ten would you like to use more confidently?
+      - main: 'Which pair is easier to confuse: “hobby” / “skill” or “practice” / “improve”? Use the definitions to explain.'
+        personal: Which pair would you use in “pitch a new hobby to a friend”?
+      - main: Use “join” and “club” in one sentence about “How important is it for a hobby to challenge you”.
+        personal: Which word was easier to use?
+      - main: Explain “creative” in two simple sentences. Do not say the word. Then do “challenge”.
+        personal: Which word was easier to explain?
+      - main: 'Which example sounds more natural: “I can see my progress.” for “progress” or “I relax when I paint.” for “relax”? Why?'
+        personal: Which example can you use this week?
+      - main: Choose two words for “Student A wants to start a hobby. Student B is not sure. Pitch the hobby and answer questions.”. Say why each one matters.
+        personal: Which word will you use first?
   - round: 2
     title: Discussion + opinion frames
     minutes: 10
     goal: Give an opinion with a reason.
     frame: In my opinion… / I think… because… / For me… / I agree because…
     items:
-      - main: How important is it for a hobby to challenge you?
-        personal: 'Which word from today helps you answer: “hobby”, “skill”, or “practice”? Use it in your answer.'
-      - main: The model answer is “Personally, a hobby should be fun first, but a challenge makes it more interesting.”. Replace one word in it with “improve” or “join”. Does the meaning change?
-        personal: Which version sounds more like you?
-      - main: Some people say “Personally, a hobby should be fun first, but a challenge makes it more interesting.”. Which word from today (“club” or “creative”) would you use to challenge or support that view?
-        personal: What would change your mind?
-      - main: Tell a short story about “Starting a New Hobby” using “challenge”, “progress”, and “relax”. It can be real or invented.
-        personal: Which word was hardest to fit into the story?
-      - main: Which of the ten words is the most controversial in a discussion about “Starting a New Hobby”? Choose one and explain why.
-        personal: Who would disagree with you?
+      - main: How important is it for a hobby to challenge you? Use “hobby” and “skill” in your answer.
+        personal: Which word helped you answer?
+      - main: The model answer is “Personally, a hobby should be fun first, but a challenge makes it more interesting.”. Replace one word with “practice”. Does the meaning change?
+        personal: Which version sounds better?
+      - main: Some people say “Personally, a hobby should be fun first, but a challenge makes it more interesting.”. Use “improve” or “join” to agree or disagree.
+        personal: What is your reason?
+      - main: Tell a short story about “Starting a New Hobby” using “club”, “creative”, and “challenge”.
+        personal: Which word was hardest to use?
+      - main: Which of the ten words is most useful in “Starting a New Hobby”? Choose one and explain why.
+        personal: Who would disagree?
   - round: 3
     title: This or that + preference frames
     minutes: 10
@@ -212,31 +212,31 @@ Warm-up: What do you do to relax after a busy day?
 
 Say it: I enjoy… / I would like to learn…
 
-1. **Main:** In “Starting a New Hobby”, do “hobby” and “skill” belong in the same category? Use the definitions (“Something you do for fun.” / “Something you can do well.”) to explain your answer.
-   **Personal:** Which of the two would you use first in “pitch a new hobby to a friend”?
-2. **Main:** Put “practice” and “improve” into one sentence about “How important is it for a hobby to challenge you”. Then say which word does more work.
-   **Personal:** Which word is easier to pronounce: “practice” or “improve”?
-3. **Main:** Explain “join” without saying the word. Your partner guesses. Then do the same with “club”.
-   **Personal:** Which definition was harder to explain: “join” or “club”? Why?
-4. **Main:** The examples are “Writing is creative work.” for “creative” and “I can see my progress.” for “progress”. Which one sounds more like real speech? Replace “challenge” with “relax” in one of them and say what changes.
-   **Personal:** What picture or memory helps you remember “creative”?
-5. **Main:** Choose three words from today that you would need in “Student A wants to start a hobby. Student B is not sure. Pitch the hobby and answer questions.”. Say why each one matters.
-   **Personal:** Which word from the ten would you like to use more confidently?
+1. **Main:** Which pair is easier to confuse: “hobby” / “skill” or “practice” / “improve”? Use the definitions to explain.
+   **Personal:** Which pair would you use in “pitch a new hobby to a friend”?
+2. **Main:** Use “join” and “club” in one sentence about “How important is it for a hobby to challenge you”.
+   **Personal:** Which word was easier to use?
+3. **Main:** Explain “creative” in two simple sentences. Do not say the word. Then do “challenge”.
+   **Personal:** Which word was easier to explain?
+4. **Main:** Which example sounds more natural: “I can see my progress.” for “progress” or “I relax when I paint.” for “relax”? Why?
+   **Personal:** Which example can you use this week?
+5. **Main:** Choose two words for “Student A wants to start a hobby. Student B is not sure. Pitch the hobby and answer questions.”. Say why each one matters.
+   **Personal:** Which word will you use first?
 
 ## Round 2 — Discussion + opinion frames (10 min)
 
 Frames: In my opinion… / I think… because… / For me… / I agree because…
 
-1. **Main:** How important is it for a hobby to challenge you?
-   **Personal:** Which word from today helps you answer: “hobby”, “skill”, or “practice”? Use it in your answer.
-2. **Main:** The model answer is “Personally, a hobby should be fun first, but a challenge makes it more interesting.”. Replace one word in it with “improve” or “join”. Does the meaning change?
-   **Personal:** Which version sounds more like you?
-3. **Main:** Some people say “Personally, a hobby should be fun first, but a challenge makes it more interesting.”. Which word from today (“club” or “creative”) would you use to challenge or support that view?
-   **Personal:** What would change your mind?
-4. **Main:** Tell a short story about “Starting a New Hobby” using “challenge”, “progress”, and “relax”. It can be real or invented.
-   **Personal:** Which word was hardest to fit into the story?
-5. **Main:** Which of the ten words is the most controversial in a discussion about “Starting a New Hobby”? Choose one and explain why.
-   **Personal:** Who would disagree with you?
+1. **Main:** How important is it for a hobby to challenge you? Use “hobby” and “skill” in your answer.
+   **Personal:** Which word helped you answer?
+2. **Main:** The model answer is “Personally, a hobby should be fun first, but a challenge makes it more interesting.”. Replace one word with “practice”. Does the meaning change?
+   **Personal:** Which version sounds better?
+3. **Main:** Some people say “Personally, a hobby should be fun first, but a challenge makes it more interesting.”. Use “improve” or “join” to agree or disagree.
+   **Personal:** What is your reason?
+4. **Main:** Tell a short story about “Starting a New Hobby” using “club”, “creative”, and “challenge”.
+   **Personal:** Which word was hardest to use?
+5. **Main:** Which of the ten words is most useful in “Starting a New Hobby”? Choose one and explain why.
+   **Personal:** Who would disagree?
 
 Model: Personally, a hobby should be fun first, but a challenge makes it more interesting.
 

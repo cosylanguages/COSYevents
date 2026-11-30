@@ -90,32 +90,32 @@ rounds:
     goal: Recognise and say ten core words.
     frame: It is cold today. / I have an umbrella.
     items:
-      - main: In “Weather & Lifestyle Choices”, do “sun” and “rain” belong in the same category? Use the definitions (“The light in the sky in the day.” / “Water from the sky.”) to explain your answer.
-        personal: Which of the two would you use first in “make a plan about the weather”?
-      - main: Put “hot” and “cold” into one sentence about “How does today's weather make you feel”. Then say which word does more work.
-        personal: 'Which word is easier to pronounce: “hot” or “cold”?'
-      - main: Explain “wind” without saying the word. Your partner guesses. Then do the same with “snow”.
-        personal: 'Which definition was harder to explain: “wind” or “snow”? Why?'
-      - main: The examples are “I wear a coat in winter.” for “coat” and “In summer I swim.” for “summer”. Which one sounds more like real speech? Replace “umbrella” with “winter” in one of them and say what changes.
-        personal: What picture or memory helps you remember “coat”?
-      - main: Choose three words from today that you would need in “Two friends want to go out today. Look out of the window and decide.”. Say why each one matters.
-        personal: Which word from the ten would you like to use more confidently?
+      - main: Say “sun”. Say “rain”. Which one do you like more?
+        personal: Why?
+      - main: Use “hot” in one short sentence. Then use “cold” in one short sentence.
+        personal: Which sentence was easier?
+      - main: Explain “wind” with three words. Your partner guesses the word. Then do “snow”.
+        personal: Which word was harder to guess?
+      - main: 'Read: “I wear a coat in winter.”. Which word is it: “coat” or “summer”?'
+        personal: Which word is in “In summer I swim.”?
+      - main: Choose “umbrella” or “winter” for “make a plan about the weather”. Say it in a short sentence.
+        personal: Which word will you use today?
   - round: 2
     title: Discussion + opinion chunks
     minutes: 10
     goal: Give one opinion.
     frame: I think… / For me… / It is good. / It is bad.
     items:
-      - main: How does today's weather make you feel?
-        personal: 'Which word from today helps you answer: “sun”, “rain”, or “hot”? Use it in your answer.'
-      - main: The model answer is “I feel today is good because it is not too hot.”. Replace one word in it with “cold” or “wind”. Does the meaning change?
-        personal: Which version sounds more like you?
-      - main: Some people say “I feel today is good because it is not too hot.”. Which word from today (“snow” or “coat”) would you use to challenge or support that view?
-        personal: What would change your mind?
-      - main: Tell a short story about “Weather & Lifestyle Choices” using “umbrella”, “summer”, and “winter”. It can be real or invented.
-        personal: Which word was hardest to fit into the story?
-      - main: Which of the ten words is the most controversial in a discussion about “Weather & Lifestyle Choices”? Choose one and explain why.
-        personal: Who would disagree with you?
+      - main: How does today's weather make you feel? Use one word from today. Then say which word.
+        personal: Why did you choose it?
+      - main: Read the model answer aloud. Then change one word.
+        personal: Which word did you change?
+      - main: Do you agree with the model answer? Say yes or no. Then say why.
+        personal: Which word helped you say why?
+      - main: Tell a short story about “Weather & Lifestyle Choices”. Use “umbrella” and “summer”.
+        personal: Was your story real or invented?
+      - main: 'Which word is most important for “Weather & Lifestyle Choices”: “winter” or “sun”? Say why.'
+        personal: Which word will you use again?
   - round: 3
     title: This or that + preference chunks
     minutes: 8
@@ -212,31 +212,31 @@ Warm-up: Look out of the window. Say one word about the weather.
 
 Say it: It is cold today. / I have an umbrella.
 
-1. **Main:** In “Weather & Lifestyle Choices”, do “sun” and “rain” belong in the same category? Use the definitions (“The light in the sky in the day.” / “Water from the sky.”) to explain your answer.
-   **Personal:** Which of the two would you use first in “make a plan about the weather”?
-2. **Main:** Put “hot” and “cold” into one sentence about “How does today's weather make you feel”. Then say which word does more work.
-   **Personal:** Which word is easier to pronounce: “hot” or “cold”?
-3. **Main:** Explain “wind” without saying the word. Your partner guesses. Then do the same with “snow”.
-   **Personal:** Which definition was harder to explain: “wind” or “snow”? Why?
-4. **Main:** The examples are “I wear a coat in winter.” for “coat” and “In summer I swim.” for “summer”. Which one sounds more like real speech? Replace “umbrella” with “winter” in one of them and say what changes.
-   **Personal:** What picture or memory helps you remember “coat”?
-5. **Main:** Choose three words from today that you would need in “Two friends want to go out today. Look out of the window and decide.”. Say why each one matters.
-   **Personal:** Which word from the ten would you like to use more confidently?
+1. **Main:** Say “sun”. Say “rain”. Which one do you like more?
+   **Personal:** Why?
+2. **Main:** Use “hot” in one short sentence. Then use “cold” in one short sentence.
+   **Personal:** Which sentence was easier?
+3. **Main:** Explain “wind” with three words. Your partner guesses the word. Then do “snow”.
+   **Personal:** Which word was harder to guess?
+4. **Main:** Read: “I wear a coat in winter.”. Which word is it: “coat” or “summer”?
+   **Personal:** Which word is in “In summer I swim.”?
+5. **Main:** Choose “umbrella” or “winter” for “make a plan about the weather”. Say it in a short sentence.
+   **Personal:** Which word will you use today?
 
 ## Round 2 — Discussion + opinion chunks (10 min)
 
 Frames: I think… / For me… / It is good. / It is bad.
 
-1. **Main:** How does today's weather make you feel?
-   **Personal:** Which word from today helps you answer: “sun”, “rain”, or “hot”? Use it in your answer.
-2. **Main:** The model answer is “I feel today is good because it is not too hot.”. Replace one word in it with “cold” or “wind”. Does the meaning change?
-   **Personal:** Which version sounds more like you?
-3. **Main:** Some people say “I feel today is good because it is not too hot.”. Which word from today (“snow” or “coat”) would you use to challenge or support that view?
-   **Personal:** What would change your mind?
-4. **Main:** Tell a short story about “Weather & Lifestyle Choices” using “umbrella”, “summer”, and “winter”. It can be real or invented.
-   **Personal:** Which word was hardest to fit into the story?
-5. **Main:** Which of the ten words is the most controversial in a discussion about “Weather & Lifestyle Choices”? Choose one and explain why.
-   **Personal:** Who would disagree with you?
+1. **Main:** How does today's weather make you feel? Use one word from today. Then say which word.
+   **Personal:** Why did you choose it?
+2. **Main:** Read the model answer aloud. Then change one word.
+   **Personal:** Which word did you change?
+3. **Main:** Do you agree with the model answer? Say yes or no. Then say why.
+   **Personal:** Which word helped you say why?
+4. **Main:** Tell a short story about “Weather & Lifestyle Choices”. Use “umbrella” and “summer”.
+   **Personal:** Was your story real or invented?
+5. **Main:** Which word is most important for “Weather & Lifestyle Choices”: “winter” or “sun”? Say why.
+   **Personal:** Which word will you use again?
 
 Model: I feel today is good because it is not too hot.
 

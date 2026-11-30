@@ -90,32 +90,32 @@ rounds:
     goal: Use ten key words in short sentences.
     frame: I wake up at… / Then I…
     items:
-      - main: In “Building a Better Morning”, do “alarm” and “get up” belong in the same category? Use the definitions (“A sound that wakes you.” / “To leave your bed in the morning.”) to explain your answer.
-        personal: Which of the two would you use first in “plan a better morning”?
-      - main: Put “commute” and “breakfast” into one sentence about “How important is a morning routine for a good day”. Then say which word does more work.
-        personal: 'Which word is easier to pronounce: “commute” or “breakfast”?'
-      - main: Explain “shower” without saying the word. Your partner guesses. Then do the same with “routine”.
-        personal: 'Which definition was harder to explain: “shower” or “routine”? Why?'
-      - main: The examples are “I have more energy after coffee.” for “energy” and “I rush when I am late.” for “rush”. Which one sounds more like real speech? Replace “focused” with “habit” in one of them and say what changes.
-        personal: What picture or memory helps you remember “energy”?
-      - main: Choose three words from today that you would need in “Student A always feels rushed. Student B is a friend. Suggest three changes to the morning routine.”. Say why each one matters.
-        personal: Which word from the ten would you like to use more confidently?
+      - main: 'Which pair is easier to confuse: “alarm” / “get up” or “commute” / “breakfast”? Use the definitions to explain.'
+        personal: Which pair would you use in “plan a better morning”?
+      - main: Use “shower” and “routine” in one sentence about “How important is a morning routine for a good day”.
+        personal: Which word was easier to use?
+      - main: Explain “energy” in two simple sentences. Do not say the word. Then do “focused”.
+        personal: Which word was easier to explain?
+      - main: 'Which example sounds more natural: “I rush when I am late.” for “rush” or “Reading is a good habit.” for “habit”? Why?'
+        personal: Which example can you use this week?
+      - main: Choose two words for “Student A always feels rushed. Student B is a friend. Suggest three changes to the morning routine.”. Say why each one matters.
+        personal: Which word will you use first?
   - round: 2
     title: Discussion + opinion frames
     minutes: 10
     goal: Give an opinion with a reason.
     frame: In my opinion… / I think… because… / For me… / I agree because…
     items:
-      - main: How important is a morning routine for a good day?
-        personal: 'Which word from today helps you answer: “alarm”, “get up”, or “commute”? Use it in your answer.'
-      - main: The model answer is “I think morning routines are important because they help me feel calm and focused.”. Replace one word in it with “breakfast” or “shower”. Does the meaning change?
-        personal: Which version sounds more like you?
-      - main: Some people say “I think morning routines are important because they help me feel calm and focused.”. Which word from today (“routine” or “energy”) would you use to challenge or support that view?
-        personal: What would change your mind?
-      - main: Tell a short story about “Building a Better Morning” using “focused”, “rush”, and “habit”. It can be real or invented.
-        personal: Which word was hardest to fit into the story?
-      - main: Which of the ten words is the most controversial in a discussion about “Building a Better Morning”? Choose one and explain why.
-        personal: Who would disagree with you?
+      - main: How important is a morning routine for a good day? Use “alarm” and “get up” in your answer.
+        personal: Which word helped you answer?
+      - main: The model answer is “I think morning routines are important because they help me feel calm and focused.”. Replace one word with “commute”. Does the meaning change?
+        personal: Which version sounds better?
+      - main: Some people say “I think morning routines are important because they help me feel calm and focused.”. Use “breakfast” or “shower” to agree or disagree.
+        personal: What is your reason?
+      - main: Tell a short story about “Building a Better Morning” using “routine”, “energy”, and “focused”.
+        personal: Which word was hardest to use?
+      - main: Which of the ten words is most useful in “Building a Better Morning”? Choose one and explain why.
+        personal: Who would disagree?
   - round: 3
     title: This or that + preference frames
     minutes: 10
@@ -212,31 +212,31 @@ Warm-up: What is the first thing you do after you wake up?
 
 Say it: I wake up at… / Then I…
 
-1. **Main:** In “Building a Better Morning”, do “alarm” and “get up” belong in the same category? Use the definitions (“A sound that wakes you.” / “To leave your bed in the morning.”) to explain your answer.
-   **Personal:** Which of the two would you use first in “plan a better morning”?
-2. **Main:** Put “commute” and “breakfast” into one sentence about “How important is a morning routine for a good day”. Then say which word does more work.
-   **Personal:** Which word is easier to pronounce: “commute” or “breakfast”?
-3. **Main:** Explain “shower” without saying the word. Your partner guesses. Then do the same with “routine”.
-   **Personal:** Which definition was harder to explain: “shower” or “routine”? Why?
-4. **Main:** The examples are “I have more energy after coffee.” for “energy” and “I rush when I am late.” for “rush”. Which one sounds more like real speech? Replace “focused” with “habit” in one of them and say what changes.
-   **Personal:** What picture or memory helps you remember “energy”?
-5. **Main:** Choose three words from today that you would need in “Student A always feels rushed. Student B is a friend. Suggest three changes to the morning routine.”. Say why each one matters.
-   **Personal:** Which word from the ten would you like to use more confidently?
+1. **Main:** Which pair is easier to confuse: “alarm” / “get up” or “commute” / “breakfast”? Use the definitions to explain.
+   **Personal:** Which pair would you use in “plan a better morning”?
+2. **Main:** Use “shower” and “routine” in one sentence about “How important is a morning routine for a good day”.
+   **Personal:** Which word was easier to use?
+3. **Main:** Explain “energy” in two simple sentences. Do not say the word. Then do “focused”.
+   **Personal:** Which word was easier to explain?
+4. **Main:** Which example sounds more natural: “I rush when I am late.” for “rush” or “Reading is a good habit.” for “habit”? Why?
+   **Personal:** Which example can you use this week?
+5. **Main:** Choose two words for “Student A always feels rushed. Student B is a friend. Suggest three changes to the morning routine.”. Say why each one matters.
+   **Personal:** Which word will you use first?
 
 ## Round 2 — Discussion + opinion frames (10 min)
 
 Frames: In my opinion… / I think… because… / For me… / I agree because…
 
-1. **Main:** How important is a morning routine for a good day?
-   **Personal:** Which word from today helps you answer: “alarm”, “get up”, or “commute”? Use it in your answer.
-2. **Main:** The model answer is “I think morning routines are important because they help me feel calm and focused.”. Replace one word in it with “breakfast” or “shower”. Does the meaning change?
-   **Personal:** Which version sounds more like you?
-3. **Main:** Some people say “I think morning routines are important because they help me feel calm and focused.”. Which word from today (“routine” or “energy”) would you use to challenge or support that view?
-   **Personal:** What would change your mind?
-4. **Main:** Tell a short story about “Building a Better Morning” using “focused”, “rush”, and “habit”. It can be real or invented.
-   **Personal:** Which word was hardest to fit into the story?
-5. **Main:** Which of the ten words is the most controversial in a discussion about “Building a Better Morning”? Choose one and explain why.
-   **Personal:** Who would disagree with you?
+1. **Main:** How important is a morning routine for a good day? Use “alarm” and “get up” in your answer.
+   **Personal:** Which word helped you answer?
+2. **Main:** The model answer is “I think morning routines are important because they help me feel calm and focused.”. Replace one word with “commute”. Does the meaning change?
+   **Personal:** Which version sounds better?
+3. **Main:** Some people say “I think morning routines are important because they help me feel calm and focused.”. Use “breakfast” or “shower” to agree or disagree.
+   **Personal:** What is your reason?
+4. **Main:** Tell a short story about “Building a Better Morning” using “routine”, “energy”, and “focused”.
+   **Personal:** Which word was hardest to use?
+5. **Main:** Which of the ten words is most useful in “Building a Better Morning”? Choose one and explain why.
+   **Personal:** Who would disagree?
 
 Model: I think morning routines are important because they help me feel calm and focused.
 

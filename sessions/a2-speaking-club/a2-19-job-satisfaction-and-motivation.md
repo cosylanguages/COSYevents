@@ -90,32 +90,32 @@ rounds:
     goal: Use ten key words in short sentences.
     frame: I feel good when… / I would like…
     items:
-      - main: In “What Makes Work Worth It”, do “motivation” and “reward” belong in the same category? Use the definitions (“The reason you want to do something.” / “Something good you get for effort.”) to explain your answer.
-        personal: Which of the two would you use first in “host a work podcast”?
-      - main: 'Put “manager” and “meaningful” into one sentence about “What matters more: a good salary or meaningful work”. Then say which word does more work.'
-        personal: 'Which word is easier to pronounce: “manager” or “meaningful”?'
-      - main: Explain “stressful” without saying the word. Your partner guesses. Then do the same with “feedback”.
-        personal: 'Which definition was harder to explain: “stressful” or “feedback”? Why?'
-      - main: The examples are “I want a secure job.” for “secure” and “I am proud of my team.” for “proud”. Which one sounds more like real speech? Replace “boring” with “team” in one of them and say what changes.
-        personal: What picture or memory helps you remember “secure”?
-      - main: Choose three words from today that you would need in “Student A hosts a podcast about jobs. Student B talks about what makes work good or bad.”. Say why each one matters.
-        personal: Which word from the ten would you like to use more confidently?
+      - main: 'Which pair is easier to confuse: “motivation” / “reward” or “manager” / “meaningful”? Use the definitions to explain.'
+        personal: Which pair would you use in “host a work podcast”?
+      - main: 'Use “stressful” and “feedback” in one sentence about “What matters more: a good salary or meaningful work”.'
+        personal: Which word was easier to use?
+      - main: Explain “secure” in two simple sentences. Do not say the word. Then do “boring”.
+        personal: Which word was easier to explain?
+      - main: 'Which example sounds more natural: “I am proud of my team.” for “proud” or “Our team is small.” for “team”? Why?'
+        personal: Which example can you use this week?
+      - main: Choose two words for “Student A hosts a podcast about jobs. Student B talks about what makes work good or bad.”. Say why each one matters.
+        personal: Which word will you use first?
   - round: 2
     title: Discussion + opinion frames
     minutes: 10
     goal: Give an opinion with a reason.
     frame: In my opinion… / I think… because… / For me… / I agree because…
     items:
-      - main: 'What matters more: a good salary or meaningful work?'
-        personal: 'Which word from today helps you answer: “motivation”, “reward”, or “manager”? Use it in your answer.'
-      - main: The model answer is “In my experience, meaningful work matters more because I spend so much time at work.”. Replace one word in it with “meaningful” or “stressful”. Does the meaning change?
-        personal: Which version sounds more like you?
-      - main: Some people say “In my experience, meaningful work matters more because I spend so much time at work.”. Which word from today (“feedback” or “secure”) would you use to challenge or support that view?
-        personal: What would change your mind?
-      - main: Tell a short story about “What Makes Work Worth It” using “boring”, “proud”, and “team”. It can be real or invented.
-        personal: Which word was hardest to fit into the story?
-      - main: Which of the ten words is the most controversial in a discussion about “What Makes Work Worth It”? Choose one and explain why.
-        personal: Who would disagree with you?
+      - main: 'What matters more: a good salary or meaningful work? Use “motivation” and “reward” in your answer.'
+        personal: Which word helped you answer?
+      - main: The model answer is “In my experience, meaningful work matters more because I spend so much time at work.”. Replace one word with “manager”. Does the meaning change?
+        personal: Which version sounds better?
+      - main: Some people say “In my experience, meaningful work matters more because I spend so much time at work.”. Use “meaningful” or “stressful” to agree or disagree.
+        personal: What is your reason?
+      - main: Tell a short story about “What Makes Work Worth It” using “feedback”, “secure”, and “boring”.
+        personal: Which word was hardest to use?
+      - main: Which of the ten words is most useful in “What Makes Work Worth It”? Choose one and explain why.
+        personal: Who would disagree?
   - round: 3
     title: This or that + preference frames
     minutes: 10
@@ -212,31 +212,31 @@ Warm-up: What makes you feel good at work or study?
 
 Say it: I feel good when… / I would like…
 
-1. **Main:** In “What Makes Work Worth It”, do “motivation” and “reward” belong in the same category? Use the definitions (“The reason you want to do something.” / “Something good you get for effort.”) to explain your answer.
-   **Personal:** Which of the two would you use first in “host a work podcast”?
-2. **Main:** Put “manager” and “meaningful” into one sentence about “What matters more: a good salary or meaningful work”. Then say which word does more work.
-   **Personal:** Which word is easier to pronounce: “manager” or “meaningful”?
-3. **Main:** Explain “stressful” without saying the word. Your partner guesses. Then do the same with “feedback”.
-   **Personal:** Which definition was harder to explain: “stressful” or “feedback”? Why?
-4. **Main:** The examples are “I want a secure job.” for “secure” and “I am proud of my team.” for “proud”. Which one sounds more like real speech? Replace “boring” with “team” in one of them and say what changes.
-   **Personal:** What picture or memory helps you remember “secure”?
-5. **Main:** Choose three words from today that you would need in “Student A hosts a podcast about jobs. Student B talks about what makes work good or bad.”. Say why each one matters.
-   **Personal:** Which word from the ten would you like to use more confidently?
+1. **Main:** Which pair is easier to confuse: “motivation” / “reward” or “manager” / “meaningful”? Use the definitions to explain.
+   **Personal:** Which pair would you use in “host a work podcast”?
+2. **Main:** Use “stressful” and “feedback” in one sentence about “What matters more: a good salary or meaningful work”.
+   **Personal:** Which word was easier to use?
+3. **Main:** Explain “secure” in two simple sentences. Do not say the word. Then do “boring”.
+   **Personal:** Which word was easier to explain?
+4. **Main:** Which example sounds more natural: “I am proud of my team.” for “proud” or “Our team is small.” for “team”? Why?
+   **Personal:** Which example can you use this week?
+5. **Main:** Choose two words for “Student A hosts a podcast about jobs. Student B talks about what makes work good or bad.”. Say why each one matters.
+   **Personal:** Which word will you use first?
 
 ## Round 2 — Discussion + opinion frames (10 min)
 
 Frames: In my opinion… / I think… because… / For me… / I agree because…
 
-1. **Main:** What matters more: a good salary or meaningful work?
-   **Personal:** Which word from today helps you answer: “motivation”, “reward”, or “manager”? Use it in your answer.
-2. **Main:** The model answer is “In my experience, meaningful work matters more because I spend so much time at work.”. Replace one word in it with “meaningful” or “stressful”. Does the meaning change?
-   **Personal:** Which version sounds more like you?
-3. **Main:** Some people say “In my experience, meaningful work matters more because I spend so much time at work.”. Which word from today (“feedback” or “secure”) would you use to challenge or support that view?
-   **Personal:** What would change your mind?
-4. **Main:** Tell a short story about “What Makes Work Worth It” using “boring”, “proud”, and “team”. It can be real or invented.
-   **Personal:** Which word was hardest to fit into the story?
-5. **Main:** Which of the ten words is the most controversial in a discussion about “What Makes Work Worth It”? Choose one and explain why.
-   **Personal:** Who would disagree with you?
+1. **Main:** What matters more: a good salary or meaningful work? Use “motivation” and “reward” in your answer.
+   **Personal:** Which word helped you answer?
+2. **Main:** The model answer is “In my experience, meaningful work matters more because I spend so much time at work.”. Replace one word with “manager”. Does the meaning change?
+   **Personal:** Which version sounds better?
+3. **Main:** Some people say “In my experience, meaningful work matters more because I spend so much time at work.”. Use “meaningful” or “stressful” to agree or disagree.
+   **Personal:** What is your reason?
+4. **Main:** Tell a short story about “What Makes Work Worth It” using “feedback”, “secure”, and “boring”.
+   **Personal:** Which word was hardest to use?
+5. **Main:** Which of the ten words is most useful in “What Makes Work Worth It”? Choose one and explain why.
+   **Personal:** Who would disagree?
 
 Model: In my experience, meaningful work matters more because I spend so much time at work.
 

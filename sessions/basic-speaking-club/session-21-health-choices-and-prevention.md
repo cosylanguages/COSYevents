@@ -90,32 +90,32 @@ rounds:
     goal: Recognise and say ten core words.
     frame: I sleep eight hours. / I drink water every day.
     items:
-      - main: In “Health Choices & Prevention”, do “sleep” and “water” belong in the same category? Use the definitions (“Rest with your eyes closed at night.” / “A clear drink.”) to explain your answer.
-        personal: Which of the two would you use first in “at the pharmacy”?
-      - main: Put “fruit” and “vegetables” into one sentence about “What is good for your health? Why”. Then say which word does more work.
-        personal: 'Which word is easier to pronounce: “fruit” or “vegetables”?'
-      - main: Explain “walk” without saying the word. Your partner guesses. Then do the same with “doctor”.
-        personal: 'Which definition was harder to explain: “walk” or “doctor”? Why?'
-      - main: The examples are “I take medicine at night.” for “medicine” and “I rest after work.” for “rest”. Which one sounds more like real speech? Replace “tired” with “every day” in one of them and say what changes.
-        personal: What picture or memory helps you remember “medicine”?
-      - main: Choose three words from today that you would need in “Student A is the pharmacist. Student B has a headache.”. Say why each one matters.
-        personal: Which word from the ten would you like to use more confidently?
+      - main: Say “sleep”. Say “water”. Which one do you like more?
+        personal: Why?
+      - main: Use “fruit” in one short sentence. Then use “vegetables” in one short sentence.
+        personal: Which sentence was easier?
+      - main: Explain “walk” with three words. Your partner guesses the word. Then do “doctor”.
+        personal: Which word was harder to guess?
+      - main: 'Read: “I take medicine at night.”. Which word is it: “medicine” or “rest”?'
+        personal: Which word is in “I rest after work.”?
+      - main: Choose “tired” or “every day” for “at the pharmacy”. Say it in a short sentence.
+        personal: Which word will you use today?
   - round: 2
     title: Discussion + opinion chunks
     minutes: 10
     goal: Give one opinion.
     frame: I think… / For me… / It is good. / It is bad.
     items:
-      - main: What is good for your health? Why?
-        personal: 'Which word from today helps you answer: “sleep”, “water”, or “fruit”? Use it in your answer.'
-      - main: The model answer is “I think walking is good because it is free and easy.”. Replace one word in it with “vegetables” or “walk”. Does the meaning change?
-        personal: Which version sounds more like you?
-      - main: Some people say “I think walking is good because it is free and easy.”. Which word from today (“doctor” or “medicine”) would you use to challenge or support that view?
-        personal: What would change your mind?
-      - main: Tell a short story about “Health Choices & Prevention” using “tired”, “rest”, and “every day”. It can be real or invented.
-        personal: Which word was hardest to fit into the story?
-      - main: Which of the ten words is the most controversial in a discussion about “Health Choices & Prevention”? Choose one and explain why.
-        personal: Who would disagree with you?
+      - main: What is good for your health? Why? Use one word from today. Then say which word.
+        personal: Why did you choose it?
+      - main: Read the model answer aloud. Then change one word.
+        personal: Which word did you change?
+      - main: Do you agree with the model answer? Say yes or no. Then say why.
+        personal: Which word helped you say why?
+      - main: Tell a short story about “Health Choices & Prevention”. Use “tired” and “rest”.
+        personal: Was your story real or invented?
+      - main: 'Which word is most important for “Health Choices & Prevention”: “every day” or “sleep”? Say why.'
+        personal: Which word will you use again?
   - round: 3
     title: This or that + preference chunks
     minutes: 8
@@ -212,31 +212,31 @@ Warm-up: Point to your body: head, stomach, throat. Say the words with your part
 
 Say it: I sleep eight hours. / I drink water every day.
 
-1. **Main:** In “Health Choices & Prevention”, do “sleep” and “water” belong in the same category? Use the definitions (“Rest with your eyes closed at night.” / “A clear drink.”) to explain your answer.
-   **Personal:** Which of the two would you use first in “at the pharmacy”?
-2. **Main:** Put “fruit” and “vegetables” into one sentence about “What is good for your health? Why”. Then say which word does more work.
-   **Personal:** Which word is easier to pronounce: “fruit” or “vegetables”?
-3. **Main:** Explain “walk” without saying the word. Your partner guesses. Then do the same with “doctor”.
-   **Personal:** Which definition was harder to explain: “walk” or “doctor”? Why?
-4. **Main:** The examples are “I take medicine at night.” for “medicine” and “I rest after work.” for “rest”. Which one sounds more like real speech? Replace “tired” with “every day” in one of them and say what changes.
-   **Personal:** What picture or memory helps you remember “medicine”?
-5. **Main:** Choose three words from today that you would need in “Student A is the pharmacist. Student B has a headache.”. Say why each one matters.
-   **Personal:** Which word from the ten would you like to use more confidently?
+1. **Main:** Say “sleep”. Say “water”. Which one do you like more?
+   **Personal:** Why?
+2. **Main:** Use “fruit” in one short sentence. Then use “vegetables” in one short sentence.
+   **Personal:** Which sentence was easier?
+3. **Main:** Explain “walk” with three words. Your partner guesses the word. Then do “doctor”.
+   **Personal:** Which word was harder to guess?
+4. **Main:** Read: “I take medicine at night.”. Which word is it: “medicine” or “rest”?
+   **Personal:** Which word is in “I rest after work.”?
+5. **Main:** Choose “tired” or “every day” for “at the pharmacy”. Say it in a short sentence.
+   **Personal:** Which word will you use today?
 
 ## Round 2 — Discussion + opinion chunks (10 min)
 
 Frames: I think… / For me… / It is good. / It is bad.
 
-1. **Main:** What is good for your health? Why?
-   **Personal:** Which word from today helps you answer: “sleep”, “water”, or “fruit”? Use it in your answer.
-2. **Main:** The model answer is “I think walking is good because it is free and easy.”. Replace one word in it with “vegetables” or “walk”. Does the meaning change?
-   **Personal:** Which version sounds more like you?
-3. **Main:** Some people say “I think walking is good because it is free and easy.”. Which word from today (“doctor” or “medicine”) would you use to challenge or support that view?
-   **Personal:** What would change your mind?
-4. **Main:** Tell a short story about “Health Choices & Prevention” using “tired”, “rest”, and “every day”. It can be real or invented.
-   **Personal:** Which word was hardest to fit into the story?
-5. **Main:** Which of the ten words is the most controversial in a discussion about “Health Choices & Prevention”? Choose one and explain why.
-   **Personal:** Who would disagree with you?
+1. **Main:** What is good for your health? Why? Use one word from today. Then say which word.
+   **Personal:** Why did you choose it?
+2. **Main:** Read the model answer aloud. Then change one word.
+   **Personal:** Which word did you change?
+3. **Main:** Do you agree with the model answer? Say yes or no. Then say why.
+   **Personal:** Which word helped you say why?
+4. **Main:** Tell a short story about “Health Choices & Prevention”. Use “tired” and “rest”.
+   **Personal:** Was your story real or invented?
+5. **Main:** Which word is most important for “Health Choices & Prevention”: “every day” or “sleep”? Say why.
+   **Personal:** Which word will you use again?
 
 Model: I think walking is good because it is free and easy.
 

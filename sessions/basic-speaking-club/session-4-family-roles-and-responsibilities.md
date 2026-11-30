@@ -90,32 +90,32 @@ rounds:
     goal: Recognise and say ten core words.
     frame: This is my sister. / She lives in my city.
     items:
-      - main: In “Family Roles & Responsibilities”, do “mother” and “father” belong in the same category? Use the definitions (“The woman in your family with children.” / “The man in your family with children.”) to explain your answer.
-        personal: Which of the two would you use first in “ask about a family”?
-      - main: Put “sister” and “brother” into one sentence about “Who cooks in your home”. Then say which word does more work.
-        personal: 'Which word is easier to pronounce: “sister” or “brother”?'
-      - main: Explain “child” without saying the word. Your partner guesses. Then do the same with “cook”.
-        personal: 'Which definition was harder to explain: “child” or “cook”? Why?'
-      - main: The examples are “I clean on Saturday.” for “clean” and “We visit my mother on Sunday.” for “visit”. Which one sounds more like real speech? Replace “help” with “home” in one of them and say what changes.
-        personal: What picture or memory helps you remember “clean”?
-      - main: Choose three words from today that you would need in “Two friends talk about their families. Ask, answer, then swap.”. Say why each one matters.
-        personal: Which word from the ten would you like to use more confidently?
+      - main: Say “mother”. Say “father”. Which one do you like more?
+        personal: Why?
+      - main: Use “sister” in one short sentence. Then use “brother” in one short sentence.
+        personal: Which sentence was easier?
+      - main: Explain “child” with three words. Your partner guesses the word. Then do “cook”.
+        personal: Which word was harder to guess?
+      - main: 'Read: “I clean on Saturday.”. Which word is it: “clean” or “visit”?'
+        personal: Which word is in “We visit my mother on Sunday.”?
+      - main: Choose “help” or “home” for “ask about a family”. Say it in a short sentence.
+        personal: Which word will you use today?
   - round: 2
     title: Discussion + opinion chunks
     minutes: 10
     goal: Give one opinion.
     frame: I think… / For me… / It is good. / It is bad.
     items:
-      - main: Who cooks in your home?
-        personal: 'Which word from today helps you answer: “mother”, “father”, or “sister”? Use it in your answer.'
-      - main: The model answer is “I feel I cook, and my sister cleans.”. Replace one word in it with “brother” or “child”. Does the meaning change?
-        personal: Which version sounds more like you?
-      - main: Some people say “I feel I cook, and my sister cleans.”. Which word from today (“cook” or “clean”) would you use to challenge or support that view?
-        personal: What would change your mind?
-      - main: Tell a short story about “Family Roles & Responsibilities” using “help”, “visit”, and “home”. It can be real or invented.
-        personal: Which word was hardest to fit into the story?
-      - main: Which of the ten words is the most controversial in a discussion about “Family Roles & Responsibilities”? Choose one and explain why.
-        personal: Who would disagree with you?
+      - main: Who cooks in your home? Use one word from today. Then say which word.
+        personal: Why did you choose it?
+      - main: Read the model answer aloud. Then change one word.
+        personal: Which word did you change?
+      - main: Do you agree with the model answer? Say yes or no. Then say why.
+        personal: Which word helped you say why?
+      - main: Tell a short story about “Family Roles & Responsibilities”. Use “help” and “visit”.
+        personal: Was your story real or invented?
+      - main: 'Which word is most important for “Family Roles & Responsibilities”: “home” or “mother”? Say why.'
+        personal: Which word will you use again?
   - round: 3
     title: This or that + preference chunks
     minutes: 8
@@ -212,31 +212,31 @@ Warm-up: Show a photo on your phone. Who is in the photo? Say one word.
 
 Say it: This is my sister. / She lives in my city.
 
-1. **Main:** In “Family Roles & Responsibilities”, do “mother” and “father” belong in the same category? Use the definitions (“The woman in your family with children.” / “The man in your family with children.”) to explain your answer.
-   **Personal:** Which of the two would you use first in “ask about a family”?
-2. **Main:** Put “sister” and “brother” into one sentence about “Who cooks in your home”. Then say which word does more work.
-   **Personal:** Which word is easier to pronounce: “sister” or “brother”?
-3. **Main:** Explain “child” without saying the word. Your partner guesses. Then do the same with “cook”.
-   **Personal:** Which definition was harder to explain: “child” or “cook”? Why?
-4. **Main:** The examples are “I clean on Saturday.” for “clean” and “We visit my mother on Sunday.” for “visit”. Which one sounds more like real speech? Replace “help” with “home” in one of them and say what changes.
-   **Personal:** What picture or memory helps you remember “clean”?
-5. **Main:** Choose three words from today that you would need in “Two friends talk about their families. Ask, answer, then swap.”. Say why each one matters.
-   **Personal:** Which word from the ten would you like to use more confidently?
+1. **Main:** Say “mother”. Say “father”. Which one do you like more?
+   **Personal:** Why?
+2. **Main:** Use “sister” in one short sentence. Then use “brother” in one short sentence.
+   **Personal:** Which sentence was easier?
+3. **Main:** Explain “child” with three words. Your partner guesses the word. Then do “cook”.
+   **Personal:** Which word was harder to guess?
+4. **Main:** Read: “I clean on Saturday.”. Which word is it: “clean” or “visit”?
+   **Personal:** Which word is in “We visit my mother on Sunday.”?
+5. **Main:** Choose “help” or “home” for “ask about a family”. Say it in a short sentence.
+   **Personal:** Which word will you use today?
 
 ## Round 2 — Discussion + opinion chunks (10 min)
 
 Frames: I think… / For me… / It is good. / It is bad.
 
-1. **Main:** Who cooks in your home?
-   **Personal:** Which word from today helps you answer: “mother”, “father”, or “sister”? Use it in your answer.
-2. **Main:** The model answer is “I feel I cook, and my sister cleans.”. Replace one word in it with “brother” or “child”. Does the meaning change?
-   **Personal:** Which version sounds more like you?
-3. **Main:** Some people say “I feel I cook, and my sister cleans.”. Which word from today (“cook” or “clean”) would you use to challenge or support that view?
-   **Personal:** What would change your mind?
-4. **Main:** Tell a short story about “Family Roles & Responsibilities” using “help”, “visit”, and “home”. It can be real or invented.
-   **Personal:** Which word was hardest to fit into the story?
-5. **Main:** Which of the ten words is the most controversial in a discussion about “Family Roles & Responsibilities”? Choose one and explain why.
-   **Personal:** Who would disagree with you?
+1. **Main:** Who cooks in your home? Use one word from today. Then say which word.
+   **Personal:** Why did you choose it?
+2. **Main:** Read the model answer aloud. Then change one word.
+   **Personal:** Which word did you change?
+3. **Main:** Do you agree with the model answer? Say yes or no. Then say why.
+   **Personal:** Which word helped you say why?
+4. **Main:** Tell a short story about “Family Roles & Responsibilities”. Use “help” and “visit”.
+   **Personal:** Was your story real or invented?
+5. **Main:** Which word is most important for “Family Roles & Responsibilities”: “home” or “mother”? Say why.
+   **Personal:** Which word will you use again?
 
 Model: I feel I cook, and my sister cleans.
 

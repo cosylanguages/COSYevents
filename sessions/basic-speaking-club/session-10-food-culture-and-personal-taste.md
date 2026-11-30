@@ -90,32 +90,32 @@ rounds:
     goal: Recognise and say ten core words.
     frame: In my country we eat rice. / It is very good.
     items:
-      - main: In “Food Culture & Personal Taste”, do “rice” and “bread” belong in the same category? Use the definitions (“Small white grains you cook.” / “A food from flour, baked.”) to explain your answer.
-        personal: Which of the two would you use first in “talk about food from your country”?
-      - main: Put “soup” and “salad” into one sentence about “Which food makes you feel good? Why”. Then say which word does more work.
-        personal: 'Which word is easier to pronounce: “soup” or “salad”?'
-      - main: Explain “meat” without saying the word. Your partner guesses. Then do the same with “fish”.
-        personal: 'Which definition was harder to explain: “meat” or “fish”? Why?'
-      - main: The examples are “This cake is too sweet.” for “sweet” and “I cook on Sunday.” for “cook”. Which one sounds more like real speech? Replace “salt” with “taste” in one of them and say what changes.
-        personal: What picture or memory helps you remember “sweet”?
-      - main: Choose three words from today that you would need in “Two people describe one dish from home. Ask, answer, then swap.”. Say why each one matters.
-        personal: Which word from the ten would you like to use more confidently?
+      - main: Say “rice”. Say “bread”. Which one do you like more?
+        personal: Why?
+      - main: Use “soup” in one short sentence. Then use “salad” in one short sentence.
+        personal: Which sentence was easier?
+      - main: Explain “meat” with three words. Your partner guesses the word. Then do “fish”.
+        personal: Which word was harder to guess?
+      - main: 'Read: “This cake is too sweet.”. Which word is it: “sweet” or “cook”?'
+        personal: Which word is in “I cook on Sunday.”?
+      - main: Choose “salt” or “taste” for “talk about food from your country”. Say it in a short sentence.
+        personal: Which word will you use today?
   - round: 2
     title: Discussion + opinion chunks
     minutes: 10
     goal: Give one opinion.
     frame: I think… / For me… / It is good. / It is bad.
     items:
-      - main: Which food makes you feel good? Why?
-        personal: 'Which word from today helps you answer: “rice”, “bread”, or “soup”? Use it in your answer.'
-      - main: The model answer is “Personally, soup is good because it is hot and cheap.”. Replace one word in it with “salad” or “meat”. Does the meaning change?
-        personal: Which version sounds more like you?
-      - main: Some people say “Personally, soup is good because it is hot and cheap.”. Which word from today (“fish” or “sweet”) would you use to challenge or support that view?
-        personal: What would change your mind?
-      - main: Tell a short story about “Food Culture & Personal Taste” using “salt”, “cook”, and “taste”. It can be real or invented.
-        personal: Which word was hardest to fit into the story?
-      - main: Which of the ten words is the most controversial in a discussion about “Food Culture & Personal Taste”? Choose one and explain why.
-        personal: Who would disagree with you?
+      - main: Which food makes you feel good? Why? Use one word from today. Then say which word.
+        personal: Why did you choose it?
+      - main: Read the model answer aloud. Then change one word.
+        personal: Which word did you change?
+      - main: Do you agree with the model answer? Say yes or no. Then say why.
+        personal: Which word helped you say why?
+      - main: Tell a short story about “Food Culture & Personal Taste”. Use “salt” and “cook”.
+        personal: Was your story real or invented?
+      - main: 'Which word is most important for “Food Culture & Personal Taste”: “taste” or “rice”? Say why.'
+        personal: Which word will you use again?
   - round: 3
     title: This or that + preference chunks
     minutes: 8
@@ -212,31 +212,31 @@ Warm-up: Open your phone. Find one food photo. Show it and say the word.
 
 Say it: In my country we eat rice. / It is very good.
 
-1. **Main:** In “Food Culture & Personal Taste”, do “rice” and “bread” belong in the same category? Use the definitions (“Small white grains you cook.” / “A food from flour, baked.”) to explain your answer.
-   **Personal:** Which of the two would you use first in “talk about food from your country”?
-2. **Main:** Put “soup” and “salad” into one sentence about “Which food makes you feel good? Why”. Then say which word does more work.
-   **Personal:** Which word is easier to pronounce: “soup” or “salad”?
-3. **Main:** Explain “meat” without saying the word. Your partner guesses. Then do the same with “fish”.
-   **Personal:** Which definition was harder to explain: “meat” or “fish”? Why?
-4. **Main:** The examples are “This cake is too sweet.” for “sweet” and “I cook on Sunday.” for “cook”. Which one sounds more like real speech? Replace “salt” with “taste” in one of them and say what changes.
-   **Personal:** What picture or memory helps you remember “sweet”?
-5. **Main:** Choose three words from today that you would need in “Two people describe one dish from home. Ask, answer, then swap.”. Say why each one matters.
-   **Personal:** Which word from the ten would you like to use more confidently?
+1. **Main:** Say “rice”. Say “bread”. Which one do you like more?
+   **Personal:** Why?
+2. **Main:** Use “soup” in one short sentence. Then use “salad” in one short sentence.
+   **Personal:** Which sentence was easier?
+3. **Main:** Explain “meat” with three words. Your partner guesses the word. Then do “fish”.
+   **Personal:** Which word was harder to guess?
+4. **Main:** Read: “This cake is too sweet.”. Which word is it: “sweet” or “cook”?
+   **Personal:** Which word is in “I cook on Sunday.”?
+5. **Main:** Choose “salt” or “taste” for “talk about food from your country”. Say it in a short sentence.
+   **Personal:** Which word will you use today?
 
 ## Round 2 — Discussion + opinion chunks (10 min)
 
 Frames: I think… / For me… / It is good. / It is bad.
 
-1. **Main:** Which food makes you feel good? Why?
-   **Personal:** Which word from today helps you answer: “rice”, “bread”, or “soup”? Use it in your answer.
-2. **Main:** The model answer is “Personally, soup is good because it is hot and cheap.”. Replace one word in it with “salad” or “meat”. Does the meaning change?
-   **Personal:** Which version sounds more like you?
-3. **Main:** Some people say “Personally, soup is good because it is hot and cheap.”. Which word from today (“fish” or “sweet”) would you use to challenge or support that view?
-   **Personal:** What would change your mind?
-4. **Main:** Tell a short story about “Food Culture & Personal Taste” using “salt”, “cook”, and “taste”. It can be real or invented.
-   **Personal:** Which word was hardest to fit into the story?
-5. **Main:** Which of the ten words is the most controversial in a discussion about “Food Culture & Personal Taste”? Choose one and explain why.
-   **Personal:** Who would disagree with you?
+1. **Main:** Which food makes you feel good? Why? Use one word from today. Then say which word.
+   **Personal:** Why did you choose it?
+2. **Main:** Read the model answer aloud. Then change one word.
+   **Personal:** Which word did you change?
+3. **Main:** Do you agree with the model answer? Say yes or no. Then say why.
+   **Personal:** Which word helped you say why?
+4. **Main:** Tell a short story about “Food Culture & Personal Taste”. Use “salt” and “cook”.
+   **Personal:** Was your story real or invented?
+5. **Main:** Which word is most important for “Food Culture & Personal Taste”: “taste” or “rice”? Say why.
+   **Personal:** Which word will you use again?
 
 Model: Personally, soup is good because it is hot and cheap.
 

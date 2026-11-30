@@ -90,32 +90,32 @@ rounds:
     goal: Use ten key words in short sentences.
     frame: First I… / After that I…
     items:
-      - main: In “Planning a Busy Week”, do “schedule” and “calendar” belong in the same category? Use the definitions (“A plan of times and activities.” / “A tool that shows days and events.”) to explain your answer.
-        personal: Which of the two would you use first in “plan a busy week”?
-      - main: Put “deadline” and “urgent” into one sentence about “How do you decide what to do first when everything feels urgent”. Then say which word does more work.
-        personal: 'Which word is easier to pronounce: “deadline” or “urgent”?'
-      - main: Explain “task” without saying the word. Your partner guesses. Then do the same with “delay”.
-        personal: 'Which definition was harder to explain: “task” or “delay”? Why?'
-      - main: The examples are “I set a reminder for nine.” for “reminder” and “The meeting started on time.” for “on time”. Which one sounds more like real speech? Replace “priority” with “free time” in one of them and say what changes.
-        personal: What picture or memory helps you remember “reminder”?
-      - main: Choose three words from today that you would need in “Student A has five tasks this week. Student B is a coach. Agree on the order and explain why.”. Say why each one matters.
-        personal: Which word from the ten would you like to use more confidently?
+      - main: 'Which pair is easier to confuse: “schedule” / “calendar” or “deadline” / “urgent”? Use the definitions to explain.'
+        personal: Which pair would you use in “plan a busy week”?
+      - main: Use “task” and “delay” in one sentence about “How do you decide what to do first when everything feels urgent”.
+        personal: Which word was easier to use?
+      - main: Explain “reminder” in two simple sentences. Do not say the word. Then do “priority”.
+        personal: Which word was easier to explain?
+      - main: 'Which example sounds more natural: “The meeting started on time.” for “on time” or “I read in my free time.” for “free time”? Why?'
+        personal: Which example can you use this week?
+      - main: Choose two words for “Student A has five tasks this week. Student B is a coach. Agree on the order and explain why.”. Say why each one matters.
+        personal: Which word will you use first?
   - round: 2
     title: Discussion + opinion frames
     minutes: 10
     goal: Give an opinion with a reason.
     frame: In my opinion… / I think… because… / For me… / I agree because…
     items:
-      - main: How do you decide what to do first when everything feels urgent?
-        personal: 'Which word from today helps you answer: “schedule”, “calendar”, or “deadline”? Use it in your answer.'
-      - main: The model answer is “Personally, I do the shortest urgent task first because it stops the stress.”. Replace one word in it with “urgent” or “task”. Does the meaning change?
-        personal: Which version sounds more like you?
-      - main: Some people say “Personally, I do the shortest urgent task first because it stops the stress.”. Which word from today (“delay” or “reminder”) would you use to challenge or support that view?
-        personal: What would change your mind?
-      - main: Tell a short story about “Planning a Busy Week” using “priority”, “on time”, and “free time”. It can be real or invented.
-        personal: Which word was hardest to fit into the story?
-      - main: Which of the ten words is the most controversial in a discussion about “Planning a Busy Week”? Choose one and explain why.
-        personal: Who would disagree with you?
+      - main: How do you decide what to do first when everything feels urgent? Use “schedule” and “calendar” in your answer.
+        personal: Which word helped you answer?
+      - main: The model answer is “Personally, I do the shortest urgent task first because it stops the stress.”. Replace one word with “deadline”. Does the meaning change?
+        personal: Which version sounds better?
+      - main: Some people say “Personally, I do the shortest urgent task first because it stops the stress.”. Use “urgent” or “task” to agree or disagree.
+        personal: What is your reason?
+      - main: Tell a short story about “Planning a Busy Week” using “delay”, “reminder”, and “priority”.
+        personal: Which word was hardest to use?
+      - main: Which of the ten words is most useful in “Planning a Busy Week”? Choose one and explain why.
+        personal: Who would disagree?
   - round: 3
     title: This or that + preference frames
     minutes: 10
@@ -212,31 +212,31 @@ Warm-up: What is the first thing you do when your day feels too busy?
 
 Say it: First I… / After that I…
 
-1. **Main:** In “Planning a Busy Week”, do “schedule” and “calendar” belong in the same category? Use the definitions (“A plan of times and activities.” / “A tool that shows days and events.”) to explain your answer.
-   **Personal:** Which of the two would you use first in “plan a busy week”?
-2. **Main:** Put “deadline” and “urgent” into one sentence about “How do you decide what to do first when everything feels urgent”. Then say which word does more work.
-   **Personal:** Which word is easier to pronounce: “deadline” or “urgent”?
-3. **Main:** Explain “task” without saying the word. Your partner guesses. Then do the same with “delay”.
-   **Personal:** Which definition was harder to explain: “task” or “delay”? Why?
-4. **Main:** The examples are “I set a reminder for nine.” for “reminder” and “The meeting started on time.” for “on time”. Which one sounds more like real speech? Replace “priority” with “free time” in one of them and say what changes.
-   **Personal:** What picture or memory helps you remember “reminder”?
-5. **Main:** Choose three words from today that you would need in “Student A has five tasks this week. Student B is a coach. Agree on the order and explain why.”. Say why each one matters.
-   **Personal:** Which word from the ten would you like to use more confidently?
+1. **Main:** Which pair is easier to confuse: “schedule” / “calendar” or “deadline” / “urgent”? Use the definitions to explain.
+   **Personal:** Which pair would you use in “plan a busy week”?
+2. **Main:** Use “task” and “delay” in one sentence about “How do you decide what to do first when everything feels urgent”.
+   **Personal:** Which word was easier to use?
+3. **Main:** Explain “reminder” in two simple sentences. Do not say the word. Then do “priority”.
+   **Personal:** Which word was easier to explain?
+4. **Main:** Which example sounds more natural: “The meeting started on time.” for “on time” or “I read in my free time.” for “free time”? Why?
+   **Personal:** Which example can you use this week?
+5. **Main:** Choose two words for “Student A has five tasks this week. Student B is a coach. Agree on the order and explain why.”. Say why each one matters.
+   **Personal:** Which word will you use first?
 
 ## Round 2 — Discussion + opinion frames (10 min)
 
 Frames: In my opinion… / I think… because… / For me… / I agree because…
 
-1. **Main:** How do you decide what to do first when everything feels urgent?
-   **Personal:** Which word from today helps you answer: “schedule”, “calendar”, or “deadline”? Use it in your answer.
-2. **Main:** The model answer is “Personally, I do the shortest urgent task first because it stops the stress.”. Replace one word in it with “urgent” or “task”. Does the meaning change?
-   **Personal:** Which version sounds more like you?
-3. **Main:** Some people say “Personally, I do the shortest urgent task first because it stops the stress.”. Which word from today (“delay” or “reminder”) would you use to challenge or support that view?
-   **Personal:** What would change your mind?
-4. **Main:** Tell a short story about “Planning a Busy Week” using “priority”, “on time”, and “free time”. It can be real or invented.
-   **Personal:** Which word was hardest to fit into the story?
-5. **Main:** Which of the ten words is the most controversial in a discussion about “Planning a Busy Week”? Choose one and explain why.
-   **Personal:** Who would disagree with you?
+1. **Main:** How do you decide what to do first when everything feels urgent? Use “schedule” and “calendar” in your answer.
+   **Personal:** Which word helped you answer?
+2. **Main:** The model answer is “Personally, I do the shortest urgent task first because it stops the stress.”. Replace one word with “deadline”. Does the meaning change?
+   **Personal:** Which version sounds better?
+3. **Main:** Some people say “Personally, I do the shortest urgent task first because it stops the stress.”. Use “urgent” or “task” to agree or disagree.
+   **Personal:** What is your reason?
+4. **Main:** Tell a short story about “Planning a Busy Week” using “delay”, “reminder”, and “priority”.
+   **Personal:** Which word was hardest to use?
+5. **Main:** Which of the ten words is most useful in “Planning a Busy Week”? Choose one and explain why.
+   **Personal:** Who would disagree?
 
 Model: Personally, I do the shortest urgent task first because it stops the stress.
 

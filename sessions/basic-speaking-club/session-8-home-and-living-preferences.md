@@ -90,32 +90,32 @@ rounds:
     goal: Recognise and say ten core words.
     frame: There is a kitchen. / My flat is small.
     items:
-      - main: In “Home & Living Preferences”, do “flat” and “house” belong in the same category? Use the definitions (“A home on one floor of a building.” / “A home with its own door to the street.”) to explain your answer.
-        personal: Which of the two would you use first in “call about a flat”?
-      - main: Put “room” and “kitchen” into one sentence about “What do you like about your home? What would you change”. Then say which word does more work.
-        personal: 'Which word is easier to pronounce: “room” or “kitchen”?'
-      - main: Explain “bathroom” without saying the word. Your partner guesses. Then do the same with “window”.
-        personal: 'Which definition was harder to explain: “bathroom” or “window”? Why?'
-      - main: The examples are “We have a small garden.” for “garden” and “My neighbour is friendly.” for “neighbour”. Which one sounds more like real speech? Replace “street” with “keys” in one of them and say what changes.
-        personal: What picture or memory helps you remember “garden”?
-      - main: Choose three words from today that you would need in “Student A has a flat to rent. Student B calls and asks three questions.”. Say why each one matters.
-        personal: Which word from the ten would you like to use more confidently?
+      - main: Say “flat”. Say “house”. Which one do you like more?
+        personal: Why?
+      - main: Use “room” in one short sentence. Then use “kitchen” in one short sentence.
+        personal: Which sentence was easier?
+      - main: Explain “bathroom” with three words. Your partner guesses the word. Then do “window”.
+        personal: Which word was harder to guess?
+      - main: 'Read: “We have a small garden.”. Which word is it: “garden” or “neighbour”?'
+        personal: Which word is in “My neighbour is friendly.”?
+      - main: Choose “street” or “keys” for “call about a flat”. Say it in a short sentence.
+        personal: Which word will you use today?
   - round: 2
     title: Discussion + opinion chunks
     minutes: 10
     goal: Give one opinion.
     frame: I think… / For me… / It is good. / It is bad.
     items:
-      - main: What do you like about your home? What would you change?
-        personal: 'Which word from today helps you answer: “flat”, “house”, or “room”? Use it in your answer.'
-      - main: The model answer is “I think I like my home because it is quiet and near the bus.”. Replace one word in it with “kitchen” or “bathroom”. Does the meaning change?
-        personal: Which version sounds more like you?
-      - main: Some people say “I think I like my home because it is quiet and near the bus.”. Which word from today (“window” or “garden”) would you use to challenge or support that view?
-        personal: What would change your mind?
-      - main: Tell a short story about “Home & Living Preferences” using “street”, “neighbour”, and “keys”. It can be real or invented.
-        personal: Which word was hardest to fit into the story?
-      - main: Which of the ten words is the most controversial in a discussion about “Home & Living Preferences”? Choose one and explain why.
-        personal: Who would disagree with you?
+      - main: What do you like about your home? What would you change? Use one word from today. Then say which word.
+        personal: Why did you choose it?
+      - main: Read the model answer aloud. Then change one word.
+        personal: Which word did you change?
+      - main: Do you agree with the model answer? Say yes or no. Then say why.
+        personal: Which word helped you say why?
+      - main: Tell a short story about “Home & Living Preferences”. Use “street” and “neighbour”.
+        personal: Was your story real or invented?
+      - main: 'Which word is most important for “Home & Living Preferences”: “keys” or “flat”? Say why.'
+        personal: Which word will you use again?
   - round: 3
     title: This or that + preference chunks
     minutes: 8
@@ -212,31 +212,31 @@ Warm-up: Point to three things in this room. Name them.
 
 Say it: There is a kitchen. / My flat is small.
 
-1. **Main:** In “Home & Living Preferences”, do “flat” and “house” belong in the same category? Use the definitions (“A home on one floor of a building.” / “A home with its own door to the street.”) to explain your answer.
-   **Personal:** Which of the two would you use first in “call about a flat”?
-2. **Main:** Put “room” and “kitchen” into one sentence about “What do you like about your home? What would you change”. Then say which word does more work.
-   **Personal:** Which word is easier to pronounce: “room” or “kitchen”?
-3. **Main:** Explain “bathroom” without saying the word. Your partner guesses. Then do the same with “window”.
-   **Personal:** Which definition was harder to explain: “bathroom” or “window”? Why?
-4. **Main:** The examples are “We have a small garden.” for “garden” and “My neighbour is friendly.” for “neighbour”. Which one sounds more like real speech? Replace “street” with “keys” in one of them and say what changes.
-   **Personal:** What picture or memory helps you remember “garden”?
-5. **Main:** Choose three words from today that you would need in “Student A has a flat to rent. Student B calls and asks three questions.”. Say why each one matters.
-   **Personal:** Which word from the ten would you like to use more confidently?
+1. **Main:** Say “flat”. Say “house”. Which one do you like more?
+   **Personal:** Why?
+2. **Main:** Use “room” in one short sentence. Then use “kitchen” in one short sentence.
+   **Personal:** Which sentence was easier?
+3. **Main:** Explain “bathroom” with three words. Your partner guesses the word. Then do “window”.
+   **Personal:** Which word was harder to guess?
+4. **Main:** Read: “We have a small garden.”. Which word is it: “garden” or “neighbour”?
+   **Personal:** Which word is in “My neighbour is friendly.”?
+5. **Main:** Choose “street” or “keys” for “call about a flat”. Say it in a short sentence.
+   **Personal:** Which word will you use today?
 
 ## Round 2 — Discussion + opinion chunks (10 min)
 
 Frames: I think… / For me… / It is good. / It is bad.
 
-1. **Main:** What do you like about your home? What would you change?
-   **Personal:** Which word from today helps you answer: “flat”, “house”, or “room”? Use it in your answer.
-2. **Main:** The model answer is “I think I like my home because it is quiet and near the bus.”. Replace one word in it with “kitchen” or “bathroom”. Does the meaning change?
-   **Personal:** Which version sounds more like you?
-3. **Main:** Some people say “I think I like my home because it is quiet and near the bus.”. Which word from today (“window” or “garden”) would you use to challenge or support that view?
-   **Personal:** What would change your mind?
-4. **Main:** Tell a short story about “Home & Living Preferences” using “street”, “neighbour”, and “keys”. It can be real or invented.
-   **Personal:** Which word was hardest to fit into the story?
-5. **Main:** Which of the ten words is the most controversial in a discussion about “Home & Living Preferences”? Choose one and explain why.
-   **Personal:** Who would disagree with you?
+1. **Main:** What do you like about your home? What would you change? Use one word from today. Then say which word.
+   **Personal:** Why did you choose it?
+2. **Main:** Read the model answer aloud. Then change one word.
+   **Personal:** Which word did you change?
+3. **Main:** Do you agree with the model answer? Say yes or no. Then say why.
+   **Personal:** Which word helped you say why?
+4. **Main:** Tell a short story about “Home & Living Preferences”. Use “street” and “neighbour”.
+   **Personal:** Was your story real or invented?
+5. **Main:** Which word is most important for “Home & Living Preferences”: “keys” or “flat”? Say why.
+   **Personal:** Which word will you use again?
 
 Model: I think I like my home because it is quiet and near the bus.
 

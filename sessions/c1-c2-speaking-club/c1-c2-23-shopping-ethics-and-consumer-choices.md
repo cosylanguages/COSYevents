@@ -90,32 +90,32 @@ rounds:
     goal: Use ten nuanced items with precision.
     frame: It could be contended that…
     items:
-      - main: In “Ethical Consumption, Externalities & Collective Action”, do “supply chain” and “greenwashing” belong in the same category? Use the definitions (“The steps to make and deliver a product.” / “Marketing that seems greener.”) to explain your answer.
-        personal: Which of the two would you use first in “cross-examine a brand”?
-      - main: Put “circular economy” and “fair wage” into one sentence about “When does ethical consumption become politics rather than lifestyle”. Then say which word does more work.
-        personal: 'Which word is easier to pronounce: “circular economy” or “fair wage”?'
-      - main: Explain “carbon footprint” without saying the word. Your partner guesses. Then do the same with “durability”.
-        personal: 'Which definition was harder to explain: “carbon footprint” or “durability”? Why?'
-      - main: The examples are “Consumer power is limited.” for “consumer power” and “Transparency is hard to verify.” for “transparency”. Which one sounds more like real speech? Replace “boycott” with “externalities” in one of them and say what changes.
-        personal: What picture or memory helps you remember “consumer power”?
-      - main: Choose three words from today that you would need in “Student A is a brand executive. Student B is a consumer rights lawyer. Cross-examine the sustainability claims.”. Say why each one matters.
-        personal: Which word from the ten would you like to use more confidently?
+      - main: Which of “supply chain” and “greenwashing” is more ideologically loaded in “Ethical Consumption, Externalities & Collective Action”? Use the definitions to justify your choice.
+        personal: Which term would you avoid in a formal policy text, and why?
+      - main: Put “circular economy” and “fair wage” into a sentence that could appear in a policy debate about “When does ethical consumption become politics rather than lifestyle”. Which word carries more rhetorical weight?
+        personal: What would an opponent say about your sentence?
+      - main: Define “carbon footprint” without using its root or synonyms. Your partner guesses. Then do the same with “durability”.
+        personal: Which definition was more precise?
+      - main: The examples are “Consumer power is limited.” for “consumer power” and “Transparency is hard to verify.” for “transparency”. Which register do they belong to, and how would you rewrite one for a formal audience?
+        personal: Which example would persuade a sceptical reader?
+      - main: Choose “boycott” or “externalities” as the most persuasive word for “Student A is a brand executive. Student B is a consumer rights lawyer. Cross-examine the sustainability claims.”. Justify your choice.
+        personal: Which word would you cut first?
   - round: 2
     title: Debate + rhetorical frames
     minutes: 12
     goal: Build a structured argument.
     frame: It is worth considering… / One could argue… / The way I see it… / That may be true up to a point, but…
     items:
-      - main: When does ethical consumption become politics rather than lifestyle?
-        personal: 'Which word from today helps you answer: “supply chain”, “greenwashing”, or “circular economy”? Use it in your answer.'
-      - main: The model answer is “The stronger argument is that ethical consumption becomes political only when it is collective; otherwise it is a lifestyle.”. Replace one word in it with “fair wage” or “carbon footprint”. Does the meaning change?
-        personal: Which version sounds more like you?
-      - main: Some people say “The stronger argument is that ethical consumption becomes political only when it is collective; otherwise it is a lifestyle.”. Which word from today (“durability” or “consumer power”) would you use to challenge or support that view?
-        personal: What would change your mind?
-      - main: Tell a short story about “Ethical Consumption, Externalities & Collective Action” using “boycott”, “transparency”, and “externalities”. It can be real or invented.
-        personal: Which word was hardest to fit into the story?
-      - main: Which of the ten words is the most controversial in a discussion about “Ethical Consumption, Externalities & Collective Action”? Choose one and explain why.
-        personal: Who would disagree with you?
+      - main: When does ethical consumption become politics rather than lifestyle? Take a position and use “supply chain” and “greenwashing” to defend it.
+        personal: What is the strongest counter-argument?
+      - main: The model answer is “The stronger argument is that ethical consumption becomes political only when it is collective; otherwise it is a lifestyle.”. Rewrite it for a sceptical academic audience, keeping “circular economy”.
+        personal: 'What did you change: lexis, grammar, or tone?'
+      - main: Some people say “The stronger argument is that ethical consumption becomes political only when it is collective; otherwise it is a lifestyle.”. Use “fair wage” or “carbon footprint” to challenge the claim, then qualify your challenge.
+        personal: What evidence would you need?
+      - main: Tell a short case study about “Ethical Consumption, Externalities & Collective Action” using “durability”, “consumer power”, and “boycott”. End with a policy implication.
+        personal: Who would benefit from your proposal?
+      - main: Which of the ten words is most contested in “Ethical Consumption, Externalities & Collective Action”? Choose one and explain the disagreement.
+        personal: Which stakeholder would disagree most?
   - round: 3
     title: Position choice + concession
     minutes: 10
@@ -214,33 +214,33 @@ Say it: It could be contended that…
 
 Synonyms / antonyms: help = facilitate ≠ obstruct · think = contend ≠ dismiss · need = necessitate ≠ forgo · get = acquire ≠ forfeit · use = utilise ≠ squander · show = illustrate ≠ conceal
 
-1. **Main:** In “Ethical Consumption, Externalities & Collective Action”, do “supply chain” and “greenwashing” belong in the same category? Use the definitions (“The steps to make and deliver a product.” / “Marketing that seems greener.”) to explain your answer.
-   **Personal:** Which of the two would you use first in “cross-examine a brand”?
-2. **Main:** Put “circular economy” and “fair wage” into one sentence about “When does ethical consumption become politics rather than lifestyle”. Then say which word does more work.
-   **Personal:** Which word is easier to pronounce: “circular economy” or “fair wage”?
-3. **Main:** Explain “carbon footprint” without saying the word. Your partner guesses. Then do the same with “durability”.
-   **Personal:** Which definition was harder to explain: “carbon footprint” or “durability”? Why?
-4. **Main:** The examples are “Consumer power is limited.” for “consumer power” and “Transparency is hard to verify.” for “transparency”. Which one sounds more like real speech? Replace “boycott” with “externalities” in one of them and say what changes.
-   **Personal:** What picture or memory helps you remember “consumer power”?
-5. **Main:** Choose three words from today that you would need in “Student A is a brand executive. Student B is a consumer rights lawyer. Cross-examine the sustainability claims.”. Say why each one matters.
-   **Personal:** Which word from the ten would you like to use more confidently?
+1. **Main:** Which of “supply chain” and “greenwashing” is more ideologically loaded in “Ethical Consumption, Externalities & Collective Action”? Use the definitions to justify your choice.
+   **Personal:** Which term would you avoid in a formal policy text, and why?
+2. **Main:** Put “circular economy” and “fair wage” into a sentence that could appear in a policy debate about “When does ethical consumption become politics rather than lifestyle”. Which word carries more rhetorical weight?
+   **Personal:** What would an opponent say about your sentence?
+3. **Main:** Define “carbon footprint” without using its root or synonyms. Your partner guesses. Then do the same with “durability”.
+   **Personal:** Which definition was more precise?
+4. **Main:** The examples are “Consumer power is limited.” for “consumer power” and “Transparency is hard to verify.” for “transparency”. Which register do they belong to, and how would you rewrite one for a formal audience?
+   **Personal:** Which example would persuade a sceptical reader?
+5. **Main:** Choose “boycott” or “externalities” as the most persuasive word for “Student A is a brand executive. Student B is a consumer rights lawyer. Cross-examine the sustainability claims.”. Justify your choice.
+   **Personal:** Which word would you cut first?
 
 ## Round 2 — Debate + rhetorical frames (12 min)
 
 Frames: It is worth considering… / One could argue… / The way I see it… / That may be true up to a point, but…
 
-Synonyms / antonyms: help = facilitate ≠ obstruct · think = contend ≠ dismiss · need = necessitate ≠ forgo · get = acquire ≠ forfeit · use = utilise ≠ squander · show = illustrate ≠ conceal
+Synonyms / antonyms: need = necessitate ≠ forgo · use = utilise ≠ squander · choose = opt for ≠ repudiate · say = assert ≠ suppress · change = transform ≠ perpetuate
 
-1. **Main:** When does ethical consumption become politics rather than lifestyle?
-   **Personal:** Which word from today helps you answer: “supply chain”, “greenwashing”, or “circular economy”? Use it in your answer.
-2. **Main:** The model answer is “The stronger argument is that ethical consumption becomes political only when it is collective; otherwise it is a lifestyle.”. Replace one word in it with “fair wage” or “carbon footprint”. Does the meaning change?
-   **Personal:** Which version sounds more like you?
-3. **Main:** Some people say “The stronger argument is that ethical consumption becomes political only when it is collective; otherwise it is a lifestyle.”. Which word from today (“durability” or “consumer power”) would you use to challenge or support that view?
-   **Personal:** What would change your mind?
-4. **Main:** Tell a short story about “Ethical Consumption, Externalities & Collective Action” using “boycott”, “transparency”, and “externalities”. It can be real or invented.
-   **Personal:** Which word was hardest to fit into the story?
-5. **Main:** Which of the ten words is the most controversial in a discussion about “Ethical Consumption, Externalities & Collective Action”? Choose one and explain why.
-   **Personal:** Who would disagree with you?
+1. **Main:** When does ethical consumption become politics rather than lifestyle? Take a position and use “supply chain” and “greenwashing” to defend it.
+   **Personal:** What is the strongest counter-argument?
+2. **Main:** The model answer is “The stronger argument is that ethical consumption becomes political only when it is collective; otherwise it is a lifestyle.”. Rewrite it for a sceptical academic audience, keeping “circular economy”.
+   **Personal:** What did you change: lexis, grammar, or tone?
+3. **Main:** Some people say “The stronger argument is that ethical consumption becomes political only when it is collective; otherwise it is a lifestyle.”. Use “fair wage” or “carbon footprint” to challenge the claim, then qualify your challenge.
+   **Personal:** What evidence would you need?
+4. **Main:** Tell a short case study about “Ethical Consumption, Externalities & Collective Action” using “durability”, “consumer power”, and “boycott”. End with a policy implication.
+   **Personal:** Who would benefit from your proposal?
+5. **Main:** Which of the ten words is most contested in “Ethical Consumption, Externalities & Collective Action”? Choose one and explain the disagreement.
+   **Personal:** Which stakeholder would disagree most?
 
 Model: The stronger argument is that ethical consumption becomes political only when it is collective; otherwise it is a lifestyle.
 

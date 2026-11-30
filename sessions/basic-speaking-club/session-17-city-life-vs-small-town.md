@@ -90,32 +90,32 @@ rounds:
     goal: Recognise and say ten core words.
     frame: There is a park near my home.
     items:
-      - main: In “City Life vs Small Town”, do “city” and “town” belong in the same category? Use the definitions (“A big town with many people.” / “A place smaller than a city.”) to explain your answer.
-        personal: Which of the two would you use first in “ask for directions”?
-      - main: Put “village” and “park” into one sentence about “What is good or bad about city life for you”. Then say which word does more work.
-        personal: 'Which word is easier to pronounce: “village” or “park”?'
-      - main: Explain “shop” without saying the word. Your partner guesses. Then do the same with “noisy”.
-        personal: 'Which definition was harder to explain: “shop” or “noisy”? Why?'
-      - main: The examples are “My town is quiet.” for “quiet” and “I walk to the shop.” for “walk”. Which one sounds more like real speech? Replace “people” with “live” in one of them and say what changes.
-        personal: What picture or memory helps you remember “quiet”?
-      - main: Choose three words from today that you would need in “Student B is new in the city. Student A lives here. B wants the park.”. Say why each one matters.
-        personal: Which word from the ten would you like to use more confidently?
+      - main: Say “city”. Say “town”. Which one do you like more?
+        personal: Why?
+      - main: Use “village” in one short sentence. Then use “park” in one short sentence.
+        personal: Which sentence was easier?
+      - main: Explain “shop” with three words. Your partner guesses the word. Then do “noisy”.
+        personal: Which word was harder to guess?
+      - main: 'Read: “My town is quiet.”. Which word is it: “quiet” or “walk”?'
+        personal: Which word is in “I walk to the shop.”?
+      - main: Choose “people” or “live” for “ask for directions”. Say it in a short sentence.
+        personal: Which word will you use today?
   - round: 2
     title: Discussion + opinion chunks
     minutes: 10
     goal: Give one opinion.
     frame: I think… / For me… / It is good. / It is bad.
     items:
-      - main: What is good or bad about city life for you?
-        personal: 'Which word from today helps you answer: “city”, “town”, or “village”? Use it in your answer.'
-      - main: The model answer is “Where I live, the city is good because everything is near.”. Replace one word in it with “park” or “shop”. Does the meaning change?
-        personal: Which version sounds more like you?
-      - main: Some people say “Where I live, the city is good because everything is near.”. Which word from today (“noisy” or “quiet”) would you use to challenge or support that view?
-        personal: What would change your mind?
-      - main: Tell a short story about “City Life vs Small Town” using “people”, “walk”, and “live”. It can be real or invented.
-        personal: Which word was hardest to fit into the story?
-      - main: Which of the ten words is the most controversial in a discussion about “City Life vs Small Town”? Choose one and explain why.
-        personal: Who would disagree with you?
+      - main: What is good or bad about city life for you? Use one word from today. Then say which word.
+        personal: Why did you choose it?
+      - main: Read the model answer aloud. Then change one word.
+        personal: Which word did you change?
+      - main: Do you agree with the model answer? Say yes or no. Then say why.
+        personal: Which word helped you say why?
+      - main: Tell a short story about “City Life vs Small Town”. Use “people” and “walk”.
+        personal: Was your story real or invented?
+      - main: 'Which word is most important for “City Life vs Small Town”: “live” or “city”? Say why.'
+        personal: Which word will you use again?
   - round: 3
     title: This or that + preference chunks
     minutes: 8
@@ -212,31 +212,31 @@ Warm-up: Name one place near your home: a park, a shop, a café.
 
 Say it: There is a park near my home.
 
-1. **Main:** In “City Life vs Small Town”, do “city” and “town” belong in the same category? Use the definitions (“A big town with many people.” / “A place smaller than a city.”) to explain your answer.
-   **Personal:** Which of the two would you use first in “ask for directions”?
-2. **Main:** Put “village” and “park” into one sentence about “What is good or bad about city life for you”. Then say which word does more work.
-   **Personal:** Which word is easier to pronounce: “village” or “park”?
-3. **Main:** Explain “shop” without saying the word. Your partner guesses. Then do the same with “noisy”.
-   **Personal:** Which definition was harder to explain: “shop” or “noisy”? Why?
-4. **Main:** The examples are “My town is quiet.” for “quiet” and “I walk to the shop.” for “walk”. Which one sounds more like real speech? Replace “people” with “live” in one of them and say what changes.
-   **Personal:** What picture or memory helps you remember “quiet”?
-5. **Main:** Choose three words from today that you would need in “Student B is new in the city. Student A lives here. B wants the park.”. Say why each one matters.
-   **Personal:** Which word from the ten would you like to use more confidently?
+1. **Main:** Say “city”. Say “town”. Which one do you like more?
+   **Personal:** Why?
+2. **Main:** Use “village” in one short sentence. Then use “park” in one short sentence.
+   **Personal:** Which sentence was easier?
+3. **Main:** Explain “shop” with three words. Your partner guesses the word. Then do “noisy”.
+   **Personal:** Which word was harder to guess?
+4. **Main:** Read: “My town is quiet.”. Which word is it: “quiet” or “walk”?
+   **Personal:** Which word is in “I walk to the shop.”?
+5. **Main:** Choose “people” or “live” for “ask for directions”. Say it in a short sentence.
+   **Personal:** Which word will you use today?
 
 ## Round 2 — Discussion + opinion chunks (10 min)
 
 Frames: I think… / For me… / It is good. / It is bad.
 
-1. **Main:** What is good or bad about city life for you?
-   **Personal:** Which word from today helps you answer: “city”, “town”, or “village”? Use it in your answer.
-2. **Main:** The model answer is “Where I live, the city is good because everything is near.”. Replace one word in it with “park” or “shop”. Does the meaning change?
-   **Personal:** Which version sounds more like you?
-3. **Main:** Some people say “Where I live, the city is good because everything is near.”. Which word from today (“noisy” or “quiet”) would you use to challenge or support that view?
-   **Personal:** What would change your mind?
-4. **Main:** Tell a short story about “City Life vs Small Town” using “people”, “walk”, and “live”. It can be real or invented.
-   **Personal:** Which word was hardest to fit into the story?
-5. **Main:** Which of the ten words is the most controversial in a discussion about “City Life vs Small Town”? Choose one and explain why.
-   **Personal:** Who would disagree with you?
+1. **Main:** What is good or bad about city life for you? Use one word from today. Then say which word.
+   **Personal:** Why did you choose it?
+2. **Main:** Read the model answer aloud. Then change one word.
+   **Personal:** Which word did you change?
+3. **Main:** Do you agree with the model answer? Say yes or no. Then say why.
+   **Personal:** Which word helped you say why?
+4. **Main:** Tell a short story about “City Life vs Small Town”. Use “people” and “walk”.
+   **Personal:** Was your story real or invented?
+5. **Main:** Which word is most important for “City Life vs Small Town”: “live” or “city”? Say why.
+   **Personal:** Which word will you use again?
 
 Model: Where I live, the city is good because everything is near.
 

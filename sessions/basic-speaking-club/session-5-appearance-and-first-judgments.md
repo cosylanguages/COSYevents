@@ -90,32 +90,32 @@ rounds:
     goal: Recognise and say ten core words.
     frame: She has long hair. / He is tall.
     items:
-      - main: In “Appearance & First Judgments”, do “hair” and “eyes” belong in the same category? Use the definitions (“What grows on your head.” / “You see with them.”) to explain your answer.
-        personal: Which of the two would you use first in “at the optician”?
-      - main: Put “tall” and “short” into one sentence about “How do you feel about your photo? Why”. Then say which word does more work.
-        personal: 'Which word is easier to pronounce: “tall” or “short”?'
-      - main: Explain “young” without saying the word. Your partner guesses. Then do the same with “old”.
-        personal: 'Which definition was harder to explain: “young” or “old”? Why?'
-      - main: The examples are “She has a nice smile.” for “smile” and “His clothes are black.” for “clothes”. Which one sounds more like real speech? Replace “glasses” with “beard” in one of them and say what changes.
-        personal: What picture or memory helps you remember “smile”?
-      - main: Choose three words from today that you would need in “Student A works in an optician's shop. Student B wants new glasses.”. Say why each one matters.
-        personal: Which word from the ten would you like to use more confidently?
+      - main: Say “hair”. Say “eyes”. Which one do you like more?
+        personal: Why?
+      - main: Use “tall” in one short sentence. Then use “short” in one short sentence.
+        personal: Which sentence was easier?
+      - main: Explain “young” with three words. Your partner guesses the word. Then do “old”.
+        personal: Which word was harder to guess?
+      - main: 'Read: “She has a nice smile.”. Which word is it: “smile” or “clothes”?'
+        personal: Which word is in “His clothes are black.”?
+      - main: Choose “glasses” or “beard” for “at the optician”. Say it in a short sentence.
+        personal: Which word will you use today?
   - round: 2
     title: Discussion + opinion chunks
     minutes: 10
     goal: Give one opinion.
     frame: I think… / For me… / It is good. / It is bad.
     items:
-      - main: How do you feel about your photo? Why?
-        personal: 'Which word from today helps you answer: “hair”, “eyes”, or “tall”? Use it in your answer.'
-      - main: The model answer is “I would say I don't like my photo because my eyes are closed.”. Replace one word in it with “short” or “young”. Does the meaning change?
-        personal: Which version sounds more like you?
-      - main: Some people say “I would say I don't like my photo because my eyes are closed.”. Which word from today (“old” or “smile”) would you use to challenge or support that view?
-        personal: What would change your mind?
-      - main: Tell a short story about “Appearance & First Judgments” using “glasses”, “clothes”, and “beard”. It can be real or invented.
-        personal: Which word was hardest to fit into the story?
-      - main: Which of the ten words is the most controversial in a discussion about “Appearance & First Judgments”? Choose one and explain why.
-        personal: Who would disagree with you?
+      - main: How do you feel about your photo? Why? Use one word from today. Then say which word.
+        personal: Why did you choose it?
+      - main: Read the model answer aloud. Then change one word.
+        personal: Which word did you change?
+      - main: Do you agree with the model answer? Say yes or no. Then say why.
+        personal: Which word helped you say why?
+      - main: Tell a short story about “Appearance & First Judgments”. Use “glasses” and “clothes”.
+        personal: Was your story real or invented?
+      - main: 'Which word is most important for “Appearance & First Judgments”: “beard” or “hair”? Say why.'
+        personal: Which word will you use again?
   - round: 3
     title: This or that + preference chunks
     minutes: 8
@@ -212,31 +212,31 @@ Warm-up: Look at your partner. Say one true sentence: "You have brown eyes."
 
 Say it: She has long hair. / He is tall.
 
-1. **Main:** In “Appearance & First Judgments”, do “hair” and “eyes” belong in the same category? Use the definitions (“What grows on your head.” / “You see with them.”) to explain your answer.
-   **Personal:** Which of the two would you use first in “at the optician”?
-2. **Main:** Put “tall” and “short” into one sentence about “How do you feel about your photo? Why”. Then say which word does more work.
-   **Personal:** Which word is easier to pronounce: “tall” or “short”?
-3. **Main:** Explain “young” without saying the word. Your partner guesses. Then do the same with “old”.
-   **Personal:** Which definition was harder to explain: “young” or “old”? Why?
-4. **Main:** The examples are “She has a nice smile.” for “smile” and “His clothes are black.” for “clothes”. Which one sounds more like real speech? Replace “glasses” with “beard” in one of them and say what changes.
-   **Personal:** What picture or memory helps you remember “smile”?
-5. **Main:** Choose three words from today that you would need in “Student A works in an optician's shop. Student B wants new glasses.”. Say why each one matters.
-   **Personal:** Which word from the ten would you like to use more confidently?
+1. **Main:** Say “hair”. Say “eyes”. Which one do you like more?
+   **Personal:** Why?
+2. **Main:** Use “tall” in one short sentence. Then use “short” in one short sentence.
+   **Personal:** Which sentence was easier?
+3. **Main:** Explain “young” with three words. Your partner guesses the word. Then do “old”.
+   **Personal:** Which word was harder to guess?
+4. **Main:** Read: “She has a nice smile.”. Which word is it: “smile” or “clothes”?
+   **Personal:** Which word is in “His clothes are black.”?
+5. **Main:** Choose “glasses” or “beard” for “at the optician”. Say it in a short sentence.
+   **Personal:** Which word will you use today?
 
 ## Round 2 — Discussion + opinion chunks (10 min)
 
 Frames: I think… / For me… / It is good. / It is bad.
 
-1. **Main:** How do you feel about your photo? Why?
-   **Personal:** Which word from today helps you answer: “hair”, “eyes”, or “tall”? Use it in your answer.
-2. **Main:** The model answer is “I would say I don't like my photo because my eyes are closed.”. Replace one word in it with “short” or “young”. Does the meaning change?
-   **Personal:** Which version sounds more like you?
-3. **Main:** Some people say “I would say I don't like my photo because my eyes are closed.”. Which word from today (“old” or “smile”) would you use to challenge or support that view?
-   **Personal:** What would change your mind?
-4. **Main:** Tell a short story about “Appearance & First Judgments” using “glasses”, “clothes”, and “beard”. It can be real or invented.
-   **Personal:** Which word was hardest to fit into the story?
-5. **Main:** Which of the ten words is the most controversial in a discussion about “Appearance & First Judgments”? Choose one and explain why.
-   **Personal:** Who would disagree with you?
+1. **Main:** How do you feel about your photo? Why? Use one word from today. Then say which word.
+   **Personal:** Why did you choose it?
+2. **Main:** Read the model answer aloud. Then change one word.
+   **Personal:** Which word did you change?
+3. **Main:** Do you agree with the model answer? Say yes or no. Then say why.
+   **Personal:** Which word helped you say why?
+4. **Main:** Tell a short story about “Appearance & First Judgments”. Use “glasses” and “clothes”.
+   **Personal:** Was your story real or invented?
+5. **Main:** Which word is most important for “Appearance & First Judgments”: “beard” or “hair”? Say why.
+   **Personal:** Which word will you use again?
 
 Model: I would say I don't like my photo because my eyes are closed.
 

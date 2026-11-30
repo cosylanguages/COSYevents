@@ -90,32 +90,32 @@ rounds:
     goal: Use ten key words in short sentences.
     frame: I live in… / It has…
     items:
-      - main: In “Renting, Buying & Feeling at Home”, do “flat” and “rent” belong in the same category? Use the definitions (“A home on one floor.” / “Money paid to live somewhere.”) to explain your answer.
-        personal: Which of the two would you use first in “ask about a flat”?
-      - main: 'Put “landlord” and “neighbourhood” into one sentence about “Which is better where you live: renting or buying? Why”. Then say which word does more work.'
-        personal: 'Which word is easier to pronounce: “landlord” or “neighbourhood”?'
-      - main: Explain “furniture” without saying the word. Your partner guesses. Then do the same with “balcony”.
-        personal: 'Which definition was harder to explain: “furniture” or “balcony”? Why?'
-      - main: The examples are “The living room is cosy.” for “cosy” and “We move next month.” for “move”. Which one sounds more like real speech? Replace “spacious” with “deposit” in one of them and say what changes.
-        personal: What picture or memory helps you remember “cosy”?
-      - main: Choose three words from today that you would need in “Student A is looking for a flat. Student B is the landlord. Ask about rent, furniture and the neighbourhood.”. Say why each one matters.
-        personal: Which word from the ten would you like to use more confidently?
+      - main: 'Which pair is easier to confuse: “flat” / “rent” or “landlord” / “neighbourhood”? Use the definitions to explain.'
+        personal: Which pair would you use in “ask about a flat”?
+      - main: 'Use “furniture” and “balcony” in one sentence about “Which is better where you live: renting or buying? Why”.'
+        personal: Which word was easier to use?
+      - main: Explain “cosy” in two simple sentences. Do not say the word. Then do “spacious”.
+        personal: Which word was easier to explain?
+      - main: 'Which example sounds more natural: “We move next month.” for “move” or “The deposit is one month of rent.” for “deposit”? Why?'
+        personal: Which example can you use this week?
+      - main: Choose two words for “Student A is looking for a flat. Student B is the landlord. Ask about rent, furniture and the neighbourhood.”. Say why each one matters.
+        personal: Which word will you use first?
   - round: 2
     title: Discussion + opinion frames
     minutes: 10
     goal: Give an opinion with a reason.
     frame: In my opinion… / I think… because… / For me… / I agree because…
     items:
-      - main: 'Which is better where you live: renting or buying? Why?'
-        personal: 'Which word from today helps you answer: “flat”, “rent”, or “landlord”? Use it in your answer.'
-      - main: The model answer is “I think renting is better for me because I can move easily for work.”. Replace one word in it with “neighbourhood” or “furniture”. Does the meaning change?
-        personal: Which version sounds more like you?
-      - main: Some people say “I think renting is better for me because I can move easily for work.”. Which word from today (“balcony” or “cosy”) would you use to challenge or support that view?
-        personal: What would change your mind?
-      - main: Tell a short story about “Renting, Buying & Feeling at Home” using “spacious”, “move”, and “deposit”. It can be real or invented.
-        personal: Which word was hardest to fit into the story?
-      - main: Which of the ten words is the most controversial in a discussion about “Renting, Buying & Feeling at Home”? Choose one and explain why.
-        personal: Who would disagree with you?
+      - main: 'Which is better where you live: renting or buying? Why? Use “flat” and “rent” in your answer.'
+        personal: Which word helped you answer?
+      - main: The model answer is “I think renting is better for me because I can move easily for work.”. Replace one word with “landlord”. Does the meaning change?
+        personal: Which version sounds better?
+      - main: Some people say “I think renting is better for me because I can move easily for work.”. Use “neighbourhood” or “furniture” to agree or disagree.
+        personal: What is your reason?
+      - main: Tell a short story about “Renting, Buying & Feeling at Home” using “balcony”, “cosy”, and “spacious”.
+        personal: Which word was hardest to use?
+      - main: Which of the ten words is most useful in “Renting, Buying & Feeling at Home”? Choose one and explain why.
+        personal: Who would disagree?
   - round: 3
     title: This or that + preference frames
     minutes: 10
@@ -212,31 +212,31 @@ Warm-up: Describe your home in three words.
 
 Say it: I live in… / It has…
 
-1. **Main:** In “Renting, Buying & Feeling at Home”, do “flat” and “rent” belong in the same category? Use the definitions (“A home on one floor.” / “Money paid to live somewhere.”) to explain your answer.
-   **Personal:** Which of the two would you use first in “ask about a flat”?
-2. **Main:** Put “landlord” and “neighbourhood” into one sentence about “Which is better where you live: renting or buying? Why”. Then say which word does more work.
-   **Personal:** Which word is easier to pronounce: “landlord” or “neighbourhood”?
-3. **Main:** Explain “furniture” without saying the word. Your partner guesses. Then do the same with “balcony”.
-   **Personal:** Which definition was harder to explain: “furniture” or “balcony”? Why?
-4. **Main:** The examples are “The living room is cosy.” for “cosy” and “We move next month.” for “move”. Which one sounds more like real speech? Replace “spacious” with “deposit” in one of them and say what changes.
-   **Personal:** What picture or memory helps you remember “cosy”?
-5. **Main:** Choose three words from today that you would need in “Student A is looking for a flat. Student B is the landlord. Ask about rent, furniture and the neighbourhood.”. Say why each one matters.
-   **Personal:** Which word from the ten would you like to use more confidently?
+1. **Main:** Which pair is easier to confuse: “flat” / “rent” or “landlord” / “neighbourhood”? Use the definitions to explain.
+   **Personal:** Which pair would you use in “ask about a flat”?
+2. **Main:** Use “furniture” and “balcony” in one sentence about “Which is better where you live: renting or buying? Why”.
+   **Personal:** Which word was easier to use?
+3. **Main:** Explain “cosy” in two simple sentences. Do not say the word. Then do “spacious”.
+   **Personal:** Which word was easier to explain?
+4. **Main:** Which example sounds more natural: “We move next month.” for “move” or “The deposit is one month of rent.” for “deposit”? Why?
+   **Personal:** Which example can you use this week?
+5. **Main:** Choose two words for “Student A is looking for a flat. Student B is the landlord. Ask about rent, furniture and the neighbourhood.”. Say why each one matters.
+   **Personal:** Which word will you use first?
 
 ## Round 2 — Discussion + opinion frames (10 min)
 
 Frames: In my opinion… / I think… because… / For me… / I agree because…
 
-1. **Main:** Which is better where you live: renting or buying? Why?
-   **Personal:** Which word from today helps you answer: “flat”, “rent”, or “landlord”? Use it in your answer.
-2. **Main:** The model answer is “I think renting is better for me because I can move easily for work.”. Replace one word in it with “neighbourhood” or “furniture”. Does the meaning change?
-   **Personal:** Which version sounds more like you?
-3. **Main:** Some people say “I think renting is better for me because I can move easily for work.”. Which word from today (“balcony” or “cosy”) would you use to challenge or support that view?
-   **Personal:** What would change your mind?
-4. **Main:** Tell a short story about “Renting, Buying & Feeling at Home” using “spacious”, “move”, and “deposit”. It can be real or invented.
-   **Personal:** Which word was hardest to fit into the story?
-5. **Main:** Which of the ten words is the most controversial in a discussion about “Renting, Buying & Feeling at Home”? Choose one and explain why.
-   **Personal:** Who would disagree with you?
+1. **Main:** Which is better where you live: renting or buying? Why? Use “flat” and “rent” in your answer.
+   **Personal:** Which word helped you answer?
+2. **Main:** The model answer is “I think renting is better for me because I can move easily for work.”. Replace one word with “landlord”. Does the meaning change?
+   **Personal:** Which version sounds better?
+3. **Main:** Some people say “I think renting is better for me because I can move easily for work.”. Use “neighbourhood” or “furniture” to agree or disagree.
+   **Personal:** What is your reason?
+4. **Main:** Tell a short story about “Renting, Buying & Feeling at Home” using “balcony”, “cosy”, and “spacious”.
+   **Personal:** Which word was hardest to use?
+5. **Main:** Which of the ten words is most useful in “Renting, Buying & Feeling at Home”? Choose one and explain why.
+   **Personal:** Who would disagree?
 
 Model: I think renting is better for me because I can move easily for work.
 

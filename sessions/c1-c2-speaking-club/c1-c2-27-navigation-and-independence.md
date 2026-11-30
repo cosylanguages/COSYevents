@@ -90,32 +90,32 @@ rounds:
     goal: Use ten nuanced items with precision.
     frame: One could argue that…
     items:
-      - main: In “Wayfinding, Access & the Meaning of Independence”, do “wayfinding” and “autonomy” belong in the same category? Use the definitions (“Finding your way.” / “Independence to act.”) to explain your answer.
-        personal: Which of the two would you use first in “design an accessible route”?
-      - main: Put “spatial literacy” and “GPS dependence” into one sentence about “How does technology both expand and contract our independence”. Then say which word does more work.
-        personal: 'Which word is easier to pronounce: “spatial literacy” or “GPS dependence”?'
-      - main: Explain “landmark” without saying the word. Your partner guesses. Then do the same with “mobility”.
-        personal: 'Which definition was harder to explain: “landmark” or “mobility”? Why?'
-      - main: The examples are “Confidence grows with practice.” for “confidence” and “Exploration requires safety.” for “exploration”. Which one sounds more like real speech? Replace “risk assessment” with “accessibility” in one of them and say what changes.
-        personal: What picture or memory helps you remember “confidence”?
-      - main: Choose three words from today that you would need in “Student A is a city planner. Student B uses a wheelchair. Redesign a route to the station.”. Say why each one matters.
-        personal: Which word from the ten would you like to use more confidently?
+      - main: Which of “wayfinding” and “autonomy” is more ideologically loaded in “Wayfinding, Access & the Meaning of Independence”? Use the definitions to justify your choice.
+        personal: Which term would you avoid in a formal policy text, and why?
+      - main: Put “spatial literacy” and “GPS dependence” into a sentence that could appear in a policy debate about “How does technology both expand and contract our independence”. Which word carries more rhetorical weight?
+        personal: What would an opponent say about your sentence?
+      - main: Define “landmark” without using its root or synonyms. Your partner guesses. Then do the same with “mobility”.
+        personal: Which definition was more precise?
+      - main: The examples are “Confidence grows with practice.” for “confidence” and “Exploration requires safety.” for “exploration”. Which register do they belong to, and how would you rewrite one for a formal audience?
+        personal: Which example would persuade a sceptical reader?
+      - main: Choose “risk assessment” or “accessibility” as the most persuasive word for “Student A is a city planner. Student B uses a wheelchair. Redesign a route to the station.”. Justify your choice.
+        personal: Which word would you cut first?
   - round: 2
     title: Debate + rhetorical frames
     minutes: 12
     goal: Build a structured argument.
     frame: It is worth considering… / One could argue… / The way I see it… / That may be true up to a point, but…
     items:
-      - main: How does technology both expand and contract our independence?
-        personal: 'Which word from today helps you answer: “wayfinding”, “autonomy”, or “spatial literacy”? Use it in your answer.'
-      - main: The model answer is “It seems to me that technology expands reach while contracting competence, so independence depends on how it is used.”. Replace one word in it with “GPS dependence” or “landmark”. Does the meaning change?
-        personal: Which version sounds more like you?
-      - main: Some people say “It seems to me that technology expands reach while contracting competence, so independence depends on how it is used.”. Which word from today (“mobility” or “confidence”) would you use to challenge or support that view?
-        personal: What would change your mind?
-      - main: Tell a short story about “Wayfinding, Access & the Meaning of Independence” using “risk assessment”, “exploration”, and “accessibility”. It can be real or invented.
-        personal: Which word was hardest to fit into the story?
-      - main: Which of the ten words is the most controversial in a discussion about “Wayfinding, Access & the Meaning of Independence”? Choose one and explain why.
-        personal: Who would disagree with you?
+      - main: How does technology both expand and contract our independence? Take a position and use “wayfinding” and “autonomy” to defend it.
+        personal: What is the strongest counter-argument?
+      - main: The model answer is “It seems to me that technology expands reach while contracting competence, so independence depends on how it is used.”. Rewrite it for a sceptical academic audience, keeping “spatial literacy”.
+        personal: 'What did you change: lexis, grammar, or tone?'
+      - main: Some people say “It seems to me that technology expands reach while contracting competence, so independence depends on how it is used.”. Use “GPS dependence” or “landmark” to challenge the claim, then qualify your challenge.
+        personal: What evidence would you need?
+      - main: Tell a short case study about “Wayfinding, Access & the Meaning of Independence” using “mobility”, “confidence”, and “risk assessment”. End with a policy implication.
+        personal: Who would benefit from your proposal?
+      - main: Which of the ten words is most contested in “Wayfinding, Access & the Meaning of Independence”? Choose one and explain the disagreement.
+        personal: Which stakeholder would disagree most?
   - round: 3
     title: Position choice + concession
     minutes: 10
@@ -214,33 +214,33 @@ Say it: One could argue that…
 
 Synonyms / antonyms: help = facilitate ≠ obstruct · think = contend ≠ dismiss · need = necessitate ≠ forgo · get = acquire ≠ forfeit · use = utilise ≠ squander · show = illustrate ≠ conceal
 
-1. **Main:** In “Wayfinding, Access & the Meaning of Independence”, do “wayfinding” and “autonomy” belong in the same category? Use the definitions (“Finding your way.” / “Independence to act.”) to explain your answer.
-   **Personal:** Which of the two would you use first in “design an accessible route”?
-2. **Main:** Put “spatial literacy” and “GPS dependence” into one sentence about “How does technology both expand and contract our independence”. Then say which word does more work.
-   **Personal:** Which word is easier to pronounce: “spatial literacy” or “GPS dependence”?
-3. **Main:** Explain “landmark” without saying the word. Your partner guesses. Then do the same with “mobility”.
-   **Personal:** Which definition was harder to explain: “landmark” or “mobility”? Why?
-4. **Main:** The examples are “Confidence grows with practice.” for “confidence” and “Exploration requires safety.” for “exploration”. Which one sounds more like real speech? Replace “risk assessment” with “accessibility” in one of them and say what changes.
-   **Personal:** What picture or memory helps you remember “confidence”?
-5. **Main:** Choose three words from today that you would need in “Student A is a city planner. Student B uses a wheelchair. Redesign a route to the station.”. Say why each one matters.
-   **Personal:** Which word from the ten would you like to use more confidently?
+1. **Main:** Which of “wayfinding” and “autonomy” is more ideologically loaded in “Wayfinding, Access & the Meaning of Independence”? Use the definitions to justify your choice.
+   **Personal:** Which term would you avoid in a formal policy text, and why?
+2. **Main:** Put “spatial literacy” and “GPS dependence” into a sentence that could appear in a policy debate about “How does technology both expand and contract our independence”. Which word carries more rhetorical weight?
+   **Personal:** What would an opponent say about your sentence?
+3. **Main:** Define “landmark” without using its root or synonyms. Your partner guesses. Then do the same with “mobility”.
+   **Personal:** Which definition was more precise?
+4. **Main:** The examples are “Confidence grows with practice.” for “confidence” and “Exploration requires safety.” for “exploration”. Which register do they belong to, and how would you rewrite one for a formal audience?
+   **Personal:** Which example would persuade a sceptical reader?
+5. **Main:** Choose “risk assessment” or “accessibility” as the most persuasive word for “Student A is a city planner. Student B uses a wheelchair. Redesign a route to the station.”. Justify your choice.
+   **Personal:** Which word would you cut first?
 
 ## Round 2 — Debate + rhetorical frames (12 min)
 
 Frames: It is worth considering… / One could argue… / The way I see it… / That may be true up to a point, but…
 
-Synonyms / antonyms: help = facilitate ≠ obstruct · think = contend ≠ dismiss · need = necessitate ≠ forgo · get = acquire ≠ forfeit · use = utilise ≠ squander · show = illustrate ≠ conceal
+Synonyms / antonyms: need = necessitate ≠ forgo · use = utilise ≠ squander · choose = opt for ≠ repudiate · say = assert ≠ suppress · change = transform ≠ perpetuate
 
-1. **Main:** How does technology both expand and contract our independence?
-   **Personal:** Which word from today helps you answer: “wayfinding”, “autonomy”, or “spatial literacy”? Use it in your answer.
-2. **Main:** The model answer is “It seems to me that technology expands reach while contracting competence, so independence depends on how it is used.”. Replace one word in it with “GPS dependence” or “landmark”. Does the meaning change?
-   **Personal:** Which version sounds more like you?
-3. **Main:** Some people say “It seems to me that technology expands reach while contracting competence, so independence depends on how it is used.”. Which word from today (“mobility” or “confidence”) would you use to challenge or support that view?
-   **Personal:** What would change your mind?
-4. **Main:** Tell a short story about “Wayfinding, Access & the Meaning of Independence” using “risk assessment”, “exploration”, and “accessibility”. It can be real or invented.
-   **Personal:** Which word was hardest to fit into the story?
-5. **Main:** Which of the ten words is the most controversial in a discussion about “Wayfinding, Access & the Meaning of Independence”? Choose one and explain why.
-   **Personal:** Who would disagree with you?
+1. **Main:** How does technology both expand and contract our independence? Take a position and use “wayfinding” and “autonomy” to defend it.
+   **Personal:** What is the strongest counter-argument?
+2. **Main:** The model answer is “It seems to me that technology expands reach while contracting competence, so independence depends on how it is used.”. Rewrite it for a sceptical academic audience, keeping “spatial literacy”.
+   **Personal:** What did you change: lexis, grammar, or tone?
+3. **Main:** Some people say “It seems to me that technology expands reach while contracting competence, so independence depends on how it is used.”. Use “GPS dependence” or “landmark” to challenge the claim, then qualify your challenge.
+   **Personal:** What evidence would you need?
+4. **Main:** Tell a short case study about “Wayfinding, Access & the Meaning of Independence” using “mobility”, “confidence”, and “risk assessment”. End with a policy implication.
+   **Personal:** Who would benefit from your proposal?
+5. **Main:** Which of the ten words is most contested in “Wayfinding, Access & the Meaning of Independence”? Choose one and explain the disagreement.
+   **Personal:** Which stakeholder would disagree most?
 
 Model: It seems to me that technology expands reach while contracting competence, so independence depends on how it is used.
 

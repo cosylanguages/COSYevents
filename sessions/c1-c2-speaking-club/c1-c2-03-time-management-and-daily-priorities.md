@@ -90,32 +90,32 @@ rounds:
     goal: Use ten nuanced items with precision.
     frame: I would argue that… because…
     items:
-      - main: In “Time, Attention & the Politics of Productivity”, do “temporal scarcity” and “cognitive load” belong in the same category? Use the definitions (“The feeling of never having enough time.” / “The mental effort a task requires.”) to explain your answer.
-        personal: Which of the two would you use first in “coach a chronic procrastinator”?
-      - main: Put “deep work” and “opportunity cost” into one sentence about “What if time management is really attention management”. Then say which word does more work.
-        personal: 'Which word is easier to pronounce: “deep work” or “opportunity cost”?'
-      - main: Explain “asynchronous” without saying the word. Your partner guesses. Then do the same with “fragmentation”.
-        personal: 'Which definition was harder to explain: “asynchronous” or “fragmentation”? Why?'
-      - main: The examples are “Urgency bias crowds out important work.” for “urgency bias” and “Deliberate planning beats reaction.” for “deliberate”. Which one sounds more like real speech? Replace “boundary” with “leverage” in one of them and say what changes.
-        personal: What picture or memory helps you remember “urgency bias”?
-      - main: Choose three words from today that you would need in “Student A is a productivity coach. Student B is a chronic procrastinator. Diagnose the pattern and agree on one change.”. Say why each one matters.
-        personal: Which word from the ten would you like to use more confidently?
+      - main: Which of “temporal scarcity” and “cognitive load” is more ideologically loaded in “Time, Attention & the Politics of Productivity”? Use the definitions to justify your choice.
+        personal: Which term would you avoid in a formal policy text, and why?
+      - main: Put “deep work” and “opportunity cost” into a sentence that could appear in a policy debate about “What if time management is really attention management”. Which word carries more rhetorical weight?
+        personal: What would an opponent say about your sentence?
+      - main: Define “asynchronous” without using its root or synonyms. Your partner guesses. Then do the same with “fragmentation”.
+        personal: Which definition was more precise?
+      - main: The examples are “Urgency bias crowds out important work.” for “urgency bias” and “Deliberate planning beats reaction.” for “deliberate”. Which register do they belong to, and how would you rewrite one for a formal audience?
+        personal: Which example would persuade a sceptical reader?
+      - main: Choose “boundary” or “leverage” as the most persuasive word for “Student A is a productivity coach. Student B is a chronic procrastinator. Diagnose the pattern and agree on one change.”. Justify your choice.
+        personal: Which word would you cut first?
   - round: 2
     title: Debate + rhetorical frames
     minutes: 12
     goal: Build a structured argument.
     frame: It is worth considering… / One could argue… / The way I see it… / That may be true up to a point, but…
     items:
-      - main: What if time management is really attention management?
-        personal: 'Which word from today helps you answer: “temporal scarcity”, “cognitive load”, or “deep work”? Use it in your answer.'
-      - main: The model answer is “It seems to me that time is fixed and attention is scarce; managing attention is the real skill.”. Replace one word in it with “opportunity cost” or “asynchronous”. Does the meaning change?
-        personal: Which version sounds more like you?
-      - main: Some people say “It seems to me that time is fixed and attention is scarce; managing attention is the real skill.”. Which word from today (“fragmentation” or “urgency bias”) would you use to challenge or support that view?
-        personal: What would change your mind?
-      - main: Tell a short story about “Time, Attention & the Politics of Productivity” using “boundary”, “deliberate”, and “leverage”. It can be real or invented.
-        personal: Which word was hardest to fit into the story?
-      - main: Which of the ten words is the most controversial in a discussion about “Time, Attention & the Politics of Productivity”? Choose one and explain why.
-        personal: Who would disagree with you?
+      - main: What if time management is really attention management? Take a position and use “temporal scarcity” and “cognitive load” to defend it.
+        personal: What is the strongest counter-argument?
+      - main: The model answer is “It seems to me that time is fixed and attention is scarce; managing attention is the real skill.”. Rewrite it for a sceptical academic audience, keeping “deep work”.
+        personal: 'What did you change: lexis, grammar, or tone?'
+      - main: Some people say “It seems to me that time is fixed and attention is scarce; managing attention is the real skill.”. Use “opportunity cost” or “asynchronous” to challenge the claim, then qualify your challenge.
+        personal: What evidence would you need?
+      - main: Tell a short case study about “Time, Attention & the Politics of Productivity” using “fragmentation”, “urgency bias”, and “boundary”. End with a policy implication.
+        personal: Who would benefit from your proposal?
+      - main: Which of the ten words is most contested in “Time, Attention & the Politics of Productivity”? Choose one and explain the disagreement.
+        personal: Which stakeholder would disagree most?
   - round: 3
     title: Position choice + concession
     minutes: 10
@@ -212,35 +212,35 @@ Warm-up: Is your problem a lack of time or a lack of attention?
 
 Say it: I would argue that… because…
 
-Synonyms / antonyms: need = necessitate ≠ forgo · use = utilise ≠ squander · important = pivotal ≠ inconsequential · choose = opt for ≠ repudiate · say = assert ≠ suppress · change = transform ≠ perpetuate
+Synonyms / antonyms: use = utilise ≠ squander · important = pivotal ≠ inconsequential · choose = opt for ≠ repudiate · say = assert ≠ suppress · change = transform ≠ perpetuate · really = veritably ≠ scarcely
 
-1. **Main:** In “Time, Attention & the Politics of Productivity”, do “temporal scarcity” and “cognitive load” belong in the same category? Use the definitions (“The feeling of never having enough time.” / “The mental effort a task requires.”) to explain your answer.
-   **Personal:** Which of the two would you use first in “coach a chronic procrastinator”?
-2. **Main:** Put “deep work” and “opportunity cost” into one sentence about “What if time management is really attention management”. Then say which word does more work.
-   **Personal:** Which word is easier to pronounce: “deep work” or “opportunity cost”?
-3. **Main:** Explain “asynchronous” without saying the word. Your partner guesses. Then do the same with “fragmentation”.
-   **Personal:** Which definition was harder to explain: “asynchronous” or “fragmentation”? Why?
-4. **Main:** The examples are “Urgency bias crowds out important work.” for “urgency bias” and “Deliberate planning beats reaction.” for “deliberate”. Which one sounds more like real speech? Replace “boundary” with “leverage” in one of them and say what changes.
-   **Personal:** What picture or memory helps you remember “urgency bias”?
-5. **Main:** Choose three words from today that you would need in “Student A is a productivity coach. Student B is a chronic procrastinator. Diagnose the pattern and agree on one change.”. Say why each one matters.
-   **Personal:** Which word from the ten would you like to use more confidently?
+1. **Main:** Which of “temporal scarcity” and “cognitive load” is more ideologically loaded in “Time, Attention & the Politics of Productivity”? Use the definitions to justify your choice.
+   **Personal:** Which term would you avoid in a formal policy text, and why?
+2. **Main:** Put “deep work” and “opportunity cost” into a sentence that could appear in a policy debate about “What if time management is really attention management”. Which word carries more rhetorical weight?
+   **Personal:** What would an opponent say about your sentence?
+3. **Main:** Define “asynchronous” without using its root or synonyms. Your partner guesses. Then do the same with “fragmentation”.
+   **Personal:** Which definition was more precise?
+4. **Main:** The examples are “Urgency bias crowds out important work.” for “urgency bias” and “Deliberate planning beats reaction.” for “deliberate”. Which register do they belong to, and how would you rewrite one for a formal audience?
+   **Personal:** Which example would persuade a sceptical reader?
+5. **Main:** Choose “boundary” or “leverage” as the most persuasive word for “Student A is a productivity coach. Student B is a chronic procrastinator. Diagnose the pattern and agree on one change.”. Justify your choice.
+   **Personal:** Which word would you cut first?
 
 ## Round 2 — Debate + rhetorical frames (12 min)
 
 Frames: It is worth considering… / One could argue… / The way I see it… / That may be true up to a point, but…
 
-Synonyms / antonyms: use = utilise ≠ squander · choose = opt for ≠ repudiate · say = assert ≠ suppress · change = transform ≠ perpetuate · really = veritably ≠ scarcely
+Synonyms / antonyms: need = necessitate ≠ forgo · use = utilise ≠ squander · choose = opt for ≠ repudiate · say = assert ≠ suppress · change = transform ≠ perpetuate · really = veritably ≠ scarcely
 
-1. **Main:** What if time management is really attention management?
-   **Personal:** Which word from today helps you answer: “temporal scarcity”, “cognitive load”, or “deep work”? Use it in your answer.
-2. **Main:** The model answer is “It seems to me that time is fixed and attention is scarce; managing attention is the real skill.”. Replace one word in it with “opportunity cost” or “asynchronous”. Does the meaning change?
-   **Personal:** Which version sounds more like you?
-3. **Main:** Some people say “It seems to me that time is fixed and attention is scarce; managing attention is the real skill.”. Which word from today (“fragmentation” or “urgency bias”) would you use to challenge or support that view?
-   **Personal:** What would change your mind?
-4. **Main:** Tell a short story about “Time, Attention & the Politics of Productivity” using “boundary”, “deliberate”, and “leverage”. It can be real or invented.
-   **Personal:** Which word was hardest to fit into the story?
-5. **Main:** Which of the ten words is the most controversial in a discussion about “Time, Attention & the Politics of Productivity”? Choose one and explain why.
-   **Personal:** Who would disagree with you?
+1. **Main:** What if time management is really attention management? Take a position and use “temporal scarcity” and “cognitive load” to defend it.
+   **Personal:** What is the strongest counter-argument?
+2. **Main:** The model answer is “It seems to me that time is fixed and attention is scarce; managing attention is the real skill.”. Rewrite it for a sceptical academic audience, keeping “deep work”.
+   **Personal:** What did you change: lexis, grammar, or tone?
+3. **Main:** Some people say “It seems to me that time is fixed and attention is scarce; managing attention is the real skill.”. Use “opportunity cost” or “asynchronous” to challenge the claim, then qualify your challenge.
+   **Personal:** What evidence would you need?
+4. **Main:** Tell a short case study about “Time, Attention & the Politics of Productivity” using “fragmentation”, “urgency bias”, and “boundary”. End with a policy implication.
+   **Personal:** Who would benefit from your proposal?
+5. **Main:** Which of the ten words is most contested in “Time, Attention & the Politics of Productivity”? Choose one and explain the disagreement.
+   **Personal:** Which stakeholder would disagree most?
 
 Model: It seems to me that time is fixed and attention is scarce; managing attention is the real skill.
 

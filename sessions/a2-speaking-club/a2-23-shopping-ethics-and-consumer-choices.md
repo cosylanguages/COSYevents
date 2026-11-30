@@ -90,32 +90,32 @@ rounds:
     goal: Use ten key words in short sentences.
     frame: I usually buy… / I would pay more for…
     items:
-      - main: In “Price, Quality & Ethical Shopping”, do “ethical” and “local” belong in the same category? Use the definitions (“Morally right.” / “From the area.”) to explain your answer.
-        personal: Which of the two would you use first in “choose a product”?
-      - main: Put “fair trade” and “packaging” into one sentence about “How much do shoppers really care about ethics”. Then say which word does more work.
-        personal: 'Which word is easier to pronounce: “fair trade” or “packaging”?'
-      - main: Explain “waste” without saying the word. Your partner guesses. Then do the same with “second-hand”.
-        personal: 'Which definition was harder to explain: “waste” or “second-hand”? Why?'
-      - main: The examples are “The quality is excellent.” for “quality” and “I do not follow brands.” for “brand”. Which one sounds more like real speech? Replace “cheap” with “choice” in one of them and say what changes.
-        personal: What picture or memory helps you remember “quality”?
-      - main: Choose three words from today that you would need in “Student A wants to buy a jacket. Student B asks questions about price, quality and ethics.”. Say why each one matters.
-        personal: Which word from the ten would you like to use more confidently?
+      - main: 'Which pair is easier to confuse: “ethical” / “local” or “fair trade” / “packaging”? Use the definitions to explain.'
+        personal: Which pair would you use in “choose a product”?
+      - main: Use “waste” and “second-hand” in one sentence about “How much do shoppers really care about ethics”.
+        personal: Which word was easier to use?
+      - main: Explain “quality” in two simple sentences. Do not say the word. Then do “cheap”.
+        personal: Which word was easier to explain?
+      - main: 'Which example sounds more natural: “I do not follow brands.” for “brand” or “You have a choice.” for “choice”? Why?'
+        personal: Which example can you use this week?
+      - main: Choose two words for “Student A wants to buy a jacket. Student B asks questions about price, quality and ethics.”. Say why each one matters.
+        personal: Which word will you use first?
   - round: 2
     title: Discussion + opinion frames
     minutes: 10
     goal: Give an opinion with a reason.
     frame: In my opinion… / I think… because… / For me… / I agree because…
     items:
-      - main: How much do shoppers really care about ethics?
-        personal: 'Which word from today helps you answer: “ethical”, “local”, or “fair trade”? Use it in your answer.'
-      - main: The model answer is “The way I see it, more shoppers care, but price is still the biggest factor.”. Replace one word in it with “packaging” or “waste”. Does the meaning change?
-        personal: Which version sounds more like you?
-      - main: Some people say “The way I see it, more shoppers care, but price is still the biggest factor.”. Which word from today (“second-hand” or “quality”) would you use to challenge or support that view?
-        personal: What would change your mind?
-      - main: Tell a short story about “Price, Quality & Ethical Shopping” using “cheap”, “brand”, and “choice”. It can be real or invented.
-        personal: Which word was hardest to fit into the story?
-      - main: Which of the ten words is the most controversial in a discussion about “Price, Quality & Ethical Shopping”? Choose one and explain why.
-        personal: Who would disagree with you?
+      - main: How much do shoppers really care about ethics? Use “ethical” and “local” in your answer.
+        personal: Which word helped you answer?
+      - main: The model answer is “The way I see it, more shoppers care, but price is still the biggest factor.”. Replace one word with “fair trade”. Does the meaning change?
+        personal: Which version sounds better?
+      - main: Some people say “The way I see it, more shoppers care, but price is still the biggest factor.”. Use “packaging” or “waste” to agree or disagree.
+        personal: What is your reason?
+      - main: Tell a short story about “Price, Quality & Ethical Shopping” using “second-hand”, “quality”, and “cheap”.
+        personal: Which word was hardest to use?
+      - main: Which of the ten words is most useful in “Price, Quality & Ethical Shopping”? Choose one and explain why.
+        personal: Who would disagree?
   - round: 3
     title: This or that + preference frames
     minutes: 10
@@ -212,31 +212,31 @@ Warm-up: Do you think about where a product comes from before you buy it?
 
 Say it: I usually buy… / I would pay more for…
 
-1. **Main:** In “Price, Quality & Ethical Shopping”, do “ethical” and “local” belong in the same category? Use the definitions (“Morally right.” / “From the area.”) to explain your answer.
-   **Personal:** Which of the two would you use first in “choose a product”?
-2. **Main:** Put “fair trade” and “packaging” into one sentence about “How much do shoppers really care about ethics”. Then say which word does more work.
-   **Personal:** Which word is easier to pronounce: “fair trade” or “packaging”?
-3. **Main:** Explain “waste” without saying the word. Your partner guesses. Then do the same with “second-hand”.
-   **Personal:** Which definition was harder to explain: “waste” or “second-hand”? Why?
-4. **Main:** The examples are “The quality is excellent.” for “quality” and “I do not follow brands.” for “brand”. Which one sounds more like real speech? Replace “cheap” with “choice” in one of them and say what changes.
-   **Personal:** What picture or memory helps you remember “quality”?
-5. **Main:** Choose three words from today that you would need in “Student A wants to buy a jacket. Student B asks questions about price, quality and ethics.”. Say why each one matters.
-   **Personal:** Which word from the ten would you like to use more confidently?
+1. **Main:** Which pair is easier to confuse: “ethical” / “local” or “fair trade” / “packaging”? Use the definitions to explain.
+   **Personal:** Which pair would you use in “choose a product”?
+2. **Main:** Use “waste” and “second-hand” in one sentence about “How much do shoppers really care about ethics”.
+   **Personal:** Which word was easier to use?
+3. **Main:** Explain “quality” in two simple sentences. Do not say the word. Then do “cheap”.
+   **Personal:** Which word was easier to explain?
+4. **Main:** Which example sounds more natural: “I do not follow brands.” for “brand” or “You have a choice.” for “choice”? Why?
+   **Personal:** Which example can you use this week?
+5. **Main:** Choose two words for “Student A wants to buy a jacket. Student B asks questions about price, quality and ethics.”. Say why each one matters.
+   **Personal:** Which word will you use first?
 
 ## Round 2 — Discussion + opinion frames (10 min)
 
 Frames: In my opinion… / I think… because… / For me… / I agree because…
 
-1. **Main:** How much do shoppers really care about ethics?
-   **Personal:** Which word from today helps you answer: “ethical”, “local”, or “fair trade”? Use it in your answer.
-2. **Main:** The model answer is “The way I see it, more shoppers care, but price is still the biggest factor.”. Replace one word in it with “packaging” or “waste”. Does the meaning change?
-   **Personal:** Which version sounds more like you?
-3. **Main:** Some people say “The way I see it, more shoppers care, but price is still the biggest factor.”. Which word from today (“second-hand” or “quality”) would you use to challenge or support that view?
-   **Personal:** What would change your mind?
-4. **Main:** Tell a short story about “Price, Quality & Ethical Shopping” using “cheap”, “brand”, and “choice”. It can be real or invented.
-   **Personal:** Which word was hardest to fit into the story?
-5. **Main:** Which of the ten words is the most controversial in a discussion about “Price, Quality & Ethical Shopping”? Choose one and explain why.
-   **Personal:** Who would disagree with you?
+1. **Main:** How much do shoppers really care about ethics? Use “ethical” and “local” in your answer.
+   **Personal:** Which word helped you answer?
+2. **Main:** The model answer is “The way I see it, more shoppers care, but price is still the biggest factor.”. Replace one word with “fair trade”. Does the meaning change?
+   **Personal:** Which version sounds better?
+3. **Main:** Some people say “The way I see it, more shoppers care, but price is still the biggest factor.”. Use “packaging” or “waste” to agree or disagree.
+   **Personal:** What is your reason?
+4. **Main:** Tell a short story about “Price, Quality & Ethical Shopping” using “second-hand”, “quality”, and “cheap”.
+   **Personal:** Which word was hardest to use?
+5. **Main:** Which of the ten words is most useful in “Price, Quality & Ethical Shopping”? Choose one and explain why.
+   **Personal:** Who would disagree?
 
 Model: The way I see it, more shoppers care, but price is still the biggest factor.
 

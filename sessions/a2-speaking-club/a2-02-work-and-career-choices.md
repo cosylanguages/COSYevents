@@ -90,32 +90,32 @@ rounds:
     goal: Use ten key words in short sentences.
     frame: I work as… / I would like to…
     items:
-      - main: In “Jobs, Hours & Remote Work”, do “shift” and “salary” belong in the same category? Use the definitions (“A period of work time.” / “Money you earn each month.”) to explain your answer.
-        personal: Which of the two would you use first in “interview for a weekend job”?
-      - main: 'Put “office” and “remote” into one sentence about “Which would you choose: a higher salary or more free time? Why”. Then say which word does more work.'
-        personal: 'Which word is easier to pronounce: “office” or “remote”?'
-      - main: Explain “skill” without saying the word. Your partner guesses. Then do the same with “training”.
-        personal: 'Which definition was harder to explain: “skill” or “training”? Why?'
-      - main: The examples are “My interview is on Monday.” for “interview” and “My colleague is helpful.” for “colleague”. Which one sounds more like real speech? Replace “deadline” with “promotion” in one of them and say what changes.
-        personal: What picture or memory helps you remember “interview”?
-      - main: Choose three words from today that you would need in “Student A is a shop manager. Student B wants a weekend job. Ask and answer simple questions.”. Say why each one matters.
-        personal: Which word from the ten would you like to use more confidently?
+      - main: 'Which pair is easier to confuse: “shift” / “salary” or “office” / “remote”? Use the definitions to explain.'
+        personal: Which pair would you use in “interview for a weekend job”?
+      - main: 'Use “skill” and “training” in one sentence about “Which would you choose: a higher salary or more free time? Why”.'
+        personal: Which word was easier to use?
+      - main: Explain “interview” in two simple sentences. Do not say the word. Then do “deadline”.
+        personal: Which word was easier to explain?
+      - main: 'Which example sounds more natural: “My colleague is helpful.” for “colleague” or “She got a promotion.” for “promotion”? Why?'
+        personal: Which example can you use this week?
+      - main: Choose two words for “Student A is a shop manager. Student B wants a weekend job. Ask and answer simple questions.”. Say why each one matters.
+        personal: Which word will you use first?
   - round: 2
     title: Discussion + opinion frames
     minutes: 10
     goal: Give an opinion with a reason.
     frame: In my opinion… / I think… because… / For me… / I agree because…
     items:
-      - main: 'Which would you choose: a higher salary or more free time? Why?'
-        personal: 'Which word from today helps you answer: “shift”, “salary”, or “office”? Use it in your answer.'
-      - main: The model answer is “I think more free time is better because I can rest and learn new skills.”. Replace one word in it with “remote” or “skill”. Does the meaning change?
-        personal: Which version sounds more like you?
-      - main: Some people say “I think more free time is better because I can rest and learn new skills.”. Which word from today (“training” or “interview”) would you use to challenge or support that view?
-        personal: What would change your mind?
-      - main: Tell a short story about “Jobs, Hours & Remote Work” using “deadline”, “colleague”, and “promotion”. It can be real or invented.
-        personal: Which word was hardest to fit into the story?
-      - main: Which of the ten words is the most controversial in a discussion about “Jobs, Hours & Remote Work”? Choose one and explain why.
-        personal: Who would disagree with you?
+      - main: 'Which would you choose: a higher salary or more free time? Why? Use “shift” and “salary” in your answer.'
+        personal: Which word helped you answer?
+      - main: The model answer is “I think more free time is better because I can rest and learn new skills.”. Replace one word with “office”. Does the meaning change?
+        personal: Which version sounds better?
+      - main: Some people say “I think more free time is better because I can rest and learn new skills.”. Use “remote” or “skill” to agree or disagree.
+        personal: What is your reason?
+      - main: Tell a short story about “Jobs, Hours & Remote Work” using “training”, “interview”, and “deadline”.
+        personal: Which word was hardest to use?
+      - main: Which of the ten words is most useful in “Jobs, Hours & Remote Work”? Choose one and explain why.
+        personal: Who would disagree?
   - round: 3
     title: This or that + preference frames
     minutes: 10
@@ -212,31 +212,31 @@ Warm-up: Would you prefer to work from home or in an office? Why?
 
 Say it: I work as… / I would like to…
 
-1. **Main:** In “Jobs, Hours & Remote Work”, do “shift” and “salary” belong in the same category? Use the definitions (“A period of work time.” / “Money you earn each month.”) to explain your answer.
-   **Personal:** Which of the two would you use first in “interview for a weekend job”?
-2. **Main:** Put “office” and “remote” into one sentence about “Which would you choose: a higher salary or more free time? Why”. Then say which word does more work.
-   **Personal:** Which word is easier to pronounce: “office” or “remote”?
-3. **Main:** Explain “skill” without saying the word. Your partner guesses. Then do the same with “training”.
-   **Personal:** Which definition was harder to explain: “skill” or “training”? Why?
-4. **Main:** The examples are “My interview is on Monday.” for “interview” and “My colleague is helpful.” for “colleague”. Which one sounds more like real speech? Replace “deadline” with “promotion” in one of them and say what changes.
-   **Personal:** What picture or memory helps you remember “interview”?
-5. **Main:** Choose three words from today that you would need in “Student A is a shop manager. Student B wants a weekend job. Ask and answer simple questions.”. Say why each one matters.
-   **Personal:** Which word from the ten would you like to use more confidently?
+1. **Main:** Which pair is easier to confuse: “shift” / “salary” or “office” / “remote”? Use the definitions to explain.
+   **Personal:** Which pair would you use in “interview for a weekend job”?
+2. **Main:** Use “skill” and “training” in one sentence about “Which would you choose: a higher salary or more free time? Why”.
+   **Personal:** Which word was easier to use?
+3. **Main:** Explain “interview” in two simple sentences. Do not say the word. Then do “deadline”.
+   **Personal:** Which word was easier to explain?
+4. **Main:** Which example sounds more natural: “My colleague is helpful.” for “colleague” or “She got a promotion.” for “promotion”? Why?
+   **Personal:** Which example can you use this week?
+5. **Main:** Choose two words for “Student A is a shop manager. Student B wants a weekend job. Ask and answer simple questions.”. Say why each one matters.
+   **Personal:** Which word will you use first?
 
 ## Round 2 — Discussion + opinion frames (10 min)
 
 Frames: In my opinion… / I think… because… / For me… / I agree because…
 
-1. **Main:** Which would you choose: a higher salary or more free time? Why?
-   **Personal:** Which word from today helps you answer: “shift”, “salary”, or “office”? Use it in your answer.
-2. **Main:** The model answer is “I think more free time is better because I can rest and learn new skills.”. Replace one word in it with “remote” or “skill”. Does the meaning change?
-   **Personal:** Which version sounds more like you?
-3. **Main:** Some people say “I think more free time is better because I can rest and learn new skills.”. Which word from today (“training” or “interview”) would you use to challenge or support that view?
-   **Personal:** What would change your mind?
-4. **Main:** Tell a short story about “Jobs, Hours & Remote Work” using “deadline”, “colleague”, and “promotion”. It can be real or invented.
-   **Personal:** Which word was hardest to fit into the story?
-5. **Main:** Which of the ten words is the most controversial in a discussion about “Jobs, Hours & Remote Work”? Choose one and explain why.
-   **Personal:** Who would disagree with you?
+1. **Main:** Which would you choose: a higher salary or more free time? Why? Use “shift” and “salary” in your answer.
+   **Personal:** Which word helped you answer?
+2. **Main:** The model answer is “I think more free time is better because I can rest and learn new skills.”. Replace one word with “office”. Does the meaning change?
+   **Personal:** Which version sounds better?
+3. **Main:** Some people say “I think more free time is better because I can rest and learn new skills.”. Use “remote” or “skill” to agree or disagree.
+   **Personal:** What is your reason?
+4. **Main:** Tell a short story about “Jobs, Hours & Remote Work” using “training”, “interview”, and “deadline”.
+   **Personal:** Which word was hardest to use?
+5. **Main:** Which of the ten words is most useful in “Jobs, Hours & Remote Work”? Choose one and explain why.
+   **Personal:** Who would disagree?
 
 Model: I think more free time is better because I can rest and learn new skills.
 

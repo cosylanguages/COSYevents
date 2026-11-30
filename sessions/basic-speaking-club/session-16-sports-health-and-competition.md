@@ -90,32 +90,32 @@ rounds:
     goal: Recognise and say ten core words.
     frame: I play football. / I go swimming.
     items:
-      - main: In “Sports, Health & Competition”, do “run” and “swim” belong in the same category? Use the definitions (“To move fast on your feet.” / “To move in water.”) to explain your answer.
-        personal: Which of the two would you use first in “join a gym”?
-      - main: Put “football” and “gym” into one sentence about “What sport do you enjoy, or why not”. Then say which word does more work.
-        personal: 'Which word is easier to pronounce: “football” or “gym”?'
-      - main: Explain “team” without saying the word. Your partner guesses. Then do the same with “win”.
-        personal: 'Which definition was harder to explain: “team” or “win”? Why?'
-      - main: The examples are “We lose a lot.” for “lose” and “My legs are strong.” for “strong”. Which one sounds more like real speech? Replace “tired” with “match” in one of them and say what changes.
-        personal: What picture or memory helps you remember “lose”?
-      - main: Choose three words from today that you would need in “Student A works at a gym. Student B wants to join.”. Say why each one matters.
-        personal: Which word from the ten would you like to use more confidently?
+      - main: Say “run”. Say “swim”. Which one do you like more?
+        personal: Why?
+      - main: Use “football” in one short sentence. Then use “gym” in one short sentence.
+        personal: Which sentence was easier?
+      - main: Explain “team” with three words. Your partner guesses the word. Then do “win”.
+        personal: Which word was harder to guess?
+      - main: 'Read: “We lose a lot.”. Which word is it: “lose” or “strong”?'
+        personal: Which word is in “My legs are strong.”?
+      - main: Choose “tired” or “match” for “join a gym”. Say it in a short sentence.
+        personal: Which word will you use today?
   - round: 2
     title: Discussion + opinion chunks
     minutes: 10
     goal: Give one opinion.
     frame: I think… / For me… / It is good. / It is bad.
     items:
-      - main: What sport do you enjoy, or why not?
-        personal: 'Which word from today helps you answer: “run”, “swim”, or “football”? Use it in your answer.'
-      - main: The model answer is “I think sport is good because I sleep better after it.”. Replace one word in it with “gym” or “team”. Does the meaning change?
-        personal: Which version sounds more like you?
-      - main: Some people say “I think sport is good because I sleep better after it.”. Which word from today (“win” or “lose”) would you use to challenge or support that view?
-        personal: What would change your mind?
-      - main: Tell a short story about “Sports, Health & Competition” using “tired”, “strong”, and “match”. It can be real or invented.
-        personal: Which word was hardest to fit into the story?
-      - main: Which of the ten words is the most controversial in a discussion about “Sports, Health & Competition”? Choose one and explain why.
-        personal: Who would disagree with you?
+      - main: What sport do you enjoy, or why not? Use one word from today. Then say which word.
+        personal: Why did you choose it?
+      - main: Read the model answer aloud. Then change one word.
+        personal: Which word did you change?
+      - main: Do you agree with the model answer? Say yes or no. Then say why.
+        personal: Which word helped you say why?
+      - main: Tell a short story about “Sports, Health & Competition”. Use “tired” and “strong”.
+        personal: Was your story real or invented?
+      - main: 'Which word is most important for “Sports, Health & Competition”: “match” or “run”? Say why.'
+        personal: Which word will you use again?
   - round: 3
     title: This or that + preference chunks
     minutes: 8
@@ -212,31 +212,31 @@ Warm-up: Mime one sport. Your partner says the word.
 
 Say it: I play football. / I go swimming.
 
-1. **Main:** In “Sports, Health & Competition”, do “run” and “swim” belong in the same category? Use the definitions (“To move fast on your feet.” / “To move in water.”) to explain your answer.
-   **Personal:** Which of the two would you use first in “join a gym”?
-2. **Main:** Put “football” and “gym” into one sentence about “What sport do you enjoy, or why not”. Then say which word does more work.
-   **Personal:** Which word is easier to pronounce: “football” or “gym”?
-3. **Main:** Explain “team” without saying the word. Your partner guesses. Then do the same with “win”.
-   **Personal:** Which definition was harder to explain: “team” or “win”? Why?
-4. **Main:** The examples are “We lose a lot.” for “lose” and “My legs are strong.” for “strong”. Which one sounds more like real speech? Replace “tired” with “match” in one of them and say what changes.
-   **Personal:** What picture or memory helps you remember “lose”?
-5. **Main:** Choose three words from today that you would need in “Student A works at a gym. Student B wants to join.”. Say why each one matters.
-   **Personal:** Which word from the ten would you like to use more confidently?
+1. **Main:** Say “run”. Say “swim”. Which one do you like more?
+   **Personal:** Why?
+2. **Main:** Use “football” in one short sentence. Then use “gym” in one short sentence.
+   **Personal:** Which sentence was easier?
+3. **Main:** Explain “team” with three words. Your partner guesses the word. Then do “win”.
+   **Personal:** Which word was harder to guess?
+4. **Main:** Read: “We lose a lot.”. Which word is it: “lose” or “strong”?
+   **Personal:** Which word is in “My legs are strong.”?
+5. **Main:** Choose “tired” or “match” for “join a gym”. Say it in a short sentence.
+   **Personal:** Which word will you use today?
 
 ## Round 2 — Discussion + opinion chunks (10 min)
 
 Frames: I think… / For me… / It is good. / It is bad.
 
-1. **Main:** What sport do you enjoy, or why not?
-   **Personal:** Which word from today helps you answer: “run”, “swim”, or “football”? Use it in your answer.
-2. **Main:** The model answer is “I think sport is good because I sleep better after it.”. Replace one word in it with “gym” or “team”. Does the meaning change?
-   **Personal:** Which version sounds more like you?
-3. **Main:** Some people say “I think sport is good because I sleep better after it.”. Which word from today (“win” or “lose”) would you use to challenge or support that view?
-   **Personal:** What would change your mind?
-4. **Main:** Tell a short story about “Sports, Health & Competition” using “tired”, “strong”, and “match”. It can be real or invented.
-   **Personal:** Which word was hardest to fit into the story?
-5. **Main:** Which of the ten words is the most controversial in a discussion about “Sports, Health & Competition”? Choose one and explain why.
-   **Personal:** Who would disagree with you?
+1. **Main:** What sport do you enjoy, or why not? Use one word from today. Then say which word.
+   **Personal:** Why did you choose it?
+2. **Main:** Read the model answer aloud. Then change one word.
+   **Personal:** Which word did you change?
+3. **Main:** Do you agree with the model answer? Say yes or no. Then say why.
+   **Personal:** Which word helped you say why?
+4. **Main:** Tell a short story about “Sports, Health & Competition”. Use “tired” and “strong”.
+   **Personal:** Was your story real or invented?
+5. **Main:** Which word is most important for “Sports, Health & Competition”: “match” or “run”? Say why.
+   **Personal:** Which word will you use again?
 
 Model: I think sport is good because I sleep better after it.
 

@@ -90,32 +90,32 @@ rounds:
     goal: Use ten nuanced items with precision.
     frame: I would argue that… because…
     items:
-      - main: In “Food, Identity & the Political Plate”, do “gastronomy” and “terroir” belong in the same category? Use the definitions (“The art and science of food.” / “The place-specific character of food.”) to explain your answer.
-        personal: Which of the two would you use first in “debate a food policy”?
-      - main: Put “food sovereignty” and “ultra-processed” into one sentence about “How is food both a private pleasure and a political act”. Then say which word does more work.
-        personal: 'Which word is easier to pronounce: “food sovereignty” or “ultra-processed”?'
-      - main: Explain “provenance” without saying the word. Your partner guesses. Then do the same with “conviviality”.
-        personal: 'Which definition was harder to explain: “provenance” or “conviviality”? Why?'
-      - main: The examples are “Food shows cultural hybridity.” for “cultural hybridity” and “Indulgence is part of culture.” for “indulgence”. Which one sounds more like real speech? Replace “scarcity” with “sustainability” in one of them and say what changes.
-        personal: What picture or memory helps you remember “cultural hybridity”?
-      - main: Choose three words from today that you would need in “Student A defends cheap ultra-processed food. Student B argues for food sovereignty. Debate with evidence.”. Say why each one matters.
-        personal: Which word from the ten would you like to use more confidently?
+      - main: Which of “gastronomy” and “terroir” is more ideologically loaded in “Food, Identity & the Political Plate”? Use the definitions to justify your choice.
+        personal: Which term would you avoid in a formal policy text, and why?
+      - main: Put “food sovereignty” and “ultra-processed” into a sentence that could appear in a policy debate about “How is food both a private pleasure and a political act”. Which word carries more rhetorical weight?
+        personal: What would an opponent say about your sentence?
+      - main: Define “provenance” without using its root or synonyms. Your partner guesses. Then do the same with “conviviality”.
+        personal: Which definition was more precise?
+      - main: The examples are “Food shows cultural hybridity.” for “cultural hybridity” and “Indulgence is part of culture.” for “indulgence”. Which register do they belong to, and how would you rewrite one for a formal audience?
+        personal: Which example would persuade a sceptical reader?
+      - main: Choose “scarcity” or “sustainability” as the most persuasive word for “Student A defends cheap ultra-processed food. Student B argues for food sovereignty. Debate with evidence.”. Justify your choice.
+        personal: Which word would you cut first?
   - round: 2
     title: Debate + rhetorical frames
     minutes: 12
     goal: Build a structured argument.
     frame: It is worth considering… / One could argue… / The way I see it… / That may be true up to a point, but…
     items:
-      - main: How is food both a private pleasure and a political act?
-        personal: 'Which word from today helps you answer: “gastronomy”, “terroir”, or “food sovereignty”? Use it in your answer.'
-      - main: 'The model answer is “A defensible view is that every meal is both: it expresses taste and it participates in a system of production and power.”. Replace one word in it with “ultra-processed” or “provenance”. Does the meaning change?'
-        personal: Which version sounds more like you?
-      - main: 'Some people say “A defensible view is that every meal is both: it expresses taste and it participates in a system of production and power.”. Which word from today (“conviviality” or “cultural hybridity”) would you use to challenge or support that view?'
-        personal: What would change your mind?
-      - main: Tell a short story about “Food, Identity & the Political Plate” using “scarcity”, “indulgence”, and “sustainability”. It can be real or invented.
-        personal: Which word was hardest to fit into the story?
-      - main: Which of the ten words is the most controversial in a discussion about “Food, Identity & the Political Plate”? Choose one and explain why.
-        personal: Who would disagree with you?
+      - main: How is food both a private pleasure and a political act? Take a position and use “gastronomy” and “terroir” to defend it.
+        personal: What is the strongest counter-argument?
+      - main: 'The model answer is “A defensible view is that every meal is both: it expresses taste and it participates in a system of production and power.”. Rewrite it for a sceptical academic audience, keeping “food sovereignty”.'
+        personal: 'What did you change: lexis, grammar, or tone?'
+      - main: 'Some people say “A defensible view is that every meal is both: it expresses taste and it participates in a system of production and power.”. Use “ultra-processed” or “provenance” to challenge the claim, then qualify your challenge.'
+        personal: What evidence would you need?
+      - main: Tell a short case study about “Food, Identity & the Political Plate” using “conviviality”, “cultural hybridity”, and “scarcity”. End with a policy implication.
+        personal: Who would benefit from your proposal?
+      - main: Which of the ten words is most contested in “Food, Identity & the Political Plate”? Choose one and explain the disagreement.
+        personal: Which stakeholder would disagree most?
   - round: 3
     title: Position choice + concession
     minutes: 10
@@ -214,33 +214,33 @@ Say it: I would argue that… because…
 
 Synonyms / antonyms: help = facilitate ≠ obstruct · think = contend ≠ dismiss · need = necessitate ≠ forgo · get = acquire ≠ forfeit · use = utilise ≠ squander · show = illustrate ≠ conceal
 
-1. **Main:** In “Food, Identity & the Political Plate”, do “gastronomy” and “terroir” belong in the same category? Use the definitions (“The art and science of food.” / “The place-specific character of food.”) to explain your answer.
-   **Personal:** Which of the two would you use first in “debate a food policy”?
-2. **Main:** Put “food sovereignty” and “ultra-processed” into one sentence about “How is food both a private pleasure and a political act”. Then say which word does more work.
-   **Personal:** Which word is easier to pronounce: “food sovereignty” or “ultra-processed”?
-3. **Main:** Explain “provenance” without saying the word. Your partner guesses. Then do the same with “conviviality”.
-   **Personal:** Which definition was harder to explain: “provenance” or “conviviality”? Why?
-4. **Main:** The examples are “Food shows cultural hybridity.” for “cultural hybridity” and “Indulgence is part of culture.” for “indulgence”. Which one sounds more like real speech? Replace “scarcity” with “sustainability” in one of them and say what changes.
-   **Personal:** What picture or memory helps you remember “cultural hybridity”?
-5. **Main:** Choose three words from today that you would need in “Student A defends cheap ultra-processed food. Student B argues for food sovereignty. Debate with evidence.”. Say why each one matters.
-   **Personal:** Which word from the ten would you like to use more confidently?
+1. **Main:** Which of “gastronomy” and “terroir” is more ideologically loaded in “Food, Identity & the Political Plate”? Use the definitions to justify your choice.
+   **Personal:** Which term would you avoid in a formal policy text, and why?
+2. **Main:** Put “food sovereignty” and “ultra-processed” into a sentence that could appear in a policy debate about “How is food both a private pleasure and a political act”. Which word carries more rhetorical weight?
+   **Personal:** What would an opponent say about your sentence?
+3. **Main:** Define “provenance” without using its root or synonyms. Your partner guesses. Then do the same with “conviviality”.
+   **Personal:** Which definition was more precise?
+4. **Main:** The examples are “Food shows cultural hybridity.” for “cultural hybridity” and “Indulgence is part of culture.” for “indulgence”. Which register do they belong to, and how would you rewrite one for a formal audience?
+   **Personal:** Which example would persuade a sceptical reader?
+5. **Main:** Choose “scarcity” or “sustainability” as the most persuasive word for “Student A defends cheap ultra-processed food. Student B argues for food sovereignty. Debate with evidence.”. Justify your choice.
+   **Personal:** Which word would you cut first?
 
 ## Round 2 — Debate + rhetorical frames (12 min)
 
 Frames: It is worth considering… / One could argue… / The way I see it… / That may be true up to a point, but…
 
-Synonyms / antonyms: help = facilitate ≠ obstruct · think = contend ≠ dismiss · need = necessitate ≠ forgo · get = acquire ≠ forfeit · use = utilise ≠ squander · show = illustrate ≠ conceal
+Synonyms / antonyms: need = necessitate ≠ forgo · use = utilise ≠ squander · choose = opt for ≠ repudiate · say = assert ≠ suppress · change = transform ≠ perpetuate
 
-1. **Main:** How is food both a private pleasure and a political act?
-   **Personal:** Which word from today helps you answer: “gastronomy”, “terroir”, or “food sovereignty”? Use it in your answer.
-2. **Main:** The model answer is “A defensible view is that every meal is both: it expresses taste and it participates in a system of production and power.”. Replace one word in it with “ultra-processed” or “provenance”. Does the meaning change?
-   **Personal:** Which version sounds more like you?
-3. **Main:** Some people say “A defensible view is that every meal is both: it expresses taste and it participates in a system of production and power.”. Which word from today (“conviviality” or “cultural hybridity”) would you use to challenge or support that view?
-   **Personal:** What would change your mind?
-4. **Main:** Tell a short story about “Food, Identity & the Political Plate” using “scarcity”, “indulgence”, and “sustainability”. It can be real or invented.
-   **Personal:** Which word was hardest to fit into the story?
-5. **Main:** Which of the ten words is the most controversial in a discussion about “Food, Identity & the Political Plate”? Choose one and explain why.
-   **Personal:** Who would disagree with you?
+1. **Main:** How is food both a private pleasure and a political act? Take a position and use “gastronomy” and “terroir” to defend it.
+   **Personal:** What is the strongest counter-argument?
+2. **Main:** The model answer is “A defensible view is that every meal is both: it expresses taste and it participates in a system of production and power.”. Rewrite it for a sceptical academic audience, keeping “food sovereignty”.
+   **Personal:** What did you change: lexis, grammar, or tone?
+3. **Main:** Some people say “A defensible view is that every meal is both: it expresses taste and it participates in a system of production and power.”. Use “ultra-processed” or “provenance” to challenge the claim, then qualify your challenge.
+   **Personal:** What evidence would you need?
+4. **Main:** Tell a short case study about “Food, Identity & the Political Plate” using “conviviality”, “cultural hybridity”, and “scarcity”. End with a policy implication.
+   **Personal:** Who would benefit from your proposal?
+5. **Main:** Which of the ten words is most contested in “Food, Identity & the Political Plate”? Choose one and explain the disagreement.
+   **Personal:** Which stakeholder would disagree most?
 
 Model: A defensible view is that every meal is both: it expresses taste and it participates in a system of production and power.
 

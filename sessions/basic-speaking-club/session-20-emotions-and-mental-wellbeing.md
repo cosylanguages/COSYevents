@@ -90,32 +90,32 @@ rounds:
     goal: Recognise and say ten core words.
     frame: I am tired today. / I feel good.
     items:
-      - main: In “Emotions & Mental Wellbeing”, do “happy” and “sad” belong in the same category? Use the definitions (“Feeling good.” / “Feeling bad.”) to explain your answer.
-        personal: Which of the two would you use first in “ask a friend how they are”?
-      - main: Put “tired” and “angry” into one sentence about “What do you do when you are stressed”. Then say which word does more work.
-        personal: 'Which word is easier to pronounce: “tired” or “angry”?'
-      - main: Explain “worried” without saying the word. Your partner guesses. Then do the same with “calm”.
-        personal: 'Which definition was harder to explain: “worried” or “calm”? Why?'
-      - main: The examples are “I feel good today.” for “good” and “I talk to my friend.” for “talk”. Which one sounds more like real speech? Replace “bad” with “friend” in one of them and say what changes.
-        personal: What picture or memory helps you remember “good”?
-      - main: Choose three words from today that you would need in “Two friends meet after work. B has a difficult week.”. Say why each one matters.
-        personal: Which word from the ten would you like to use more confidently?
+      - main: Say “happy”. Say “sad”. Which one do you like more?
+        personal: Why?
+      - main: Use “tired” in one short sentence. Then use “angry” in one short sentence.
+        personal: Which sentence was easier?
+      - main: Explain “worried” with three words. Your partner guesses the word. Then do “calm”.
+        personal: Which word was harder to guess?
+      - main: 'Read: “I feel good today.”. Which word is it: “good” or “talk”?'
+        personal: Which word is in “I talk to my friend.”?
+      - main: Choose “bad” or “friend” for “ask a friend how they are”. Say it in a short sentence.
+        personal: Which word will you use today?
   - round: 2
     title: Discussion + opinion chunks
     minutes: 10
     goal: Give one opinion.
     frame: I think… / For me… / It is good. / It is bad.
     items:
-      - main: What do you do when you are stressed?
-        personal: 'Which word from today helps you answer: “happy”, “sad”, or “tired”? Use it in your answer.'
-      - main: The model answer is “I would say I walk when I am stressed because it helps.”. Replace one word in it with “angry” or “worried”. Does the meaning change?
-        personal: Which version sounds more like you?
-      - main: Some people say “I would say I walk when I am stressed because it helps.”. Which word from today (“calm” or “good”) would you use to challenge or support that view?
-        personal: What would change your mind?
-      - main: Tell a short story about “Emotions & Mental Wellbeing” using “bad”, “talk”, and “friend”. It can be real or invented.
-        personal: Which word was hardest to fit into the story?
-      - main: Which of the ten words is the most controversial in a discussion about “Emotions & Mental Wellbeing”? Choose one and explain why.
-        personal: Who would disagree with you?
+      - main: What do you do when you are stressed? Use one word from today. Then say which word.
+        personal: Why did you choose it?
+      - main: Read the model answer aloud. Then change one word.
+        personal: Which word did you change?
+      - main: Do you agree with the model answer? Say yes or no. Then say why.
+        personal: Which word helped you say why?
+      - main: Tell a short story about “Emotions & Mental Wellbeing”. Use “bad” and “talk”.
+        personal: Was your story real or invented?
+      - main: 'Which word is most important for “Emotions & Mental Wellbeing”: “friend” or “happy”? Say why.'
+        personal: Which word will you use again?
   - round: 3
     title: This or that + preference chunks
     minutes: 8
@@ -212,31 +212,31 @@ Warm-up: Show one face: happy, tired or worried. Your partner says the word.
 
 Say it: I am tired today. / I feel good.
 
-1. **Main:** In “Emotions & Mental Wellbeing”, do “happy” and “sad” belong in the same category? Use the definitions (“Feeling good.” / “Feeling bad.”) to explain your answer.
-   **Personal:** Which of the two would you use first in “ask a friend how they are”?
-2. **Main:** Put “tired” and “angry” into one sentence about “What do you do when you are stressed”. Then say which word does more work.
-   **Personal:** Which word is easier to pronounce: “tired” or “angry”?
-3. **Main:** Explain “worried” without saying the word. Your partner guesses. Then do the same with “calm”.
-   **Personal:** Which definition was harder to explain: “worried” or “calm”? Why?
-4. **Main:** The examples are “I feel good today.” for “good” and “I talk to my friend.” for “talk”. Which one sounds more like real speech? Replace “bad” with “friend” in one of them and say what changes.
-   **Personal:** What picture or memory helps you remember “good”?
-5. **Main:** Choose three words from today that you would need in “Two friends meet after work. B has a difficult week.”. Say why each one matters.
-   **Personal:** Which word from the ten would you like to use more confidently?
+1. **Main:** Say “happy”. Say “sad”. Which one do you like more?
+   **Personal:** Why?
+2. **Main:** Use “tired” in one short sentence. Then use “angry” in one short sentence.
+   **Personal:** Which sentence was easier?
+3. **Main:** Explain “worried” with three words. Your partner guesses the word. Then do “calm”.
+   **Personal:** Which word was harder to guess?
+4. **Main:** Read: “I feel good today.”. Which word is it: “good” or “talk”?
+   **Personal:** Which word is in “I talk to my friend.”?
+5. **Main:** Choose “bad” or “friend” for “ask a friend how they are”. Say it in a short sentence.
+   **Personal:** Which word will you use today?
 
 ## Round 2 — Discussion + opinion chunks (10 min)
 
 Frames: I think… / For me… / It is good. / It is bad.
 
-1. **Main:** What do you do when you are stressed?
-   **Personal:** Which word from today helps you answer: “happy”, “sad”, or “tired”? Use it in your answer.
-2. **Main:** The model answer is “I would say I walk when I am stressed because it helps.”. Replace one word in it with “angry” or “worried”. Does the meaning change?
-   **Personal:** Which version sounds more like you?
-3. **Main:** Some people say “I would say I walk when I am stressed because it helps.”. Which word from today (“calm” or “good”) would you use to challenge or support that view?
-   **Personal:** What would change your mind?
-4. **Main:** Tell a short story about “Emotions & Mental Wellbeing” using “bad”, “talk”, and “friend”. It can be real or invented.
-   **Personal:** Which word was hardest to fit into the story?
-5. **Main:** Which of the ten words is the most controversial in a discussion about “Emotions & Mental Wellbeing”? Choose one and explain why.
-   **Personal:** Who would disagree with you?
+1. **Main:** What do you do when you are stressed? Use one word from today. Then say which word.
+   **Personal:** Why did you choose it?
+2. **Main:** Read the model answer aloud. Then change one word.
+   **Personal:** Which word did you change?
+3. **Main:** Do you agree with the model answer? Say yes or no. Then say why.
+   **Personal:** Which word helped you say why?
+4. **Main:** Tell a short story about “Emotions & Mental Wellbeing”. Use “bad” and “talk”.
+   **Personal:** Was your story real or invented?
+5. **Main:** Which word is most important for “Emotions & Mental Wellbeing”: “friend” or “happy”? Say why.
+   **Personal:** Which word will you use again?
 
 Model: I would say I walk when I am stressed because it helps.
 

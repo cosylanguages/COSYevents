@@ -90,32 +90,32 @@ rounds:
     goal: Use ten nuanced items with precision.
     frame: One could argue that…
     items:
-      - main: In “Time Discipline, Power & Temporal Flexibility”, do “deadline” and “time pressure” belong in the same category? Use the definitions (“The time when work must finish.” / “The feeling of not having enough time.”) to explain your answer.
-        personal: Which of the two would you use first in “mediate a cross-cultural conflict”?
-      - main: Put “procrastination” and “time discipline” into one sentence about “How does punctuality function as a form of power”. Then say which word does more work.
-        personal: 'Which word is easier to pronounce: “procrastination” or “time discipline”?'
-      - main: Explain “temporal flexibility” without saying the word. Your partner guesses. Then do the same with “flexible hours”.
-        personal: 'Which definition was harder to explain: “temporal flexibility” or “flexible hours”? Why?'
-      - main: The examples are “Urgency is often manufactured.” for “urgency” and “Scheduling is a political act.” for “scheduling”. Which one sounds more like real speech? Replace “attention span” with “temporality” in one of them and say what changes.
-        personal: What picture or memory helps you remember “urgency”?
-      - main: Choose three words from today that you would need in “Student A manages a diverse team. Student B raises a conflict about time norms. Mediate and propose a policy.”. Say why each one matters.
-        personal: Which word from the ten would you like to use more confidently?
+      - main: Which of “deadline” and “time pressure” is more ideologically loaded in “Time Discipline, Power & Temporal Flexibility”? Use the definitions to justify your choice.
+        personal: Which term would you avoid in a formal policy text, and why?
+      - main: Put “procrastination” and “time discipline” into a sentence that could appear in a policy debate about “How does punctuality function as a form of power”. Which word carries more rhetorical weight?
+        personal: What would an opponent say about your sentence?
+      - main: Define “temporal flexibility” without using its root or synonyms. Your partner guesses. Then do the same with “flexible hours”.
+        personal: Which definition was more precise?
+      - main: The examples are “Urgency is often manufactured.” for “urgency” and “Scheduling is a political act.” for “scheduling”. Which register do they belong to, and how would you rewrite one for a formal audience?
+        personal: Which example would persuade a sceptical reader?
+      - main: Choose “attention span” or “temporality” as the most persuasive word for “Student A manages a diverse team. Student B raises a conflict about time norms. Mediate and propose a policy.”. Justify your choice.
+        personal: Which word would you cut first?
   - round: 2
     title: Debate + rhetorical frames
     minutes: 12
     goal: Build a structured argument.
     frame: It is worth considering… / One could argue… / The way I see it… / That may be true up to a point, but…
     items:
-      - main: How does punctuality function as a form of power?
-        personal: 'Which word from today helps you answer: “deadline”, “time pressure”, or “procrastination”? Use it in your answer.'
-      - main: The model answer is “A defensible view is that punctuality is presented as neutral, but it encodes particular cultural and economic assumptions.”. Replace one word in it with “time discipline” or “temporal flexibility”. Does the meaning change?
-        personal: Which version sounds more like you?
-      - main: Some people say “A defensible view is that punctuality is presented as neutral, but it encodes particular cultural and economic assumptions.”. Which word from today (“flexible hours” or “urgency”) would you use to challenge or support that view?
-        personal: What would change your mind?
-      - main: Tell a short story about “Time Discipline, Power & Temporal Flexibility” using “attention span”, “scheduling”, and “temporality”. It can be real or invented.
-        personal: Which word was hardest to fit into the story?
-      - main: Which of the ten words is the most controversial in a discussion about “Time Discipline, Power & Temporal Flexibility”? Choose one and explain why.
-        personal: Who would disagree with you?
+      - main: How does punctuality function as a form of power? Take a position and use “deadline” and “time pressure” to defend it.
+        personal: What is the strongest counter-argument?
+      - main: The model answer is “A defensible view is that punctuality is presented as neutral, but it encodes particular cultural and economic assumptions.”. Rewrite it for a sceptical academic audience, keeping “procrastination”.
+        personal: 'What did you change: lexis, grammar, or tone?'
+      - main: Some people say “A defensible view is that punctuality is presented as neutral, but it encodes particular cultural and economic assumptions.”. Use “time discipline” or “temporal flexibility” to challenge the claim, then qualify your challenge.
+        personal: What evidence would you need?
+      - main: Tell a short case study about “Time Discipline, Power & Temporal Flexibility” using “flexible hours”, “urgency”, and “attention span”. End with a policy implication.
+        personal: Who would benefit from your proposal?
+      - main: Which of the ten words is most contested in “Time Discipline, Power & Temporal Flexibility”? Choose one and explain the disagreement.
+        personal: Which stakeholder would disagree most?
   - round: 3
     title: Position choice + concession
     minutes: 10
@@ -212,35 +212,35 @@ Warm-up: Think of someone who is always late. What do you assume about them?
 
 Say it: One could argue that…
 
-Synonyms / antonyms: need = necessitate ≠ forgo · use = utilise ≠ squander · choose = opt for ≠ repudiate · say = assert ≠ suppress · often = with frequency ≠ infrequently
+Synonyms / antonyms: help = facilitate ≠ obstruct · think = contend ≠ dismiss · need = necessitate ≠ forgo · get = acquire ≠ forfeit · use = utilise ≠ squander · show = illustrate ≠ conceal
 
-1. **Main:** In “Time Discipline, Power & Temporal Flexibility”, do “deadline” and “time pressure” belong in the same category? Use the definitions (“The time when work must finish.” / “The feeling of not having enough time.”) to explain your answer.
-   **Personal:** Which of the two would you use first in “mediate a cross-cultural conflict”?
-2. **Main:** Put “procrastination” and “time discipline” into one sentence about “How does punctuality function as a form of power”. Then say which word does more work.
-   **Personal:** Which word is easier to pronounce: “procrastination” or “time discipline”?
-3. **Main:** Explain “temporal flexibility” without saying the word. Your partner guesses. Then do the same with “flexible hours”.
-   **Personal:** Which definition was harder to explain: “temporal flexibility” or “flexible hours”? Why?
-4. **Main:** The examples are “Urgency is often manufactured.” for “urgency” and “Scheduling is a political act.” for “scheduling”. Which one sounds more like real speech? Replace “attention span” with “temporality” in one of them and say what changes.
-   **Personal:** What picture or memory helps you remember “urgency”?
-5. **Main:** Choose three words from today that you would need in “Student A manages a diverse team. Student B raises a conflict about time norms. Mediate and propose a policy.”. Say why each one matters.
-   **Personal:** Which word from the ten would you like to use more confidently?
+1. **Main:** Which of “deadline” and “time pressure” is more ideologically loaded in “Time Discipline, Power & Temporal Flexibility”? Use the definitions to justify your choice.
+   **Personal:** Which term would you avoid in a formal policy text, and why?
+2. **Main:** Put “procrastination” and “time discipline” into a sentence that could appear in a policy debate about “How does punctuality function as a form of power”. Which word carries more rhetorical weight?
+   **Personal:** What would an opponent say about your sentence?
+3. **Main:** Define “temporal flexibility” without using its root or synonyms. Your partner guesses. Then do the same with “flexible hours”.
+   **Personal:** Which definition was more precise?
+4. **Main:** The examples are “Urgency is often manufactured.” for “urgency” and “Scheduling is a political act.” for “scheduling”. Which register do they belong to, and how would you rewrite one for a formal audience?
+   **Personal:** Which example would persuade a sceptical reader?
+5. **Main:** Choose “attention span” or “temporality” as the most persuasive word for “Student A manages a diverse team. Student B raises a conflict about time norms. Mediate and propose a policy.”. Justify your choice.
+   **Personal:** Which word would you cut first?
 
 ## Round 2 — Debate + rhetorical frames (12 min)
 
 Frames: It is worth considering… / One could argue… / The way I see it… / That may be true up to a point, but…
 
-Synonyms / antonyms: help = facilitate ≠ obstruct · think = contend ≠ dismiss · need = necessitate ≠ forgo · get = acquire ≠ forfeit · use = utilise ≠ squander · show = illustrate ≠ conceal
+Synonyms / antonyms: need = necessitate ≠ forgo · use = utilise ≠ squander · choose = opt for ≠ repudiate · say = assert ≠ suppress · change = transform ≠ perpetuate
 
-1. **Main:** How does punctuality function as a form of power?
-   **Personal:** Which word from today helps you answer: “deadline”, “time pressure”, or “procrastination”? Use it in your answer.
-2. **Main:** The model answer is “A defensible view is that punctuality is presented as neutral, but it encodes particular cultural and economic assumptions.”. Replace one word in it with “time discipline” or “temporal flexibility”. Does the meaning change?
-   **Personal:** Which version sounds more like you?
-3. **Main:** Some people say “A defensible view is that punctuality is presented as neutral, but it encodes particular cultural and economic assumptions.”. Which word from today (“flexible hours” or “urgency”) would you use to challenge or support that view?
-   **Personal:** What would change your mind?
-4. **Main:** Tell a short story about “Time Discipline, Power & Temporal Flexibility” using “attention span”, “scheduling”, and “temporality”. It can be real or invented.
-   **Personal:** Which word was hardest to fit into the story?
-5. **Main:** Which of the ten words is the most controversial in a discussion about “Time Discipline, Power & Temporal Flexibility”? Choose one and explain why.
-   **Personal:** Who would disagree with you?
+1. **Main:** How does punctuality function as a form of power? Take a position and use “deadline” and “time pressure” to defend it.
+   **Personal:** What is the strongest counter-argument?
+2. **Main:** The model answer is “A defensible view is that punctuality is presented as neutral, but it encodes particular cultural and economic assumptions.”. Rewrite it for a sceptical academic audience, keeping “procrastination”.
+   **Personal:** What did you change: lexis, grammar, or tone?
+3. **Main:** Some people say “A defensible view is that punctuality is presented as neutral, but it encodes particular cultural and economic assumptions.”. Use “time discipline” or “temporal flexibility” to challenge the claim, then qualify your challenge.
+   **Personal:** What evidence would you need?
+4. **Main:** Tell a short case study about “Time Discipline, Power & Temporal Flexibility” using “flexible hours”, “urgency”, and “attention span”. End with a policy implication.
+   **Personal:** Who would benefit from your proposal?
+5. **Main:** Which of the ten words is most contested in “Time Discipline, Power & Temporal Flexibility”? Choose one and explain the disagreement.
+   **Personal:** Which stakeholder would disagree most?
 
 Model: A defensible view is that punctuality is presented as neutral, but it encodes particular cultural and economic assumptions.
 

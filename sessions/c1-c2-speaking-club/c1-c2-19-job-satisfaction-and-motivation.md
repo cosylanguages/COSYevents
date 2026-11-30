@@ -90,32 +90,32 @@ rounds:
     goal: Use ten nuanced items with precision.
     frame: One could argue that…
     items:
-      - main: In “Engagement, Autonomy & the Managerial Ideal”, do “autonomy” and “recognition” belong in the same category? Use the definitions (“Freedom to decide.” / “Being noticed for good work.”) to explain your answer.
-        personal: Which of the two would you use first in “challenge an engagement survey”?
-      - main: Put “purpose” and “micromanagement” into one sentence about “When is engagement a meaningful ideal, and when is it a managerial demand”. Then say which word does more work.
-        personal: 'Which word is easier to pronounce: “purpose” or “micromanagement”?'
-      - main: Explain “career capital” without saying the word. Your partner guesses. Then do the same with “feedback”.
-        personal: 'Which definition was harder to explain: “career capital” or “feedback”? Why?'
-      - main: The examples are “Intrinsic motivation is fragile.” for “intrinsic motivation” and “Quiet quitting is a symptom.” for “quiet quitting”. Which one sounds more like real speech? Replace “work culture” with “engagement” in one of them and say what changes.
-        personal: What picture or memory helps you remember “intrinsic motivation”?
-      - main: Choose three words from today that you would need in “Student A is an HR director. Student B is an employee representative. Debate an engagement survey.”. Say why each one matters.
-        personal: Which word from the ten would you like to use more confidently?
+      - main: Which of “autonomy” and “recognition” is more ideologically loaded in “Engagement, Autonomy & the Managerial Ideal”? Use the definitions to justify your choice.
+        personal: Which term would you avoid in a formal policy text, and why?
+      - main: Put “purpose” and “micromanagement” into a sentence that could appear in a policy debate about “When is engagement a meaningful ideal, and when is it a managerial demand”. Which word carries more rhetorical weight?
+        personal: What would an opponent say about your sentence?
+      - main: Define “career capital” without using its root or synonyms. Your partner guesses. Then do the same with “feedback”.
+        personal: Which definition was more precise?
+      - main: The examples are “Intrinsic motivation is fragile.” for “intrinsic motivation” and “Quiet quitting is a symptom.” for “quiet quitting”. Which register do they belong to, and how would you rewrite one for a formal audience?
+        personal: Which example would persuade a sceptical reader?
+      - main: Choose “work culture” or “engagement” as the most persuasive word for “Student A is an HR director. Student B is an employee representative. Debate an engagement survey.”. Justify your choice.
+        personal: Which word would you cut first?
   - round: 2
     title: Debate + rhetorical frames
     minutes: 12
     goal: Build a structured argument.
     frame: It is worth considering… / One could argue… / The way I see it… / That may be true up to a point, but…
     items:
-      - main: When is engagement a meaningful ideal, and when is it a managerial demand?
-        personal: 'Which word from today helps you answer: “autonomy”, “recognition”, or “purpose”? Use it in your answer.'
-      - main: The model answer is “It could be contended that engagement discourse often shifts responsibility onto workers while leaving structures intact.”. Replace one word in it with “micromanagement” or “career capital”. Does the meaning change?
-        personal: Which version sounds more like you?
-      - main: Some people say “It could be contended that engagement discourse often shifts responsibility onto workers while leaving structures intact.”. Which word from today (“feedback” or “intrinsic motivation”) would you use to challenge or support that view?
-        personal: What would change your mind?
-      - main: Tell a short story about “Engagement, Autonomy & the Managerial Ideal” using “work culture”, “quiet quitting”, and “engagement”. It can be real or invented.
-        personal: Which word was hardest to fit into the story?
-      - main: Which of the ten words is the most controversial in a discussion about “Engagement, Autonomy & the Managerial Ideal”? Choose one and explain why.
-        personal: Who would disagree with you?
+      - main: When is engagement a meaningful ideal, and when is it a managerial demand? Take a position and use “autonomy” and “recognition” to defend it.
+        personal: What is the strongest counter-argument?
+      - main: The model answer is “It could be contended that engagement discourse often shifts responsibility onto workers while leaving structures intact.”. Rewrite it for a sceptical academic audience, keeping “purpose”.
+        personal: 'What did you change: lexis, grammar, or tone?'
+      - main: Some people say “It could be contended that engagement discourse often shifts responsibility onto workers while leaving structures intact.”. Use “micromanagement” or “career capital” to challenge the claim, then qualify your challenge.
+        personal: What evidence would you need?
+      - main: Tell a short case study about “Engagement, Autonomy & the Managerial Ideal” using “feedback”, “intrinsic motivation”, and “work culture”. End with a policy implication.
+        personal: Who would benefit from your proposal?
+      - main: Which of the ten words is most contested in “Engagement, Autonomy & the Managerial Ideal”? Choose one and explain the disagreement.
+        personal: Which stakeholder would disagree most?
   - round: 3
     title: Position choice + concession
     minutes: 10
@@ -214,33 +214,33 @@ Say it: One could argue that…
 
 Synonyms / antonyms: help = facilitate ≠ obstruct · think = contend ≠ dismiss · need = necessitate ≠ forgo · get = acquire ≠ forfeit · use = utilise ≠ squander · show = illustrate ≠ conceal
 
-1. **Main:** In “Engagement, Autonomy & the Managerial Ideal”, do “autonomy” and “recognition” belong in the same category? Use the definitions (“Freedom to decide.” / “Being noticed for good work.”) to explain your answer.
-   **Personal:** Which of the two would you use first in “challenge an engagement survey”?
-2. **Main:** Put “purpose” and “micromanagement” into one sentence about “When is engagement a meaningful ideal, and when is it a managerial demand”. Then say which word does more work.
-   **Personal:** Which word is easier to pronounce: “purpose” or “micromanagement”?
-3. **Main:** Explain “career capital” without saying the word. Your partner guesses. Then do the same with “feedback”.
-   **Personal:** Which definition was harder to explain: “career capital” or “feedback”? Why?
-4. **Main:** The examples are “Intrinsic motivation is fragile.” for “intrinsic motivation” and “Quiet quitting is a symptom.” for “quiet quitting”. Which one sounds more like real speech? Replace “work culture” with “engagement” in one of them and say what changes.
-   **Personal:** What picture or memory helps you remember “intrinsic motivation”?
-5. **Main:** Choose three words from today that you would need in “Student A is an HR director. Student B is an employee representative. Debate an engagement survey.”. Say why each one matters.
-   **Personal:** Which word from the ten would you like to use more confidently?
+1. **Main:** Which of “autonomy” and “recognition” is more ideologically loaded in “Engagement, Autonomy & the Managerial Ideal”? Use the definitions to justify your choice.
+   **Personal:** Which term would you avoid in a formal policy text, and why?
+2. **Main:** Put “purpose” and “micromanagement” into a sentence that could appear in a policy debate about “When is engagement a meaningful ideal, and when is it a managerial demand”. Which word carries more rhetorical weight?
+   **Personal:** What would an opponent say about your sentence?
+3. **Main:** Define “career capital” without using its root or synonyms. Your partner guesses. Then do the same with “feedback”.
+   **Personal:** Which definition was more precise?
+4. **Main:** The examples are “Intrinsic motivation is fragile.” for “intrinsic motivation” and “Quiet quitting is a symptom.” for “quiet quitting”. Which register do they belong to, and how would you rewrite one for a formal audience?
+   **Personal:** Which example would persuade a sceptical reader?
+5. **Main:** Choose “work culture” or “engagement” as the most persuasive word for “Student A is an HR director. Student B is an employee representative. Debate an engagement survey.”. Justify your choice.
+   **Personal:** Which word would you cut first?
 
 ## Round 2 — Debate + rhetorical frames (12 min)
 
 Frames: It is worth considering… / One could argue… / The way I see it… / That may be true up to a point, but…
 
-Synonyms / antonyms: use = utilise ≠ squander · choose = opt for ≠ repudiate · say = assert ≠ suppress · change = transform ≠ perpetuate · often = with frequency ≠ infrequently
+Synonyms / antonyms: need = necessitate ≠ forgo · use = utilise ≠ squander · choose = opt for ≠ repudiate · say = assert ≠ suppress · change = transform ≠ perpetuate · often = with frequency ≠ infrequently
 
-1. **Main:** When is engagement a meaningful ideal, and when is it a managerial demand?
-   **Personal:** Which word from today helps you answer: “autonomy”, “recognition”, or “purpose”? Use it in your answer.
-2. **Main:** The model answer is “It could be contended that engagement discourse often shifts responsibility onto workers while leaving structures intact.”. Replace one word in it with “micromanagement” or “career capital”. Does the meaning change?
-   **Personal:** Which version sounds more like you?
-3. **Main:** Some people say “It could be contended that engagement discourse often shifts responsibility onto workers while leaving structures intact.”. Which word from today (“feedback” or “intrinsic motivation”) would you use to challenge or support that view?
-   **Personal:** What would change your mind?
-4. **Main:** Tell a short story about “Engagement, Autonomy & the Managerial Ideal” using “work culture”, “quiet quitting”, and “engagement”. It can be real or invented.
-   **Personal:** Which word was hardest to fit into the story?
-5. **Main:** Which of the ten words is the most controversial in a discussion about “Engagement, Autonomy & the Managerial Ideal”? Choose one and explain why.
-   **Personal:** Who would disagree with you?
+1. **Main:** When is engagement a meaningful ideal, and when is it a managerial demand? Take a position and use “autonomy” and “recognition” to defend it.
+   **Personal:** What is the strongest counter-argument?
+2. **Main:** The model answer is “It could be contended that engagement discourse often shifts responsibility onto workers while leaving structures intact.”. Rewrite it for a sceptical academic audience, keeping “purpose”.
+   **Personal:** What did you change: lexis, grammar, or tone?
+3. **Main:** Some people say “It could be contended that engagement discourse often shifts responsibility onto workers while leaving structures intact.”. Use “micromanagement” or “career capital” to challenge the claim, then qualify your challenge.
+   **Personal:** What evidence would you need?
+4. **Main:** Tell a short case study about “Engagement, Autonomy & the Managerial Ideal” using “feedback”, “intrinsic motivation”, and “work culture”. End with a policy implication.
+   **Personal:** Who would benefit from your proposal?
+5. **Main:** Which of the ten words is most contested in “Engagement, Autonomy & the Managerial Ideal”? Choose one and explain the disagreement.
+   **Personal:** Which stakeholder would disagree most?
 
 Model: It could be contended that engagement discourse often shifts responsibility onto workers while leaving structures intact.
 

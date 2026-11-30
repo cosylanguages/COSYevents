@@ -90,32 +90,32 @@ rounds:
     goal: Use ten key words in short sentences.
     frame: How do I get to…? / Is it far?
     items:
-      - main: In “Maps, Landmarks & Finding Your Way”, do “direction” and “map” belong in the same category? Use the definitions (“The way to go.” / “A drawing of an area.”) to explain your answer.
-        personal: Which of the two would you use first in “test a navigation app”?
-      - main: 'Put “landmark” and “route” into one sentence about “Which works better: a map or asking a local? Why”. Then say which word does more work.'
-        personal: 'Which word is easier to pronounce: “landmark” or “route”?'
-      - main: Explain “lost” without saying the word. Your partner guesses. Then do the same with “sign”.
-        personal: 'Which definition was harder to explain: “lost” or “sign”? Why?'
-      - main: The examples are “Public transport is good here.” for “transport” and “I feel confident with a map.” for “confident”. Which one sounds more like real speech? Replace “ask” with “explore” in one of them and say what changes.
-        personal: What picture or memory helps you remember “transport”?
-      - main: Choose three words from today that you would need in “Student A is a navigation app tester. Student B is a user. Test the app and report a problem.”. Say why each one matters.
-        personal: Which word from the ten would you like to use more confidently?
+      - main: 'Which pair is easier to confuse: “direction” / “map” or “landmark” / “route”? Use the definitions to explain.'
+        personal: Which pair would you use in “test a navigation app”?
+      - main: 'Use “lost” and “sign” in one sentence about “Which works better: a map or asking a local? Why”.'
+        personal: Which word was easier to use?
+      - main: Explain “transport” in two simple sentences. Do not say the word. Then do “ask”.
+        personal: Which word was easier to explain?
+      - main: 'Which example sounds more natural: “I feel confident with a map.” for “confident” or “I like to explore new streets.” for “explore”? Why?'
+        personal: Which example can you use this week?
+      - main: Choose two words for “Student A is a navigation app tester. Student B is a user. Test the app and report a problem.”. Say why each one matters.
+        personal: Which word will you use first?
   - round: 2
     title: Discussion + opinion frames
     minutes: 10
     goal: Give an opinion with a reason.
     frame: In my opinion… / I think… because… / For me… / I agree because…
     items:
-      - main: 'Which works better: a map or asking a local? Why?'
-        personal: 'Which word from today helps you answer: “direction”, “map”, or “landmark”? Use it in your answer.'
-      - main: The model answer is “The way I see it, asking a local is better because they know the quickest route.”. Replace one word in it with “route” or “lost”. Does the meaning change?
-        personal: Which version sounds more like you?
-      - main: Some people say “The way I see it, asking a local is better because they know the quickest route.”. Which word from today (“sign” or “transport”) would you use to challenge or support that view?
-        personal: What would change your mind?
-      - main: Tell a short story about “Maps, Landmarks & Finding Your Way” using “ask”, “confident”, and “explore”. It can be real or invented.
-        personal: Which word was hardest to fit into the story?
-      - main: Which of the ten words is the most controversial in a discussion about “Maps, Landmarks & Finding Your Way”? Choose one and explain why.
-        personal: Who would disagree with you?
+      - main: 'Which works better: a map or asking a local? Why? Use “direction” and “map” in your answer.'
+        personal: Which word helped you answer?
+      - main: The model answer is “The way I see it, asking a local is better because they know the quickest route.”. Replace one word with “landmark”. Does the meaning change?
+        personal: Which version sounds better?
+      - main: Some people say “The way I see it, asking a local is better because they know the quickest route.”. Use “route” or “lost” to agree or disagree.
+        personal: What is your reason?
+      - main: Tell a short story about “Maps, Landmarks & Finding Your Way” using “sign”, “transport”, and “ask”.
+        personal: Which word was hardest to use?
+      - main: Which of the ten words is most useful in “Maps, Landmarks & Finding Your Way”? Choose one and explain why.
+        personal: Who would disagree?
   - round: 3
     title: This or that + preference frames
     minutes: 10
@@ -212,31 +212,31 @@ Warm-up: Do you prefer a map or asking a person for directions?
 
 Say it: How do I get to…? / Is it far?
 
-1. **Main:** In “Maps, Landmarks & Finding Your Way”, do “direction” and “map” belong in the same category? Use the definitions (“The way to go.” / “A drawing of an area.”) to explain your answer.
-   **Personal:** Which of the two would you use first in “test a navigation app”?
-2. **Main:** Put “landmark” and “route” into one sentence about “Which works better: a map or asking a local? Why”. Then say which word does more work.
-   **Personal:** Which word is easier to pronounce: “landmark” or “route”?
-3. **Main:** Explain “lost” without saying the word. Your partner guesses. Then do the same with “sign”.
-   **Personal:** Which definition was harder to explain: “lost” or “sign”? Why?
-4. **Main:** The examples are “Public transport is good here.” for “transport” and “I feel confident with a map.” for “confident”. Which one sounds more like real speech? Replace “ask” with “explore” in one of them and say what changes.
-   **Personal:** What picture or memory helps you remember “transport”?
-5. **Main:** Choose three words from today that you would need in “Student A is a navigation app tester. Student B is a user. Test the app and report a problem.”. Say why each one matters.
-   **Personal:** Which word from the ten would you like to use more confidently?
+1. **Main:** Which pair is easier to confuse: “direction” / “map” or “landmark” / “route”? Use the definitions to explain.
+   **Personal:** Which pair would you use in “test a navigation app”?
+2. **Main:** Use “lost” and “sign” in one sentence about “Which works better: a map or asking a local? Why”.
+   **Personal:** Which word was easier to use?
+3. **Main:** Explain “transport” in two simple sentences. Do not say the word. Then do “ask”.
+   **Personal:** Which word was easier to explain?
+4. **Main:** Which example sounds more natural: “I feel confident with a map.” for “confident” or “I like to explore new streets.” for “explore”? Why?
+   **Personal:** Which example can you use this week?
+5. **Main:** Choose two words for “Student A is a navigation app tester. Student B is a user. Test the app and report a problem.”. Say why each one matters.
+   **Personal:** Which word will you use first?
 
 ## Round 2 — Discussion + opinion frames (10 min)
 
 Frames: In my opinion… / I think… because… / For me… / I agree because…
 
-1. **Main:** Which works better: a map or asking a local? Why?
-   **Personal:** Which word from today helps you answer: “direction”, “map”, or “landmark”? Use it in your answer.
-2. **Main:** The model answer is “The way I see it, asking a local is better because they know the quickest route.”. Replace one word in it with “route” or “lost”. Does the meaning change?
-   **Personal:** Which version sounds more like you?
-3. **Main:** Some people say “The way I see it, asking a local is better because they know the quickest route.”. Which word from today (“sign” or “transport”) would you use to challenge or support that view?
-   **Personal:** What would change your mind?
-4. **Main:** Tell a short story about “Maps, Landmarks & Finding Your Way” using “ask”, “confident”, and “explore”. It can be real or invented.
-   **Personal:** Which word was hardest to fit into the story?
-5. **Main:** Which of the ten words is the most controversial in a discussion about “Maps, Landmarks & Finding Your Way”? Choose one and explain why.
-   **Personal:** Who would disagree with you?
+1. **Main:** Which works better: a map or asking a local? Why? Use “direction” and “map” in your answer.
+   **Personal:** Which word helped you answer?
+2. **Main:** The model answer is “The way I see it, asking a local is better because they know the quickest route.”. Replace one word with “landmark”. Does the meaning change?
+   **Personal:** Which version sounds better?
+3. **Main:** Some people say “The way I see it, asking a local is better because they know the quickest route.”. Use “route” or “lost” to agree or disagree.
+   **Personal:** What is your reason?
+4. **Main:** Tell a short story about “Maps, Landmarks & Finding Your Way” using “sign”, “transport”, and “ask”.
+   **Personal:** Which word was hardest to use?
+5. **Main:** Which of the ten words is most useful in “Maps, Landmarks & Finding Your Way”? Choose one and explain why.
+   **Personal:** Who would disagree?
 
 Model: The way I see it, asking a local is better because they know the quickest route.
 

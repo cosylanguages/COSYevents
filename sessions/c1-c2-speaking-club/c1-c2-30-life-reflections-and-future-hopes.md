@@ -90,32 +90,32 @@ rounds:
     goal: Use ten nuanced items with precision.
     frame: One could argue that…
     items:
-      - main: In “Meaning, Agency & the Limits of Choice”, do “legacy” and “purpose” belong in the same category? Use the definitions (“What you leave behind.” / “A reason for doing something.”) to explain your answer.
-        personal: Which of the two would you use first in “give a commencement speech”?
-      - main: Put “regret” and “gratitude” into one sentence about “How is a meaningful life shaped by both choice and circumstance”. Then say which word does more work.
-        personal: 'Which word is easier to pronounce: “regret” or “gratitude”?'
-      - main: Explain “resilience” without saying the word. Your partner guesses. Then do the same with “ambition”.
-        personal: 'Which definition was harder to explain: “resilience” or “ambition”? Why?'
-      - main: The examples are “Uncertainty is unavoidable.” for “uncertainty” and “Values guide choices.” for “values”. Which one sounds more like real speech? Replace “fulfilment” with “transformation” in one of them and say what changes.
-        personal: What picture or memory helps you remember “uncertainty”?
-      - main: Choose three words from today that you would need in “Student A is a graduating student. Student B is a mentor. Draft one piece of advice about a meaningful life.”. Say why each one matters.
-        personal: Which word from the ten would you like to use more confidently?
+      - main: Which of “legacy” and “purpose” is more ideologically loaded in “Meaning, Agency & the Limits of Choice”? Use the definitions to justify your choice.
+        personal: Which term would you avoid in a formal policy text, and why?
+      - main: Put “regret” and “gratitude” into a sentence that could appear in a policy debate about “How is a meaningful life shaped by both choice and circumstance”. Which word carries more rhetorical weight?
+        personal: What would an opponent say about your sentence?
+      - main: Define “resilience” without using its root or synonyms. Your partner guesses. Then do the same with “ambition”.
+        personal: Which definition was more precise?
+      - main: The examples are “Uncertainty is unavoidable.” for “uncertainty” and “Values guide choices.” for “values”. Which register do they belong to, and how would you rewrite one for a formal audience?
+        personal: Which example would persuade a sceptical reader?
+      - main: Choose “fulfilment” or “transformation” as the most persuasive word for “Student A is a graduating student. Student B is a mentor. Draft one piece of advice about a meaningful life.”. Justify your choice.
+        personal: Which word would you cut first?
   - round: 2
     title: Debate + rhetorical frames
     minutes: 12
     goal: Build a structured argument.
     frame: It is worth considering… / One could argue… / The way I see it… / That may be true up to a point, but…
     items:
-      - main: How is a meaningful life shaped by both choice and circumstance?
-        personal: 'Which word from today helps you answer: “legacy”, “purpose”, or “regret”? Use it in your answer.'
-      - main: The model answer is “My own view is that meaning is shaped by circumstance but not determined by it; agency lies in how we respond.”. Replace one word in it with “gratitude” or “resilience”. Does the meaning change?
-        personal: Which version sounds more like you?
-      - main: Some people say “My own view is that meaning is shaped by circumstance but not determined by it; agency lies in how we respond.”. Which word from today (“ambition” or “uncertainty”) would you use to challenge or support that view?
-        personal: What would change your mind?
-      - main: Tell a short story about “Meaning, Agency & the Limits of Choice” using “fulfilment”, “values”, and “transformation”. It can be real or invented.
-        personal: Which word was hardest to fit into the story?
-      - main: Which of the ten words is the most controversial in a discussion about “Meaning, Agency & the Limits of Choice”? Choose one and explain why.
-        personal: Who would disagree with you?
+      - main: How is a meaningful life shaped by both choice and circumstance? Take a position and use “legacy” and “purpose” to defend it.
+        personal: What is the strongest counter-argument?
+      - main: The model answer is “My own view is that meaning is shaped by circumstance but not determined by it; agency lies in how we respond.”. Rewrite it for a sceptical academic audience, keeping “regret”.
+        personal: 'What did you change: lexis, grammar, or tone?'
+      - main: Some people say “My own view is that meaning is shaped by circumstance but not determined by it; agency lies in how we respond.”. Use “gratitude” or “resilience” to challenge the claim, then qualify your challenge.
+        personal: What evidence would you need?
+      - main: Tell a short case study about “Meaning, Agency & the Limits of Choice” using “ambition”, “uncertainty”, and “fulfilment”. End with a policy implication.
+        personal: Who would benefit from your proposal?
+      - main: Which of the ten words is most contested in “Meaning, Agency & the Limits of Choice”? Choose one and explain the disagreement.
+        personal: Which stakeholder would disagree most?
   - round: 3
     title: Position choice + concession
     minutes: 10
@@ -214,33 +214,33 @@ Say it: One could argue that…
 
 Synonyms / antonyms: help = facilitate ≠ obstruct · think = contend ≠ dismiss · need = necessitate ≠ forgo · get = acquire ≠ forfeit · use = utilise ≠ squander · show = illustrate ≠ conceal
 
-1. **Main:** In “Meaning, Agency & the Limits of Choice”, do “legacy” and “purpose” belong in the same category? Use the definitions (“What you leave behind.” / “A reason for doing something.”) to explain your answer.
-   **Personal:** Which of the two would you use first in “give a commencement speech”?
-2. **Main:** Put “regret” and “gratitude” into one sentence about “How is a meaningful life shaped by both choice and circumstance”. Then say which word does more work.
-   **Personal:** Which word is easier to pronounce: “regret” or “gratitude”?
-3. **Main:** Explain “resilience” without saying the word. Your partner guesses. Then do the same with “ambition”.
-   **Personal:** Which definition was harder to explain: “resilience” or “ambition”? Why?
-4. **Main:** The examples are “Uncertainty is unavoidable.” for “uncertainty” and “Values guide choices.” for “values”. Which one sounds more like real speech? Replace “fulfilment” with “transformation” in one of them and say what changes.
-   **Personal:** What picture or memory helps you remember “uncertainty”?
-5. **Main:** Choose three words from today that you would need in “Student A is a graduating student. Student B is a mentor. Draft one piece of advice about a meaningful life.”. Say why each one matters.
-   **Personal:** Which word from the ten would you like to use more confidently?
+1. **Main:** Which of “legacy” and “purpose” is more ideologically loaded in “Meaning, Agency & the Limits of Choice”? Use the definitions to justify your choice.
+   **Personal:** Which term would you avoid in a formal policy text, and why?
+2. **Main:** Put “regret” and “gratitude” into a sentence that could appear in a policy debate about “How is a meaningful life shaped by both choice and circumstance”. Which word carries more rhetorical weight?
+   **Personal:** What would an opponent say about your sentence?
+3. **Main:** Define “resilience” without using its root or synonyms. Your partner guesses. Then do the same with “ambition”.
+   **Personal:** Which definition was more precise?
+4. **Main:** The examples are “Uncertainty is unavoidable.” for “uncertainty” and “Values guide choices.” for “values”. Which register do they belong to, and how would you rewrite one for a formal audience?
+   **Personal:** Which example would persuade a sceptical reader?
+5. **Main:** Choose “fulfilment” or “transformation” as the most persuasive word for “Student A is a graduating student. Student B is a mentor. Draft one piece of advice about a meaningful life.”. Justify your choice.
+   **Personal:** Which word would you cut first?
 
 ## Round 2 — Debate + rhetorical frames (12 min)
 
 Frames: It is worth considering… / One could argue… / The way I see it… / That may be true up to a point, but…
 
-Synonyms / antonyms: help = facilitate ≠ obstruct · think = contend ≠ dismiss · need = necessitate ≠ forgo · get = acquire ≠ forfeit · use = utilise ≠ squander · show = illustrate ≠ conceal
+Synonyms / antonyms: need = necessitate ≠ forgo · use = utilise ≠ squander · choose = opt for ≠ repudiate · say = assert ≠ suppress · change = transform ≠ perpetuate
 
-1. **Main:** How is a meaningful life shaped by both choice and circumstance?
-   **Personal:** Which word from today helps you answer: “legacy”, “purpose”, or “regret”? Use it in your answer.
-2. **Main:** The model answer is “My own view is that meaning is shaped by circumstance but not determined by it; agency lies in how we respond.”. Replace one word in it with “gratitude” or “resilience”. Does the meaning change?
-   **Personal:** Which version sounds more like you?
-3. **Main:** Some people say “My own view is that meaning is shaped by circumstance but not determined by it; agency lies in how we respond.”. Which word from today (“ambition” or “uncertainty”) would you use to challenge or support that view?
-   **Personal:** What would change your mind?
-4. **Main:** Tell a short story about “Meaning, Agency & the Limits of Choice” using “fulfilment”, “values”, and “transformation”. It can be real or invented.
-   **Personal:** Which word was hardest to fit into the story?
-5. **Main:** Which of the ten words is the most controversial in a discussion about “Meaning, Agency & the Limits of Choice”? Choose one and explain why.
-   **Personal:** Who would disagree with you?
+1. **Main:** How is a meaningful life shaped by both choice and circumstance? Take a position and use “legacy” and “purpose” to defend it.
+   **Personal:** What is the strongest counter-argument?
+2. **Main:** The model answer is “My own view is that meaning is shaped by circumstance but not determined by it; agency lies in how we respond.”. Rewrite it for a sceptical academic audience, keeping “regret”.
+   **Personal:** What did you change: lexis, grammar, or tone?
+3. **Main:** Some people say “My own view is that meaning is shaped by circumstance but not determined by it; agency lies in how we respond.”. Use “gratitude” or “resilience” to challenge the claim, then qualify your challenge.
+   **Personal:** What evidence would you need?
+4. **Main:** Tell a short case study about “Meaning, Agency & the Limits of Choice” using “ambition”, “uncertainty”, and “fulfilment”. End with a policy implication.
+   **Personal:** Who would benefit from your proposal?
+5. **Main:** Which of the ten words is most contested in “Meaning, Agency & the Limits of Choice”? Choose one and explain the disagreement.
+   **Personal:** Which stakeholder would disagree most?
 
 Model: My own view is that meaning is shaped by circumstance but not determined by it; agency lies in how we respond.
 

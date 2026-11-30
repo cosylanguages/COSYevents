@@ -90,32 +90,32 @@ rounds:
     goal: Recognise and say ten core words.
     frame: I use my phone a lot. / My phone is off.
     items:
-      - main: In “Tech Dependence & Digital Habits”, do “phone” and “screen” belong in the same category? Use the definitions (“A small machine for calls and messages.” / “The glass front of a phone.”) to explain your answer.
-        personal: Which of the two would you use first in “ask for help with a phone”?
-      - main: Put “app” and “message” into one sentence about “How many hours do you use your phone? What would you change”. Then say which word does more work.
-        personal: 'Which word is easier to pronounce: “app” or “message”?'
-      - main: Explain “photo” without saying the word. Your partner guesses. Then do the same with “charge”.
-        personal: 'Which definition was harder to explain: “photo” or “charge”? Why?'
-      - main: The examples are “My phone is off.” for “off” and “I read at night.” for “night”. Which one sounds more like real speech? Replace “on” with “quiet” in one of them and say what changes.
-        personal: What picture or memory helps you remember “off”?
-      - main: Choose three words from today that you would need in “Student B has a problem with a phone. Student A helps.”. Say why each one matters.
-        personal: Which word from the ten would you like to use more confidently?
+      - main: Say “phone”. Say “screen”. Which one do you like more?
+        personal: Why?
+      - main: Use “app” in one short sentence. Then use “message” in one short sentence.
+        personal: Which sentence was easier?
+      - main: Explain “photo” with three words. Your partner guesses the word. Then do “charge”.
+        personal: Which word was harder to guess?
+      - main: 'Read: “My phone is off.”. Which word is it: “off” or “night”?'
+        personal: Which word is in “I read at night.”?
+      - main: Choose “on” or “quiet” for “ask for help with a phone”. Say it in a short sentence.
+        personal: Which word will you use today?
   - round: 2
     title: Discussion + opinion chunks
     minutes: 10
     goal: Give one opinion.
     frame: I think… / For me… / It is good. / It is bad.
     items:
-      - main: How many hours do you use your phone? What would you change?
-        personal: 'Which word from today helps you answer: “phone”, “screen”, or “app”? Use it in your answer.'
-      - main: The model answer is “I feel four hours is too much because I sleep late.”. Replace one word in it with “message” or “photo”. Does the meaning change?
-        personal: Which version sounds more like you?
-      - main: Some people say “I feel four hours is too much because I sleep late.”. Which word from today (“charge” or “off”) would you use to challenge or support that view?
-        personal: What would change your mind?
-      - main: Tell a short story about “Tech Dependence & Digital Habits” using “on”, “night”, and “quiet”. It can be real or invented.
-        personal: Which word was hardest to fit into the story?
-      - main: Which of the ten words is the most controversial in a discussion about “Tech Dependence & Digital Habits”? Choose one and explain why.
-        personal: Who would disagree with you?
+      - main: How many hours do you use your phone? What would you change? Use one word from today. Then say which word.
+        personal: Why did you choose it?
+      - main: Read the model answer aloud. Then change one word.
+        personal: Which word did you change?
+      - main: Do you agree with the model answer? Say yes or no. Then say why.
+        personal: Which word helped you say why?
+      - main: Tell a short story about “Tech Dependence & Digital Habits”. Use “on” and “night”.
+        personal: Was your story real or invented?
+      - main: 'Which word is most important for “Tech Dependence & Digital Habits”: “quiet” or “phone”? Say why.'
+        personal: Which word will you use again?
   - round: 3
     title: This or that + preference chunks
     minutes: 8
@@ -212,31 +212,31 @@ Warm-up: Look at your phone. How many hours yesterday? Say the number.
 
 Say it: I use my phone a lot. / My phone is off.
 
-1. **Main:** In “Tech Dependence & Digital Habits”, do “phone” and “screen” belong in the same category? Use the definitions (“A small machine for calls and messages.” / “The glass front of a phone.”) to explain your answer.
-   **Personal:** Which of the two would you use first in “ask for help with a phone”?
-2. **Main:** Put “app” and “message” into one sentence about “How many hours do you use your phone? What would you change”. Then say which word does more work.
-   **Personal:** Which word is easier to pronounce: “app” or “message”?
-3. **Main:** Explain “photo” without saying the word. Your partner guesses. Then do the same with “charge”.
-   **Personal:** Which definition was harder to explain: “photo” or “charge”? Why?
-4. **Main:** The examples are “My phone is off.” for “off” and “I read at night.” for “night”. Which one sounds more like real speech? Replace “on” with “quiet” in one of them and say what changes.
-   **Personal:** What picture or memory helps you remember “off”?
-5. **Main:** Choose three words from today that you would need in “Student B has a problem with a phone. Student A helps.”. Say why each one matters.
-   **Personal:** Which word from the ten would you like to use more confidently?
+1. **Main:** Say “phone”. Say “screen”. Which one do you like more?
+   **Personal:** Why?
+2. **Main:** Use “app” in one short sentence. Then use “message” in one short sentence.
+   **Personal:** Which sentence was easier?
+3. **Main:** Explain “photo” with three words. Your partner guesses the word. Then do “charge”.
+   **Personal:** Which word was harder to guess?
+4. **Main:** Read: “My phone is off.”. Which word is it: “off” or “night”?
+   **Personal:** Which word is in “I read at night.”?
+5. **Main:** Choose “on” or “quiet” for “ask for help with a phone”. Say it in a short sentence.
+   **Personal:** Which word will you use today?
 
 ## Round 2 — Discussion + opinion chunks (10 min)
 
 Frames: I think… / For me… / It is good. / It is bad.
 
-1. **Main:** How many hours do you use your phone? What would you change?
-   **Personal:** Which word from today helps you answer: “phone”, “screen”, or “app”? Use it in your answer.
-2. **Main:** The model answer is “I feel four hours is too much because I sleep late.”. Replace one word in it with “message” or “photo”. Does the meaning change?
-   **Personal:** Which version sounds more like you?
-3. **Main:** Some people say “I feel four hours is too much because I sleep late.”. Which word from today (“charge” or “off”) would you use to challenge or support that view?
-   **Personal:** What would change your mind?
-4. **Main:** Tell a short story about “Tech Dependence & Digital Habits” using “on”, “night”, and “quiet”. It can be real or invented.
-   **Personal:** Which word was hardest to fit into the story?
-5. **Main:** Which of the ten words is the most controversial in a discussion about “Tech Dependence & Digital Habits”? Choose one and explain why.
-   **Personal:** Who would disagree with you?
+1. **Main:** How many hours do you use your phone? What would you change? Use one word from today. Then say which word.
+   **Personal:** Why did you choose it?
+2. **Main:** Read the model answer aloud. Then change one word.
+   **Personal:** Which word did you change?
+3. **Main:** Do you agree with the model answer? Say yes or no. Then say why.
+   **Personal:** Which word helped you say why?
+4. **Main:** Tell a short story about “Tech Dependence & Digital Habits”. Use “on” and “night”.
+   **Personal:** Was your story real or invented?
+5. **Main:** Which word is most important for “Tech Dependence & Digital Habits”: “quiet” or “phone”? Say why.
+   **Personal:** Which word will you use again?
 
 Model: I feel four hours is too much because I sleep late.
 

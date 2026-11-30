@@ -90,32 +90,32 @@ rounds:
     goal: Use ten key words in short sentences.
     frame: I would like… / Could I have…?
     items:
-      - main: In “Sharing Dishes & Splitting the Bill”, do “menu” and “order” belong in the same category? Use the definitions (“The list of food in a restaurant.” / “To ask for food.”) to explain your answer.
-        personal: Which of the two would you use first in “review a restaurant visit”?
-      - main: 'Put “bill” and “tip” into one sentence about “Which do you prefer: sharing dishes or ordering your own? Why”. Then say which word does more work.'
-        personal: 'Which word is easier to pronounce: “bill” or “tip”?'
-      - main: Explain “reservation” without saying the word. Your partner guesses. Then do the same with “waiter”.
-        personal: 'Which definition was harder to explain: “reservation” or “waiter”? Why?'
-      - main: The examples are “We share a starter.” for “starter” and “We share three dishes.” for “share”. Which one sounds more like real speech? Replace “main course” with “split” in one of them and say what changes.
-        personal: What picture or memory helps you remember “starter”?
-      - main: Choose three words from today that you would need in “Student A is a food blogger. Student B is a reader. Review a restaurant visit and answer questions.”. Say why each one matters.
-        personal: Which word from the ten would you like to use more confidently?
+      - main: 'Which pair is easier to confuse: “menu” / “order” or “bill” / “tip”? Use the definitions to explain.'
+        personal: Which pair would you use in “review a restaurant visit”?
+      - main: 'Use “reservation” and “waiter” in one sentence about “Which do you prefer: sharing dishes or ordering your own? Why”.'
+        personal: Which word was easier to use?
+      - main: Explain “starter” in two simple sentences. Do not say the word. Then do “main course”.
+        personal: Which word was easier to explain?
+      - main: 'Which example sounds more natural: “We share three dishes.” for “share” or “Let us split the bill.” for “split”? Why?'
+        personal: Which example can you use this week?
+      - main: Choose two words for “Student A is a food blogger. Student B is a reader. Review a restaurant visit and answer questions.”. Say why each one matters.
+        personal: Which word will you use first?
   - round: 2
     title: Discussion + opinion frames
     minutes: 10
     goal: Give an opinion with a reason.
     frame: In my opinion… / I think… because… / For me… / I agree because…
     items:
-      - main: 'Which do you prefer: sharing dishes or ordering your own? Why?'
-        personal: 'Which word from today helps you answer: “menu”, “order”, or “bill”? Use it in your answer.'
-      - main: The model answer is “The way I see it, sharing is better because you can try more dishes.”. Replace one word in it with “tip” or “reservation”. Does the meaning change?
-        personal: Which version sounds more like you?
-      - main: Some people say “The way I see it, sharing is better because you can try more dishes.”. Which word from today (“waiter” or “starter”) would you use to challenge or support that view?
-        personal: What would change your mind?
-      - main: Tell a short story about “Sharing Dishes & Splitting the Bill” using “main course”, “share”, and “split”. It can be real or invented.
-        personal: Which word was hardest to fit into the story?
-      - main: Which of the ten words is the most controversial in a discussion about “Sharing Dishes & Splitting the Bill”? Choose one and explain why.
-        personal: Who would disagree with you?
+      - main: 'Which do you prefer: sharing dishes or ordering your own? Why? Use “menu” and “order” in your answer.'
+        personal: Which word helped you answer?
+      - main: The model answer is “The way I see it, sharing is better because you can try more dishes.”. Replace one word with “bill”. Does the meaning change?
+        personal: Which version sounds better?
+      - main: Some people say “The way I see it, sharing is better because you can try more dishes.”. Use “tip” or “reservation” to agree or disagree.
+        personal: What is your reason?
+      - main: Tell a short story about “Sharing Dishes & Splitting the Bill” using “waiter”, “starter”, and “main course”.
+        personal: Which word was hardest to use?
+      - main: Which of the ten words is most useful in “Sharing Dishes & Splitting the Bill”? Choose one and explain why.
+        personal: Who would disagree?
   - round: 3
     title: This or that + preference frames
     minutes: 10
@@ -212,31 +212,31 @@ Warm-up: What is the last restaurant you went to?
 
 Say it: I would like… / Could I have…?
 
-1. **Main:** In “Sharing Dishes & Splitting the Bill”, do “menu” and “order” belong in the same category? Use the definitions (“The list of food in a restaurant.” / “To ask for food.”) to explain your answer.
-   **Personal:** Which of the two would you use first in “review a restaurant visit”?
-2. **Main:** Put “bill” and “tip” into one sentence about “Which do you prefer: sharing dishes or ordering your own? Why”. Then say which word does more work.
-   **Personal:** Which word is easier to pronounce: “bill” or “tip”?
-3. **Main:** Explain “reservation” without saying the word. Your partner guesses. Then do the same with “waiter”.
-   **Personal:** Which definition was harder to explain: “reservation” or “waiter”? Why?
-4. **Main:** The examples are “We share a starter.” for “starter” and “We share three dishes.” for “share”. Which one sounds more like real speech? Replace “main course” with “split” in one of them and say what changes.
-   **Personal:** What picture or memory helps you remember “starter”?
-5. **Main:** Choose three words from today that you would need in “Student A is a food blogger. Student B is a reader. Review a restaurant visit and answer questions.”. Say why each one matters.
-   **Personal:** Which word from the ten would you like to use more confidently?
+1. **Main:** Which pair is easier to confuse: “menu” / “order” or “bill” / “tip”? Use the definitions to explain.
+   **Personal:** Which pair would you use in “review a restaurant visit”?
+2. **Main:** Use “reservation” and “waiter” in one sentence about “Which do you prefer: sharing dishes or ordering your own? Why”.
+   **Personal:** Which word was easier to use?
+3. **Main:** Explain “starter” in two simple sentences. Do not say the word. Then do “main course”.
+   **Personal:** Which word was easier to explain?
+4. **Main:** Which example sounds more natural: “We share three dishes.” for “share” or “Let us split the bill.” for “split”? Why?
+   **Personal:** Which example can you use this week?
+5. **Main:** Choose two words for “Student A is a food blogger. Student B is a reader. Review a restaurant visit and answer questions.”. Say why each one matters.
+   **Personal:** Which word will you use first?
 
 ## Round 2 — Discussion + opinion frames (10 min)
 
 Frames: In my opinion… / I think… because… / For me… / I agree because…
 
-1. **Main:** Which do you prefer: sharing dishes or ordering your own? Why?
-   **Personal:** Which word from today helps you answer: “menu”, “order”, or “bill”? Use it in your answer.
-2. **Main:** The model answer is “The way I see it, sharing is better because you can try more dishes.”. Replace one word in it with “tip” or “reservation”. Does the meaning change?
-   **Personal:** Which version sounds more like you?
-3. **Main:** Some people say “The way I see it, sharing is better because you can try more dishes.”. Which word from today (“waiter” or “starter”) would you use to challenge or support that view?
-   **Personal:** What would change your mind?
-4. **Main:** Tell a short story about “Sharing Dishes & Splitting the Bill” using “main course”, “share”, and “split”. It can be real or invented.
-   **Personal:** Which word was hardest to fit into the story?
-5. **Main:** Which of the ten words is the most controversial in a discussion about “Sharing Dishes & Splitting the Bill”? Choose one and explain why.
-   **Personal:** Who would disagree with you?
+1. **Main:** Which do you prefer: sharing dishes or ordering your own? Why? Use “menu” and “order” in your answer.
+   **Personal:** Which word helped you answer?
+2. **Main:** The model answer is “The way I see it, sharing is better because you can try more dishes.”. Replace one word with “bill”. Does the meaning change?
+   **Personal:** Which version sounds better?
+3. **Main:** Some people say “The way I see it, sharing is better because you can try more dishes.”. Use “tip” or “reservation” to agree or disagree.
+   **Personal:** What is your reason?
+4. **Main:** Tell a short story about “Sharing Dishes & Splitting the Bill” using “waiter”, “starter”, and “main course”.
+   **Personal:** Which word was hardest to use?
+5. **Main:** Which of the ten words is most useful in “Sharing Dishes & Splitting the Bill”? Choose one and explain why.
+   **Personal:** Who would disagree?
 
 Model: The way I see it, sharing is better because you can try more dishes.
 

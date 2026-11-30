@@ -90,32 +90,32 @@ rounds:
     goal: Use ten key words in short sentences.
     frame: I use my phone for… / I should…
     items:
-      - main: In “Phones, Apps & Screen Time”, do “notification” and “screen” belong in the same category? Use the definitions (“A message that pops up.” / “The front of a device.”) to explain your answer.
-        personal: Which of the two would you use first in “set a digital rule”?
-      - main: Put “app” and “charge” into one sentence about “How dependent are you on your phone? Give an example”. Then say which word does more work.
-        personal: 'Which word is easier to pronounce: “app” or “charge”?'
-      - main: Explain “battery” without saying the word. Your partner guesses. Then do the same with “offline”.
-        personal: 'Which definition was harder to explain: “battery” or “offline”? Why?'
-      - main: The examples are “I scroll before bed.” for “scroll” and “Checking my phone is a habit.” for “habit”. Which one sounds more like real speech? Replace “device” with “focus” in one of them and say what changes.
-        personal: What picture or memory helps you remember “scroll”?
-      - main: Choose three words from today that you would need in “Student A checks their phone too often. Student B is a coach. Agree on three digital rules.”. Say why each one matters.
-        personal: Which word from the ten would you like to use more confidently?
+      - main: 'Which pair is easier to confuse: “notification” / “screen” or “app” / “charge”? Use the definitions to explain.'
+        personal: Which pair would you use in “set a digital rule”?
+      - main: Use “battery” and “offline” in one sentence about “How dependent are you on your phone? Give an example”.
+        personal: Which word was easier to use?
+      - main: Explain “scroll” in two simple sentences. Do not say the word. Then do “device”.
+        personal: Which word was easier to explain?
+      - main: 'Which example sounds more natural: “Checking my phone is a habit.” for “habit” or “I need more focus.” for “focus”? Why?'
+        personal: Which example can you use this week?
+      - main: Choose two words for “Student A checks their phone too often. Student B is a coach. Agree on three digital rules.”. Say why each one matters.
+        personal: Which word will you use first?
   - round: 2
     title: Discussion + opinion frames
     minutes: 10
     goal: Give an opinion with a reason.
     frame: In my opinion… / I think… because… / For me… / I agree because…
     items:
-      - main: How dependent are you on your phone? Give an example.
-        personal: 'Which word from today helps you answer: “notification”, “screen”, or “app”? Use it in your answer.'
-      - main: The model answer is “The way I see it, we are too dependent because we check them without thinking.”. Replace one word in it with “charge” or “battery”. Does the meaning change?
-        personal: Which version sounds more like you?
-      - main: Some people say “The way I see it, we are too dependent because we check them without thinking.”. Which word from today (“offline” or “scroll”) would you use to challenge or support that view?
-        personal: What would change your mind?
-      - main: Tell a short story about “Phones, Apps & Screen Time” using “device”, “habit”, and “focus”. It can be real or invented.
-        personal: Which word was hardest to fit into the story?
-      - main: Which of the ten words is the most controversial in a discussion about “Phones, Apps & Screen Time”? Choose one and explain why.
-        personal: Who would disagree with you?
+      - main: How dependent are you on your phone? Give an example. Use “notification” and “screen” in your answer.
+        personal: Which word helped you answer?
+      - main: The model answer is “The way I see it, we are too dependent because we check them without thinking.”. Replace one word with “app”. Does the meaning change?
+        personal: Which version sounds better?
+      - main: Some people say “The way I see it, we are too dependent because we check them without thinking.”. Use “charge” or “battery” to agree or disagree.
+        personal: What is your reason?
+      - main: Tell a short story about “Phones, Apps & Screen Time” using “offline”, “scroll”, and “device”.
+        personal: Which word was hardest to use?
+      - main: Which of the ten words is most useful in “Phones, Apps & Screen Time”? Choose one and explain why.
+        personal: Who would disagree?
   - round: 3
     title: This or that + preference frames
     minutes: 10
@@ -212,31 +212,31 @@ Warm-up: How many times do you check your phone in an hour?
 
 Say it: I use my phone for… / I should…
 
-1. **Main:** In “Phones, Apps & Screen Time”, do “notification” and “screen” belong in the same category? Use the definitions (“A message that pops up.” / “The front of a device.”) to explain your answer.
-   **Personal:** Which of the two would you use first in “set a digital rule”?
-2. **Main:** Put “app” and “charge” into one sentence about “How dependent are you on your phone? Give an example”. Then say which word does more work.
-   **Personal:** Which word is easier to pronounce: “app” or “charge”?
-3. **Main:** Explain “battery” without saying the word. Your partner guesses. Then do the same with “offline”.
-   **Personal:** Which definition was harder to explain: “battery” or “offline”? Why?
-4. **Main:** The examples are “I scroll before bed.” for “scroll” and “Checking my phone is a habit.” for “habit”. Which one sounds more like real speech? Replace “device” with “focus” in one of them and say what changes.
-   **Personal:** What picture or memory helps you remember “scroll”?
-5. **Main:** Choose three words from today that you would need in “Student A checks their phone too often. Student B is a coach. Agree on three digital rules.”. Say why each one matters.
-   **Personal:** Which word from the ten would you like to use more confidently?
+1. **Main:** Which pair is easier to confuse: “notification” / “screen” or “app” / “charge”? Use the definitions to explain.
+   **Personal:** Which pair would you use in “set a digital rule”?
+2. **Main:** Use “battery” and “offline” in one sentence about “How dependent are you on your phone? Give an example”.
+   **Personal:** Which word was easier to use?
+3. **Main:** Explain “scroll” in two simple sentences. Do not say the word. Then do “device”.
+   **Personal:** Which word was easier to explain?
+4. **Main:** Which example sounds more natural: “Checking my phone is a habit.” for “habit” or “I need more focus.” for “focus”? Why?
+   **Personal:** Which example can you use this week?
+5. **Main:** Choose two words for “Student A checks their phone too often. Student B is a coach. Agree on three digital rules.”. Say why each one matters.
+   **Personal:** Which word will you use first?
 
 ## Round 2 — Discussion + opinion frames (10 min)
 
 Frames: In my opinion… / I think… because… / For me… / I agree because…
 
-1. **Main:** How dependent are you on your phone? Give an example.
-   **Personal:** Which word from today helps you answer: “notification”, “screen”, or “app”? Use it in your answer.
-2. **Main:** The model answer is “The way I see it, we are too dependent because we check them without thinking.”. Replace one word in it with “charge” or “battery”. Does the meaning change?
-   **Personal:** Which version sounds more like you?
-3. **Main:** Some people say “The way I see it, we are too dependent because we check them without thinking.”. Which word from today (“offline” or “scroll”) would you use to challenge or support that view?
-   **Personal:** What would change your mind?
-4. **Main:** Tell a short story about “Phones, Apps & Screen Time” using “device”, “habit”, and “focus”. It can be real or invented.
-   **Personal:** Which word was hardest to fit into the story?
-5. **Main:** Which of the ten words is the most controversial in a discussion about “Phones, Apps & Screen Time”? Choose one and explain why.
-   **Personal:** Who would disagree with you?
+1. **Main:** How dependent are you on your phone? Give an example. Use “notification” and “screen” in your answer.
+   **Personal:** Which word helped you answer?
+2. **Main:** The model answer is “The way I see it, we are too dependent because we check them without thinking.”. Replace one word with “app”. Does the meaning change?
+   **Personal:** Which version sounds better?
+3. **Main:** Some people say “The way I see it, we are too dependent because we check them without thinking.”. Use “charge” or “battery” to agree or disagree.
+   **Personal:** What is your reason?
+4. **Main:** Tell a short story about “Phones, Apps & Screen Time” using “offline”, “scroll”, and “device”.
+   **Personal:** Which word was hardest to use?
+5. **Main:** Which of the ten words is most useful in “Phones, Apps & Screen Time”? Choose one and explain why.
+   **Personal:** Who would disagree?
 
 Model: The way I see it, we are too dependent because we check them without thinking.
 

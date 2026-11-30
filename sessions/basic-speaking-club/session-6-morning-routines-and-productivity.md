@@ -90,32 +90,32 @@ rounds:
     goal: Recognise and say ten core words.
     frame: I wake up at seven. / I drink coffee.
     items:
-      - main: In “Morning Routines & Productivity”, do “alarm” and “shower” belong in the same category? Use the definitions (“A sound that wakes you up.” / “Washing your body with water.”) to explain your answer.
-        personal: Which of the two would you use first in “buy breakfast”?
-      - main: Put “breakfast” and “coffee” into one sentence about “Describe your morning. What is good or bad about it”. Then say which word does more work.
-        personal: 'Which word is easier to pronounce: “breakfast” or “coffee”?'
-      - main: Explain “bus” without saying the word. Your partner guesses. Then do the same with “hurry”.
-        personal: 'Which definition was harder to explain: “bus” or “hurry”? Why?'
-      - main: The examples are “I brush my teeth.” for “brush” and “I wake up early.” for “early”. Which one sounds more like real speech? Replace “work” with “tired” in one of them and say what changes.
-        personal: What picture or memory helps you remember “brush”?
-      - main: Choose three words from today that you would need in “Student A works at a café. Student B wants breakfast before work.”. Say why each one matters.
-        personal: Which word from the ten would you like to use more confidently?
+      - main: Say “alarm”. Say “shower”. Which one do you like more?
+        personal: Why?
+      - main: Use “breakfast” in one short sentence. Then use “coffee” in one short sentence.
+        personal: Which sentence was easier?
+      - main: Explain “bus” with three words. Your partner guesses the word. Then do “hurry”.
+        personal: Which word was harder to guess?
+      - main: 'Read: “I brush my teeth.”. Which word is it: “brush” or “early”?'
+        personal: Which word is in “I wake up early.”?
+      - main: Choose “work” or “tired” for “buy breakfast”. Say it in a short sentence.
+        personal: Which word will you use today?
   - round: 2
     title: Discussion + opinion chunks
     minutes: 10
     goal: Give one opinion.
     frame: I think… / For me… / It is good. / It is bad.
     items:
-      - main: Describe your morning. What is good or bad about it?
-        personal: 'Which word from today helps you answer: “alarm”, “shower”, or “breakfast”? Use it in your answer.'
-      - main: The model answer is “I think my morning is good because I have time for coffee.”. Replace one word in it with “coffee” or “bus”. Does the meaning change?
-        personal: Which version sounds more like you?
-      - main: Some people say “I think my morning is good because I have time for coffee.”. Which word from today (“hurry” or “brush”) would you use to challenge or support that view?
-        personal: What would change your mind?
-      - main: Tell a short story about “Morning Routines & Productivity” using “work”, “early”, and “tired”. It can be real or invented.
-        personal: Which word was hardest to fit into the story?
-      - main: Which of the ten words is the most controversial in a discussion about “Morning Routines & Productivity”? Choose one and explain why.
-        personal: Who would disagree with you?
+      - main: Describe your morning. What is good or bad about it? Use one word from today. Then say which word.
+        personal: Why did you choose it?
+      - main: Read the model answer aloud. Then change one word.
+        personal: Which word did you change?
+      - main: Do you agree with the model answer? Say yes or no. Then say why.
+        personal: Which word helped you say why?
+      - main: Tell a short story about “Morning Routines & Productivity”. Use “work” and “early”.
+        personal: Was your story real or invented?
+      - main: 'Which word is most important for “Morning Routines & Productivity”: “tired” or “alarm”? Say why.'
+        personal: Which word will you use again?
   - round: 3
     title: This or that + preference chunks
     minutes: 8
@@ -212,31 +212,31 @@ Warm-up: Mime one morning action. Your partner says the word.
 
 Say it: I wake up at seven. / I drink coffee.
 
-1. **Main:** In “Morning Routines & Productivity”, do “alarm” and “shower” belong in the same category? Use the definitions (“A sound that wakes you up.” / “Washing your body with water.”) to explain your answer.
-   **Personal:** Which of the two would you use first in “buy breakfast”?
-2. **Main:** Put “breakfast” and “coffee” into one sentence about “Describe your morning. What is good or bad about it”. Then say which word does more work.
-   **Personal:** Which word is easier to pronounce: “breakfast” or “coffee”?
-3. **Main:** Explain “bus” without saying the word. Your partner guesses. Then do the same with “hurry”.
-   **Personal:** Which definition was harder to explain: “bus” or “hurry”? Why?
-4. **Main:** The examples are “I brush my teeth.” for “brush” and “I wake up early.” for “early”. Which one sounds more like real speech? Replace “work” with “tired” in one of them and say what changes.
-   **Personal:** What picture or memory helps you remember “brush”?
-5. **Main:** Choose three words from today that you would need in “Student A works at a café. Student B wants breakfast before work.”. Say why each one matters.
-   **Personal:** Which word from the ten would you like to use more confidently?
+1. **Main:** Say “alarm”. Say “shower”. Which one do you like more?
+   **Personal:** Why?
+2. **Main:** Use “breakfast” in one short sentence. Then use “coffee” in one short sentence.
+   **Personal:** Which sentence was easier?
+3. **Main:** Explain “bus” with three words. Your partner guesses the word. Then do “hurry”.
+   **Personal:** Which word was harder to guess?
+4. **Main:** Read: “I brush my teeth.”. Which word is it: “brush” or “early”?
+   **Personal:** Which word is in “I wake up early.”?
+5. **Main:** Choose “work” or “tired” for “buy breakfast”. Say it in a short sentence.
+   **Personal:** Which word will you use today?
 
 ## Round 2 — Discussion + opinion chunks (10 min)
 
 Frames: I think… / For me… / It is good. / It is bad.
 
-1. **Main:** Describe your morning. What is good or bad about it?
-   **Personal:** Which word from today helps you answer: “alarm”, “shower”, or “breakfast”? Use it in your answer.
-2. **Main:** The model answer is “I think my morning is good because I have time for coffee.”. Replace one word in it with “coffee” or “bus”. Does the meaning change?
-   **Personal:** Which version sounds more like you?
-3. **Main:** Some people say “I think my morning is good because I have time for coffee.”. Which word from today (“hurry” or “brush”) would you use to challenge or support that view?
-   **Personal:** What would change your mind?
-4. **Main:** Tell a short story about “Morning Routines & Productivity” using “work”, “early”, and “tired”. It can be real or invented.
-   **Personal:** Which word was hardest to fit into the story?
-5. **Main:** Which of the ten words is the most controversial in a discussion about “Morning Routines & Productivity”? Choose one and explain why.
-   **Personal:** Who would disagree with you?
+1. **Main:** Describe your morning. What is good or bad about it? Use one word from today. Then say which word.
+   **Personal:** Why did you choose it?
+2. **Main:** Read the model answer aloud. Then change one word.
+   **Personal:** Which word did you change?
+3. **Main:** Do you agree with the model answer? Say yes or no. Then say why.
+   **Personal:** Which word helped you say why?
+4. **Main:** Tell a short story about “Morning Routines & Productivity”. Use “work” and “early”.
+   **Personal:** Was your story real or invented?
+5. **Main:** Which word is most important for “Morning Routines & Productivity”: “tired” or “alarm”? Say why.
+   **Personal:** Which word will you use again?
 
 Model: I think my morning is good because I have time for coffee.
 

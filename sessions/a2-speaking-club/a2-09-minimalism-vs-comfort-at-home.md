@@ -90,32 +90,32 @@ rounds:
     goal: Use ten key words in short sentences.
     frame: I could remove… / I need…
     items:
-      - main: In “Tidy Homes, Clear Minds”, do “clutter” and “throw away” belong in the same category? Use the definitions (“Too many things in a space.” / “To remove things you do not need.”) to explain your answer.
-        personal: Which of the two would you use first in “host a tiny-home tour”?
-      - main: Put “storage” and “essential” into one sentence about “How does a minimalist home change daily life”. Then say which word does more work.
-        personal: 'Which word is easier to pronounce: “storage” or “essential”?'
-      - main: Explain “comfort” without saying the word. Your partner guesses. Then do the same with “tidy”.
-        personal: 'Which definition was harder to explain: “comfort” or “tidy”? Why?'
-      - main: The examples are “Put the books on the shelf.” for “shelf” and “We need more space.” for “space”. Which one sounds more like real speech? Replace “donate” with “cosy” in one of them and say what changes.
-        personal: What picture or memory helps you remember “shelf”?
-      - main: Choose three words from today that you would need in “Student A gives a tour of a very small home. Student B asks questions about the space.”. Say why each one matters.
-        personal: Which word from the ten would you like to use more confidently?
+      - main: 'Which pair is easier to confuse: “clutter” / “throw away” or “storage” / “essential”? Use the definitions to explain.'
+        personal: Which pair would you use in “host a tiny-home tour”?
+      - main: Use “comfort” and “tidy” in one sentence about “How does a minimalist home change daily life”.
+        personal: Which word was easier to use?
+      - main: Explain “shelf” in two simple sentences. Do not say the word. Then do “donate”.
+        personal: Which word was easier to explain?
+      - main: 'Which example sounds more natural: “We need more space.” for “space” or “The corner is cosy.” for “cosy”? Why?'
+        personal: Which example can you use this week?
+      - main: Choose two words for “Student A gives a tour of a very small home. Student B asks questions about the space.”. Say why each one matters.
+        personal: Which word will you use first?
   - round: 2
     title: Discussion + opinion frames
     minutes: 10
     goal: Give an opinion with a reason.
     frame: In my opinion… / I think… because… / For me… / I agree because…
     items:
-      - main: How does a minimalist home change daily life?
-        personal: 'Which word from today helps you answer: “clutter”, “throw away”, or “storage”? Use it in your answer.'
-      - main: The model answer is “In my experience, minimalism helps because I spend less time cleaning and more time relaxing.”. Replace one word in it with “essential” or “comfort”. Does the meaning change?
-        personal: Which version sounds more like you?
-      - main: Some people say “In my experience, minimalism helps because I spend less time cleaning and more time relaxing.”. Which word from today (“tidy” or “shelf”) would you use to challenge or support that view?
-        personal: What would change your mind?
-      - main: Tell a short story about “Tidy Homes, Clear Minds” using “donate”, “space”, and “cosy”. It can be real or invented.
-        personal: Which word was hardest to fit into the story?
-      - main: Which of the ten words is the most controversial in a discussion about “Tidy Homes, Clear Minds”? Choose one and explain why.
-        personal: Who would disagree with you?
+      - main: How does a minimalist home change daily life? Use “clutter” and “throw away” in your answer.
+        personal: Which word helped you answer?
+      - main: The model answer is “In my experience, minimalism helps because I spend less time cleaning and more time relaxing.”. Replace one word with “storage”. Does the meaning change?
+        personal: Which version sounds better?
+      - main: Some people say “In my experience, minimalism helps because I spend less time cleaning and more time relaxing.”. Use “essential” or “comfort” to agree or disagree.
+        personal: What is your reason?
+      - main: Tell a short story about “Tidy Homes, Clear Minds” using “tidy”, “shelf”, and “donate”.
+        personal: Which word was hardest to use?
+      - main: Which of the ten words is most useful in “Tidy Homes, Clear Minds”? Choose one and explain why.
+        personal: Who would disagree?
   - round: 3
     title: This or that + preference frames
     minutes: 10
@@ -212,31 +212,31 @@ Warm-up: Look around the room. Is there anything you do not need?
 
 Say it: I could remove… / I need…
 
-1. **Main:** In “Tidy Homes, Clear Minds”, do “clutter” and “throw away” belong in the same category? Use the definitions (“Too many things in a space.” / “To remove things you do not need.”) to explain your answer.
-   **Personal:** Which of the two would you use first in “host a tiny-home tour”?
-2. **Main:** Put “storage” and “essential” into one sentence about “How does a minimalist home change daily life”. Then say which word does more work.
-   **Personal:** Which word is easier to pronounce: “storage” or “essential”?
-3. **Main:** Explain “comfort” without saying the word. Your partner guesses. Then do the same with “tidy”.
-   **Personal:** Which definition was harder to explain: “comfort” or “tidy”? Why?
-4. **Main:** The examples are “Put the books on the shelf.” for “shelf” and “We need more space.” for “space”. Which one sounds more like real speech? Replace “donate” with “cosy” in one of them and say what changes.
-   **Personal:** What picture or memory helps you remember “shelf”?
-5. **Main:** Choose three words from today that you would need in “Student A gives a tour of a very small home. Student B asks questions about the space.”. Say why each one matters.
-   **Personal:** Which word from the ten would you like to use more confidently?
+1. **Main:** Which pair is easier to confuse: “clutter” / “throw away” or “storage” / “essential”? Use the definitions to explain.
+   **Personal:** Which pair would you use in “host a tiny-home tour”?
+2. **Main:** Use “comfort” and “tidy” in one sentence about “How does a minimalist home change daily life”.
+   **Personal:** Which word was easier to use?
+3. **Main:** Explain “shelf” in two simple sentences. Do not say the word. Then do “donate”.
+   **Personal:** Which word was easier to explain?
+4. **Main:** Which example sounds more natural: “We need more space.” for “space” or “The corner is cosy.” for “cosy”? Why?
+   **Personal:** Which example can you use this week?
+5. **Main:** Choose two words for “Student A gives a tour of a very small home. Student B asks questions about the space.”. Say why each one matters.
+   **Personal:** Which word will you use first?
 
 ## Round 2 — Discussion + opinion frames (10 min)
 
 Frames: In my opinion… / I think… because… / For me… / I agree because…
 
-1. **Main:** How does a minimalist home change daily life?
-   **Personal:** Which word from today helps you answer: “clutter”, “throw away”, or “storage”? Use it in your answer.
-2. **Main:** The model answer is “In my experience, minimalism helps because I spend less time cleaning and more time relaxing.”. Replace one word in it with “essential” or “comfort”. Does the meaning change?
-   **Personal:** Which version sounds more like you?
-3. **Main:** Some people say “In my experience, minimalism helps because I spend less time cleaning and more time relaxing.”. Which word from today (“tidy” or “shelf”) would you use to challenge or support that view?
-   **Personal:** What would change your mind?
-4. **Main:** Tell a short story about “Tidy Homes, Clear Minds” using “donate”, “space”, and “cosy”. It can be real or invented.
-   **Personal:** Which word was hardest to fit into the story?
-5. **Main:** Which of the ten words is the most controversial in a discussion about “Tidy Homes, Clear Minds”? Choose one and explain why.
-   **Personal:** Who would disagree with you?
+1. **Main:** How does a minimalist home change daily life? Use “clutter” and “throw away” in your answer.
+   **Personal:** Which word helped you answer?
+2. **Main:** The model answer is “In my experience, minimalism helps because I spend less time cleaning and more time relaxing.”. Replace one word with “storage”. Does the meaning change?
+   **Personal:** Which version sounds better?
+3. **Main:** Some people say “In my experience, minimalism helps because I spend less time cleaning and more time relaxing.”. Use “essential” or “comfort” to agree or disagree.
+   **Personal:** What is your reason?
+4. **Main:** Tell a short story about “Tidy Homes, Clear Minds” using “tidy”, “shelf”, and “donate”.
+   **Personal:** Which word was hardest to use?
+5. **Main:** Which of the ten words is most useful in “Tidy Homes, Clear Minds”? Choose one and explain why.
+   **Personal:** Who would disagree?
 
 Model: In my experience, minimalism helps because I spend less time cleaning and more time relaxing.
 

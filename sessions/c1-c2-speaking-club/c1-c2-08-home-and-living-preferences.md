@@ -90,32 +90,32 @@ rounds:
     goal: Use ten nuanced items with precision.
     frame: I would argue that… because…
     items:
-      - main: In “Gentrification, Displacement & the Right to the City”, do “gentrification” and “housing affordability” belong in the same category? Use the definitions (“Wealthier residents changing a poorer area.” / “How affordable homes are.”) to explain your answer.
-        personal: Which of the two would you use first in “argue a planning case”?
-      - main: Put “spatial justice” and “place attachment” into one sentence about “Under what conditions is gentrification harmful, and when might it help”. Then say which word does more work.
-        personal: 'Which word is easier to pronounce: “spatial justice” or “place attachment”?'
-      - main: Explain “density” without saying the word. Your partner guesses. Then do the same with “public realm”.
-        personal: 'Which definition was harder to explain: “density” or “public realm”? Why?'
-      - main: The examples are “Tenure shapes security.” for “tenure” and “Long commutes reduce wellbeing.” for “commute”. Which one sounds more like real speech? Replace “displacement” with “wellbeing” in one of them and say what changes.
-        personal: What picture or memory helps you remember “tenure”?
-      - main: Choose three words from today that you would need in “Student A is a developer. Student B is a community organiser. Argue for and against a regeneration plan.”. Say why each one matters.
-        personal: Which word from the ten would you like to use more confidently?
+      - main: Which of “gentrification” and “housing affordability” is more ideologically loaded in “Gentrification, Displacement & the Right to the City”? Use the definitions to justify your choice.
+        personal: Which term would you avoid in a formal policy text, and why?
+      - main: Put “spatial justice” and “place attachment” into a sentence that could appear in a policy debate about “Under what conditions is gentrification harmful, and when might it help”. Which word carries more rhetorical weight?
+        personal: What would an opponent say about your sentence?
+      - main: Define “density” without using its root or synonyms. Your partner guesses. Then do the same with “public realm”.
+        personal: Which definition was more precise?
+      - main: The examples are “Tenure shapes security.” for “tenure” and “Long commutes reduce wellbeing.” for “commute”. Which register do they belong to, and how would you rewrite one for a formal audience?
+        personal: Which example would persuade a sceptical reader?
+      - main: Choose “displacement” or “wellbeing” as the most persuasive word for “Student A is a developer. Student B is a community organiser. Argue for and against a regeneration plan.”. Justify your choice.
+        personal: Which word would you cut first?
   - round: 2
     title: Debate + rhetorical frames
     minutes: 12
     goal: Build a structured argument.
     frame: It is worth considering… / One could argue… / The way I see it… / That may be true up to a point, but…
     items:
-      - main: Under what conditions is gentrification harmful, and when might it help?
-        personal: 'Which word from today helps you answer: “gentrification”, “housing affordability”, or “spatial justice”? Use it in your answer.'
-      - main: The model answer is “One could argue that investment can improve services, but when it displaces the people who made a place liveable, the harm outweighs the gain.”. Replace one word in it with “place attachment” or “density”. Does the meaning change?
-        personal: Which version sounds more like you?
-      - main: Some people say “One could argue that investment can improve services, but when it displaces the people who made a place liveable, the harm outweighs the gain.”. Which word from today (“public realm” or “tenure”) would you use to challenge or support that view?
-        personal: What would change your mind?
-      - main: Tell a short story about “Gentrification, Displacement & the Right to the City” using “displacement”, “commute”, and “wellbeing”. It can be real or invented.
-        personal: Which word was hardest to fit into the story?
-      - main: Which of the ten words is the most controversial in a discussion about “Gentrification, Displacement & the Right to the City”? Choose one and explain why.
-        personal: Who would disagree with you?
+      - main: Under what conditions is gentrification harmful, and when might it help? Take a position and use “gentrification” and “housing affordability” to defend it.
+        personal: What is the strongest counter-argument?
+      - main: The model answer is “One could argue that investment can improve services, but when it displaces the people who made a place liveable, the harm outweighs the gain.”. Rewrite it for a sceptical academic audience, keeping “spatial justice”.
+        personal: 'What did you change: lexis, grammar, or tone?'
+      - main: Some people say “One could argue that investment can improve services, but when it displaces the people who made a place liveable, the harm outweighs the gain.”. Use “place attachment” or “density” to challenge the claim, then qualify your challenge.
+        personal: What evidence would you need?
+      - main: Tell a short case study about “Gentrification, Displacement & the Right to the City” using “public realm”, “tenure”, and “displacement”. End with a policy implication.
+        personal: Who would benefit from your proposal?
+      - main: Which of the ten words is most contested in “Gentrification, Displacement & the Right to the City”? Choose one and explain the disagreement.
+        personal: Which stakeholder would disagree most?
   - round: 3
     title: Position choice + concession
     minutes: 10
@@ -212,35 +212,35 @@ Warm-up: What makes a neighbourhood a home rather than a location?
 
 Say it: I would argue that… because…
 
-Synonyms / antonyms: help = facilitate ≠ obstruct · need = necessitate ≠ forgo · use = utilise ≠ squander · choose = opt for ≠ repudiate · say = assert ≠ suppress
+Synonyms / antonyms: help = facilitate ≠ obstruct · think = contend ≠ dismiss · need = necessitate ≠ forgo · get = acquire ≠ forfeit · use = utilise ≠ squander · show = illustrate ≠ conceal
 
-1. **Main:** In “Gentrification, Displacement & the Right to the City”, do “gentrification” and “housing affordability” belong in the same category? Use the definitions (“Wealthier residents changing a poorer area.” / “How affordable homes are.”) to explain your answer.
-   **Personal:** Which of the two would you use first in “argue a planning case”?
-2. **Main:** Put “spatial justice” and “place attachment” into one sentence about “Under what conditions is gentrification harmful, and when might it help”. Then say which word does more work.
-   **Personal:** Which word is easier to pronounce: “spatial justice” or “place attachment”?
-3. **Main:** Explain “density” without saying the word. Your partner guesses. Then do the same with “public realm”.
-   **Personal:** Which definition was harder to explain: “density” or “public realm”? Why?
-4. **Main:** The examples are “Tenure shapes security.” for “tenure” and “Long commutes reduce wellbeing.” for “commute”. Which one sounds more like real speech? Replace “displacement” with “wellbeing” in one of them and say what changes.
-   **Personal:** What picture or memory helps you remember “tenure”?
-5. **Main:** Choose three words from today that you would need in “Student A is a developer. Student B is a community organiser. Argue for and against a regeneration plan.”. Say why each one matters.
-   **Personal:** Which word from the ten would you like to use more confidently?
+1. **Main:** Which of “gentrification” and “housing affordability” is more ideologically loaded in “Gentrification, Displacement & the Right to the City”? Use the definitions to justify your choice.
+   **Personal:** Which term would you avoid in a formal policy text, and why?
+2. **Main:** Put “spatial justice” and “place attachment” into a sentence that could appear in a policy debate about “Under what conditions is gentrification harmful, and when might it help”. Which word carries more rhetorical weight?
+   **Personal:** What would an opponent say about your sentence?
+3. **Main:** Define “density” without using its root or synonyms. Your partner guesses. Then do the same with “public realm”.
+   **Personal:** Which definition was more precise?
+4. **Main:** The examples are “Tenure shapes security.” for “tenure” and “Long commutes reduce wellbeing.” for “commute”. Which register do they belong to, and how would you rewrite one for a formal audience?
+   **Personal:** Which example would persuade a sceptical reader?
+5. **Main:** Choose “displacement” or “wellbeing” as the most persuasive word for “Student A is a developer. Student B is a community organiser. Argue for and against a regeneration plan.”. Justify your choice.
+   **Personal:** Which word would you cut first?
 
 ## Round 2 — Debate + rhetorical frames (12 min)
 
 Frames: It is worth considering… / One could argue… / The way I see it… / That may be true up to a point, but…
 
-Synonyms / antonyms: help = facilitate ≠ obstruct · use = utilise ≠ squander · choose = opt for ≠ repudiate · say = assert ≠ suppress · change = transform ≠ perpetuate
+Synonyms / antonyms: help = facilitate ≠ obstruct · need = necessitate ≠ forgo · use = utilise ≠ squander · choose = opt for ≠ repudiate · say = assert ≠ suppress · change = transform ≠ perpetuate
 
-1. **Main:** Under what conditions is gentrification harmful, and when might it help?
-   **Personal:** Which word from today helps you answer: “gentrification”, “housing affordability”, or “spatial justice”? Use it in your answer.
-2. **Main:** The model answer is “One could argue that investment can improve services, but when it displaces the people who made a place liveable, the harm outweighs the gain.”. Replace one word in it with “place attachment” or “density”. Does the meaning change?
-   **Personal:** Which version sounds more like you?
-3. **Main:** Some people say “One could argue that investment can improve services, but when it displaces the people who made a place liveable, the harm outweighs the gain.”. Which word from today (“public realm” or “tenure”) would you use to challenge or support that view?
-   **Personal:** What would change your mind?
-4. **Main:** Tell a short story about “Gentrification, Displacement & the Right to the City” using “displacement”, “commute”, and “wellbeing”. It can be real or invented.
-   **Personal:** Which word was hardest to fit into the story?
-5. **Main:** Which of the ten words is the most controversial in a discussion about “Gentrification, Displacement & the Right to the City”? Choose one and explain why.
-   **Personal:** Who would disagree with you?
+1. **Main:** Under what conditions is gentrification harmful, and when might it help? Take a position and use “gentrification” and “housing affordability” to defend it.
+   **Personal:** What is the strongest counter-argument?
+2. **Main:** The model answer is “One could argue that investment can improve services, but when it displaces the people who made a place liveable, the harm outweighs the gain.”. Rewrite it for a sceptical academic audience, keeping “spatial justice”.
+   **Personal:** What did you change: lexis, grammar, or tone?
+3. **Main:** Some people say “One could argue that investment can improve services, but when it displaces the people who made a place liveable, the harm outweighs the gain.”. Use “place attachment” or “density” to challenge the claim, then qualify your challenge.
+   **Personal:** What evidence would you need?
+4. **Main:** Tell a short case study about “Gentrification, Displacement & the Right to the City” using “public realm”, “tenure”, and “displacement”. End with a policy implication.
+   **Personal:** Who would benefit from your proposal?
+5. **Main:** Which of the ten words is most contested in “Gentrification, Displacement & the Right to the City”? Choose one and explain the disagreement.
+   **Personal:** Which stakeholder would disagree most?
 
 Model: One could argue that investment can improve services, but when it displaces the people who made a place liveable, the harm outweighs the gain.
 

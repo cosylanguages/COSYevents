@@ -90,32 +90,32 @@ rounds:
     goal: Use ten nuanced items with precision.
     frame: It could be contended that…
     items:
-      - main: In “Tipping, Service & the Ethics of Hospitality”, do “gastronomy” and “conviviality” belong in the same category? Use the definitions (“The art and science of food.” / “The quality of being friendly and lively.”) to explain your answer.
-        personal: Which of the two would you use first in “interrogate a restaurant critic”?
-      - main: Put “hospitality” and “service economy” into one sentence about “What would be gained and lost by abolishing tipping for a service charge”. Then say which word does more work.
-        personal: 'Which word is easier to pronounce: “hospitality” or “service economy”?'
-      - main: Explain “tipping” without saying the word. Your partner guesses. Then do the same with “reservation”.
-        personal: 'Which definition was harder to explain: “tipping” or “reservation”? Why?'
-      - main: The examples are “Tell us about any dietary requirement.” for “dietary requirement” and “Exclusivity raises prices.” for “exclusivity”. Which one sounds more like real speech? Replace “ambience” with “ritual” in one of them and say what changes.
-        personal: What picture or memory helps you remember “dietary requirement”?
-      - main: Choose three words from today that you would need in “Student A is a restaurant critic. Student B is a restaurateur. Debate authenticity, pricing and hospitality.”. Say why each one matters.
-        personal: Which word from the ten would you like to use more confidently?
+      - main: Which of “gastronomy” and “conviviality” is more ideologically loaded in “Tipping, Service & the Ethics of Hospitality”? Use the definitions to justify your choice.
+        personal: Which term would you avoid in a formal policy text, and why?
+      - main: Put “hospitality” and “service economy” into a sentence that could appear in a policy debate about “What would be gained and lost by abolishing tipping for a service charge”. Which word carries more rhetorical weight?
+        personal: What would an opponent say about your sentence?
+      - main: Define “tipping” without using its root or synonyms. Your partner guesses. Then do the same with “reservation”.
+        personal: Which definition was more precise?
+      - main: The examples are “Tell us about any dietary requirement.” for “dietary requirement” and “Exclusivity raises prices.” for “exclusivity”. Which register do they belong to, and how would you rewrite one for a formal audience?
+        personal: Which example would persuade a sceptical reader?
+      - main: Choose “ambience” or “ritual” as the most persuasive word for “Student A is a restaurant critic. Student B is a restaurateur. Debate authenticity, pricing and hospitality.”. Justify your choice.
+        personal: Which word would you cut first?
   - round: 2
     title: Debate + rhetorical frames
     minutes: 12
     goal: Build a structured argument.
     frame: It is worth considering… / One could argue… / The way I see it… / That may be true up to a point, but…
     items:
-      - main: What would be gained and lost by abolishing tipping for a service charge?
-        personal: 'Which word from today helps you answer: “gastronomy”, “conviviality”, or “hospitality”? Use it in your answer.'
-      - main: The model answer is “The stronger argument is that tipping hides labour costs and makes pay unpredictable, so a transparent service charge is fairer.”. Replace one word in it with “service economy” or “tipping”. Does the meaning change?
-        personal: Which version sounds more like you?
-      - main: Some people say “The stronger argument is that tipping hides labour costs and makes pay unpredictable, so a transparent service charge is fairer.”. Which word from today (“reservation” or “dietary requirement”) would you use to challenge or support that view?
-        personal: What would change your mind?
-      - main: Tell a short story about “Tipping, Service & the Ethics of Hospitality” using “ambience”, “exclusivity”, and “ritual”. It can be real or invented.
-        personal: Which word was hardest to fit into the story?
-      - main: Which of the ten words is the most controversial in a discussion about “Tipping, Service & the Ethics of Hospitality”? Choose one and explain why.
-        personal: Who would disagree with you?
+      - main: What would be gained and lost by abolishing tipping for a service charge? Take a position and use “gastronomy” and “conviviality” to defend it.
+        personal: What is the strongest counter-argument?
+      - main: The model answer is “The stronger argument is that tipping hides labour costs and makes pay unpredictable, so a transparent service charge is fairer.”. Rewrite it for a sceptical academic audience, keeping “hospitality”.
+        personal: 'What did you change: lexis, grammar, or tone?'
+      - main: Some people say “The stronger argument is that tipping hides labour costs and makes pay unpredictable, so a transparent service charge is fairer.”. Use “service economy” or “tipping” to challenge the claim, then qualify your challenge.
+        personal: What evidence would you need?
+      - main: Tell a short case study about “Tipping, Service & the Ethics of Hospitality” using “reservation”, “dietary requirement”, and “ambience”. End with a policy implication.
+        personal: Who would benefit from your proposal?
+      - main: Which of the ten words is most contested in “Tipping, Service & the Ethics of Hospitality”? Choose one and explain the disagreement.
+        personal: Which stakeholder would disagree most?
   - round: 3
     title: Position choice + concession
     minutes: 10
@@ -214,33 +214,33 @@ Say it: It could be contended that…
 
 Synonyms / antonyms: help = facilitate ≠ obstruct · think = contend ≠ dismiss · need = necessitate ≠ forgo · get = acquire ≠ forfeit · use = utilise ≠ squander · show = illustrate ≠ conceal
 
-1. **Main:** In “Tipping, Service & the Ethics of Hospitality”, do “gastronomy” and “conviviality” belong in the same category? Use the definitions (“The art and science of food.” / “The quality of being friendly and lively.”) to explain your answer.
-   **Personal:** Which of the two would you use first in “interrogate a restaurant critic”?
-2. **Main:** Put “hospitality” and “service economy” into one sentence about “What would be gained and lost by abolishing tipping for a service charge”. Then say which word does more work.
-   **Personal:** Which word is easier to pronounce: “hospitality” or “service economy”?
-3. **Main:** Explain “tipping” without saying the word. Your partner guesses. Then do the same with “reservation”.
-   **Personal:** Which definition was harder to explain: “tipping” or “reservation”? Why?
-4. **Main:** The examples are “Tell us about any dietary requirement.” for “dietary requirement” and “Exclusivity raises prices.” for “exclusivity”. Which one sounds more like real speech? Replace “ambience” with “ritual” in one of them and say what changes.
-   **Personal:** What picture or memory helps you remember “dietary requirement”?
-5. **Main:** Choose three words from today that you would need in “Student A is a restaurant critic. Student B is a restaurateur. Debate authenticity, pricing and hospitality.”. Say why each one matters.
-   **Personal:** Which word from the ten would you like to use more confidently?
+1. **Main:** Which of “gastronomy” and “conviviality” is more ideologically loaded in “Tipping, Service & the Ethics of Hospitality”? Use the definitions to justify your choice.
+   **Personal:** Which term would you avoid in a formal policy text, and why?
+2. **Main:** Put “hospitality” and “service economy” into a sentence that could appear in a policy debate about “What would be gained and lost by abolishing tipping for a service charge”. Which word carries more rhetorical weight?
+   **Personal:** What would an opponent say about your sentence?
+3. **Main:** Define “tipping” without using its root or synonyms. Your partner guesses. Then do the same with “reservation”.
+   **Personal:** Which definition was more precise?
+4. **Main:** The examples are “Tell us about any dietary requirement.” for “dietary requirement” and “Exclusivity raises prices.” for “exclusivity”. Which register do they belong to, and how would you rewrite one for a formal audience?
+   **Personal:** Which example would persuade a sceptical reader?
+5. **Main:** Choose “ambience” or “ritual” as the most persuasive word for “Student A is a restaurant critic. Student B is a restaurateur. Debate authenticity, pricing and hospitality.”. Justify your choice.
+   **Personal:** Which word would you cut first?
 
 ## Round 2 — Debate + rhetorical frames (12 min)
 
 Frames: It is worth considering… / One could argue… / The way I see it… / That may be true up to a point, but…
 
-Synonyms / antonyms: help = facilitate ≠ obstruct · think = contend ≠ dismiss · need = necessitate ≠ forgo · get = acquire ≠ forfeit · use = utilise ≠ squander · show = illustrate ≠ conceal
+Synonyms / antonyms: need = necessitate ≠ forgo · use = utilise ≠ squander · choose = opt for ≠ repudiate · say = assert ≠ suppress · change = transform ≠ perpetuate
 
-1. **Main:** What would be gained and lost by abolishing tipping for a service charge?
-   **Personal:** Which word from today helps you answer: “gastronomy”, “conviviality”, or “hospitality”? Use it in your answer.
-2. **Main:** The model answer is “The stronger argument is that tipping hides labour costs and makes pay unpredictable, so a transparent service charge is fairer.”. Replace one word in it with “service economy” or “tipping”. Does the meaning change?
-   **Personal:** Which version sounds more like you?
-3. **Main:** Some people say “The stronger argument is that tipping hides labour costs and makes pay unpredictable, so a transparent service charge is fairer.”. Which word from today (“reservation” or “dietary requirement”) would you use to challenge or support that view?
-   **Personal:** What would change your mind?
-4. **Main:** Tell a short story about “Tipping, Service & the Ethics of Hospitality” using “ambience”, “exclusivity”, and “ritual”. It can be real or invented.
-   **Personal:** Which word was hardest to fit into the story?
-5. **Main:** Which of the ten words is the most controversial in a discussion about “Tipping, Service & the Ethics of Hospitality”? Choose one and explain why.
-   **Personal:** Who would disagree with you?
+1. **Main:** What would be gained and lost by abolishing tipping for a service charge? Take a position and use “gastronomy” and “conviviality” to defend it.
+   **Personal:** What is the strongest counter-argument?
+2. **Main:** The model answer is “The stronger argument is that tipping hides labour costs and makes pay unpredictable, so a transparent service charge is fairer.”. Rewrite it for a sceptical academic audience, keeping “hospitality”.
+   **Personal:** What did you change: lexis, grammar, or tone?
+3. **Main:** Some people say “The stronger argument is that tipping hides labour costs and makes pay unpredictable, so a transparent service charge is fairer.”. Use “service economy” or “tipping” to challenge the claim, then qualify your challenge.
+   **Personal:** What evidence would you need?
+4. **Main:** Tell a short case study about “Tipping, Service & the Ethics of Hospitality” using “reservation”, “dietary requirement”, and “ambience”. End with a policy implication.
+   **Personal:** Who would benefit from your proposal?
+5. **Main:** Which of the ten words is most contested in “Tipping, Service & the Ethics of Hospitality”? Choose one and explain the disagreement.
+   **Personal:** Which stakeholder would disagree most?
 
 Model: The stronger argument is that tipping hides labour costs and makes pay unpredictable, so a transparent service charge is fairer.
 

@@ -90,32 +90,32 @@ rounds:
     goal: Use ten nuanced items with precision.
     frame: It could be contended that…
     items:
-      - main: In “Boundaries, Assertiveness & the Social Contract”, do “boundary” and “FOMO” belong in the same category? Use the definitions (“A limit you set.” / “Fear of missing out.”) to explain your answer.
-        personal: Which of the two would you use first in “coach a people-pleaser”?
-      - main: Put “commitment” and “burnout” into one sentence about “How is boundary-setting both a personal skill and a collective negotiation”. Then say which word does more work.
-        personal: 'Which word is easier to pronounce: “commitment” or “burnout”?'
-      - main: Explain “assertiveness” without saying the word. Your partner guesses. Then do the same with “reciprocity”.
-        personal: 'Which definition was harder to explain: “assertiveness” or “reciprocity”? Why?'
-      - main: The examples are “Ghosting avoids conflict.” for “ghosting” and “Undivided attention is hard to measure.” for “undivided attention”. Which one sounds more like real speech? Replace “social battery” with “decline” in one of them and say what changes.
-        personal: What picture or memory helps you remember “ghosting”?
-      - main: Choose three words from today that you would need in “Student A is a coach. Student B cannot say no to friends. Diagnose the pattern and practise one refusal.”. Say why each one matters.
-        personal: Which word from the ten would you like to use more confidently?
+      - main: Which of “boundary” and “FOMO” is more ideologically loaded in “Boundaries, Assertiveness & the Social Contract”? Use the definitions to justify your choice.
+        personal: Which term would you avoid in a formal policy text, and why?
+      - main: Put “commitment” and “burnout” into a sentence that could appear in a policy debate about “How is boundary-setting both a personal skill and a collective negotiation”. Which word carries more rhetorical weight?
+        personal: What would an opponent say about your sentence?
+      - main: Define “assertiveness” without using its root or synonyms. Your partner guesses. Then do the same with “reciprocity”.
+        personal: Which definition was more precise?
+      - main: The examples are “Ghosting avoids conflict.” for “ghosting” and “Undivided attention is hard to measure.” for “undivided attention”. Which register do they belong to, and how would you rewrite one for a formal audience?
+        personal: Which example would persuade a sceptical reader?
+      - main: Choose “social battery” or “decline” as the most persuasive word for “Student A is a coach. Student B cannot say no to friends. Diagnose the pattern and practise one refusal.”. Justify your choice.
+        personal: Which word would you cut first?
   - round: 2
     title: Debate + rhetorical frames
     minutes: 12
     goal: Build a structured argument.
     frame: It is worth considering… / One could argue… / The way I see it… / That may be true up to a point, but…
     items:
-      - main: How is boundary-setting both a personal skill and a collective negotiation?
-        personal: 'Which word from today helps you answer: “boundary”, “FOMO”, or “commitment”? Use it in your answer.'
-      - main: The model answer is “One could argue that boundaries are personal only in theory; in practice they are negotiated with people who have more or less power.”. Replace one word in it with “burnout” or “assertiveness”. Does the meaning change?
-        personal: Which version sounds more like you?
-      - main: Some people say “One could argue that boundaries are personal only in theory; in practice they are negotiated with people who have more or less power.”. Which word from today (“reciprocity” or “ghosting”) would you use to challenge or support that view?
-        personal: What would change your mind?
-      - main: Tell a short story about “Boundaries, Assertiveness & the Social Contract” using “social battery”, “undivided attention”, and “decline”. It can be real or invented.
-        personal: Which word was hardest to fit into the story?
-      - main: Which of the ten words is the most controversial in a discussion about “Boundaries, Assertiveness & the Social Contract”? Choose one and explain why.
-        personal: Who would disagree with you?
+      - main: How is boundary-setting both a personal skill and a collective negotiation? Take a position and use “boundary” and “FOMO” to defend it.
+        personal: What is the strongest counter-argument?
+      - main: The model answer is “One could argue that boundaries are personal only in theory; in practice they are negotiated with people who have more or less power.”. Rewrite it for a sceptical academic audience, keeping “commitment”.
+        personal: 'What did you change: lexis, grammar, or tone?'
+      - main: Some people say “One could argue that boundaries are personal only in theory; in practice they are negotiated with people who have more or less power.”. Use “burnout” or “assertiveness” to challenge the claim, then qualify your challenge.
+        personal: What evidence would you need?
+      - main: Tell a short case study about “Boundaries, Assertiveness & the Social Contract” using “reciprocity”, “ghosting”, and “social battery”. End with a policy implication.
+        personal: Who would benefit from your proposal?
+      - main: Which of the ten words is most contested in “Boundaries, Assertiveness & the Social Contract”? Choose one and explain the disagreement.
+        personal: Which stakeholder would disagree most?
   - round: 3
     title: Position choice + concession
     minutes: 10
@@ -214,33 +214,33 @@ Say it: It could be contended that…
 
 Synonyms / antonyms: help = facilitate ≠ obstruct · think = contend ≠ dismiss · need = necessitate ≠ forgo · get = acquire ≠ forfeit · use = utilise ≠ squander · show = illustrate ≠ conceal
 
-1. **Main:** In “Boundaries, Assertiveness & the Social Contract”, do “boundary” and “FOMO” belong in the same category? Use the definitions (“A limit you set.” / “Fear of missing out.”) to explain your answer.
-   **Personal:** Which of the two would you use first in “coach a people-pleaser”?
-2. **Main:** Put “commitment” and “burnout” into one sentence about “How is boundary-setting both a personal skill and a collective negotiation”. Then say which word does more work.
-   **Personal:** Which word is easier to pronounce: “commitment” or “burnout”?
-3. **Main:** Explain “assertiveness” without saying the word. Your partner guesses. Then do the same with “reciprocity”.
-   **Personal:** Which definition was harder to explain: “assertiveness” or “reciprocity”? Why?
-4. **Main:** The examples are “Ghosting avoids conflict.” for “ghosting” and “Undivided attention is hard to measure.” for “undivided attention”. Which one sounds more like real speech? Replace “social battery” with “decline” in one of them and say what changes.
-   **Personal:** What picture or memory helps you remember “ghosting”?
-5. **Main:** Choose three words from today that you would need in “Student A is a coach. Student B cannot say no to friends. Diagnose the pattern and practise one refusal.”. Say why each one matters.
-   **Personal:** Which word from the ten would you like to use more confidently?
+1. **Main:** Which of “boundary” and “FOMO” is more ideologically loaded in “Boundaries, Assertiveness & the Social Contract”? Use the definitions to justify your choice.
+   **Personal:** Which term would you avoid in a formal policy text, and why?
+2. **Main:** Put “commitment” and “burnout” into a sentence that could appear in a policy debate about “How is boundary-setting both a personal skill and a collective negotiation”. Which word carries more rhetorical weight?
+   **Personal:** What would an opponent say about your sentence?
+3. **Main:** Define “assertiveness” without using its root or synonyms. Your partner guesses. Then do the same with “reciprocity”.
+   **Personal:** Which definition was more precise?
+4. **Main:** The examples are “Ghosting avoids conflict.” for “ghosting” and “Undivided attention is hard to measure.” for “undivided attention”. Which register do they belong to, and how would you rewrite one for a formal audience?
+   **Personal:** Which example would persuade a sceptical reader?
+5. **Main:** Choose “social battery” or “decline” as the most persuasive word for “Student A is a coach. Student B cannot say no to friends. Diagnose the pattern and practise one refusal.”. Justify your choice.
+   **Personal:** Which word would you cut first?
 
 ## Round 2 — Debate + rhetorical frames (12 min)
 
 Frames: It is worth considering… / One could argue… / The way I see it… / That may be true up to a point, but…
 
-Synonyms / antonyms: help = facilitate ≠ obstruct · think = contend ≠ dismiss · need = necessitate ≠ forgo · get = acquire ≠ forfeit · use = utilise ≠ squander · show = illustrate ≠ conceal
+Synonyms / antonyms: need = necessitate ≠ forgo · use = utilise ≠ squander · choose = opt for ≠ repudiate · say = assert ≠ suppress · change = transform ≠ perpetuate
 
-1. **Main:** How is boundary-setting both a personal skill and a collective negotiation?
-   **Personal:** Which word from today helps you answer: “boundary”, “FOMO”, or “commitment”? Use it in your answer.
-2. **Main:** The model answer is “One could argue that boundaries are personal only in theory; in practice they are negotiated with people who have more or less power.”. Replace one word in it with “burnout” or “assertiveness”. Does the meaning change?
-   **Personal:** Which version sounds more like you?
-3. **Main:** Some people say “One could argue that boundaries are personal only in theory; in practice they are negotiated with people who have more or less power.”. Which word from today (“reciprocity” or “ghosting”) would you use to challenge or support that view?
-   **Personal:** What would change your mind?
-4. **Main:** Tell a short story about “Boundaries, Assertiveness & the Social Contract” using “social battery”, “undivided attention”, and “decline”. It can be real or invented.
-   **Personal:** Which word was hardest to fit into the story?
-5. **Main:** Which of the ten words is the most controversial in a discussion about “Boundaries, Assertiveness & the Social Contract”? Choose one and explain why.
-   **Personal:** Who would disagree with you?
+1. **Main:** How is boundary-setting both a personal skill and a collective negotiation? Take a position and use “boundary” and “FOMO” to defend it.
+   **Personal:** What is the strongest counter-argument?
+2. **Main:** The model answer is “One could argue that boundaries are personal only in theory; in practice they are negotiated with people who have more or less power.”. Rewrite it for a sceptical academic audience, keeping “commitment”.
+   **Personal:** What did you change: lexis, grammar, or tone?
+3. **Main:** Some people say “One could argue that boundaries are personal only in theory; in practice they are negotiated with people who have more or less power.”. Use “burnout” or “assertiveness” to challenge the claim, then qualify your challenge.
+   **Personal:** What evidence would you need?
+4. **Main:** Tell a short case study about “Boundaries, Assertiveness & the Social Contract” using “reciprocity”, “ghosting”, and “social battery”. End with a policy implication.
+   **Personal:** Who would benefit from your proposal?
+5. **Main:** Which of the ten words is most contested in “Boundaries, Assertiveness & the Social Contract”? Choose one and explain the disagreement.
+   **Personal:** Which stakeholder would disagree most?
 
 Model: One could argue that boundaries are personal only in theory; in practice they are negotiated with people who have more or less power.
 

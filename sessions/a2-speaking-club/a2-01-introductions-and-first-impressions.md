@@ -90,32 +90,32 @@ rounds:
     goal: Use ten key words in short sentences.
     frame: Hi, I am… / Nice to meet you. / I live in…
     items:
-      - main: In “First Impressions & Small Talk”, do “neighbour” and “colleague” belong in the same category? Use the definitions (“A person who lives near you.” / “A person you work with.”) to explain your answer.
-        personal: Which of the two would you use first in “meet a new neighbour”?
-      - main: Put “nickname” and “handshake” into one sentence about “What makes a good first impression when you meet a new neighbour”. Then say which word does more work.
-        personal: 'Which word is easier to pronounce: “nickname” or “handshake”?'
-      - main: Explain “polite” without saying the word. Your partner guesses. Then do the same with “shy”.
-        personal: 'Which definition was harder to explain: “polite” or “shy”? Why?'
-      - main: The examples are “The staff are friendly.” for “friendly” and “Tell me about your background.” for “background”. Which one sounds more like real speech? Replace “impression” with “introduce” in one of them and say what changes.
-        personal: What picture or memory helps you remember “friendly”?
-      - main: Choose three words from today that you would need in “Student A has just moved into the building. Student B lives next door. Introduce yourselves and find two things you have in common.”. Say why each one matters.
-        personal: Which word from the ten would you like to use more confidently?
+      - main: 'Which pair is easier to confuse: “neighbour” / “colleague” or “nickname” / “handshake”? Use the definitions to explain.'
+        personal: Which pair would you use in “meet a new neighbour”?
+      - main: Use “polite” and “shy” in one sentence about “What makes a good first impression when you meet a new neighbour”.
+        personal: Which word was easier to use?
+      - main: Explain “friendly” in two simple sentences. Do not say the word. Then do “impression”.
+        personal: Which word was easier to explain?
+      - main: 'Which example sounds more natural: “Tell me about your background.” for “background” or “Let me introduce my friend.” for “introduce”? Why?'
+        personal: Which example can you use this week?
+      - main: Choose two words for “Student A has just moved into the building. Student B lives next door. Introduce yourselves and find two things you have in common.”. Say why each one matters.
+        personal: Which word will you use first?
   - round: 2
     title: Discussion + opinion frames
     minutes: 10
     goal: Give an opinion with a reason.
     frame: In my opinion… / I think… because… / For me… / I agree because…
     items:
-      - main: What makes a good first impression when you meet a new neighbour?
-        personal: 'Which word from today helps you answer: “neighbour”, “colleague”, or “nickname”? Use it in your answer.'
-      - main: The model answer is “For me, a smile and a simple hello make a good first impression because they feel friendly.”. Replace one word in it with “handshake” or “polite”. Does the meaning change?
-        personal: Which version sounds more like you?
-      - main: Some people say “For me, a smile and a simple hello make a good first impression because they feel friendly.”. Which word from today (“shy” or “friendly”) would you use to challenge or support that view?
-        personal: What would change your mind?
-      - main: Tell a short story about “First Impressions & Small Talk” using “impression”, “background”, and “introduce”. It can be real or invented.
-        personal: Which word was hardest to fit into the story?
-      - main: Which of the ten words is the most controversial in a discussion about “First Impressions & Small Talk”? Choose one and explain why.
-        personal: Who would disagree with you?
+      - main: What makes a good first impression when you meet a new neighbour? Use “neighbour” and “colleague” in your answer.
+        personal: Which word helped you answer?
+      - main: The model answer is “For me, a smile and a simple hello make a good first impression because they feel friendly.”. Replace one word with “nickname”. Does the meaning change?
+        personal: Which version sounds better?
+      - main: Some people say “For me, a smile and a simple hello make a good first impression because they feel friendly.”. Use “handshake” or “polite” to agree or disagree.
+        personal: What is your reason?
+      - main: Tell a short story about “First Impressions & Small Talk” using “shy”, “friendly”, and “impression”.
+        personal: Which word was hardest to use?
+      - main: Which of the ten words is most useful in “First Impressions & Small Talk”? Choose one and explain why.
+        personal: Who would disagree?
   - round: 3
     title: This or that + preference frames
     minutes: 10
@@ -212,31 +212,31 @@ Warm-up: Think of the last new person you met. What did you say first?
 
 Say it: Hi, I am… / Nice to meet you. / I live in…
 
-1. **Main:** In “First Impressions & Small Talk”, do “neighbour” and “colleague” belong in the same category? Use the definitions (“A person who lives near you.” / “A person you work with.”) to explain your answer.
-   **Personal:** Which of the two would you use first in “meet a new neighbour”?
-2. **Main:** Put “nickname” and “handshake” into one sentence about “What makes a good first impression when you meet a new neighbour”. Then say which word does more work.
-   **Personal:** Which word is easier to pronounce: “nickname” or “handshake”?
-3. **Main:** Explain “polite” without saying the word. Your partner guesses. Then do the same with “shy”.
-   **Personal:** Which definition was harder to explain: “polite” or “shy”? Why?
-4. **Main:** The examples are “The staff are friendly.” for “friendly” and “Tell me about your background.” for “background”. Which one sounds more like real speech? Replace “impression” with “introduce” in one of them and say what changes.
-   **Personal:** What picture or memory helps you remember “friendly”?
-5. **Main:** Choose three words from today that you would need in “Student A has just moved into the building. Student B lives next door. Introduce yourselves and find two things you have in common.”. Say why each one matters.
-   **Personal:** Which word from the ten would you like to use more confidently?
+1. **Main:** Which pair is easier to confuse: “neighbour” / “colleague” or “nickname” / “handshake”? Use the definitions to explain.
+   **Personal:** Which pair would you use in “meet a new neighbour”?
+2. **Main:** Use “polite” and “shy” in one sentence about “What makes a good first impression when you meet a new neighbour”.
+   **Personal:** Which word was easier to use?
+3. **Main:** Explain “friendly” in two simple sentences. Do not say the word. Then do “impression”.
+   **Personal:** Which word was easier to explain?
+4. **Main:** Which example sounds more natural: “Tell me about your background.” for “background” or “Let me introduce my friend.” for “introduce”? Why?
+   **Personal:** Which example can you use this week?
+5. **Main:** Choose two words for “Student A has just moved into the building. Student B lives next door. Introduce yourselves and find two things you have in common.”. Say why each one matters.
+   **Personal:** Which word will you use first?
 
 ## Round 2 — Discussion + opinion frames (10 min)
 
 Frames: In my opinion… / I think… because… / For me… / I agree because…
 
-1. **Main:** What makes a good first impression when you meet a new neighbour?
-   **Personal:** Which word from today helps you answer: “neighbour”, “colleague”, or “nickname”? Use it in your answer.
-2. **Main:** The model answer is “For me, a smile and a simple hello make a good first impression because they feel friendly.”. Replace one word in it with “handshake” or “polite”. Does the meaning change?
-   **Personal:** Which version sounds more like you?
-3. **Main:** Some people say “For me, a smile and a simple hello make a good first impression because they feel friendly.”. Which word from today (“shy” or “friendly”) would you use to challenge or support that view?
-   **Personal:** What would change your mind?
-4. **Main:** Tell a short story about “First Impressions & Small Talk” using “impression”, “background”, and “introduce”. It can be real or invented.
-   **Personal:** Which word was hardest to fit into the story?
-5. **Main:** Which of the ten words is the most controversial in a discussion about “First Impressions & Small Talk”? Choose one and explain why.
-   **Personal:** Who would disagree with you?
+1. **Main:** What makes a good first impression when you meet a new neighbour? Use “neighbour” and “colleague” in your answer.
+   **Personal:** Which word helped you answer?
+2. **Main:** The model answer is “For me, a smile and a simple hello make a good first impression because they feel friendly.”. Replace one word with “nickname”. Does the meaning change?
+   **Personal:** Which version sounds better?
+3. **Main:** Some people say “For me, a smile and a simple hello make a good first impression because they feel friendly.”. Use “handshake” or “polite” to agree or disagree.
+   **Personal:** What is your reason?
+4. **Main:** Tell a short story about “First Impressions & Small Talk” using “shy”, “friendly”, and “impression”.
+   **Personal:** Which word was hardest to use?
+5. **Main:** Which of the ten words is most useful in “First Impressions & Small Talk”? Choose one and explain why.
+   **Personal:** Who would disagree?
 
 Model: For me, a smile and a simple hello make a good first impression because they feel friendly.
 

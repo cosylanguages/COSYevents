@@ -90,32 +90,32 @@ rounds:
     goal: Use ten nuanced items with precision.
     frame: I would argue that… because…
     items:
-      - main: In “Portfolio Careers, Precarity & the Future of Work”, do “precarity” and “portfolio career” belong in the same category? Use the definitions (“A state of insecure work.” / “A career of several roles.”) to explain your answer.
-        personal: Which of the two would you use first in “mediate a freelance contract dispute”?
-      - main: Put “remuneration” and “autonomy” into one sentence about “How far is a portfolio career liberating, and where does it become precarious”. Then say which word does more work.
-        personal: 'Which word is easier to pronounce: “remuneration” or “autonomy”?'
-      - main: Explain “career capital” without saying the word. Your partner guesses. Then do the same with “downshifting”.
-        personal: 'Which definition was harder to explain: “career capital” or “downshifting”? Why?'
-      - main: The examples are “Quiet ambition is often invisible.” for “quiet ambition” and “Burnout is structural, not personal.” for “burnout”. Which one sounds more like real speech? Replace “leverage” with “purpose” in one of them and say what changes.
-        personal: What picture or memory helps you remember “quiet ambition”?
-      - main: Choose three words from today that you would need in “Student A is a freelancer. Student B is a client. Mediate a dispute about scope, late payment and boundaries.”. Say why each one matters.
-        personal: Which word from the ten would you like to use more confidently?
+      - main: Which of “precarity” and “portfolio career” is more ideologically loaded in “Portfolio Careers, Precarity & the Future of Work”? Use the definitions to justify your choice.
+        personal: Which term would you avoid in a formal policy text, and why?
+      - main: Put “remuneration” and “autonomy” into a sentence that could appear in a policy debate about “How far is a portfolio career liberating, and where does it become precarious”. Which word carries more rhetorical weight?
+        personal: What would an opponent say about your sentence?
+      - main: Define “career capital” without using its root or synonyms. Your partner guesses. Then do the same with “downshifting”.
+        personal: Which definition was more precise?
+      - main: The examples are “Quiet ambition is often invisible.” for “quiet ambition” and “Burnout is structural, not personal.” for “burnout”. Which register do they belong to, and how would you rewrite one for a formal audience?
+        personal: Which example would persuade a sceptical reader?
+      - main: Choose “leverage” or “purpose” as the most persuasive word for “Student A is a freelancer. Student B is a client. Mediate a dispute about scope, late payment and boundaries.”. Justify your choice.
+        personal: Which word would you cut first?
   - round: 2
     title: Debate + rhetorical frames
     minutes: 12
     goal: Build a structured argument.
     frame: It is worth considering… / One could argue… / The way I see it… / That may be true up to a point, but…
     items:
-      - main: How far is a portfolio career liberating, and where does it become precarious?
-        personal: 'Which word from today helps you answer: “precarity”, “portfolio career”, or “remuneration”? Use it in your answer.'
-      - main: The model answer is “One could argue that a portfolio career trades security for autonomy, so its value depends on your safety net.”. Replace one word in it with “autonomy” or “career capital”. Does the meaning change?
-        personal: Which version sounds more like you?
-      - main: Some people say “One could argue that a portfolio career trades security for autonomy, so its value depends on your safety net.”. Which word from today (“downshifting” or “quiet ambition”) would you use to challenge or support that view?
-        personal: What would change your mind?
-      - main: Tell a short story about “Portfolio Careers, Precarity & the Future of Work” using “leverage”, “burnout”, and “purpose”. It can be real or invented.
-        personal: Which word was hardest to fit into the story?
-      - main: Which of the ten words is the most controversial in a discussion about “Portfolio Careers, Precarity & the Future of Work”? Choose one and explain why.
-        personal: Who would disagree with you?
+      - main: How far is a portfolio career liberating, and where does it become precarious? Take a position and use “precarity” and “portfolio career” to defend it.
+        personal: What is the strongest counter-argument?
+      - main: The model answer is “One could argue that a portfolio career trades security for autonomy, so its value depends on your safety net.”. Rewrite it for a sceptical academic audience, keeping “remuneration”.
+        personal: 'What did you change: lexis, grammar, or tone?'
+      - main: Some people say “One could argue that a portfolio career trades security for autonomy, so its value depends on your safety net.”. Use “autonomy” or “career capital” to challenge the claim, then qualify your challenge.
+        personal: What evidence would you need?
+      - main: Tell a short case study about “Portfolio Careers, Precarity & the Future of Work” using “downshifting”, “quiet ambition”, and “leverage”. End with a policy implication.
+        personal: Who would benefit from your proposal?
+      - main: Which of the ten words is most contested in “Portfolio Careers, Precarity & the Future of Work”? Choose one and explain the disagreement.
+        personal: Which stakeholder would disagree most?
   - round: 3
     title: Position choice + concession
     minutes: 10
@@ -212,35 +212,35 @@ Warm-up: Would you trade a secure salary for complete control over your work?
 
 Say it: I would argue that… because…
 
-Synonyms / antonyms: need = necessitate ≠ forgo · use = utilise ≠ squander · choose = opt for ≠ repudiate · say = assert ≠ suppress · often = with frequency ≠ infrequently
+Synonyms / antonyms: help = facilitate ≠ obstruct · think = contend ≠ dismiss · need = necessitate ≠ forgo · get = acquire ≠ forfeit · use = utilise ≠ squander · show = illustrate ≠ conceal
 
-1. **Main:** In “Portfolio Careers, Precarity & the Future of Work”, do “precarity” and “portfolio career” belong in the same category? Use the definitions (“A state of insecure work.” / “A career of several roles.”) to explain your answer.
-   **Personal:** Which of the two would you use first in “mediate a freelance contract dispute”?
-2. **Main:** Put “remuneration” and “autonomy” into one sentence about “How far is a portfolio career liberating, and where does it become precarious”. Then say which word does more work.
-   **Personal:** Which word is easier to pronounce: “remuneration” or “autonomy”?
-3. **Main:** Explain “career capital” without saying the word. Your partner guesses. Then do the same with “downshifting”.
-   **Personal:** Which definition was harder to explain: “career capital” or “downshifting”? Why?
-4. **Main:** The examples are “Quiet ambition is often invisible.” for “quiet ambition” and “Burnout is structural, not personal.” for “burnout”. Which one sounds more like real speech? Replace “leverage” with “purpose” in one of them and say what changes.
-   **Personal:** What picture or memory helps you remember “quiet ambition”?
-5. **Main:** Choose three words from today that you would need in “Student A is a freelancer. Student B is a client. Mediate a dispute about scope, late payment and boundaries.”. Say why each one matters.
-   **Personal:** Which word from the ten would you like to use more confidently?
+1. **Main:** Which of “precarity” and “portfolio career” is more ideologically loaded in “Portfolio Careers, Precarity & the Future of Work”? Use the definitions to justify your choice.
+   **Personal:** Which term would you avoid in a formal policy text, and why?
+2. **Main:** Put “remuneration” and “autonomy” into a sentence that could appear in a policy debate about “How far is a portfolio career liberating, and where does it become precarious”. Which word carries more rhetorical weight?
+   **Personal:** What would an opponent say about your sentence?
+3. **Main:** Define “career capital” without using its root or synonyms. Your partner guesses. Then do the same with “downshifting”.
+   **Personal:** Which definition was more precise?
+4. **Main:** The examples are “Quiet ambition is often invisible.” for “quiet ambition” and “Burnout is structural, not personal.” for “burnout”. Which register do they belong to, and how would you rewrite one for a formal audience?
+   **Personal:** Which example would persuade a sceptical reader?
+5. **Main:** Choose “leverage” or “purpose” as the most persuasive word for “Student A is a freelancer. Student B is a client. Mediate a dispute about scope, late payment and boundaries.”. Justify your choice.
+   **Personal:** Which word would you cut first?
 
 ## Round 2 — Debate + rhetorical frames (12 min)
 
 Frames: It is worth considering… / One could argue… / The way I see it… / That may be true up to a point, but…
 
-Synonyms / antonyms: help = facilitate ≠ obstruct · think = contend ≠ dismiss · need = necessitate ≠ forgo · get = acquire ≠ forfeit · use = utilise ≠ squander · show = illustrate ≠ conceal
+Synonyms / antonyms: need = necessitate ≠ forgo · use = utilise ≠ squander · choose = opt for ≠ repudiate · say = assert ≠ suppress · change = transform ≠ perpetuate
 
-1. **Main:** How far is a portfolio career liberating, and where does it become precarious?
-   **Personal:** Which word from today helps you answer: “precarity”, “portfolio career”, or “remuneration”? Use it in your answer.
-2. **Main:** The model answer is “One could argue that a portfolio career trades security for autonomy, so its value depends on your safety net.”. Replace one word in it with “autonomy” or “career capital”. Does the meaning change?
-   **Personal:** Which version sounds more like you?
-3. **Main:** Some people say “One could argue that a portfolio career trades security for autonomy, so its value depends on your safety net.”. Which word from today (“downshifting” or “quiet ambition”) would you use to challenge or support that view?
-   **Personal:** What would change your mind?
-4. **Main:** Tell a short story about “Portfolio Careers, Precarity & the Future of Work” using “leverage”, “burnout”, and “purpose”. It can be real or invented.
-   **Personal:** Which word was hardest to fit into the story?
-5. **Main:** Which of the ten words is the most controversial in a discussion about “Portfolio Careers, Precarity & the Future of Work”? Choose one and explain why.
-   **Personal:** Who would disagree with you?
+1. **Main:** How far is a portfolio career liberating, and where does it become precarious? Take a position and use “precarity” and “portfolio career” to defend it.
+   **Personal:** What is the strongest counter-argument?
+2. **Main:** The model answer is “One could argue that a portfolio career trades security for autonomy, so its value depends on your safety net.”. Rewrite it for a sceptical academic audience, keeping “remuneration”.
+   **Personal:** What did you change: lexis, grammar, or tone?
+3. **Main:** Some people say “One could argue that a portfolio career trades security for autonomy, so its value depends on your safety net.”. Use “autonomy” or “career capital” to challenge the claim, then qualify your challenge.
+   **Personal:** What evidence would you need?
+4. **Main:** Tell a short case study about “Portfolio Careers, Precarity & the Future of Work” using “downshifting”, “quiet ambition”, and “leverage”. End with a policy implication.
+   **Personal:** Who would benefit from your proposal?
+5. **Main:** Which of the ten words is most contested in “Portfolio Careers, Precarity & the Future of Work”? Choose one and explain the disagreement.
+   **Personal:** Which stakeholder would disagree most?
 
 Model: One could argue that a portfolio career trades security for autonomy, so its value depends on your safety net.
 

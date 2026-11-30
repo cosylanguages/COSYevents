@@ -90,32 +90,32 @@ rounds:
     goal: Recognise and say ten core words.
     frame: I keep this. / I don't need this.
     items:
-      - main: In “Minimalism vs Comfort at Home”, do “box” and “shelf” belong in the same category? Use the definitions (“A thing you put other things in.” / “A flat board for things on a wall.”) to explain your answer.
-        personal: Which of the two would you use first in “give things away”?
-      - main: Put “old” and “new” into one sentence about “Look around your home. What do you have too much of”. Then say which word does more work.
-        personal: 'Which word is easier to pronounce: “old” or “new”?'
-      - main: Explain “keep” without saying the word. Your partner guesses. Then do the same with “bin”.
-        personal: 'Which definition was harder to explain: “keep” or “bin”? Why?'
-      - main: The examples are “My room is tidy.” for “tidy” and “The flat is empty.” for “empty”. Which one sounds more like real speech? Replace “full” with “buy” in one of them and say what changes.
-        personal: What picture or memory helps you remember “tidy”?
-      - main: Choose three words from today that you would need in “Student A is moving to a smaller flat. Student B takes some things.”. Say why each one matters.
-        personal: Which word from the ten would you like to use more confidently?
+      - main: Say “box”. Say “shelf”. Which one do you like more?
+        personal: Why?
+      - main: Use “old” in one short sentence. Then use “new” in one short sentence.
+        personal: Which sentence was easier?
+      - main: Explain “keep” with three words. Your partner guesses the word. Then do “bin”.
+        personal: Which word was harder to guess?
+      - main: 'Read: “My room is tidy.”. Which word is it: “tidy” or “empty”?'
+        personal: Which word is in “The flat is empty.”?
+      - main: Choose “full” or “buy” for “give things away”. Say it in a short sentence.
+        personal: Which word will you use today?
   - round: 2
     title: Discussion + opinion chunks
     minutes: 10
     goal: Give one opinion.
     frame: I think… / For me… / It is good. / It is bad.
     items:
-      - main: Look around your home. What do you have too much of?
-        personal: 'Which word from today helps you answer: “box”, “shelf”, or “old”? Use it in your answer.'
-      - main: The model answer is “For me, my home is full, and I think it is too much.”. Replace one word in it with “new” or “keep”. Does the meaning change?
-        personal: Which version sounds more like you?
-      - main: Some people say “For me, my home is full, and I think it is too much.”. Which word from today (“bin” or “tidy”) would you use to challenge or support that view?
-        personal: What would change your mind?
-      - main: Tell a short story about “Minimalism vs Comfort at Home” using “full”, “empty”, and “buy”. It can be real or invented.
-        personal: Which word was hardest to fit into the story?
-      - main: Which of the ten words is the most controversial in a discussion about “Minimalism vs Comfort at Home”? Choose one and explain why.
-        personal: Who would disagree with you?
+      - main: Look around your home. What do you have too much of? Use one word from today. Then say which word.
+        personal: Why did you choose it?
+      - main: Read the model answer aloud. Then change one word.
+        personal: Which word did you change?
+      - main: Do you agree with the model answer? Say yes or no. Then say why.
+        personal: Which word helped you say why?
+      - main: Tell a short story about “Minimalism vs Comfort at Home”. Use “full” and “empty”.
+        personal: Was your story real or invented?
+      - main: 'Which word is most important for “Minimalism vs Comfort at Home”: “buy” or “box”? Say why.'
+        personal: Which word will you use again?
   - round: 3
     title: This or that + preference chunks
     minutes: 8
@@ -212,31 +212,31 @@ Warm-up: Look in your bag. What do you keep and never use? Say one thing.
 
 Say it: I keep this. / I don't need this.
 
-1. **Main:** In “Minimalism vs Comfort at Home”, do “box” and “shelf” belong in the same category? Use the definitions (“A thing you put other things in.” / “A flat board for things on a wall.”) to explain your answer.
-   **Personal:** Which of the two would you use first in “give things away”?
-2. **Main:** Put “old” and “new” into one sentence about “Look around your home. What do you have too much of”. Then say which word does more work.
-   **Personal:** Which word is easier to pronounce: “old” or “new”?
-3. **Main:** Explain “keep” without saying the word. Your partner guesses. Then do the same with “bin”.
-   **Personal:** Which definition was harder to explain: “keep” or “bin”? Why?
-4. **Main:** The examples are “My room is tidy.” for “tidy” and “The flat is empty.” for “empty”. Which one sounds more like real speech? Replace “full” with “buy” in one of them and say what changes.
-   **Personal:** What picture or memory helps you remember “tidy”?
-5. **Main:** Choose three words from today that you would need in “Student A is moving to a smaller flat. Student B takes some things.”. Say why each one matters.
-   **Personal:** Which word from the ten would you like to use more confidently?
+1. **Main:** Say “box”. Say “shelf”. Which one do you like more?
+   **Personal:** Why?
+2. **Main:** Use “old” in one short sentence. Then use “new” in one short sentence.
+   **Personal:** Which sentence was easier?
+3. **Main:** Explain “keep” with three words. Your partner guesses the word. Then do “bin”.
+   **Personal:** Which word was harder to guess?
+4. **Main:** Read: “My room is tidy.”. Which word is it: “tidy” or “empty”?
+   **Personal:** Which word is in “The flat is empty.”?
+5. **Main:** Choose “full” or “buy” for “give things away”. Say it in a short sentence.
+   **Personal:** Which word will you use today?
 
 ## Round 2 — Discussion + opinion chunks (10 min)
 
 Frames: I think… / For me… / It is good. / It is bad.
 
-1. **Main:** Look around your home. What do you have too much of?
-   **Personal:** Which word from today helps you answer: “box”, “shelf”, or “old”? Use it in your answer.
-2. **Main:** The model answer is “For me, my home is full, and I think it is too much.”. Replace one word in it with “new” or “keep”. Does the meaning change?
-   **Personal:** Which version sounds more like you?
-3. **Main:** Some people say “For me, my home is full, and I think it is too much.”. Which word from today (“bin” or “tidy”) would you use to challenge or support that view?
-   **Personal:** What would change your mind?
-4. **Main:** Tell a short story about “Minimalism vs Comfort at Home” using “full”, “empty”, and “buy”. It can be real or invented.
-   **Personal:** Which word was hardest to fit into the story?
-5. **Main:** Which of the ten words is the most controversial in a discussion about “Minimalism vs Comfort at Home”? Choose one and explain why.
-   **Personal:** Who would disagree with you?
+1. **Main:** Look around your home. What do you have too much of? Use one word from today. Then say which word.
+   **Personal:** Why did you choose it?
+2. **Main:** Read the model answer aloud. Then change one word.
+   **Personal:** Which word did you change?
+3. **Main:** Do you agree with the model answer? Say yes or no. Then say why.
+   **Personal:** Which word helped you say why?
+4. **Main:** Tell a short story about “Minimalism vs Comfort at Home”. Use “full” and “empty”.
+   **Personal:** Was your story real or invented?
+5. **Main:** Which word is most important for “Minimalism vs Comfort at Home”: “buy” or “box”? Say why.
+   **Personal:** Which word will you use again?
 
 Model: For me, my home is full, and I think it is too much.
 

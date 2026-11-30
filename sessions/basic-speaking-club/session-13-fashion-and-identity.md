@@ -90,32 +90,32 @@ rounds:
     goal: Recognise and say ten core words.
     frame: I wear black shoes. / This is my size.
     items:
-      - main: In “Fashion & Identity”, do “shirt” and “shoes” belong in the same category? Use the definitions (“Clothes for the top of your body.” / “You wear them on your feet.”) to explain your answer.
-        personal: Which of the two would you use first in “buy a jacket”?
-      - main: Put “jacket” and “dress” into one sentence about “What do clothes say about a person? Give an example”. Then say which word does more work.
-        personal: 'Which word is easier to pronounce: “jacket” or “dress”?'
-      - main: Explain “size” without saying the word. Your partner guesses. Then do the same with “colour”.
-        personal: 'Which definition was harder to explain: “size” or “colour”? Why?'
-      - main: The examples are “I wear a jacket in winter.” for “wear” and “This is my old jacket.” for “old”. Which one sounds more like real speech? Replace “buy” with “new” in one of them and say what changes.
-        personal: What picture or memory helps you remember “wear”?
-      - main: Choose three words from today that you would need in “Student A works in a clothes shop. Student B wants a jacket in the right size.”. Say why each one matters.
-        personal: Which word from the ten would you like to use more confidently?
+      - main: Say “shirt”. Say “shoes”. Which one do you like more?
+        personal: Why?
+      - main: Use “jacket” in one short sentence. Then use “dress” in one short sentence.
+        personal: Which sentence was easier?
+      - main: Explain “size” with three words. Your partner guesses the word. Then do “colour”.
+        personal: Which word was harder to guess?
+      - main: 'Read: “I wear a jacket in winter.”. Which word is it: “wear” or “old”?'
+        personal: Which word is in “This is my old jacket.”?
+      - main: Choose “buy” or “new” for “buy a jacket”. Say it in a short sentence.
+        personal: Which word will you use today?
   - round: 2
     title: Discussion + opinion chunks
     minutes: 10
     goal: Give one opinion.
     frame: I think… / For me… / It is good. / It is bad.
     items:
-      - main: What do clothes say about a person? Give an example.
-        personal: 'Which word from today helps you answer: “shirt”, “shoes”, or “jacket”? Use it in your answer.'
-      - main: The model answer is “For me, clothes say a lot because I wear a uniform.”. Replace one word in it with “dress” or “size”. Does the meaning change?
-        personal: Which version sounds more like you?
-      - main: Some people say “For me, clothes say a lot because I wear a uniform.”. Which word from today (“colour” or “wear”) would you use to challenge or support that view?
-        personal: What would change your mind?
-      - main: Tell a short story about “Fashion & Identity” using “buy”, “old”, and “new”. It can be real or invented.
-        personal: Which word was hardest to fit into the story?
-      - main: Which of the ten words is the most controversial in a discussion about “Fashion & Identity”? Choose one and explain why.
-        personal: Who would disagree with you?
+      - main: What do clothes say about a person? Give an example. Use one word from today. Then say which word.
+        personal: Why did you choose it?
+      - main: Read the model answer aloud. Then change one word.
+        personal: Which word did you change?
+      - main: Do you agree with the model answer? Say yes or no. Then say why.
+        personal: Which word helped you say why?
+      - main: Tell a short story about “Fashion & Identity”. Use “buy” and “old”.
+        personal: Was your story real or invented?
+      - main: 'Which word is most important for “Fashion & Identity”: “new” or “shirt”? Say why.'
+        personal: Which word will you use again?
   - round: 3
     title: This or that + preference chunks
     minutes: 8
@@ -212,31 +212,31 @@ Warm-up: Look at your partner's shoes. Say the colour.
 
 Say it: I wear black shoes. / This is my size.
 
-1. **Main:** In “Fashion & Identity”, do “shirt” and “shoes” belong in the same category? Use the definitions (“Clothes for the top of your body.” / “You wear them on your feet.”) to explain your answer.
-   **Personal:** Which of the two would you use first in “buy a jacket”?
-2. **Main:** Put “jacket” and “dress” into one sentence about “What do clothes say about a person? Give an example”. Then say which word does more work.
-   **Personal:** Which word is easier to pronounce: “jacket” or “dress”?
-3. **Main:** Explain “size” without saying the word. Your partner guesses. Then do the same with “colour”.
-   **Personal:** Which definition was harder to explain: “size” or “colour”? Why?
-4. **Main:** The examples are “I wear a jacket in winter.” for “wear” and “This is my old jacket.” for “old”. Which one sounds more like real speech? Replace “buy” with “new” in one of them and say what changes.
-   **Personal:** What picture or memory helps you remember “wear”?
-5. **Main:** Choose three words from today that you would need in “Student A works in a clothes shop. Student B wants a jacket in the right size.”. Say why each one matters.
-   **Personal:** Which word from the ten would you like to use more confidently?
+1. **Main:** Say “shirt”. Say “shoes”. Which one do you like more?
+   **Personal:** Why?
+2. **Main:** Use “jacket” in one short sentence. Then use “dress” in one short sentence.
+   **Personal:** Which sentence was easier?
+3. **Main:** Explain “size” with three words. Your partner guesses the word. Then do “colour”.
+   **Personal:** Which word was harder to guess?
+4. **Main:** Read: “I wear a jacket in winter.”. Which word is it: “wear” or “old”?
+   **Personal:** Which word is in “This is my old jacket.”?
+5. **Main:** Choose “buy” or “new” for “buy a jacket”. Say it in a short sentence.
+   **Personal:** Which word will you use today?
 
 ## Round 2 — Discussion + opinion chunks (10 min)
 
 Frames: I think… / For me… / It is good. / It is bad.
 
-1. **Main:** What do clothes say about a person? Give an example.
-   **Personal:** Which word from today helps you answer: “shirt”, “shoes”, or “jacket”? Use it in your answer.
-2. **Main:** The model answer is “For me, clothes say a lot because I wear a uniform.”. Replace one word in it with “dress” or “size”. Does the meaning change?
-   **Personal:** Which version sounds more like you?
-3. **Main:** Some people say “For me, clothes say a lot because I wear a uniform.”. Which word from today (“colour” or “wear”) would you use to challenge or support that view?
-   **Personal:** What would change your mind?
-4. **Main:** Tell a short story about “Fashion & Identity” using “buy”, “old”, and “new”. It can be real or invented.
-   **Personal:** Which word was hardest to fit into the story?
-5. **Main:** Which of the ten words is the most controversial in a discussion about “Fashion & Identity”? Choose one and explain why.
-   **Personal:** Who would disagree with you?
+1. **Main:** What do clothes say about a person? Give an example. Use one word from today. Then say which word.
+   **Personal:** Why did you choose it?
+2. **Main:** Read the model answer aloud. Then change one word.
+   **Personal:** Which word did you change?
+3. **Main:** Do you agree with the model answer? Say yes or no. Then say why.
+   **Personal:** Which word helped you say why?
+4. **Main:** Tell a short story about “Fashion & Identity”. Use “buy” and “old”.
+   **Personal:** Was your story real or invented?
+5. **Main:** Which word is most important for “Fashion & Identity”: “new” or “shirt”? Say why.
+   **Personal:** Which word will you use again?
 
 Model: For me, clothes say a lot because I wear a uniform.
 

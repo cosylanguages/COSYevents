@@ -90,32 +90,32 @@ rounds:
     goal: Recognise and say ten core words.
     frame: My name is Ana. / Nice to meet you.
     items:
-      - main: In “Introductions & First Impressions”, do “name” and “hello” belong in the same category? Use the definitions (“The word people call you.” / “A word you say when you meet someone.”) to explain your answer.
-        personal: Which of the two would you use first in “meet someone new”?
-      - main: Put “friend” and “country” into one sentence about “How friendly is your city? Give one example”. Then say which word does more work.
-        personal: 'Which word is easier to pronounce: “friend” or “country”?'
-      - main: Explain “city” without saying the word. Your partner guesses. Then do the same with “job”.
-        personal: 'Which definition was harder to explain: “city” or “job”? Why?'
-      - main: The examples are “My family is small.” for “family” and “My phone is new.” for “phone”. Which one sounds more like real speech? Replace “hobby” with “photo” in one of them and say what changes.
-        personal: What picture or memory helps you remember “family”?
-      - main: Choose three words from today that you would need in “Student A is new at the club, Student B is a member. Say your name and ask two questions.”. Say why each one matters.
-        personal: Which word from the ten would you like to use more confidently?
+      - main: Say “name”. Say “hello”. Which one do you like more?
+        personal: Why?
+      - main: Use “friend” in one short sentence. Then use “country” in one short sentence.
+        personal: Which sentence was easier?
+      - main: Explain “city” with three words. Your partner guesses the word. Then do “job”.
+        personal: Which word was harder to guess?
+      - main: 'Read: “My family is small.”. Which word is it: “family” or “phone”?'
+        personal: Which word is in “My phone is new.”?
+      - main: Choose “hobby” or “photo” for “meet someone new”. Say it in a short sentence.
+        personal: Which word will you use today?
   - round: 2
     title: Discussion + opinion chunks
     minutes: 10
     goal: Give one opinion.
     frame: I think… / For me… / It is good. / It is bad.
     items:
-      - main: How friendly is your city? Give one example.
-        personal: 'Which word from today helps you answer: “name”, “hello”, or “friend”? Use it in your answer.'
-      - main: The model answer is “I think my city is friendly because people say hello.”. Replace one word in it with “country” or “city”. Does the meaning change?
-        personal: Which version sounds more like you?
-      - main: Some people say “I think my city is friendly because people say hello.”. Which word from today (“job” or “family”) would you use to challenge or support that view?
-        personal: What would change your mind?
-      - main: Tell a short story about “Introductions & First Impressions” using “hobby”, “phone”, and “photo”. It can be real or invented.
-        personal: Which word was hardest to fit into the story?
-      - main: Which of the ten words is the most controversial in a discussion about “Introductions & First Impressions”? Choose one and explain why.
-        personal: Who would disagree with you?
+      - main: How friendly is your city? Give one example. Use one word from today. Then say which word.
+        personal: Why did you choose it?
+      - main: Read the model answer aloud. Then change one word.
+        personal: Which word did you change?
+      - main: Do you agree with the model answer? Say yes or no. Then say why.
+        personal: Which word helped you say why?
+      - main: Tell a short story about “Introductions & First Impressions”. Use “hobby” and “phone”.
+        personal: Was your story real or invented?
+      - main: 'Which word is most important for “Introductions & First Impressions”: “photo” or “name”? Say why.'
+        personal: Which word will you use again?
   - round: 3
     title: This or that + preference chunks
     minutes: 8
@@ -212,31 +212,31 @@ Warm-up: Point to your name on your phone. Say it to your partner.
 
 Say it: My name is Ana. / Nice to meet you.
 
-1. **Main:** In “Introductions & First Impressions”, do “name” and “hello” belong in the same category? Use the definitions (“The word people call you.” / “A word you say when you meet someone.”) to explain your answer.
-   **Personal:** Which of the two would you use first in “meet someone new”?
-2. **Main:** Put “friend” and “country” into one sentence about “How friendly is your city? Give one example”. Then say which word does more work.
-   **Personal:** Which word is easier to pronounce: “friend” or “country”?
-3. **Main:** Explain “city” without saying the word. Your partner guesses. Then do the same with “job”.
-   **Personal:** Which definition was harder to explain: “city” or “job”? Why?
-4. **Main:** The examples are “My family is small.” for “family” and “My phone is new.” for “phone”. Which one sounds more like real speech? Replace “hobby” with “photo” in one of them and say what changes.
-   **Personal:** What picture or memory helps you remember “family”?
-5. **Main:** Choose three words from today that you would need in “Student A is new at the club, Student B is a member. Say your name and ask two questions.”. Say why each one matters.
-   **Personal:** Which word from the ten would you like to use more confidently?
+1. **Main:** Say “name”. Say “hello”. Which one do you like more?
+   **Personal:** Why?
+2. **Main:** Use “friend” in one short sentence. Then use “country” in one short sentence.
+   **Personal:** Which sentence was easier?
+3. **Main:** Explain “city” with three words. Your partner guesses the word. Then do “job”.
+   **Personal:** Which word was harder to guess?
+4. **Main:** Read: “My family is small.”. Which word is it: “family” or “phone”?
+   **Personal:** Which word is in “My phone is new.”?
+5. **Main:** Choose “hobby” or “photo” for “meet someone new”. Say it in a short sentence.
+   **Personal:** Which word will you use today?
 
 ## Round 2 — Discussion + opinion chunks (10 min)
 
 Frames: I think… / For me… / It is good. / It is bad.
 
-1. **Main:** How friendly is your city? Give one example.
-   **Personal:** Which word from today helps you answer: “name”, “hello”, or “friend”? Use it in your answer.
-2. **Main:** The model answer is “I think my city is friendly because people say hello.”. Replace one word in it with “country” or “city”. Does the meaning change?
-   **Personal:** Which version sounds more like you?
-3. **Main:** Some people say “I think my city is friendly because people say hello.”. Which word from today (“job” or “family”) would you use to challenge or support that view?
-   **Personal:** What would change your mind?
-4. **Main:** Tell a short story about “Introductions & First Impressions” using “hobby”, “phone”, and “photo”. It can be real or invented.
-   **Personal:** Which word was hardest to fit into the story?
-5. **Main:** Which of the ten words is the most controversial in a discussion about “Introductions & First Impressions”? Choose one and explain why.
-   **Personal:** Who would disagree with you?
+1. **Main:** How friendly is your city? Give one example. Use one word from today. Then say which word.
+   **Personal:** Why did you choose it?
+2. **Main:** Read the model answer aloud. Then change one word.
+   **Personal:** Which word did you change?
+3. **Main:** Do you agree with the model answer? Say yes or no. Then say why.
+   **Personal:** Which word helped you say why?
+4. **Main:** Tell a short story about “Introductions & First Impressions”. Use “hobby” and “phone”.
+   **Personal:** Was your story real or invented?
+5. **Main:** Which word is most important for “Introductions & First Impressions”: “photo” or “name”? Say why.
+   **Personal:** Which word will you use again?
 
 Model: I think my city is friendly because people say hello.
 

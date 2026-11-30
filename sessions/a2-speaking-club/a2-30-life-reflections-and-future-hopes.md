@@ -90,32 +90,32 @@ rounds:
     goal: Use ten key words in short sentences.
     frame: I hope to… / Next year I want to…
     items:
-      - main: In “Looking Back, Looking Forward”, do “goal” and “dream” belong in the same category? Use the definitions (“Something you want to achieve.” / “Something you really want.”) to explain your answer.
-        personal: Which of the two would you use first in “talk about a goal”?
-      - main: 'Put “experience” and “grateful” into one sentence about “Which matters more: making plans or enjoying the present”. Then say which word does more work.'
-        personal: 'Which word is easier to pronounce: “experience” or “grateful”?'
-      - main: Explain “change” without saying the word. Your partner guesses. Then do the same with “plan”.
-        personal: 'Which definition was harder to explain: “change” or “plan”? Why?'
-      - main: The examples are “This is a good opportunity.” for “opportunity” and “I want to achieve my goal.” for “achieve”. Which one sounds more like real speech? Replace “challenge” with “future” in one of them and say what changes.
-        personal: What picture or memory helps you remember “opportunity”?
-      - main: Choose three words from today that you would need in “Student A has a goal for next year. Student B asks questions and helps make a simple plan.”. Say why each one matters.
-        personal: Which word from the ten would you like to use more confidently?
+      - main: 'Which pair is easier to confuse: “goal” / “dream” or “experience” / “grateful”? Use the definitions to explain.'
+        personal: Which pair would you use in “talk about a goal”?
+      - main: 'Use “change” and “plan” in one sentence about “Which matters more: making plans or enjoying the present”.'
+        personal: Which word was easier to use?
+      - main: Explain “opportunity” in two simple sentences. Do not say the word. Then do “challenge”.
+        personal: Which word was easier to explain?
+      - main: 'Which example sounds more natural: “I want to achieve my goal.” for “achieve” or “I am hopeful about the future.” for “future”? Why?'
+        personal: Which example can you use this week?
+      - main: Choose two words for “Student A has a goal for next year. Student B asks questions and helps make a simple plan.”. Say why each one matters.
+        personal: Which word will you use first?
   - round: 2
     title: Discussion + opinion frames
     minutes: 10
     goal: Give an opinion with a reason.
     frame: In my opinion… / I think… because… / For me… / I agree because…
     items:
-      - main: 'Which matters more: making plans or enjoying the present?'
-        personal: 'Which word from today helps you answer: “goal”, “dream”, or “experience”? Use it in your answer.'
-      - main: 'The model answer is “In my experience, both matter: a plan gives direction, but the present is where life happens.”. Replace one word in it with “grateful” or “change”. Does the meaning change?'
-        personal: Which version sounds more like you?
-      - main: 'Some people say “In my experience, both matter: a plan gives direction, but the present is where life happens.”. Which word from today (“plan” or “opportunity”) would you use to challenge or support that view?'
-        personal: What would change your mind?
-      - main: Tell a short story about “Looking Back, Looking Forward” using “challenge”, “achieve”, and “future”. It can be real or invented.
-        personal: Which word was hardest to fit into the story?
-      - main: Which of the ten words is the most controversial in a discussion about “Looking Back, Looking Forward”? Choose one and explain why.
-        personal: Who would disagree with you?
+      - main: 'Which matters more: making plans or enjoying the present? Use “goal” and “dream” in your answer.'
+        personal: Which word helped you answer?
+      - main: 'The model answer is “In my experience, both matter: a plan gives direction, but the present is where life happens.”. Replace one word with “experience”. Does the meaning change?'
+        personal: Which version sounds better?
+      - main: 'Some people say “In my experience, both matter: a plan gives direction, but the present is where life happens.”. Use “grateful” or “change” to agree or disagree.'
+        personal: What is your reason?
+      - main: Tell a short story about “Looking Back, Looking Forward” using “plan”, “opportunity”, and “challenge”.
+        personal: Which word was hardest to use?
+      - main: Which of the ten words is most useful in “Looking Back, Looking Forward”? Choose one and explain why.
+        personal: Who would disagree?
   - round: 3
     title: This or that + preference frames
     minutes: 10
@@ -212,31 +212,31 @@ Warm-up: What is one thing you are proud of this year?
 
 Say it: I hope to… / Next year I want to…
 
-1. **Main:** In “Looking Back, Looking Forward”, do “goal” and “dream” belong in the same category? Use the definitions (“Something you want to achieve.” / “Something you really want.”) to explain your answer.
-   **Personal:** Which of the two would you use first in “talk about a goal”?
-2. **Main:** Put “experience” and “grateful” into one sentence about “Which matters more: making plans or enjoying the present”. Then say which word does more work.
-   **Personal:** Which word is easier to pronounce: “experience” or “grateful”?
-3. **Main:** Explain “change” without saying the word. Your partner guesses. Then do the same with “plan”.
-   **Personal:** Which definition was harder to explain: “change” or “plan”? Why?
-4. **Main:** The examples are “This is a good opportunity.” for “opportunity” and “I want to achieve my goal.” for “achieve”. Which one sounds more like real speech? Replace “challenge” with “future” in one of them and say what changes.
-   **Personal:** What picture or memory helps you remember “opportunity”?
-5. **Main:** Choose three words from today that you would need in “Student A has a goal for next year. Student B asks questions and helps make a simple plan.”. Say why each one matters.
-   **Personal:** Which word from the ten would you like to use more confidently?
+1. **Main:** Which pair is easier to confuse: “goal” / “dream” or “experience” / “grateful”? Use the definitions to explain.
+   **Personal:** Which pair would you use in “talk about a goal”?
+2. **Main:** Use “change” and “plan” in one sentence about “Which matters more: making plans or enjoying the present”.
+   **Personal:** Which word was easier to use?
+3. **Main:** Explain “opportunity” in two simple sentences. Do not say the word. Then do “challenge”.
+   **Personal:** Which word was easier to explain?
+4. **Main:** Which example sounds more natural: “I want to achieve my goal.” for “achieve” or “I am hopeful about the future.” for “future”? Why?
+   **Personal:** Which example can you use this week?
+5. **Main:** Choose two words for “Student A has a goal for next year. Student B asks questions and helps make a simple plan.”. Say why each one matters.
+   **Personal:** Which word will you use first?
 
 ## Round 2 — Discussion + opinion frames (10 min)
 
 Frames: In my opinion… / I think… because… / For me… / I agree because…
 
-1. **Main:** Which matters more: making plans or enjoying the present?
-   **Personal:** Which word from today helps you answer: “goal”, “dream”, or “experience”? Use it in your answer.
-2. **Main:** The model answer is “In my experience, both matter: a plan gives direction, but the present is where life happens.”. Replace one word in it with “grateful” or “change”. Does the meaning change?
-   **Personal:** Which version sounds more like you?
-3. **Main:** Some people say “In my experience, both matter: a plan gives direction, but the present is where life happens.”. Which word from today (“plan” or “opportunity”) would you use to challenge or support that view?
-   **Personal:** What would change your mind?
-4. **Main:** Tell a short story about “Looking Back, Looking Forward” using “challenge”, “achieve”, and “future”. It can be real or invented.
-   **Personal:** Which word was hardest to fit into the story?
-5. **Main:** Which of the ten words is the most controversial in a discussion about “Looking Back, Looking Forward”? Choose one and explain why.
-   **Personal:** Who would disagree with you?
+1. **Main:** Which matters more: making plans or enjoying the present? Use “goal” and “dream” in your answer.
+   **Personal:** Which word helped you answer?
+2. **Main:** The model answer is “In my experience, both matter: a plan gives direction, but the present is where life happens.”. Replace one word with “experience”. Does the meaning change?
+   **Personal:** Which version sounds better?
+3. **Main:** Some people say “In my experience, both matter: a plan gives direction, but the present is where life happens.”. Use “grateful” or “change” to agree or disagree.
+   **Personal:** What is your reason?
+4. **Main:** Tell a short story about “Looking Back, Looking Forward” using “plan”, “opportunity”, and “challenge”.
+   **Personal:** Which word was hardest to use?
+5. **Main:** Which of the ten words is most useful in “Looking Back, Looking Forward”? Choose one and explain why.
+   **Personal:** Who would disagree?
 
 Model: In my experience, both matter: a plan gives direction, but the present is where life happens.
 

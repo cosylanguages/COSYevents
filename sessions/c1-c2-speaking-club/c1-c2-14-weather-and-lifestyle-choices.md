@@ -90,32 +90,32 @@ rounds:
     goal: Use ten nuanced items with precision.
     frame: It could be contended that…
     items:
-      - main: In “Climate Adaptation, Vulnerability & Justice”, do “climate” and “adaptation” belong in the same category? Use the definitions (“The usual weather of a place.” / “Changing to fit new conditions.”) to explain your answer.
-        personal: Which of the two would you use first in “mediate a climate adaptation budget”?
-      - main: Put “vulnerability” and “resilience” into one sentence about “Why is adaptation as much political as technical”. Then say which word does more work.
-        personal: 'Which word is easier to pronounce: “vulnerability” or “resilience”?'
-      - main: Explain “migration” without saying the word. Your partner guesses. Then do the same with “infrastructure”.
-        personal: 'Which definition was harder to explain: “migration” or “infrastructure”? Why?'
-      - main: The examples are “Seasonality affects work.” for “seasonality” and “Climate justice is a growing demand.” for “justice”. Which one sounds more like real speech? Replace “risk exposure” with “prospects” in one of them and say what changes.
-        personal: What picture or memory helps you remember “seasonality”?
-      - main: Choose three words from today that you would need in “Student A is a mayor. Student B is a community organiser. Mediate a budget for flood defence and heat protection.”. Say why each one matters.
-        personal: Which word from the ten would you like to use more confidently?
+      - main: Which of “climate” and “adaptation” is more ideologically loaded in “Climate Adaptation, Vulnerability & Justice”? Use the definitions to justify your choice.
+        personal: Which term would you avoid in a formal policy text, and why?
+      - main: Put “vulnerability” and “resilience” into a sentence that could appear in a policy debate about “Why is adaptation as much political as technical”. Which word carries more rhetorical weight?
+        personal: What would an opponent say about your sentence?
+      - main: Define “migration” without using its root or synonyms. Your partner guesses. Then do the same with “infrastructure”.
+        personal: Which definition was more precise?
+      - main: The examples are “Seasonality affects work.” for “seasonality” and “Climate justice is a growing demand.” for “justice”. Which register do they belong to, and how would you rewrite one for a formal audience?
+        personal: Which example would persuade a sceptical reader?
+      - main: Choose “risk exposure” or “prospects” as the most persuasive word for “Student A is a mayor. Student B is a community organiser. Mediate a budget for flood defence and heat protection.”. Justify your choice.
+        personal: Which word would you cut first?
   - round: 2
     title: Debate + rhetorical frames
     minutes: 12
     goal: Build a structured argument.
     frame: It is worth considering… / One could argue… / The way I see it… / That may be true up to a point, but…
     items:
-      - main: Why is adaptation as much political as technical?
-        personal: 'Which word from today helps you answer: “climate”, “adaptation”, or “vulnerability”? Use it in your answer.'
-      - main: The model answer is “One could argue that adaptation is mostly political, because decisions about who is protected and who pays are distributional.”. Replace one word in it with “resilience” or “migration”. Does the meaning change?
-        personal: Which version sounds more like you?
-      - main: Some people say “One could argue that adaptation is mostly political, because decisions about who is protected and who pays are distributional.”. Which word from today (“infrastructure” or “seasonality”) would you use to challenge or support that view?
-        personal: What would change your mind?
-      - main: Tell a short story about “Climate Adaptation, Vulnerability & Justice” using “risk exposure”, “justice”, and “prospects”. It can be real or invented.
-        personal: Which word was hardest to fit into the story?
-      - main: Which of the ten words is the most controversial in a discussion about “Climate Adaptation, Vulnerability & Justice”? Choose one and explain why.
-        personal: Who would disagree with you?
+      - main: Why is adaptation as much political as technical? Take a position and use “climate” and “adaptation” to defend it.
+        personal: What is the strongest counter-argument?
+      - main: The model answer is “One could argue that adaptation is mostly political, because decisions about who is protected and who pays are distributional.”. Rewrite it for a sceptical academic audience, keeping “vulnerability”.
+        personal: 'What did you change: lexis, grammar, or tone?'
+      - main: Some people say “One could argue that adaptation is mostly political, because decisions about who is protected and who pays are distributional.”. Use “resilience” or “migration” to challenge the claim, then qualify your challenge.
+        personal: What evidence would you need?
+      - main: Tell a short case study about “Climate Adaptation, Vulnerability & Justice” using “infrastructure”, “seasonality”, and “risk exposure”. End with a policy implication.
+        personal: Who would benefit from your proposal?
+      - main: Which of the ten words is most contested in “Climate Adaptation, Vulnerability & Justice”? Choose one and explain the disagreement.
+        personal: Which stakeholder would disagree most?
   - round: 3
     title: Position choice + concession
     minutes: 10
@@ -214,33 +214,33 @@ Say it: It could be contended that…
 
 Synonyms / antonyms: help = facilitate ≠ obstruct · think = contend ≠ dismiss · need = necessitate ≠ forgo · get = acquire ≠ forfeit · use = utilise ≠ squander · show = illustrate ≠ conceal
 
-1. **Main:** In “Climate Adaptation, Vulnerability & Justice”, do “climate” and “adaptation” belong in the same category? Use the definitions (“The usual weather of a place.” / “Changing to fit new conditions.”) to explain your answer.
-   **Personal:** Which of the two would you use first in “mediate a climate adaptation budget”?
-2. **Main:** Put “vulnerability” and “resilience” into one sentence about “Why is adaptation as much political as technical”. Then say which word does more work.
-   **Personal:** Which word is easier to pronounce: “vulnerability” or “resilience”?
-3. **Main:** Explain “migration” without saying the word. Your partner guesses. Then do the same with “infrastructure”.
-   **Personal:** Which definition was harder to explain: “migration” or “infrastructure”? Why?
-4. **Main:** The examples are “Seasonality affects work.” for “seasonality” and “Climate justice is a growing demand.” for “justice”. Which one sounds more like real speech? Replace “risk exposure” with “prospects” in one of them and say what changes.
-   **Personal:** What picture or memory helps you remember “seasonality”?
-5. **Main:** Choose three words from today that you would need in “Student A is a mayor. Student B is a community organiser. Mediate a budget for flood defence and heat protection.”. Say why each one matters.
-   **Personal:** Which word from the ten would you like to use more confidently?
+1. **Main:** Which of “climate” and “adaptation” is more ideologically loaded in “Climate Adaptation, Vulnerability & Justice”? Use the definitions to justify your choice.
+   **Personal:** Which term would you avoid in a formal policy text, and why?
+2. **Main:** Put “vulnerability” and “resilience” into a sentence that could appear in a policy debate about “Why is adaptation as much political as technical”. Which word carries more rhetorical weight?
+   **Personal:** What would an opponent say about your sentence?
+3. **Main:** Define “migration” without using its root or synonyms. Your partner guesses. Then do the same with “infrastructure”.
+   **Personal:** Which definition was more precise?
+4. **Main:** The examples are “Seasonality affects work.” for “seasonality” and “Climate justice is a growing demand.” for “justice”. Which register do they belong to, and how would you rewrite one for a formal audience?
+   **Personal:** Which example would persuade a sceptical reader?
+5. **Main:** Choose “risk exposure” or “prospects” as the most persuasive word for “Student A is a mayor. Student B is a community organiser. Mediate a budget for flood defence and heat protection.”. Justify your choice.
+   **Personal:** Which word would you cut first?
 
 ## Round 2 — Debate + rhetorical frames (12 min)
 
 Frames: It is worth considering… / One could argue… / The way I see it… / That may be true up to a point, but…
 
-Synonyms / antonyms: help = facilitate ≠ obstruct · think = contend ≠ dismiss · need = necessitate ≠ forgo · get = acquire ≠ forfeit · use = utilise ≠ squander · show = illustrate ≠ conceal
+Synonyms / antonyms: need = necessitate ≠ forgo · use = utilise ≠ squander · choose = opt for ≠ repudiate · say = assert ≠ suppress · change = transform ≠ perpetuate
 
-1. **Main:** Why is adaptation as much political as technical?
-   **Personal:** Which word from today helps you answer: “climate”, “adaptation”, or “vulnerability”? Use it in your answer.
-2. **Main:** The model answer is “One could argue that adaptation is mostly political, because decisions about who is protected and who pays are distributional.”. Replace one word in it with “resilience” or “migration”. Does the meaning change?
-   **Personal:** Which version sounds more like you?
-3. **Main:** Some people say “One could argue that adaptation is mostly political, because decisions about who is protected and who pays are distributional.”. Which word from today (“infrastructure” or “seasonality”) would you use to challenge or support that view?
-   **Personal:** What would change your mind?
-4. **Main:** Tell a short story about “Climate Adaptation, Vulnerability & Justice” using “risk exposure”, “justice”, and “prospects”. It can be real or invented.
-   **Personal:** Which word was hardest to fit into the story?
-5. **Main:** Which of the ten words is the most controversial in a discussion about “Climate Adaptation, Vulnerability & Justice”? Choose one and explain why.
-   **Personal:** Who would disagree with you?
+1. **Main:** Why is adaptation as much political as technical? Take a position and use “climate” and “adaptation” to defend it.
+   **Personal:** What is the strongest counter-argument?
+2. **Main:** The model answer is “One could argue that adaptation is mostly political, because decisions about who is protected and who pays are distributional.”. Rewrite it for a sceptical academic audience, keeping “vulnerability”.
+   **Personal:** What did you change: lexis, grammar, or tone?
+3. **Main:** Some people say “One could argue that adaptation is mostly political, because decisions about who is protected and who pays are distributional.”. Use “resilience” or “migration” to challenge the claim, then qualify your challenge.
+   **Personal:** What evidence would you need?
+4. **Main:** Tell a short case study about “Climate Adaptation, Vulnerability & Justice” using “infrastructure”, “seasonality”, and “risk exposure”. End with a policy implication.
+   **Personal:** Who would benefit from your proposal?
+5. **Main:** Which of the ten words is most contested in “Climate Adaptation, Vulnerability & Justice”? Choose one and explain the disagreement.
+   **Personal:** Which stakeholder would disagree most?
 
 Model: One could argue that adaptation is mostly political, because decisions about who is protected and who pays are distributional.
 

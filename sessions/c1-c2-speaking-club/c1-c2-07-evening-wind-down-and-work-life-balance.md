@@ -90,32 +90,32 @@ rounds:
     goal: Use ten nuanced items with precision.
     frame: It could be contended that…
     items:
-      - main: In “Work-Life Balance in an Always-On Economy”, do “detachment” and “rumination” belong in the same category? Use the definitions (“Mentally disconnecting from work.” / “Replaying thoughts repeatedly.”) to explain your answer.
-        personal: Which of the two would you use first in “mediate an always-on dispute”?
-      - main: Put “always-on culture” and “recovery” into one sentence about “Why might work-life balance be an individual illusion in an always-on economy”. Then say which word does more work.
-        personal: 'Which word is easier to pronounce: “always-on culture” or “recovery”?'
-      - main: Explain “digital sunset” without saying the word. Your partner guesses. Then do the same with “sleep hygiene”.
-        personal: 'Which definition was harder to explain: “digital sunset” or “sleep hygiene”? Why?'
-      - main: The examples are “Compartmentalising helps some people switch off.” for “compartmentalise” and “Leisure is not laziness.” for “leisure”. Which one sounds more like real speech? Replace “sustainable performance” with “boundary” in one of them and say what changes.
-        personal: What picture or memory helps you remember “compartmentalise”?
-      - main: Choose three words from today that you would need in “Student A is a manager. Student B is an employee. Mediate a conflict about after-hours messages and the right to disconnect.”. Say why each one matters.
-        personal: Which word from the ten would you like to use more confidently?
+      - main: Which of “detachment” and “rumination” is more ideologically loaded in “Work-Life Balance in an Always-On Economy”? Use the definitions to justify your choice.
+        personal: Which term would you avoid in a formal policy text, and why?
+      - main: Put “always-on culture” and “recovery” into a sentence that could appear in a policy debate about “Why might work-life balance be an individual illusion in an always-on economy”. Which word carries more rhetorical weight?
+        personal: What would an opponent say about your sentence?
+      - main: Define “digital sunset” without using its root or synonyms. Your partner guesses. Then do the same with “sleep hygiene”.
+        personal: Which definition was more precise?
+      - main: The examples are “Compartmentalising helps some people switch off.” for “compartmentalise” and “Leisure is not laziness.” for “leisure”. Which register do they belong to, and how would you rewrite one for a formal audience?
+        personal: Which example would persuade a sceptical reader?
+      - main: Choose “sustainable performance” or “boundary” as the most persuasive word for “Student A is a manager. Student B is an employee. Mediate a conflict about after-hours messages and the right to disconnect.”. Justify your choice.
+        personal: Which word would you cut first?
   - round: 2
     title: Debate + rhetorical frames
     minutes: 12
     goal: Build a structured argument.
     frame: It is worth considering… / One could argue… / The way I see it… / That may be true up to a point, but…
     items:
-      - main: Why might work-life balance be an individual illusion in an always-on economy?
-        personal: 'Which word from today helps you answer: “detachment”, “rumination”, or “always-on culture”? Use it in your answer.'
-      - main: 'The model answer is “It could be contended that balance is partly individual, but it is mostly structural: boundaries collapse when employers expect availability.”. Replace one word in it with “recovery” or “digital sunset”. Does the meaning change?'
-        personal: Which version sounds more like you?
-      - main: 'Some people say “It could be contended that balance is partly individual, but it is mostly structural: boundaries collapse when employers expect availability.”. Which word from today (“sleep hygiene” or “compartmentalise”) would you use to challenge or support that view?'
-        personal: What would change your mind?
-      - main: Tell a short story about “Work-Life Balance in an Always-On Economy” using “sustainable performance”, “leisure”, and “boundary”. It can be real or invented.
-        personal: Which word was hardest to fit into the story?
-      - main: Which of the ten words is the most controversial in a discussion about “Work-Life Balance in an Always-On Economy”? Choose one and explain why.
-        personal: Who would disagree with you?
+      - main: Why might work-life balance be an individual illusion in an always-on economy? Take a position and use “detachment” and “rumination” to defend it.
+        personal: What is the strongest counter-argument?
+      - main: 'The model answer is “It could be contended that balance is partly individual, but it is mostly structural: boundaries collapse when employers expect availability.”. Rewrite it for a sceptical academic audience, keeping “always-on culture”.'
+        personal: 'What did you change: lexis, grammar, or tone?'
+      - main: 'Some people say “It could be contended that balance is partly individual, but it is mostly structural: boundaries collapse when employers expect availability.”. Use “recovery” or “digital sunset” to challenge the claim, then qualify your challenge.'
+        personal: What evidence would you need?
+      - main: Tell a short case study about “Work-Life Balance in an Always-On Economy” using “sleep hygiene”, “compartmentalise”, and “sustainable performance”. End with a policy implication.
+        personal: Who would benefit from your proposal?
+      - main: Which of the ten words is most contested in “Work-Life Balance in an Always-On Economy”? Choose one and explain the disagreement.
+        personal: Which stakeholder would disagree most?
   - round: 3
     title: Position choice + concession
     minutes: 10
@@ -214,33 +214,33 @@ Say it: It could be contended that…
 
 Synonyms / antonyms: help = facilitate ≠ obstruct · think = contend ≠ dismiss · need = necessitate ≠ forgo · get = acquire ≠ forfeit · use = utilise ≠ squander · show = illustrate ≠ conceal
 
-1. **Main:** In “Work-Life Balance in an Always-On Economy”, do “detachment” and “rumination” belong in the same category? Use the definitions (“Mentally disconnecting from work.” / “Replaying thoughts repeatedly.”) to explain your answer.
-   **Personal:** Which of the two would you use first in “mediate an always-on dispute”?
-2. **Main:** Put “always-on culture” and “recovery” into one sentence about “Why might work-life balance be an individual illusion in an always-on economy”. Then say which word does more work.
-   **Personal:** Which word is easier to pronounce: “always-on culture” or “recovery”?
-3. **Main:** Explain “digital sunset” without saying the word. Your partner guesses. Then do the same with “sleep hygiene”.
-   **Personal:** Which definition was harder to explain: “digital sunset” or “sleep hygiene”? Why?
-4. **Main:** The examples are “Compartmentalising helps some people switch off.” for “compartmentalise” and “Leisure is not laziness.” for “leisure”. Which one sounds more like real speech? Replace “sustainable performance” with “boundary” in one of them and say what changes.
-   **Personal:** What picture or memory helps you remember “compartmentalise”?
-5. **Main:** Choose three words from today that you would need in “Student A is a manager. Student B is an employee. Mediate a conflict about after-hours messages and the right to disconnect.”. Say why each one matters.
-   **Personal:** Which word from the ten would you like to use more confidently?
+1. **Main:** Which of “detachment” and “rumination” is more ideologically loaded in “Work-Life Balance in an Always-On Economy”? Use the definitions to justify your choice.
+   **Personal:** Which term would you avoid in a formal policy text, and why?
+2. **Main:** Put “always-on culture” and “recovery” into a sentence that could appear in a policy debate about “Why might work-life balance be an individual illusion in an always-on economy”. Which word carries more rhetorical weight?
+   **Personal:** What would an opponent say about your sentence?
+3. **Main:** Define “digital sunset” without using its root or synonyms. Your partner guesses. Then do the same with “sleep hygiene”.
+   **Personal:** Which definition was more precise?
+4. **Main:** The examples are “Compartmentalising helps some people switch off.” for “compartmentalise” and “Leisure is not laziness.” for “leisure”. Which register do they belong to, and how would you rewrite one for a formal audience?
+   **Personal:** Which example would persuade a sceptical reader?
+5. **Main:** Choose “sustainable performance” or “boundary” as the most persuasive word for “Student A is a manager. Student B is an employee. Mediate a conflict about after-hours messages and the right to disconnect.”. Justify your choice.
+   **Personal:** Which word would you cut first?
 
 ## Round 2 — Debate + rhetorical frames (12 min)
 
 Frames: It is worth considering… / One could argue… / The way I see it… / That may be true up to a point, but…
 
-Synonyms / antonyms: help = facilitate ≠ obstruct · think = contend ≠ dismiss · need = necessitate ≠ forgo · get = acquire ≠ forfeit · use = utilise ≠ squander · show = illustrate ≠ conceal
+Synonyms / antonyms: need = necessitate ≠ forgo · use = utilise ≠ squander · choose = opt for ≠ repudiate · say = assert ≠ suppress · change = transform ≠ perpetuate
 
-1. **Main:** Why might work-life balance be an individual illusion in an always-on economy?
-   **Personal:** Which word from today helps you answer: “detachment”, “rumination”, or “always-on culture”? Use it in your answer.
-2. **Main:** The model answer is “It could be contended that balance is partly individual, but it is mostly structural: boundaries collapse when employers expect availability.”. Replace one word in it with “recovery” or “digital sunset”. Does the meaning change?
-   **Personal:** Which version sounds more like you?
-3. **Main:** Some people say “It could be contended that balance is partly individual, but it is mostly structural: boundaries collapse when employers expect availability.”. Which word from today (“sleep hygiene” or “compartmentalise”) would you use to challenge or support that view?
-   **Personal:** What would change your mind?
-4. **Main:** Tell a short story about “Work-Life Balance in an Always-On Economy” using “sustainable performance”, “leisure”, and “boundary”. It can be real or invented.
-   **Personal:** Which word was hardest to fit into the story?
-5. **Main:** Which of the ten words is the most controversial in a discussion about “Work-Life Balance in an Always-On Economy”? Choose one and explain why.
-   **Personal:** Who would disagree with you?
+1. **Main:** Why might work-life balance be an individual illusion in an always-on economy? Take a position and use “detachment” and “rumination” to defend it.
+   **Personal:** What is the strongest counter-argument?
+2. **Main:** The model answer is “It could be contended that balance is partly individual, but it is mostly structural: boundaries collapse when employers expect availability.”. Rewrite it for a sceptical academic audience, keeping “always-on culture”.
+   **Personal:** What did you change: lexis, grammar, or tone?
+3. **Main:** Some people say “It could be contended that balance is partly individual, but it is mostly structural: boundaries collapse when employers expect availability.”. Use “recovery” or “digital sunset” to challenge the claim, then qualify your challenge.
+   **Personal:** What evidence would you need?
+4. **Main:** Tell a short case study about “Work-Life Balance in an Always-On Economy” using “sleep hygiene”, “compartmentalise”, and “sustainable performance”. End with a policy implication.
+   **Personal:** Who would benefit from your proposal?
+5. **Main:** Which of the ten words is most contested in “Work-Life Balance in an Always-On Economy”? Choose one and explain the disagreement.
+   **Personal:** Which stakeholder would disagree most?
 
 Model: It could be contended that balance is partly individual, but it is mostly structural: boundaries collapse when employers expect availability.
 

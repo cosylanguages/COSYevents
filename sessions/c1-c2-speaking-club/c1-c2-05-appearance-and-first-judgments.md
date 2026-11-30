@@ -90,32 +90,32 @@ rounds:
     goal: Use ten nuanced items with precision.
     frame: I would argue that… because…
     items:
-      - main: In “Appearance Bias, Objectification & the Politics of Dress”, do “implicit bias” and “aesthetic judgement” belong in the same category? Use the definitions (“An automatic, unconscious preference.” / “An opinion about beauty or style.”) to explain your answer.
-        personal: Which of the two would you use first in “debate a dress code”?
-      - main: Put “self-presentation” and “objectification” into one sentence about “What would fair judgment of appearance require”. Then say which word does more work.
-        personal: 'Which word is easier to pronounce: “self-presentation” or “objectification”?'
-      - main: Explain “conformity” without saying the word. Your partner guesses. Then do the same with “subversion”.
-        personal: 'Which definition was harder to explain: “conformity” or “subversion”? Why?'
-      - main: The examples are “Dress codes encode power.” for “dress code” and “Privilege shapes perception.” for “privilege”. Which one sounds more like real speech? Replace “identity performance” with “perception” in one of them and say what changes.
-        personal: What picture or memory helps you remember “dress code”?
-      - main: Choose three words from today that you would need in “Student A defends a strict dress code. Student B argues it is discriminatory. Debate with evidence and concession.”. Say why each one matters.
-        personal: Which word from the ten would you like to use more confidently?
+      - main: Which of “implicit bias” and “aesthetic judgement” is more ideologically loaded in “Appearance Bias, Objectification & the Politics of Dress”? Use the definitions to justify your choice.
+        personal: Which term would you avoid in a formal policy text, and why?
+      - main: Put “self-presentation” and “objectification” into a sentence that could appear in a policy debate about “What would fair judgment of appearance require”. Which word carries more rhetorical weight?
+        personal: What would an opponent say about your sentence?
+      - main: Define “conformity” without using its root or synonyms. Your partner guesses. Then do the same with “subversion”.
+        personal: Which definition was more precise?
+      - main: The examples are “Dress codes encode power.” for “dress code” and “Privilege shapes perception.” for “privilege”. Which register do they belong to, and how would you rewrite one for a formal audience?
+        personal: Which example would persuade a sceptical reader?
+      - main: Choose “identity performance” or “perception” as the most persuasive word for “Student A defends a strict dress code. Student B argues it is discriminatory. Debate with evidence and concession.”. Justify your choice.
+        personal: Which word would you cut first?
   - round: 2
     title: Debate + rhetorical frames
     minutes: 12
     goal: Build a structured argument.
     frame: It is worth considering… / One could argue… / The way I see it… / That may be true up to a point, but…
     items:
-      - main: What would fair judgment of appearance require?
-        personal: 'Which word from today helps you answer: “implicit bias”, “aesthetic judgement”, or “self-presentation”? Use it in your answer.'
-      - main: The model answer is “The stronger argument is that judgement is unavoidable, but fairness requires awareness of the biases that shape it.”. Replace one word in it with “objectification” or “conformity”. Does the meaning change?
-        personal: Which version sounds more like you?
-      - main: Some people say “The stronger argument is that judgement is unavoidable, but fairness requires awareness of the biases that shape it.”. Which word from today (“subversion” or “dress code”) would you use to challenge or support that view?
-        personal: What would change your mind?
-      - main: Tell a short story about “Appearance Bias, Objectification & the Politics of Dress” using “identity performance”, “privilege”, and “perception”. It can be real or invented.
-        personal: Which word was hardest to fit into the story?
-      - main: Which of the ten words is the most controversial in a discussion about “Appearance Bias, Objectification & the Politics of Dress”? Choose one and explain why.
-        personal: Who would disagree with you?
+      - main: What would fair judgment of appearance require? Take a position and use “implicit bias” and “aesthetic judgement” to defend it.
+        personal: What is the strongest counter-argument?
+      - main: The model answer is “The stronger argument is that judgement is unavoidable, but fairness requires awareness of the biases that shape it.”. Rewrite it for a sceptical academic audience, keeping “self-presentation”.
+        personal: 'What did you change: lexis, grammar, or tone?'
+      - main: Some people say “The stronger argument is that judgement is unavoidable, but fairness requires awareness of the biases that shape it.”. Use “objectification” or “conformity” to challenge the claim, then qualify your challenge.
+        personal: What evidence would you need?
+      - main: Tell a short case study about “Appearance Bias, Objectification & the Politics of Dress” using “subversion”, “dress code”, and “identity performance”. End with a policy implication.
+        personal: Who would benefit from your proposal?
+      - main: Which of the ten words is most contested in “Appearance Bias, Objectification & the Politics of Dress”? Choose one and explain the disagreement.
+        personal: Which stakeholder would disagree most?
   - round: 3
     title: Position choice + concession
     minutes: 10
@@ -214,33 +214,33 @@ Say it: I would argue that… because…
 
 Synonyms / antonyms: help = facilitate ≠ obstruct · think = contend ≠ dismiss · need = necessitate ≠ forgo · get = acquire ≠ forfeit · use = utilise ≠ squander · show = illustrate ≠ conceal
 
-1. **Main:** In “Appearance Bias, Objectification & the Politics of Dress”, do “implicit bias” and “aesthetic judgement” belong in the same category? Use the definitions (“An automatic, unconscious preference.” / “An opinion about beauty or style.”) to explain your answer.
-   **Personal:** Which of the two would you use first in “debate a dress code”?
-2. **Main:** Put “self-presentation” and “objectification” into one sentence about “What would fair judgment of appearance require”. Then say which word does more work.
-   **Personal:** Which word is easier to pronounce: “self-presentation” or “objectification”?
-3. **Main:** Explain “conformity” without saying the word. Your partner guesses. Then do the same with “subversion”.
-   **Personal:** Which definition was harder to explain: “conformity” or “subversion”? Why?
-4. **Main:** The examples are “Dress codes encode power.” for “dress code” and “Privilege shapes perception.” for “privilege”. Which one sounds more like real speech? Replace “identity performance” with “perception” in one of them and say what changes.
-   **Personal:** What picture or memory helps you remember “dress code”?
-5. **Main:** Choose three words from today that you would need in “Student A defends a strict dress code. Student B argues it is discriminatory. Debate with evidence and concession.”. Say why each one matters.
-   **Personal:** Which word from the ten would you like to use more confidently?
+1. **Main:** Which of “implicit bias” and “aesthetic judgement” is more ideologically loaded in “Appearance Bias, Objectification & the Politics of Dress”? Use the definitions to justify your choice.
+   **Personal:** Which term would you avoid in a formal policy text, and why?
+2. **Main:** Put “self-presentation” and “objectification” into a sentence that could appear in a policy debate about “What would fair judgment of appearance require”. Which word carries more rhetorical weight?
+   **Personal:** What would an opponent say about your sentence?
+3. **Main:** Define “conformity” without using its root or synonyms. Your partner guesses. Then do the same with “subversion”.
+   **Personal:** Which definition was more precise?
+4. **Main:** The examples are “Dress codes encode power.” for “dress code” and “Privilege shapes perception.” for “privilege”. Which register do they belong to, and how would you rewrite one for a formal audience?
+   **Personal:** Which example would persuade a sceptical reader?
+5. **Main:** Choose “identity performance” or “perception” as the most persuasive word for “Student A defends a strict dress code. Student B argues it is discriminatory. Debate with evidence and concession.”. Justify your choice.
+   **Personal:** Which word would you cut first?
 
 ## Round 2 — Debate + rhetorical frames (12 min)
 
 Frames: It is worth considering… / One could argue… / The way I see it… / That may be true up to a point, but…
 
-Synonyms / antonyms: help = facilitate ≠ obstruct · think = contend ≠ dismiss · need = necessitate ≠ forgo · get = acquire ≠ forfeit · use = utilise ≠ squander · show = illustrate ≠ conceal
+Synonyms / antonyms: need = necessitate ≠ forgo · use = utilise ≠ squander · choose = opt for ≠ repudiate · say = assert ≠ suppress · change = transform ≠ perpetuate
 
-1. **Main:** What would fair judgment of appearance require?
-   **Personal:** Which word from today helps you answer: “implicit bias”, “aesthetic judgement”, or “self-presentation”? Use it in your answer.
-2. **Main:** The model answer is “The stronger argument is that judgement is unavoidable, but fairness requires awareness of the biases that shape it.”. Replace one word in it with “objectification” or “conformity”. Does the meaning change?
-   **Personal:** Which version sounds more like you?
-3. **Main:** Some people say “The stronger argument is that judgement is unavoidable, but fairness requires awareness of the biases that shape it.”. Which word from today (“subversion” or “dress code”) would you use to challenge or support that view?
-   **Personal:** What would change your mind?
-4. **Main:** Tell a short story about “Appearance Bias, Objectification & the Politics of Dress” using “identity performance”, “privilege”, and “perception”. It can be real or invented.
-   **Personal:** Which word was hardest to fit into the story?
-5. **Main:** Which of the ten words is the most controversial in a discussion about “Appearance Bias, Objectification & the Politics of Dress”? Choose one and explain why.
-   **Personal:** Who would disagree with you?
+1. **Main:** What would fair judgment of appearance require? Take a position and use “implicit bias” and “aesthetic judgement” to defend it.
+   **Personal:** What is the strongest counter-argument?
+2. **Main:** The model answer is “The stronger argument is that judgement is unavoidable, but fairness requires awareness of the biases that shape it.”. Rewrite it for a sceptical academic audience, keeping “self-presentation”.
+   **Personal:** What did you change: lexis, grammar, or tone?
+3. **Main:** Some people say “The stronger argument is that judgement is unavoidable, but fairness requires awareness of the biases that shape it.”. Use “objectification” or “conformity” to challenge the claim, then qualify your challenge.
+   **Personal:** What evidence would you need?
+4. **Main:** Tell a short case study about “Appearance Bias, Objectification & the Politics of Dress” using “subversion”, “dress code”, and “identity performance”. End with a policy implication.
+   **Personal:** Who would benefit from your proposal?
+5. **Main:** Which of the ten words is most contested in “Appearance Bias, Objectification & the Politics of Dress”? Choose one and explain the disagreement.
+   **Personal:** Which stakeholder would disagree most?
 
 Model: The stronger argument is that judgement is unavoidable, but fairness requires awareness of the biases that shape it.
 

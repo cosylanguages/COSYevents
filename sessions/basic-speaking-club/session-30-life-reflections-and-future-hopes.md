@@ -90,32 +90,32 @@ rounds:
     goal: Recognise and say ten core words.
     frame: This year was good. / Next year I want to change my job.
     items:
-      - main: In “Life Reflections & Future Hopes”, do “year” and “change” belong in the same category? Use the definitions (“Twelve months.” / “Something different.”) to explain your answer.
-        personal: Which of the two would you use first in “tell a friend your plan”?
-      - main: Put “home” and “job” into one sentence about “What was good this year”. Then say which word does more work.
-        personal: 'Which word is easier to pronounce: “home” or “job”?'
-      - main: Explain “family” without saying the word. Your partner guesses. Then do the same with “learn”.
-        personal: 'Which definition was harder to explain: “family” or “learn”? Why?'
-      - main: The examples are “I am happy here.” for “happy” and “Next year I will move.” for “next”. Which one sounds more like real speech? Replace “plan” with “hope” in one of them and say what changes.
-        personal: What picture or memory helps you remember “happy”?
-      - main: Choose three words from today that you would need in “Two friends talk about next year. A asks questions, B answers.”. Say why each one matters.
-        personal: Which word from the ten would you like to use more confidently?
+      - main: Say “year”. Say “change”. Which one do you like more?
+        personal: Why?
+      - main: Use “home” in one short sentence. Then use “job” in one short sentence.
+        personal: Which sentence was easier?
+      - main: Explain “family” with three words. Your partner guesses the word. Then do “learn”.
+        personal: Which word was harder to guess?
+      - main: 'Read: “I am happy here.”. Which word is it: “happy” or “next”?'
+        personal: Which word is in “Next year I will move.”?
+      - main: Choose “plan” or “hope” for “tell a friend your plan”. Say it in a short sentence.
+        personal: Which word will you use today?
   - round: 2
     title: Discussion + opinion chunks
     minutes: 10
     goal: Give one opinion.
     frame: I think… / For me… / It is good. / It is bad.
     items:
-      - main: What was good this year?
-        personal: 'Which word from today helps you answer: “year”, “change”, or “home”? Use it in your answer.'
-      - main: The model answer is “I would say this year was good because I met new people.”. Replace one word in it with “job” or “family”. Does the meaning change?
-        personal: Which version sounds more like you?
-      - main: Some people say “I would say this year was good because I met new people.”. Which word from today (“learn” or “happy”) would you use to challenge or support that view?
-        personal: What would change your mind?
-      - main: Tell a short story about “Life Reflections & Future Hopes” using “plan”, “next”, and “hope”. It can be real or invented.
-        personal: Which word was hardest to fit into the story?
-      - main: Which of the ten words is the most controversial in a discussion about “Life Reflections & Future Hopes”? Choose one and explain why.
-        personal: Who would disagree with you?
+      - main: What was good this year? Use one word from today. Then say which word.
+        personal: Why did you choose it?
+      - main: Read the model answer aloud. Then change one word.
+        personal: Which word did you change?
+      - main: Do you agree with the model answer? Say yes or no. Then say why.
+        personal: Which word helped you say why?
+      - main: Tell a short story about “Life Reflections & Future Hopes”. Use “plan” and “next”.
+        personal: Was your story real or invented?
+      - main: 'Which word is most important for “Life Reflections & Future Hopes”: “hope” or “year”? Say why.'
+        personal: Which word will you use again?
   - round: 3
     title: This or that + preference chunks
     minutes: 8
@@ -212,31 +212,31 @@ Warm-up: Say one good thing about this year. One word is enough.
 
 Say it: This year was good. / Next year I want to change my job.
 
-1. **Main:** In “Life Reflections & Future Hopes”, do “year” and “change” belong in the same category? Use the definitions (“Twelve months.” / “Something different.”) to explain your answer.
-   **Personal:** Which of the two would you use first in “tell a friend your plan”?
-2. **Main:** Put “home” and “job” into one sentence about “What was good this year”. Then say which word does more work.
-   **Personal:** Which word is easier to pronounce: “home” or “job”?
-3. **Main:** Explain “family” without saying the word. Your partner guesses. Then do the same with “learn”.
-   **Personal:** Which definition was harder to explain: “family” or “learn”? Why?
-4. **Main:** The examples are “I am happy here.” for “happy” and “Next year I will move.” for “next”. Which one sounds more like real speech? Replace “plan” with “hope” in one of them and say what changes.
-   **Personal:** What picture or memory helps you remember “happy”?
-5. **Main:** Choose three words from today that you would need in “Two friends talk about next year. A asks questions, B answers.”. Say why each one matters.
-   **Personal:** Which word from the ten would you like to use more confidently?
+1. **Main:** Say “year”. Say “change”. Which one do you like more?
+   **Personal:** Why?
+2. **Main:** Use “home” in one short sentence. Then use “job” in one short sentence.
+   **Personal:** Which sentence was easier?
+3. **Main:** Explain “family” with three words. Your partner guesses the word. Then do “learn”.
+   **Personal:** Which word was harder to guess?
+4. **Main:** Read: “I am happy here.”. Which word is it: “happy” or “next”?
+   **Personal:** Which word is in “Next year I will move.”?
+5. **Main:** Choose “plan” or “hope” for “tell a friend your plan”. Say it in a short sentence.
+   **Personal:** Which word will you use today?
 
 ## Round 2 — Discussion + opinion chunks (10 min)
 
 Frames: I think… / For me… / It is good. / It is bad.
 
-1. **Main:** What was good this year?
-   **Personal:** Which word from today helps you answer: “year”, “change”, or “home”? Use it in your answer.
-2. **Main:** The model answer is “I would say this year was good because I met new people.”. Replace one word in it with “job” or “family”. Does the meaning change?
-   **Personal:** Which version sounds more like you?
-3. **Main:** Some people say “I would say this year was good because I met new people.”. Which word from today (“learn” or “happy”) would you use to challenge or support that view?
-   **Personal:** What would change your mind?
-4. **Main:** Tell a short story about “Life Reflections & Future Hopes” using “plan”, “next”, and “hope”. It can be real or invented.
-   **Personal:** Which word was hardest to fit into the story?
-5. **Main:** Which of the ten words is the most controversial in a discussion about “Life Reflections & Future Hopes”? Choose one and explain why.
-   **Personal:** Who would disagree with you?
+1. **Main:** What was good this year? Use one word from today. Then say which word.
+   **Personal:** Why did you choose it?
+2. **Main:** Read the model answer aloud. Then change one word.
+   **Personal:** Which word did you change?
+3. **Main:** Do you agree with the model answer? Say yes or no. Then say why.
+   **Personal:** Which word helped you say why?
+4. **Main:** Tell a short story about “Life Reflections & Future Hopes”. Use “plan” and “next”.
+   **Personal:** Was your story real or invented?
+5. **Main:** Which word is most important for “Life Reflections & Future Hopes”: “hope” or “year”? Say why.
+   **Personal:** Which word will you use again?
 
 Model: I would say this year was good because I met new people.
 

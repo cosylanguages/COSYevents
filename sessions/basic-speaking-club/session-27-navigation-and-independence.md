@@ -90,32 +90,32 @@ rounds:
     goal: Recognise and say ten core words.
     frame: Go left, then right. / It is near the park.
     items:
-      - main: In “Navigation & Independence”, do “map” and “left” belong in the same category? Use the definitions (“A drawing of streets.” / “This side, not right.”) to explain your answer.
-        personal: Which of the two would you use first in “find the pharmacy”?
-      - main: Put “right” and “straight” into one sentence about “When do you use a map on your phone? Why”. Then say which word does more work.
-        personal: 'Which word is easier to pronounce: “right” or “straight”?'
-      - main: Explain “near” without saying the word. Your partner guesses. Then do the same with “far”.
-        personal: 'Which definition was harder to explain: “near” or “far”? Why?'
-      - main: The examples are “This street is long.” for “street” and “I ask a person.” for “ask”. Which one sounds more like real speech? Replace “bus stop” with “lost” in one of them and say what changes.
-        personal: What picture or memory helps you remember “street”?
-      - main: Choose three words from today that you would need in “Student B is lost. Student A lives in the area and gives directions.”. Say why each one matters.
-        personal: Which word from the ten would you like to use more confidently?
+      - main: Say “map”. Say “left”. Which one do you like more?
+        personal: Why?
+      - main: Use “right” in one short sentence. Then use “straight” in one short sentence.
+        personal: Which sentence was easier?
+      - main: Explain “near” with three words. Your partner guesses the word. Then do “far”.
+        personal: Which word was harder to guess?
+      - main: 'Read: “This street is long.”. Which word is it: “street” or “ask”?'
+        personal: Which word is in “I ask a person.”?
+      - main: Choose “bus stop” or “lost” for “find the pharmacy”. Say it in a short sentence.
+        personal: Which word will you use today?
   - round: 2
     title: Discussion + opinion chunks
     minutes: 10
     goal: Give one opinion.
     frame: I think… / For me… / It is good. / It is bad.
     items:
-      - main: When do you use a map on your phone? Why?
-        personal: 'Which word from today helps you answer: “map”, “left”, or “right”? Use it in your answer.'
-      - main: The model answer is “In my opinion, the map is good because I am often lost.”. Replace one word in it with “straight” or “near”. Does the meaning change?
-        personal: Which version sounds more like you?
-      - main: Some people say “In my opinion, the map is good because I am often lost.”. Which word from today (“far” or “street”) would you use to challenge or support that view?
-        personal: What would change your mind?
-      - main: Tell a short story about “Navigation & Independence” using “bus stop”, “ask”, and “lost”. It can be real or invented.
-        personal: Which word was hardest to fit into the story?
-      - main: Which of the ten words is the most controversial in a discussion about “Navigation & Independence”? Choose one and explain why.
-        personal: Who would disagree with you?
+      - main: When do you use a map on your phone? Why? Use one word from today. Then say which word.
+        personal: Why did you choose it?
+      - main: Read the model answer aloud. Then change one word.
+        personal: Which word did you change?
+      - main: Do you agree with the model answer? Say yes or no. Then say why.
+        personal: Which word helped you say why?
+      - main: Tell a short story about “Navigation & Independence”. Use “bus stop” and “ask”.
+        personal: Was your story real or invented?
+      - main: 'Which word is most important for “Navigation & Independence”: “lost” or “map”? Say why.'
+        personal: Which word will you use again?
   - round: 3
     title: This or that + preference chunks
     minutes: 8
@@ -212,31 +212,31 @@ Warm-up: Point left. Point right. Say the words. Your partner does the same.
 
 Say it: Go left, then right. / It is near the park.
 
-1. **Main:** In “Navigation & Independence”, do “map” and “left” belong in the same category? Use the definitions (“A drawing of streets.” / “This side, not right.”) to explain your answer.
-   **Personal:** Which of the two would you use first in “find the pharmacy”?
-2. **Main:** Put “right” and “straight” into one sentence about “When do you use a map on your phone? Why”. Then say which word does more work.
-   **Personal:** Which word is easier to pronounce: “right” or “straight”?
-3. **Main:** Explain “near” without saying the word. Your partner guesses. Then do the same with “far”.
-   **Personal:** Which definition was harder to explain: “near” or “far”? Why?
-4. **Main:** The examples are “This street is long.” for “street” and “I ask a person.” for “ask”. Which one sounds more like real speech? Replace “bus stop” with “lost” in one of them and say what changes.
-   **Personal:** What picture or memory helps you remember “street”?
-5. **Main:** Choose three words from today that you would need in “Student B is lost. Student A lives in the area and gives directions.”. Say why each one matters.
-   **Personal:** Which word from the ten would you like to use more confidently?
+1. **Main:** Say “map”. Say “left”. Which one do you like more?
+   **Personal:** Why?
+2. **Main:** Use “right” in one short sentence. Then use “straight” in one short sentence.
+   **Personal:** Which sentence was easier?
+3. **Main:** Explain “near” with three words. Your partner guesses the word. Then do “far”.
+   **Personal:** Which word was harder to guess?
+4. **Main:** Read: “This street is long.”. Which word is it: “street” or “ask”?
+   **Personal:** Which word is in “I ask a person.”?
+5. **Main:** Choose “bus stop” or “lost” for “find the pharmacy”. Say it in a short sentence.
+   **Personal:** Which word will you use today?
 
 ## Round 2 — Discussion + opinion chunks (10 min)
 
 Frames: I think… / For me… / It is good. / It is bad.
 
-1. **Main:** When do you use a map on your phone? Why?
-   **Personal:** Which word from today helps you answer: “map”, “left”, or “right”? Use it in your answer.
-2. **Main:** The model answer is “In my opinion, the map is good because I am often lost.”. Replace one word in it with “straight” or “near”. Does the meaning change?
-   **Personal:** Which version sounds more like you?
-3. **Main:** Some people say “In my opinion, the map is good because I am often lost.”. Which word from today (“far” or “street”) would you use to challenge or support that view?
-   **Personal:** What would change your mind?
-4. **Main:** Tell a short story about “Navigation & Independence” using “bus stop”, “ask”, and “lost”. It can be real or invented.
-   **Personal:** Which word was hardest to fit into the story?
-5. **Main:** Which of the ten words is the most controversial in a discussion about “Navigation & Independence”? Choose one and explain why.
-   **Personal:** Who would disagree with you?
+1. **Main:** When do you use a map on your phone? Why? Use one word from today. Then say which word.
+   **Personal:** Why did you choose it?
+2. **Main:** Read the model answer aloud. Then change one word.
+   **Personal:** Which word did you change?
+3. **Main:** Do you agree with the model answer? Say yes or no. Then say why.
+   **Personal:** Which word helped you say why?
+4. **Main:** Tell a short story about “Navigation & Independence”. Use “bus stop” and “ask”.
+   **Personal:** Was your story real or invented?
+5. **Main:** Which word is most important for “Navigation & Independence”: “lost” or “map”? Say why.
+   **Personal:** Which word will you use again?
 
 Model: In my opinion, the map is good because I am often lost.
 

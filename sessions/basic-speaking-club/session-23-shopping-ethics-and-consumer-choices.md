@@ -90,32 +90,32 @@ rounds:
     goal: Recognise and say ten core words.
     frame: It is from Spain. / I buy local food.
     items:
-      - main: In “Shopping Ethics & Consumer Choices”, do “shop” and “buy” belong in the same category? Use the definitions (“A place where you buy things.” / “To get something with money.”) to explain your answer.
-        personal: Which of the two would you use first in “ask where food is from”?
-      - main: Put “local” and “cheap” into one sentence about “How often do you buy local food? Why”. Then say which word does more work.
-        personal: 'Which word is easier to pronounce: “local” or “cheap”?'
-      - main: Explain “expensive” without saying the word. Your partner guesses. Then do the same with “plastic bag”.
-        personal: 'Which definition was harder to explain: “expensive” or “plastic bag”? Why?'
-      - main: The examples are “The workers are friendly.” for “worker” and “I want to return this.” for “return”. Which one sounds more like real speech? Replace “receipt” with “choose” in one of them and say what changes.
-        personal: What picture or memory helps you remember “worker”?
-      - main: Choose three words from today that you would need in “Student A works in a small shop. Student B asks about the food and then returns something.”. Say why each one matters.
-        personal: Which word from the ten would you like to use more confidently?
+      - main: Say “shop”. Say “buy”. Which one do you like more?
+        personal: Why?
+      - main: Use “local” in one short sentence. Then use “cheap” in one short sentence.
+        personal: Which sentence was easier?
+      - main: Explain “expensive” with three words. Your partner guesses the word. Then do “plastic bag”.
+        personal: Which word was harder to guess?
+      - main: 'Read: “The workers are friendly.”. Which word is it: “worker” or “return”?'
+        personal: Which word is in “I want to return this.”?
+      - main: Choose “receipt” or “choose” for “ask where food is from”. Say it in a short sentence.
+        personal: Which word will you use today?
   - round: 2
     title: Discussion + opinion chunks
     minutes: 10
     goal: Give one opinion.
     frame: I think… / For me… / It is good. / It is bad.
     items:
-      - main: How often do you buy local food? Why?
-        personal: 'Which word from today helps you answer: “shop”, “buy”, or “local”? Use it in your answer.'
-      - main: The model answer is “For me, I buy local food because it is fresh.”. Replace one word in it with “cheap” or “expensive”. Does the meaning change?
-        personal: Which version sounds more like you?
-      - main: Some people say “For me, I buy local food because it is fresh.”. Which word from today (“plastic bag” or “worker”) would you use to challenge or support that view?
-        personal: What would change your mind?
-      - main: Tell a short story about “Shopping Ethics & Consumer Choices” using “receipt”, “return”, and “choose”. It can be real or invented.
-        personal: Which word was hardest to fit into the story?
-      - main: Which of the ten words is the most controversial in a discussion about “Shopping Ethics & Consumer Choices”? Choose one and explain why.
-        personal: Who would disagree with you?
+      - main: How often do you buy local food? Why? Use one word from today. Then say which word.
+        personal: Why did you choose it?
+      - main: Read the model answer aloud. Then change one word.
+        personal: Which word did you change?
+      - main: Do you agree with the model answer? Say yes or no. Then say why.
+        personal: Which word helped you say why?
+      - main: Tell a short story about “Shopping Ethics & Consumer Choices”. Use “receipt” and “return”.
+        personal: Was your story real or invented?
+      - main: 'Which word is most important for “Shopping Ethics & Consumer Choices”: “choose” or “shop”? Say why.'
+        personal: Which word will you use again?
   - round: 3
     title: This or that + preference chunks
     minutes: 8
@@ -212,31 +212,31 @@ Warm-up: Look at one thing on your desk or in your bag. Where is it from?
 
 Say it: It is from Spain. / I buy local food.
 
-1. **Main:** In “Shopping Ethics & Consumer Choices”, do “shop” and “buy” belong in the same category? Use the definitions (“A place where you buy things.” / “To get something with money.”) to explain your answer.
-   **Personal:** Which of the two would you use first in “ask where food is from”?
-2. **Main:** Put “local” and “cheap” into one sentence about “How often do you buy local food? Why”. Then say which word does more work.
-   **Personal:** Which word is easier to pronounce: “local” or “cheap”?
-3. **Main:** Explain “expensive” without saying the word. Your partner guesses. Then do the same with “plastic bag”.
-   **Personal:** Which definition was harder to explain: “expensive” or “plastic bag”? Why?
-4. **Main:** The examples are “The workers are friendly.” for “worker” and “I want to return this.” for “return”. Which one sounds more like real speech? Replace “receipt” with “choose” in one of them and say what changes.
-   **Personal:** What picture or memory helps you remember “worker”?
-5. **Main:** Choose three words from today that you would need in “Student A works in a small shop. Student B asks about the food and then returns something.”. Say why each one matters.
-   **Personal:** Which word from the ten would you like to use more confidently?
+1. **Main:** Say “shop”. Say “buy”. Which one do you like more?
+   **Personal:** Why?
+2. **Main:** Use “local” in one short sentence. Then use “cheap” in one short sentence.
+   **Personal:** Which sentence was easier?
+3. **Main:** Explain “expensive” with three words. Your partner guesses the word. Then do “plastic bag”.
+   **Personal:** Which word was harder to guess?
+4. **Main:** Read: “The workers are friendly.”. Which word is it: “worker” or “return”?
+   **Personal:** Which word is in “I want to return this.”?
+5. **Main:** Choose “receipt” or “choose” for “ask where food is from”. Say it in a short sentence.
+   **Personal:** Which word will you use today?
 
 ## Round 2 — Discussion + opinion chunks (10 min)
 
 Frames: I think… / For me… / It is good. / It is bad.
 
-1. **Main:** How often do you buy local food? Why?
-   **Personal:** Which word from today helps you answer: “shop”, “buy”, or “local”? Use it in your answer.
-2. **Main:** The model answer is “For me, I buy local food because it is fresh.”. Replace one word in it with “cheap” or “expensive”. Does the meaning change?
-   **Personal:** Which version sounds more like you?
-3. **Main:** Some people say “For me, I buy local food because it is fresh.”. Which word from today (“plastic bag” or “worker”) would you use to challenge or support that view?
-   **Personal:** What would change your mind?
-4. **Main:** Tell a short story about “Shopping Ethics & Consumer Choices” using “receipt”, “return”, and “choose”. It can be real or invented.
-   **Personal:** Which word was hardest to fit into the story?
-5. **Main:** Which of the ten words is the most controversial in a discussion about “Shopping Ethics & Consumer Choices”? Choose one and explain why.
-   **Personal:** Who would disagree with you?
+1. **Main:** How often do you buy local food? Why? Use one word from today. Then say which word.
+   **Personal:** Why did you choose it?
+2. **Main:** Read the model answer aloud. Then change one word.
+   **Personal:** Which word did you change?
+3. **Main:** Do you agree with the model answer? Say yes or no. Then say why.
+   **Personal:** Which word helped you say why?
+4. **Main:** Tell a short story about “Shopping Ethics & Consumer Choices”. Use “receipt” and “return”.
+   **Personal:** Was your story real or invented?
+5. **Main:** Which word is most important for “Shopping Ethics & Consumer Choices”: “choose” or “shop”? Say why.
+   **Personal:** Which word will you use again?
 
 Model: For me, I buy local food because it is fresh.
 

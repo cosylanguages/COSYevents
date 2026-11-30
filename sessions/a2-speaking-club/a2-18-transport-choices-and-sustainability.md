@@ -90,32 +90,32 @@ rounds:
     goal: Use ten key words in short sentences.
     frame: I go by… / It takes…
     items:
-      - main: In “Getting Around Without a Car”, do “bus pass” and “cycle lane” belong in the same category? Use the definitions (“A ticket for many bus trips.” / “A road for bicycles.”) to explain your answer.
-        personal: Which of the two would you use first in “plan a journey”?
-      - main: Put “fare” and “traffic” into one sentence about “What would happen if cities made public transport free”. Then say which word does more work.
-        personal: 'Which word is easier to pronounce: “fare” or “traffic”?'
-      - main: Explain “electric” without saying the word. Your partner guesses. Then do the same with “petrol”.
-        personal: 'Which definition was harder to explain: “electric” or “petrol”? Why?'
-      - main: The examples are “The journey takes forty minutes.” for “journey” and “The bus is crowded at eight.” for “crowded”. Which one sounds more like real speech? Replace “reliable” with “sustainable” in one of them and say what changes.
-        personal: What picture or memory helps you remember “journey”?
-      - main: Choose three words from today that you would need in “Student A is new in town. Student B explains the best way to get to the station.”. Say why each one matters.
-        personal: Which word from the ten would you like to use more confidently?
+      - main: 'Which pair is easier to confuse: “bus pass” / “cycle lane” or “fare” / “traffic”? Use the definitions to explain.'
+        personal: Which pair would you use in “plan a journey”?
+      - main: Use “electric” and “petrol” in one sentence about “What would happen if cities made public transport free”.
+        personal: Which word was easier to use?
+      - main: Explain “journey” in two simple sentences. Do not say the word. Then do “reliable”.
+        personal: Which word was easier to explain?
+      - main: 'Which example sounds more natural: “The bus is crowded at eight.” for “crowded” or “Cycling is sustainable.” for “sustainable”? Why?'
+        personal: Which example can you use this week?
+      - main: Choose two words for “Student A is new in town. Student B explains the best way to get to the station.”. Say why each one matters.
+        personal: Which word will you use first?
   - round: 2
     title: Discussion + opinion frames
     minutes: 10
     goal: Give an opinion with a reason.
     frame: In my opinion… / I think… because… / For me… / I agree because…
     items:
-      - main: What would happen if cities made public transport free?
-        personal: 'Which word from today helps you answer: “bus pass”, “cycle lane”, or “fare”? Use it in your answer.'
-      - main: The model answer is “In my experience, free public transport would help because fewer people would drive.”. Replace one word in it with “traffic” or “electric”. Does the meaning change?
-        personal: Which version sounds more like you?
-      - main: Some people say “In my experience, free public transport would help because fewer people would drive.”. Which word from today (“petrol” or “journey”) would you use to challenge or support that view?
-        personal: What would change your mind?
-      - main: Tell a short story about “Getting Around Without a Car” using “reliable”, “crowded”, and “sustainable”. It can be real or invented.
-        personal: Which word was hardest to fit into the story?
-      - main: Which of the ten words is the most controversial in a discussion about “Getting Around Without a Car”? Choose one and explain why.
-        personal: Who would disagree with you?
+      - main: What would happen if cities made public transport free? Use “bus pass” and “cycle lane” in your answer.
+        personal: Which word helped you answer?
+      - main: The model answer is “In my experience, free public transport would help because fewer people would drive.”. Replace one word with “fare”. Does the meaning change?
+        personal: Which version sounds better?
+      - main: Some people say “In my experience, free public transport would help because fewer people would drive.”. Use “traffic” or “electric” to agree or disagree.
+        personal: What is your reason?
+      - main: Tell a short story about “Getting Around Without a Car” using “petrol”, “journey”, and “reliable”.
+        personal: Which word was hardest to use?
+      - main: Which of the ten words is most useful in “Getting Around Without a Car”? Choose one and explain why.
+        personal: Who would disagree?
   - round: 3
     title: This or that + preference frames
     minutes: 10
@@ -212,31 +212,31 @@ Warm-up: How do you usually travel to work or school?
 
 Say it: I go by… / It takes…
 
-1. **Main:** In “Getting Around Without a Car”, do “bus pass” and “cycle lane” belong in the same category? Use the definitions (“A ticket for many bus trips.” / “A road for bicycles.”) to explain your answer.
-   **Personal:** Which of the two would you use first in “plan a journey”?
-2. **Main:** Put “fare” and “traffic” into one sentence about “What would happen if cities made public transport free”. Then say which word does more work.
-   **Personal:** Which word is easier to pronounce: “fare” or “traffic”?
-3. **Main:** Explain “electric” without saying the word. Your partner guesses. Then do the same with “petrol”.
-   **Personal:** Which definition was harder to explain: “electric” or “petrol”? Why?
-4. **Main:** The examples are “The journey takes forty minutes.” for “journey” and “The bus is crowded at eight.” for “crowded”. Which one sounds more like real speech? Replace “reliable” with “sustainable” in one of them and say what changes.
-   **Personal:** What picture or memory helps you remember “journey”?
-5. **Main:** Choose three words from today that you would need in “Student A is new in town. Student B explains the best way to get to the station.”. Say why each one matters.
-   **Personal:** Which word from the ten would you like to use more confidently?
+1. **Main:** Which pair is easier to confuse: “bus pass” / “cycle lane” or “fare” / “traffic”? Use the definitions to explain.
+   **Personal:** Which pair would you use in “plan a journey”?
+2. **Main:** Use “electric” and “petrol” in one sentence about “What would happen if cities made public transport free”.
+   **Personal:** Which word was easier to use?
+3. **Main:** Explain “journey” in two simple sentences. Do not say the word. Then do “reliable”.
+   **Personal:** Which word was easier to explain?
+4. **Main:** Which example sounds more natural: “The bus is crowded at eight.” for “crowded” or “Cycling is sustainable.” for “sustainable”? Why?
+   **Personal:** Which example can you use this week?
+5. **Main:** Choose two words for “Student A is new in town. Student B explains the best way to get to the station.”. Say why each one matters.
+   **Personal:** Which word will you use first?
 
 ## Round 2 — Discussion + opinion frames (10 min)
 
 Frames: In my opinion… / I think… because… / For me… / I agree because…
 
-1. **Main:** What would happen if cities made public transport free?
-   **Personal:** Which word from today helps you answer: “bus pass”, “cycle lane”, or “fare”? Use it in your answer.
-2. **Main:** The model answer is “In my experience, free public transport would help because fewer people would drive.”. Replace one word in it with “traffic” or “electric”. Does the meaning change?
-   **Personal:** Which version sounds more like you?
-3. **Main:** Some people say “In my experience, free public transport would help because fewer people would drive.”. Which word from today (“petrol” or “journey”) would you use to challenge or support that view?
-   **Personal:** What would change your mind?
-4. **Main:** Tell a short story about “Getting Around Without a Car” using “reliable”, “crowded”, and “sustainable”. It can be real or invented.
-   **Personal:** Which word was hardest to fit into the story?
-5. **Main:** Which of the ten words is the most controversial in a discussion about “Getting Around Without a Car”? Choose one and explain why.
-   **Personal:** Who would disagree with you?
+1. **Main:** What would happen if cities made public transport free? Use “bus pass” and “cycle lane” in your answer.
+   **Personal:** Which word helped you answer?
+2. **Main:** The model answer is “In my experience, free public transport would help because fewer people would drive.”. Replace one word with “fare”. Does the meaning change?
+   **Personal:** Which version sounds better?
+3. **Main:** Some people say “In my experience, free public transport would help because fewer people would drive.”. Use “traffic” or “electric” to agree or disagree.
+   **Personal:** What is your reason?
+4. **Main:** Tell a short story about “Getting Around Without a Car” using “petrol”, “journey”, and “reliable”.
+   **Personal:** Which word was hardest to use?
+5. **Main:** Which of the ten words is most useful in “Getting Around Without a Car”? Choose one and explain why.
+   **Personal:** Who would disagree?
 
 Model: In my experience, free public transport would help because fewer people would drive.
 

@@ -90,32 +90,32 @@ rounds:
     goal: Use ten nuanced items with precision.
     frame: It could be contended that…
     items:
-      - main: In “Metacognition, Assessment & the Reproduction of Inequality”, do “metacognition” and “retrieval practice” belong in the same category? Use the definitions (“Thinking about how you think.” / “Recalling information to remember it.”) to explain your answer.
-        personal: Which of the two would you use first in “pitch an assessment reform”?
-      - main: Put “spaced repetition” and “rote learning” into one sentence about “How does education both reproduce and reduce inequality”. Then say which word does more work.
-        personal: 'Which word is easier to pronounce: “spaced repetition” or “rote learning”?'
-      - main: Explain “curiosity” without saying the word. Your partner guesses. Then do the same with “feedback”.
-        personal: 'Which definition was harder to explain: “curiosity” or “feedback”? Why?'
-      - main: The examples are “Motivation is contextual.” for “motivation” and “Lifelong learning is a privilege.” for “lifelong learning”. Which one sounds more like real speech? Replace “critical thinking” with “failure” in one of them and say what changes.
-        personal: What picture or memory helps you remember “motivation”?
-      - main: Choose three words from today that you would need in “Student A is a school principal. Student B pitches a new assessment model. Test the evidence and the workload.”. Say why each one matters.
-        personal: Which word from the ten would you like to use more confidently?
+      - main: Which of “metacognition” and “retrieval practice” is more ideologically loaded in “Metacognition, Assessment & the Reproduction of Inequality”? Use the definitions to justify your choice.
+        personal: Which term would you avoid in a formal policy text, and why?
+      - main: Put “spaced repetition” and “rote learning” into a sentence that could appear in a policy debate about “How does education both reproduce and reduce inequality”. Which word carries more rhetorical weight?
+        personal: What would an opponent say about your sentence?
+      - main: Define “curiosity” without using its root or synonyms. Your partner guesses. Then do the same with “feedback”.
+        personal: Which definition was more precise?
+      - main: The examples are “Motivation is contextual.” for “motivation” and “Lifelong learning is a privilege.” for “lifelong learning”. Which register do they belong to, and how would you rewrite one for a formal audience?
+        personal: Which example would persuade a sceptical reader?
+      - main: Choose “critical thinking” or “failure” as the most persuasive word for “Student A is a school principal. Student B pitches a new assessment model. Test the evidence and the workload.”. Justify your choice.
+        personal: Which word would you cut first?
   - round: 2
     title: Debate + rhetorical frames
     minutes: 12
     goal: Build a structured argument.
     frame: It is worth considering… / One could argue… / The way I see it… / That may be true up to a point, but…
     items:
-      - main: How does education both reproduce and reduce inequality?
-        personal: 'Which word from today helps you answer: “metacognition”, “retrieval practice”, or “spaced repetition”? Use it in your answer.'
-      - main: 'The model answer is “A defensible view is that education does both: it offers mobility while reproducing the advantages that students bring with them.”. Replace one word in it with “rote learning” or “curiosity”. Does the meaning change?'
-        personal: Which version sounds more like you?
-      - main: 'Some people say “A defensible view is that education does both: it offers mobility while reproducing the advantages that students bring with them.”. Which word from today (“feedback” or “motivation”) would you use to challenge or support that view?'
-        personal: What would change your mind?
-      - main: Tell a short story about “Metacognition, Assessment & the Reproduction of Inequality” using “critical thinking”, “lifelong learning”, and “failure”. It can be real or invented.
-        personal: Which word was hardest to fit into the story?
-      - main: Which of the ten words is the most controversial in a discussion about “Metacognition, Assessment & the Reproduction of Inequality”? Choose one and explain why.
-        personal: Who would disagree with you?
+      - main: How does education both reproduce and reduce inequality? Take a position and use “metacognition” and “retrieval practice” to defend it.
+        personal: What is the strongest counter-argument?
+      - main: 'The model answer is “A defensible view is that education does both: it offers mobility while reproducing the advantages that students bring with them.”. Rewrite it for a sceptical academic audience, keeping “spaced repetition”.'
+        personal: 'What did you change: lexis, grammar, or tone?'
+      - main: 'Some people say “A defensible view is that education does both: it offers mobility while reproducing the advantages that students bring with them.”. Use “rote learning” or “curiosity” to challenge the claim, then qualify your challenge.'
+        personal: What evidence would you need?
+      - main: Tell a short case study about “Metacognition, Assessment & the Reproduction of Inequality” using “feedback”, “motivation”, and “critical thinking”. End with a policy implication.
+        personal: Who would benefit from your proposal?
+      - main: Which of the ten words is most contested in “Metacognition, Assessment & the Reproduction of Inequality”? Choose one and explain the disagreement.
+        personal: Which stakeholder would disagree most?
   - round: 3
     title: Position choice + concession
     minutes: 10
@@ -212,35 +212,35 @@ Warm-up: Think of a teacher who changed how you learn. What did they do?
 
 Say it: It could be contended that…
 
-Synonyms / antonyms: think = contend ≠ dismiss · need = necessitate ≠ forgo · use = utilise ≠ squander · choose = opt for ≠ repudiate · say = assert ≠ suppress
+Synonyms / antonyms: help = facilitate ≠ obstruct · think = contend ≠ dismiss · need = necessitate ≠ forgo · get = acquire ≠ forfeit · use = utilise ≠ squander · show = illustrate ≠ conceal
 
-1. **Main:** In “Metacognition, Assessment & the Reproduction of Inequality”, do “metacognition” and “retrieval practice” belong in the same category? Use the definitions (“Thinking about how you think.” / “Recalling information to remember it.”) to explain your answer.
-   **Personal:** Which of the two would you use first in “pitch an assessment reform”?
-2. **Main:** Put “spaced repetition” and “rote learning” into one sentence about “How does education both reproduce and reduce inequality”. Then say which word does more work.
-   **Personal:** Which word is easier to pronounce: “spaced repetition” or “rote learning”?
-3. **Main:** Explain “curiosity” without saying the word. Your partner guesses. Then do the same with “feedback”.
-   **Personal:** Which definition was harder to explain: “curiosity” or “feedback”? Why?
-4. **Main:** The examples are “Motivation is contextual.” for “motivation” and “Lifelong learning is a privilege.” for “lifelong learning”. Which one sounds more like real speech? Replace “critical thinking” with “failure” in one of them and say what changes.
-   **Personal:** What picture or memory helps you remember “motivation”?
-5. **Main:** Choose three words from today that you would need in “Student A is a school principal. Student B pitches a new assessment model. Test the evidence and the workload.”. Say why each one matters.
-   **Personal:** Which word from the ten would you like to use more confidently?
+1. **Main:** Which of “metacognition” and “retrieval practice” is more ideologically loaded in “Metacognition, Assessment & the Reproduction of Inequality”? Use the definitions to justify your choice.
+   **Personal:** Which term would you avoid in a formal policy text, and why?
+2. **Main:** Put “spaced repetition” and “rote learning” into a sentence that could appear in a policy debate about “How does education both reproduce and reduce inequality”. Which word carries more rhetorical weight?
+   **Personal:** What would an opponent say about your sentence?
+3. **Main:** Define “curiosity” without using its root or synonyms. Your partner guesses. Then do the same with “feedback”.
+   **Personal:** Which definition was more precise?
+4. **Main:** The examples are “Motivation is contextual.” for “motivation” and “Lifelong learning is a privilege.” for “lifelong learning”. Which register do they belong to, and how would you rewrite one for a formal audience?
+   **Personal:** Which example would persuade a sceptical reader?
+5. **Main:** Choose “critical thinking” or “failure” as the most persuasive word for “Student A is a school principal. Student B pitches a new assessment model. Test the evidence and the workload.”. Justify your choice.
+   **Personal:** Which word would you cut first?
 
 ## Round 2 — Debate + rhetorical frames (12 min)
 
 Frames: It is worth considering… / One could argue… / The way I see it… / That may be true up to a point, but…
 
-Synonyms / antonyms: help = facilitate ≠ obstruct · think = contend ≠ dismiss · need = necessitate ≠ forgo · get = acquire ≠ forfeit · use = utilise ≠ squander · show = illustrate ≠ conceal
+Synonyms / antonyms: need = necessitate ≠ forgo · use = utilise ≠ squander · choose = opt for ≠ repudiate · say = assert ≠ suppress · change = transform ≠ perpetuate
 
-1. **Main:** How does education both reproduce and reduce inequality?
-   **Personal:** Which word from today helps you answer: “metacognition”, “retrieval practice”, or “spaced repetition”? Use it in your answer.
-2. **Main:** The model answer is “A defensible view is that education does both: it offers mobility while reproducing the advantages that students bring with them.”. Replace one word in it with “rote learning” or “curiosity”. Does the meaning change?
-   **Personal:** Which version sounds more like you?
-3. **Main:** Some people say “A defensible view is that education does both: it offers mobility while reproducing the advantages that students bring with them.”. Which word from today (“feedback” or “motivation”) would you use to challenge or support that view?
-   **Personal:** What would change your mind?
-4. **Main:** Tell a short story about “Metacognition, Assessment & the Reproduction of Inequality” using “critical thinking”, “lifelong learning”, and “failure”. It can be real or invented.
-   **Personal:** Which word was hardest to fit into the story?
-5. **Main:** Which of the ten words is the most controversial in a discussion about “Metacognition, Assessment & the Reproduction of Inequality”? Choose one and explain why.
-   **Personal:** Who would disagree with you?
+1. **Main:** How does education both reproduce and reduce inequality? Take a position and use “metacognition” and “retrieval practice” to defend it.
+   **Personal:** What is the strongest counter-argument?
+2. **Main:** The model answer is “A defensible view is that education does both: it offers mobility while reproducing the advantages that students bring with them.”. Rewrite it for a sceptical academic audience, keeping “spaced repetition”.
+   **Personal:** What did you change: lexis, grammar, or tone?
+3. **Main:** Some people say “A defensible view is that education does both: it offers mobility while reproducing the advantages that students bring with them.”. Use “rote learning” or “curiosity” to challenge the claim, then qualify your challenge.
+   **Personal:** What evidence would you need?
+4. **Main:** Tell a short case study about “Metacognition, Assessment & the Reproduction of Inequality” using “feedback”, “motivation”, and “critical thinking”. End with a policy implication.
+   **Personal:** Who would benefit from your proposal?
+5. **Main:** Which of the ten words is most contested in “Metacognition, Assessment & the Reproduction of Inequality”? Choose one and explain the disagreement.
+   **Personal:** Which stakeholder would disagree most?
 
 Model: A defensible view is that education does both: it offers mobility while reproducing the advantages that students bring with them.
 

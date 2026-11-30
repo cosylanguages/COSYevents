@@ -90,32 +90,32 @@ rounds:
     goal: Use ten key words in short sentences.
     frame: I like… because… / It looks…
     items:
-      - main: In “What Your Clothes Say”, do “outfit” and “trend” belong in the same category? Use the definitions (“A set of clothes.” / “A popular style.”) to explain your answer.
-        personal: Which of the two would you use first in “shop for an outfit”?
-      - main: Put “brand” and “second-hand” into one sentence about “What do your clothes say about you”. Then say which word does more work.
-        personal: 'Which word is easier to pronounce: “brand” or “second-hand”?'
-      - main: Explain “style” without saying the word. Your partner guesses. Then do the same with “uniform”.
-        personal: 'Which definition was harder to explain: “style” or “uniform”? Why?'
-      - main: The examples are “A scarf is my favourite accessory.” for “accessory” and “These shoes are comfortable.” for “comfortable”. Which one sounds more like real speech? Replace “fit” with “express” in one of them and say what changes.
-        personal: What picture or memory helps you remember “accessory”?
-      - main: Choose three words from today that you would need in “Student A needs an outfit for a party. Student B is a friend. Choose clothes and explain the style.”. Say why each one matters.
-        personal: Which word from the ten would you like to use more confidently?
+      - main: 'Which pair is easier to confuse: “outfit” / “trend” or “brand” / “second-hand”? Use the definitions to explain.'
+        personal: Which pair would you use in “shop for an outfit”?
+      - main: Use “style” and “uniform” in one sentence about “What do your clothes say about you”.
+        personal: Which word was easier to use?
+      - main: Explain “accessory” in two simple sentences. Do not say the word. Then do “fit”.
+        personal: Which word was easier to explain?
+      - main: 'Which example sounds more natural: “These shoes are comfortable.” for “comfortable” or “Clothes help me express myself.” for “express”? Why?'
+        personal: Which example can you use this week?
+      - main: Choose two words for “Student A needs an outfit for a party. Student B is a friend. Choose clothes and explain the style.”. Say why each one matters.
+        personal: Which word will you use first?
   - round: 2
     title: Discussion + opinion frames
     minutes: 10
     goal: Give an opinion with a reason.
     frame: In my opinion… / I think… because… / For me… / I agree because…
     items:
-      - main: What do your clothes say about you?
-        personal: 'Which word from today helps you answer: “outfit”, “trend”, or “brand”? Use it in your answer.'
-      - main: The model answer is “Personally, clothes express us because we choose what to show.”. Replace one word in it with “second-hand” or “style”. Does the meaning change?
-        personal: Which version sounds more like you?
-      - main: Some people say “Personally, clothes express us because we choose what to show.”. Which word from today (“uniform” or “accessory”) would you use to challenge or support that view?
-        personal: What would change your mind?
-      - main: Tell a short story about “What Your Clothes Say” using “fit”, “comfortable”, and “express”. It can be real or invented.
-        personal: Which word was hardest to fit into the story?
-      - main: Which of the ten words is the most controversial in a discussion about “What Your Clothes Say”? Choose one and explain why.
-        personal: Who would disagree with you?
+      - main: What do your clothes say about you? Use “outfit” and “trend” in your answer.
+        personal: Which word helped you answer?
+      - main: The model answer is “Personally, clothes express us because we choose what to show.”. Replace one word with “brand”. Does the meaning change?
+        personal: Which version sounds better?
+      - main: Some people say “Personally, clothes express us because we choose what to show.”. Use “second-hand” or “style” to agree or disagree.
+        personal: What is your reason?
+      - main: Tell a short story about “What Your Clothes Say” using “uniform”, “accessory”, and “fit”.
+        personal: Which word was hardest to use?
+      - main: Which of the ten words is most useful in “What Your Clothes Say”? Choose one and explain why.
+        personal: Who would disagree?
   - round: 3
     title: This or that + preference frames
     minutes: 10
@@ -212,31 +212,31 @@ Warm-up: What is your favourite piece of clothing and why?
 
 Say it: I like… because… / It looks…
 
-1. **Main:** In “What Your Clothes Say”, do “outfit” and “trend” belong in the same category? Use the definitions (“A set of clothes.” / “A popular style.”) to explain your answer.
-   **Personal:** Which of the two would you use first in “shop for an outfit”?
-2. **Main:** Put “brand” and “second-hand” into one sentence about “What do your clothes say about you”. Then say which word does more work.
-   **Personal:** Which word is easier to pronounce: “brand” or “second-hand”?
-3. **Main:** Explain “style” without saying the word. Your partner guesses. Then do the same with “uniform”.
-   **Personal:** Which definition was harder to explain: “style” or “uniform”? Why?
-4. **Main:** The examples are “A scarf is my favourite accessory.” for “accessory” and “These shoes are comfortable.” for “comfortable”. Which one sounds more like real speech? Replace “fit” with “express” in one of them and say what changes.
-   **Personal:** What picture or memory helps you remember “accessory”?
-5. **Main:** Choose three words from today that you would need in “Student A needs an outfit for a party. Student B is a friend. Choose clothes and explain the style.”. Say why each one matters.
-   **Personal:** Which word from the ten would you like to use more confidently?
+1. **Main:** Which pair is easier to confuse: “outfit” / “trend” or “brand” / “second-hand”? Use the definitions to explain.
+   **Personal:** Which pair would you use in “shop for an outfit”?
+2. **Main:** Use “style” and “uniform” in one sentence about “What do your clothes say about you”.
+   **Personal:** Which word was easier to use?
+3. **Main:** Explain “accessory” in two simple sentences. Do not say the word. Then do “fit”.
+   **Personal:** Which word was easier to explain?
+4. **Main:** Which example sounds more natural: “These shoes are comfortable.” for “comfortable” or “Clothes help me express myself.” for “express”? Why?
+   **Personal:** Which example can you use this week?
+5. **Main:** Choose two words for “Student A needs an outfit for a party. Student B is a friend. Choose clothes and explain the style.”. Say why each one matters.
+   **Personal:** Which word will you use first?
 
 ## Round 2 — Discussion + opinion frames (10 min)
 
 Frames: In my opinion… / I think… because… / For me… / I agree because…
 
-1. **Main:** What do your clothes say about you?
-   **Personal:** Which word from today helps you answer: “outfit”, “trend”, or “brand”? Use it in your answer.
-2. **Main:** The model answer is “Personally, clothes express us because we choose what to show.”. Replace one word in it with “second-hand” or “style”. Does the meaning change?
-   **Personal:** Which version sounds more like you?
-3. **Main:** Some people say “Personally, clothes express us because we choose what to show.”. Which word from today (“uniform” or “accessory”) would you use to challenge or support that view?
-   **Personal:** What would change your mind?
-4. **Main:** Tell a short story about “What Your Clothes Say” using “fit”, “comfortable”, and “express”. It can be real or invented.
-   **Personal:** Which word was hardest to fit into the story?
-5. **Main:** Which of the ten words is the most controversial in a discussion about “What Your Clothes Say”? Choose one and explain why.
-   **Personal:** Who would disagree with you?
+1. **Main:** What do your clothes say about you? Use “outfit” and “trend” in your answer.
+   **Personal:** Which word helped you answer?
+2. **Main:** The model answer is “Personally, clothes express us because we choose what to show.”. Replace one word with “brand”. Does the meaning change?
+   **Personal:** Which version sounds better?
+3. **Main:** Some people say “Personally, clothes express us because we choose what to show.”. Use “second-hand” or “style” to agree or disagree.
+   **Personal:** What is your reason?
+4. **Main:** Tell a short story about “What Your Clothes Say” using “uniform”, “accessory”, and “fit”.
+   **Personal:** Which word was hardest to use?
+5. **Main:** Which of the ten words is most useful in “What Your Clothes Say”? Choose one and explain why.
+   **Personal:** Who would disagree?
 
 Model: Personally, clothes express us because we choose what to show.
 

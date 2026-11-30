@@ -90,32 +90,32 @@ rounds:
     goal: Use ten key words in short sentences.
     frame: I am wearing… / It looks…
     items:
-      - main: In “Clothes, Style & First Judgments”, do “appearance” and “stylish” belong in the same category? Use the definitions (“The way someone looks.” / “Looking fashionable.”) to explain your answer.
-        personal: Which of the two would you use first in “choose an outfit”?
-      - main: Put “tidy” and “casual” into one sentence about “How quickly do people judge appearance? Give an example”. Then say which word does more work.
-        personal: 'Which word is easier to pronounce: “tidy” or “casual”?'
-      - main: Explain “confident” without saying the word. Your partner guesses. Then do the same with “judge”.
-        personal: 'Which definition was harder to explain: “confident” or “judge”? Why?'
-      - main: The examples are “She has a small tattoo.” for “tattoo” and “I like your new haircut.” for “haircut”. Which one sounds more like real speech? Replace “glasses” with “outfit” in one of them and say what changes.
-        personal: What picture or memory helps you remember “tattoo”?
-      - main: Choose three words from today that you would need in “Student A is going to a job interview. Student B is a friend. Choose an outfit together and explain your choice.”. Say why each one matters.
-        personal: Which word from the ten would you like to use more confidently?
+      - main: 'Which pair is easier to confuse: “appearance” / “stylish” or “tidy” / “casual”? Use the definitions to explain.'
+        personal: Which pair would you use in “choose an outfit”?
+      - main: Use “confident” and “judge” in one sentence about “How quickly do people judge appearance? Give an example”.
+        personal: Which word was easier to use?
+      - main: Explain “tattoo” in two simple sentences. Do not say the word. Then do “glasses”.
+        personal: Which word was easier to explain?
+      - main: 'Which example sounds more natural: “I like your new haircut.” for “haircut” or “That outfit is perfect for the party.” for “outfit”? Why?'
+        personal: Which example can you use this week?
+      - main: Choose two words for “Student A is going to a job interview. Student B is a friend. Choose an outfit together and explain your choice.”. Say why each one matters.
+        personal: Which word will you use first?
   - round: 2
     title: Discussion + opinion frames
     minutes: 10
     goal: Give an opinion with a reason.
     frame: In my opinion… / I think… because… / For me… / I agree because…
     items:
-      - main: How quickly do people judge appearance? Give an example.
-        personal: 'Which word from today helps you answer: “appearance”, “stylish”, or “tidy”? Use it in your answer.'
-      - main: The model answer is “The way I see it, people judge too quickly because clothes are the first thing we see.”. Replace one word in it with “casual” or “confident”. Does the meaning change?
-        personal: Which version sounds more like you?
-      - main: Some people say “The way I see it, people judge too quickly because clothes are the first thing we see.”. Which word from today (“judge” or “tattoo”) would you use to challenge or support that view?
-        personal: What would change your mind?
-      - main: Tell a short story about “Clothes, Style & First Judgments” using “glasses”, “haircut”, and “outfit”. It can be real or invented.
-        personal: Which word was hardest to fit into the story?
-      - main: Which of the ten words is the most controversial in a discussion about “Clothes, Style & First Judgments”? Choose one and explain why.
-        personal: Who would disagree with you?
+      - main: How quickly do people judge appearance? Give an example. Use “appearance” and “stylish” in your answer.
+        personal: Which word helped you answer?
+      - main: The model answer is “The way I see it, people judge too quickly because clothes are the first thing we see.”. Replace one word with “tidy”. Does the meaning change?
+        personal: Which version sounds better?
+      - main: Some people say “The way I see it, people judge too quickly because clothes are the first thing we see.”. Use “casual” or “confident” to agree or disagree.
+        personal: What is your reason?
+      - main: Tell a short story about “Clothes, Style & First Judgments” using “judge”, “tattoo”, and “glasses”.
+        personal: Which word was hardest to use?
+      - main: Which of the ten words is most useful in “Clothes, Style & First Judgments”? Choose one and explain why.
+        personal: Who would disagree?
   - round: 3
     title: This or that + preference frames
     minutes: 10
@@ -212,31 +212,31 @@ Warm-up: What do your clothes say about you today?
 
 Say it: I am wearing… / It looks…
 
-1. **Main:** In “Clothes, Style & First Judgments”, do “appearance” and “stylish” belong in the same category? Use the definitions (“The way someone looks.” / “Looking fashionable.”) to explain your answer.
-   **Personal:** Which of the two would you use first in “choose an outfit”?
-2. **Main:** Put “tidy” and “casual” into one sentence about “How quickly do people judge appearance? Give an example”. Then say which word does more work.
-   **Personal:** Which word is easier to pronounce: “tidy” or “casual”?
-3. **Main:** Explain “confident” without saying the word. Your partner guesses. Then do the same with “judge”.
-   **Personal:** Which definition was harder to explain: “confident” or “judge”? Why?
-4. **Main:** The examples are “She has a small tattoo.” for “tattoo” and “I like your new haircut.” for “haircut”. Which one sounds more like real speech? Replace “glasses” with “outfit” in one of them and say what changes.
-   **Personal:** What picture or memory helps you remember “tattoo”?
-5. **Main:** Choose three words from today that you would need in “Student A is going to a job interview. Student B is a friend. Choose an outfit together and explain your choice.”. Say why each one matters.
-   **Personal:** Which word from the ten would you like to use more confidently?
+1. **Main:** Which pair is easier to confuse: “appearance” / “stylish” or “tidy” / “casual”? Use the definitions to explain.
+   **Personal:** Which pair would you use in “choose an outfit”?
+2. **Main:** Use “confident” and “judge” in one sentence about “How quickly do people judge appearance? Give an example”.
+   **Personal:** Which word was easier to use?
+3. **Main:** Explain “tattoo” in two simple sentences. Do not say the word. Then do “glasses”.
+   **Personal:** Which word was easier to explain?
+4. **Main:** Which example sounds more natural: “I like your new haircut.” for “haircut” or “That outfit is perfect for the party.” for “outfit”? Why?
+   **Personal:** Which example can you use this week?
+5. **Main:** Choose two words for “Student A is going to a job interview. Student B is a friend. Choose an outfit together and explain your choice.”. Say why each one matters.
+   **Personal:** Which word will you use first?
 
 ## Round 2 — Discussion + opinion frames (10 min)
 
 Frames: In my opinion… / I think… because… / For me… / I agree because…
 
-1. **Main:** How quickly do people judge appearance? Give an example.
-   **Personal:** Which word from today helps you answer: “appearance”, “stylish”, or “tidy”? Use it in your answer.
-2. **Main:** The model answer is “The way I see it, people judge too quickly because clothes are the first thing we see.”. Replace one word in it with “casual” or “confident”. Does the meaning change?
-   **Personal:** Which version sounds more like you?
-3. **Main:** Some people say “The way I see it, people judge too quickly because clothes are the first thing we see.”. Which word from today (“judge” or “tattoo”) would you use to challenge or support that view?
-   **Personal:** What would change your mind?
-4. **Main:** Tell a short story about “Clothes, Style & First Judgments” using “glasses”, “haircut”, and “outfit”. It can be real or invented.
-   **Personal:** Which word was hardest to fit into the story?
-5. **Main:** Which of the ten words is the most controversial in a discussion about “Clothes, Style & First Judgments”? Choose one and explain why.
-   **Personal:** Who would disagree with you?
+1. **Main:** How quickly do people judge appearance? Give an example. Use “appearance” and “stylish” in your answer.
+   **Personal:** Which word helped you answer?
+2. **Main:** The model answer is “The way I see it, people judge too quickly because clothes are the first thing we see.”. Replace one word with “tidy”. Does the meaning change?
+   **Personal:** Which version sounds better?
+3. **Main:** Some people say “The way I see it, people judge too quickly because clothes are the first thing we see.”. Use “casual” or “confident” to agree or disagree.
+   **Personal:** What is your reason?
+4. **Main:** Tell a short story about “Clothes, Style & First Judgments” using “judge”, “tattoo”, and “glasses”.
+   **Personal:** Which word was hardest to use?
+5. **Main:** Which of the ten words is most useful in “Clothes, Style & First Judgments”? Choose one and explain why.
+   **Personal:** Who would disagree?
 
 Model: The way I see it, people judge too quickly because clothes are the first thing we see.
 

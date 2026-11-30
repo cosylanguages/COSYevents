@@ -90,32 +90,32 @@ rounds:
     goal: Use ten nuanced items with precision.
     frame: It could be contended that…
     items:
-      - main: In “Rationing, Triage & the Ethics of Care”, do “universal healthcare” and “waiting times” belong in the same category? Use the definitions (“Care available to everyone.” / “How long patients wait.”) to explain your answer.
-        personal: Which of the two would you use first in “sit on a health prioritisation panel”?
-      - main: Put “two-tier care” and “insurance” into one sentence about “Why is rationing in healthcare inevitable, and how should it be decided”. Then say which word does more work.
-        personal: 'Which word is easier to pronounce: “two-tier care” or “insurance”?'
-      - main: Explain “triage” without saying the word. Your partner guesses. Then do the same with “primary care”.
-        personal: 'Which definition was harder to explain: “triage” or “primary care”? Why?'
-      - main: The examples are “Mental health services are rationed.” for “mental health services” and “Medical debt deepens inequality.” for “medical debt”. Which one sounds more like real speech? Replace “ageing population” with “rationing” in one of them and say what changes.
-        personal: What picture or memory helps you remember “mental health services”?
-      - main: Choose three words from today that you would need in “Student A is a clinician. Student B is a patient advocate. Decide how to allocate a scarce treatment.”. Say why each one matters.
-        personal: Which word from the ten would you like to use more confidently?
+      - main: Which of “universal healthcare” and “waiting times” is more ideologically loaded in “Rationing, Triage & the Ethics of Care”? Use the definitions to justify your choice.
+        personal: Which term would you avoid in a formal policy text, and why?
+      - main: Put “two-tier care” and “insurance” into a sentence that could appear in a policy debate about “Why is rationing in healthcare inevitable, and how should it be decided”. Which word carries more rhetorical weight?
+        personal: What would an opponent say about your sentence?
+      - main: Define “triage” without using its root or synonyms. Your partner guesses. Then do the same with “primary care”.
+        personal: Which definition was more precise?
+      - main: The examples are “Mental health services are rationed.” for “mental health services” and “Medical debt deepens inequality.” for “medical debt”. Which register do they belong to, and how would you rewrite one for a formal audience?
+        personal: Which example would persuade a sceptical reader?
+      - main: Choose “ageing population” or “rationing” as the most persuasive word for “Student A is a clinician. Student B is a patient advocate. Decide how to allocate a scarce treatment.”. Justify your choice.
+        personal: Which word would you cut first?
   - round: 2
     title: Debate + rhetorical frames
     minutes: 12
     goal: Build a structured argument.
     frame: It is worth considering… / One could argue… / The way I see it… / That may be true up to a point, but…
     items:
-      - main: Why is rationing in healthcare inevitable, and how should it be decided?
-        personal: 'Which word from today helps you answer: “universal healthcare”, “waiting times”, or “two-tier care”? Use it in your answer.'
-      - main: The model answer is “My own view is that rationing is inevitable, but the real question is whether it is explicit, fair and democratic.”. Replace one word in it with “insurance” or “triage”. Does the meaning change?
-        personal: Which version sounds more like you?
-      - main: Some people say “My own view is that rationing is inevitable, but the real question is whether it is explicit, fair and democratic.”. Which word from today (“primary care” or “mental health services”) would you use to challenge or support that view?
-        personal: What would change your mind?
-      - main: Tell a short story about “Rationing, Triage & the Ethics of Care” using “ageing population”, “medical debt”, and “rationing”. It can be real or invented.
-        personal: Which word was hardest to fit into the story?
-      - main: Which of the ten words is the most controversial in a discussion about “Rationing, Triage & the Ethics of Care”? Choose one and explain why.
-        personal: Who would disagree with you?
+      - main: Why is rationing in healthcare inevitable, and how should it be decided? Take a position and use “universal healthcare” and “waiting times” to defend it.
+        personal: What is the strongest counter-argument?
+      - main: The model answer is “My own view is that rationing is inevitable, but the real question is whether it is explicit, fair and democratic.”. Rewrite it for a sceptical academic audience, keeping “two-tier care”.
+        personal: 'What did you change: lexis, grammar, or tone?'
+      - main: Some people say “My own view is that rationing is inevitable, but the real question is whether it is explicit, fair and democratic.”. Use “insurance” or “triage” to challenge the claim, then qualify your challenge.
+        personal: What evidence would you need?
+      - main: Tell a short case study about “Rationing, Triage & the Ethics of Care” using “primary care”, “mental health services”, and “ageing population”. End with a policy implication.
+        personal: Who would benefit from your proposal?
+      - main: Which of the ten words is most contested in “Rationing, Triage & the Ethics of Care”? Choose one and explain the disagreement.
+        personal: Which stakeholder would disagree most?
   - round: 3
     title: Position choice + concession
     minutes: 10
@@ -214,33 +214,33 @@ Say it: It could be contended that…
 
 Synonyms / antonyms: help = facilitate ≠ obstruct · think = contend ≠ dismiss · need = necessitate ≠ forgo · get = acquire ≠ forfeit · use = utilise ≠ squander · show = illustrate ≠ conceal
 
-1. **Main:** In “Rationing, Triage & the Ethics of Care”, do “universal healthcare” and “waiting times” belong in the same category? Use the definitions (“Care available to everyone.” / “How long patients wait.”) to explain your answer.
-   **Personal:** Which of the two would you use first in “sit on a health prioritisation panel”?
-2. **Main:** Put “two-tier care” and “insurance” into one sentence about “Why is rationing in healthcare inevitable, and how should it be decided”. Then say which word does more work.
-   **Personal:** Which word is easier to pronounce: “two-tier care” or “insurance”?
-3. **Main:** Explain “triage” without saying the word. Your partner guesses. Then do the same with “primary care”.
-   **Personal:** Which definition was harder to explain: “triage” or “primary care”? Why?
-4. **Main:** The examples are “Mental health services are rationed.” for “mental health services” and “Medical debt deepens inequality.” for “medical debt”. Which one sounds more like real speech? Replace “ageing population” with “rationing” in one of them and say what changes.
-   **Personal:** What picture or memory helps you remember “mental health services”?
-5. **Main:** Choose three words from today that you would need in “Student A is a clinician. Student B is a patient advocate. Decide how to allocate a scarce treatment.”. Say why each one matters.
-   **Personal:** Which word from the ten would you like to use more confidently?
+1. **Main:** Which of “universal healthcare” and “waiting times” is more ideologically loaded in “Rationing, Triage & the Ethics of Care”? Use the definitions to justify your choice.
+   **Personal:** Which term would you avoid in a formal policy text, and why?
+2. **Main:** Put “two-tier care” and “insurance” into a sentence that could appear in a policy debate about “Why is rationing in healthcare inevitable, and how should it be decided”. Which word carries more rhetorical weight?
+   **Personal:** What would an opponent say about your sentence?
+3. **Main:** Define “triage” without using its root or synonyms. Your partner guesses. Then do the same with “primary care”.
+   **Personal:** Which definition was more precise?
+4. **Main:** The examples are “Mental health services are rationed.” for “mental health services” and “Medical debt deepens inequality.” for “medical debt”. Which register do they belong to, and how would you rewrite one for a formal audience?
+   **Personal:** Which example would persuade a sceptical reader?
+5. **Main:** Choose “ageing population” or “rationing” as the most persuasive word for “Student A is a clinician. Student B is a patient advocate. Decide how to allocate a scarce treatment.”. Justify your choice.
+   **Personal:** Which word would you cut first?
 
 ## Round 2 — Debate + rhetorical frames (12 min)
 
 Frames: It is worth considering… / One could argue… / The way I see it… / That may be true up to a point, but…
 
-Synonyms / antonyms: help = facilitate ≠ obstruct · think = contend ≠ dismiss · need = necessitate ≠ forgo · get = acquire ≠ forfeit · use = utilise ≠ squander · show = illustrate ≠ conceal
+Synonyms / antonyms: need = necessitate ≠ forgo · use = utilise ≠ squander · choose = opt for ≠ repudiate · say = assert ≠ suppress · change = transform ≠ perpetuate
 
-1. **Main:** Why is rationing in healthcare inevitable, and how should it be decided?
-   **Personal:** Which word from today helps you answer: “universal healthcare”, “waiting times”, or “two-tier care”? Use it in your answer.
-2. **Main:** The model answer is “My own view is that rationing is inevitable, but the real question is whether it is explicit, fair and democratic.”. Replace one word in it with “insurance” or “triage”. Does the meaning change?
-   **Personal:** Which version sounds more like you?
-3. **Main:** Some people say “My own view is that rationing is inevitable, but the real question is whether it is explicit, fair and democratic.”. Which word from today (“primary care” or “mental health services”) would you use to challenge or support that view?
-   **Personal:** What would change your mind?
-4. **Main:** Tell a short story about “Rationing, Triage & the Ethics of Care” using “ageing population”, “medical debt”, and “rationing”. It can be real or invented.
-   **Personal:** Which word was hardest to fit into the story?
-5. **Main:** Which of the ten words is the most controversial in a discussion about “Rationing, Triage & the Ethics of Care”? Choose one and explain why.
-   **Personal:** Who would disagree with you?
+1. **Main:** Why is rationing in healthcare inevitable, and how should it be decided? Take a position and use “universal healthcare” and “waiting times” to defend it.
+   **Personal:** What is the strongest counter-argument?
+2. **Main:** The model answer is “My own view is that rationing is inevitable, but the real question is whether it is explicit, fair and democratic.”. Rewrite it for a sceptical academic audience, keeping “two-tier care”.
+   **Personal:** What did you change: lexis, grammar, or tone?
+3. **Main:** Some people say “My own view is that rationing is inevitable, but the real question is whether it is explicit, fair and democratic.”. Use “insurance” or “triage” to challenge the claim, then qualify your challenge.
+   **Personal:** What evidence would you need?
+4. **Main:** Tell a short case study about “Rationing, Triage & the Ethics of Care” using “primary care”, “mental health services”, and “ageing population”. End with a policy implication.
+   **Personal:** Who would benefit from your proposal?
+5. **Main:** Which of the ten words is most contested in “Rationing, Triage & the Ethics of Care”? Choose one and explain the disagreement.
+   **Personal:** Which stakeholder would disagree most?
 
 Model: My own view is that rationing is inevitable, but the real question is whether it is explicit, fair and democratic.
 

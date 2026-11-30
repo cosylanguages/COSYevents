@@ -90,32 +90,32 @@ rounds:
     goal: Use ten nuanced items with precision.
     frame: It could be contended that…
     items:
-      - main: 'In “Minimalism: Philosophy, Aesthetic or Privilege?”, do “asceticism” and “curation” belong in the same category? Use the definitions (“A life of deliberate simplicity.” / “Selecting and arranging things.”) to explain your answer.'
-        personal: Which of the two would you use first in “pitch a minimalism documentary”?
-      - main: Put “consumerism” and “sentimental value” into one sentence about “When is minimalism a philosophy, and when is it a luxury aesthetic”. Then say which word does more work.
-        personal: 'Which word is easier to pronounce: “consumerism” or “sentimental value”?'
-      - main: Explain “aesthetic” without saying the word. Your partner guesses. Then do the same with “functionality”.
-        personal: 'Which definition was harder to explain: “aesthetic” or “functionality”? Why?'
-      - main: The examples are “Abundance can feel overwhelming.” for “abundance” and “Materiality matters in a digital age.” for “materiality”. Which one sounds more like real speech? Replace “sufficiency” with “wellbeing” in one of them and say what changes.
-        personal: What picture or memory helps you remember “abundance”?
-      - main: Choose three words from today that you would need in “Student A is a documentary producer. Student B pitches a film about minimalism. Decide whether to fund it.”. Say why each one matters.
-        personal: Which word from the ten would you like to use more confidently?
+      - main: 'Which of “asceticism” and “curation” is more ideologically loaded in “Minimalism: Philosophy, Aesthetic or Privilege?”? Use the definitions to justify your choice.'
+        personal: Which term would you avoid in a formal policy text, and why?
+      - main: Put “consumerism” and “sentimental value” into a sentence that could appear in a policy debate about “When is minimalism a philosophy, and when is it a luxury aesthetic”. Which word carries more rhetorical weight?
+        personal: What would an opponent say about your sentence?
+      - main: Define “aesthetic” without using its root or synonyms. Your partner guesses. Then do the same with “functionality”.
+        personal: Which definition was more precise?
+      - main: The examples are “Abundance can feel overwhelming.” for “abundance” and “Materiality matters in a digital age.” for “materiality”. Which register do they belong to, and how would you rewrite one for a formal audience?
+        personal: Which example would persuade a sceptical reader?
+      - main: Choose “sufficiency” or “wellbeing” as the most persuasive word for “Student A is a documentary producer. Student B pitches a film about minimalism. Decide whether to fund it.”. Justify your choice.
+        personal: Which word would you cut first?
   - round: 2
     title: Debate + rhetorical frames
     minutes: 12
     goal: Build a structured argument.
     frame: It is worth considering… / One could argue… / The way I see it… / That may be true up to a point, but…
     items:
-      - main: When is minimalism a philosophy, and when is it a luxury aesthetic?
-        personal: 'Which word from today helps you answer: “asceticism”, “curation”, or “consumerism”? Use it in your answer.'
-      - main: The model answer is “It seems to me that minimalism is only radical when it is about sufficiency, not when it is a costly look.”. Replace one word in it with “sentimental value” or “aesthetic”. Does the meaning change?
-        personal: Which version sounds more like you?
-      - main: Some people say “It seems to me that minimalism is only radical when it is about sufficiency, not when it is a costly look.”. Which word from today (“functionality” or “abundance”) would you use to challenge or support that view?
-        personal: What would change your mind?
-      - main: 'Tell a short story about “Minimalism: Philosophy, Aesthetic or Privilege?” using “sufficiency”, “materiality”, and “wellbeing”. It can be real or invented.'
-        personal: Which word was hardest to fit into the story?
-      - main: 'Which of the ten words is the most controversial in a discussion about “Minimalism: Philosophy, Aesthetic or Privilege?”? Choose one and explain why.'
-        personal: Who would disagree with you?
+      - main: When is minimalism a philosophy, and when is it a luxury aesthetic? Take a position and use “asceticism” and “curation” to defend it.
+        personal: What is the strongest counter-argument?
+      - main: The model answer is “It seems to me that minimalism is only radical when it is about sufficiency, not when it is a costly look.”. Rewrite it for a sceptical academic audience, keeping “consumerism”.
+        personal: 'What did you change: lexis, grammar, or tone?'
+      - main: Some people say “It seems to me that minimalism is only radical when it is about sufficiency, not when it is a costly look.”. Use “sentimental value” or “aesthetic” to challenge the claim, then qualify your challenge.
+        personal: What evidence would you need?
+      - main: 'Tell a short case study about “Minimalism: Philosophy, Aesthetic or Privilege?” using “functionality”, “abundance”, and “sufficiency”. End with a policy implication.'
+        personal: Who would benefit from your proposal?
+      - main: 'Which of the ten words is most contested in “Minimalism: Philosophy, Aesthetic or Privilege?”? Choose one and explain the disagreement.'
+        personal: Which stakeholder would disagree most?
   - round: 3
     title: Position choice + concession
     minutes: 10
@@ -214,33 +214,33 @@ Say it: It could be contended that…
 
 Synonyms / antonyms: help = facilitate ≠ obstruct · think = contend ≠ dismiss · need = necessitate ≠ forgo · get = acquire ≠ forfeit · use = utilise ≠ squander · show = illustrate ≠ conceal
 
-1. **Main:** In “Minimalism: Philosophy, Aesthetic or Privilege?”, do “asceticism” and “curation” belong in the same category? Use the definitions (“A life of deliberate simplicity.” / “Selecting and arranging things.”) to explain your answer.
-   **Personal:** Which of the two would you use first in “pitch a minimalism documentary”?
-2. **Main:** Put “consumerism” and “sentimental value” into one sentence about “When is minimalism a philosophy, and when is it a luxury aesthetic”. Then say which word does more work.
-   **Personal:** Which word is easier to pronounce: “consumerism” or “sentimental value”?
-3. **Main:** Explain “aesthetic” without saying the word. Your partner guesses. Then do the same with “functionality”.
-   **Personal:** Which definition was harder to explain: “aesthetic” or “functionality”? Why?
-4. **Main:** The examples are “Abundance can feel overwhelming.” for “abundance” and “Materiality matters in a digital age.” for “materiality”. Which one sounds more like real speech? Replace “sufficiency” with “wellbeing” in one of them and say what changes.
-   **Personal:** What picture or memory helps you remember “abundance”?
-5. **Main:** Choose three words from today that you would need in “Student A is a documentary producer. Student B pitches a film about minimalism. Decide whether to fund it.”. Say why each one matters.
-   **Personal:** Which word from the ten would you like to use more confidently?
+1. **Main:** Which of “asceticism” and “curation” is more ideologically loaded in “Minimalism: Philosophy, Aesthetic or Privilege?”? Use the definitions to justify your choice.
+   **Personal:** Which term would you avoid in a formal policy text, and why?
+2. **Main:** Put “consumerism” and “sentimental value” into a sentence that could appear in a policy debate about “When is minimalism a philosophy, and when is it a luxury aesthetic”. Which word carries more rhetorical weight?
+   **Personal:** What would an opponent say about your sentence?
+3. **Main:** Define “aesthetic” without using its root or synonyms. Your partner guesses. Then do the same with “functionality”.
+   **Personal:** Which definition was more precise?
+4. **Main:** The examples are “Abundance can feel overwhelming.” for “abundance” and “Materiality matters in a digital age.” for “materiality”. Which register do they belong to, and how would you rewrite one for a formal audience?
+   **Personal:** Which example would persuade a sceptical reader?
+5. **Main:** Choose “sufficiency” or “wellbeing” as the most persuasive word for “Student A is a documentary producer. Student B pitches a film about minimalism. Decide whether to fund it.”. Justify your choice.
+   **Personal:** Which word would you cut first?
 
 ## Round 2 — Debate + rhetorical frames (12 min)
 
 Frames: It is worth considering… / One could argue… / The way I see it… / That may be true up to a point, but…
 
-Synonyms / antonyms: help = facilitate ≠ obstruct · think = contend ≠ dismiss · need = necessitate ≠ forgo · get = acquire ≠ forfeit · use = utilise ≠ squander · show = illustrate ≠ conceal
+Synonyms / antonyms: need = necessitate ≠ forgo · use = utilise ≠ squander · choose = opt for ≠ repudiate · say = assert ≠ suppress · change = transform ≠ perpetuate
 
-1. **Main:** When is minimalism a philosophy, and when is it a luxury aesthetic?
-   **Personal:** Which word from today helps you answer: “asceticism”, “curation”, or “consumerism”? Use it in your answer.
-2. **Main:** The model answer is “It seems to me that minimalism is only radical when it is about sufficiency, not when it is a costly look.”. Replace one word in it with “sentimental value” or “aesthetic”. Does the meaning change?
-   **Personal:** Which version sounds more like you?
-3. **Main:** Some people say “It seems to me that minimalism is only radical when it is about sufficiency, not when it is a costly look.”. Which word from today (“functionality” or “abundance”) would you use to challenge or support that view?
-   **Personal:** What would change your mind?
-4. **Main:** Tell a short story about “Minimalism: Philosophy, Aesthetic or Privilege?” using “sufficiency”, “materiality”, and “wellbeing”. It can be real or invented.
-   **Personal:** Which word was hardest to fit into the story?
-5. **Main:** Which of the ten words is the most controversial in a discussion about “Minimalism: Philosophy, Aesthetic or Privilege?”? Choose one and explain why.
-   **Personal:** Who would disagree with you?
+1. **Main:** When is minimalism a philosophy, and when is it a luxury aesthetic? Take a position and use “asceticism” and “curation” to defend it.
+   **Personal:** What is the strongest counter-argument?
+2. **Main:** The model answer is “It seems to me that minimalism is only radical when it is about sufficiency, not when it is a costly look.”. Rewrite it for a sceptical academic audience, keeping “consumerism”.
+   **Personal:** What did you change: lexis, grammar, or tone?
+3. **Main:** Some people say “It seems to me that minimalism is only radical when it is about sufficiency, not when it is a costly look.”. Use “sentimental value” or “aesthetic” to challenge the claim, then qualify your challenge.
+   **Personal:** What evidence would you need?
+4. **Main:** Tell a short case study about “Minimalism: Philosophy, Aesthetic or Privilege?” using “functionality”, “abundance”, and “sufficiency”. End with a policy implication.
+   **Personal:** Who would benefit from your proposal?
+5. **Main:** Which of the ten words is most contested in “Minimalism: Philosophy, Aesthetic or Privilege?”? Choose one and explain the disagreement.
+   **Personal:** Which stakeholder would disagree most?
 
 Model: It seems to me that minimalism is only radical when it is about sufficiency, not when it is a costly look.
 

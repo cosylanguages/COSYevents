@@ -90,32 +90,32 @@ rounds:
     goal: Recognise and say ten core words.
     frame: It is nine o'clock. / I am busy today.
     items:
-      - main: In “Time Management & Daily Priorities”, do “time” and “clock” belong in the same category? Use the definitions (“Hours and minutes.” / “A thing that shows the time.”) to explain your answer.
-        personal: Which of the two would you use first in “make an appointment”?
-      - main: Put “early” and “late” into one sentence about “How busy is your week? What fills your time”. Then say which word does more work.
-        personal: 'Which word is easier to pronounce: “early” or “late”?'
-      - main: Explain “busy” without saying the word. Your partner guesses. Then do the same with “free”.
-        personal: 'Which definition was harder to explain: “busy” or “free”? Why?'
-      - main: The examples are “I go to work at eight.” for “work” and “I sleep eight hours.” for “sleep”. Which one sounds more like real speech? Replace “dinner” with “plan” in one of them and say what changes.
-        personal: What picture or memory helps you remember “work”?
-      - main: Choose three words from today that you would need in “Student A works at a reception desk. Student B wants an appointment this week.”. Say why each one matters.
-        personal: Which word from the ten would you like to use more confidently?
+      - main: Say “time”. Say “clock”. Which one do you like more?
+        personal: Why?
+      - main: Use “early” in one short sentence. Then use “late” in one short sentence.
+        personal: Which sentence was easier?
+      - main: Explain “busy” with three words. Your partner guesses the word. Then do “free”.
+        personal: Which word was harder to guess?
+      - main: 'Read: “I go to work at eight.”. Which word is it: “work” or “sleep”?'
+        personal: Which word is in “I sleep eight hours.”?
+      - main: Choose “dinner” or “plan” for “make an appointment”. Say it in a short sentence.
+        personal: Which word will you use today?
   - round: 2
     title: Discussion + opinion chunks
     minutes: 10
     goal: Give one opinion.
     frame: I think… / For me… / It is good. / It is bad.
     items:
-      - main: How busy is your week? What fills your time?
-        personal: 'Which word from today helps you answer: “time”, “clock”, or “early”? Use it in your answer.'
-      - main: The model answer is “For me, I am busy every day because I work and cook.”. Replace one word in it with “late” or “busy”. Does the meaning change?
-        personal: Which version sounds more like you?
-      - main: Some people say “For me, I am busy every day because I work and cook.”. Which word from today (“free” or “work”) would you use to challenge or support that view?
-        personal: What would change your mind?
-      - main: Tell a short story about “Time Management & Daily Priorities” using “dinner”, “sleep”, and “plan”. It can be real or invented.
-        personal: Which word was hardest to fit into the story?
-      - main: Which of the ten words is the most controversial in a discussion about “Time Management & Daily Priorities”? Choose one and explain why.
-        personal: Who would disagree with you?
+      - main: How busy is your week? What fills your time? Use one word from today. Then say which word.
+        personal: Why did you choose it?
+      - main: Read the model answer aloud. Then change one word.
+        personal: Which word did you change?
+      - main: Do you agree with the model answer? Say yes or no. Then say why.
+        personal: Which word helped you say why?
+      - main: Tell a short story about “Time Management & Daily Priorities”. Use “dinner” and “sleep”.
+        personal: Was your story real or invented?
+      - main: 'Which word is most important for “Time Management & Daily Priorities”: “plan” or “time”? Say why.'
+        personal: Which word will you use again?
   - round: 3
     title: This or that + preference chunks
     minutes: 8
@@ -212,31 +212,31 @@ Warm-up: Look at your phone. What time is it now? Say the time to your partner.
 
 Say it: It is nine o'clock. / I am busy today.
 
-1. **Main:** In “Time Management & Daily Priorities”, do “time” and “clock” belong in the same category? Use the definitions (“Hours and minutes.” / “A thing that shows the time.”) to explain your answer.
-   **Personal:** Which of the two would you use first in “make an appointment”?
-2. **Main:** Put “early” and “late” into one sentence about “How busy is your week? What fills your time”. Then say which word does more work.
-   **Personal:** Which word is easier to pronounce: “early” or “late”?
-3. **Main:** Explain “busy” without saying the word. Your partner guesses. Then do the same with “free”.
-   **Personal:** Which definition was harder to explain: “busy” or “free”? Why?
-4. **Main:** The examples are “I go to work at eight.” for “work” and “I sleep eight hours.” for “sleep”. Which one sounds more like real speech? Replace “dinner” with “plan” in one of them and say what changes.
-   **Personal:** What picture or memory helps you remember “work”?
-5. **Main:** Choose three words from today that you would need in “Student A works at a reception desk. Student B wants an appointment this week.”. Say why each one matters.
-   **Personal:** Which word from the ten would you like to use more confidently?
+1. **Main:** Say “time”. Say “clock”. Which one do you like more?
+   **Personal:** Why?
+2. **Main:** Use “early” in one short sentence. Then use “late” in one short sentence.
+   **Personal:** Which sentence was easier?
+3. **Main:** Explain “busy” with three words. Your partner guesses the word. Then do “free”.
+   **Personal:** Which word was harder to guess?
+4. **Main:** Read: “I go to work at eight.”. Which word is it: “work” or “sleep”?
+   **Personal:** Which word is in “I sleep eight hours.”?
+5. **Main:** Choose “dinner” or “plan” for “make an appointment”. Say it in a short sentence.
+   **Personal:** Which word will you use today?
 
 ## Round 2 — Discussion + opinion chunks (10 min)
 
 Frames: I think… / For me… / It is good. / It is bad.
 
-1. **Main:** How busy is your week? What fills your time?
-   **Personal:** Which word from today helps you answer: “time”, “clock”, or “early”? Use it in your answer.
-2. **Main:** The model answer is “For me, I am busy every day because I work and cook.”. Replace one word in it with “late” or “busy”. Does the meaning change?
-   **Personal:** Which version sounds more like you?
-3. **Main:** Some people say “For me, I am busy every day because I work and cook.”. Which word from today (“free” or “work”) would you use to challenge or support that view?
-   **Personal:** What would change your mind?
-4. **Main:** Tell a short story about “Time Management & Daily Priorities” using “dinner”, “sleep”, and “plan”. It can be real or invented.
-   **Personal:** Which word was hardest to fit into the story?
-5. **Main:** Which of the ten words is the most controversial in a discussion about “Time Management & Daily Priorities”? Choose one and explain why.
-   **Personal:** Who would disagree with you?
+1. **Main:** How busy is your week? What fills your time? Use one word from today. Then say which word.
+   **Personal:** Why did you choose it?
+2. **Main:** Read the model answer aloud. Then change one word.
+   **Personal:** Which word did you change?
+3. **Main:** Do you agree with the model answer? Say yes or no. Then say why.
+   **Personal:** Which word helped you say why?
+4. **Main:** Tell a short story about “Time Management & Daily Priorities”. Use “dinner” and “sleep”.
+   **Personal:** Was your story real or invented?
+5. **Main:** Which word is most important for “Time Management & Daily Priorities”: “plan” or “time”? Say why.
+   **Personal:** Which word will you use again?
 
 Model: For me, I am busy every day because I work and cook.
 

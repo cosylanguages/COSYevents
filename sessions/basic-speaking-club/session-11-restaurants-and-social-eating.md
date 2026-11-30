@@ -90,32 +90,32 @@ rounds:
     goal: Recognise and say ten core words.
     frame: It is a menu. / This is water. / I like soup.
     items:
-      - main: In “Restaurants & Social Eating”, do “menu” and “waiter” belong in the same category? Use the definitions (“The list of food and drinks.” / “The person who brings food to your table.”) to explain your answer.
-        personal: Which of the two would you use first in “order a meal”?
-      - main: Put “table” and “water” into one sentence about “When do you enjoy a restaurant? Why”. Then say which word does more work.
-        personal: 'Which word is easier to pronounce: “table” or “water”?'
-      - main: Explain “order” without saying the word. Your partner guesses. Then do the same with “bill”.
-        personal: 'Which definition was harder to explain: “order” or “bill”? Why?'
-      - main: The examples are “We leave a small tip.” for “tip” and “The fish is too expensive.” for “expensive”. Which one sounds more like real speech? Replace “cheap” with “delicious” in one of them and say what changes.
-        personal: What picture or memory helps you remember “tip”?
-      - main: Choose three words from today that you would need in “Student A is the waiter, Student B is the customer. Order one drink and one dish, then ask for the bill.”. Say why each one matters.
-        personal: Which word from the ten would you like to use more confidently?
+      - main: Say “menu”. Say “waiter”. Which one do you like more?
+        personal: Why?
+      - main: Use “table” in one short sentence. Then use “water” in one short sentence.
+        personal: Which sentence was easier?
+      - main: Explain “order” with three words. Your partner guesses the word. Then do “bill”.
+        personal: Which word was harder to guess?
+      - main: 'Read: “We leave a small tip.”. Which word is it: “tip” or “expensive”?'
+        personal: Which word is in “The fish is too expensive.”?
+      - main: Choose “cheap” or “delicious” for “order a meal”. Say it in a short sentence.
+        personal: Which word will you use today?
   - round: 2
     title: Discussion + opinion chunks
     minutes: 10
     goal: Give one opinion.
     frame: I think… / For me… / It is good. / It is bad.
     items:
-      - main: When do you enjoy a restaurant? Why?
-        personal: 'Which word from today helps you answer: “menu”, “waiter”, or “table”? Use it in your answer.'
-      - main: The model answer is “For me, a restaurant is good because the food is delicious.”. Replace one word in it with “water” or “order”. Does the meaning change?
-        personal: Which version sounds more like you?
-      - main: Some people say “For me, a restaurant is good because the food is delicious.”. Which word from today (“bill” or “tip”) would you use to challenge or support that view?
-        personal: What would change your mind?
-      - main: Tell a short story about “Restaurants & Social Eating” using “cheap”, “expensive”, and “delicious”. It can be real or invented.
-        personal: Which word was hardest to fit into the story?
-      - main: Which of the ten words is the most controversial in a discussion about “Restaurants & Social Eating”? Choose one and explain why.
-        personal: Who would disagree with you?
+      - main: When do you enjoy a restaurant? Why? Use one word from today. Then say which word.
+        personal: Why did you choose it?
+      - main: Read the model answer aloud. Then change one word.
+        personal: Which word did you change?
+      - main: Do you agree with the model answer? Say yes or no. Then say why.
+        personal: Which word helped you say why?
+      - main: Tell a short story about “Restaurants & Social Eating”. Use “cheap” and “expensive”.
+        personal: Was your story real or invented?
+      - main: 'Which word is most important for “Restaurants & Social Eating”: “delicious” or “menu”? Say why.'
+        personal: Which word will you use again?
   - round: 3
     title: This or that + preference chunks
     minutes: 8
@@ -212,31 +212,31 @@ Warm-up: Look at the menu on your table. Point to one food. What is it?
 
 Say it: It is a menu. / This is water. / I like soup.
 
-1. **Main:** In “Restaurants & Social Eating”, do “menu” and “waiter” belong in the same category? Use the definitions (“The list of food and drinks.” / “The person who brings food to your table.”) to explain your answer.
-   **Personal:** Which of the two would you use first in “order a meal”?
-2. **Main:** Put “table” and “water” into one sentence about “When do you enjoy a restaurant? Why”. Then say which word does more work.
-   **Personal:** Which word is easier to pronounce: “table” or “water”?
-3. **Main:** Explain “order” without saying the word. Your partner guesses. Then do the same with “bill”.
-   **Personal:** Which definition was harder to explain: “order” or “bill”? Why?
-4. **Main:** The examples are “We leave a small tip.” for “tip” and “The fish is too expensive.” for “expensive”. Which one sounds more like real speech? Replace “cheap” with “delicious” in one of them and say what changes.
-   **Personal:** What picture or memory helps you remember “tip”?
-5. **Main:** Choose three words from today that you would need in “Student A is the waiter, Student B is the customer. Order one drink and one dish, then ask for the bill.”. Say why each one matters.
-   **Personal:** Which word from the ten would you like to use more confidently?
+1. **Main:** Say “menu”. Say “waiter”. Which one do you like more?
+   **Personal:** Why?
+2. **Main:** Use “table” in one short sentence. Then use “water” in one short sentence.
+   **Personal:** Which sentence was easier?
+3. **Main:** Explain “order” with three words. Your partner guesses the word. Then do “bill”.
+   **Personal:** Which word was harder to guess?
+4. **Main:** Read: “We leave a small tip.”. Which word is it: “tip” or “expensive”?
+   **Personal:** Which word is in “The fish is too expensive.”?
+5. **Main:** Choose “cheap” or “delicious” for “order a meal”. Say it in a short sentence.
+   **Personal:** Which word will you use today?
 
 ## Round 2 — Discussion + opinion chunks (10 min)
 
 Frames: I think… / For me… / It is good. / It is bad.
 
-1. **Main:** When do you enjoy a restaurant? Why?
-   **Personal:** Which word from today helps you answer: “menu”, “waiter”, or “table”? Use it in your answer.
-2. **Main:** The model answer is “For me, a restaurant is good because the food is delicious.”. Replace one word in it with “water” or “order”. Does the meaning change?
-   **Personal:** Which version sounds more like you?
-3. **Main:** Some people say “For me, a restaurant is good because the food is delicious.”. Which word from today (“bill” or “tip”) would you use to challenge or support that view?
-   **Personal:** What would change your mind?
-4. **Main:** Tell a short story about “Restaurants & Social Eating” using “cheap”, “expensive”, and “delicious”. It can be real or invented.
-   **Personal:** Which word was hardest to fit into the story?
-5. **Main:** Which of the ten words is the most controversial in a discussion about “Restaurants & Social Eating”? Choose one and explain why.
-   **Personal:** Who would disagree with you?
+1. **Main:** When do you enjoy a restaurant? Why? Use one word from today. Then say which word.
+   **Personal:** Why did you choose it?
+2. **Main:** Read the model answer aloud. Then change one word.
+   **Personal:** Which word did you change?
+3. **Main:** Do you agree with the model answer? Say yes or no. Then say why.
+   **Personal:** Which word helped you say why?
+4. **Main:** Tell a short story about “Restaurants & Social Eating”. Use “cheap” and “expensive”.
+   **Personal:** Was your story real or invented?
+5. **Main:** Which word is most important for “Restaurants & Social Eating”: “delicious” or “menu”? Say why.
+   **Personal:** Which word will you use again?
 
 Model: For me, a restaurant is good because the food is delicious.
 

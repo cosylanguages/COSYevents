@@ -90,32 +90,32 @@ rounds:
     goal: Recognise and say ten core words.
     frame: I work in a shop. / I start at nine.
     items:
-      - main: In “Work & Career Choices”, do “job” and “office” belong in the same category? Use the definitions (“The work you do for money.” / “A room where people work.”) to explain your answer.
-        personal: Which of the two would you use first in “ask about a job”?
-      - main: Put “boss” and “colleague” into one sentence about “What do you like or dislike about your job”. Then say which word does more work.
-        personal: 'Which word is easier to pronounce: “boss” or “colleague”?'
-      - main: Explain “money” without saying the word. Your partner guesses. Then do the same with “meeting”.
-        personal: 'Which definition was harder to explain: “money” or “meeting”? Why?'
-      - main: The examples are “My computer is old.” for “computer” and “My break is at one.” for “break”. Which one sounds more like real speech? Replace “email” with “start” in one of them and say what changes.
-        personal: What picture or memory helps you remember “computer”?
-      - main: Choose three words from today that you would need in “Student A has a small shop. Student B wants a job there. Ask about the hours and the money.”. Say why each one matters.
-        personal: Which word from the ten would you like to use more confidently?
+      - main: Say “job”. Say “office”. Which one do you like more?
+        personal: Why?
+      - main: Use “boss” in one short sentence. Then use “colleague” in one short sentence.
+        personal: Which sentence was easier?
+      - main: Explain “money” with three words. Your partner guesses the word. Then do “meeting”.
+        personal: Which word was harder to guess?
+      - main: 'Read: “My computer is old.”. Which word is it: “computer” or “break”?'
+        personal: Which word is in “My break is at one.”?
+      - main: Choose “email” or “start” for “ask about a job”. Say it in a short sentence.
+        personal: Which word will you use today?
   - round: 2
     title: Discussion + opinion chunks
     minutes: 10
     goal: Give one opinion.
     frame: I think… / For me… / It is good. / It is bad.
     items:
-      - main: What do you like or dislike about your job?
-        personal: 'Which word from today helps you answer: “job”, “office”, or “boss”? Use it in your answer.'
-      - main: The model answer is “In my job, my job is good because the people are nice.”. Replace one word in it with “colleague” or “money”. Does the meaning change?
-        personal: Which version sounds more like you?
-      - main: Some people say “In my job, my job is good because the people are nice.”. Which word from today (“meeting” or “computer”) would you use to challenge or support that view?
-        personal: What would change your mind?
-      - main: Tell a short story about “Work & Career Choices” using “email”, “break”, and “start”. It can be real or invented.
-        personal: Which word was hardest to fit into the story?
-      - main: Which of the ten words is the most controversial in a discussion about “Work & Career Choices”? Choose one and explain why.
-        personal: Who would disagree with you?
+      - main: What do you like or dislike about your job? Use one word from today. Then say which word.
+        personal: Why did you choose it?
+      - main: Read the model answer aloud. Then change one word.
+        personal: Which word did you change?
+      - main: Do you agree with the model answer? Say yes or no. Then say why.
+        personal: Which word helped you say why?
+      - main: Tell a short story about “Work & Career Choices”. Use “email” and “break”.
+        personal: Was your story real or invented?
+      - main: 'Which word is most important for “Work & Career Choices”: “start” or “job”? Say why.'
+        personal: Which word will you use again?
   - round: 3
     title: This or that + preference chunks
     minutes: 8
@@ -212,31 +212,31 @@ Warm-up: Show your phone. Is your job in the phone? Point to one work app.
 
 Say it: I work in a shop. / I start at nine.
 
-1. **Main:** In “Work & Career Choices”, do “job” and “office” belong in the same category? Use the definitions (“The work you do for money.” / “A room where people work.”) to explain your answer.
-   **Personal:** Which of the two would you use first in “ask about a job”?
-2. **Main:** Put “boss” and “colleague” into one sentence about “What do you like or dislike about your job”. Then say which word does more work.
-   **Personal:** Which word is easier to pronounce: “boss” or “colleague”?
-3. **Main:** Explain “money” without saying the word. Your partner guesses. Then do the same with “meeting”.
-   **Personal:** Which definition was harder to explain: “money” or “meeting”? Why?
-4. **Main:** The examples are “My computer is old.” for “computer” and “My break is at one.” for “break”. Which one sounds more like real speech? Replace “email” with “start” in one of them and say what changes.
-   **Personal:** What picture or memory helps you remember “computer”?
-5. **Main:** Choose three words from today that you would need in “Student A has a small shop. Student B wants a job there. Ask about the hours and the money.”. Say why each one matters.
-   **Personal:** Which word from the ten would you like to use more confidently?
+1. **Main:** Say “job”. Say “office”. Which one do you like more?
+   **Personal:** Why?
+2. **Main:** Use “boss” in one short sentence. Then use “colleague” in one short sentence.
+   **Personal:** Which sentence was easier?
+3. **Main:** Explain “money” with three words. Your partner guesses the word. Then do “meeting”.
+   **Personal:** Which word was harder to guess?
+4. **Main:** Read: “My computer is old.”. Which word is it: “computer” or “break”?
+   **Personal:** Which word is in “My break is at one.”?
+5. **Main:** Choose “email” or “start” for “ask about a job”. Say it in a short sentence.
+   **Personal:** Which word will you use today?
 
 ## Round 2 — Discussion + opinion chunks (10 min)
 
 Frames: I think… / For me… / It is good. / It is bad.
 
-1. **Main:** What do you like or dislike about your job?
-   **Personal:** Which word from today helps you answer: “job”, “office”, or “boss”? Use it in your answer.
-2. **Main:** The model answer is “In my job, my job is good because the people are nice.”. Replace one word in it with “colleague” or “money”. Does the meaning change?
-   **Personal:** Which version sounds more like you?
-3. **Main:** Some people say “In my job, my job is good because the people are nice.”. Which word from today (“meeting” or “computer”) would you use to challenge or support that view?
-   **Personal:** What would change your mind?
-4. **Main:** Tell a short story about “Work & Career Choices” using “email”, “break”, and “start”. It can be real or invented.
-   **Personal:** Which word was hardest to fit into the story?
-5. **Main:** Which of the ten words is the most controversial in a discussion about “Work & Career Choices”? Choose one and explain why.
-   **Personal:** Who would disagree with you?
+1. **Main:** What do you like or dislike about your job? Use one word from today. Then say which word.
+   **Personal:** Why did you choose it?
+2. **Main:** Read the model answer aloud. Then change one word.
+   **Personal:** Which word did you change?
+3. **Main:** Do you agree with the model answer? Say yes or no. Then say why.
+   **Personal:** Which word helped you say why?
+4. **Main:** Tell a short story about “Work & Career Choices”. Use “email” and “break”.
+   **Personal:** Was your story real or invented?
+5. **Main:** Which word is most important for “Work & Career Choices”: “start” or “job”? Say why.
+   **Personal:** Which word will you use again?
 
 Model: In my job, my job is good because the people are nice.
 

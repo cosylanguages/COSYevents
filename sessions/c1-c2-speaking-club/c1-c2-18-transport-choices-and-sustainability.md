@@ -90,32 +90,32 @@ rounds:
     goal: Use ten nuanced items with precision.
     frame: It could be contended that…
     items:
-      - main: In “Transport Policy, Behaviour & the Politics of Mobility”, do “congestion” and “emissions” belong in the same category? Use the definitions (“Roads full of traffic.” / “Gases released into the air.”) to explain your answer.
-        personal: Which of the two would you use first in “defend a congestion charge”?
-      - main: Put “infrastructure” and “subsidy” into one sentence about “How do transport policy and behaviour shape each other”. Then say which word does more work.
-        personal: 'Which word is easier to pronounce: “infrastructure” or “subsidy”?'
-      - main: Explain “electric vehicle” without saying the word. Your partner guesses. Then do the same with “urban planning”.
-        personal: 'Which definition was harder to explain: “electric vehicle” or “urban planning”? Why?'
-      - main: The examples are “The last mile is the hardest.” for “last mile” and “Transport equity matters.” for “equity”. Which one sounds more like real speech? Replace “active travel” with “behaviour change” in one of them and say what changes.
-        personal: What picture or memory helps you remember “last mile”?
-      - main: Choose three words from today that you would need in “Student A proposes a congestion charge. Student B is a small business owner. Debate the impact.”. Say why each one matters.
-        personal: Which word from the ten would you like to use more confidently?
+      - main: Which of “congestion” and “emissions” is more ideologically loaded in “Transport Policy, Behaviour & the Politics of Mobility”? Use the definitions to justify your choice.
+        personal: Which term would you avoid in a formal policy text, and why?
+      - main: Put “infrastructure” and “subsidy” into a sentence that could appear in a policy debate about “How do transport policy and behaviour shape each other”. Which word carries more rhetorical weight?
+        personal: What would an opponent say about your sentence?
+      - main: Define “electric vehicle” without using its root or synonyms. Your partner guesses. Then do the same with “urban planning”.
+        personal: Which definition was more precise?
+      - main: The examples are “The last mile is the hardest.” for “last mile” and “Transport equity matters.” for “equity”. Which register do they belong to, and how would you rewrite one for a formal audience?
+        personal: Which example would persuade a sceptical reader?
+      - main: Choose “active travel” or “behaviour change” as the most persuasive word for “Student A proposes a congestion charge. Student B is a small business owner. Debate the impact.”. Justify your choice.
+        personal: Which word would you cut first?
   - round: 2
     title: Debate + rhetorical frames
     minutes: 12
     goal: Build a structured argument.
     frame: It is worth considering… / One could argue… / The way I see it… / That may be true up to a point, but…
     items:
-      - main: How do transport policy and behaviour shape each other?
-        personal: 'Which word from today helps you answer: “congestion”, “emissions”, or “infrastructure”? Use it in your answer.'
-      - main: The model answer is “My own view is that infrastructure shapes behaviour more reliably than persuasion, so policy must lead.”. Replace one word in it with “subsidy” or “electric vehicle”. Does the meaning change?
-        personal: Which version sounds more like you?
-      - main: Some people say “My own view is that infrastructure shapes behaviour more reliably than persuasion, so policy must lead.”. Which word from today (“urban planning” or “last mile”) would you use to challenge or support that view?
-        personal: What would change your mind?
-      - main: Tell a short story about “Transport Policy, Behaviour & the Politics of Mobility” using “active travel”, “equity”, and “behaviour change”. It can be real or invented.
-        personal: Which word was hardest to fit into the story?
-      - main: Which of the ten words is the most controversial in a discussion about “Transport Policy, Behaviour & the Politics of Mobility”? Choose one and explain why.
-        personal: Who would disagree with you?
+      - main: How do transport policy and behaviour shape each other? Take a position and use “congestion” and “emissions” to defend it.
+        personal: What is the strongest counter-argument?
+      - main: The model answer is “My own view is that infrastructure shapes behaviour more reliably than persuasion, so policy must lead.”. Rewrite it for a sceptical academic audience, keeping “infrastructure”.
+        personal: 'What did you change: lexis, grammar, or tone?'
+      - main: Some people say “My own view is that infrastructure shapes behaviour more reliably than persuasion, so policy must lead.”. Use “subsidy” or “electric vehicle” to challenge the claim, then qualify your challenge.
+        personal: What evidence would you need?
+      - main: Tell a short case study about “Transport Policy, Behaviour & the Politics of Mobility” using “urban planning”, “last mile”, and “active travel”. End with a policy implication.
+        personal: Who would benefit from your proposal?
+      - main: Which of the ten words is most contested in “Transport Policy, Behaviour & the Politics of Mobility”? Choose one and explain the disagreement.
+        personal: Which stakeholder would disagree most?
   - round: 3
     title: Position choice + concession
     minutes: 10
@@ -212,35 +212,35 @@ Warm-up: How did you travel here today? What would make that trip better?
 
 Say it: It could be contended that…
 
-Synonyms / antonyms: need = necessitate ≠ forgo · use = utilise ≠ squander · choose = opt for ≠ repudiate · say = assert ≠ suppress · change = transform ≠ perpetuate
+Synonyms / antonyms: help = facilitate ≠ obstruct · think = contend ≠ dismiss · need = necessitate ≠ forgo · get = acquire ≠ forfeit · use = utilise ≠ squander · show = illustrate ≠ conceal
 
-1. **Main:** In “Transport Policy, Behaviour & the Politics of Mobility”, do “congestion” and “emissions” belong in the same category? Use the definitions (“Roads full of traffic.” / “Gases released into the air.”) to explain your answer.
-   **Personal:** Which of the two would you use first in “defend a congestion charge”?
-2. **Main:** Put “infrastructure” and “subsidy” into one sentence about “How do transport policy and behaviour shape each other”. Then say which word does more work.
-   **Personal:** Which word is easier to pronounce: “infrastructure” or “subsidy”?
-3. **Main:** Explain “electric vehicle” without saying the word. Your partner guesses. Then do the same with “urban planning”.
-   **Personal:** Which definition was harder to explain: “electric vehicle” or “urban planning”? Why?
-4. **Main:** The examples are “The last mile is the hardest.” for “last mile” and “Transport equity matters.” for “equity”. Which one sounds more like real speech? Replace “active travel” with “behaviour change” in one of them and say what changes.
-   **Personal:** What picture or memory helps you remember “last mile”?
-5. **Main:** Choose three words from today that you would need in “Student A proposes a congestion charge. Student B is a small business owner. Debate the impact.”. Say why each one matters.
-   **Personal:** Which word from the ten would you like to use more confidently?
+1. **Main:** Which of “congestion” and “emissions” is more ideologically loaded in “Transport Policy, Behaviour & the Politics of Mobility”? Use the definitions to justify your choice.
+   **Personal:** Which term would you avoid in a formal policy text, and why?
+2. **Main:** Put “infrastructure” and “subsidy” into a sentence that could appear in a policy debate about “How do transport policy and behaviour shape each other”. Which word carries more rhetorical weight?
+   **Personal:** What would an opponent say about your sentence?
+3. **Main:** Define “electric vehicle” without using its root or synonyms. Your partner guesses. Then do the same with “urban planning”.
+   **Personal:** Which definition was more precise?
+4. **Main:** The examples are “The last mile is the hardest.” for “last mile” and “Transport equity matters.” for “equity”. Which register do they belong to, and how would you rewrite one for a formal audience?
+   **Personal:** Which example would persuade a sceptical reader?
+5. **Main:** Choose “active travel” or “behaviour change” as the most persuasive word for “Student A proposes a congestion charge. Student B is a small business owner. Debate the impact.”. Justify your choice.
+   **Personal:** Which word would you cut first?
 
 ## Round 2 — Debate + rhetorical frames (12 min)
 
 Frames: It is worth considering… / One could argue… / The way I see it… / That may be true up to a point, but…
 
-Synonyms / antonyms: help = facilitate ≠ obstruct · think = contend ≠ dismiss · need = necessitate ≠ forgo · get = acquire ≠ forfeit · use = utilise ≠ squander · show = illustrate ≠ conceal
+Synonyms / antonyms: need = necessitate ≠ forgo · use = utilise ≠ squander · choose = opt for ≠ repudiate · say = assert ≠ suppress · change = transform ≠ perpetuate
 
-1. **Main:** How do transport policy and behaviour shape each other?
-   **Personal:** Which word from today helps you answer: “congestion”, “emissions”, or “infrastructure”? Use it in your answer.
-2. **Main:** The model answer is “My own view is that infrastructure shapes behaviour more reliably than persuasion, so policy must lead.”. Replace one word in it with “subsidy” or “electric vehicle”. Does the meaning change?
-   **Personal:** Which version sounds more like you?
-3. **Main:** Some people say “My own view is that infrastructure shapes behaviour more reliably than persuasion, so policy must lead.”. Which word from today (“urban planning” or “last mile”) would you use to challenge or support that view?
-   **Personal:** What would change your mind?
-4. **Main:** Tell a short story about “Transport Policy, Behaviour & the Politics of Mobility” using “active travel”, “equity”, and “behaviour change”. It can be real or invented.
-   **Personal:** Which word was hardest to fit into the story?
-5. **Main:** Which of the ten words is the most controversial in a discussion about “Transport Policy, Behaviour & the Politics of Mobility”? Choose one and explain why.
-   **Personal:** Who would disagree with you?
+1. **Main:** How do transport policy and behaviour shape each other? Take a position and use “congestion” and “emissions” to defend it.
+   **Personal:** What is the strongest counter-argument?
+2. **Main:** The model answer is “My own view is that infrastructure shapes behaviour more reliably than persuasion, so policy must lead.”. Rewrite it for a sceptical academic audience, keeping “infrastructure”.
+   **Personal:** What did you change: lexis, grammar, or tone?
+3. **Main:** Some people say “My own view is that infrastructure shapes behaviour more reliably than persuasion, so policy must lead.”. Use “subsidy” or “electric vehicle” to challenge the claim, then qualify your challenge.
+   **Personal:** What evidence would you need?
+4. **Main:** Tell a short case study about “Transport Policy, Behaviour & the Politics of Mobility” using “urban planning”, “last mile”, and “active travel”. End with a policy implication.
+   **Personal:** Who would benefit from your proposal?
+5. **Main:** Which of the ten words is most contested in “Transport Policy, Behaviour & the Politics of Mobility”? Choose one and explain the disagreement.
+   **Personal:** Which stakeholder would disagree most?
 
 Model: My own view is that infrastructure shapes behaviour more reliably than persuasion, so policy must lead.
 

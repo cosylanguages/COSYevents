@@ -90,32 +90,32 @@ rounds:
     goal: Use ten key words in short sentences.
     frame: In the city… / In a small town…
     items:
-      - main: In “City Comforts & Small-Town Calm”, do “commute” and “crowd” belong in the same category? Use the definitions (“The journey to work.” / “A large group of people.”) to explain your answer.
-        personal: Which of the two would you use first in “choose where to live”?
-      - main: 'Put “quiet” and “rent” into one sentence about “Which suits you better: a city or a small town? Why”. Then say which word does more work.'
-        personal: 'Which word is easier to pronounce: “quiet” or “rent”?'
-      - main: Explain “local” without saying the word. Your partner guesses. Then do the same with “traffic”.
-        personal: 'Which definition was harder to explain: “local” or “traffic”? Why?'
-      - main: The examples are “The community is friendly.” for “community” and “The city is convenient.” for “convenient”. Which one sounds more like real speech? Replace “countryside” with “noise” in one of them and say what changes.
-        personal: What picture or memory helps you remember “community”?
-      - main: Choose three words from today that you would need in “Student A wants to move. Student B asks questions and compares city and town life.”. Say why each one matters.
-        personal: Which word from the ten would you like to use more confidently?
+      - main: 'Which pair is easier to confuse: “commute” / “crowd” or “quiet” / “rent”? Use the definitions to explain.'
+        personal: Which pair would you use in “choose where to live”?
+      - main: 'Use “local” and “traffic” in one sentence about “Which suits you better: a city or a small town? Why”.'
+        personal: Which word was easier to use?
+      - main: Explain “community” in two simple sentences. Do not say the word. Then do “countryside”.
+        personal: Which word was easier to explain?
+      - main: 'Which example sounds more natural: “The city is convenient.” for “convenient” or “I cannot sleep because of the noise.” for “noise”? Why?'
+        personal: Which example can you use this week?
+      - main: Choose two words for “Student A wants to move. Student B asks questions and compares city and town life.”. Say why each one matters.
+        personal: Which word will you use first?
   - round: 2
     title: Discussion + opinion frames
     minutes: 10
     goal: Give an opinion with a reason.
     frame: In my opinion… / I think… because… / For me… / I agree because…
     items:
-      - main: 'Which suits you better: a city or a small town? Why?'
-        personal: 'Which word from today helps you answer: “commute”, “crowd”, or “quiet”? Use it in your answer.'
-      - main: The model answer is “The way I see it, a small town is better for me because it is quieter and cheaper.”. Replace one word in it with “rent” or “local”. Does the meaning change?
-        personal: Which version sounds more like you?
-      - main: Some people say “The way I see it, a small town is better for me because it is quieter and cheaper.”. Which word from today (“traffic” or “community”) would you use to challenge or support that view?
-        personal: What would change your mind?
-      - main: Tell a short story about “City Comforts & Small-Town Calm” using “countryside”, “convenient”, and “noise”. It can be real or invented.
-        personal: Which word was hardest to fit into the story?
-      - main: Which of the ten words is the most controversial in a discussion about “City Comforts & Small-Town Calm”? Choose one and explain why.
-        personal: Who would disagree with you?
+      - main: 'Which suits you better: a city or a small town? Why? Use “commute” and “crowd” in your answer.'
+        personal: Which word helped you answer?
+      - main: The model answer is “The way I see it, a small town is better for me because it is quieter and cheaper.”. Replace one word with “quiet”. Does the meaning change?
+        personal: Which version sounds better?
+      - main: Some people say “The way I see it, a small town is better for me because it is quieter and cheaper.”. Use “rent” or “local” to agree or disagree.
+        personal: What is your reason?
+      - main: Tell a short story about “City Comforts & Small-Town Calm” using “traffic”, “community”, and “countryside”.
+        personal: Which word was hardest to use?
+      - main: Which of the ten words is most useful in “City Comforts & Small-Town Calm”? Choose one and explain why.
+        personal: Who would disagree?
   - round: 3
     title: This or that + preference frames
     minutes: 10
@@ -212,31 +212,31 @@ Warm-up: Would you rather live in a city or a small town?
 
 Say it: In the city… / In a small town…
 
-1. **Main:** In “City Comforts & Small-Town Calm”, do “commute” and “crowd” belong in the same category? Use the definitions (“The journey to work.” / “A large group of people.”) to explain your answer.
-   **Personal:** Which of the two would you use first in “choose where to live”?
-2. **Main:** Put “quiet” and “rent” into one sentence about “Which suits you better: a city or a small town? Why”. Then say which word does more work.
-   **Personal:** Which word is easier to pronounce: “quiet” or “rent”?
-3. **Main:** Explain “local” without saying the word. Your partner guesses. Then do the same with “traffic”.
-   **Personal:** Which definition was harder to explain: “local” or “traffic”? Why?
-4. **Main:** The examples are “The community is friendly.” for “community” and “The city is convenient.” for “convenient”. Which one sounds more like real speech? Replace “countryside” with “noise” in one of them and say what changes.
-   **Personal:** What picture or memory helps you remember “community”?
-5. **Main:** Choose three words from today that you would need in “Student A wants to move. Student B asks questions and compares city and town life.”. Say why each one matters.
-   **Personal:** Which word from the ten would you like to use more confidently?
+1. **Main:** Which pair is easier to confuse: “commute” / “crowd” or “quiet” / “rent”? Use the definitions to explain.
+   **Personal:** Which pair would you use in “choose where to live”?
+2. **Main:** Use “local” and “traffic” in one sentence about “Which suits you better: a city or a small town? Why”.
+   **Personal:** Which word was easier to use?
+3. **Main:** Explain “community” in two simple sentences. Do not say the word. Then do “countryside”.
+   **Personal:** Which word was easier to explain?
+4. **Main:** Which example sounds more natural: “The city is convenient.” for “convenient” or “I cannot sleep because of the noise.” for “noise”? Why?
+   **Personal:** Which example can you use this week?
+5. **Main:** Choose two words for “Student A wants to move. Student B asks questions and compares city and town life.”. Say why each one matters.
+   **Personal:** Which word will you use first?
 
 ## Round 2 — Discussion + opinion frames (10 min)
 
 Frames: In my opinion… / I think… because… / For me… / I agree because…
 
-1. **Main:** Which suits you better: a city or a small town? Why?
-   **Personal:** Which word from today helps you answer: “commute”, “crowd”, or “quiet”? Use it in your answer.
-2. **Main:** The model answer is “The way I see it, a small town is better for me because it is quieter and cheaper.”. Replace one word in it with “rent” or “local”. Does the meaning change?
-   **Personal:** Which version sounds more like you?
-3. **Main:** Some people say “The way I see it, a small town is better for me because it is quieter and cheaper.”. Which word from today (“traffic” or “community”) would you use to challenge or support that view?
-   **Personal:** What would change your mind?
-4. **Main:** Tell a short story about “City Comforts & Small-Town Calm” using “countryside”, “convenient”, and “noise”. It can be real or invented.
-   **Personal:** Which word was hardest to fit into the story?
-5. **Main:** Which of the ten words is the most controversial in a discussion about “City Comforts & Small-Town Calm”? Choose one and explain why.
-   **Personal:** Who would disagree with you?
+1. **Main:** Which suits you better: a city or a small town? Why? Use “commute” and “crowd” in your answer.
+   **Personal:** Which word helped you answer?
+2. **Main:** The model answer is “The way I see it, a small town is better for me because it is quieter and cheaper.”. Replace one word with “quiet”. Does the meaning change?
+   **Personal:** Which version sounds better?
+3. **Main:** Some people say “The way I see it, a small town is better for me because it is quieter and cheaper.”. Use “rent” or “local” to agree or disagree.
+   **Personal:** What is your reason?
+4. **Main:** Tell a short story about “City Comforts & Small-Town Calm” using “traffic”, “community”, and “countryside”.
+   **Personal:** Which word was hardest to use?
+5. **Main:** Which of the ten words is most useful in “City Comforts & Small-Town Calm”? Choose one and explain why.
+   **Personal:** Who would disagree?
 
 Model: The way I see it, a small town is better for me because it is quieter and cheaper.
 

@@ -90,32 +90,32 @@ rounds:
     goal: Use ten key words in short sentences.
     frame: I play… / I go…
     items:
-      - main: In “Competition, Teamwork & Health”, do “coach” and “team” belong in the same category? Use the definitions (“A person who trains a team.” / “A group who play together.”) to explain your answer.
-        personal: Which of the two would you use first in “interview a club coach”?
-      - main: Put “match” and “fitness” into one sentence about “How does competition affect your health and motivation”. Then say which word does more work.
-        personal: 'Which word is easier to pronounce: “match” or “fitness”?'
-      - main: Explain “injury” without saying the word. Your partner guesses. Then do the same with “training”.
-        personal: 'Which definition was harder to explain: “injury” or “training”? Why?'
-      - main: The examples are “I compete in small races.” for “compete” and “My fitness routine is simple.” for “routine”. Which one sounds more like real speech? Replace “score” with “energy” in one of them and say what changes.
-        personal: What picture or memory helps you remember “compete”?
-      - main: Choose three words from today that you would need in “Student A is a new member. Student B is the coach. Ask about times, costs and training.”. Say why each one matters.
-        personal: Which word from the ten would you like to use more confidently?
+      - main: 'Which pair is easier to confuse: “coach” / “team” or “match” / “fitness”? Use the definitions to explain.'
+        personal: Which pair would you use in “interview a club coach”?
+      - main: Use “injury” and “training” in one sentence about “How does competition affect your health and motivation”.
+        personal: Which word was easier to use?
+      - main: Explain “compete” in two simple sentences. Do not say the word. Then do “score”.
+        personal: Which word was easier to explain?
+      - main: 'Which example sounds more natural: “My fitness routine is simple.” for “routine” or “I have more energy after exercise.” for “energy”? Why?'
+        personal: Which example can you use this week?
+      - main: Choose two words for “Student A is a new member. Student B is the coach. Ask about times, costs and training.”. Say why each one matters.
+        personal: Which word will you use first?
   - round: 2
     title: Discussion + opinion frames
     minutes: 10
     goal: Give an opinion with a reason.
     frame: In my opinion… / I think… because… / For me… / I agree because…
     items:
-      - main: How does competition affect your health and motivation?
-        personal: 'Which word from today helps you answer: “coach”, “team”, or “match”? Use it in your answer.'
-      - main: The model answer is “I would say competition is good if it motivates you, but not if it makes you anxious.”. Replace one word in it with “fitness” or “injury”. Does the meaning change?
-        personal: Which version sounds more like you?
-      - main: Some people say “I would say competition is good if it motivates you, but not if it makes you anxious.”. Which word from today (“training” or “compete”) would you use to challenge or support that view?
-        personal: What would change your mind?
-      - main: Tell a short story about “Competition, Teamwork & Health” using “score”, “routine”, and “energy”. It can be real or invented.
-        personal: Which word was hardest to fit into the story?
-      - main: Which of the ten words is the most controversial in a discussion about “Competition, Teamwork & Health”? Choose one and explain why.
-        personal: Who would disagree with you?
+      - main: How does competition affect your health and motivation? Use “coach” and “team” in your answer.
+        personal: Which word helped you answer?
+      - main: The model answer is “I would say competition is good if it motivates you, but not if it makes you anxious.”. Replace one word with “match”. Does the meaning change?
+        personal: Which version sounds better?
+      - main: Some people say “I would say competition is good if it motivates you, but not if it makes you anxious.”. Use “fitness” or “injury” to agree or disagree.
+        personal: What is your reason?
+      - main: Tell a short story about “Competition, Teamwork & Health” using “training”, “compete”, and “score”.
+        personal: Which word was hardest to use?
+      - main: Which of the ten words is most useful in “Competition, Teamwork & Health”? Choose one and explain why.
+        personal: Who would disagree?
   - round: 3
     title: This or that + preference frames
     minutes: 10
@@ -212,31 +212,31 @@ Warm-up: What sport did you play as a child?
 
 Say it: I play… / I go…
 
-1. **Main:** In “Competition, Teamwork & Health”, do “coach” and “team” belong in the same category? Use the definitions (“A person who trains a team.” / “A group who play together.”) to explain your answer.
-   **Personal:** Which of the two would you use first in “interview a club coach”?
-2. **Main:** Put “match” and “fitness” into one sentence about “How does competition affect your health and motivation”. Then say which word does more work.
-   **Personal:** Which word is easier to pronounce: “match” or “fitness”?
-3. **Main:** Explain “injury” without saying the word. Your partner guesses. Then do the same with “training”.
-   **Personal:** Which definition was harder to explain: “injury” or “training”? Why?
-4. **Main:** The examples are “I compete in small races.” for “compete” and “My fitness routine is simple.” for “routine”. Which one sounds more like real speech? Replace “score” with “energy” in one of them and say what changes.
-   **Personal:** What picture or memory helps you remember “compete”?
-5. **Main:** Choose three words from today that you would need in “Student A is a new member. Student B is the coach. Ask about times, costs and training.”. Say why each one matters.
-   **Personal:** Which word from the ten would you like to use more confidently?
+1. **Main:** Which pair is easier to confuse: “coach” / “team” or “match” / “fitness”? Use the definitions to explain.
+   **Personal:** Which pair would you use in “interview a club coach”?
+2. **Main:** Use “injury” and “training” in one sentence about “How does competition affect your health and motivation”.
+   **Personal:** Which word was easier to use?
+3. **Main:** Explain “compete” in two simple sentences. Do not say the word. Then do “score”.
+   **Personal:** Which word was easier to explain?
+4. **Main:** Which example sounds more natural: “My fitness routine is simple.” for “routine” or “I have more energy after exercise.” for “energy”? Why?
+   **Personal:** Which example can you use this week?
+5. **Main:** Choose two words for “Student A is a new member. Student B is the coach. Ask about times, costs and training.”. Say why each one matters.
+   **Personal:** Which word will you use first?
 
 ## Round 2 — Discussion + opinion frames (10 min)
 
 Frames: In my opinion… / I think… because… / For me… / I agree because…
 
-1. **Main:** How does competition affect your health and motivation?
-   **Personal:** Which word from today helps you answer: “coach”, “team”, or “match”? Use it in your answer.
-2. **Main:** The model answer is “I would say competition is good if it motivates you, but not if it makes you anxious.”. Replace one word in it with “fitness” or “injury”. Does the meaning change?
-   **Personal:** Which version sounds more like you?
-3. **Main:** Some people say “I would say competition is good if it motivates you, but not if it makes you anxious.”. Which word from today (“training” or “compete”) would you use to challenge or support that view?
-   **Personal:** What would change your mind?
-4. **Main:** Tell a short story about “Competition, Teamwork & Health” using “score”, “routine”, and “energy”. It can be real or invented.
-   **Personal:** Which word was hardest to fit into the story?
-5. **Main:** Which of the ten words is the most controversial in a discussion about “Competition, Teamwork & Health”? Choose one and explain why.
-   **Personal:** Who would disagree with you?
+1. **Main:** How does competition affect your health and motivation? Use “coach” and “team” in your answer.
+   **Personal:** Which word helped you answer?
+2. **Main:** The model answer is “I would say competition is good if it motivates you, but not if it makes you anxious.”. Replace one word with “match”. Does the meaning change?
+   **Personal:** Which version sounds better?
+3. **Main:** Some people say “I would say competition is good if it motivates you, but not if it makes you anxious.”. Use “fitness” or “injury” to agree or disagree.
+   **Personal:** What is your reason?
+4. **Main:** Tell a short story about “Competition, Teamwork & Health” using “training”, “compete”, and “score”.
+   **Personal:** Which word was hardest to use?
+5. **Main:** Which of the ten words is most useful in “Competition, Teamwork & Health”? Choose one and explain why.
+   **Personal:** Who would disagree?
 
 Model: I would say competition is good if it motivates you, but not if it makes you anxious.
 

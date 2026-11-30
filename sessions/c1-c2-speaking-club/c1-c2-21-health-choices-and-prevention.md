@@ -90,32 +90,32 @@ rounds:
     goal: Use ten nuanced items with precision.
     frame: It could be contended that…
     items:
-      - main: In “Prevention, Responsibility & the State”, do “preventive care” and “screening” belong in the same category? Use the definitions (“Care that stops illness.” / “A test to find illness early.”) to explain your answer.
-        personal: Which of the two would you use first in “debate a sugar tax”?
-      - main: Put “lifestyle” and “chronic” into one sentence about “Where does prevention sit between personal responsibility and state obligation”. Then say which word does more work.
-        personal: 'Which word is easier to pronounce: “lifestyle” or “chronic”?'
-      - main: Explain “vaccination” without saying the word. Your partner guesses. Then do the same with “nutrition”.
-        personal: 'Which definition was harder to explain: “vaccination” or “nutrition”? Why?'
-      - main: The examples are “Sedentary work is common.” for “sedentary” and “Population health is political.” for “population health”. Which one sounds more like real speech? Replace “sleep hygiene” with “misinformation” in one of them and say what changes.
-        personal: What picture or memory helps you remember “sedentary”?
-      - main: Choose three words from today that you would need in “Student A is a public health official. Student B is a food industry representative. Debate a sugar tax.”. Say why each one matters.
-        personal: Which word from the ten would you like to use more confidently?
+      - main: Which of “preventive care” and “screening” is more ideologically loaded in “Prevention, Responsibility & the State”? Use the definitions to justify your choice.
+        personal: Which term would you avoid in a formal policy text, and why?
+      - main: Put “lifestyle” and “chronic” into a sentence that could appear in a policy debate about “Where does prevention sit between personal responsibility and state obligation”. Which word carries more rhetorical weight?
+        personal: What would an opponent say about your sentence?
+      - main: Define “vaccination” without using its root or synonyms. Your partner guesses. Then do the same with “nutrition”.
+        personal: Which definition was more precise?
+      - main: The examples are “Sedentary work is common.” for “sedentary” and “Population health is political.” for “population health”. Which register do they belong to, and how would you rewrite one for a formal audience?
+        personal: Which example would persuade a sceptical reader?
+      - main: Choose “sleep hygiene” or “misinformation” as the most persuasive word for “Student A is a public health official. Student B is a food industry representative. Debate a sugar tax.”. Justify your choice.
+        personal: Which word would you cut first?
   - round: 2
     title: Debate + rhetorical frames
     minutes: 12
     goal: Build a structured argument.
     frame: It is worth considering… / One could argue… / The way I see it… / That may be true up to a point, but…
     items:
-      - main: Where does prevention sit between personal responsibility and state obligation?
-        personal: 'Which word from today helps you answer: “preventive care”, “screening”, or “lifestyle”? Use it in your answer.'
-      - main: The model answer is “It seems to me that prevention is a state obligation, because individual choices are constrained by the environments people live in.”. Replace one word in it with “chronic” or “vaccination”. Does the meaning change?
-        personal: Which version sounds more like you?
-      - main: Some people say “It seems to me that prevention is a state obligation, because individual choices are constrained by the environments people live in.”. Which word from today (“nutrition” or “sedentary”) would you use to challenge or support that view?
-        personal: What would change your mind?
-      - main: Tell a short story about “Prevention, Responsibility & the State” using “sleep hygiene”, “population health”, and “misinformation”. It can be real or invented.
-        personal: Which word was hardest to fit into the story?
-      - main: Which of the ten words is the most controversial in a discussion about “Prevention, Responsibility & the State”? Choose one and explain why.
-        personal: Who would disagree with you?
+      - main: Where does prevention sit between personal responsibility and state obligation? Take a position and use “preventive care” and “screening” to defend it.
+        personal: What is the strongest counter-argument?
+      - main: The model answer is “It seems to me that prevention is a state obligation, because individual choices are constrained by the environments people live in.”. Rewrite it for a sceptical academic audience, keeping “lifestyle”.
+        personal: 'What did you change: lexis, grammar, or tone?'
+      - main: Some people say “It seems to me that prevention is a state obligation, because individual choices are constrained by the environments people live in.”. Use “chronic” or “vaccination” to challenge the claim, then qualify your challenge.
+        personal: What evidence would you need?
+      - main: Tell a short case study about “Prevention, Responsibility & the State” using “nutrition”, “sedentary”, and “sleep hygiene”. End with a policy implication.
+        personal: Who would benefit from your proposal?
+      - main: Which of the ten words is most contested in “Prevention, Responsibility & the State”? Choose one and explain the disagreement.
+        personal: Which stakeholder would disagree most?
   - round: 3
     title: Position choice + concession
     minutes: 10
@@ -214,33 +214,33 @@ Say it: It could be contended that…
 
 Synonyms / antonyms: help = facilitate ≠ obstruct · think = contend ≠ dismiss · need = necessitate ≠ forgo · get = acquire ≠ forfeit · use = utilise ≠ squander · show = illustrate ≠ conceal
 
-1. **Main:** In “Prevention, Responsibility & the State”, do “preventive care” and “screening” belong in the same category? Use the definitions (“Care that stops illness.” / “A test to find illness early.”) to explain your answer.
-   **Personal:** Which of the two would you use first in “debate a sugar tax”?
-2. **Main:** Put “lifestyle” and “chronic” into one sentence about “Where does prevention sit between personal responsibility and state obligation”. Then say which word does more work.
-   **Personal:** Which word is easier to pronounce: “lifestyle” or “chronic”?
-3. **Main:** Explain “vaccination” without saying the word. Your partner guesses. Then do the same with “nutrition”.
-   **Personal:** Which definition was harder to explain: “vaccination” or “nutrition”? Why?
-4. **Main:** The examples are “Sedentary work is common.” for “sedentary” and “Population health is political.” for “population health”. Which one sounds more like real speech? Replace “sleep hygiene” with “misinformation” in one of them and say what changes.
-   **Personal:** What picture or memory helps you remember “sedentary”?
-5. **Main:** Choose three words from today that you would need in “Student A is a public health official. Student B is a food industry representative. Debate a sugar tax.”. Say why each one matters.
-   **Personal:** Which word from the ten would you like to use more confidently?
+1. **Main:** Which of “preventive care” and “screening” is more ideologically loaded in “Prevention, Responsibility & the State”? Use the definitions to justify your choice.
+   **Personal:** Which term would you avoid in a formal policy text, and why?
+2. **Main:** Put “lifestyle” and “chronic” into a sentence that could appear in a policy debate about “Where does prevention sit between personal responsibility and state obligation”. Which word carries more rhetorical weight?
+   **Personal:** What would an opponent say about your sentence?
+3. **Main:** Define “vaccination” without using its root or synonyms. Your partner guesses. Then do the same with “nutrition”.
+   **Personal:** Which definition was more precise?
+4. **Main:** The examples are “Sedentary work is common.” for “sedentary” and “Population health is political.” for “population health”. Which register do they belong to, and how would you rewrite one for a formal audience?
+   **Personal:** Which example would persuade a sceptical reader?
+5. **Main:** Choose “sleep hygiene” or “misinformation” as the most persuasive word for “Student A is a public health official. Student B is a food industry representative. Debate a sugar tax.”. Justify your choice.
+   **Personal:** Which word would you cut first?
 
 ## Round 2 — Debate + rhetorical frames (12 min)
 
 Frames: It is worth considering… / One could argue… / The way I see it… / That may be true up to a point, but…
 
-Synonyms / antonyms: help = facilitate ≠ obstruct · think = contend ≠ dismiss · need = necessitate ≠ forgo · get = acquire ≠ forfeit · use = utilise ≠ squander · show = illustrate ≠ conceal
+Synonyms / antonyms: need = necessitate ≠ forgo · use = utilise ≠ squander · choose = opt for ≠ repudiate · say = assert ≠ suppress · change = transform ≠ perpetuate
 
-1. **Main:** Where does prevention sit between personal responsibility and state obligation?
-   **Personal:** Which word from today helps you answer: “preventive care”, “screening”, or “lifestyle”? Use it in your answer.
-2. **Main:** The model answer is “It seems to me that prevention is a state obligation, because individual choices are constrained by the environments people live in.”. Replace one word in it with “chronic” or “vaccination”. Does the meaning change?
-   **Personal:** Which version sounds more like you?
-3. **Main:** Some people say “It seems to me that prevention is a state obligation, because individual choices are constrained by the environments people live in.”. Which word from today (“nutrition” or “sedentary”) would you use to challenge or support that view?
-   **Personal:** What would change your mind?
-4. **Main:** Tell a short story about “Prevention, Responsibility & the State” using “sleep hygiene”, “population health”, and “misinformation”. It can be real or invented.
-   **Personal:** Which word was hardest to fit into the story?
-5. **Main:** Which of the ten words is the most controversial in a discussion about “Prevention, Responsibility & the State”? Choose one and explain why.
-   **Personal:** Who would disagree with you?
+1. **Main:** Where does prevention sit between personal responsibility and state obligation? Take a position and use “preventive care” and “screening” to defend it.
+   **Personal:** What is the strongest counter-argument?
+2. **Main:** The model answer is “It seems to me that prevention is a state obligation, because individual choices are constrained by the environments people live in.”. Rewrite it for a sceptical academic audience, keeping “lifestyle”.
+   **Personal:** What did you change: lexis, grammar, or tone?
+3. **Main:** Some people say “It seems to me that prevention is a state obligation, because individual choices are constrained by the environments people live in.”. Use “chronic” or “vaccination” to challenge the claim, then qualify your challenge.
+   **Personal:** What evidence would you need?
+4. **Main:** Tell a short case study about “Prevention, Responsibility & the State” using “nutrition”, “sedentary”, and “sleep hygiene”. End with a policy implication.
+   **Personal:** Who would benefit from your proposal?
+5. **Main:** Which of the ten words is most contested in “Prevention, Responsibility & the State”? Choose one and explain the disagreement.
+   **Personal:** Which stakeholder would disagree most?
 
 Model: It seems to me that prevention is a state obligation, because individual choices are constrained by the environments people live in.
 

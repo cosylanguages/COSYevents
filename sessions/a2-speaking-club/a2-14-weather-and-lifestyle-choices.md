@@ -90,32 +90,32 @@ rounds:
     goal: Use ten key words in short sentences.
     frame: It is… / When it rains, I…
     items:
-      - main: In “Weather, Mood & Daily Plans”, do “forecast” and “temperature” belong in the same category? Use the definitions (“A weather report.” / “How hot or cold it is.”) to explain your answer.
-        personal: Which of the two would you use first in “plan for the weather”?
-      - main: Put “humid” and “mild” into one sentence about “How does the weather change your mood and your plans”. Then say which word does more work.
-        personal: 'Which word is easier to pronounce: “humid” or “mild”?'
-      - main: Explain “storm” without saying the word. Your partner guesses. Then do the same with “season”.
-        personal: 'Which definition was harder to explain: “storm” or “season”? Why?'
-      - main: The examples are “Take an umbrella.” for “umbrella” and “Wear a warm layer.” for “layer”. Which one sounds more like real speech? Replace “sunshine” with “climate” in one of them and say what changes.
-        personal: What picture or memory helps you remember “umbrella”?
-      - main: Choose three words from today that you would need in “Student A is visiting Student Bs city. Student B checks the forecast and suggests a plan.”. Say why each one matters.
-        personal: Which word from the ten would you like to use more confidently?
+      - main: 'Which pair is easier to confuse: “forecast” / “temperature” or “humid” / “mild”? Use the definitions to explain.'
+        personal: Which pair would you use in “plan for the weather”?
+      - main: Use “storm” and “season” in one sentence about “How does the weather change your mood and your plans”.
+        personal: Which word was easier to use?
+      - main: Explain “umbrella” in two simple sentences. Do not say the word. Then do “sunshine”.
+        personal: Which word was easier to explain?
+      - main: 'Which example sounds more natural: “Wear a warm layer.” for “layer” or “The climate is changing.” for “climate”? Why?'
+        personal: Which example can you use this week?
+      - main: Choose two words for “Student A is visiting Student Bs city. Student B checks the forecast and suggests a plan.”. Say why each one matters.
+        personal: Which word will you use first?
   - round: 2
     title: Discussion + opinion frames
     minutes: 10
     goal: Give an opinion with a reason.
     frame: In my opinion… / I think… because… / For me… / I agree because…
     items:
-      - main: How does the weather change your mood and your plans?
-        personal: 'Which word from today helps you answer: “forecast”, “temperature”, or “humid”? Use it in your answer.'
-      - main: The model answer is “I think the weather changes my mood because I prefer sunny days.”. Replace one word in it with “mild” or “storm”. Does the meaning change?
-        personal: Which version sounds more like you?
-      - main: Some people say “I think the weather changes my mood because I prefer sunny days.”. Which word from today (“season” or “umbrella”) would you use to challenge or support that view?
-        personal: What would change your mind?
-      - main: Tell a short story about “Weather, Mood & Daily Plans” using “sunshine”, “layer”, and “climate”. It can be real or invented.
-        personal: Which word was hardest to fit into the story?
-      - main: Which of the ten words is the most controversial in a discussion about “Weather, Mood & Daily Plans”? Choose one and explain why.
-        personal: Who would disagree with you?
+      - main: How does the weather change your mood and your plans? Use “forecast” and “temperature” in your answer.
+        personal: Which word helped you answer?
+      - main: The model answer is “I think the weather changes my mood because I prefer sunny days.”. Replace one word with “humid”. Does the meaning change?
+        personal: Which version sounds better?
+      - main: Some people say “I think the weather changes my mood because I prefer sunny days.”. Use “mild” or “storm” to agree or disagree.
+        personal: What is your reason?
+      - main: Tell a short story about “Weather, Mood & Daily Plans” using “season”, “umbrella”, and “sunshine”.
+        personal: Which word was hardest to use?
+      - main: Which of the ten words is most useful in “Weather, Mood & Daily Plans”? Choose one and explain why.
+        personal: Who would disagree?
   - round: 3
     title: This or that + preference frames
     minutes: 10
@@ -212,31 +212,31 @@ Warm-up: What is your favourite kind of weather?
 
 Say it: It is… / When it rains, I…
 
-1. **Main:** In “Weather, Mood & Daily Plans”, do “forecast” and “temperature” belong in the same category? Use the definitions (“A weather report.” / “How hot or cold it is.”) to explain your answer.
-   **Personal:** Which of the two would you use first in “plan for the weather”?
-2. **Main:** Put “humid” and “mild” into one sentence about “How does the weather change your mood and your plans”. Then say which word does more work.
-   **Personal:** Which word is easier to pronounce: “humid” or “mild”?
-3. **Main:** Explain “storm” without saying the word. Your partner guesses. Then do the same with “season”.
-   **Personal:** Which definition was harder to explain: “storm” or “season”? Why?
-4. **Main:** The examples are “Take an umbrella.” for “umbrella” and “Wear a warm layer.” for “layer”. Which one sounds more like real speech? Replace “sunshine” with “climate” in one of them and say what changes.
-   **Personal:** What picture or memory helps you remember “umbrella”?
-5. **Main:** Choose three words from today that you would need in “Student A is visiting Student Bs city. Student B checks the forecast and suggests a plan.”. Say why each one matters.
-   **Personal:** Which word from the ten would you like to use more confidently?
+1. **Main:** Which pair is easier to confuse: “forecast” / “temperature” or “humid” / “mild”? Use the definitions to explain.
+   **Personal:** Which pair would you use in “plan for the weather”?
+2. **Main:** Use “storm” and “season” in one sentence about “How does the weather change your mood and your plans”.
+   **Personal:** Which word was easier to use?
+3. **Main:** Explain “umbrella” in two simple sentences. Do not say the word. Then do “sunshine”.
+   **Personal:** Which word was easier to explain?
+4. **Main:** Which example sounds more natural: “Wear a warm layer.” for “layer” or “The climate is changing.” for “climate”? Why?
+   **Personal:** Which example can you use this week?
+5. **Main:** Choose two words for “Student A is visiting Student Bs city. Student B checks the forecast and suggests a plan.”. Say why each one matters.
+   **Personal:** Which word will you use first?
 
 ## Round 2 — Discussion + opinion frames (10 min)
 
 Frames: In my opinion… / I think… because… / For me… / I agree because…
 
-1. **Main:** How does the weather change your mood and your plans?
-   **Personal:** Which word from today helps you answer: “forecast”, “temperature”, or “humid”? Use it in your answer.
-2. **Main:** The model answer is “I think the weather changes my mood because I prefer sunny days.”. Replace one word in it with “mild” or “storm”. Does the meaning change?
-   **Personal:** Which version sounds more like you?
-3. **Main:** Some people say “I think the weather changes my mood because I prefer sunny days.”. Which word from today (“season” or “umbrella”) would you use to challenge or support that view?
-   **Personal:** What would change your mind?
-4. **Main:** Tell a short story about “Weather, Mood & Daily Plans” using “sunshine”, “layer”, and “climate”. It can be real or invented.
-   **Personal:** Which word was hardest to fit into the story?
-5. **Main:** Which of the ten words is the most controversial in a discussion about “Weather, Mood & Daily Plans”? Choose one and explain why.
-   **Personal:** Who would disagree with you?
+1. **Main:** How does the weather change your mood and your plans? Use “forecast” and “temperature” in your answer.
+   **Personal:** Which word helped you answer?
+2. **Main:** The model answer is “I think the weather changes my mood because I prefer sunny days.”. Replace one word with “humid”. Does the meaning change?
+   **Personal:** Which version sounds better?
+3. **Main:** Some people say “I think the weather changes my mood because I prefer sunny days.”. Use “mild” or “storm” to agree or disagree.
+   **Personal:** What is your reason?
+4. **Main:** Tell a short story about “Weather, Mood & Daily Plans” using “season”, “umbrella”, and “sunshine”.
+   **Personal:** Which word was hardest to use?
+5. **Main:** Which of the ten words is most useful in “Weather, Mood & Daily Plans”? Choose one and explain why.
+   **Personal:** Who would disagree?
 
 Model: I think the weather changes my mood because I prefer sunny days.
 
