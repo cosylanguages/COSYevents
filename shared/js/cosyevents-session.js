@@ -159,6 +159,8 @@
       fab_label: '💬 Phrases',
       drawer_title: 'Speaking toolkit and sentence frames',
       drawer_close: 'Close the toolkit',
+      copied_label: 'Copied to the clipboard',
+      copy_blocked_label: 'Copying is blocked by the browser',
       group_agree: 'Agreeing and adding a point',
       group_disagree: 'Disagreeing with tact',
       group_time: 'Buying time and asking back',
@@ -218,6 +220,8 @@
       fab_label: '💬 Formules',
       drawer_title: 'Boîte à outils de conversation',
       drawer_close: 'Fermer la boîte à outils',
+      copied_label: 'Copié dans le presse-papiers',
+      copy_blocked_label: 'Le navigateur bloque la copie',
       group_agree: 'Être d\'accord et ajouter une idée',
       group_disagree: 'Être en désaccord avec tact',
       group_time: 'Gagner du temps et relancer',
@@ -277,6 +281,8 @@
       fab_label: '💬 Frasi',
       drawer_title: 'Kit di conversazione',
       drawer_close: 'Chiudi il kit',
+      copied_label: 'Copiato negli appunti',
+      copy_blocked_label: 'Il browser blocca la copia',
       group_agree: 'Essere d\'accordo e aggiungere un\'idea',
       group_disagree: 'Disaccordo con tatto',
       group_time: 'Prendere tempo e rilanciare',
@@ -336,6 +342,8 @@
       fab_label: '💬 Frases',
       drawer_title: 'Kit de conversación',
       drawer_close: 'Cerrar el kit',
+      copied_label: 'Copiado al portapapeles',
+      copy_blocked_label: 'El navegador bloquea la copia',
       group_agree: 'Estar de acuerdo y añadir una idea',
       group_disagree: 'Desacuerdo con tacto',
       group_time: 'Ganar tiempo y preguntar de vuelta',
@@ -395,6 +403,8 @@
       fab_label: '💬 Фразы',
       drawer_title: 'Разговорные фразы',
       drawer_close: 'Закрыть панель',
+      copied_label: 'Скопировано в буфер обмена',
+      copy_blocked_label: 'Браузер блокирует копирование',
       group_agree: 'Согласие и добавление мысли',
       group_disagree: 'Вежливое несогласие',
       group_time: 'Выиграть время и задать встречный вопрос',
@@ -454,6 +464,8 @@
       fab_label: '💬 Φράσεις',
       drawer_title: 'Εργαλειοθήκη συζήτησης',
       drawer_close: 'Κλείσιμο εργαλειοθήκης',
+      copied_label: 'Αντιγράφηκε στο πρόχειρο',
+      copy_blocked_label: 'Το πρόγραμμα περιήγησης μπλοκάρει την αντιγραφή',
       group_agree: 'Συμφωνία και προσθήκη ιδέας',
       group_disagree: 'Ευγενική διαφωνία',
       group_time: 'Κερδίζοντας χρόνο και ρωτώντας πίσω',
@@ -1256,6 +1268,8 @@
       var fab = document.createElement('button');
       fab.type = 'button';
       fab.className = 'edv-phrases-fab';
+      fab.setAttribute('aria-expanded', 'false');
+      fab.setAttribute('aria-controls', 'edv-phrases-drawer');
       fab.innerHTML = '<span>' + t('fab_label') + '</span>';
 
       function frameGroup(title, keys) {
@@ -1269,9 +1283,13 @@
 
       var drawer = document.createElement('div');
       drawer.className = 'edv-phrases-drawer';
+      drawer.id = 'edv-phrases-drawer';
+      drawer.setAttribute('role', 'dialog');
+      drawer.setAttribute('aria-labelledby', 'edv-phrases-title');
+      drawer.setAttribute('aria-hidden', 'true');
       drawer.innerHTML =
         '<div class="edv-drawer-header">' +
-          '<h4 class="edv-drawer-title">' + t('drawer_title') + '</h4>' +
+          '<h4 class="edv-drawer-title" id="edv-phrases-title">' + t('drawer_title') + '</h4>' +
           '<button type="button" class="edv-drawer-close" aria-label="' + t('drawer_close') + '">&times;</button>' +
         '</div>' +
         '<div class="edv-drawer-body">' +
@@ -1284,26 +1302,68 @@
       document.body.appendChild(drawer);
       document.body.classList.add('ce-has-float-controls');
 
-      fab.addEventListener('click', function () {
-        drawer.classList.toggle('open');
-      });
+      var status = document.createElement('p');
+      status.className = 'sr-only';
+      status.setAttribute('aria-live', 'polite');
+      document.body.appendChild(status);
 
       var closeBtn = drawer.querySelector('.edv-drawer-close');
+
+      function setOpen(open) {
+        drawer.classList.toggle('open', open);
+        fab.setAttribute('aria-expanded', open ? 'true' : 'false');
+        drawer.setAttribute('aria-hidden', open ? 'false' : 'true');
+        var target = open ? closeBtn : fab;
+        if (target) target.focus();
+      }
+
+      fab.addEventListener('click', function () {
+        setOpen(!drawer.classList.contains('open'));
+      });
+
       if (closeBtn) {
-        closeBtn.addEventListener('click', function () {
-          drawer.classList.remove('open');
-        });
+        closeBtn.addEventListener('click', function () { setOpen(false); });
+      }
+
+      document.addEventListener('keydown', function (e) {
+        if ((e.key === 'Escape' || e.key === 'Esc') && drawer.classList.contains('open')) {
+          setOpen(false);
+        }
+      });
+
+      function announceCopy(ok, item) {
+        status.textContent = t(ok ? 'copied_label' : 'copy_blocked_label');
+        if (!ok) return;
+        item.classList.add('edv-drawer-item--copied');
+        setTimeout(function () { item.classList.remove('edv-drawer-item--copied'); }, 1200);
       }
 
       var drawerItems = drawer.querySelectorAll('.edv-drawer-item');
       drawerItems.forEach(function (item) {
-        item.addEventListener('click', function () {
+        item.setAttribute('role', 'button');
+        item.setAttribute('tabindex', '0');
+
+        function copyFrame() {
           var text = item.textContent;
+          var request = null;
           try {
-            navigator.clipboard.writeText(text);
-            item.textContent = '✓ Copied to clipboard!';
-            setTimeout(function () { item.textContent = text; }, 1200);
-          } catch (e) {}
+            request = navigator.clipboard && navigator.clipboard.writeText(text);
+          } catch (e) {
+            request = null;
+          }
+          if (request && typeof request.then === 'function') {
+            request.then(function () { announceCopy(true, item); }, function () { announceCopy(false, item); });
+          } else {
+            announceCopy(false, item);
+          }
+        }
+
+        item.addEventListener('click', copyFrame);
+        item.addEventListener('keydown', function (e) {
+          if (e.key === 'Enter' || e.key === ' ' || e.key === 'Spacebar') {
+            e.preventDefault();
+            copyFrame();
+          }
         });
       });
     }

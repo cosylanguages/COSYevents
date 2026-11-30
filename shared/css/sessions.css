@@ -7157,13 +7157,18 @@ body.ce-has-float-controls footer {
   box-shadow: -6px 0 30px rgba(0, 0, 0, 0.12);
   z-index: 1045;
   transform: translateY(105%);
-  transition: transform 0.3s cubic-bezier(0.16, 1, 0.3, 1);
+  /* Off-screen alone left the frames in the tab order and reachable by a screen
+     reader, which is why they are hidden after the slide-out finishes. */
+  visibility: hidden;
+  transition: transform 0.3s cubic-bezier(0.16, 1, 0.3, 1), visibility 0s linear 0.3s;
   display: flex;
   flex-direction: column;
 }
 
 .edv-phrases-drawer.open {
   transform: translateY(0);
+  visibility: visible;
+  transition: transform 0.3s cubic-bezier(0.16, 1, 0.3, 1), visibility 0s linear 0s;
 }
 
 .edv-drawer-header {
@@ -7237,6 +7242,19 @@ body.ce-has-float-controls footer {
   background: var(--cosy-color-sage-light, #d6f7f5);
   color: var(--cosy-color-sage-deep, #062b2d);
   transform: translateX(3px);
+}
+
+/* The frames are keyboard-operable buttons, so they need a visible focus ring. */
+.edv-drawer-item:focus-visible {
+  outline: 3px solid var(--cosy-signal, #0abbb5);
+  outline-offset: 2px;
+}
+
+/* Confirmation is a border flash, not a text swap: the sentence must stay
+   readable, and screen readers get the same news from the live region. */
+.edv-drawer-item--copied {
+  border-color: #0f6b35;
+  box-shadow: 0 0 0 2px rgba(15, 107, 53, 0.25);
 }
 
 /* ─── Dark mode repairs for club pages ───────────────────────────────────────────────────────
