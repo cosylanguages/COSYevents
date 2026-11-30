@@ -70,20 +70,20 @@ function parseRgb(colorStr) {
   return [255, 255, 255];
 }
 
-function parseGradientFirstColor(bgImageStr) {
-  if (!bgImageStr || !bgImageStr.includes('gradient')) return null;
-  const rgbMatch = bgImageStr.match(/rgba?\((\d+),\s*(\d+),\s*(\d+)/);
-  if (rgbMatch) {
-    return [parseInt(rgbMatch[1]), parseInt(rgbMatch[2]), parseInt(rgbMatch[3])];
+function parseGradientColors(bgImageStr) {
+  const colors = [];
+  const pattern = /rgba?\(\s*\d+,\s*\d+,\s*\d+[^)]*\)|#[0-9a-fA-F]{3,8}\b/g;
+  for (const raw of bgImageStr.match(pattern) || []) {
+    if (raw.startsWith('#')) {
+      let hex = raw.slice(1);
+      if (hex.length === 3) hex = hex.split('').map((c) => c + c).join('');
+      const num = parseInt(hex.substring(0, 6), 16);
+      colors.push([(num >> 16) & 255, (num >> 8) & 255, num & 255]);
+    } else {
+      colors.push(parseRgb(raw));
+    }
   }
-  const hexMatch = bgImageStr.match(/#([0-9a-fA-F]{3,8})/);
-  if (hexMatch) {
-    let hex = hexMatch[1];
-    if (hex.length === 3) hex = hex.split('').map(c => c + c).join('');
-    const num = parseInt(hex.substring(0, 6), 16);
-    return [(num >> 16) & 255, (num >> 8) & 255, num & 255];
-  }
-  return null;
+  return colors;
 }
 
 function calculateContrastRatio(color1, color2) {
@@ -156,37 +156,46 @@ async function run() {
         const pageUrl = `http://localhost:${PORT}/COSYevents/${pageRelPath.replace(/\\/g, '/')}`;
 
         try {
-          await page.goto(pageUrl, { waitUntil: 'domcontentloaded', timeout: 5000 });
+          await page.goto(pageUrl, { waitUntil: 'domcontentloaded', timeout: 20000 });
           await page.waitForSelector('h1', { timeout: 3000 }).catch(() => {});
 
           const info = await page.evaluate(() => {
             const h1Elem = document.querySelector('h1');
-            const heroElem = document.querySelector('.session-hero') || document.body;
             if (!h1Elem) return null;
 
-            const h1Style = window.getComputedStyle(h1Elem);
-            const heroStyle = window.getComputedStyle(heroElem);
-            const bodyStyle = window.getComputedStyle(document.body);
+            const isTransparent = (v) => !v || v === 'transparent' || v === 'rgba(0, 0, 0, 0)';
+            const backdrop = (el) => {
+              for (let node = el; node && node !== document.documentElement; node = node.parentElement) {
+                const cs = window.getComputedStyle(node);
+                if (cs.backgroundImage && cs.backgroundImage.includes('gradient')) {
+                  return { kind: 'gradient', value: cs.backgroundImage };
+                }
+                if (cs.backgroundImage && cs.backgroundImage.includes('url(')) {
+                  return { kind: 'image', value: cs.backgroundImage };
+                }
+                if (!isTransparent(cs.backgroundColor)) {
+                  return { kind: 'color', value: cs.backgroundColor };
+                }
+              }
+              return { kind: 'color', value: window.getComputedStyle(document.body).backgroundColor };
+            };
 
             return {
-              h1Color: h1Style.color,
-              heroBgColor: heroStyle.backgroundColor,
-              heroBgImage: heroStyle.backgroundImage,
-              bodyBgColor: bodyStyle.backgroundColor
+              h1Color: window.getComputedStyle(h1Elem).color,
+              backdrop: backdrop(h1Elem)
             };
           });
 
-          if (info) {
+          if (info && info.backdrop.kind !== 'image') {
             const textColor = parseRgb(info.h1Color);
-            let bgColor = parseGradientFirstColor(info.heroBgImage);
-            if (!bgColor) {
-              bgColor = parseRgb(info.heroBgColor);
-            }
-            if (bgColor[0] === 0 && bgColor[1] === 0 && bgColor[2] === 0 && (info.heroBgColor === 'rgba(0, 0, 0, 0)' || info.heroBgColor === 'transparent')) {
-              bgColor = parseRgb(info.bodyBgColor);
-            }
+            const stops = info.backdrop.kind === 'gradient'
+              ? parseGradientColors(info.backdrop.value)
+              : [parseRgb(info.backdrop.value)];
+            if (!stops.length) stops.push([255, 255, 255]);
 
-            const contrast = calculateContrastRatio(textColor, bgColor);
+            // Report against the worst stop: a gradient is only readable if its
+            // lightest and darkest ends both carry the text.
+            const contrast = Math.min(...stops.map((bg) => calculateContrastRatio(textColor, bg)));
 
             if (contrast < 4.5) {
               failingPages.push({
@@ -194,8 +203,7 @@ async function run() {
                 mode: mode,
                 contrast: contrast.toFixed(2),
                 textColor: info.h1Color,
-                heroBgImage: info.heroBgImage,
-                heroBgColor: info.heroBgColor
+                backdrop: info.backdrop.value
               });
             }
           }
@@ -221,7 +229,7 @@ async function run() {
   if (failingPages.length > 0) {
     console.log('\nFailing pages list:');
     failingPages.forEach(p => {
-      console.log(` - [${p.mode}] ${p.page} | Contrast: ${p.contrast} | Text: ${p.textColor} | Image: ${p.heroBgImage} | Color: ${p.heroBgColor}`);
+      console.log(` - [${p.mode}] ${p.page} | Contrast: ${p.contrast} | Text: ${p.textColor} | Backdrop: ${p.backdrop}`);
     });
     process.exit(1);
   } else {

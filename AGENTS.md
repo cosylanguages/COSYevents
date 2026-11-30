@@ -317,10 +317,24 @@ the rules in its `GUARDED` list must stay at zero. Contrast is separate
 (`check-contrast` plus the rendered audit); focus order and `aria-hidden` need
 computed styles and are checked in the browser.
 
-Heading order is reported but not guarded. Every generated session page jumps
-`h1` → `h4` in its metadata block and `h3` → `h5` in the footer columns, so the
-fix is a generator-wide pass (meta labels are really label/value pairs, not
-headings), not a per-page edit.
+Heading order is guarded by `check_heading_order.js`; see Headings below. Two
+browser-only checks need a Chromium binary, so they are not in CI: `npm run
+audit:contrast` for page text, and `scripts/check_hero_contrast.js` for the
+session hero in both themes. Point `CHROMIUM_PATH` at a system Chromium for
+both. The hero check accepts page paths, so a targeted run after a hero change
+takes seconds instead of the quarter of an hour a full sweep needs:
+
+```bash
+CHROMIUM_PATH=/usr/bin/chromium node scripts/check_hero_contrast.js \
+  sessions/cinema-club/the-regime.html
+```
+
+It walks up from each `h1` to the nearest ancestor that actually paints a
+backdrop, because clubs name their hero differently (`.session-hero`,
+`.club-hero`) and several are gradient-filled rather than tinted. A gradient is
+measured at every colour stop and the worst one decides, so a light end cannot
+hide behind a dark start. A hero painted with a background photo is skipped
+rather than guessed at.
 
 ## Language switcher
 
