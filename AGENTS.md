@@ -159,6 +159,19 @@ site with teal accents; the overrides keep each vendor step's lightness and only
 move the hue onto the signal teal. `--cosy-primary-fill` exists because
 `--cosy-primary` is an ink in dark mode and cannot carry white text.
 
+`npm run check-live` crawls the deployed site and fails on any page that does not
+answer 200, which `check_links.js` cannot see because it reads the files on disk.
+It needs network access and paces requests, since GitHub Pages answers 503 under
+a fast crawl, so it is not in CI.
+
+Heading order is guarded but not yet fixed: `check_heading_order.js` compares each
+page against `reports/heading-order-baseline.json` (1203 skipped levels across 728
+pages) and fails when a page gets worse or a new page arrives with the defect.
+Fixing pages is always allowed; `--update` shrinks the baseline. Re-levelling a
+heading means touching CSS that selects it by tag (`.meta-item h4`,
+`.footer-links-col h5`), and `data-cms-id` must be carried over so saved studio
+edits keep applying.
+
 `npm run audit:contrast` renders real pages in both themes and measures text
 against the element's own background. It needs a browser (set `CHROMIUM_PATH`
 for a system Chromium) and a served copy of the site (`AUDIT_BASE`), so it is
