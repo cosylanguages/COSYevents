@@ -25,14 +25,17 @@ def esc(value):
     return html.escape(str(value), quote=True)
 
 
-def vocab_card(unit):
+def vocab_card(unit, ui):
     word = esc(unit["term"])
     if unit.get("antonym"):
         word += f" ≠ {esc(unit['antonym'])}"
     definition = f"({esc(unit['pos'])}) {esc(unit['definition'])}"
     if unit.get("antonym") and unit.get("antonym_definition"):
         definition += f" ≠ {esc(unit['antonym_definition'])}"
-    example = f"“{esc(unit['example'])}”" if unit.get("source") == "script" else esc(unit["example"])
+    is_script = unit.get("source") == "script"
+    label = ui["script_label"] if is_script else ui["context_label"]
+    quoted = f"“{esc(unit['example'])}”" if is_script else esc(unit["example"])
+    example = f'<span class="vocab-source">{esc(label)}</span> {quoted}'
     return (
         '      <div class="vocab-card"><div class="vocab-word">' + word + '</div>\n'
         '<div class="vocab-def">' + definition + '</div>\n'
@@ -90,7 +93,7 @@ def render_page(film):
     lang, title, level = film["lang"], esc(film["title"]), esc(film["level"])
     variety = esc(film["variety"])
     slate, final = film["slate"], film["final"]
-    vocab = '    <div class="vocab-grid-10">\n' + "\n".join(vocab_card(u) for u in film["vocab"]) + '\n    </div>'
+    vocab = '    <div class="vocab-grid-10">\n' + "\n".join(vocab_card(u, ui) for u in film["vocab"]) + '\n    </div>'
     part1 = render_part("part1", film, ui, ui["part1_title"], f"{ui['part1_instr']} : <strong>{esc(film.get('grammar_inline', film['grammar_focus']))}</strong>.", ui["screenplay"])
     part2 = render_part("part2", film, ui, ui["part2_title"], f"{ui['part2_instr']} : <strong>{esc(film.get('grammar_inline', film['grammar_focus']))}</strong>.", ui["artistic"])
     corrections = "\n".join(
