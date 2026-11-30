@@ -187,7 +187,7 @@ mistakes: []
 
 Talking about work at A0 means talking about feelings and small requests, not careers. Round 4 is asking for a day off.
 
-**By the end:** you can talk about good days at work and complete the task "ask for a day off".
+**By the end:** you can ask for a day off and give a reason.
 
 **Grammar focus (target):** Present simple: be, like, want, need — e.g. I need a break. I want to ask my boss for a day off.
 

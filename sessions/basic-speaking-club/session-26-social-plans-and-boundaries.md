@@ -187,7 +187,7 @@ mistakes: []
 
 Saying no politely is the hardest A0 skill and the most useful. This session practises it until it is easy.
 
-**By the end:** you can talk about plans with friends and complete the task "invite and say no politely".
+**By the end:** you can invite a friend and say no politely.
 
 **Grammar focus (target):** Can for ability and requests — e.g. I can invite a friend. Can you help me say no?
 

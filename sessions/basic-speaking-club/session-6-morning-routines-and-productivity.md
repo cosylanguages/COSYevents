@@ -187,7 +187,7 @@ mistakes: []
 
 The morning is the easiest place to start speaking: everybody has one, and every action has a picture. Round 4 is breakfast at a café counter.
 
-**By the end:** you can talk about morning routines and complete the task "buy breakfast".
+**By the end:** you can buy breakfast and say what you want.
 
 **Grammar focus (target):** Would like + noun; polite requests — e.g. I would like an alarm at six, please. Would you like some breakfast?
 

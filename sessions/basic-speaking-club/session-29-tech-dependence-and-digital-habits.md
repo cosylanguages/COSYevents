@@ -187,7 +187,7 @@ mistakes: []
 
 Everyone in the room has a phone, which makes this the easiest session to make concrete. Round 4 is asking for help with it.
 
-**By the end:** you can talk about phones and help and complete the task "ask for help with a phone".
+**By the end:** you can ask for help with a phone and explain the problem.
 
 **Grammar focus (target):** There is / there are; Please + verb — e.g. There is a phone on the table. Please charge it.
 

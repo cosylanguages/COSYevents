@@ -187,7 +187,7 @@ mistakes: []
 
 The last session of the course, so the language looks backwards and forwards: what was good this year, and what comes next.
 
-**By the end:** you can talk about future plans and complete the task "tell a friend your plan".
+**By the end:** you can tell a friend your plan and ask about their plan.
 
 **Grammar focus (target):** Would like + noun; polite requests — e.g. I would like a fresh start, please. Would you like to hear my plan?
 

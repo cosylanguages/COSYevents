@@ -187,7 +187,7 @@ mistakes: []
 
 Ten work words, one opinion question, and a small conversation at a shop counter. No grammar lecture — just frames people can use on Monday.
 
-**By the end:** you can talk about jobs and complete the task "ask about a job".
+**By the end:** you can ask about a job and talk about hours and money.
 
 **Grammar focus (target):** Can for ability and requests — e.g. I can start work at nine. Can you help me with the computer?
 

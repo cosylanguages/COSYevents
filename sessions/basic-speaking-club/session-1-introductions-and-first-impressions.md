@@ -187,7 +187,7 @@ mistakes: []
 
 You are at the club for the first time. Someone says hello. What do you say next? This session gives you the words.
 
-**By the end:** you can talk about meeting people and complete the task "meet someone new".
+**By the end:** you can meet someone new and ask two simple questions.
 
 **Grammar focus (target):** Present simple: be, like, want, need — e.g. I am new here. I need a name and a phone number.
 

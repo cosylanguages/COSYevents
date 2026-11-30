@@ -187,7 +187,7 @@ mistakes: []
 
 "Ethics" becomes speakable at A0 when it turns into three questions: where is it from, who made it, and can I return it.
 
-**By the end:** you can talk about shopping and complete the task "ask where food is from".
+**By the end:** you can ask where food is from and return something.
 
 **Grammar focus (target):** There is / there are; Please + verb — e.g. There is a local shop near me. Please buy the cheap one.
 

@@ -187,7 +187,7 @@ mistakes: []
 
 Time words are the easiest words to use at A0: today, tomorrow, nine o'clock. This session turns them into appointments and plans.
 
-**By the end:** you can talk about time and appointments and complete the task "make an appointment".
+**By the end:** you can make an appointment and say a time.
 
 **Grammar focus (target):** Will for plans and offers — e.g. I will sleep early tonight. I will call you in the morning.
 

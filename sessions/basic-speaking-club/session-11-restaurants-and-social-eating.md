@@ -187,7 +187,7 @@ mistakes: []
 
 Ordering food is the most useful A0 conversation there is. Round 4 runs it twice, so both people get to be the waiter.
 
-**By the end:** you can talk about restaurants and complete the task "order a meal".
+**By the end:** you can order a meal and ask for the bill.
 
 **Grammar focus (target):** There is / there are; Please + verb — e.g. There is a menu on the table. Please order the soup.
 

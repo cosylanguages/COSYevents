@@ -187,7 +187,7 @@ mistakes: []
 
 Health talk at A0 is a shopping list of small habits. Ten words, three choices, and a pharmacy conversation everyone will need eventually.
 
-**By the end:** you can talk about health and complete the task "at the pharmacy".
+**By the end:** you can buy medicine at the pharmacy and ask how to take it.
 
 **Grammar focus (target):** Will for plans and offers — e.g. I will rest tomorrow. I will call the doctor.
 

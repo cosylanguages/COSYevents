@@ -187,7 +187,7 @@ mistakes: []
 
 Sport gives beginners verbs they can mime: run, swim, play, win. Round 4 is a conversation at a gym desk.
 
-**By the end:** you can talk about sport and health and complete the task "join a gym".
+**By the end:** you can join a gym and ask about the price.
 
 **Grammar focus (target):** Past simple: was / were — e.g. Yesterday I was tired. The football match was long.
 

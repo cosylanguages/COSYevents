@@ -187,7 +187,7 @@ mistakes: []
 
 Transport is the language of getting to work on time. Round 4 is a ticket office, and the clock is the complication.
 
-**By the end:** you can talk about transport and complete the task "buy a ticket".
+**By the end:** you can buy a ticket and ask about the time.
 
 **Grammar focus (target):** Would like + noun; polite requests — e.g. I would like a ticket, please. Would you like to take the bus?
 

@@ -187,7 +187,7 @@ mistakes: []
 
 Feelings are A0 grammar with a big payoff: "I am tired" is a full conversation opener. Keep the session light and practical.
 
-**By the end:** you can talk about feelings and complete the task "ask a friend how they are".
+**By the end:** you can ask a friend how they are and say how you feel.
 
 **Grammar focus (target):** Can for ability and requests — e.g. I can talk about my feelings. Can you help me?
 

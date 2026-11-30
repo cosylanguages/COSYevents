@@ -187,7 +187,7 @@ mistakes: []
 
 Travel gives beginners a reason to ask questions. Round 4 is a hotel desk, where every sentence is short and useful.
 
-**By the end:** you can talk about travel and complete the task "check in at a hotel".
+**By the end:** you can check in at a hotel and ask about breakfast.
 
 **Grammar focus (target):** Present simple: be, like, want, need — e.g. I need a ticket. I want to check in at the hotel.
 

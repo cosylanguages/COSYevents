@@ -187,7 +187,7 @@ mistakes: []
 
 Left, right, straight, near, far: five words that turn a lost beginner into a person who can ask. Round 4 is a small map and a stranger.
 
-**By the end:** you can talk about finding places and complete the task "find the pharmacy".
+**By the end:** you can ask for directions and find a place.
 
 **Grammar focus (target):** Will for plans and offers — e.g. I will ask for directions tomorrow. I will call you.
 

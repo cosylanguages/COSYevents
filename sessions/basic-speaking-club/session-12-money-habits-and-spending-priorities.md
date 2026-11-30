@@ -187,7 +187,7 @@ mistakes: []
 
 Prices are numbers you already know. This session puts them to work at a shop counter, with no grammar beyond "how much".
 
-**By the end:** you can talk about money and shops and complete the task "pay in a shop".
+**By the end:** you can pay in a shop and ask about the price.
 
 **Grammar focus (target):** Would like + noun; polite requests — e.g. I would like a new card, please. Would you like to pay in cash?
 

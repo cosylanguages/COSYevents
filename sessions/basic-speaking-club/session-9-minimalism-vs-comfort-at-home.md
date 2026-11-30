@@ -187,7 +187,7 @@ mistakes: []
 
 "Minimalism" is a big word for a simple action: keep it or give it away. That action is Round 4.
 
-**By the end:** you can talk about things at home and complete the task "give things away".
+**By the end:** you can give things away and say why.
 
 **Grammar focus (target):** Will for plans and offers — e.g. I will keep this chair. I will throw away the old box.
 

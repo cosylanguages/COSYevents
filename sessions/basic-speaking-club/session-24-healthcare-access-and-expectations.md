@@ -187,7 +187,7 @@ mistakes: []
 
 The first real conversation many newcomers need is booking a doctor's appointment. Round 4 is exactly that phone call.
 
-**By the end:** you can talk about the doctor and complete the task "book an appointment".
+**By the end:** you can book an appointment and say when you are free.
 
 **Grammar focus (target):** Would like + noun; polite requests — e.g. I would like a doctor's appointment, please. Would you like to wait?
 

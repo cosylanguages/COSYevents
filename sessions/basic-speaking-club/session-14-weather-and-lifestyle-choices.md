@@ -187,7 +187,7 @@ mistakes: []
 
 Weather is the one topic every stranger shares. Ten words, three choices, and a short conversation about plans that depend on the sky.
 
-**By the end:** you can talk about weather and complete the task "make a plan about the weather".
+**By the end:** you can talk about the weather and choose a plan.
 
 **Grammar focus (target):** Can for ability and requests — e.g. I can walk in the rain. Can you bring an umbrella?
 

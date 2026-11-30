@@ -187,7 +187,7 @@ mistakes: []
 
 Being late is a cultural topic you can handle with three words: sorry, bus, wait. Round 4 rehearses the apology until it feels normal.
 
-**By the end:** you can talk about being on time and complete the task "you are late for a meeting".
+**By the end:** you can say sorry for being late and explain why.
 
 **Grammar focus (target):** Past simple: was / were — e.g. Yesterday I was early. The bus was late.
 

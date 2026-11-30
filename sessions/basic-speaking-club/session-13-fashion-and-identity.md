@@ -187,7 +187,7 @@ mistakes: []
 
 Clothes are vocabulary you wear. Round 4 is a changing room, which gives every student a reason to say "too big" and "too small".
 
-**By the end:** you can talk about clothes and complete the task "buy a jacket".
+**By the end:** you can buy a jacket and ask for your size.
 
 **Grammar focus (target):** Present simple: be, like, want, need — e.g. I need a shirt. I want to buy a jacket.
 

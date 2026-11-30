@@ -187,7 +187,7 @@ mistakes: []
 
 Everyone has one thing they do for free. This session finds it, names it, and puts it in a sentence.
 
-**By the end:** you can talk about hobbies and complete the task "ask about a class".
+**By the end:** you can ask about a class and say what you like.
 
 **Grammar focus (target):** Will for plans and offers — e.g. I will dance tonight. I will call you after.
 

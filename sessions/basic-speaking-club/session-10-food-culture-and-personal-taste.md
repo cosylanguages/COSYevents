@@ -187,7 +187,7 @@ mistakes: []
 
 Food is the safest topic in any language: everyone has an opinion and a photo. This session uses both.
 
-**By the end:** you can talk about food and complete the task "talk about food from your country".
+**By the end:** you can talk about food from your country and ask about other food.
 
 **Grammar focus (target):** Past simple: was / were — e.g. Yesterday I was hungry. The rice was good.
 

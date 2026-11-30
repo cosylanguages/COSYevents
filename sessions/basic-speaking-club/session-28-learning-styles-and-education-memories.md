@@ -187,7 +187,7 @@ mistakes: []
 
 The club itself is the topic: how do you learn, and what helps? Round 4 is a short conversation about an English course.
 
-**By the end:** you can talk about learning english and complete the task "ask about an English course".
+**By the end:** you can ask about an English course and talk about how you learn.
 
 **Grammar focus (target):** Past simple: was / were — e.g. Yesterday I was tired. The class was difficult.
 

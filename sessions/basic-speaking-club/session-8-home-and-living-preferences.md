@@ -187,7 +187,7 @@ mistakes: []
 
 Rooms and furniture give A0 speakers something to point at and name. Round 4 turns that into a phone call about a flat.
 
-**By the end:** you can talk about homes and complete the task "call about a flat".
+**By the end:** you can call about a flat and ask three questions.
 
 **Grammar focus (target):** Can for ability and requests — e.g. I can help with the cleaning. Can you open the window?
 

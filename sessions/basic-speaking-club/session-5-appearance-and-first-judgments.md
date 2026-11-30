@@ -187,7 +187,7 @@ mistakes: []
 
 Describing people needs only two patterns: is and has. Ten words, three choices, and one quick look in the mirror.
 
-**By the end:** you can talk about looks and glasses and complete the task "at the optician".
+**By the end:** you can buy new glasses and ask about the price.
 
 **Grammar focus (target):** There is / there are; Please + verb — e.g. There is a mirror in the hall. Please look at your hair.
 

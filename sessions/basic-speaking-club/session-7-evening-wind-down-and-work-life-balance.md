@@ -187,7 +187,7 @@ mistakes: []
 
 After work is when adults actually have time to talk. This session keeps the language small so the conversation can be long.
 
-**By the end:** you can talk about evenings and rest and complete the task "invite a friend for dinner".
+**By the end:** you can invite a friend for dinner and say what to bring.
 
 **Grammar focus (target):** Present simple: be, like, want, need — e.g. I need a quiet evening. I want to rest after work.
 

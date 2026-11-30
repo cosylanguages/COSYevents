@@ -187,7 +187,7 @@ mistakes: []
 
 Family words are personal, so this session runs on photos and short answers. Round 4 is a friendly conversation, not a debate.
 
-**By the end:** you can talk about family and complete the task "ask about a family".
+**By the end:** you can talk about your family and ask about a friend's family.
 
 **Grammar focus (target):** Past simple: was / were — e.g. Yesterday I was busy. My mother was at home.
 

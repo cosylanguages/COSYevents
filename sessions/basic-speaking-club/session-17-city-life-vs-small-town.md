@@ -187,7 +187,7 @@ mistakes: []
 
 Comparing two places is the first real opinion a beginner can defend. Round 4 adds a small map and a stranger.
 
-**By the end:** you can talk about places to live and complete the task "ask for directions".
+**By the end:** you can ask for directions and say where you want to go.
 
 **Grammar focus (target):** There is / there are; Please + verb — e.g. There is a park in my city. Please walk with me.
 
