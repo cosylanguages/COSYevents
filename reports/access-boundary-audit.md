@@ -100,7 +100,7 @@ The following files and folders contain public navigation, schedule metadata, fo
    * Policy pages: `privacy.html`
 
 2. **Hub Redirect & Subfolder Index Pages (`events/`, `past-events/`, etc.)**
-   Directory index pages serving as client-side redirects to preserve canonical URLs across the COSY ecosystem:
+   Directory index pages serving as client-side redirects to preserve canonical URLs across the COSYlanguages ecosystem:
    * `events/index.html`
    * `events/speaking-clubs/*/index.html` (`debatable-relatable`, `i-couldnt-help-but-wonder`, `if-you-were`, `keeping-up-with-science`, `lets-celebrate`, `mind-matters`, `my-life-with-without`, `the-greatest-quotes`)
    * `events/multimedia-nights/*/index.html` (`cinema-club`, `game-evening`, `karaoke-club`, `long-reads`)

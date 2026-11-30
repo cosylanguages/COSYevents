@@ -1,8 +1,8 @@
-# COSY Speaking Clubs: Rules & Visual Guidelines
+# COSYlanguages Speaking Clubs: Rules & Visual Guidelines
 
-This document serves as the master template for all COSY Speaking Clubs. It ensures consistency across different topics and provides a clear framework for both teachers and students.
+This document serves as the master template for all COSYlanguages Speaking Clubs. It ensures consistency across different topics and provides a clear framework for both teachers and students.
 
-## 1. The "COSY Code" (Student Rules)
+## 1. The "COSYlanguages Code" (Student Rules)
 1.  **Immersion First:** Only the target language is allowed during the session. If you don't know a word, try to describe it or ask the teacher for help in the target language.
 2.  **Mistakes are Fuel:** Don't be afraid to make mistakes. The teacher will silently note them down and we will review them together at the end.
 3.  **Active Listening:** Respect other participants. Listen as much as you speak.
@@ -44,7 +44,7 @@ To ensure compatibility with the dictionary system, all vocabulary must follow t
 `Word – definition. Example: Full sentence using the word.`
 
 ## 5. Game Bridges
-Sessions should ideally transition into a COSY game to practice the language spontaneously:
+Sessions should ideally transition into a COSYlanguages game to practice the language spontaneously:
 - **Philosophy/Quotes** → *Critic's Corner*
 - **Opinions/Debates** → *Opinion Arena*
 - **General Topics** → *Fluency Flow*

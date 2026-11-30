@@ -1,6 +1,6 @@
 # Supabase Ecosystem Project Setup Checklist
 
-This guide provides step-by-step setup instructions for configuring the single Supabase project shared across the COSY ecosystem (COSYlanguages, COSYevents, COSYplatform, COSYmanuals, etc.).
+This guide provides step-by-step setup instructions for configuring the single Supabase project shared across the COSYlanguages ecosystem (COSYlanguages, COSYevents, COSYplatform, COSYmanuals, etc.).
 
 ---
 
@@ -138,4 +138,4 @@ Before switching `"enabled": true` in `shared/config/supabase.json`, complete th
 
 COSYevents session bodies, vocabulary, prompts, facilitator notes, and recording metadata are not published to or served from Supabase. The retired `verify:anon` check for COSYevents session tables has been removed. Validate shared authentication and profile policies using the test procedures maintained by the application that owns those features.
 
-Do not drop shared or legacy tables as part of this repository migration; other COSY ecosystem applications may depend on them.
+Do not drop shared or legacy tables as part of this repository migration; other COSYlanguages ecosystem applications may depend on them.

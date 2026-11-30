@@ -241,7 +241,7 @@ assert.strictEqual(sanitizeHtml(undefined), '');
 console.log('  PASS: sanitizeHtml handles special characters and falsy inputs.\n');
 
 // Test 5b: Ecosystem directory embedded in the container (mirrors the hub strip)
-console.log('Test 5b: Verifying the embedded "Daily across the COSY ecosystem" line...');
+console.log('Test 5b: Verifying the embedded "Daily across the COSYlanguages ecosystem" line...');
 const realData = data; // the on-disk spotlights payload
 const withDir = renderContainer(realData, 'en', '', { directory: true });
 assert(withDir.includes('data-daily-directory'), 'directory slot missing when opted in');

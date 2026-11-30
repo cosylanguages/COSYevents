@@ -1,6 +1,6 @@
-# Supabase Configuration for COSY Ecosystem
+# Supabase Configuration for the COSYlanguages Ecosystem
 
-`shared/config/supabase.json` configures the shared authentication and Supabase database client across COSY sites.
+`shared/config/supabase.json` configures the shared authentication and Supabase database client across the sites in the COSYlanguages ecosystem.
 
 ## Configuration Schema
 
@@ -18,7 +18,7 @@
 - `enabled` (`boolean`): Master switch for authentication features. Defaults to `false`. When `false`, all authentication logic, network calls, and login UI are completely inert and inactive.
 - `url` (`string`): Public Supabase project URL (e.g., `https://xyz.supabase.co`).
 - `anonKey` (`string`): Public Supabase anonymous API key (`anon`).
-- `storageKey` (`string`): LocalStorage session key shared across all COSY ecosystem domains (`cosy-auth`).
+- `storageKey` (`string`): LocalStorage session key shared across all COSYlanguages ecosystem domains (`cosy-auth`).
 
 ## Security Notes
 

@@ -31,7 +31,7 @@
       language: 'English',
       level: 'A2',
       date: today,
-      host: 'COSY Facilitator',
+      host: 'COSYlanguages Facilitator',
       summary: 'Practice engaging conversation, breakout room tasks, and vocabulary in this speaking club session.',
       activities: [
         {
@@ -74,7 +74,7 @@
       language: 'English',
       level: 'B1',
       date: today,
-      host: 'COSY Facilitator',
+      host: 'COSYlanguages Facilitator',
       summary: 'A structured 5-page interactive speaking session: Warm-up check-in, Round 1 core prompts, Interlude flash debate, Round 2 future speculation, and Wrap-up takeaways.',
       activities: [
         {
@@ -93,7 +93,7 @@
           type: 'interlude',
           title: 'Page 3: Interlude — Flash Debate & Vote',
           instructions: 'Vote A or B! Choose your stance in 30 seconds and defend it to the group.',
-          content: '<div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 0.85rem;">\n  <span style="font-weight:bold; font-size: 0.88rem;">Flash Vote: Quick Stance</span>\n  <span class="studio-classroom-timer-pill">⏱ 00:30 Flash Timer</span>\n</div>\n\n<ol>\n  <li><strong>Option A:</strong> Strictly ban phones during family meals and dinners.</li>\n  <li><strong>Option B:</strong> Allow flexible use as long as people are engaged.</li>\n</ol>\n\n<div class="card-links-box">\n  <a class="card-link-item" href="https://cosylanguages.github.io/COSYlanguages/" target="_blank" rel="noopener noreferrer">\n    <div class="card-link-meta">\n      <span class="card-link-title">🔗 COSY Debate Guideline & Voting Etiquette</span>\n      <span class="card-link-desc">Tips on respectful disagreement and persuasive phrasing</span>\n    </div>\n    <span style="font-size: 0.8rem; color: var(--st-accent);">↗</span>\n  </a>\n</div>'
+          content: '<div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 0.85rem;">\n  <span style="font-weight:bold; font-size: 0.88rem;">Flash Vote: Quick Stance</span>\n  <span class="studio-classroom-timer-pill">⏱ 00:30 Flash Timer</span>\n</div>\n\n<ol>\n  <li><strong>Option A:</strong> Strictly ban phones during family meals and dinners.</li>\n  <li><strong>Option B:</strong> Allow flexible use as long as people are engaged.</li>\n</ol>\n\n<div class="card-links-box">\n  <a class="card-link-item" href="https://cosylanguages.github.io/COSYlanguages/" target="_blank" rel="noopener noreferrer">\n    <div class="card-link-meta">\n      <span class="card-link-title">🔗 COSYlanguages Debate Guideline & Voting Etiquette</span>\n      <span class="card-link-desc">Tips on respectful disagreement and persuasive phrasing</span>\n    </div>\n    <span style="font-size: 0.8rem; color: var(--st-accent);">↗</span>\n  </a>\n</div>'
         },
         {
           type: 'round_2',
@@ -147,7 +147,7 @@
       language: 'English',
       level: 'B2',
       date: today,
-      host: 'COSY Facilitator',
+      host: 'COSYlanguages Facilitator',
       summary: 'Explore cutting-edge neuroscience on how adult brains rewire neural pathways through deliberate practice and focused attention.',
       activities: [
         {
@@ -208,7 +208,7 @@
       language: 'English',
       level: 'C1',
       date: today,
-      host: 'COSY Facilitator',
+      host: 'COSYlanguages Facilitator',
       summary: 'A philosophical reflection session on Carl Jung\'s persona, social expectations, and staying authentic in an era of personal branding. Golden rule: No translations, try to explain!',
       activities: [
         {
@@ -269,7 +269,7 @@
       language: 'English',
       level: 'B2',
       date: today,
-      host: 'COSY Facilitator',
+      host: 'COSYlanguages Facilitator',
       summary: 'Analyze cinematic techniques of subjective storytelling, plot twists, and character psychology in psychological thrillers.',
       activities: [
         {
@@ -328,7 +328,7 @@
       language: 'English',
       level: 'B2',
       date: today,
-      host: 'COSY Facilitator',
+      host: 'COSYlanguages Facilitator',
       summary: 'A fast-paced structured parliamentary debate duel on adopting a mandatory 4-day workweek without pay reductions.',
       activities: [
         {
@@ -386,7 +386,7 @@
       language: 'English',
       level: 'A2',
       date: '2025-05-10',
-      host: 'COSY Facilitator',
+      host: 'COSYlanguages Facilitator',
       summary: 'Practice talking about your morning and evening routines using simple present tense and frequency adverbs.',
       activities: [
         {
@@ -434,7 +434,7 @@
       language: 'English',
       level: 'A2',
       date: '2025-05-17',
-      host: 'COSY Facilitator',
+      host: 'COSYlanguages Facilitator',
       summary: 'Practice ordering meals, asking about ingredients, and handling restaurant situations.',
       activities: [
         {
@@ -1933,7 +1933,7 @@
             language: sess.language || 'English',
             level: sess.level || 'B1',
             date: new Date().toISOString().split('T')[0],
-            host: 'COSY Facilitator',
+            host: 'COSYlanguages Facilitator',
             summary: sess.short_summary || 'Speaking session.',
             activities: [
               {

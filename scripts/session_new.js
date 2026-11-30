@@ -137,7 +137,7 @@ function buildSession(payload, eventSlug, fallbackLang) {
     language: String(publicData.language || fallbackLang),
     level,
     date: /^\d{4}-\d{2}-\d{2}$/.test(String(publicData.date || '')) ? String(publicData.date) : new Date().toISOString().slice(0, 10),
-    host: String(publicData.host || payload.host || 'COSY Facilitator'),
+    host: String(publicData.host || payload.host || 'COSYlanguages Facilitator'),
     summary: String(publicData.summary || publicData.description || payload.summary || ''),
     activities: mapActivities(content),
     vocabulary,

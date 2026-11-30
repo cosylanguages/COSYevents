@@ -20,12 +20,12 @@ This matches CEFR A1 expectations: learners should be able to interact simply, a
 
 ### COSYlanguages Beginner Teacher Identity
 
-A COSY teacher is NOT:
+A COSYlanguages teacher is NOT:
 - ❌ A grammar lecturer
 - ❌ A vocabulary translator
 - ❌ A mistake hunter
 
-A COSY teacher IS:
+A COSYlanguages teacher IS:
 - ✅ A conversation architect
 - ✅ A confidence builder
 - ✅ A language coach
@@ -133,7 +133,7 @@ Two rules keep the ladder honest:
 ## Part 2. Complete Teacher Scripts & Classroom Language
 
 ### Starting the Session
-- "Hello everyone! Welcome to COSY Speaking Club. How are you today?"
+- "Hello everyone! Welcome to COSYlanguages Speaking Club. How are you today?"
 - "What is your name?" → "My name is..." → "Nice to meet you!"
 
 ### Vocabulary Formula: Show → Check → Connect → Personalise

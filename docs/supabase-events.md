@@ -12,7 +12,7 @@ COSYlanguages ecosystem pages may continue using the shared Supabase project for
 
 Existing Supabase projects may still contain tables or policies from the retired COSYevents session-access design, including `events_public`, `sessions_public`, `session_content`, `event_access`, and `event_hosts`. Their presence does not make them a source of truth. COSYevents code must not publish to or read session bodies from these tables.
 
-Do not drop or alter shared database tables as part of this repository change: other COSY ecosystem applications may still depend on shared objects. Database cleanup should be separately reviewed with the owners of all connected applications.
+Do not drop or alter shared database tables as part of this repository change: other COSYlanguages ecosystem applications may still depend on shared objects. Database cleanup should be separately reviewed with the owners of all connected applications.
 
 ## Publishing
 

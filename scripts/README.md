@@ -34,7 +34,8 @@ Scripts marked with an npm name are exposed in `package.json`; the rest are run 
 | `check-names.js` | — | Fails if a forbidden personal name appears in content |
 | `check-gated-pages.js` | `check:gated` | Checks gated pages are marked correctly |
 | `check_orphan_classes.js` | `check-orphans` | Finds CSS classes used in HTML but defined nowhere |
-| `check_isolation.js` | `check-isolation`, `audit-isolation` | Fails when a page loads an asset from another COSY repo or from a folder outside its own and `shared/`. `--update` rewrites `reports/isolation-baseline.json` and `reports/isolation-report.md` |
+| `check_brand_name.js` | `check-brand-name` | Fails when a page, data file or doc says plain "COSY" instead of "COSYlanguages". |
+| `check_isolation.js` | `check-isolation`, `audit-isolation` | Fails when a page loads an asset from another repository in the COSYlanguages ecosystem or from a folder outside its own and `shared/`. `--update` rewrites `reports/isolation-baseline.json` and `reports/isolation-report.md` |
 | `check_ecosystem_links.js` | — | Verifies outbound COSYlanguages links against `allowed-cosylanguages-paths.txt` |
 | `check_hub_links.js` | — | Checks hub pages link to the sessions they should |
 | `check_hero_contrast.js` | — | WCAG 2.1 AA contrast check on session hero titles, light and dark |

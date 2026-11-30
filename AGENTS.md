@@ -95,6 +95,22 @@ it in `scripts/` before assuming the move is complete:
 
 ## Brand
 
+### Brand name
+
+The product is **COSYlanguages**. Nothing is called plain "COSY": the bare word
+is only the shared prefix of the sibling products (COSYevents, COSYgames,
+COSYpractice, COSYplatform, COSYdata, COSYtools, COSYmanuals, COSYstudio) and it
+survives in code identifiers — `window.COSY`, `cosy-*` class names, the
+`cosy.theme` storage key. The family is referred to as the **COSYlanguages
+ecosystem**, never "the COSY ecosystem".
+
+`npm run check-brand-name` (part of `npm test`) fails on a bare "COSY" in
+user-visible copy: page text, `alt`/`title`/`aria-label`/`placeholder`/`content`
+attributes, JSON data and Markdown prose. Comments are ignored, and
+`shared/js/cms-editor.js` is skipped because it must stay byte-identical to
+COSYstudio's copy. Legacy naming is worth grepping for when a page looks off:
+`COSY Facilitator`, `COSY Passport`, `COSY Editorial Team` all shipped once.
+
 Titles take two shapes. A session deck is `Session 7: Switching Off After Work —
 Basic Speaking Club (A0–A1)`, because the club and level are what a search
 result needs. Every other indexable page ends with ` : COSYlanguages`, the
@@ -199,7 +215,7 @@ fonts.googleapis.com. That was an external runtime dependency: it leaked
 visitor IPs, broke rendering when the CDN was blocked, and meant the site
 depended on a service it does not control.
 
-Those pages now use the self-hosted COSY families: Playfair Display maps to
+Those pages now use the self-hosted families: Playfair Display maps to
 Fraunces, and DM Sans and Nunito map to Commissioner. `npm run
 check-external-assets` fails if a font CDN link, `@import`, or external
 `<script src>` returns.

@@ -2,7 +2,7 @@
  * COSYevents club background music.
  *
  * Plays a low-volume, shuffled playlist (shared/audio/music/background1-9.mp3) while a visitor is
- * inside a speaking club. Migrated from the legacy COSYlanguagesss ui.js (setupWonderMusic).
+ * inside a speaking club. Migrated from the legacy COSYlanguages ui.js (setupWonderMusic).
  *
  * - Starts automatically on club pages. If the browser blocks autoplay, it starts on the first
  *   click, key press or touch.

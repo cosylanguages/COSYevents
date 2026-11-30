@@ -73,7 +73,7 @@
           "default_topic": "general_knowledge"
         },
         {
-          "name": "COSY Crossword",
+          "name": "Crossword",
           "folder": "cosy_crossword",
           "icon": "🧩",
           "description": "Collaborative crossword puzzle solving with clues in the target language.",

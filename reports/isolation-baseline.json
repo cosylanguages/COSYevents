@@ -1,7 +1,7 @@
 {
   "version": 1,
   "summary": {
-    "pages": 716,
+    "pages": 876,
     "crossRepoPages": 0,
     "crossRepoRefs": 0,
     "jsCrossRepoFiles": 2,
@@ -19,5 +19,5 @@
     ]
   },
   "edges": [],
-  "generatedAt": "2026-11-27T12:23:55.636Z"
+  "generatedAt": "2026-11-30T21:37:13.589Z"
 }
