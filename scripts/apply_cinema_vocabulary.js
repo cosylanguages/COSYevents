@@ -83,6 +83,7 @@ function main() {
   let stale = 0;
 
   for (const id of ids) {
+    if (films[id].language && films[id].language !== 'en') continue;
     const file = path.join(SESSION_DIR, `${id}.html`);
     if (!fs.existsSync(file)) {
       console.error(`Missing session page: ${file}`);
@@ -103,7 +104,7 @@ function main() {
     let updated = 0;
     for (const session of events.sessions) {
       const film = films[session.id];
-      if (!film) continue;
+      if (!film || (film.language && film.language !== 'en')) continue;
       session.vocabulary_primer = film.units.map(unit => {
         const item = {
           term: unit.term,

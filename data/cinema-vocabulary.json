@@ -537,7 +537,8 @@
         "antonym_definition": "the ability to choose your own actions.",
         "scene": ""
       }
-    ]
+    ],
+    "language": "ru"
   },
   "radin": {
     "title": "Radin",
@@ -643,7 +644,8 @@
         "antonym": "credit",
         "antonym_definition": "money borrowed and paid back later."
       }
-    ]
+    ],
+    "language": "fr"
   },
   "101-and-102-dalmatians": {
     "title": "101 & 102 Dalmatians",
@@ -3461,7 +3463,8 @@
         "antonym": "losing",
         "antonym_definition": "to no longer have something."
       }
-    ]
+    ],
+    "language": "fr"
   },
   "karlik-nos-dwarf-nose": {
     "title": "Karlik Nos (Dwarf Nose)",
@@ -3563,7 +3566,8 @@
         "antonym": "true story",
         "antonym_definition": "a story about real events."
       }
-    ]
+    ],
+    "language": "ru"
   },
   "how-to-be-single": {
     "title": "How to Be Single",
@@ -4450,7 +4454,8 @@
         "antonym": "death",
         "antonym_definition": "the end of life."
       }
-    ]
+    ],
+    "language": "fr"
   },
   "missing-searching": {
     "title": "Missing / Searching",
@@ -6211,7 +6216,8 @@
         "antonym": "indifference",
         "antonym_definition": "a lack of interest or feeling."
       }
-    ]
+    ],
+    "language": "fr"
   },
   "leave-the-world-behind": {
     "title": "Leave the World Behind",
@@ -6427,7 +6433,8 @@
         "antonym": "peace",
         "antonym_definition": "a state of calm and quiet."
       }
-    ]
+    ],
+    "language": "es"
   },
   "love-and-other-drugs": {
     "title": "Love & Other Drugs",
@@ -7648,7 +7655,8 @@
         "source": "script",
         "scene": ""
       }
-    ]
+    ],
+    "language": "ru"
   },
   "run": {
     "title": "Run",

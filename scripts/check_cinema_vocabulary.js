@@ -50,6 +50,7 @@ function main() {
   let withAntonym = 0;
 
   for (const [id, film] of Object.entries(films)) {
+    if (film.language && film.language !== 'en') continue;
     const file = path.join(SESSION_DIR, `${id}.html`);
     if (!fs.existsSync(file)) {
       failures.push(`${id}: missing session page`);

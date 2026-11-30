@@ -4228,144 +4228,196 @@
       "level_range": "B1–B2",
       "vocabulary_primer": [
         {
-          "term": "war",
-          "part_of_speech": "noun",
-          "definition": "armed conflict between countries or groups.",
-          "example": "My father died during the war in Daresh.",
-          "antonym": "peace",
-          "antonym_definition": "a time without war.",
-          "source": "script"
+          "term": "traumatisme",
+          "part_of_speech": "nom",
+          "definition": "blessure psychologique profonde.",
+          "example": "Le traumatisme de la guerre marque toute la famille.",
+          "antonym": "guérison",
+          "antonym_definition": "retour à l'équilibre.",
+          "source": "context"
         },
         {
-          "term": "refugee",
-          "part_of_speech": "noun",
-          "definition": "a person forced to leave their country.",
-          "example": "Son of refugees, where do you think you're going?",
-          "antonym": "citizen",
-          "antonym_definition": "a legal member of a country.",
-          "source": "script"
+          "term": "guerre",
+          "part_of_speech": "nom",
+          "definition": "conflit armé entre des groupes.",
+          "example": "La guerre a détruit leur village.",
+          "antonym": "paix",
+          "antonym_definition": "état sans conflit armé.",
+          "source": "context"
         },
         {
-          "term": "promise",
-          "part_of_speech": "noun",
-          "definition": "a statement that you will do something.",
-          "example": "No epitaph is deserved for those who do not keep their promises.",
-          "antonym": "lie",
-          "antonym_definition": "a statement that is not true.",
-          "source": "script"
+          "term": "secret",
+          "part_of_speech": "nom",
+          "definition": "information cachée.",
+          "example": "Nawal garde un secret pendant des années.",
+          "antonym": "vérité",
+          "antonym_definition": "fait conforme à la réalité.",
+          "source": "context"
         },
         {
-          "term": "twin",
-          "part_of_speech": "noun",
-          "definition": "one of two children born at the same time.",
-          "example": "All my assets are to be shared between the twins, Jeanne and Simon Marwan.",
-          "source": "script"
+          "term": "jumeaux",
+          "part_of_speech": "nom",
+          "definition": "deux enfants nés en même temps.",
+          "example": "Les jumeaux Jeanne et Simon découvrent l'histoire de leur mère.",
+          "antonym": "",
+          "antonym_definition": "",
+          "source": "context"
         },
         {
-          "term": "identity",
-          "part_of_speech": "noun",
-          "definition": "who a person is.",
-          "example": "We know that he now lives in Canada under a new identity.",
-          "antonym": "anonymity",
-          "antonym_definition": "the state of being unnamed or unknown.",
-          "source": "script"
+          "term": "promesse",
+          "part_of_speech": "nom",
+          "definition": "engagement à faire quelque chose.",
+          "example": "Nawal fait une promesse à sa mère.",
+          "antonym": "trahison",
+          "antonym_definition": "fait de ne pas respecter un engagement.",
+          "source": "context"
         },
         {
-          "term": "mother",
-          "part_of_speech": "noun",
-          "definition": "a female parent.",
-          "example": "I must tell you here that it was your mother's decision.",
-          "antonym": "father",
-          "antonym_definition": "a male parent.",
-          "source": "script"
+          "term": "exil",
+          "part_of_speech": "nom",
+          "definition": "fait de quitter son pays.",
+          "example": "L'exil sépare la famille.",
+          "antonym": "retour",
+          "antonym_definition": "fait de revenir.",
+          "source": "context"
         },
         {
-          "term": "brother",
-          "part_of_speech": "noun",
-          "definition": "a male sibling.",
-          "example": "This envelope is for your brother.",
-          "antonym": "sister",
-          "antonym_definition": "a female sibling.",
-          "source": "script"
+          "term": "identité",
+          "part_of_speech": "nom",
+          "definition": "ce qui définit une personne.",
+          "example": "Les jumeaux cherchent leur identité.",
+          "antonym": "anonymat",
+          "antonym_definition": "état sans identité connue.",
+          "source": "context"
         },
         {
-          "term": "prison",
-          "part_of_speech": "noun",
-          "definition": "a place where criminals are kept.",
-          "example": "It is a prison in the south.",
-          "antonym": "freedom",
-          "antonym_definition": "the state of being free.",
-          "source": "script"
+          "term": "vengeance",
+          "part_of_speech": "nom",
+          "definition": "désir de faire du mal à celui qui a fait du mal.",
+          "example": "La vengeance consume un personnage.",
+          "antonym": "pardon",
+          "antonym_definition": "fait de pardonner.",
+          "source": "context"
         },
         {
-          "term": "father",
-          "part_of_speech": "noun",
-          "definition": "a male parent.",
-          "example": "This envelope is for your father.",
-          "antonym": "mother",
-          "antonym_definition": "a female parent.",
-          "source": "script"
+          "term": "vérité",
+          "part_of_speech": "nom",
+          "definition": "ce qui est réel.",
+          "example": "La vérité éclate à la fin.",
+          "antonym": "mensonge",
+          "antonym_definition": "affirmation fausse.",
+          "source": "context"
         },
         {
-          "term": "birth",
-          "part_of_speech": "noun",
-          "definition": "the time when something begins (especially life).",
-          "example": "You helped our mother give birth in prison?",
-          "antonym": "death",
-          "antonym_definition": "the end of life.",
-          "source": "script"
+          "term": "famille",
+          "part_of_speech": "nom",
+          "definition": "groupe de personnes liées.",
+          "example": "La famille Marwan porte un lourd passé.",
+          "antonym": "",
+          "antonym_definition": "",
+          "source": "context"
         }
       ],
       "prompts": [
         {
-          "level": "B2",
-          "category": "Scene & Theme Analysis",
-          "text": "When we first enter the world of the Middle East and modern Quebec, how does the opening scene establish tension through trauma? Integrate past Perfect (Le Plus-que-parfait). ★ If you were placed in the Middle East and modern Quebec, how would you personally handle the challenges of trauma?"
+          "level": "B1–B2",
+          "category": "Analyse de scène et de thème",
+          "text": "Comment l'ouverture de « Incendies » montre-t-elle l'idée de le traumatisme familial ? Entraînez-vous avec le plus-que-parfait. ★ Si vous étiez dans « Incendies », comment géreriez-vous les défis liés à le traumatisme familial ?"
         },
         {
-          "level": "B2",
-          "category": "Scene & Theme Analysis",
-          "text": "How does the director introduce the theme of political war history early in 'Incendies' to set the atmospheric tone? Focus on past Perfect (Le Plus-que-parfait). ★ Have you ever faced a dilemma where you had to prioritize political war history over your relationship with someone like their mother Nawal, notary Jean Lebel, and war figures?"
+          "level": "B1–B2",
+          "category": "Analyse de scène et de thème",
+          "text": "Comment le réalisateur introduit-il l'histoire politique et la guerre au début du film ? Concentrez-vous sur le plus-que-parfait. ★ Avez-vous déjà été confronté à un problème lié au thème suivant : l'histoire politique et la guerre ?"
         },
         {
-          "level": "B2",
-          "category": "Scene & Theme Analysis",
-          "text": "As the narrative progresses, how do the rising anxieties of twins Jeanne and Simon Marwan regarding unbreakable bonds complicate their relationship with their mother Nawal, notary Jean Lebel, and war figures? Frame using past Perfect (Le Plus-que-parfait). ★ Does the cinematic portrayal of unbreakable bonds in 'Incendies' match your own experiences in the real world?"
+          "level": "B1–B2",
+          "category": "Analyse de scène et de thème",
+          "text": "Au fil de l'histoire, les liens indestructibles crée-t-il des problèmes pour les jumeaux Jeanne et Simon Marwan ? Formulez votre réponse avec le plus-que-parfait. ★ La façon dont le film montre les liens indestructibles vous semble-t-elle réaliste ?"
         },
         {
-          "level": "B2",
-          "category": "Scene & Theme Analysis",
-          "text": "How do the quiet scenes in the Middle East and modern Quebec reveal a hidden friction of secret de famille between twins Jeanne and Simon Marwan and their mother Nawal, notary Jean Lebel, and war figures? Use past Perfect (Le Plus-que-parfait). ★ What is your personal strategy for keeping secret de famille in balance when facing stressful situations?"
+          "level": "B1–B2",
+          "category": "Analyse de scène et de thème",
+          "text": "Comment les scènes de « Incendies » montrent-elles le secret entre les personnages principaux ? Utilisez le plus-que-parfait. ★ Comment gardez-vous personnellement le secret en équilibre dans votre vie ?"
         },
         {
-          "level": "B2",
-          "category": "Scene & Theme Analysis",
-          "text": "What psychological defense mechanisms does twins Jeanne and Simon Marwan use when coping with the harsh reality of promesse de mère? Discuss using past Perfect (Le Plus-que-parfait). ★ If you had the opportunity to change one choice made by twins Jeanne and Simon Marwan regarding promesse de mère, what would it be?"
+          "level": "B1–B2",
+          "category": "Analyse de scène et de thème",
+          "text": "Comment les jumeaux Jeanne et Simon Marwan réagit-il au défi de la vérité ? Discutez en utilisant le plus-que-parfait. ★ Si vous pouviez changer une décision de les jumeaux Jeanne et Simon Marwan concernant la vérité, laquelle serait-ce ?"
         },
         {
-          "level": "B2",
-          "category": "Scene & Theme Analysis",
-          "text": "Which subtle narrative clues and secrets about 'héritage' are hidden from us in the Middle East and modern Quebec? How would you express your deduction using past Perfect (Le Plus-que-parfait) (e.g., examining light, framing, or pacing choices)? ★ Have you ever used a slang term or colloquial expression like 'héritage' in your own life? Tell us about it."
+          "level": "B1–B2",
+          "category": "Analyse de scène et de thème",
+          "text": "Quels indices et secrets sur « incendies » pouvez-vous trouver dans le film ? Utilisez le plus-que-parfait. ★ Avez-vous déjà utilisé un mot ou une expression comme « incendies » dans votre vie ?"
         },
         {
-          "level": "B2",
-          "category": "Scene & Theme Analysis",
-          "text": "How does the screenplay use the expression 'secret' during a crucial turning point to accelerate the suspense? Respond with past Perfect (Le Plus-que-parfait). ★ Do you think learning informal slang like 'secret' is essential for fluency, or do you prefer formal language?"
+          "level": "B1–B2",
+          "category": "Analyse de scène et de thème",
+          "text": "Comment le scénario utilise-t-il l'expression « guerre » pour rendre la scène plus intéressante ? Répondez avec le plus-que-parfait. ★ Pensez-vous que l'apprentissage de mots familiers comme « guerre » aide à parler couramment ?"
         },
         {
-          "level": "B2",
-          "category": "Scene & Theme Analysis",
-          "text": "How does the characters' usage of 'promesse' reveal their true motives and lies during unraveling deep family trauma, historical war secrets, and a mother's promise? Formulate with past Perfect (Le Plus-que-parfait). ★ Is there an equivalent idiom in your native language for the expression 'promesse'? How does it compare?"
+          "level": "B1–B2",
+          "category": "Analyse de scène et de thème",
+          "text": "Comment l'usage de « secret » révèle-t-il les vrais sentiments des personnages pendant que les personnages tentent de reconstruire l'histoire familiale et affronter les traumatismes de la guerre ? Formulez avec le plus-que-parfait. ★ Existe-t-il un mot équivalent dans votre langue pour « secret » ?"
         },
         {
-          "level": "B2",
-          "category": "Scene & Theme Analysis",
-          "text": "How does the final revelation of 'calculs' change the audience's entire understanding of the characters' actions? Analyze utilizing past Perfect (Le Plus-que-parfait). ★ When you want to express a complex feeling, do you rely on direct words or colloquial markers like 'calculs'?"
+          "level": "B1–B2",
+          "category": "Analyse de scène et de thème",
+          "text": "Comment la découverte de la vérité sur « exil » change-t-elle votre regard sur les personnages ? Analysez avec le plus-que-parfait. ★ Quand vous voulez exprimer un sentiment, utilisez-vous l'argot ou des mots directs comme « exil » ?"
         },
         {
-          "level": "B2",
-          "category": "Scene & Theme Analysis",
-          "text": "If twins Jeanne and Simon Marwan had accepted the truth about 'testament' earlier in 'Incendies', how would the ending have changed? Speculate using past Perfect (Le Plus-que-parfait). ★ What is your favorite piece of informal dialogue from 'Incendies', and why does it stick with you?"
+          "level": "B1–B2",
+          "category": "Analyse de scène et de thème",
+          "text": "S'ils avaient connu la vérité sur « vérité » plus tôt, comment l'histoire aurait-elle changé ? Spéculez avec le plus-que-parfait. ★ Quelle est votre réplique préférée du film « Incendies » ?"
+        },
+        {
+          "level": "B1–B2",
+          "category": "Interprétation artistique",
+          "text": "« L'histoire de le traumatisme familial de les jumeaux Jeanne et Simon Marwan dans « Incendies » est très triste, et il faudrait faire plus attention. » Êtes-vous d'accord ? Utilisez le plus-que-parfait. ★ Si vous étiez réalisateur, comment montreriez-vous le concept de le traumatisme familial ?"
+        },
+        {
+          "level": "B1–B2",
+          "category": "Interprétation artistique",
+          "text": "« Le film « Incendies » rend le monde trop beau, mais il a un prix élevé. » Discutez avec le plus-que-parfait. ★ Pensez-vous que les images d'un film sont plus puissantes que le dialogue ?"
+        },
+        {
+          "level": "B1–B2",
+          "category": "Interprétation artistique",
+          "text": "« les jumeaux Jeanne et Simon Marwan n'est pas une bonne personne car son seul intérêt est les liens indestructibles. » Donnez votre opinion avec le plus-que-parfait. ★ Avez-vous déjà pensé qu'une fin alternative serait meilleure ?"
+        },
+        {
+          "level": "B1–B2",
+          "category": "Interprétation artistique",
+          "text": "« Le film « Incendies » est trop simple et ne montre pas de sentiments profonds sur le secret. » Parlez-en avec le plus-que-parfait. ★ Si vous pouviez choisir une chanson de votre vie pour illustrer le secret, laquelle serait-ce ?"
+        },
+        {
+          "level": "B1–B2",
+          "category": "Interprétation artistique",
+          "text": "« Le conflit de les jumeaux Jeanne et Simon Marwan — reconstruire l'histoire familiale et affronter les traumatismes de la guerre — ne finit jamais car les personnages ne peuvent pas s'entendre sur la vérité. » Expliquez avec le plus-que-parfait. ★ Quelle scène de « Incendies » vous a le plus fait réfléchir ?"
+        },
+        {
+          "level": "B1–B2",
+          "category": "Interprétation artistique",
+          "text": "« Le film serait meilleur si le réalisateur choisissait un autre décor pour « Incendies ». » Spéculez avec le plus-que-parfait. ★ Aimeriez-vous écrire une histoire inspirée de votre vie ?"
+        },
+        {
+          "level": "B1–B2",
+          "category": "Interprétation artistique",
+          "text": "« Les personnages secondaires, comme leur mère Nawal, leur père et les habitants du village, sont plus intéressants que le héros principal. » Évaluez avec le plus-que-parfait. ★ Quel aspect du cinéma (musique, cadrage, lumière) vous touche le plus ?"
+        },
+        {
+          "level": "B1–B2",
+          "category": "Interprétation artistique",
+          "text": "« La musique et le design sonore font de « Incendies » un grand film. » Discutez avec le plus-que-parfait. ★ Si vous pouviez changer le casting de « Incendies », quels acteurs choisiriez-vous ?"
+        },
+        {
+          "level": "B1–B2",
+          "category": "Interprétation artistique",
+          "text": "« Les symboles visuels récurrents sont importants pour comprendre le sens profond du film. » Discutez avec le plus-que-parfait. ★ Aimez-vous analyser les films ou préférez-vous simplement suivre l'histoire ?"
+        },
+        {
+          "level": "B1–B2",
+          "category": "Interprétation artistique",
+          "text": "« L'histoire de « Incendies » est une critique du comportement humain réel. » Discutez avec le plus-que-parfait. ★ Si vous ne pouviez garder qu'une scène de « Incendies », laquelle serait-ce ?"
         }
       ]
     },
@@ -4797,147 +4849,201 @@
     },
     {
       "id": "karlik-nos-dwarf-nose",
-      "title": "Karlik Nos (Dwarf Nose)",
+      "title": "Карлик Нос",
       "suggested_genre": "Cinema Immersion",
       "level_range": "B1–B2",
       "vocabulary_primer": [
         {
-          "term": "dwarf",
-          "part_of_speech": "noun",
-          "definition": "a small magical person in fairy tales.",
-          "example": "I'm a crazy dwarf.",
-          "antonym": "giant",
-          "antonym_definition": "a very large person.",
-          "source": "script"
-        },
-        {
-          "term": "curse",
-          "part_of_speech": "noun",
-          "definition": "a magical wish that something bad will happen.",
-          "example": "Cursed dwarf, wait for you.",
-          "antonym": "blessing",
-          "antonym_definition": "something good that you are grateful for.",
-          "source": "script"
-        },
-        {
-          "term": "herb",
-          "part_of_speech": "noun",
-          "definition": "a plant used for cooking or medicine.",
-          "example": "Who sells herbal medicine on the market?",
-          "source": "script"
-        },
-        {
-          "term": "magic",
-          "part_of_speech": "noun",
-          "definition": "a special power that seems impossible.",
-          "example": "The magic book is gone.",
-          "antonym": "reality",
-          "antonym_definition": "the world as it actually is.",
-          "source": "script"
-        },
-        {
-          "term": "escape",
-          "part_of_speech": "verb",
-          "definition": "to get away from a place or danger.",
-          "example": "We have to escape.",
-          "antonym": "capture",
-          "antonym_definition": "the act of catching someone or something.",
-          "source": "script"
-        },
-        {
-          "term": "goose",
-          "part_of_speech": "noun",
-          "definition": "a large water bird.",
-          "example": "Just a goose.",
-          "source": "script"
-        },
-        {
-          "term": "kindness",
-          "part_of_speech": "noun",
-          "definition": "the quality of being kind.",
-          "example": "Your kindness, everything is ready.",
-          "antonym": "cruelty",
-          "antonym_definition": "behaviour that causes pain to others.",
-          "source": "script"
-        },
-        {
-          "term": "appearance",
-          "part_of_speech": "noun",
-          "definition": "the way someone or something looks.",
-          "example": "Look at his nose.",
-          "antonym": "reality",
-          "antonym_definition": "the real world, not how things seem.",
-          "source": "script"
-        },
-        {
-          "term": "freedom",
-          "part_of_speech": "noun",
-          "definition": "the ability to act as you choose.",
-          "example": "Jacob wants freedom from the witch's power.",
-          "antonym": "captivity",
-          "antonym_definition": "the state of being kept as a prisoner.",
+          "term": "карлик",
+          "part_of_speech": "существительное",
+          "definition": "человек очень маленького роста.",
+          "example": "Якоб превращается в карлика.",
+          "antonym": "великан",
+          "antonym_definition": "человек огромного роста.",
           "source": "context"
         },
         {
-          "term": "fairy tale",
-          "part_of_speech": "noun",
-          "definition": "a traditional magical story.",
-          "example": "Karlik Nos is based on a fairy tale by Wilhelm Hauff.",
-          "antonym": "true story",
-          "antonym_definition": "a story about real events.",
+          "term": "проклятие",
+          "part_of_speech": "существительное",
+          "definition": "магическое зло, наложенное на кого-то.",
+          "example": "Проклятие ведьмы меняет его жизнь.",
+          "antonym": "благословение",
+          "antonym_definition": "доброе пожелание.",
+          "source": "context"
+        },
+        {
+          "term": "трава",
+          "part_of_speech": "существительное",
+          "definition": "растение с мягким стеблем.",
+          "example": "Он ищет волшебную траву.",
+          "antonym": "",
+          "antonym_definition": "",
+          "source": "context"
+        },
+        {
+          "term": "волшебство",
+          "part_of_speech": "существительное",
+          "definition": "магическая сила.",
+          "example": "Волшебство помогает снять чары.",
+          "antonym": "реальность",
+          "antonym_definition": "обычный мир.",
+          "source": "context"
+        },
+        {
+          "term": "побег",
+          "part_of_speech": "существительное",
+          "definition": "уход из места заключения.",
+          "example": "Побег из кухни становится началом приключения.",
+          "antonym": "плен",
+          "antonym_definition": "неволя.",
+          "source": "context"
+        },
+        {
+          "term": "гусь",
+          "part_of_speech": "существительное",
+          "definition": "крупная водоплавающая птица.",
+          "example": "Гусь Мими становится его другом.",
+          "antonym": "",
+          "antonym_definition": "",
+          "source": "context"
+        },
+        {
+          "term": "доброта",
+          "part_of_speech": "существительное",
+          "definition": "желание помогать другим.",
+          "example": "Доброта Якоба спасает героев.",
+          "antonym": "жестокость",
+          "antonym_definition": "причинение страданий.",
+          "source": "context"
+        },
+        {
+          "term": "внешность",
+          "part_of_speech": "существительное",
+          "definition": "то, как человек выглядит.",
+          "example": "Внешность не отражает его доброе сердце.",
+          "antonym": "характер",
+          "antonym_definition": "внутренние качества.",
+          "source": "context"
+        },
+        {
+          "term": "свобода",
+          "part_of_speech": "существительное",
+          "definition": "возможность быть свободным.",
+          "example": "Он мечтает о свободе.",
+          "antonym": "неволя",
+          "antonym_definition": "заключение.",
+          "source": "context"
+        },
+        {
+          "term": "сказка",
+          "part_of_speech": "существительное",
+          "definition": "история о волшебстве.",
+          "example": "Фильм основан на сказке Гауфа.",
+          "antonym": "быль",
+          "antonym_definition": "рассказ о реальных событиях.",
           "source": "context"
         }
       ],
       "prompts": [
         {
-          "level": "B1",
-          "category": "Scene & Theme Analysis",
-          "text": "How does the opening of 'Karlik Nos (Dwarf Nose)' show the idea of kindheartedness? Practice with contextual Conversational Structures. ★ If you were in 'Karlik Nos (Dwarf Nose)', how would you handle the challenges of kindheartedness?"
+          "level": "B1–B2",
+          "category": "Анализ сцены и темы",
+          "text": "Как в начале фильма «Карлик Нос» раскрывается идея «доброта»? Потренируйтесь с темой «контекстные разговорные структуры». ★ Если бы вы оказались в фильме «Карлик Нос», как бы вы справились с трудностями, связанными с темой «доброта»?"
         },
         {
-          "level": "B1",
-          "category": "Scene & Theme Analysis",
-          "text": "How does the director introduce overcoming curses early in the movie? Focus on contextual Conversational Structures. ★ Have you ever faced a problem where you had to deal with overcoming curses?"
+          "level": "B1–B2",
+          "category": "Анализ сцены и темы",
+          "text": "Как режиссёр вводит тему «преодоление проклятия» в начале фильма? Обратите внимание на тему «контекстные разговорные структуры». ★ Сталкивались ли вы когда-нибудь с проблемой, связанной с темой «преодоление проклятия»?"
         },
         {
-          "level": "B1",
-          "category": "Scene & Theme Analysis",
-          "text": "As the story goes on, does inner beauty create problems for Jacob (the dwarf Nose)? Frame your answer with contextual Conversational Structures. ★ Does the way the movie shows inner beauty feel like real life to you?"
+          "level": "B1–B2",
+          "category": "Анализ сцены и темы",
+          "text": "По ходу истории «внутренняя красота» создаёт проблемы для героя (Якоб (Карлик Нос))? Сформулируйте ответ с помощью темы «контекстные разговорные структуры». ★ Кажется ли вам правдоподобным то, как фильм показывает «внутренняя красота»?"
         },
         {
-          "level": "B1",
-          "category": "Scene & Theme Analysis",
-          "text": "How do the scenes in 'Karlik Nos (Dwarf Nose)' show loyalty between the main characters? Use contextual Conversational Structures. ★ How do you personally keep loyalty in balance in your life?"
+          "level": "B1–B2",
+          "category": "Анализ сцены и темы",
+          "text": "Как сцены фильма «Карлик Нос» раскрывают «верность» во взаимоотношениях главных героев? Используйте тему «контекстные разговорные структуры». ★ Как вы сами сохраняете баланс в теме «верность» в своей жизни?"
         },
         {
-          "level": "B1",
-          "category": "Scene & Theme Analysis",
-          "text": "How does Jacob (the dwarf Nose) react to the challenge of ведьмино проклятие? Discuss using contextual Conversational Structures. ★ If you could change one decision made by Jacob (the dwarf Nose) about ведьмино проклятие, what would it be?"
+          "level": "B1–B2",
+          "category": "Анализ сцены и темы",
+          "text": "Как Якоб (Карлик Нос) реагирует на вызов в теме «волшебство»? Обсудите, используя тему «контекстные разговорные структуры». ★ Если бы вы могли изменить одно решение Якоб (Карлик Нос), связанное с темой «волшебство», какое бы это было?"
         },
         {
-          "level": "B1",
-          "category": "Scene & Theme Analysis",
-          "text": "What clues and secrets about 'проклятие' can you find in the movie? Use contextual Conversational Structures. ★ Have you ever used a word or expression like 'проклятие' in your own life?"
+          "level": "B1–B2",
+          "category": "Анализ сцены и темы",
+          "text": "Какие подсказки и секреты, связанные со словом «проклятие», вы находите в фильме? Используйте тему «контекстные разговорные структуры». ★ Использовали ли вы когда-нибудь слово или выражение «проклятие» в своей жизни?"
         },
         {
-          "level": "B1",
-          "category": "Scene & Theme Analysis",
-          "text": "How does the script use the expression 'колдовство' to make the scene more interesting? Respond with contextual Conversational Structures. ★ Do you think learning casual words like 'колдовство' is helpful for fluency?"
+          "level": "B1–B2",
+          "category": "Анализ сцены и темы",
+          "text": "Как сценарий использует выражение «колдовство», чтобы сделать сцену интереснее? Ответьте с помощью темы «контекстные разговорные структуры». ★ Считаете ли вы, что изучение разговорных слов вроде «колдовство» помогает говорить свободнее?"
         },
         {
-          "level": "B1",
-          "category": "Scene & Theme Analysis",
-          "text": "How does using 'доброта' show the characters' real feelings during overcoming a witch's curse, discovering inner beauty, and proving loyalty? Formulate with contextual Conversational Structures. ★ Is there an equivalent word in your language for 'доброта'?"
+          "level": "B1–B2",
+          "category": "Анализ сцены и темы",
+          "text": "Как использование «доброта» раскрывает настоящие чувства героев в ситуации «преодолеть проклятие ведьмы, открыть внутреннюю красоту и доказать верность»? Сформулируйте, используя тему «контекстные разговорные структуры». ★ Есть ли в вашем языке эквивалент выражения «доброта»?"
         },
         {
-          "level": "B1",
-          "category": "Scene & Theme Analysis",
-          "text": "How does learning the truth about 'превращение' change what you think of the characters? Analyze with contextual Conversational Structures. ★ When you want to express a feeling, do you use slang or direct words like 'превращение'?"
+          "level": "B1–B2",
+          "category": "Анализ сцены и темы",
+          "text": "Как правда о слове «превращение» меняет ваше отношение к героям? Проанализируйте с помощью темы «контекстные разговорные структуры». ★ Когда вы хотите выразить чувство, вы используете сленг или прямые слова вроде «превращение»?"
         },
         {
-          "level": "B1",
-          "category": "Scene & Theme Analysis",
-          "text": "If they knew the truth about 'чудо-зелье' earlier, how would the story change? Speculate using contextual Conversational Structures. ★ What is your favorite line of dialogue from the movie 'Karlik Nos (Dwarf Nose)'?"
+          "level": "B1–B2",
+          "category": "Анализ сцены и темы",
+          "text": "Если бы герои узнали правду о слове «чудо-зелье» раньше, как изменилась бы история? Поразмышляйте с помощью темы «контекстные разговорные структуры». ★ Какая ваша любимая реплика из фильма «Карлик Нос»?"
+        },
+        {
+          "level": "B1–B2",
+          "category": "Художественная интерпретация",
+          "text": "«История «доброта» в фильме «Карлик Нос» очень грустная, и героям стоит быть внимательнее». Вы согласны? Используйте тему «контекстные разговорные структуры». ★ Если бы вы были режиссёром, как бы вы показали идею «доброта»?"
+        },
+        {
+          "level": "B1–B2",
+          "category": "Художественная интерпретация",
+          "text": "«Фильм Якоб (Карлик Нос) делает мир слишком красивым, но у этого есть высокая цена». Обсудите с темой «контекстные разговорные структуры». ★ Считаете ли вы, что визуальный ряд фильма сильнее диалогов?"
+        },
+        {
+          "level": "B1–B2",
+          "category": "Художественная интерпретация",
+          "text": "«Якоб (Карлик Нос) — не хороший человек, потому что его волнует только тема «внутренняя красота»». Выскажите мнение с темой «контекстные разговорные структуры». ★ Бывало ли, что альтернативная концовка казалась вам лучше?"
+        },
+        {
+          "level": "B1–B2",
+          "category": "Художественная интерпретация",
+          "text": "«Фильм «Карлик Нос» слишком прост и не показывает глубоких чувств в теме «верность»». Обсудите с темой «контекстные разговорные структуры». ★ Если бы вы могли выбрать песню из своей жизни для темы «верность», что бы это было?"
+        },
+        {
+          "level": "B1–B2",
+          "category": "Художественная интерпретация",
+          "text": "«Проблема «преодолеть проклятие ведьмы, открыть внутреннюю красоту и доказать верность» у Якоб (Карлик Нос) никогда не закончится, потому что герои не могут договориться о теме «волшебство»». Объясните с темой «контекстные разговорные структуры». ★ Какая сцена фильма «Карлик Нос» заставила вас задуматься?"
+        },
+        {
+          "level": "B1–B2",
+          "category": "Художественная интерпретация",
+          "text": "«Фильм был бы лучше, если бы режиссёр выбрал другое место действия для «Карлик Нос»». Поразмышляйте с темой «контекстные разговорные структуры». ★ Хотели бы вы написать историю по мотивам своей жизни?"
+        },
+        {
+          "level": "B1–B2",
+          "category": "Художественная интерпретация",
+          "text": "«Второстепенные персонажи, например злая ведьма, гусь Мими и его семья, интереснее главного героя». Оцените с темой «контекстные разговорные структуры». ★ Что в кино (музыка, ракурс, свет) влияет на вас сильнее всего?"
+        },
+        {
+          "level": "B1–B2",
+          "category": "Художественная интерпретация",
+          "text": "«Музыка и звуковой дизайн делают «Карлик Нос» великим фильмом». Обсудите с темой «контекстные разговорные структуры». ★ Если бы вы могли изменить актёрский состав «Карлик Нос», кого бы вы выбрали?"
+        },
+        {
+          "level": "B1–B2",
+          "category": "Художественная интерпретация",
+          "text": "«Повторяющиеся визуальные символы важны для понимания глубинного смысла фильма». Обсудите с темой «контекстные разговорные структуры». ★ Вы любите анализировать фильмы или предпочитаете просто следить за историей?"
+        },
+        {
+          "level": "B1–B2",
+          "category": "Художественная интерпретация",
+          "text": "«История «Карлик Нос» — это критика реального человеческого поведения». Обсудите с темой «контекстные разговорные структуры». ★ Если бы вы могли сохранить только одну сцену из «Карлик Нос», какую бы вы выбрали?"
         }
       ]
     },
@@ -5230,146 +5336,196 @@
       "level_range": "B1–B2",
       "vocabulary_primer": [
         {
-          "term": "early",
-          "part_of_speech": "adverb",
-          "definition": "before the expected time.",
-          "example": "She arrives early and waits alone at the station.",
-          "antonym": "late",
-          "antonym_definition": "after the expected time.",
-          "source": "context"
-        },
-        {
-          "term": "waiting",
-          "part_of_speech": "noun",
-          "definition": "the act of waiting (remaining inactive in one place while expecting something).",
-          "example": "The long waiting makes every sound feel louder.",
-          "antonym": "action",
-          "antonym_definition": "the process of doing something.",
-          "source": "context"
-        },
-        {
-          "term": "memory",
-          "part_of_speech": "noun",
-          "definition": "something that is remembered.",
-          "example": "A familiar song brings back a memory of the person she lost.",
-          "antonym": "forgetfulness",
-          "antonym_definition": "the habit of forgetting things.",
-          "source": "context"
-        },
-        {
-          "term": "silence",
-          "part_of_speech": "noun",
-          "definition": "a complete lack of sound.",
-          "example": "The silence in the empty room makes her anxiety worse.",
-          "antonym": "noise",
-          "antonym_definition": "sound, especially a loud or unpleasant sound.",
-          "source": "context"
-        },
-        {
-          "term": "anxiety",
-          "part_of_speech": "noun",
-          "definition": "a vague unpleasant emotion that is experienced in anticipation of some (usually ill-defined) misfortune.",
-          "example": "Her anxiety grows as the hours pass without a message.",
-          "antonym": "calm",
-          "antonym_definition": "a peaceful state without worry.",
-          "source": "context"
-        },
-        {
-          "term": "absence",
-          "part_of_speech": "noun",
-          "definition": "the state of being absent.",
-          "example": "The absence of one person fills the whole apartment.",
-          "antonym": "presence",
-          "antonym_definition": "the state of being there.",
+          "term": "attente",
+          "part_of_speech": "nom",
+          "definition": "fait d'attendre quelqu'un ou quelque chose.",
+          "example": "L'attente rend chaque bruit plus fort.",
+          "antonym": "départ",
+          "antonym_definition": "action de partir.",
           "source": "context"
         },
         {
           "term": "patience",
-          "part_of_speech": "noun",
-          "definition": "good-natured tolerance of delay or incompetence.",
-          "example": "She needs patience to wait through the night.",
+          "part_of_speech": "nom",
+          "definition": "capacité à attendre sans se plaindre.",
+          "example": "Elle a besoin de patience pour attendre toute la nuit.",
           "antonym": "impatience",
-          "antonym_definition": "the feeling of being annoyed when you have to wait.",
+          "antonym_definition": "difficulté à attendre.",
           "source": "context"
         },
         {
-          "term": "expectation",
-          "part_of_speech": "noun",
-          "definition": "belief about (or mental picture of) the future.",
-          "example": "Every sound at the door raises her expectation that he has come.",
-          "antonym": "surprise",
-          "antonym_definition": "something you did not expect to happen.",
+          "term": "souvenir",
+          "part_of_speech": "nom",
+          "definition": "image ou idée du passé.",
+          "example": "Une chanson familière fait revenir un souvenir.",
+          "antonym": "oubli",
+          "antonym_definition": "fait de ne plus se souvenir.",
           "source": "context"
         },
         {
-          "term": "reunion",
-          "part_of_speech": "noun",
-          "definition": "a party of former associates who have come together again.",
-          "example": "The reunion she imagines is different from what happens.",
-          "antonym": "separation",
-          "antonym_definition": "the state of being apart.",
+          "term": "silence",
+          "part_of_speech": "nom",
+          "definition": "absence de bruit.",
+          "example": "Le silence de la salle vide rend son anxiété plus forte.",
+          "antonym": "bruit",
+          "antonym_definition": "son fort ou désagréable.",
           "source": "context"
         },
         {
-          "term": "longing",
-          "part_of_speech": "noun",
-          "definition": "prolonged unfulfilled desire or need.",
-          "example": "Her longing for an answer keeps her at the window.",
-          "antonym": "indifference",
-          "antonym_definition": "a lack of interest or feeling.",
+          "term": "anxiété",
+          "part_of_speech": "nom",
+          "definition": "sentiment d'inquiétude forte.",
+          "example": "Son anxiété grandit avec les heures.",
+          "antonym": "calme",
+          "antonym_definition": "état de tranquillité.",
+          "source": "context"
+        },
+        {
+          "term": "absence",
+          "part_of_speech": "nom",
+          "definition": "fait de ne pas être là.",
+          "example": "L'absence d'une personne remplit tout l'appartement.",
+          "antonym": "présence",
+          "antonym_definition": "fait d'être là.",
+          "source": "context"
+        },
+        {
+          "term": "espoir",
+          "part_of_speech": "nom",
+          "definition": "sentiment que quelque chose de bien va arriver.",
+          "example": "Chaque bruit à la porte fait naître l'espoir.",
+          "antonym": "désespoir",
+          "antonym_definition": "perte de tout espoir.",
+          "source": "context"
+        },
+        {
+          "term": "retrouvailles",
+          "part_of_speech": "nom",
+          "definition": "fait de se retrouver après une séparation.",
+          "example": "Les retrouvailles qu'elle imagine sont différentes.",
+          "antonym": "séparation",
+          "antonym_definition": "fait de se quitter.",
+          "source": "context"
+        },
+        {
+          "term": "désir",
+          "part_of_speech": "nom",
+          "definition": "envie forte de quelque chose.",
+          "example": "Son désir d'une réponse la garde à la fenêtre.",
+          "antonym": "indifférence",
+          "antonym_definition": "absence d'intérêt.",
+          "source": "context"
+        },
+        {
+          "term": "gare",
+          "part_of_speech": "nom",
+          "definition": "lieu où les trains arrivent et partent.",
+          "example": "Elle arrive tôt et attend seule à la gare.",
+          "antonym": "",
+          "antonym_definition": "",
           "source": "context"
         }
       ],
       "prompts": [
         {
-          "level": "B1",
-          "category": "Scene & Theme Analysis",
-          "text": "How does the opening of 'L'attente' show the idea of patience? Practice with contextual Conversational Structures. ★ If you were in 'L'attente', how would you handle the challenges of patience?"
+          "level": "B1–B2",
+          "category": "Analyse de scène et de thème",
+          "text": "Comment l'ouverture de « L'attente » montre-t-elle l'idée de la patience ? Entraînez-vous avec les structures conversationnelles contextuelles. ★ Si vous étiez dans « L'attente », comment géreriez-vous les défis liés à la patience ?"
         },
         {
-          "level": "B1",
-          "category": "Scene & Theme Analysis",
-          "text": "How does the director introduce expectation early in the movie? Focus on contextual Conversational Structures. ★ Have you ever faced a problem where you had to deal with expectation?"
+          "level": "B1–B2",
+          "category": "Analyse de scène et de thème",
+          "text": "Comment le réalisateur introduit-il l'attente au début du film ? Concentrez-vous sur les structures conversationnelles contextuelles. ★ Avez-vous déjà été confronté à un problème lié au thème suivant : l'attente ?"
         },
         {
-          "level": "B1",
-          "category": "Scene & Theme Analysis",
-          "text": "As the story goes on, does subconscious illusions create problems for the waiting protagonist? Frame your answer with contextual Conversational Structures. ★ Does the way the movie shows subconscious illusions feel like real life to you?"
+          "level": "B1–B2",
+          "category": "Analyse de scène et de thème",
+          "text": "Au fil de l'histoire, les illusions subconscientes crée-t-il des problèmes pour la protagoniste qui attend ? Formulez votre réponse avec les structures conversationnelles contextuelles. ★ La façon dont le film montre les illusions subconscientes vous semble-t-elle réaliste ?"
         },
         {
-          "level": "B1",
-          "category": "Scene & Theme Analysis",
-          "text": "How do the scenes in 'L'attente' show romantic tension between the main characters? Use contextual Conversational Structures. ★ How do you personally keep romantic tension in balance in your life?"
+          "level": "B1–B2",
+          "category": "Analyse de scène et de thème",
+          "text": "Comment les scènes de « L'attente » montrent-elles la tension romantique entre les personnages principaux ? Utilisez les structures conversationnelles contextuelles. ★ Comment gardez-vous personnellement la tension romantique en équilibre dans votre vie ?"
         },
         {
-          "level": "B1",
-          "category": "Scene & Theme Analysis",
-          "text": "How does the waiting protagonist react to the challenge of patience et silence? Discuss using contextual Conversational Structures. ★ If you could change one decision made by the waiting protagonist about patience et silence, what would it be?"
+          "level": "B1–B2",
+          "category": "Analyse de scène et de thème",
+          "text": "Comment la protagoniste qui attend réagit-il au défi de la patience et le silence ? Discutez en utilisant les structures conversationnelles contextuelles. ★ Si vous pouviez changer une décision de la protagoniste qui attend concernant la patience et le silence, laquelle serait-ce ?"
         },
         {
-          "level": "B1",
-          "category": "Scene & Theme Analysis",
-          "text": "What clues and secrets about 'attente' can you find in the movie? Use contextual Conversational Structures. ★ Have you ever used a word or expression like 'attente' in your own life?"
+          "level": "B1–B2",
+          "category": "Analyse de scène et de thème",
+          "text": "Quels indices et secrets sur « attente » pouvez-vous trouver dans le film ? Utilisez les structures conversationnelles contextuelles. ★ Avez-vous déjà utilisé un mot ou une expression comme « attente » dans votre vie ?"
         },
         {
-          "level": "B1",
-          "category": "Scene & Theme Analysis",
-          "text": "How does the script use the expression 'tension' to make the scene more interesting? Respond with contextual Conversational Structures. ★ Do you think learning casual words like 'tension' is helpful for fluency?"
+          "level": "B1–B2",
+          "category": "Analyse de scène et de thème",
+          "text": "Comment le scénario utilise-t-il l'expression « tension » pour rendre la scène plus intéressante ? Répondez avec les structures conversationnelles contextuelles. ★ Pensez-vous que l'apprentissage de mots familiers comme « tension » aide à parler couramment ?"
         },
         {
-          "level": "B1",
-          "category": "Scene & Theme Analysis",
-          "text": "How does using 'illusion' show the characters' real feelings during navigating patience, romantic tension, and expectation under subconscious illusions? Formulate with contextual Conversational Structures. ★ Is there an equivalent word in your language for 'illusion'?"
+          "level": "B1–B2",
+          "category": "Analyse de scène et de thème",
+          "text": "Comment l'usage de « illusion » révèle-t-il les vrais sentiments des personnages pendant que les personnages tentent de gérer la patience, la tension romantique et l'attente sous des illusions subconscientes ? Formulez avec les structures conversationnelles contextuelles. ★ Existe-t-il un mot équivalent dans votre langue pour « illusion » ?"
         },
         {
-          "level": "B1",
-          "category": "Scene & Theme Analysis",
-          "text": "How does learning the truth about 'retrouvailles' change what you think of the characters? Analyze with contextual Conversational Structures. ★ When you want to express a feeling, do you use slang or direct words like 'retrouvailles'?"
+          "level": "B1–B2",
+          "category": "Analyse de scène et de thème",
+          "text": "Comment la découverte de la vérité sur « retrouvailles » change-t-elle votre regard sur les personnages ? Analysez avec les structures conversationnelles contextuelles. ★ Quand vous voulez exprimer un sentiment, utilisez-vous l'argot ou des mots directs comme « retrouvailles » ?"
         },
         {
-          "level": "B1",
-          "category": "Scene & Theme Analysis",
-          "text": "If they knew the truth about 'chemin de fer' earlier, how would the story change? Speculate using contextual Conversational Structures. ★ What is your favorite line of dialogue from the movie 'L'attente'?"
+          "level": "B1–B2",
+          "category": "Analyse de scène et de thème",
+          "text": "S'ils avaient connu la vérité sur « chemin de fer » plus tôt, comment l'histoire aurait-elle changé ? Spéculez avec les structures conversationnelles contextuelles. ★ Quelle est votre réplique préférée du film « L'attente » ?"
+        },
+        {
+          "level": "B1–B2",
+          "category": "Interprétation artistique",
+          "text": "« L'histoire de la patience de la protagoniste qui attend dans « L'attente » est très triste, et il faudrait faire plus attention. » Êtes-vous d'accord ? Utilisez les structures conversationnelles contextuelles. ★ Si vous étiez réalisateur, comment montreriez-vous le concept de la patience ?"
+        },
+        {
+          "level": "B1–B2",
+          "category": "Interprétation artistique",
+          "text": "« Le film « L'attente » rend le monde trop beau, mais il a un prix élevé. » Discutez avec les structures conversationnelles contextuelles. ★ Pensez-vous que les images d'un film sont plus puissantes que le dialogue ?"
+        },
+        {
+          "level": "B1–B2",
+          "category": "Interprétation artistique",
+          "text": "« la protagoniste qui attend n'est pas une bonne personne car son seul intérêt est les illusions subconscientes. » Donnez votre opinion avec les structures conversationnelles contextuelles. ★ Avez-vous déjà pensé qu'une fin alternative serait meilleure ?"
+        },
+        {
+          "level": "B1–B2",
+          "category": "Interprétation artistique",
+          "text": "« Le film « L'attente » est trop simple et ne montre pas de sentiments profonds sur la tension romantique. » Parlez-en avec les structures conversationnelles contextuelles. ★ Si vous pouviez choisir une chanson de votre vie pour illustrer la tension romantique, laquelle serait-ce ?"
+        },
+        {
+          "level": "B1–B2",
+          "category": "Interprétation artistique",
+          "text": "« Le conflit de la protagoniste qui attend — gérer la patience, la tension romantique et l'attente sous des illusions subconscientes — ne finit jamais car les personnages ne peuvent pas s'entendre sur la patience et le silence. » Expliquez avec les structures conversationnelles contextuelles. ★ Quelle scène de « L'attente » vous a le plus fait réfléchir ?"
+        },
+        {
+          "level": "B1–B2",
+          "category": "Interprétation artistique",
+          "text": "« Le film serait meilleur si le réalisateur choisissait un autre décor pour « L'attente ». » Spéculez avec les structures conversationnelles contextuelles. ★ Aimeriez-vous écrire une histoire inspirée de votre vie ?"
+        },
+        {
+          "level": "B1–B2",
+          "category": "Interprétation artistique",
+          "text": "« Les personnages secondaires, comme l'être aimé, les passants et la voix intérieure, sont plus intéressants que le héros principal. » Évaluez avec les structures conversationnelles contextuelles. ★ Quel aspect du cinéma (musique, cadrage, lumière) vous touche le plus ?"
+        },
+        {
+          "level": "B1–B2",
+          "category": "Interprétation artistique",
+          "text": "« La musique et le design sonore font de « L'attente » un grand film. » Discutez avec les structures conversationnelles contextuelles. ★ Si vous pouviez changer le casting de « L'attente », quels acteurs choisiriez-vous ?"
+        },
+        {
+          "level": "B1–B2",
+          "category": "Interprétation artistique",
+          "text": "« Les symboles visuels récurrents sont importants pour comprendre le sens profond du film. » Discutez avec les structures conversationnelles contextuelles. ★ Aimez-vous analyser les films ou préférez-vous simplement suivre l'histoire ?"
+        },
+        {
+          "level": "B1–B2",
+          "category": "Interprétation artistique",
+          "text": "« L'histoire de « L'attente » est une critique du comportement humain réel. » Discutez avec les structures conversationnelles contextuelles. ★ Si vous ne pouviez garder qu'une scène de « L'attente », laquelle serait-ce ?"
         }
       ]
     },
@@ -5526,142 +5682,196 @@
       "level_range": "B1–B2",
       "vocabulary_primer": [
         {
-          "term": "trust",
-          "part_of_speech": "noun",
-          "definition": "the belief that someone is honest and reliable.",
-          "example": "The client learns to trust the therapist with painful memories.",
-          "antonym": "distrust",
-          "antonym_definition": "a lack of trust.",
+          "term": "terapia",
+          "part_of_speech": "sustantivo",
+          "definition": "tratamiento para un problema de salud.",
+          "example": "La terapia le da un lugar seguro para hablar.",
+          "antonym": "",
+          "antonym_definition": "",
           "source": "context"
         },
         {
-          "term": "connection",
-          "part_of_speech": "noun",
-          "definition": "a feeling of being close to someone.",
-          "example": "An honest conversation creates a connection between them.",
-          "antonym": "separation",
-          "antonym_definition": "the act of being apart.",
+          "term": "confianza",
+          "part_of_speech": "sustantivo",
+          "definition": "seguridad en alguien.",
+          "example": "El cliente aprende a confiar en el terapeuta.",
+          "antonym": "desconfianza",
+          "antonym_definition": "falta de seguridad.",
           "source": "context"
         },
         {
-          "term": "listening",
-          "part_of_speech": "noun",
-          "definition": "the act of hearing attentively.",
-          "example": "Active listening helps the client feel understood.",
-          "antonym": "speaking",
-          "antonym_definition": "the act of saying words.",
+          "term": "escucha",
+          "part_of_speech": "sustantivo",
+          "definition": "acción de prestar atención a lo que alguien dice.",
+          "example": "La escucha activa le ayuda a sentirse comprendido.",
+          "antonym": "indiferencia",
+          "antonym_definition": "falta de interés.",
           "source": "context"
         },
         {
-          "term": "recovery",
-          "part_of_speech": "noun",
-          "definition": "the process of getting better.",
-          "example": "Recovery is slow, but each small step matters.",
-          "antonym": "relapse",
-          "antonym_definition": "a return of an illness after improvement.",
-          "source": "context"
-        },
-        {
-          "term": "therapy",
-          "part_of_speech": "noun",
-          "definition": "treatment for a health problem.",
-          "example": "Therapy gives him a safe place to talk about his fear.",
-          "source": "context"
-        },
-        {
-          "term": "wings",
-          "part_of_speech": "noun",
-          "definition": "a means of flight or ascent.",
-          "example": "The image of wings suggests the freedom he wants.",
-          "source": "context"
-        },
-        {
-          "term": "courage",
-          "part_of_speech": "noun",
-          "definition": "a quality of spirit that enables you to face danger or pain without showing fear.",
-          "example": "It takes courage to say the thing he has hidden for years.",
-          "antonym": "fear",
-          "antonym_definition": "the feeling you get when you are afraid.",
-          "source": "context"
-        },
-        {
-          "term": "psychological",
-          "part_of_speech": "adjective",
-          "definition": "relating to the mind.",
-          "example": "The film looks at the psychological effects of trauma.",
-          "antonym": "physical",
-          "antonym_definition": "relating to the body.",
-          "source": "context"
-        },
-        {
-          "term": "healing",
-          "part_of_speech": "noun",
-          "definition": "the natural process by which the body repairs itself.",
-          "example": "Healing begins when he stops blaming himself.",
-          "antonym": "harm",
-          "antonym_definition": "damage or injury.",
+          "term": "recuperación",
+          "part_of_speech": "sustantivo",
+          "definition": "proceso de volver a estar bien.",
+          "example": "La recuperación es lenta pero cada paso importa.",
+          "antonym": "recaída",
+          "antonym_definition": "vuelta al estado anterior.",
           "source": "context"
         },
         {
           "term": "trauma",
-          "part_of_speech": "noun",
-          "definition": "deep emotional pain after a difficult experience.",
-          "example": "The trauma from his past still shapes his daily life.",
-          "antonym": "peace",
-          "antonym_definition": "a state of calm and quiet.",
+          "part_of_speech": "sustantivo",
+          "definition": "herida emocional profunda.",
+          "example": "El trauma del pasado marca su vida.",
+          "antonym": "curación",
+          "antonym_definition": "proceso de sanar.",
+          "source": "context"
+        },
+        {
+          "term": "vulnerabilidad",
+          "part_of_speech": "sustantivo",
+          "definition": "capacidad de mostrar emociones frágiles.",
+          "example": "Mostrar vulnerabilidad crea conexión.",
+          "antonym": "invulnerabilidad",
+          "antonym_definition": "apariencia de no sentir dolor.",
+          "source": "context"
+        },
+        {
+          "term": "vínculo",
+          "part_of_speech": "sustantivo",
+          "definition": "relación emocional entre personas.",
+          "example": "El vínculo entre ellos se fortalece.",
+          "antonym": "distancia",
+          "antonym_definition": "falta de relación.",
+          "source": "context"
+        },
+        {
+          "term": "miedo",
+          "part_of_speech": "sustantivo",
+          "definition": "sentimiento de peligro.",
+          "example": "Él habla de su miedo por primera vez.",
+          "antonym": "valentía",
+          "antonym_definition": "capacidad de enfrentar el peligro.",
+          "source": "context"
+        },
+        {
+          "term": "curación",
+          "part_of_speech": "sustantivo",
+          "definition": "proceso de sanar.",
+          "example": "La curación empieza cuando deja de culparse.",
+          "antonym": "trauma",
+          "antonym_definition": "herida emocional.",
+          "source": "context"
+        },
+        {
+          "term": "pasado",
+          "part_of_speech": "sustantivo",
+          "definition": "tiempo anterior.",
+          "example": "El pasado sigue influyendo en su presente.",
+          "antonym": "futuro",
+          "antonym_definition": "tiempo que viene.",
           "source": "context"
         }
       ],
       "prompts": [
         {
-          "level": "B1",
-          "category": "Scene & Theme Analysis",
-          "text": "How does the opening of 'Lending My Wings' show the idea of psychological support? Practice with contextual Conversational Structures. ★ If you were in 'Lending My Wings', how would you handle the challenges of psychological support?"
+          "level": "B1–B2",
+          "category": "Análisis de escena y tema",
+          "text": "¿Cómo muestra la apertura de «Lending My Wings» la idea que representa la terapia? Practica con las estructuras conversacionales contextuales. ★ Si estuvieras en «Lending My Wings», ¿cómo afrontarías los retos de la terapia?"
         },
         {
-          "level": "B1",
-          "category": "Scene & Theme Analysis",
-          "text": "How does the director introduce empathy early in the movie? Focus on contextual Conversational Structures. ★ Have you ever faced a problem where you had to deal with empathy?"
+          "level": "B1–B2",
+          "category": "Análisis de escena y tema",
+          "text": "¿Cómo introduce el director la confianza al principio de la película? Céntrate en las estructuras conversacionales contextuales. ★ ¿Has tenido alguna vez un problema relacionado con la confianza?"
         },
         {
-          "level": "B1",
-          "category": "Scene & Theme Analysis",
-          "text": "As the story goes on, does therapeutic trust create problems for the therapist? Frame your answer with contextual Conversational Structures. ★ Does the way the movie shows therapeutic trust feel like real life to you?"
+          "level": "B1–B2",
+          "category": "Análisis de escena y tema",
+          "text": "A lo largo de la historia, ¿la vulnerabilidad emocional crea problemas para el cliente? Formula tu respuesta con las estructuras conversacionales contextuales. ★ ¿Te parece realista la forma en que la película muestra la vulnerabilidad emocional?"
         },
         {
-          "level": "B1",
-          "category": "Scene & Theme Analysis",
-          "text": "How do the scenes in 'Lending My Wings' show vulnerability between the main characters? Use contextual Conversational Structures. ★ How do you personally keep vulnerability in balance in your life?"
+          "level": "B1–B2",
+          "category": "Análisis de escena y tema",
+          "text": "¿Cómo muestran las escenas de «Lending My Wings» la recuperación entre los personajes principales? Usa las estructuras conversacionales contextuales. ★ ¿Cómo mantienes tú el equilibrio en la recuperación en tu vida?"
         },
         {
-          "level": "B1",
-          "category": "Scene & Theme Analysis",
-          "text": "How does the therapist react to the challenge of vulnerabilidad mental? Discuss using contextual Conversational Structures. ★ If you could change one decision made by the therapist about vulnerabilidad mental, what would it be?"
+          "level": "B1–B2",
+          "category": "Análisis de escena y tema",
+          "text": "¿Cómo reacciona el cliente ante el reto que plantea el trauma? Debatid usando las estructuras conversacionales contextuales. ★ Si pudieras cambiar una decisión del protagonista sobre el trauma, ¿cuál sería?"
         },
         {
-          "level": "B1",
-          "category": "Scene & Theme Analysis",
-          "text": "What clues and secrets about 'abrirse' can you find in the movie? Use contextual Conversational Structures. ★ Have you ever used a word or expression like 'abrirse' in your own life?"
+          "level": "B1–B2",
+          "category": "Análisis de escena y tema",
+          "text": "¿Qué pistas y secretos sobre «terapia» encuentras en la película? Usa las estructuras conversacionales contextuales. ★ ¿Has usado alguna vez una palabra o expresión como «terapia» en tu vida?"
         },
         {
-          "level": "B1",
-          "category": "Scene & Theme Analysis",
-          "text": "How does the script use the expression 'vulnerabilidad' to make the scene more interesting? Respond with contextual Conversational Structures. ★ Do you think learning casual words like 'vulnerabilidad' is helpful for fluency?"
+          "level": "B1–B2",
+          "category": "Análisis de escena y tema",
+          "text": "¿Cómo usa el guion la expresión «confianza» para hacer la escena más interesante? Responde con las estructuras conversacionales contextuales. ★ ¿Crees que aprender palabras coloquiales como «confianza» ayuda a hablar con fluidez?"
         },
         {
-          "level": "B1",
-          "category": "Scene & Theme Analysis",
-          "text": "How does using 'empatía' show the characters' real feelings during building therapeutic trust and exploring emotional vulnerability? Formulate with contextual Conversational Structures. ★ Is there an equivalent word in your language for 'empatía'?"
+          "level": "B1–B2",
+          "category": "Análisis de escena y tema",
+          "text": "¿Cómo revela el uso de «escucha» los sentimientos reales de los personajes durante construir confianza terapéutica y explorar la vulnerabilidad emocional? Formula con las estructuras conversacionales contextuales. ★ ¿Existe una palabra equivalente en tu idioma para «escucha»?"
         },
         {
-          "level": "B1",
-          "category": "Scene & Theme Analysis",
-          "text": "How does learning the truth about 'confianza' change what you think of the characters? Analyze with contextual Conversational Structures. ★ When you want to express a feeling, do you use slang or direct words like 'confianza'?"
+          "level": "B1–B2",
+          "category": "Análisis de escena y tema",
+          "text": "¿Cómo cambia la verdad sobre «vínculo» tu opinión de los personajes? Analiza con las estructuras conversacionales contextuales. ★ Cuando quieres expresar un sentimiento, ¿usas argot o palabras directas como «vínculo»?"
         },
         {
-          "level": "B1",
-          "category": "Scene & Theme Analysis",
-          "text": "If they knew the truth about 'psicoterapeuta' earlier, how would the story change? Speculate using contextual Conversational Structures. ★ What is your favorite line of dialogue from the movie 'Lending My Wings'?"
+          "level": "B1–B2",
+          "category": "Análisis de escena y tema",
+          "text": "Si hubieran conocido la verdad sobre «curación» antes, ¿cómo habría cambiado la historia? Especula con las estructuras conversacionales contextuales. ★ ¿Cuál es tu réplica favorita de la película «Lending My Wings»?"
+        },
+        {
+          "level": "B1–B2",
+          "category": "Interpretación artística",
+          "text": "«La historia de «la terapia» en la vida del protagonista en «Lending My Wings» es muy triste, y deberían tener más cuidado». ¿Estás de acuerdo? Usa las estructuras conversacionales contextuales. ★ Si fueras director, ¿cómo mostrarías el concepto de la terapia?"
+        },
+        {
+          "level": "B1–B2",
+          "category": "Interpretación artística",
+          "text": "«La película del protagonista hace que el mundo parezca demasiado bonito, pero tiene un precio alto». Debatid con las estructuras conversacionales contextuales. ★ ¿Crees que las imágenes de una película son más poderosas que el diálogo?"
+        },
+        {
+          "level": "B1–B2",
+          "category": "Interpretación artística",
+          "text": "«El protagonista no es una buena persona porque solo le importa la vulnerabilidad emocional». Da tu opinión con las estructuras conversacionales contextuales. ★ ¿Has pensado alguna vez que un final alternativo sería mejor?"
+        },
+        {
+          "level": "B1–B2",
+          "category": "Interpretación artística",
+          "text": "«La película «Lending My Wings» es demasiado simple y no muestra sentimientos profundos sobre la recuperación». Habla de ello con las estructuras conversacionales contextuales. ★ Si pudieras elegir una canción de tu vida para ilustrar la recuperación, ¿cuál sería?"
+        },
+        {
+          "level": "B1–B2",
+          "category": "Interpretación artística",
+          "text": "«El conflicto del protagonista —construir confianza terapéutica y explorar la vulnerabilidad emocional— nunca termina porque no se ponen de acuerdo sobre el trauma». Explícalo con las estructuras conversacionales contextuales. ★ ¿Qué escena de «Lending My Wings» te hizo pensar más?"
+        },
+        {
+          "level": "B1–B2",
+          "category": "Interpretación artística",
+          "text": "«La película sería mejor si el director eligiera otro escenario para «Lending My Wings»». Especula con las estructuras conversacionales contextuales. ★ ¿Te gustaría escribir una historia basada en tu vida?"
+        },
+        {
+          "level": "B1–B2",
+          "category": "Interpretación artística",
+          "text": "«Los personajes secundarios, como el terapeuta y los recuerdos del pasado, son más interesantes que el héroe principal». Evalúa con las estructuras conversacionales contextuales. ★ ¿Qué aspecto del cine (música, encuadre, luz) te afecta más?"
+        },
+        {
+          "level": "B1–B2",
+          "category": "Interpretación artística",
+          "text": "«La música y el diseño sonoro hacen de «Lending My Wings» una gran película». Debatid con las estructuras conversacionales contextuales. ★ Si pudieras cambiar el reparto de «Lending My Wings», ¿qué actores elegirías?"
+        },
+        {
+          "level": "B1–B2",
+          "category": "Interpretación artística",
+          "text": "«Los símbolos visuales recurrentes son importantes para entender el significado profundo de la película». Debatid con las estructuras conversacionales contextuales. ★ ¿Te gusta analizar películas o prefieres simplemente seguir la historia?"
+        },
+        {
+          "level": "B1–B2",
+          "category": "Interpretación artística",
+          "text": "«La historia de «Lending My Wings» es una crítica del comportamiento humano real». Debatid con las estructuras conversacionales contextuales. ★ Si solo pudieras conservar una escena de «Lending My Wings», ¿cuál sería?"
         }
       ]
     },
@@ -7865,140 +8075,196 @@
       "level_range": "B1–B2",
       "vocabulary_primer": [
         {
-          "term": "discuss",
-          "part_of_speech": "verb",
-          "definition": "to consider or examine in speech or writing.",
-          "example": "We were supposed to discuss expulsion on the 27th.",
-          "antonym": "ignore",
-          "antonym_definition": "to pay no attention to something.",
-          "source": "script"
+          "term": "слава",
+          "part_of_speech": "существительное",
+          "definition": "широкая известность.",
+          "example": "Слава приносит Гене новые проблемы.",
+          "antonym": "безвестность",
+          "antonym_definition": "отсутствие известности.",
+          "source": "context"
         },
         {
-          "term": "media",
-          "part_of_speech": "noun",
-          "definition": "a means or instrumentality for storing or communicating information.",
-          "example": "For several weeks now, the media has reported on the build-up of Russian troops by Ukraine's border and the threat of a full-scale war.",
-          "source": "script"
+          "term": "конкуренция",
+          "part_of_speech": "существительное",
+          "definition": "соперничество за успех.",
+          "example": "Конкуренция на шоу усиливает напряжение.",
+          "antonym": "сотрудничество",
+          "antonym_definition": "совместная работа.",
+          "source": "context"
         },
         {
-          "term": "match",
-          "part_of_speech": "verb",
-          "definition": "be compatible, similar or consistent.",
-          "example": "We match perfectly today!",
-          "antonym": "mismatch",
-          "antonym_definition": "a combination that does not go well together.",
-          "source": "script"
+          "term": "образ",
+          "part_of_speech": "существительное",
+          "definition": "созданный публичный вид.",
+          "example": "Гена создаёт яркий сценический образ.",
+          "antonym": "реальность",
+          "antonym_definition": "то, что есть на самом деле.",
+          "source": "context"
         },
         {
-          "term": "actions",
-          "part_of_speech": "noun",
-          "definition": "something done (usually as opposed to something said).",
-          "example": "As for his actions as an adult and a citizen who acts in a certain way.",
-          "antonym": "inaction",
-          "antonym_definition": "the state of doing nothing.",
-          "source": "script"
+          "term": "протест",
+          "part_of_speech": "существительное",
+          "definition": "открытое несогласие.",
+          "example": "Его выступления становятся формой протеста.",
+          "antonym": "согласие",
+          "antonym_definition": "принятие ситуации.",
+          "source": "context"
         },
         {
-          "term": "choices",
-          "part_of_speech": "noun",
-          "definition": "the person or thing chosen or selected.",
-          "example": "You gotta be sensible and make sensible choices.",
-          "antonym": "coercion",
-          "antonym_definition": "the act of forcing someone to do something.",
-          "source": "script"
+          "term": "активизм",
+          "part_of_speech": "существительное",
+          "definition": "деятельность за общественные изменения.",
+          "example": "Активизм помогает ему найти единомышленников.",
+          "antonym": "безразличие",
+          "antonym_definition": "отсутствие интереса.",
+          "source": "context"
         },
         {
-          "term": "military",
-          "part_of_speech": "adjective",
-          "definition": "of or relating to the study of the principles of warfare.",
-          "example": "I have decided to conduct a special military operation.",
-          "antonym": "civilian",
-          "antonym_definition": "not belonging to the armed forces.",
-          "source": "script"
+          "term": "шоу",
+          "part_of_speech": "существительное",
+          "definition": "публичное развлекательное представление.",
+          "example": "Шоу делает его жизнь публичной.",
+          "antonym": "",
+          "antonym_definition": "",
+          "source": "context"
         },
         {
-          "term": "certain",
-          "part_of_speech": "adjective",
-          "definition": "definite but not specified or identified.",
-          "example": "As for his actions as an adult and a citizen who acts in a certain way.",
-          "antonym": "uncertain",
-          "antonym_definition": "not sure.",
-          "source": "script"
+          "term": "корона",
+          "part_of_speech": "существительное",
+          "definition": "символ победы и власти.",
+          "example": "Корона достаётся победителю конкурса.",
+          "antonym": "",
+          "antonym_definition": "",
+          "source": "context"
         },
         {
-          "term": "calm",
-          "part_of_speech": "verb",
-          "definition": "make calm or still.",
-          "example": "Vasya, calm down.",
-          "antonym": "anxious",
-          "antonym_definition": "feeling worried.",
-          "source": "script"
+          "term": "отказ",
+          "part_of_speech": "существительное",
+          "definition": "нежелание принять что-то.",
+          "example": "Отказ семьи ранит Гену.",
+          "antonym": "согласие",
+          "antonym_definition": "готовность принять.",
+          "source": "context"
         },
         {
-          "term": "heels",
-          "part_of_speech": "noun",
-          "definition": "the bottom of a shoe or boot.",
-          "example": "Father and son assaulted bloggers, filming in dresses and heels at a playground.",
-          "source": "script"
+          "term": "свобода",
+          "part_of_speech": "существительное",
+          "definition": "возможность действовать по-своему.",
+          "example": "Он борется за свободу быть собой.",
+          "antonym": "зависимость",
+          "antonym_definition": "подчинение чужой воле.",
+          "source": "context"
         },
         {
-          "term": "weeks",
-          "part_of_speech": "noun",
-          "definition": "any period of seven consecutive days.",
-          "example": "For several weeks now, the media has reported on the build-up of Russian troops by Ukraine's border and the threat of a full-scale war.",
-          "source": "script"
+          "term": "травля",
+          "part_of_speech": "существительное",
+          "definition": "агрессивное преследование.",
+          "example": "Травля в сети усиливает его тревогу.",
+          "antonym": "поддержка",
+          "antonym_definition": "помощь и одобрение.",
+          "source": "context"
         }
       ],
       "prompts": [
         {
-          "level": "B2",
-          "category": "Scene & Theme Analysis",
-          "text": "When we first enter the world of contemporary Russia, how does the opening scene establish tension through reality tv aesthetics? Integrate emphatic *Do/Did* for Stage Presence. ★ If you were placed in contemporary Russia, how would you personally handle the challenges of reality tv aesthetics?"
+          "level": "B1–B2",
+          "category": "Анализ сцены и темы",
+          "text": "Как в начале фильма «Queendom» раскрывается идея «эстетика реалити-шоу»? Потренируйтесь с темой «эмфатическое do/did для сцены». ★ Если бы вы оказались в фильме «Queendom», как бы вы справились с трудностями, связанными с темой «эстетика реалити-шоу»?"
         },
         {
-          "level": "B2",
-          "category": "Scene & Theme Analysis",
-          "text": "How does the director introduce the theme of competition early in 'Queendom' to set the atmospheric tone? Focus on emphatic *Do/Did* for Stage Presence. ★ Have you ever faced a dilemma where you had to prioritize competition over your relationship with someone like her grandparents, local citizens, and activist artists?"
+          "level": "B1–B2",
+          "category": "Анализ сцены и темы",
+          "text": "Как режиссёр вводит тему «конкуренция» в начале фильма? Обратите внимание на тему «эмфатическое do/did для сцены». ★ Сталкивались ли вы когда-нибудь с проблемой, связанной с темой «конкуренция»?"
         },
         {
-          "level": "B2",
-          "category": "Scene & Theme Analysis",
-          "text": "As the narrative progresses, how do the rising anxieties of Gena Marvin regarding fame complicate their relationship with her grandparents, local citizens, and activist artists? Frame using emphatic *Do/Did* for Stage Presence. ★ Does the cinematic portrayal of fame in 'Queendom' match your own experiences in the real world?"
+          "level": "B1–B2",
+          "category": "Анализ сцены и темы",
+          "text": "По ходу истории «динамика славы» создаёт проблемы для героя (Гена Марвин)? Сформулируйте ответ с помощью темы «эмфатическое do/did для сцены». ★ Кажется ли вам правдоподобным то, как фильм показывает «динамика славы»?"
         },
         {
-          "level": "B2",
-          "category": "Scene & Theme Analysis",
-          "text": "How do the quiet scenes in contemporary Russia reveal a hidden friction of apparition between Gena Marvin and her grandparents, local citizens, and activist artists? Use emphatic *Do/Did* for Stage Presence. ★ What is your personal strategy for keeping apparition in balance when facing stressful situations?"
+          "level": "B1–B2",
+          "category": "Анализ сцены и темы",
+          "text": "Как сцены фильма «Queendom» раскрывают «образ» во взаимоотношениях главных героев? Используйте тему «эмфатическое do/did для сцены». ★ Как вы сами сохраняете баланс в теме «образ» в своей жизни?"
         },
         {
-          "level": "B2",
-          "category": "Scene & Theme Analysis",
-          "text": "What psychological defense mechanisms does Gena Marvin use when coping with the harsh reality of denial? Discuss using emphatic *Do/Did* for Stage Presence. ★ If you had the opportunity to change one choice made by Gena Marvin regarding denial, what would it be?"
+          "level": "B1–B2",
+          "category": "Анализ сцены и темы",
+          "text": "Как Гена Марвин реагирует на вызов в теме «протест»? Обсудите, используя тему «эмфатическое do/did для сцены». ★ Если бы вы могли изменить одно решение Гена Марвин, связанное с темой «протест», какое бы это было?"
         },
         {
-          "level": "B2",
-          "category": "Scene & Theme Analysis",
-          "text": "Which subtle narrative clues and secrets about 'протест' are hidden from us in contemporary Russia? How would you express your deduction using emphatic *Do/Did* for Stage Presence (e.g., examining light, framing, or pacing choices)? ★ Have you ever used a slang term or colloquial expression like 'протест' in your own life? Tell us about it."
+          "level": "B1–B2",
+          "category": "Анализ сцены и темы",
+          "text": "Какие подсказки и секреты, связанные со словом «протест», вы находите в фильме? Используйте тему «эмфатическое do/did для сцены». ★ Использовали ли вы когда-нибудь слово или выражение «протест» в своей жизни?"
         },
         {
-          "level": "B2",
-          "category": "Scene & Theme Analysis",
-          "text": "How does the screenplay use the expression 'активизм' during a crucial turning point to accelerate the suspense? Respond with emphatic *Do/Did* for Stage Presence. ★ Do you think learning informal slang like 'активизм' is essential for fluency, or do you prefer formal language?"
+          "level": "B1–B2",
+          "category": "Анализ сцены и темы",
+          "text": "Как сценарий использует выражение «активизм», чтобы сделать сцену интереснее? Ответьте с помощью темы «эмфатическое do/did для сцены». ★ Считаете ли вы, что изучение разговорных слов вроде «активизм» помогает говорить свободнее?"
         },
         {
-          "level": "B2",
-          "category": "Scene & Theme Analysis",
-          "text": "How does the characters' usage of 'шоу' reveal their true motives and lies during balancing creative artistic performances, media fame, and queer survival? Formulate with emphatic *Do/Did* for Stage Presence. ★ Is there an equivalent idiom in your native language for the expression 'шоу'? How does it compare?"
+          "level": "B1–B2",
+          "category": "Анализ сцены и темы",
+          "text": "Как использование «шоу» раскрывает настоящие чувства героев в ситуации «баланс между художественными выступлениями, медийной славой и выживанием квир-художника»? Сформулируйте, используя тему «эмфатическое do/did для сцены». ★ Есть ли в вашем языке эквивалент выражения «шоу»?"
         },
         {
-          "level": "B2",
-          "category": "Scene & Theme Analysis",
-          "text": "How does the final revelation of 'образ' change the audience's entire understanding of the characters' actions? Analyze utilizing emphatic *Do/Did* for Stage Presence. ★ When you want to express a complex feeling, do you rely on direct words or colloquial markers like 'образ'?"
+          "level": "B1–B2",
+          "category": "Анализ сцены и темы",
+          "text": "Как правда о слове «образ» меняет ваше отношение к героям? Проанализируйте с помощью темы «эмфатическое do/did для сцены». ★ Когда вы хотите выразить чувство, вы используете сленг или прямые слова вроде «образ»?"
         },
         {
-          "level": "B2",
-          "category": "Scene & Theme Analysis",
-          "text": "If Gena Marvin had accepted the truth about 'корона' earlier in 'Queendom', how would the ending have changed? Speculate using emphatic *Do/Did* for Stage Presence. ★ What is your favorite piece of informal dialogue from 'Queendom', and why does it stick with you?"
+          "level": "B1–B2",
+          "category": "Анализ сцены и темы",
+          "text": "Если бы герои узнали правду о слове «корона» раньше, как изменилась бы история? Поразмышляйте с помощью темы «эмфатическое do/did для сцены». ★ Какая ваша любимая реплика из фильма «Queendom»?"
+        },
+        {
+          "level": "B1–B2",
+          "category": "Художественная интерпретация",
+          "text": "«История «эстетика реалити-шоу» в фильме «Queendom» очень грустная, и героям стоит быть внимательнее». Вы согласны? Используйте тему «эмфатическое do/did для сцены». ★ Если бы вы были режиссёром, как бы вы показали идею «эстетика реалити-шоу»?"
+        },
+        {
+          "level": "B1–B2",
+          "category": "Художественная интерпретация",
+          "text": "«Фильм Гена Марвин делает мир слишком красивым, но у этого есть высокая цена». Обсудите с темой «эмфатическое do/did для сцены». ★ Считаете ли вы, что визуальный ряд фильма сильнее диалогов?"
+        },
+        {
+          "level": "B1–B2",
+          "category": "Художественная интерпретация",
+          "text": "«Гена Марвин — не хороший человек, потому что его волнует только тема «динамика славы»». Выскажите мнение с темой «эмфатическое do/did для сцены». ★ Бывало ли, что альтернативная концовка казалась вам лучше?"
+        },
+        {
+          "level": "B1–B2",
+          "category": "Художественная интерпретация",
+          "text": "«Фильм «Queendom» слишком прост и не показывает глубоких чувств в теме «образ»». Обсудите с темой «эмфатическое do/did для сцены». ★ Если бы вы могли выбрать песню из своей жизни для темы «образ», что бы это было?"
+        },
+        {
+          "level": "B1–B2",
+          "category": "Художественная интерпретация",
+          "text": "«Проблема «баланс между художественными выступлениями, медийной славой и выживанием квир-художника» у Гена Марвин никогда не закончится, потому что герои не могут договориться о теме «протест»». Объясните с темой «эмфатическое do/did для сцены». ★ Какая сцена фильма «Queendom» заставила вас задуматься?"
+        },
+        {
+          "level": "B1–B2",
+          "category": "Художественная интерпретация",
+          "text": "«Фильм был бы лучше, если бы режиссёр выбрал другое место действия для «Queendom»». Поразмышляйте с темой «эмфатическое do/did для сцены». ★ Хотели бы вы написать историю по мотивам своей жизни?"
+        },
+        {
+          "level": "B1–B2",
+          "category": "Художественная интерпретация",
+          "text": "«Второстепенные персонажи, например его бабушка и дедушка, местные жители и активисты, интереснее главного героя». Оцените с темой «эмфатическое do/did для сцены». ★ Что в кино (музыка, ракурс, свет) влияет на вас сильнее всего?"
+        },
+        {
+          "level": "B1–B2",
+          "category": "Художественная интерпретация",
+          "text": "«Музыка и звуковой дизайн делают «Queendom» великим фильмом». Обсудите с темой «эмфатическое do/did для сцены». ★ Если бы вы могли изменить актёрский состав «Queendom», кого бы вы выбрали?"
+        },
+        {
+          "level": "B1–B2",
+          "category": "Художественная интерпретация",
+          "text": "«Повторяющиеся визуальные символы важны для понимания глубинного смысла фильма». Обсудите с темой «эмфатическое do/did для сцены». ★ Вы любите анализировать фильмы или предпочитаете просто следить за историей?"
+        },
+        {
+          "level": "B1–B2",
+          "category": "Художественная интерпретация",
+          "text": "«История «Queendom» — это критика реального человеческого поведения». Обсудите с темой «эмфатическое do/did для сцены». ★ Если бы вы могли сохранить только одну сцену из «Queendom», какую бы вы выбрали?"
         }
       ]
     },
@@ -8009,146 +8275,196 @@
       "level_range": "B1–B2",
       "vocabulary_primer": [
         {
-          "term": "generous",
-          "part_of_speech": "adjective",
-          "definition": "willing to give and share.",
-          "example": "He's the most generous person I know.",
-          "antonym": "stingy",
-          "antonym_definition": "unwilling to give or spend.",
-          "source": "script"
+          "term": "radin",
+          "part_of_speech": "adjectif",
+          "definition": "qui n'aime pas dépenser d'argent.",
+          "example": "Tu es vraiment radin !",
+          "antonym": "généreux",
+          "antonym_definition": "qui aime donner et partager.",
+          "source": "context"
         },
         {
-          "term": "stinginess",
-          "part_of_speech": "noun",
-          "definition": "unwillingness to spend money.",
-          "example": "Okay, so you're still cheap.",
-          "antonym": "generosity",
-          "antonym_definition": "the habit of giving freely to others.",
-          "source": "script"
+          "term": "radinerie",
+          "part_of_speech": "nom",
+          "definition": "habitude de dépenser le moins possible.",
+          "example": "Sa radinerie est devenue une obsession.",
+          "antonym": "générosité",
+          "antonym_definition": "habitude de donner librement.",
+          "source": "context"
         },
         {
-          "term": "careful",
-          "part_of_speech": "adjective",
-          "definition": "giving attention to avoid danger or mistakes.",
-          "example": "Careful with my tux.",
-          "antonym": "careless",
-          "antonym_definition": "not giving enough attention to danger or mistakes.",
-          "source": "script"
+          "term": "avare",
+          "part_of_speech": "adjectif",
+          "definition": "qui garde son argent et refuse de le partager.",
+          "example": "Il est trop avare pour offrir un cadeau.",
+          "antonym": "dépensier",
+          "antonym_definition": "qui dépense facilement.",
+          "source": "context"
         },
         {
-          "term": "save",
-          "part_of_speech": "verb",
-          "definition": "to keep money for later.",
-          "example": "You dumped me the day before my birthday to save on a gift.",
-          "antonym": "spend",
-          "antonym_definition": "to use money to buy things.",
-          "source": "script"
+          "term": "économiser",
+          "part_of_speech": "verbe",
+          "definition": "garder de l'argent pour plus tard.",
+          "example": "Il économise chaque euro.",
+          "antonym": "dépenser",
+          "antonym_definition": "utiliser de l'argent pour acheter des choses.",
+          "source": "context"
         },
         {
-          "term": "spend",
-          "part_of_speech": "verb",
-          "definition": "to use money to buy things.",
-          "example": "I came to pay for them.",
-          "antonym": "save",
-          "antonym_definition": "to keep money for later.",
-          "source": "script"
+          "term": "dépenser",
+          "part_of_speech": "verbe",
+          "definition": "utiliser de l'argent pour acheter des choses.",
+          "example": "Elle refuse de dépenser pour elle-même.",
+          "antonym": "économiser",
+          "antonym_definition": "garder de l'argent pour plus tard.",
+          "source": "context"
         },
         {
-          "term": "repay",
-          "part_of_speech": "verb",
-          "definition": "to pay money back.",
-          "example": "You'll pay whenever you can.",
-          "antonym": "borrow",
-          "antonym_definition": "to take money and agree to return it.",
-          "source": "script"
+          "term": "rembourser",
+          "part_of_speech": "verbe",
+          "definition": "rendre l'argent emprunté.",
+          "example": "Je te rembourserai dès que possible.",
+          "antonym": "emprunter",
+          "antonym_definition": "prendre de l'argent et promettre de le rendre.",
+          "source": "context"
         },
         {
-          "term": "bankruptcy",
-          "part_of_speech": "noun",
-          "definition": "the state of being unable to pay debts.",
-          "example": "I need to declare bankruptcy!",
-          "antonym": "solvency",
-          "antonym_definition": "the state of having enough money to pay debts.",
-          "source": "script"
+          "term": "faillite",
+          "part_of_speech": "nom",
+          "definition": "situation où l'on ne peut plus payer ses dettes.",
+          "example": "La banque risque la faillite.",
+          "antonym": "solvabilité",
+          "antonym_definition": "capacité à payer ses dettes.",
+          "source": "context"
         },
         {
-          "term": "peace",
-          "part_of_speech": "noun",
-          "definition": "a state without conflict or disturbance.",
-          "example": "I need peace and quiet for my music.",
-          "antonym": "conflict",
-          "antonym_definition": "a serious disagreement or fight.",
-          "source": "script"
+          "term": "fortune",
+          "part_of_speech": "nom",
+          "definition": "grande quantité d'argent.",
+          "example": "Il cache une fortune sous son matelas.",
+          "antonym": "pauvreté",
+          "antonym_definition": "manque d'argent.",
+          "source": "context"
         },
         {
-          "term": "miser",
-          "part_of_speech": "noun",
-          "definition": "a person who hates spending money.",
-          "example": "The stingiest, miserliest guy I ever met?",
-          "antonym": "spendthrift",
-          "antonym_definition": "a person who spends money carelessly.",
-          "source": "script"
+          "term": "calculateur",
+          "part_of_speech": "adjectif",
+          "definition": "qui calcule tout pour son intérêt.",
+          "example": "Un homme calculateur pense toujours à son intérêt.",
+          "antonym": "spontané",
+          "antonym_definition": "qui agit sans calcul.",
+          "source": "context"
         },
         {
-          "term": "cash",
-          "part_of_speech": "noun",
-          "definition": "money in notes and coins.",
-          "example": "But I found envelopes with cash inside.",
-          "antonym": "credit",
-          "antonym_definition": "money borrowed and paid back later.",
-          "source": "script"
+          "term": "partager",
+          "part_of_speech": "verbe",
+          "definition": "donner une partie de ce que l'on a.",
+          "example": "Il refuse de partager son argent.",
+          "antonym": "garder",
+          "antonym_definition": "ne pas donner.",
+          "source": "context"
         }
       ],
       "prompts": [
         {
-          "level": "B1",
-          "category": "Scene & Theme Analysis",
-          "text": "How does the opening of 'Radin' show the idea of extreme saving behavior? Practice with le Conditionnel Présent (Frugality). ★ If you were in 'Radin', how would you handle the challenges of extreme saving behavior?"
+          "level": "B1–B2",
+          "category": "Analyse de scène et de thème",
+          "text": "Comment l'ouverture de « Radin » montre-t-elle l'idée de l'économie extrême ? Entraînez-vous avec le conditionnel présent (la frugalité). ★ Si vous étiez dans « Radin », comment géreriez-vous les défis liés à l'économie extrême ?"
         },
         {
-          "level": "B1",
-          "category": "Scene & Theme Analysis",
-          "text": "How does the director introduce hiding wealth early in the movie? Focus on le Conditionnel Présent (Frugality). ★ Have you ever faced a problem where you had to deal with hiding wealth?"
+          "level": "B1–B2",
+          "category": "Analyse de scène et de thème",
+          "text": "Comment le réalisateur introduit-il le fait de cacher sa richesse au début du film ? Concentrez-vous sur le conditionnel présent (la frugalité). ★ Avez-vous déjà été confronté à un problème lié au thème suivant : le fait de cacher sa richesse ?"
         },
         {
-          "level": "B1",
-          "category": "Scene & Theme Analysis",
-          "text": "As the story goes on, does daughter connection create problems for François Gautier? Frame your answer with le Conditionnel Présent (Frugality). ★ Does the way the movie shows daughter connection feel like real life to you?"
+          "level": "B1–B2",
+          "category": "Analyse de scène et de thème",
+          "text": "Au fil de l'histoire, le lien avec sa fille crée-t-il des problèmes pour François Gautier ? Formulez votre réponse avec le conditionnel présent (la frugalité). ★ La façon dont le film montre le lien avec sa fille vous semble-t-elle réaliste ?"
         },
         {
-          "level": "B1",
-          "category": "Scene & Theme Analysis",
-          "text": "How do the scenes in 'Radin' show obsession between the main characters? Use le Conditionnel Présent (Frugality). ★ How do you personally keep obsession in balance in your life?"
+          "level": "B1–B2",
+          "category": "Analyse de scène et de thème",
+          "text": "Comment les scènes de « Radin » montrent-elles l'obsession entre les personnages principaux ? Utilisez le conditionnel présent (la frugalité). ★ Comment gardez-vous personnellement l'obsession en équilibre dans votre vie ?"
         },
         {
-          "level": "B1",
-          "category": "Scene & Theme Analysis",
-          "text": "How does François Gautier react to the challenge of économie extrême? Discuss using le Conditionnel Présent (Frugality). ★ If you could change one decision made by François Gautier about économie extrême, what would it be?"
+          "level": "B1–B2",
+          "category": "Analyse de scène et de thème",
+          "text": "Comment François Gautier réagit-il au défi de l'économie extrême ? Discutez en utilisant le conditionnel présent (la frugalité). ★ Si vous pouviez changer une décision de François Gautier concernant l'économie extrême, laquelle serait-ce ?"
         },
         {
-          "level": "B1",
-          "category": "Scene & Theme Analysis",
-          "text": "What clues and secrets about 'radin' can you find in the movie? Use le Conditionnel Présent (Frugality). ★ Have you ever used a word or expression like 'radin' in your own life?"
+          "level": "B1–B2",
+          "category": "Analyse de scène et de thème",
+          "text": "Quels indices et secrets sur « radin » pouvez-vous trouver dans le film ? Utilisez le conditionnel présent (la frugalité). ★ Avez-vous déjà utilisé un mot ou une expression comme « radin » dans votre vie ?"
         },
         {
-          "level": "B1",
-          "category": "Scene & Theme Analysis",
-          "text": "How does the script use the expression 'gratter' to make the scene more interesting? Respond with le Conditionnel Présent (Frugality). ★ Do you think learning casual words like 'gratter' is helpful for fluency?"
+          "level": "B1–B2",
+          "category": "Analyse de scène et de thème",
+          "text": "Comment le scénario utilise-t-il l'expression « gratter » pour rendre la scène plus intéressante ? Répondez avec le conditionnel présent (la frugalité). ★ Pensez-vous que l'apprentissage de mots familiers comme « gratter » aide à parler couramment ?"
         },
         {
-          "level": "B1",
-          "category": "Scene & Theme Analysis",
-          "text": "How does using 'radinerie' show the characters' real feelings during hiding his extreme, obsessive saving behavior and wealth from Laura? Formulate with le Conditionnel Présent (Frugality). ★ Is there an equivalent word in your language for 'radinerie'?"
+          "level": "B1–B2",
+          "category": "Analyse de scène et de thème",
+          "text": "Comment l'usage de « radinerie » révèle-t-il les vrais sentiments des personnages pendant que les personnages tentent de cacher son économie extrême et sa richesse à Laura ? Formulez avec le conditionnel présent (la frugalité). ★ Existe-t-il un mot équivalent dans votre langue pour « radinerie » ?"
         },
         {
-          "level": "B1",
-          "category": "Scene & Theme Analysis",
-          "text": "How does learning the truth about 'banquier' change what you think of the characters? Analyze with le Conditionnel Présent (Frugality). ★ When you want to express a feeling, do you use slang or direct words like 'banquier'?"
+          "level": "B1–B2",
+          "category": "Analyse de scène et de thème",
+          "text": "Comment la découverte de la vérité sur « banquier » change-t-elle votre regard sur les personnages ? Analysez avec le conditionnel présent (la frugalité). ★ Quand vous voulez exprimer un sentiment, utilisez-vous l'argot ou des mots directs comme « banquier » ?"
         },
         {
-          "level": "B1",
-          "category": "Scene & Theme Analysis",
-          "text": "If they knew the truth about 'calculateur' earlier, how would the story change? Speculate using le Conditionnel Présent (Frugality). ★ What is your favorite line of dialogue from the movie 'Radin'?"
+          "level": "B1–B2",
+          "category": "Analyse de scène et de thème",
+          "text": "S'ils avaient connu la vérité sur « calculateur » plus tôt, comment l'histoire aurait-elle changé ? Spéculez avec le conditionnel présent (la frugalité). ★ Quelle est votre réplique préférée du film « Radin » ?"
+        },
+        {
+          "level": "B1–B2",
+          "category": "Interprétation artistique",
+          "text": "« L'histoire de l'économie extrême de François Gautier dans « Radin » est très triste, et il faudrait faire plus attention. » Êtes-vous d'accord ? Utilisez le conditionnel présent (la frugalité). ★ Si vous étiez réalisateur, comment montreriez-vous le concept de l'économie extrême ?"
+        },
+        {
+          "level": "B1–B2",
+          "category": "Interprétation artistique",
+          "text": "« Le film « Radin » rend le monde trop beau, mais il a un prix élevé. » Discutez avec le conditionnel présent (la frugalité). ★ Pensez-vous que les images d'un film sont plus puissantes que le dialogue ?"
+        },
+        {
+          "level": "B1–B2",
+          "category": "Interprétation artistique",
+          "text": "« François Gautier n'est pas une bonne personne car son seul intérêt est le lien avec sa fille. » Donnez votre opinion avec le conditionnel présent (la frugalité). ★ Avez-vous déjà pensé qu'une fin alternative serait meilleure ?"
+        },
+        {
+          "level": "B1–B2",
+          "category": "Interprétation artistique",
+          "text": "« Le film « Radin » est trop simple et ne montre pas de sentiments profonds sur l'obsession. » Parlez-en avec le conditionnel présent (la frugalité). ★ Si vous pouviez choisir une chanson de votre vie pour illustrer l'obsession, laquelle serait-ce ?"
+        },
+        {
+          "level": "B1–B2",
+          "category": "Interprétation artistique",
+          "text": "« Le conflit de François Gautier — cacher son économie extrême et sa richesse à Laura — ne finit jamais car les personnages ne peuvent pas s'entendre sur l'économie extrême. » Expliquez avec le conditionnel présent (la frugalité). ★ Quelle scène de « Radin » vous a le plus fait réfléchir ?"
+        },
+        {
+          "level": "B1–B2",
+          "category": "Interprétation artistique",
+          "text": "« Le film serait meilleur si le réalisateur choisissait un autre décor pour « Radin ». » Spéculez avec le conditionnel présent (la frugalité). ★ Aimeriez-vous écrire une histoire inspirée de votre vie ?"
+        },
+        {
+          "level": "B1–B2",
+          "category": "Interprétation artistique",
+          "text": "« Les personnages secondaires, comme sa fille Laura et ses collègues de l'école de musique, sont plus intéressants que le héros principal. » Évaluez avec le conditionnel présent (la frugalité). ★ Quel aspect du cinéma (musique, cadrage, lumière) vous touche le plus ?"
+        },
+        {
+          "level": "B1–B2",
+          "category": "Interprétation artistique",
+          "text": "« La musique et le design sonore font de « Radin » un grand film. » Discutez avec le conditionnel présent (la frugalité). ★ Si vous pouviez changer le casting de « Radin », quels acteurs choisiriez-vous ?"
+        },
+        {
+          "level": "B1–B2",
+          "category": "Interprétation artistique",
+          "text": "« Les symboles visuels récurrents sont importants pour comprendre le sens profond du film. » Discutez avec le conditionnel présent (la frugalité). ★ Aimez-vous analyser les films ou préférez-vous simplement suivre l'histoire ?"
+        },
+        {
+          "level": "B1–B2",
+          "category": "Interprétation artistique",
+          "text": "« L'histoire de « Radin » est une critique du comportement humain réel. » Discutez avec le conditionnel présent (la frugalité). ★ Si vous ne pouviez garder qu'une scène de « Radin », laquelle serait-ce ?"
         }
       ]
     },
@@ -8288,139 +8604,201 @@
     },
     {
       "id": "ratatouille-french",
-      "title": "Ratatouille (French)",
+      "title": "Ratatouille",
       "suggested_genre": "Cinema Immersion",
       "level_range": "A2",
       "vocabulary_primer": [
         {
           "term": "ratatouille",
-          "part_of_speech": "noun",
-          "definition": "a French vegetable stew.",
-          "example": "Ratatouille doesn't sound delicious.",
-          "source": "script"
+          "part_of_speech": "nom",
+          "definition": "plat provençal de légumes mijotés.",
+          "example": "La ratatouille de Remy rappelle son enfance au critique.",
+          "antonym": "",
+          "antonym_definition": "",
+          "source": "context"
         },
         {
-          "term": "rat",
-          "part_of_speech": "noun",
-          "definition": "a small animal with a long tail.",
-          "example": "He is the youngest chef ever to achieve a five-star rating.",
-          "source": "script"
-        },
-        {
-          "term": "kitchen",
-          "part_of_speech": "noun",
-          "definition": "a room where food is prepared.",
-          "example": "Secondly, stay out of the kitchen and away from the humans.",
-          "source": "script"
+          "term": "cuisine",
+          "part_of_speech": "nom",
+          "definition": "lieu où l'on prépare les repas.",
+          "example": "Remy rêve de cuisiner dans une vraie cuisine.",
+          "antonym": "",
+          "antonym_definition": "",
+          "source": "context"
         },
         {
           "term": "chef",
-          "part_of_speech": "noun",
-          "definition": "a professional cook.",
-          "example": "And the best food in Paris, some say, is made by Chef Auguste Gusteau.",
-          "source": "script"
+          "part_of_speech": "nom",
+          "definition": "personne qui dirige la cuisine d'un restaurant.",
+          "example": "Gusteau est un chef célèbre.",
+          "antonym": "apprenti",
+          "antonym_definition": "personne qui apprend le métier.",
+          "source": "context"
         },
         {
-          "term": "recipe",
-          "part_of_speech": "noun",
-          "definition": "instructions for cooking a dish.",
-          "example": "You're supposed to be preparing the Gusteau recipe.",
+          "term": "recette",
+          "part_of_speech": "nom",
+          "definition": "instructions pour préparer un plat.",
+          "example": "Il suit la recette de Gusteau.",
           "antonym": "improvisation",
-          "antonym_definition": "the act of inventing something without a fixed plan.",
-          "source": "script"
+          "antonym_definition": "fait d'inventer sans plan.",
+          "source": "context"
         },
         {
           "term": "restaurant",
-          "part_of_speech": "noun",
-          "definition": "a place where meals are served.",
-          "example": "Gusteau's restaurant is the toast of Paris, booked five months in advance.",
-          "source": "script"
+          "part_of_speech": "nom",
+          "definition": "lieu où l'on sert des repas.",
+          "example": "Le restaurant de Gusteau est célèbre à Paris.",
+          "antonym": "",
+          "antonym_definition": "",
+          "source": "context"
         },
         {
-          "term": "critic",
-          "part_of_speech": "noun",
-          "definition": "a person who reviews food or art.",
-          "example": "In many ways, the work of a critic is easy.",
-          "antonym": "supporter",
-          "antonym_definition": "a person who encourages or helps something.",
-          "source": "script"
+          "term": "critique",
+          "part_of_speech": "nom",
+          "definition": "personne qui juge un plat ou un film.",
+          "example": "Anton Ego est un critique redouté.",
+          "antonym": "admirateur",
+          "antonym_definition": "personne qui apprécie.",
+          "source": "context"
         },
         {
-          "term": "taste",
-          "part_of_speech": "noun",
-          "definition": "the ability to choose good things.",
-          "example": "And second, I have a highly developed sense of taste and smell.",
-          "antonym": "distaste",
-          "antonym_definition": "a feeling of dislike.",
-          "source": "script"
+          "term": "goût",
+          "part_of_speech": "nom",
+          "definition": "sens qui permet de reconnaître les saveurs.",
+          "example": "Remy a un goût très développé.",
+          "antonym": "",
+          "antonym_definition": "",
+          "source": "context"
         },
         {
-          "term": "smell",
-          "part_of_speech": "noun",
-          "definition": "the quality of something noticed by the nose.",
-          "example": "And second, I have a highly developed sense of taste and smell.",
-          "source": "script"
+          "term": "odeur",
+          "part_of_speech": "nom",
+          "definition": "ce que l'on sent par le nez.",
+          "example": "Il reconnaît les ingrédients à l'odeur.",
+          "antonym": "",
+          "antonym_definition": "",
+          "source": "context"
         },
         {
-          "term": "getting",
-          "part_of_speech": "verb",
-          "definition": "come into the possession of something concrete or abstract.",
-          "example": "You're the one who was getting fancy with the spices!",
-          "antonym": "losing",
-          "antonym_definition": "to no longer have something.",
-          "source": "script"
+          "term": "passion",
+          "part_of_speech": "nom",
+          "definition": "amour intense pour une activité.",
+          "example": "Sa passion pour la cuisine le distingue.",
+          "antonym": "indifférence",
+          "antonym_definition": "absence d'intérêt.",
+          "source": "context"
+        },
+        {
+          "term": "préjugé",
+          "part_of_speech": "nom",
+          "definition": "opinion toute faite sur un groupe.",
+          "example": "Le film combat les préjugés sur les rats.",
+          "antonym": "ouverture",
+          "antonym_definition": "attitude tolérante.",
+          "source": "context"
         }
       ],
       "prompts": [
         {
           "level": "A2",
-          "category": "Scene & Theme Analysis",
-          "text": "Remy refuse de manger des déchets comme le reste de sa colonie, préférant chercher des épices rares. Comment sa passion culinaire le distingue-t-elle de sa famille? ★ Quelle passion personnelle vous donne le sentiment d'être différent de votre entourage?"
+          "category": "Analyse de scène et de thème",
+          "text": "Comment l'ouverture de « Ratatouille » montre-t-elle l'idée de la passion ? Entraînez-vous avec le subjonctif présent (la nécessité). ★ Si vous étiez dans « Ratatouille », comment géreriez-vous les défis liés à la passion ?"
         },
         {
           "level": "A2",
-          "category": "Scene & Theme Analysis",
-          "text": "L'esprit du chef Auguste Gusteau apparaît à Remy pour l'encourager dans les moments de doute. Quel est le rôle de cet ami imaginaire? ★ Comment les conseils d'un mentor vous aident-ils à garder espoir face aux obstacles?"
+          "category": "Analyse de scène et de thème",
+          "text": "Comment le réalisateur introduit-il le dépassement des préjugés au début du film ? Concentrez-vous sur le subjonctif présent (la nécessité). ★ Avez-vous déjà été confronté à un problème lié au thème suivant : le dépassement des préjugés ?"
         },
         {
           "level": "A2",
-          "category": "Scene & Theme Analysis",
-          "text": "Linguini ne sait pas cuisiner mais hérite du restaurant de son père. Comment sa collaboration secrète avec Remy s'organise-t-elle sous la toque? ★ Pourquoi les associations entre personnes aux talents complémentaires sont-elles si efficaces?"
+          "category": "Analyse de scène et de thème",
+          "text": "Au fil de l'histoire, l'art culinaire crée-t-il des problèmes pour Remy ? Formulez votre réponse avec le subjonctif présent (la nécessité). ★ La façon dont le film montre l'art culinaire vous semble-t-elle réaliste ?"
         },
         {
           "level": "A2",
-          "category": "Scene & Theme Analysis",
-          "text": "Colette Tatou explique à Linguini la dureté du travail en cuisine et la discipline nécessaire. Que nous apprend son personnage sur la détermination? ★ Que faut-il faire pour s'imposer et gagner le respect dans un milieu très compétitif?"
+          "category": "Analyse de scène et de thème",
+          "text": "Comment les scènes de « Ratatouille » montrent-elles Paris entre les personnages principaux ? Utilisez le subjonctif présent (la nécessité). ★ Comment gardez-vous personnellement Paris en équilibre dans votre vie ?"
         },
         {
           "level": "A2",
-          "category": "Scene & Theme Analysis",
-          "text": "Le chef Skinner cherche à s'enrichir en vendant des pizes et plats surgelés sous le nom de Gusteau. Comment sa cupidité s'oppose-t-elle à l'art? ★ Que devient la création artistique lorsque le profit financier devient la seule priorité?"
+          "category": "Analyse de scène et de thème",
+          "text": "Comment Remy réagit-il au défi de la création ? Discutez en utilisant le subjonctif présent (la nécessité). ★ Si vous pouviez changer une décision de Remy concernant la création, laquelle serait-ce ?"
         },
         {
           "level": "A2",
-          "category": "Scene & Theme Analysis",
-          "text": "Django, le père de Remy, lui montre la vitrine d'un dératiseur pour lui faire peur. Comment Remy réagit-il face à la prudence de son père? ★ Comment trouver l'équilibre entre les avertissements de ses parents et la poursuite de ses rêves?"
+          "category": "Analyse de scène et de thème",
+          "text": "Quels indices et secrets sur « ratatouille » pouvez-vous trouver dans le film ? Utilisez le subjonctif présent (la nécessité). ★ Avez-vous déjà utilisé un mot ou une expression comme « ratatouille » dans votre vie ?"
         },
         {
           "level": "A2",
-          "category": "Scene & Theme Analysis",
-          "text": "Lorsque Linguini devient célèbre, il oublie temporairement le rôle essentiel de Remy. Comment cette vanité met-elle leur amitié en danger? ★ Que ressentez-vous lorsqu'un ami s'attribue tout le mérite d'un travail fait en équipe?"
+          "category": "Analyse de scène et de thème",
+          "text": "Comment le scénario utilise-t-il l'expression « cuisine » pour rendre la scène plus intéressante ? Répondez avec le subjonctif présent (la nécessité). ★ Pensez-vous que l'apprentissage de mots familiers comme « cuisine » aide à parler couramment ?"
         },
         {
           "level": "A2",
-          "category": "Scene & Theme Analysis",
-          "text": "Toute la colonie de rats se lave soigneusement les pattes pour cuisiner sous les ordres de Remy. Quel est l'impact de cette scène d'entraide? ★ Pourquoi le travail d'équipe et la solidarité permettent-ils d'accomplir des miracles?"
+          "category": "Analyse de scène et de thème",
+          "text": "Comment l'usage de « chef » révèle-t-il les vrais sentiments des personnages pendant que les personnages tentent de prouver qu'un rat peut devenir un grand chef ? Formulez avec le subjonctif présent (la nécessité). ★ Existe-t-il un mot équivalent dans votre langue pour « chef » ?"
         },
         {
           "level": "A2",
-          "category": "Scene & Theme Analysis",
-          "text": "Remy sert une simple ratatouille traditionnelle au critique le plus sévère de Paris. En quoi ce choix de plat est-il une prise de risque géniale? ★ Pourquoi la simplicité et la sincérité touchent-elles souvent plus que le luxe excessif?"
+          "category": "Analyse de scène et de thème",
+          "text": "Comment la découverte de la vérité sur « recette » change-t-elle votre regard sur les personnages ? Analysez avec le subjonctif présent (la nécessité). ★ Quand vous voulez exprimer un sentiment, utilisez-vous l'argot ou des mots directs comme « recette » ?"
         },
         {
           "level": "A2",
-          "category": "Scene & Theme Analysis",
-          "text": "Anton Ego perd son statut de grand critique mais devient un investisseur heureux dans le nouveau bistro de Remy. Est-ce une vraie réussite? ★ Peut-on être plus heureux en abandonnant son orgueil pour vivre de véritables passions?"
+          "category": "Analyse de scène et de thème",
+          "text": "S'ils avaient connu la vérité sur « critique » plus tôt, comment l'histoire aurait-elle changé ? Spéculez avec le subjonctif présent (la nécessité). ★ Quelle est votre réplique préférée du film « Ratatouille » ?"
+        },
+        {
+          "level": "A2",
+          "category": "Interprétation artistique",
+          "text": "« L'histoire de la passion de Remy dans « Ratatouille » est très triste, et il faudrait faire plus attention. » Êtes-vous d'accord ? Utilisez le subjonctif présent (la nécessité). ★ Si vous étiez réalisateur, comment montreriez-vous le concept de la passion ?"
+        },
+        {
+          "level": "A2",
+          "category": "Interprétation artistique",
+          "text": "« Le film « Ratatouille » rend le monde trop beau, mais il a un prix élevé. » Discutez avec le subjonctif présent (la nécessité). ★ Pensez-vous que les images d'un film sont plus puissantes que le dialogue ?"
+        },
+        {
+          "level": "A2",
+          "category": "Interprétation artistique",
+          "text": "« Remy n'est pas une bonne personne car son seul intérêt est l'art culinaire. » Donnez votre opinion avec le subjonctif présent (la nécessité). ★ Avez-vous déjà pensé qu'une fin alternative serait meilleure ?"
+        },
+        {
+          "level": "A2",
+          "category": "Interprétation artistique",
+          "text": "« Le film « Ratatouille » est trop simple et ne montre pas de sentiments profonds sur Paris. » Parlez-en avec le subjonctif présent (la nécessité). ★ Si vous pouviez choisir une chanson de votre vie pour illustrer Paris, laquelle serait-ce ?"
+        },
+        {
+          "level": "A2",
+          "category": "Interprétation artistique",
+          "text": "« Le conflit de Remy — prouver qu'un rat peut devenir un grand chef — ne finit jamais car les personnages ne peuvent pas s'entendre sur la création. » Expliquez avec le subjonctif présent (la nécessité). ★ Quelle scène de « Ratatouille » vous a le plus fait réfléchir ?"
+        },
+        {
+          "level": "A2",
+          "category": "Interprétation artistique",
+          "text": "« Le film serait meilleur si le réalisateur choisissait un autre décor pour « Ratatouille ». » Spéculez avec le subjonctif présent (la nécessité). ★ Aimeriez-vous écrire une histoire inspirée de votre vie ?"
+        },
+        {
+          "level": "A2",
+          "category": "Interprétation artistique",
+          "text": "« Les personnages secondaires, comme Linguini, Colette et Anton Ego, sont plus intéressants que le héros principal. » Évaluez avec le subjonctif présent (la nécessité). ★ Quel aspect du cinéma (musique, cadrage, lumière) vous touche le plus ?"
+        },
+        {
+          "level": "A2",
+          "category": "Interprétation artistique",
+          "text": "« La musique et le design sonore font de « Ratatouille » un grand film. » Discutez avec le subjonctif présent (la nécessité). ★ Si vous pouviez changer le casting de « Ratatouille », quels acteurs choisiriez-vous ?"
+        },
+        {
+          "level": "A2",
+          "category": "Interprétation artistique",
+          "text": "« Les symboles visuels récurrents sont importants pour comprendre le sens profond du film. » Discutez avec le subjonctif présent (la nécessité). ★ Aimez-vous analyser les films ou préférez-vous simplement suivre l'histoire ?"
+        },
+        {
+          "level": "A2",
+          "category": "Interprétation artistique",
+          "text": "« L'histoire de « Ratatouille » est une critique du comportement humain réel. » Discutez avec le subjonctif présent (la nécessité). ★ Si vous ne pouviez garder qu'une scène de « Ratatouille », laquelle serait-ce ?"
         }
       ]
     },
@@ -8722,143 +9100,201 @@
     },
     {
       "id": "serebryanye-konki",
-      "title": "Serebryanye Konki (Silver Skates)",
+      "title": "Серебряные коньки",
       "suggested_genre": "Cinema Immersion",
       "level_range": "B1–B2",
       "vocabulary_primer": [
         {
-          "term": "aristocracy",
-          "part_of_speech": "noun",
-          "definition": "the highest social class.",
-          "example": "No, this is aristocracy.",
-          "antonym": "working class",
-          "antonym_definition": "the social class of people who do manual work.",
-          "source": "script"
-        },
-        {
-          "term": "brother",
-          "part_of_speech": "noun",
-          "definition": "a male sibling.",
-          "example": "Are you lost, brother?",
-          "antonym": "sister",
-          "antonym_definition": "a female sibling.",
-          "source": "script"
-        },
-        {
-          "term": "come on",
-          "part_of_speech": "phrase",
-          "definition": "used to encourage someone.",
-          "example": "Come on. Let's go.",
-          "antonym": "give up",
-          "antonym_definition": "to stop trying.",
-          "source": "script"
-        },
-        {
-          "term": "pickpocket",
-          "part_of_speech": "noun",
-          "definition": "a person who steals from pockets.",
-          "example": "A gang of dangerous pickpockets works the fair.",
-          "source": "script"
-        },
-        {
-          "term": "class differences",
-          "part_of_speech": "noun",
-          "definition": "the gap between social groups.",
-          "example": "I steal from the rich. Your kind has been stealing from the poor for centuries.",
-          "antonym": "equality",
-          "antonym_definition": "the state of being equal.",
-          "source": "script"
-        },
-        {
-          "term": "skates",
-          "part_of_speech": "noun",
-          "definition": "boots with blades for ice skating.",
-          "example": "Remember, when you gave them to me, you said they were magic skates?",
-          "source": "script"
-        },
-        {
-          "term": "love",
-          "part_of_speech": "noun",
-          "definition": "a deep feeling of affection.",
-          "example": "Love is nothing more than blind sexual instincts that control our behaviour.",
-          "antonym": "hate",
-          "antonym_definition": "a very strong feeling of dislike.",
-          "source": "script"
-        },
-        {
-          "term": "ice",
-          "part_of_speech": "noun",
-          "definition": "water frozen in the solid state.",
-          "example": "You can find us at the Ice Fair.",
-          "source": "script"
-        },
-        {
-          "term": "ice hole",
-          "part_of_speech": "noun",
-          "definition": "a hole cut in frozen water.",
-          "example": "A fall into an ice hole can be deadly.",
+          "term": "коньки",
+          "part_of_speech": "существительное",
+          "definition": "ботинки с лезвиями для катания по льду.",
+          "example": "Помнишь, ты сказал, что это волшебные коньки?",
+          "antonym": "",
+          "antonym_definition": "",
           "source": "context"
         },
         {
-          "term": "fate",
-          "part_of_speech": "noun",
-          "definition": "the things that will happen to someone.",
-          "example": "Tonight's dinner at Shuvalov's will seal my fate.",
-          "antonym": "free will",
-          "antonym_definition": "the ability to choose your own actions.",
-          "source": "script"
+          "term": "карманник",
+          "part_of_speech": "существительное",
+          "definition": "человек, который крадёт из карманов.",
+          "example": "Банда опасных карманников работает на ярмарке.",
+          "antonym": "",
+          "antonym_definition": "",
+          "source": "context"
+        },
+        {
+          "term": "аристократия",
+          "part_of_speech": "существительное",
+          "definition": "высший слой общества.",
+          "example": "Нет, это аристократия.",
+          "antonym": "простой народ",
+          "antonym_definition": "люди без титулов и богатства.",
+          "source": "context"
+        },
+        {
+          "term": "прорубь",
+          "part_of_speech": "существительное",
+          "definition": "отверстие, вырубленное во льду.",
+          "example": "Падение в прорубь может быть смертельным.",
+          "antonym": "",
+          "antonym_definition": "",
+          "source": "context"
+        },
+        {
+          "term": "любовь",
+          "part_of_speech": "существительное",
+          "definition": "глубокое чувство привязанности.",
+          "example": "Любовь — это слепые инстинкты.",
+          "antonym": "ненависть",
+          "antonym_definition": "сильное чувство неприязни.",
+          "source": "context"
+        },
+        {
+          "term": "судьба",
+          "part_of_speech": "существительное",
+          "definition": "то, что должно случиться с человеком.",
+          "example": "Ужин у Шувалова решит мою судьбу.",
+          "antonym": "свободная воля",
+          "antonym_definition": "способность выбирать самому.",
+          "source": "context"
+        },
+        {
+          "term": "лёд",
+          "part_of_speech": "существительное",
+          "definition": "замёрзшая вода.",
+          "example": "Лёд на каналах Петербурга опасен.",
+          "antonym": "",
+          "antonym_definition": "",
+          "source": "context"
+        },
+        {
+          "term": "брат",
+          "part_of_speech": "существительное",
+          "definition": "сын тех же родителей.",
+          "example": "Ты потерялся, брат?",
+          "antonym": "сестра",
+          "antonym_definition": "дочь тех же родителей.",
+          "source": "context"
+        },
+        {
+          "term": "классовые различия",
+          "part_of_speech": "существительное",
+          "definition": "разрыв между социальными группами.",
+          "example": "Я краду у богатых. Ваши люди веками обирали бедных.",
+          "antonym": "равенство",
+          "antonym_definition": "состояние равноправия.",
+          "source": "context"
+        },
+        {
+          "term": "ярмарка",
+          "part_of_speech": "существительное",
+          "definition": "большой рынок с развлечениями.",
+          "example": "Мы найдём вас на Ледяной ярмарке.",
+          "antonym": "",
+          "antonym_definition": "",
+          "source": "context"
         }
       ],
       "prompts": [
         {
-          "level": "B1",
-          "category": "Scene & Theme Analysis",
-          "text": "How does the opening of 'Serebryanye Konki (Silver Skates)' show the idea of class differences? Practice with aspectual Distinctions in Motion. ★ If you were in 'Serebryanye Konki (Silver Skates)', how would you handle the challenges of class differences?"
+          "level": "B1–B2",
+          "category": "Анализ сцены и темы",
+          "text": "Как в начале фильма «Серебряные коньки» раскрывается идея «классовые различия»? Потренируйтесь с темой «видовые различия в движении». ★ Если бы вы оказались в фильме «Серебряные коньки», как бы вы справились с трудностями, связанными с темой «классовые различия»?"
         },
         {
-          "level": "B1",
-          "category": "Scene & Theme Analysis",
-          "text": "How does the director introduce 19th-century saint petersburg early in the movie? Focus on aspectual Distinctions in Motion. ★ Have you ever faced a problem where you had to deal with 19th-century saint petersburg?"
+          "level": "B1–B2",
+          "category": "Анализ сцены и темы",
+          "text": "Как режиссёр вводит тему «Петербург XIX века» в начале фильма? Обратите внимание на тему «видовые различия в движении». ★ Сталкивались ли вы когда-нибудь с проблемой, связанной с темой «Петербург XIX века»?"
         },
         {
-          "level": "B1",
-          "category": "Scene & Theme Analysis",
-          "text": "As the story goes on, does social change create problems for Matvey? Frame your answer with aspectual Distinctions in Motion. ★ Does the way the movie shows social change feel like real life to you?"
+          "level": "B1–B2",
+          "category": "Анализ сцены и темы",
+          "text": "По ходу истории «социальные перемены» создаёт проблемы для героя (Матвей)? Сформулируйте ответ с помощью темы «видовые различия в движении». ★ Кажется ли вам правдоподобным то, как фильм показывает «социальные перемены»?"
         },
         {
-          "level": "B1",
-          "category": "Scene & Theme Analysis",
-          "text": "How do the scenes in 'Serebryanye Konki (Silver Skates)' show петербургские каналы between the main characters? Use aspectual Distinctions in Motion. ★ How do you personally keep петербургские каналы in balance in your life?"
+          "level": "B1–B2",
+          "category": "Анализ сцены и темы",
+          "text": "Как сцены фильма «Серебряные коньки» раскрывают «петербургские каналы» во взаимоотношениях главных героев? Используйте тему «видовые различия в движении». ★ Как вы сами сохраняете баланс в теме «петербургские каналы» в своей жизни?"
         },
         {
-          "level": "B1",
-          "category": "Scene & Theme Analysis",
-          "text": "How does Matvey react to the challenge of классовые барьеры? Discuss using aspectual Distinctions in Motion. ★ If you could change one decision made by Matvey about классовые барьеры, what would it be?"
+          "level": "B1–B2",
+          "category": "Анализ сцены и темы",
+          "text": "Как Матвей реагирует на вызов в теме «классовые барьеры»? Обсудите, используя тему «видовые различия в движении». ★ Если бы вы могли изменить одно решение Матвей, связанное с темой «классовые барьеры», какое бы это было?"
         },
         {
-          "level": "B1",
-          "category": "Scene & Theme Analysis",
-          "text": "What clues and secrets about 'коньки' can you find in the movie? Use aspectual Distinctions in Motion. ★ Have you ever used a word or expression like 'коньки' in your own life?"
+          "level": "B1–B2",
+          "category": "Анализ сцены и темы",
+          "text": "Какие подсказки и секреты, связанные со словом «коньки», вы находите в фильме? Используйте тему «видовые различия в движении». ★ Использовали ли вы когда-нибудь слово или выражение «коньки» в своей жизни?"
         },
         {
-          "level": "B1",
-          "category": "Scene & Theme Analysis",
-          "text": "How does the script use the expression 'карманник' to make the scene more interesting? Respond with aspectual Distinctions in Motion. ★ Do you think learning casual words like 'карманник' is helpful for fluency?"
+          "level": "B1–B2",
+          "category": "Анализ сцены и темы",
+          "text": "Как сценарий использует выражение «карманник», чтобы сделать сцену интереснее? Ответьте с помощью темы «видовые различия в движении». ★ Считаете ли вы, что изучение разговорных слов вроде «карманник» помогает говорить свободнее?"
         },
         {
-          "level": "B1",
-          "category": "Scene & Theme Analysis",
-          "text": "How does using 'аристократия' show the characters' real feelings during bridging class divisions and seeking social change on ice skates? Formulate with aspectual Distinctions in Motion. ★ Is there an equivalent word in your language for 'аристократия'?"
+          "level": "B1–B2",
+          "category": "Анализ сцены и темы",
+          "text": "Как использование «аристократия» раскрывает настоящие чувства героев в ситуации «преодоление классовых различий и стремление к социальным переменам на коньках»? Сформулируйте, используя тему «видовые различия в движении». ★ Есть ли в вашем языке эквивалент выражения «аристократия»?"
         },
         {
-          "level": "B1",
-          "category": "Scene & Theme Analysis",
-          "text": "How does learning the truth about 'прорубь' change what you think of the characters? Analyze with aspectual Distinctions in Motion. ★ When you want to express a feeling, do you use slang or direct words like 'прорубь'?"
+          "level": "B1–B2",
+          "category": "Анализ сцены и темы",
+          "text": "Как правда о слове «прорубь» меняет ваше отношение к героям? Проанализируйте с помощью темы «видовые различия в движении». ★ Когда вы хотите выразить чувство, вы используете сленг или прямые слова вроде «прорубь»?"
         },
         {
-          "level": "B1",
-          "category": "Scene & Theme Analysis",
-          "text": "If they knew the truth about 'карманники' earlier, how would the story change? Speculate using aspectual Distinctions in Motion. ★ What is your favorite line of dialogue from the movie 'Serebryanye Konki (Silver Skates)'?"
+          "level": "B1–B2",
+          "category": "Анализ сцены и темы",
+          "text": "Если бы герои узнали правду о слове «карманники» раньше, как изменилась бы история? Поразмышляйте с помощью темы «видовые различия в движении». ★ Какая ваша любимая реплика из фильма «Серебряные коньки»?"
+        },
+        {
+          "level": "B1–B2",
+          "category": "Художественная интерпретация",
+          "text": "«История «классовые различия» в фильме «Серебряные коньки» очень грустная, и героям стоит быть внимательнее». Вы согласны? Используйте тему «видовые различия в движении». ★ Если бы вы были режиссёром, как бы вы показали идею «классовые различия»?"
+        },
+        {
+          "level": "B1–B2",
+          "category": "Художественная интерпретация",
+          "text": "«Фильм Матвей делает мир слишком красивым, но у этого есть высокая цена». Обсудите с темой «видовые различия в движении». ★ Считаете ли вы, что визуальный ряд фильма сильнее диалогов?"
+        },
+        {
+          "level": "B1–B2",
+          "category": "Художественная интерпретация",
+          "text": "«Матвей — не хороший человек, потому что его волнует только тема «социальные перемены»». Выскажите мнение с темой «видовые различия в движении». ★ Бывало ли, что альтернативная концовка казалась вам лучше?"
+        },
+        {
+          "level": "B1–B2",
+          "category": "Художественная интерпретация",
+          "text": "«Фильм «Серебряные коньки» слишком прост и не показывает глубоких чувств в теме «петербургские каналы»». Обсудите с темой «видовые различия в движении». ★ Если бы вы могли выбрать песню из своей жизни для темы «петербургские каналы», что бы это было?"
+        },
+        {
+          "level": "B1–B2",
+          "category": "Художественная интерпретация",
+          "text": "«Проблема «преодоление классовых различий и стремление к социальным переменам на коньках» у Матвей никогда не закончится, потому что герои не могут договориться о теме «классовые барьеры»». Объясните с темой «видовые различия в движении». ★ Какая сцена фильма «Серебряные коньки» заставила вас задуматься?"
+        },
+        {
+          "level": "B1–B2",
+          "category": "Художественная интерпретация",
+          "text": "«Фильм был бы лучше, если бы режиссёр выбрал другое место действия для «Серебряные коньки»». Поразмышляйте с темой «видовые различия в движении». ★ Хотели бы вы написать историю по мотивам своей жизни?"
+        },
+        {
+          "level": "B1–B2",
+          "category": "Художественная интерпретация",
+          "text": "«Второстепенные персонажи, например его друзья, семья Шуваловых и полицейские, интереснее главного героя». Оцените с темой «видовые различия в движении». ★ Что в кино (музыка, ракурс, свет) влияет на вас сильнее всего?"
+        },
+        {
+          "level": "B1–B2",
+          "category": "Художественная интерпретация",
+          "text": "«Музыка и звуковой дизайн делают «Серебряные коньки» великим фильмом». Обсудите с темой «видовые различия в движении». ★ Если бы вы могли изменить актёрский состав «Серебряные коньки», кого бы вы выбрали?"
+        },
+        {
+          "level": "B1–B2",
+          "category": "Художественная интерпретация",
+          "text": "«Повторяющиеся визуальные символы важны для понимания глубинного смысла фильма». Обсудите с темой «видовые различия в движении». ★ Вы любите анализировать фильмы или предпочитаете просто следить за историей?"
+        },
+        {
+          "level": "B1–B2",
+          "category": "Художественная интерпретация",
+          "text": "«История «Серебряные коньки» — это критика реального человеческого поведения». Обсудите с темой «видовые различия в движении». ★ Если бы вы могли сохранить только одну сцену из «Серебряные коньки», какую бы вы выбрали?"
         }
       ]
     },

@@ -1,0 +1,282 @@
+#!/usr/bin/env python3
+"""Build fully monolingual cinema-club session pages from data/cinema-localized.json."""
+import html
+import json
+import re
+import sys
+from pathlib import Path
+
+from cinema_localized_data import PROMPTS, UI
+
+ROOT = Path(__file__).resolve().parent.parent
+DATA = ROOT / "data" / "cinema-localized.json"
+OUT = ROOT / "sessions" / "cinema-club"
+
+
+def esc(value):
+    return html.escape(str(value), quote=True)
+
+
+def vocab_card(unit):
+    word = esc(unit["term"])
+    if unit.get("antonym"):
+        word += f" ≠ {esc(unit['antonym'])}"
+    definition = f"({esc(unit['pos'])}) {esc(unit['definition'])}"
+    if unit.get("antonym") and unit.get("antonym_definition"):
+        definition += f" ≠ {esc(unit['antonym_definition'])}"
+    example = f"“{esc(unit['example'])}”" if unit.get("source") == "script" else esc(unit["example"])
+    return (
+        '      <div class="vocab-card"><div class="vocab-word">' + word + '</div>\n'
+        '<div class="vocab-def">' + definition + '</div>\n'
+        '<div class="vocab-example">' + example + '</div>\n'
+        '</div>'
+    )
+
+
+def prompt_item(main, personal):
+    return (
+        '          <div class="round-item"><div class="round-item-main">' + main + '</div>\n'
+        '<div class="round-item-personal">' + personal + '</div>\n'
+        '</div>'
+    )
+
+
+def render_part(part, film, ui, label, instruction, badge):
+    ctx = dict(
+        title=esc(film["title"]), grammar=esc(film.get("grammar_inline", film["grammar_focus"])),
+        protagonist=esc(film["protagonist"]), conflict=esc(film["conflict"]),
+        secondary=esc(film["secondary"]),
+    )
+    rows = []
+    for i, (main, personal) in enumerate(PROMPTS[film["lang"]][part]):
+        if i < 5:
+            ctx["theme"] = esc(film["themes"][i])
+        else:
+            ctx["slang"] = esc(film["slang"][i - 5])
+        rows.append(prompt_item(main.format(**ctx), personal.format(**ctx)))
+    rid = "r1" if part == "part1" else "r2"
+    block = "round-1" if part == "part1" else "round-2"
+    bg = "#E1F5EE" if part == "part1" else "#EAF3DE"
+    return f'''      <div class="round-block {block} open" id="s-{rid}">
+        <div class="round-header" style="background:{bg};" onclick="COSY.toggleRound('s-{rid}')">
+          <span>{label}</span><span class="round-toggle">▲</span>
+        </div>
+        <div class="round-body" style="display:block;">
+<div class="round-type-badge">{badge}</div>
+          <div class="vim-instruction">{instruction}</div>
+{chr(10).join(rows)}
+
+        </div>
+      </div>'''
+
+
+def render_page(film):
+    ui = UI[film["lang"]]
+    lang, title, level = film["lang"], esc(film["title"]), esc(film["level"])
+    variety = esc(film["variety"])
+    slate, final = film["slate"], film["final"]
+    vocab = '    <div class="vocab-grid-10">\n' + "\n".join(vocab_card(u) for u in film["vocab"]) + '\n    </div>'
+    part1 = render_part("part1", film, ui, ui["part1_title"], f"{ui['part1_instr']} : <strong>{esc(film.get('grammar_inline', film['grammar_focus']))}</strong>.", ui["screenplay"])
+    part2 = render_part("part2", film, ui, ui["part2_title"], f"{ui['part2_instr']} : <strong>{esc(film.get('grammar_inline', film['grammar_focus']))}</strong>.", ui["artistic"])
+    corrections = "\n".join(
+        f'          <div class="mistake-item"><span class="mistake-wrong">{esc(c["wrong"])}</span><span class="mistake-arrow">→</span><span class="mistake-right">{esc(c["right"])}</span><span class="mistake-note-text">{esc(c["note"])}</span></div>'
+        for c in film["corrections"]
+    )
+    warm_q1 = ui["warm_q1"].format(title=title)
+    warm_q2 = ui["warm_q2"].format(title=title)
+    final_setting = ui["final_setting_text"].format(setting=esc(final["setting"]))
+    final_ending = ui["final_ending_text"].format(ending=esc(final["ending"]))
+    final_protagonist = ui["final_protagonist_text"].format(protagonist=esc(final["protagonist"]))
+
+    return f'''<script src="../../shared/js/cosy-theme.js"></script>
+<link rel="stylesheet" href="../../shared/css/tokens.css">
+  <link rel="stylesheet" href="../../shared/css/sessions.css">
+<link rel="stylesheet" href="../../shared/css/clubs/cinema-club.css">
+<!DOCTYPE html>
+<html lang="{lang}">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>{title} ({level}) : COSYlanguages</title>
+<link rel="canonical" href="https://cosylanguages.github.io/COSYevents/sessions/cinema-club/{film['id']}.html"/>
+<meta name="description" content="{title} — {variety} • {level}. {ui['club']}. {ui['meta_description']}"/>
+<link rel="icon" href="../../shared/images/logo.png">
+<link rel="stylesheet" href="../../shared/css/dark-fixes.css">
+</head>
+<body class="theme-cinema" data-product="social">
+<nav id="cosy-nav"></nav>
+<header class="session-hero" style="background: linear-gradient(135deg, #087A80, #0B4749);">
+  <div class="club-tag">{ui['club']}</div>
+  <h1>{title}</h1>
+  <p class="session-date">{variety} • {level}</p>
+</header>
+<main class="content-container">
+  <nav class="cosy-breadcrumbs">
+    <a href="../../index.html">{ui['home']}</a> <span class="sep">/</span>
+    <a href="../../">{ui['events']}</a> <span class="sep">/</span>
+    <a href="../../cinema-club.html">{ui['club']}</a> <span class="sep">/</span>
+    <span class="current">{title}</span>
+  </nav>
+  <a href="../../cinema-club.html" class="back-link">{ui['back']}</a>
+  <div class="session-meta-grid">
+    <div class="meta-item"><h4>{ui['duration']}</h4><p>{esc(film['duration'])}</p></div>
+    <div class="meta-item"><h4>{ui['variety']}</h4><p>{variety}</p></div>
+    <div class="meta-item"><h4>{ui['level']}</h4><p>{level}</p></div>
+    <div class="meta-item"><h4>{ui['thematic']}</h4><p>{esc(film['thematic_focus'])}</p></div>
+    <div class="meta-item"><h4>{ui['grammar']}</h4><p>{esc(film['grammar_focus'])}</p></div>
+  </div>
+  <div style="margin-bottom: 2rem; line-height: 1.6; color: var(--ink-soft); font-size: 0.95rem;">
+    <p>{film['intro']}</p>
+  </div>
+
+  <div class="cinema-slate-box">
+    <div class="clapper-strip" style="margin: -1.5rem -1.5rem 1.5rem -1.5rem;"></div>
+    <h3>{ui['slate_title']}: {title}</h3>
+    <p style="color: rgba(250, 247, 242, 0.8); margin-bottom: 1.5rem;">{ui['slate_intro']}</p>
+    <div class="cinema-slate-grid">
+      <div class="cinema-slate-item"><strong>{ui['protagonist']}</strong><span>{esc(slate['protagonist'])}</span></div>
+      <div class="cinema-slate-item"><strong>{ui['setting']}</strong><span>{esc(slate['setting'])}</span></div>
+      <div class="cinema-slate-item"><strong>{ui['conflict']}</strong><span>{esc(slate['conflict'])}</span></div>
+      <div class="cinema-slate-item"><strong>{ui['grammar_focus']}</strong><span>{esc(slate['grammar'])}</span></div>
+    </div>
+    <div class="theme-video-link" style="margin-top: 1.5rem; border-top: 1px dashed rgba(250, 247, 242, 0.25); padding-top: 1rem;">
+      <a href="{esc(slate['trailer'])}" target="_blank" class="btn-trailer" rel="noopener"><span>🎬</span> {ui['trailer']}</a>
+      <p class="video-disclaimer" style="margin-top: 0.5rem; font-size: 0.75rem; color: rgba(250, 247, 242, 0.5); font-style: italic;">{ui['disclaimer']}</p>
+    </div>
+  </div>
+
+  <section id="vocabulary">
+    <h2 class="section-title">{ui['vocab_title']}</h2>
+    <h3 class="vocab-subtitle" style="margin-top: 2rem; margin-bottom: 1rem; font-family: 'Playfair Display', serif; color: #3D2B1F;">{ui['vocab_subtitle']}</h3>
+{vocab}
+  </section>
+
+  <section id="structure">
+    <h2 class="section-title">{ui['structure_title']}</h2>
+    <div class="rounds-container">
+
+      <div class="round-block warm-up open" id="s-warm">
+        <div class="round-header" style="background:#EFFCFB;" onclick="COSY.toggleRound('s-warm')">
+          <span>{ui['warm_title']}</span><span class="round-toggle">▲</span>
+        </div>
+        <div class="round-body" style="display:block;">
+          <div class="vim-instruction">{ui['warm_instr']}</div>
+          <ul class="round-questions">
+            <li>{warm_q1}</li>
+            <li>{warm_q2}</li>
+          </ul>
+        </div>
+      </div>
+
+{part1}
+
+      <div class="round-block lst open" id="s-lst">
+        <div class="round-header" style="background:#EEEDFE;" onclick="COSY.toggleRound('s-lst')">
+          <span>{ui['scene_title']}</span><span class="round-toggle">▲</span>
+        </div>
+        <div class="round-body" style="display:block;">
+          <p class="round-note">{ui['scene_note']} <em>{title}</em>.</p>
+          <div class="lst-grid" style="display:grid; grid-template-columns:1fr 1fr; gap:15px;">
+            <div class="lst-item" style="text-align:center;"><span style="font-size:2.5rem;">🎬</span><div style="font-weight:600;">{ui['scene_item1']}</div></div>
+            <div class="lst-item" style="text-align:center;"><span style="font-size:2.5rem;">🎭</span><div style="font-weight:600;">{ui['scene_item2']}</div></div>
+          </div>
+        </div>
+      </div>
+
+{part2}
+
+      <div class="round-block director open" id="s-director">
+        <div class="round-header" style="background:#FFF9E6;" onclick="COSY.toggleRound('s-director')">
+          <span>{ui['final_title']}</span><span class="round-toggle">▲</span>
+        </div>
+        <div class="round-body" style="display:block; background: #FFFDF5; border: 1px solid #FFE0B2; border-radius: 12px; padding: 1.5rem; margin-top: 1rem;">
+          <p style="font-weight: 600; margin-top: 0; color: #E65100; font-size: 1.1rem; font-family: 'Playfair Display', serif;">{ui['final_intro']}</p>
+          <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 1rem; margin-bottom: 1.5rem; margin-top: 1rem;">
+            <div style="background: white; border: 1px solid #FFE0B2; padding: 1rem; border-radius: 8px; box-shadow: var(--shadow-sm);"><strong style="color: #BA7517; display: block; margin-bottom: 0.5rem; font-size: 0.95rem;">{ui['final_setting']}</strong>{final_setting}</div>
+            <div style="background: white; border: 1px solid #FFE0B2; padding: 1rem; border-radius: 8px; box-shadow: var(--shadow-sm);"><strong style="color: #BA7517; display: block; margin-bottom: 0.5rem; font-size: 0.95rem;">{ui['final_ending']}</strong>{final_ending}</div>
+            <div style="background: white; border: 1px solid #FFE0B2; padding: 1rem; border-radius: 8px; box-shadow: var(--shadow-sm);"><strong style="color: #BA7517; display: block; margin-bottom: 0.5rem; font-size: 0.95rem;">{ui['final_soundtrack']}</strong>{ui['final_sound_text']}</div>
+            <div style="background: white; border: 1px solid #FFE0B2; padding: 1rem; border-radius: 8px; box-shadow: var(--shadow-sm);"><strong style="color: #BA7517; display: block; margin-bottom: 0.5rem; font-size: 0.95rem;">{ui['final_protagonist']}</strong>{final_protagonist}</div>
+          </div>
+          <p style="margin-bottom: 0; font-style: italic; color: var(--ink-soft); font-size: 0.92rem; line-height: 1.5;"><strong>{ui['final_assignment']}</strong> : <strong>{esc(film.get('grammar_inline', film['grammar_focus']))}</strong>.</p>
+        </div>
+      </div>
+
+      <div class="mistake-block open" id="s-mistakes">
+        <div class="mistake-header" onclick="COSY.toggleBlock('s-mistakes')">
+          <span>{ui['teacher_title']}</span><span class="round-toggle">▲</span>
+        </div>
+        <div class="mistake-body" style="display:block;">
+{corrections}
+        </div>
+      </div>
+
+    </div>
+  </section>
+</main>
+<footer>
+<div class="footer-inner">
+<div class="footer-brand">
+<div class="fb-logo"><img alt="COSYlanguages logo" src="../../shared/images/logo.png"/><span class="fb-name">COSYlanguages</span></div>
+<p>{ui['footer_blurb']}</p>
+</div>
+<div class="footer-links-col">
+<h5>{ui['courses']}</h5>
+<a href="https://cosylanguages.github.io/COSYlanguages/courses/general.html">{ui['general']}</a>
+<a href="https://cosylanguages.github.io/COSYlanguages/courses/spoken.html">{ui['spoken']}</a>
+<a href="https://cosylanguages.github.io/COSYlanguages/courses/exam-preparation.html">{ui['exam']}</a>
+<a href="https://cosylanguages.github.io/COSYlanguages/courses/travelling.html">{ui['travel']}</a>
+<a href="https://cosylanguages.github.io/COSYlanguages/courses/professional.html">{ui['professional']}</a>
+<a href="https://cosylanguages.github.io/COSYlanguages/courses/relocation.html">{ui['relocation']}</a>
+</div>
+<div class="footer-links-col">
+<h5>{ui['explore']}</h5>
+<a href="https://cosylanguages.github.io/COSYlanguages/">{ui['languages']}</a>
+<a href="../../practice/index.html">{ui['practice']}</a>
+<a href="../../index.html">{ui['events_link']}</a>
+<a href="../../games/index.html">{ui['games']}</a>
+</div>
+<div class="footer-links-col">
+<h5>{ui['project']}</h5>
+<a href="../../privacy.html">{ui['privacy']}</a>
+</div>
+<div class="footer-links-col">
+<h5>{ui['contact']}</h5>
+<a href="https://wa.me/330766784195">WhatsApp 📱</a>
+<a href="https://t.me/cosylanguagesproject">Telegram ✈️</a>
+<a href="mailto:cosylanguages@gmail.com">cosylanguages@gmail.com ✉️</a>
+</div>
+</div>
+<div class="footer-bottom">{ui['rights']}</div>
+</footer>
+<script src="../../shared/js/cosyevents-session.js"></script>
+</body>
+</html>
+'''
+
+
+def normalize(text):
+    return re.sub(r'\s*data-cms-id="[^"]*"', '', text)
+
+
+def main():
+    check = "--check" in sys.argv
+    films = json.loads(DATA.read_text(encoding="utf-8"))
+    changed = 0
+    for film_id, film in films.items():
+        film["id"] = film_id
+        page = render_page(film)
+        path = OUT / f"{film_id}.html"
+        before = path.read_text(encoding="utf-8") if path.exists() else ""
+        if normalize(before) != normalize(page):
+            changed += 1
+            if check:
+                print(f"Out of date: {path.relative_to(ROOT)}", file=sys.stderr)
+            else:
+                path.write_text(page, encoding="utf-8")
+    print(f"{'Checked' if check else 'Built'} {len(films)} localized cinema page(s): {changed} changed.")
+    if check and changed:
+        sys.exit(1)
+
+
+if __name__ == "__main__":
+    main()

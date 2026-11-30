@@ -4,14 +4,42 @@ import argparse, glob, html, json, os, re, sys
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 DATA = os.path.join(ROOT, 'data', 'karaoke-lyric-expressions.json')
-HEADING = "🎵 Lyric expressions"
+HEADINGS = {
+    'en': "🎵 Lyric expressions",
+    'fr': "🎵 Expressions de la chanson",
+    'ru': "🎵 Выражения из песни",
+    'es': "🎵 Expresiones de la canción",
+    'it': "🎵 Espressioni della canzone",
+    'el': "🎵 Εκφράσεις του τραγουδιού",
+}
+OPPOSITE_LABELS = {
+    'en': 'Opposite:',
+    'fr': 'Contraire :',
+    'ru': 'Противоположное:',
+    'es': 'Opuesto:',
+    'it': 'Contrario:',
+    'el': 'Αντίθετο:',
+}
 
 CARD = '''<div class="vocab-card"><div class="vocab-word" style="font-size: 1.1rem; font-weight: bold; color: var(--indigo); margin-bottom: 0.25rem;">{term}</div>
 <div class="vocab-def">{definition}</div>
 <div class="vocab-example">{example}</div>
-<div class="vocab-opposite" style="margin-top: 6px; font-size: 0.8rem; color: var(--muted); border-top: 1px dashed var(--border); padding-top: 4px;"><strong>Opposite:</strong> <span class="vocab-opp-word" style="font-weight: 600;">{opposite}</span></div>
+<div class="vocab-opposite" style="margin-top: 6px; font-size: 0.8rem; color: var(--muted); border-top: 1px dashed var(--border); padding-top: 4px;"><strong>{opposite_label}</strong> <span class="vocab-opp-word" style="font-weight: 600;">{opposite}</span></div>
 </div>
 '''
+
+CARD_NO_DEF = '''<div class="vocab-card"><div class="vocab-word" style="font-size: 1.1rem; font-weight: bold; color: var(--indigo); margin-bottom: 0.25rem;">{term}</div>
+<div class="vocab-example">{example}</div>
+<div class="vocab-opposite" style="margin-top: 6px; font-size: 0.8rem; color: var(--muted); border-top: 1px dashed var(--border); padding-top: 4px;"><strong>{opposite_label}</strong> <span class="vocab-opp-word" style="font-weight: 600;">{opposite}</span></div>
+</div>
+'''
+
+
+def page_lang(rel):
+    for lang in ('fr', 'ru', 'es', 'it', 'el'):
+        if f'/{lang}/' in rel:
+            return lang
+    return 'en'
 
 def esc(value):
     return html.escape(value, quote=False)
@@ -45,17 +73,21 @@ def update_word_bank(page, grid_end, terms):
     inner = ''.join(f'<span class="club-tag" style="background: white; border-color: var(--border);">{esc(bank_tag(t))}</span>\n' for t in terms)
     return page[:start] + "<div style=\"display: flex; flex-wrap: wrap; gap: 0.75rem; font-family: 'Nunito', sans-serif;\">\n" + inner + page[end-len('</div>'):]
 
-def lyric_cards(expressions):
-    cards = ''.join(CARD.format(term=esc(e['term']), definition=esc(e['definition']), example=esc(e['example']), opposite=esc(e['opposite'])) for e in expressions)
-    return f'<h3 style="grid-column: 1 / -1; margin-top: 1rem; margin-bottom: 0.5rem; font-family:\'Playfair Display\', serif; font-size:1.1rem; color:var(--indigo);">{HEADING}</h3>\n' + cards
+def lyric_cards(expressions, lang):
+    heading = HEADINGS[lang]
+    label = OPPOSITE_LABELS[lang]
+    template = CARD if lang == 'en' else CARD_NO_DEF
+    cards = ''.join(template.format(term=esc(e['term']), definition=esc(e['definition']), example=esc(e['example']), opposite=esc(e['opposite']), opposite_label=label) for e in expressions)
+    return f'<h3 style="grid-column: 1 / -1; margin-top: 1rem; margin-bottom: 0.5rem; font-family:\'Playfair Display\', serif; font-size:1.1rem; color:var(--indigo);">{heading}</h3>\n' + cards
 
-def apply_to_grid(page, grid_start, expressions):
+def apply_to_grid(page, grid_start, expressions, lang):
     grid_end = find_div_end(page, grid_start)
     grid = page[grid_start:grid_end]
-    heading_pos = grid.find(HEADING)
+    heading = HEADINGS[lang]
+    heading_pos = grid.find(heading)
     if heading_pos == -1:
         insert_at = grid_end - len('</div>')
-        page = page[:insert_at] + lyric_cards(expressions) + page[insert_at:]
+        page = page[:insert_at] + lyric_cards(expressions, lang) + page[insert_at:]
     else:
         section_start = page.rfind('<h3', grid_start, grid_start + heading_pos)
         card_start = page.find('<div class="vocab-card">', grid_start + heading_pos)
@@ -65,7 +97,7 @@ def apply_to_grid(page, grid_start, expressions):
             if card_start == -1 or card_start >= grid_end:
                 break
             section_end = find_div_end(page, card_start)
-        page = page[:section_start] + lyric_cards(expressions) + page[section_end:]
+        page = page[:section_start] + lyric_cards(expressions, lang) + page[section_end:]
     grid_end = find_div_end(page, grid_start)
     page = update_word_bank(page, grid_end, terms_in(page[grid_start:grid_end]))
     return page, True
@@ -94,6 +126,10 @@ def main():
     data = json.load(open(DATA, encoding='utf-8'))
     failures = []
     for rel, expressions in data.items():
+        lang = page_lang(rel)
+        heading = HEADINGS[lang]
+        if not args.check and lang != 'en':
+            continue
         page_path = os.path.join(ROOT, rel)
         page = open(page_path, encoding='utf-8').read()
         grid_start = page.find('<div class="vocab-grid-10">')
@@ -105,12 +141,12 @@ def main():
             grid = page[grid_start:grid_end]
             missing = [e['term'] for e in expressions if esc(e['term']) not in grid]
             terms = terms_in(grid)
-            if HEADING not in grid or missing:
-                failures.append(f'{rel}: missing {HEADING!r} or terms {missing}')
+            if heading not in grid or missing:
+                failures.append(f'{rel}: missing {heading!r} or terms {missing}')
             elif len(terms) != 15 or len(set(terms)) != 15:
                 failures.append(f'{rel}: expected 15 unique vocabulary cards, found {len(terms)} ({len(set(terms))} unique)')
             continue
-        page, changed = apply_to_grid(page, grid_start, expressions)
+        page, changed = apply_to_grid(page, grid_start, expressions, lang)
         if changed:
             open(page_path, 'w', encoding='utf-8').write(page)
     if args.check:

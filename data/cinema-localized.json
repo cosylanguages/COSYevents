@@ -1,0 +1,856 @@
+{
+  "radin": {
+    "lang": "fr",
+    "title": "Radin",
+    "level": "B1–B2",
+    "duration": "90 minutes",
+    "variety": "Français",
+    "thematic_focus": "Économie extrême, cacher sa richesse, lien avec sa fille.",
+    "grammar_focus": "Le conditionnel présent (la frugalité)",
+    "intro": "Bienvenue dans cette séance du Club Cinéma. Cette séance explore l'adaptation, la narration cinématographique et le scénario de <strong>Radin</strong>. Perfectionnez votre compréhension en analysant les dialogues, les intentions et les motifs du film. Nous travaillerons particulièrement <strong>le conditionnel présent (la frugalité)</strong>, tel qu'il apparaît dans les échanges authentiques.",
+    "slate": {
+      "protagonist": "François Gautier",
+      "setting": "une petite ville française et des bureaux de banque",
+      "conflict": "cacher son économie extrême et sa richesse à Laura",
+      "grammar": "Le conditionnel présent (la frugalité)",
+      "trailer": "https://www.youtube.com/results?search_query=Radin+trailer"
+    },
+    "vocab": [
+      {
+        "term": "radin",
+        "pos": "adjectif",
+        "definition": "qui n'aime pas dépenser d'argent.",
+        "example": "Tu es vraiment radin !",
+        "antonym": "généreux",
+        "antonym_definition": "qui aime donner et partager.",
+        "source": "context"
+      },
+      {
+        "term": "radinerie",
+        "pos": "nom",
+        "definition": "habitude de dépenser le moins possible.",
+        "example": "Sa radinerie est devenue une obsession.",
+        "antonym": "générosité",
+        "antonym_definition": "habitude de donner librement.",
+        "source": "context"
+      },
+      {
+        "term": "avare",
+        "pos": "adjectif",
+        "definition": "qui garde son argent et refuse de le partager.",
+        "example": "Il est trop avare pour offrir un cadeau.",
+        "antonym": "dépensier",
+        "antonym_definition": "qui dépense facilement.",
+        "source": "context"
+      },
+      {
+        "term": "économiser",
+        "pos": "verbe",
+        "definition": "garder de l'argent pour plus tard.",
+        "example": "Il économise chaque euro.",
+        "antonym": "dépenser",
+        "antonym_definition": "utiliser de l'argent pour acheter des choses.",
+        "source": "context"
+      },
+      {
+        "term": "dépenser",
+        "pos": "verbe",
+        "definition": "utiliser de l'argent pour acheter des choses.",
+        "example": "Elle refuse de dépenser pour elle-même.",
+        "antonym": "économiser",
+        "antonym_definition": "garder de l'argent pour plus tard.",
+        "source": "context"
+      },
+      {
+        "term": "rembourser",
+        "pos": "verbe",
+        "definition": "rendre l'argent emprunté.",
+        "example": "Je te rembourserai dès que possible.",
+        "antonym": "emprunter",
+        "antonym_definition": "prendre de l'argent et promettre de le rendre.",
+        "source": "context"
+      },
+      {
+        "term": "faillite",
+        "pos": "nom",
+        "definition": "situation où l'on ne peut plus payer ses dettes.",
+        "example": "La banque risque la faillite.",
+        "antonym": "solvabilité",
+        "antonym_definition": "capacité à payer ses dettes.",
+        "source": "context"
+      },
+      {
+        "term": "fortune",
+        "pos": "nom",
+        "definition": "grande quantité d'argent.",
+        "example": "Il cache une fortune sous son matelas.",
+        "antonym": "pauvreté",
+        "antonym_definition": "manque d'argent.",
+        "source": "context"
+      },
+      {
+        "term": "calculateur",
+        "pos": "adjectif",
+        "definition": "qui calcule tout pour son intérêt.",
+        "example": "Un homme calculateur pense toujours à son intérêt.",
+        "antonym": "spontané",
+        "antonym_definition": "qui agit sans calcul.",
+        "source": "context"
+      },
+      {
+        "term": "partager",
+        "pos": "verbe",
+        "definition": "donner une partie de ce que l'on a.",
+        "example": "Il refuse de partager son argent.",
+        "antonym": "garder",
+        "antonym_definition": "ne pas donner.",
+        "source": "context"
+      }
+    ],
+    "themes": [
+      "l'économie extrême",
+      "le fait de cacher sa richesse",
+      "le lien avec sa fille",
+      "l'obsession",
+      "l'économie extrême"
+    ],
+    "slang": [
+      "radin",
+      "gratter",
+      "radinerie",
+      "banquier",
+      "calculateur"
+    ],
+    "protagonist": "François Gautier",
+    "secondary": "sa fille Laura et ses collègues de l'école de musique",
+    "conflict": "cacher son économie extrême et sa richesse à Laura",
+    "corrections": [
+      {
+        "wrong": "Il a donné à elle un beau livre",
+        "right": "Il lui a donné un beau livre",
+        "note": "Le pronom indirect « lui » remplace « à elle »."
+      },
+      {
+        "wrong": "Je vis ici il y a deux ans",
+        "right": "Je vis ici depuis deux ans",
+        "note": "« Depuis » exprime une durée qui continue."
+      },
+      {
+        "wrong": "Elle ne lui permet pas partir",
+        "right": "Elle ne lui permet pas de partir",
+        "note": "Après « permettre à quelqu'un », on utilise « de + infinitif »."
+      }
+    ],
+    "final": {
+      "setting": "une petite ville française et des bureaux de banque",
+      "ending": "cacher son économie extrême et sa richesse à Laura",
+      "protagonist": "François Gautier"
+    },
+    "grammar_inline": "le conditionnel présent (la frugalité)"
+  },
+  "serebryanye-konki": {
+    "lang": "ru",
+    "title": "Серебряные коньки",
+    "level": "B1–B2",
+    "duration": "90 минут",
+    "variety": "Русский язык",
+    "thematic_focus": "Классовые различия, Петербург XIX века, социальные перемены.",
+    "grammar_focus": "Видовые различия в движении",
+    "intro": "Добро пожаловать на занятие Клуба кино. Мы разберём экранизацию, киноязык и сценарий фильма <strong>«Серебряные коньки»</strong>. Вы потренируете понимание, анализируя диалоги, интонации и ключевые мотивы. Особое внимание мы уделим <strong>видовым различиям в движении</strong> в живой речи персонажей.",
+    "slate": {
+      "protagonist": "Матвей",
+      "setting": "замёрзшие реки и каналы Петербурга XIX века",
+      "conflict": "преодоление классовых различий и стремление к социальным переменам на коньках",
+      "grammar": "Видовые различия в движении",
+      "trailer": "https://www.youtube.com/watch?v=PTggpDzxELI"
+    },
+    "vocab": [
+      {
+        "term": "коньки",
+        "pos": "существительное",
+        "definition": "ботинки с лезвиями для катания по льду.",
+        "example": "Помнишь, ты сказал, что это волшебные коньки?",
+        "source": "context"
+      },
+      {
+        "term": "карманник",
+        "pos": "существительное",
+        "definition": "человек, который крадёт из карманов.",
+        "example": "Банда опасных карманников работает на ярмарке.",
+        "source": "context"
+      },
+      {
+        "term": "аристократия",
+        "pos": "существительное",
+        "definition": "высший слой общества.",
+        "example": "Нет, это аристократия.",
+        "antonym": "простой народ",
+        "antonym_definition": "люди без титулов и богатства.",
+        "source": "context"
+      },
+      {
+        "term": "прорубь",
+        "pos": "существительное",
+        "definition": "отверстие, вырубленное во льду.",
+        "example": "Падение в прорубь может быть смертельным.",
+        "source": "context"
+      },
+      {
+        "term": "любовь",
+        "pos": "существительное",
+        "definition": "глубокое чувство привязанности.",
+        "example": "Любовь — это слепые инстинкты.",
+        "antonym": "ненависть",
+        "antonym_definition": "сильное чувство неприязни.",
+        "source": "context"
+      },
+      {
+        "term": "судьба",
+        "pos": "существительное",
+        "definition": "то, что должно случиться с человеком.",
+        "example": "Ужин у Шувалова решит мою судьбу.",
+        "antonym": "свободная воля",
+        "antonym_definition": "способность выбирать самому.",
+        "source": "context"
+      },
+      {
+        "term": "лёд",
+        "pos": "существительное",
+        "definition": "замёрзшая вода.",
+        "example": "Лёд на каналах Петербурга опасен.",
+        "source": "context"
+      },
+      {
+        "term": "брат",
+        "pos": "существительное",
+        "definition": "сын тех же родителей.",
+        "example": "Ты потерялся, брат?",
+        "antonym": "сестра",
+        "antonym_definition": "дочь тех же родителей.",
+        "source": "context"
+      },
+      {
+        "term": "классовые различия",
+        "pos": "существительное",
+        "definition": "разрыв между социальными группами.",
+        "example": "Я краду у богатых. Ваши люди веками обирали бедных.",
+        "antonym": "равенство",
+        "antonym_definition": "состояние равноправия.",
+        "source": "context"
+      },
+      {
+        "term": "ярмарка",
+        "pos": "существительное",
+        "definition": "большой рынок с развлечениями.",
+        "example": "Мы найдём вас на Ледяной ярмарке.",
+        "source": "context"
+      }
+    ],
+    "themes": [
+      "классовые различия",
+      "Петербург XIX века",
+      "социальные перемены",
+      "петербургские каналы",
+      "классовые барьеры"
+    ],
+    "slang": [
+      "коньки",
+      "карманник",
+      "аристократия",
+      "прорубь",
+      "карманники"
+    ],
+    "protagonist": "Матвей",
+    "secondary": "его друзья, семья Шуваловых и полицейские",
+    "conflict": "преодоление классовых различий и стремление к социальным переменам на коньках",
+    "corrections": [
+      {
+        "wrong": "Я живу здесь с два года",
+        "right": "Я живу здесь два года",
+        "note": "Период времени не требует предлога «с»."
+      },
+      {
+        "wrong": "Он сказал что придёт",
+        "right": "Он сказал, что придёт",
+        "note": "Перед «что» ставится запятая."
+      },
+      {
+        "wrong": "Она более умнее",
+        "right": "Она умнее",
+        "note": "Нельзя соединять «более» и сравнительную степень."
+      }
+    ],
+    "final": {
+      "setting": "замёрзшие реки и каналы Петербурга XIX века",
+      "ending": "преодоление классовых различий и стремление к социальным переменам на коньках",
+      "protagonist": "Матвей"
+    },
+    "grammar_inline": "видовые различия в движении"
+  },
+  "lattente": {
+    "lang": "fr",
+    "title": "L'attente",
+    "level": "B1–B2",
+    "duration": "90 minutes",
+    "variety": "Français",
+    "thematic_focus": "Patience, attente, illusions subconscientes, tension romantique.",
+    "grammar_focus": "Structures conversationnelles contextuelles",
+    "grammar_inline": "les structures conversationnelles contextuelles",
+    "intro": "Bienvenue dans cette séance du Club Cinéma. Cette séance explore l'adaptation, la narration cinématographique et le scénario de <strong>L'attente</strong>. Perfectionnez votre compréhension en analysant les dialogues, les silences et les motifs du film. Nous travaillerons particulièrement <strong>les structures conversationnelles contextuelles</strong>, telles qu'elles apparaissent dans les échanges authentiques.",
+    "slate": {
+      "protagonist": "la protagoniste qui attend",
+      "setting": "une gare parisienne nostalgique et des quais silencieux",
+      "conflict": "gérer la patience, la tension romantique et l'attente sous des illusions subconscientes",
+      "grammar": "Structures conversationnelles contextuelles",
+      "trailer": "https://www.youtube.com/results?search_query=L%27attente+film+trailer"
+    },
+    "vocab": [
+      {
+        "term": "attente",
+        "pos": "nom",
+        "definition": "fait d'attendre quelqu'un ou quelque chose.",
+        "example": "L'attente rend chaque bruit plus fort.",
+        "antonym": "départ",
+        "antonym_definition": "action de partir.",
+        "source": "context"
+      },
+      {
+        "term": "patience",
+        "pos": "nom",
+        "definition": "capacité à attendre sans se plaindre.",
+        "example": "Elle a besoin de patience pour attendre toute la nuit.",
+        "antonym": "impatience",
+        "antonym_definition": "difficulté à attendre.",
+        "source": "context"
+      },
+      {
+        "term": "souvenir",
+        "pos": "nom",
+        "definition": "image ou idée du passé.",
+        "example": "Une chanson familière fait revenir un souvenir.",
+        "antonym": "oubli",
+        "antonym_definition": "fait de ne plus se souvenir.",
+        "source": "context"
+      },
+      {
+        "term": "silence",
+        "pos": "nom",
+        "definition": "absence de bruit.",
+        "example": "Le silence de la salle vide rend son anxiété plus forte.",
+        "antonym": "bruit",
+        "antonym_definition": "son fort ou désagréable.",
+        "source": "context"
+      },
+      {
+        "term": "anxiété",
+        "pos": "nom",
+        "definition": "sentiment d'inquiétude forte.",
+        "example": "Son anxiété grandit avec les heures.",
+        "antonym": "calme",
+        "antonym_definition": "état de tranquillité.",
+        "source": "context"
+      },
+      {
+        "term": "absence",
+        "pos": "nom",
+        "definition": "fait de ne pas être là.",
+        "example": "L'absence d'une personne remplit tout l'appartement.",
+        "antonym": "présence",
+        "antonym_definition": "fait d'être là.",
+        "source": "context"
+      },
+      {
+        "term": "espoir",
+        "pos": "nom",
+        "definition": "sentiment que quelque chose de bien va arriver.",
+        "example": "Chaque bruit à la porte fait naître l'espoir.",
+        "antonym": "désespoir",
+        "antonym_definition": "perte de tout espoir.",
+        "source": "context"
+      },
+      {
+        "term": "retrouvailles",
+        "pos": "nom",
+        "definition": "fait de se retrouver après une séparation.",
+        "example": "Les retrouvailles qu'elle imagine sont différentes.",
+        "antonym": "séparation",
+        "antonym_definition": "fait de se quitter.",
+        "source": "context"
+      },
+      {
+        "term": "désir",
+        "pos": "nom",
+        "definition": "envie forte de quelque chose.",
+        "example": "Son désir d'une réponse la garde à la fenêtre.",
+        "antonym": "indifférence",
+        "antonym_definition": "absence d'intérêt.",
+        "source": "context"
+      },
+      {
+        "term": "gare",
+        "pos": "nom",
+        "definition": "lieu où les trains arrivent et partent.",
+        "example": "Elle arrive tôt et attend seule à la gare.",
+        "source": "context"
+      }
+    ],
+    "themes": [
+      "la patience",
+      "l'attente",
+      "les illusions subconscientes",
+      "la tension romantique",
+      "la patience et le silence"
+    ],
+    "slang": [
+      "attente",
+      "tension",
+      "illusion",
+      "retrouvailles",
+      "chemin de fer"
+    ],
+    "protagonist": "la protagoniste qui attend",
+    "secondary": "l'être aimé, les passants et la voix intérieure",
+    "conflict": "gérer la patience, la tension romantique et l'attente sous des illusions subconscientes",
+    "corrections": [
+      {
+        "wrong": "Je vis ici il y a deux ans",
+        "right": "Je vis ici depuis deux ans",
+        "note": "« Depuis » exprime une durée qui continue."
+      },
+      {
+        "wrong": "Elle ne lui permet pas partir",
+        "right": "Elle ne lui permet pas de partir",
+        "note": "Après « permettre à quelqu'un », on utilise « de + infinitif »."
+      },
+      {
+        "wrong": "Il a donné à elle un beau livre",
+        "right": "Il lui a donné un beau livre",
+        "note": "Le pronom indirect « lui » remplace « à elle »."
+      }
+    ],
+    "final": {
+      "setting": "une gare parisienne nostalgique et des quais silencieux",
+      "ending": "gérer la patience, la tension romantique et l'attente sous des illusions subconscientes",
+      "protagonist": "la protagoniste qui attend"
+    }
+  },
+  "incendies": {
+    "lang": "fr",
+    "title": "Incendies",
+    "level": "B1–B2",
+    "duration": "90 minutes",
+    "variety": "Français / arabe",
+    "thematic_focus": "Traumatisme familial, histoire politique et guerre, liens indestructibles.",
+    "grammar_focus": "Le plus-que-parfait",
+    "grammar_inline": "le plus-que-parfait",
+    "intro": "Bienvenue dans cette séance du Club Cinéma. Cette séance explore l'adaptation, la narration cinématographique et le scénario de <strong>Incendies</strong>. Perfectionnez votre compréhension en analysant les dialogues, les silences et les motifs du film. Nous travaillerons particulièrement <strong>le plus-que-parfait</strong>, tel qu'il apparaît dans les récits du passé.",
+    "slate": {
+      "protagonist": "les jumeaux Jeanne et Simon Marwan",
+      "setting": "le Moyen-Orient et le Québec moderne",
+      "conflict": "reconstruire l'histoire familiale et affronter les traumatismes de la guerre",
+      "grammar": "Le plus-que-parfait",
+      "trailer": "https://www.youtube.com/results?search_query=Incendies+trailer"
+    },
+    "vocab": [
+      {
+        "term": "traumatisme",
+        "pos": "nom",
+        "definition": "blessure psychologique profonde.",
+        "example": "Le traumatisme de la guerre marque toute la famille.",
+        "antonym": "guérison",
+        "antonym_definition": "retour à l'équilibre.",
+        "source": "context"
+      },
+      {
+        "term": "guerre",
+        "pos": "nom",
+        "definition": "conflit armé entre des groupes.",
+        "example": "La guerre a détruit leur village.",
+        "antonym": "paix",
+        "antonym_definition": "état sans conflit armé.",
+        "source": "context"
+      },
+      {
+        "term": "secret",
+        "pos": "nom",
+        "definition": "information cachée.",
+        "example": "Nawal garde un secret pendant des années.",
+        "antonym": "vérité",
+        "antonym_definition": "fait conforme à la réalité.",
+        "source": "context"
+      },
+      {
+        "term": "jumeaux",
+        "pos": "nom",
+        "definition": "deux enfants nés en même temps.",
+        "example": "Les jumeaux Jeanne et Simon découvrent l'histoire de leur mère.",
+        "source": "context"
+      },
+      {
+        "term": "promesse",
+        "pos": "nom",
+        "definition": "engagement à faire quelque chose.",
+        "example": "Nawal fait une promesse à sa mère.",
+        "antonym": "trahison",
+        "antonym_definition": "fait de ne pas respecter un engagement.",
+        "source": "context"
+      },
+      {
+        "term": "exil",
+        "pos": "nom",
+        "definition": "fait de quitter son pays.",
+        "example": "L'exil sépare la famille.",
+        "antonym": "retour",
+        "antonym_definition": "fait de revenir.",
+        "source": "context"
+      },
+      {
+        "term": "identité",
+        "pos": "nom",
+        "definition": "ce qui définit une personne.",
+        "example": "Les jumeaux cherchent leur identité.",
+        "antonym": "anonymat",
+        "antonym_definition": "état sans identité connue.",
+        "source": "context"
+      },
+      {
+        "term": "vengeance",
+        "pos": "nom",
+        "definition": "désir de faire du mal à celui qui a fait du mal.",
+        "example": "La vengeance consume un personnage.",
+        "antonym": "pardon",
+        "antonym_definition": "fait de pardonner.",
+        "source": "context"
+      },
+      {
+        "term": "vérité",
+        "pos": "nom",
+        "definition": "ce qui est réel.",
+        "example": "La vérité éclate à la fin.",
+        "antonym": "mensonge",
+        "antonym_definition": "affirmation fausse.",
+        "source": "context"
+      },
+      {
+        "term": "famille",
+        "pos": "nom",
+        "definition": "groupe de personnes liées.",
+        "example": "La famille Marwan porte un lourd passé.",
+        "source": "context"
+      }
+    ],
+    "themes": [
+      "le traumatisme familial",
+      "l'histoire politique et la guerre",
+      "les liens indestructibles",
+      "le secret",
+      "la vérité"
+    ],
+    "slang": [
+      "incendies",
+      "guerre",
+      "secret",
+      "exil",
+      "vérité"
+    ],
+    "protagonist": "les jumeaux Jeanne et Simon Marwan",
+    "secondary": "leur mère Nawal, leur père et les habitants du village",
+    "conflict": "reconstruire l'histoire familiale et affronter les traumatismes de la guerre",
+    "corrections": [
+      {
+        "wrong": "Je vis ici il y a deux ans",
+        "right": "Je vis ici depuis deux ans",
+        "note": "« Depuis » exprime une durée qui continue."
+      },
+      {
+        "wrong": "Elle ne lui permet pas partir",
+        "right": "Elle ne lui permet pas de partir",
+        "note": "Après « permettre à quelqu'un », on utilise « de + infinitif »."
+      },
+      {
+        "wrong": "Il a donné à elle un beau livre",
+        "right": "Il lui a donné un beau livre",
+        "note": "Le pronom indirect « lui » remplace « à elle »."
+      }
+    ],
+    "final": {
+      "setting": "le Moyen-Orient et le Québec moderne",
+      "ending": "reconstruire l'histoire familiale et affronter les traumatismes de la guerre",
+      "protagonist": "les jumeaux Jeanne et Simon Marwan"
+    }
+  },
+  "ratatouille-french": {
+    "lang": "fr",
+    "title": "Ratatouille",
+    "level": "A2",
+    "duration": "90 minutes",
+    "variety": "Français",
+    "thematic_focus": "Passion, dépassement des préjugés, art culinaire, Paris.",
+    "grammar_focus": "Le subjonctif présent (la nécessité)",
+    "grammar_inline": "le subjonctif présent (la nécessité)",
+    "intro": "Bienvenue dans cette séance du Club Cinéma. Cette séance explore l'adaptation, la narration cinématographique et le scénario de <strong>Ratatouille</strong>. Perfectionnez votre compréhension en analysant les dialogues, les personnages et les motifs du film. Nous travaillerons particulièrement <strong>le subjonctif présent (la nécessité)</strong>, tel qu'il apparaît dans les échanges authentiques.",
+    "slate": {
+      "protagonist": "Remy",
+      "setting": "Paris et les cuisines du restaurant Gusteau",
+      "conflict": "prouver qu'un rat peut devenir un grand chef",
+      "grammar": "Le subjonctif présent (la nécessité)",
+      "trailer": "https://www.youtube.com/results?search_query=Ratatouille+bande+annonce"
+    },
+    "vocab": [
+      {
+        "term": "ratatouille",
+        "pos": "nom",
+        "definition": "plat provençal de légumes mijotés.",
+        "example": "La ratatouille de Remy rappelle son enfance au critique.",
+        "source": "context"
+      },
+      {
+        "term": "cuisine",
+        "pos": "nom",
+        "definition": "lieu où l'on prépare les repas.",
+        "example": "Remy rêve de cuisiner dans une vraie cuisine.",
+        "source": "context"
+      },
+      {
+        "term": "chef",
+        "pos": "nom",
+        "definition": "personne qui dirige la cuisine d'un restaurant.",
+        "example": "Gusteau est un chef célèbre.",
+        "antonym": "apprenti",
+        "antonym_definition": "personne qui apprend le métier.",
+        "source": "context"
+      },
+      {
+        "term": "recette",
+        "pos": "nom",
+        "definition": "instructions pour préparer un plat.",
+        "example": "Il suit la recette de Gusteau.",
+        "antonym": "improvisation",
+        "antonym_definition": "fait d'inventer sans plan.",
+        "source": "context"
+      },
+      {
+        "term": "restaurant",
+        "pos": "nom",
+        "definition": "lieu où l'on sert des repas.",
+        "example": "Le restaurant de Gusteau est célèbre à Paris.",
+        "source": "context"
+      },
+      {
+        "term": "critique",
+        "pos": "nom",
+        "definition": "personne qui juge un plat ou un film.",
+        "example": "Anton Ego est un critique redouté.",
+        "antonym": "admirateur",
+        "antonym_definition": "personne qui apprécie.",
+        "source": "context"
+      },
+      {
+        "term": "goût",
+        "pos": "nom",
+        "definition": "sens qui permet de reconnaître les saveurs.",
+        "example": "Remy a un goût très développé.",
+        "source": "context"
+      },
+      {
+        "term": "odeur",
+        "pos": "nom",
+        "definition": "ce que l'on sent par le nez.",
+        "example": "Il reconnaît les ingrédients à l'odeur.",
+        "source": "context"
+      },
+      {
+        "term": "passion",
+        "pos": "nom",
+        "definition": "amour intense pour une activité.",
+        "example": "Sa passion pour la cuisine le distingue.",
+        "antonym": "indifférence",
+        "antonym_definition": "absence d'intérêt.",
+        "source": "context"
+      },
+      {
+        "term": "préjugé",
+        "pos": "nom",
+        "definition": "opinion toute faite sur un groupe.",
+        "example": "Le film combat les préjugés sur les rats.",
+        "antonym": "ouverture",
+        "antonym_definition": "attitude tolérante.",
+        "source": "context"
+      }
+    ],
+    "themes": [
+      "la passion",
+      "le dépassement des préjugés",
+      "l'art culinaire",
+      "Paris",
+      "la création"
+    ],
+    "slang": [
+      "ratatouille",
+      "cuisine",
+      "chef",
+      "recette",
+      "critique"
+    ],
+    "protagonist": "Remy",
+    "secondary": "Linguini, Colette et Anton Ego",
+    "conflict": "prouver qu'un rat peut devenir un grand chef",
+    "corrections": [
+      {
+        "wrong": "Il a donné à elle un beau livre",
+        "right": "Il lui a donné un beau livre",
+        "note": "Le pronom indirect « lui » remplace « à elle »."
+      },
+      {
+        "wrong": "Je vis ici il y a deux ans",
+        "right": "Je vis ici depuis deux ans",
+        "note": "« Depuis » exprime une durée qui continue."
+      },
+      {
+        "wrong": "Elle ne lui permet pas partir",
+        "right": "Elle ne lui permet pas de partir",
+        "note": "Après « permettre à quelqu'un », on utilise « de + infinitif »."
+      }
+    ],
+    "final": {
+      "setting": "Paris et les cuisines du restaurant Gusteau",
+      "ending": "prouver qu'un rat peut devenir un grand chef",
+      "protagonist": "Remy"
+    }
+  },
+  "queendom": {
+    "lang": "ru",
+    "title": "Queendom",
+    "level": "B1–B2",
+    "duration": "90 минут",
+    "variety": "Русский язык",
+    "thematic_focus": "Эстетика реалити-шоу, конкуренция, динамика славы.",
+    "grammar_focus": "Эмфатическое do/did для сцены",
+    "grammar_inline": "эмфатическое do/did для сцены",
+    "intro": "Добро пожаловать на занятие Клуба кино. Мы разберём экранизацию, киноязык и сценарий фильма <strong>«Queendom»</strong>. Вы потренируете понимание, анализируя диалоги, интонации и ключевые мотивы. Особое внимание мы уделим <strong>эмфатическому do/did для сцены</strong> в живой речи персонажей.",
+    "slate": {
+      "protagonist": "Гена Марвин",
+      "setting": "современная Россия",
+      "conflict": "баланс между художественными выступлениями, медийной славой и выживанием квир-художника",
+      "grammar": "Эмфатическое do/did для сцены",
+      "trailer": "https://www.youtube.com/results?search_query=Queendom+trailer"
+    },
+    "vocab": [
+      {"term": "слава", "pos": "существительное", "definition": "широкая известность.", "example": "Слава приносит Гене новые проблемы.", "antonym": "безвестность", "antonym_definition": "отсутствие известности.", "source": "context"},
+      {"term": "конкуренция", "pos": "существительное", "definition": "соперничество за успех.", "example": "Конкуренция на шоу усиливает напряжение.", "antonym": "сотрудничество", "antonym_definition": "совместная работа.", "source": "context"},
+      {"term": "образ", "pos": "существительное", "definition": "созданный публичный вид.", "example": "Гена создаёт яркий сценический образ.", "antonym": "реальность", "antonym_definition": "то, что есть на самом деле.", "source": "context"},
+      {"term": "протест", "pos": "существительное", "definition": "открытое несогласие.", "example": "Его выступления становятся формой протеста.", "antonym": "согласие", "antonym_definition": "принятие ситуации.", "source": "context"},
+      {"term": "активизм", "pos": "существительное", "definition": "деятельность за общественные изменения.", "example": "Активизм помогает ему найти единомышленников.", "antonym": "безразличие", "antonym_definition": "отсутствие интереса.", "source": "context"},
+      {"term": "шоу", "pos": "существительное", "definition": "публичное развлекательное представление.", "example": "Шоу делает его жизнь публичной.", "source": "context"},
+      {"term": "корона", "pos": "существительное", "definition": "символ победы и власти.", "example": "Корона достаётся победителю конкурса.", "source": "context"},
+      {"term": "отказ", "pos": "существительное", "definition": "нежелание принять что-то.", "example": "Отказ семьи ранит Гену.", "antonym": "согласие", "antonym_definition": "готовность принять.", "source": "context"},
+      {"term": "свобода", "pos": "существительное", "definition": "возможность действовать по-своему.", "example": "Он борется за свободу быть собой.", "antonym": "зависимость", "antonym_definition": "подчинение чужой воле.", "source": "context"},
+      {"term": "травля", "pos": "существительное", "definition": "агрессивное преследование.", "example": "Травля в сети усиливает его тревогу.", "antonym": "поддержка", "antonym_definition": "помощь и одобрение.", "source": "context"}
+    ],
+    "themes": ["эстетика реалити-шоу", "конкуренция", "динамика славы", "образ", "протест"],
+    "slang": ["протест", "активизм", "шоу", "образ", "корона"],
+    "protagonist": "Гена Марвин",
+    "secondary": "его бабушка и дедушка, местные жители и активисты",
+    "conflict": "баланс между художественными выступлениями, медийной славой и выживанием квир-художника",
+    "corrections": [
+      {"wrong": "Я живу здесь с два года", "right": "Я живу здесь два года", "note": "Период времени не требует предлога «с»."},
+      {"wrong": "Он сказал что придёт", "right": "Он сказал, что придёт", "note": "Перед «что» ставится запятая."},
+      {"wrong": "Она более умнее", "right": "Она умнее", "note": "Нельзя соединять «более» и сравнительную степень."}
+    ],
+    "final": {
+      "setting": "современная Россия",
+      "ending": "баланс между художественными выступлениями, медийной славой и выживанием квир-художника",
+      "protagonist": "Гена Марвин"
+    }
+  },
+  "karlik-nos-dwarf-nose": {
+    "lang": "ru",
+    "title": "Карлик Нос",
+    "level": "B1–B2",
+    "duration": "90 минут",
+    "variety": "Русский язык",
+    "thematic_focus": "Доброта, преодоление проклятия, внутренняя красота, верность.",
+    "grammar_focus": "Контекстные разговорные структуры",
+    "grammar_inline": "контекстные разговорные структуры",
+    "intro": "Добро пожаловать на занятие Клуба кино. Мы разберём экранизацию, киноязык и сценарий фильма <strong>«Карлик Нос»</strong>. Вы потренируете понимание, анализируя диалоги, интонации и ключевые мотивы. Особое внимание мы уделим <strong>контекстным разговорным структурам</strong> в живой речи персонажей.",
+    "slate": {
+      "protagonist": "Якоб (Карлик Нос)",
+      "setting": "шумный сказочный рынок и королевская кухня",
+      "conflict": "преодолеть проклятие ведьмы, открыть внутреннюю красоту и доказать верность",
+      "grammar": "Контекстные разговорные структуры",
+      "trailer": "https://www.youtube.com/results?search_query=Карлик+Нос+трейлер"
+    },
+    "vocab": [
+      {"term": "карлик", "pos": "существительное", "definition": "человек очень маленького роста.", "example": "Якоб превращается в карлика.", "antonym": "великан", "antonym_definition": "человек огромного роста.", "source": "context"},
+      {"term": "проклятие", "pos": "существительное", "definition": "магическое зло, наложенное на кого-то.", "example": "Проклятие ведьмы меняет его жизнь.", "antonym": "благословение", "antonym_definition": "доброе пожелание.", "source": "context"},
+      {"term": "трава", "pos": "существительное", "definition": "растение с мягким стеблем.", "example": "Он ищет волшебную траву.", "source": "context"},
+      {"term": "волшебство", "pos": "существительное", "definition": "магическая сила.", "example": "Волшебство помогает снять чары.", "antonym": "реальность", "antonym_definition": "обычный мир.", "source": "context"},
+      {"term": "побег", "pos": "существительное", "definition": "уход из места заключения.", "example": "Побег из кухни становится началом приключения.", "antonym": "плен", "antonym_definition": "неволя.", "source": "context"},
+      {"term": "гусь", "pos": "существительное", "definition": "крупная водоплавающая птица.", "example": "Гусь Мими становится его другом.", "source": "context"},
+      {"term": "доброта", "pos": "существительное", "definition": "желание помогать другим.", "example": "Доброта Якоба спасает героев.", "antonym": "жестокость", "antonym_definition": "причинение страданий.", "source": "context"},
+      {"term": "внешность", "pos": "существительное", "definition": "то, как человек выглядит.", "example": "Внешность не отражает его доброе сердце.", "antonym": "характер", "antonym_definition": "внутренние качества.", "source": "context"},
+      {"term": "свобода", "pos": "существительное", "definition": "возможность быть свободным.", "example": "Он мечтает о свободе.", "antonym": "неволя", "antonym_definition": "заключение.", "source": "context"},
+      {"term": "сказка", "pos": "существительное", "definition": "история о волшебстве.", "example": "Фильм основан на сказке Гауфа.", "antonym": "быль", "antonym_definition": "рассказ о реальных событиях.", "source": "context"}
+    ],
+    "themes": ["доброта", "преодоление проклятия", "внутренняя красота", "верность", "волшебство"],
+    "slang": ["проклятие", "колдовство", "доброта", "превращение", "чудо-зелье"],
+    "protagonist": "Якоб (Карлик Нос)",
+    "secondary": "злая ведьма, гусь Мими и его семья",
+    "conflict": "преодолеть проклятие ведьмы, открыть внутреннюю красоту и доказать верность",
+    "corrections": [
+      {"wrong": "Я живу здесь с два года", "right": "Я живу здесь два года", "note": "Период времени не требует предлога «с»."},
+      {"wrong": "Он сказал что придёт", "right": "Он сказал, что придёт", "note": "Перед «что» ставится запятая."},
+      {"wrong": "Она более умнее", "right": "Она умнее", "note": "Нельзя соединять «более» и сравнительную степень."}
+    ],
+    "final": {
+      "setting": "шумный сказочный рынок и королевская кухня",
+      "ending": "преодолеть проклятие ведьмы, открыть внутреннюю красоту и доказать верность",
+      "protagonist": "Якоб (Карлик Нос)"
+    }
+  },
+  "lending-my-wings": {
+    "lang": "es",
+    "title": "Lending My Wings",
+    "level": "B1–B2",
+    "duration": "90 minutos",
+    "variety": "Español",
+    "thematic_focus": "Terapia, confianza, vulnerabilidad emocional, recuperación.",
+    "grammar_focus": "Estructuras conversacionales contextuales",
+    "grammar_inline": "las estructuras conversacionales contextuales",
+    "intro": "Bienvenido a esta sesión del Club de Cine. Esta sesión explora la adaptación, la narración cinematográfica y el guion de <strong>Lending My Wings</strong>. Perfecciona tu comprensión analizando los diálogos, los silencios y los motivos de la película. Trabajaremos especialmente <strong>las estructuras conversacionales contextuales</strong>, tal como aparecen en intercambios auténticos.",
+    "slate": {
+      "protagonist": "el cliente",
+      "setting": "la consulta de un terapeuta",
+      "conflict": "construir confianza terapéutica y explorar la vulnerabilidad emocional",
+      "grammar": "Estructuras conversacionales contextuales",
+      "trailer": "https://www.youtube.com/results?search_query=Lending+My+Wings+trailer"
+    },
+    "vocab": [
+      {"term": "terapia", "pos": "sustantivo", "definition": "tratamiento para un problema de salud.", "example": "La terapia le da un lugar seguro para hablar.", "source": "context"},
+      {"term": "confianza", "pos": "sustantivo", "definition": "seguridad en alguien.", "example": "El cliente aprende a confiar en el terapeuta.", "antonym": "desconfianza", "antonym_definition": "falta de seguridad.", "source": "context"},
+      {"term": "escucha", "pos": "sustantivo", "definition": "acción de prestar atención a lo que alguien dice.", "example": "La escucha activa le ayuda a sentirse comprendido.", "antonym": "indiferencia", "antonym_definition": "falta de interés.", "source": "context"},
+      {"term": "recuperación", "pos": "sustantivo", "definition": "proceso de volver a estar bien.", "example": "La recuperación es lenta pero cada paso importa.", "antonym": "recaída", "antonym_definition": "vuelta al estado anterior.", "source": "context"},
+      {"term": "trauma", "pos": "sustantivo", "definition": "herida emocional profunda.", "example": "El trauma del pasado marca su vida.", "antonym": "curación", "antonym_definition": "proceso de sanar.", "source": "context"},
+      {"term": "vulnerabilidad", "pos": "sustantivo", "definition": "capacidad de mostrar emociones frágiles.", "example": "Mostrar vulnerabilidad crea conexión.", "antonym": "invulnerabilidad", "antonym_definition": "apariencia de no sentir dolor.", "source": "context"},
+      {"term": "vínculo", "pos": "sustantivo", "definition": "relación emocional entre personas.", "example": "El vínculo entre ellos se fortalece.", "antonym": "distancia", "antonym_definition": "falta de relación.", "source": "context"},
+      {"term": "miedo", "pos": "sustantivo", "definition": "sentimiento de peligro.", "example": "Él habla de su miedo por primera vez.", "antonym": "valentía", "antonym_definition": "capacidad de enfrentar el peligro.", "source": "context"},
+      {"term": "curación", "pos": "sustantivo", "definition": "proceso de sanar.", "example": "La curación empieza cuando deja de culparse.", "antonym": "trauma", "antonym_definition": "herida emocional.", "source": "context"},
+      {"term": "pasado", "pos": "sustantivo", "definition": "tiempo anterior.", "example": "El pasado sigue influyendo en su presente.", "antonym": "futuro", "antonym_definition": "tiempo que viene.", "source": "context"}
+    ],
+    "themes": ["la terapia", "la confianza", "la vulnerabilidad emocional", "la recuperación", "el trauma"],
+    "slang": ["terapia", "confianza", "escucha", "vínculo", "curación"],
+    "protagonist": "el cliente",
+    "secondary": "el terapeuta y los recuerdos del pasado",
+    "conflict": "construir confianza terapéutica y explorar la vulnerabilidad emocional",
+    "corrections": [
+      {"wrong": "Él le gusta hablar de sus emociones", "right": "A él le gusta hablar de sus emociones", "note": "El verbo «gustar» exige el pronombre indirecto «le» y el sujeto va con «a»."},
+      {"wrong": "Ella tiene miedo a hablar", "right": "Ella tiene miedo de hablar", "note": "Se dice «tener miedo de + infinitivo»."},
+      {"wrong": "Yo he visto a él ayer", "right": "Yo lo vi ayer", "note": "Con un tiempo pasado concreto se usa el pretérito simple y el pronombre «lo»."}
+    ],
+    "final": {
+      "setting": "la consulta de un terapeuta",
+      "ending": "construir confianza terapéutica y explorar la vulnerabilidad emocional",
+      "protagonist": "el cliente"
+    }
+  }
+}
