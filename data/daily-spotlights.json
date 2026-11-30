@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-11-29T12:48:36.617Z",
-  "display_date": "November 29, 2026",
-  "date": "2026-11-29",
-  "day": 29,
+  "updated_at": "2026-11-30T14:45:11.429Z",
+  "display_date": "November 30, 2026",
+  "date": "2026-11-30",
+  "day": 30,
   "month": 11,
   "items": {
     "celebration": {
@@ -42,182 +42,107 @@
     "science": {
       "category": "science",
       "categoryTitle": "Today in Science",
-      "title": "Concorde",
+      "title": "Artificial heart",
       "year": "",
       "badge": "Research & Discovery",
-      "description": "(source) In 1962, the British Aircraft Corporation and the major French airline company, Sud Aviation, agreed to jointly design and manufacture a 100-seat supersonic passenger airliner.",
+      "description": "(source) In 2001, Robert Tools, 59, the first person in the world to receive a fully self-contained artificial heart, died in Louisville, Ky. Five months earlier, on 2 Jul 2001, doctors at Jewish Hospital in Louisville had implanted the AbioCor heart replacement.",
       "clubLink": "keeping-up-with-science.html",
       "clubName": "Keeping Up with Science",
       "source": "Today in Science History",
-      "sourceUrl": "https://todayinsci.com/11/11_29.htm",
+      "sourceUrl": "https://todayinsci.com/11/11_30.htm",
       "i18n": {
         "en": {
-          "title": "Concorde",
-          "description": "(source) In 1962, the British Aircraft Corporation and the major French airline company, Sud Aviation, agreed to jointly design and manufacture a 100-seat supersonic passenger airliner."
+          "title": "Artificial heart",
+          "description": "(source) In 2001, Robert Tools, 59, the first person in the world to receive a fully self-contained artificial heart, died in Louisville, Ky. Five months earlier, on 2 Jul 2001, doctors at Jewish Hospital in Louisville had implanted the AbioCor heart replacement."
         },
         "fr": {
-          "title": "Concorde",
-          "description": "(Source) En 1962, la British Aircraft Corporation et la grande compagnie aérienne française Sud Aviation ont convenu de concevoir et de fabriquer conjointement un avion de ligne supersonique de 100 sièges."
+          "title": "Coeur artificiel",
+          "description": "(source) En 2001, Robert Tools, 59 ans, la première personne au monde à recevoir un cœur artificiel entièrement autonome, est décédé à Louisville, dans le Kentucky. Cinq mois plus tôt, le 2 juillet 2001, les médecins du Jewish Hospital de Louisville lui avaient implanté le cœur artificiel AbioCor."
         },
         "it": {
-          "title": "Concorde.",
-          "description": "(fonte) Nel 1962, la British Aircraft Corporation e la principale compagnia aerea francese, Sud Aviation, concordarono di progettare e produrre congiuntamente un aereo di linea passeggeri supersonico da 100 posti."
+          "title": "Cuore artificiale",
+          "description": "(fonte) Nel 2001, Robert Tools, 59 anni, la prima persona al mondo a ricevere un cuore artificiale completamente autonomo, è morto a Louisville, Kentucky. Cinque mesi prima, il 2 luglio 2001, i medici del Jewish Hospital di Louisville avevano impiantato il cuore artificiale AbioCor."
         },
         "ru": {
-          "title": "Concorde",
-          "description": "(источник) В 1962 году британская авиастроительная корпорация British Aircraft Corporation и крупная французская авиакомпания Sud Aviation договорились о совместной разработке и производстве сверхзвукового пассажирского авиалайнера на 100 мест."
+          "title": "SERDTSE ISKUSSTVENNOE",
+          "description": "(источник) В 2001 году в Луисвилле, штат Кентукки, скончался 59-летний Роберт Тулс, первый в мире человек, которому было имплантировано полностью автономное искусственное сердце."
         },
         "el": {
-          "title": "Concorde",
-          "description": "(πηγή) Το 1962, η British Aircraft Corporation και η μεγάλη γαλλική αεροπορική εταιρεία Sud Aviation συμφώνησαν να σχεδιάσουν και να κατασκευάσουν από κοινού ένα υπερηχητικό επιβατικό αεροσκάφος 100 θέσεων."
+          "title": "Τεχνητή καρδιά",
+          "description": "(πηγή) Το 2001, ο Robert Tools, 59 ετών, το πρώτο άτομο στον κόσμο που έλαβε μια πλήρως αυτόνομη τεχνητή καρδιά, απεβίωσε στο Λούισβιλ του Κεντάκι. Πέντε μήνες νωρίτερα, στις 2 Ιουλίου 2001, οι ιατροί του Εβραϊκού Νοσοκομείου του Λούισβιλ είχαν εμφυτεύσει την τεχνητή καρδιά AbioCor."
         }
       }
     },
     "music": {
       "category": "music",
       "categoryTitle": "Today in Music",
-      "title": "Il barbiere di Siviglia",
-      "year": "1825",
+      "title": "Le Cid",
+      "year": "1885",
       "badge": "Music History",
-      "description": "Gioachino Rossini's comic opera \"Il barbiere di Siviglia\" (The Barber of Seville) is the first opera performed in Italian in the US, staged at New York City's Park Theater",
+      "description": "Jules Massenet's opera \"Le Cid\" premieres at the Paris Opéra",
       "clubLink": "karaoke-club.html",
       "clubName": "Karaoke Club",
       "source": "On This Day - Today in Music",
       "sourceUrl": "https://www.onthisday.com/music/",
       "i18n": {
         "en": {
-          "title": "Il barbiere di Siviglia",
-          "description": "Gioachino Rossini's comic opera \"Il barbiere di Siviglia\" (The Barber of Seville) is the first opera performed in Italian in the US, staged at New York City's Park Theater"
+          "title": "Le Cid",
+          "description": "Jules Massenet's opera \"Le Cid\" premieres at the Paris Opéra"
         },
         "fr": {
-          "title": "Le Barbier de Séville",
-          "description": "L’opéra comique de Gioachino Rossini « Il barbiere di Siviglia » (Le Barbier de Séville) est le premier opéra joué en italien aux États-Unis, mis en scène au Park Theater de New York."
+          "title": "Le Cid",
+          "description": "L'opéra « Le Cid » de Jules Massenet est créé à l'Opéra de Paris"
         },
         "it": {
-          "title": "Il barbiere di Siviglia",
-          "description": "Il \"Barbiere di Siviglia\", l'opera comica di Gioachino Rossini, è la prima opera eseguita in italiano negli Stati Uniti, rappresentata al Park Theater di New York City"
+          "title": "Il Cid",
+          "description": "Va in scena l'opera \"Le Cid\" di Jules Massenet all'Opéra di Parigi"
         },
         "ru": {
-          "title": "«Севильский цирюльник»",
-          "description": "Комическая опера Джоаккино Россини «Севильский цирюльник» стала первой оперой, исполненной на итальянском языке в США, и была поставлена в нью-йоркском театре «Парк-театр»."
+          "title": "«Сид»",
+          "description": "Премьера оперы Жюля Массне «Сид» в Парижской опере"
         },
         "el": {
-          "title": "Ο κουρέας της Σεβίλλης",
-          "description": "Η κωμική όπερα του Τζοακίνο Ροσσίνι «Ο κουρέας της Σεβίλλης» (Il barbiere di Siviglia) είναι η πρώτη όπερα που παρουσιάστηκε στα ιταλικά στις ΗΠΑ, στο θέατρο Park Theater της Νέας Υόρκης"
+          "title": "Ο Σιντ",
+          "description": "Πρώτη παράσταση της όπερας «Ο Σιδ» του Ζυλ Μασνέ στην Όπερα του Παρισιού"
         }
       }
     },
     "film": {
       "category": "film",
       "categoryTitle": "Today in Film & TV",
-      "title": "Pal Joey,",
-      "year": "1941",
+      "title": "Mornings at 7",
+      "year": "1939",
       "badge": "Cinema & Screen",
-      "description": "Richard Rodgers and Lorenz Hart's musical \"Pal Joey,\" starring Gene Kelly and Vivienne Segal, closes at the St. James Theatre in New York City after 374 performances",
+      "description": "Paul Osborn's \"Mornings at 7\" premieres in New York City",
       "clubLink": "cinema-nights/index.html",
       "clubName": "Cinema Nights",
       "source": "On This Day - Today in Film & TV",
       "sourceUrl": "https://www.onthisday.com/film-tv/",
       "i18n": {
         "en": {
-          "title": "Pal Joey,",
-          "description": "Richard Rodgers and Lorenz Hart's musical \"Pal Joey,\" starring Gene Kelly and Vivienne Segal, closes at the St. James Theatre in New York City after 374 performances"
+          "title": "Mornings at 7",
+          "description": "Paul Osborn's \"Mornings at 7\" premieres in New York City"
         },
         "fr": {
-          "title": "Pal Joey,",
-          "description": "La comédie musicale « Pal Joey » de Richard Rodgers et Lorenz Hart, avec Gene Kelly et Vivienne Segal, se termine au St. James Theatre de New York après 374 représentations."
+          "title": "Le matin à 7 h",
+          "description": "« Mornings at 7 » de Paul Osborn est créé à New York"
         },
         "it": {
-          "title": "Amico Joey,",
-          "description": "Il musical \"Pal Joey\" di Richard Rodgers e Lorenz Hart, con Gene Kelly e Vivienne Segal, chiude al St. James Theatre di New York dopo 374 rappresentazioni."
+          "title": "Al mattino alle 7:00",
+          "description": "A New York va in scena la prima di \"Mornings at 7\" di Paul Osborn"
         },
         "ru": {
-          "title": "Друг Джоуи,",
-          "description": "Мюзикл Ричарда Роджерса и Лоренца Харта «Пэл Джоуи» с Джином Келли и Вивьен Сигал в главных ролях закрывается в театре Сент-Джеймс в Нью-Йорке после 374 представлений."
+          "title": "Утром в 7:00",
+          "description": "Премьера пьесы Пола Осборна «Утро в 7» в Нью-Йорке"
         },
         "el": {
-          "title": "Φίλε Τζόι,",
-          "description": "Το μιούζικαλ «Pal Joey» των Ρίτσαρντ Ρότζερς και Λόρενς Χαρτ, με πρωταγωνιστές τον Τζιν Κέλι και τη Βιβιέν Σίγκαλ, κατεβαίνει από το θέατρο St. James της Νέας Υόρκης μετά από 374 παραστάσεις."
+          "title": "Πρωινά στις 7",
+          "description": "Πρεμιέρα του έργου «Mornings at 7» του Πολ Όσμπορν στη Νέα Υόρκη"
         }
       }
     }
   },
   "days": {
-    "2026-11-28": {
-      "display_date": "November 28, 2026",
-      "day": 28,
-      "month": 11,
-      "items": {
-        "celebration": {
-          "category": "celebration",
-          "categoryTitle": "Holiday of the Day",
-          "title": "World Kindness & Cultural Exchange Day",
-          "badge": "Celebration",
-          "description": "A global occasion celebrating unity, cross-cultural appreciation, and community traditions around the world.",
-          "details": "International Day of Global Friendship & Cultural Understanding",
-          "clubLink": "lets-celebrate.html",
-          "clubName": "Let's Celebrate",
-          "source": "Global Traditions & Festivals",
-          "sourceUrl": "https://cosylanguages.github.io/COSYevents/lets-celebrate.html",
-          "i18n": {
-            "en": {
-              "title": "World Kindness & Cultural Exchange Day",
-              "description": "A global occasion celebrating unity, cross-cultural appreciation, and community traditions around the world."
-            },
-            "fr": {
-              "title": "Journée mondiale de la bienveillance et des échanges culturels",
-              "description": "Une célébration planétaire dédiée à l’amitié, au dialogue interculturel et à la découverte des traditions de chaque pays."
-            },
-            "it": {
-              "title": "Giornata mondiale della gentilezza e dello scambio culturale",
-              "description": "Un momento globale per celebrare l’amicizia tra i popoli, il dialogo interculturale e le tradizioni della comunità."
-            },
-            "ru": {
-              "title": "Всемирный день доброты и культурного обмена",
-              "description": "Праздник взаимопонимания, межкультурного общения и уважения к традициям разных народов мира."
-            },
-            "el": {
-              "title": "Παγκόσμια Ημέρα Καλοσύνης και Πολιτιστικής Ανταλλαγής",
-              "description": "Μια παγκόσμια γιορτή αφιερωμένη στην αλληλοκατανόηση, τον διαπολιτισμικό διάλογο και τις κοινές παραδόσεις."
-            }
-          }
-        },
-        "science": {
-          "category": "science",
-          "categoryTitle": "Today in Science",
-          "title": "Pulsar discovery",
-          "year": "",
-          "badge": "Research & Discovery",
-          "description": "(source) In 1967, the first pulsating radio source (pulsar) was detected by an alert graduate student, Jocelyn Bell, then working under the direction of Prof. Anthony Hewish at the Mullard Radio Astronomy Observatory, Cambridge, England.",
-          "clubLink": "keeping-up-with-science.html",
-          "clubName": "Keeping Up with Science",
-          "source": "Today in Science History",
-          "sourceUrl": "https://todayinsci.com/11/11_28.htm",
-          "i18n": {
-            "en": {
-              "title": "Pulsar discovery",
-              "description": "(source) In 1967, the first pulsating radio source (pulsar) was detected by an alert graduate student, Jocelyn Bell, then working under the direction of Prof. Anthony Hewish at the Mullard Radio Astronomy Observatory, Cambridge, England."
-            },
-            "fr": {
-              "title": "Découverte de pulsars",
-              "description": "(Source) En 1967, la première source radio pulsante (pulsar) a été détectée par une étudiante en master attentive, Jocelyn Bell, qui travaillait alors sous la direction du professeur Anthony Hewish à l'Observatoire de radioastronomie Mullard, à Cambridge, en Angleterre."
-            },
-            "it": {
-              "title": "Scoperta della pulsar",
-              "description": "(fonte) Nel 1967, la prima sorgente radio pulsante (pulsar) fu rilevata da una studentessa laureata molto attenta, Jocelyn Bell, che all'epoca lavorava sotto la direzione del prof. Anthony Hewish presso il Mullard Radio Astronomy Observatory di Cambridge, in Inghilterra."
-            },
-            "ru": {
-              "title": "Открытие пульсаров",
-              "description": "(источник) В 1967 году первый пульсирующий радиоисточник (пульсар) был обнаружен внимательной аспиранткой Джоселин Белл, которая в то время работала под руководством профессора Энтони Хьюиша в Радиоастрономической обсерватории Малларда в Кембридже, Англия."
-            },
-            "el": {
-              "title": "Ανακάλυψη πάλσαρ",
-              "description": "(πηγή) Το 1967, η πρώτη παλλόμενη ραδιοπηγή (πάλσαρ) εντοπίστηκε από μια προσεκτική μεταπτυχιακή φοιτήτρια, την Τζόσελιν Μπελ, η οποία τότε εργαζόταν υπό την καθοδήγηση του καθηγητή Άντονι Χιούις στο Αστεροσκοπείο Ραδιοαστρονομίας Μάλαρντ του Κέιμπριτζ στην Αγγλία."
-            }
-          }
-        }
-      }
-    },
     "2026-11-29": {
       "display_date": "November 29, 2026",
       "day": 29,
@@ -275,7 +200,7 @@
             },
             "fr": {
               "title": "Concorde",
-              "description": "(Source) En 1962, la British Aircraft Corporation et la grande compagnie aérienne française Sud Aviation ont convenu de concevoir et de fabriquer conjointement un avion de ligne supersonique de 100 sièges."
+              "description": "(source) En 1962, la British Aircraft Corporation et la grande compagnie aérienne française Sud Aviation ont convenu de concevoir et de fabriquer conjointement un avion de ligne supersonique de 100 sièges."
             },
             "it": {
               "title": "Concorde.",
@@ -288,74 +213,6 @@
             "el": {
               "title": "Concorde",
               "description": "(πηγή) Το 1962, η British Aircraft Corporation και η μεγάλη γαλλική αεροπορική εταιρεία Sud Aviation συμφώνησαν να σχεδιάσουν και να κατασκευάσουν από κοινού ένα υπερηχητικό επιβατικό αεροσκάφος 100 θέσεων."
-            }
-          }
-        },
-        "music": {
-          "category": "music",
-          "categoryTitle": "Today in Music",
-          "title": "Il barbiere di Siviglia",
-          "year": "1825",
-          "badge": "Music History",
-          "description": "Gioachino Rossini's comic opera \"Il barbiere di Siviglia\" (The Barber of Seville) is the first opera performed in Italian in the US, staged at New York City's Park Theater",
-          "clubLink": "karaoke-club.html",
-          "clubName": "Karaoke Club",
-          "source": "On This Day - Today in Music",
-          "sourceUrl": "https://www.onthisday.com/music/",
-          "i18n": {
-            "en": {
-              "title": "Il barbiere di Siviglia",
-              "description": "Gioachino Rossini's comic opera \"Il barbiere di Siviglia\" (The Barber of Seville) is the first opera performed in Italian in the US, staged at New York City's Park Theater"
-            },
-            "fr": {
-              "title": "Le Barbier de Séville",
-              "description": "L’opéra comique de Gioachino Rossini « Il barbiere di Siviglia » (Le Barbier de Séville) est le premier opéra joué en italien aux États-Unis, mis en scène au Park Theater de New York."
-            },
-            "it": {
-              "title": "Il barbiere di Siviglia",
-              "description": "Il \"Barbiere di Siviglia\", l'opera comica di Gioachino Rossini, è la prima opera eseguita in italiano negli Stati Uniti, rappresentata al Park Theater di New York City"
-            },
-            "ru": {
-              "title": "«Севильский цирюльник»",
-              "description": "Комическая опера Джоаккино Россини «Севильский цирюльник» стала первой оперой, исполненной на итальянском языке в США, и была поставлена в нью-йоркском театре «Парк-театр»."
-            },
-            "el": {
-              "title": "Ο κουρέας της Σεβίλλης",
-              "description": "Η κωμική όπερα του Τζοακίνο Ροσσίνι «Ο κουρέας της Σεβίλλης» (Il barbiere di Siviglia) είναι η πρώτη όπερα που παρουσιάστηκε στα ιταλικά στις ΗΠΑ, στο θέατρο Park Theater της Νέας Υόρκης"
-            }
-          }
-        },
-        "film": {
-          "category": "film",
-          "categoryTitle": "Today in Film & TV",
-          "title": "Pal Joey,",
-          "year": "1941",
-          "badge": "Cinema & Screen",
-          "description": "Richard Rodgers and Lorenz Hart's musical \"Pal Joey,\" starring Gene Kelly and Vivienne Segal, closes at the St. James Theatre in New York City after 374 performances",
-          "clubLink": "cinema-nights/index.html",
-          "clubName": "Cinema Nights",
-          "source": "On This Day - Today in Film & TV",
-          "sourceUrl": "https://www.onthisday.com/film-tv/",
-          "i18n": {
-            "en": {
-              "title": "Pal Joey,",
-              "description": "Richard Rodgers and Lorenz Hart's musical \"Pal Joey,\" starring Gene Kelly and Vivienne Segal, closes at the St. James Theatre in New York City after 374 performances"
-            },
-            "fr": {
-              "title": "Pal Joey,",
-              "description": "La comédie musicale « Pal Joey » de Richard Rodgers et Lorenz Hart, avec Gene Kelly et Vivienne Segal, se termine au St. James Theatre de New York après 374 représentations."
-            },
-            "it": {
-              "title": "Amico Joey,",
-              "description": "Il musical \"Pal Joey\" di Richard Rodgers e Lorenz Hart, con Gene Kelly e Vivienne Segal, chiude al St. James Theatre di New York dopo 374 rappresentazioni."
-            },
-            "ru": {
-              "title": "Друг Джоуи,",
-              "description": "Мюзикл Ричарда Роджерса и Лоренца Харта «Пэл Джоуи» с Джином Келли и Вивьен Сигал в главных ролях закрывается в театре Сент-Джеймс в Нью-Йорке после 374 представлений."
-            },
-            "el": {
-              "title": "Φίλε Τζόι,",
-              "description": "Το μιούζικαλ «Pal Joey» των Ρίτσαρντ Ρότζερς και Λόρενς Χαρτ, με πρωταγωνιστές τον Τζιν Κέλι και τη Βιβιέν Σίγκαλ, κατεβαίνει από το θέατρο St. James της Νέας Υόρκης μετά από 374 παραστάσεις."
             }
           }
         }
@@ -431,6 +288,149 @@
             "el": {
               "title": "Τεχνητή καρδιά",
               "description": "(πηγή) Το 2001, ο Robert Tools, 59 ετών, το πρώτο άτομο στον κόσμο που έλαβε μια πλήρως αυτόνομη τεχνητή καρδιά, απεβίωσε στο Λούισβιλ του Κεντάκι. Πέντε μήνες νωρίτερα, στις 2 Ιουλίου 2001, οι ιατροί του Εβραϊκού Νοσοκομείου του Λούισβιλ είχαν εμφυτεύσει την τεχνητή καρδιά AbioCor."
+            }
+          }
+        },
+        "music": {
+          "category": "music",
+          "categoryTitle": "Today in Music",
+          "title": "Le Cid",
+          "year": "1885",
+          "badge": "Music History",
+          "description": "Jules Massenet's opera \"Le Cid\" premieres at the Paris Opéra",
+          "clubLink": "karaoke-club.html",
+          "clubName": "Karaoke Club",
+          "source": "On This Day - Today in Music",
+          "sourceUrl": "https://www.onthisday.com/music/",
+          "i18n": {
+            "en": {
+              "title": "Le Cid",
+              "description": "Jules Massenet's opera \"Le Cid\" premieres at the Paris Opéra"
+            },
+            "fr": {
+              "title": "Le Cid",
+              "description": "L'opéra « Le Cid » de Jules Massenet est créé à l'Opéra de Paris"
+            },
+            "it": {
+              "title": "Il Cid",
+              "description": "Va in scena l'opera \"Le Cid\" di Jules Massenet all'Opéra di Parigi"
+            },
+            "ru": {
+              "title": "«Сид»",
+              "description": "Премьера оперы Жюля Массне «Сид» в Парижской опере"
+            },
+            "el": {
+              "title": "Ο Σιντ",
+              "description": "Πρώτη παράσταση της όπερας «Ο Σιδ» του Ζυλ Μασνέ στην Όπερα του Παρισιού"
+            }
+          }
+        },
+        "film": {
+          "category": "film",
+          "categoryTitle": "Today in Film & TV",
+          "title": "Mornings at 7",
+          "year": "1939",
+          "badge": "Cinema & Screen",
+          "description": "Paul Osborn's \"Mornings at 7\" premieres in New York City",
+          "clubLink": "cinema-nights/index.html",
+          "clubName": "Cinema Nights",
+          "source": "On This Day - Today in Film & TV",
+          "sourceUrl": "https://www.onthisday.com/film-tv/",
+          "i18n": {
+            "en": {
+              "title": "Mornings at 7",
+              "description": "Paul Osborn's \"Mornings at 7\" premieres in New York City"
+            },
+            "fr": {
+              "title": "Le matin à 7 h",
+              "description": "« Mornings at 7 » de Paul Osborn est créé à New York"
+            },
+            "it": {
+              "title": "Al mattino alle 7:00",
+              "description": "A New York va in scena la prima di \"Mornings at 7\" di Paul Osborn"
+            },
+            "ru": {
+              "title": "Утром в 7:00",
+              "description": "Премьера пьесы Пола Осборна «Утро в 7» в Нью-Йорке"
+            },
+            "el": {
+              "title": "Πρωινά στις 7",
+              "description": "Πρεμιέρα του έργου «Mornings at 7» του Πολ Όσμπορν στη Νέα Υόρκη"
+            }
+          }
+        }
+      }
+    },
+    "2026-12-01": {
+      "display_date": "December 1, 2026",
+      "day": 1,
+      "month": 12,
+      "items": {
+        "celebration": {
+          "category": "celebration",
+          "categoryTitle": "Holiday of the Day",
+          "title": "World Kindness & Cultural Exchange Day",
+          "badge": "Celebration",
+          "description": "A global occasion celebrating unity, cross-cultural appreciation, and community traditions around the world.",
+          "details": "International Day of Global Friendship & Cultural Understanding",
+          "clubLink": "lets-celebrate.html",
+          "clubName": "Let's Celebrate",
+          "source": "Global Traditions & Festivals",
+          "sourceUrl": "https://cosylanguages.github.io/COSYevents/lets-celebrate.html",
+          "i18n": {
+            "en": {
+              "title": "World Kindness & Cultural Exchange Day",
+              "description": "A global occasion celebrating unity, cross-cultural appreciation, and community traditions around the world."
+            },
+            "fr": {
+              "title": "Journée mondiale de la bienveillance et des échanges culturels",
+              "description": "Une célébration planétaire dédiée à l’amitié, au dialogue interculturel et à la découverte des traditions de chaque pays."
+            },
+            "it": {
+              "title": "Giornata mondiale della gentilezza e dello scambio culturale",
+              "description": "Un momento globale per celebrare l’amicizia tra i popoli, il dialogo interculturale e le tradizioni della comunità."
+            },
+            "ru": {
+              "title": "Всемирный день доброты и культурного обмена",
+              "description": "Праздник взаимопонимания, межкультурного общения и уважения к традициям разных народов мира."
+            },
+            "el": {
+              "title": "Παγκόσμια Ημέρα Καλοσύνης και Πολιτιστικής Ανταλλαγής",
+              "description": "Μια παγκόσμια γιορτή αφιερωμένη στην αλληλοκατανόηση, τον διαπολιτισμικό διάλογο και τις κοινές παραδόσεις."
+            }
+          }
+        },
+        "science": {
+          "category": "science",
+          "categoryTitle": "Today in Science",
+          "title": "Arecibo telescope collapse",
+          "year": "",
+          "badge": "Research & Discovery",
+          "description": "(source) In 2020, the equipment platform suspended over the radio telescope dish of the Arecibo Observatory, Puerto Rico, collapsed. One of its main suspension cables had snapped early in the previous August, leaving it in a dangerous unstable condition.",
+          "clubLink": "keeping-up-with-science.html",
+          "clubName": "Keeping Up with Science",
+          "source": "Today in Science History",
+          "sourceUrl": "https://todayinsci.com/12/12_01.htm",
+          "i18n": {
+            "en": {
+              "title": "Arecibo telescope collapse",
+              "description": "(source) In 2020, the equipment platform suspended over the radio telescope dish of the Arecibo Observatory, Puerto Rico, collapsed. One of its main suspension cables had snapped early in the previous August, leaving it in a dangerous unstable condition."
+            },
+            "fr": {
+              "title": "Effondrement du télescope d'Arecibo",
+              "description": "(source) En 2020, la plateforme d'équipement suspendue au-dessus de l'antenne du radiotélescope de l'observatoire d'Arecibo, à Porto Rico, s'est effondrée. L'un de ses principaux câbles de suspension s'était rompu au début du mois d'août précédent, la laissant dans un état d'instabilité dangereux."
+            },
+            "it": {
+              "title": "Crollo del telescopio di Arecibo",
+              "description": "(fonte) Nel 2020, la piattaforma di supporto sospesa sopra la parabola del radiotelescopio dell'Osservatorio di Arecibo, a Porto Rico, è crollata. Uno dei suoi cavi di sospensione principali si era spezzato all'inizio dell'agosto precedente, lasciandola in una condizione di pericolosa instabilità."
+            },
+            "ru": {
+              "title": "Обрушение телескопа Аресибо",
+              "description": "(источник) В 2020 году платформа с оборудованием, подвешенная над антенной радиотелескопа обсерватории Аресибо в Пуэрто-Рико, обрушилась. Один из его основных подвесных тросов оборвался в начале августа прошлого года, в результате чего платформа оказалась в опасном неустойчивом состоянии."
+            },
+            "el": {
+              "title": "Κατάρρευση του τηλεσκοπίου Αρεσίμπο",
+              "description": "(πηγή) Το 2020, η πλατφόρμα εξοπλισμού που ήταν αναρτημένη πάνω από το πιάτο του ραδιοτηλεσκοπίου του Αστεροσκοπείου Αρεσίμπο στο Πουέρτο Ρίκο κατέρρευσε. Ένα από τα κύρια καλώδια ανάρτησής της είχε κοπεί στις αρχές του προηγούμενου Αυγούστου, αφήνοντάς την σε επικίνδυνη, ασταθή κατάσταση."
             }
           }
         }
