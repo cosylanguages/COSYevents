@@ -294,7 +294,8 @@ def check_cinema_themes() -> list[str]:
     problems = []
     for path in sorted((ROOT / "sessions" / "cinema-club").glob("*.html")):
         page = path.read_text(encoding="utf-8")
-        theme_match = re.search(r"<h4[^>]*>Thematic Focus</h4>\s*<p[^>]*>(.*?)</p>", page, re.S)
+        labels = "|".join(re.escape(label) for label in ("Thematic Focus", "Focus thématique", "Тематический фокус", "Enfoque temático"))
+        theme_match = re.search(rf"<h4[^>]*>(?:{labels})</h4>\s*<p[^>]*>(.*?)</p>", page, re.S)
         if not theme_match:
             continue
         theme = text(theme_match.group(1)).rstrip(" .;:")

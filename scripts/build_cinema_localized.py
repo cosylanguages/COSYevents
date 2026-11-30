@@ -14,6 +14,13 @@ DATA = ROOT / "data" / "cinema-localized.json"
 OUT = ROOT / "sessions" / "cinema-club"
 
 
+VOCAB_HINT = {
+    "fr": "Utilisez aussi le mot « {theme} » dans votre réponse.",
+    "ru": "Используйте в ответе слово «{theme}».",
+    "es": "Usa también la palabra «{theme}» en tu respuesta.",
+}
+
+
 def esc(value):
     return html.escape(str(value), quote=True)
 
@@ -55,6 +62,8 @@ def render_part(part, film, ui, label, instruction, badge):
         ctx["theme"] = esc(film["vocab"][i]["term"])
         ctx["slang"] = esc(film["vocab"][i]["term"])
         main_text = main.format(**ctx)
+        if part == "part2" and "{theme}" not in main and "{slang}" not in main:
+            main_text += " " + VOCAB_HINT[film["lang"]].format(theme=ctx["theme"])
         if part == "part1" and i == len(prompts) - 1:
             main_text += " " + APPEND_R1[film["lang"]].format(theme=theme)
         elif part == "part2" and i == 0:
