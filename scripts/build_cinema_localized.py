@@ -132,6 +132,7 @@ def render_page(film):
 <meta property="og:locale" content="{OG_LOCALES.get(lang, 'en_US')}">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="../../shared/assets/favicon-32.png">
+<link rel="apple-touch-icon" href="../../shared/assets/apple-touch-icon.png">
 <link rel="stylesheet" href="../../shared/css/dark-fixes.css">
 <!-- cinema-themes:v1 -->
 </head>

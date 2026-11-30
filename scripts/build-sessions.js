@@ -477,6 +477,7 @@ ${item.personal ? `<div class="round-item-personal">${item.personal}</div>` : ''
 <title>${pageTitle}</title>
 <link rel="canonical" href="${canonicalUrl}"/>
 <link href="../../shared/assets/favicon-32.png" rel="icon"/>
+<link rel="apple-touch-icon" href="../../shared/assets/apple-touch-icon.png">
 <script src="../../shared/js/cosy-theme.js"></script>
 <link rel="stylesheet" href="../../shared/css/tokens.css">
   <link rel="stylesheet" href="../../shared/css/sessions.css">
