@@ -47,6 +47,7 @@ function main() {
   let checked = 0;
   let totalUnits = 0;
   let scriptVerified = 0;
+  let withAntonym = 0;
 
   for (const [id, film] of Object.entries(films)) {
     const file = path.join(SESSION_DIR, `${id}.html`);
@@ -93,6 +94,7 @@ function main() {
       }
 
       if (unit.antonym) {
+        withAntonym += 1;
         const expectedWord = `${esc(unit.term)} ≠ ${esc(unit.antonym)}`;
         if (!section.includes(expectedWord)) {
           failures.push(`${id}: antonym pair for "${unit.term}" not rendered`);
@@ -142,11 +144,14 @@ function main() {
   if (totalUnits > 0 && scriptVerified < totalUnits) {
     warnings.push(`${scriptVerified}/${totalUnits} vocabulary units are script-verified; the rest are film-context examples.`);
   }
+  if (totalUnits > 0 && withAntonym < totalUnits) {
+    warnings.push(`${withAntonym}/${totalUnits} vocabulary units have a clear antonym; concrete nouns often have none.`);
+  }
 
   for (const warning of warnings) console.warn(`WARN ${warning}`);
   for (const failure of failures) console.error(`FAIL ${failure}`);
   console.log(
-    `Checked ${checked} curated film(s); ${failures.length} failure(s); ${remaining} legacy page(s) remaining; ${scriptVerified}/${totalUnits} script-verified units.`
+    `Checked ${checked} curated film(s); ${failures.length} failure(s); ${remaining} legacy page(s) remaining; ${scriptVerified}/${totalUnits} script-verified units; ${withAntonym}/${totalUnits} with antonyms.`
   );
   if (failures.length > 0) process.exit(1);
 }

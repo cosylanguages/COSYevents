@@ -206,6 +206,8 @@
           "part_of_speech": "verb",
           "definition": "to take someone away illegally.",
           "example": "Cruella's henchmen kidnap the puppies and take them to her country house.",
+          "antonym": "release",
+          "antonym_definition": "to let someone go free.",
           "source": "context"
         },
         {
@@ -213,6 +215,8 @@
           "part_of_speech": "verb",
           "definition": "to save someone from danger.",
           "example": "The adult dogs rescue the puppies from Cruella's mansion.",
+          "antonym": "abandon",
+          "antonym_definition": "to leave someone without help.",
           "source": "context"
         },
         {
@@ -234,6 +238,8 @@
           "part_of_speech": "noun",
           "definition": "the main bad character in a story.",
           "example": "Cruella De Vil is one of Disney's most famous villains.",
+          "antonym": "hero",
+          "antonym_definition": "a person admired for courage or good deeds.",
           "source": "context"
         },
         {
@@ -333,6 +339,8 @@
           "part_of_speech": "noun",
           "definition": "a person's closest friend.",
           "example": "What kind of a best friend does that?",
+          "antonym": "enemy",
+          "antonym_definition": "a person who hates you or wants to harm you.",
           "source": "script"
         },
         {
@@ -500,6 +508,8 @@
           "part_of_speech": "noun phrase",
           "definition": "a complete absence of sound.",
           "example": "The Abbott family must maintain absolute silence to avoid the creatures that hunt by sound.",
+          "antonym": "constant noise",
+          "antonym_definition": "sound that never stops.",
           "source": "context"
         },
         {
@@ -514,6 +524,8 @@
           "part_of_speech": "noun",
           "definition": "a language that uses hand movements and facial expressions.",
           "example": "The family uses sign language to communicate without making noise.",
+          "antonym": "spoken language",
+          "antonym_definition": "language expressed with the voice.",
           "source": "context"
         },
         {
@@ -611,6 +623,8 @@
           "part_of_speech": "noun",
           "definition": "a marriage ceremony.",
           "example": "By the way, the wedding will be quite soon because we're having a baby, too.",
+          "antonym": "divorce",
+          "antonym_definition": "the legal end of a marriage.",
           "source": "script"
         },
         {
@@ -645,6 +659,8 @@
           "part_of_speech": "verb",
           "definition": "to feel unhappy about a problem.",
           "example": "No, I sometimes worry about it.",
+          "antonym": "reassure",
+          "antonym_definition": "to make someone feel less worried.",
           "source": "script"
         },
         {
@@ -1232,6 +1248,8 @@
           "part_of_speech": "adverb",
           "definition": "after the expected time.",
           "example": "Well, you're five minutes too late.",
+          "antonym": "early",
+          "antonym_definition": "before the expected time.",
           "source": "script"
         }
       ],
@@ -1433,6 +1451,8 @@
           "part_of_speech": "noun",
           "definition": "the warmest season of the year.",
           "example": "I think they're closed for summer vacation.",
+          "antonym": "winter",
+          "antonym_definition": "the coldest season of the year.",
           "source": "script"
         },
         {
@@ -1638,6 +1658,8 @@
           "part_of_speech": "verb",
           "definition": "be shown or be found to be.",
           "example": "It could prove fatal for them as well as yourself.",
+          "antonym": "disprove",
+          "antonym_definition": "to show that something is not true.",
           "source": "script"
         },
         {
@@ -1744,6 +1766,8 @@
           "part_of_speech": "noun",
           "definition": "a surprising fact that is made known.",
           "example": "When I first encountered Haskell Moore's writing, its perspicuity struck me as though delivered through divine revelation.",
+          "antonym": "concealment",
+          "antonym_definition": "the act of keeping something hidden.",
           "source": "script"
         },
         {
@@ -1868,6 +1892,8 @@
           "part_of_speech": "adjective",
           "definition": "unable to hear.",
           "example": "So deaf people could enjoy them too.",
+          "antonym": "hearing",
+          "antonym_definition": "able to hear.",
           "source": "script"
         },
         {
@@ -2001,6 +2027,8 @@
           "part_of_speech": "noun",
           "definition": "a statement (either spoken or written) that is made to reply to a question or request or criticism or accusation.",
           "example": "Because I don't have an answer to the question.",
+          "antonym": "question",
+          "antonym_definition": "a sentence that asks for information.",
           "source": "script"
         },
         {
@@ -2047,6 +2075,8 @@
           "part_of_speech": "verb",
           "definition": "accept (someone) to be what is claimed or accept his power and authority.",
           "example": "It's a tattoo shop, you recognize these tats?",
+          "antonym": "ignore",
+          "antonym_definition": "to pay no attention to someone.",
           "source": "script"
         },
         {
@@ -2144,6 +2174,8 @@
           "part_of_speech": "noun",
           "definition": "the event of dying or departure from life.",
           "example": "She's at death's door!",
+          "antonym": "life",
+          "antonym_definition": "the state of being alive.",
           "source": "script"
         },
         {
@@ -2281,6 +2313,8 @@
           "part_of_speech": "adjective",
           "definition": "strange and dreamlike.",
           "example": "Destino is a surreal animated short film.",
+          "antonym": "realistic",
+          "antonym_definition": "looking or seeming real.",
           "source": "context"
         },
         {
@@ -2288,6 +2322,8 @@
           "part_of_speech": "noun",
           "definition": "the idea that events are meant to happen.",
           "example": "The film explores the theme of destiny.",
+          "antonym": "free will",
+          "antonym_definition": "the ability to choose your own actions.",
           "source": "context"
         },
         {
@@ -2339,6 +2375,8 @@
           "part_of_speech": "noun",
           "definition": "an act of running after someone.",
           "example": "The film includes a dreamlike chase.",
+          "antonym": "escape",
+          "antonym_definition": "the act of getting away from danger.",
           "source": "context"
         },
         {
@@ -2422,6 +2460,8 @@
           "part_of_speech": "verb",
           "definition": "to raise your eyes to see something.",
           "example": "Just look up into the sky.",
+          "antonym": "look down",
+          "antonym_definition": "to move your eyes towards the ground.",
           "source": "script"
         },
         {
@@ -2466,6 +2506,8 @@
           "part_of_speech": "adjective",
           "definition": "constituting the full quantity or extent.",
           "example": "If it isn't deflected, the entire planet dies.",
+          "antonym": "partial",
+          "antonym_definition": "covering only a part of something.",
           "source": "script"
         },
         {
@@ -2572,6 +2614,8 @@
           "part_of_speech": "verb",
           "definition": "to feel unhappy about a problem.",
           "example": "Right, you don't have to worry about the weather or learn to drive.",
+          "antonym": "reassure",
+          "antonym_definition": "to make someone feel less worried.",
           "source": "script"
         },
         {
@@ -2588,6 +2632,8 @@
           "part_of_speech": "adjective",
           "definition": "of great significance or value.",
           "example": "One worse, less important I haven't talked much with Frank Frank doesn't have to talk to you.",
+          "antonym": "unimportant",
+          "antonym_definition": "not having much value or influence.",
           "source": "script"
         },
         {
@@ -2687,6 +2733,8 @@
           "part_of_speech": "noun",
           "definition": "the act of forcibly stopping, hiding, or restraining something.",
           "example": "Where you will be provided with electro restraint, emotional suppression, and a pain -free death scenario.",
+          "antonym": "expression",
+          "antonym_definition": "the act of showing feelings or ideas.",
           "source": "script"
         },
         {
@@ -2694,6 +2742,8 @@
           "part_of_speech": "noun",
           "definition": "a medicine or treatment that makes someone healthy again.",
           "example": "A cure is right around the corner.",
+          "antonym": "disease",
+          "antonym_definition": "an illness that affects the body or mind.",
           "source": "script"
         },
         {
@@ -2701,6 +2751,8 @@
           "part_of_speech": "word",
           "definition": "a key idea in the film.",
           "example": "The significant breakthrough came with the isolation of the bulbar cell line, allowing effective genetic re -silencing, without triggering the systematic organ malfunction that had marked earlier attempts.",
+          "antonym": "with",
+          "antonym_definition": "having or carrying something.",
           "source": "script"
         },
         {
@@ -2749,6 +2801,8 @@
           "part_of_speech": "noun",
           "definition": "the cognitive condition of someone who understands.",
           "example": "Now, 798 million miles away, as we brace the surface of tk-14, we move one step further in our understanding of ultimate reality.",
+          "antonym": "misunderstanding",
+          "antonym_definition": "a failure to understand correctly.",
           "source": "script"
         },
         {
@@ -2876,6 +2930,8 @@
           "part_of_speech": "noun",
           "definition": "computer intelligence that can learn.",
           "example": "He is the first real artificial intelligence.",
+          "antonym": "human intelligence",
+          "antonym_definition": "the natural ability of people to learn and understand.",
           "source": "script"
         },
         {
@@ -2892,6 +2948,8 @@
           "part_of_speech": "adjective",
           "definition": "made by people, not natural.",
           "example": "He is the first real artificial intelligence.",
+          "antonym": "natural",
+          "antonym_definition": "existing in nature, not made by people.",
           "source": "script"
         }
       ],
@@ -2968,6 +3026,8 @@
           "part_of_speech": "adjective",
           "definition": "making you laugh.",
           "example": "It seemed like a funny idea.",
+          "antonym": "serious",
+          "antonym_definition": "not joking or intended to make people laugh.",
           "source": "script"
         },
         {
@@ -2991,6 +3051,8 @@
           "part_of_speech": "verb",
           "definition": "deal with (something unpleasant) head on.",
           "example": "A thousand faces I reiterate When you're gifted Then you're gifted These are facts I got no ax to grind Hey, what are you, blind?",
+          "antonym": "avoids",
+          "antonym_definition": "keeps away from something.",
           "source": "script"
         },
         {
@@ -3034,6 +3096,8 @@
           "part_of_speech": "verb",
           "definition": "cause to open or to become open.",
           "example": "John, I want to see the second act opening right from the top.",
+          "antonym": "closing",
+          "antonym_definition": "the act of shutting something.",
           "source": "script"
         }
       ],
@@ -3101,6 +3165,8 @@
           "part_of_speech": "noun",
           "definition": "the act of going missing.",
           "example": "I had nothing to do with the disappearance of my wife.",
+          "antonym": "appearance",
+          "antonym_definition": "the act of becoming visible.",
           "source": "script"
         },
         {
@@ -3255,6 +3321,8 @@
           "part_of_speech": "noun",
           "definition": "a demonstration of approval by clapping the hands together.",
           "example": "Still, the weakest must go The tiniest lifeboat Full of people I know The tiniest lifeboat Full of people I know [cheers and applause] What's your damage, Heather?",
+          "antonym": "silence",
+          "antonym_definition": "a complete lack of sound.",
           "source": "script"
         },
         {
@@ -3403,6 +3471,8 @@
           "part_of_speech": "noun",
           "definition": "a marriage ceremony.",
           "example": "If you follow my suggestions, not only will he let you marry but he'll dance at your wedding.",
+          "antonym": "divorce",
+          "antonym_definition": "the legal end of a marriage.",
           "source": "script"
         },
         {
@@ -3509,6 +3579,8 @@
           "part_of_speech": "verb",
           "definition": "to protect someone from danger.",
           "example": "I wish I could shield you from the knowledge that you did what you did, but your sister is dead!",
+          "antonym": "expose",
+          "antonym_definition": "to leave someone or something unprotected.",
           "source": "script"
         },
         {
@@ -3541,6 +3613,8 @@
           "part_of_speech": "noun",
           "definition": "a frightening dream.",
           "example": "I was having a nightmare.",
+          "antonym": "dream",
+          "antonym_definition": "a pleasant series of images while sleeping.",
           "source": "script"
         },
         {
@@ -3582,6 +3656,8 @@
           "part_of_speech": "noun",
           "definition": "the ability to control people or events.",
           "example": "Power is an important idea in Hereditary.",
+          "antonym": "weakness",
+          "antonym_definition": "the state of being weak.",
           "source": "context"
         }
       ],
@@ -3656,6 +3732,8 @@
           "part_of_speech": "noun",
           "definition": "a wild natural area.",
           "example": "The pets cross the wilderness to find their family.",
+          "antonym": "civilization",
+          "antonym_definition": "a developed society with cities and laws.",
           "source": "context"
         },
         {
@@ -3686,6 +3764,8 @@
           "part_of_speech": "noun",
           "definition": "a very high hill.",
           "example": "The pets must cross a mountain range.",
+          "antonym": "valley",
+          "antonym_definition": "low land between hills or mountains.",
           "source": "context"
         },
         {
@@ -3693,6 +3773,8 @@
           "part_of_speech": "adjective",
           "definition": "not knowing where you are.",
           "example": "The animals get lost after escaping from the farm.",
+          "antonym": "found",
+          "antonym_definition": "discovered or located.",
           "source": "context"
         },
         {
@@ -3700,6 +3782,8 @@
           "part_of_speech": "verb",
           "definition": "to save someone from danger.",
           "example": "The family rescues the pets at the end of the film.",
+          "antonym": "abandon",
+          "antonym_definition": "to leave someone without help.",
           "source": "context"
         },
         {
@@ -3804,6 +3888,8 @@
           "part_of_speech": "verb",
           "definition": "to feel unhappy about a problem.",
           "example": "I don't want him to worry unnecessarily.",
+          "antonym": "reassure",
+          "antonym_definition": "to make someone feel less worried.",
           "source": "script"
         },
         {
@@ -3811,6 +3897,8 @@
           "part_of_speech": "adjective",
           "definition": "lacking or marked by lack of intellectual acuity.",
           "example": "Yeah well, just so you know I'm not one of those stupid yanks who's gonna kiss your ass the whole time because you're British, okay?",
+          "antonym": "intelligent",
+          "antonym_definition": "able to learn and understand quickly.",
           "source": "script"
         },
         {
@@ -3818,6 +3906,8 @@
           "part_of_speech": "noun",
           "definition": "a separate part of a whole.",
           "example": "I've saved a piece of chocolate.",
+          "antonym": "whole",
+          "antonym_definition": "all of something together.",
           "source": "script"
         },
         {
@@ -3919,6 +4009,8 @@
           "part_of_speech": "adjective",
           "definition": "not in a romantic relationship.",
           "example": "And a wrong way to be single.",
+          "antonym": "married",
+          "antonym_definition": "having a husband or wife.",
           "source": "script",
           "scene": "Alice"
         },
@@ -3965,6 +4057,8 @@
           "part_of_speech": "adjective",
           "definition": "inspiring awe or admiration or wonder.",
           "example": "And then maybe we could become best friends, and that'd be awesome.",
+          "antonym": "awful",
+          "antonym_definition": "very bad or unpleasant.",
           "source": "script"
         },
         {
@@ -3980,6 +4074,8 @@
           "part_of_speech": "verb",
           "definition": "tell false information to for fun.",
           "example": "Are you kidding me?",
+          "antonym": "serious",
+          "antonym_definition": "not joking.",
           "source": "script"
         },
         {
@@ -3987,6 +4083,8 @@
           "part_of_speech": "verb",
           "definition": "inhabit or live in.",
           "example": "We're living longer, marrying later, and refusing to leave the party before we're really, really done.",
+          "antonym": "dying",
+          "antonym_definition": "the process of stopping life.",
           "source": "script"
         }
       ],
@@ -4257,6 +4355,8 @@
           "part_of_speech": "adjective",
           "definition": "characterized by an absence or near absence of agitation or activity.",
           "example": "I love how quiet it is in your house.",
+          "antonym": "loud",
+          "antonym_definition": "making a lot of noise.",
           "source": "script"
         },
         {
@@ -4502,6 +4602,8 @@
           "part_of_speech": "verb",
           "definition": "to become different.",
           "example": "Do you mind if I go in and change now?",
+          "antonym": "preserve",
+          "antonym_definition": "to keep something as it is.",
           "source": "script"
         },
         {
@@ -4527,6 +4629,8 @@
           "part_of_speech": "adjective",
           "definition": "after the expected time.",
           "example": "I'm late for my erotic massage class.",
+          "antonym": "early",
+          "antonym_definition": "before the expected time.",
           "source": "script"
         },
         {
@@ -4761,6 +4865,8 @@
           "part_of_speech": "adjective",
           "definition": "concerning or affecting a particular person or his or her private life and personality.",
           "example": "The young girl in the school-girl uniform is O-Ren's personal bodyguard, 17-year-old Gogo Yubari.",
+          "antonym": "public",
+          "antonym_definition": "open for everyone to see or use.",
           "source": "script"
         },
         {
@@ -4768,6 +4874,8 @@
           "part_of_speech": "verb",
           "definition": "be located or situated somewhere.",
           "example": "This truth lies at the heart of the art of combat.",
+          "antonym": "truth",
+          "antonym_definition": "facts that are true.",
           "source": "script"
         },
         {
@@ -4791,6 +4899,8 @@
           "part_of_speech": "noun",
           "definition": "the words that are spoken.",
           "example": "Just a few words I learned since yesterday.",
+          "antonym": "silence",
+          "antonym_definition": "a complete lack of sound.",
           "source": "script"
         },
         {
@@ -4812,6 +4922,8 @@
           "part_of_speech": "adjective",
           "definition": "occurring at or forming an end or termination.",
           "example": "When the final sword was sheathed, it was O-Ren Ishii and her powerful posse, the Crazy 88, that proved the victor.",
+          "antonym": "initial",
+          "antonym_definition": "happening at the beginning.",
           "source": "script"
         },
         {
@@ -4886,6 +4998,8 @@
           "part_of_speech": "noun phrase",
           "definition": "a small, specialized group of customers.",
           "example": "All them other sods, they went out looking for their niche markets.",
+          "antonym": "mass market",
+          "antonym_definition": "a market for products bought by most people.",
           "source": "script"
         },
         {
@@ -5052,6 +5166,8 @@
           "part_of_speech": "noun",
           "definition": "a vague unpleasant emotion that is experienced in anticipation of some (usually ill-defined) misfortune.",
           "example": "Anxiety is an important idea in L'attente.",
+          "antonym": "calm",
+          "antonym_definition": "a peaceful state without worry.",
           "source": "context"
         },
         {
@@ -5059,6 +5175,8 @@
           "part_of_speech": "noun",
           "definition": "the state of being absent.",
           "example": "Absence is an important idea in L'attente.",
+          "antonym": "presence",
+          "antonym_definition": "the state of being there.",
           "source": "context"
         },
         {
@@ -5082,6 +5200,8 @@
           "part_of_speech": "noun",
           "definition": "a party of former associates who have come together again.",
           "example": "Reunion is an important idea in L'attente.",
+          "antonym": "separation",
+          "antonym_definition": "the state of being apart.",
           "source": "context"
         },
         {
@@ -5156,6 +5276,8 @@
           "part_of_speech": "adjective",
           "definition": "characterized by an absence or near absence of agitation or activity.",
           "example": "We are very reserved, very quiet and Swedish.",
+          "antonym": "loud",
+          "antonym_definition": "making a lot of noise.",
           "source": "script"
         },
         {
@@ -5163,6 +5285,8 @@
           "part_of_speech": "verb",
           "definition": "direct one's attention on something.",
           "example": "We need to focus our subsequent and our solo things have to give.",
+          "antonym": "distract",
+          "antonym_definition": "to take someone's attention away.",
           "source": "script"
         },
         {
@@ -5170,6 +5294,8 @@
           "part_of_speech": "verb",
           "definition": "to consider or examine in speech or writing.",
           "example": "If you do not discuss problems immediately, let it sit.",
+          "antonym": "ignore",
+          "antonym_definition": "to pay no attention to something.",
           "source": "script"
         },
         {
@@ -5308,6 +5434,8 @@
           "part_of_speech": "noun",
           "definition": "the act of hearing attentively.",
           "example": "Listening is an important idea in Lending My Wings.",
+          "antonym": "speaking",
+          "antonym_definition": "the act of saying words.",
           "source": "context"
         },
         {
@@ -5315,6 +5443,8 @@
           "part_of_speech": "noun",
           "definition": "the process of getting better.",
           "example": "Recovery is an important idea in Lending My Wings.",
+          "antonym": "relapse",
+          "antonym_definition": "a return of an illness after improvement.",
           "source": "context"
         },
         {
@@ -5345,6 +5475,8 @@
           "part_of_speech": "adjective",
           "definition": "relating to the mind.",
           "example": "Psychological is an important idea in Lending My Wings.",
+          "antonym": "physical",
+          "antonym_definition": "relating to the body.",
           "source": "context"
         },
         {
@@ -5448,6 +5580,8 @@
           "part_of_speech": "noun phrase",
           "definition": "unwanted effects of a medicine or treatment.",
           "example": "Zoloft has fewer side effects.",
+          "antonym": "benefits",
+          "antonym_definition": "good results of a treatment or action.",
           "source": "script"
         },
         {
@@ -5469,6 +5603,8 @@
           "part_of_speech": "adjective",
           "definition": "constituting the full quantity or extent.",
           "example": "We've arranged our entire schedule around that, and then you come and you tell me.",
+          "antonym": "partial",
+          "antonym_definition": "covering only a part of something.",
           "source": "script"
         },
         {
@@ -5492,6 +5628,8 @@
           "part_of_speech": "verb",
           "definition": "to consider or examine in speech or writing.",
           "example": "Go out with some sexy, limber ex-cheerleader from Alabama, who's just dying to discuss market projections and sales techniques.",
+          "antonym": "ignore",
+          "antonym_definition": "to pay no attention to something.",
           "source": "script"
         },
         {
@@ -5603,6 +5741,8 @@
           "part_of_speech": "adjective",
           "definition": "(comparative of `good') changed for the better in health or fitness.",
           "example": "Guess you better run off to IT and grab a new one.",
+          "antonym": "worse",
+          "antonym_definition": "of lower quality or condition.",
           "source": "script"
         },
         {
@@ -5617,6 +5757,8 @@
           "part_of_speech": "adjective",
           "definition": "relatively large in size or number or extent.",
           "example": "It is gonna be great.",
+          "antonym": "terrible",
+          "antonym_definition": "very bad.",
           "source": "script"
         },
         {
@@ -5624,6 +5766,8 @@
           "part_of_speech": "adjective",
           "definition": "(superlative of `good') having the most positive qualities.",
           "example": "You may be the best decision I ever made.",
+          "antonym": "worst",
+          "antonym_definition": "the least good of a group.",
           "source": "script"
         },
         {
@@ -5721,6 +5865,8 @@
           "part_of_speech": "verb",
           "definition": "to consider or examine in speech or writing.",
           "example": "I have come to the university, where I've taken the liberty of calling together a few of my colleagues to discuss your case.",
+          "antonym": "ignore",
+          "antonym_definition": "to pay no attention to something.",
           "source": "script"
         },
         {
@@ -5742,6 +5888,8 @@
           "part_of_speech": "verb",
           "definition": "know and comprehend the nature or meaning of.",
           "example": "It's blocking you from understanding.",
+          "antonym": "misunderstanding",
+          "antonym_definition": "a failure to understand correctly.",
           "source": "script"
         },
         {
@@ -5758,6 +5906,8 @@
           "part_of_speech": "verb",
           "definition": "have confidence or faith in.",
           "example": "So, we rely, therefore, on your complete discretion.",
+          "antonym": "distrust",
+          "antonym_definition": "to not believe that someone is honest.",
           "source": "script"
         },
         {
@@ -5765,6 +5915,8 @@
           "part_of_speech": "noun",
           "definition": "the person or thing chosen or selected.",
           "example": "I really have no choice.",
+          "antonym": "coercion",
+          "antonym_definition": "the act of forcing someone to do something.",
           "source": "script"
         }
       ],
@@ -5832,6 +5984,8 @@
           "part_of_speech": "noun",
           "definition": "a marriage ceremony.",
           "example": "Sure, we're here for the wedding: -I'm BiII Anderson: -.",
+          "antonym": "divorce",
+          "antonym_definition": "the legal end of a marriage.",
           "source": "script",
           "scene": "Bill"
         },
@@ -5859,6 +6013,8 @@
           "part_of_speech": "noun",
           "definition": "a meeting after a long separation.",
           "example": "Sure: It's just that I'd quite Iike to freshen up before the big reunion: No!",
+          "antonym": "separation",
+          "antonym_definition": "the state of being apart.",
           "source": "script"
         },
         {
@@ -5890,6 +6046,8 @@
           "part_of_speech": "adjective",
           "definition": "making you laugh.",
           "example": "(SINGING) Sometimes I wish That I couId freeze the picture And save it from the funny tricks of time SIipping through my fingers.",
+          "antonym": "serious",
+          "antonym_definition": "not joking or intended to make people laugh.",
           "source": "script",
           "scene": "Both"
         },
@@ -5908,6 +6066,8 @@
           "part_of_speech": "noun",
           "definition": "the contestant who wins the contest.",
           "example": "The winner takes it AII (SIGHS) Donna, there you are: -It's okay: -They're my best shoes.",
+          "antonym": "loser",
+          "antonym_definition": "a person who does not win.",
           "source": "script"
         }
       ],
@@ -6007,6 +6167,8 @@
           "part_of_speech": "adjective",
           "definition": "devoid of or deficient in light or brightness.",
           "example": "Did it get dark at all?",
+          "antonym": "light",
+          "antonym_definition": "full of light; not dark.",
           "source": "script"
         },
         {
@@ -6021,6 +6183,8 @@
           "part_of_speech": "noun",
           "definition": "a community of people smaller than a town.",
           "example": "Hey, guys, so these are younger people from my village.",
+          "antonym": "city",
+          "antonym_definition": "a large and busy town.",
           "source": "script"
         },
         {
@@ -6028,6 +6192,8 @@
           "part_of_speech": "noun",
           "definition": "a group of people living in a particular local area.",
           "example": "And I was raised by a community that doesn't bicker over what's theirs and what's not theirs.",
+          "antonym": "isolation",
+          "antonym_definition": "the state of being alone.",
           "source": "script"
         },
         {
@@ -6143,6 +6309,8 @@
           "part_of_speech": "verb",
           "definition": "fail to perceive or to catch with the senses or the mind.",
           "example": "All right, I miss you already.",
+          "antonym": "hit",
+          "antonym_definition": "to touch something with force.",
           "source": "script"
         },
         {
@@ -6159,6 +6327,8 @@
           "part_of_speech": "noun",
           "definition": "a person you know well and regard with affection and trust.",
           "example": "Mum, what if my friends see?",
+          "antonym": "enemies",
+          "antonym_definition": "people who hate or oppose you.",
           "source": "script"
         },
         {
@@ -6166,6 +6336,8 @@
           "part_of_speech": "adjective",
           "definition": "constituting the full quantity or extent.",
           "example": "I have an ice-cream headache, as though I've eaten the entire shop out of their ice-lollies.",
+          "antonym": "partial",
+          "antonym_definition": "covering only a part of something.",
           "source": "script"
         },
         {
@@ -6173,6 +6345,8 @@
           "part_of_speech": "noun",
           "definition": "a phenomenon that follows and is caused by some previous phenomenon.",
           "example": "Side effects include fatigue, nausea, bloating.",
+          "antonym": "cause",
+          "antonym_definition": "the reason why something happens.",
           "source": "script"
         },
         {
@@ -6261,6 +6435,8 @@
           "part_of_speech": "verb",
           "definition": "assign a specified (usually proper) proper name to.",
           "example": "Kim, I'm confused what you're calling about.",
+          "antonym": "answering",
+          "antonym_definition": "replying when someone telephones.",
           "source": "script"
         },
         {
@@ -6268,6 +6444,8 @@
           "part_of_speech": "verb",
           "definition": "try to locate or discover, or try to establish the existence of.",
           "example": "I have NCIC searching for the vehicle in 16 states.",
+          "antonym": "finding",
+          "antonym_definition": "discovering something you were looking for.",
           "source": "script"
         },
         {
@@ -6291,6 +6469,8 @@
           "part_of_speech": "noun",
           "definition": "a person you know well and regard with affection and trust.",
           "example": "Uh, one of my friends in bio, you haven't met her yet.",
+          "antonym": "enemies",
+          "antonym_definition": "people who hate or oppose you.",
           "source": "script"
         },
         {
@@ -6527,6 +6707,8 @@
           "part_of_speech": "verb",
           "definition": "to show something that was hidden.",
           "example": "Bradley's first special, he revealed all of Shrike's tricks.",
+          "antonym": "conceal",
+          "antonym_definition": "to keep something hidden.",
           "source": "script"
         },
         {
@@ -6574,6 +6756,8 @@
           "part_of_speech": "noun",
           "definition": "a state of equilibrium.",
           "example": "At the intermission, we asked you to write down your current bank balance, and seal it in an envelope.",
+          "antonym": "imbalance",
+          "antonym_definition": "a state in which things are not equal.",
           "source": "script"
         },
         {
@@ -6590,6 +6774,8 @@
           "part_of_speech": "adjective",
           "definition": "occurring at or forming an end or termination.",
           "example": "A stunning turnout here in 5 Pointz as the renegade Horsemen taunt the FBI into a final showdown.",
+          "antonym": "initial",
+          "antonym_definition": "happening at the beginning.",
           "source": "script",
           "scene": "Newscaster 1"
         },
@@ -6725,6 +6911,8 @@
           "part_of_speech": "adjective",
           "definition": "having great power or force or potency or effect.",
           "example": "A man who succeeded against terrible odds and powerful opposition.",
+          "antonym": "weak",
+          "antonym_definition": "not having much strength or influence.",
           "source": "script"
         },
         {
@@ -6732,6 +6920,8 @@
           "part_of_speech": "verb",
           "definition": "be engaged in a fight.",
           "example": "Brinkley then traveled to Washington DC to confront the Federal Radio Commission, to fight for the very existence of his radio station.",
+          "antonym": "surrender",
+          "antonym_definition": "to stop fighting and accept defeat.",
           "source": "script"
         }
       ],
@@ -6826,6 +7016,8 @@
           "part_of_speech": "adjective",
           "definition": "suggesting the operation of supernatural influences.",
           "example": "Most people would think that's a weird thing to say.",
+          "antonym": "normal",
+          "antonym_definition": "usual and expected.",
           "source": "script"
         },
         {
@@ -6840,6 +7032,8 @@
           "part_of_speech": "noun",
           "definition": "the event of dying or departure from life.",
           "example": "I am not afraid of death.",
+          "antonym": "life",
+          "antonym_definition": "the state of being alive.",
           "source": "script"
         },
         {
@@ -6863,6 +7057,8 @@
           "part_of_speech": "adjective",
           "definition": "lovable especially in a childlike or naive way.",
           "example": "Puppies, puppies, little puppies, are adorable.",
+          "antonym": "repulsive",
+          "antonym_definition": "very unpleasant to look at or be near.",
           "source": "script"
         },
         {
@@ -6937,6 +7133,8 @@
           "part_of_speech": "word",
           "definition": "a return to an earlier state.",
           "example": "I'll begin with posthypnotic suggestion, and after, if Preston here is a good subject, regression.",
+          "antonym": "progress",
+          "antonym_definition": "movement towards a better state.",
           "source": "script"
         },
         {
@@ -6994,6 +7192,8 @@
           "part_of_speech": "verb",
           "definition": "to consider or examine in speech or writing.",
           "example": "On Wednesday, when we meet again, I want to discuss.",
+          "antonym": "ignore",
+          "antonym_definition": "to pay no attention to something.",
           "source": "script"
         },
         {
@@ -7001,6 +7201,8 @@
           "part_of_speech": "adjective",
           "definition": "characterized by an absence or near absence of agitation or activity.",
           "example": "I left you a while ago, you were quiet.",
+          "antonym": "loud",
+          "antonym_definition": "making a lot of noise.",
           "source": "script"
         },
         {
@@ -7075,6 +7277,8 @@
           "part_of_speech": "noun phrase",
           "definition": "a difficult acting part.",
           "example": "Playing Coco Chanel in her later years proved to be a challenging role.",
+          "antonym": "easy role",
+          "antonym_definition": "an acting part that is simple to perform.",
           "source": "context"
         },
         {
@@ -7091,6 +7295,8 @@
           "part_of_speech": "noun phrase",
           "definition": "a strong disagreement between people with different characters.",
           "example": "Personality clash is an important idea in Once and Forever.",
+          "antonym": "harmony",
+          "antonym_definition": "a state of peaceful agreement.",
           "source": "context"
         },
         {
@@ -7105,6 +7311,8 @@
           "part_of_speech": "noun",
           "definition": "the first or highest in an ordering or series.",
           "example": "First is an important idea in Once and Forever.",
+          "antonym": "last",
+          "antonym_definition": "coming after all others.",
           "source": "context"
         },
         {
@@ -7223,6 +7431,8 @@
           "part_of_speech": "verb",
           "definition": "to deal with a situation.",
           "example": "You've seen me handle these situations before.",
+          "antonym": "neglect",
+          "antonym_definition": "to fail to take care of something.",
           "source": "script"
         },
         {
@@ -7237,6 +7447,8 @@
           "part_of_speech": "adjective",
           "definition": "having or showing interest.",
           "example": "You see, I'm interested in your brother's caterpillar.",
+          "antonym": "uninterested",
+          "antonym_definition": "not wanting to know or take part.",
           "source": "script"
         },
         {
@@ -7251,6 +7463,8 @@
           "part_of_speech": "noun",
           "definition": "emotional or moral sensitivity (especially in relation to personal principles or dignity).",
           "example": "After all, it's about time somebody considered my feelings in the matter.",
+          "antonym": "indifference",
+          "antonym_definition": "a lack of interest or emotion.",
           "source": "script"
         },
         {
@@ -7357,6 +7571,8 @@
           "part_of_speech": "adjective",
           "definition": "concerned with sacred matters or religion or the church.",
           "example": "It's extremely difficult to find a portal into the spiritual world.",
+          "antonym": "material",
+          "antonym_definition": "relating to physical things rather than the spirit.",
           "source": "script"
         },
         {
@@ -7380,6 +7596,8 @@
           "part_of_speech": "adjective",
           "definition": "not able to be seen.",
           "example": "In her will she decided that they would be kept hidden until 20 years after her death.",
+          "antonym": "visible",
+          "antonym_definition": "able to be seen.",
           "source": "script"
         },
         {
@@ -7401,6 +7619,8 @@
           "part_of_speech": "verb",
           "definition": "direct one's attention on something.",
           "example": "We'll focus on these four.",
+          "antonym": "distract",
+          "antonym_definition": "to take someone's attention away.",
           "source": "script"
         },
         {
@@ -7477,6 +7697,8 @@
           "part_of_speech": "verb",
           "definition": "to consider or examine in speech or writing.",
           "example": "We were supposed to discuss expulsion on the 27th.",
+          "antonym": "ignore",
+          "antonym_definition": "to pay no attention to something.",
           "source": "script"
         },
         {
@@ -7491,6 +7713,8 @@
           "part_of_speech": "verb",
           "definition": "be compatible, similar or consistent.",
           "example": "We match perfectly today!",
+          "antonym": "mismatch",
+          "antonym_definition": "a combination that does not go well together.",
           "source": "script"
         },
         {
@@ -7512,6 +7736,8 @@
           "part_of_speech": "adjective",
           "definition": "of or relating to the study of the principles of warfare.",
           "example": "I have decided to conduct a special military operation.",
+          "antonym": "civilian",
+          "antonym_definition": "not belonging to the armed forces.",
           "source": "script"
         },
         {
@@ -7654,6 +7880,8 @@
           "part_of_speech": "verb",
           "definition": "to pay money back.",
           "example": "He expects friends to repay every cent immediately.",
+          "antonym": "borrow",
+          "antonym_definition": "to take money and agree to return it.",
           "source": "context"
         },
         {
@@ -7686,6 +7914,8 @@
           "part_of_speech": "noun",
           "definition": "money in notes and coins.",
           "example": "The family argues about cash at every meal.",
+          "antonym": "credit",
+          "antonym_definition": "money borrowed and paid back later.",
           "source": "context"
         }
       ],
@@ -7788,6 +8018,8 @@
           "part_of_speech": "noun",
           "definition": "a person who judges food, films or art professionally.",
           "example": "In many ways, the work of a critic is easy.",
+          "antonym": "supporter",
+          "antonym_definition": "a person who encourages or helps something.",
           "source": "script"
         },
         {
@@ -7925,6 +8157,8 @@
           "part_of_speech": "noun",
           "definition": "a person who reviews food or art.",
           "example": "In many ways, the work of a critic is easy.",
+          "antonym": "supporter",
+          "antonym_definition": "a person who encourages or helps something.",
           "source": "script"
         },
         {
@@ -7946,6 +8180,8 @@
           "part_of_speech": "verb",
           "definition": "come into the possession of something concrete or abstract.",
           "example": "You're the one who was getting fancy with the spices!",
+          "antonym": "losing",
+          "antonym_definition": "to no longer have something.",
           "source": "script"
         }
       ],
@@ -8020,6 +8256,8 @@
           "part_of_speech": "noun",
           "definition": "a vacation.",
           "example": "Today's gonna be a holiday.",
+          "antonym": "workday",
+          "antonym_definition": "a day when you normally work.",
           "source": "script"
         },
         {
@@ -8073,6 +8311,8 @@
           "part_of_speech": "adjective",
           "definition": "of behavior that is impressive and ambitious in scale or scope.",
           "example": "That particular story would be worth|five grand to any news service.",
+          "antonym": "modest",
+          "antonym_definition": "simple and not showy.",
           "source": "script"
         },
         {
@@ -8176,6 +8416,8 @@
           "part_of_speech": "verb",
           "definition": "to deal with a situation.",
           "example": "I can handle it.",
+          "antonym": "neglect",
+          "antonym_definition": "to fail to take care of something.",
           "source": "script"
         },
         {
@@ -8183,6 +8425,8 @@
           "part_of_speech": "noun",
           "definition": "the person or thing chosen or selected.",
           "example": "I didn't have a choice.",
+          "antonym": "coercion",
+          "antonym_definition": "the act of forcing someone to do something.",
           "source": "script"
         },
         {
@@ -8190,6 +8434,8 @@
           "part_of_speech": "adjective",
           "definition": "relating to the body.",
           "example": "It's physical art.",
+          "antonym": "mental",
+          "antonym_definition": "relating to the mind.",
           "source": "script"
         },
         {
@@ -8438,6 +8684,8 @@
           "part_of_speech": "adjective",
           "definition": "not healthy; ill.",
           "example": "Could you just, like, pretend to be Mom, call Illyria, tell them I'm sick?",
+          "antonym": "healthy",
+          "antonym_definition": "well and free from illness.",
           "source": "script"
         },
         {
@@ -8477,6 +8725,8 @@
           "part_of_speech": "noun",
           "definition": "emotional or moral sensitivity (especially in relation to personal principles or dignity).",
           "example": "And I'm a woman with feelings.",
+          "antonym": "indifference",
+          "antonym_definition": "a lack of interest or emotion.",
           "source": "script"
         },
         {
@@ -8484,6 +8734,8 @@
           "part_of_speech": "verb",
           "definition": "excite the curiosity of.",
           "example": "So the game against Cornwall, that should be interesting.",
+          "antonym": "boring",
+          "antonym_definition": "not interesting or exciting.",
           "source": "script"
         },
         {
@@ -8590,6 +8842,8 @@
           "part_of_speech": "verb",
           "definition": "have an end, in a temporal, spatial, or quantitative sense.",
           "example": "The hardest thing about a story ending is that you have to say goodbye to your favorite characters.",
+          "antonym": "beginning",
+          "antonym_definition": "the first part of something.",
           "source": "script",
           "scene": "Michael"
         },
@@ -8621,6 +8875,8 @@
           "part_of_speech": "verb",
           "definition": "make it possible through a specific action or lack of action for something to happen.",
           "example": "I'm not letting you go through this alone.",
+          "antonym": "forbidding",
+          "antonym_definition": "not allowing something.",
           "source": "script"
         },
         {
@@ -8637,6 +8893,8 @@
           "part_of_speech": "noun",
           "definition": "a separate part of a whole.",
           "example": "I'm working on a piece titled, Every Gilmore Girls Character Ranked from Best to Rory.",
+          "antonym": "whole",
+          "antonym_definition": "all of something together.",
           "source": "script"
         }
       ],
@@ -8704,6 +8962,8 @@
           "part_of_speech": "verb",
           "definition": "to deal with a situation.",
           "example": "I'll handle it from here, Isabel I'm sure you will, Jackie Oh, my gosh!",
+          "antonym": "neglect",
+          "antonym_definition": "to fail to take care of something.",
           "source": "script"
         },
         {
@@ -8720,6 +8980,8 @@
           "part_of_speech": "noun",
           "definition": "the words that are spoken.",
           "example": "Use your words I hate when you say that Now, that's a beginning.",
+          "antonym": "silence",
+          "antonym_definition": "a complete lack of sound.",
           "source": "script"
         },
         {
@@ -8736,6 +8998,8 @@
           "part_of_speech": "noun",
           "definition": "the person or thing chosen or selected.",
           "example": "But you know you have a choice.",
+          "antonym": "coercion",
+          "antonym_definition": "the act of forcing someone to do something.",
           "source": "script"
         },
         {
@@ -8743,6 +9007,8 @@
           "part_of_speech": "verb",
           "definition": "select carefully from a group.",
           "example": "Because I like it, and I'm driving And when you get get your own car, you can pick the music Why does Isabel wear Daddy's underpants?",
+          "antonym": "reject",
+          "antonym_definition": "to refuse to accept something.",
           "source": "script"
         },
         {
@@ -8750,6 +9016,8 @@
           "part_of_speech": "verb",
           "definition": "to consider or examine in speech or writing.",
           "example": "Isabel's not half my age - We're not discussing your age - Then why bring it up?",
+          "antonym": "ignore",
+          "antonym_definition": "to pay no attention to something.",
           "source": "script"
         },
         {
@@ -8757,6 +9025,8 @@
           "part_of_speech": "noun",
           "definition": "a statement that deviates from or perverts the truth.",
           "example": "Anyway, you're only allowed so many lies.",
+          "antonym": "truth",
+          "antonym_definition": "facts that are true.",
           "source": "script"
         },
         {
@@ -8854,6 +9124,8 @@
           "part_of_speech": "noun",
           "definition": "an impairment of health or a condition of abnormal functioning.",
           "example": "I wanna see if the results are consistent with Alzheimer's disease.",
+          "antonym": "health",
+          "antonym_definition": "the state of being well.",
           "source": "script"
         },
         {
@@ -8868,6 +9140,8 @@
           "part_of_speech": "adjective",
           "definition": "constituting the full quantity or extent.",
           "example": "To the most beautiful and the most intelligent woman I have known in my entire life.",
+          "antonym": "partial",
+          "antonym_definition": "covering only a part of something.",
           "source": "script"
         },
         {
@@ -8889,6 +9163,8 @@
           "part_of_speech": "verb",
           "definition": "to deal with a situation.",
           "example": "Well, I think our summer on the island is all the excitement I can handle.",
+          "antonym": "neglect",
+          "antonym_definition": "to fail to take care of something.",
           "source": "script"
         },
         {
@@ -8896,6 +9172,8 @@
           "part_of_speech": "adjective",
           "definition": "of great significance or value.",
           "example": "She wanted to be here, but she had a really important audition.",
+          "antonym": "unimportant",
+          "antonym_definition": "not having much value or influence.",
           "source": "script"
         },
         {
@@ -8903,6 +9181,8 @@
           "part_of_speech": "noun",
           "definition": "the words that are spoken.",
           "example": "Your sister and I have an obsession with Words with Friends.",
+          "antonym": "silence",
+          "antonym_definition": "a complete lack of sound.",
           "source": "script"
         }
       ],
@@ -8991,6 +9271,8 @@
           "part_of_speech": "verb",
           "definition": "make an effort or attempt.",
           "example": "What we are attempting hasn't been done in living memory.",
+          "antonym": "abandoning",
+          "antonym_definition": "stopping an attempt completely.",
           "source": "script"
         },
         {
@@ -8998,6 +9280,8 @@
           "part_of_speech": "adjective",
           "definition": "being in accord with established forms and conventions and requirements (as e.g. of formal dress).",
           "example": "You have no formal training or references.",
+          "antonym": "informal",
+          "antonym_definition": "relaxed and not following strict rules.",
           "source": "script"
         },
         {
@@ -9108,6 +9392,8 @@
           "part_of_speech": "noun",
           "definition": "something kept hidden.",
           "example": "See, that's kinda my secret, the dust marks and the discoloration.",
+          "antonym": "public",
+          "antonym_definition": "known by everyone.",
           "source": "script"
         },
         {
@@ -9131,6 +9417,8 @@
           "part_of_speech": "noun",
           "definition": "a decision between possibilities.",
           "example": "Uh, I noticed that part, it's sort of an artistic choice?",
+          "antonym": "coercion",
+          "antonym_definition": "the act of forcing someone to do something.",
           "source": "script"
         },
         {
@@ -9409,6 +9697,8 @@
           "part_of_speech": "adjective",
           "definition": "not open or public.",
           "example": "When you were a child, were you aware of any secret gatherings?",
+          "antonym": "public",
+          "antonym_definition": "known by everyone.",
           "source": "script"
         },
         {
@@ -9948,6 +10238,8 @@
           "part_of_speech": "noun phrase",
           "definition": "the act of taking control of a company against its wishes.",
           "example": "Hostile takeover is an important idea in The Invasion.",
+          "antonym": "friendly merger",
+          "antonym_definition": "a merger agreed by both companies.",
           "source": "context"
         },
         {
@@ -9971,6 +10263,8 @@
           "part_of_speech": "noun",
           "definition": "the first or highest in an ordering or series.",
           "example": "First is an important idea in The Invasion.",
+          "antonym": "last",
+          "antonym_definition": "coming after all others.",
           "source": "context"
         },
         {
@@ -9994,6 +10288,8 @@
           "part_of_speech": "noun",
           "definition": "a particular branch of scientific knowledge.",
           "example": "Science is an important idea in The Invasion.",
+          "antonym": "superstition",
+          "antonym_definition": "a belief not based on evidence or reason.",
           "source": "context"
         },
         {
@@ -10001,6 +10297,8 @@
           "part_of_speech": "noun",
           "definition": "an anxious feeling.",
           "example": "Fear is an important idea in The Invasion.",
+          "antonym": "courage",
+          "antonym_definition": "the ability to face danger without fear.",
           "source": "context"
         }
       ],
@@ -10235,6 +10533,8 @@
           "part_of_speech": "verb",
           "definition": "to consider or examine in speech or writing.",
           "example": "Be prepared to also discuss these in class.",
+          "antonym": "ignore",
+          "antonym_definition": "to pay no attention to something.",
           "source": "script"
         },
         {
@@ -10242,6 +10542,8 @@
           "part_of_speech": "adjective",
           "definition": "relating to the body.",
           "example": "I took every precaution to make sure there was no physical attraction!",
+          "antonym": "mental",
+          "antonym_definition": "relating to the mind.",
           "source": "script"
         },
         {
@@ -10274,6 +10576,8 @@
           "part_of_speech": "adjective",
           "definition": "in accordance with nature.",
           "example": "It's not natural.",
+          "antonym": "artificial",
+          "antonym_definition": "made by people rather than nature.",
           "source": "script"
         },
         {
@@ -10514,6 +10818,8 @@
           "part_of_speech": "adjective",
           "definition": "relating to human society and its members.",
           "example": "The Daily Journal says that you are going to be - the social highlight of the season.",
+          "antonym": "antisocial",
+          "antonym_definition": "not wanting to spend time with other people.",
           "source": "script"
         },
         {
@@ -10539,6 +10845,8 @@
           "part_of_speech": "verb",
           "definition": "go away from a place.",
           "example": "I'm leaving the table if you tell another joke.",
+          "antonym": "arriving",
+          "antonym_definition": "reaching a place.",
           "source": "script"
         },
         {
@@ -10630,6 +10938,8 @@
           "part_of_speech": "word",
           "definition": "disturbing and horrifying because of involvement with or depiction of death and injury.",
           "example": "Oh, it's macabre!",
+          "antonym": "cheerful",
+          "antonym_definition": "happy and bright.",
           "source": "script"
         },
         {
@@ -10637,6 +10947,8 @@
           "part_of_speech": "adjective",
           "definition": "characterized by an absence or near absence of agitation or activity.",
           "example": "She was fighting with me, and I told her to be quiet.",
+          "antonym": "loud",
+          "antonym_definition": "making a lot of noise.",
           "source": "script"
         },
         {
@@ -10679,6 +10991,8 @@
           "part_of_speech": "adjective",
           "definition": "devoid of or deficient in light or brightness.",
           "example": "I don't want any dark corners where someone could hide.",
+          "antonym": "light",
+          "antonym_definition": "full of light; not dark.",
           "source": "script"
         },
         {
@@ -10686,6 +11000,8 @@
           "part_of_speech": "noun",
           "definition": "a statement that deviates from or perverts the truth.",
           "example": "You're always teasing me and telling lies.",
+          "antonym": "truth",
+          "antonym_definition": "facts that are true.",
           "source": "script"
         },
         {
@@ -10767,6 +11083,8 @@
           "part_of_speech": "noun phrase",
           "definition": "two very different people who are together.",
           "example": "Odd couple is an important idea in The Owl and the Pussycat.",
+          "antonym": "perfect match",
+          "antonym_definition": "two people who suit each other very well.",
           "source": "context"
         },
         {
@@ -10774,6 +11092,8 @@
           "part_of_speech": "adjective",
           "definition": "trying to seem more important than you are.",
           "example": "Pretentious is an important idea in The Owl and the Pussycat.",
+          "antonym": "modest",
+          "antonym_definition": "not trying to seem more important than you are.",
           "source": "context"
         },
         {
@@ -10790,6 +11110,8 @@
           "part_of_speech": "noun",
           "definition": "the first or highest in an ordering or series.",
           "example": "First is an important idea in The Owl and the Pussycat.",
+          "antonym": "last",
+          "antonym_definition": "coming after all others.",
           "source": "context"
         },
         {
@@ -10811,6 +11133,8 @@
           "part_of_speech": "noun",
           "definition": "the quality of being unlike or dissimilar.",
           "example": "Difference is an important idea in The Owl and the Pussycat.",
+          "antonym": "similarity",
+          "antonym_definition": "the state of being almost the same.",
           "source": "context"
         },
         {
@@ -10918,6 +11242,8 @@
           "part_of_speech": "verb",
           "definition": "to stay out of sight.",
           "example": "REGINA We could hide the money here in the window frame.",
+          "antonym": "show",
+          "antonym_definition": "to make something visible.",
           "source": "script"
         },
         {
@@ -10934,6 +11260,8 @@
           "part_of_speech": "noun",
           "definition": "the act of staying out of sight.",
           "example": "GRUN They'd prepared a hiding place and so, of course, they went there.",
+          "antonym": "exposure",
+          "antonym_definition": "the state of being seen or revealed.",
           "source": "script"
         },
         {
@@ -10941,6 +11269,8 @@
           "part_of_speech": "noun",
           "definition": "the remains of a destroyed building.",
           "example": "RUINED WARSAW STREET - DAY A column of German Soldiers, led by an officer on horseback, march into view.",
+          "antonym": "restoration",
+          "antonym_definition": "the act of repairing something to its former state.",
           "source": "script"
         },
         {
@@ -11507,6 +11837,8 @@
           "part_of_speech": "noun",
           "definition": "close observation of a person or group (usually by the police).",
           "example": "We also doubled our random sweeps and are monitoring phone surveillance.",
+          "antonym": "privacy",
+          "antonym_definition": "the state of being free from public attention.",
           "source": "script"
         },
         {
@@ -11622,6 +11954,8 @@
           "part_of_speech": "verb",
           "definition": "to feel unhappy about a problem.",
           "example": "They worry all the time about everything.",
+          "antonym": "reassure",
+          "antonym_definition": "to make someone feel less worried.",
           "source": "script"
         },
         {
@@ -11638,6 +11972,8 @@
           "part_of_speech": "verb",
           "definition": "given a job.",
           "example": "You hired Darcy McGuire to do what?",
+          "antonym": "fired",
+          "antonym_definition": "removed from a job.",
           "source": "script"
         },
         {
@@ -11645,6 +11981,8 @@
           "part_of_speech": "adjective",
           "definition": "making you laugh.",
           "example": "That girl with the fruit is funny.",
+          "antonym": "serious",
+          "antonym_definition": "not joking or intended to make people laugh.",
           "source": "script"
         },
         {
@@ -11749,6 +12087,8 @@
           "part_of_speech": "adjective",
           "definition": "not capable of occurring or being accomplished or dealt with.",
           "example": "I was asking the impossible.",
+          "antonym": "possible",
+          "antonym_definition": "able to happen or be done.",
           "source": "script"
         },
         {
@@ -11756,6 +12096,8 @@
           "part_of_speech": "noun",
           "definition": "an instance of questioning.",
           "example": "Questions, questions, even when you were Little.",
+          "antonym": "answers",
+          "antonym_definition": "replies to questions.",
           "source": "script"
         },
         {
@@ -11779,6 +12121,8 @@
           "part_of_speech": "verb",
           "definition": "produce a literary work.",
           "example": "Just tell me where Where is it written?",
+          "antonym": "spoken",
+          "antonym_definition": "said with the voice.",
           "source": "script"
         },
         {
@@ -11786,6 +12130,8 @@
           "part_of_speech": "verb",
           "definition": "prevent from being seen or discovered.",
           "example": "If you don't hide my studying from God, why from the neighbours?",
+          "antonym": "show",
+          "antonym_definition": "to make something visible.",
           "source": "script"
         }
       ],

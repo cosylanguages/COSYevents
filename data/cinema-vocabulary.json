@@ -30,7 +30,9 @@
         "definition": "a marriage ceremony.",
         "example": "By the way, the wedding will be quite soon because we're having a baby, too.",
         "scene": "",
-        "source": "script"
+        "source": "script",
+        "antonym": "divorce",
+        "antonym_definition": "the legal end of a marriage."
       },
       {
         "section": "film",
@@ -72,7 +74,9 @@
         "definition": "to feel unhappy about a problem.",
         "example": "No, I sometimes worry about it.",
         "source": "script",
-        "scene": ""
+        "scene": "",
+        "antonym": "reassure",
+        "antonym_definition": "to make someone feel less worried."
       },
       {
         "section": "film",
@@ -274,7 +278,9 @@
         "pos": "noun phrase",
         "definition": "a complete absence of sound.",
         "example": "The Abbott family must maintain absolute silence to avoid the creatures that hunt by sound.",
-        "source": "context"
+        "source": "context",
+        "antonym": "constant noise",
+        "antonym_definition": "sound that never stops."
       },
       {
         "section": "film",
@@ -290,7 +296,9 @@
         "pos": "noun",
         "definition": "a language that uses hand movements and facial expressions.",
         "example": "The family uses sign language to communicate without making noise.",
-        "source": "context"
+        "source": "context",
+        "antonym": "spoken language",
+        "antonym_definition": "language expressed with the voice."
       },
       {
         "section": "film",
@@ -366,7 +374,9 @@
         "definition": "a person who judges food, films or art professionally.",
         "example": "In many ways, the work of a critic is easy.",
         "scene": "",
-        "source": "script"
+        "source": "script",
+        "antonym": "supporter",
+        "antonym_definition": "a person who encourages or helps something."
       },
       {
         "section": "film",
@@ -560,7 +570,9 @@
         "pos": "verb",
         "definition": "to pay money back.",
         "example": "He expects friends to repay every cent immediately.",
-        "source": "context"
+        "source": "context",
+        "antonym": "borrow",
+        "antonym_definition": "to take money and agree to return it."
       },
       {
         "section": "film",
@@ -596,7 +608,9 @@
         "pos": "noun",
         "definition": "money in notes and coins.",
         "example": "The family argues about cash at every meal.",
-        "source": "context"
+        "source": "context",
+        "antonym": "credit",
+        "antonym_definition": "money borrowed and paid back later."
       }
     ]
   },
@@ -634,7 +648,9 @@
         "pos": "verb",
         "definition": "to take someone away illegally.",
         "example": "Cruella's henchmen kidnap the puppies and take them to her country house.",
-        "source": "context"
+        "source": "context",
+        "antonym": "release",
+        "antonym_definition": "to let someone go free."
       },
       {
         "section": "film",
@@ -642,7 +658,9 @@
         "pos": "verb",
         "definition": "to save someone from danger.",
         "example": "The adult dogs rescue the puppies from Cruella's mansion.",
-        "source": "context"
+        "source": "context",
+        "antonym": "abandon",
+        "antonym_definition": "to leave someone without help."
       },
       {
         "section": "film",
@@ -666,7 +684,9 @@
         "pos": "noun",
         "definition": "the main bad character in a story.",
         "example": "Cruella De Vil is one of Disney's most famous villains.",
-        "source": "context"
+        "source": "context",
+        "antonym": "hero",
+        "antonym_definition": "a person admired for courage or good deeds."
       },
       {
         "section": "film",
@@ -719,7 +739,9 @@
         "definition": "a person's closest friend.",
         "example": "What kind of a best friend does that?",
         "scene": "",
-        "source": "script"
+        "source": "script",
+        "antonym": "enemy",
+        "antonym_definition": "a person who hates you or wants to harm you."
       },
       {
         "section": "film",
@@ -1210,7 +1232,9 @@
         "definition": "after the expected time.",
         "example": "Well, you're five minutes too late.",
         "source": "script",
-        "scene": ""
+        "scene": "",
+        "antonym": "early",
+        "antonym_definition": "before the expected time."
       }
     ]
   },
@@ -1325,7 +1349,9 @@
         "definition": "the warmest season of the year.",
         "example": "I think they're closed for summer vacation.",
         "scene": "",
-        "source": "script"
+        "source": "script",
+        "antonym": "winter",
+        "antonym_definition": "the coldest season of the year."
       },
       {
         "section": "film",
@@ -1510,7 +1536,9 @@
         "definition": "be shown or be found to be.",
         "example": "It could prove fatal for them as well as yourself.",
         "source": "script",
-        "scene": ""
+        "scene": "",
+        "antonym": "disprove",
+        "antonym_definition": "to show that something is not true."
       },
       {
         "section": "film",
@@ -1554,7 +1582,9 @@
         "definition": "unable to hear.",
         "example": "So deaf people could enjoy them too.",
         "scene": "",
-        "source": "script"
+        "source": "script",
+        "antonym": "hearing",
+        "antonym_definition": "able to hear."
       },
       {
         "section": "film",
@@ -1716,7 +1746,9 @@
         "definition": "computer intelligence that can learn.",
         "example": "He is the first real artificial intelligence.",
         "scene": "",
-        "source": "script"
+        "source": "script",
+        "antonym": "human intelligence",
+        "antonym_definition": "the natural ability of people to learn and understand."
       },
       {
         "section": "film",
@@ -1736,7 +1768,9 @@
         "definition": "made by people, not natural.",
         "example": "He is the first real artificial intelligence.",
         "source": "script",
-        "scene": ""
+        "scene": "",
+        "antonym": "natural",
+        "antonym_definition": "existing in nature, not made by people."
       }
     ]
   },
@@ -1751,7 +1785,9 @@
         "definition": "the act of going missing.",
         "example": "I had nothing to do with the disappearance of my wife.",
         "scene": "",
-        "source": "script"
+        "source": "script",
+        "antonym": "appearance",
+        "antonym_definition": "the act of becoming visible."
       },
       {
         "section": "film",
@@ -1997,7 +2033,9 @@
         "definition": "relating to human society and its members.",
         "example": "The Daily Journal says that you are going to be - the social highlight of the season.",
         "source": "script",
-        "scene": ""
+        "scene": "",
+        "antonym": "antisocial",
+        "antonym_definition": "not wanting to spend time with other people."
       },
       {
         "section": "film",
@@ -2028,7 +2066,9 @@
         "definition": "go away from a place.",
         "example": "I'm leaving the table if you tell another joke.",
         "source": "script",
-        "scene": ""
+        "scene": "",
+        "antonym": "arriving",
+        "antonym_definition": "reaching a place."
       },
       {
         "section": "film",
@@ -2092,7 +2132,9 @@
         "definition": "to stay out of sight.",
         "example": "REGINA We could hide the money here in the window frame.",
         "source": "script",
-        "scene": ""
+        "scene": "",
+        "antonym": "show",
+        "antonym_definition": "to make something visible."
       },
       {
         "section": "film",
@@ -2112,7 +2154,9 @@
         "definition": "the act of staying out of sight.",
         "example": "GRUN They'd prepared a hiding place and so, of course, they went there.",
         "source": "script",
-        "scene": ""
+        "scene": "",
+        "antonym": "exposure",
+        "antonym_definition": "the state of being seen or revealed."
       },
       {
         "section": "film",
@@ -2121,7 +2165,9 @@
         "definition": "the remains of a destroyed building.",
         "example": "RUINED WARSAW STREET - DAY A column of German Soldiers, led by an officer on horseback, march into view.",
         "source": "script",
-        "scene": ""
+        "scene": "",
+        "antonym": "restoration",
+        "antonym_definition": "the act of repairing something to its former state."
       },
       {
         "section": "film",
@@ -2365,7 +2411,9 @@
         "definition": "a marriage ceremony.",
         "example": "Sure, we're here for the wedding: -I'm BiII Anderson: -.",
         "scene": "Bill",
-        "source": "script"
+        "source": "script",
+        "antonym": "divorce",
+        "antonym_definition": "the legal end of a marriage."
       },
       {
         "section": "film",
@@ -2396,7 +2444,9 @@
         "definition": "a meeting after a long separation.",
         "example": "Sure: It's just that I'd quite Iike to freshen up before the big reunion: No!",
         "scene": "",
-        "source": "script"
+        "source": "script",
+        "antonym": "separation",
+        "antonym_definition": "the state of being apart."
       },
       {
         "section": "film",
@@ -2432,7 +2482,9 @@
         "definition": "making you laugh.",
         "example": "(SINGING) Sometimes I wish That I couId freeze the picture And save it from the funny tricks of time SIipping through my fingers.",
         "source": "script",
-        "scene": "Both"
+        "scene": "Both",
+        "antonym": "serious",
+        "antonym_definition": "not joking or intended to make people laugh."
       },
       {
         "section": "film",
@@ -2452,7 +2504,9 @@
         "definition": "the contestant who wins the contest.",
         "example": "The winner takes it AII (SIGHS) Donna, there you are: -It's okay: -They're my best shoes.",
         "source": "script",
-        "scene": ""
+        "scene": "",
+        "antonym": "loser",
+        "antonym_definition": "a person who does not win."
       }
     ]
   },
@@ -2686,7 +2740,9 @@
         "definition": "a vacation.",
         "example": "Today's gonna be a holiday.",
         "scene": "",
-        "source": "script"
+        "source": "script",
+        "antonym": "workday",
+        "antonym_definition": "a day when you normally work."
       },
       {
         "section": "film",
@@ -2753,7 +2809,9 @@
         "definition": "of behavior that is impressive and ambitious in scale or scope.",
         "example": "That particular story would be worth|five grand to any news service.",
         "source": "script",
-        "scene": ""
+        "scene": "",
+        "antonym": "modest",
+        "antonym_definition": "simple and not showy."
       },
       {
         "section": "film",
@@ -2830,7 +2888,9 @@
         "definition": "to feel unhappy about a problem.",
         "example": "They worry all the time about everything.",
         "source": "script",
-        "scene": ""
+        "scene": "",
+        "antonym": "reassure",
+        "antonym_definition": "to make someone feel less worried."
       },
       {
         "section": "film",
@@ -2850,7 +2910,9 @@
         "definition": "given a job.",
         "example": "You hired Darcy McGuire to do what?",
         "source": "script",
-        "scene": ""
+        "scene": "",
+        "antonym": "fired",
+        "antonym_definition": "removed from a job."
       },
       {
         "section": "film",
@@ -2859,7 +2921,9 @@
         "definition": "making you laugh.",
         "example": "That girl with the fruit is funny.",
         "source": "script",
-        "scene": ""
+        "scene": "",
+        "antonym": "serious",
+        "antonym_definition": "not joking or intended to make people laugh."
       },
       {
         "section": "film",
@@ -2890,7 +2954,9 @@
         "pos": "noun",
         "definition": "a wild natural area.",
         "example": "The pets cross the wilderness to find their family.",
-        "source": "context"
+        "source": "context",
+        "antonym": "civilization",
+        "antonym_definition": "a developed society with cities and laws."
       },
       {
         "section": "film",
@@ -2924,7 +2990,9 @@
         "pos": "noun",
         "definition": "a very high hill.",
         "example": "The pets must cross a mountain range.",
-        "source": "context"
+        "source": "context",
+        "antonym": "valley",
+        "antonym_definition": "low land between hills or mountains."
       },
       {
         "section": "film",
@@ -2932,7 +3000,9 @@
         "pos": "adjective",
         "definition": "not knowing where you are.",
         "example": "The animals get lost after escaping from the farm.",
-        "source": "context"
+        "source": "context",
+        "antonym": "found",
+        "antonym_definition": "discovered or located."
       },
       {
         "section": "film",
@@ -2940,7 +3010,9 @@
         "pos": "verb",
         "definition": "to save someone from danger.",
         "example": "The family rescues the pets at the end of the film.",
-        "source": "context"
+        "source": "context",
+        "antonym": "abandon",
+        "antonym_definition": "to leave someone without help."
       },
       {
         "section": "film",
@@ -3020,7 +3092,9 @@
         "definition": "(comparative of `good') changed for the better in health or fitness.",
         "example": "Guess you better run off to IT and grab a new one.",
         "source": "script",
-        "scene": ""
+        "scene": "",
+        "antonym": "worse",
+        "antonym_definition": "of lower quality or condition."
       },
       {
         "section": "film",
@@ -3038,7 +3112,9 @@
         "definition": "relatively large in size or number or extent.",
         "example": "It is gonna be great.",
         "source": "script",
-        "scene": ""
+        "scene": "",
+        "antonym": "terrible",
+        "antonym_definition": "very bad."
       },
       {
         "section": "film",
@@ -3047,7 +3123,9 @@
         "definition": "(superlative of `good') having the most positive qualities.",
         "example": "You may be the best decision I ever made.",
         "source": "script",
-        "scene": ""
+        "scene": "",
+        "antonym": "worst",
+        "antonym_definition": "the least good of a group."
       },
       {
         "section": "film",
@@ -3070,7 +3148,9 @@
         "pos": "adjective",
         "definition": "strange and dreamlike.",
         "example": "Destino is a surreal animated short film.",
-        "source": "context"
+        "source": "context",
+        "antonym": "realistic",
+        "antonym_definition": "looking or seeming real."
       },
       {
         "section": "film",
@@ -3078,7 +3158,9 @@
         "pos": "noun",
         "definition": "the idea that events are meant to happen.",
         "example": "The film explores the theme of destiny.",
-        "source": "context"
+        "source": "context",
+        "antonym": "free will",
+        "antonym_definition": "the ability to choose your own actions."
       },
       {
         "section": "film",
@@ -3136,7 +3218,9 @@
         "pos": "noun",
         "definition": "an act of running after someone.",
         "example": "The film includes a dreamlike chase.",
-        "source": "context"
+        "source": "context",
+        "antonym": "escape",
+        "antonym_definition": "the act of getting away from danger."
       },
       {
         "section": "film",
@@ -3215,7 +3299,9 @@
         "definition": "a person who reviews food or art.",
         "example": "In many ways, the work of a critic is easy.",
         "scene": "",
-        "source": "script"
+        "source": "script",
+        "antonym": "supporter",
+        "antonym_definition": "a person who encourages or helps something."
       },
       {
         "section": "film",
@@ -3242,7 +3328,9 @@
         "definition": "come into the possession of something concrete or abstract.",
         "example": "You're the one who was getting fancy with the spices!",
         "source": "script",
-        "scene": ""
+        "scene": "",
+        "antonym": "losing",
+        "antonym_definition": "to no longer have something."
       }
     ]
   },
@@ -3355,7 +3443,9 @@
         "definition": "not in a romantic relationship.",
         "example": "And a wrong way to be single.",
         "scene": "Alice",
-        "source": "script"
+        "source": "script",
+        "antonym": "married",
+        "antonym_definition": "having a husband or wife."
       },
       {
         "section": "film",
@@ -3411,7 +3501,9 @@
         "definition": "inspiring awe or admiration or wonder.",
         "example": "And then maybe we could become best friends, and that'd be awesome.",
         "source": "script",
-        "scene": ""
+        "scene": "",
+        "antonym": "awful",
+        "antonym_definition": "very bad or unpleasant."
       },
       {
         "section": "film",
@@ -3429,7 +3521,9 @@
         "definition": "tell false information to for fun.",
         "example": "Are you kidding me?",
         "source": "script",
-        "scene": ""
+        "scene": "",
+        "antonym": "serious",
+        "antonym_definition": "not joking."
       },
       {
         "section": "film",
@@ -3438,7 +3532,9 @@
         "definition": "inhabit or live in.",
         "example": "We're living longer, marrying later, and refusing to leave the party before we're really, really done.",
         "source": "script",
-        "scene": ""
+        "scene": "",
+        "antonym": "dying",
+        "antonym_definition": "the process of stopping life."
       }
     ]
   },
@@ -3493,7 +3589,9 @@
         "definition": "to become different.",
         "example": "Do you mind if I go in and change now?",
         "scene": "",
-        "source": "script"
+        "source": "script",
+        "antonym": "preserve",
+        "antonym_definition": "to keep something as it is."
       },
       {
         "section": "film",
@@ -3524,7 +3622,9 @@
         "definition": "after the expected time.",
         "example": "I'm late for my erotic massage class.",
         "source": "script",
-        "scene": ""
+        "scene": "",
+        "antonym": "early",
+        "antonym_definition": "before the expected time."
       },
       {
         "section": "film",
@@ -3695,7 +3795,9 @@
         "definition": "a marriage ceremony.",
         "example": "If you follow my suggestions, not only will he let you marry but he'll dance at your wedding.",
         "scene": "",
-        "source": "script"
+        "source": "script",
+        "antonym": "divorce",
+        "antonym_definition": "the legal end of a marriage."
       },
       {
         "section": "film",
@@ -3880,7 +3982,9 @@
         "definition": "the event of dying or departure from life.",
         "example": "She's at death's door!",
         "source": "script",
-        "scene": ""
+        "scene": "",
+        "antonym": "life",
+        "antonym_definition": "the state of being alive."
       },
       {
         "section": "film",
@@ -4011,7 +4115,9 @@
         "definition": "to feel unhappy about a problem.",
         "example": "Right, you don't have to worry about the weather or learn to drive.",
         "source": "script",
-        "scene": ""
+        "scene": "",
+        "antonym": "reassure",
+        "antonym_definition": "to make someone feel less worried."
       },
       {
         "section": "film",
@@ -4031,7 +4137,9 @@
         "definition": "of great significance or value.",
         "example": "One worse, less important I haven't talked much with Frank Frank doesn't have to talk to you.",
         "source": "script",
-        "scene": ""
+        "scene": "",
+        "antonym": "unimportant",
+        "antonym_definition": "not having much value or influence."
       },
       {
         "section": "film",
@@ -4218,7 +4326,9 @@
         "definition": "assign a specified (usually proper) proper name to.",
         "example": "Kim, I'm confused what you're calling about.",
         "source": "script",
-        "scene": ""
+        "scene": "",
+        "antonym": "answering",
+        "antonym_definition": "replying when someone telephones."
       },
       {
         "section": "film",
@@ -4227,7 +4337,9 @@
         "definition": "try to locate or discover, or try to establish the existence of.",
         "example": "I have NCIC searching for the vehicle in 16 states.",
         "source": "script",
-        "scene": ""
+        "scene": "",
+        "antonym": "finding",
+        "antonym_definition": "discovering something you were looking for."
       },
       {
         "section": "film",
@@ -4256,7 +4368,9 @@
         "definition": "a person you know well and regard with affection and trust.",
         "example": "Uh, one of my friends in bio, you haven't met her yet.",
         "source": "script",
-        "scene": ""
+        "scene": "",
+        "antonym": "enemies",
+        "antonym_definition": "people who hate or oppose you."
       },
       {
         "section": "film",
@@ -4333,7 +4447,9 @@
         "definition": "suggesting the operation of supernatural influences.",
         "example": "Most people would think that's a weird thing to say.",
         "source": "script",
-        "scene": ""
+        "scene": "",
+        "antonym": "normal",
+        "antonym_definition": "usual and expected."
       },
       {
         "section": "film",
@@ -4351,7 +4467,9 @@
         "definition": "the event of dying or departure from life.",
         "example": "I am not afraid of death.",
         "source": "script",
-        "scene": ""
+        "scene": "",
+        "antonym": "life",
+        "antonym_definition": "the state of being alive."
       },
       {
         "section": "film",
@@ -4380,7 +4498,9 @@
         "definition": "lovable especially in a childlike or naive way.",
         "example": "Puppies, puppies, little puppies, are adorable.",
         "source": "script",
-        "scene": ""
+        "scene": "",
+        "antonym": "repulsive",
+        "antonym_definition": "very unpleasant to look at or be near."
       },
       {
         "section": "film",
@@ -4404,7 +4524,9 @@
         "definition": "something kept hidden.",
         "example": "See, that's kinda my secret, the dust marks and the discoloration.",
         "scene": "",
-        "source": "script"
+        "source": "script",
+        "antonym": "public",
+        "antonym_definition": "known by everyone."
       },
       {
         "section": "film",
@@ -4433,7 +4555,9 @@
         "definition": "a decision between possibilities.",
         "example": "Uh, I noticed that part, it's sort of an artistic choice?",
         "scene": "",
-        "source": "script"
+        "source": "script",
+        "antonym": "coercion",
+        "antonym_definition": "the act of forcing someone to do something."
       },
       {
         "section": "film",
@@ -4636,7 +4760,9 @@
         "definition": "a surprising fact that is made known.",
         "example": "When I first encountered Haskell Moore's writing, its perspicuity struck me as though delivered through divine revelation.",
         "source": "script",
-        "scene": ""
+        "scene": "",
+        "antonym": "concealment",
+        "antonym_definition": "the act of keeping something hidden."
       },
       {
         "section": "film",
@@ -4714,7 +4840,9 @@
         "definition": "a statement (either spoken or written) that is made to reply to a question or request or criticism or accusation.",
         "example": "Because I don't have an answer to the question.",
         "source": "script",
-        "scene": ""
+        "scene": "",
+        "antonym": "question",
+        "antonym_definition": "a sentence that asks for information."
       },
       {
         "section": "film",
@@ -4772,7 +4900,9 @@
         "definition": "accept (someone) to be what is claimed or accept his power and authority.",
         "example": "It's a tattoo shop, you recognize these tats?",
         "source": "script",
-        "scene": ""
+        "scene": "",
+        "antonym": "ignore",
+        "antonym_definition": "to pay no attention to someone."
       },
       {
         "section": "film",
@@ -4826,7 +4956,9 @@
         "definition": "to raise your eyes to see something.",
         "example": "Just look up into the sky.",
         "source": "script",
-        "scene": ""
+        "scene": "",
+        "antonym": "look down",
+        "antonym_definition": "to move your eyes towards the ground."
       },
       {
         "section": "film",
@@ -4882,7 +5014,9 @@
         "definition": "constituting the full quantity or extent.",
         "example": "If it isn't deflected, the entire planet dies.",
         "source": "script",
-        "scene": ""
+        "scene": "",
+        "antonym": "partial",
+        "antonym_definition": "covering only a part of something."
       },
       {
         "section": "film",
@@ -4916,7 +5050,9 @@
         "definition": "the act of forcibly stopping, hiding, or restraining something.",
         "example": "Where you will be provided with electro restraint, emotional suppression, and a pain -free death scenario.",
         "source": "script",
-        "scene": ""
+        "scene": "",
+        "antonym": "expression",
+        "antonym_definition": "the act of showing feelings or ideas."
       },
       {
         "section": "film",
@@ -4925,7 +5061,9 @@
         "definition": "a medicine or treatment that makes someone healthy again.",
         "example": "A cure is right around the corner.",
         "source": "script",
-        "scene": ""
+        "scene": "",
+        "antonym": "disease",
+        "antonym_definition": "an illness that affects the body or mind."
       },
       {
         "section": "film",
@@ -4934,7 +5072,9 @@
         "definition": "a key idea in the film.",
         "example": "The significant breakthrough came with the isolation of the bulbar cell line, allowing effective genetic re -silencing, without triggering the systematic organ malfunction that had marked earlier attempts.",
         "source": "script",
-        "scene": ""
+        "scene": "",
+        "antonym": "with",
+        "antonym_definition": "having or carrying something."
       },
       {
         "section": "film",
@@ -4994,7 +5134,9 @@
         "definition": "the cognitive condition of someone who understands.",
         "example": "Now, 798 million miles away, as we brace the surface of tk-14, we move one step further in our understanding of ultimate reality.",
         "source": "script",
-        "scene": ""
+        "scene": "",
+        "antonym": "misunderstanding",
+        "antonym_definition": "a failure to understand correctly."
       },
       {
         "section": "film",
@@ -5032,7 +5174,9 @@
         "definition": "making you laugh.",
         "example": "It seemed like a funny idea.",
         "source": "script",
-        "scene": ""
+        "scene": "",
+        "antonym": "serious",
+        "antonym_definition": "not joking or intended to make people laugh."
       },
       {
         "section": "film",
@@ -5061,7 +5205,9 @@
         "definition": "deal with (something unpleasant) head on.",
         "example": "A thousand faces I reiterate When you're gifted Then you're gifted These are facts I got no ax to grind Hey, what are you, blind?",
         "source": "script",
-        "scene": ""
+        "scene": "",
+        "antonym": "avoids",
+        "antonym_definition": "keeps away from something."
       },
       {
         "section": "film",
@@ -5114,7 +5260,9 @@
         "definition": "cause to open or to become open.",
         "example": "John, I want to see the second act opening right from the top.",
         "source": "script",
-        "scene": ""
+        "scene": "",
+        "antonym": "closing",
+        "antonym_definition": "the act of shutting something."
       }
     ]
   },
@@ -5148,7 +5296,9 @@
         "definition": "a demonstration of approval by clapping the hands together.",
         "example": "Still, the weakest must go The tiniest lifeboat Full of people I know The tiniest lifeboat Full of people I know [cheers and applause] What's your damage, Heather?",
         "source": "script",
-        "scene": ""
+        "scene": "",
+        "antonym": "silence",
+        "antonym_definition": "a complete lack of sound."
       },
       {
         "section": "film",
@@ -5229,7 +5379,9 @@
         "definition": "to protect someone from danger.",
         "example": "I wish I could shield you from the knowledge that you did what you did, but your sister is dead!",
         "source": "script",
-        "scene": ""
+        "scene": "",
+        "antonym": "expose",
+        "antonym_definition": "to leave someone or something unprotected."
       },
       {
         "section": "film",
@@ -5269,7 +5421,9 @@
         "definition": "a frightening dream.",
         "example": "I was having a nightmare.",
         "source": "script",
-        "scene": ""
+        "scene": "",
+        "antonym": "dream",
+        "antonym_definition": "a pleasant series of images while sleeping."
       },
       {
         "section": "film",
@@ -5316,7 +5470,9 @@
         "pos": "noun",
         "definition": "the ability to control people or events.",
         "example": "Power is an important idea in Hereditary.",
-        "source": "context"
+        "source": "context",
+        "antonym": "weakness",
+        "antonym_definition": "the state of being weak."
       }
     ]
   },
@@ -5359,7 +5515,9 @@
         "definition": "to feel unhappy about a problem.",
         "example": "I don't want him to worry unnecessarily.",
         "source": "script",
-        "scene": ""
+        "scene": "",
+        "antonym": "reassure",
+        "antonym_definition": "to make someone feel less worried."
       },
       {
         "section": "film",
@@ -5368,7 +5526,9 @@
         "definition": "lacking or marked by lack of intellectual acuity.",
         "example": "Yeah well, just so you know I'm not one of those stupid yanks who's gonna kiss your ass the whole time because you're British, okay?",
         "source": "script",
-        "scene": ""
+        "scene": "",
+        "antonym": "intelligent",
+        "antonym_definition": "able to learn and understand quickly."
       },
       {
         "section": "film",
@@ -5377,7 +5537,9 @@
         "definition": "a separate part of a whole.",
         "example": "I've saved a piece of chocolate.",
         "source": "script",
-        "scene": ""
+        "scene": "",
+        "antonym": "whole",
+        "antonym_definition": "all of something together."
       },
       {
         "section": "film",
@@ -5504,7 +5666,9 @@
         "definition": "characterized by an absence or near absence of agitation or activity.",
         "example": "I love how quiet it is in your house.",
         "source": "script",
-        "scene": ""
+        "scene": "",
+        "antonym": "loud",
+        "antonym_definition": "making a lot of noise."
       },
       {
         "section": "film",
@@ -5549,7 +5713,9 @@
         "definition": "concerning or affecting a particular person or his or her private life and personality.",
         "example": "The young girl in the school-girl uniform is O-Ren's personal bodyguard, 17-year-old Gogo Yubari.",
         "source": "script",
-        "scene": ""
+        "scene": "",
+        "antonym": "public",
+        "antonym_definition": "open for everyone to see or use."
       },
       {
         "section": "film",
@@ -5558,7 +5724,9 @@
         "definition": "be located or situated somewhere.",
         "example": "This truth lies at the heart of the art of combat.",
         "source": "script",
-        "scene": ""
+        "scene": "",
+        "antonym": "truth",
+        "antonym_definition": "facts that are true."
       },
       {
         "section": "film",
@@ -5587,7 +5755,9 @@
         "definition": "the words that are spoken.",
         "example": "Just a few words I learned since yesterday.",
         "source": "script",
-        "scene": ""
+        "scene": "",
+        "antonym": "silence",
+        "antonym_definition": "a complete lack of sound."
       },
       {
         "section": "film",
@@ -5614,7 +5784,9 @@
         "definition": "occurring at or forming an end or termination.",
         "example": "When the final sword was sheathed, it was O-Ren Ishii and her powerful posse, the Crazy 88, that proved the victor.",
         "source": "script",
-        "scene": ""
+        "scene": "",
+        "antonym": "initial",
+        "antonym_definition": "happening at the beginning."
       },
       {
         "section": "film",
@@ -5639,7 +5811,9 @@
         "definition": "a small, specialized group of customers.",
         "example": "All them other sods, they went out looking for their niche markets.",
         "source": "script",
-        "scene": ""
+        "scene": "",
+        "antonym": "mass market",
+        "antonym_definition": "a market for products bought by most people."
       },
       {
         "section": "film",
@@ -5775,7 +5949,9 @@
         "pos": "noun",
         "definition": "a vague unpleasant emotion that is experienced in anticipation of some (usually ill-defined) misfortune.",
         "example": "Anxiety is an important idea in L'attente.",
-        "source": "context"
+        "source": "context",
+        "antonym": "calm",
+        "antonym_definition": "a peaceful state without worry."
       },
       {
         "section": "film",
@@ -5783,7 +5959,9 @@
         "pos": "noun",
         "definition": "the state of being absent.",
         "example": "Absence is an important idea in L'attente.",
-        "source": "context"
+        "source": "context",
+        "antonym": "presence",
+        "antonym_definition": "the state of being there."
       },
       {
         "section": "film",
@@ -5809,7 +5987,9 @@
         "pos": "noun",
         "definition": "a party of former associates who have come together again.",
         "example": "Reunion is an important idea in L'attente.",
-        "source": "context"
+        "source": "context",
+        "antonym": "separation",
+        "antonym_definition": "the state of being apart."
       },
       {
         "section": "film",
@@ -5833,7 +6013,9 @@
         "definition": "characterized by an absence or near absence of agitation or activity.",
         "example": "We are very reserved, very quiet and Swedish.",
         "source": "script",
-        "scene": ""
+        "scene": "",
+        "antonym": "loud",
+        "antonym_definition": "making a lot of noise."
       },
       {
         "section": "film",
@@ -5842,7 +6024,9 @@
         "definition": "direct one's attention on something.",
         "example": "We need to focus our subsequent and our solo things have to give.",
         "source": "script",
-        "scene": ""
+        "scene": "",
+        "antonym": "distract",
+        "antonym_definition": "to take someone's attention away."
       },
       {
         "section": "film",
@@ -5851,7 +6035,9 @@
         "definition": "to consider or examine in speech or writing.",
         "example": "If you do not discuss problems immediately, let it sit.",
         "source": "script",
-        "scene": ""
+        "scene": "",
+        "antonym": "ignore",
+        "antonym_definition": "to pay no attention to something."
       },
       {
         "section": "film",
@@ -5953,7 +6139,9 @@
         "pos": "noun",
         "definition": "the act of hearing attentively.",
         "example": "Listening is an important idea in Lending My Wings.",
-        "source": "context"
+        "source": "context",
+        "antonym": "speaking",
+        "antonym_definition": "the act of saying words."
       },
       {
         "section": "film",
@@ -5961,7 +6149,9 @@
         "pos": "noun",
         "definition": "the process of getting better.",
         "example": "Recovery is an important idea in Lending My Wings.",
-        "source": "context"
+        "source": "context",
+        "antonym": "relapse",
+        "antonym_definition": "a return of an illness after improvement."
       },
       {
         "section": "film",
@@ -5995,7 +6185,9 @@
         "pos": "adjective",
         "definition": "relating to the mind.",
         "example": "Psychological is an important idea in Lending My Wings.",
-        "source": "context"
+        "source": "context",
+        "antonym": "physical",
+        "antonym_definition": "relating to the body."
       },
       {
         "section": "film",
@@ -6053,7 +6245,9 @@
         "definition": "unwanted effects of a medicine or treatment.",
         "example": "Zoloft has fewer side effects.",
         "source": "script",
-        "scene": ""
+        "scene": "",
+        "antonym": "benefits",
+        "antonym_definition": "good results of a treatment or action."
       },
       {
         "section": "film",
@@ -6080,7 +6274,9 @@
         "definition": "constituting the full quantity or extent.",
         "example": "We've arranged our entire schedule around that, and then you come and you tell me.",
         "source": "script",
-        "scene": ""
+        "scene": "",
+        "antonym": "partial",
+        "antonym_definition": "covering only a part of something."
       },
       {
         "section": "film",
@@ -6109,7 +6305,9 @@
         "definition": "to consider or examine in speech or writing.",
         "example": "Go out with some sexy, limber ex-cheerleader from Alabama, who's just dying to discuss market projections and sales techniques.",
         "source": "script",
-        "scene": ""
+        "scene": "",
+        "antonym": "ignore",
+        "antonym_definition": "to pay no attention to something."
       },
       {
         "section": "film",
@@ -6163,7 +6361,9 @@
         "definition": "to consider or examine in speech or writing.",
         "example": "I have come to the university, where I've taken the liberty of calling together a few of my colleagues to discuss your case.",
         "source": "script",
-        "scene": ""
+        "scene": "",
+        "antonym": "ignore",
+        "antonym_definition": "to pay no attention to something."
       },
       {
         "section": "film",
@@ -6190,7 +6390,9 @@
         "definition": "know and comprehend the nature or meaning of.",
         "example": "It's blocking you from understanding.",
         "source": "script",
-        "scene": ""
+        "scene": "",
+        "antonym": "misunderstanding",
+        "antonym_definition": "a failure to understand correctly."
       },
       {
         "section": "film",
@@ -6210,7 +6412,9 @@
         "definition": "have confidence or faith in.",
         "example": "So, we rely, therefore, on your complete discretion.",
         "source": "script",
-        "scene": ""
+        "scene": "",
+        "antonym": "distrust",
+        "antonym_definition": "to not believe that someone is honest."
       },
       {
         "section": "film",
@@ -6219,7 +6423,9 @@
         "definition": "the person or thing chosen or selected.",
         "example": "I really have no choice.",
         "source": "script",
-        "scene": ""
+        "scene": "",
+        "antonym": "coercion",
+        "antonym_definition": "the act of forcing someone to do something."
       }
     ]
   },
@@ -6275,7 +6481,9 @@
         "definition": "devoid of or deficient in light or brightness.",
         "example": "Did it get dark at all?",
         "source": "script",
-        "scene": ""
+        "scene": "",
+        "antonym": "light",
+        "antonym_definition": "full of light; not dark."
       },
       {
         "section": "film",
@@ -6293,7 +6501,9 @@
         "definition": "a community of people smaller than a town.",
         "example": "Hey, guys, so these are younger people from my village.",
         "source": "script",
-        "scene": ""
+        "scene": "",
+        "antonym": "city",
+        "antonym_definition": "a large and busy town."
       },
       {
         "section": "film",
@@ -6302,7 +6512,9 @@
         "definition": "a group of people living in a particular local area.",
         "example": "And I was raised by a community that doesn't bicker over what's theirs and what's not theirs.",
         "source": "script",
-        "scene": ""
+        "scene": "",
+        "antonym": "isolation",
+        "antonym_definition": "the state of being alone."
       },
       {
         "section": "film",
@@ -6378,7 +6590,9 @@
         "definition": "fail to perceive or to catch with the senses or the mind.",
         "example": "All right, I miss you already.",
         "source": "script",
-        "scene": ""
+        "scene": "",
+        "antonym": "hit",
+        "antonym_definition": "to touch something with force."
       },
       {
         "section": "film",
@@ -6398,7 +6612,9 @@
         "definition": "a person you know well and regard with affection and trust.",
         "example": "Mum, what if my friends see?",
         "source": "script",
-        "scene": ""
+        "scene": "",
+        "antonym": "enemies",
+        "antonym_definition": "people who hate or oppose you."
       },
       {
         "section": "film",
@@ -6407,7 +6623,9 @@
         "definition": "constituting the full quantity or extent.",
         "example": "I have an ice-cream headache, as though I've eaten the entire shop out of their ice-lollies.",
         "source": "script",
-        "scene": ""
+        "scene": "",
+        "antonym": "partial",
+        "antonym_definition": "covering only a part of something."
       },
       {
         "section": "film",
@@ -6416,7 +6634,9 @@
         "definition": "a phenomenon that follows and is caused by some previous phenomenon.",
         "example": "Side effects include fatigue, nausea, bloating.",
         "source": "script",
-        "scene": ""
+        "scene": "",
+        "antonym": "cause",
+        "antonym_definition": "the reason why something happens."
       },
       {
         "section": "film",
@@ -6441,7 +6661,9 @@
         "definition": "to show something that was hidden.",
         "example": "Bradley's first special, he revealed all of Shrike's tricks.",
         "source": "script",
-        "scene": ""
+        "scene": "",
+        "antonym": "conceal",
+        "antonym_definition": "to keep something hidden."
       },
       {
         "section": "film",
@@ -6497,7 +6719,9 @@
         "definition": "a state of equilibrium.",
         "example": "At the intermission, we asked you to write down your current bank balance, and seal it in an envelope.",
         "source": "script",
-        "scene": ""
+        "scene": "",
+        "antonym": "imbalance",
+        "antonym_definition": "a state in which things are not equal."
       },
       {
         "section": "film",
@@ -6517,7 +6741,9 @@
         "definition": "occurring at or forming an end or termination.",
         "example": "A stunning turnout here in 5 Pointz as the renegade Horsemen taunt the FBI into a final showdown.",
         "source": "script",
-        "scene": "Newscaster 1"
+        "scene": "Newscaster 1",
+        "antonym": "initial",
+        "antonym_definition": "happening at the beginning."
       },
       {
         "section": "film",
@@ -6618,7 +6844,9 @@
         "definition": "having great power or force or potency or effect.",
         "example": "A man who succeeded against terrible odds and powerful opposition.",
         "source": "script",
-        "scene": ""
+        "scene": "",
+        "antonym": "weak",
+        "antonym_definition": "not having much strength or influence."
       },
       {
         "section": "film",
@@ -6627,7 +6855,9 @@
         "definition": "be engaged in a fight.",
         "example": "Brinkley then traveled to Washington DC to confront the Federal Radio Commission, to fight for the very existence of his radio station.",
         "source": "script",
-        "scene": ""
+        "scene": "",
+        "antonym": "surrender",
+        "antonym_definition": "to stop fighting and accept defeat."
       }
     ]
   },
@@ -6643,7 +6873,9 @@
         "definition": "a return to an earlier state.",
         "example": "I'll begin with posthypnotic suggestion, and after, if Preston here is a good subject, regression.",
         "source": "script",
-        "scene": ""
+        "scene": "",
+        "antonym": "progress",
+        "antonym_definition": "movement towards a better state."
       },
       {
         "section": "film",
@@ -6714,7 +6946,9 @@
         "definition": "to consider or examine in speech or writing.",
         "example": "On Wednesday, when we meet again, I want to discuss.",
         "source": "script",
-        "scene": ""
+        "scene": "",
+        "antonym": "ignore",
+        "antonym_definition": "to pay no attention to something."
       },
       {
         "section": "film",
@@ -6723,7 +6957,9 @@
         "definition": "characterized by an absence or near absence of agitation or activity.",
         "example": "I left you a while ago, you were quiet.",
         "source": "script",
-        "scene": ""
+        "scene": "",
+        "antonym": "loud",
+        "antonym_definition": "making a lot of noise."
       },
       {
         "section": "film",
@@ -6747,7 +6983,9 @@
         "pos": "noun phrase",
         "definition": "a difficult acting part.",
         "example": "Playing Coco Chanel in her later years proved to be a challenging role.",
-        "source": "context"
+        "source": "context",
+        "antonym": "easy role",
+        "antonym_definition": "an acting part that is simple to perform."
       },
       {
         "section": "film",
@@ -6765,7 +7003,9 @@
         "pos": "noun phrase",
         "definition": "a strong disagreement between people with different characters.",
         "example": "Personality clash is an important idea in Once and Forever.",
-        "source": "context"
+        "source": "context",
+        "antonym": "harmony",
+        "antonym_definition": "a state of peaceful agreement."
       },
       {
         "section": "film",
@@ -6781,7 +7021,9 @@
         "pos": "noun",
         "definition": "the first or highest in an ordering or series.",
         "example": "First is an important idea in Once and Forever.",
-        "source": "context"
+        "source": "context",
+        "antonym": "last",
+        "antonym_definition": "coming after all others."
       },
       {
         "section": "film",
@@ -6857,7 +7099,9 @@
         "definition": "to deal with a situation.",
         "example": "You've seen me handle these situations before.",
         "source": "script",
-        "scene": ""
+        "scene": "",
+        "antonym": "neglect",
+        "antonym_definition": "to fail to take care of something."
       },
       {
         "section": "film",
@@ -6875,7 +7119,9 @@
         "definition": "having or showing interest.",
         "example": "You see, I'm interested in your brother's caterpillar.",
         "source": "script",
-        "scene": ""
+        "scene": "",
+        "antonym": "uninterested",
+        "antonym_definition": "not wanting to know or take part."
       },
       {
         "section": "film",
@@ -6893,7 +7139,9 @@
         "definition": "emotional or moral sensitivity (especially in relation to personal principles or dignity).",
         "example": "After all, it's about time somebody considered my feelings in the matter.",
         "source": "script",
-        "scene": ""
+        "scene": "",
+        "antonym": "indifference",
+        "antonym_definition": "a lack of interest or emotion."
       },
       {
         "section": "film",
@@ -6958,7 +7206,9 @@
         "definition": "concerned with sacred matters or religion or the church.",
         "example": "It's extremely difficult to find a portal into the spiritual world.",
         "source": "script",
-        "scene": ""
+        "scene": "",
+        "antonym": "material",
+        "antonym_definition": "relating to physical things rather than the spirit."
       },
       {
         "section": "film",
@@ -6987,7 +7237,9 @@
         "definition": "not able to be seen.",
         "example": "In her will she decided that they would be kept hidden until 20 years after her death.",
         "source": "script",
-        "scene": ""
+        "scene": "",
+        "antonym": "visible",
+        "antonym_definition": "able to be seen."
       },
       {
         "section": "film",
@@ -7014,7 +7266,9 @@
         "definition": "direct one's attention on something.",
         "example": "We'll focus on these four.",
         "source": "script",
-        "scene": ""
+        "scene": "",
+        "antonym": "distract",
+        "antonym_definition": "to take someone's attention away."
       },
       {
         "section": "film",
@@ -7041,7 +7295,9 @@
         "definition": "to consider or examine in speech or writing.",
         "example": "We were supposed to discuss expulsion on the 27th.",
         "source": "script",
-        "scene": ""
+        "scene": "",
+        "antonym": "ignore",
+        "antonym_definition": "to pay no attention to something."
       },
       {
         "section": "film",
@@ -7059,7 +7315,9 @@
         "definition": "be compatible, similar or consistent.",
         "example": "We match perfectly today!",
         "source": "script",
-        "scene": ""
+        "scene": "",
+        "antonym": "mismatch",
+        "antonym_definition": "a combination that does not go well together."
       },
       {
         "section": "film",
@@ -7086,7 +7344,9 @@
         "definition": "of or relating to the study of the principles of warfare.",
         "example": "I have decided to conduct a special military operation.",
         "source": "script",
-        "scene": ""
+        "scene": "",
+        "antonym": "civilian",
+        "antonym_definition": "not belonging to the armed forces."
       },
       {
         "section": "film",
@@ -7175,7 +7435,9 @@
         "definition": "to deal with a situation.",
         "example": "I can handle it.",
         "source": "script",
-        "scene": ""
+        "scene": "",
+        "antonym": "neglect",
+        "antonym_definition": "to fail to take care of something."
       },
       {
         "section": "film",
@@ -7184,7 +7446,9 @@
         "definition": "the person or thing chosen or selected.",
         "example": "I didn't have a choice.",
         "source": "script",
-        "scene": ""
+        "scene": "",
+        "antonym": "coercion",
+        "antonym_definition": "the act of forcing someone to do something."
       },
       {
         "section": "film",
@@ -7193,7 +7457,9 @@
         "definition": "relating to the body.",
         "example": "It's physical art.",
         "source": "script",
-        "scene": ""
+        "scene": "",
+        "antonym": "mental",
+        "antonym_definition": "relating to the mind."
       },
       {
         "section": "film",
@@ -7260,7 +7526,9 @@
         "definition": "not healthy; ill.",
         "example": "Could you just, like, pretend to be Mom, call Illyria, tell them I'm sick?",
         "source": "script",
-        "scene": ""
+        "scene": "",
+        "antonym": "healthy",
+        "antonym_definition": "well and free from illness."
       },
       {
         "section": "film",
@@ -7309,7 +7577,9 @@
         "definition": "emotional or moral sensitivity (especially in relation to personal principles or dignity).",
         "example": "And I'm a woman with feelings.",
         "source": "script",
-        "scene": ""
+        "scene": "",
+        "antonym": "indifference",
+        "antonym_definition": "a lack of interest or emotion."
       },
       {
         "section": "film",
@@ -7318,7 +7588,9 @@
         "definition": "excite the curiosity of.",
         "example": "So the game against Cornwall, that should be interesting.",
         "source": "script",
-        "scene": ""
+        "scene": "",
+        "antonym": "boring",
+        "antonym_definition": "not interesting or exciting."
       },
       {
         "section": "film",
@@ -7381,7 +7653,9 @@
         "definition": "have an end, in a temporal, spatial, or quantitative sense.",
         "example": "The hardest thing about a story ending is that you have to say goodbye to your favorite characters.",
         "source": "script",
-        "scene": "Michael"
+        "scene": "Michael",
+        "antonym": "beginning",
+        "antonym_definition": "the first part of something."
       },
       {
         "section": "film",
@@ -7419,7 +7693,9 @@
         "definition": "make it possible through a specific action or lack of action for something to happen.",
         "example": "I'm not letting you go through this alone.",
         "source": "script",
-        "scene": ""
+        "scene": "",
+        "antonym": "forbidding",
+        "antonym_definition": "not allowing something."
       },
       {
         "section": "film",
@@ -7439,7 +7715,9 @@
         "definition": "a separate part of a whole.",
         "example": "I'm working on a piece titled, Every Gilmore Girls Character Ranked from Best to Rory.",
         "source": "script",
-        "scene": ""
+        "scene": "",
+        "antonym": "whole",
+        "antonym_definition": "all of something together."
       }
     ]
   },
@@ -7455,7 +7733,9 @@
         "definition": "to deal with a situation.",
         "example": "I'll handle it from here, Isabel I'm sure you will, Jackie Oh, my gosh!",
         "source": "script",
-        "scene": ""
+        "scene": "",
+        "antonym": "neglect",
+        "antonym_definition": "to fail to take care of something."
       },
       {
         "section": "film",
@@ -7475,7 +7755,9 @@
         "definition": "the words that are spoken.",
         "example": "Use your words I hate when you say that Now, that's a beginning.",
         "source": "script",
-        "scene": ""
+        "scene": "",
+        "antonym": "silence",
+        "antonym_definition": "a complete lack of sound."
       },
       {
         "section": "film",
@@ -7495,7 +7777,9 @@
         "definition": "the person or thing chosen or selected.",
         "example": "But you know you have a choice.",
         "source": "script",
-        "scene": ""
+        "scene": "",
+        "antonym": "coercion",
+        "antonym_definition": "the act of forcing someone to do something."
       },
       {
         "section": "film",
@@ -7504,7 +7788,9 @@
         "definition": "select carefully from a group.",
         "example": "Because I like it, and I'm driving And when you get get your own car, you can pick the music Why does Isabel wear Daddy's underpants?",
         "source": "script",
-        "scene": ""
+        "scene": "",
+        "antonym": "reject",
+        "antonym_definition": "to refuse to accept something."
       },
       {
         "section": "film",
@@ -7513,7 +7799,9 @@
         "definition": "to consider or examine in speech or writing.",
         "example": "Isabel's not half my age - We're not discussing your age - Then why bring it up?",
         "source": "script",
-        "scene": ""
+        "scene": "",
+        "antonym": "ignore",
+        "antonym_definition": "to pay no attention to something."
       },
       {
         "section": "film",
@@ -7522,7 +7810,9 @@
         "definition": "a statement that deviates from or perverts the truth.",
         "example": "Anyway, you're only allowed so many lies.",
         "source": "script",
-        "scene": ""
+        "scene": "",
+        "antonym": "truth",
+        "antonym_definition": "facts that are true."
       },
       {
         "section": "film",
@@ -7576,7 +7866,9 @@
         "definition": "an impairment of health or a condition of abnormal functioning.",
         "example": "I wanna see if the results are consistent with Alzheimer's disease.",
         "source": "script",
-        "scene": ""
+        "scene": "",
+        "antonym": "health",
+        "antonym_definition": "the state of being well."
       },
       {
         "section": "film",
@@ -7594,7 +7886,9 @@
         "definition": "constituting the full quantity or extent.",
         "example": "To the most beautiful and the most intelligent woman I have known in my entire life.",
         "source": "script",
-        "scene": ""
+        "scene": "",
+        "antonym": "partial",
+        "antonym_definition": "covering only a part of something."
       },
       {
         "section": "film",
@@ -7621,7 +7915,9 @@
         "definition": "to deal with a situation.",
         "example": "Well, I think our summer on the island is all the excitement I can handle.",
         "source": "script",
-        "scene": ""
+        "scene": "",
+        "antonym": "neglect",
+        "antonym_definition": "to fail to take care of something."
       },
       {
         "section": "film",
@@ -7630,7 +7926,9 @@
         "definition": "of great significance or value.",
         "example": "She wanted to be here, but she had a really important audition.",
         "source": "script",
-        "scene": ""
+        "scene": "",
+        "antonym": "unimportant",
+        "antonym_definition": "not having much value or influence."
       },
       {
         "section": "film",
@@ -7639,7 +7937,9 @@
         "definition": "the words that are spoken.",
         "example": "Your sister and I have an obsession with Words with Friends.",
         "source": "script",
-        "scene": ""
+        "scene": "",
+        "antonym": "silence",
+        "antonym_definition": "a complete lack of sound."
       }
     ]
   },
@@ -7682,7 +7982,9 @@
         "definition": "make an effort or attempt.",
         "example": "What we are attempting hasn't been done in living memory.",
         "source": "script",
-        "scene": ""
+        "scene": "",
+        "antonym": "abandoning",
+        "antonym_definition": "stopping an attempt completely."
       },
       {
         "section": "film",
@@ -7691,7 +7993,9 @@
         "definition": "being in accord with established forms and conventions and requirements (as e.g. of formal dress).",
         "example": "You have no formal training or references.",
         "source": "script",
-        "scene": ""
+        "scene": "",
+        "antonym": "informal",
+        "antonym_definition": "relaxed and not following strict rules."
       },
       {
         "section": "film",
@@ -7787,7 +8091,9 @@
         "definition": "not open or public.",
         "example": "When you were a child, were you aware of any secret gatherings?",
         "source": "script",
-        "scene": ""
+        "scene": "",
+        "antonym": "public",
+        "antonym_definition": "known by everyone."
       },
       {
         "section": "film",
@@ -7876,7 +8182,9 @@
         "pos": "noun phrase",
         "definition": "the act of taking control of a company against its wishes.",
         "example": "Hostile takeover is an important idea in The Invasion.",
-        "source": "context"
+        "source": "context",
+        "antonym": "friendly merger",
+        "antonym_definition": "a merger agreed by both companies."
       },
       {
         "section": "film",
@@ -7902,7 +8210,9 @@
         "pos": "noun",
         "definition": "the first or highest in an ordering or series.",
         "example": "First is an important idea in The Invasion.",
-        "source": "context"
+        "source": "context",
+        "antonym": "last",
+        "antonym_definition": "coming after all others."
       },
       {
         "section": "film",
@@ -7928,7 +8238,9 @@
         "pos": "noun",
         "definition": "a particular branch of scientific knowledge.",
         "example": "Science is an important idea in The Invasion.",
-        "source": "context"
+        "source": "context",
+        "antonym": "superstition",
+        "antonym_definition": "a belief not based on evidence or reason."
       },
       {
         "section": "film",
@@ -7936,7 +8248,9 @@
         "pos": "noun",
         "definition": "an anxious feeling.",
         "example": "Fear is an important idea in The Invasion.",
-        "source": "context"
+        "source": "context",
+        "antonym": "courage",
+        "antonym_definition": "the ability to face danger without fear."
       }
     ]
   },
@@ -8092,7 +8406,9 @@
         "definition": "to consider or examine in speech or writing.",
         "example": "Be prepared to also discuss these in class.",
         "source": "script",
-        "scene": ""
+        "scene": "",
+        "antonym": "ignore",
+        "antonym_definition": "to pay no attention to something."
       },
       {
         "section": "film",
@@ -8101,7 +8417,9 @@
         "definition": "relating to the body.",
         "example": "I took every precaution to make sure there was no physical attraction!",
         "source": "script",
-        "scene": ""
+        "scene": "",
+        "antonym": "mental",
+        "antonym_definition": "relating to the mind."
       },
       {
         "section": "film",
@@ -8141,7 +8459,9 @@
         "definition": "in accordance with nature.",
         "example": "It's not natural.",
         "source": "script",
-        "scene": ""
+        "scene": "",
+        "antonym": "artificial",
+        "antonym_definition": "made by people rather than nature."
       },
       {
         "section": "film",
@@ -8176,7 +8496,9 @@
         "definition": "disturbing and horrifying because of involvement with or depiction of death and injury.",
         "example": "Oh, it's macabre!",
         "source": "script",
-        "scene": ""
+        "scene": "",
+        "antonym": "cheerful",
+        "antonym_definition": "happy and bright."
       },
       {
         "section": "film",
@@ -8185,7 +8507,9 @@
         "definition": "characterized by an absence or near absence of agitation or activity.",
         "example": "She was fighting with me, and I told her to be quiet.",
         "source": "script",
-        "scene": ""
+        "scene": "",
+        "antonym": "loud",
+        "antonym_definition": "making a lot of noise."
       },
       {
         "section": "film",
@@ -8236,7 +8560,9 @@
         "definition": "devoid of or deficient in light or brightness.",
         "example": "I don't want any dark corners where someone could hide.",
         "source": "script",
-        "scene": ""
+        "scene": "",
+        "antonym": "light",
+        "antonym_definition": "full of light; not dark."
       },
       {
         "section": "film",
@@ -8245,7 +8571,9 @@
         "definition": "a statement that deviates from or perverts the truth.",
         "example": "You're always teasing me and telling lies.",
         "source": "script",
-        "scene": ""
+        "scene": "",
+        "antonym": "truth",
+        "antonym_definition": "facts that are true."
       },
       {
         "section": "film",
@@ -8277,7 +8605,9 @@
         "pos": "noun phrase",
         "definition": "two very different people who are together.",
         "example": "Odd couple is an important idea in The Owl and the Pussycat.",
-        "source": "context"
+        "source": "context",
+        "antonym": "perfect match",
+        "antonym_definition": "two people who suit each other very well."
       },
       {
         "section": "film",
@@ -8285,7 +8615,9 @@
         "pos": "adjective",
         "definition": "trying to seem more important than you are.",
         "example": "Pretentious is an important idea in The Owl and the Pussycat.",
-        "source": "context"
+        "source": "context",
+        "antonym": "modest",
+        "antonym_definition": "not trying to seem more important than you are."
       },
       {
         "section": "film",
@@ -8303,7 +8635,9 @@
         "pos": "noun",
         "definition": "the first or highest in an ordering or series.",
         "example": "First is an important idea in The Owl and the Pussycat.",
-        "source": "context"
+        "source": "context",
+        "antonym": "last",
+        "antonym_definition": "coming after all others."
       },
       {
         "section": "film",
@@ -8327,7 +8661,9 @@
         "pos": "noun",
         "definition": "the quality of being unlike or dissimilar.",
         "example": "Difference is an important idea in The Owl and the Pussycat.",
-        "source": "context"
+        "source": "context",
+        "antonym": "similarity",
+        "antonym_definition": "the state of being almost the same."
       },
       {
         "section": "film",
@@ -8540,7 +8876,9 @@
         "definition": "close observation of a person or group (usually by the police).",
         "example": "We also doubled our random sweeps and are monitoring phone surveillance.",
         "source": "script",
-        "scene": ""
+        "scene": "",
+        "antonym": "privacy",
+        "antonym_definition": "the state of being free from public attention."
       },
       {
         "section": "film",
@@ -8603,7 +8941,9 @@
         "definition": "not capable of occurring or being accomplished or dealt with.",
         "example": "I was asking the impossible.",
         "source": "script",
-        "scene": ""
+        "scene": "",
+        "antonym": "possible",
+        "antonym_definition": "able to happen or be done."
       },
       {
         "section": "film",
@@ -8612,7 +8952,9 @@
         "definition": "an instance of questioning.",
         "example": "Questions, questions, even when you were Little.",
         "source": "script",
-        "scene": ""
+        "scene": "",
+        "antonym": "answers",
+        "antonym_definition": "replies to questions."
       },
       {
         "section": "film",
@@ -8641,7 +8983,9 @@
         "definition": "produce a literary work.",
         "example": "Just tell me where Where is it written?",
         "source": "script",
-        "scene": ""
+        "scene": "",
+        "antonym": "spoken",
+        "antonym_definition": "said with the voice."
       },
       {
         "section": "film",
@@ -8650,7 +8994,9 @@
         "definition": "prevent from being seen or discovered.",
         "example": "If you don't hide my studying from God, why from the neighbours?",
         "source": "script",
-        "scene": ""
+        "scene": "",
+        "antonym": "show",
+        "antonym_definition": "to make something visible."
       }
     ]
   }
