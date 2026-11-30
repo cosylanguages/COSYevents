@@ -267,6 +267,20 @@ Keep it true to `scripts/build_basic_speaking_club.js`: if a round name, a round
 count or a level range changes there, this page is wrong and nothing fails to
 tell you.
 
+## Accessibility
+
+`npm run check-a11y` parses every page and checks what markup alone can decide:
+`lang`, one `<main>` per page, an accessible name on every link and button, a
+label on every form field, duplicate ids and positive `tabindex`. CI runs it, and
+the rules in its `GUARDED` list must stay at zero. Contrast is separate
+(`check-contrast` plus the rendered audit); focus order and `aria-hidden` need
+computed styles and are checked in the browser.
+
+Heading order is reported but not guarded. Every generated session page jumps
+`h1` → `h4` in its metadata block and `h3` → `h5` in the footer columns, so the
+fix is a generator-wide pass (meta labels are really label/value pairs, not
+headings), not a per-page edit.
+
 ## Language switcher
 
 `shared/js/cosyevents-lang.js` builds the switcher on every page. It shows

@@ -52,6 +52,9 @@ jobs:
       - name: Verify sitemap is up to date
         run: npm run check-sitemap
 
+      - name: Static accessibility checks
+        run: npm run check-a11y
+
       - name: Build public data and run leak prevention tests
         run: npm run test
 

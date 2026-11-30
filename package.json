@@ -25,6 +25,7 @@
     "check-brand-colours": "node scripts/check_brand_colours.js",
     "check-redirects": "node scripts/check_redirects.js",
     "check-doctype": "node scripts/check_doctype.js",
+    "check-a11y": "node scripts/check_a11y.js",
     "check:gated": "node scripts/check-gated-pages.js",
     "session:new": "node scripts/session_new.js",
     "session:publish": "node scripts/session_publish.js",
