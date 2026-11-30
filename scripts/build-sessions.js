@@ -591,7 +591,7 @@ ${round2Instruction}${round2ItemsHtml}
 </div>
 <div class="footer-links-col">
 <h5>Project</h5>
-<a href="../../privacy.html">Privacy &amp; Safety 🛡️</a>
+<a href="../../privacy.html" data-translate-key="footer_privacy">Privacy &amp; Safety 🛡️</a>
 </div>
 <div class="footer-links-col">
 <h5 data-translate-key="footer_h5_contact">Contact</h5>

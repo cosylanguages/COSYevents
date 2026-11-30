@@ -379,6 +379,26 @@ stylesheet has to travel with the markup, because `lang.css` only arrives with
 the script. Add the block when a new page gains a switcher, and keep the link
 prefix right for the page's depth.
 
+### Static chrome translation
+
+Session pages, hubs and challenge pages tag footer and club-nav text with
+`data-translate-key`. `shared/js/cosyevents-session.js` holds the `DICTIONARY`
+and `translateStatic()`, which rewrites those elements into the page language.
+The keys sat dead for a long time: 151 French, Russian, Italian, Spanish and
+Greek pages showed an English footer, privacy link and copyright.
+
+`getPageLang()` whitelists the languages the dictionary knows, so a new language
+goes into that list, the dictionary and `scripts/check_i18n_keys.js` together.
+A missing key falls back to English, which is why `npm run check-i18n-keys`
+(part of `npm test`) requires every language block to define every key.
+
+`shared/js/cosy-theme.js` is shared with COSYlanguages, COSYdata and COSYtools,
+so its "Switch to dark theme" label stays English here. Change it in all four
+copies or in none.
+
+The footer still says "© 2026" in every language. It is markup, not a build
+variable, so it is refreshed by hand each January.
+
 ## Headings
 
 Headings describe structure only. A session deck nests as `h1` (session title)

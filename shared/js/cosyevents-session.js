@@ -136,7 +136,26 @@
       ecosystem_note_part: 'Part of the',
       ecosystem_note_explore: 'Explore',
       lesson_converted: '🎓 This session became a full COSYplatform lesson &rarr;',
-      lesson_planned: '⏳ This topic is scheduled to become a lesson soon.'
+      lesson_planned: '⏳ This topic is scheduled to become a lesson soon.',
+      nav_languages: 'Languages 🌍',
+      nav_practice: 'Free Practice 💡',
+      nav_events: 'Events 🎉',
+      nav_games: 'Games 🎮',
+      today_wheel: '🎡 Today\'s wheel',
+      clubs_panel_label: 'Event categories',
+      footer_fb_p: 'Your friendly corner to master new languages and connect with the world. 🌍',
+      footer_h5_courses: 'Courses',
+      footer_h5_explore: 'Explore',
+      footer_h5_project: 'Project',
+      footer_h5_contact: 'Contact',
+      course_general: 'General Course 📖',
+      course_spoken: 'Spoken Course 🗣️',
+      course_exam: 'Exam Preparation 📝',
+      course_travelling: 'Travelling Course ✈️',
+      course_professional: 'Professional Course 💼',
+      course_relocation: 'Relocation Course 🏡',
+      footer_privacy: 'Privacy &amp; Safety 🛡️',
+      footer_copy: '© 2026 COSYlanguages: All rights reserved',
     },
     fr: {
       clubs: 'Clubs',
@@ -161,7 +180,26 @@
       ecosystem_note_part: 'Fait partie de l’écosystème',
       ecosystem_note_explore: 'Explorer',
       lesson_converted: '🎓 Cette session est devenue une leçon complète COSYplatform &rarr;',
-      lesson_planned: '⏳ Ce sujet sera bientôt transformé en leçon.'
+      lesson_planned: '⏳ Ce sujet sera bientôt transformé en leçon.',
+      nav_languages: 'Langues 🌍',
+      nav_practice: 'Pratique libre 💡',
+      nav_events: 'Événements 🎉',
+      nav_games: 'Jeux 🎮',
+      today_wheel: '🎡 La roue du jour',
+      clubs_panel_label: 'Catégories d’événements',
+      footer_fb_p: 'Votre coin sympa pour maîtriser de nouvelles langues et vous ouvrir au monde. 🌍',
+      footer_h5_courses: 'Cours',
+      footer_h5_explore: 'Explorer',
+      footer_h5_project: 'Projet',
+      footer_h5_contact: 'Contact',
+      course_general: 'Cours général 📖',
+      course_spoken: 'Cours oral 🗣️',
+      course_exam: 'Préparation aux examens 📝',
+      course_travelling: 'Cours pour voyager ✈️',
+      course_professional: 'Cours professionnel 💼',
+      course_relocation: 'Cours pour s’expatrier 🏡',
+      footer_privacy: 'Confidentialité et sécurité 🛡️',
+      footer_copy: '© 2026 COSYlanguages : Tous droits réservés',
     },
     it: {
       clubs: 'Club',
@@ -186,7 +224,70 @@
       ecosystem_note_part: 'Parte dell’ecosistema',
       ecosystem_note_explore: 'Esplora',
       lesson_converted: '🎓 Questa sessione è diventata una lezione completa su COSYplatform &rarr;',
-      lesson_planned: '⏳ Questo argomento diventerà presto una lezione.'
+      lesson_planned: '⏳ Questo argomento diventerà presto una lezione.',
+      nav_languages: 'Lingue 🌍',
+      nav_practice: 'Pratica libera 💡',
+      nav_events: 'Eventi 🎉',
+      nav_games: 'Giochi 🎮',
+      today_wheel: '🎡 La ruota del giorno',
+      clubs_panel_label: 'Categorie di eventi',
+      footer_fb_p: 'Il tuo angolo accogliente per padroneggiare nuove lingue e connetterti con il mondo. 🌍',
+      footer_h5_courses: 'Corsi',
+      footer_h5_explore: 'Esplora',
+      footer_h5_project: 'Progetto',
+      footer_h5_contact: 'Contatti',
+      course_general: 'Corso generale 📖',
+      course_spoken: 'Corso orale 🗣️',
+      course_exam: 'Preparazione esami 📝',
+      course_travelling: 'Corso per viaggiare ✈️',
+      course_professional: 'Corso professionale 💼',
+      course_relocation: 'Corso per il trasferimento 🏡',
+      footer_privacy: 'Privacy e sicurezza 🛡️',
+      footer_copy: '© 2026 COSYlanguages: Tutti i diritti riservati',
+    },
+    es: {
+      clubs: 'Clubes',
+      overview: 'Resumen',
+      vocabulary: 'Vocabulario',
+      slides_btn: '📺 Diapositivas',
+      slides_title: 'Modo presentación de diapositivas',
+      scroll_btn: '📜 Desplazar',
+      scroll_title: 'Modo de vista con desplazamiento',
+      prev_btn: '← Anterior',
+      next_btn: 'Siguiente →',
+      fullscreen_btn: '⛶ Pantalla completa',
+      fullscreen_title: 'Modo de pantalla completa',
+      slide_counter_prefix: 'Diapositiva',
+      slide_counter_of: 'de',
+      gated_notes_title: 'Notas del facilitador',
+      gated_rec_title: 'Grabación de la sesión',
+      gated_default_title: 'Contenido exclusivo de la sesión',
+      gated_desc: 'El acceso a las notas del facilitador y a las grabaciones está reservado a estudiantes matriculados y docentes.',
+      gated_btn: 'Registrarse / Iniciar sesión con COSYlanguages 🔐',
+      privacy_text: 'Política de privacidad y aviso legal',
+      ecosystem_note_part: 'Forma parte del ecosistema',
+      ecosystem_note_explore: 'Explorar',
+      lesson_converted: '🎓 Esta sesión se convirtió en una lección completa de COSYplatform &rarr;',
+      lesson_planned: '⏳ Este tema se convertirá pronto en una lección.',
+      nav_languages: 'Idiomas 🌍',
+      nav_practice: 'Práctica libre 💡',
+      nav_events: 'Eventos 🎉',
+      nav_games: 'Juegos 🎮',
+      today_wheel: '🎡 La ruleta del día',
+      clubs_panel_label: 'Categorías de eventos',
+      footer_fb_p: 'Tu rincón acogedor para dominar nuevos idiomas y conectar con el mundo. 🌍',
+      footer_h5_courses: 'Cursos',
+      footer_h5_explore: 'Explorar',
+      footer_h5_project: 'Proyecto',
+      footer_h5_contact: 'Contacto',
+      course_general: 'Curso general 📖',
+      course_spoken: 'Curso oral 🗣️',
+      course_exam: 'Preparación de exámenes 📝',
+      course_travelling: 'Curso para viajar ✈️',
+      course_professional: 'Curso profesional 💼',
+      course_relocation: 'Curso para la reubicación 🏡',
+      footer_privacy: 'Privacidad y seguridad 🛡️',
+      footer_copy: '© 2026 COSYlanguages: Todos los derechos reservados',
     },
     ru: {
       clubs: 'Клубы',
@@ -211,7 +312,26 @@
       ecosystem_note_part: 'Часть экосистемы',
       ecosystem_note_explore: 'Исследовать',
       lesson_converted: '🎓 Эта сессия стала полным уроком на COSYplatform &rarr;',
-      lesson_planned: '⏳ Скоро эта тема станет полноценным уроком.'
+      lesson_planned: '⏳ Скоро эта тема станет полноценным уроком.',
+      nav_languages: 'Языки 🌍',
+      nav_practice: 'Свободная практика 💡',
+      nav_events: 'Мероприятия 🎉',
+      nav_games: 'Игры 🎮',
+      today_wheel: '🎡 Колесо дня',
+      clubs_panel_label: 'Категории мероприятий',
+      footer_fb_p: 'Уютное место, где вы осваиваете новые языки и открываете мир. 🌍',
+      footer_h5_courses: 'Курсы',
+      footer_h5_explore: 'Разделы',
+      footer_h5_project: 'Проект',
+      footer_h5_contact: 'Контакты',
+      course_general: 'Общий курс 📖',
+      course_spoken: 'Разговорный курс 🗣️',
+      course_exam: 'Подготовка к экзаменам 📝',
+      course_travelling: 'Курс для путешествий ✈️',
+      course_professional: 'Профессиональный курс 💼',
+      course_relocation: 'Курс для релокации 🏡',
+      footer_privacy: 'Конфиденциальность и безопасность 🛡️',
+      footer_copy: '© 2026 COSYlanguages: Все права защищены',
     },
     el: {
       clubs: 'Λέσχες',
@@ -236,14 +356,33 @@
       ecosystem_note_part: 'Μέρος του οικοσυστήματος',
       ecosystem_note_explore: 'Εξερευνήστε',
       lesson_converted: '🎓 Αυτή η συνεδρία έγινε πλήρες μάθημα στο COSYplatform &rarr;',
-      lesson_planned: '⏳ Αυτό το θέμα προγραμματίζεται να γίνει μάθημα σύντομα.'
+      lesson_planned: '⏳ Αυτό το θέμα προγραμματίζεται να γίνει μάθημα σύντομα.',
+      nav_languages: 'Γλώσσες 🌍',
+      nav_practice: 'Ελεύθερη εξάσκηση 💡',
+      nav_events: 'Εκδηλώσεις 🎉',
+      nav_games: 'Παιχνίδια 🎮',
+      today_wheel: '🎡 Ο τροχός της ημέρας',
+      clubs_panel_label: 'Κατηγορίες εκδηλώσεων',
+      footer_fb_p: 'Η φιλική σας γωνιά για να κατακτήσετε νέες γλώσσες και να συνδεθείτε με τον κόσμο. 🌍',
+      footer_h5_courses: 'Μαθήματα',
+      footer_h5_explore: 'Εξερεύνηση',
+      footer_h5_project: 'Έργο',
+      footer_h5_contact: 'Επικοινωνία',
+      course_general: 'Γενικό μάθημα 📖',
+      course_spoken: 'Μάθημα προφορικού λόγου 🗣️',
+      course_exam: 'Προετοιμασία εξετάσεων 📝',
+      course_travelling: 'Μάθημα για ταξίδια ✈️',
+      course_professional: 'Επαγγελματικό μάθημα 💼',
+      course_relocation: 'Μάθημα για μετεγκατάσταση 🏡',
+      footer_privacy: 'Απόρρητο και ασφάλεια 🛡️',
+      footer_copy: '© 2026 COSYlanguages: Με την επιφύλαξη παντός δικαιώματος',
     }
   };
 
   function getPageLang() {
     var htmlLang = document.documentElement.getAttribute('lang') || 'en';
     htmlLang = htmlLang.toLowerCase().substring(0, 2);
-    if (['en', 'fr', 'it', 'ru', 'el'].indexOf(htmlLang) !== -1) {
+    if (['en', 'fr', 'it', 'ru', 'el', 'es'].indexOf(htmlLang) !== -1) {
       return htmlLang;
     }
     var currentPath = window.location.pathname;
@@ -254,6 +393,7 @@
     if (currentPath.indexOf('/ru/') !== -1) return 'ru';
     if (currentPath.indexOf('/it/') !== -1) return 'it';
     if (currentPath.indexOf('/el/') !== -1) return 'el';
+    if (currentPath.indexOf('/es/') !== -1) return 'es';
     return 'en';
   }
 
@@ -261,6 +401,20 @@
     var lang = getPageLang();
     var dict = DICTIONARY[lang] || DICTIONARY.en;
     return dict[key] || DICTIONARY.en[key] || '';
+  }
+
+  // The static footer carries data-translate-key attributes so the chrome can
+  // follow the page language without shipping five copies of the markup.
+  // English pages need nothing; elsewhere every tagged element is rewritten.
+  function translateStatic() {
+    var lang = getPageLang();
+    if (!lang || lang === 'en') return;
+    var els = document.querySelectorAll('[data-translate-key]');
+    for (var i = 0; i < els.length; i++) {
+      var key = els[i].getAttribute('data-translate-key');
+      var value = t(key);
+      if (value) els[i].innerHTML = value;
+    }
   }
 
   var clubs = [
@@ -296,9 +450,9 @@
           '<button class="ce-clubs-btn" type="button" aria-expanded="false" aria-controls="ce-clubs-panel">' +
             '<span>' + clubsLabel + '</span> <span class="ce-clubs-arrow">▾</span>' +
           '</button>' +
-          '<div id="ce-clubs-panel" class="ce-clubs-panel" role="region" aria-label="Event categories" hidden>' +
+          '<div id="ce-clubs-panel" class="ce-clubs-panel" role="region" aria-label="' + t('clubs_panel_label') + '" hidden>' +
             '<div class="ce-clubs-grid">' +
-              '<a class="ce-club-link ce-club-link-today" href="' + root + 'today.html">🎡 Today\'s wheel</a>' +
+              '<a class="ce-club-link ce-club-link-today" href="' + root + 'today.html">' + t('today_wheel') + '</a>' +
               clubs.map(function (c) {
                 var targetRel = c[1];
                 if (window.CosyLang && window.CosyLang.equivalentPath) {
@@ -1086,6 +1240,7 @@
 
   if (document.readyState === 'loading') {
     document.addEventListener('DOMContentLoaded', function() {
+      translateStatic();
       checkEventConversion();
       initSlideDeck();
       initClassroomWidgets();
@@ -1094,6 +1249,7 @@
 
     });
   } else {
+    translateStatic();
     checkEventConversion();
     initSlideDeck();
     initClassroomWidgets();
