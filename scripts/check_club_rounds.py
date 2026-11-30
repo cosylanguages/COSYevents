@@ -1,7 +1,8 @@
 #!/usr/bin/env python3
 """Check the speaking-club round contract.
 
-Six-round sessions: 5 main prompts + 5 personal follow-ups per round.
+Six-round sessions: 10 vocabulary units, a teacher-free run sheet, and
+5 main prompts + 5 personal follow-ups per round.
 Two-round sessions: 10 main prompts + 10 personal follow-ups per round.
 B1+ sessions: every discussion round carries a synonym/antonym box.
 No round may repeat the same main prompt.
@@ -22,6 +23,8 @@ SESSIONS = os.path.join(ROOT, "sessions")
 ITEM_MAIN = re.compile(r'class="round-item-main"')
 ITEM_PERSONAL = re.compile(r'class="round-item-personal"')
 ITEM_TEXT = re.compile(r'class="round-item-main">(.*?)</div>', re.S)
+VOCAB_ITEM = re.compile(r'class="vocab-item"')
+TEACHER_FREE_RUN_SHEET = "Run this session without a teacher"
 
 
 def level_from_html(source: str) -> str:
@@ -58,10 +61,15 @@ def duplicate_prompts(section: str, label: str) -> list[str]:
 
 def check_six_round(source: str, level: str) -> list[str]:
     errors: list[str] = []
+    vocab = len(VOCAB_ITEM.findall(source))
+    if vocab != 10:
+        errors.append(f"expected 10 vocabulary units, found {vocab}")
+    if TEACHER_FREE_RUN_SHEET not in source:
+        errors.append("missing teacher-free run sheet")
     heads = [(match.start(), int(match.group(1)))
              for match in re.finditer(r"Round\s+(\d+)\s*—", source)]
     if len(heads) != 6:
-        return [f"expected 6 rounds, found {len(heads)}"]
+        return errors + [f"expected 6 rounds, found {len(heads)}"]
     for index, (start, number) in enumerate(heads):
         end = heads[index + 1][0] if index + 1 < len(heads) else len(source)
         main, personal = counts(source[start:end])

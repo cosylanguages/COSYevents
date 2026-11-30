@@ -1348,6 +1348,8 @@
           "part_of_speech": "noun",
           "definition": "a person who lives next to you.",
           "example": "And I always heard people in New York never get to know their neighbours.",
+          "antonym": "stranger",
+          "antonym_definition": "a person you do not know.",
           "source": "script"
         },
         {
@@ -3787,6 +3789,8 @@
           "part_of_speech": "noun",
           "definition": "a trip from one place to another.",
           "example": "And so began the most perilous journey of our lives.",
+          "antonym": "stay",
+          "antonym_definition": "a period of remaining in one place.",
           "source": "script"
         },
         {
@@ -5444,6 +5448,8 @@
           "part_of_speech": "noun",
           "definition": "a device for creating a current of air by movement of a surface or surfaces.",
           "example": "It is rather the fans who Swedish House Mafia made than us.",
+          "antonym": "heaters",
+          "antonym_definition": "devices that warm a room.",
           "source": "script"
         },
         {
@@ -7772,6 +7778,8 @@
           "part_of_speech": "noun",
           "definition": "the words of something written.",
           "example": "Unknown: Did you tell the cops about my texts?",
+          "antonym": "speech",
+          "antonym_definition": "spoken language.",
           "source": "script"
         },
         {
@@ -7891,6 +7899,8 @@
           "part_of_speech": "noun",
           "definition": "the person or thing chosen or selected.",
           "example": "You gotta be sensible and make sensible choices.",
+          "antonym": "coercion",
+          "antonym_definition": "the act of forcing someone to do something.",
           "source": "script"
         },
         {
@@ -11775,6 +11785,8 @@
           "part_of_speech": "noun",
           "definition": "a glass surface that shows your reflection.",
           "example": "Her view in the mirror is still blocked by the huge spider in her field of vision) SUE (CONT’D) C’MON!",
+          "antonym": "window",
+          "antonym_definition": "an opening in a wall that lets you see outside.",
           "source": "script",
           "scene": "Pov"
         },

@@ -1303,7 +1303,9 @@
         "definition": "a person who lives next to you.",
         "example": "And I always heard people in New York never get to know their neighbours.",
         "scene": "",
-        "source": "script"
+        "source": "script",
+        "antonym": "stranger",
+        "antonym_definition": "a person you do not know."
       },
       {
         "section": "film",
@@ -3052,7 +3054,9 @@
         "definition": "a trip from one place to another.",
         "example": "And so began the most perilous journey of our lives.",
         "source": "script",
-        "scene": ""
+        "scene": "",
+        "antonym": "stay",
+        "antonym_definition": "a period of remaining in one place."
       },
       {
         "section": "film",
@@ -6297,7 +6301,9 @@
         "definition": "a device for creating a current of air by movement of a surface or surfaces.",
         "example": "It is rather the fans who Swedish House Mafia made than us.",
         "source": "script",
-        "scene": ""
+        "scene": "",
+        "antonym": "heaters",
+        "antonym_definition": "devices that warm a room."
       },
       {
         "section": "film",
@@ -7497,7 +7503,9 @@
         "definition": "the words of something written.",
         "example": "Unknown: Did you tell the cops about my texts?",
         "source": "script",
-        "scene": ""
+        "scene": "",
+        "antonym": "speech",
+        "antonym_definition": "spoken language."
       },
       {
         "section": "film",
@@ -7577,7 +7585,9 @@
         "definition": "the person or thing chosen or selected.",
         "example": "You gotta be sensible and make sensible choices.",
         "source": "script",
-        "scene": ""
+        "scene": "",
+        "antonym": "coercion",
+        "antonym_definition": "the act of forcing someone to do something."
       },
       {
         "section": "film",
@@ -9014,7 +9024,9 @@
         "definition": "a glass surface that shows your reflection.",
         "example": "Her view in the mirror is still blocked by the huge spider in her field of vision) SUE (CONT’D) C’MON!",
         "source": "script",
-        "scene": "Pov"
+        "scene": "Pov",
+        "antonym": "window",
+        "antonym_definition": "an opening in a wall that lets you see outside."
       },
       {
         "section": "film",

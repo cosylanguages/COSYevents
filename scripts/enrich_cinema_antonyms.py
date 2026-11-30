@@ -172,6 +172,13 @@ ANTONYMS = {
     "trick": ("honesty", "the quality of being truthful."),
     "warning": ("reassurance", "words that make someone feel less worried."),
     "word": ("silence", "the absence of speech or sound."),
+    # Contrasts for common concrete nouns.
+    "choices": ("coercion", "the act of forcing someone to do something."),
+    "fans": ("heaters", "devices that warm a room."),
+    "journey": ("stay", "a period of remaining in one place."),
+    "mirror": ("window", "an opening in a wall that lets you see outside."),
+    "neighbour": ("stranger", "a person you do not know."),
+    "texts": ("speech", "spoken language."),
 }
 
 
