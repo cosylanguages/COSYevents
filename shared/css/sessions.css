@@ -7136,6 +7136,13 @@ body.theme-dark .session-jump-link.active {
   box-shadow: 0 8px 25px rgba(30, 47, 107, 0.35);
 }
 
+/* The floating music and phrases controls are fixed to the viewport bottom, so at
+   the end of a page they sat on top of the footer note, the privacy link and the
+   copyright - text that could not be read or clicked. Reserve that band instead. */
+body.ce-has-float-controls footer {
+  padding-bottom: 7rem;
+}
+
 .edv-phrases-drawer {
   color: var(--cosy-color-ink, #2a2a2a);
   position: fixed;

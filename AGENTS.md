@@ -396,8 +396,30 @@ A missing key falls back to English, which is why `npm run check-i18n-keys`
 so its "Switch to dark theme" label stays English here. Change it in all four
 copies or in none.
 
-The footer still says "© 2026" in every language. It is markup, not a build
-variable, so it is refreshed by hand each January.
+The floating speaking toolkit ("Phrases") is built by the same script and takes
+its label, its three group headings and its nine sentence frames from the
+dictionary, so it speaks the page language too. Any new frame goes into all six
+dictionaries, or `npm run check-i18n-keys` fails.
+
+Both floating controls (music and toolkit) sit against the viewport bottom, so
+`cosyevents-session.js` and `club-music.js` add `ce-has-float-controls` to the
+body and `sessions.css` reserves 7rem of footer padding. Without it the controls
+covered the ecosystem note, the privacy link and the copyright, and those links
+could not be clicked.
+
+The footer says `© <year>` in every language, in 746 places. It is literal text,
+not a build variable - a static site would otherwise freeze the year the build
+ran - so it is rolled once each January:
+
+```bash
+node scripts/refresh_copyright_year.js          # roll to this year
+node scripts/refresh_copyright_year.js --check  # report staleness
+```
+
+The script also moves the `COSYlanguages (2020–year)` and `COSYevents
+(2024–year)` spans in the ecosystem note, and skips `shared/vendor/`, which is
+sha256-pinned. It is not part of `npm test`: a December push would otherwise
+turn every January build red for a one-line chore.
 
 ## Headings
 

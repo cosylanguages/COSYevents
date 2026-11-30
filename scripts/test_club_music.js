@@ -28,6 +28,7 @@ function boot({ pathname = '/COSYevents/i-couldnt-help-but-wonder.html', session
   const made = [];
   const mkEl = (tag) => {
     const el = { tag, children: [], attrs: {}, listeners: {}, style: {}, textContent: '', className: '', id: '',
+      classList: { set: new Set(), add(c) { this.set.add(c); }, remove(c) { this.set.delete(c); }, contains(c) { return this.set.has(c); } },
       setAttribute(k, v) { this.attrs[k] = String(v); }, getAttribute(k) { return k in this.attrs ? this.attrs[k] : null; },
       addEventListener(e, f) { this.listeners[e] = f; }, appendChild(c) { this.children.push(c); c.parent = this; return c; }, click() { this.listeners.click && this.listeners.click(); } };
     made.push(el); return el;
@@ -120,6 +121,11 @@ const flush = () => new Promise((r) => setImmediate(r));
     assert.equal(m.audios[0].plays, 0);
   });
 
+  await t('marks the page so the footer can clear the floating button', async () => {
+    const e = boot({ hero: false });
+    assert.ok(e.body.classList.contains('ce-has-float-controls'), 'body carries the float-controls class');
+  });
+
   await t('toggle button resumes and pauses, and remembers the choice', async () => {
     const btn = m.made.find((x) => x.className.includes('cosy-club-music-btn'));
     assert.ok(btn); assert.equal(btn.getAttribute('aria-pressed'), 'false');
@@ -194,7 +200,7 @@ const flush = () => new Promise((r) => setImmediate(r));
 
   await t('works when sessionStorage is blocked', () => {
     const e = boot();
-    const blocked = vm.createContext({ window: { location: { pathname: '/a/speaking-clubs/x.html' }, sessionStorage: { getItem() { throw new Error('x'); }, setItem() { throw new Error('x'); } }, Audio: e.audios[0].constructor, addEventListener() {} }, document: { readyState: 'complete', currentScript: { getAttribute: () => 'shared/js/club-music.js' }, createElement: () => ({ style: {}, attrs: {}, setAttribute() {}, addEventListener() {}, appendChild() {} }), getElementById: () => null, querySelector: () => null, addEventListener() {}, body: { appendChild() {} }, head: { appendChild() {} } }, console, Math, JSON, parseInt, parseFloat, isNaN, Promise });
+    const blocked = vm.createContext({ window: { location: { pathname: '/a/speaking-clubs/x.html' }, sessionStorage: { getItem() { throw new Error('x'); }, setItem() { throw new Error('x'); } }, Audio: e.audios[0].constructor, addEventListener() {} }, document: { readyState: 'complete', currentScript: { getAttribute: () => 'shared/js/club-music.js' }, createElement: () => ({ style: {}, attrs: {}, setAttribute() {}, addEventListener() {}, appendChild() {} }), getElementById: () => null, querySelector: () => null, addEventListener() {}, body: { appendChild() {}, classList: { add() {}, remove() {}, contains() { return false; } } }, head: { appendChild() {} } }, console, Math, JSON, parseInt, parseFloat, isNaN, Promise });
     blocked.window.window = blocked.window; blocked.window.document = blocked.document; blocked.Audio = blocked.window.Audio;
     assert.doesNotThrow(() => vm.runInContext(SRC, blocked));
   });

@@ -166,6 +166,7 @@
     var b = document.createElement('button');
     b.type = 'button';
     b.className = 'cosy-club-music-btn' + (floating ? ' cosy-club-music-float' : '');
+    if (floating && document.body) document.body.classList.add('ce-has-float-controls');
     b.addEventListener('click', toggle);
     buttons.push(b);
     return b;

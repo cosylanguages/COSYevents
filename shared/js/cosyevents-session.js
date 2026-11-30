@@ -156,6 +156,21 @@
       course_relocation: 'Relocation Course 🏡',
       footer_privacy: 'Privacy &amp; Safety 🛡️',
       footer_copy: '© 2026 COSYlanguages: All rights reserved',
+      fab_label: '💬 Phrases',
+      drawer_title: 'Speaking toolkit and sentence frames',
+      drawer_close: 'Close the toolkit',
+      group_agree: 'Agreeing and adding a point',
+      group_disagree: 'Disagreeing with tact',
+      group_time: 'Buying time and asking back',
+      frame_agree_1: 'I completely agree, because...',
+      frame_agree_2: 'That makes total sense, especially when...',
+      frame_agree_3: 'Building on what you just said...',
+      frame_disagree_1: 'I see your point, but on the other hand...',
+      frame_disagree_2: 'That is one way to look at it, however...',
+      frame_disagree_3: 'I am not entirely convinced that...',
+      frame_time_1: 'That is a fascinating question. Let me think...',
+      frame_time_2: 'What led you to that conclusion?',
+      frame_time_3: 'Could you give a concrete example?',
     },
     fr: {
       clubs: 'Clubs',
@@ -200,6 +215,21 @@
       course_relocation: 'Cours pour s’expatrier 🏡',
       footer_privacy: 'Confidentialité et sécurité 🛡️',
       footer_copy: '© 2026 COSYlanguages : Tous droits réservés',
+      fab_label: '💬 Formules',
+      drawer_title: 'Boîte à outils de conversation',
+      drawer_close: 'Fermer la boîte à outils',
+      group_agree: 'Être d\'accord et ajouter une idée',
+      group_disagree: 'Être en désaccord avec tact',
+      group_time: 'Gagner du temps et relancer',
+      frame_agree_1: 'Je suis tout à fait d\'accord, parce que…',
+      frame_agree_2: 'C\'est tout à fait logique, surtout quand…',
+      frame_agree_3: 'Pour rebondir sur ce que vous venez de dire…',
+      frame_disagree_1: 'Je vois ce que vous voulez dire, mais d\'un autre côté…',
+      frame_disagree_2: 'C\'est une façon de voir les choses, cependant…',
+      frame_disagree_3: 'Je ne suis pas entièrement convaincu que…',
+      frame_time_1: 'C\'est une question passionnante. Laissez-moi réfléchir…',
+      frame_time_2: 'Qu’est-ce qui vous a amené à cette conclusion ?',
+      frame_time_3: 'Pourriez-vous donner un exemple concret ?',
     },
     it: {
       clubs: 'Club',
@@ -244,6 +274,21 @@
       course_relocation: 'Corso per il trasferimento 🏡',
       footer_privacy: 'Privacy e sicurezza 🛡️',
       footer_copy: '© 2026 COSYlanguages: Tutti i diritti riservati',
+      fab_label: '💬 Frasi',
+      drawer_title: 'Kit di conversazione',
+      drawer_close: 'Chiudi il kit',
+      group_agree: 'Essere d\'accordo e aggiungere un\'idea',
+      group_disagree: 'Disaccordo con tatto',
+      group_time: 'Prendere tempo e rilanciare',
+      frame_agree_1: 'Sono completamente d\'accordo, perché…',
+      frame_agree_2: 'Ha molto senso, soprattutto quando…',
+      frame_agree_3: 'Riprendendo quello che hai appena detto…',
+      frame_disagree_1: 'Capisco il tuo punto di vista, ma d\'altra parte…',
+      frame_disagree_2: 'È un modo di vedere le cose, però…',
+      frame_disagree_3: 'Non sono del tutto convinto che…',
+      frame_time_1: 'È una domanda interessante. Fammi riflettere…',
+      frame_time_2: 'Cosa ti ha portato a questa conclusione?',
+      frame_time_3: 'Potresti fare un esempio concreto?',
     },
     es: {
       clubs: 'Clubes',
@@ -288,6 +333,21 @@
       course_relocation: 'Curso para la reubicación 🏡',
       footer_privacy: 'Privacidad y seguridad 🛡️',
       footer_copy: '© 2026 COSYlanguages: Todos los derechos reservados',
+      fab_label: '💬 Frases',
+      drawer_title: 'Kit de conversación',
+      drawer_close: 'Cerrar el kit',
+      group_agree: 'Estar de acuerdo y añadir una idea',
+      group_disagree: 'Desacuerdo con tacto',
+      group_time: 'Ganar tiempo y preguntar de vuelta',
+      frame_agree_1: 'Estoy totalmente de acuerdo, porque…',
+      frame_agree_2: 'Tiene todo el sentido, sobre todo cuando…',
+      frame_agree_3: 'Siguiendo lo que acabas de decir…',
+      frame_disagree_1: 'Entiendo tu punto, pero por otro lado…',
+      frame_disagree_2: 'Es una forma de verlo, sin embargo…',
+      frame_disagree_3: 'No estoy del todo convencido de que…',
+      frame_time_1: 'Es una pregunta interesante. Déjame pensar…',
+      frame_time_2: '¿Qué te llevó a esa conclusión?',
+      frame_time_3: '¿Podrías dar un ejemplo concreto?',
     },
     ru: {
       clubs: 'Клубы',
@@ -332,6 +392,21 @@
       course_relocation: 'Курс для релокации 🏡',
       footer_privacy: 'Конфиденциальность и безопасность 🛡️',
       footer_copy: '© 2026 COSYlanguages: Все права защищены',
+      fab_label: '💬 Фразы',
+      drawer_title: 'Разговорные фразы',
+      drawer_close: 'Закрыть панель',
+      group_agree: 'Согласие и добавление мысли',
+      group_disagree: 'Вежливое несогласие',
+      group_time: 'Выиграть время и задать встречный вопрос',
+      frame_agree_1: 'Я полностью согласен(-на), потому что…',
+      frame_agree_2: 'Это совершенно логично, особенно когда…',
+      frame_agree_3: 'Развивая вашу мысль…',
+      frame_disagree_1: 'Понимаю вашу точку зрения, но с другой стороны…',
+      frame_disagree_2: 'Это один из возможных взглядов, однако…',
+      frame_disagree_3: 'Я не совсем уверен(-а), что…',
+      frame_time_1: 'Очень интересный вопрос. Дайте подумать…',
+      frame_time_2: 'Что привело вас к такому выводу?',
+      frame_time_3: 'Можете привести конкретный пример?',
     },
     el: {
       clubs: 'Λέσχες',
@@ -376,6 +451,21 @@
       course_relocation: 'Μάθημα για μετεγκατάσταση 🏡',
       footer_privacy: 'Απόρρητο και ασφάλεια 🛡️',
       footer_copy: '© 2026 COSYlanguages: Με την επιφύλαξη παντός δικαιώματος',
+      fab_label: '💬 Φράσεις',
+      drawer_title: 'Εργαλειοθήκη συζήτησης',
+      drawer_close: 'Κλείσιμο εργαλειοθήκης',
+      group_agree: 'Συμφωνία και προσθήκη ιδέας',
+      group_disagree: 'Ευγενική διαφωνία',
+      group_time: 'Κερδίζοντας χρόνο και ρωτώντας πίσω',
+      frame_agree_1: 'Συμφωνώ απόλυτα, γιατί…',
+      frame_agree_2: 'Βγάζει απόλυτο νόημα, ειδικά όταν…',
+      frame_agree_3: 'Συνεχίζοντας αυτό που μόλις είπες…',
+      frame_disagree_1: 'Καταλαβαίνω την άποψή σου, αλλά από την άλλη…',
+      frame_disagree_2: 'Είναι ένας τρόπος να το δεις, ωστόσο…',
+      frame_disagree_3: 'Δεν είμαι απόλυτα πεπεισμένος ότι…',
+      frame_time_1: 'Είναι πολύ ενδιαφέρουσα ερώτηση. Άφησέ με να σκεφτώ…',
+      frame_time_2: 'Τι σε οδήγησε σε αυτό το συμπέρασμα;',
+      frame_time_3: 'Μπορείς να δώσεις ένα συγκεκριμένο παράδειγμα;',
     }
   };
 
@@ -1166,44 +1256,33 @@
       var fab = document.createElement('button');
       fab.type = 'button';
       fab.className = 'edv-phrases-fab';
-      fab.innerHTML = '<span>💬 Phrases</span>';
+      fab.innerHTML = '<span>' + t('fab_label') + '</span>';
+
+      function frameGroup(title, keys) {
+        return '<div class="edv-drawer-group">' +
+          '<h5>' + title + '</h5>' +
+          '<ul class="edv-drawer-list">' +
+          keys.map(function (key) { return '<li class="edv-drawer-item">' + t(key) + '</li>'; }).join('') +
+          '</ul>' +
+        '</div>';
+      }
 
       var drawer = document.createElement('div');
       drawer.className = 'edv-phrases-drawer';
       drawer.innerHTML =
         '<div class="edv-drawer-header">' +
-          '<h4 class="edv-drawer-title">💬 Speaking Toolkit &amp; Frames</h4>' +
-          '<button type="button" class="edv-drawer-close" aria-label="Close drawer">&times;</button>' +
+          '<h4 class="edv-drawer-title">' + t('drawer_title') + '</h4>' +
+          '<button type="button" class="edv-drawer-close" aria-label="' + t('drawer_close') + '">&times;</button>' +
         '</div>' +
         '<div class="edv-drawer-body">' +
-          '<div class="edv-drawer-group">' +
-            '<h5>Agreeing &amp; Adding Points</h5>' +
-            '<ul class="edv-drawer-list">' +
-              '<li class="edv-drawer-item">I completely agree because...</li>' +
-              '<li class="edv-drawer-item">That makes total sense, especially when...</li>' +
-              '<li class="edv-drawer-item">Building on what you just said...</li>' +
-            '</ul>' +
-          '</div>' +
-          '<div class="edv-drawer-group">' +
-            '<h5>Disagreeing Diplomatically</h5>' +
-            '<ul class="edv-drawer-list">' +
-              '<li class="edv-drawer-item">I see your point, but on the flip side...</li>' +
-              '<li class="edv-drawer-item">That\'s one way to look at it, however...</li>' +
-              '<li class="edv-drawer-item">I\'m not entirely convinced that...</li>' +
-            '</ul>' +
-          '</div>' +
-          '<div class="edv-drawer-group">' +
-            '<h5>Buying Time &amp; Asking Follow-ups</h5>' +
-            '<ul class="edv-drawer-list">' +
-              '<li class="edv-drawer-item">That\'s a fascinating question. Let me reflect...</li>' +
-              '<li class="edv-drawer-item">What led you to that conclusion?</li>' +
-              '<li class="edv-drawer-item">Could you give a concrete example of that?</li>' +
-            '</ul>' +
-          '</div>' +
+          frameGroup(t('group_agree'), ['frame_agree_1', 'frame_agree_2', 'frame_agree_3']) +
+          frameGroup(t('group_disagree'), ['frame_disagree_1', 'frame_disagree_2', 'frame_disagree_3']) +
+          frameGroup(t('group_time'), ['frame_time_1', 'frame_time_2', 'frame_time_3']) +
         '</div>';
 
       document.body.appendChild(fab);
       document.body.appendChild(drawer);
+      document.body.classList.add('ce-has-float-controls');
 
       fab.addEventListener('click', function () {
         drawer.classList.toggle('open');

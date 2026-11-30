@@ -65,7 +65,9 @@
     "verify-catalog": "node scripts/verify_catalog.js",
     "audit:contrast": "node scripts/audit_page_contrast.js",
     "check-live": "node scripts/crawl_live_site.js",
-    "check-i18n-keys": "node scripts/check_i18n_keys.js"
+    "check-i18n-keys": "node scripts/check_i18n_keys.js",
+    "refresh-copyright-year": "node scripts/refresh_copyright_year.js",
+    "check-copyright-year": "node scripts/refresh_copyright_year.js --check"
   },
   "dependencies": {
     "dotenv": "^16.4.5",

@@ -36,6 +36,7 @@ Scripts marked with an npm name are exposed in `package.json`; the rest are run 
 | `check_orphan_classes.js` | `check-orphans` | Finds CSS classes used in HTML but defined nowhere |
 | `check_brand_name.js` | `check-brand-name` | Fails when a page, data file or doc says plain "COSY" instead of "COSYlanguages". |
 | `check_i18n_keys.js` | `check-i18n-keys` | Fails when markup uses a `data-translate-key` the session dictionary lacks, or a language block is missing a key. |
+| `refresh_copyright_year.js` | `refresh-copyright-year` / `check-copyright-year` | Rolls `© 2026` and the ecosystem note forward to the current year; `--check` reports staleness. |
 | `check_isolation.js` | `check-isolation`, `audit-isolation` | Fails when a page loads an asset from another repository in the COSYlanguages ecosystem or from a folder outside its own and `shared/`. `--update` rewrites `reports/isolation-baseline.json` and `reports/isolation-report.md` |
 | `check_ecosystem_links.js` | — | Verifies outbound COSYlanguages links against `allowed-cosylanguages-paths.txt` |
 | `check_hub_links.js` | — | Checks hub pages link to the sessions they should |
