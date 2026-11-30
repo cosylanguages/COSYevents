@@ -208,6 +208,19 @@ win, but a side-by-side test showed nocookie rendering "Video unavailable" for a
 video that plays normally from `www.youtube.com/embed`. The change was reverted
 after it would have broken every embed.
 
+### Background music weight
+
+The nine loopable club tracks in `shared/audio/music/` were 166 kb/s stereo with a
+360x360 cover image in the ID3 tag: 46 MB in total, fetched by autoplay on every
+club page. They are now mono, 44.1 kHz, 96 kb/s, no cover art, 24 MB in total,
+with identical durations. The music plays quietly under speech, which is why the
+drop is inaudible there; do not swap in a louder master without re-checking.
+
+`scripts/optimize_music.sh [bitrate]` does the re-encode (needs ffmpeg, or
+`pip install imageio-ffmpeg`). It is not part of `npm test`: CI has no ffmpeg,
+and its output is committed binary data, so a bitrate change is a reviewed
+commit, not a build step.
+
 ### No third-party font CDNs
 
 643 pages used to load Playfair Display, DM Sans and Nunito from
