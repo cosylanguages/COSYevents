@@ -122,15 +122,15 @@ rounds:
     goal: Compare two options and choose.
     frame: I would rather… / I prefer… because… / … is better for me because…
     items:
-      - main: 'Which do you prefer: a big city or a small town? Use “commute” and “crowd” in your reason.'
-        personal: What would someone who chose the opposite say about “commute”?
-      - main: 'Which do you prefer: a flat or a house? Use “quiet” in your reason.'
+      - main: 'Choose one: a big city or a small town. Give one reason with “commute”.'
+        personal: What would someone who chose the other option say?
+      - main: 'Choose one: a flat or a house. Use “quiet” in your reason.'
         personal: Has “quiet” always been important to you?
-      - main: 'Which do you prefer: public transport or a car? Use “rent” and “local” to compare the two sides.'
-        personal: Which side would matter more in “choose where to live”?
-      - main: Rank the three choices by how much “traffic” matters to you. Explain your ranking with “community”.
+      - main: 'Choose one: public transport or a car. Compare the two sides with “rent” and “local”.'
+        personal: Which side matters more in “choose where to live”?
+      - main: Rank the three choices. Which one matters most because of “traffic”?
         personal: What would change your ranking?
-      - main: If you had to give up “countryside” or “convenient” for a month, which would you keep? Use “noise” in your answer.
+      - main: Choose “countryside” or “convenient” for one month. Use “noise” in your answer.
         personal: What would you miss most?
   - round: 4
     title: Real-life task
@@ -138,15 +138,15 @@ rounds:
     goal: Complete a practical everyday task.
     frame: What do you need nearby?
     items:
-      - main: 'Roleplay: Student A wants to move. Student B asks questions and compares city and town life. Before you start, choose two words your character would definitely use from “commute”, “crowd”, “quiet”, “rent”. Say why.'
+      - main: 'Roleplay: Student A wants to move. Student B asks questions and compares city and town life. Choose two words you will use: “commute”, “crowd”, “quiet”, or “rent”.'
         personal: Have you ever been in a similar situation?
       - main: In this roleplay, when would you use “local”? Give the exact line.
-        personal: Which frame from the box fits that line?
-      - main: Your partner uses “traffic” in a way you did not expect. How do you respond with “community”?
-        personal: How do you feel when you have to improvise in English?
-      - main: 'After the roleplay, which word was most useful: “countryside” or “convenient”? Explain with an example from your conversation.'
+        personal: Which phrase from the box fits that line?
+      - main: Your partner uses “traffic” in an unexpected way. Respond with “community”.
+        personal: How do you feel when you improvise in English?
+      - main: 'After the roleplay, which word was more useful: “countryside” or “convenient”? Give an example.'
         personal: What would you say differently next time?
-      - main: Rewrite the scenario so that “noise” becomes the main problem. How does the conversation change?
+      - main: Change the scenario so that “noise” is the main problem. What changes?
         personal: Which version was more interesting?
   - round: 5
     title: Plans & predictions
@@ -154,15 +154,15 @@ rounds:
     goal: Talk about plans and predictions.
     frame: Next year I am going to… / I might move…
     items:
-      - main: Use the future prompt “Where will you live next year?” and include “commute” and “crowd” in your answer.
+      - main: “Where will you live next year?” Use “commute” and “crowd” in your answer.
         personal: What are you looking forward to?
-      - main: Use “What will you need nearby?” and include “quiet”. Then add one condition with “rent”.
+      - main: “What will you need nearby?” Use “quiet”. Add one condition with “rent”.
         personal: What might get in the way?
-      - main: What will you avoid next week so that “local” does not become a problem? Use “traffic” in your reason.
-        personal: Who can help you keep that boundary?
-      - main: 'Imagine “City Comforts & Small-Town Calm” in five years. Which of these words will still matter: “community”, “countryside”, “convenient”? Why?'
+      - main: What will you avoid next week so “local” is not a problem? Use “traffic”.
+        personal: Who can help you?
+      - main: 'In five years, which words will still matter: “community”, “countryside”, or “convenient”? Why?'
         personal: Which word might disappear?
-      - main: 'Finish this sentence with “noise”: “Next month, I hope ... because ...”'
+      - main: 'Finish: “Next month, I hope ... because ...” Use “noise”.'
         personal: What is your first step?
   - round: 6
     title: Outro & takeaway
@@ -170,15 +170,15 @@ rounds:
     goal: Review one phrase and one next step.
     frame: Say one city word and one town word you like.
     items:
-      - main: 'Which of the ten words was easiest to use today: “commute”, “crowd”, or “quiet”? Say a sentence with it.'
+      - main: 'Which word was easiest today: “commute”, “crowd”, or “quiet”? Say a sentence.'
         personal: How do you feel about your speaking today?
-      - main: 'Which word was hardest: “rent”, “local”, or “traffic”? What will you do to remember it?'
+      - main: 'Which word was hardest: “rent”, “local”, or “traffic”? How will you remember it?'
         personal: What helped you most?
-      - main: Use “community” and “countryside” in one sentence you are proud of from today.
+      - main: Use “community” and “countryside” in one sentence you are proud of.
         personal: What made that sentence work?
-      - main: Look at the self-check. Which statement can you now do because of “convenient”? Which one still needs “noise”?
-        personal: What will you practise before the next session?
-      - main: 'Finish the statement: “Today I learned ... and I will use “commute” when ...”'
+      - main: Which statement can you now do because of “convenient”? Which one still needs “noise”?
+        personal: What will you practise before next time?
+      - main: 'Finish: “Today I learned ... and I will use “commute” when ...”'
         personal: What is your one small goal?
 mistakes: []
 ---
@@ -246,15 +246,15 @@ Care note: Personal stories are optional. You can pass or use a fictional exampl
 
 Frames: I would rather… / I prefer… because… / … is better for me because…
 
-1. **Main:** Which do you prefer: a big city or a small town? Use “commute” and “crowd” in your reason.
-   **Personal:** What would someone who chose the opposite say about “commute”?
-2. **Main:** Which do you prefer: a flat or a house? Use “quiet” in your reason.
+1. **Main:** Choose one: a big city or a small town. Give one reason with “commute”.
+   **Personal:** What would someone who chose the other option say?
+2. **Main:** Choose one: a flat or a house. Use “quiet” in your reason.
    **Personal:** Has “quiet” always been important to you?
-3. **Main:** Which do you prefer: public transport or a car? Use “rent” and “local” to compare the two sides.
-   **Personal:** Which side would matter more in “choose where to live”?
-4. **Main:** Rank the three choices by how much “traffic” matters to you. Explain your ranking with “community”.
+3. **Main:** Choose one: public transport or a car. Compare the two sides with “rent” and “local”.
+   **Personal:** Which side matters more in “choose where to live”?
+4. **Main:** Rank the three choices. Which one matters most because of “traffic”?
    **Personal:** What would change your ranking?
-5. **Main:** If you had to give up “countryside” or “convenient” for a month, which would you keep? Use “noise” in your answer.
+5. **Main:** Choose “countryside” or “convenient” for one month. Use “noise” in your answer.
    **Personal:** What would you miss most?
 
 Example: I would rather live in a small town because the community is friendlier.
@@ -263,15 +263,15 @@ Quick play: Play 'two truths and a lie' about City Comforts & Small-Town Calm. T
 
 ## Round 4 — Real-life task: choose where to live (15 min)
 
-1. **Main:** Roleplay: Student A wants to move. Student B asks questions and compares city and town life. Before you start, choose two words your character would definitely use from “commute”, “crowd”, “quiet”, “rent”. Say why.
+1. **Main:** Roleplay: Student A wants to move. Student B asks questions and compares city and town life. Choose two words you will use: “commute”, “crowd”, “quiet”, or “rent”.
    **Personal:** Have you ever been in a similar situation?
 2. **Main:** In this roleplay, when would you use “local”? Give the exact line.
-   **Personal:** Which frame from the box fits that line?
-3. **Main:** Your partner uses “traffic” in a way you did not expect. How do you respond with “community”?
-   **Personal:** How do you feel when you have to improvise in English?
-4. **Main:** After the roleplay, which word was most useful: “countryside” or “convenient”? Explain with an example from your conversation.
+   **Personal:** Which phrase from the box fits that line?
+3. **Main:** Your partner uses “traffic” in an unexpected way. Respond with “community”.
+   **Personal:** How do you feel when you improvise in English?
+4. **Main:** After the roleplay, which word was more useful: “countryside” or “convenient”? Give an example.
    **Personal:** What would you say differently next time?
-5. **Main:** Rewrite the scenario so that “noise” becomes the main problem. How does the conversation change?
+5. **Main:** Change the scenario so that “noise” is the main problem. What changes?
    **Personal:** Which version was more interesting?
 
 Useful frames:
@@ -286,15 +286,15 @@ Host script: Show the model with one pair (2 min). Breakout rooms of 2 (5 min). 
 
 Frames: Next year I am going to… / I might move…
 
-1. **Main:** Use the future prompt “Where will you live next year?” and include “commute” and “crowd” in your answer.
+1. **Main:** “Where will you live next year?” Use “commute” and “crowd” in your answer.
    **Personal:** What are you looking forward to?
-2. **Main:** Use “What will you need nearby?” and include “quiet”. Then add one condition with “rent”.
+2. **Main:** “What will you need nearby?” Use “quiet”. Add one condition with “rent”.
    **Personal:** What might get in the way?
-3. **Main:** What will you avoid next week so that “local” does not become a problem? Use “traffic” in your reason.
-   **Personal:** Who can help you keep that boundary?
-4. **Main:** Imagine “City Comforts & Small-Town Calm” in five years. Which of these words will still matter: “community”, “countryside”, “convenient”? Why?
+3. **Main:** What will you avoid next week so “local” is not a problem? Use “traffic”.
+   **Personal:** Who can help you?
+4. **Main:** In five years, which words will still matter: “community”, “countryside”, or “convenient”? Why?
    **Personal:** Which word might disappear?
-5. **Main:** Finish this sentence with “noise”: “Next month, I hope ... because ...”
+5. **Main:** Finish: “Next month, I hope ... because ...” Use “noise”.
    **Personal:** What is your first step?
 
 Model: Next year I am going to move to a quieter area.
@@ -303,15 +303,15 @@ Model: Next year I am going to move to a quieter area.
 
 Say one city word and one town word you like.
 
-1. **Main:** Which of the ten words was easiest to use today: “commute”, “crowd”, or “quiet”? Say a sentence with it.
+1. **Main:** Which word was easiest today: “commute”, “crowd”, or “quiet”? Say a sentence.
    **Personal:** How do you feel about your speaking today?
-2. **Main:** Which word was hardest: “rent”, “local”, or “traffic”? What will you do to remember it?
+2. **Main:** Which word was hardest: “rent”, “local”, or “traffic”? How will you remember it?
    **Personal:** What helped you most?
-3. **Main:** Use “community” and “countryside” in one sentence you are proud of from today.
+3. **Main:** Use “community” and “countryside” in one sentence you are proud of.
    **Personal:** What made that sentence work?
-4. **Main:** Look at the self-check. Which statement can you now do because of “convenient”? Which one still needs “noise”?
-   **Personal:** What will you practise before the next session?
-5. **Main:** Finish the statement: “Today I learned ... and I will use “commute” when ...”
+4. **Main:** Which statement can you now do because of “convenient”? Which one still needs “noise”?
+   **Personal:** What will you practise before next time?
+5. **Main:** Finish: “Today I learned ... and I will use “commute” when ...”
    **Personal:** What is your one small goal?
 
 Self-check — tick the statements you can do:

@@ -122,47 +122,47 @@ rounds:
     goal: Choose between two options and say why.
     frame: I prefer… / I like [A] more than [B]. / [A] is better for me.
     items:
-      - main: 'Which do you prefer: the same life or a new life? Use “year” and “change” in your reason.'
-        personal: What would someone who chose the opposite say about “year”?
-      - main: 'Which do you prefer: stay in this city or move? Use “home” in your reason.'
-        personal: Has “home” always been important to you?
-      - main: 'Which do you prefer: learn something now or learn later? Use “job” and “family” to compare the two sides.'
-        personal: Which side would matter more in “tell a friend your plan”?
-      - main: Rank the three choices by how much “learn” matters to you. Explain your ranking with “happy”.
-        personal: What would change your ranking?
-      - main: If you had to give up “plan” or “next” for a month, which would you keep? Use “hope” in your answer.
-        personal: What would you miss most?
+      - main: 'Choose one: the same life or a new life.'
+        personal: Why?
+      - main: 'Choose one: stay in this city or move. Use “home”.'
+        personal: Is “home” important for you?
+      - main: 'Choose one: learn something now or learn later.'
+        personal: Which is easier for you?
+      - main: Say “learn” or “happy”. Which one do you like more?
+        personal: Why?
+      - main: 'Choose one: “plan” or “next”. Say it in a short sentence.'
+        personal: What do you choose?
   - round: 4
     title: Real-life mini-action
     minutes: 15
     goal: Complete a short real-life exchange.
     frame: What do you want to do next year?
     items:
-      - main: 'Roleplay: Two friends talk about next year. A asks questions, B answers. Before you start, choose two words your character would definitely use from “year”, “change”, “home”, “job”. Say why.'
-        personal: Have you ever been in a similar situation?
-      - main: In this roleplay, when would you use “family”? Give the exact line.
-        personal: Which frame from the box fits that line?
-      - main: Your partner uses “learn” in a way you did not expect. How do you respond with “happy”?
-        personal: How do you feel when you have to improvise in English?
-      - main: 'After the roleplay, which word was most useful: “plan” or “next”? Explain with an example from your conversation.'
-        personal: What would you say differently next time?
-      - main: Rewrite the scenario so that “hope” becomes the main problem. How does the conversation change?
-        personal: Which version was more interesting?
+      - main: 'Roleplay: tell a friend your plan. Start with “hello”.'
+        personal: Have you done this before?
+      - main: In the roleplay, use “family” in one sentence.
+        personal: Was it easy to use?
+      - main: Your partner says “hello”. Answer with “learn” or “happy”.
+        personal: How do you feel?
+      - main: 'Which word was useful: “plan” or “next”? Use it in a sentence.'
+        personal: What will you say next time?
+      - main: Say the roleplay again. Use “hope” one time.
+        personal: Which version was better?
   - round: 5
     title: Looking ahead
     minutes: 8
     goal: Say one simple plan.
     frame: Next year, I will… / In five years, I want to…
     items:
-      - main: Use the future prompt “What will you do next year?” and include “year” and “change” in your answer.
+      - main: “What will you do next year?” Answer with “year”.
         personal: What are you looking forward to?
-      - main: Use “Where do you want to be in five years?” and include “home”. Then add one condition with “job”.
-        personal: What might get in the way?
-      - main: What will you avoid next week so that “family” does not become a problem? Use “learn” in your reason.
-        personal: Who can help you keep that boundary?
-      - main: 'Imagine “Life Reflections & Future Hopes” in five years. Which of these words will still matter: “happy”, “plan”, “next”? Why?'
-        personal: Which word might disappear?
-      - main: 'Finish this sentence with “hope”: “Next month, I hope ... because ...”'
+      - main: “Where do you want to be in five years?” Answer with “home”.
+        personal: What might be difficult?
+      - main: What will you do next week? Use “family”.
+        personal: Who can help you?
+      - main: Next year, will “happy” be important? Say yes or no.
+        personal: Why?
+      - main: 'Finish: “Next month, I want to ...” Use “hope”.'
         personal: What is your first step?
   - round: 6
     title: Outro & takeaway
@@ -170,15 +170,15 @@ rounds:
     goal: Keep one word and one small goal.
     frame: One word from the course + one thing you will do next year.
     items:
-      - main: 'Which of the ten words was easiest to use today: “year”, “change”, or “home”? Say a sentence with it.'
-        personal: How do you feel about your speaking today?
-      - main: 'Which word was hardest: “job”, “family”, or “learn”? What will you do to remember it?'
-        personal: What helped you most?
-      - main: Use “happy” and “plan” in one sentence you are proud of from today.
-        personal: What made that sentence work?
-      - main: Look at the self-check. Which statement can you now do because of “next”? Which one still needs “hope”?
-        personal: What will you practise before the next session?
-      - main: 'Finish the statement: “Today I learned ... and I will use “year” when ...”'
+      - main: 'Which word was easy today: “year”, “change”, or “home”? Say a sentence.'
+        personal: How do you feel today?
+      - main: 'Which word was hard: “job”, “family”, or “learn”? Say it again.'
+        personal: What will you do to remember it?
+      - main: Use “happy” and “plan” in one sentence.
+        personal: Say your sentence again.
+      - main: Use “next” in a short sentence.
+        personal: What will you practise?
+      - main: 'Finish: “Today I learned ... and I will use “year” when ...”'
         personal: What is your one small goal?
 mistakes: []
 ---
@@ -246,16 +246,16 @@ Care note: Personal stories are optional. You can pass or use a fictional exampl
 
 Frames: I prefer… / I like [A] more than [B]. / [A] is better for me.
 
-1. **Main:** Which do you prefer: the same life or a new life? Use “year” and “change” in your reason.
-   **Personal:** What would someone who chose the opposite say about “year”?
-2. **Main:** Which do you prefer: stay in this city or move? Use “home” in your reason.
-   **Personal:** Has “home” always been important to you?
-3. **Main:** Which do you prefer: learn something now or learn later? Use “job” and “family” to compare the two sides.
-   **Personal:** Which side would matter more in “tell a friend your plan”?
-4. **Main:** Rank the three choices by how much “learn” matters to you. Explain your ranking with “happy”.
-   **Personal:** What would change your ranking?
-5. **Main:** If you had to give up “plan” or “next” for a month, which would you keep? Use “hope” in your answer.
-   **Personal:** What would you miss most?
+1. **Main:** Choose one: the same life or a new life.
+   **Personal:** Why?
+2. **Main:** Choose one: stay in this city or move. Use “home”.
+   **Personal:** Is “home” important for you?
+3. **Main:** Choose one: learn something now or learn later.
+   **Personal:** Which is easier for you?
+4. **Main:** Say “learn” or “happy”. Which one do you like more?
+   **Personal:** Why?
+5. **Main:** Choose one: “plan” or “next”. Say it in a short sentence.
+   **Personal:** What do you choose?
 
 Example: I prefer to learn now because I have time.
 
@@ -263,16 +263,16 @@ Quick play: Rank the three choices from best to worst. Compare with your partner
 
 ## Round 4 — Real-life mini-action: tell a friend your plan (15 min)
 
-1. **Main:** Roleplay: Two friends talk about next year. A asks questions, B answers. Before you start, choose two words your character would definitely use from “year”, “change”, “home”, “job”. Say why.
-   **Personal:** Have you ever been in a similar situation?
-2. **Main:** In this roleplay, when would you use “family”? Give the exact line.
-   **Personal:** Which frame from the box fits that line?
-3. **Main:** Your partner uses “learn” in a way you did not expect. How do you respond with “happy”?
-   **Personal:** How do you feel when you have to improvise in English?
-4. **Main:** After the roleplay, which word was most useful: “plan” or “next”? Explain with an example from your conversation.
-   **Personal:** What would you say differently next time?
-5. **Main:** Rewrite the scenario so that “hope” becomes the main problem. How does the conversation change?
-   **Personal:** Which version was more interesting?
+1. **Main:** Roleplay: tell a friend your plan. Start with “hello”.
+   **Personal:** Have you done this before?
+2. **Main:** In the roleplay, use “family” in one sentence.
+   **Personal:** Was it easy to use?
+3. **Main:** Your partner says “hello”. Answer with “learn” or “happy”.
+   **Personal:** How do you feel?
+4. **Main:** Which word was useful: “plan” or “next”? Use it in a sentence.
+   **Personal:** What will you say next time?
+5. **Main:** Say the roleplay again. Use “hope” one time.
+   **Personal:** Which version was better?
 
 Useful frames:
 - What do you want to do next year?
@@ -288,15 +288,15 @@ Host script: Show the model with one pair (2 min). Breakout rooms of 2 (5 min). 
 
 Frames: Next year, I will… / In five years, I want to…
 
-1. **Main:** Use the future prompt “What will you do next year?” and include “year” and “change” in your answer.
+1. **Main:** “What will you do next year?” Answer with “year”.
    **Personal:** What are you looking forward to?
-2. **Main:** Use “Where do you want to be in five years?” and include “home”. Then add one condition with “job”.
-   **Personal:** What might get in the way?
-3. **Main:** What will you avoid next week so that “family” does not become a problem? Use “learn” in your reason.
-   **Personal:** Who can help you keep that boundary?
-4. **Main:** Imagine “Life Reflections & Future Hopes” in five years. Which of these words will still matter: “happy”, “plan”, “next”? Why?
-   **Personal:** Which word might disappear?
-5. **Main:** Finish this sentence with “hope”: “Next month, I hope ... because ...”
+2. **Main:** “Where do you want to be in five years?” Answer with “home”.
+   **Personal:** What might be difficult?
+3. **Main:** What will you do next week? Use “family”.
+   **Personal:** Who can help you?
+4. **Main:** Next year, will “happy” be important? Say yes or no.
+   **Personal:** Why?
+5. **Main:** Finish: “Next month, I want to ...” Use “hope”.
    **Personal:** What is your first step?
 
 Model: Next year I will start an English course, and in five years I want to work in another country.
@@ -305,15 +305,15 @@ Model: Next year I will start an English course, and in five years I want to wor
 
 One word from the course + one thing you will do next year.
 
-1. **Main:** Which of the ten words was easiest to use today: “year”, “change”, or “home”? Say a sentence with it.
-   **Personal:** How do you feel about your speaking today?
-2. **Main:** Which word was hardest: “job”, “family”, or “learn”? What will you do to remember it?
-   **Personal:** What helped you most?
-3. **Main:** Use “happy” and “plan” in one sentence you are proud of from today.
-   **Personal:** What made that sentence work?
-4. **Main:** Look at the self-check. Which statement can you now do because of “next”? Which one still needs “hope”?
-   **Personal:** What will you practise before the next session?
-5. **Main:** Finish the statement: “Today I learned ... and I will use “year” when ...”
+1. **Main:** Which word was easy today: “year”, “change”, or “home”? Say a sentence.
+   **Personal:** How do you feel today?
+2. **Main:** Which word was hard: “job”, “family”, or “learn”? Say it again.
+   **Personal:** What will you do to remember it?
+3. **Main:** Use “happy” and “plan” in one sentence.
+   **Personal:** Say your sentence again.
+4. **Main:** Use “next” in a short sentence.
+   **Personal:** What will you practise?
+5. **Main:** Finish: “Today I learned ... and I will use “year” when ...”
    **Personal:** What is your one small goal?
 
 Self-check — tick the statements you can do:

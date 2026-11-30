@@ -122,64 +122,64 @@ rounds:
     goal: Defend a position and concede a point.
     frame: I would favour… / I am inclined to… because… / On balance, … seems preferable because…
     items:
-      - main: 'Which do you prefer: buy less or buy ethical? Use “fast fashion” and “semiotics” in your reason.'
-        personal: What would someone who chose the opposite say about “fast fashion”?
-      - main: 'Which do you prefer: individual choice or regulation? Use “subculture” in your reason.'
-        personal: Has “subculture” always been important to you?
-      - main: 'Which do you prefer: style or comfort? Use “identity” and “objectification” to compare the two sides.'
+      - main: 'Choose one: buy less or buy ethical. Take a position and use “fast fashion” and “semiotics” to justify it.'
+        personal: What is the strongest objection to your position?
+      - main: 'Choose one: individual choice or regulation. Argue for one side, then concede one point to the other. Use “subculture”.'
+        personal: What would make you switch sides?
+      - main: 'Choose one: style or comfort. Compare the two sides in terms of “identity” and “objectification”. Which trade-off is more defensible?'
         personal: Which side would matter more in “debate a fashion label”?
-      - main: Rank the three choices by how much “sustainability” matters to you. Explain your ranking with “labour”.
-        personal: What would change your ranking?
-      - main: If you had to give up “trend cycle” or “resistance” for a month, which would you keep? Use “aesthetic” in your answer.
-        personal: What would you miss most?
+      - main: Rank the three choices by how much “sustainability” should shape the decision. Justify the ranking with “labour”.
+        personal: What evidence would change your ranking?
+      - main: If you had to sacrifice “trend cycle” or “resistance” for a month, which would you protect, and at what cost? Use “aesthetic”.
+        personal: What would you miss most, and why does that matter?
   - round: 4
     title: Scenario / roleplay
     minutes: 15
     goal: Handle a complex scenario.
     frame: Can you trace the supply chain?
     items:
-      - main: 'Roleplay: Student A runs a sustainable label. Student B is an investigative journalist. Test the claims. Before you start, choose two words your character would definitely use from “fast fashion”, “semiotics”, “subculture”, “identity”. Say why.'
-        personal: Have you ever been in a similar situation?
-      - main: In this roleplay, when would you use “objectification”? Give the exact line.
-        personal: Which frame from the box fits that line?
-      - main: Your partner uses “sustainability” in a way you did not expect. How do you respond with “labour”?
-        personal: How do you feel when you have to improvise in English?
-      - main: 'After the roleplay, which word was most useful: “trend cycle” or “resistance”? Explain with an example from your conversation.'
-        personal: What would you say differently next time?
-      - main: Rewrite the scenario so that “aesthetic” becomes the main problem. How does the conversation change?
-        personal: Which version was more interesting?
+      - main: 'Roleplay: Student A runs a sustainable label. Student B is an investigative journalist. Test the claims. Choose two words your character would use to gain leverage: “fast fashion”, “semiotics”, “subculture”, or “identity”. Justify the choice.'
+        personal: What is your character's hidden agenda?
+      - main: In this roleplay, use “objectification” to reframe the conversation. Give the exact line and explain the rhetorical effect.
+        personal: Which frame from the box best supports that move?
+      - main: Your partner uses “sustainability” to challenge you. Respond with “labour”, then soften or harden your position.
+        personal: What does that response reveal about your character?
+      - main: 'After the roleplay, which word did more work: “trend cycle” or “resistance”? Analyse the power dynamic.'
+        personal: What would you say differently to change the outcome?
+      - main: Rewrite the scenario so that “aesthetic” becomes the central conflict. How does the negotiation change?
+        personal: Which version is more realistic, and why?
   - round: 5
     title: Projection & implications
     minutes: 8
     goal: Project consequences and implications.
     frame: This may well… / The likely upshot is…
     items:
-      - main: Use the future prompt “How will fashion change?” and include “fast fashion” and “semiotics” in your answer.
-        personal: What are you looking forward to?
-      - main: Use “What would you regulate?” and include “subculture”. Then add one condition with “identity”.
-        personal: What might get in the way?
-      - main: What will you avoid next week so that “objectification” does not become a problem? Use “sustainability” in your reason.
-        personal: Who can help you keep that boundary?
-      - main: 'Imagine “Ethical Fashion & the Contradictions of Capitalism” in five years. Which of these words will still matter: “labour”, “trend cycle”, “resistance”? Why?'
-        personal: Which word might disappear?
-      - main: 'Finish this sentence with “aesthetic”: “Next month, I hope ... because ...”'
-        personal: What is your first step?
+      - main: “How will fashion change?” Take a position and use “fast fashion” and “semiotics” to defend it.
+        personal: What is the strongest counter-argument?
+      - main: “What would you regulate?” Use “subculture” and add a condition with “identity”. What would have to change for your prediction to fail?
+        personal: What evidence would you need?
+      - main: What should be avoided next week so “objectification” does not become a systemic problem? Use “sustainability”.
+        personal: Who bears responsibility?
+      - main: 'Imagine “Ethical Fashion & the Contradictions of Capitalism” in ten years. Which words will still matter: “labour”, “trend cycle”, or “resistance”? Justify your forecast.'
+        personal: Which word might disappear, and what would replace it?
+      - main: 'Finish with a policy recommendation: “Next month, ... because ...” Use “aesthetic”.'
+        personal: What is the first step, and who should take it?
   - round: 6
     title: Outro & takeaway
     minutes: 5
     goal: Refine register and repair one error.
     frame: Name one form of fashion labour and one form of resistance.
     items:
-      - main: 'Which of the ten words was easiest to use today: “fast fashion”, “semiotics”, or “subculture”? Say a sentence with it.'
-        personal: How do you feel about your speaking today?
-      - main: 'Which word was hardest: “identity”, “objectification”, or “sustainability”? What will you do to remember it?'
+      - main: 'Which word was most useful today: “fast fashion”, “semiotics”, or “subculture”? Use it in a sentence with a qualification.'
+        personal: How would you rate your precision today?
+      - main: 'Which word was hardest: “identity”, “objectification”, or “sustainability”? What will you do to make it active?'
         personal: What helped you most?
-      - main: Use “labour” and “trend cycle” in one sentence you are proud of from today.
-        personal: What made that sentence work?
-      - main: Look at the self-check. Which statement can you now do because of “resistance”? Which one still needs “aesthetic”?
-        personal: What will you practise before the next session?
-      - main: 'Finish the statement: “Today I learned ... and I will use “fast fashion” when ...”'
-        personal: What is your one small goal?
+      - main: Use “labour” and “trend cycle” in one sentence you would defend in a debate.
+        personal: What makes that sentence defensible?
+      - main: Look at the self-check. Which claim can you now substantiate with “resistance”? Which still needs “aesthetic”?
+        personal: What evidence would close the gap?
+      - main: 'Finish: “Today I learned ... and I will use “fast fashion” when ...” Add one caveat.'
+        personal: What is your one next step?
 mistakes: []
 ---
 
@@ -252,16 +252,16 @@ Frames: I would favour… / I am inclined to… because… / On balance, … see
 
 Synonyms / antonyms: help = facilitate ≠ obstruct · think = contend ≠ dismiss · need = necessitate ≠ forgo · get = acquire ≠ forfeit · use = utilise ≠ squander · show = illustrate ≠ conceal
 
-1. **Main:** Which do you prefer: buy less or buy ethical? Use “fast fashion” and “semiotics” in your reason.
-   **Personal:** What would someone who chose the opposite say about “fast fashion”?
-2. **Main:** Which do you prefer: individual choice or regulation? Use “subculture” in your reason.
-   **Personal:** Has “subculture” always been important to you?
-3. **Main:** Which do you prefer: style or comfort? Use “identity” and “objectification” to compare the two sides.
+1. **Main:** Choose one: buy less or buy ethical. Take a position and use “fast fashion” and “semiotics” to justify it.
+   **Personal:** What is the strongest objection to your position?
+2. **Main:** Choose one: individual choice or regulation. Argue for one side, then concede one point to the other. Use “subculture”.
+   **Personal:** What would make you switch sides?
+3. **Main:** Choose one: style or comfort. Compare the two sides in terms of “identity” and “objectification”. Which trade-off is more defensible?
    **Personal:** Which side would matter more in “debate a fashion label”?
-4. **Main:** Rank the three choices by how much “sustainability” matters to you. Explain your ranking with “labour”.
-   **Personal:** What would change your ranking?
-5. **Main:** If you had to give up “trend cycle” or “resistance” for a month, which would you keep? Use “aesthetic” in your answer.
-   **Personal:** What would you miss most?
+4. **Main:** Rank the three choices by how much “sustainability” should shape the decision. Justify the ranking with “labour”.
+   **Personal:** What evidence would change your ranking?
+5. **Main:** If you had to sacrifice “trend cycle” or “resistance” for a month, which would you protect, and at what cost? Use “aesthetic”.
+   **Personal:** What would you miss most, and why does that matter?
 
 Example: On balance, I favour regulation because voluntary ethics are fragile.
 
@@ -269,18 +269,18 @@ Quick play: Rank the three options, then argue for the one you ranked lowest.
 
 ## Round 4 — Scenario / roleplay: debate a fashion label (15 min)
 
-Synonyms / antonyms: use = utilise ≠ squander · problem = predicament ≠ solution · choose = opt for ≠ repudiate · start = initiate ≠ terminate · say = assert ≠ suppress · change = transform ≠ perpetuate
+Synonyms / antonyms: help = facilitate ≠ obstruct · think = contend ≠ dismiss · need = necessitate ≠ forgo · get = acquire ≠ forfeit · use = utilise ≠ squander · show = illustrate ≠ conceal
 
-1. **Main:** Roleplay: Student A runs a sustainable label. Student B is an investigative journalist. Test the claims. Before you start, choose two words your character would definitely use from “fast fashion”, “semiotics”, “subculture”, “identity”. Say why.
-   **Personal:** Have you ever been in a similar situation?
-2. **Main:** In this roleplay, when would you use “objectification”? Give the exact line.
-   **Personal:** Which frame from the box fits that line?
-3. **Main:** Your partner uses “sustainability” in a way you did not expect. How do you respond with “labour”?
-   **Personal:** How do you feel when you have to improvise in English?
-4. **Main:** After the roleplay, which word was most useful: “trend cycle” or “resistance”? Explain with an example from your conversation.
-   **Personal:** What would you say differently next time?
-5. **Main:** Rewrite the scenario so that “aesthetic” becomes the main problem. How does the conversation change?
-   **Personal:** Which version was more interesting?
+1. **Main:** Roleplay: Student A runs a sustainable label. Student B is an investigative journalist. Test the claims. Choose two words your character would use to gain leverage: “fast fashion”, “semiotics”, “subculture”, or “identity”. Justify the choice.
+   **Personal:** What is your character's hidden agenda?
+2. **Main:** In this roleplay, use “objectification” to reframe the conversation. Give the exact line and explain the rhetorical effect.
+   **Personal:** Which frame from the box best supports that move?
+3. **Main:** Your partner uses “sustainability” to challenge you. Respond with “labour”, then soften or harden your position.
+   **Personal:** What does that response reveal about your character?
+4. **Main:** After the roleplay, which word did more work: “trend cycle” or “resistance”? Analyse the power dynamic.
+   **Personal:** What would you say differently to change the outcome?
+5. **Main:** Rewrite the scenario so that “aesthetic” becomes the central conflict. How does the negotiation change?
+   **Personal:** Which version is more realistic, and why?
 
 Useful frames:
 - Can you trace the supply chain?
@@ -294,18 +294,18 @@ Host script: Model one position (2 min). Breakout rooms of 2–3 (5 min). Swap r
 
 Frames: This may well… / The likely upshot is…
 
-Synonyms / antonyms: help = facilitate ≠ obstruct · get = acquire ≠ forfeit · use = utilise ≠ squander · problem = predicament ≠ solution · change = transform ≠ perpetuate
+Synonyms / antonyms: help = facilitate ≠ obstruct · think = contend ≠ dismiss · need = necessitate ≠ forgo · get = acquire ≠ forfeit · use = utilise ≠ squander · show = illustrate ≠ conceal
 
-1. **Main:** Use the future prompt “How will fashion change?” and include “fast fashion” and “semiotics” in your answer.
-   **Personal:** What are you looking forward to?
-2. **Main:** Use “What would you regulate?” and include “subculture”. Then add one condition with “identity”.
-   **Personal:** What might get in the way?
-3. **Main:** What will you avoid next week so that “objectification” does not become a problem? Use “sustainability” in your reason.
-   **Personal:** Who can help you keep that boundary?
-4. **Main:** Imagine “Ethical Fashion & the Contradictions of Capitalism” in five years. Which of these words will still matter: “labour”, “trend cycle”, “resistance”? Why?
-   **Personal:** Which word might disappear?
-5. **Main:** Finish this sentence with “aesthetic”: “Next month, I hope ... because ...”
-   **Personal:** What is your first step?
+1. **Main:** “How will fashion change?” Take a position and use “fast fashion” and “semiotics” to defend it.
+   **Personal:** What is the strongest counter-argument?
+2. **Main:** “What would you regulate?” Use “subculture” and add a condition with “identity”. What would have to change for your prediction to fail?
+   **Personal:** What evidence would you need?
+3. **Main:** What should be avoided next week so “objectification” does not become a systemic problem? Use “sustainability”.
+   **Personal:** Who bears responsibility?
+4. **Main:** Imagine “Ethical Fashion & the Contradictions of Capitalism” in ten years. Which words will still matter: “labour”, “trend cycle”, or “resistance”? Justify your forecast.
+   **Personal:** Which word might disappear, and what would replace it?
+5. **Main:** Finish with a policy recommendation: “Next month, ... because ...” Use “aesthetic”.
+   **Personal:** What is the first step, and who should take it?
 
 Model: The likely upshot is that resale and repair will grow, while fast fashion persists.
 
@@ -315,16 +315,16 @@ Name one form of fashion labour and one form of resistance.
 
 Synonyms / antonyms: help = facilitate ≠ obstruct · think = contend ≠ dismiss · need = necessitate ≠ forgo · get = acquire ≠ forfeit · use = utilise ≠ squander · show = illustrate ≠ conceal
 
-1. **Main:** Which of the ten words was easiest to use today: “fast fashion”, “semiotics”, or “subculture”? Say a sentence with it.
-   **Personal:** How do you feel about your speaking today?
-2. **Main:** Which word was hardest: “identity”, “objectification”, or “sustainability”? What will you do to remember it?
+1. **Main:** Which word was most useful today: “fast fashion”, “semiotics”, or “subculture”? Use it in a sentence with a qualification.
+   **Personal:** How would you rate your precision today?
+2. **Main:** Which word was hardest: “identity”, “objectification”, or “sustainability”? What will you do to make it active?
    **Personal:** What helped you most?
-3. **Main:** Use “labour” and “trend cycle” in one sentence you are proud of from today.
-   **Personal:** What made that sentence work?
-4. **Main:** Look at the self-check. Which statement can you now do because of “resistance”? Which one still needs “aesthetic”?
-   **Personal:** What will you practise before the next session?
-5. **Main:** Finish the statement: “Today I learned ... and I will use “fast fashion” when ...”
-   **Personal:** What is your one small goal?
+3. **Main:** Use “labour” and “trend cycle” in one sentence you would defend in a debate.
+   **Personal:** What makes that sentence defensible?
+4. **Main:** Look at the self-check. Which claim can you now substantiate with “resistance”? Which still needs “aesthetic”?
+   **Personal:** What evidence would close the gap?
+5. **Main:** Finish: “Today I learned ... and I will use “fast fashion” when ...” Add one caveat.
+   **Personal:** What is your one next step?
 
 Self-check — tick the statements you can do:
 - I can argue a position on ethical fashion & the contradictions of capitalism with evidence and concession.

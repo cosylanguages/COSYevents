@@ -122,64 +122,64 @@ rounds:
     goal: Defend a position and concede a point.
     frame: I would favour… / I am inclined to… because… / On balance, … seems preferable because…
     items:
-      - main: 'Which do you prefer: achievement or fulfilment? Use “legacy” and “purpose” in your reason.'
-        personal: What would someone who chose the opposite say about “legacy”?
-      - main: 'Which do you prefer: security or adventure? Use “regret” in your reason.'
-        personal: Has “regret” always been important to you?
-      - main: 'Which do you prefer: plan the future or live now? Use “gratitude” and “resilience” to compare the two sides.'
+      - main: 'Choose one: achievement or fulfilment. Take a position and use “legacy” and “purpose” to justify it.'
+        personal: What is the strongest objection to your position?
+      - main: 'Choose one: security or adventure. Argue for one side, then concede one point to the other. Use “regret”.'
+        personal: What would make you switch sides?
+      - main: 'Choose one: plan the future or live now. Compare the two sides in terms of “gratitude” and “resilience”. Which trade-off is more defensible?'
         personal: Which side would matter more in “give a commencement speech”?
-      - main: Rank the three choices by how much “ambition” matters to you. Explain your ranking with “uncertainty”.
-        personal: What would change your ranking?
-      - main: If you had to give up “fulfilment” or “values” for a month, which would you keep? Use “transformation” in your answer.
-        personal: What would you miss most?
+      - main: Rank the three choices by how much “ambition” should shape the decision. Justify the ranking with “uncertainty”.
+        personal: What evidence would change your ranking?
+      - main: If you had to sacrifice “fulfilment” or “values” for a month, which would you protect, and at what cost? Use “transformation”.
+        personal: What would you miss most, and why does that matter?
   - round: 4
     title: Scenario / roleplay
     minutes: 15
     goal: Handle a complex scenario.
     frame: The most important lesson is…
     items:
-      - main: 'Roleplay: Student A is a graduating student. Student B is a mentor. Draft one piece of advice about a meaningful life. Before you start, choose two words your character would definitely use from “legacy”, “purpose”, “regret”, “gratitude”. Say why.'
-        personal: Have you ever been in a similar situation?
-      - main: In this roleplay, when would you use “resilience”? Give the exact line.
-        personal: Which frame from the box fits that line?
-      - main: Your partner uses “ambition” in a way you did not expect. How do you respond with “uncertainty”?
-        personal: How do you feel when you have to improvise in English?
-      - main: 'After the roleplay, which word was most useful: “fulfilment” or “values”? Explain with an example from your conversation.'
-        personal: What would you say differently next time?
-      - main: Rewrite the scenario so that “transformation” becomes the main problem. How does the conversation change?
-        personal: Which version was more interesting?
+      - main: 'Roleplay: Student A is a graduating student. Student B is a mentor. Draft one piece of advice about a meaningful life. Choose two words your character would use to gain leverage: “legacy”, “purpose”, “regret”, or “gratitude”. Justify the choice.'
+        personal: What is your character's hidden agenda?
+      - main: In this roleplay, use “resilience” to reframe the conversation. Give the exact line and explain the rhetorical effect.
+        personal: Which frame from the box best supports that move?
+      - main: Your partner uses “ambition” to challenge you. Respond with “uncertainty”, then soften or harden your position.
+        personal: What does that response reveal about your character?
+      - main: 'After the roleplay, which word did more work: “fulfilment” or “values”? Analyse the power dynamic.'
+        personal: What would you say differently to change the outcome?
+      - main: Rewrite the scenario so that “transformation” becomes the central conflict. How does the negotiation change?
+        personal: Which version is more realistic, and why?
   - round: 5
     title: Projection & implications
     minutes: 8
     goal: Project consequences and implications.
     frame: This may well… / The likely upshot is…
     items:
-      - main: Use the future prompt “What will you want to be remembered for?” and include “legacy” and “purpose” in your answer.
-        personal: What are you looking forward to?
-      - main: Use “What will you change next year?” and include “regret”. Then add one condition with “gratitude”.
-        personal: What might get in the way?
-      - main: What will you avoid next week so that “resilience” does not become a problem? Use “ambition” in your reason.
-        personal: Who can help you keep that boundary?
-      - main: 'Imagine “Meaning, Agency & the Limits of Choice” in five years. Which of these words will still matter: “uncertainty”, “fulfilment”, “values”? Why?'
-        personal: Which word might disappear?
-      - main: 'Finish this sentence with “transformation”: “Next month, I hope ... because ...”'
-        personal: What is your first step?
+      - main: “What will you want to be remembered for?” Take a position and use “legacy” and “purpose” to defend it.
+        personal: What is the strongest counter-argument?
+      - main: “What will you change next year?” Use “regret” and add a condition with “gratitude”. What would have to change for your prediction to fail?
+        personal: What evidence would you need?
+      - main: What should be avoided next week so “resilience” does not become a systemic problem? Use “ambition”.
+        personal: Who bears responsibility?
+      - main: 'Imagine “Meaning, Agency & the Limits of Choice” in ten years. Which words will still matter: “uncertainty”, “fulfilment”, or “values”? Justify your forecast.'
+        personal: Which word might disappear, and what would replace it?
+      - main: 'Finish with a policy recommendation: “Next month, ... because ...” Use “transformation”.'
+        personal: What is the first step, and who should take it?
   - round: 6
     title: Outro & takeaway
     minutes: 5
     goal: Refine register and repair one error.
     frame: Name one value and one hope for the future.
     items:
-      - main: 'Which of the ten words was easiest to use today: “legacy”, “purpose”, or “regret”? Say a sentence with it.'
-        personal: How do you feel about your speaking today?
-      - main: 'Which word was hardest: “gratitude”, “resilience”, or “ambition”? What will you do to remember it?'
+      - main: 'Which word was most useful today: “legacy”, “purpose”, or “regret”? Use it in a sentence with a qualification.'
+        personal: How would you rate your precision today?
+      - main: 'Which word was hardest: “gratitude”, “resilience”, or “ambition”? What will you do to make it active?'
         personal: What helped you most?
-      - main: Use “uncertainty” and “fulfilment” in one sentence you are proud of from today.
-        personal: What made that sentence work?
-      - main: Look at the self-check. Which statement can you now do because of “values”? Which one still needs “transformation”?
-        personal: What will you practise before the next session?
-      - main: 'Finish the statement: “Today I learned ... and I will use “legacy” when ...”'
-        personal: What is your one small goal?
+      - main: Use “uncertainty” and “fulfilment” in one sentence you would defend in a debate.
+        personal: What makes that sentence defensible?
+      - main: Look at the self-check. Which claim can you now substantiate with “values”? Which still needs “transformation”?
+        personal: What evidence would close the gap?
+      - main: 'Finish: “Today I learned ... and I will use “legacy” when ...” Add one caveat.'
+        personal: What is your one next step?
 mistakes: []
 ---
 
@@ -252,16 +252,16 @@ Frames: I would favour… / I am inclined to… because… / On balance, … see
 
 Synonyms / antonyms: help = facilitate ≠ obstruct · think = contend ≠ dismiss · need = necessitate ≠ forgo · get = acquire ≠ forfeit · use = utilise ≠ squander · show = illustrate ≠ conceal
 
-1. **Main:** Which do you prefer: achievement or fulfilment? Use “legacy” and “purpose” in your reason.
-   **Personal:** What would someone who chose the opposite say about “legacy”?
-2. **Main:** Which do you prefer: security or adventure? Use “regret” in your reason.
-   **Personal:** Has “regret” always been important to you?
-3. **Main:** Which do you prefer: plan the future or live now? Use “gratitude” and “resilience” to compare the two sides.
+1. **Main:** Choose one: achievement or fulfilment. Take a position and use “legacy” and “purpose” to justify it.
+   **Personal:** What is the strongest objection to your position?
+2. **Main:** Choose one: security or adventure. Argue for one side, then concede one point to the other. Use “regret”.
+   **Personal:** What would make you switch sides?
+3. **Main:** Choose one: plan the future or live now. Compare the two sides in terms of “gratitude” and “resilience”. Which trade-off is more defensible?
    **Personal:** Which side would matter more in “give a commencement speech”?
-4. **Main:** Rank the three choices by how much “ambition” matters to you. Explain your ranking with “uncertainty”.
-   **Personal:** What would change your ranking?
-5. **Main:** If you had to give up “fulfilment” or “values” for a month, which would you keep? Use “transformation” in your answer.
-   **Personal:** What would you miss most?
+4. **Main:** Rank the three choices by how much “ambition” should shape the decision. Justify the ranking with “uncertainty”.
+   **Personal:** What evidence would change your ranking?
+5. **Main:** If you had to sacrifice “fulfilment” or “values” for a month, which would you protect, and at what cost? Use “transformation”.
+   **Personal:** What would you miss most, and why does that matter?
 
 Example: On balance, I favour fulfilment because achievement alone is fragile.
 
@@ -269,18 +269,18 @@ Quick play: Story chain: build a case study about Meaning, Agency & the Limits o
 
 ## Round 4 — Scenario / roleplay: give a commencement speech (15 min)
 
-Synonyms / antonyms: use = utilise ≠ squander · problem = predicament ≠ solution · choose = opt for ≠ repudiate · start = initiate ≠ terminate · say = assert ≠ suppress · change = transform ≠ perpetuate
+Synonyms / antonyms: help = facilitate ≠ obstruct · think = contend ≠ dismiss · need = necessitate ≠ forgo · get = acquire ≠ forfeit · use = utilise ≠ squander · show = illustrate ≠ conceal
 
-1. **Main:** Roleplay: Student A is a graduating student. Student B is a mentor. Draft one piece of advice about a meaningful life. Before you start, choose two words your character would definitely use from “legacy”, “purpose”, “regret”, “gratitude”. Say why.
-   **Personal:** Have you ever been in a similar situation?
-2. **Main:** In this roleplay, when would you use “resilience”? Give the exact line.
-   **Personal:** Which frame from the box fits that line?
-3. **Main:** Your partner uses “ambition” in a way you did not expect. How do you respond with “uncertainty”?
-   **Personal:** How do you feel when you have to improvise in English?
-4. **Main:** After the roleplay, which word was most useful: “fulfilment” or “values”? Explain with an example from your conversation.
-   **Personal:** What would you say differently next time?
-5. **Main:** Rewrite the scenario so that “transformation” becomes the main problem. How does the conversation change?
-   **Personal:** Which version was more interesting?
+1. **Main:** Roleplay: Student A is a graduating student. Student B is a mentor. Draft one piece of advice about a meaningful life. Choose two words your character would use to gain leverage: “legacy”, “purpose”, “regret”, or “gratitude”. Justify the choice.
+   **Personal:** What is your character's hidden agenda?
+2. **Main:** In this roleplay, use “resilience” to reframe the conversation. Give the exact line and explain the rhetorical effect.
+   **Personal:** Which frame from the box best supports that move?
+3. **Main:** Your partner uses “ambition” to challenge you. Respond with “uncertainty”, then soften or harden your position.
+   **Personal:** What does that response reveal about your character?
+4. **Main:** After the roleplay, which word did more work: “fulfilment” or “values”? Analyse the power dynamic.
+   **Personal:** What would you say differently to change the outcome?
+5. **Main:** Rewrite the scenario so that “transformation” becomes the central conflict. How does the negotiation change?
+   **Personal:** Which version is more realistic, and why?
 
 Useful frames:
 - The most important lesson is…
@@ -294,18 +294,18 @@ Host script: Model one position (2 min). Breakout rooms of 2–3 (5 min). Swap r
 
 Frames: This may well… / The likely upshot is…
 
-Synonyms / antonyms: help = facilitate ≠ obstruct · get = acquire ≠ forfeit · use = utilise ≠ squander · problem = predicament ≠ solution · change = transform ≠ perpetuate
+Synonyms / antonyms: help = facilitate ≠ obstruct · think = contend ≠ dismiss · need = necessitate ≠ forgo · get = acquire ≠ forfeit · use = utilise ≠ squander · show = illustrate ≠ conceal
 
-1. **Main:** Use the future prompt “What will you want to be remembered for?” and include “legacy” and “purpose” in your answer.
-   **Personal:** What are you looking forward to?
-2. **Main:** Use “What will you change next year?” and include “regret”. Then add one condition with “gratitude”.
-   **Personal:** What might get in the way?
-3. **Main:** What will you avoid next week so that “resilience” does not become a problem? Use “ambition” in your reason.
-   **Personal:** Who can help you keep that boundary?
-4. **Main:** Imagine “Meaning, Agency & the Limits of Choice” in five years. Which of these words will still matter: “uncertainty”, “fulfilment”, “values”? Why?
-   **Personal:** Which word might disappear?
-5. **Main:** Finish this sentence with “transformation”: “Next month, I hope ... because ...”
-   **Personal:** What is your first step?
+1. **Main:** “What will you want to be remembered for?” Take a position and use “legacy” and “purpose” to defend it.
+   **Personal:** What is the strongest counter-argument?
+2. **Main:** “What will you change next year?” Use “regret” and add a condition with “gratitude”. What would have to change for your prediction to fail?
+   **Personal:** What evidence would you need?
+3. **Main:** What should be avoided next week so “resilience” does not become a systemic problem? Use “ambition”.
+   **Personal:** Who bears responsibility?
+4. **Main:** Imagine “Meaning, Agency & the Limits of Choice” in ten years. Which words will still matter: “uncertainty”, “fulfilment”, or “values”? Justify your forecast.
+   **Personal:** Which word might disappear, and what would replace it?
+5. **Main:** Finish with a policy recommendation: “Next month, ... because ...” Use “transformation”.
+   **Personal:** What is the first step, and who should take it?
 
 Model: The likely upshot is that relationships will matter more than achievements.
 
@@ -315,16 +315,16 @@ Name one value and one hope for the future.
 
 Synonyms / antonyms: help = facilitate ≠ obstruct · think = contend ≠ dismiss · need = necessitate ≠ forgo · get = acquire ≠ forfeit · use = utilise ≠ squander · show = illustrate ≠ conceal
 
-1. **Main:** Which of the ten words was easiest to use today: “legacy”, “purpose”, or “regret”? Say a sentence with it.
-   **Personal:** How do you feel about your speaking today?
-2. **Main:** Which word was hardest: “gratitude”, “resilience”, or “ambition”? What will you do to remember it?
+1. **Main:** Which word was most useful today: “legacy”, “purpose”, or “regret”? Use it in a sentence with a qualification.
+   **Personal:** How would you rate your precision today?
+2. **Main:** Which word was hardest: “gratitude”, “resilience”, or “ambition”? What will you do to make it active?
    **Personal:** What helped you most?
-3. **Main:** Use “uncertainty” and “fulfilment” in one sentence you are proud of from today.
-   **Personal:** What made that sentence work?
-4. **Main:** Look at the self-check. Which statement can you now do because of “values”? Which one still needs “transformation”?
-   **Personal:** What will you practise before the next session?
-5. **Main:** Finish the statement: “Today I learned ... and I will use “legacy” when ...”
-   **Personal:** What is your one small goal?
+3. **Main:** Use “uncertainty” and “fulfilment” in one sentence you would defend in a debate.
+   **Personal:** What makes that sentence defensible?
+4. **Main:** Look at the self-check. Which claim can you now substantiate with “values”? Which still needs “transformation”?
+   **Personal:** What evidence would close the gap?
+5. **Main:** Finish: “Today I learned ... and I will use “legacy” when ...” Add one caveat.
+   **Personal:** What is your one next step?
 
 Self-check — tick the statements you can do:
 - I can argue a position on meaning, agency & the limits of choice with evidence and concession.

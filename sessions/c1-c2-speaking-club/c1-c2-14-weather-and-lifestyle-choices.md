@@ -122,64 +122,64 @@ rounds:
     goal: Defend a position and concede a point.
     frame: I would favour… / I am inclined to… because… / On balance, … seems preferable because…
     items:
-      - main: 'Which do you prefer: adapt or mitigate? Use “climate” and “adaptation” in your reason.'
-        personal: What would someone who chose the opposite say about “climate”?
-      - main: 'Which do you prefer: protect everyone or prioritise the vulnerable? Use “vulnerability” in your reason.'
-        personal: Has “vulnerability” always been important to you?
-      - main: 'Which do you prefer: individual or collective action? Use “resilience” and “migration” to compare the two sides.'
+      - main: 'Choose one: adapt or mitigate. Take a position and use “climate” and “adaptation” to justify it.'
+        personal: What is the strongest objection to your position?
+      - main: 'Choose one: protect everyone or prioritise the vulnerable. Argue for one side, then concede one point to the other. Use “vulnerability”.'
+        personal: What would make you switch sides?
+      - main: 'Choose one: individual or collective action. Compare the two sides in terms of “resilience” and “migration”. Which trade-off is more defensible?'
         personal: Which side would matter more in “mediate a climate adaptation budget”?
-      - main: Rank the three choices by how much “infrastructure” matters to you. Explain your ranking with “seasonality”.
-        personal: What would change your ranking?
-      - main: If you had to give up “risk exposure” or “justice” for a month, which would you keep? Use “prospects” in your answer.
-        personal: What would you miss most?
+      - main: Rank the three choices by how much “infrastructure” should shape the decision. Justify the ranking with “seasonality”.
+        personal: What evidence would change your ranking?
+      - main: If you had to sacrifice “risk exposure” or “justice” for a month, which would you protect, and at what cost? Use “prospects”.
+        personal: What would you miss most, and why does that matter?
   - round: 4
     title: Scenario / roleplay
     minutes: 15
     goal: Handle a complex scenario.
     frame: Who is most exposed?
     items:
-      - main: 'Roleplay: Student A is a mayor. Student B is a community organiser. Mediate a budget for flood defence and heat protection. Before you start, choose two words your character would definitely use from “climate”, “adaptation”, “vulnerability”, “resilience”. Say why.'
-        personal: Have you ever been in a similar situation?
-      - main: In this roleplay, when would you use “migration”? Give the exact line.
-        personal: Which frame from the box fits that line?
-      - main: Your partner uses “infrastructure” in a way you did not expect. How do you respond with “seasonality”?
-        personal: How do you feel when you have to improvise in English?
-      - main: 'After the roleplay, which word was most useful: “risk exposure” or “justice”? Explain with an example from your conversation.'
-        personal: What would you say differently next time?
-      - main: Rewrite the scenario so that “prospects” becomes the main problem. How does the conversation change?
-        personal: Which version was more interesting?
+      - main: 'Roleplay: Student A is a mayor. Student B is a community organiser. Mediate a budget for flood defence and heat protection. Choose two words your character would use to gain leverage: “climate”, “adaptation”, “vulnerability”, or “resilience”. Justify the choice.'
+        personal: What is your character's hidden agenda?
+      - main: In this roleplay, use “migration” to reframe the conversation. Give the exact line and explain the rhetorical effect.
+        personal: Which frame from the box best supports that move?
+      - main: Your partner uses “infrastructure” to challenge you. Respond with “seasonality”, then soften or harden your position.
+        personal: What does that response reveal about your character?
+      - main: 'After the roleplay, which word did more work: “risk exposure” or “justice”? Analyse the power dynamic.'
+        personal: What would you say differently to change the outcome?
+      - main: Rewrite the scenario so that “prospects” becomes the central conflict. How does the negotiation change?
+        personal: Which version is more realistic, and why?
   - round: 5
     title: Projection & implications
     minutes: 8
     goal: Project consequences and implications.
     frame: This may well… / The likely upshot is…
     items:
-      - main: Use the future prompt “How will your city adapt?” and include “climate” and “adaptation” in your answer.
-        personal: What are you looking forward to?
-      - main: Use “What would justice require?” and include “vulnerability”. Then add one condition with “resilience”.
-        personal: What might get in the way?
-      - main: What will you avoid next week so that “migration” does not become a problem? Use “infrastructure” in your reason.
-        personal: Who can help you keep that boundary?
-      - main: 'Imagine “Climate Adaptation, Vulnerability & Justice” in five years. Which of these words will still matter: “seasonality”, “risk exposure”, “justice”? Why?'
-        personal: Which word might disappear?
-      - main: 'Finish this sentence with “prospects”: “Next month, I hope ... because ...”'
-        personal: What is your first step?
+      - main: “How will your city adapt?” Take a position and use “climate” and “adaptation” to defend it.
+        personal: What is the strongest counter-argument?
+      - main: “What would justice require?” Use “vulnerability” and add a condition with “resilience”. What would have to change for your prediction to fail?
+        personal: What evidence would you need?
+      - main: What should be avoided next week so “migration” does not become a systemic problem? Use “infrastructure”.
+        personal: Who bears responsibility?
+      - main: 'Imagine “Climate Adaptation, Vulnerability & Justice” in ten years. Which words will still matter: “seasonality”, “risk exposure”, or “justice”? Justify your forecast.'
+        personal: Which word might disappear, and what would replace it?
+      - main: 'Finish with a policy recommendation: “Next month, ... because ...” Use “prospects”.'
+        personal: What is the first step, and who should take it?
   - round: 6
     title: Outro & takeaway
     minutes: 5
     goal: Refine register and repair one error.
     frame: Name one vulnerability and one adaptation.
     items:
-      - main: 'Which of the ten words was easiest to use today: “climate”, “adaptation”, or “vulnerability”? Say a sentence with it.'
-        personal: How do you feel about your speaking today?
-      - main: 'Which word was hardest: “resilience”, “migration”, or “infrastructure”? What will you do to remember it?'
+      - main: 'Which word was most useful today: “climate”, “adaptation”, or “vulnerability”? Use it in a sentence with a qualification.'
+        personal: How would you rate your precision today?
+      - main: 'Which word was hardest: “resilience”, “migration”, or “infrastructure”? What will you do to make it active?'
         personal: What helped you most?
-      - main: Use “seasonality” and “risk exposure” in one sentence you are proud of from today.
-        personal: What made that sentence work?
-      - main: Look at the self-check. Which statement can you now do because of “justice”? Which one still needs “prospects”?
-        personal: What will you practise before the next session?
-      - main: 'Finish the statement: “Today I learned ... and I will use “climate” when ...”'
-        personal: What is your one small goal?
+      - main: Use “seasonality” and “risk exposure” in one sentence you would defend in a debate.
+        personal: What makes that sentence defensible?
+      - main: Look at the self-check. Which claim can you now substantiate with “justice”? Which still needs “prospects”?
+        personal: What evidence would close the gap?
+      - main: 'Finish: “Today I learned ... and I will use “climate” when ...” Add one caveat.'
+        personal: What is your one next step?
 mistakes: []
 ---
 
@@ -252,16 +252,16 @@ Frames: I would favour… / I am inclined to… because… / On balance, … see
 
 Synonyms / antonyms: help = facilitate ≠ obstruct · think = contend ≠ dismiss · need = necessitate ≠ forgo · get = acquire ≠ forfeit · use = utilise ≠ squander · show = illustrate ≠ conceal
 
-1. **Main:** Which do you prefer: adapt or mitigate? Use “climate” and “adaptation” in your reason.
-   **Personal:** What would someone who chose the opposite say about “climate”?
-2. **Main:** Which do you prefer: protect everyone or prioritise the vulnerable? Use “vulnerability” in your reason.
-   **Personal:** Has “vulnerability” always been important to you?
-3. **Main:** Which do you prefer: individual or collective action? Use “resilience” and “migration” to compare the two sides.
+1. **Main:** Choose one: adapt or mitigate. Take a position and use “climate” and “adaptation” to justify it.
+   **Personal:** What is the strongest objection to your position?
+2. **Main:** Choose one: protect everyone or prioritise the vulnerable. Argue for one side, then concede one point to the other. Use “vulnerability”.
+   **Personal:** What would make you switch sides?
+3. **Main:** Choose one: individual or collective action. Compare the two sides in terms of “resilience” and “migration”. Which trade-off is more defensible?
    **Personal:** Which side would matter more in “mediate a climate adaptation budget”?
-4. **Main:** Rank the three choices by how much “infrastructure” matters to you. Explain your ranking with “seasonality”.
-   **Personal:** What would change your ranking?
-5. **Main:** If you had to give up “risk exposure” or “justice” for a month, which would you keep? Use “prospects” in your answer.
-   **Personal:** What would you miss most?
+4. **Main:** Rank the three choices by how much “infrastructure” should shape the decision. Justify the ranking with “seasonality”.
+   **Personal:** What evidence would change your ranking?
+5. **Main:** If you had to sacrifice “risk exposure” or “justice” for a month, which would you protect, and at what cost? Use “prospects”.
+   **Personal:** What would you miss most, and why does that matter?
 
 Example: I am inclined to favour prioritising the vulnerable because they have the least capacity to adapt.
 
@@ -269,18 +269,18 @@ Quick play: Pitch a deliberately bad policy on Climate Adaptation, Vulnerability
 
 ## Round 4 — Scenario / roleplay: mediate a climate adaptation budget (15 min)
 
-Synonyms / antonyms: use = utilise ≠ squander · problem = predicament ≠ solution · choose = opt for ≠ repudiate · start = initiate ≠ terminate · say = assert ≠ suppress · change = transform ≠ perpetuate
+Synonyms / antonyms: help = facilitate ≠ obstruct · think = contend ≠ dismiss · need = necessitate ≠ forgo · get = acquire ≠ forfeit · use = utilise ≠ squander · show = illustrate ≠ conceal
 
-1. **Main:** Roleplay: Student A is a mayor. Student B is a community organiser. Mediate a budget for flood defence and heat protection. Before you start, choose two words your character would definitely use from “climate”, “adaptation”, “vulnerability”, “resilience”. Say why.
-   **Personal:** Have you ever been in a similar situation?
-2. **Main:** In this roleplay, when would you use “migration”? Give the exact line.
-   **Personal:** Which frame from the box fits that line?
-3. **Main:** Your partner uses “infrastructure” in a way you did not expect. How do you respond with “seasonality”?
-   **Personal:** How do you feel when you have to improvise in English?
-4. **Main:** After the roleplay, which word was most useful: “risk exposure” or “justice”? Explain with an example from your conversation.
-   **Personal:** What would you say differently next time?
-5. **Main:** Rewrite the scenario so that “prospects” becomes the main problem. How does the conversation change?
-   **Personal:** Which version was more interesting?
+1. **Main:** Roleplay: Student A is a mayor. Student B is a community organiser. Mediate a budget for flood defence and heat protection. Choose two words your character would use to gain leverage: “climate”, “adaptation”, “vulnerability”, or “resilience”. Justify the choice.
+   **Personal:** What is your character's hidden agenda?
+2. **Main:** In this roleplay, use “migration” to reframe the conversation. Give the exact line and explain the rhetorical effect.
+   **Personal:** Which frame from the box best supports that move?
+3. **Main:** Your partner uses “infrastructure” to challenge you. Respond with “seasonality”, then soften or harden your position.
+   **Personal:** What does that response reveal about your character?
+4. **Main:** After the roleplay, which word did more work: “risk exposure” or “justice”? Analyse the power dynamic.
+   **Personal:** What would you say differently to change the outcome?
+5. **Main:** Rewrite the scenario so that “prospects” becomes the central conflict. How does the negotiation change?
+   **Personal:** Which version is more realistic, and why?
 
 Useful frames:
 - Who is most exposed?
@@ -297,16 +297,16 @@ Frames: This may well… / The likely upshot is…
 
 Synonyms / antonyms: help = facilitate ≠ obstruct · think = contend ≠ dismiss · need = necessitate ≠ forgo · get = acquire ≠ forfeit · use = utilise ≠ squander · show = illustrate ≠ conceal
 
-1. **Main:** Use the future prompt “How will your city adapt?” and include “climate” and “adaptation” in your answer.
-   **Personal:** What are you looking forward to?
-2. **Main:** Use “What would justice require?” and include “vulnerability”. Then add one condition with “resilience”.
-   **Personal:** What might get in the way?
-3. **Main:** What will you avoid next week so that “migration” does not become a problem? Use “infrastructure” in your reason.
-   **Personal:** Who can help you keep that boundary?
-4. **Main:** Imagine “Climate Adaptation, Vulnerability & Justice” in five years. Which of these words will still matter: “seasonality”, “risk exposure”, “justice”? Why?
-   **Personal:** Which word might disappear?
-5. **Main:** Finish this sentence with “prospects”: “Next month, I hope ... because ...”
-   **Personal:** What is your first step?
+1. **Main:** “How will your city adapt?” Take a position and use “climate” and “adaptation” to defend it.
+   **Personal:** What is the strongest counter-argument?
+2. **Main:** “What would justice require?” Use “vulnerability” and add a condition with “resilience”. What would have to change for your prediction to fail?
+   **Personal:** What evidence would you need?
+3. **Main:** What should be avoided next week so “migration” does not become a systemic problem? Use “infrastructure”.
+   **Personal:** Who bears responsibility?
+4. **Main:** Imagine “Climate Adaptation, Vulnerability & Justice” in ten years. Which words will still matter: “seasonality”, “risk exposure”, or “justice”? Justify your forecast.
+   **Personal:** Which word might disappear, and what would replace it?
+5. **Main:** Finish with a policy recommendation: “Next month, ... because ...” Use “prospects”.
+   **Personal:** What is the first step, and who should take it?
 
 Model: The likely upshot is that adaptation will become a central political issue.
 
@@ -316,16 +316,16 @@ Name one vulnerability and one adaptation.
 
 Synonyms / antonyms: help = facilitate ≠ obstruct · think = contend ≠ dismiss · need = necessitate ≠ forgo · get = acquire ≠ forfeit · use = utilise ≠ squander · show = illustrate ≠ conceal
 
-1. **Main:** Which of the ten words was easiest to use today: “climate”, “adaptation”, or “vulnerability”? Say a sentence with it.
-   **Personal:** How do you feel about your speaking today?
-2. **Main:** Which word was hardest: “resilience”, “migration”, or “infrastructure”? What will you do to remember it?
+1. **Main:** Which word was most useful today: “climate”, “adaptation”, or “vulnerability”? Use it in a sentence with a qualification.
+   **Personal:** How would you rate your precision today?
+2. **Main:** Which word was hardest: “resilience”, “migration”, or “infrastructure”? What will you do to make it active?
    **Personal:** What helped you most?
-3. **Main:** Use “seasonality” and “risk exposure” in one sentence you are proud of from today.
-   **Personal:** What made that sentence work?
-4. **Main:** Look at the self-check. Which statement can you now do because of “justice”? Which one still needs “prospects”?
-   **Personal:** What will you practise before the next session?
-5. **Main:** Finish the statement: “Today I learned ... and I will use “climate” when ...”
-   **Personal:** What is your one small goal?
+3. **Main:** Use “seasonality” and “risk exposure” in one sentence you would defend in a debate.
+   **Personal:** What makes that sentence defensible?
+4. **Main:** Look at the self-check. Which claim can you now substantiate with “justice”? Which still needs “prospects”?
+   **Personal:** What evidence would close the gap?
+5. **Main:** Finish: “Today I learned ... and I will use “climate” when ...” Add one caveat.
+   **Personal:** What is your one next step?
 
 Self-check — tick the statements you can do:
 - I can argue a position on climate adaptation, vulnerability & justice with evidence and concession.

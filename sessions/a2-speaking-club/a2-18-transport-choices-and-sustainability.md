@@ -122,15 +122,15 @@ rounds:
     goal: Compare two options and choose.
     frame: I would rather… / I prefer… because… / … is better for me because…
     items:
-      - main: 'Which do you prefer: public transport or a car? Use “bus pass” and “cycle lane” in your reason.'
-        personal: What would someone who chose the opposite say about “bus pass”?
-      - main: 'Which do you prefer: a bike or a bus? Use “fare” in your reason.'
+      - main: 'Choose one: public transport or a car. Give one reason with “bus pass”.'
+        personal: What would someone who chose the other option say?
+      - main: 'Choose one: a bike or a bus. Use “fare” in your reason.'
         personal: Has “fare” always been important to you?
-      - main: 'Which do you prefer: electric or petrol? Use “traffic” and “electric” to compare the two sides.'
-        personal: Which side would matter more in “plan a journey”?
-      - main: Rank the three choices by how much “petrol” matters to you. Explain your ranking with “journey”.
+      - main: 'Choose one: electric or petrol. Compare the two sides with “traffic” and “electric”.'
+        personal: Which side matters more in “plan a journey”?
+      - main: Rank the three choices. Which one matters most because of “petrol”?
         personal: What would change your ranking?
-      - main: If you had to give up “reliable” or “crowded” for a month, which would you keep? Use “sustainable” in your answer.
+      - main: Choose “reliable” or “crowded” for one month. Use “sustainable” in your answer.
         personal: What would you miss most?
   - round: 4
     title: Real-life task
@@ -138,15 +138,15 @@ rounds:
     goal: Complete a practical everyday task.
     frame: Which bus goes to…?
     items:
-      - main: 'Roleplay: Student A is new in town. Student B explains the best way to get to the station. Before you start, choose two words your character would definitely use from “bus pass”, “cycle lane”, “fare”, “traffic”. Say why.'
+      - main: 'Roleplay: Student A is new in town. Student B explains the best way to get to the station. Choose two words you will use: “bus pass”, “cycle lane”, “fare”, or “traffic”.'
         personal: Have you ever been in a similar situation?
       - main: In this roleplay, when would you use “electric”? Give the exact line.
-        personal: Which frame from the box fits that line?
-      - main: Your partner uses “petrol” in a way you did not expect. How do you respond with “journey”?
-        personal: How do you feel when you have to improvise in English?
-      - main: 'After the roleplay, which word was most useful: “reliable” or “crowded”? Explain with an example from your conversation.'
+        personal: Which phrase from the box fits that line?
+      - main: Your partner uses “petrol” in an unexpected way. Respond with “journey”.
+        personal: How do you feel when you improvise in English?
+      - main: 'After the roleplay, which word was more useful: “reliable” or “crowded”? Give an example.'
         personal: What would you say differently next time?
-      - main: Rewrite the scenario so that “sustainable” becomes the main problem. How does the conversation change?
+      - main: Change the scenario so that “sustainable” is the main problem. What changes?
         personal: Which version was more interesting?
   - round: 5
     title: Plans & predictions
@@ -154,15 +154,15 @@ rounds:
     goal: Talk about plans and predictions.
     frame: Tomorrow I am going to… / I will travel by…
     items:
-      - main: Use the future prompt “How will you travel to work tomorrow?” and include “bus pass” and “cycle lane” in your answer.
+      - main: “How will you travel to work tomorrow?” Use “bus pass” and “cycle lane” in your answer.
         personal: What are you looking forward to?
-      - main: Use “Why?” and include “fare”. Then add one condition with “traffic”.
+      - main: “Why?” Use “fare”. Add one condition with “traffic”.
         personal: What might get in the way?
-      - main: What will you avoid next week so that “electric” does not become a problem? Use “petrol” in your reason.
-        personal: Who can help you keep that boundary?
-      - main: 'Imagine “Getting Around Without a Car” in five years. Which of these words will still matter: “journey”, “reliable”, “crowded”? Why?'
+      - main: What will you avoid next week so “electric” is not a problem? Use “petrol”.
+        personal: Who can help you?
+      - main: 'In five years, which words will still matter: “journey”, “reliable”, or “crowded”? Why?'
         personal: Which word might disappear?
-      - main: 'Finish this sentence with “sustainable”: “Next month, I hope ... because ...”'
+      - main: 'Finish: “Next month, I hope ... because ...” Use “sustainable”.'
         personal: What is your first step?
   - round: 6
     title: Outro & takeaway
@@ -170,15 +170,15 @@ rounds:
     goal: Review one phrase and one next step.
     frame: Say one transport word and one greener choice you will try.
     items:
-      - main: 'Which of the ten words was easiest to use today: “bus pass”, “cycle lane”, or “fare”? Say a sentence with it.'
+      - main: 'Which word was easiest today: “bus pass”, “cycle lane”, or “fare”? Say a sentence.'
         personal: How do you feel about your speaking today?
-      - main: 'Which word was hardest: “traffic”, “electric”, or “petrol”? What will you do to remember it?'
+      - main: 'Which word was hardest: “traffic”, “electric”, or “petrol”? How will you remember it?'
         personal: What helped you most?
-      - main: Use “journey” and “reliable” in one sentence you are proud of from today.
+      - main: Use “journey” and “reliable” in one sentence you are proud of.
         personal: What made that sentence work?
-      - main: Look at the self-check. Which statement can you now do because of “crowded”? Which one still needs “sustainable”?
-        personal: What will you practise before the next session?
-      - main: 'Finish the statement: “Today I learned ... and I will use “bus pass” when ...”'
+      - main: Which statement can you now do because of “crowded”? Which one still needs “sustainable”?
+        personal: What will you practise before next time?
+      - main: 'Finish: “Today I learned ... and I will use “bus pass” when ...”'
         personal: What is your one small goal?
 mistakes: []
 ---
@@ -246,15 +246,15 @@ Care note: Personal stories are optional. You can pass or use a fictional exampl
 
 Frames: I would rather… / I prefer… because… / … is better for me because…
 
-1. **Main:** Which do you prefer: public transport or a car? Use “bus pass” and “cycle lane” in your reason.
-   **Personal:** What would someone who chose the opposite say about “bus pass”?
-2. **Main:** Which do you prefer: a bike or a bus? Use “fare” in your reason.
+1. **Main:** Choose one: public transport or a car. Give one reason with “bus pass”.
+   **Personal:** What would someone who chose the other option say?
+2. **Main:** Choose one: a bike or a bus. Use “fare” in your reason.
    **Personal:** Has “fare” always been important to you?
-3. **Main:** Which do you prefer: electric or petrol? Use “traffic” and “electric” to compare the two sides.
-   **Personal:** Which side would matter more in “plan a journey”?
-4. **Main:** Rank the three choices by how much “petrol” matters to you. Explain your ranking with “journey”.
+3. **Main:** Choose one: electric or petrol. Compare the two sides with “traffic” and “electric”.
+   **Personal:** Which side matters more in “plan a journey”?
+4. **Main:** Rank the three choices. Which one matters most because of “petrol”?
    **Personal:** What would change your ranking?
-5. **Main:** If you had to give up “reliable” or “crowded” for a month, which would you keep? Use “sustainable” in your answer.
+5. **Main:** Choose “reliable” or “crowded” for one month. Use “sustainable” in your answer.
    **Personal:** What would you miss most?
 
 Example: I would rather cycle because it is cheap and sustainable.
@@ -263,15 +263,15 @@ Quick play: Rank the three options. Then try to change your partner's order.
 
 ## Round 4 — Real-life task: plan a journey (15 min)
 
-1. **Main:** Roleplay: Student A is new in town. Student B explains the best way to get to the station. Before you start, choose two words your character would definitely use from “bus pass”, “cycle lane”, “fare”, “traffic”. Say why.
+1. **Main:** Roleplay: Student A is new in town. Student B explains the best way to get to the station. Choose two words you will use: “bus pass”, “cycle lane”, “fare”, or “traffic”.
    **Personal:** Have you ever been in a similar situation?
 2. **Main:** In this roleplay, when would you use “electric”? Give the exact line.
-   **Personal:** Which frame from the box fits that line?
-3. **Main:** Your partner uses “petrol” in a way you did not expect. How do you respond with “journey”?
-   **Personal:** How do you feel when you have to improvise in English?
-4. **Main:** After the roleplay, which word was most useful: “reliable” or “crowded”? Explain with an example from your conversation.
+   **Personal:** Which phrase from the box fits that line?
+3. **Main:** Your partner uses “petrol” in an unexpected way. Respond with “journey”.
+   **Personal:** How do you feel when you improvise in English?
+4. **Main:** After the roleplay, which word was more useful: “reliable” or “crowded”? Give an example.
    **Personal:** What would you say differently next time?
-5. **Main:** Rewrite the scenario so that “sustainable” becomes the main problem. How does the conversation change?
+5. **Main:** Change the scenario so that “sustainable” is the main problem. What changes?
    **Personal:** Which version was more interesting?
 
 Useful frames:
@@ -286,15 +286,15 @@ Host script: Show the model with one pair (2 min). Breakout rooms of 2 (5 min). 
 
 Frames: Tomorrow I am going to… / I will travel by…
 
-1. **Main:** Use the future prompt “How will you travel to work tomorrow?” and include “bus pass” and “cycle lane” in your answer.
+1. **Main:** “How will you travel to work tomorrow?” Use “bus pass” and “cycle lane” in your answer.
    **Personal:** What are you looking forward to?
-2. **Main:** Use “Why?” and include “fare”. Then add one condition with “traffic”.
+2. **Main:** “Why?” Use “fare”. Add one condition with “traffic”.
    **Personal:** What might get in the way?
-3. **Main:** What will you avoid next week so that “electric” does not become a problem? Use “petrol” in your reason.
-   **Personal:** Who can help you keep that boundary?
-4. **Main:** Imagine “Getting Around Without a Car” in five years. Which of these words will still matter: “journey”, “reliable”, “crowded”? Why?
+3. **Main:** What will you avoid next week so “electric” is not a problem? Use “petrol”.
+   **Personal:** Who can help you?
+4. **Main:** In five years, which words will still matter: “journey”, “reliable”, or “crowded”? Why?
    **Personal:** Which word might disappear?
-5. **Main:** Finish this sentence with “sustainable”: “Next month, I hope ... because ...”
+5. **Main:** Finish: “Next month, I hope ... because ...” Use “sustainable”.
    **Personal:** What is your first step?
 
 Model: Tomorrow I am going to take the bus because the traffic is bad.
@@ -303,15 +303,15 @@ Model: Tomorrow I am going to take the bus because the traffic is bad.
 
 Say one transport word and one greener choice you will try.
 
-1. **Main:** Which of the ten words was easiest to use today: “bus pass”, “cycle lane”, or “fare”? Say a sentence with it.
+1. **Main:** Which word was easiest today: “bus pass”, “cycle lane”, or “fare”? Say a sentence.
    **Personal:** How do you feel about your speaking today?
-2. **Main:** Which word was hardest: “traffic”, “electric”, or “petrol”? What will you do to remember it?
+2. **Main:** Which word was hardest: “traffic”, “electric”, or “petrol”? How will you remember it?
    **Personal:** What helped you most?
-3. **Main:** Use “journey” and “reliable” in one sentence you are proud of from today.
+3. **Main:** Use “journey” and “reliable” in one sentence you are proud of.
    **Personal:** What made that sentence work?
-4. **Main:** Look at the self-check. Which statement can you now do because of “crowded”? Which one still needs “sustainable”?
-   **Personal:** What will you practise before the next session?
-5. **Main:** Finish the statement: “Today I learned ... and I will use “bus pass” when ...”
+4. **Main:** Which statement can you now do because of “crowded”? Which one still needs “sustainable”?
+   **Personal:** What will you practise before next time?
+5. **Main:** Finish: “Today I learned ... and I will use “bus pass” when ...”
    **Personal:** What is your one small goal?
 
 Self-check — tick the statements you can do:

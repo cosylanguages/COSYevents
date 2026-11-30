@@ -122,15 +122,15 @@ rounds:
     goal: Compare two options and choose.
     frame: I would rather… / I prefer… because… / … is better for me because…
     items:
-      - main: 'Which do you prefer: keep notifications on or turn them off? Use “notification” and “screen” in your reason.'
-        personal: What would someone who chose the opposite say about “notification”?
-      - main: 'Which do you prefer: a phone-free hour or no limits? Use “app” in your reason.'
+      - main: 'Choose one: keep notifications on or turn them off. Give one reason with “notification”.'
+        personal: What would someone who chose the other option say?
+      - main: 'Choose one: a phone-free hour or no limits. Use “app” in your reason.'
         personal: Has “app” always been important to you?
-      - main: 'Which do you prefer: use a phone or a notebook? Use “charge” and “battery” to compare the two sides.'
-        personal: Which side would matter more in “set a digital rule”?
-      - main: Rank the three choices by how much “offline” matters to you. Explain your ranking with “scroll”.
+      - main: 'Choose one: use a phone or a notebook. Compare the two sides with “charge” and “battery”.'
+        personal: Which side matters more in “set a digital rule”?
+      - main: Rank the three choices. Which one matters most because of “offline”?
         personal: What would change your ranking?
-      - main: If you had to give up “device” or “habit” for a month, which would you keep? Use “focus” in your answer.
+      - main: Choose “device” or “habit” for one month. Use “focus” in your answer.
         personal: What would you miss most?
   - round: 4
     title: Real-life task
@@ -138,15 +138,15 @@ rounds:
     goal: Complete a practical everyday task.
     frame: I check my phone when…
     items:
-      - main: 'Roleplay: Student A checks their phone too often. Student B is a coach. Agree on three digital rules. Before you start, choose two words your character would definitely use from “notification”, “screen”, “app”, “charge”. Say why.'
+      - main: 'Roleplay: Student A checks their phone too often. Student B is a coach. Agree on three digital rules. Choose two words you will use: “notification”, “screen”, “app”, or “charge”.'
         personal: Have you ever been in a similar situation?
       - main: In this roleplay, when would you use “battery”? Give the exact line.
-        personal: Which frame from the box fits that line?
-      - main: Your partner uses “offline” in a way you did not expect. How do you respond with “scroll”?
-        personal: How do you feel when you have to improvise in English?
-      - main: 'After the roleplay, which word was most useful: “device” or “habit”? Explain with an example from your conversation.'
+        personal: Which phrase from the box fits that line?
+      - main: Your partner uses “offline” in an unexpected way. Respond with “scroll”.
+        personal: How do you feel when you improvise in English?
+      - main: 'After the roleplay, which word was more useful: “device” or “habit”? Give an example.'
         personal: What would you say differently next time?
-      - main: Rewrite the scenario so that “focus” becomes the main problem. How does the conversation change?
+      - main: Change the scenario so that “focus” is the main problem. What changes?
         personal: Which version was more interesting?
   - round: 5
     title: Plans & predictions
@@ -154,15 +154,15 @@ rounds:
     goal: Talk about plans and predictions.
     frame: Tomorrow I am going to… / I will…
     items:
-      - main: Use the future prompt “What will you change about your phone use tomorrow?” and include “notification” and “screen” in your answer.
+      - main: “What will you change about your phone use tomorrow?” Use “notification” and “screen” in your answer.
         personal: What are you looking forward to?
-      - main: Use “How will you focus?” and include “app”. Then add one condition with “charge”.
+      - main: “How will you focus?” Use “app”. Add one condition with “charge”.
         personal: What might get in the way?
-      - main: What will you avoid next week so that “battery” does not become a problem? Use “offline” in your reason.
-        personal: Who can help you keep that boundary?
-      - main: 'Imagine “Phones, Apps & Screen Time” in five years. Which of these words will still matter: “scroll”, “device”, “habit”? Why?'
+      - main: What will you avoid next week so “battery” is not a problem? Use “offline”.
+        personal: Who can help you?
+      - main: 'In five years, which words will still matter: “scroll”, “device”, or “habit”? Why?'
         personal: Which word might disappear?
-      - main: 'Finish this sentence with “focus”: “Next month, I hope ... because ...”'
+      - main: 'Finish: “Next month, I hope ... because ...” Use “focus”.'
         personal: What is your first step?
   - round: 6
     title: Outro & takeaway
@@ -170,15 +170,15 @@ rounds:
     goal: Review one phrase and one next step.
     frame: Say one tech word and one digital habit you will change.
     items:
-      - main: 'Which of the ten words was easiest to use today: “notification”, “screen”, or “app”? Say a sentence with it.'
+      - main: 'Which word was easiest today: “notification”, “screen”, or “app”? Say a sentence.'
         personal: How do you feel about your speaking today?
-      - main: 'Which word was hardest: “charge”, “battery”, or “offline”? What will you do to remember it?'
+      - main: 'Which word was hardest: “charge”, “battery”, or “offline”? How will you remember it?'
         personal: What helped you most?
-      - main: Use “scroll” and “device” in one sentence you are proud of from today.
+      - main: Use “scroll” and “device” in one sentence you are proud of.
         personal: What made that sentence work?
-      - main: Look at the self-check. Which statement can you now do because of “habit”? Which one still needs “focus”?
-        personal: What will you practise before the next session?
-      - main: 'Finish the statement: “Today I learned ... and I will use “notification” when ...”'
+      - main: Which statement can you now do because of “habit”? Which one still needs “focus”?
+        personal: What will you practise before next time?
+      - main: 'Finish: “Today I learned ... and I will use “notification” when ...”'
         personal: What is your one small goal?
 mistakes: []
 ---
@@ -246,15 +246,15 @@ Care note: Personal stories are optional. You can pass or use a fictional exampl
 
 Frames: I would rather… / I prefer… because… / … is better for me because…
 
-1. **Main:** Which do you prefer: keep notifications on or turn them off? Use “notification” and “screen” in your reason.
-   **Personal:** What would someone who chose the opposite say about “notification”?
-2. **Main:** Which do you prefer: a phone-free hour or no limits? Use “app” in your reason.
+1. **Main:** Choose one: keep notifications on or turn them off. Give one reason with “notification”.
+   **Personal:** What would someone who chose the other option say?
+2. **Main:** Choose one: a phone-free hour or no limits. Use “app” in your reason.
    **Personal:** Has “app” always been important to you?
-3. **Main:** Which do you prefer: use a phone or a notebook? Use “charge” and “battery” to compare the two sides.
-   **Personal:** Which side would matter more in “set a digital rule”?
-4. **Main:** Rank the three choices by how much “offline” matters to you. Explain your ranking with “scroll”.
+3. **Main:** Choose one: use a phone or a notebook. Compare the two sides with “charge” and “battery”.
+   **Personal:** Which side matters more in “set a digital rule”?
+4. **Main:** Rank the three choices. Which one matters most because of “offline”?
    **Personal:** What would change your ranking?
-5. **Main:** If you had to give up “device” or “habit” for a month, which would you keep? Use “focus” in your answer.
+5. **Main:** Choose “device” or “habit” for one month. Use “focus” in your answer.
    **Personal:** What would you miss most?
 
 Example: I would rather have one phone-free hour a day than delete all my apps.
@@ -263,15 +263,15 @@ Quick play: Pitch a terrible idea about Phones, Apps & Screen Time. The group vo
 
 ## Round 4 — Real-life task: set a digital rule (15 min)
 
-1. **Main:** Roleplay: Student A checks their phone too often. Student B is a coach. Agree on three digital rules. Before you start, choose two words your character would definitely use from “notification”, “screen”, “app”, “charge”. Say why.
+1. **Main:** Roleplay: Student A checks their phone too often. Student B is a coach. Agree on three digital rules. Choose two words you will use: “notification”, “screen”, “app”, or “charge”.
    **Personal:** Have you ever been in a similar situation?
 2. **Main:** In this roleplay, when would you use “battery”? Give the exact line.
-   **Personal:** Which frame from the box fits that line?
-3. **Main:** Your partner uses “offline” in a way you did not expect. How do you respond with “scroll”?
-   **Personal:** How do you feel when you have to improvise in English?
-4. **Main:** After the roleplay, which word was most useful: “device” or “habit”? Explain with an example from your conversation.
+   **Personal:** Which phrase from the box fits that line?
+3. **Main:** Your partner uses “offline” in an unexpected way. Respond with “scroll”.
+   **Personal:** How do you feel when you improvise in English?
+4. **Main:** After the roleplay, which word was more useful: “device” or “habit”? Give an example.
    **Personal:** What would you say differently next time?
-5. **Main:** Rewrite the scenario so that “focus” becomes the main problem. How does the conversation change?
+5. **Main:** Change the scenario so that “focus” is the main problem. What changes?
    **Personal:** Which version was more interesting?
 
 Useful frames:
@@ -286,15 +286,15 @@ Host script: Show the model with one pair (2 min). Breakout rooms of 2 (5 min). 
 
 Frames: Tomorrow I am going to… / I will…
 
-1. **Main:** Use the future prompt “What will you change about your phone use tomorrow?” and include “notification” and “screen” in your answer.
+1. **Main:** “What will you change about your phone use tomorrow?” Use “notification” and “screen” in your answer.
    **Personal:** What are you looking forward to?
-2. **Main:** Use “How will you focus?” and include “app”. Then add one condition with “charge”.
+2. **Main:** “How will you focus?” Use “app”. Add one condition with “charge”.
    **Personal:** What might get in the way?
-3. **Main:** What will you avoid next week so that “battery” does not become a problem? Use “offline” in your reason.
-   **Personal:** Who can help you keep that boundary?
-4. **Main:** Imagine “Phones, Apps & Screen Time” in five years. Which of these words will still matter: “scroll”, “device”, “habit”? Why?
+3. **Main:** What will you avoid next week so “battery” is not a problem? Use “offline”.
+   **Personal:** Who can help you?
+4. **Main:** In five years, which words will still matter: “scroll”, “device”, or “habit”? Why?
    **Personal:** Which word might disappear?
-5. **Main:** Finish this sentence with “focus”: “Next month, I hope ... because ...”
+5. **Main:** Finish: “Next month, I hope ... because ...” Use “focus”.
    **Personal:** What is your first step?
 
 Model: Tomorrow I am going to keep my phone in another room for one hour.
@@ -303,15 +303,15 @@ Model: Tomorrow I am going to keep my phone in another room for one hour.
 
 Say one tech word and one digital habit you will change.
 
-1. **Main:** Which of the ten words was easiest to use today: “notification”, “screen”, or “app”? Say a sentence with it.
+1. **Main:** Which word was easiest today: “notification”, “screen”, or “app”? Say a sentence.
    **Personal:** How do you feel about your speaking today?
-2. **Main:** Which word was hardest: “charge”, “battery”, or “offline”? What will you do to remember it?
+2. **Main:** Which word was hardest: “charge”, “battery”, or “offline”? How will you remember it?
    **Personal:** What helped you most?
-3. **Main:** Use “scroll” and “device” in one sentence you are proud of from today.
+3. **Main:** Use “scroll” and “device” in one sentence you are proud of.
    **Personal:** What made that sentence work?
-4. **Main:** Look at the self-check. Which statement can you now do because of “habit”? Which one still needs “focus”?
-   **Personal:** What will you practise before the next session?
-5. **Main:** Finish the statement: “Today I learned ... and I will use “notification” when ...”
+4. **Main:** Which statement can you now do because of “habit”? Which one still needs “focus”?
+   **Personal:** What will you practise before next time?
+5. **Main:** Finish: “Today I learned ... and I will use “notification” when ...”
    **Personal:** What is your one small goal?
 
 Self-check — tick the statements you can do:

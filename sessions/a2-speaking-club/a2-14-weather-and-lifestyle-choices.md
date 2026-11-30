@@ -122,15 +122,15 @@ rounds:
     goal: Compare two options and choose.
     frame: I would rather… / I prefer… because… / … is better for me because…
     items:
-      - main: 'Which do you prefer: sun or rain? Use “forecast” and “temperature” in your reason.'
-        personal: What would someone who chose the opposite say about “forecast”?
-      - main: 'Which do you prefer: a hot climate or a cold one? Use “humid” in your reason.'
+      - main: 'Choose one: sun or rain. Give one reason with “forecast”.'
+        personal: What would someone who chose the other option say?
+      - main: 'Choose one: a hot climate or a cold one. Use “humid” in your reason.'
         personal: Has “humid” always been important to you?
-      - main: 'Which do you prefer: stay inside or go out? Use “mild” and “storm” to compare the two sides.'
-        personal: Which side would matter more in “plan for the weather”?
-      - main: Rank the three choices by how much “season” matters to you. Explain your ranking with “umbrella”.
+      - main: 'Choose one: stay inside or go out. Compare the two sides with “mild” and “storm”.'
+        personal: Which side matters more in “plan for the weather”?
+      - main: Rank the three choices. Which one matters most because of “season”?
         personal: What would change your ranking?
-      - main: If you had to give up “sunshine” or “layer” for a month, which would you keep? Use “climate” in your answer.
+      - main: Choose “sunshine” or “layer” for one month. Use “climate” in your answer.
         personal: What would you miss most?
   - round: 4
     title: Real-life task
@@ -138,15 +138,15 @@ rounds:
     goal: Complete a practical everyday task.
     frame: What is the forecast?
     items:
-      - main: 'Roleplay: Student A is visiting Student Bs city. Student B checks the forecast and suggests a plan. Before you start, choose two words your character would definitely use from “forecast”, “temperature”, “humid”, “mild”. Say why.'
+      - main: 'Roleplay: Student A is visiting Student Bs city. Student B checks the forecast and suggests a plan. Choose two words you will use: “forecast”, “temperature”, “humid”, or “mild”.'
         personal: Have you ever been in a similar situation?
       - main: In this roleplay, when would you use “storm”? Give the exact line.
-        personal: Which frame from the box fits that line?
-      - main: Your partner uses “season” in a way you did not expect. How do you respond with “umbrella”?
-        personal: How do you feel when you have to improvise in English?
-      - main: 'After the roleplay, which word was most useful: “sunshine” or “layer”? Explain with an example from your conversation.'
+        personal: Which phrase from the box fits that line?
+      - main: Your partner uses “season” in an unexpected way. Respond with “umbrella”.
+        personal: How do you feel when you improvise in English?
+      - main: 'After the roleplay, which word was more useful: “sunshine” or “layer”? Give an example.'
         personal: What would you say differently next time?
-      - main: Rewrite the scenario so that “climate” becomes the main problem. How does the conversation change?
+      - main: Change the scenario so that “climate” is the main problem. What changes?
         personal: Which version was more interesting?
   - round: 5
     title: Plans & predictions
@@ -154,15 +154,15 @@ rounds:
     goal: Talk about plans and predictions.
     frame: Tomorrow it is going to… / I will…
     items:
-      - main: Use the future prompt “What will the weather be like tomorrow?” and include “forecast” and “temperature” in your answer.
+      - main: “What will the weather be like tomorrow?” Use “forecast” and “temperature” in your answer.
         personal: What are you looking forward to?
-      - main: Use “What will you do?” and include “humid”. Then add one condition with “mild”.
+      - main: “What will you do?” Use “humid”. Add one condition with “mild”.
         personal: What might get in the way?
-      - main: What will you avoid next week so that “storm” does not become a problem? Use “season” in your reason.
-        personal: Who can help you keep that boundary?
-      - main: 'Imagine “Weather, Mood & Daily Plans” in five years. Which of these words will still matter: “umbrella”, “sunshine”, “layer”? Why?'
+      - main: What will you avoid next week so “storm” is not a problem? Use “season”.
+        personal: Who can help you?
+      - main: 'In five years, which words will still matter: “umbrella”, “sunshine”, or “layer”? Why?'
         personal: Which word might disappear?
-      - main: 'Finish this sentence with “climate”: “Next month, I hope ... because ...”'
+      - main: 'Finish: “Next month, I hope ... because ...” Use “climate”.'
         personal: What is your first step?
   - round: 6
     title: Outro & takeaway
@@ -170,15 +170,15 @@ rounds:
     goal: Review one phrase and one next step.
     frame: Say one weather word and one plan for the next sunny day.
     items:
-      - main: 'Which of the ten words was easiest to use today: “forecast”, “temperature”, or “humid”? Say a sentence with it.'
+      - main: 'Which word was easiest today: “forecast”, “temperature”, or “humid”? Say a sentence.'
         personal: How do you feel about your speaking today?
-      - main: 'Which word was hardest: “mild”, “storm”, or “season”? What will you do to remember it?'
+      - main: 'Which word was hardest: “mild”, “storm”, or “season”? How will you remember it?'
         personal: What helped you most?
-      - main: Use “umbrella” and “sunshine” in one sentence you are proud of from today.
+      - main: Use “umbrella” and “sunshine” in one sentence you are proud of.
         personal: What made that sentence work?
-      - main: Look at the self-check. Which statement can you now do because of “layer”? Which one still needs “climate”?
-        personal: What will you practise before the next session?
-      - main: 'Finish the statement: “Today I learned ... and I will use “forecast” when ...”'
+      - main: Which statement can you now do because of “layer”? Which one still needs “climate”?
+        personal: What will you practise before next time?
+      - main: 'Finish: “Today I learned ... and I will use “forecast” when ...”'
         personal: What is your one small goal?
 mistakes: []
 ---
@@ -246,15 +246,15 @@ Care note: Personal stories are optional. You can pass or use a fictional exampl
 
 Frames: I would rather… / I prefer… because… / … is better for me because…
 
-1. **Main:** Which do you prefer: sun or rain? Use “forecast” and “temperature” in your reason.
-   **Personal:** What would someone who chose the opposite say about “forecast”?
-2. **Main:** Which do you prefer: a hot climate or a cold one? Use “humid” in your reason.
+1. **Main:** Choose one: sun or rain. Give one reason with “forecast”.
+   **Personal:** What would someone who chose the other option say?
+2. **Main:** Choose one: a hot climate or a cold one. Use “humid” in your reason.
    **Personal:** Has “humid” always been important to you?
-3. **Main:** Which do you prefer: stay inside or go out? Use “mild” and “storm” to compare the two sides.
-   **Personal:** Which side would matter more in “plan for the weather”?
-4. **Main:** Rank the three choices by how much “season” matters to you. Explain your ranking with “umbrella”.
+3. **Main:** Choose one: stay inside or go out. Compare the two sides with “mild” and “storm”.
+   **Personal:** Which side matters more in “plan for the weather”?
+4. **Main:** Rank the three choices. Which one matters most because of “season”?
    **Personal:** What would change your ranking?
-5. **Main:** If you had to give up “sunshine” or “layer” for a month, which would you keep? Use “climate” in your answer.
+5. **Main:** Choose “sunshine” or “layer” for one month. Use “climate” in your answer.
    **Personal:** What would you miss most?
 
 Example: I would rather live in a mild climate because extreme weather is tiring.
@@ -263,15 +263,15 @@ Quick play: Pitch a terrible idea about Weather, Mood & Daily Plans. The group v
 
 ## Round 4 — Real-life task: plan for the weather (15 min)
 
-1. **Main:** Roleplay: Student A is visiting Student Bs city. Student B checks the forecast and suggests a plan. Before you start, choose two words your character would definitely use from “forecast”, “temperature”, “humid”, “mild”. Say why.
+1. **Main:** Roleplay: Student A is visiting Student Bs city. Student B checks the forecast and suggests a plan. Choose two words you will use: “forecast”, “temperature”, “humid”, or “mild”.
    **Personal:** Have you ever been in a similar situation?
 2. **Main:** In this roleplay, when would you use “storm”? Give the exact line.
-   **Personal:** Which frame from the box fits that line?
-3. **Main:** Your partner uses “season” in a way you did not expect. How do you respond with “umbrella”?
-   **Personal:** How do you feel when you have to improvise in English?
-4. **Main:** After the roleplay, which word was most useful: “sunshine” or “layer”? Explain with an example from your conversation.
+   **Personal:** Which phrase from the box fits that line?
+3. **Main:** Your partner uses “season” in an unexpected way. Respond with “umbrella”.
+   **Personal:** How do you feel when you improvise in English?
+4. **Main:** After the roleplay, which word was more useful: “sunshine” or “layer”? Give an example.
    **Personal:** What would you say differently next time?
-5. **Main:** Rewrite the scenario so that “climate” becomes the main problem. How does the conversation change?
+5. **Main:** Change the scenario so that “climate” is the main problem. What changes?
    **Personal:** Which version was more interesting?
 
 Useful frames:
@@ -286,15 +286,15 @@ Host script: Show the model with one pair (2 min). Breakout rooms of 2 (5 min). 
 
 Frames: Tomorrow it is going to… / I will…
 
-1. **Main:** Use the future prompt “What will the weather be like tomorrow?” and include “forecast” and “temperature” in your answer.
+1. **Main:** “What will the weather be like tomorrow?” Use “forecast” and “temperature” in your answer.
    **Personal:** What are you looking forward to?
-2. **Main:** Use “What will you do?” and include “humid”. Then add one condition with “mild”.
+2. **Main:** “What will you do?” Use “humid”. Add one condition with “mild”.
    **Personal:** What might get in the way?
-3. **Main:** What will you avoid next week so that “storm” does not become a problem? Use “season” in your reason.
-   **Personal:** Who can help you keep that boundary?
-4. **Main:** Imagine “Weather, Mood & Daily Plans” in five years. Which of these words will still matter: “umbrella”, “sunshine”, “layer”? Why?
+3. **Main:** What will you avoid next week so “storm” is not a problem? Use “season”.
+   **Personal:** Who can help you?
+4. **Main:** In five years, which words will still matter: “umbrella”, “sunshine”, or “layer”? Why?
    **Personal:** Which word might disappear?
-5. **Main:** Finish this sentence with “climate”: “Next month, I hope ... because ...”
+5. **Main:** Finish: “Next month, I hope ... because ...” Use “climate”.
    **Personal:** What is your first step?
 
 Model: Tomorrow it is going to rain, so I will stay at home.
@@ -303,15 +303,15 @@ Model: Tomorrow it is going to rain, so I will stay at home.
 
 Say one weather word and one plan for the next sunny day.
 
-1. **Main:** Which of the ten words was easiest to use today: “forecast”, “temperature”, or “humid”? Say a sentence with it.
+1. **Main:** Which word was easiest today: “forecast”, “temperature”, or “humid”? Say a sentence.
    **Personal:** How do you feel about your speaking today?
-2. **Main:** Which word was hardest: “mild”, “storm”, or “season”? What will you do to remember it?
+2. **Main:** Which word was hardest: “mild”, “storm”, or “season”? How will you remember it?
    **Personal:** What helped you most?
-3. **Main:** Use “umbrella” and “sunshine” in one sentence you are proud of from today.
+3. **Main:** Use “umbrella” and “sunshine” in one sentence you are proud of.
    **Personal:** What made that sentence work?
-4. **Main:** Look at the self-check. Which statement can you now do because of “layer”? Which one still needs “climate”?
-   **Personal:** What will you practise before the next session?
-5. **Main:** Finish the statement: “Today I learned ... and I will use “forecast” when ...”
+4. **Main:** Which statement can you now do because of “layer”? Which one still needs “climate”?
+   **Personal:** What will you practise before next time?
+5. **Main:** Finish: “Today I learned ... and I will use “forecast” when ...”
    **Personal:** What is your one small goal?
 
 Self-check — tick the statements you can do:

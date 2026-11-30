@@ -122,15 +122,15 @@ rounds:
     goal: Compare two options and choose.
     frame: I would rather… / I prefer… because… / … is better for me because…
     items:
-      - main: 'Which do you prefer: compete or exercise for fun? Use “coach” and “team” in your reason.'
-        personal: What would someone who chose the opposite say about “coach”?
-      - main: 'Which do you prefer: team sports or solo sports? Use “match” in your reason.'
+      - main: 'Choose one: compete or exercise for fun. Give one reason with “coach”.'
+        personal: What would someone who chose the other option say?
+      - main: 'Choose one: team sports or solo sports. Use “match” in your reason.'
         personal: Has “match” always been important to you?
-      - main: 'Which do you prefer: train daily or twice a week? Use “fitness” and “injury” to compare the two sides.'
-        personal: Which side would matter more in “interview a club coach”?
-      - main: Rank the three choices by how much “training” matters to you. Explain your ranking with “compete”.
+      - main: 'Choose one: train daily or twice a week. Compare the two sides with “fitness” and “injury”.'
+        personal: Which side matters more in “interview a club coach”?
+      - main: Rank the three choices. Which one matters most because of “training”?
         personal: What would change your ranking?
-      - main: If you had to give up “score” or “routine” for a month, which would you keep? Use “energy” in your answer.
+      - main: Choose “score” or “routine” for one month. Use “energy” in your answer.
         personal: What would you miss most?
   - round: 4
     title: Real-life task
@@ -138,15 +138,15 @@ rounds:
     goal: Complete a practical everyday task.
     frame: When does the club meet?
     items:
-      - main: 'Roleplay: Student A is a new member. Student B is the coach. Ask about times, costs and training. Before you start, choose two words your character would definitely use from “coach”, “team”, “match”, “fitness”. Say why.'
+      - main: 'Roleplay: Student A is a new member. Student B is the coach. Ask about times, costs and training. Choose two words you will use: “coach”, “team”, “match”, or “fitness”.'
         personal: Have you ever been in a similar situation?
       - main: In this roleplay, when would you use “injury”? Give the exact line.
-        personal: Which frame from the box fits that line?
-      - main: Your partner uses “training” in a way you did not expect. How do you respond with “compete”?
-        personal: How do you feel when you have to improvise in English?
-      - main: 'After the roleplay, which word was most useful: “score” or “routine”? Explain with an example from your conversation.'
+        personal: Which phrase from the box fits that line?
+      - main: Your partner uses “training” in an unexpected way. Respond with “compete”.
+        personal: How do you feel when you improvise in English?
+      - main: 'After the roleplay, which word was more useful: “score” or “routine”? Give an example.'
         personal: What would you say differently next time?
-      - main: Rewrite the scenario so that “energy” becomes the main problem. How does the conversation change?
+      - main: Change the scenario so that “energy” is the main problem. What changes?
         personal: Which version was more interesting?
   - round: 5
     title: Plans & predictions
@@ -154,15 +154,15 @@ rounds:
     goal: Talk about plans and predictions.
     frame: Next month I am going to… / I will…
     items:
-      - main: Use the future prompt “What sport will you try next month?” and include “coach” and “team” in your answer.
+      - main: “What sport will you try next month?” Use “coach” and “team” in your answer.
         personal: What are you looking forward to?
-      - main: Use “How will you train?” and include “match”. Then add one condition with “fitness”.
+      - main: “How will you train?” Use “match”. Add one condition with “fitness”.
         personal: What might get in the way?
-      - main: What will you avoid next week so that “injury” does not become a problem? Use “training” in your reason.
-        personal: Who can help you keep that boundary?
-      - main: 'Imagine “Competition, Teamwork & Health” in five years. Which of these words will still matter: “compete”, “score”, “routine”? Why?'
+      - main: What will you avoid next week so “injury” is not a problem? Use “training”.
+        personal: Who can help you?
+      - main: 'In five years, which words will still matter: “compete”, “score”, or “routine”? Why?'
         personal: Which word might disappear?
-      - main: 'Finish this sentence with “energy”: “Next month, I hope ... because ...”'
+      - main: 'Finish: “Next month, I hope ... because ...” Use “energy”.'
         personal: What is your first step?
   - round: 6
     title: Outro & takeaway
@@ -170,15 +170,15 @@ rounds:
     goal: Review one phrase and one next step.
     frame: Say one sport word and one way you will stay active.
     items:
-      - main: 'Which of the ten words was easiest to use today: “coach”, “team”, or “match”? Say a sentence with it.'
+      - main: 'Which word was easiest today: “coach”, “team”, or “match”? Say a sentence.'
         personal: How do you feel about your speaking today?
-      - main: 'Which word was hardest: “fitness”, “injury”, or “training”? What will you do to remember it?'
+      - main: 'Which word was hardest: “fitness”, “injury”, or “training”? How will you remember it?'
         personal: What helped you most?
-      - main: Use “compete” and “score” in one sentence you are proud of from today.
+      - main: Use “compete” and “score” in one sentence you are proud of.
         personal: What made that sentence work?
-      - main: Look at the self-check. Which statement can you now do because of “routine”? Which one still needs “energy”?
-        personal: What will you practise before the next session?
-      - main: 'Finish the statement: “Today I learned ... and I will use “coach” when ...”'
+      - main: Which statement can you now do because of “routine”? Which one still needs “energy”?
+        personal: What will you practise before next time?
+      - main: 'Finish: “Today I learned ... and I will use “coach” when ...”'
         personal: What is your one small goal?
 mistakes: []
 ---
@@ -246,15 +246,15 @@ Care note: Personal stories are optional. You can pass or use a fictional exampl
 
 Frames: I would rather… / I prefer… because… / … is better for me because…
 
-1. **Main:** Which do you prefer: compete or exercise for fun? Use “coach” and “team” in your reason.
-   **Personal:** What would someone who chose the opposite say about “coach”?
-2. **Main:** Which do you prefer: team sports or solo sports? Use “match” in your reason.
+1. **Main:** Choose one: compete or exercise for fun. Give one reason with “coach”.
+   **Personal:** What would someone who chose the other option say?
+2. **Main:** Choose one: team sports or solo sports. Use “match” in your reason.
    **Personal:** Has “match” always been important to you?
-3. **Main:** Which do you prefer: train daily or twice a week? Use “fitness” and “injury” to compare the two sides.
-   **Personal:** Which side would matter more in “interview a club coach”?
-4. **Main:** Rank the three choices by how much “training” matters to you. Explain your ranking with “compete”.
+3. **Main:** Choose one: train daily or twice a week. Compare the two sides with “fitness” and “injury”.
+   **Personal:** Which side matters more in “interview a club coach”?
+4. **Main:** Rank the three choices. Which one matters most because of “training”?
    **Personal:** What would change your ranking?
-5. **Main:** If you had to give up “score” or “routine” for a month, which would you keep? Use “energy” in your answer.
+5. **Main:** Choose “score” or “routine” for one month. Use “energy” in your answer.
    **Personal:** What would you miss most?
 
 Example: I would rather exercise for fun because competition makes me nervous.
@@ -263,15 +263,15 @@ Quick play: This or that: compete or exercise for fun. Which do you choose? Give
 
 ## Round 4 — Real-life task: interview a club coach (15 min)
 
-1. **Main:** Roleplay: Student A is a new member. Student B is the coach. Ask about times, costs and training. Before you start, choose two words your character would definitely use from “coach”, “team”, “match”, “fitness”. Say why.
+1. **Main:** Roleplay: Student A is a new member. Student B is the coach. Ask about times, costs and training. Choose two words you will use: “coach”, “team”, “match”, or “fitness”.
    **Personal:** Have you ever been in a similar situation?
 2. **Main:** In this roleplay, when would you use “injury”? Give the exact line.
-   **Personal:** Which frame from the box fits that line?
-3. **Main:** Your partner uses “training” in a way you did not expect. How do you respond with “compete”?
-   **Personal:** How do you feel when you have to improvise in English?
-4. **Main:** After the roleplay, which word was most useful: “score” or “routine”? Explain with an example from your conversation.
+   **Personal:** Which phrase from the box fits that line?
+3. **Main:** Your partner uses “training” in an unexpected way. Respond with “compete”.
+   **Personal:** How do you feel when you improvise in English?
+4. **Main:** After the roleplay, which word was more useful: “score” or “routine”? Give an example.
    **Personal:** What would you say differently next time?
-5. **Main:** Rewrite the scenario so that “energy” becomes the main problem. How does the conversation change?
+5. **Main:** Change the scenario so that “energy” is the main problem. What changes?
    **Personal:** Which version was more interesting?
 
 Useful frames:
@@ -287,15 +287,15 @@ Host script: Show the model with one pair (2 min). Breakout rooms of 2 (5 min). 
 
 Frames: Next month I am going to… / I will…
 
-1. **Main:** Use the future prompt “What sport will you try next month?” and include “coach” and “team” in your answer.
+1. **Main:** “What sport will you try next month?” Use “coach” and “team” in your answer.
    **Personal:** What are you looking forward to?
-2. **Main:** Use “How will you train?” and include “match”. Then add one condition with “fitness”.
+2. **Main:** “How will you train?” Use “match”. Add one condition with “fitness”.
    **Personal:** What might get in the way?
-3. **Main:** What will you avoid next week so that “injury” does not become a problem? Use “training” in your reason.
-   **Personal:** Who can help you keep that boundary?
-4. **Main:** Imagine “Competition, Teamwork & Health” in five years. Which of these words will still matter: “compete”, “score”, “routine”? Why?
+3. **Main:** What will you avoid next week so “injury” is not a problem? Use “training”.
+   **Personal:** Who can help you?
+4. **Main:** In five years, which words will still matter: “compete”, “score”, or “routine”? Why?
    **Personal:** Which word might disappear?
-5. **Main:** Finish this sentence with “energy”: “Next month, I hope ... because ...”
+5. **Main:** Finish: “Next month, I hope ... because ...” Use “energy”.
    **Personal:** What is your first step?
 
 Model: Next month I am going to join a beginners running group.
@@ -304,15 +304,15 @@ Model: Next month I am going to join a beginners running group.
 
 Say one sport word and one way you will stay active.
 
-1. **Main:** Which of the ten words was easiest to use today: “coach”, “team”, or “match”? Say a sentence with it.
+1. **Main:** Which word was easiest today: “coach”, “team”, or “match”? Say a sentence.
    **Personal:** How do you feel about your speaking today?
-2. **Main:** Which word was hardest: “fitness”, “injury”, or “training”? What will you do to remember it?
+2. **Main:** Which word was hardest: “fitness”, “injury”, or “training”? How will you remember it?
    **Personal:** What helped you most?
-3. **Main:** Use “compete” and “score” in one sentence you are proud of from today.
+3. **Main:** Use “compete” and “score” in one sentence you are proud of.
    **Personal:** What made that sentence work?
-4. **Main:** Look at the self-check. Which statement can you now do because of “routine”? Which one still needs “energy”?
-   **Personal:** What will you practise before the next session?
-5. **Main:** Finish the statement: “Today I learned ... and I will use “coach” when ...”
+4. **Main:** Which statement can you now do because of “routine”? Which one still needs “energy”?
+   **Personal:** What will you practise before next time?
+5. **Main:** Finish: “Today I learned ... and I will use “coach” when ...”
    **Personal:** What is your one small goal?
 
 Self-check — tick the statements you can do:

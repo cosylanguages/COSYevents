@@ -122,15 +122,15 @@ rounds:
     goal: Compare two options and choose.
     frame: I would rather… / I prefer… because… / … is better for me because…
     items:
-      - main: 'Which do you prefer: cook at home or eat out? Use “ingredient” and “recipe” in your reason.'
-        personal: What would someone who chose the opposite say about “ingredient”?
-      - main: 'Which do you prefer: spicy food or mild food? Use “spicy” in your reason.'
+      - main: 'Choose one: cook at home or eat out. Give one reason with “ingredient”.'
+        personal: What would someone who chose the other option say?
+      - main: 'Choose one: spicy food or mild food. Use “spicy” in your reason.'
         personal: Has “spicy” always been important to you?
-      - main: 'Which do you prefer: a big lunch or a light dinner? Use “sweet” and “sour” to compare the two sides.'
-        personal: Which side would matter more in “pitch a family menu”?
-      - main: Rank the three choices by how much “portion” matters to you. Explain your ranking with “seasonal”.
+      - main: 'Choose one: a big lunch or a light dinner. Compare the two sides with “sweet” and “sour”.'
+        personal: Which side matters more in “pitch a family menu”?
+      - main: Rank the three choices. Which one matters most because of “portion”?
         personal: What would change your ranking?
-      - main: If you had to give up “taste” or “dish” for a month, which would you keep? Use “snack” in your answer.
+      - main: Choose “taste” or “dish” for one month. Use “snack” in your answer.
         personal: What would you miss most?
   - round: 4
     title: Real-life task
@@ -138,15 +138,15 @@ rounds:
     goal: Complete a practical everyday task.
     frame: I suggest... because...
     items:
-      - main: 'Roleplay: Student A pitches a menu for a family dinner. Student B is the family cook. Decide together. Before you start, choose two words your character would definitely use from “ingredient”, “recipe”, “spicy”, “sweet”. Say why.'
+      - main: 'Roleplay: Student A pitches a menu for a family dinner. Student B is the family cook. Decide together. Choose two words you will use: “ingredient”, “recipe”, “spicy”, or “sweet”.'
         personal: Have you ever been in a similar situation?
       - main: In this roleplay, when would you use “sour”? Give the exact line.
-        personal: Which frame from the box fits that line?
-      - main: Your partner uses “portion” in a way you did not expect. How do you respond with “seasonal”?
-        personal: How do you feel when you have to improvise in English?
-      - main: 'After the roleplay, which word was most useful: “taste” or “dish”? Explain with an example from your conversation.'
+        personal: Which phrase from the box fits that line?
+      - main: Your partner uses “portion” in an unexpected way. Respond with “seasonal”.
+        personal: How do you feel when you improvise in English?
+      - main: 'After the roleplay, which word was more useful: “taste” or “dish”? Give an example.'
         personal: What would you say differently next time?
-      - main: Rewrite the scenario so that “snack” becomes the main problem. How does the conversation change?
+      - main: Change the scenario so that “snack” is the main problem. What changes?
         personal: Which version was more interesting?
   - round: 5
     title: Plans & predictions
@@ -154,15 +154,15 @@ rounds:
     goal: Talk about plans and predictions.
     frame: This weekend I am going to… / I will cook…
     items:
-      - main: Use the future prompt “What will you cook this weekend?” and include “ingredient” and “recipe” in your answer.
+      - main: “What will you cook this weekend?” Use “ingredient” and “recipe” in your answer.
         personal: What are you looking forward to?
-      - main: Use “Which ingredients will you buy?” and include “spicy”. Then add one condition with “sweet”.
+      - main: “Which ingredients will you buy?” Use “spicy”. Add one condition with “sweet”.
         personal: What might get in the way?
-      - main: What will you avoid next week so that “sour” does not become a problem? Use “portion” in your reason.
-        personal: Who can help you keep that boundary?
-      - main: 'Imagine “Flavours, Ingredients & Family Food” in five years. Which of these words will still matter: “seasonal”, “taste”, “dish”? Why?'
+      - main: What will you avoid next week so “sour” is not a problem? Use “portion”.
+        personal: Who can help you?
+      - main: 'In five years, which words will still matter: “seasonal”, “taste”, or “dish”? Why?'
         personal: Which word might disappear?
-      - main: 'Finish this sentence with “snack”: “Next month, I hope ... because ...”'
+      - main: 'Finish: “Next month, I hope ... because ...” Use “snack”.'
         personal: What is your first step?
   - round: 6
     title: Outro & takeaway
@@ -170,15 +170,15 @@ rounds:
     goal: Review one phrase and one next step.
     frame: Say one ingredient you love and one dish you will cook.
     items:
-      - main: 'Which of the ten words was easiest to use today: “ingredient”, “recipe”, or “spicy”? Say a sentence with it.'
+      - main: 'Which word was easiest today: “ingredient”, “recipe”, or “spicy”? Say a sentence.'
         personal: How do you feel about your speaking today?
-      - main: 'Which word was hardest: “sweet”, “sour”, or “portion”? What will you do to remember it?'
+      - main: 'Which word was hardest: “sweet”, “sour”, or “portion”? How will you remember it?'
         personal: What helped you most?
-      - main: Use “seasonal” and “taste” in one sentence you are proud of from today.
+      - main: Use “seasonal” and “taste” in one sentence you are proud of.
         personal: What made that sentence work?
-      - main: Look at the self-check. Which statement can you now do because of “dish”? Which one still needs “snack”?
-        personal: What will you practise before the next session?
-      - main: 'Finish the statement: “Today I learned ... and I will use “ingredient” when ...”'
+      - main: Which statement can you now do because of “dish”? Which one still needs “snack”?
+        personal: What will you practise before next time?
+      - main: 'Finish: “Today I learned ... and I will use “ingredient” when ...”'
         personal: What is your one small goal?
 mistakes: []
 ---
@@ -246,15 +246,15 @@ Care note: Personal stories are optional. You can pass or use a fictional exampl
 
 Frames: I would rather… / I prefer… because… / … is better for me because…
 
-1. **Main:** Which do you prefer: cook at home or eat out? Use “ingredient” and “recipe” in your reason.
-   **Personal:** What would someone who chose the opposite say about “ingredient”?
-2. **Main:** Which do you prefer: spicy food or mild food? Use “spicy” in your reason.
+1. **Main:** Choose one: cook at home or eat out. Give one reason with “ingredient”.
+   **Personal:** What would someone who chose the other option say?
+2. **Main:** Choose one: spicy food or mild food. Use “spicy” in your reason.
    **Personal:** Has “spicy” always been important to you?
-3. **Main:** Which do you prefer: a big lunch or a light dinner? Use “sweet” and “sour” to compare the two sides.
-   **Personal:** Which side would matter more in “pitch a family menu”?
-4. **Main:** Rank the three choices by how much “portion” matters to you. Explain your ranking with “seasonal”.
+3. **Main:** Choose one: a big lunch or a light dinner. Compare the two sides with “sweet” and “sour”.
+   **Personal:** Which side matters more in “pitch a family menu”?
+4. **Main:** Rank the three choices. Which one matters most because of “portion”?
    **Personal:** What would change your ranking?
-5. **Main:** If you had to give up “taste” or “dish” for a month, which would you keep? Use “snack” in your answer.
+5. **Main:** Choose “taste” or “dish” for one month. Use “snack” in your answer.
    **Personal:** What would you miss most?
 
 Example: I would rather cook at home because I can control the ingredients.
@@ -263,15 +263,15 @@ Quick play: Story chain: start a story about Flavours, Ingredients & Family Food
 
 ## Round 4 — Real-life task: pitch a family menu (15 min)
 
-1. **Main:** Roleplay: Student A pitches a menu for a family dinner. Student B is the family cook. Decide together. Before you start, choose two words your character would definitely use from “ingredient”, “recipe”, “spicy”, “sweet”. Say why.
+1. **Main:** Roleplay: Student A pitches a menu for a family dinner. Student B is the family cook. Decide together. Choose two words you will use: “ingredient”, “recipe”, “spicy”, or “sweet”.
    **Personal:** Have you ever been in a similar situation?
 2. **Main:** In this roleplay, when would you use “sour”? Give the exact line.
-   **Personal:** Which frame from the box fits that line?
-3. **Main:** Your partner uses “portion” in a way you did not expect. How do you respond with “seasonal”?
-   **Personal:** How do you feel when you have to improvise in English?
-4. **Main:** After the roleplay, which word was most useful: “taste” or “dish”? Explain with an example from your conversation.
+   **Personal:** Which phrase from the box fits that line?
+3. **Main:** Your partner uses “portion” in an unexpected way. Respond with “seasonal”.
+   **Personal:** How do you feel when you improvise in English?
+4. **Main:** After the roleplay, which word was more useful: “taste” or “dish”? Give an example.
    **Personal:** What would you say differently next time?
-5. **Main:** Rewrite the scenario so that “snack” becomes the main problem. How does the conversation change?
+5. **Main:** Change the scenario so that “snack” is the main problem. What changes?
    **Personal:** Which version was more interesting?
 
 Useful frames:
@@ -287,15 +287,15 @@ Host script: Show the model with one pair (2 min). Breakout rooms of 2 (5 min). 
 
 Frames: This weekend I am going to… / I will cook…
 
-1. **Main:** Use the future prompt “What will you cook this weekend?” and include “ingredient” and “recipe” in your answer.
+1. **Main:** “What will you cook this weekend?” Use “ingredient” and “recipe” in your answer.
    **Personal:** What are you looking forward to?
-2. **Main:** Use “Which ingredients will you buy?” and include “spicy”. Then add one condition with “sweet”.
+2. **Main:** “Which ingredients will you buy?” Use “spicy”. Add one condition with “sweet”.
    **Personal:** What might get in the way?
-3. **Main:** What will you avoid next week so that “sour” does not become a problem? Use “portion” in your reason.
-   **Personal:** Who can help you keep that boundary?
-4. **Main:** Imagine “Flavours, Ingredients & Family Food” in five years. Which of these words will still matter: “seasonal”, “taste”, “dish”? Why?
+3. **Main:** What will you avoid next week so “sour” is not a problem? Use “portion”.
+   **Personal:** Who can help you?
+4. **Main:** In five years, which words will still matter: “seasonal”, “taste”, or “dish”? Why?
    **Personal:** Which word might disappear?
-5. **Main:** Finish this sentence with “snack”: “Next month, I hope ... because ...”
+5. **Main:** Finish: “Next month, I hope ... because ...” Use “snack”.
    **Personal:** What is your first step?
 
 Model: This weekend I am going to cook a simple dish with seasonal vegetables.
@@ -304,15 +304,15 @@ Model: This weekend I am going to cook a simple dish with seasonal vegetables.
 
 Say one ingredient you love and one dish you will cook.
 
-1. **Main:** Which of the ten words was easiest to use today: “ingredient”, “recipe”, or “spicy”? Say a sentence with it.
+1. **Main:** Which word was easiest today: “ingredient”, “recipe”, or “spicy”? Say a sentence.
    **Personal:** How do you feel about your speaking today?
-2. **Main:** Which word was hardest: “sweet”, “sour”, or “portion”? What will you do to remember it?
+2. **Main:** Which word was hardest: “sweet”, “sour”, or “portion”? How will you remember it?
    **Personal:** What helped you most?
-3. **Main:** Use “seasonal” and “taste” in one sentence you are proud of from today.
+3. **Main:** Use “seasonal” and “taste” in one sentence you are proud of.
    **Personal:** What made that sentence work?
-4. **Main:** Look at the self-check. Which statement can you now do because of “dish”? Which one still needs “snack”?
-   **Personal:** What will you practise before the next session?
-5. **Main:** Finish the statement: “Today I learned ... and I will use “ingredient” when ...”
+4. **Main:** Which statement can you now do because of “dish”? Which one still needs “snack”?
+   **Personal:** What will you practise before next time?
+5. **Main:** Finish: “Today I learned ... and I will use “ingredient” when ...”
    **Personal:** What is your one small goal?
 
 Self-check — tick the statements you can do:

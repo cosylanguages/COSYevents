@@ -122,15 +122,15 @@ rounds:
     goal: Compare two options and choose.
     frame: I would rather… / I prefer… because… / … is better for me because…
     items:
-      - main: 'Which do you prefer: a long breakfast or no breakfast? Use “alarm” and “get up” in your reason.'
-        personal: What would someone who chose the opposite say about “alarm”?
-      - main: 'Which do you prefer: wake up early or wake up late? Use “commute” in your reason.'
+      - main: 'Choose one: a long breakfast or no breakfast. Give one reason with “alarm”.'
+        personal: What would someone who chose the other option say?
+      - main: 'Choose one: wake up early or wake up late. Use “commute” in your reason.'
         personal: Has “commute” always been important to you?
-      - main: 'Which do you prefer: exercise in the morning or in the evening? Use “breakfast” and “shower” to compare the two sides.'
-        personal: Which side would matter more in “plan a better morning”?
-      - main: Rank the three choices by how much “routine” matters to you. Explain your ranking with “energy”.
+      - main: 'Choose one: exercise in the morning or in the evening. Compare the two sides with “breakfast” and “shower”.'
+        personal: Which side matters more in “plan a better morning”?
+      - main: Rank the three choices. Which one matters most because of “routine”?
         personal: What would change your ranking?
-      - main: If you had to give up “focused” or “rush” for a month, which would you keep? Use “habit” in your answer.
+      - main: Choose “focused” or “rush” for one month. Use “habit” in your answer.
         personal: What would you miss most?
   - round: 4
     title: Real-life task
@@ -138,15 +138,15 @@ rounds:
     goal: Complete a practical everyday task.
     frame: You could…
     items:
-      - main: 'Roleplay: Student A always feels rushed. Student B is a friend. Suggest three changes to the morning routine. Before you start, choose two words your character would definitely use from “alarm”, “get up”, “commute”, “breakfast”. Say why.'
+      - main: 'Roleplay: Student A always feels rushed. Student B is a friend. Suggest three changes to the morning routine. Choose two words you will use: “alarm”, “get up”, “commute”, or “breakfast”.'
         personal: Have you ever been in a similar situation?
       - main: In this roleplay, when would you use “shower”? Give the exact line.
-        personal: Which frame from the box fits that line?
-      - main: Your partner uses “routine” in a way you did not expect. How do you respond with “energy”?
-        personal: How do you feel when you have to improvise in English?
-      - main: 'After the roleplay, which word was most useful: “focused” or “rush”? Explain with an example from your conversation.'
+        personal: Which phrase from the box fits that line?
+      - main: Your partner uses “routine” in an unexpected way. Respond with “energy”.
+        personal: How do you feel when you improvise in English?
+      - main: 'After the roleplay, which word was more useful: “focused” or “rush”? Give an example.'
         personal: What would you say differently next time?
-      - main: Rewrite the scenario so that “habit” becomes the main problem. How does the conversation change?
+      - main: Change the scenario so that “habit” is the main problem. What changes?
         personal: Which version was more interesting?
   - round: 5
     title: Plans & predictions
@@ -154,15 +154,15 @@ rounds:
     goal: Talk about plans and predictions.
     frame: Tomorrow morning I am going to… / I will…
     items:
-      - main: Use the future prompt “What will you change tomorrow morning?” and include “alarm” and “get up” in your answer.
+      - main: “What will you change tomorrow morning?” Use “alarm” and “get up” in your answer.
         personal: What are you looking forward to?
-      - main: Use “What time will you wake up?” and include “commute”. Then add one condition with “breakfast”.
+      - main: “What time will you wake up?” Use “commute”. Add one condition with “breakfast”.
         personal: What might get in the way?
-      - main: What will you avoid next week so that “shower” does not become a problem? Use “routine” in your reason.
-        personal: Who can help you keep that boundary?
-      - main: 'Imagine “Building a Better Morning” in five years. Which of these words will still matter: “energy”, “focused”, “rush”? Why?'
+      - main: What will you avoid next week so “shower” is not a problem? Use “routine”.
+        personal: Who can help you?
+      - main: 'In five years, which words will still matter: “energy”, “focused”, or “rush”? Why?'
         personal: Which word might disappear?
-      - main: 'Finish this sentence with “habit”: “Next month, I hope ... because ...”'
+      - main: 'Finish: “Next month, I hope ... because ...” Use “habit”.'
         personal: What is your first step?
   - round: 6
     title: Outro & takeaway
@@ -170,15 +170,15 @@ rounds:
     goal: Review one phrase and one next step.
     frame: Say one morning habit and one change you will try.
     items:
-      - main: 'Which of the ten words was easiest to use today: “alarm”, “get up”, or “commute”? Say a sentence with it.'
+      - main: 'Which word was easiest today: “alarm”, “get up”, or “commute”? Say a sentence.'
         personal: How do you feel about your speaking today?
-      - main: 'Which word was hardest: “breakfast”, “shower”, or “routine”? What will you do to remember it?'
+      - main: 'Which word was hardest: “breakfast”, “shower”, or “routine”? How will you remember it?'
         personal: What helped you most?
-      - main: Use “energy” and “focused” in one sentence you are proud of from today.
+      - main: Use “energy” and “focused” in one sentence you are proud of.
         personal: What made that sentence work?
-      - main: Look at the self-check. Which statement can you now do because of “rush”? Which one still needs “habit”?
-        personal: What will you practise before the next session?
-      - main: 'Finish the statement: “Today I learned ... and I will use “alarm” when ...”'
+      - main: Which statement can you now do because of “rush”? Which one still needs “habit”?
+        personal: What will you practise before next time?
+      - main: 'Finish: “Today I learned ... and I will use “alarm” when ...”'
         personal: What is your one small goal?
 mistakes: []
 ---
@@ -246,15 +246,15 @@ Care note: Personal stories are optional. You can pass or use a fictional exampl
 
 Frames: I would rather… / I prefer… because… / … is better for me because…
 
-1. **Main:** Which do you prefer: a long breakfast or no breakfast? Use “alarm” and “get up” in your reason.
-   **Personal:** What would someone who chose the opposite say about “alarm”?
-2. **Main:** Which do you prefer: wake up early or wake up late? Use “commute” in your reason.
+1. **Main:** Choose one: a long breakfast or no breakfast. Give one reason with “alarm”.
+   **Personal:** What would someone who chose the other option say?
+2. **Main:** Choose one: wake up early or wake up late. Use “commute” in your reason.
    **Personal:** Has “commute” always been important to you?
-3. **Main:** Which do you prefer: exercise in the morning or in the evening? Use “breakfast” and “shower” to compare the two sides.
-   **Personal:** Which side would matter more in “plan a better morning”?
-4. **Main:** Rank the three choices by how much “routine” matters to you. Explain your ranking with “energy”.
+3. **Main:** Choose one: exercise in the morning or in the evening. Compare the two sides with “breakfast” and “shower”.
+   **Personal:** Which side matters more in “plan a better morning”?
+4. **Main:** Rank the three choices. Which one matters most because of “routine”?
    **Personal:** What would change your ranking?
-5. **Main:** If you had to give up “focused” or “rush” for a month, which would you keep? Use “habit” in your answer.
+5. **Main:** Choose “focused” or “rush” for one month. Use “habit” in your answer.
    **Personal:** What would you miss most?
 
 Example: I would rather exercise in the morning because I have more energy.
@@ -263,15 +263,15 @@ Quick play: This or that: a long breakfast or no breakfast. Which do you choose?
 
 ## Round 4 — Real-life task: plan a better morning (15 min)
 
-1. **Main:** Roleplay: Student A always feels rushed. Student B is a friend. Suggest three changes to the morning routine. Before you start, choose two words your character would definitely use from “alarm”, “get up”, “commute”, “breakfast”. Say why.
+1. **Main:** Roleplay: Student A always feels rushed. Student B is a friend. Suggest three changes to the morning routine. Choose two words you will use: “alarm”, “get up”, “commute”, or “breakfast”.
    **Personal:** Have you ever been in a similar situation?
 2. **Main:** In this roleplay, when would you use “shower”? Give the exact line.
-   **Personal:** Which frame from the box fits that line?
-3. **Main:** Your partner uses “routine” in a way you did not expect. How do you respond with “energy”?
-   **Personal:** How do you feel when you have to improvise in English?
-4. **Main:** After the roleplay, which word was most useful: “focused” or “rush”? Explain with an example from your conversation.
+   **Personal:** Which phrase from the box fits that line?
+3. **Main:** Your partner uses “routine” in an unexpected way. Respond with “energy”.
+   **Personal:** How do you feel when you improvise in English?
+4. **Main:** After the roleplay, which word was more useful: “focused” or “rush”? Give an example.
    **Personal:** What would you say differently next time?
-5. **Main:** Rewrite the scenario so that “habit” becomes the main problem. How does the conversation change?
+5. **Main:** Change the scenario so that “habit” is the main problem. What changes?
    **Personal:** Which version was more interesting?
 
 Useful frames:
@@ -286,15 +286,15 @@ Host script: Show the model with one pair (2 min). Breakout rooms of 2 (5 min). 
 
 Frames: Tomorrow morning I am going to… / I will…
 
-1. **Main:** Use the future prompt “What will you change tomorrow morning?” and include “alarm” and “get up” in your answer.
+1. **Main:** “What will you change tomorrow morning?” Use “alarm” and “get up” in your answer.
    **Personal:** What are you looking forward to?
-2. **Main:** Use “What time will you wake up?” and include “commute”. Then add one condition with “breakfast”.
+2. **Main:** “What time will you wake up?” Use “commute”. Add one condition with “breakfast”.
    **Personal:** What might get in the way?
-3. **Main:** What will you avoid next week so that “shower” does not become a problem? Use “routine” in your reason.
-   **Personal:** Who can help you keep that boundary?
-4. **Main:** Imagine “Building a Better Morning” in five years. Which of these words will still matter: “energy”, “focused”, “rush”? Why?
+3. **Main:** What will you avoid next week so “shower” is not a problem? Use “routine”.
+   **Personal:** Who can help you?
+4. **Main:** In five years, which words will still matter: “energy”, “focused”, or “rush”? Why?
    **Personal:** Which word might disappear?
-5. **Main:** Finish this sentence with “habit”: “Next month, I hope ... because ...”
+5. **Main:** Finish: “Next month, I hope ... because ...” Use “habit”.
    **Personal:** What is your first step?
 
 Model: Tomorrow morning I am going to prepare breakfast the night before.
@@ -303,15 +303,15 @@ Model: Tomorrow morning I am going to prepare breakfast the night before.
 
 Say one morning habit and one change you will try.
 
-1. **Main:** Which of the ten words was easiest to use today: “alarm”, “get up”, or “commute”? Say a sentence with it.
+1. **Main:** Which word was easiest today: “alarm”, “get up”, or “commute”? Say a sentence.
    **Personal:** How do you feel about your speaking today?
-2. **Main:** Which word was hardest: “breakfast”, “shower”, or “routine”? What will you do to remember it?
+2. **Main:** Which word was hardest: “breakfast”, “shower”, or “routine”? How will you remember it?
    **Personal:** What helped you most?
-3. **Main:** Use “energy” and “focused” in one sentence you are proud of from today.
+3. **Main:** Use “energy” and “focused” in one sentence you are proud of.
    **Personal:** What made that sentence work?
-4. **Main:** Look at the self-check. Which statement can you now do because of “rush”? Which one still needs “habit”?
-   **Personal:** What will you practise before the next session?
-5. **Main:** Finish the statement: “Today I learned ... and I will use “alarm” when ...”
+4. **Main:** Which statement can you now do because of “rush”? Which one still needs “habit”?
+   **Personal:** What will you practise before next time?
+5. **Main:** Finish: “Today I learned ... and I will use “alarm” when ...”
    **Personal:** What is your one small goal?
 
 Self-check — tick the statements you can do:

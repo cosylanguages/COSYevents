@@ -122,47 +122,47 @@ rounds:
     goal: Choose between two options and say why.
     frame: I prefer… / I like [A] more than [B]. / [A] is better for me.
     items:
-      - main: 'Which do you prefer: the bus or the bike? Use “bus” and “train” in your reason.'
-        personal: What would someone who chose the opposite say about “bus”?
-      - main: 'Which do you prefer: a taxi or a walk? Use “bike” in your reason.'
-        personal: Has “bike” always been important to you?
-      - main: 'Which do you prefer: a paper ticket or a ticket on your phone? Use “taxi” and “ticket” to compare the two sides.'
-        personal: Which side would matter more in “buy a ticket”?
-      - main: Rank the three choices by how much “stop” matters to you. Explain your ranking with “walk”.
-        personal: What would change your ranking?
-      - main: If you had to give up “cheap” or “fast” for a month, which would you keep? Use “late” in your answer.
-        personal: What would you miss most?
+      - main: 'Choose one: the bus or the bike.'
+        personal: Why?
+      - main: 'Choose one: a taxi or a walk. Use “bike”.'
+        personal: Is “bike” important for you?
+      - main: 'Choose one: a paper ticket or a ticket on your phone.'
+        personal: Which is easier for you?
+      - main: Say “stop” or “walk”. Which one do you like more?
+        personal: Why?
+      - main: 'Choose one: “cheap” or “fast”. Say it in a short sentence.'
+        personal: What do you choose?
   - round: 4
     title: Real-life mini-action
     minutes: 15
     goal: Complete a short real-life exchange.
     frame: One ticket to the city centre, please.
     items:
-      - main: 'Roleplay: Student A works at the ticket office. Student B wants a ticket to the city centre. Before you start, choose two words your character would definitely use from “bus”, “train”, “bike”, “taxi”. Say why.'
-        personal: Have you ever been in a similar situation?
-      - main: In this roleplay, when would you use “ticket”? Give the exact line.
-        personal: Which frame from the box fits that line?
-      - main: Your partner uses “stop” in a way you did not expect. How do you respond with “walk”?
-        personal: How do you feel when you have to improvise in English?
-      - main: 'After the roleplay, which word was most useful: “cheap” or “fast”? Explain with an example from your conversation.'
-        personal: What would you say differently next time?
-      - main: Rewrite the scenario so that “late” becomes the main problem. How does the conversation change?
-        personal: Which version was more interesting?
+      - main: 'Roleplay: buy a ticket. Start with “hello”.'
+        personal: Have you done this before?
+      - main: In the roleplay, use “ticket” in one sentence.
+        personal: Was it easy to use?
+      - main: Your partner says “hello”. Answer with “stop” or “walk”.
+        personal: How do you feel?
+      - main: 'Which word was useful: “cheap” or “fast”? Use it in a sentence.'
+        personal: What will you say next time?
+      - main: Say the roleplay again. Use “late” one time.
+        personal: Which version was better?
   - round: 5
     title: Looking ahead
     minutes: 8
     goal: Say one simple plan.
     frame: Tomorrow, I will go by… / Next weekend, I want to go to…
     items:
-      - main: Use the future prompt “How will you go to work tomorrow?” and include “bus” and “train” in your answer.
+      - main: “How will you go to work tomorrow?” Answer with “bus”.
         personal: What are you looking forward to?
-      - main: Use “Where do you want to go next weekend?” and include “bike”. Then add one condition with “taxi”.
-        personal: What might get in the way?
-      - main: What will you avoid next week so that “ticket” does not become a problem? Use “stop” in your reason.
-        personal: Who can help you keep that boundary?
-      - main: 'Imagine “Transport Choices & Sustainability” in five years. Which of these words will still matter: “walk”, “cheap”, “fast”? Why?'
-        personal: Which word might disappear?
-      - main: 'Finish this sentence with “late”: “Next month, I hope ... because ...”'
+      - main: “Where do you want to go next weekend?” Answer with “bike”.
+        personal: What might be difficult?
+      - main: What will you do next week? Use “ticket”.
+        personal: Who can help you?
+      - main: Next year, will “walk” be important? Say yes or no.
+        personal: Why?
+      - main: 'Finish: “Next month, I want to ...” Use “late”.'
         personal: What is your first step?
   - round: 6
     title: Outro & takeaway
@@ -170,15 +170,15 @@ rounds:
     goal: Keep one word and one small goal.
     frame: One transport word + one place you will go next week.
     items:
-      - main: 'Which of the ten words was easiest to use today: “bus”, “train”, or “bike”? Say a sentence with it.'
-        personal: How do you feel about your speaking today?
-      - main: 'Which word was hardest: “taxi”, “ticket”, or “stop”? What will you do to remember it?'
-        personal: What helped you most?
-      - main: Use “walk” and “cheap” in one sentence you are proud of from today.
-        personal: What made that sentence work?
-      - main: Look at the self-check. Which statement can you now do because of “fast”? Which one still needs “late”?
-        personal: What will you practise before the next session?
-      - main: 'Finish the statement: “Today I learned ... and I will use “bus” when ...”'
+      - main: 'Which word was easy today: “bus”, “train”, or “bike”? Say a sentence.'
+        personal: How do you feel today?
+      - main: 'Which word was hard: “taxi”, “ticket”, or “stop”? Say it again.'
+        personal: What will you do to remember it?
+      - main: Use “walk” and “cheap” in one sentence.
+        personal: Say your sentence again.
+      - main: Use “fast” in a short sentence.
+        personal: What will you practise?
+      - main: 'Finish: “Today I learned ... and I will use “bus” when ...”'
         personal: What is your one small goal?
 mistakes: []
 ---
@@ -246,16 +246,16 @@ Care note: Personal stories are optional. You can pass or use a fictional exampl
 
 Frames: I prefer… / I like [A] more than [B]. / [A] is better for me.
 
-1. **Main:** Which do you prefer: the bus or the bike? Use “bus” and “train” in your reason.
-   **Personal:** What would someone who chose the opposite say about “bus”?
-2. **Main:** Which do you prefer: a taxi or a walk? Use “bike” in your reason.
-   **Personal:** Has “bike” always been important to you?
-3. **Main:** Which do you prefer: a paper ticket or a ticket on your phone? Use “taxi” and “ticket” to compare the two sides.
-   **Personal:** Which side would matter more in “buy a ticket”?
-4. **Main:** Rank the three choices by how much “stop” matters to you. Explain your ranking with “walk”.
-   **Personal:** What would change your ranking?
-5. **Main:** If you had to give up “cheap” or “fast” for a month, which would you keep? Use “late” in your answer.
-   **Personal:** What would you miss most?
+1. **Main:** Choose one: the bus or the bike.
+   **Personal:** Why?
+2. **Main:** Choose one: a taxi or a walk. Use “bike”.
+   **Personal:** Is “bike” important for you?
+3. **Main:** Choose one: a paper ticket or a ticket on your phone.
+   **Personal:** Which is easier for you?
+4. **Main:** Say “stop” or “walk”. Which one do you like more?
+   **Personal:** Why?
+5. **Main:** Choose one: “cheap” or “fast”. Say it in a short sentence.
+   **Personal:** What do you choose?
 
 Example: I prefer the train because the bus is always late.
 
@@ -263,16 +263,16 @@ Quick play: Poll: the bus or the bike; a taxi or a walk; a paper ticket or a tic
 
 ## Round 4 — Real-life mini-action: buy a ticket (15 min)
 
-1. **Main:** Roleplay: Student A works at the ticket office. Student B wants a ticket to the city centre. Before you start, choose two words your character would definitely use from “bus”, “train”, “bike”, “taxi”. Say why.
-   **Personal:** Have you ever been in a similar situation?
-2. **Main:** In this roleplay, when would you use “ticket”? Give the exact line.
-   **Personal:** Which frame from the box fits that line?
-3. **Main:** Your partner uses “stop” in a way you did not expect. How do you respond with “walk”?
-   **Personal:** How do you feel when you have to improvise in English?
-4. **Main:** After the roleplay, which word was most useful: “cheap” or “fast”? Explain with an example from your conversation.
-   **Personal:** What would you say differently next time?
-5. **Main:** Rewrite the scenario so that “late” becomes the main problem. How does the conversation change?
-   **Personal:** Which version was more interesting?
+1. **Main:** Roleplay: buy a ticket. Start with “hello”.
+   **Personal:** Have you done this before?
+2. **Main:** In the roleplay, use “ticket” in one sentence.
+   **Personal:** Was it easy to use?
+3. **Main:** Your partner says “hello”. Answer with “stop” or “walk”.
+   **Personal:** How do you feel?
+4. **Main:** Which word was useful: “cheap” or “fast”? Use it in a sentence.
+   **Personal:** What will you say next time?
+5. **Main:** Say the roleplay again. Use “late” one time.
+   **Personal:** Which version was better?
 
 Useful frames:
 - One ticket to the city centre, please.
@@ -288,15 +288,15 @@ Host script: Show the model with one pair (2 min). Breakout rooms of 2 (5 min). 
 
 Frames: Tomorrow, I will go by… / Next weekend, I want to go to…
 
-1. **Main:** Use the future prompt “How will you go to work tomorrow?” and include “bus” and “train” in your answer.
+1. **Main:** “How will you go to work tomorrow?” Answer with “bus”.
    **Personal:** What are you looking forward to?
-2. **Main:** Use “Where do you want to go next weekend?” and include “bike”. Then add one condition with “taxi”.
-   **Personal:** What might get in the way?
-3. **Main:** What will you avoid next week so that “ticket” does not become a problem? Use “stop” in your reason.
-   **Personal:** Who can help you keep that boundary?
-4. **Main:** Imagine “Transport Choices & Sustainability” in five years. Which of these words will still matter: “walk”, “cheap”, “fast”? Why?
-   **Personal:** Which word might disappear?
-5. **Main:** Finish this sentence with “late”: “Next month, I hope ... because ...”
+2. **Main:** “Where do you want to go next weekend?” Answer with “bike”.
+   **Personal:** What might be difficult?
+3. **Main:** What will you do next week? Use “ticket”.
+   **Personal:** Who can help you?
+4. **Main:** Next year, will “walk” be important? Say yes or no.
+   **Personal:** Why?
+5. **Main:** Finish: “Next month, I want to ...” Use “late”.
    **Personal:** What is your first step?
 
 Model: Tomorrow I will go by train, and next weekend I want to go to the lake.
@@ -305,15 +305,15 @@ Model: Tomorrow I will go by train, and next weekend I want to go to the lake.
 
 One transport word + one place you will go next week.
 
-1. **Main:** Which of the ten words was easiest to use today: “bus”, “train”, or “bike”? Say a sentence with it.
-   **Personal:** How do you feel about your speaking today?
-2. **Main:** Which word was hardest: “taxi”, “ticket”, or “stop”? What will you do to remember it?
-   **Personal:** What helped you most?
-3. **Main:** Use “walk” and “cheap” in one sentence you are proud of from today.
-   **Personal:** What made that sentence work?
-4. **Main:** Look at the self-check. Which statement can you now do because of “fast”? Which one still needs “late”?
-   **Personal:** What will you practise before the next session?
-5. **Main:** Finish the statement: “Today I learned ... and I will use “bus” when ...”
+1. **Main:** Which word was easy today: “bus”, “train”, or “bike”? Say a sentence.
+   **Personal:** How do you feel today?
+2. **Main:** Which word was hard: “taxi”, “ticket”, or “stop”? Say it again.
+   **Personal:** What will you do to remember it?
+3. **Main:** Use “walk” and “cheap” in one sentence.
+   **Personal:** Say your sentence again.
+4. **Main:** Use “fast” in a short sentence.
+   **Personal:** What will you practise?
+5. **Main:** Finish: “Today I learned ... and I will use “bus” when ...”
    **Personal:** What is your one small goal?
 
 Self-check — tick the statements you can do:

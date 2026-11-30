@@ -122,15 +122,15 @@ rounds:
     goal: Compare two options and choose.
     frame: I would rather… / I prefer… because… / … is better for me because…
     items:
-      - main: 'Which do you prefer: arrive early or exactly on time? Use “on time” and “late” in your reason.'
-        personal: What would someone who chose the opposite say about “on time”?
-      - main: 'Which do you prefer: be patient or complain? Use “delay” in your reason.'
+      - main: 'Choose one: arrive early or exactly on time. Give one reason with “on time”.'
+        personal: What would someone who chose the other option say?
+      - main: 'Choose one: be patient or complain. Use “delay” in your reason.'
         personal: Has “delay” always been important to you?
-      - main: 'Which do you prefer: a strict schedule or a flexible one? Use “wait” and “rush” to compare the two sides.'
-        personal: Which side would matter more in “explain a delay”?
-      - main: Rank the three choices by how much “deadline” matters to you. Explain your ranking with “schedule”.
+      - main: 'Choose one: a strict schedule or a flexible one. Compare the two sides with “wait” and “rush”.'
+        personal: Which side matters more in “explain a delay”?
+      - main: Rank the three choices. Which one matters most because of “deadline”?
         personal: What would change your ranking?
-      - main: If you had to give up “patient” or “early” for a month, which would you keep? Use “excuse” in your answer.
+      - main: Choose “patient” or “early” for one month. Use “excuse” in your answer.
         personal: What would you miss most?
   - round: 4
     title: Real-life task
@@ -138,15 +138,15 @@ rounds:
     goal: Complete a practical everyday task.
     frame: I am sorry I am late.
     items:
-      - main: 'Roleplay: Student A is late for a meeting. Student B is waiting. Explain the delay and apologise. Before you start, choose two words your character would definitely use from “on time”, “late”, “delay”, “wait”. Say why.'
+      - main: 'Roleplay: Student A is late for a meeting. Student B is waiting. Explain the delay and apologise. Choose two words you will use: “on time”, “late”, “delay”, or “wait”.'
         personal: Have you ever been in a similar situation?
       - main: In this roleplay, when would you use “rush”? Give the exact line.
-        personal: Which frame from the box fits that line?
-      - main: Your partner uses “deadline” in a way you did not expect. How do you respond with “schedule”?
-        personal: How do you feel when you have to improvise in English?
-      - main: 'After the roleplay, which word was most useful: “patient” or “early”? Explain with an example from your conversation.'
+        personal: Which phrase from the box fits that line?
+      - main: Your partner uses “deadline” in an unexpected way. Respond with “schedule”.
+        personal: How do you feel when you improvise in English?
+      - main: 'After the roleplay, which word was more useful: “patient” or “early”? Give an example.'
         personal: What would you say differently next time?
-      - main: Rewrite the scenario so that “excuse” becomes the main problem. How does the conversation change?
+      - main: Change the scenario so that “excuse” is the main problem. What changes?
         personal: Which version was more interesting?
   - round: 5
     title: Plans & predictions
@@ -154,15 +154,15 @@ rounds:
     goal: Talk about plans and predictions.
     frame: Tomorrow I will… / I am going to…
     items:
-      - main: Use the future prompt “What time will you leave tomorrow to be on time?” and include “on time” and “late” in your answer.
+      - main: “What time will you leave tomorrow to be on time?” Use “on time” and “late” in your answer.
         personal: What are you looking forward to?
-      - main: Use “What will you change?” and include “delay”. Then add one condition with “wait”.
+      - main: “What will you change?” Use “delay”. Add one condition with “wait”.
         personal: What might get in the way?
-      - main: What will you avoid next week so that “rush” does not become a problem? Use “deadline” in your reason.
-        personal: Who can help you keep that boundary?
-      - main: 'Imagine “Early, Late & Always Rushing” in five years. Which of these words will still matter: “schedule”, “patient”, “early”? Why?'
+      - main: What will you avoid next week so “rush” is not a problem? Use “deadline”.
+        personal: Who can help you?
+      - main: 'In five years, which words will still matter: “schedule”, “patient”, or “early”? Why?'
         personal: Which word might disappear?
-      - main: 'Finish this sentence with “excuse”: “Next month, I hope ... because ...”'
+      - main: 'Finish: “Next month, I hope ... because ...” Use “excuse”.'
         personal: What is your first step?
   - round: 6
     title: Outro & takeaway
@@ -170,15 +170,15 @@ rounds:
     goal: Review one phrase and one next step.
     frame: Say one time word and one change that will make you more punctual.
     items:
-      - main: 'Which of the ten words was easiest to use today: “on time”, “late”, or “delay”? Say a sentence with it.'
+      - main: 'Which word was easiest today: “on time”, “late”, or “delay”? Say a sentence.'
         personal: How do you feel about your speaking today?
-      - main: 'Which word was hardest: “wait”, “rush”, or “deadline”? What will you do to remember it?'
+      - main: 'Which word was hardest: “wait”, “rush”, or “deadline”? How will you remember it?'
         personal: What helped you most?
-      - main: Use “schedule” and “patient” in one sentence you are proud of from today.
+      - main: Use “schedule” and “patient” in one sentence you are proud of.
         personal: What made that sentence work?
-      - main: Look at the self-check. Which statement can you now do because of “early”? Which one still needs “excuse”?
-        personal: What will you practise before the next session?
-      - main: 'Finish the statement: “Today I learned ... and I will use “on time” when ...”'
+      - main: Which statement can you now do because of “early”? Which one still needs “excuse”?
+        personal: What will you practise before next time?
+      - main: 'Finish: “Today I learned ... and I will use “on time” when ...”'
         personal: What is your one small goal?
 mistakes: []
 ---
@@ -246,15 +246,15 @@ Care note: Personal stories are optional. You can pass or use a fictional exampl
 
 Frames: I would rather… / I prefer… because… / … is better for me because…
 
-1. **Main:** Which do you prefer: arrive early or exactly on time? Use “on time” and “late” in your reason.
-   **Personal:** What would someone who chose the opposite say about “on time”?
-2. **Main:** Which do you prefer: be patient or complain? Use “delay” in your reason.
+1. **Main:** Choose one: arrive early or exactly on time. Give one reason with “on time”.
+   **Personal:** What would someone who chose the other option say?
+2. **Main:** Choose one: be patient or complain. Use “delay” in your reason.
    **Personal:** Has “delay” always been important to you?
-3. **Main:** Which do you prefer: a strict schedule or a flexible one? Use “wait” and “rush” to compare the two sides.
-   **Personal:** Which side would matter more in “explain a delay”?
-4. **Main:** Rank the three choices by how much “deadline” matters to you. Explain your ranking with “schedule”.
+3. **Main:** Choose one: a strict schedule or a flexible one. Compare the two sides with “wait” and “rush”.
+   **Personal:** Which side matters more in “explain a delay”?
+4. **Main:** Rank the three choices. Which one matters most because of “deadline”?
    **Personal:** What would change your ranking?
-5. **Main:** If you had to give up “patient” or “early” for a month, which would you keep? Use “excuse” in your answer.
+5. **Main:** Choose “patient” or “early” for one month. Use “excuse” in your answer.
    **Personal:** What would you miss most?
 
 Example: I would rather arrive early than rush at the last minute.
@@ -263,15 +263,15 @@ Quick play: Play 'two truths and a lie' about Early, Late & Always Rushing. The 
 
 ## Round 4 — Real-life task: explain a delay (15 min)
 
-1. **Main:** Roleplay: Student A is late for a meeting. Student B is waiting. Explain the delay and apologise. Before you start, choose two words your character would definitely use from “on time”, “late”, “delay”, “wait”. Say why.
+1. **Main:** Roleplay: Student A is late for a meeting. Student B is waiting. Explain the delay and apologise. Choose two words you will use: “on time”, “late”, “delay”, or “wait”.
    **Personal:** Have you ever been in a similar situation?
 2. **Main:** In this roleplay, when would you use “rush”? Give the exact line.
-   **Personal:** Which frame from the box fits that line?
-3. **Main:** Your partner uses “deadline” in a way you did not expect. How do you respond with “schedule”?
-   **Personal:** How do you feel when you have to improvise in English?
-4. **Main:** After the roleplay, which word was most useful: “patient” or “early”? Explain with an example from your conversation.
+   **Personal:** Which phrase from the box fits that line?
+3. **Main:** Your partner uses “deadline” in an unexpected way. Respond with “schedule”.
+   **Personal:** How do you feel when you improvise in English?
+4. **Main:** After the roleplay, which word was more useful: “patient” or “early”? Give an example.
    **Personal:** What would you say differently next time?
-5. **Main:** Rewrite the scenario so that “excuse” becomes the main problem. How does the conversation change?
+5. **Main:** Change the scenario so that “excuse” is the main problem. What changes?
    **Personal:** Which version was more interesting?
 
 Useful frames:
@@ -286,15 +286,15 @@ Host script: Show the model with one pair (2 min). Breakout rooms of 2 (5 min). 
 
 Frames: Tomorrow I will… / I am going to…
 
-1. **Main:** Use the future prompt “What time will you leave tomorrow to be on time?” and include “on time” and “late” in your answer.
+1. **Main:** “What time will you leave tomorrow to be on time?” Use “on time” and “late” in your answer.
    **Personal:** What are you looking forward to?
-2. **Main:** Use “What will you change?” and include “delay”. Then add one condition with “wait”.
+2. **Main:** “What will you change?” Use “delay”. Add one condition with “wait”.
    **Personal:** What might get in the way?
-3. **Main:** What will you avoid next week so that “rush” does not become a problem? Use “deadline” in your reason.
-   **Personal:** Who can help you keep that boundary?
-4. **Main:** Imagine “Early, Late & Always Rushing” in five years. Which of these words will still matter: “schedule”, “patient”, “early”? Why?
+3. **Main:** What will you avoid next week so “rush” is not a problem? Use “deadline”.
+   **Personal:** Who can help you?
+4. **Main:** In five years, which words will still matter: “schedule”, “patient”, or “early”? Why?
    **Personal:** Which word might disappear?
-5. **Main:** Finish this sentence with “excuse”: “Next month, I hope ... because ...”
+5. **Main:** Finish: “Next month, I hope ... because ...” Use “excuse”.
    **Personal:** What is your first step?
 
 Model: Tomorrow I will leave ten minutes earlier to be on time.
@@ -303,15 +303,15 @@ Model: Tomorrow I will leave ten minutes earlier to be on time.
 
 Say one time word and one change that will make you more punctual.
 
-1. **Main:** Which of the ten words was easiest to use today: “on time”, “late”, or “delay”? Say a sentence with it.
+1. **Main:** Which word was easiest today: “on time”, “late”, or “delay”? Say a sentence.
    **Personal:** How do you feel about your speaking today?
-2. **Main:** Which word was hardest: “wait”, “rush”, or “deadline”? What will you do to remember it?
+2. **Main:** Which word was hardest: “wait”, “rush”, or “deadline”? How will you remember it?
    **Personal:** What helped you most?
-3. **Main:** Use “schedule” and “patient” in one sentence you are proud of from today.
+3. **Main:** Use “schedule” and “patient” in one sentence you are proud of.
    **Personal:** What made that sentence work?
-4. **Main:** Look at the self-check. Which statement can you now do because of “early”? Which one still needs “excuse”?
-   **Personal:** What will you practise before the next session?
-5. **Main:** Finish the statement: “Today I learned ... and I will use “on time” when ...”
+4. **Main:** Which statement can you now do because of “early”? Which one still needs “excuse”?
+   **Personal:** What will you practise before next time?
+5. **Main:** Finish: “Today I learned ... and I will use “on time” when ...”
    **Personal:** What is your one small goal?
 
 Self-check — tick the statements you can do:

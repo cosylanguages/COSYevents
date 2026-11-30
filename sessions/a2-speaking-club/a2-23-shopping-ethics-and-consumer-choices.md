@@ -122,15 +122,15 @@ rounds:
     goal: Compare two options and choose.
     frame: I would rather… / I prefer… because… / … is better for me because…
     items:
-      - main: 'Which do you prefer: buy local or buy cheap? Use “ethical” and “local” in your reason.'
-        personal: What would someone who chose the opposite say about “ethical”?
-      - main: 'Which do you prefer: new or second-hand? Use “fair trade” in your reason.'
+      - main: 'Choose one: buy local or buy cheap. Give one reason with “ethical”.'
+        personal: What would someone who chose the other option say?
+      - main: 'Choose one: new or second-hand. Use “fair trade” in your reason.'
         personal: Has “fair trade” always been important to you?
-      - main: 'Which do you prefer: pay more for quality or pay less? Use “packaging” and “waste” to compare the two sides.'
-        personal: Which side would matter more in “choose a product”?
-      - main: Rank the three choices by how much “second-hand” matters to you. Explain your ranking with “quality”.
+      - main: 'Choose one: pay more for quality or pay less. Compare the two sides with “packaging” and “waste”.'
+        personal: Which side matters more in “choose a product”?
+      - main: Rank the three choices. Which one matters most because of “second-hand”?
         personal: What would change your ranking?
-      - main: If you had to give up “cheap” or “brand” for a month, which would you keep? Use “choice” in your answer.
+      - main: Choose “cheap” or “brand” for one month. Use “choice” in your answer.
         personal: What would you miss most?
   - round: 4
     title: Real-life task
@@ -138,15 +138,15 @@ rounds:
     goal: Complete a practical everyday task.
     frame: Where was it made?
     items:
-      - main: 'Roleplay: Student A wants to buy a jacket. Student B asks questions about price, quality and ethics. Before you start, choose two words your character would definitely use from “ethical”, “local”, “fair trade”, “packaging”. Say why.'
+      - main: 'Roleplay: Student A wants to buy a jacket. Student B asks questions about price, quality and ethics. Choose two words you will use: “ethical”, “local”, “fair trade”, or “packaging”.'
         personal: Have you ever been in a similar situation?
       - main: In this roleplay, when would you use “waste”? Give the exact line.
-        personal: Which frame from the box fits that line?
-      - main: Your partner uses “second-hand” in a way you did not expect. How do you respond with “quality”?
-        personal: How do you feel when you have to improvise in English?
-      - main: 'After the roleplay, which word was most useful: “cheap” or “brand”? Explain with an example from your conversation.'
+        personal: Which phrase from the box fits that line?
+      - main: Your partner uses “second-hand” in an unexpected way. Respond with “quality”.
+        personal: How do you feel when you improvise in English?
+      - main: 'After the roleplay, which word was more useful: “cheap” or “brand”? Give an example.'
         personal: What would you say differently next time?
-      - main: Rewrite the scenario so that “choice” becomes the main problem. How does the conversation change?
+      - main: Change the scenario so that “choice” is the main problem. What changes?
         personal: Which version was more interesting?
   - round: 5
     title: Plans & predictions
@@ -154,15 +154,15 @@ rounds:
     goal: Talk about plans and predictions.
     frame: Next month I am going to… / I will buy…
     items:
-      - main: Use the future prompt “What will you buy more ethically next month?” and include “ethical” and “local” in your answer.
+      - main: “What will you buy more ethically next month?” Use “ethical” and “local” in your answer.
         personal: What are you looking forward to?
-      - main: Use “How?” and include “fair trade”. Then add one condition with “packaging”.
+      - main: “How?” Use “fair trade”. Add one condition with “packaging”.
         personal: What might get in the way?
-      - main: What will you avoid next week so that “waste” does not become a problem? Use “second-hand” in your reason.
-        personal: Who can help you keep that boundary?
-      - main: 'Imagine “Price, Quality & Ethical Shopping” in five years. Which of these words will still matter: “quality”, “cheap”, “brand”? Why?'
+      - main: What will you avoid next week so “waste” is not a problem? Use “second-hand”.
+        personal: Who can help you?
+      - main: 'In five years, which words will still matter: “quality”, “cheap”, or “brand”? Why?'
         personal: Which word might disappear?
-      - main: 'Finish this sentence with “choice”: “Next month, I hope ... because ...”'
+      - main: 'Finish: “Next month, I hope ... because ...” Use “choice”.'
         personal: What is your first step?
   - round: 6
     title: Outro & takeaway
@@ -170,15 +170,15 @@ rounds:
     goal: Review one phrase and one next step.
     frame: Say one shopping word and one ethical choice you will make.
     items:
-      - main: 'Which of the ten words was easiest to use today: “ethical”, “local”, or “fair trade”? Say a sentence with it.'
+      - main: 'Which word was easiest today: “ethical”, “local”, or “fair trade”? Say a sentence.'
         personal: How do you feel about your speaking today?
-      - main: 'Which word was hardest: “packaging”, “waste”, or “second-hand”? What will you do to remember it?'
+      - main: 'Which word was hardest: “packaging”, “waste”, or “second-hand”? How will you remember it?'
         personal: What helped you most?
-      - main: Use “quality” and “cheap” in one sentence you are proud of from today.
+      - main: Use “quality” and “cheap” in one sentence you are proud of.
         personal: What made that sentence work?
-      - main: Look at the self-check. Which statement can you now do because of “brand”? Which one still needs “choice”?
-        personal: What will you practise before the next session?
-      - main: 'Finish the statement: “Today I learned ... and I will use “ethical” when ...”'
+      - main: Which statement can you now do because of “brand”? Which one still needs “choice”?
+        personal: What will you practise before next time?
+      - main: 'Finish: “Today I learned ... and I will use “ethical” when ...”'
         personal: What is your one small goal?
 mistakes: []
 ---
@@ -246,15 +246,15 @@ Care note: Personal stories are optional. You can pass or use a fictional exampl
 
 Frames: I would rather… / I prefer… because… / … is better for me because…
 
-1. **Main:** Which do you prefer: buy local or buy cheap? Use “ethical” and “local” in your reason.
-   **Personal:** What would someone who chose the opposite say about “ethical”?
-2. **Main:** Which do you prefer: new or second-hand? Use “fair trade” in your reason.
+1. **Main:** Choose one: buy local or buy cheap. Give one reason with “ethical”.
+   **Personal:** What would someone who chose the other option say?
+2. **Main:** Choose one: new or second-hand. Use “fair trade” in your reason.
    **Personal:** Has “fair trade” always been important to you?
-3. **Main:** Which do you prefer: pay more for quality or pay less? Use “packaging” and “waste” to compare the two sides.
-   **Personal:** Which side would matter more in “choose a product”?
-4. **Main:** Rank the three choices by how much “second-hand” matters to you. Explain your ranking with “quality”.
+3. **Main:** Choose one: pay more for quality or pay less. Compare the two sides with “packaging” and “waste”.
+   **Personal:** Which side matters more in “choose a product”?
+4. **Main:** Rank the three choices. Which one matters most because of “second-hand”?
    **Personal:** What would change your ranking?
-5. **Main:** If you had to give up “cheap” or “brand” for a month, which would you keep? Use “choice” in your answer.
+5. **Main:** Choose “cheap” or “brand” for one month. Use “choice” in your answer.
    **Personal:** What would you miss most?
 
 Example: I would rather pay more for quality because it lasts longer.
@@ -263,15 +263,15 @@ Quick play: Rank the three options. Then try to change your partner's order.
 
 ## Round 4 — Real-life task: choose a product (15 min)
 
-1. **Main:** Roleplay: Student A wants to buy a jacket. Student B asks questions about price, quality and ethics. Before you start, choose two words your character would definitely use from “ethical”, “local”, “fair trade”, “packaging”. Say why.
+1. **Main:** Roleplay: Student A wants to buy a jacket. Student B asks questions about price, quality and ethics. Choose two words you will use: “ethical”, “local”, “fair trade”, or “packaging”.
    **Personal:** Have you ever been in a similar situation?
 2. **Main:** In this roleplay, when would you use “waste”? Give the exact line.
-   **Personal:** Which frame from the box fits that line?
-3. **Main:** Your partner uses “second-hand” in a way you did not expect. How do you respond with “quality”?
-   **Personal:** How do you feel when you have to improvise in English?
-4. **Main:** After the roleplay, which word was most useful: “cheap” or “brand”? Explain with an example from your conversation.
+   **Personal:** Which phrase from the box fits that line?
+3. **Main:** Your partner uses “second-hand” in an unexpected way. Respond with “quality”.
+   **Personal:** How do you feel when you improvise in English?
+4. **Main:** After the roleplay, which word was more useful: “cheap” or “brand”? Give an example.
    **Personal:** What would you say differently next time?
-5. **Main:** Rewrite the scenario so that “choice” becomes the main problem. How does the conversation change?
+5. **Main:** Change the scenario so that “choice” is the main problem. What changes?
    **Personal:** Which version was more interesting?
 
 Useful frames:
@@ -286,15 +286,15 @@ Host script: Show the model with one pair (2 min). Breakout rooms of 2 (5 min). 
 
 Frames: Next month I am going to… / I will buy…
 
-1. **Main:** Use the future prompt “What will you buy more ethically next month?” and include “ethical” and “local” in your answer.
+1. **Main:** “What will you buy more ethically next month?” Use “ethical” and “local” in your answer.
    **Personal:** What are you looking forward to?
-2. **Main:** Use “How?” and include “fair trade”. Then add one condition with “packaging”.
+2. **Main:** “How?” Use “fair trade”. Add one condition with “packaging”.
    **Personal:** What might get in the way?
-3. **Main:** What will you avoid next week so that “waste” does not become a problem? Use “second-hand” in your reason.
-   **Personal:** Who can help you keep that boundary?
-4. **Main:** Imagine “Price, Quality & Ethical Shopping” in five years. Which of these words will still matter: “quality”, “cheap”, “brand”? Why?
+3. **Main:** What will you avoid next week so “waste” is not a problem? Use “second-hand”.
+   **Personal:** Who can help you?
+4. **Main:** In five years, which words will still matter: “quality”, “cheap”, or “brand”? Why?
    **Personal:** Which word might disappear?
-5. **Main:** Finish this sentence with “choice”: “Next month, I hope ... because ...”
+5. **Main:** Finish: “Next month, I hope ... because ...” Use “choice”.
    **Personal:** What is your first step?
 
 Model: Next month I am going to buy second-hand clothes.
@@ -303,15 +303,15 @@ Model: Next month I am going to buy second-hand clothes.
 
 Say one shopping word and one ethical choice you will make.
 
-1. **Main:** Which of the ten words was easiest to use today: “ethical”, “local”, or “fair trade”? Say a sentence with it.
+1. **Main:** Which word was easiest today: “ethical”, “local”, or “fair trade”? Say a sentence.
    **Personal:** How do you feel about your speaking today?
-2. **Main:** Which word was hardest: “packaging”, “waste”, or “second-hand”? What will you do to remember it?
+2. **Main:** Which word was hardest: “packaging”, “waste”, or “second-hand”? How will you remember it?
    **Personal:** What helped you most?
-3. **Main:** Use “quality” and “cheap” in one sentence you are proud of from today.
+3. **Main:** Use “quality” and “cheap” in one sentence you are proud of.
    **Personal:** What made that sentence work?
-4. **Main:** Look at the self-check. Which statement can you now do because of “brand”? Which one still needs “choice”?
-   **Personal:** What will you practise before the next session?
-5. **Main:** Finish the statement: “Today I learned ... and I will use “ethical” when ...”
+4. **Main:** Which statement can you now do because of “brand”? Which one still needs “choice”?
+   **Personal:** What will you practise before next time?
+5. **Main:** Finish: “Today I learned ... and I will use “ethical” when ...”
    **Personal:** What is your one small goal?
 
 Self-check — tick the statements you can do:

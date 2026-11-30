@@ -122,15 +122,15 @@ rounds:
     goal: Compare two options and choose.
     frame: I would rather… / I prefer… because… / … is better for me because…
     items:
-      - main: 'Which do you prefer: dress for comfort or dress for style? Use “appearance” and “stylish” in your reason.'
-        personal: What would someone who chose the opposite say about “appearance”?
-      - main: 'Which do you prefer: a uniform or free clothes? Use “tidy” in your reason.'
+      - main: 'Choose one: dress for comfort or dress for style. Give one reason with “appearance”.'
+        personal: What would someone who chose the other option say?
+      - main: 'Choose one: a uniform or free clothes. Use “tidy” in your reason.'
         personal: Has “tidy” always been important to you?
-      - main: 'Which do you prefer: short hair or long hair? Use “casual” and “confident” to compare the two sides.'
-        personal: Which side would matter more in “choose an outfit”?
-      - main: Rank the three choices by how much “judge” matters to you. Explain your ranking with “tattoo”.
+      - main: 'Choose one: short hair or long hair. Compare the two sides with “casual” and “confident”.'
+        personal: Which side matters more in “choose an outfit”?
+      - main: Rank the three choices. Which one matters most because of “judge”?
         personal: What would change your ranking?
-      - main: If you had to give up “glasses” or “haircut” for a month, which would you keep? Use “outfit” in your answer.
+      - main: Choose “glasses” or “haircut” for one month. Use “outfit” in your answer.
         personal: What would you miss most?
   - round: 4
     title: Real-life task
@@ -138,15 +138,15 @@ rounds:
     goal: Complete a practical everyday task.
     frame: I think this outfit is…
     items:
-      - main: 'Roleplay: Student A is going to a job interview. Student B is a friend. Choose an outfit together and explain your choice. Before you start, choose two words your character would definitely use from “appearance”, “stylish”, “tidy”, “casual”. Say why.'
+      - main: 'Roleplay: Student A is going to a job interview. Student B is a friend. Choose an outfit together and explain your choice. Choose two words you will use: “appearance”, “stylish”, “tidy”, or “casual”.'
         personal: Have you ever been in a similar situation?
       - main: In this roleplay, when would you use “confident”? Give the exact line.
-        personal: Which frame from the box fits that line?
-      - main: Your partner uses “judge” in a way you did not expect. How do you respond with “tattoo”?
-        personal: How do you feel when you have to improvise in English?
-      - main: 'After the roleplay, which word was most useful: “glasses” or “haircut”? Explain with an example from your conversation.'
+        personal: Which phrase from the box fits that line?
+      - main: Your partner uses “judge” in an unexpected way. Respond with “tattoo”.
+        personal: How do you feel when you improvise in English?
+      - main: 'After the roleplay, which word was more useful: “glasses” or “haircut”? Give an example.'
         personal: What would you say differently next time?
-      - main: Rewrite the scenario so that “outfit” becomes the main problem. How does the conversation change?
+      - main: Change the scenario so that “outfit” is the main problem. What changes?
         personal: Which version was more interesting?
   - round: 5
     title: Plans & predictions
@@ -154,15 +154,15 @@ rounds:
     goal: Talk about plans and predictions.
     frame: Next week I am going to… / I might…
     items:
-      - main: Use the future prompt “What will you wear to your next important meeting?” and include “appearance” and “stylish” in your answer.
+      - main: “What will you wear to your next important meeting?” Use “appearance” and “stylish” in your answer.
         personal: What are you looking forward to?
-      - main: Use “Why?” and include “tidy”. Then add one condition with “casual”.
+      - main: “Why?” Use “tidy”. Add one condition with “casual”.
         personal: What might get in the way?
-      - main: What will you avoid next week so that “confident” does not become a problem? Use “judge” in your reason.
-        personal: Who can help you keep that boundary?
-      - main: 'Imagine “Clothes, Style & First Judgments” in five years. Which of these words will still matter: “tattoo”, “glasses”, “haircut”? Why?'
+      - main: What will you avoid next week so “confident” is not a problem? Use “judge”.
+        personal: Who can help you?
+      - main: 'In five years, which words will still matter: “tattoo”, “glasses”, or “haircut”? Why?'
         personal: Which word might disappear?
-      - main: 'Finish this sentence with “outfit”: “Next month, I hope ... because ...”'
+      - main: 'Finish: “Next month, I hope ... because ...” Use “outfit”.'
         personal: What is your first step?
   - round: 6
     title: Outro & takeaway
@@ -170,15 +170,15 @@ rounds:
     goal: Review one phrase and one next step.
     frame: Say one appearance word and one reason not to judge quickly.
     items:
-      - main: 'Which of the ten words was easiest to use today: “appearance”, “stylish”, or “tidy”? Say a sentence with it.'
+      - main: 'Which word was easiest today: “appearance”, “stylish”, or “tidy”? Say a sentence.'
         personal: How do you feel about your speaking today?
-      - main: 'Which word was hardest: “casual”, “confident”, or “judge”? What will you do to remember it?'
+      - main: 'Which word was hardest: “casual”, “confident”, or “judge”? How will you remember it?'
         personal: What helped you most?
-      - main: Use “tattoo” and “glasses” in one sentence you are proud of from today.
+      - main: Use “tattoo” and “glasses” in one sentence you are proud of.
         personal: What made that sentence work?
-      - main: Look at the self-check. Which statement can you now do because of “haircut”? Which one still needs “outfit”?
-        personal: What will you practise before the next session?
-      - main: 'Finish the statement: “Today I learned ... and I will use “appearance” when ...”'
+      - main: Which statement can you now do because of “haircut”? Which one still needs “outfit”?
+        personal: What will you practise before next time?
+      - main: 'Finish: “Today I learned ... and I will use “appearance” when ...”'
         personal: What is your one small goal?
 mistakes: []
 ---
@@ -246,15 +246,15 @@ Care note: Personal stories are optional. You can pass or use a fictional exampl
 
 Frames: I would rather… / I prefer… because… / … is better for me because…
 
-1. **Main:** Which do you prefer: dress for comfort or dress for style? Use “appearance” and “stylish” in your reason.
-   **Personal:** What would someone who chose the opposite say about “appearance”?
-2. **Main:** Which do you prefer: a uniform or free clothes? Use “tidy” in your reason.
+1. **Main:** Choose one: dress for comfort or dress for style. Give one reason with “appearance”.
+   **Personal:** What would someone who chose the other option say?
+2. **Main:** Choose one: a uniform or free clothes. Use “tidy” in your reason.
    **Personal:** Has “tidy” always been important to you?
-3. **Main:** Which do you prefer: short hair or long hair? Use “casual” and “confident” to compare the two sides.
-   **Personal:** Which side would matter more in “choose an outfit”?
-4. **Main:** Rank the three choices by how much “judge” matters to you. Explain your ranking with “tattoo”.
+3. **Main:** Choose one: short hair or long hair. Compare the two sides with “casual” and “confident”.
+   **Personal:** Which side matters more in “choose an outfit”?
+4. **Main:** Rank the three choices. Which one matters most because of “judge”?
    **Personal:** What would change your ranking?
-5. **Main:** If you had to give up “glasses” or “haircut” for a month, which would you keep? Use “outfit” in your answer.
+5. **Main:** Choose “glasses” or “haircut” for one month. Use “outfit” in your answer.
    **Personal:** What would you miss most?
 
 Example: I would rather dress for comfort because I feel more confident.
@@ -263,15 +263,15 @@ Quick play: Story chain: start a story about Clothes, Style & First Judgments. E
 
 ## Round 4 — Real-life task: choose an outfit (15 min)
 
-1. **Main:** Roleplay: Student A is going to a job interview. Student B is a friend. Choose an outfit together and explain your choice. Before you start, choose two words your character would definitely use from “appearance”, “stylish”, “tidy”, “casual”. Say why.
+1. **Main:** Roleplay: Student A is going to a job interview. Student B is a friend. Choose an outfit together and explain your choice. Choose two words you will use: “appearance”, “stylish”, “tidy”, or “casual”.
    **Personal:** Have you ever been in a similar situation?
 2. **Main:** In this roleplay, when would you use “confident”? Give the exact line.
-   **Personal:** Which frame from the box fits that line?
-3. **Main:** Your partner uses “judge” in a way you did not expect. How do you respond with “tattoo”?
-   **Personal:** How do you feel when you have to improvise in English?
-4. **Main:** After the roleplay, which word was most useful: “glasses” or “haircut”? Explain with an example from your conversation.
+   **Personal:** Which phrase from the box fits that line?
+3. **Main:** Your partner uses “judge” in an unexpected way. Respond with “tattoo”.
+   **Personal:** How do you feel when you improvise in English?
+4. **Main:** After the roleplay, which word was more useful: “glasses” or “haircut”? Give an example.
    **Personal:** What would you say differently next time?
-5. **Main:** Rewrite the scenario so that “outfit” becomes the main problem. How does the conversation change?
+5. **Main:** Change the scenario so that “outfit” is the main problem. What changes?
    **Personal:** Which version was more interesting?
 
 Useful frames:
@@ -286,15 +286,15 @@ Host script: Show the model with one pair (2 min). Breakout rooms of 2 (5 min). 
 
 Frames: Next week I am going to… / I might…
 
-1. **Main:** Use the future prompt “What will you wear to your next important meeting?” and include “appearance” and “stylish” in your answer.
+1. **Main:** “What will you wear to your next important meeting?” Use “appearance” and “stylish” in your answer.
    **Personal:** What are you looking forward to?
-2. **Main:** Use “Why?” and include “tidy”. Then add one condition with “casual”.
+2. **Main:** “Why?” Use “tidy”. Add one condition with “casual”.
    **Personal:** What might get in the way?
-3. **Main:** What will you avoid next week so that “confident” does not become a problem? Use “judge” in your reason.
-   **Personal:** Who can help you keep that boundary?
-4. **Main:** Imagine “Clothes, Style & First Judgments” in five years. Which of these words will still matter: “tattoo”, “glasses”, “haircut”? Why?
+3. **Main:** What will you avoid next week so “confident” is not a problem? Use “judge”.
+   **Personal:** Who can help you?
+4. **Main:** In five years, which words will still matter: “tattoo”, “glasses”, or “haircut”? Why?
    **Personal:** Which word might disappear?
-5. **Main:** Finish this sentence with “outfit”: “Next month, I hope ... because ...”
+5. **Main:** Finish: “Next month, I hope ... because ...” Use “outfit”.
    **Personal:** What is your first step?
 
 Model: Next week I am going to wear a smart jacket to my meeting.
@@ -303,15 +303,15 @@ Model: Next week I am going to wear a smart jacket to my meeting.
 
 Say one appearance word and one reason not to judge quickly.
 
-1. **Main:** Which of the ten words was easiest to use today: “appearance”, “stylish”, or “tidy”? Say a sentence with it.
+1. **Main:** Which word was easiest today: “appearance”, “stylish”, or “tidy”? Say a sentence.
    **Personal:** How do you feel about your speaking today?
-2. **Main:** Which word was hardest: “casual”, “confident”, or “judge”? What will you do to remember it?
+2. **Main:** Which word was hardest: “casual”, “confident”, or “judge”? How will you remember it?
    **Personal:** What helped you most?
-3. **Main:** Use “tattoo” and “glasses” in one sentence you are proud of from today.
+3. **Main:** Use “tattoo” and “glasses” in one sentence you are proud of.
    **Personal:** What made that sentence work?
-4. **Main:** Look at the self-check. Which statement can you now do because of “haircut”? Which one still needs “outfit”?
-   **Personal:** What will you practise before the next session?
-5. **Main:** Finish the statement: “Today I learned ... and I will use “appearance” when ...”
+4. **Main:** Which statement can you now do because of “haircut”? Which one still needs “outfit”?
+   **Personal:** What will you practise before next time?
+5. **Main:** Finish: “Today I learned ... and I will use “appearance” when ...”
    **Personal:** What is your one small goal?
 
 Self-check — tick the statements you can do:

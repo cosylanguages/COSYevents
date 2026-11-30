@@ -122,15 +122,15 @@ rounds:
     goal: Compare two options and choose.
     frame: I would rather… / I prefer… because… / … is better for me because…
     items:
-      - main: 'Which do you prefer: a high salary or meaningful work? Use “motivation” and “reward” in your reason.'
-        personal: What would someone who chose the opposite say about “motivation”?
-      - main: 'Which do you prefer: a big team or a small team? Use “manager” in your reason.'
+      - main: 'Choose one: a high salary or meaningful work. Give one reason with “motivation”.'
+        personal: What would someone who chose the other option say?
+      - main: 'Choose one: a big team or a small team. Use “manager” in your reason.'
         personal: Has “manager” always been important to you?
-      - main: 'Which do you prefer: feedback or freedom? Use “meaningful” and “stressful” to compare the two sides.'
-        personal: Which side would matter more in “host a work podcast”?
-      - main: Rank the three choices by how much “feedback” matters to you. Explain your ranking with “secure”.
+      - main: 'Choose one: feedback or freedom. Compare the two sides with “meaningful” and “stressful”.'
+        personal: Which side matters more in “host a work podcast”?
+      - main: Rank the three choices. Which one matters most because of “feedback”?
         personal: What would change your ranking?
-      - main: If you had to give up “boring” or “proud” for a month, which would you keep? Use “team” in your answer.
+      - main: Choose “boring” or “proud” for one month. Use “team” in your answer.
         personal: What would you miss most?
   - round: 4
     title: Real-life task
@@ -138,15 +138,15 @@ rounds:
     goal: Complete a practical everyday task.
     frame: What do you like about your job?
     items:
-      - main: 'Roleplay: Student A hosts a podcast about jobs. Student B talks about what makes work good or bad. Before you start, choose two words your character would definitely use from “motivation”, “reward”, “manager”, “meaningful”. Say why.'
+      - main: 'Roleplay: Student A hosts a podcast about jobs. Student B talks about what makes work good or bad. Choose two words you will use: “motivation”, “reward”, “manager”, or “meaningful”.'
         personal: Have you ever been in a similar situation?
       - main: In this roleplay, when would you use “stressful”? Give the exact line.
-        personal: Which frame from the box fits that line?
-      - main: Your partner uses “feedback” in a way you did not expect. How do you respond with “secure”?
-        personal: How do you feel when you have to improvise in English?
-      - main: 'After the roleplay, which word was most useful: “boring” or “proud”? Explain with an example from your conversation.'
+        personal: Which phrase from the box fits that line?
+      - main: Your partner uses “feedback” in an unexpected way. Respond with “secure”.
+        personal: How do you feel when you improvise in English?
+      - main: 'After the roleplay, which word was more useful: “boring” or “proud”? Give an example.'
         personal: What would you say differently next time?
-      - main: Rewrite the scenario so that “team” becomes the main problem. How does the conversation change?
+      - main: Change the scenario so that “team” is the main problem. What changes?
         personal: Which version was more interesting?
   - round: 5
     title: Plans & predictions
@@ -154,15 +154,15 @@ rounds:
     goal: Talk about plans and predictions.
     frame: Next year I want to… / I am going to…
     items:
-      - main: Use the future prompt “What will you change about your work next year?” and include “motivation” and “reward” in your answer.
+      - main: “What will you change about your work next year?” Use “motivation” and “reward” in your answer.
         personal: What are you looking forward to?
-      - main: Use “What motivates you?” and include “manager”. Then add one condition with “meaningful”.
+      - main: “What motivates you?” Use “manager”. Add one condition with “meaningful”.
         personal: What might get in the way?
-      - main: What will you avoid next week so that “stressful” does not become a problem? Use “feedback” in your reason.
-        personal: Who can help you keep that boundary?
-      - main: 'Imagine “What Makes Work Worth It” in five years. Which of these words will still matter: “secure”, “boring”, “proud”? Why?'
+      - main: What will you avoid next week so “stressful” is not a problem? Use “feedback”.
+        personal: Who can help you?
+      - main: 'In five years, which words will still matter: “secure”, “boring”, or “proud”? Why?'
         personal: Which word might disappear?
-      - main: 'Finish this sentence with “team”: “Next month, I hope ... because ...”'
+      - main: 'Finish: “Next month, I hope ... because ...” Use “team”.'
         personal: What is your first step?
   - round: 6
     title: Outro & takeaway
@@ -170,15 +170,15 @@ rounds:
     goal: Review one phrase and one next step.
     frame: Say one work word and one thing that motivates you.
     items:
-      - main: 'Which of the ten words was easiest to use today: “motivation”, “reward”, or “manager”? Say a sentence with it.'
+      - main: 'Which word was easiest today: “motivation”, “reward”, or “manager”? Say a sentence.'
         personal: How do you feel about your speaking today?
-      - main: 'Which word was hardest: “meaningful”, “stressful”, or “feedback”? What will you do to remember it?'
+      - main: 'Which word was hardest: “meaningful”, “stressful”, or “feedback”? How will you remember it?'
         personal: What helped you most?
-      - main: Use “secure” and “boring” in one sentence you are proud of from today.
+      - main: Use “secure” and “boring” in one sentence you are proud of.
         personal: What made that sentence work?
-      - main: Look at the self-check. Which statement can you now do because of “proud”? Which one still needs “team”?
-        personal: What will you practise before the next session?
-      - main: 'Finish the statement: “Today I learned ... and I will use “motivation” when ...”'
+      - main: Which statement can you now do because of “proud”? Which one still needs “team”?
+        personal: What will you practise before next time?
+      - main: 'Finish: “Today I learned ... and I will use “motivation” when ...”'
         personal: What is your one small goal?
 mistakes: []
 ---
@@ -246,15 +246,15 @@ Care note: Personal stories are optional. You can pass or use a fictional exampl
 
 Frames: I would rather… / I prefer… because… / … is better for me because…
 
-1. **Main:** Which do you prefer: a high salary or meaningful work? Use “motivation” and “reward” in your reason.
-   **Personal:** What would someone who chose the opposite say about “motivation”?
-2. **Main:** Which do you prefer: a big team or a small team? Use “manager” in your reason.
+1. **Main:** Choose one: a high salary or meaningful work. Give one reason with “motivation”.
+   **Personal:** What would someone who chose the other option say?
+2. **Main:** Choose one: a big team or a small team. Use “manager” in your reason.
    **Personal:** Has “manager” always been important to you?
-3. **Main:** Which do you prefer: feedback or freedom? Use “meaningful” and “stressful” to compare the two sides.
-   **Personal:** Which side would matter more in “host a work podcast”?
-4. **Main:** Rank the three choices by how much “feedback” matters to you. Explain your ranking with “secure”.
+3. **Main:** Choose one: feedback or freedom. Compare the two sides with “meaningful” and “stressful”.
+   **Personal:** Which side matters more in “host a work podcast”?
+4. **Main:** Rank the three choices. Which one matters most because of “feedback”?
    **Personal:** What would change your ranking?
-5. **Main:** If you had to give up “boring” or “proud” for a month, which would you keep? Use “team” in your answer.
+5. **Main:** Choose “boring” or “proud” for one month. Use “team” in your answer.
    **Personal:** What would you miss most?
 
 Example: I would rather have a supportive manager than a higher salary.
@@ -263,15 +263,15 @@ Quick play: Pitch a terrible idea about What Makes Work Worth It. The group vote
 
 ## Round 4 — Real-life task: host a work podcast (15 min)
 
-1. **Main:** Roleplay: Student A hosts a podcast about jobs. Student B talks about what makes work good or bad. Before you start, choose two words your character would definitely use from “motivation”, “reward”, “manager”, “meaningful”. Say why.
+1. **Main:** Roleplay: Student A hosts a podcast about jobs. Student B talks about what makes work good or bad. Choose two words you will use: “motivation”, “reward”, “manager”, or “meaningful”.
    **Personal:** Have you ever been in a similar situation?
 2. **Main:** In this roleplay, when would you use “stressful”? Give the exact line.
-   **Personal:** Which frame from the box fits that line?
-3. **Main:** Your partner uses “feedback” in a way you did not expect. How do you respond with “secure”?
-   **Personal:** How do you feel when you have to improvise in English?
-4. **Main:** After the roleplay, which word was most useful: “boring” or “proud”? Explain with an example from your conversation.
+   **Personal:** Which phrase from the box fits that line?
+3. **Main:** Your partner uses “feedback” in an unexpected way. Respond with “secure”.
+   **Personal:** How do you feel when you improvise in English?
+4. **Main:** After the roleplay, which word was more useful: “boring” or “proud”? Give an example.
    **Personal:** What would you say differently next time?
-5. **Main:** Rewrite the scenario so that “team” becomes the main problem. How does the conversation change?
+5. **Main:** Change the scenario so that “team” is the main problem. What changes?
    **Personal:** Which version was more interesting?
 
 Useful frames:
@@ -287,15 +287,15 @@ Host script: Show the model with one pair (2 min). Breakout rooms of 2 (5 min). 
 
 Frames: Next year I want to… / I am going to…
 
-1. **Main:** Use the future prompt “What will you change about your work next year?” and include “motivation” and “reward” in your answer.
+1. **Main:** “What will you change about your work next year?” Use “motivation” and “reward” in your answer.
    **Personal:** What are you looking forward to?
-2. **Main:** Use “What motivates you?” and include “manager”. Then add one condition with “meaningful”.
+2. **Main:** “What motivates you?” Use “manager”. Add one condition with “meaningful”.
    **Personal:** What might get in the way?
-3. **Main:** What will you avoid next week so that “stressful” does not become a problem? Use “feedback” in your reason.
-   **Personal:** Who can help you keep that boundary?
-4. **Main:** Imagine “What Makes Work Worth It” in five years. Which of these words will still matter: “secure”, “boring”, “proud”? Why?
+3. **Main:** What will you avoid next week so “stressful” is not a problem? Use “feedback”.
+   **Personal:** Who can help you?
+4. **Main:** In five years, which words will still matter: “secure”, “boring”, or “proud”? Why?
    **Personal:** Which word might disappear?
-5. **Main:** Finish this sentence with “team”: “Next month, I hope ... because ...”
+5. **Main:** Finish: “Next month, I hope ... because ...” Use “team”.
    **Personal:** What is your first step?
 
 Model: Next year I am going to look for more meaningful projects.
@@ -304,15 +304,15 @@ Model: Next year I am going to look for more meaningful projects.
 
 Say one work word and one thing that motivates you.
 
-1. **Main:** Which of the ten words was easiest to use today: “motivation”, “reward”, or “manager”? Say a sentence with it.
+1. **Main:** Which word was easiest today: “motivation”, “reward”, or “manager”? Say a sentence.
    **Personal:** How do you feel about your speaking today?
-2. **Main:** Which word was hardest: “meaningful”, “stressful”, or “feedback”? What will you do to remember it?
+2. **Main:** Which word was hardest: “meaningful”, “stressful”, or “feedback”? How will you remember it?
    **Personal:** What helped you most?
-3. **Main:** Use “secure” and “boring” in one sentence you are proud of from today.
+3. **Main:** Use “secure” and “boring” in one sentence you are proud of.
    **Personal:** What made that sentence work?
-4. **Main:** Look at the self-check. Which statement can you now do because of “proud”? Which one still needs “team”?
-   **Personal:** What will you practise before the next session?
-5. **Main:** Finish the statement: “Today I learned ... and I will use “motivation” when ...”
+4. **Main:** Which statement can you now do because of “proud”? Which one still needs “team”?
+   **Personal:** What will you practise before next time?
+5. **Main:** Finish: “Today I learned ... and I will use “motivation” when ...”
    **Personal:** What is your one small goal?
 
 Self-check — tick the statements you can do:

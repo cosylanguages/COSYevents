@@ -122,15 +122,15 @@ rounds:
     goal: Compare two options and choose.
     frame: I would rather… / I prefer… because… / … is better for me because…
     items:
-      - main: 'Which do you prefer: say yes to everything or protect your time? Use “invite” and “cancel” in your reason.'
-        personal: What would someone who chose the opposite say about “invite”?
-      - main: 'Which do you prefer: meet in a group or one to one? Use “excuse” in your reason.'
+      - main: 'Choose one: say yes to everything or protect your time. Give one reason with “invite”.'
+        personal: What would someone who chose the other option say?
+      - main: 'Choose one: meet in a group or one to one. Use “excuse” in your reason.'
         personal: Has “excuse” always been important to you?
-      - main: 'Which do you prefer: cancel or keep the plan? Use “boundary” and “polite” to compare the two sides.'
-        personal: Which side would matter more in “practise saying no to a friend”?
-      - main: Rank the three choices by how much “decline” matters to you. Explain your ranking with “catch up”.
+      - main: 'Choose one: cancel or keep the plan. Compare the two sides with “boundary” and “polite”.'
+        personal: Which side matters more in “practise saying no to a friend”?
+      - main: Rank the three choices. Which one matters most because of “decline”?
         personal: What would change your ranking?
-      - main: If you had to give up “prefer” or “space” for a month, which would you keep? Use “respect” in your answer.
+      - main: Choose “prefer” or “space” for one month. Use “respect” in your answer.
         personal: What would you miss most?
   - round: 4
     title: Real-life task
@@ -138,15 +138,15 @@ rounds:
     goal: Complete a practical everyday task.
     frame: I would love to, but...
     items:
-      - main: 'Roleplay: Student A asks Student B to do three things. Student B practises a polite no. Before you start, choose two words your character would definitely use from “invite”, “cancel”, “excuse”, “boundary”. Say why.'
+      - main: 'Roleplay: Student A asks Student B to do three things. Student B practises a polite no. Choose two words you will use: “invite”, “cancel”, “excuse”, or “boundary”.'
         personal: Have you ever been in a similar situation?
       - main: In this roleplay, when would you use “polite”? Give the exact line.
-        personal: Which frame from the box fits that line?
-      - main: Your partner uses “decline” in a way you did not expect. How do you respond with “catch up”?
-        personal: How do you feel when you have to improvise in English?
-      - main: 'After the roleplay, which word was most useful: “prefer” or “space”? Explain with an example from your conversation.'
+        personal: Which phrase from the box fits that line?
+      - main: Your partner uses “decline” in an unexpected way. Respond with “catch up”.
+        personal: How do you feel when you improvise in English?
+      - main: 'After the roleplay, which word was more useful: “prefer” or “space”? Give an example.'
         personal: What would you say differently next time?
-      - main: Rewrite the scenario so that “respect” becomes the main problem. How does the conversation change?
+      - main: Change the scenario so that “respect” is the main problem. What changes?
         personal: Which version was more interesting?
   - round: 5
     title: Plans & predictions
@@ -154,15 +154,15 @@ rounds:
     goal: Talk about plans and predictions.
     frame: Next week I am going to… / I will…
     items:
-      - main: Use the future prompt “What will you do next weekend?” and include “invite” and “cancel” in your answer.
+      - main: “What will you do next weekend?” Use “invite” and “cancel” in your answer.
         personal: What are you looking forward to?
-      - main: Use “Will you invite anyone?” and include “excuse”. Then add one condition with “boundary”.
+      - main: “Will you invite anyone?” Use “excuse”. Add one condition with “boundary”.
         personal: What might get in the way?
-      - main: What will you avoid next week so that “polite” does not become a problem? Use “decline” in your reason.
-        personal: Who can help you keep that boundary?
-      - main: 'Imagine “Invitations, Energy & Saying No” in five years. Which of these words will still matter: “catch up”, “prefer”, “space”? Why?'
+      - main: What will you avoid next week so “polite” is not a problem? Use “decline”.
+        personal: Who can help you?
+      - main: 'In five years, which words will still matter: “catch up”, “prefer”, or “space”? Why?'
         personal: Which word might disappear?
-      - main: 'Finish this sentence with “respect”: “Next month, I hope ... because ...”'
+      - main: 'Finish: “Next month, I hope ... because ...” Use “respect”.'
         personal: What is your first step?
   - round: 6
     title: Outro & takeaway
@@ -170,15 +170,15 @@ rounds:
     goal: Review one phrase and one next step.
     frame: Say one social word and one polite way to say no.
     items:
-      - main: 'Which of the ten words was easiest to use today: “invite”, “cancel”, or “excuse”? Say a sentence with it.'
+      - main: 'Which word was easiest today: “invite”, “cancel”, or “excuse”? Say a sentence.'
         personal: How do you feel about your speaking today?
-      - main: 'Which word was hardest: “boundary”, “polite”, or “decline”? What will you do to remember it?'
+      - main: 'Which word was hardest: “boundary”, “polite”, or “decline”? How will you remember it?'
         personal: What helped you most?
-      - main: Use “catch up” and “prefer” in one sentence you are proud of from today.
+      - main: Use “catch up” and “prefer” in one sentence you are proud of.
         personal: What made that sentence work?
-      - main: Look at the self-check. Which statement can you now do because of “space”? Which one still needs “respect”?
-        personal: What will you practise before the next session?
-      - main: 'Finish the statement: “Today I learned ... and I will use “invite” when ...”'
+      - main: Which statement can you now do because of “space”? Which one still needs “respect”?
+        personal: What will you practise before next time?
+      - main: 'Finish: “Today I learned ... and I will use “invite” when ...”'
         personal: What is your one small goal?
 mistakes: []
 ---
@@ -246,15 +246,15 @@ Care note: Personal stories are optional. You can pass or use a fictional exampl
 
 Frames: I would rather… / I prefer… because… / … is better for me because…
 
-1. **Main:** Which do you prefer: say yes to everything or protect your time? Use “invite” and “cancel” in your reason.
-   **Personal:** What would someone who chose the opposite say about “invite”?
-2. **Main:** Which do you prefer: meet in a group or one to one? Use “excuse” in your reason.
+1. **Main:** Choose one: say yes to everything or protect your time. Give one reason with “invite”.
+   **Personal:** What would someone who chose the other option say?
+2. **Main:** Choose one: meet in a group or one to one. Use “excuse” in your reason.
    **Personal:** Has “excuse” always been important to you?
-3. **Main:** Which do you prefer: cancel or keep the plan? Use “boundary” and “polite” to compare the two sides.
-   **Personal:** Which side would matter more in “practise saying no to a friend”?
-4. **Main:** Rank the three choices by how much “decline” matters to you. Explain your ranking with “catch up”.
+3. **Main:** Choose one: cancel or keep the plan. Compare the two sides with “boundary” and “polite”.
+   **Personal:** Which side matters more in “practise saying no to a friend”?
+4. **Main:** Rank the three choices. Which one matters most because of “decline”?
    **Personal:** What would change your ranking?
-5. **Main:** If you had to give up “prefer” or “space” for a month, which would you keep? Use “respect” in your answer.
+5. **Main:** Choose “prefer” or “space” for one month. Use “respect” in your answer.
    **Personal:** What would you miss most?
 
 Example: I would rather decline politely than cancel at the last minute.
@@ -263,15 +263,15 @@ Quick play: This or that: say yes to everything or protect your time. Which do y
 
 ## Round 4 — Real-life task: practise saying no to a friend (15 min)
 
-1. **Main:** Roleplay: Student A asks Student B to do three things. Student B practises a polite no. Before you start, choose two words your character would definitely use from “invite”, “cancel”, “excuse”, “boundary”. Say why.
+1. **Main:** Roleplay: Student A asks Student B to do three things. Student B practises a polite no. Choose two words you will use: “invite”, “cancel”, “excuse”, or “boundary”.
    **Personal:** Have you ever been in a similar situation?
 2. **Main:** In this roleplay, when would you use “polite”? Give the exact line.
-   **Personal:** Which frame from the box fits that line?
-3. **Main:** Your partner uses “decline” in a way you did not expect. How do you respond with “catch up”?
-   **Personal:** How do you feel when you have to improvise in English?
-4. **Main:** After the roleplay, which word was most useful: “prefer” or “space”? Explain with an example from your conversation.
+   **Personal:** Which phrase from the box fits that line?
+3. **Main:** Your partner uses “decline” in an unexpected way. Respond with “catch up”.
+   **Personal:** How do you feel when you improvise in English?
+4. **Main:** After the roleplay, which word was more useful: “prefer” or “space”? Give an example.
    **Personal:** What would you say differently next time?
-5. **Main:** Rewrite the scenario so that “respect” becomes the main problem. How does the conversation change?
+5. **Main:** Change the scenario so that “respect” is the main problem. What changes?
    **Personal:** Which version was more interesting?
 
 Useful frames:
@@ -287,15 +287,15 @@ Host script: Show the model with one pair (2 min). Breakout rooms of 2 (5 min). 
 
 Frames: Next week I am going to… / I will…
 
-1. **Main:** Use the future prompt “What will you do next weekend?” and include “invite” and “cancel” in your answer.
+1. **Main:** “What will you do next weekend?” Use “invite” and “cancel” in your answer.
    **Personal:** What are you looking forward to?
-2. **Main:** Use “Will you invite anyone?” and include “excuse”. Then add one condition with “boundary”.
+2. **Main:** “Will you invite anyone?” Use “excuse”. Add one condition with “boundary”.
    **Personal:** What might get in the way?
-3. **Main:** What will you avoid next week so that “polite” does not become a problem? Use “decline” in your reason.
-   **Personal:** Who can help you keep that boundary?
-4. **Main:** Imagine “Invitations, Energy & Saying No” in five years. Which of these words will still matter: “catch up”, “prefer”, “space”? Why?
+3. **Main:** What will you avoid next week so “polite” is not a problem? Use “decline”.
+   **Personal:** Who can help you?
+4. **Main:** In five years, which words will still matter: “catch up”, “prefer”, or “space”? Why?
    **Personal:** Which word might disappear?
-5. **Main:** Finish this sentence with “respect”: “Next month, I hope ... because ...”
+5. **Main:** Finish: “Next month, I hope ... because ...” Use “respect”.
    **Personal:** What is your first step?
 
 Model: Next week I am going to catch up with a friend on Friday.
@@ -304,15 +304,15 @@ Model: Next week I am going to catch up with a friend on Friday.
 
 Say one social word and one polite way to say no.
 
-1. **Main:** Which of the ten words was easiest to use today: “invite”, “cancel”, or “excuse”? Say a sentence with it.
+1. **Main:** Which word was easiest today: “invite”, “cancel”, or “excuse”? Say a sentence.
    **Personal:** How do you feel about your speaking today?
-2. **Main:** Which word was hardest: “boundary”, “polite”, or “decline”? What will you do to remember it?
+2. **Main:** Which word was hardest: “boundary”, “polite”, or “decline”? How will you remember it?
    **Personal:** What helped you most?
-3. **Main:** Use “catch up” and “prefer” in one sentence you are proud of from today.
+3. **Main:** Use “catch up” and “prefer” in one sentence you are proud of.
    **Personal:** What made that sentence work?
-4. **Main:** Look at the self-check. Which statement can you now do because of “space”? Which one still needs “respect”?
-   **Personal:** What will you practise before the next session?
-5. **Main:** Finish the statement: “Today I learned ... and I will use “invite” when ...”
+4. **Main:** Which statement can you now do because of “space”? Which one still needs “respect”?
+   **Personal:** What will you practise before next time?
+5. **Main:** Finish: “Today I learned ... and I will use “invite” when ...”
    **Personal:** What is your one small goal?
 
 Self-check — tick the statements you can do:

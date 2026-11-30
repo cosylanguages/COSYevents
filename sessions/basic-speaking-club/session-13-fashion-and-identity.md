@@ -122,47 +122,47 @@ rounds:
     goal: Choose between two options and say why.
     frame: I prefer… / I like [A] more than [B]. / [A] is better for me.
     items:
-      - main: 'Which do you prefer: new clothes or old clothes? Use “shirt” and “shoes” in your reason.'
-        personal: What would someone who chose the opposite say about “shirt”?
-      - main: 'Which do you prefer: bright colours or dark colours? Use “jacket” in your reason.'
-        personal: Has “jacket” always been important to you?
-      - main: 'Which do you prefer: comfortable clothes or beautiful clothes? Use “dress” and “size” to compare the two sides.'
-        personal: Which side would matter more in “buy a jacket”?
-      - main: Rank the three choices by how much “colour” matters to you. Explain your ranking with “wear”.
-        personal: What would change your ranking?
-      - main: If you had to give up “buy” or “old” for a month, which would you keep? Use “new” in your answer.
-        personal: What would you miss most?
+      - main: 'Choose one: new clothes or old clothes.'
+        personal: Why?
+      - main: 'Choose one: bright colours or dark colours. Use “jacket”.'
+        personal: Is “jacket” important for you?
+      - main: 'Choose one: comfortable clothes or beautiful clothes.'
+        personal: Which is easier for you?
+      - main: Say “colour” or “wear”. Which one do you like more?
+        personal: Why?
+      - main: 'Choose one: “buy” or “old”. Say it in a short sentence.'
+        personal: What do you choose?
   - round: 4
     title: Real-life mini-action
     minutes: 15
     goal: Complete a short real-life exchange.
     frame: I want this jacket.
     items:
-      - main: 'Roleplay: Student A works in a clothes shop. Student B wants a jacket in the right size. Before you start, choose two words your character would definitely use from “shirt”, “shoes”, “jacket”, “dress”. Say why.'
-        personal: Have you ever been in a similar situation?
-      - main: In this roleplay, when would you use “size”? Give the exact line.
-        personal: Which frame from the box fits that line?
-      - main: Your partner uses “colour” in a way you did not expect. How do you respond with “wear”?
-        personal: How do you feel when you have to improvise in English?
-      - main: 'After the roleplay, which word was most useful: “buy” or “old”? Explain with an example from your conversation.'
-        personal: What would you say differently next time?
-      - main: Rewrite the scenario so that “new” becomes the main problem. How does the conversation change?
-        personal: Which version was more interesting?
+      - main: 'Roleplay: buy a jacket. Start with “hello”.'
+        personal: Have you done this before?
+      - main: In the roleplay, use “size” in one sentence.
+        personal: Was it easy to use?
+      - main: Your partner says “hello”. Answer with “colour” or “wear”.
+        personal: How do you feel?
+      - main: 'Which word was useful: “buy” or “old”? Use it in a sentence.'
+        personal: What will you say next time?
+      - main: Say the roleplay again. Use “new” one time.
+        personal: Which version was better?
   - round: 5
     title: Looking ahead
     minutes: 8
     goal: Say one simple plan.
     frame: Next month, I want to buy… / Tomorrow, I will wear…
     items:
-      - main: Use the future prompt “What do you want to buy next month?” and include “shirt” and “shoes” in your answer.
+      - main: “What do you want to buy next month?” Answer with “shirt”.
         personal: What are you looking forward to?
-      - main: Use “What will you wear tomorrow?” and include “jacket”. Then add one condition with “dress”.
-        personal: What might get in the way?
-      - main: What will you avoid next week so that “size” does not become a problem? Use “colour” in your reason.
-        personal: Who can help you keep that boundary?
-      - main: 'Imagine “Fashion & Identity” in five years. Which of these words will still matter: “wear”, “buy”, “old”? Why?'
-        personal: Which word might disappear?
-      - main: 'Finish this sentence with “new”: “Next month, I hope ... because ...”'
+      - main: “What will you wear tomorrow?” Answer with “jacket”.
+        personal: What might be difficult?
+      - main: What will you do next week? Use “size”.
+        personal: Who can help you?
+      - main: Next year, will “wear” be important? Say yes or no.
+        personal: Why?
+      - main: 'Finish: “Next month, I want to ...” Use “new”.'
         personal: What is your first step?
   - round: 6
     title: Outro & takeaway
@@ -170,15 +170,15 @@ rounds:
     goal: Keep one word and one small goal.
     frame: One word + one thing you will wear tomorrow.
     items:
-      - main: 'Which of the ten words was easiest to use today: “shirt”, “shoes”, or “jacket”? Say a sentence with it.'
-        personal: How do you feel about your speaking today?
-      - main: 'Which word was hardest: “dress”, “size”, or “colour”? What will you do to remember it?'
-        personal: What helped you most?
-      - main: Use “wear” and “buy” in one sentence you are proud of from today.
-        personal: What made that sentence work?
-      - main: Look at the self-check. Which statement can you now do because of “old”? Which one still needs “new”?
-        personal: What will you practise before the next session?
-      - main: 'Finish the statement: “Today I learned ... and I will use “shirt” when ...”'
+      - main: 'Which word was easy today: “shirt”, “shoes”, or “jacket”? Say a sentence.'
+        personal: How do you feel today?
+      - main: 'Which word was hard: “dress”, “size”, or “colour”? Say it again.'
+        personal: What will you do to remember it?
+      - main: Use “wear” and “buy” in one sentence.
+        personal: Say your sentence again.
+      - main: Use “old” in a short sentence.
+        personal: What will you practise?
+      - main: 'Finish: “Today I learned ... and I will use “shirt” when ...”'
         personal: What is your one small goal?
 mistakes: []
 ---
@@ -246,16 +246,16 @@ Care note: Personal stories are optional. You can pass or use a fictional exampl
 
 Frames: I prefer… / I like [A] more than [B]. / [A] is better for me.
 
-1. **Main:** Which do you prefer: new clothes or old clothes? Use “shirt” and “shoes” in your reason.
-   **Personal:** What would someone who chose the opposite say about “shirt”?
-2. **Main:** Which do you prefer: bright colours or dark colours? Use “jacket” in your reason.
-   **Personal:** Has “jacket” always been important to you?
-3. **Main:** Which do you prefer: comfortable clothes or beautiful clothes? Use “dress” and “size” to compare the two sides.
-   **Personal:** Which side would matter more in “buy a jacket”?
-4. **Main:** Rank the three choices by how much “colour” matters to you. Explain your ranking with “wear”.
-   **Personal:** What would change your ranking?
-5. **Main:** If you had to give up “buy” or “old” for a month, which would you keep? Use “new” in your answer.
-   **Personal:** What would you miss most?
+1. **Main:** Choose one: new clothes or old clothes.
+   **Personal:** Why?
+2. **Main:** Choose one: bright colours or dark colours. Use “jacket”.
+   **Personal:** Is “jacket” important for you?
+3. **Main:** Choose one: comfortable clothes or beautiful clothes.
+   **Personal:** Which is easier for you?
+4. **Main:** Say “colour” or “wear”. Which one do you like more?
+   **Personal:** Why?
+5. **Main:** Choose one: “buy” or “old”. Say it in a short sentence.
+   **Personal:** What do you choose?
 
 Example: I prefer comfortable clothes because I walk to work.
 
@@ -263,16 +263,16 @@ Quick play: Poll: new clothes or old clothes; bright colours or dark colours; co
 
 ## Round 4 — Real-life mini-action: buy a jacket (15 min)
 
-1. **Main:** Roleplay: Student A works in a clothes shop. Student B wants a jacket in the right size. Before you start, choose two words your character would definitely use from “shirt”, “shoes”, “jacket”, “dress”. Say why.
-   **Personal:** Have you ever been in a similar situation?
-2. **Main:** In this roleplay, when would you use “size”? Give the exact line.
-   **Personal:** Which frame from the box fits that line?
-3. **Main:** Your partner uses “colour” in a way you did not expect. How do you respond with “wear”?
-   **Personal:** How do you feel when you have to improvise in English?
-4. **Main:** After the roleplay, which word was most useful: “buy” or “old”? Explain with an example from your conversation.
-   **Personal:** What would you say differently next time?
-5. **Main:** Rewrite the scenario so that “new” becomes the main problem. How does the conversation change?
-   **Personal:** Which version was more interesting?
+1. **Main:** Roleplay: buy a jacket. Start with “hello”.
+   **Personal:** Have you done this before?
+2. **Main:** In the roleplay, use “size” in one sentence.
+   **Personal:** Was it easy to use?
+3. **Main:** Your partner says “hello”. Answer with “colour” or “wear”.
+   **Personal:** How do you feel?
+4. **Main:** Which word was useful: “buy” or “old”? Use it in a sentence.
+   **Personal:** What will you say next time?
+5. **Main:** Say the roleplay again. Use “new” one time.
+   **Personal:** Which version was better?
 
 Useful frames:
 - I want this jacket.
@@ -288,15 +288,15 @@ Host script: Show the model with one pair (2 min). Breakout rooms of 2 (5 min). 
 
 Frames: Next month, I want to buy… / Tomorrow, I will wear…
 
-1. **Main:** Use the future prompt “What do you want to buy next month?” and include “shirt” and “shoes” in your answer.
+1. **Main:** “What do you want to buy next month?” Answer with “shirt”.
    **Personal:** What are you looking forward to?
-2. **Main:** Use “What will you wear tomorrow?” and include “jacket”. Then add one condition with “dress”.
-   **Personal:** What might get in the way?
-3. **Main:** What will you avoid next week so that “size” does not become a problem? Use “colour” in your reason.
-   **Personal:** Who can help you keep that boundary?
-4. **Main:** Imagine “Fashion & Identity” in five years. Which of these words will still matter: “wear”, “buy”, “old”? Why?
-   **Personal:** Which word might disappear?
-5. **Main:** Finish this sentence with “new”: “Next month, I hope ... because ...”
+2. **Main:** “What will you wear tomorrow?” Answer with “jacket”.
+   **Personal:** What might be difficult?
+3. **Main:** What will you do next week? Use “size”.
+   **Personal:** Who can help you?
+4. **Main:** Next year, will “wear” be important? Say yes or no.
+   **Personal:** Why?
+5. **Main:** Finish: “Next month, I want to ...” Use “new”.
    **Personal:** What is your first step?
 
 Model: Next month I want to buy a warm jacket.
@@ -305,15 +305,15 @@ Model: Next month I want to buy a warm jacket.
 
 One word + one thing you will wear tomorrow.
 
-1. **Main:** Which of the ten words was easiest to use today: “shirt”, “shoes”, or “jacket”? Say a sentence with it.
-   **Personal:** How do you feel about your speaking today?
-2. **Main:** Which word was hardest: “dress”, “size”, or “colour”? What will you do to remember it?
-   **Personal:** What helped you most?
-3. **Main:** Use “wear” and “buy” in one sentence you are proud of from today.
-   **Personal:** What made that sentence work?
-4. **Main:** Look at the self-check. Which statement can you now do because of “old”? Which one still needs “new”?
-   **Personal:** What will you practise before the next session?
-5. **Main:** Finish the statement: “Today I learned ... and I will use “shirt” when ...”
+1. **Main:** Which word was easy today: “shirt”, “shoes”, or “jacket”? Say a sentence.
+   **Personal:** How do you feel today?
+2. **Main:** Which word was hard: “dress”, “size”, or “colour”? Say it again.
+   **Personal:** What will you do to remember it?
+3. **Main:** Use “wear” and “buy” in one sentence.
+   **Personal:** Say your sentence again.
+4. **Main:** Use “old” in a short sentence.
+   **Personal:** What will you practise?
+5. **Main:** Finish: “Today I learned ... and I will use “shirt” when ...”
    **Personal:** What is your one small goal?
 
 Self-check — tick the statements you can do:

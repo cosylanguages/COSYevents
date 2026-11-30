@@ -122,15 +122,15 @@ rounds:
     goal: Compare two options and choose.
     frame: I would rather… / I prefer… because… / … is better for me because…
     items:
-      - main: 'Which do you prefer: a relaxing hobby or a challenging one? Use “hobby” and “skill” in your reason.'
-        personal: What would someone who chose the opposite say about “hobby”?
-      - main: 'Which do you prefer: learn alone or join a club? Use “practice” in your reason.'
+      - main: 'Choose one: a relaxing hobby or a challenging one. Give one reason with “hobby”.'
+        personal: What would someone who chose the other option say?
+      - main: 'Choose one: learn alone or join a club. Use “practice” in your reason.'
         personal: Has “practice” always been important to you?
-      - main: 'Which do you prefer: practice daily or weekly? Use “improve” and “join” to compare the two sides.'
-        personal: Which side would matter more in “pitch a new hobby to a friend”?
-      - main: Rank the three choices by how much “club” matters to you. Explain your ranking with “creative”.
+      - main: 'Choose one: practice daily or weekly. Compare the two sides with “improve” and “join”.'
+        personal: Which side matters more in “pitch a new hobby to a friend”?
+      - main: Rank the three choices. Which one matters most because of “club”?
         personal: What would change your ranking?
-      - main: If you had to give up “challenge” or “progress” for a month, which would you keep? Use “relax” in your answer.
+      - main: Choose “challenge” or “progress” for one month. Use “relax” in your answer.
         personal: What would you miss most?
   - round: 4
     title: Real-life task
@@ -138,15 +138,15 @@ rounds:
     goal: Complete a practical everyday task.
     frame: You should try... because...
     items:
-      - main: 'Roleplay: Student A wants to start a hobby. Student B is not sure. Pitch the hobby and answer questions. Before you start, choose two words your character would definitely use from “hobby”, “skill”, “practice”, “improve”. Say why.'
+      - main: 'Roleplay: Student A wants to start a hobby. Student B is not sure. Pitch the hobby and answer questions. Choose two words you will use: “hobby”, “skill”, “practice”, or “improve”.'
         personal: Have you ever been in a similar situation?
       - main: In this roleplay, when would you use “join”? Give the exact line.
-        personal: Which frame from the box fits that line?
-      - main: Your partner uses “club” in a way you did not expect. How do you respond with “creative”?
-        personal: How do you feel when you have to improvise in English?
-      - main: 'After the roleplay, which word was most useful: “challenge” or “progress”? Explain with an example from your conversation.'
+        personal: Which phrase from the box fits that line?
+      - main: Your partner uses “club” in an unexpected way. Respond with “creative”.
+        personal: How do you feel when you improvise in English?
+      - main: 'After the roleplay, which word was more useful: “challenge” or “progress”? Give an example.'
         personal: What would you say differently next time?
-      - main: Rewrite the scenario so that “relax” becomes the main problem. How does the conversation change?
+      - main: Change the scenario so that “relax” is the main problem. What changes?
         personal: Which version was more interesting?
   - round: 5
     title: Plans & predictions
@@ -154,15 +154,15 @@ rounds:
     goal: Talk about plans and predictions.
     frame: Next month I am going to… / I want to…
     items:
-      - main: Use the future prompt “What hobby will you try next month?” and include “hobby” and “skill” in your answer.
+      - main: “What hobby will you try next month?” Use “hobby” and “skill” in your answer.
         personal: What are you looking forward to?
-      - main: Use “How will you practise?” and include “practice”. Then add one condition with “improve”.
+      - main: “How will you practise?” Use “practice”. Add one condition with “improve”.
         personal: What might get in the way?
-      - main: What will you avoid next week so that “join” does not become a problem? Use “club” in your reason.
-        personal: Who can help you keep that boundary?
-      - main: 'Imagine “Starting a New Hobby” in five years. Which of these words will still matter: “creative”, “challenge”, “progress”? Why?'
+      - main: What will you avoid next week so “join” is not a problem? Use “club”.
+        personal: Who can help you?
+      - main: 'In five years, which words will still matter: “creative”, “challenge”, or “progress”? Why?'
         personal: Which word might disappear?
-      - main: 'Finish this sentence with “relax”: “Next month, I hope ... because ...”'
+      - main: 'Finish: “Next month, I hope ... because ...” Use “relax”.'
         personal: What is your first step?
   - round: 6
     title: Outro & takeaway
@@ -170,15 +170,15 @@ rounds:
     goal: Review one phrase and one next step.
     frame: Say one hobby word and one skill you want to improve.
     items:
-      - main: 'Which of the ten words was easiest to use today: “hobby”, “skill”, or “practice”? Say a sentence with it.'
+      - main: 'Which word was easiest today: “hobby”, “skill”, or “practice”? Say a sentence.'
         personal: How do you feel about your speaking today?
-      - main: 'Which word was hardest: “improve”, “join”, or “club”? What will you do to remember it?'
+      - main: 'Which word was hardest: “improve”, “join”, or “club”? How will you remember it?'
         personal: What helped you most?
-      - main: Use “creative” and “challenge” in one sentence you are proud of from today.
+      - main: Use “creative” and “challenge” in one sentence you are proud of.
         personal: What made that sentence work?
-      - main: Look at the self-check. Which statement can you now do because of “progress”? Which one still needs “relax”?
-        personal: What will you practise before the next session?
-      - main: 'Finish the statement: “Today I learned ... and I will use “hobby” when ...”'
+      - main: Which statement can you now do because of “progress”? Which one still needs “relax”?
+        personal: What will you practise before next time?
+      - main: 'Finish: “Today I learned ... and I will use “hobby” when ...”'
         personal: What is your one small goal?
 mistakes: []
 ---
@@ -246,15 +246,15 @@ Care note: Personal stories are optional. You can pass or use a fictional exampl
 
 Frames: I would rather… / I prefer… because… / … is better for me because…
 
-1. **Main:** Which do you prefer: a relaxing hobby or a challenging one? Use “hobby” and “skill” in your reason.
-   **Personal:** What would someone who chose the opposite say about “hobby”?
-2. **Main:** Which do you prefer: learn alone or join a club? Use “practice” in your reason.
+1. **Main:** Choose one: a relaxing hobby or a challenging one. Give one reason with “hobby”.
+   **Personal:** What would someone who chose the other option say?
+2. **Main:** Choose one: learn alone or join a club. Use “practice” in your reason.
    **Personal:** Has “practice” always been important to you?
-3. **Main:** Which do you prefer: practice daily or weekly? Use “improve” and “join” to compare the two sides.
-   **Personal:** Which side would matter more in “pitch a new hobby to a friend”?
-4. **Main:** Rank the three choices by how much “club” matters to you. Explain your ranking with “creative”.
+3. **Main:** Choose one: practice daily or weekly. Compare the two sides with “improve” and “join”.
+   **Personal:** Which side matters more in “pitch a new hobby to a friend”?
+4. **Main:** Rank the three choices. Which one matters most because of “club”?
    **Personal:** What would change your ranking?
-5. **Main:** If you had to give up “challenge” or “progress” for a month, which would you keep? Use “relax” in your answer.
+5. **Main:** Choose “challenge” or “progress” for one month. Use “relax” in your answer.
    **Personal:** What would you miss most?
 
 Example: I would rather join a club because I meet people and stay motivated.
@@ -263,15 +263,15 @@ Quick play: Story chain: start a story about Starting a New Hobby. Each person a
 
 ## Round 4 — Real-life task: pitch a new hobby to a friend (15 min)
 
-1. **Main:** Roleplay: Student A wants to start a hobby. Student B is not sure. Pitch the hobby and answer questions. Before you start, choose two words your character would definitely use from “hobby”, “skill”, “practice”, “improve”. Say why.
+1. **Main:** Roleplay: Student A wants to start a hobby. Student B is not sure. Pitch the hobby and answer questions. Choose two words you will use: “hobby”, “skill”, “practice”, or “improve”.
    **Personal:** Have you ever been in a similar situation?
 2. **Main:** In this roleplay, when would you use “join”? Give the exact line.
-   **Personal:** Which frame from the box fits that line?
-3. **Main:** Your partner uses “club” in a way you did not expect. How do you respond with “creative”?
-   **Personal:** How do you feel when you have to improvise in English?
-4. **Main:** After the roleplay, which word was most useful: “challenge” or “progress”? Explain with an example from your conversation.
+   **Personal:** Which phrase from the box fits that line?
+3. **Main:** Your partner uses “club” in an unexpected way. Respond with “creative”.
+   **Personal:** How do you feel when you improvise in English?
+4. **Main:** After the roleplay, which word was more useful: “challenge” or “progress”? Give an example.
    **Personal:** What would you say differently next time?
-5. **Main:** Rewrite the scenario so that “relax” becomes the main problem. How does the conversation change?
+5. **Main:** Change the scenario so that “relax” is the main problem. What changes?
    **Personal:** Which version was more interesting?
 
 Useful frames:
@@ -287,15 +287,15 @@ Host script: Show the model with one pair (2 min). Breakout rooms of 2 (5 min). 
 
 Frames: Next month I am going to… / I want to…
 
-1. **Main:** Use the future prompt “What hobby will you try next month?” and include “hobby” and “skill” in your answer.
+1. **Main:** “What hobby will you try next month?” Use “hobby” and “skill” in your answer.
    **Personal:** What are you looking forward to?
-2. **Main:** Use “How will you practise?” and include “practice”. Then add one condition with “improve”.
+2. **Main:** “How will you practise?” Use “practice”. Add one condition with “improve”.
    **Personal:** What might get in the way?
-3. **Main:** What will you avoid next week so that “join” does not become a problem? Use “club” in your reason.
-   **Personal:** Who can help you keep that boundary?
-4. **Main:** Imagine “Starting a New Hobby” in five years. Which of these words will still matter: “creative”, “challenge”, “progress”? Why?
+3. **Main:** What will you avoid next week so “join” is not a problem? Use “club”.
+   **Personal:** Who can help you?
+4. **Main:** In five years, which words will still matter: “creative”, “challenge”, or “progress”? Why?
    **Personal:** Which word might disappear?
-5. **Main:** Finish this sentence with “relax”: “Next month, I hope ... because ...”
+5. **Main:** Finish: “Next month, I hope ... because ...” Use “relax”.
    **Personal:** What is your first step?
 
 Model: Next month I am going to join a photography club.
@@ -304,15 +304,15 @@ Model: Next month I am going to join a photography club.
 
 Say one hobby word and one skill you want to improve.
 
-1. **Main:** Which of the ten words was easiest to use today: “hobby”, “skill”, or “practice”? Say a sentence with it.
+1. **Main:** Which word was easiest today: “hobby”, “skill”, or “practice”? Say a sentence.
    **Personal:** How do you feel about your speaking today?
-2. **Main:** Which word was hardest: “improve”, “join”, or “club”? What will you do to remember it?
+2. **Main:** Which word was hardest: “improve”, “join”, or “club”? How will you remember it?
    **Personal:** What helped you most?
-3. **Main:** Use “creative” and “challenge” in one sentence you are proud of from today.
+3. **Main:** Use “creative” and “challenge” in one sentence you are proud of.
    **Personal:** What made that sentence work?
-4. **Main:** Look at the self-check. Which statement can you now do because of “progress”? Which one still needs “relax”?
-   **Personal:** What will you practise before the next session?
-5. **Main:** Finish the statement: “Today I learned ... and I will use “hobby” when ...”
+4. **Main:** Which statement can you now do because of “progress”? Which one still needs “relax”?
+   **Personal:** What will you practise before next time?
+5. **Main:** Finish: “Today I learned ... and I will use “hobby” when ...”
    **Personal:** What is your one small goal?
 
 Self-check — tick the statements you can do:

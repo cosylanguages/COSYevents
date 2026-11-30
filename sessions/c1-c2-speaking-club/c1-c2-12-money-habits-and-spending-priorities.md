@@ -122,64 +122,64 @@ rounds:
     goal: Defend a position and concede a point.
     frame: I would favour… / I am inclined to… because… / On balance, … seems preferable because…
     items:
-      - main: 'Which do you prefer: save or spend? Use “financialisation” and “precarity” in your reason.'
-        personal: What would someone who chose the opposite say about “financialisation”?
-      - main: 'Which do you prefer: individual advice or structural reform? Use “conspicuous consumption” in your reason.'
-        personal: Has “conspicuous consumption” always been important to you?
-      - main: 'Which do you prefer: security or status? Use “inflation” and “debt” to compare the two sides.'
+      - main: 'Choose one: save or spend. Take a position and use “financialisation” and “precarity” to justify it.'
+        personal: What is the strongest objection to your position?
+      - main: 'Choose one: individual advice or structural reform. Argue for one side, then concede one point to the other. Use “conspicuous consumption”.'
+        personal: What would make you switch sides?
+      - main: 'Choose one: security or status. Compare the two sides in terms of “inflation” and “debt”. Which trade-off is more defensible?'
         personal: Which side would matter more in “interview a debt counsellor”?
-      - main: Rank the three choices by how much “savings rate” matters to you. Explain your ranking with “investment”.
-        personal: What would change your ranking?
-      - main: If you had to give up “inequality” or “subjective value” for a month, which would you keep? Use “safety net” in your answer.
-        personal: What would you miss most?
+      - main: Rank the three choices by how much “savings rate” should shape the decision. Justify the ranking with “investment”.
+        personal: What evidence would change your ranking?
+      - main: If you had to sacrifice “inequality” or “subjective value” for a month, which would you protect, and at what cost? Use “safety net”.
+        personal: What would you miss most, and why does that matter?
   - round: 4
     title: Scenario / roleplay
     minutes: 15
     goal: Handle a complex scenario.
     frame: What do people misunderstand about debt?
     items:
-      - main: 'Roleplay: Student A is a journalist. Student B is a debt counsellor. Ask about precarity, shame and the limits of personal finance advice. Before you start, choose two words your character would definitely use from “financialisation”, “precarity”, “conspicuous consumption”, “inflation”. Say why.'
-        personal: Have you ever been in a similar situation?
-      - main: In this roleplay, when would you use “debt”? Give the exact line.
-        personal: Which frame from the box fits that line?
-      - main: Your partner uses “savings rate” in a way you did not expect. How do you respond with “investment”?
-        personal: How do you feel when you have to improvise in English?
-      - main: 'After the roleplay, which word was most useful: “inequality” or “subjective value”? Explain with an example from your conversation.'
-        personal: What would you say differently next time?
-      - main: Rewrite the scenario so that “safety net” becomes the main problem. How does the conversation change?
-        personal: Which version was more interesting?
+      - main: 'Roleplay: Student A is a journalist. Student B is a debt counsellor. Ask about precarity, shame and the limits of personal finance advice. Choose two words your character would use to gain leverage: “financialisation”, “precarity”, “conspicuous consumption”, or “inflation”. Justify the choice.'
+        personal: What is your character's hidden agenda?
+      - main: In this roleplay, use “debt” to reframe the conversation. Give the exact line and explain the rhetorical effect.
+        personal: Which frame from the box best supports that move?
+      - main: Your partner uses “savings rate” to challenge you. Respond with “investment”, then soften or harden your position.
+        personal: What does that response reveal about your character?
+      - main: 'After the roleplay, which word did more work: “inequality” or “subjective value”? Analyse the power dynamic.'
+        personal: What would you say differently to change the outcome?
+      - main: Rewrite the scenario so that “safety net” becomes the central conflict. How does the negotiation change?
+        personal: Which version is more realistic, and why?
   - round: 5
     title: Projection & implications
     minutes: 8
     goal: Project consequences and implications.
     frame: This may well… / The likely upshot is…
     items:
-      - main: Use the future prompt “How will money habits change?” and include “financialisation” and “precarity” in your answer.
-        personal: What are you looking forward to?
-      - main: Use “What would you reform?” and include “conspicuous consumption”. Then add one condition with “inflation”.
-        personal: What might get in the way?
-      - main: What will you avoid next week so that “debt” does not become a problem? Use “savings rate” in your reason.
-        personal: Who can help you keep that boundary?
-      - main: 'Imagine “Financialisation, Precarity & the Limits of Advice” in five years. Which of these words will still matter: “investment”, “inequality”, “subjective value”? Why?'
-        personal: Which word might disappear?
-      - main: 'Finish this sentence with “safety net”: “Next month, I hope ... because ...”'
-        personal: What is your first step?
+      - main: “How will money habits change?” Take a position and use “financialisation” and “precarity” to defend it.
+        personal: What is the strongest counter-argument?
+      - main: “What would you reform?” Use “conspicuous consumption” and add a condition with “inflation”. What would have to change for your prediction to fail?
+        personal: What evidence would you need?
+      - main: What should be avoided next week so “debt” does not become a systemic problem? Use “savings rate”.
+        personal: Who bears responsibility?
+      - main: 'Imagine “Financialisation, Precarity & the Limits of Advice” in ten years. Which words will still matter: “investment”, “inequality”, or “subjective value”? Justify your forecast.'
+        personal: Which word might disappear, and what would replace it?
+      - main: 'Finish with a policy recommendation: “Next month, ... because ...” Use “safety net”.'
+        personal: What is the first step, and who should take it?
   - round: 6
     title: Outro & takeaway
     minutes: 5
     goal: Refine register and repair one error.
     frame: Name one financial pressure and one structural cause.
     items:
-      - main: 'Which of the ten words was easiest to use today: “financialisation”, “precarity”, or “conspicuous consumption”? Say a sentence with it.'
-        personal: How do you feel about your speaking today?
-      - main: 'Which word was hardest: “inflation”, “debt”, or “savings rate”? What will you do to remember it?'
+      - main: 'Which word was most useful today: “financialisation”, “precarity”, or “conspicuous consumption”? Use it in a sentence with a qualification.'
+        personal: How would you rate your precision today?
+      - main: 'Which word was hardest: “inflation”, “debt”, or “savings rate”? What will you do to make it active?'
         personal: What helped you most?
-      - main: Use “investment” and “inequality” in one sentence you are proud of from today.
-        personal: What made that sentence work?
-      - main: Look at the self-check. Which statement can you now do because of “subjective value”? Which one still needs “safety net”?
-        personal: What will you practise before the next session?
-      - main: 'Finish the statement: “Today I learned ... and I will use “financialisation” when ...”'
-        personal: What is your one small goal?
+      - main: Use “investment” and “inequality” in one sentence you would defend in a debate.
+        personal: What makes that sentence defensible?
+      - main: Look at the self-check. Which claim can you now substantiate with “subjective value”? Which still needs “safety net”?
+        personal: What evidence would close the gap?
+      - main: 'Finish: “Today I learned ... and I will use “financialisation” when ...” Add one caveat.'
+        personal: What is your one next step?
 mistakes: []
 ---
 
@@ -252,16 +252,16 @@ Frames: I would favour… / I am inclined to… because… / On balance, … see
 
 Synonyms / antonyms: help = facilitate ≠ obstruct · think = contend ≠ dismiss · need = necessitate ≠ forgo · get = acquire ≠ forfeit · use = utilise ≠ squander · show = illustrate ≠ conceal
 
-1. **Main:** Which do you prefer: save or spend? Use “financialisation” and “precarity” in your reason.
-   **Personal:** What would someone who chose the opposite say about “financialisation”?
-2. **Main:** Which do you prefer: individual advice or structural reform? Use “conspicuous consumption” in your reason.
-   **Personal:** Has “conspicuous consumption” always been important to you?
-3. **Main:** Which do you prefer: security or status? Use “inflation” and “debt” to compare the two sides.
+1. **Main:** Choose one: save or spend. Take a position and use “financialisation” and “precarity” to justify it.
+   **Personal:** What is the strongest objection to your position?
+2. **Main:** Choose one: individual advice or structural reform. Argue for one side, then concede one point to the other. Use “conspicuous consumption”.
+   **Personal:** What would make you switch sides?
+3. **Main:** Choose one: security or status. Compare the two sides in terms of “inflation” and “debt”. Which trade-off is more defensible?
    **Personal:** Which side would matter more in “interview a debt counsellor”?
-4. **Main:** Rank the three choices by how much “savings rate” matters to you. Explain your ranking with “investment”.
-   **Personal:** What would change your ranking?
-5. **Main:** If you had to give up “inequality” or “subjective value” for a month, which would you keep? Use “safety net” in your answer.
-   **Personal:** What would you miss most?
+4. **Main:** Rank the three choices by how much “savings rate” should shape the decision. Justify the ranking with “investment”.
+   **Personal:** What evidence would change your ranking?
+5. **Main:** If you had to sacrifice “inequality” or “subjective value” for a month, which would you protect, and at what cost? Use “safety net”.
+   **Personal:** What would you miss most, and why does that matter?
 
 Example: I am inclined to favour structural reform because individual discipline has limits.
 
@@ -269,18 +269,18 @@ Quick play: Play 'two truths and a lie' about Financialisation, Precarity & the 
 
 ## Round 4 — Scenario / roleplay: interview a debt counsellor (15 min)
 
-Synonyms / antonyms: use = utilise ≠ squander · problem = predicament ≠ solution · choose = opt for ≠ repudiate · start = initiate ≠ terminate · say = assert ≠ suppress · change = transform ≠ perpetuate
+Synonyms / antonyms: help = facilitate ≠ obstruct · think = contend ≠ dismiss · need = necessitate ≠ forgo · get = acquire ≠ forfeit · use = utilise ≠ squander · show = illustrate ≠ conceal
 
-1. **Main:** Roleplay: Student A is a journalist. Student B is a debt counsellor. Ask about precarity, shame and the limits of personal finance advice. Before you start, choose two words your character would definitely use from “financialisation”, “precarity”, “conspicuous consumption”, “inflation”. Say why.
-   **Personal:** Have you ever been in a similar situation?
-2. **Main:** In this roleplay, when would you use “debt”? Give the exact line.
-   **Personal:** Which frame from the box fits that line?
-3. **Main:** Your partner uses “savings rate” in a way you did not expect. How do you respond with “investment”?
-   **Personal:** How do you feel when you have to improvise in English?
-4. **Main:** After the roleplay, which word was most useful: “inequality” or “subjective value”? Explain with an example from your conversation.
-   **Personal:** What would you say differently next time?
-5. **Main:** Rewrite the scenario so that “safety net” becomes the main problem. How does the conversation change?
-   **Personal:** Which version was more interesting?
+1. **Main:** Roleplay: Student A is a journalist. Student B is a debt counsellor. Ask about precarity, shame and the limits of personal finance advice. Choose two words your character would use to gain leverage: “financialisation”, “precarity”, “conspicuous consumption”, or “inflation”. Justify the choice.
+   **Personal:** What is your character's hidden agenda?
+2. **Main:** In this roleplay, use “debt” to reframe the conversation. Give the exact line and explain the rhetorical effect.
+   **Personal:** Which frame from the box best supports that move?
+3. **Main:** Your partner uses “savings rate” to challenge you. Respond with “investment”, then soften or harden your position.
+   **Personal:** What does that response reveal about your character?
+4. **Main:** After the roleplay, which word did more work: “inequality” or “subjective value”? Analyse the power dynamic.
+   **Personal:** What would you say differently to change the outcome?
+5. **Main:** Rewrite the scenario so that “safety net” becomes the central conflict. How does the negotiation change?
+   **Personal:** Which version is more realistic, and why?
 
 Useful frames:
 - What do people misunderstand about debt?
@@ -295,18 +295,18 @@ Host script: Model one position (2 min). Breakout rooms of 2–3 (5 min). Swap r
 
 Frames: This may well… / The likely upshot is…
 
-Synonyms / antonyms: help = facilitate ≠ obstruct · get = acquire ≠ forfeit · use = utilise ≠ squander · problem = predicament ≠ solution · change = transform ≠ perpetuate
+Synonyms / antonyms: help = facilitate ≠ obstruct · think = contend ≠ dismiss · need = necessitate ≠ forgo · get = acquire ≠ forfeit · use = utilise ≠ squander · show = illustrate ≠ conceal
 
-1. **Main:** Use the future prompt “How will money habits change?” and include “financialisation” and “precarity” in your answer.
-   **Personal:** What are you looking forward to?
-2. **Main:** Use “What would you reform?” and include “conspicuous consumption”. Then add one condition with “inflation”.
-   **Personal:** What might get in the way?
-3. **Main:** What will you avoid next week so that “debt” does not become a problem? Use “savings rate” in your reason.
-   **Personal:** Who can help you keep that boundary?
-4. **Main:** Imagine “Financialisation, Precarity & the Limits of Advice” in five years. Which of these words will still matter: “investment”, “inequality”, “subjective value”? Why?
-   **Personal:** Which word might disappear?
-5. **Main:** Finish this sentence with “safety net”: “Next month, I hope ... because ...”
-   **Personal:** What is your first step?
+1. **Main:** “How will money habits change?” Take a position and use “financialisation” and “precarity” to defend it.
+   **Personal:** What is the strongest counter-argument?
+2. **Main:** “What would you reform?” Use “conspicuous consumption” and add a condition with “inflation”. What would have to change for your prediction to fail?
+   **Personal:** What evidence would you need?
+3. **Main:** What should be avoided next week so “debt” does not become a systemic problem? Use “savings rate”.
+   **Personal:** Who bears responsibility?
+4. **Main:** Imagine “Financialisation, Precarity & the Limits of Advice” in ten years. Which words will still matter: “investment”, “inequality”, or “subjective value”? Justify your forecast.
+   **Personal:** Which word might disappear, and what would replace it?
+5. **Main:** Finish with a policy recommendation: “Next month, ... because ...” Use “safety net”.
+   **Personal:** What is the first step, and who should take it?
 
 Model: The likely upshot is that financial advice will grow while wages stagnate.
 
@@ -316,16 +316,16 @@ Name one financial pressure and one structural cause.
 
 Synonyms / antonyms: help = facilitate ≠ obstruct · think = contend ≠ dismiss · need = necessitate ≠ forgo · get = acquire ≠ forfeit · use = utilise ≠ squander · show = illustrate ≠ conceal
 
-1. **Main:** Which of the ten words was easiest to use today: “financialisation”, “precarity”, or “conspicuous consumption”? Say a sentence with it.
-   **Personal:** How do you feel about your speaking today?
-2. **Main:** Which word was hardest: “inflation”, “debt”, or “savings rate”? What will you do to remember it?
+1. **Main:** Which word was most useful today: “financialisation”, “precarity”, or “conspicuous consumption”? Use it in a sentence with a qualification.
+   **Personal:** How would you rate your precision today?
+2. **Main:** Which word was hardest: “inflation”, “debt”, or “savings rate”? What will you do to make it active?
    **Personal:** What helped you most?
-3. **Main:** Use “investment” and “inequality” in one sentence you are proud of from today.
-   **Personal:** What made that sentence work?
-4. **Main:** Look at the self-check. Which statement can you now do because of “subjective value”? Which one still needs “safety net”?
-   **Personal:** What will you practise before the next session?
-5. **Main:** Finish the statement: “Today I learned ... and I will use “financialisation” when ...”
-   **Personal:** What is your one small goal?
+3. **Main:** Use “investment” and “inequality” in one sentence you would defend in a debate.
+   **Personal:** What makes that sentence defensible?
+4. **Main:** Look at the self-check. Which claim can you now substantiate with “subjective value”? Which still needs “safety net”?
+   **Personal:** What evidence would close the gap?
+5. **Main:** Finish: “Today I learned ... and I will use “financialisation” when ...” Add one caveat.
+   **Personal:** What is your one next step?
 
 Self-check — tick the statements you can do:
 - I can argue a position on financialisation, precarity & the limits of advice with evidence and concession.

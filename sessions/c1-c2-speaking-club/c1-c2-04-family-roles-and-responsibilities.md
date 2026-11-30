@@ -122,64 +122,64 @@ rounds:
     goal: Defend a position and concede a point.
     frame: I would favour… / I am inclined to… because… / On balance, … seems preferable because…
     items:
-      - main: 'Which do you prefer: duty or choice? Use “intergenerational” and “care burden” in your reason.'
-        personal: What would someone who chose the opposite say about “intergenerational”?
-      - main: 'Which do you prefer: family care or state care? Use “filial piety” in your reason.'
-        personal: Has “filial piety” always been important to you?
-      - main: 'Which do you prefer: tradition or individual autonomy? Use “dependency ratio” and “emotional labour” to compare the two sides.'
+      - main: 'Choose one: duty or choice. Take a position and use “intergenerational” and “care burden” to justify it.'
+        personal: What is the strongest objection to your position?
+      - main: 'Choose one: family care or state care. Argue for one side, then concede one point to the other. Use “filial piety”.'
+        personal: What would make you switch sides?
+      - main: 'Choose one: tradition or individual autonomy. Compare the two sides in terms of “dependency ratio” and “emotional labour”. Which trade-off is more defensible?'
         personal: Which side would matter more in “mediate a family dispute”?
-      - main: Rank the three choices by how much “obligation” matters to you. Explain your ranking with “reciprocity”.
-        personal: What would change your ranking?
-      - main: If you had to give up “kinship” or “autonomy” for a month, which would you keep? Use “negotiation” in your answer.
-        personal: What would you miss most?
+      - main: Rank the three choices by how much “obligation” should shape the decision. Justify the ranking with “reciprocity”.
+        personal: What evidence would change your ranking?
+      - main: If you had to sacrifice “kinship” or “autonomy” for a month, which would you protect, and at what cost? Use “negotiation”.
+        personal: What would you miss most, and why does that matter?
   - round: 4
     title: Scenario / roleplay
     minutes: 15
     goal: Handle a complex scenario.
     frame: I understand your expectation, but…
     items:
-      - main: 'Roleplay: Student A wants to move abroad. Student B expects them to care for a parent. Mediate the conflict. Before you start, choose two words your character would definitely use from “intergenerational”, “care burden”, “filial piety”, “dependency ratio”. Say why.'
-        personal: Have you ever been in a similar situation?
-      - main: In this roleplay, when would you use “emotional labour”? Give the exact line.
-        personal: Which frame from the box fits that line?
-      - main: Your partner uses “obligation” in a way you did not expect. How do you respond with “reciprocity”?
-        personal: How do you feel when you have to improvise in English?
-      - main: 'After the roleplay, which word was most useful: “kinship” or “autonomy”? Explain with an example from your conversation.'
-        personal: What would you say differently next time?
-      - main: Rewrite the scenario so that “negotiation” becomes the main problem. How does the conversation change?
-        personal: Which version was more interesting?
+      - main: 'Roleplay: Student A wants to move abroad. Student B expects them to care for a parent. Mediate the conflict. Choose two words your character would use to gain leverage: “intergenerational”, “care burden”, “filial piety”, or “dependency ratio”. Justify the choice.'
+        personal: What is your character's hidden agenda?
+      - main: In this roleplay, use “emotional labour” to reframe the conversation. Give the exact line and explain the rhetorical effect.
+        personal: Which frame from the box best supports that move?
+      - main: Your partner uses “obligation” to challenge you. Respond with “reciprocity”, then soften or harden your position.
+        personal: What does that response reveal about your character?
+      - main: 'After the roleplay, which word did more work: “kinship” or “autonomy”? Analyse the power dynamic.'
+        personal: What would you say differently to change the outcome?
+      - main: Rewrite the scenario so that “negotiation” becomes the central conflict. How does the negotiation change?
+        personal: Which version is more realistic, and why?
   - round: 5
     title: Projection & implications
     minutes: 8
     goal: Project consequences and implications.
     frame: This may well… / The likely upshot is…
     items:
-      - main: Use the future prompt “How will aging populations change family roles?” and include “intergenerational” and “care burden” in your answer.
-        personal: What are you looking forward to?
-      - main: Use “What should change?” and include “filial piety”. Then add one condition with “dependency ratio”.
-        personal: What might get in the way?
-      - main: What will you avoid next week so that “emotional labour” does not become a problem? Use “obligation” in your reason.
-        personal: Who can help you keep that boundary?
-      - main: 'Imagine “Filial Piety, Care & the Family Burden” in five years. Which of these words will still matter: “reciprocity”, “kinship”, “autonomy”? Why?'
-        personal: Which word might disappear?
-      - main: 'Finish this sentence with “negotiation”: “Next month, I hope ... because ...”'
-        personal: What is your first step?
+      - main: “How will aging populations change family roles?” Take a position and use “intergenerational” and “care burden” to defend it.
+        personal: What is the strongest counter-argument?
+      - main: “What should change?” Use “filial piety” and add a condition with “dependency ratio”. What would have to change for your prediction to fail?
+        personal: What evidence would you need?
+      - main: What should be avoided next week so “emotional labour” does not become a systemic problem? Use “obligation”.
+        personal: Who bears responsibility?
+      - main: 'Imagine “Filial Piety, Care & the Family Burden” in ten years. Which words will still matter: “reciprocity”, “kinship”, or “autonomy”? Justify your forecast.'
+        personal: Which word might disappear, and what would replace it?
+      - main: 'Finish with a policy recommendation: “Next month, ... because ...” Use “negotiation”.'
+        personal: What is the first step, and who should take it?
   - round: 6
     title: Outro & takeaway
     minutes: 5
     goal: Refine register and repair one error.
     frame: Name one care obligation and one way to make it fair.
     items:
-      - main: 'Which of the ten words was easiest to use today: “intergenerational”, “care burden”, or “filial piety”? Say a sentence with it.'
-        personal: How do you feel about your speaking today?
-      - main: 'Which word was hardest: “dependency ratio”, “emotional labour”, or “obligation”? What will you do to remember it?'
+      - main: 'Which word was most useful today: “intergenerational”, “care burden”, or “filial piety”? Use it in a sentence with a qualification.'
+        personal: How would you rate your precision today?
+      - main: 'Which word was hardest: “dependency ratio”, “emotional labour”, or “obligation”? What will you do to make it active?'
         personal: What helped you most?
-      - main: Use “reciprocity” and “kinship” in one sentence you are proud of from today.
-        personal: What made that sentence work?
-      - main: Look at the self-check. Which statement can you now do because of “autonomy”? Which one still needs “negotiation”?
-        personal: What will you practise before the next session?
-      - main: 'Finish the statement: “Today I learned ... and I will use “intergenerational” when ...”'
-        personal: What is your one small goal?
+      - main: Use “reciprocity” and “kinship” in one sentence you would defend in a debate.
+        personal: What makes that sentence defensible?
+      - main: Look at the self-check. Which claim can you now substantiate with “autonomy”? Which still needs “negotiation”?
+        personal: What evidence would close the gap?
+      - main: 'Finish: “Today I learned ... and I will use “intergenerational” when ...” Add one caveat.'
+        personal: What is your one next step?
 mistakes: []
 ---
 
@@ -252,16 +252,16 @@ Frames: I would favour… / I am inclined to… because… / On balance, … see
 
 Synonyms / antonyms: help = facilitate ≠ obstruct · think = contend ≠ dismiss · need = necessitate ≠ forgo · get = acquire ≠ forfeit · use = utilise ≠ squander · show = illustrate ≠ conceal
 
-1. **Main:** Which do you prefer: duty or choice? Use “intergenerational” and “care burden” in your reason.
-   **Personal:** What would someone who chose the opposite say about “intergenerational”?
-2. **Main:** Which do you prefer: family care or state care? Use “filial piety” in your reason.
-   **Personal:** Has “filial piety” always been important to you?
-3. **Main:** Which do you prefer: tradition or individual autonomy? Use “dependency ratio” and “emotional labour” to compare the two sides.
+1. **Main:** Choose one: duty or choice. Take a position and use “intergenerational” and “care burden” to justify it.
+   **Personal:** What is the strongest objection to your position?
+2. **Main:** Choose one: family care or state care. Argue for one side, then concede one point to the other. Use “filial piety”.
+   **Personal:** What would make you switch sides?
+3. **Main:** Choose one: tradition or individual autonomy. Compare the two sides in terms of “dependency ratio” and “emotional labour”. Which trade-off is more defensible?
    **Personal:** Which side would matter more in “mediate a family dispute”?
-4. **Main:** Rank the three choices by how much “obligation” matters to you. Explain your ranking with “reciprocity”.
-   **Personal:** What would change your ranking?
-5. **Main:** If you had to give up “kinship” or “autonomy” for a month, which would you keep? Use “negotiation” in your answer.
-   **Personal:** What would you miss most?
+4. **Main:** Rank the three choices by how much “obligation” should shape the decision. Justify the ranking with “reciprocity”.
+   **Personal:** What evidence would change your ranking?
+5. **Main:** If you had to sacrifice “kinship” or “autonomy” for a month, which would you protect, and at what cost? Use “negotiation”.
+   **Personal:** What would you miss most, and why does that matter?
 
 Example: I am inclined to favour a mix of family and state support because care is too heavy for one family.
 
@@ -269,18 +269,18 @@ Quick play: Pitch a deliberately bad policy on Filial Piety, Care & the Family B
 
 ## Round 4 — Scenario / roleplay: mediate a family dispute (15 min)
 
-Synonyms / antonyms: use = utilise ≠ squander · problem = predicament ≠ solution · choose = opt for ≠ repudiate · start = initiate ≠ terminate · say = assert ≠ suppress · change = transform ≠ perpetuate
+Synonyms / antonyms: help = facilitate ≠ obstruct · think = contend ≠ dismiss · need = necessitate ≠ forgo · get = acquire ≠ forfeit · use = utilise ≠ squander · show = illustrate ≠ conceal
 
-1. **Main:** Roleplay: Student A wants to move abroad. Student B expects them to care for a parent. Mediate the conflict. Before you start, choose two words your character would definitely use from “intergenerational”, “care burden”, “filial piety”, “dependency ratio”. Say why.
-   **Personal:** Have you ever been in a similar situation?
-2. **Main:** In this roleplay, when would you use “emotional labour”? Give the exact line.
-   **Personal:** Which frame from the box fits that line?
-3. **Main:** Your partner uses “obligation” in a way you did not expect. How do you respond with “reciprocity”?
-   **Personal:** How do you feel when you have to improvise in English?
-4. **Main:** After the roleplay, which word was most useful: “kinship” or “autonomy”? Explain with an example from your conversation.
-   **Personal:** What would you say differently next time?
-5. **Main:** Rewrite the scenario so that “negotiation” becomes the main problem. How does the conversation change?
-   **Personal:** Which version was more interesting?
+1. **Main:** Roleplay: Student A wants to move abroad. Student B expects them to care for a parent. Mediate the conflict. Choose two words your character would use to gain leverage: “intergenerational”, “care burden”, “filial piety”, or “dependency ratio”. Justify the choice.
+   **Personal:** What is your character's hidden agenda?
+2. **Main:** In this roleplay, use “emotional labour” to reframe the conversation. Give the exact line and explain the rhetorical effect.
+   **Personal:** Which frame from the box best supports that move?
+3. **Main:** Your partner uses “obligation” to challenge you. Respond with “reciprocity”, then soften or harden your position.
+   **Personal:** What does that response reveal about your character?
+4. **Main:** After the roleplay, which word did more work: “kinship” or “autonomy”? Analyse the power dynamic.
+   **Personal:** What would you say differently to change the outcome?
+5. **Main:** Rewrite the scenario so that “negotiation” becomes the central conflict. How does the negotiation change?
+   **Personal:** Which version is more realistic, and why?
 
 Useful frames:
 - I understand your expectation, but…
@@ -294,18 +294,18 @@ Host script: Model one position (2 min). Breakout rooms of 2–3 (5 min). Swap r
 
 Frames: This may well… / The likely upshot is…
 
-Synonyms / antonyms: help = facilitate ≠ obstruct · get = acquire ≠ forfeit · use = utilise ≠ squander · problem = predicament ≠ solution · change = transform ≠ perpetuate
+Synonyms / antonyms: help = facilitate ≠ obstruct · think = contend ≠ dismiss · need = necessitate ≠ forgo · get = acquire ≠ forfeit · use = utilise ≠ squander · show = illustrate ≠ conceal
 
-1. **Main:** Use the future prompt “How will aging populations change family roles?” and include “intergenerational” and “care burden” in your answer.
-   **Personal:** What are you looking forward to?
-2. **Main:** Use “What should change?” and include “filial piety”. Then add one condition with “dependency ratio”.
-   **Personal:** What might get in the way?
-3. **Main:** What will you avoid next week so that “emotional labour” does not become a problem? Use “obligation” in your reason.
-   **Personal:** Who can help you keep that boundary?
-4. **Main:** Imagine “Filial Piety, Care & the Family Burden” in five years. Which of these words will still matter: “reciprocity”, “kinship”, “autonomy”? Why?
-   **Personal:** Which word might disappear?
-5. **Main:** Finish this sentence with “negotiation”: “Next month, I hope ... because ...”
-   **Personal:** What is your first step?
+1. **Main:** “How will aging populations change family roles?” Take a position and use “intergenerational” and “care burden” to defend it.
+   **Personal:** What is the strongest counter-argument?
+2. **Main:** “What should change?” Use “filial piety” and add a condition with “dependency ratio”. What would have to change for your prediction to fail?
+   **Personal:** What evidence would you need?
+3. **Main:** What should be avoided next week so “emotional labour” does not become a systemic problem? Use “obligation”.
+   **Personal:** Who bears responsibility?
+4. **Main:** Imagine “Filial Piety, Care & the Family Burden” in ten years. Which words will still matter: “reciprocity”, “kinship”, or “autonomy”? Justify your forecast.
+   **Personal:** Which word might disappear, and what would replace it?
+5. **Main:** Finish with a policy recommendation: “Next month, ... because ...” Use “negotiation”.
+   **Personal:** What is the first step, and who should take it?
 
 Model: The likely upshot is that professional care will become normal, not shameful.
 
@@ -315,16 +315,16 @@ Name one care obligation and one way to make it fair.
 
 Synonyms / antonyms: help = facilitate ≠ obstruct · think = contend ≠ dismiss · need = necessitate ≠ forgo · get = acquire ≠ forfeit · use = utilise ≠ squander · show = illustrate ≠ conceal
 
-1. **Main:** Which of the ten words was easiest to use today: “intergenerational”, “care burden”, or “filial piety”? Say a sentence with it.
-   **Personal:** How do you feel about your speaking today?
-2. **Main:** Which word was hardest: “dependency ratio”, “emotional labour”, or “obligation”? What will you do to remember it?
+1. **Main:** Which word was most useful today: “intergenerational”, “care burden”, or “filial piety”? Use it in a sentence with a qualification.
+   **Personal:** How would you rate your precision today?
+2. **Main:** Which word was hardest: “dependency ratio”, “emotional labour”, or “obligation”? What will you do to make it active?
    **Personal:** What helped you most?
-3. **Main:** Use “reciprocity” and “kinship” in one sentence you are proud of from today.
-   **Personal:** What made that sentence work?
-4. **Main:** Look at the self-check. Which statement can you now do because of “autonomy”? Which one still needs “negotiation”?
-   **Personal:** What will you practise before the next session?
-5. **Main:** Finish the statement: “Today I learned ... and I will use “intergenerational” when ...”
-   **Personal:** What is your one small goal?
+3. **Main:** Use “reciprocity” and “kinship” in one sentence you would defend in a debate.
+   **Personal:** What makes that sentence defensible?
+4. **Main:** Look at the self-check. Which claim can you now substantiate with “autonomy”? Which still needs “negotiation”?
+   **Personal:** What evidence would close the gap?
+5. **Main:** Finish: “Today I learned ... and I will use “intergenerational” when ...” Add one caveat.
+   **Personal:** What is your one next step?
 
 Self-check — tick the statements you can do:
 - I can argue a position on filial piety, care & the family burden with evidence and concession.

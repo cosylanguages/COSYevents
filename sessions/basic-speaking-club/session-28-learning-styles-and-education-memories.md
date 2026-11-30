@@ -122,47 +122,47 @@ rounds:
     goal: Choose between two options and say why.
     frame: I prefer… / I like [A] more than [B]. / [A] is better for me.
     items:
-      - main: 'Which do you prefer: read a book or listen to audio? Use “school” and “teacher” in your reason.'
-        personal: What would someone who chose the opposite say about “school”?
-      - main: 'Which do you prefer: learn alone or learn in a class? Use “book” in your reason.'
-        personal: Has “book” always been important to you?
-      - main: 'Which do you prefer: study in the morning or study at night? Use “learn” and “English” to compare the two sides.'
-        personal: Which side would matter more in “ask about an English course”?
-      - main: Rank the three choices by how much “class” matters to you. Explain your ranking with “homework”.
-        personal: What would change your ranking?
-      - main: If you had to give up “easy” or “difficult” for a month, which would you keep? Use “remember” in your answer.
-        personal: What would you miss most?
+      - main: 'Choose one: read a book or listen to audio.'
+        personal: Why?
+      - main: 'Choose one: learn alone or learn in a class. Use “book”.'
+        personal: Is “book” important for you?
+      - main: 'Choose one: study in the morning or study at night.'
+        personal: Which is easier for you?
+      - main: Say “class” or “homework”. Which one do you like more?
+        personal: Why?
+      - main: 'Choose one: “easy” or “difficult”. Say it in a short sentence.'
+        personal: What do you choose?
   - round: 4
     title: Real-life mini-action
     minutes: 15
     goal: Complete a short real-life exchange.
     frame: I want to learn English.
     items:
-      - main: 'Roleplay: Student A works at a language school. Student B wants a course. Before you start, choose two words your character would definitely use from “school”, “teacher”, “book”, “learn”. Say why.'
-        personal: Have you ever been in a similar situation?
-      - main: In this roleplay, when would you use “English”? Give the exact line.
-        personal: Which frame from the box fits that line?
-      - main: Your partner uses “class” in a way you did not expect. How do you respond with “homework”?
-        personal: How do you feel when you have to improvise in English?
-      - main: 'After the roleplay, which word was most useful: “easy” or “difficult”? Explain with an example from your conversation.'
-        personal: What would you say differently next time?
-      - main: Rewrite the scenario so that “remember” becomes the main problem. How does the conversation change?
-        personal: Which version was more interesting?
+      - main: 'Roleplay: ask about an English course. Start with “hello”.'
+        personal: Have you done this before?
+      - main: In the roleplay, use “English” in one sentence.
+        personal: Was it easy to use?
+      - main: Your partner says “hello”. Answer with “class” or “homework”.
+        personal: How do you feel?
+      - main: 'Which word was useful: “easy” or “difficult”? Use it in a sentence.'
+        personal: What will you say next time?
+      - main: Say the roleplay again. Use “remember” one time.
+        personal: Which version was better?
   - round: 5
     title: Looking ahead
     minutes: 8
     goal: Say one simple plan.
     frame: Next year, I want to… / This month, I will…
     items:
-      - main: Use the future prompt “What do you want to do in English next year?” and include “school” and “teacher” in your answer.
+      - main: “What do you want to do in English next year?” Answer with “school”.
         personal: What are you looking forward to?
-      - main: Use “What will you practise this month?” and include “book”. Then add one condition with “learn”.
-        personal: What might get in the way?
-      - main: What will you avoid next week so that “English” does not become a problem? Use “class” in your reason.
-        personal: Who can help you keep that boundary?
-      - main: 'Imagine “Learning Styles & Education Memories” in five years. Which of these words will still matter: “homework”, “easy”, “difficult”? Why?'
-        personal: Which word might disappear?
-      - main: 'Finish this sentence with “remember”: “Next month, I hope ... because ...”'
+      - main: “What will you practise this month?” Answer with “book”.
+        personal: What might be difficult?
+      - main: What will you do next week? Use “English”.
+        personal: Who can help you?
+      - main: Next year, will “homework” be important? Say yes or no.
+        personal: Why?
+      - main: 'Finish: “Next month, I want to ...” Use “remember”.'
         personal: What is your first step?
   - round: 6
     title: Outro & takeaway
@@ -170,15 +170,15 @@ rounds:
     goal: Keep one word and one small goal.
     frame: One word + one thing you will practise this week.
     items:
-      - main: 'Which of the ten words was easiest to use today: “school”, “teacher”, or “book”? Say a sentence with it.'
-        personal: How do you feel about your speaking today?
-      - main: 'Which word was hardest: “learn”, “English”, or “class”? What will you do to remember it?'
-        personal: What helped you most?
-      - main: Use “homework” and “easy” in one sentence you are proud of from today.
-        personal: What made that sentence work?
-      - main: Look at the self-check. Which statement can you now do because of “difficult”? Which one still needs “remember”?
-        personal: What will you practise before the next session?
-      - main: 'Finish the statement: “Today I learned ... and I will use “school” when ...”'
+      - main: 'Which word was easy today: “school”, “teacher”, or “book”? Say a sentence.'
+        personal: How do you feel today?
+      - main: 'Which word was hard: “learn”, “English”, or “class”? Say it again.'
+        personal: What will you do to remember it?
+      - main: Use “homework” and “easy” in one sentence.
+        personal: Say your sentence again.
+      - main: Use “difficult” in a short sentence.
+        personal: What will you practise?
+      - main: 'Finish: “Today I learned ... and I will use “school” when ...”'
         personal: What is your one small goal?
 mistakes: []
 ---
@@ -246,16 +246,16 @@ Care note: Personal stories are optional. You can pass or use a fictional exampl
 
 Frames: I prefer… / I like [A] more than [B]. / [A] is better for me.
 
-1. **Main:** Which do you prefer: read a book or listen to audio? Use “school” and “teacher” in your reason.
-   **Personal:** What would someone who chose the opposite say about “school”?
-2. **Main:** Which do you prefer: learn alone or learn in a class? Use “book” in your reason.
-   **Personal:** Has “book” always been important to you?
-3. **Main:** Which do you prefer: study in the morning or study at night? Use “learn” and “English” to compare the two sides.
-   **Personal:** Which side would matter more in “ask about an English course”?
-4. **Main:** Rank the three choices by how much “class” matters to you. Explain your ranking with “homework”.
-   **Personal:** What would change your ranking?
-5. **Main:** If you had to give up “easy” or “difficult” for a month, which would you keep? Use “remember” in your answer.
-   **Personal:** What would you miss most?
+1. **Main:** Choose one: read a book or listen to audio.
+   **Personal:** Why?
+2. **Main:** Choose one: learn alone or learn in a class. Use “book”.
+   **Personal:** Is “book” important for you?
+3. **Main:** Choose one: study in the morning or study at night.
+   **Personal:** Which is easier for you?
+4. **Main:** Say “class” or “homework”. Which one do you like more?
+   **Personal:** Why?
+5. **Main:** Choose one: “easy” or “difficult”. Say it in a short sentence.
+   **Personal:** What do you choose?
 
 Example: I prefer a class because I can speak with people.
 
@@ -263,16 +263,16 @@ Quick play: Poll: read a book or listen to audio; learn alone or learn in a clas
 
 ## Round 4 — Real-life mini-action: ask about an English course (15 min)
 
-1. **Main:** Roleplay: Student A works at a language school. Student B wants a course. Before you start, choose two words your character would definitely use from “school”, “teacher”, “book”, “learn”. Say why.
-   **Personal:** Have you ever been in a similar situation?
-2. **Main:** In this roleplay, when would you use “English”? Give the exact line.
-   **Personal:** Which frame from the box fits that line?
-3. **Main:** Your partner uses “class” in a way you did not expect. How do you respond with “homework”?
-   **Personal:** How do you feel when you have to improvise in English?
-4. **Main:** After the roleplay, which word was most useful: “easy” or “difficult”? Explain with an example from your conversation.
-   **Personal:** What would you say differently next time?
-5. **Main:** Rewrite the scenario so that “remember” becomes the main problem. How does the conversation change?
-   **Personal:** Which version was more interesting?
+1. **Main:** Roleplay: ask about an English course. Start with “hello”.
+   **Personal:** Have you done this before?
+2. **Main:** In the roleplay, use “English” in one sentence.
+   **Personal:** Was it easy to use?
+3. **Main:** Your partner says “hello”. Answer with “class” or “homework”.
+   **Personal:** How do you feel?
+4. **Main:** Which word was useful: “easy” or “difficult”? Use it in a sentence.
+   **Personal:** What will you say next time?
+5. **Main:** Say the roleplay again. Use “remember” one time.
+   **Personal:** Which version was better?
 
 Useful frames:
 - I want to learn English.
@@ -288,15 +288,15 @@ Host script: Show the model with one pair (2 min). Breakout rooms of 2 (5 min). 
 
 Frames: Next year, I want to… / This month, I will…
 
-1. **Main:** Use the future prompt “What do you want to do in English next year?” and include “school” and “teacher” in your answer.
+1. **Main:** “What do you want to do in English next year?” Answer with “school”.
    **Personal:** What are you looking forward to?
-2. **Main:** Use “What will you practise this month?” and include “book”. Then add one condition with “learn”.
-   **Personal:** What might get in the way?
-3. **Main:** What will you avoid next week so that “English” does not become a problem? Use “class” in your reason.
-   **Personal:** Who can help you keep that boundary?
-4. **Main:** Imagine “Learning Styles & Education Memories” in five years. Which of these words will still matter: “homework”, “easy”, “difficult”? Why?
-   **Personal:** Which word might disappear?
-5. **Main:** Finish this sentence with “remember”: “Next month, I hope ... because ...”
+2. **Main:** “What will you practise this month?” Answer with “book”.
+   **Personal:** What might be difficult?
+3. **Main:** What will you do next week? Use “English”.
+   **Personal:** Who can help you?
+4. **Main:** Next year, will “homework” be important? Say yes or no.
+   **Personal:** Why?
+5. **Main:** Finish: “Next month, I want to ...” Use “remember”.
    **Personal:** What is your first step?
 
 Model: Next year I want to speak English at work.
@@ -305,15 +305,15 @@ Model: Next year I want to speak English at work.
 
 One word + one thing you will practise this week.
 
-1. **Main:** Which of the ten words was easiest to use today: “school”, “teacher”, or “book”? Say a sentence with it.
-   **Personal:** How do you feel about your speaking today?
-2. **Main:** Which word was hardest: “learn”, “English”, or “class”? What will you do to remember it?
-   **Personal:** What helped you most?
-3. **Main:** Use “homework” and “easy” in one sentence you are proud of from today.
-   **Personal:** What made that sentence work?
-4. **Main:** Look at the self-check. Which statement can you now do because of “difficult”? Which one still needs “remember”?
-   **Personal:** What will you practise before the next session?
-5. **Main:** Finish the statement: “Today I learned ... and I will use “school” when ...”
+1. **Main:** Which word was easy today: “school”, “teacher”, or “book”? Say a sentence.
+   **Personal:** How do you feel today?
+2. **Main:** Which word was hard: “learn”, “English”, or “class”? Say it again.
+   **Personal:** What will you do to remember it?
+3. **Main:** Use “homework” and “easy” in one sentence.
+   **Personal:** Say your sentence again.
+4. **Main:** Use “difficult” in a short sentence.
+   **Personal:** What will you practise?
+5. **Main:** Finish: “Today I learned ... and I will use “school” when ...”
    **Personal:** What is your one small goal?
 
 Self-check — tick the statements you can do:

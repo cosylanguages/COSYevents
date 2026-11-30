@@ -122,15 +122,15 @@ rounds:
     goal: Compare two options and choose.
     frame: I would rather… / I prefer… because… / … is better for me because…
     items:
-      - main: 'Which do you prefer: a guidebook or a local friend? Use “journey” and “souvenir” in your reason.'
-        personal: What would someone who chose the opposite say about “journey”?
-      - main: 'Which do you prefer: a hotel or a local guesthouse? Use “local” in your reason.'
+      - main: 'Choose one: a guidebook or a local friend. Give one reason with “journey”.'
+        personal: What would someone who chose the other option say?
+      - main: 'Choose one: a hotel or a local guesthouse. Use “local” in your reason.'
         personal: Has “local” always been important to you?
-      - main: 'Which do you prefer: a short trip or a long stay? Use “custom” and “map” to compare the two sides.'
-        personal: Which side would matter more in “ask a local for advice”?
-      - main: Rank the three choices by how much “explore” matters to you. Explain your ranking with “respect”.
+      - main: 'Choose one: a short trip or a long stay. Compare the two sides with “custom” and “map”.'
+        personal: Which side matters more in “ask a local for advice”?
+      - main: Rank the three choices. Which one matters most because of “explore”?
         personal: What would change your ranking?
-      - main: If you had to give up “language” or “adventure” for a month, which would you keep? Use “tourist” in your answer.
+      - main: Choose “language” or “adventure” for one month. Use “tourist” in your answer.
         personal: What would you miss most?
   - round: 4
     title: Real-life task
@@ -138,15 +138,15 @@ rounds:
     goal: Complete a practical everyday task.
     frame: What should I see?
     items:
-      - main: 'Roleplay: Student A is visiting Student Bs town. Ask for advice about food, customs and places to visit. Before you start, choose two words your character would definitely use from “journey”, “souvenir”, “local”, “custom”. Say why.'
+      - main: 'Roleplay: Student A is visiting Student Bs town. Ask for advice about food, customs and places to visit. Choose two words you will use: “journey”, “souvenir”, “local”, or “custom”.'
         personal: Have you ever been in a similar situation?
       - main: In this roleplay, when would you use “map”? Give the exact line.
-        personal: Which frame from the box fits that line?
-      - main: Your partner uses “explore” in a way you did not expect. How do you respond with “respect”?
-        personal: How do you feel when you have to improvise in English?
-      - main: 'After the roleplay, which word was most useful: “language” or “adventure”? Explain with an example from your conversation.'
+        personal: Which phrase from the box fits that line?
+      - main: Your partner uses “explore” in an unexpected way. Respond with “respect”.
+        personal: How do you feel when you improvise in English?
+      - main: 'After the roleplay, which word was more useful: “language” or “adventure”? Give an example.'
         personal: What would you say differently next time?
-      - main: Rewrite the scenario so that “tourist” becomes the main problem. How does the conversation change?
+      - main: Change the scenario so that “tourist” is the main problem. What changes?
         personal: Which version was more interesting?
   - round: 5
     title: Plans & predictions
@@ -154,15 +154,15 @@ rounds:
     goal: Talk about plans and predictions.
     frame: Next year I am going to… / I want to…
     items:
-      - main: Use the future prompt “Where will you travel next year?” and include “journey” and “souvenir” in your answer.
+      - main: “Where will you travel next year?” Use “journey” and “souvenir” in your answer.
         personal: What are you looking forward to?
-      - main: Use “How will you respect the local culture?” and include “local”. Then add one condition with “custom”.
+      - main: “How will you respect the local culture?” Use “local”. Add one condition with “custom”.
         personal: What might get in the way?
-      - main: What will you avoid next week so that “map” does not become a problem? Use “explore” in your reason.
-        personal: Who can help you keep that boundary?
-      - main: 'Imagine “Travelling with Curiosity” in five years. Which of these words will still matter: “respect”, “language”, “adventure”? Why?'
+      - main: What will you avoid next week so “map” is not a problem? Use “explore”.
+        personal: Who can help you?
+      - main: 'In five years, which words will still matter: “respect”, “language”, or “adventure”? Why?'
         personal: Which word might disappear?
-      - main: 'Finish this sentence with “tourist”: “Next month, I hope ... because ...”'
+      - main: 'Finish: “Next month, I hope ... because ...” Use “tourist”.'
         personal: What is your first step?
   - round: 6
     title: Outro & takeaway
@@ -170,15 +170,15 @@ rounds:
     goal: Review one phrase and one next step.
     frame: Say one travel word and one way to be a respectful visitor.
     items:
-      - main: 'Which of the ten words was easiest to use today: “journey”, “souvenir”, or “local”? Say a sentence with it.'
+      - main: 'Which word was easiest today: “journey”, “souvenir”, or “local”? Say a sentence.'
         personal: How do you feel about your speaking today?
-      - main: 'Which word was hardest: “custom”, “map”, or “explore”? What will you do to remember it?'
+      - main: 'Which word was hardest: “custom”, “map”, or “explore”? How will you remember it?'
         personal: What helped you most?
-      - main: Use “respect” and “language” in one sentence you are proud of from today.
+      - main: Use “respect” and “language” in one sentence you are proud of.
         personal: What made that sentence work?
-      - main: Look at the self-check. Which statement can you now do because of “adventure”? Which one still needs “tourist”?
-        personal: What will you practise before the next session?
-      - main: 'Finish the statement: “Today I learned ... and I will use “journey” when ...”'
+      - main: Which statement can you now do because of “adventure”? Which one still needs “tourist”?
+        personal: What will you practise before next time?
+      - main: 'Finish: “Today I learned ... and I will use “journey” when ...”'
         personal: What is your one small goal?
 mistakes: []
 ---
@@ -246,15 +246,15 @@ Care note: Personal stories are optional. You can pass or use a fictional exampl
 
 Frames: I would rather… / I prefer… because… / … is better for me because…
 
-1. **Main:** Which do you prefer: a guidebook or a local friend? Use “journey” and “souvenir” in your reason.
-   **Personal:** What would someone who chose the opposite say about “journey”?
-2. **Main:** Which do you prefer: a hotel or a local guesthouse? Use “local” in your reason.
+1. **Main:** Choose one: a guidebook or a local friend. Give one reason with “journey”.
+   **Personal:** What would someone who chose the other option say?
+2. **Main:** Choose one: a hotel or a local guesthouse. Use “local” in your reason.
    **Personal:** Has “local” always been important to you?
-3. **Main:** Which do you prefer: a short trip or a long stay? Use “custom” and “map” to compare the two sides.
-   **Personal:** Which side would matter more in “ask a local for advice”?
-4. **Main:** Rank the three choices by how much “explore” matters to you. Explain your ranking with “respect”.
+3. **Main:** Choose one: a short trip or a long stay. Compare the two sides with “custom” and “map”.
+   **Personal:** Which side matters more in “ask a local for advice”?
+4. **Main:** Rank the three choices. Which one matters most because of “explore”?
    **Personal:** What would change your ranking?
-5. **Main:** If you had to give up “language” or “adventure” for a month, which would you keep? Use “tourist” in your answer.
+5. **Main:** Choose “language” or “adventure” for one month. Use “tourist” in your answer.
    **Personal:** What would you miss most?
 
 Example: I would rather stay longer in one place than visit five cities quickly.
@@ -263,15 +263,15 @@ Quick play: Story chain: start a story about Travelling with Curiosity. Each per
 
 ## Round 4 — Real-life task: ask a local for advice (15 min)
 
-1. **Main:** Roleplay: Student A is visiting Student Bs town. Ask for advice about food, customs and places to visit. Before you start, choose two words your character would definitely use from “journey”, “souvenir”, “local”, “custom”. Say why.
+1. **Main:** Roleplay: Student A is visiting Student Bs town. Ask for advice about food, customs and places to visit. Choose two words you will use: “journey”, “souvenir”, “local”, or “custom”.
    **Personal:** Have you ever been in a similar situation?
 2. **Main:** In this roleplay, when would you use “map”? Give the exact line.
-   **Personal:** Which frame from the box fits that line?
-3. **Main:** Your partner uses “explore” in a way you did not expect. How do you respond with “respect”?
-   **Personal:** How do you feel when you have to improvise in English?
-4. **Main:** After the roleplay, which word was most useful: “language” or “adventure”? Explain with an example from your conversation.
+   **Personal:** Which phrase from the box fits that line?
+3. **Main:** Your partner uses “explore” in an unexpected way. Respond with “respect”.
+   **Personal:** How do you feel when you improvise in English?
+4. **Main:** After the roleplay, which word was more useful: “language” or “adventure”? Give an example.
    **Personal:** What would you say differently next time?
-5. **Main:** Rewrite the scenario so that “tourist” becomes the main problem. How does the conversation change?
+5. **Main:** Change the scenario so that “tourist” is the main problem. What changes?
    **Personal:** Which version was more interesting?
 
 Useful frames:
@@ -286,15 +286,15 @@ Host script: Show the model with one pair (2 min). Breakout rooms of 2 (5 min). 
 
 Frames: Next year I am going to… / I want to…
 
-1. **Main:** Use the future prompt “Where will you travel next year?” and include “journey” and “souvenir” in your answer.
+1. **Main:** “Where will you travel next year?” Use “journey” and “souvenir” in your answer.
    **Personal:** What are you looking forward to?
-2. **Main:** Use “How will you respect the local culture?” and include “local”. Then add one condition with “custom”.
+2. **Main:** “How will you respect the local culture?” Use “local”. Add one condition with “custom”.
    **Personal:** What might get in the way?
-3. **Main:** What will you avoid next week so that “map” does not become a problem? Use “explore” in your reason.
-   **Personal:** Who can help you keep that boundary?
-4. **Main:** Imagine “Travelling with Curiosity” in five years. Which of these words will still matter: “respect”, “language”, “adventure”? Why?
+3. **Main:** What will you avoid next week so “map” is not a problem? Use “explore”.
+   **Personal:** Who can help you?
+4. **Main:** In five years, which words will still matter: “respect”, “language”, or “adventure”? Why?
    **Personal:** Which word might disappear?
-5. **Main:** Finish this sentence with “tourist”: “Next month, I hope ... because ...”
+5. **Main:** Finish: “Next month, I hope ... because ...” Use “tourist”.
    **Personal:** What is your first step?
 
 Model: Next year I am going to stay with a local family and learn a few words.
@@ -303,15 +303,15 @@ Model: Next year I am going to stay with a local family and learn a few words.
 
 Say one travel word and one way to be a respectful visitor.
 
-1. **Main:** Which of the ten words was easiest to use today: “journey”, “souvenir”, or “local”? Say a sentence with it.
+1. **Main:** Which word was easiest today: “journey”, “souvenir”, or “local”? Say a sentence.
    **Personal:** How do you feel about your speaking today?
-2. **Main:** Which word was hardest: “custom”, “map”, or “explore”? What will you do to remember it?
+2. **Main:** Which word was hardest: “custom”, “map”, or “explore”? How will you remember it?
    **Personal:** What helped you most?
-3. **Main:** Use “respect” and “language” in one sentence you are proud of from today.
+3. **Main:** Use “respect” and “language” in one sentence you are proud of.
    **Personal:** What made that sentence work?
-4. **Main:** Look at the self-check. Which statement can you now do because of “adventure”? Which one still needs “tourist”?
-   **Personal:** What will you practise before the next session?
-5. **Main:** Finish the statement: “Today I learned ... and I will use “journey” when ...”
+4. **Main:** Which statement can you now do because of “adventure”? Which one still needs “tourist”?
+   **Personal:** What will you practise before next time?
+5. **Main:** Finish: “Today I learned ... and I will use “journey” when ...”
    **Personal:** What is your one small goal?
 
 Self-check — tick the statements you can do:

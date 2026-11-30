@@ -122,47 +122,47 @@ rounds:
     goal: Choose between two options and say why.
     frame: I prefer… / I like [A] more than [B]. / [A] is better for me.
     items:
-      - main: 'Which do you prefer: short hair or long hair? Use “hair” and “eyes” in your reason.'
-        personal: What would someone who chose the opposite say about “hair”?
-      - main: 'Which do you prefer: glasses or no glasses? Use “tall” in your reason.'
-        personal: Has “tall” always been important to you?
-      - main: 'Which do you prefer: formal clothes or comfortable clothes? Use “short” and “young” to compare the two sides.'
-        personal: Which side would matter more in “at the optician”?
-      - main: Rank the three choices by how much “old” matters to you. Explain your ranking with “smile”.
-        personal: What would change your ranking?
-      - main: If you had to give up “glasses” or “clothes” for a month, which would you keep? Use “beard” in your answer.
-        personal: What would you miss most?
+      - main: 'Choose one: short hair or long hair.'
+        personal: Why?
+      - main: 'Choose one: glasses or no glasses. Use “tall”.'
+        personal: Is “tall” important for you?
+      - main: 'Choose one: formal clothes or comfortable clothes.'
+        personal: Which is easier for you?
+      - main: Say “old” or “smile”. Which one do you like more?
+        personal: Why?
+      - main: 'Choose one: “glasses” or “clothes”. Say it in a short sentence.'
+        personal: What do you choose?
   - round: 4
     title: Real-life mini-action
     minutes: 15
     goal: Complete a short real-life exchange.
     frame: Hello. I want new glasses.
     items:
-      - main: 'Roleplay: Student A works in an optician''s shop. Student B wants new glasses. Before you start, choose two words your character would definitely use from “hair”, “eyes”, “tall”, “short”. Say why.'
-        personal: Have you ever been in a similar situation?
-      - main: In this roleplay, when would you use “young”? Give the exact line.
-        personal: Which frame from the box fits that line?
-      - main: Your partner uses “old” in a way you did not expect. How do you respond with “smile”?
-        personal: How do you feel when you have to improvise in English?
-      - main: 'After the roleplay, which word was most useful: “glasses” or “clothes”? Explain with an example from your conversation.'
-        personal: What would you say differently next time?
-      - main: Rewrite the scenario so that “beard” becomes the main problem. How does the conversation change?
-        personal: Which version was more interesting?
+      - main: 'Roleplay: at the optician. Start with “hello”.'
+        personal: Have you done this before?
+      - main: In the roleplay, use “young” in one sentence.
+        personal: Was it easy to use?
+      - main: Your partner says “hello”. Answer with “old” or “smile”.
+        personal: How do you feel?
+      - main: 'Which word was useful: “glasses” or “clothes”? Use it in a sentence.'
+        personal: What will you say next time?
+      - main: Say the roleplay again. Use “beard” one time.
+        personal: Which version was better?
   - round: 5
     title: Looking ahead
     minutes: 8
     goal: Say one simple plan.
     frame: Next month, I want to… / Tomorrow, I will…
     items:
-      - main: Use the future prompt “What do you want to buy next month?” and include “hair” and “eyes” in your answer.
+      - main: “What do you want to buy next month?” Answer with “hair”.
         personal: What are you looking forward to?
-      - main: Use “What will you wear tomorrow?” and include “tall”. Then add one condition with “short”.
-        personal: What might get in the way?
-      - main: What will you avoid next week so that “young” does not become a problem? Use “old” in your reason.
-        personal: Who can help you keep that boundary?
-      - main: 'Imagine “Appearance & First Judgments” in five years. Which of these words will still matter: “smile”, “glasses”, “clothes”? Why?'
-        personal: Which word might disappear?
-      - main: 'Finish this sentence with “beard”: “Next month, I hope ... because ...”'
+      - main: “What will you wear tomorrow?” Answer with “tall”.
+        personal: What might be difficult?
+      - main: What will you do next week? Use “young”.
+        personal: Who can help you?
+      - main: Next year, will “smile” be important? Say yes or no.
+        personal: Why?
+      - main: 'Finish: “Next month, I want to ...” Use “beard”.'
         personal: What is your first step?
   - round: 6
     title: Outro & takeaway
@@ -170,15 +170,15 @@ rounds:
     goal: Keep one word and one small goal.
     frame: One word + one thing you will wear tomorrow.
     items:
-      - main: 'Which of the ten words was easiest to use today: “hair”, “eyes”, or “tall”? Say a sentence with it.'
-        personal: How do you feel about your speaking today?
-      - main: 'Which word was hardest: “short”, “young”, or “old”? What will you do to remember it?'
-        personal: What helped you most?
-      - main: Use “smile” and “glasses” in one sentence you are proud of from today.
-        personal: What made that sentence work?
-      - main: Look at the self-check. Which statement can you now do because of “clothes”? Which one still needs “beard”?
-        personal: What will you practise before the next session?
-      - main: 'Finish the statement: “Today I learned ... and I will use “hair” when ...”'
+      - main: 'Which word was easy today: “hair”, “eyes”, or “tall”? Say a sentence.'
+        personal: How do you feel today?
+      - main: 'Which word was hard: “short”, “young”, or “old”? Say it again.'
+        personal: What will you do to remember it?
+      - main: Use “smile” and “glasses” in one sentence.
+        personal: Say your sentence again.
+      - main: Use “clothes” in a short sentence.
+        personal: What will you practise?
+      - main: 'Finish: “Today I learned ... and I will use “hair” when ...”'
         personal: What is your one small goal?
 mistakes: []
 ---
@@ -246,16 +246,16 @@ Care note: Personal stories are optional. You can pass or use a fictional exampl
 
 Frames: I prefer… / I like [A] more than [B]. / [A] is better for me.
 
-1. **Main:** Which do you prefer: short hair or long hair? Use “hair” and “eyes” in your reason.
-   **Personal:** What would someone who chose the opposite say about “hair”?
-2. **Main:** Which do you prefer: glasses or no glasses? Use “tall” in your reason.
-   **Personal:** Has “tall” always been important to you?
-3. **Main:** Which do you prefer: formal clothes or comfortable clothes? Use “short” and “young” to compare the two sides.
-   **Personal:** Which side would matter more in “at the optician”?
-4. **Main:** Rank the three choices by how much “old” matters to you. Explain your ranking with “smile”.
-   **Personal:** What would change your ranking?
-5. **Main:** If you had to give up “glasses” or “clothes” for a month, which would you keep? Use “beard” in your answer.
-   **Personal:** What would you miss most?
+1. **Main:** Choose one: short hair or long hair.
+   **Personal:** Why?
+2. **Main:** Choose one: glasses or no glasses. Use “tall”.
+   **Personal:** Is “tall” important for you?
+3. **Main:** Choose one: formal clothes or comfortable clothes.
+   **Personal:** Which is easier for you?
+4. **Main:** Say “old” or “smile”. Which one do you like more?
+   **Personal:** Why?
+5. **Main:** Choose one: “glasses” or “clothes”. Say it in a short sentence.
+   **Personal:** What do you choose?
 
 Example: I prefer comfortable clothes because I walk a lot.
 
@@ -263,16 +263,16 @@ Quick play: Rank the three choices from best to worst. Compare with your partner
 
 ## Round 4 — Real-life mini-action: at the optician (15 min)
 
-1. **Main:** Roleplay: Student A works in an optician's shop. Student B wants new glasses. Before you start, choose two words your character would definitely use from “hair”, “eyes”, “tall”, “short”. Say why.
-   **Personal:** Have you ever been in a similar situation?
-2. **Main:** In this roleplay, when would you use “young”? Give the exact line.
-   **Personal:** Which frame from the box fits that line?
-3. **Main:** Your partner uses “old” in a way you did not expect. How do you respond with “smile”?
-   **Personal:** How do you feel when you have to improvise in English?
-4. **Main:** After the roleplay, which word was most useful: “glasses” or “clothes”? Explain with an example from your conversation.
-   **Personal:** What would you say differently next time?
-5. **Main:** Rewrite the scenario so that “beard” becomes the main problem. How does the conversation change?
-   **Personal:** Which version was more interesting?
+1. **Main:** Roleplay: at the optician. Start with “hello”.
+   **Personal:** Have you done this before?
+2. **Main:** In the roleplay, use “young” in one sentence.
+   **Personal:** Was it easy to use?
+3. **Main:** Your partner says “hello”. Answer with “old” or “smile”.
+   **Personal:** How do you feel?
+4. **Main:** Which word was useful: “glasses” or “clothes”? Use it in a sentence.
+   **Personal:** What will you say next time?
+5. **Main:** Say the roleplay again. Use “beard” one time.
+   **Personal:** Which version was better?
 
 Useful frames:
 - Hello. I want new glasses.
@@ -288,15 +288,15 @@ Host script: Show the model with one pair (2 min). Breakout rooms of 2 (5 min). 
 
 Frames: Next month, I want to… / Tomorrow, I will…
 
-1. **Main:** Use the future prompt “What do you want to buy next month?” and include “hair” and “eyes” in your answer.
+1. **Main:** “What do you want to buy next month?” Answer with “hair”.
    **Personal:** What are you looking forward to?
-2. **Main:** Use “What will you wear tomorrow?” and include “tall”. Then add one condition with “short”.
-   **Personal:** What might get in the way?
-3. **Main:** What will you avoid next week so that “young” does not become a problem? Use “old” in your reason.
-   **Personal:** Who can help you keep that boundary?
-4. **Main:** Imagine “Appearance & First Judgments” in five years. Which of these words will still matter: “smile”, “glasses”, “clothes”? Why?
-   **Personal:** Which word might disappear?
-5. **Main:** Finish this sentence with “beard”: “Next month, I hope ... because ...”
+2. **Main:** “What will you wear tomorrow?” Answer with “tall”.
+   **Personal:** What might be difficult?
+3. **Main:** What will you do next week? Use “young”.
+   **Personal:** Who can help you?
+4. **Main:** Next year, will “smile” be important? Say yes or no.
+   **Personal:** Why?
+5. **Main:** Finish: “Next month, I want to ...” Use “beard”.
    **Personal:** What is your first step?
 
 Model: Next month I want to buy new glasses.
@@ -305,15 +305,15 @@ Model: Next month I want to buy new glasses.
 
 One word + one thing you will wear tomorrow.
 
-1. **Main:** Which of the ten words was easiest to use today: “hair”, “eyes”, or “tall”? Say a sentence with it.
-   **Personal:** How do you feel about your speaking today?
-2. **Main:** Which word was hardest: “short”, “young”, or “old”? What will you do to remember it?
-   **Personal:** What helped you most?
-3. **Main:** Use “smile” and “glasses” in one sentence you are proud of from today.
-   **Personal:** What made that sentence work?
-4. **Main:** Look at the self-check. Which statement can you now do because of “clothes”? Which one still needs “beard”?
-   **Personal:** What will you practise before the next session?
-5. **Main:** Finish the statement: “Today I learned ... and I will use “hair” when ...”
+1. **Main:** Which word was easy today: “hair”, “eyes”, or “tall”? Say a sentence.
+   **Personal:** How do you feel today?
+2. **Main:** Which word was hard: “short”, “young”, or “old”? Say it again.
+   **Personal:** What will you do to remember it?
+3. **Main:** Use “smile” and “glasses” in one sentence.
+   **Personal:** Say your sentence again.
+4. **Main:** Use “clothes” in a short sentence.
+   **Personal:** What will you practise?
+5. **Main:** Finish: “Today I learned ... and I will use “hair” when ...”
    **Personal:** What is your one small goal?
 
 Self-check — tick the statements you can do:

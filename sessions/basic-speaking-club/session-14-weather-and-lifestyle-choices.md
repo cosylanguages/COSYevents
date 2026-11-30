@@ -122,47 +122,47 @@ rounds:
     goal: Choose between two options and say why.
     frame: I prefer… / I like [A] more than [B]. / [A] is better for me.
     items:
-      - main: 'Which do you prefer: hot weather or cold weather? Use “sun” and “rain” in your reason.'
-        personal: What would someone who chose the opposite say about “sun”?
-      - main: 'Which do you prefer: summer or winter? Use “hot” in your reason.'
-        personal: Has “hot” always been important to you?
-      - main: 'Which do you prefer: walk in the rain or stay at home? Use “cold” and “wind” to compare the two sides.'
-        personal: Which side would matter more in “make a plan about the weather”?
-      - main: Rank the three choices by how much “snow” matters to you. Explain your ranking with “coat”.
-        personal: What would change your ranking?
-      - main: If you had to give up “umbrella” or “summer” for a month, which would you keep? Use “winter” in your answer.
-        personal: What would you miss most?
+      - main: 'Choose one: hot weather or cold weather.'
+        personal: Why?
+      - main: 'Choose one: summer or winter. Use “hot”.'
+        personal: Is “hot” important for you?
+      - main: 'Choose one: walk in the rain or stay at home.'
+        personal: Which is easier for you?
+      - main: Say “snow” or “coat”. Which one do you like more?
+        personal: Why?
+      - main: 'Choose one: “umbrella” or “summer”. Say it in a short sentence.'
+        personal: What do you choose?
   - round: 4
     title: Real-life mini-action
     minutes: 15
     goal: Complete a short real-life exchange.
     frame: Is it cold today?
     items:
-      - main: 'Roleplay: Two friends want to go out today. Look out of the window and decide. Before you start, choose two words your character would definitely use from “sun”, “rain”, “hot”, “cold”. Say why.'
-        personal: Have you ever been in a similar situation?
-      - main: In this roleplay, when would you use “wind”? Give the exact line.
-        personal: Which frame from the box fits that line?
-      - main: Your partner uses “snow” in a way you did not expect. How do you respond with “coat”?
-        personal: How do you feel when you have to improvise in English?
-      - main: 'After the roleplay, which word was most useful: “umbrella” or “summer”? Explain with an example from your conversation.'
-        personal: What would you say differently next time?
-      - main: Rewrite the scenario so that “winter” becomes the main problem. How does the conversation change?
-        personal: Which version was more interesting?
+      - main: 'Roleplay: make a plan about the weather. Start with “hello”.'
+        personal: Have you done this before?
+      - main: In the roleplay, use “wind” in one sentence.
+        personal: Was it easy to use?
+      - main: Your partner says “hello”. Answer with “snow” or “coat”.
+        personal: How do you feel?
+      - main: 'Which word was useful: “umbrella” or “summer”? Use it in a sentence.'
+        personal: What will you say next time?
+      - main: Say the roleplay again. Use “winter” one time.
+        personal: Which version was better?
   - round: 5
     title: Looking ahead
     minutes: 8
     goal: Say one simple plan.
     frame: This weekend, if it is sunny, I will… / Next summer, I want to…
     items:
-      - main: Use the future prompt “What will you do this weekend if it is sunny?” and include “sun” and “rain” in your answer.
+      - main: “What will you do this weekend if it is sunny?” Answer with “sun”.
         personal: What are you looking forward to?
-      - main: Use “Where do you want to go next summer?” and include “hot”. Then add one condition with “cold”.
-        personal: What might get in the way?
-      - main: What will you avoid next week so that “wind” does not become a problem? Use “snow” in your reason.
-        personal: Who can help you keep that boundary?
-      - main: 'Imagine “Weather & Lifestyle Choices” in five years. Which of these words will still matter: “coat”, “umbrella”, “summer”? Why?'
-        personal: Which word might disappear?
-      - main: 'Finish this sentence with “winter”: “Next month, I hope ... because ...”'
+      - main: “Where do you want to go next summer?” Answer with “hot”.
+        personal: What might be difficult?
+      - main: What will you do next week? Use “wind”.
+        personal: Who can help you?
+      - main: Next year, will “coat” be important? Say yes or no.
+        personal: Why?
+      - main: 'Finish: “Next month, I want to ...” Use “winter”.'
         personal: What is your first step?
   - round: 6
     title: Outro & takeaway
@@ -170,15 +170,15 @@ rounds:
     goal: Keep one word and one small goal.
     frame: One weather word + one plan for the weekend.
     items:
-      - main: 'Which of the ten words was easiest to use today: “sun”, “rain”, or “hot”? Say a sentence with it.'
-        personal: How do you feel about your speaking today?
-      - main: 'Which word was hardest: “cold”, “wind”, or “snow”? What will you do to remember it?'
-        personal: What helped you most?
-      - main: Use “coat” and “umbrella” in one sentence you are proud of from today.
-        personal: What made that sentence work?
-      - main: Look at the self-check. Which statement can you now do because of “summer”? Which one still needs “winter”?
-        personal: What will you practise before the next session?
-      - main: 'Finish the statement: “Today I learned ... and I will use “sun” when ...”'
+      - main: 'Which word was easy today: “sun”, “rain”, or “hot”? Say a sentence.'
+        personal: How do you feel today?
+      - main: 'Which word was hard: “cold”, “wind”, or “snow”? Say it again.'
+        personal: What will you do to remember it?
+      - main: Use “coat” and “umbrella” in one sentence.
+        personal: Say your sentence again.
+      - main: Use “summer” in a short sentence.
+        personal: What will you practise?
+      - main: 'Finish: “Today I learned ... and I will use “sun” when ...”'
         personal: What is your one small goal?
 mistakes: []
 ---
@@ -246,16 +246,16 @@ Care note: Personal stories are optional. You can pass or use a fictional exampl
 
 Frames: I prefer… / I like [A] more than [B]. / [A] is better for me.
 
-1. **Main:** Which do you prefer: hot weather or cold weather? Use “sun” and “rain” in your reason.
-   **Personal:** What would someone who chose the opposite say about “sun”?
-2. **Main:** Which do you prefer: summer or winter? Use “hot” in your reason.
-   **Personal:** Has “hot” always been important to you?
-3. **Main:** Which do you prefer: walk in the rain or stay at home? Use “cold” and “wind” to compare the two sides.
-   **Personal:** Which side would matter more in “make a plan about the weather”?
-4. **Main:** Rank the three choices by how much “snow” matters to you. Explain your ranking with “coat”.
-   **Personal:** What would change your ranking?
-5. **Main:** If you had to give up “umbrella” or “summer” for a month, which would you keep? Use “winter” in your answer.
-   **Personal:** What would you miss most?
+1. **Main:** Choose one: hot weather or cold weather.
+   **Personal:** Why?
+2. **Main:** Choose one: summer or winter. Use “hot”.
+   **Personal:** Is “hot” important for you?
+3. **Main:** Choose one: walk in the rain or stay at home.
+   **Personal:** Which is easier for you?
+4. **Main:** Say “snow” or “coat”. Which one do you like more?
+   **Personal:** Why?
+5. **Main:** Choose one: “umbrella” or “summer”. Say it in a short sentence.
+   **Personal:** What do you choose?
 
 Example: I prefer winter because I can wear my coat.
 
@@ -263,16 +263,16 @@ Quick play: Two truths and a lie about Weather & Lifestyle Choices. Your group g
 
 ## Round 4 — Real-life mini-action: make a plan about the weather (15 min)
 
-1. **Main:** Roleplay: Two friends want to go out today. Look out of the window and decide. Before you start, choose two words your character would definitely use from “sun”, “rain”, “hot”, “cold”. Say why.
-   **Personal:** Have you ever been in a similar situation?
-2. **Main:** In this roleplay, when would you use “wind”? Give the exact line.
-   **Personal:** Which frame from the box fits that line?
-3. **Main:** Your partner uses “snow” in a way you did not expect. How do you respond with “coat”?
-   **Personal:** How do you feel when you have to improvise in English?
-4. **Main:** After the roleplay, which word was most useful: “umbrella” or “summer”? Explain with an example from your conversation.
-   **Personal:** What would you say differently next time?
-5. **Main:** Rewrite the scenario so that “winter” becomes the main problem. How does the conversation change?
-   **Personal:** Which version was more interesting?
+1. **Main:** Roleplay: make a plan about the weather. Start with “hello”.
+   **Personal:** Have you done this before?
+2. **Main:** In the roleplay, use “wind” in one sentence.
+   **Personal:** Was it easy to use?
+3. **Main:** Your partner says “hello”. Answer with “snow” or “coat”.
+   **Personal:** How do you feel?
+4. **Main:** Which word was useful: “umbrella” or “summer”? Use it in a sentence.
+   **Personal:** What will you say next time?
+5. **Main:** Say the roleplay again. Use “winter” one time.
+   **Personal:** Which version was better?
 
 Useful frames:
 - Is it cold today?
@@ -287,15 +287,15 @@ Host script: Show the model with one pair (2 min). Breakout rooms of 2 (5 min). 
 
 Frames: This weekend, if it is sunny, I will… / Next summer, I want to…
 
-1. **Main:** Use the future prompt “What will you do this weekend if it is sunny?” and include “sun” and “rain” in your answer.
+1. **Main:** “What will you do this weekend if it is sunny?” Answer with “sun”.
    **Personal:** What are you looking forward to?
-2. **Main:** Use “Where do you want to go next summer?” and include “hot”. Then add one condition with “cold”.
-   **Personal:** What might get in the way?
-3. **Main:** What will you avoid next week so that “wind” does not become a problem? Use “snow” in your reason.
-   **Personal:** Who can help you keep that boundary?
-4. **Main:** Imagine “Weather & Lifestyle Choices” in five years. Which of these words will still matter: “coat”, “umbrella”, “summer”? Why?
-   **Personal:** Which word might disappear?
-5. **Main:** Finish this sentence with “winter”: “Next month, I hope ... because ...”
+2. **Main:** “Where do you want to go next summer?” Answer with “hot”.
+   **Personal:** What might be difficult?
+3. **Main:** What will you do next week? Use “wind”.
+   **Personal:** Who can help you?
+4. **Main:** Next year, will “coat” be important? Say yes or no.
+   **Personal:** Why?
+5. **Main:** Finish: “Next month, I want to ...” Use “winter”.
    **Personal:** What is your first step?
 
 Model: This weekend, if it is sunny, I will walk in the park.
@@ -304,15 +304,15 @@ Model: This weekend, if it is sunny, I will walk in the park.
 
 One weather word + one plan for the weekend.
 
-1. **Main:** Which of the ten words was easiest to use today: “sun”, “rain”, or “hot”? Say a sentence with it.
-   **Personal:** How do you feel about your speaking today?
-2. **Main:** Which word was hardest: “cold”, “wind”, or “snow”? What will you do to remember it?
-   **Personal:** What helped you most?
-3. **Main:** Use “coat” and “umbrella” in one sentence you are proud of from today.
-   **Personal:** What made that sentence work?
-4. **Main:** Look at the self-check. Which statement can you now do because of “summer”? Which one still needs “winter”?
-   **Personal:** What will you practise before the next session?
-5. **Main:** Finish the statement: “Today I learned ... and I will use “sun” when ...”
+1. **Main:** Which word was easy today: “sun”, “rain”, or “hot”? Say a sentence.
+   **Personal:** How do you feel today?
+2. **Main:** Which word was hard: “cold”, “wind”, or “snow”? Say it again.
+   **Personal:** What will you do to remember it?
+3. **Main:** Use “coat” and “umbrella” in one sentence.
+   **Personal:** Say your sentence again.
+4. **Main:** Use “summer” in a short sentence.
+   **Personal:** What will you practise?
+5. **Main:** Finish: “Today I learned ... and I will use “sun” when ...”
    **Personal:** What is your one small goal?
 
 Self-check — tick the statements you can do:

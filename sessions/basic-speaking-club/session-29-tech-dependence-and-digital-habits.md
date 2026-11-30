@@ -122,47 +122,47 @@ rounds:
     goal: Choose between two options and say why.
     frame: I prefer… / I like [A] more than [B]. / [A] is better for me.
     items:
-      - main: 'Which do you prefer: phone at dinner or no phone at dinner? Use “phone” and “screen” in your reason.'
-        personal: What would someone who chose the opposite say about “phone”?
-      - main: 'Which do you prefer: phone in the morning or a walk in the morning? Use “app” in your reason.'
-        personal: Has “app” always been important to you?
-      - main: 'Which do you prefer: send a message or make a call? Use “message” and “photo” to compare the two sides.'
-        personal: Which side would matter more in “ask for help with a phone”?
-      - main: Rank the three choices by how much “charge” matters to you. Explain your ranking with “off”.
-        personal: What would change your ranking?
-      - main: If you had to give up “on” or “night” for a month, which would you keep? Use “quiet” in your answer.
-        personal: What would you miss most?
+      - main: 'Choose one: phone at dinner or no phone at dinner.'
+        personal: Why?
+      - main: 'Choose one: phone in the morning or a walk in the morning. Use “app”.'
+        personal: Is “app” important for you?
+      - main: 'Choose one: send a message or make a call.'
+        personal: Which is easier for you?
+      - main: Say “charge” or “off”. Which one do you like more?
+        personal: Why?
+      - main: 'Choose one: “on” or “night”. Say it in a short sentence.'
+        personal: What do you choose?
   - round: 4
     title: Real-life mini-action
     minutes: 15
     goal: Complete a short real-life exchange.
     frame: Can you help me?
     items:
-      - main: 'Roleplay: Student B has a problem with a phone. Student A helps. Before you start, choose two words your character would definitely use from “phone”, “screen”, “app”, “message”. Say why.'
-        personal: Have you ever been in a similar situation?
-      - main: In this roleplay, when would you use “photo”? Give the exact line.
-        personal: Which frame from the box fits that line?
-      - main: Your partner uses “charge” in a way you did not expect. How do you respond with “off”?
-        personal: How do you feel when you have to improvise in English?
-      - main: 'After the roleplay, which word was most useful: “on” or “night”? Explain with an example from your conversation.'
-        personal: What would you say differently next time?
-      - main: Rewrite the scenario so that “quiet” becomes the main problem. How does the conversation change?
-        personal: Which version was more interesting?
+      - main: 'Roleplay: ask for help with a phone. Start with “hello”.'
+        personal: Have you done this before?
+      - main: In the roleplay, use “photo” in one sentence.
+        personal: Was it easy to use?
+      - main: Your partner says “hello”. Answer with “charge” or “off”.
+        personal: How do you feel?
+      - main: 'Which word was useful: “on” or “night”? Use it in a sentence.'
+        personal: What will you say next time?
+      - main: Say the roleplay again. Use “quiet” one time.
+        personal: Which version was better?
   - round: 5
     title: Looking ahead
     minutes: 8
     goal: Say one simple plan.
     frame: Tonight, I will… / Next week, I want to…
     items:
-      - main: Use the future prompt “What time will you turn off your phone tonight?” and include “phone” and “screen” in your answer.
+      - main: “What time will you turn off your phone tonight?” Answer with “phone”.
         personal: What are you looking forward to?
-      - main: Use “What do you want to do without your phone?” and include “app”. Then add one condition with “message”.
-        personal: What might get in the way?
-      - main: What will you avoid next week so that “photo” does not become a problem? Use “charge” in your reason.
-        personal: Who can help you keep that boundary?
-      - main: 'Imagine “Tech Dependence & Digital Habits” in five years. Which of these words will still matter: “off”, “on”, “night”? Why?'
-        personal: Which word might disappear?
-      - main: 'Finish this sentence with “quiet”: “Next month, I hope ... because ...”'
+      - main: “What do you want to do without your phone?” Answer with “app”.
+        personal: What might be difficult?
+      - main: What will you do next week? Use “photo”.
+        personal: Who can help you?
+      - main: Next year, will “off” be important? Say yes or no.
+        personal: Why?
+      - main: 'Finish: “Next month, I want to ...” Use “quiet”.'
         personal: What is your first step?
   - round: 6
     title: Outro & takeaway
@@ -170,15 +170,15 @@ rounds:
     goal: Keep one word and one small goal.
     frame: One word + one thing you will do without your phone.
     items:
-      - main: 'Which of the ten words was easiest to use today: “phone”, “screen”, or “app”? Say a sentence with it.'
-        personal: How do you feel about your speaking today?
-      - main: 'Which word was hardest: “message”, “photo”, or “charge”? What will you do to remember it?'
-        personal: What helped you most?
-      - main: Use “off” and “on” in one sentence you are proud of from today.
-        personal: What made that sentence work?
-      - main: Look at the self-check. Which statement can you now do because of “night”? Which one still needs “quiet”?
-        personal: What will you practise before the next session?
-      - main: 'Finish the statement: “Today I learned ... and I will use “phone” when ...”'
+      - main: 'Which word was easy today: “phone”, “screen”, or “app”? Say a sentence.'
+        personal: How do you feel today?
+      - main: 'Which word was hard: “message”, “photo”, or “charge”? Say it again.'
+        personal: What will you do to remember it?
+      - main: Use “off” and “on” in one sentence.
+        personal: Say your sentence again.
+      - main: Use “night” in a short sentence.
+        personal: What will you practise?
+      - main: 'Finish: “Today I learned ... and I will use “phone” when ...”'
         personal: What is your one small goal?
 mistakes: []
 ---
@@ -246,16 +246,16 @@ Care note: Personal stories are optional. You can pass or use a fictional exampl
 
 Frames: I prefer… / I like [A] more than [B]. / [A] is better for me.
 
-1. **Main:** Which do you prefer: phone at dinner or no phone at dinner? Use “phone” and “screen” in your reason.
-   **Personal:** What would someone who chose the opposite say about “phone”?
-2. **Main:** Which do you prefer: phone in the morning or a walk in the morning? Use “app” in your reason.
-   **Personal:** Has “app” always been important to you?
-3. **Main:** Which do you prefer: send a message or make a call? Use “message” and “photo” to compare the two sides.
-   **Personal:** Which side would matter more in “ask for help with a phone”?
-4. **Main:** Rank the three choices by how much “charge” matters to you. Explain your ranking with “off”.
-   **Personal:** What would change your ranking?
-5. **Main:** If you had to give up “on” or “night” for a month, which would you keep? Use “quiet” in your answer.
-   **Personal:** What would you miss most?
+1. **Main:** Choose one: phone at dinner or no phone at dinner.
+   **Personal:** Why?
+2. **Main:** Choose one: phone in the morning or a walk in the morning. Use “app”.
+   **Personal:** Is “app” important for you?
+3. **Main:** Choose one: send a message or make a call.
+   **Personal:** Which is easier for you?
+4. **Main:** Say “charge” or “off”. Which one do you like more?
+   **Personal:** Why?
+5. **Main:** Choose one: “on” or “night”. Say it in a short sentence.
+   **Personal:** What do you choose?
 
 Example: I prefer a call because messages are slow.
 
@@ -263,16 +263,16 @@ Quick play: Two truths and a lie about Tech Dependence & Digital Habits. Your gr
 
 ## Round 4 — Real-life mini-action: ask for help with a phone (15 min)
 
-1. **Main:** Roleplay: Student B has a problem with a phone. Student A helps. Before you start, choose two words your character would definitely use from “phone”, “screen”, “app”, “message”. Say why.
-   **Personal:** Have you ever been in a similar situation?
-2. **Main:** In this roleplay, when would you use “photo”? Give the exact line.
-   **Personal:** Which frame from the box fits that line?
-3. **Main:** Your partner uses “charge” in a way you did not expect. How do you respond with “off”?
-   **Personal:** How do you feel when you have to improvise in English?
-4. **Main:** After the roleplay, which word was most useful: “on” or “night”? Explain with an example from your conversation.
-   **Personal:** What would you say differently next time?
-5. **Main:** Rewrite the scenario so that “quiet” becomes the main problem. How does the conversation change?
-   **Personal:** Which version was more interesting?
+1. **Main:** Roleplay: ask for help with a phone. Start with “hello”.
+   **Personal:** Have you done this before?
+2. **Main:** In the roleplay, use “photo” in one sentence.
+   **Personal:** Was it easy to use?
+3. **Main:** Your partner says “hello”. Answer with “charge” or “off”.
+   **Personal:** How do you feel?
+4. **Main:** Which word was useful: “on” or “night”? Use it in a sentence.
+   **Personal:** What will you say next time?
+5. **Main:** Say the roleplay again. Use “quiet” one time.
+   **Personal:** Which version was better?
 
 Useful frames:
 - Can you help me?
@@ -288,15 +288,15 @@ Host script: Show the model with one pair (2 min). Breakout rooms of 2 (5 min). 
 
 Frames: Tonight, I will… / Next week, I want to…
 
-1. **Main:** Use the future prompt “What time will you turn off your phone tonight?” and include “phone” and “screen” in your answer.
+1. **Main:** “What time will you turn off your phone tonight?” Answer with “phone”.
    **Personal:** What are you looking forward to?
-2. **Main:** Use “What do you want to do without your phone?” and include “app”. Then add one condition with “message”.
-   **Personal:** What might get in the way?
-3. **Main:** What will you avoid next week so that “photo” does not become a problem? Use “charge” in your reason.
-   **Personal:** Who can help you keep that boundary?
-4. **Main:** Imagine “Tech Dependence & Digital Habits” in five years. Which of these words will still matter: “off”, “on”, “night”? Why?
-   **Personal:** Which word might disappear?
-5. **Main:** Finish this sentence with “quiet”: “Next month, I hope ... because ...”
+2. **Main:** “What do you want to do without your phone?” Answer with “app”.
+   **Personal:** What might be difficult?
+3. **Main:** What will you do next week? Use “photo”.
+   **Personal:** Who can help you?
+4. **Main:** Next year, will “off” be important? Say yes or no.
+   **Personal:** Why?
+5. **Main:** Finish: “Next month, I want to ...” Use “quiet”.
    **Personal:** What is your first step?
 
 Model: Tonight I will turn off my phone at ten.
@@ -305,15 +305,15 @@ Model: Tonight I will turn off my phone at ten.
 
 One word + one thing you will do without your phone.
 
-1. **Main:** Which of the ten words was easiest to use today: “phone”, “screen”, or “app”? Say a sentence with it.
-   **Personal:** How do you feel about your speaking today?
-2. **Main:** Which word was hardest: “message”, “photo”, or “charge”? What will you do to remember it?
-   **Personal:** What helped you most?
-3. **Main:** Use “off” and “on” in one sentence you are proud of from today.
-   **Personal:** What made that sentence work?
-4. **Main:** Look at the self-check. Which statement can you now do because of “night”? Which one still needs “quiet”?
-   **Personal:** What will you practise before the next session?
-5. **Main:** Finish the statement: “Today I learned ... and I will use “phone” when ...”
+1. **Main:** Which word was easy today: “phone”, “screen”, or “app”? Say a sentence.
+   **Personal:** How do you feel today?
+2. **Main:** Which word was hard: “message”, “photo”, or “charge”? Say it again.
+   **Personal:** What will you do to remember it?
+3. **Main:** Use “off” and “on” in one sentence.
+   **Personal:** Say your sentence again.
+4. **Main:** Use “night” in a short sentence.
+   **Personal:** What will you practise?
+5. **Main:** Finish: “Today I learned ... and I will use “phone” when ...”
    **Personal:** What is your one small goal?
 
 Self-check — tick the statements you can do:

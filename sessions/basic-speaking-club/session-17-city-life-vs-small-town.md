@@ -122,47 +122,47 @@ rounds:
     goal: Choose between two options and say why.
     frame: I prefer… / I like [A] more than [B]. / [A] is better for me.
     items:
-      - main: 'Which do you prefer: a city or a small town? Use “city” and “town” in your reason.'
-        personal: What would someone who chose the opposite say about “city”?
-      - main: 'Which do you prefer: a park or a café? Use “village” in your reason.'
-        personal: Has “village” always been important to you?
-      - main: 'Which do you prefer: live near work or live far from work? Use “park” and “shop” to compare the two sides.'
-        personal: Which side would matter more in “ask for directions”?
-      - main: Rank the three choices by how much “noisy” matters to you. Explain your ranking with “quiet”.
-        personal: What would change your ranking?
-      - main: If you had to give up “people” or “walk” for a month, which would you keep? Use “live” in your answer.
-        personal: What would you miss most?
+      - main: 'Choose one: a city or a small town.'
+        personal: Why?
+      - main: 'Choose one: a park or a café. Use “village”.'
+        personal: Is “village” important for you?
+      - main: 'Choose one: live near work or live far from work.'
+        personal: Which is easier for you?
+      - main: Say “noisy” or “quiet”. Which one do you like more?
+        personal: Why?
+      - main: 'Choose one: “people” or “walk”. Say it in a short sentence.'
+        personal: What do you choose?
   - round: 4
     title: Real-life mini-action
     minutes: 15
     goal: Complete a short real-life exchange.
     frame: Excuse me, where is the park?
     items:
-      - main: 'Roleplay: Student B is new in the city. Student A lives here. B wants the park. Before you start, choose two words your character would definitely use from “city”, “town”, “village”, “park”. Say why.'
-        personal: Have you ever been in a similar situation?
-      - main: In this roleplay, when would you use “shop”? Give the exact line.
-        personal: Which frame from the box fits that line?
-      - main: Your partner uses “noisy” in a way you did not expect. How do you respond with “quiet”?
-        personal: How do you feel when you have to improvise in English?
-      - main: 'After the roleplay, which word was most useful: “people” or “walk”? Explain with an example from your conversation.'
-        personal: What would you say differently next time?
-      - main: Rewrite the scenario so that “live” becomes the main problem. How does the conversation change?
-        personal: Which version was more interesting?
+      - main: 'Roleplay: ask for directions. Start with “hello”.'
+        personal: Have you done this before?
+      - main: In the roleplay, use “shop” in one sentence.
+        personal: Was it easy to use?
+      - main: Your partner says “hello”. Answer with “noisy” or “quiet”.
+        personal: How do you feel?
+      - main: 'Which word was useful: “people” or “walk”? Use it in a sentence.'
+        personal: What will you say next time?
+      - main: Say the roleplay again. Use “live” one time.
+        personal: Which version was better?
   - round: 5
     title: Looking ahead
     minutes: 8
     goal: Say one simple plan.
     frame: Next year, I want to live… / This weekend, I will go to…
     items:
-      - main: Use the future prompt “Where do you want to live next year?” and include “city” and “town” in your answer.
+      - main: “Where do you want to live next year?” Answer with “city”.
         personal: What are you looking forward to?
-      - main: Use “Where will you go this weekend?” and include “village”. Then add one condition with “park”.
-        personal: What might get in the way?
-      - main: What will you avoid next week so that “shop” does not become a problem? Use “noisy” in your reason.
-        personal: Who can help you keep that boundary?
-      - main: 'Imagine “City Life vs Small Town” in five years. Which of these words will still matter: “quiet”, “people”, “walk”? Why?'
-        personal: Which word might disappear?
-      - main: 'Finish this sentence with “live”: “Next month, I hope ... because ...”'
+      - main: “Where will you go this weekend?” Answer with “village”.
+        personal: What might be difficult?
+      - main: What will you do next week? Use “shop”.
+        personal: Who can help you?
+      - main: Next year, will “quiet” be important? Say yes or no.
+        personal: Why?
+      - main: 'Finish: “Next month, I want to ...” Use “live”.'
         personal: What is your first step?
   - round: 6
     title: Outro & takeaway
@@ -170,15 +170,15 @@ rounds:
     goal: Keep one word and one small goal.
     frame: One place word + one place you will go this weekend.
     items:
-      - main: 'Which of the ten words was easiest to use today: “city”, “town”, or “village”? Say a sentence with it.'
-        personal: How do you feel about your speaking today?
-      - main: 'Which word was hardest: “park”, “shop”, or “noisy”? What will you do to remember it?'
-        personal: What helped you most?
-      - main: Use “quiet” and “people” in one sentence you are proud of from today.
-        personal: What made that sentence work?
-      - main: Look at the self-check. Which statement can you now do because of “walk”? Which one still needs “live”?
-        personal: What will you practise before the next session?
-      - main: 'Finish the statement: “Today I learned ... and I will use “city” when ...”'
+      - main: 'Which word was easy today: “city”, “town”, or “village”? Say a sentence.'
+        personal: How do you feel today?
+      - main: 'Which word was hard: “park”, “shop”, or “noisy”? Say it again.'
+        personal: What will you do to remember it?
+      - main: Use “quiet” and “people” in one sentence.
+        personal: Say your sentence again.
+      - main: Use “walk” in a short sentence.
+        personal: What will you practise?
+      - main: 'Finish: “Today I learned ... and I will use “city” when ...”'
         personal: What is your one small goal?
 mistakes: []
 ---
@@ -246,16 +246,16 @@ Care note: Personal stories are optional. You can pass or use a fictional exampl
 
 Frames: I prefer… / I like [A] more than [B]. / [A] is better for me.
 
-1. **Main:** Which do you prefer: a city or a small town? Use “city” and “town” in your reason.
-   **Personal:** What would someone who chose the opposite say about “city”?
-2. **Main:** Which do you prefer: a park or a café? Use “village” in your reason.
-   **Personal:** Has “village” always been important to you?
-3. **Main:** Which do you prefer: live near work or live far from work? Use “park” and “shop” to compare the two sides.
-   **Personal:** Which side would matter more in “ask for directions”?
-4. **Main:** Rank the three choices by how much “noisy” matters to you. Explain your ranking with “quiet”.
-   **Personal:** What would change your ranking?
-5. **Main:** If you had to give up “people” or “walk” for a month, which would you keep? Use “live” in your answer.
-   **Personal:** What would you miss most?
+1. **Main:** Choose one: a city or a small town.
+   **Personal:** Why?
+2. **Main:** Choose one: a park or a café. Use “village”.
+   **Personal:** Is “village” important for you?
+3. **Main:** Choose one: live near work or live far from work.
+   **Personal:** Which is easier for you?
+4. **Main:** Say “noisy” or “quiet”. Which one do you like more?
+   **Personal:** Why?
+5. **Main:** Choose one: “people” or “walk”. Say it in a short sentence.
+   **Personal:** What do you choose?
 
 Example: I prefer a small town because it is quiet.
 
@@ -263,16 +263,16 @@ Quick play: Play 'guess the word': mime one of the ten words. Your partner has 3
 
 ## Round 4 — Real-life mini-action: ask for directions (15 min)
 
-1. **Main:** Roleplay: Student B is new in the city. Student A lives here. B wants the park. Before you start, choose two words your character would definitely use from “city”, “town”, “village”, “park”. Say why.
-   **Personal:** Have you ever been in a similar situation?
-2. **Main:** In this roleplay, when would you use “shop”? Give the exact line.
-   **Personal:** Which frame from the box fits that line?
-3. **Main:** Your partner uses “noisy” in a way you did not expect. How do you respond with “quiet”?
-   **Personal:** How do you feel when you have to improvise in English?
-4. **Main:** After the roleplay, which word was most useful: “people” or “walk”? Explain with an example from your conversation.
-   **Personal:** What would you say differently next time?
-5. **Main:** Rewrite the scenario so that “live” becomes the main problem. How does the conversation change?
-   **Personal:** Which version was more interesting?
+1. **Main:** Roleplay: ask for directions. Start with “hello”.
+   **Personal:** Have you done this before?
+2. **Main:** In the roleplay, use “shop” in one sentence.
+   **Personal:** Was it easy to use?
+3. **Main:** Your partner says “hello”. Answer with “noisy” or “quiet”.
+   **Personal:** How do you feel?
+4. **Main:** Which word was useful: “people” or “walk”? Use it in a sentence.
+   **Personal:** What will you say next time?
+5. **Main:** Say the roleplay again. Use “live” one time.
+   **Personal:** Which version was better?
 
 Useful frames:
 - Excuse me, where is the park?
@@ -288,15 +288,15 @@ Host script: Show the model with one pair (2 min). Breakout rooms of 2 (5 min). 
 
 Frames: Next year, I want to live… / This weekend, I will go to…
 
-1. **Main:** Use the future prompt “Where do you want to live next year?” and include “city” and “town” in your answer.
+1. **Main:** “Where do you want to live next year?” Answer with “city”.
    **Personal:** What are you looking forward to?
-2. **Main:** Use “Where will you go this weekend?” and include “village”. Then add one condition with “park”.
-   **Personal:** What might get in the way?
-3. **Main:** What will you avoid next week so that “shop” does not become a problem? Use “noisy” in your reason.
-   **Personal:** Who can help you keep that boundary?
-4. **Main:** Imagine “City Life vs Small Town” in five years. Which of these words will still matter: “quiet”, “people”, “walk”? Why?
-   **Personal:** Which word might disappear?
-5. **Main:** Finish this sentence with “live”: “Next month, I hope ... because ...”
+2. **Main:** “Where will you go this weekend?” Answer with “village”.
+   **Personal:** What might be difficult?
+3. **Main:** What will you do next week? Use “shop”.
+   **Personal:** Who can help you?
+4. **Main:** Next year, will “quiet” be important? Say yes or no.
+   **Personal:** Why?
+5. **Main:** Finish: “Next month, I want to ...” Use “live”.
    **Personal:** What is your first step?
 
 Model: Next year I want to live in a small town near the sea.
@@ -305,15 +305,15 @@ Model: Next year I want to live in a small town near the sea.
 
 One place word + one place you will go this weekend.
 
-1. **Main:** Which of the ten words was easiest to use today: “city”, “town”, or “village”? Say a sentence with it.
-   **Personal:** How do you feel about your speaking today?
-2. **Main:** Which word was hardest: “park”, “shop”, or “noisy”? What will you do to remember it?
-   **Personal:** What helped you most?
-3. **Main:** Use “quiet” and “people” in one sentence you are proud of from today.
-   **Personal:** What made that sentence work?
-4. **Main:** Look at the self-check. Which statement can you now do because of “walk”? Which one still needs “live”?
-   **Personal:** What will you practise before the next session?
-5. **Main:** Finish the statement: “Today I learned ... and I will use “city” when ...”
+1. **Main:** Which word was easy today: “city”, “town”, or “village”? Say a sentence.
+   **Personal:** How do you feel today?
+2. **Main:** Which word was hard: “park”, “shop”, or “noisy”? Say it again.
+   **Personal:** What will you do to remember it?
+3. **Main:** Use “quiet” and “people” in one sentence.
+   **Personal:** Say your sentence again.
+4. **Main:** Use “walk” in a short sentence.
+   **Personal:** What will you practise?
+5. **Main:** Finish: “Today I learned ... and I will use “city” when ...”
    **Personal:** What is your one small goal?
 
 Self-check — tick the statements you can do:

@@ -122,47 +122,47 @@ rounds:
     goal: Choose between two options and say why.
     frame: I prefer… / I like [A] more than [B]. / [A] is better for me.
     items:
-      - main: 'Which do you prefer: many things or few things? Use “box” and “shelf” in your reason.'
-        personal: What would someone who chose the opposite say about “box”?
-      - main: 'Which do you prefer: keep old things or give them away? Use “old” in your reason.'
-        personal: Has “old” always been important to you?
-      - main: 'Which do you prefer: buy new things or use the old ones? Use “new” and “keep” to compare the two sides.'
-        personal: Which side would matter more in “give things away”?
-      - main: Rank the three choices by how much “bin” matters to you. Explain your ranking with “tidy”.
-        personal: What would change your ranking?
-      - main: If you had to give up “full” or “empty” for a month, which would you keep? Use “buy” in your answer.
-        personal: What would you miss most?
+      - main: 'Choose one: many things or few things.'
+        personal: Why?
+      - main: 'Choose one: keep old things or give them away. Use “old”.'
+        personal: Is “old” important for you?
+      - main: 'Choose one: buy new things or use the old ones.'
+        personal: Which is easier for you?
+      - main: Say “bin” or “tidy”. Which one do you like more?
+        personal: Why?
+      - main: 'Choose one: “full” or “empty”. Say it in a short sentence.'
+        personal: What do you choose?
   - round: 4
     title: Real-life mini-action
     minutes: 15
     goal: Complete a short real-life exchange.
     frame: Do you want this?
     items:
-      - main: 'Roleplay: Student A is moving to a smaller flat. Student B takes some things. Before you start, choose two words your character would definitely use from “box”, “shelf”, “old”, “new”. Say why.'
-        personal: Have you ever been in a similar situation?
-      - main: In this roleplay, when would you use “keep”? Give the exact line.
-        personal: Which frame from the box fits that line?
-      - main: Your partner uses “bin” in a way you did not expect. How do you respond with “tidy”?
-        personal: How do you feel when you have to improvise in English?
-      - main: 'After the roleplay, which word was most useful: “full” or “empty”? Explain with an example from your conversation.'
-        personal: What would you say differently next time?
-      - main: Rewrite the scenario so that “buy” becomes the main problem. How does the conversation change?
-        personal: Which version was more interesting?
+      - main: 'Roleplay: give things away. Start with “hello”.'
+        personal: Have you done this before?
+      - main: In the roleplay, use “keep” in one sentence.
+        personal: Was it easy to use?
+      - main: Your partner says “hello”. Answer with “bin” or “tidy”.
+        personal: How do you feel?
+      - main: 'Which word was useful: “full” or “empty”? Use it in a sentence.'
+        personal: What will you say next time?
+      - main: Say the roleplay again. Use “buy” one time.
+        personal: Which version was better?
   - round: 5
     title: Looking ahead
     minutes: 8
     goal: Say one simple plan.
     frame: This weekend, I will… / Next month, I want to…
     items:
-      - main: Use the future prompt “What will you clean this weekend?” and include “box” and “shelf” in your answer.
+      - main: “What will you clean this weekend?” Answer with “box”.
         personal: What are you looking forward to?
-      - main: Use “What do you want to give away?” and include “old”. Then add one condition with “new”.
-        personal: What might get in the way?
-      - main: What will you avoid next week so that “keep” does not become a problem? Use “bin” in your reason.
-        personal: Who can help you keep that boundary?
-      - main: 'Imagine “Minimalism vs Comfort at Home” in five years. Which of these words will still matter: “tidy”, “full”, “empty”? Why?'
-        personal: Which word might disappear?
-      - main: 'Finish this sentence with “buy”: “Next month, I hope ... because ...”'
+      - main: “What do you want to give away?” Answer with “old”.
+        personal: What might be difficult?
+      - main: What will you do next week? Use “keep”.
+        personal: Who can help you?
+      - main: Next year, will “tidy” be important? Say yes or no.
+        personal: Why?
+      - main: 'Finish: “Next month, I want to ...” Use “buy”.'
         personal: What is your first step?
   - round: 6
     title: Outro & takeaway
@@ -170,15 +170,15 @@ rounds:
     goal: Keep one word and one small goal.
     frame: One word + one thing you will give away.
     items:
-      - main: 'Which of the ten words was easiest to use today: “box”, “shelf”, or “old”? Say a sentence with it.'
-        personal: How do you feel about your speaking today?
-      - main: 'Which word was hardest: “new”, “keep”, or “bin”? What will you do to remember it?'
-        personal: What helped you most?
-      - main: Use “tidy” and “full” in one sentence you are proud of from today.
-        personal: What made that sentence work?
-      - main: Look at the self-check. Which statement can you now do because of “empty”? Which one still needs “buy”?
-        personal: What will you practise before the next session?
-      - main: 'Finish the statement: “Today I learned ... and I will use “box” when ...”'
+      - main: 'Which word was easy today: “box”, “shelf”, or “old”? Say a sentence.'
+        personal: How do you feel today?
+      - main: 'Which word was hard: “new”, “keep”, or “bin”? Say it again.'
+        personal: What will you do to remember it?
+      - main: Use “tidy” and “full” in one sentence.
+        personal: Say your sentence again.
+      - main: Use “empty” in a short sentence.
+        personal: What will you practise?
+      - main: 'Finish: “Today I learned ... and I will use “box” when ...”'
         personal: What is your one small goal?
 mistakes: []
 ---
@@ -246,16 +246,16 @@ Care note: Personal stories are optional. You can pass or use a fictional exampl
 
 Frames: I prefer… / I like [A] more than [B]. / [A] is better for me.
 
-1. **Main:** Which do you prefer: many things or few things? Use “box” and “shelf” in your reason.
-   **Personal:** What would someone who chose the opposite say about “box”?
-2. **Main:** Which do you prefer: keep old things or give them away? Use “old” in your reason.
-   **Personal:** Has “old” always been important to you?
-3. **Main:** Which do you prefer: buy new things or use the old ones? Use “new” and “keep” to compare the two sides.
-   **Personal:** Which side would matter more in “give things away”?
-4. **Main:** Rank the three choices by how much “bin” matters to you. Explain your ranking with “tidy”.
-   **Personal:** What would change your ranking?
-5. **Main:** If you had to give up “full” or “empty” for a month, which would you keep? Use “buy” in your answer.
-   **Personal:** What would you miss most?
+1. **Main:** Choose one: many things or few things.
+   **Personal:** Why?
+2. **Main:** Choose one: keep old things or give them away. Use “old”.
+   **Personal:** Is “old” important for you?
+3. **Main:** Choose one: buy new things or use the old ones.
+   **Personal:** Which is easier for you?
+4. **Main:** Say “bin” or “tidy”. Which one do you like more?
+   **Personal:** Why?
+5. **Main:** Choose one: “full” or “empty”. Say it in a short sentence.
+   **Personal:** What do you choose?
 
 Example: I prefer few things because I can clean fast.
 
@@ -263,16 +263,16 @@ Quick play: Two truths and a lie about Minimalism vs Comfort at Home. Your group
 
 ## Round 4 — Real-life mini-action: give things away (15 min)
 
-1. **Main:** Roleplay: Student A is moving to a smaller flat. Student B takes some things. Before you start, choose two words your character would definitely use from “box”, “shelf”, “old”, “new”. Say why.
-   **Personal:** Have you ever been in a similar situation?
-2. **Main:** In this roleplay, when would you use “keep”? Give the exact line.
-   **Personal:** Which frame from the box fits that line?
-3. **Main:** Your partner uses “bin” in a way you did not expect. How do you respond with “tidy”?
-   **Personal:** How do you feel when you have to improvise in English?
-4. **Main:** After the roleplay, which word was most useful: “full” or “empty”? Explain with an example from your conversation.
-   **Personal:** What would you say differently next time?
-5. **Main:** Rewrite the scenario so that “buy” becomes the main problem. How does the conversation change?
-   **Personal:** Which version was more interesting?
+1. **Main:** Roleplay: give things away. Start with “hello”.
+   **Personal:** Have you done this before?
+2. **Main:** In the roleplay, use “keep” in one sentence.
+   **Personal:** Was it easy to use?
+3. **Main:** Your partner says “hello”. Answer with “bin” or “tidy”.
+   **Personal:** How do you feel?
+4. **Main:** Which word was useful: “full” or “empty”? Use it in a sentence.
+   **Personal:** What will you say next time?
+5. **Main:** Say the roleplay again. Use “buy” one time.
+   **Personal:** Which version was better?
 
 Useful frames:
 - Do you want this?
@@ -287,15 +287,15 @@ Host script: Show the model with one pair (2 min). Breakout rooms of 2 (5 min). 
 
 Frames: This weekend, I will… / Next month, I want to…
 
-1. **Main:** Use the future prompt “What will you clean this weekend?” and include “box” and “shelf” in your answer.
+1. **Main:** “What will you clean this weekend?” Answer with “box”.
    **Personal:** What are you looking forward to?
-2. **Main:** Use “What do you want to give away?” and include “old”. Then add one condition with “new”.
-   **Personal:** What might get in the way?
-3. **Main:** What will you avoid next week so that “keep” does not become a problem? Use “bin” in your reason.
-   **Personal:** Who can help you keep that boundary?
-4. **Main:** Imagine “Minimalism vs Comfort at Home” in five years. Which of these words will still matter: “tidy”, “full”, “empty”? Why?
-   **Personal:** Which word might disappear?
-5. **Main:** Finish this sentence with “buy”: “Next month, I hope ... because ...”
+2. **Main:** “What do you want to give away?” Answer with “old”.
+   **Personal:** What might be difficult?
+3. **Main:** What will you do next week? Use “keep”.
+   **Personal:** Who can help you?
+4. **Main:** Next year, will “tidy” be important? Say yes or no.
+   **Personal:** Why?
+5. **Main:** Finish: “Next month, I want to ...” Use “buy”.
    **Personal:** What is your first step?
 
 Model: This weekend I will clean my shelf and give away three books.
@@ -304,15 +304,15 @@ Model: This weekend I will clean my shelf and give away three books.
 
 One word + one thing you will give away.
 
-1. **Main:** Which of the ten words was easiest to use today: “box”, “shelf”, or “old”? Say a sentence with it.
-   **Personal:** How do you feel about your speaking today?
-2. **Main:** Which word was hardest: “new”, “keep”, or “bin”? What will you do to remember it?
-   **Personal:** What helped you most?
-3. **Main:** Use “tidy” and “full” in one sentence you are proud of from today.
-   **Personal:** What made that sentence work?
-4. **Main:** Look at the self-check. Which statement can you now do because of “empty”? Which one still needs “buy”?
-   **Personal:** What will you practise before the next session?
-5. **Main:** Finish the statement: “Today I learned ... and I will use “box” when ...”
+1. **Main:** Which word was easy today: “box”, “shelf”, or “old”? Say a sentence.
+   **Personal:** How do you feel today?
+2. **Main:** Which word was hard: “new”, “keep”, or “bin”? Say it again.
+   **Personal:** What will you do to remember it?
+3. **Main:** Use “tidy” and “full” in one sentence.
+   **Personal:** Say your sentence again.
+4. **Main:** Use “empty” in a short sentence.
+   **Personal:** What will you practise?
+5. **Main:** Finish: “Today I learned ... and I will use “box” when ...”
    **Personal:** What is your one small goal?
 
 Self-check — tick the statements you can do:

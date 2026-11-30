@@ -37,9 +37,9 @@ node scripts/build_basic_speaking_club.js --check  # must be up to date
 `npm test` runs that check, which is how a template depth mismatch surfaces.
 
 `scripts/build_basic_speaking_club.js` holds the six-round structure for all
-four speaking-club levels. Round 1 and Round 2 prompts branch on `cfg.key`, so
-A0–A1 gets short concrete tasks while C1–C2 gets evaluative ones; Rounds 3–6
-are shared. Change a prompt template there, then regenerate all levels.
+four speaking-club levels. Every round branches on `cfg.key`, so A0–A1 gets
+short concrete tasks while C1–C2 gets evaluative ones. Change a prompt template
+there, then regenerate all levels.
 
 ## Tooling with hardcoded paths
 

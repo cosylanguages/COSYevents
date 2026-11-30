@@ -122,15 +122,15 @@ rounds:
     goal: Compare two options and choose.
     frame: I would rather… / I prefer… because… / … is better for me because…
     items:
-      - main: 'Which do you prefer: follow trends or ignore them? Use “outfit” and “trend” in your reason.'
-        personal: What would someone who chose the opposite say about “outfit”?
-      - main: 'Which do you prefer: new clothes or second-hand? Use “brand” in your reason.'
+      - main: 'Choose one: follow trends or ignore them. Give one reason with “outfit”.'
+        personal: What would someone who chose the other option say?
+      - main: 'Choose one: new clothes or second-hand. Use “brand” in your reason.'
         personal: Has “brand” always been important to you?
-      - main: 'Which do you prefer: a uniform or free choice? Use “second-hand” and “style” to compare the two sides.'
-        personal: Which side would matter more in “shop for an outfit”?
-      - main: Rank the three choices by how much “uniform” matters to you. Explain your ranking with “accessory”.
+      - main: 'Choose one: a uniform or free choice. Compare the two sides with “second-hand” and “style”.'
+        personal: Which side matters more in “shop for an outfit”?
+      - main: Rank the three choices. Which one matters most because of “uniform”?
         personal: What would change your ranking?
-      - main: If you had to give up “fit” or “comfortable” for a month, which would you keep? Use “express” in your answer.
+      - main: Choose “fit” or “comfortable” for one month. Use “express” in your answer.
         personal: What would you miss most?
   - round: 4
     title: Real-life task
@@ -138,15 +138,15 @@ rounds:
     goal: Complete a practical everyday task.
     frame: What is the dress code?
     items:
-      - main: 'Roleplay: Student A needs an outfit for a party. Student B is a friend. Choose clothes and explain the style. Before you start, choose two words your character would definitely use from “outfit”, “trend”, “brand”, “second-hand”. Say why.'
+      - main: 'Roleplay: Student A needs an outfit for a party. Student B is a friend. Choose clothes and explain the style. Choose two words you will use: “outfit”, “trend”, “brand”, or “second-hand”.'
         personal: Have you ever been in a similar situation?
       - main: In this roleplay, when would you use “style”? Give the exact line.
-        personal: Which frame from the box fits that line?
-      - main: Your partner uses “uniform” in a way you did not expect. How do you respond with “accessory”?
-        personal: How do you feel when you have to improvise in English?
-      - main: 'After the roleplay, which word was most useful: “fit” or “comfortable”? Explain with an example from your conversation.'
+        personal: Which phrase from the box fits that line?
+      - main: Your partner uses “uniform” in an unexpected way. Respond with “accessory”.
+        personal: How do you feel when you improvise in English?
+      - main: 'After the roleplay, which word was more useful: “fit” or “comfortable”? Give an example.'
         personal: What would you say differently next time?
-      - main: Rewrite the scenario so that “express” becomes the main problem. How does the conversation change?
+      - main: Change the scenario so that “express” is the main problem. What changes?
         personal: Which version was more interesting?
   - round: 5
     title: Plans & predictions
@@ -154,15 +154,15 @@ rounds:
     goal: Talk about plans and predictions.
     frame: Next month I am going to… / I might buy…
     items:
-      - main: Use the future prompt “What will you wear to your next party?” and include “outfit” and “trend” in your answer.
+      - main: “What will you wear to your next party?” Use “outfit” and “trend” in your answer.
         personal: What are you looking forward to?
-      - main: Use “Will you buy something new?” and include “brand”. Then add one condition with “second-hand”.
+      - main: “Will you buy something new?” Use “brand”. Add one condition with “second-hand”.
         personal: What might get in the way?
-      - main: What will you avoid next week so that “style” does not become a problem? Use “uniform” in your reason.
-        personal: Who can help you keep that boundary?
-      - main: 'Imagine “What Your Clothes Say” in five years. Which of these words will still matter: “accessory”, “fit”, “comfortable”? Why?'
+      - main: What will you avoid next week so “style” is not a problem? Use “uniform”.
+        personal: Who can help you?
+      - main: 'In five years, which words will still matter: “accessory”, “fit”, or “comfortable”? Why?'
         personal: Which word might disappear?
-      - main: 'Finish this sentence with “express”: “Next month, I hope ... because ...”'
+      - main: 'Finish: “Next month, I hope ... because ...” Use “express”.'
         personal: What is your first step?
   - round: 6
     title: Outro & takeaway
@@ -170,15 +170,15 @@ rounds:
     goal: Review one phrase and one next step.
     frame: Say one fashion word and one thing your style says about you.
     items:
-      - main: 'Which of the ten words was easiest to use today: “outfit”, “trend”, or “brand”? Say a sentence with it.'
+      - main: 'Which word was easiest today: “outfit”, “trend”, or “brand”? Say a sentence.'
         personal: How do you feel about your speaking today?
-      - main: 'Which word was hardest: “second-hand”, “style”, or “uniform”? What will you do to remember it?'
+      - main: 'Which word was hardest: “second-hand”, “style”, or “uniform”? How will you remember it?'
         personal: What helped you most?
-      - main: Use “accessory” and “fit” in one sentence you are proud of from today.
+      - main: Use “accessory” and “fit” in one sentence you are proud of.
         personal: What made that sentence work?
-      - main: Look at the self-check. Which statement can you now do because of “comfortable”? Which one still needs “express”?
-        personal: What will you practise before the next session?
-      - main: 'Finish the statement: “Today I learned ... and I will use “outfit” when ...”'
+      - main: Which statement can you now do because of “comfortable”? Which one still needs “express”?
+        personal: What will you practise before next time?
+      - main: 'Finish: “Today I learned ... and I will use “outfit” when ...”'
         personal: What is your one small goal?
 mistakes: []
 ---
@@ -246,15 +246,15 @@ Care note: Personal stories are optional. You can pass or use a fictional exampl
 
 Frames: I would rather… / I prefer… because… / … is better for me because…
 
-1. **Main:** Which do you prefer: follow trends or ignore them? Use “outfit” and “trend” in your reason.
-   **Personal:** What would someone who chose the opposite say about “outfit”?
-2. **Main:** Which do you prefer: new clothes or second-hand? Use “brand” in your reason.
+1. **Main:** Choose one: follow trends or ignore them. Give one reason with “outfit”.
+   **Personal:** What would someone who chose the other option say?
+2. **Main:** Choose one: new clothes or second-hand. Use “brand” in your reason.
    **Personal:** Has “brand” always been important to you?
-3. **Main:** Which do you prefer: a uniform or free choice? Use “second-hand” and “style” to compare the two sides.
-   **Personal:** Which side would matter more in “shop for an outfit”?
-4. **Main:** Rank the three choices by how much “uniform” matters to you. Explain your ranking with “accessory”.
+3. **Main:** Choose one: a uniform or free choice. Compare the two sides with “second-hand” and “style”.
+   **Personal:** Which side matters more in “shop for an outfit”?
+4. **Main:** Rank the three choices. Which one matters most because of “uniform”?
    **Personal:** What would change your ranking?
-5. **Main:** If you had to give up “fit” or “comfortable” for a month, which would you keep? Use “express” in your answer.
+5. **Main:** Choose “fit” or “comfortable” for one month. Use “express” in your answer.
    **Personal:** What would you miss most?
 
 Example: I would rather buy second-hand because it is cheaper and more original.
@@ -263,15 +263,15 @@ Quick play: Rank the three options. Then try to change your partner's order.
 
 ## Round 4 — Real-life task: shop for an outfit (15 min)
 
-1. **Main:** Roleplay: Student A needs an outfit for a party. Student B is a friend. Choose clothes and explain the style. Before you start, choose two words your character would definitely use from “outfit”, “trend”, “brand”, “second-hand”. Say why.
+1. **Main:** Roleplay: Student A needs an outfit for a party. Student B is a friend. Choose clothes and explain the style. Choose two words you will use: “outfit”, “trend”, “brand”, or “second-hand”.
    **Personal:** Have you ever been in a similar situation?
 2. **Main:** In this roleplay, when would you use “style”? Give the exact line.
-   **Personal:** Which frame from the box fits that line?
-3. **Main:** Your partner uses “uniform” in a way you did not expect. How do you respond with “accessory”?
-   **Personal:** How do you feel when you have to improvise in English?
-4. **Main:** After the roleplay, which word was most useful: “fit” or “comfortable”? Explain with an example from your conversation.
+   **Personal:** Which phrase from the box fits that line?
+3. **Main:** Your partner uses “uniform” in an unexpected way. Respond with “accessory”.
+   **Personal:** How do you feel when you improvise in English?
+4. **Main:** After the roleplay, which word was more useful: “fit” or “comfortable”? Give an example.
    **Personal:** What would you say differently next time?
-5. **Main:** Rewrite the scenario so that “express” becomes the main problem. How does the conversation change?
+5. **Main:** Change the scenario so that “express” is the main problem. What changes?
    **Personal:** Which version was more interesting?
 
 Useful frames:
@@ -286,15 +286,15 @@ Host script: Show the model with one pair (2 min). Breakout rooms of 2 (5 min). 
 
 Frames: Next month I am going to… / I might buy…
 
-1. **Main:** Use the future prompt “What will you wear to your next party?” and include “outfit” and “trend” in your answer.
+1. **Main:** “What will you wear to your next party?” Use “outfit” and “trend” in your answer.
    **Personal:** What are you looking forward to?
-2. **Main:** Use “Will you buy something new?” and include “brand”. Then add one condition with “second-hand”.
+2. **Main:** “Will you buy something new?” Use “brand”. Add one condition with “second-hand”.
    **Personal:** What might get in the way?
-3. **Main:** What will you avoid next week so that “style” does not become a problem? Use “uniform” in your reason.
-   **Personal:** Who can help you keep that boundary?
-4. **Main:** Imagine “What Your Clothes Say” in five years. Which of these words will still matter: “accessory”, “fit”, “comfortable”? Why?
+3. **Main:** What will you avoid next week so “style” is not a problem? Use “uniform”.
+   **Personal:** Who can help you?
+4. **Main:** In five years, which words will still matter: “accessory”, “fit”, or “comfortable”? Why?
    **Personal:** Which word might disappear?
-5. **Main:** Finish this sentence with “express”: “Next month, I hope ... because ...”
+5. **Main:** Finish: “Next month, I hope ... because ...” Use “express”.
    **Personal:** What is your first step?
 
 Model: Next month I am going to wear a second-hand jacket to a party.
@@ -303,15 +303,15 @@ Model: Next month I am going to wear a second-hand jacket to a party.
 
 Say one fashion word and one thing your style says about you.
 
-1. **Main:** Which of the ten words was easiest to use today: “outfit”, “trend”, or “brand”? Say a sentence with it.
+1. **Main:** Which word was easiest today: “outfit”, “trend”, or “brand”? Say a sentence.
    **Personal:** How do you feel about your speaking today?
-2. **Main:** Which word was hardest: “second-hand”, “style”, or “uniform”? What will you do to remember it?
+2. **Main:** Which word was hardest: “second-hand”, “style”, or “uniform”? How will you remember it?
    **Personal:** What helped you most?
-3. **Main:** Use “accessory” and “fit” in one sentence you are proud of from today.
+3. **Main:** Use “accessory” and “fit” in one sentence you are proud of.
    **Personal:** What made that sentence work?
-4. **Main:** Look at the self-check. Which statement can you now do because of “comfortable”? Which one still needs “express”?
-   **Personal:** What will you practise before the next session?
-5. **Main:** Finish the statement: “Today I learned ... and I will use “outfit” when ...”
+4. **Main:** Which statement can you now do because of “comfortable”? Which one still needs “express”?
+   **Personal:** What will you practise before next time?
+5. **Main:** Finish: “Today I learned ... and I will use “outfit” when ...”
    **Personal:** What is your one small goal?
 
 Self-check — tick the statements you can do:

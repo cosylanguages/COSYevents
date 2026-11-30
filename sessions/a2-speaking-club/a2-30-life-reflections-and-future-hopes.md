@@ -122,15 +122,15 @@ rounds:
     goal: Compare two options and choose.
     frame: I would rather… / I prefer… because… / … is better for me because…
     items:
-      - main: 'Which do you prefer: a clear plan or an open future? Use “goal” and “dream” in your reason.'
-        personal: What would someone who chose the opposite say about “goal”?
-      - main: 'Which do you prefer: change now or wait? Use “experience” in your reason.'
+      - main: 'Choose one: a clear plan or an open future. Give one reason with “goal”.'
+        personal: What would someone who chose the other option say?
+      - main: 'Choose one: change now or wait. Use “experience” in your reason.'
         personal: Has “experience” always been important to you?
-      - main: 'Which do you prefer: a big dream or a small goal? Use “grateful” and “change” to compare the two sides.'
-        personal: Which side would matter more in “talk about a goal”?
-      - main: Rank the three choices by how much “plan” matters to you. Explain your ranking with “opportunity”.
+      - main: 'Choose one: a big dream or a small goal. Compare the two sides with “grateful” and “change”.'
+        personal: Which side matters more in “talk about a goal”?
+      - main: Rank the three choices. Which one matters most because of “plan”?
         personal: What would change your ranking?
-      - main: If you had to give up “challenge” or “achieve” for a month, which would you keep? Use “future” in your answer.
+      - main: Choose “challenge” or “achieve” for one month. Use “future” in your answer.
         personal: What would you miss most?
   - round: 4
     title: Real-life task
@@ -138,15 +138,15 @@ rounds:
     goal: Complete a practical everyday task.
     frame: My goal is…
     items:
-      - main: 'Roleplay: Student A has a goal for next year. Student B asks questions and helps make a simple plan. Before you start, choose two words your character would definitely use from “goal”, “dream”, “experience”, “grateful”. Say why.'
+      - main: 'Roleplay: Student A has a goal for next year. Student B asks questions and helps make a simple plan. Choose two words you will use: “goal”, “dream”, “experience”, or “grateful”.'
         personal: Have you ever been in a similar situation?
       - main: In this roleplay, when would you use “change”? Give the exact line.
-        personal: Which frame from the box fits that line?
-      - main: Your partner uses “plan” in a way you did not expect. How do you respond with “opportunity”?
-        personal: How do you feel when you have to improvise in English?
-      - main: 'After the roleplay, which word was most useful: “challenge” or “achieve”? Explain with an example from your conversation.'
+        personal: Which phrase from the box fits that line?
+      - main: Your partner uses “plan” in an unexpected way. Respond with “opportunity”.
+        personal: How do you feel when you improvise in English?
+      - main: 'After the roleplay, which word was more useful: “challenge” or “achieve”? Give an example.'
         personal: What would you say differently next time?
-      - main: Rewrite the scenario so that “future” becomes the main problem. How does the conversation change?
+      - main: Change the scenario so that “future” is the main problem. What changes?
         personal: Which version was more interesting?
   - round: 5
     title: Plans & predictions
@@ -154,15 +154,15 @@ rounds:
     goal: Talk about plans and predictions.
     frame: Next year I am going to… / I hope to…
     items:
-      - main: Use the future prompt “What is one goal for next year?” and include “goal” and “dream” in your answer.
+      - main: “What is one goal for next year?” Use “goal” and “dream” in your answer.
         personal: What are you looking forward to?
-      - main: Use “What will you do first?” and include “experience”. Then add one condition with “grateful”.
+      - main: “What will you do first?” Use “experience”. Add one condition with “grateful”.
         personal: What might get in the way?
-      - main: What will you avoid next week so that “change” does not become a problem? Use “plan” in your reason.
-        personal: Who can help you keep that boundary?
-      - main: 'Imagine “Looking Back, Looking Forward” in five years. Which of these words will still matter: “opportunity”, “challenge”, “achieve”? Why?'
+      - main: What will you avoid next week so “change” is not a problem? Use “plan”.
+        personal: Who can help you?
+      - main: 'In five years, which words will still matter: “opportunity”, “challenge”, or “achieve”? Why?'
         personal: Which word might disappear?
-      - main: 'Finish this sentence with “future”: “Next month, I hope ... because ...”'
+      - main: 'Finish: “Next month, I hope ... because ...” Use “future”.'
         personal: What is your first step?
   - round: 6
     title: Outro & takeaway
@@ -170,15 +170,15 @@ rounds:
     goal: Review one phrase and one next step.
     frame: Say one goal and one small step you will take this week.
     items:
-      - main: 'Which of the ten words was easiest to use today: “goal”, “dream”, or “experience”? Say a sentence with it.'
+      - main: 'Which word was easiest today: “goal”, “dream”, or “experience”? Say a sentence.'
         personal: How do you feel about your speaking today?
-      - main: 'Which word was hardest: “grateful”, “change”, or “plan”? What will you do to remember it?'
+      - main: 'Which word was hardest: “grateful”, “change”, or “plan”? How will you remember it?'
         personal: What helped you most?
-      - main: Use “opportunity” and “challenge” in one sentence you are proud of from today.
+      - main: Use “opportunity” and “challenge” in one sentence you are proud of.
         personal: What made that sentence work?
-      - main: Look at the self-check. Which statement can you now do because of “achieve”? Which one still needs “future”?
-        personal: What will you practise before the next session?
-      - main: 'Finish the statement: “Today I learned ... and I will use “goal” when ...”'
+      - main: Which statement can you now do because of “achieve”? Which one still needs “future”?
+        personal: What will you practise before next time?
+      - main: 'Finish: “Today I learned ... and I will use “goal” when ...”'
         personal: What is your one small goal?
 mistakes: []
 ---
@@ -246,15 +246,15 @@ Care note: Personal stories are optional. You can pass or use a fictional exampl
 
 Frames: I would rather… / I prefer… because… / … is better for me because…
 
-1. **Main:** Which do you prefer: a clear plan or an open future? Use “goal” and “dream” in your reason.
-   **Personal:** What would someone who chose the opposite say about “goal”?
-2. **Main:** Which do you prefer: change now or wait? Use “experience” in your reason.
+1. **Main:** Choose one: a clear plan or an open future. Give one reason with “goal”.
+   **Personal:** What would someone who chose the other option say?
+2. **Main:** Choose one: change now or wait. Use “experience” in your reason.
    **Personal:** Has “experience” always been important to you?
-3. **Main:** Which do you prefer: a big dream or a small goal? Use “grateful” and “change” to compare the two sides.
-   **Personal:** Which side would matter more in “talk about a goal”?
-4. **Main:** Rank the three choices by how much “plan” matters to you. Explain your ranking with “opportunity”.
+3. **Main:** Choose one: a big dream or a small goal. Compare the two sides with “grateful” and “change”.
+   **Personal:** Which side matters more in “talk about a goal”?
+4. **Main:** Rank the three choices. Which one matters most because of “plan”?
    **Personal:** What would change your ranking?
-5. **Main:** If you had to give up “challenge” or “achieve” for a month, which would you keep? Use “future” in your answer.
+5. **Main:** Choose “challenge” or “achieve” for one month. Use “future” in your answer.
    **Personal:** What would you miss most?
 
 Example: I would rather take one small step now than wait for a perfect plan.
@@ -263,15 +263,15 @@ Quick play: Story chain: start a story about Looking Back, Looking Forward. Each
 
 ## Round 4 — Real-life task: talk about a goal (15 min)
 
-1. **Main:** Roleplay: Student A has a goal for next year. Student B asks questions and helps make a simple plan. Before you start, choose two words your character would definitely use from “goal”, “dream”, “experience”, “grateful”. Say why.
+1. **Main:** Roleplay: Student A has a goal for next year. Student B asks questions and helps make a simple plan. Choose two words you will use: “goal”, “dream”, “experience”, or “grateful”.
    **Personal:** Have you ever been in a similar situation?
 2. **Main:** In this roleplay, when would you use “change”? Give the exact line.
-   **Personal:** Which frame from the box fits that line?
-3. **Main:** Your partner uses “plan” in a way you did not expect. How do you respond with “opportunity”?
-   **Personal:** How do you feel when you have to improvise in English?
-4. **Main:** After the roleplay, which word was most useful: “challenge” or “achieve”? Explain with an example from your conversation.
+   **Personal:** Which phrase from the box fits that line?
+3. **Main:** Your partner uses “plan” in an unexpected way. Respond with “opportunity”.
+   **Personal:** How do you feel when you improvise in English?
+4. **Main:** After the roleplay, which word was more useful: “challenge” or “achieve”? Give an example.
    **Personal:** What would you say differently next time?
-5. **Main:** Rewrite the scenario so that “future” becomes the main problem. How does the conversation change?
+5. **Main:** Change the scenario so that “future” is the main problem. What changes?
    **Personal:** Which version was more interesting?
 
 Useful frames:
@@ -286,15 +286,15 @@ Host script: Show the model with one pair (2 min). Breakout rooms of 2 (5 min). 
 
 Frames: Next year I am going to… / I hope to…
 
-1. **Main:** Use the future prompt “What is one goal for next year?” and include “goal” and “dream” in your answer.
+1. **Main:** “What is one goal for next year?” Use “goal” and “dream” in your answer.
    **Personal:** What are you looking forward to?
-2. **Main:** Use “What will you do first?” and include “experience”. Then add one condition with “grateful”.
+2. **Main:** “What will you do first?” Use “experience”. Add one condition with “grateful”.
    **Personal:** What might get in the way?
-3. **Main:** What will you avoid next week so that “change” does not become a problem? Use “plan” in your reason.
-   **Personal:** Who can help you keep that boundary?
-4. **Main:** Imagine “Looking Back, Looking Forward” in five years. Which of these words will still matter: “opportunity”, “challenge”, “achieve”? Why?
+3. **Main:** What will you avoid next week so “change” is not a problem? Use “plan”.
+   **Personal:** Who can help you?
+4. **Main:** In five years, which words will still matter: “opportunity”, “challenge”, or “achieve”? Why?
    **Personal:** Which word might disappear?
-5. **Main:** Finish this sentence with “future”: “Next month, I hope ... because ...”
+5. **Main:** Finish: “Next month, I hope ... because ...” Use “future”.
    **Personal:** What is your first step?
 
 Model: Next year I am going to practise English every day and travel more.
@@ -303,15 +303,15 @@ Model: Next year I am going to practise English every day and travel more.
 
 Say one goal and one small step you will take this week.
 
-1. **Main:** Which of the ten words was easiest to use today: “goal”, “dream”, or “experience”? Say a sentence with it.
+1. **Main:** Which word was easiest today: “goal”, “dream”, or “experience”? Say a sentence.
    **Personal:** How do you feel about your speaking today?
-2. **Main:** Which word was hardest: “grateful”, “change”, or “plan”? What will you do to remember it?
+2. **Main:** Which word was hardest: “grateful”, “change”, or “plan”? How will you remember it?
    **Personal:** What helped you most?
-3. **Main:** Use “opportunity” and “challenge” in one sentence you are proud of from today.
+3. **Main:** Use “opportunity” and “challenge” in one sentence you are proud of.
    **Personal:** What made that sentence work?
-4. **Main:** Look at the self-check. Which statement can you now do because of “achieve”? Which one still needs “future”?
-   **Personal:** What will you practise before the next session?
-5. **Main:** Finish the statement: “Today I learned ... and I will use “goal” when ...”
+4. **Main:** Which statement can you now do because of “achieve”? Which one still needs “future”?
+   **Personal:** What will you practise before next time?
+5. **Main:** Finish: “Today I learned ... and I will use “goal” when ...”
    **Personal:** What is your one small goal?
 
 Self-check — tick the statements you can do:

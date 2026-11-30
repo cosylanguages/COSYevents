@@ -122,15 +122,15 @@ rounds:
     goal: Compare two options and choose.
     frame: I would rather… / I prefer… because… / … is better for me because…
     items:
-      - main: 'Which do you prefer: prevention or treatment? Use “symptom” and “appointment” in your reason.'
-        personal: What would someone who chose the opposite say about “symptom”?
-      - main: 'Which do you prefer: a yearly check-up or only when ill? Use “pharmacy” in your reason.'
+      - main: 'Choose one: prevention or treatment. Give one reason with “symptom”.'
+        personal: What would someone who chose the other option say?
+      - main: 'Choose one: a yearly check-up or only when ill. Use “pharmacy” in your reason.'
         personal: Has “pharmacy” always been important to you?
-      - main: 'Which do you prefer: exercise or diet? Use “medicine” and “prevention” to compare the two sides.'
-        personal: Which side would matter more in “visit a pharmacy”?
-      - main: Rank the three choices by how much “check-up” matters to you. Explain your ranking with “healthy”.
+      - main: 'Choose one: exercise or diet. Compare the two sides with “medicine” and “prevention”.'
+        personal: Which side matters more in “visit a pharmacy”?
+      - main: Rank the three choices. Which one matters most because of “check-up”?
         personal: What would change your ranking?
-      - main: If you had to give up “habit” or “sleep” for a month, which would you keep? Use “exercise” in your answer.
+      - main: Choose “habit” or “sleep” for one month. Use “exercise” in your answer.
         personal: What would you miss most?
   - round: 4
     title: Real-life task
@@ -138,15 +138,15 @@ rounds:
     goal: Complete a practical everyday task.
     frame: I have a…
     items:
-      - main: 'Roleplay: Student A feels ill. Student B is a pharmacist. Explain the symptoms and ask for advice. Before you start, choose two words your character would definitely use from “symptom”, “appointment”, “pharmacy”, “medicine”. Say why.'
+      - main: 'Roleplay: Student A feels ill. Student B is a pharmacist. Explain the symptoms and ask for advice. Choose two words you will use: “symptom”, “appointment”, “pharmacy”, or “medicine”.'
         personal: Have you ever been in a similar situation?
       - main: In this roleplay, when would you use “prevention”? Give the exact line.
-        personal: Which frame from the box fits that line?
-      - main: Your partner uses “check-up” in a way you did not expect. How do you respond with “healthy”?
-        personal: How do you feel when you have to improvise in English?
-      - main: 'After the roleplay, which word was most useful: “habit” or “sleep”? Explain with an example from your conversation.'
+        personal: Which phrase from the box fits that line?
+      - main: Your partner uses “check-up” in an unexpected way. Respond with “healthy”.
+        personal: How do you feel when you improvise in English?
+      - main: 'After the roleplay, which word was more useful: “habit” or “sleep”? Give an example.'
         personal: What would you say differently next time?
-      - main: Rewrite the scenario so that “exercise” becomes the main problem. How does the conversation change?
+      - main: Change the scenario so that “exercise” is the main problem. What changes?
         personal: Which version was more interesting?
   - round: 5
     title: Plans & predictions
@@ -154,15 +154,15 @@ rounds:
     goal: Talk about plans and predictions.
     frame: Next week I am going to… / I will…
     items:
-      - main: Use the future prompt “What will you do for your health next week?” and include “symptom” and “appointment” in your answer.
+      - main: “What will you do for your health next week?” Use “symptom” and “appointment” in your answer.
         personal: What are you looking forward to?
-      - main: Use “What habit will you change?” and include “pharmacy”. Then add one condition with “medicine”.
+      - main: “What habit will you change?” Use “pharmacy”. Add one condition with “medicine”.
         personal: What might get in the way?
-      - main: What will you avoid next week so that “prevention” does not become a problem? Use “check-up” in your reason.
-        personal: Who can help you keep that boundary?
-      - main: 'Imagine “Small Habits, Better Health” in five years. Which of these words will still matter: “healthy”, “habit”, “sleep”? Why?'
+      - main: What will you avoid next week so “prevention” is not a problem? Use “check-up”.
+        personal: Who can help you?
+      - main: 'In five years, which words will still matter: “healthy”, “habit”, or “sleep”? Why?'
         personal: Which word might disappear?
-      - main: 'Finish this sentence with “exercise”: “Next month, I hope ... because ...”'
+      - main: 'Finish: “Next month, I hope ... because ...” Use “exercise”.'
         personal: What is your first step?
   - round: 6
     title: Outro & takeaway
@@ -170,15 +170,15 @@ rounds:
     goal: Review one phrase and one next step.
     frame: Say one health word and one healthy habit you will start.
     items:
-      - main: 'Which of the ten words was easiest to use today: “symptom”, “appointment”, or “pharmacy”? Say a sentence with it.'
+      - main: 'Which word was easiest today: “symptom”, “appointment”, or “pharmacy”? Say a sentence.'
         personal: How do you feel about your speaking today?
-      - main: 'Which word was hardest: “medicine”, “prevention”, or “check-up”? What will you do to remember it?'
+      - main: 'Which word was hardest: “medicine”, “prevention”, or “check-up”? How will you remember it?'
         personal: What helped you most?
-      - main: Use “healthy” and “habit” in one sentence you are proud of from today.
+      - main: Use “healthy” and “habit” in one sentence you are proud of.
         personal: What made that sentence work?
-      - main: Look at the self-check. Which statement can you now do because of “sleep”? Which one still needs “exercise”?
-        personal: What will you practise before the next session?
-      - main: 'Finish the statement: “Today I learned ... and I will use “symptom” when ...”'
+      - main: Which statement can you now do because of “sleep”? Which one still needs “exercise”?
+        personal: What will you practise before next time?
+      - main: 'Finish: “Today I learned ... and I will use “symptom” when ...”'
         personal: What is your one small goal?
 mistakes: []
 ---
@@ -246,15 +246,15 @@ Care note: Personal stories are optional. You can pass or use a fictional exampl
 
 Frames: I would rather… / I prefer… because… / … is better for me because…
 
-1. **Main:** Which do you prefer: prevention or treatment? Use “symptom” and “appointment” in your reason.
-   **Personal:** What would someone who chose the opposite say about “symptom”?
-2. **Main:** Which do you prefer: a yearly check-up or only when ill? Use “pharmacy” in your reason.
+1. **Main:** Choose one: prevention or treatment. Give one reason with “symptom”.
+   **Personal:** What would someone who chose the other option say?
+2. **Main:** Choose one: a yearly check-up or only when ill. Use “pharmacy” in your reason.
    **Personal:** Has “pharmacy” always been important to you?
-3. **Main:** Which do you prefer: exercise or diet? Use “medicine” and “prevention” to compare the two sides.
-   **Personal:** Which side would matter more in “visit a pharmacy”?
-4. **Main:** Rank the three choices by how much “check-up” matters to you. Explain your ranking with “healthy”.
+3. **Main:** Choose one: exercise or diet. Compare the two sides with “medicine” and “prevention”.
+   **Personal:** Which side matters more in “visit a pharmacy”?
+4. **Main:** Rank the three choices. Which one matters most because of “check-up”?
    **Personal:** What would change your ranking?
-5. **Main:** If you had to give up “habit” or “sleep” for a month, which would you keep? Use “exercise” in your answer.
+5. **Main:** Choose “habit” or “sleep” for one month. Use “exercise” in your answer.
    **Personal:** What would you miss most?
 
 Example: I would rather exercise regularly than take medicine later.
@@ -263,15 +263,15 @@ Quick play: This or that: prevention or treatment. Which do you choose? Give one
 
 ## Round 4 — Real-life task: visit a pharmacy (15 min)
 
-1. **Main:** Roleplay: Student A feels ill. Student B is a pharmacist. Explain the symptoms and ask for advice. Before you start, choose two words your character would definitely use from “symptom”, “appointment”, “pharmacy”, “medicine”. Say why.
+1. **Main:** Roleplay: Student A feels ill. Student B is a pharmacist. Explain the symptoms and ask for advice. Choose two words you will use: “symptom”, “appointment”, “pharmacy”, or “medicine”.
    **Personal:** Have you ever been in a similar situation?
 2. **Main:** In this roleplay, when would you use “prevention”? Give the exact line.
-   **Personal:** Which frame from the box fits that line?
-3. **Main:** Your partner uses “check-up” in a way you did not expect. How do you respond with “healthy”?
-   **Personal:** How do you feel when you have to improvise in English?
-4. **Main:** After the roleplay, which word was most useful: “habit” or “sleep”? Explain with an example from your conversation.
+   **Personal:** Which phrase from the box fits that line?
+3. **Main:** Your partner uses “check-up” in an unexpected way. Respond with “healthy”.
+   **Personal:** How do you feel when you improvise in English?
+4. **Main:** After the roleplay, which word was more useful: “habit” or “sleep”? Give an example.
    **Personal:** What would you say differently next time?
-5. **Main:** Rewrite the scenario so that “exercise” becomes the main problem. How does the conversation change?
+5. **Main:** Change the scenario so that “exercise” is the main problem. What changes?
    **Personal:** Which version was more interesting?
 
 Useful frames:
@@ -286,15 +286,15 @@ Host script: Show the model with one pair (2 min). Breakout rooms of 2 (5 min). 
 
 Frames: Next week I am going to… / I will…
 
-1. **Main:** Use the future prompt “What will you do for your health next week?” and include “symptom” and “appointment” in your answer.
+1. **Main:** “What will you do for your health next week?” Use “symptom” and “appointment” in your answer.
    **Personal:** What are you looking forward to?
-2. **Main:** Use “What habit will you change?” and include “pharmacy”. Then add one condition with “medicine”.
+2. **Main:** “What habit will you change?” Use “pharmacy”. Add one condition with “medicine”.
    **Personal:** What might get in the way?
-3. **Main:** What will you avoid next week so that “prevention” does not become a problem? Use “check-up” in your reason.
-   **Personal:** Who can help you keep that boundary?
-4. **Main:** Imagine “Small Habits, Better Health” in five years. Which of these words will still matter: “healthy”, “habit”, “sleep”? Why?
+3. **Main:** What will you avoid next week so “prevention” is not a problem? Use “check-up”.
+   **Personal:** Who can help you?
+4. **Main:** In five years, which words will still matter: “healthy”, “habit”, or “sleep”? Why?
    **Personal:** Which word might disappear?
-5. **Main:** Finish this sentence with “exercise”: “Next month, I hope ... because ...”
+5. **Main:** Finish: “Next month, I hope ... because ...” Use “exercise”.
    **Personal:** What is your first step?
 
 Model: Next week I am going to walk for thirty minutes every day.
@@ -303,15 +303,15 @@ Model: Next week I am going to walk for thirty minutes every day.
 
 Say one health word and one healthy habit you will start.
 
-1. **Main:** Which of the ten words was easiest to use today: “symptom”, “appointment”, or “pharmacy”? Say a sentence with it.
+1. **Main:** Which word was easiest today: “symptom”, “appointment”, or “pharmacy”? Say a sentence.
    **Personal:** How do you feel about your speaking today?
-2. **Main:** Which word was hardest: “medicine”, “prevention”, or “check-up”? What will you do to remember it?
+2. **Main:** Which word was hardest: “medicine”, “prevention”, or “check-up”? How will you remember it?
    **Personal:** What helped you most?
-3. **Main:** Use “healthy” and “habit” in one sentence you are proud of from today.
+3. **Main:** Use “healthy” and “habit” in one sentence you are proud of.
    **Personal:** What made that sentence work?
-4. **Main:** Look at the self-check. Which statement can you now do because of “sleep”? Which one still needs “exercise”?
-   **Personal:** What will you practise before the next session?
-5. **Main:** Finish the statement: “Today I learned ... and I will use “symptom” when ...”
+4. **Main:** Which statement can you now do because of “sleep”? Which one still needs “exercise”?
+   **Personal:** What will you practise before next time?
+5. **Main:** Finish: “Today I learned ... and I will use “symptom” when ...”
    **Personal:** What is your one small goal?
 
 Self-check — tick the statements you can do:

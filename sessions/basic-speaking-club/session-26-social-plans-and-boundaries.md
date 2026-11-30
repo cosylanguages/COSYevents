@@ -122,47 +122,47 @@ rounds:
     goal: Choose between two options and say why.
     frame: I prefer… / I like [A] more than [B]. / [A] is better for me.
     items:
-      - main: 'Which do you prefer: say yes always or say no sometimes? Use “plan” and “invite” in your reason.'
-        personal: What would someone who chose the opposite say about “plan”?
-      - main: 'Which do you prefer: plan early or plan at the last minute? Use “friend” in your reason.'
-        personal: Has “friend” always been important to you?
-      - main: 'Which do you prefer: a small group or a big group? Use “free” and “busy” to compare the two sides.'
-        personal: Which side would matter more in “invite and say no politely”?
-      - main: Rank the three choices by how much “dinner” matters to you. Explain your ranking with “cinema”.
-        personal: What would change your ranking?
-      - main: If you had to give up “time” or “yes” for a month, which would you keep? Use “no” in your answer.
-        personal: What would you miss most?
+      - main: 'Choose one: say yes always or say no sometimes.'
+        personal: Why?
+      - main: 'Choose one: plan early or plan at the last minute. Use “friend”.'
+        personal: Is “friend” important for you?
+      - main: 'Choose one: a small group or a big group.'
+        personal: Which is easier for you?
+      - main: Say “dinner” or “cinema”. Which one do you like more?
+        personal: Why?
+      - main: 'Choose one: “time” or “yes”. Say it in a short sentence.'
+        personal: What do you choose?
   - round: 4
     title: Real-life mini-action
     minutes: 15
     goal: Complete a short real-life exchange.
     frame: Do you want to come on Saturday?
     items:
-      - main: 'Roleplay: Student A invites Student B out. B is busy and suggests another day. Before you start, choose two words your character would definitely use from “plan”, “invite”, “friend”, “free”. Say why.'
-        personal: Have you ever been in a similar situation?
-      - main: In this roleplay, when would you use “busy”? Give the exact line.
-        personal: Which frame from the box fits that line?
-      - main: Your partner uses “dinner” in a way you did not expect. How do you respond with “cinema”?
-        personal: How do you feel when you have to improvise in English?
-      - main: 'After the roleplay, which word was most useful: “time” or “yes”? Explain with an example from your conversation.'
-        personal: What would you say differently next time?
-      - main: Rewrite the scenario so that “no” becomes the main problem. How does the conversation change?
-        personal: Which version was more interesting?
+      - main: 'Roleplay: invite and say no politely. Start with “hello”.'
+        personal: Have you done this before?
+      - main: In the roleplay, use “busy” in one sentence.
+        personal: Was it easy to use?
+      - main: Your partner says “hello”. Answer with “dinner” or “cinema”.
+        personal: How do you feel?
+      - main: 'Which word was useful: “time” or “yes”? Use it in a sentence.'
+        personal: What will you say next time?
+      - main: Say the roleplay again. Use “no” one time.
+        personal: Which version was better?
   - round: 5
     title: Looking ahead
     minutes: 8
     goal: Say one simple plan.
     frame: Next weekend, I want to… / On Sunday, I will…
     items:
-      - main: Use the future prompt “What do you want to do next weekend?” and include “plan” and “invite” in your answer.
+      - main: “What do you want to do next weekend?” Answer with “plan”.
         personal: What are you looking forward to?
-      - main: Use “Who will you invite?” and include “friend”. Then add one condition with “free”.
-        personal: What might get in the way?
-      - main: What will you avoid next week so that “busy” does not become a problem? Use “dinner” in your reason.
-        personal: Who can help you keep that boundary?
-      - main: 'Imagine “Social Plans & Boundaries” in five years. Which of these words will still matter: “cinema”, “time”, “yes”? Why?'
-        personal: Which word might disappear?
-      - main: 'Finish this sentence with “no”: “Next month, I hope ... because ...”'
+      - main: “Who will you invite?” Answer with “friend”.
+        personal: What might be difficult?
+      - main: What will you do next week? Use “busy”.
+        personal: Who can help you?
+      - main: Next year, will “cinema” be important? Say yes or no.
+        personal: Why?
+      - main: 'Finish: “Next month, I want to ...” Use “no”.'
         personal: What is your first step?
   - round: 6
     title: Outro & takeaway
@@ -170,15 +170,15 @@ rounds:
     goal: Keep one word and one small goal.
     frame: One word + one plan you will make this week.
     items:
-      - main: 'Which of the ten words was easiest to use today: “plan”, “invite”, or “friend”? Say a sentence with it.'
-        personal: How do you feel about your speaking today?
-      - main: 'Which word was hardest: “free”, “busy”, or “dinner”? What will you do to remember it?'
-        personal: What helped you most?
-      - main: Use “cinema” and “time” in one sentence you are proud of from today.
-        personal: What made that sentence work?
-      - main: Look at the self-check. Which statement can you now do because of “yes”? Which one still needs “no”?
-        personal: What will you practise before the next session?
-      - main: 'Finish the statement: “Today I learned ... and I will use “plan” when ...”'
+      - main: 'Which word was easy today: “plan”, “invite”, or “friend”? Say a sentence.'
+        personal: How do you feel today?
+      - main: 'Which word was hard: “free”, “busy”, or “dinner”? Say it again.'
+        personal: What will you do to remember it?
+      - main: Use “cinema” and “time” in one sentence.
+        personal: Say your sentence again.
+      - main: Use “yes” in a short sentence.
+        personal: What will you practise?
+      - main: 'Finish: “Today I learned ... and I will use “plan” when ...”'
         personal: What is your one small goal?
 mistakes: []
 ---
@@ -246,16 +246,16 @@ Care note: Personal stories are optional. You can pass or use a fictional exampl
 
 Frames: I prefer… / I like [A] more than [B]. / [A] is better for me.
 
-1. **Main:** Which do you prefer: say yes always or say no sometimes? Use “plan” and “invite” in your reason.
-   **Personal:** What would someone who chose the opposite say about “plan”?
-2. **Main:** Which do you prefer: plan early or plan at the last minute? Use “friend” in your reason.
-   **Personal:** Has “friend” always been important to you?
-3. **Main:** Which do you prefer: a small group or a big group? Use “free” and “busy” to compare the two sides.
-   **Personal:** Which side would matter more in “invite and say no politely”?
-4. **Main:** Rank the three choices by how much “dinner” matters to you. Explain your ranking with “cinema”.
-   **Personal:** What would change your ranking?
-5. **Main:** If you had to give up “time” or “yes” for a month, which would you keep? Use “no” in your answer.
-   **Personal:** What would you miss most?
+1. **Main:** Choose one: say yes always or say no sometimes.
+   **Personal:** Why?
+2. **Main:** Choose one: plan early or plan at the last minute. Use “friend”.
+   **Personal:** Is “friend” important for you?
+3. **Main:** Choose one: a small group or a big group.
+   **Personal:** Which is easier for you?
+4. **Main:** Say “dinner” or “cinema”. Which one do you like more?
+   **Personal:** Why?
+5. **Main:** Choose one: “time” or “yes”. Say it in a short sentence.
+   **Personal:** What do you choose?
 
 Example: I prefer a small group because I can talk to everybody.
 
@@ -263,16 +263,16 @@ Quick play: This or that: say yes always or say no sometimes. Which do you choos
 
 ## Round 4 — Real-life mini-action: invite and say no politely (15 min)
 
-1. **Main:** Roleplay: Student A invites Student B out. B is busy and suggests another day. Before you start, choose two words your character would definitely use from “plan”, “invite”, “friend”, “free”. Say why.
-   **Personal:** Have you ever been in a similar situation?
-2. **Main:** In this roleplay, when would you use “busy”? Give the exact line.
-   **Personal:** Which frame from the box fits that line?
-3. **Main:** Your partner uses “dinner” in a way you did not expect. How do you respond with “cinema”?
-   **Personal:** How do you feel when you have to improvise in English?
-4. **Main:** After the roleplay, which word was most useful: “time” or “yes”? Explain with an example from your conversation.
-   **Personal:** What would you say differently next time?
-5. **Main:** Rewrite the scenario so that “no” becomes the main problem. How does the conversation change?
-   **Personal:** Which version was more interesting?
+1. **Main:** Roleplay: invite and say no politely. Start with “hello”.
+   **Personal:** Have you done this before?
+2. **Main:** In the roleplay, use “busy” in one sentence.
+   **Personal:** Was it easy to use?
+3. **Main:** Your partner says “hello”. Answer with “dinner” or “cinema”.
+   **Personal:** How do you feel?
+4. **Main:** Which word was useful: “time” or “yes”? Use it in a sentence.
+   **Personal:** What will you say next time?
+5. **Main:** Say the roleplay again. Use “no” one time.
+   **Personal:** Which version was better?
 
 Useful frames:
 - Do you want to come on Saturday?
@@ -288,15 +288,15 @@ Host script: Show the model with one pair (2 min). Breakout rooms of 2 (5 min). 
 
 Frames: Next weekend, I want to… / On Sunday, I will…
 
-1. **Main:** Use the future prompt “What do you want to do next weekend?” and include “plan” and “invite” in your answer.
+1. **Main:** “What do you want to do next weekend?” Answer with “plan”.
    **Personal:** What are you looking forward to?
-2. **Main:** Use “Who will you invite?” and include “friend”. Then add one condition with “free”.
-   **Personal:** What might get in the way?
-3. **Main:** What will you avoid next week so that “busy” does not become a problem? Use “dinner” in your reason.
-   **Personal:** Who can help you keep that boundary?
-4. **Main:** Imagine “Social Plans & Boundaries” in five years. Which of these words will still matter: “cinema”, “time”, “yes”? Why?
-   **Personal:** Which word might disappear?
-5. **Main:** Finish this sentence with “no”: “Next month, I hope ... because ...”
+2. **Main:** “Who will you invite?” Answer with “friend”.
+   **Personal:** What might be difficult?
+3. **Main:** What will you do next week? Use “busy”.
+   **Personal:** Who can help you?
+4. **Main:** Next year, will “cinema” be important? Say yes or no.
+   **Personal:** Why?
+5. **Main:** Finish: “Next month, I want to ...” Use “no”.
    **Personal:** What is your first step?
 
 Model: Next weekend I want to have dinner with two friends.
@@ -305,15 +305,15 @@ Model: Next weekend I want to have dinner with two friends.
 
 One word + one plan you will make this week.
 
-1. **Main:** Which of the ten words was easiest to use today: “plan”, “invite”, or “friend”? Say a sentence with it.
-   **Personal:** How do you feel about your speaking today?
-2. **Main:** Which word was hardest: “free”, “busy”, or “dinner”? What will you do to remember it?
-   **Personal:** What helped you most?
-3. **Main:** Use “cinema” and “time” in one sentence you are proud of from today.
-   **Personal:** What made that sentence work?
-4. **Main:** Look at the self-check. Which statement can you now do because of “yes”? Which one still needs “no”?
-   **Personal:** What will you practise before the next session?
-5. **Main:** Finish the statement: “Today I learned ... and I will use “plan” when ...”
+1. **Main:** Which word was easy today: “plan”, “invite”, or “friend”? Say a sentence.
+   **Personal:** How do you feel today?
+2. **Main:** Which word was hard: “free”, “busy”, or “dinner”? Say it again.
+   **Personal:** What will you do to remember it?
+3. **Main:** Use “cinema” and “time” in one sentence.
+   **Personal:** Say your sentence again.
+4. **Main:** Use “yes” in a short sentence.
+   **Personal:** What will you practise?
+5. **Main:** Finish: “Today I learned ... and I will use “plan” when ...”
    **Personal:** What is your one small goal?
 
 Self-check — tick the statements you can do:

@@ -122,64 +122,64 @@ rounds:
     goal: Defend a position and concede a point.
     frame: I would favour… / I am inclined to… because… / On balance, … seems preferable because…
     items:
-      - main: 'Which do you prefer: follow GPS or learn the route? Use “wayfinding” and “autonomy” in your reason.'
-        personal: What would someone who chose the opposite say about “wayfinding”?
-      - main: 'Which do you prefer: explore or stay safe? Use “spatial literacy” in your reason.'
-        personal: Has “spatial literacy” always been important to you?
-      - main: 'Which do you prefer: individual skill or accessible design? Use “GPS dependence” and “landmark” to compare the two sides.'
+      - main: 'Choose one: follow GPS or learn the route. Take a position and use “wayfinding” and “autonomy” to justify it.'
+        personal: What is the strongest objection to your position?
+      - main: 'Choose one: explore or stay safe. Argue for one side, then concede one point to the other. Use “spatial literacy”.'
+        personal: What would make you switch sides?
+      - main: 'Choose one: individual skill or accessible design. Compare the two sides in terms of “GPS dependence” and “landmark”. Which trade-off is more defensible?'
         personal: Which side would matter more in “design an accessible route”?
-      - main: Rank the three choices by how much “mobility” matters to you. Explain your ranking with “confidence”.
-        personal: What would change your ranking?
-      - main: If you had to give up “risk assessment” or “exploration” for a month, which would you keep? Use “accessibility” in your answer.
-        personal: What would you miss most?
+      - main: Rank the three choices by how much “mobility” should shape the decision. Justify the ranking with “confidence”.
+        personal: What evidence would change your ranking?
+      - main: If you had to sacrifice “risk assessment” or “exploration” for a month, which would you protect, and at what cost? Use “accessibility”.
+        personal: What would you miss most, and why does that matter?
   - round: 4
     title: Scenario / roleplay
     minutes: 15
     goal: Handle a complex scenario.
     frame: The barrier is…
     items:
-      - main: 'Roleplay: Student A is a city planner. Student B uses a wheelchair. Redesign a route to the station. Before you start, choose two words your character would definitely use from “wayfinding”, “autonomy”, “spatial literacy”, “GPS dependence”. Say why.'
-        personal: Have you ever been in a similar situation?
-      - main: In this roleplay, when would you use “landmark”? Give the exact line.
-        personal: Which frame from the box fits that line?
-      - main: Your partner uses “mobility” in a way you did not expect. How do you respond with “confidence”?
-        personal: How do you feel when you have to improvise in English?
-      - main: 'After the roleplay, which word was most useful: “risk assessment” or “exploration”? Explain with an example from your conversation.'
-        personal: What would you say differently next time?
-      - main: Rewrite the scenario so that “accessibility” becomes the main problem. How does the conversation change?
-        personal: Which version was more interesting?
+      - main: 'Roleplay: Student A is a city planner. Student B uses a wheelchair. Redesign a route to the station. Choose two words your character would use to gain leverage: “wayfinding”, “autonomy”, “spatial literacy”, or “GPS dependence”. Justify the choice.'
+        personal: What is your character's hidden agenda?
+      - main: In this roleplay, use “landmark” to reframe the conversation. Give the exact line and explain the rhetorical effect.
+        personal: Which frame from the box best supports that move?
+      - main: Your partner uses “mobility” to challenge you. Respond with “confidence”, then soften or harden your position.
+        personal: What does that response reveal about your character?
+      - main: 'After the roleplay, which word did more work: “risk assessment” or “exploration”? Analyse the power dynamic.'
+        personal: What would you say differently to change the outcome?
+      - main: Rewrite the scenario so that “accessibility” becomes the central conflict. How does the negotiation change?
+        personal: Which version is more realistic, and why?
   - round: 5
     title: Projection & implications
     minutes: 8
     goal: Project consequences and implications.
     frame: This may well… / The likely upshot is…
     items:
-      - main: Use the future prompt “How will navigation change?” and include “wayfinding” and “autonomy” in your answer.
-        personal: What are you looking forward to?
-      - main: Use “What would you design?” and include “spatial literacy”. Then add one condition with “GPS dependence”.
-        personal: What might get in the way?
-      - main: What will you avoid next week so that “landmark” does not become a problem? Use “mobility” in your reason.
-        personal: Who can help you keep that boundary?
-      - main: 'Imagine “Wayfinding, Access & the Meaning of Independence” in five years. Which of these words will still matter: “confidence”, “risk assessment”, “exploration”? Why?'
-        personal: Which word might disappear?
-      - main: 'Finish this sentence with “accessibility”: “Next month, I hope ... because ...”'
-        personal: What is your first step?
+      - main: “How will navigation change?” Take a position and use “wayfinding” and “autonomy” to defend it.
+        personal: What is the strongest counter-argument?
+      - main: “What would you design?” Use “spatial literacy” and add a condition with “GPS dependence”. What would have to change for your prediction to fail?
+        personal: What evidence would you need?
+      - main: What should be avoided next week so “landmark” does not become a systemic problem? Use “mobility”.
+        personal: Who bears responsibility?
+      - main: 'Imagine “Wayfinding, Access & the Meaning of Independence” in ten years. Which words will still matter: “confidence”, “risk assessment”, or “exploration”? Justify your forecast.'
+        personal: Which word might disappear, and what would replace it?
+      - main: 'Finish with a policy recommendation: “Next month, ... because ...” Use “accessibility”.'
+        personal: What is the first step, and who should take it?
   - round: 6
     title: Outro & takeaway
     minutes: 5
     goal: Refine register and repair one error.
     frame: Name one barrier to mobility and one design solution.
     items:
-      - main: 'Which of the ten words was easiest to use today: “wayfinding”, “autonomy”, or “spatial literacy”? Say a sentence with it.'
-        personal: How do you feel about your speaking today?
-      - main: 'Which word was hardest: “GPS dependence”, “landmark”, or “mobility”? What will you do to remember it?'
+      - main: 'Which word was most useful today: “wayfinding”, “autonomy”, or “spatial literacy”? Use it in a sentence with a qualification.'
+        personal: How would you rate your precision today?
+      - main: 'Which word was hardest: “GPS dependence”, “landmark”, or “mobility”? What will you do to make it active?'
         personal: What helped you most?
-      - main: Use “confidence” and “risk assessment” in one sentence you are proud of from today.
-        personal: What made that sentence work?
-      - main: Look at the self-check. Which statement can you now do because of “exploration”? Which one still needs “accessibility”?
-        personal: What will you practise before the next session?
-      - main: 'Finish the statement: “Today I learned ... and I will use “wayfinding” when ...”'
-        personal: What is your one small goal?
+      - main: Use “confidence” and “risk assessment” in one sentence you would defend in a debate.
+        personal: What makes that sentence defensible?
+      - main: Look at the self-check. Which claim can you now substantiate with “exploration”? Which still needs “accessibility”?
+        personal: What evidence would close the gap?
+      - main: 'Finish: “Today I learned ... and I will use “wayfinding” when ...” Add one caveat.'
+        personal: What is your one next step?
 mistakes: []
 ---
 
@@ -252,16 +252,16 @@ Frames: I would favour… / I am inclined to… because… / On balance, … see
 
 Synonyms / antonyms: help = facilitate ≠ obstruct · think = contend ≠ dismiss · need = necessitate ≠ forgo · get = acquire ≠ forfeit · use = utilise ≠ squander · show = illustrate ≠ conceal
 
-1. **Main:** Which do you prefer: follow GPS or learn the route? Use “wayfinding” and “autonomy” in your reason.
-   **Personal:** What would someone who chose the opposite say about “wayfinding”?
-2. **Main:** Which do you prefer: explore or stay safe? Use “spatial literacy” in your reason.
-   **Personal:** Has “spatial literacy” always been important to you?
-3. **Main:** Which do you prefer: individual skill or accessible design? Use “GPS dependence” and “landmark” to compare the two sides.
+1. **Main:** Choose one: follow GPS or learn the route. Take a position and use “wayfinding” and “autonomy” to justify it.
+   **Personal:** What is the strongest objection to your position?
+2. **Main:** Choose one: explore or stay safe. Argue for one side, then concede one point to the other. Use “spatial literacy”.
+   **Personal:** What would make you switch sides?
+3. **Main:** Choose one: individual skill or accessible design. Compare the two sides in terms of “GPS dependence” and “landmark”. Which trade-off is more defensible?
    **Personal:** Which side would matter more in “design an accessible route”?
-4. **Main:** Rank the three choices by how much “mobility” matters to you. Explain your ranking with “confidence”.
-   **Personal:** What would change your ranking?
-5. **Main:** If you had to give up “risk assessment” or “exploration” for a month, which would you keep? Use “accessibility” in your answer.
-   **Personal:** What would you miss most?
+4. **Main:** Rank the three choices by how much “mobility” should shape the decision. Justify the ranking with “confidence”.
+   **Personal:** What evidence would change your ranking?
+5. **Main:** If you had to sacrifice “risk assessment” or “exploration” for a month, which would you protect, and at what cost? Use “accessibility”.
+   **Personal:** What would you miss most, and why does that matter?
 
 Example: I am inclined to favour accessible design because independence should not depend on individual heroism.
 
@@ -269,18 +269,18 @@ Quick play: Play 'two truths and a lie' about Wayfinding, Access & the Meaning o
 
 ## Round 4 — Scenario / roleplay: design an accessible route (15 min)
 
-Synonyms / antonyms: use = utilise ≠ squander · problem = predicament ≠ solution · choose = opt for ≠ repudiate · start = initiate ≠ terminate · say = assert ≠ suppress · change = transform ≠ perpetuate
+Synonyms / antonyms: help = facilitate ≠ obstruct · think = contend ≠ dismiss · need = necessitate ≠ forgo · get = acquire ≠ forfeit · use = utilise ≠ squander · show = illustrate ≠ conceal
 
-1. **Main:** Roleplay: Student A is a city planner. Student B uses a wheelchair. Redesign a route to the station. Before you start, choose two words your character would definitely use from “wayfinding”, “autonomy”, “spatial literacy”, “GPS dependence”. Say why.
-   **Personal:** Have you ever been in a similar situation?
-2. **Main:** In this roleplay, when would you use “landmark”? Give the exact line.
-   **Personal:** Which frame from the box fits that line?
-3. **Main:** Your partner uses “mobility” in a way you did not expect. How do you respond with “confidence”?
-   **Personal:** How do you feel when you have to improvise in English?
-4. **Main:** After the roleplay, which word was most useful: “risk assessment” or “exploration”? Explain with an example from your conversation.
-   **Personal:** What would you say differently next time?
-5. **Main:** Rewrite the scenario so that “accessibility” becomes the main problem. How does the conversation change?
-   **Personal:** Which version was more interesting?
+1. **Main:** Roleplay: Student A is a city planner. Student B uses a wheelchair. Redesign a route to the station. Choose two words your character would use to gain leverage: “wayfinding”, “autonomy”, “spatial literacy”, or “GPS dependence”. Justify the choice.
+   **Personal:** What is your character's hidden agenda?
+2. **Main:** In this roleplay, use “landmark” to reframe the conversation. Give the exact line and explain the rhetorical effect.
+   **Personal:** Which frame from the box best supports that move?
+3. **Main:** Your partner uses “mobility” to challenge you. Respond with “confidence”, then soften or harden your position.
+   **Personal:** What does that response reveal about your character?
+4. **Main:** After the roleplay, which word did more work: “risk assessment” or “exploration”? Analyse the power dynamic.
+   **Personal:** What would you say differently to change the outcome?
+5. **Main:** Rewrite the scenario so that “accessibility” becomes the central conflict. How does the negotiation change?
+   **Personal:** Which version is more realistic, and why?
 
 Useful frames:
 - The barrier is…
@@ -294,18 +294,18 @@ Host script: Model one position (2 min). Breakout rooms of 2–3 (5 min). Swap r
 
 Frames: This may well… / The likely upshot is…
 
-Synonyms / antonyms: help = facilitate ≠ obstruct · get = acquire ≠ forfeit · use = utilise ≠ squander · problem = predicament ≠ solution · change = transform ≠ perpetuate
+Synonyms / antonyms: help = facilitate ≠ obstruct · think = contend ≠ dismiss · need = necessitate ≠ forgo · get = acquire ≠ forfeit · use = utilise ≠ squander · show = illustrate ≠ conceal
 
-1. **Main:** Use the future prompt “How will navigation change?” and include “wayfinding” and “autonomy” in your answer.
-   **Personal:** What are you looking forward to?
-2. **Main:** Use “What would you design?” and include “spatial literacy”. Then add one condition with “GPS dependence”.
-   **Personal:** What might get in the way?
-3. **Main:** What will you avoid next week so that “landmark” does not become a problem? Use “mobility” in your reason.
-   **Personal:** Who can help you keep that boundary?
-4. **Main:** Imagine “Wayfinding, Access & the Meaning of Independence” in five years. Which of these words will still matter: “confidence”, “risk assessment”, “exploration”? Why?
-   **Personal:** Which word might disappear?
-5. **Main:** Finish this sentence with “accessibility”: “Next month, I hope ... because ...”
-   **Personal:** What is your first step?
+1. **Main:** “How will navigation change?” Take a position and use “wayfinding” and “autonomy” to defend it.
+   **Personal:** What is the strongest counter-argument?
+2. **Main:** “What would you design?” Use “spatial literacy” and add a condition with “GPS dependence”. What would have to change for your prediction to fail?
+   **Personal:** What evidence would you need?
+3. **Main:** What should be avoided next week so “landmark” does not become a systemic problem? Use “mobility”.
+   **Personal:** Who bears responsibility?
+4. **Main:** Imagine “Wayfinding, Access & the Meaning of Independence” in ten years. Which words will still matter: “confidence”, “risk assessment”, or “exploration”? Justify your forecast.
+   **Personal:** Which word might disappear, and what would replace it?
+5. **Main:** Finish with a policy recommendation: “Next month, ... because ...” Use “accessibility”.
+   **Personal:** What is the first step, and who should take it?
 
 Model: The likely upshot is that accessible wayfinding will become a legal requirement.
 
@@ -315,16 +315,16 @@ Name one barrier to mobility and one design solution.
 
 Synonyms / antonyms: help = facilitate ≠ obstruct · think = contend ≠ dismiss · need = necessitate ≠ forgo · get = acquire ≠ forfeit · use = utilise ≠ squander · show = illustrate ≠ conceal
 
-1. **Main:** Which of the ten words was easiest to use today: “wayfinding”, “autonomy”, or “spatial literacy”? Say a sentence with it.
-   **Personal:** How do you feel about your speaking today?
-2. **Main:** Which word was hardest: “GPS dependence”, “landmark”, or “mobility”? What will you do to remember it?
+1. **Main:** Which word was most useful today: “wayfinding”, “autonomy”, or “spatial literacy”? Use it in a sentence with a qualification.
+   **Personal:** How would you rate your precision today?
+2. **Main:** Which word was hardest: “GPS dependence”, “landmark”, or “mobility”? What will you do to make it active?
    **Personal:** What helped you most?
-3. **Main:** Use “confidence” and “risk assessment” in one sentence you are proud of from today.
-   **Personal:** What made that sentence work?
-4. **Main:** Look at the self-check. Which statement can you now do because of “exploration”? Which one still needs “accessibility”?
-   **Personal:** What will you practise before the next session?
-5. **Main:** Finish the statement: “Today I learned ... and I will use “wayfinding” when ...”
-   **Personal:** What is your one small goal?
+3. **Main:** Use “confidence” and “risk assessment” in one sentence you would defend in a debate.
+   **Personal:** What makes that sentence defensible?
+4. **Main:** Look at the self-check. Which claim can you now substantiate with “exploration”? Which still needs “accessibility”?
+   **Personal:** What evidence would close the gap?
+5. **Main:** Finish: “Today I learned ... and I will use “wayfinding” when ...” Add one caveat.
+   **Personal:** What is your one next step?
 
 Self-check — tick the statements you can do:
 - I can argue a position on wayfinding, access & the meaning of independence with evidence and concession.

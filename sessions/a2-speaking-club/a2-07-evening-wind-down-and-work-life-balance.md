@@ -122,15 +122,15 @@ rounds:
     goal: Compare two options and choose.
     frame: I would rather… / I prefer… because… / … is better for me because…
     items:
-      - main: 'Which do you prefer: a fixed bedtime or a flexible one? Use “rest” and “screen time” in your reason.'
-        personal: What would someone who chose the opposite say about “rest”?
-      - main: 'Which do you prefer: screen time before bed or a book? Use “relax” in your reason.'
+      - main: 'Choose one: a fixed bedtime or a flexible one. Give one reason with “rest”.'
+        personal: What would someone who chose the other option say?
+      - main: 'Choose one: screen time before bed or a book. Use “relax” in your reason.'
         personal: Has “relax” always been important to you?
-      - main: 'Which do you prefer: work late or finish early? Use “balance” and “overtime” to compare the two sides.'
-        personal: Which side would matter more in “protect your evening”?
-      - main: Rank the three choices by how much “switch off” matters to you. Explain your ranking with “bath”.
+      - main: 'Choose one: work late or finish early. Compare the two sides with “balance” and “overtime”.'
+        personal: Which side matters more in “protect your evening”?
+      - main: Rank the three choices. Which one matters most because of “switch off”?
         personal: What would change your ranking?
-      - main: If you had to give up “read” or “tired” for a month, which would you keep? Use “bedtime” in your answer.
+      - main: Choose “read” or “tired” for one month. Use “bedtime” in your answer.
         personal: What would you miss most?
   - round: 4
     title: Real-life task
@@ -138,15 +138,15 @@ rounds:
     goal: Complete a practical everyday task.
     frame: I need to switch off because…
     items:
-      - main: 'Roleplay: Student A keeps answering work messages at night. Student B is a coach. Agree on three evening rules. Before you start, choose two words your character would definitely use from “rest”, “screen time”, “relax”, “balance”. Say why.'
+      - main: 'Roleplay: Student A keeps answering work messages at night. Student B is a coach. Agree on three evening rules. Choose two words you will use: “rest”, “screen time”, “relax”, or “balance”.'
         personal: Have you ever been in a similar situation?
       - main: In this roleplay, when would you use “overtime”? Give the exact line.
-        personal: Which frame from the box fits that line?
-      - main: Your partner uses “switch off” in a way you did not expect. How do you respond with “bath”?
-        personal: How do you feel when you have to improvise in English?
-      - main: 'After the roleplay, which word was most useful: “read” or “tired”? Explain with an example from your conversation.'
+        personal: Which phrase from the box fits that line?
+      - main: Your partner uses “switch off” in an unexpected way. Respond with “bath”.
+        personal: How do you feel when you improvise in English?
+      - main: 'After the roleplay, which word was more useful: “read” or “tired”? Give an example.'
         personal: What would you say differently next time?
-      - main: Rewrite the scenario so that “bedtime” becomes the main problem. How does the conversation change?
+      - main: Change the scenario so that “bedtime” is the main problem. What changes?
         personal: Which version was more interesting?
   - round: 5
     title: Plans & predictions
@@ -154,15 +154,15 @@ rounds:
     goal: Talk about plans and predictions.
     frame: Tonight I am going to… / Next week I will…
     items:
-      - main: Use the future prompt “What will you do tonight to relax?” and include “rest” and “screen time” in your answer.
+      - main: “What will you do tonight to relax?” Use “rest” and “screen time” in your answer.
         personal: What are you looking forward to?
-      - main: Use “What time will you switch off?” and include “relax”. Then add one condition with “balance”.
+      - main: “What time will you switch off?” Use “relax”. Add one condition with “balance”.
         personal: What might get in the way?
-      - main: What will you avoid next week so that “overtime” does not become a problem? Use “switch off” in your reason.
-        personal: Who can help you keep that boundary?
-      - main: 'Imagine “Switching Off After Work” in five years. Which of these words will still matter: “bath”, “read”, “tired”? Why?'
+      - main: What will you avoid next week so “overtime” is not a problem? Use “switch off”.
+        personal: Who can help you?
+      - main: 'In five years, which words will still matter: “bath”, “read”, or “tired”? Why?'
         personal: Which word might disappear?
-      - main: 'Finish this sentence with “bedtime”: “Next month, I hope ... because ...”'
+      - main: 'Finish: “Next month, I hope ... because ...” Use “bedtime”.'
         personal: What is your first step?
   - round: 6
     title: Outro & takeaway
@@ -170,15 +170,15 @@ rounds:
     goal: Review one phrase and one next step.
     frame: Say one way you unwind and one evening rule you will try.
     items:
-      - main: 'Which of the ten words was easiest to use today: “rest”, “screen time”, or “relax”? Say a sentence with it.'
+      - main: 'Which word was easiest today: “rest”, “screen time”, or “relax”? Say a sentence.'
         personal: How do you feel about your speaking today?
-      - main: 'Which word was hardest: “balance”, “overtime”, or “switch off”? What will you do to remember it?'
+      - main: 'Which word was hardest: “balance”, “overtime”, or “switch off”? How will you remember it?'
         personal: What helped you most?
-      - main: Use “bath” and “read” in one sentence you are proud of from today.
+      - main: Use “bath” and “read” in one sentence you are proud of.
         personal: What made that sentence work?
-      - main: Look at the self-check. Which statement can you now do because of “tired”? Which one still needs “bedtime”?
-        personal: What will you practise before the next session?
-      - main: 'Finish the statement: “Today I learned ... and I will use “rest” when ...”'
+      - main: Which statement can you now do because of “tired”? Which one still needs “bedtime”?
+        personal: What will you practise before next time?
+      - main: 'Finish: “Today I learned ... and I will use “rest” when ...”'
         personal: What is your one small goal?
 mistakes: []
 ---
@@ -246,15 +246,15 @@ Care note: Personal stories are optional. You can pass or use a fictional exampl
 
 Frames: I would rather… / I prefer… because… / … is better for me because…
 
-1. **Main:** Which do you prefer: a fixed bedtime or a flexible one? Use “rest” and “screen time” in your reason.
-   **Personal:** What would someone who chose the opposite say about “rest”?
-2. **Main:** Which do you prefer: screen time before bed or a book? Use “relax” in your reason.
+1. **Main:** Choose one: a fixed bedtime or a flexible one. Give one reason with “rest”.
+   **Personal:** What would someone who chose the other option say?
+2. **Main:** Choose one: screen time before bed or a book. Use “relax” in your reason.
    **Personal:** Has “relax” always been important to you?
-3. **Main:** Which do you prefer: work late or finish early? Use “balance” and “overtime” to compare the two sides.
-   **Personal:** Which side would matter more in “protect your evening”?
-4. **Main:** Rank the three choices by how much “switch off” matters to you. Explain your ranking with “bath”.
+3. **Main:** Choose one: work late or finish early. Compare the two sides with “balance” and “overtime”.
+   **Personal:** Which side matters more in “protect your evening”?
+4. **Main:** Rank the three choices. Which one matters most because of “switch off”?
    **Personal:** What would change your ranking?
-5. **Main:** If you had to give up “read” or “tired” for a month, which would you keep? Use “bedtime” in your answer.
+5. **Main:** Choose “read” or “tired” for one month. Use “bedtime” in your answer.
    **Personal:** What would you miss most?
 
 Example: I would rather read a book than watch my phone before bed.
@@ -263,15 +263,15 @@ Quick play: Play 'two truths and a lie' about Switching Off After Work. The grou
 
 ## Round 4 — Real-life task: protect your evening (15 min)
 
-1. **Main:** Roleplay: Student A keeps answering work messages at night. Student B is a coach. Agree on three evening rules. Before you start, choose two words your character would definitely use from “rest”, “screen time”, “relax”, “balance”. Say why.
+1. **Main:** Roleplay: Student A keeps answering work messages at night. Student B is a coach. Agree on three evening rules. Choose two words you will use: “rest”, “screen time”, “relax”, or “balance”.
    **Personal:** Have you ever been in a similar situation?
 2. **Main:** In this roleplay, when would you use “overtime”? Give the exact line.
-   **Personal:** Which frame from the box fits that line?
-3. **Main:** Your partner uses “switch off” in a way you did not expect. How do you respond with “bath”?
-   **Personal:** How do you feel when you have to improvise in English?
-4. **Main:** After the roleplay, which word was most useful: “read” or “tired”? Explain with an example from your conversation.
+   **Personal:** Which phrase from the box fits that line?
+3. **Main:** Your partner uses “switch off” in an unexpected way. Respond with “bath”.
+   **Personal:** How do you feel when you improvise in English?
+4. **Main:** After the roleplay, which word was more useful: “read” or “tired”? Give an example.
    **Personal:** What would you say differently next time?
-5. **Main:** Rewrite the scenario so that “bedtime” becomes the main problem. How does the conversation change?
+5. **Main:** Change the scenario so that “bedtime” is the main problem. What changes?
    **Personal:** Which version was more interesting?
 
 Useful frames:
@@ -286,15 +286,15 @@ Host script: Show the model with one pair (2 min). Breakout rooms of 2 (5 min). 
 
 Frames: Tonight I am going to… / Next week I will…
 
-1. **Main:** Use the future prompt “What will you do tonight to relax?” and include “rest” and “screen time” in your answer.
+1. **Main:** “What will you do tonight to relax?” Use “rest” and “screen time” in your answer.
    **Personal:** What are you looking forward to?
-2. **Main:** Use “What time will you switch off?” and include “relax”. Then add one condition with “balance”.
+2. **Main:** “What time will you switch off?” Use “relax”. Add one condition with “balance”.
    **Personal:** What might get in the way?
-3. **Main:** What will you avoid next week so that “overtime” does not become a problem? Use “switch off” in your reason.
-   **Personal:** Who can help you keep that boundary?
-4. **Main:** Imagine “Switching Off After Work” in five years. Which of these words will still matter: “bath”, “read”, “tired”? Why?
+3. **Main:** What will you avoid next week so “overtime” is not a problem? Use “switch off”.
+   **Personal:** Who can help you?
+4. **Main:** In five years, which words will still matter: “bath”, “read”, or “tired”? Why?
    **Personal:** Which word might disappear?
-5. **Main:** Finish this sentence with “bedtime”: “Next month, I hope ... because ...”
+5. **Main:** Finish: “Next month, I hope ... because ...” Use “bedtime”.
    **Personal:** What is your first step?
 
 Model: Tonight I am going to switch off my phone at nine.
@@ -303,15 +303,15 @@ Model: Tonight I am going to switch off my phone at nine.
 
 Say one way you unwind and one evening rule you will try.
 
-1. **Main:** Which of the ten words was easiest to use today: “rest”, “screen time”, or “relax”? Say a sentence with it.
+1. **Main:** Which word was easiest today: “rest”, “screen time”, or “relax”? Say a sentence.
    **Personal:** How do you feel about your speaking today?
-2. **Main:** Which word was hardest: “balance”, “overtime”, or “switch off”? What will you do to remember it?
+2. **Main:** Which word was hardest: “balance”, “overtime”, or “switch off”? How will you remember it?
    **Personal:** What helped you most?
-3. **Main:** Use “bath” and “read” in one sentence you are proud of from today.
+3. **Main:** Use “bath” and “read” in one sentence you are proud of.
    **Personal:** What made that sentence work?
-4. **Main:** Look at the self-check. Which statement can you now do because of “tired”? Which one still needs “bedtime”?
-   **Personal:** What will you practise before the next session?
-5. **Main:** Finish the statement: “Today I learned ... and I will use “rest” when ...”
+4. **Main:** Which statement can you now do because of “tired”? Which one still needs “bedtime”?
+   **Personal:** What will you practise before next time?
+5. **Main:** Finish: “Today I learned ... and I will use “rest” when ...”
    **Personal:** What is your one small goal?
 
 Self-check — tick the statements you can do:

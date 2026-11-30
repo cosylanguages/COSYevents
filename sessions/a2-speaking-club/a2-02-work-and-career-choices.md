@@ -122,15 +122,15 @@ rounds:
     goal: Compare two options and choose.
     frame: I would rather… / I prefer… because… / … is better for me because…
     items:
-      - main: 'Which do you prefer: a higher salary or more free time? Use “shift” and “salary” in your reason.'
-        personal: What would someone who chose the opposite say about “shift”?
-      - main: 'Which do you prefer: an office or remote work? Use “office” in your reason.'
+      - main: 'Choose one: a higher salary or more free time. Give one reason with “shift”.'
+        personal: What would someone who chose the other option say?
+      - main: 'Choose one: an office or remote work. Use “office” in your reason.'
         personal: Has “office” always been important to you?
-      - main: 'Which do you prefer: a big company or a small team? Use “remote” and “skill” to compare the two sides.'
-        personal: Which side would matter more in “interview for a weekend job”?
-      - main: Rank the three choices by how much “training” matters to you. Explain your ranking with “interview”.
+      - main: 'Choose one: a big company or a small team. Compare the two sides with “remote” and “skill”.'
+        personal: Which side matters more in “interview for a weekend job”?
+      - main: Rank the three choices. Which one matters most because of “training”?
         personal: What would change your ranking?
-      - main: If you had to give up “deadline” or “colleague” for a month, which would you keep? Use “promotion” in your answer.
+      - main: Choose “deadline” or “colleague” for one month. Use “promotion” in your answer.
         personal: What would you miss most?
   - round: 4
     title: Real-life task
@@ -138,15 +138,15 @@ rounds:
     goal: Complete a practical everyday task.
     frame: What job do you want?
     items:
-      - main: 'Roleplay: Student A is a shop manager. Student B wants a weekend job. Ask and answer simple questions. Before you start, choose two words your character would definitely use from “shift”, “salary”, “office”, “remote”. Say why.'
+      - main: 'Roleplay: Student A is a shop manager. Student B wants a weekend job. Ask and answer simple questions. Choose two words you will use: “shift”, “salary”, “office”, or “remote”.'
         personal: Have you ever been in a similar situation?
       - main: In this roleplay, when would you use “skill”? Give the exact line.
-        personal: Which frame from the box fits that line?
-      - main: Your partner uses “training” in a way you did not expect. How do you respond with “interview”?
-        personal: How do you feel when you have to improvise in English?
-      - main: 'After the roleplay, which word was most useful: “deadline” or “colleague”? Explain with an example from your conversation.'
+        personal: Which phrase from the box fits that line?
+      - main: Your partner uses “training” in an unexpected way. Respond with “interview”.
+        personal: How do you feel when you improvise in English?
+      - main: 'After the roleplay, which word was more useful: “deadline” or “colleague”? Give an example.'
         personal: What would you say differently next time?
-      - main: Rewrite the scenario so that “promotion” becomes the main problem. How does the conversation change?
+      - main: Change the scenario so that “promotion” is the main problem. What changes?
         personal: Which version was more interesting?
   - round: 5
     title: Plans & predictions
@@ -154,15 +154,15 @@ rounds:
     goal: Talk about plans and predictions.
     frame: Next year I want to… / I am going to…
     items:
-      - main: Use the future prompt “What job will you do next year?” and include “shift” and “salary” in your answer.
+      - main: “What job will you do next year?” Use “shift” and “salary” in your answer.
         personal: What are you looking forward to?
-      - main: Use “What skill will you learn?” and include “office”. Then add one condition with “remote”.
+      - main: “What skill will you learn?” Use “office”. Add one condition with “remote”.
         personal: What might get in the way?
-      - main: What will you avoid next week so that “skill” does not become a problem? Use “training” in your reason.
-        personal: Who can help you keep that boundary?
-      - main: 'Imagine “Jobs, Hours & Remote Work” in five years. Which of these words will still matter: “interview”, “deadline”, “colleague”? Why?'
+      - main: What will you avoid next week so “skill” is not a problem? Use “training”.
+        personal: Who can help you?
+      - main: 'In five years, which words will still matter: “interview”, “deadline”, or “colleague”? Why?'
         personal: Which word might disappear?
-      - main: 'Finish this sentence with “promotion”: “Next month, I hope ... because ...”'
+      - main: 'Finish: “Next month, I hope ... because ...” Use “promotion”.'
         personal: What is your first step?
   - round: 6
     title: Outro & takeaway
@@ -170,15 +170,15 @@ rounds:
     goal: Review one phrase and one next step.
     frame: Say one job word and one thing you want from your next job.
     items:
-      - main: 'Which of the ten words was easiest to use today: “shift”, “salary”, or “office”? Say a sentence with it.'
+      - main: 'Which word was easiest today: “shift”, “salary”, or “office”? Say a sentence.'
         personal: How do you feel about your speaking today?
-      - main: 'Which word was hardest: “remote”, “skill”, or “training”? What will you do to remember it?'
+      - main: 'Which word was hardest: “remote”, “skill”, or “training”? How will you remember it?'
         personal: What helped you most?
-      - main: Use “interview” and “deadline” in one sentence you are proud of from today.
+      - main: Use “interview” and “deadline” in one sentence you are proud of.
         personal: What made that sentence work?
-      - main: Look at the self-check. Which statement can you now do because of “colleague”? Which one still needs “promotion”?
-        personal: What will you practise before the next session?
-      - main: 'Finish the statement: “Today I learned ... and I will use “shift” when ...”'
+      - main: Which statement can you now do because of “colleague”? Which one still needs “promotion”?
+        personal: What will you practise before next time?
+      - main: 'Finish: “Today I learned ... and I will use “shift” when ...”'
         personal: What is your one small goal?
 mistakes: []
 ---
@@ -246,15 +246,15 @@ Care note: Personal stories are optional. You can pass or use a fictional exampl
 
 Frames: I would rather… / I prefer… because… / … is better for me because…
 
-1. **Main:** Which do you prefer: a higher salary or more free time? Use “shift” and “salary” in your reason.
-   **Personal:** What would someone who chose the opposite say about “shift”?
-2. **Main:** Which do you prefer: an office or remote work? Use “office” in your reason.
+1. **Main:** Choose one: a higher salary or more free time. Give one reason with “shift”.
+   **Personal:** What would someone who chose the other option say?
+2. **Main:** Choose one: an office or remote work. Use “office” in your reason.
    **Personal:** Has “office” always been important to you?
-3. **Main:** Which do you prefer: a big company or a small team? Use “remote” and “skill” to compare the two sides.
-   **Personal:** Which side would matter more in “interview for a weekend job”?
-4. **Main:** Rank the three choices by how much “training” matters to you. Explain your ranking with “interview”.
+3. **Main:** Choose one: a big company or a small team. Compare the two sides with “remote” and “skill”.
+   **Personal:** Which side matters more in “interview for a weekend job”?
+4. **Main:** Rank the three choices. Which one matters most because of “training”?
    **Personal:** What would change your ranking?
-5. **Main:** If you had to give up “deadline” or “colleague” for a month, which would you keep? Use “promotion” in your answer.
+5. **Main:** Choose “deadline” or “colleague” for one month. Use “promotion” in your answer.
    **Personal:** What would you miss most?
 
 Example: I would rather work remotely because I save time on my commute.
@@ -263,15 +263,15 @@ Quick play: Play 'two truths and a lie' about Jobs, Hours & Remote Work. The gro
 
 ## Round 4 — Real-life task: interview for a weekend job (15 min)
 
-1. **Main:** Roleplay: Student A is a shop manager. Student B wants a weekend job. Ask and answer simple questions. Before you start, choose two words your character would definitely use from “shift”, “salary”, “office”, “remote”. Say why.
+1. **Main:** Roleplay: Student A is a shop manager. Student B wants a weekend job. Ask and answer simple questions. Choose two words you will use: “shift”, “salary”, “office”, or “remote”.
    **Personal:** Have you ever been in a similar situation?
 2. **Main:** In this roleplay, when would you use “skill”? Give the exact line.
-   **Personal:** Which frame from the box fits that line?
-3. **Main:** Your partner uses “training” in a way you did not expect. How do you respond with “interview”?
-   **Personal:** How do you feel when you have to improvise in English?
-4. **Main:** After the roleplay, which word was most useful: “deadline” or “colleague”? Explain with an example from your conversation.
+   **Personal:** Which phrase from the box fits that line?
+3. **Main:** Your partner uses “training” in an unexpected way. Respond with “interview”.
+   **Personal:** How do you feel when you improvise in English?
+4. **Main:** After the roleplay, which word was more useful: “deadline” or “colleague”? Give an example.
    **Personal:** What would you say differently next time?
-5. **Main:** Rewrite the scenario so that “promotion” becomes the main problem. How does the conversation change?
+5. **Main:** Change the scenario so that “promotion” is the main problem. What changes?
    **Personal:** Which version was more interesting?
 
 Useful frames:
@@ -287,15 +287,15 @@ Host script: Show the model with one pair (2 min). Breakout rooms of 2 (5 min). 
 
 Frames: Next year I want to… / I am going to…
 
-1. **Main:** Use the future prompt “What job will you do next year?” and include “shift” and “salary” in your answer.
+1. **Main:** “What job will you do next year?” Use “shift” and “salary” in your answer.
    **Personal:** What are you looking forward to?
-2. **Main:** Use “What skill will you learn?” and include “office”. Then add one condition with “remote”.
+2. **Main:** “What skill will you learn?” Use “office”. Add one condition with “remote”.
    **Personal:** What might get in the way?
-3. **Main:** What will you avoid next week so that “skill” does not become a problem? Use “training” in your reason.
-   **Personal:** Who can help you keep that boundary?
-4. **Main:** Imagine “Jobs, Hours & Remote Work” in five years. Which of these words will still matter: “interview”, “deadline”, “colleague”? Why?
+3. **Main:** What will you avoid next week so “skill” is not a problem? Use “training”.
+   **Personal:** Who can help you?
+4. **Main:** In five years, which words will still matter: “interview”, “deadline”, or “colleague”? Why?
    **Personal:** Which word might disappear?
-5. **Main:** Finish this sentence with “promotion”: “Next month, I hope ... because ...”
+5. **Main:** Finish: “Next month, I hope ... because ...” Use “promotion”.
    **Personal:** What is your first step?
 
 Model: Next year I am going to learn a new skill for my job.
@@ -304,15 +304,15 @@ Model: Next year I am going to learn a new skill for my job.
 
 Say one job word and one thing you want from your next job.
 
-1. **Main:** Which of the ten words was easiest to use today: “shift”, “salary”, or “office”? Say a sentence with it.
+1. **Main:** Which word was easiest today: “shift”, “salary”, or “office”? Say a sentence.
    **Personal:** How do you feel about your speaking today?
-2. **Main:** Which word was hardest: “remote”, “skill”, or “training”? What will you do to remember it?
+2. **Main:** Which word was hardest: “remote”, “skill”, or “training”? How will you remember it?
    **Personal:** What helped you most?
-3. **Main:** Use “interview” and “deadline” in one sentence you are proud of from today.
+3. **Main:** Use “interview” and “deadline” in one sentence you are proud of.
    **Personal:** What made that sentence work?
-4. **Main:** Look at the self-check. Which statement can you now do because of “colleague”? Which one still needs “promotion”?
-   **Personal:** What will you practise before the next session?
-5. **Main:** Finish the statement: “Today I learned ... and I will use “shift” when ...”
+4. **Main:** Which statement can you now do because of “colleague”? Which one still needs “promotion”?
+   **Personal:** What will you practise before next time?
+5. **Main:** Finish: “Today I learned ... and I will use “shift” when ...”
    **Personal:** What is your one small goal?
 
 Self-check — tick the statements you can do:

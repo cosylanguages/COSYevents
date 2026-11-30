@@ -122,47 +122,47 @@ rounds:
     goal: Choose between two options and say why.
     frame: I prefer… / I like [A] more than [B]. / [A] is better for me.
     items:
-      - main: 'Which do you prefer: eat at home or eat in a restaurant? Use “menu” and “waiter” in your reason.'
-        personal: What would someone who chose the opposite say about “menu”?
-      - main: 'Which do you prefer: a quiet restaurant or a busy restaurant? Use “table” in your reason.'
-        personal: Has “table” always been important to you?
-      - main: 'Which do you prefer: pay by card or pay cash? Use “water” and “order” to compare the two sides.'
-        personal: Which side would matter more in “order a meal”?
-      - main: Rank the three choices by how much “bill” matters to you. Explain your ranking with “tip”.
-        personal: What would change your ranking?
-      - main: If you had to give up “cheap” or “expensive” for a month, which would you keep? Use “delicious” in your answer.
-        personal: What would you miss most?
+      - main: 'Choose one: eat at home or eat in a restaurant.'
+        personal: Why?
+      - main: 'Choose one: a quiet restaurant or a busy restaurant. Use “table”.'
+        personal: Is “table” important for you?
+      - main: 'Choose one: pay by card or pay cash.'
+        personal: Which is easier for you?
+      - main: Say “bill” or “tip”. Which one do you like more?
+        personal: Why?
+      - main: 'Choose one: “cheap” or “expensive”. Say it in a short sentence.'
+        personal: What do you choose?
   - round: 4
     title: Real-life mini-action
     minutes: 15
     goal: Complete a short real-life exchange.
     frame: A table for two, please.
     items:
-      - main: 'Roleplay: Student A is the waiter, Student B is the customer. Order one drink and one dish, then ask for the bill. Before you start, choose two words your character would definitely use from “menu”, “waiter”, “table”, “water”. Say why.'
-        personal: Have you ever been in a similar situation?
-      - main: In this roleplay, when would you use “order”? Give the exact line.
-        personal: Which frame from the box fits that line?
-      - main: Your partner uses “bill” in a way you did not expect. How do you respond with “tip”?
-        personal: How do you feel when you have to improvise in English?
-      - main: 'After the roleplay, which word was most useful: “cheap” or “expensive”? Explain with an example from your conversation.'
-        personal: What would you say differently next time?
-      - main: Rewrite the scenario so that “delicious” becomes the main problem. How does the conversation change?
-        personal: Which version was more interesting?
+      - main: 'Roleplay: order a meal. Start with “hello”.'
+        personal: Have you done this before?
+      - main: In the roleplay, use “order” in one sentence.
+        personal: Was it easy to use?
+      - main: Your partner says “hello”. Answer with “bill” or “tip”.
+        personal: How do you feel?
+      - main: 'Which word was useful: “cheap” or “expensive”? Use it in a sentence.'
+        personal: What will you say next time?
+      - main: Say the roleplay again. Use “delicious” one time.
+        personal: Which version was better?
   - round: 5
     title: Looking ahead
     minutes: 8
     goal: Say one simple plan.
     frame: Tonight, I will… / Next weekend, I want to eat…
     items:
-      - main: Use the future prompt “What will you eat tonight?” and include “menu” and “waiter” in your answer.
+      - main: “What will you eat tonight?” Answer with “menu”.
         personal: What are you looking forward to?
-      - main: Use “Where do you want to eat next weekend?” and include “table”. Then add one condition with “water”.
-        personal: What might get in the way?
-      - main: What will you avoid next week so that “order” does not become a problem? Use “bill” in your reason.
-        personal: Who can help you keep that boundary?
-      - main: 'Imagine “Restaurants & Social Eating” in five years. Which of these words will still matter: “tip”, “cheap”, “expensive”? Why?'
-        personal: Which word might disappear?
-      - main: 'Finish this sentence with “delicious”: “Next month, I hope ... because ...”'
+      - main: “Where do you want to eat next weekend?” Answer with “table”.
+        personal: What might be difficult?
+      - main: What will you do next week? Use “order”.
+        personal: Who can help you?
+      - main: Next year, will “tip” be important? Say yes or no.
+        personal: Why?
+      - main: 'Finish: “Next month, I want to ...” Use “delicious”.'
         personal: What is your first step?
   - round: 6
     title: Outro & takeaway
@@ -170,15 +170,15 @@ rounds:
     goal: Keep one word and one small goal.
     frame: One word from today + one place you want to eat next week.
     items:
-      - main: 'Which of the ten words was easiest to use today: “menu”, “waiter”, or “table”? Say a sentence with it.'
-        personal: How do you feel about your speaking today?
-      - main: 'Which word was hardest: “water”, “order”, or “bill”? What will you do to remember it?'
-        personal: What helped you most?
-      - main: Use “tip” and “cheap” in one sentence you are proud of from today.
-        personal: What made that sentence work?
-      - main: Look at the self-check. Which statement can you now do because of “expensive”? Which one still needs “delicious”?
-        personal: What will you practise before the next session?
-      - main: 'Finish the statement: “Today I learned ... and I will use “menu” when ...”'
+      - main: 'Which word was easy today: “menu”, “waiter”, or “table”? Say a sentence.'
+        personal: How do you feel today?
+      - main: 'Which word was hard: “water”, “order”, or “bill”? Say it again.'
+        personal: What will you do to remember it?
+      - main: Use “tip” and “cheap” in one sentence.
+        personal: Say your sentence again.
+      - main: Use “expensive” in a short sentence.
+        personal: What will you practise?
+      - main: 'Finish: “Today I learned ... and I will use “menu” when ...”'
         personal: What is your one small goal?
 mistakes: []
 ---
@@ -246,16 +246,16 @@ Care note: Personal stories are optional. You can pass or use a fictional exampl
 
 Frames: I prefer… / I like [A] more than [B]. / [A] is better for me.
 
-1. **Main:** Which do you prefer: eat at home or eat in a restaurant? Use “menu” and “waiter” in your reason.
-   **Personal:** What would someone who chose the opposite say about “menu”?
-2. **Main:** Which do you prefer: a quiet restaurant or a busy restaurant? Use “table” in your reason.
-   **Personal:** Has “table” always been important to you?
-3. **Main:** Which do you prefer: pay by card or pay cash? Use “water” and “order” to compare the two sides.
-   **Personal:** Which side would matter more in “order a meal”?
-4. **Main:** Rank the three choices by how much “bill” matters to you. Explain your ranking with “tip”.
-   **Personal:** What would change your ranking?
-5. **Main:** If you had to give up “cheap” or “expensive” for a month, which would you keep? Use “delicious” in your answer.
-   **Personal:** What would you miss most?
+1. **Main:** Choose one: eat at home or eat in a restaurant.
+   **Personal:** Why?
+2. **Main:** Choose one: a quiet restaurant or a busy restaurant. Use “table”.
+   **Personal:** Is “table” important for you?
+3. **Main:** Choose one: pay by card or pay cash.
+   **Personal:** Which is easier for you?
+4. **Main:** Say “bill” or “tip”. Which one do you like more?
+   **Personal:** Why?
+5. **Main:** Choose one: “cheap” or “expensive”. Say it in a short sentence.
+   **Personal:** What do you choose?
 
 Example: I prefer a quiet restaurant because I can talk.
 
@@ -263,16 +263,16 @@ Quick play: This or that: eat at home or eat in a restaurant. Which do you choos
 
 ## Round 4 — Real-life mini-action: order a meal (15 min)
 
-1. **Main:** Roleplay: Student A is the waiter, Student B is the customer. Order one drink and one dish, then ask for the bill. Before you start, choose two words your character would definitely use from “menu”, “waiter”, “table”, “water”. Say why.
-   **Personal:** Have you ever been in a similar situation?
-2. **Main:** In this roleplay, when would you use “order”? Give the exact line.
-   **Personal:** Which frame from the box fits that line?
-3. **Main:** Your partner uses “bill” in a way you did not expect. How do you respond with “tip”?
-   **Personal:** How do you feel when you have to improvise in English?
-4. **Main:** After the roleplay, which word was most useful: “cheap” or “expensive”? Explain with an example from your conversation.
-   **Personal:** What would you say differently next time?
-5. **Main:** Rewrite the scenario so that “delicious” becomes the main problem. How does the conversation change?
-   **Personal:** Which version was more interesting?
+1. **Main:** Roleplay: order a meal. Start with “hello”.
+   **Personal:** Have you done this before?
+2. **Main:** In the roleplay, use “order” in one sentence.
+   **Personal:** Was it easy to use?
+3. **Main:** Your partner says “hello”. Answer with “bill” or “tip”.
+   **Personal:** How do you feel?
+4. **Main:** Which word was useful: “cheap” or “expensive”? Use it in a sentence.
+   **Personal:** What will you say next time?
+5. **Main:** Say the roleplay again. Use “delicious” one time.
+   **Personal:** Which version was better?
 
 Useful frames:
 - A table for two, please.
@@ -288,15 +288,15 @@ Host script: Show the model with one pair (2 min). Breakout rooms of 2 (5 min). 
 
 Frames: Tonight, I will… / Next weekend, I want to eat…
 
-1. **Main:** Use the future prompt “What will you eat tonight?” and include “menu” and “waiter” in your answer.
+1. **Main:** “What will you eat tonight?” Answer with “menu”.
    **Personal:** What are you looking forward to?
-2. **Main:** Use “Where do you want to eat next weekend?” and include “table”. Then add one condition with “water”.
-   **Personal:** What might get in the way?
-3. **Main:** What will you avoid next week so that “order” does not become a problem? Use “bill” in your reason.
-   **Personal:** Who can help you keep that boundary?
-4. **Main:** Imagine “Restaurants & Social Eating” in five years. Which of these words will still matter: “tip”, “cheap”, “expensive”? Why?
-   **Personal:** Which word might disappear?
-5. **Main:** Finish this sentence with “delicious”: “Next month, I hope ... because ...”
+2. **Main:** “Where do you want to eat next weekend?” Answer with “table”.
+   **Personal:** What might be difficult?
+3. **Main:** What will you do next week? Use “order”.
+   **Personal:** Who can help you?
+4. **Main:** Next year, will “tip” be important? Say yes or no.
+   **Personal:** Why?
+5. **Main:** Finish: “Next month, I want to ...” Use “delicious”.
    **Personal:** What is your first step?
 
 Model: Tonight I will cook pasta. Next weekend I want to eat in a new restaurant.
@@ -305,15 +305,15 @@ Model: Tonight I will cook pasta. Next weekend I want to eat in a new restaurant
 
 One word from today + one place you want to eat next week.
 
-1. **Main:** Which of the ten words was easiest to use today: “menu”, “waiter”, or “table”? Say a sentence with it.
-   **Personal:** How do you feel about your speaking today?
-2. **Main:** Which word was hardest: “water”, “order”, or “bill”? What will you do to remember it?
-   **Personal:** What helped you most?
-3. **Main:** Use “tip” and “cheap” in one sentence you are proud of from today.
-   **Personal:** What made that sentence work?
-4. **Main:** Look at the self-check. Which statement can you now do because of “expensive”? Which one still needs “delicious”?
-   **Personal:** What will you practise before the next session?
-5. **Main:** Finish the statement: “Today I learned ... and I will use “menu” when ...”
+1. **Main:** Which word was easy today: “menu”, “waiter”, or “table”? Say a sentence.
+   **Personal:** How do you feel today?
+2. **Main:** Which word was hard: “water”, “order”, or “bill”? Say it again.
+   **Personal:** What will you do to remember it?
+3. **Main:** Use “tip” and “cheap” in one sentence.
+   **Personal:** Say your sentence again.
+4. **Main:** Use “expensive” in a short sentence.
+   **Personal:** What will you practise?
+5. **Main:** Finish: “Today I learned ... and I will use “menu” when ...”
    **Personal:** What is your one small goal?
 
 Self-check — tick the statements you can do:

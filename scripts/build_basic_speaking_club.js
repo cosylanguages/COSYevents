@@ -6,8 +6,8 @@
  *
  * Every session is the same six rounds: ten core words, one discussion question,
  * three this-or-that choices, one real-life task, one forward-looking frame and a
- * takeaway. Round 1 and Round 2 prompts are calibrated by level; Rounds 3-6 are
- * shared. The data files hold only the topic content; the structure lives here.
+ * takeaway. All six rounds calibrate their prompts by level. The data files hold
+ * only the topic content; the structure lives here.
  *
  *   node scripts/build_basic_speaking_club.js          # write pages and markdown
  *   node scripts/build_basic_speaking_club.js --check  # exit 1 if a page is out of date
@@ -403,6 +403,33 @@ function roundItems(s, cfg, n) {
   if (n === 3) {
     const choices = (s.choices || []).slice(0, 3);
     const choice = i => choices[i % Math.max(choices.length, 1)] || lower;
+    if (cfg.key === 'A0-A1') {
+      return [
+        { main: `Choose one: ${choice(0)}.`, personal: `Why?` },
+        { main: `Choose one: ${choice(1)}. Use “${w(2)}”.`, personal: `Is “${w(2)}” important for you?` },
+        { main: `Choose one: ${choice(2)}.`, personal: `Which is easier for you?` },
+        { main: `Say “${w(5)}” or “${w(6)}”. Which one do you like more?`, personal: `Why?` },
+        { main: `Choose one: “${w(7)}” or “${w(8)}”. Say it in a short sentence.`, personal: `What do you choose?` }
+      ];
+    }
+    if (cfg.key === 'A2') {
+      return [
+        { main: `Choose one: ${choice(0)}. Give one reason with “${w(0)}”.`, personal: `What would someone who chose the other option say?` },
+        { main: `Choose one: ${choice(1)}. Use “${w(2)}” in your reason.`, personal: `Has “${w(2)}” always been important to you?` },
+        { main: `Choose one: ${choice(2)}. Compare the two sides with “${w(3)}” and “${w(4)}”.`, personal: `Which side matters more in “${roleTitle}”?` },
+        { main: `Rank the three choices. Which one matters most because of “${w(5)}”?`, personal: `What would change your ranking?` },
+        { main: `Choose “${w(7)}” or “${w(8)}” for one month. Use “${w(9)}” in your answer.`, personal: `What would you miss most?` }
+      ];
+    }
+    if (cfg.key === 'C1-C2') {
+      return [
+        { main: `Choose one: ${choice(0)}. Take a position and use “${w(0)}” and “${w(1)}” to justify it.`, personal: `What is the strongest objection to your position?` },
+        { main: `Choose one: ${choice(1)}. Argue for one side, then concede one point to the other. Use “${w(2)}”.`, personal: `What would make you switch sides?` },
+        { main: `Choose one: ${choice(2)}. Compare the two sides in terms of “${w(3)}” and “${w(4)}”. Which trade-off is more defensible?`, personal: `Which side would matter more in “${roleTitle}”?` },
+        { main: `Rank the three choices by how much “${w(5)}” should shape the decision. Justify the ranking with “${w(6)}”.`, personal: `What evidence would change your ranking?` },
+        { main: `If you had to sacrifice “${w(7)}” or “${w(8)}” for a month, which would you protect, and at what cost? Use “${w(9)}”.`, personal: `What would you miss most, and why does that matter?` }
+      ];
+    }
     return [
       { main: `Which do you prefer: ${choice(0)}? Use “${w(0)}” and “${w(1)}” in your reason.`, personal: `What would someone who chose the opposite say about “${w(0)}”?` },
       { main: `Which do you prefer: ${choice(1)}? Use “${w(2)}” in your reason.`, personal: `Has “${w(2)}” always been important to you?` },
@@ -412,6 +439,33 @@ function roundItems(s, cfg, n) {
     ];
   }
   if (n === 4) {
+    if (cfg.key === 'A0-A1') {
+      return [
+        { main: `Roleplay: ${roleTitle}. Start with “hello”.`, personal: `Have you done this before?` },
+        { main: `In the roleplay, use “${w(4)}” in one sentence.`, personal: `Was it easy to use?` },
+        { main: `Your partner says “hello”. Answer with “${w(5)}” or “${w(6)}”.`, personal: `How do you feel?` },
+        { main: `Which word was useful: “${w(7)}” or “${w(8)}”? Use it in a sentence.`, personal: `What will you say next time?` },
+        { main: `Say the roleplay again. Use “${w(9)}” one time.`, personal: `Which version was better?` }
+      ];
+    }
+    if (cfg.key === 'A2') {
+      return [
+        { main: `Roleplay: ${roleScenario} Choose two words you will use: “${w(0)}”, “${w(1)}”, “${w(2)}”, or “${w(3)}”.`, personal: `Have you ever been in a similar situation?` },
+        { main: `In this roleplay, when would you use “${w(4)}”? Give the exact line.`, personal: `Which phrase from the box fits that line?` },
+        { main: `Your partner uses “${w(5)}” in an unexpected way. Respond with “${w(6)}”.`, personal: `How do you feel when you improvise in English?` },
+        { main: `After the roleplay, which word was more useful: “${w(7)}” or “${w(8)}”? Give an example.`, personal: `What would you say differently next time?` },
+        { main: `Change the scenario so that “${w(9)}” is the main problem. What changes?`, personal: `Which version was more interesting?` }
+      ];
+    }
+    if (cfg.key === 'C1-C2') {
+      return [
+        { main: `Roleplay: ${roleScenario} Choose two words your character would use to gain leverage: “${w(0)}”, “${w(1)}”, “${w(2)}”, or “${w(3)}”. Justify the choice.`, personal: `What is your character's hidden agenda?` },
+        { main: `In this roleplay, use “${w(4)}” to reframe the conversation. Give the exact line and explain the rhetorical effect.`, personal: `Which frame from the box best supports that move?` },
+        { main: `Your partner uses “${w(5)}” to challenge you. Respond with “${w(6)}”, then soften or harden your position.`, personal: `What does that response reveal about your character?` },
+        { main: `After the roleplay, which word did more work: “${w(7)}” or “${w(8)}”? Analyse the power dynamic.`, personal: `What would you say differently to change the outcome?` },
+        { main: `Rewrite the scenario so that “${w(9)}” becomes the central conflict. How does the negotiation change?`, personal: `Which version is more realistic, and why?` }
+      ];
+    }
     return [
       { main: `Roleplay: ${roleScenario} Before you start, choose two words your character would definitely use from “${w(0)}”, “${w(1)}”, “${w(2)}”, “${w(3)}”. Say why.`, personal: `Have you ever been in a similar situation?` },
       { main: `In this roleplay, when would you use “${w(4)}”? Give the exact line.`, personal: `Which frame from the box fits that line?` },
@@ -423,12 +477,66 @@ function roundItems(s, cfg, n) {
   if (n === 5) {
     const prompts = splitQuestions(s.future && s.future.prompts).slice(0, 2);
     while (prompts.length < 2) prompts.push(`What will you do next week?`);
+    if (cfg.key === 'A0-A1') {
+      return [
+        { main: `“${prompts[0]}” Answer with “${w(0)}”.`, personal: `What are you looking forward to?` },
+        { main: `“${prompts[1]}” Answer with “${w(2)}”.`, personal: `What might be difficult?` },
+        { main: `What will you do next week? Use “${w(4)}”.`, personal: `Who can help you?` },
+        { main: `Next year, will “${w(6)}” be important? Say yes or no.`, personal: `Why?` },
+        { main: `Finish: “Next month, I want to ...” Use “${w(9)}”.`, personal: `What is your first step?` }
+      ];
+    }
+    if (cfg.key === 'A2') {
+      return [
+        { main: `“${prompts[0]}” Use “${w(0)}” and “${w(1)}” in your answer.`, personal: `What are you looking forward to?` },
+        { main: `“${prompts[1]}” Use “${w(2)}”. Add one condition with “${w(3)}”.`, personal: `What might get in the way?` },
+        { main: `What will you avoid next week so “${w(4)}” is not a problem? Use “${w(5)}”.`, personal: `Who can help you?` },
+        { main: `In five years, which words will still matter: “${w(6)}”, “${w(7)}”, or “${w(8)}”? Why?`, personal: `Which word might disappear?` },
+        { main: `Finish: “Next month, I hope ... because ...” Use “${w(9)}”.`, personal: `What is your first step?` }
+      ];
+    }
+    if (cfg.key === 'C1-C2') {
+      return [
+        { main: `“${prompts[0]}” Take a position and use “${w(0)}” and “${w(1)}” to defend it.`, personal: `What is the strongest counter-argument?` },
+        { main: `“${prompts[1]}” Use “${w(2)}” and add a condition with “${w(3)}”. What would have to change for your prediction to fail?`, personal: `What evidence would you need?` },
+        { main: `What should be avoided next week so “${w(4)}” does not become a systemic problem? Use “${w(5)}”.`, personal: `Who bears responsibility?` },
+        { main: `Imagine “${theme}” in ten years. Which words will still matter: “${w(6)}”, “${w(7)}”, or “${w(8)}”? Justify your forecast.`, personal: `Which word might disappear, and what would replace it?` },
+        { main: `Finish with a policy recommendation: “Next month, ... because ...” Use “${w(9)}”.`, personal: `What is the first step, and who should take it?` }
+      ];
+    }
     return [
       { main: `Use the future prompt “${prompts[0]}” and include “${w(0)}” and “${w(1)}” in your answer.`, personal: `What are you looking forward to?` },
       { main: `Use “${prompts[1]}” and include “${w(2)}”. Then add one condition with “${w(3)}”.`, personal: `What might get in the way?` },
       { main: `What will you avoid next week so that “${w(4)}” does not become a problem? Use “${w(5)}” in your reason.`, personal: `Who can help you keep that boundary?` },
       { main: `Imagine “${theme}” in five years. Which of these words will still matter: “${w(6)}”, “${w(7)}”, “${w(8)}”? Why?`, personal: `Which word might disappear?` },
       { main: `Finish this sentence with “${w(9)}”: “Next month, I hope ... because ...”`, personal: `What is your first step?` }
+    ];
+  }
+  if (cfg.key === 'A0-A1') {
+    return [
+      { main: `Which word was easy today: “${w(0)}”, “${w(1)}”, or “${w(2)}”? Say a sentence.`, personal: `How do you feel today?` },
+      { main: `Which word was hard: “${w(3)}”, “${w(4)}”, or “${w(5)}”? Say it again.`, personal: `What will you do to remember it?` },
+      { main: `Use “${w(6)}” and “${w(7)}” in one sentence.`, personal: `Say your sentence again.` },
+      { main: `Use “${w(8)}” in a short sentence.`, personal: `What will you practise?` },
+      { main: `Finish: “Today I learned ... and I will use “${w(0)}” when ...”`, personal: `What is your one small goal?` }
+    ];
+  }
+  if (cfg.key === 'A2') {
+    return [
+      { main: `Which word was easiest today: “${w(0)}”, “${w(1)}”, or “${w(2)}”? Say a sentence.`, personal: `How do you feel about your speaking today?` },
+      { main: `Which word was hardest: “${w(3)}”, “${w(4)}”, or “${w(5)}”? How will you remember it?`, personal: `What helped you most?` },
+      { main: `Use “${w(6)}” and “${w(7)}” in one sentence you are proud of.`, personal: `What made that sentence work?` },
+      { main: `Which statement can you now do because of “${w(8)}”? Which one still needs “${w(9)}”?`, personal: `What will you practise before next time?` },
+      { main: `Finish: “Today I learned ... and I will use “${w(0)}” when ...”`, personal: `What is your one small goal?` }
+    ];
+  }
+  if (cfg.key === 'C1-C2') {
+    return [
+      { main: `Which word was most useful today: “${w(0)}”, “${w(1)}”, or “${w(2)}”? Use it in a sentence with a qualification.`, personal: `How would you rate your precision today?` },
+      { main: `Which word was hardest: “${w(3)}”, “${w(4)}”, or “${w(5)}”? What will you do to make it active?`, personal: `What helped you most?` },
+      { main: `Use “${w(6)}” and “${w(7)}” in one sentence you would defend in a debate.`, personal: `What makes that sentence defensible?` },
+      { main: `Look at the self-check. Which claim can you now substantiate with “${w(8)}”? Which still needs “${w(9)}”?`, personal: `What evidence would close the gap?` },
+      { main: `Finish: “Today I learned ... and I will use “${w(0)}” when ...” Add one caveat.`, personal: `What is your one next step?` }
     ];
   }
   return [
@@ -439,7 +547,6 @@ function roundItems(s, cfg, n) {
     { main: `Finish the statement: “Today I learned ... and I will use “${w(0)}” when ...”`, personal: `What is your one small goal?` }
   ];
 }
-
 function roundItemsHtml(items) {
   return `            <div class="round-items">
 ${items.map(item => `              <div class="round-item">

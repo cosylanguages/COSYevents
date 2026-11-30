@@ -122,47 +122,47 @@ rounds:
     goal: Choose between two options and say why.
     frame: I prefer… / I like [A] more than [B]. / [A] is better for me.
     items:
-      - main: 'Which do you prefer: music or sport? Use “hobby” and “music” in your reason.'
-        personal: What would someone who chose the opposite say about “hobby”?
-      - main: 'Which do you prefer: learn alone or learn in a class? Use “guitar” in your reason.'
-        personal: Has “guitar” always been important to you?
-      - main: 'Which do you prefer: a free hobby or a hobby you pay for? Use “sport” and “dance” to compare the two sides.'
-        personal: Which side would matter more in “ask about a class”?
-      - main: Rank the three choices by how much “read” matters to you. Explain your ranking with “draw”.
-        personal: What would change your ranking?
-      - main: If you had to give up “learn” or “class” for a month, which would you keep? Use “free time” in your answer.
-        personal: What would you miss most?
+      - main: 'Choose one: music or sport.'
+        personal: Why?
+      - main: 'Choose one: learn alone or learn in a class. Use “guitar”.'
+        personal: Is “guitar” important for you?
+      - main: 'Choose one: a free hobby or a hobby you pay for.'
+        personal: Which is easier for you?
+      - main: Say “read” or “draw”. Which one do you like more?
+        personal: Why?
+      - main: 'Choose one: “learn” or “class”. Say it in a short sentence.'
+        personal: What do you choose?
   - round: 4
     title: Real-life mini-action
     minutes: 15
     goal: Complete a short real-life exchange.
     frame: I want to learn guitar.
     items:
-      - main: 'Roleplay: Student A teaches a small guitar class. Student B wants to join. Before you start, choose two words your character would definitely use from “hobby”, “music”, “guitar”, “sport”. Say why.'
-        personal: Have you ever been in a similar situation?
-      - main: In this roleplay, when would you use “dance”? Give the exact line.
-        personal: Which frame from the box fits that line?
-      - main: Your partner uses “read” in a way you did not expect. How do you respond with “draw”?
-        personal: How do you feel when you have to improvise in English?
-      - main: 'After the roleplay, which word was most useful: “learn” or “class”? Explain with an example from your conversation.'
-        personal: What would you say differently next time?
-      - main: Rewrite the scenario so that “free time” becomes the main problem. How does the conversation change?
-        personal: Which version was more interesting?
+      - main: 'Roleplay: ask about a class. Start with “hello”.'
+        personal: Have you done this before?
+      - main: In the roleplay, use “dance” in one sentence.
+        personal: Was it easy to use?
+      - main: Your partner says “hello”. Answer with “read” or “draw”.
+        personal: How do you feel?
+      - main: 'Which word was useful: “learn” or “class”? Use it in a sentence.'
+        personal: What will you say next time?
+      - main: Say the roleplay again. Use “free time” one time.
+        personal: Which version was better?
   - round: 5
     title: Looking ahead
     minutes: 8
     goal: Say one simple plan.
     frame: Next year, I want to learn… / This weekend, I will…
     items:
-      - main: Use the future prompt “What do you want to learn next year?” and include “hobby” and “music” in your answer.
+      - main: “What do you want to learn next year?” Answer with “hobby”.
         personal: What are you looking forward to?
-      - main: Use “What will you do this weekend?” and include “guitar”. Then add one condition with “sport”.
-        personal: What might get in the way?
-      - main: What will you avoid next week so that “dance” does not become a problem? Use “read” in your reason.
-        personal: Who can help you keep that boundary?
-      - main: 'Imagine “Hobbies & Personal Growth” in five years. Which of these words will still matter: “draw”, “learn”, “class”? Why?'
-        personal: Which word might disappear?
-      - main: 'Finish this sentence with “free time”: “Next month, I hope ... because ...”'
+      - main: “What will you do this weekend?” Answer with “guitar”.
+        personal: What might be difficult?
+      - main: What will you do next week? Use “dance”.
+        personal: Who can help you?
+      - main: Next year, will “draw” be important? Say yes or no.
+        personal: Why?
+      - main: 'Finish: “Next month, I want to ...” Use “free time”.'
         personal: What is your first step?
   - round: 6
     title: Outro & takeaway
@@ -170,15 +170,15 @@ rounds:
     goal: Keep one word and one small goal.
     frame: One word + one thing you want to learn.
     items:
-      - main: 'Which of the ten words was easiest to use today: “hobby”, “music”, or “guitar”? Say a sentence with it.'
-        personal: How do you feel about your speaking today?
-      - main: 'Which word was hardest: “sport”, “dance”, or “read”? What will you do to remember it?'
-        personal: What helped you most?
-      - main: Use “draw” and “learn” in one sentence you are proud of from today.
-        personal: What made that sentence work?
-      - main: Look at the self-check. Which statement can you now do because of “class”? Which one still needs “free time”?
-        personal: What will you practise before the next session?
-      - main: 'Finish the statement: “Today I learned ... and I will use “hobby” when ...”'
+      - main: 'Which word was easy today: “hobby”, “music”, or “guitar”? Say a sentence.'
+        personal: How do you feel today?
+      - main: 'Which word was hard: “sport”, “dance”, or “read”? Say it again.'
+        personal: What will you do to remember it?
+      - main: Use “draw” and “learn” in one sentence.
+        personal: Say your sentence again.
+      - main: Use “class” in a short sentence.
+        personal: What will you practise?
+      - main: 'Finish: “Today I learned ... and I will use “hobby” when ...”'
         personal: What is your one small goal?
 mistakes: []
 ---
@@ -246,16 +246,16 @@ Care note: Personal stories are optional. You can pass or use a fictional exampl
 
 Frames: I prefer… / I like [A] more than [B]. / [A] is better for me.
 
-1. **Main:** Which do you prefer: music or sport? Use “hobby” and “music” in your reason.
-   **Personal:** What would someone who chose the opposite say about “hobby”?
-2. **Main:** Which do you prefer: learn alone or learn in a class? Use “guitar” in your reason.
-   **Personal:** Has “guitar” always been important to you?
-3. **Main:** Which do you prefer: a free hobby or a hobby you pay for? Use “sport” and “dance” to compare the two sides.
-   **Personal:** Which side would matter more in “ask about a class”?
-4. **Main:** Rank the three choices by how much “read” matters to you. Explain your ranking with “draw”.
-   **Personal:** What would change your ranking?
-5. **Main:** If you had to give up “learn” or “class” for a month, which would you keep? Use “free time” in your answer.
-   **Personal:** What would you miss most?
+1. **Main:** Choose one: music or sport.
+   **Personal:** Why?
+2. **Main:** Choose one: learn alone or learn in a class. Use “guitar”.
+   **Personal:** Is “guitar” important for you?
+3. **Main:** Choose one: a free hobby or a hobby you pay for.
+   **Personal:** Which is easier for you?
+4. **Main:** Say “read” or “draw”. Which one do you like more?
+   **Personal:** Why?
+5. **Main:** Choose one: “learn” or “class”. Say it in a short sentence.
+   **Personal:** What do you choose?
 
 Example: I prefer a class because I meet people.
 
@@ -263,16 +263,16 @@ Quick play: Rank the three choices from best to worst. Compare with your partner
 
 ## Round 4 — Real-life mini-action: ask about a class (15 min)
 
-1. **Main:** Roleplay: Student A teaches a small guitar class. Student B wants to join. Before you start, choose two words your character would definitely use from “hobby”, “music”, “guitar”, “sport”. Say why.
-   **Personal:** Have you ever been in a similar situation?
-2. **Main:** In this roleplay, when would you use “dance”? Give the exact line.
-   **Personal:** Which frame from the box fits that line?
-3. **Main:** Your partner uses “read” in a way you did not expect. How do you respond with “draw”?
-   **Personal:** How do you feel when you have to improvise in English?
-4. **Main:** After the roleplay, which word was most useful: “learn” or “class”? Explain with an example from your conversation.
-   **Personal:** What would you say differently next time?
-5. **Main:** Rewrite the scenario so that “free time” becomes the main problem. How does the conversation change?
-   **Personal:** Which version was more interesting?
+1. **Main:** Roleplay: ask about a class. Start with “hello”.
+   **Personal:** Have you done this before?
+2. **Main:** In the roleplay, use “dance” in one sentence.
+   **Personal:** Was it easy to use?
+3. **Main:** Your partner says “hello”. Answer with “read” or “draw”.
+   **Personal:** How do you feel?
+4. **Main:** Which word was useful: “learn” or “class”? Use it in a sentence.
+   **Personal:** What will you say next time?
+5. **Main:** Say the roleplay again. Use “free time” one time.
+   **Personal:** Which version was better?
 
 Useful frames:
 - I want to learn guitar.
@@ -288,15 +288,15 @@ Host script: Show the model with one pair (2 min). Breakout rooms of 2 (5 min). 
 
 Frames: Next year, I want to learn… / This weekend, I will…
 
-1. **Main:** Use the future prompt “What do you want to learn next year?” and include “hobby” and “music” in your answer.
+1. **Main:** “What do you want to learn next year?” Answer with “hobby”.
    **Personal:** What are you looking forward to?
-2. **Main:** Use “What will you do this weekend?” and include “guitar”. Then add one condition with “sport”.
-   **Personal:** What might get in the way?
-3. **Main:** What will you avoid next week so that “dance” does not become a problem? Use “read” in your reason.
-   **Personal:** Who can help you keep that boundary?
-4. **Main:** Imagine “Hobbies & Personal Growth” in five years. Which of these words will still matter: “draw”, “learn”, “class”? Why?
-   **Personal:** Which word might disappear?
-5. **Main:** Finish this sentence with “free time”: “Next month, I hope ... because ...”
+2. **Main:** “What will you do this weekend?” Answer with “guitar”.
+   **Personal:** What might be difficult?
+3. **Main:** What will you do next week? Use “dance”.
+   **Personal:** Who can help you?
+4. **Main:** Next year, will “draw” be important? Say yes or no.
+   **Personal:** Why?
+5. **Main:** Finish: “Next month, I want to ...” Use “free time”.
    **Personal:** What is your first step?
 
 Model: Next year I want to learn to swim.
@@ -305,15 +305,15 @@ Model: Next year I want to learn to swim.
 
 One word + one thing you want to learn.
 
-1. **Main:** Which of the ten words was easiest to use today: “hobby”, “music”, or “guitar”? Say a sentence with it.
-   **Personal:** How do you feel about your speaking today?
-2. **Main:** Which word was hardest: “sport”, “dance”, or “read”? What will you do to remember it?
-   **Personal:** What helped you most?
-3. **Main:** Use “draw” and “learn” in one sentence you are proud of from today.
-   **Personal:** What made that sentence work?
-4. **Main:** Look at the self-check. Which statement can you now do because of “class”? Which one still needs “free time”?
-   **Personal:** What will you practise before the next session?
-5. **Main:** Finish the statement: “Today I learned ... and I will use “hobby” when ...”
+1. **Main:** Which word was easy today: “hobby”, “music”, or “guitar”? Say a sentence.
+   **Personal:** How do you feel today?
+2. **Main:** Which word was hard: “sport”, “dance”, or “read”? Say it again.
+   **Personal:** What will you do to remember it?
+3. **Main:** Use “draw” and “learn” in one sentence.
+   **Personal:** Say your sentence again.
+4. **Main:** Use “class” in a short sentence.
+   **Personal:** What will you practise?
+5. **Main:** Finish: “Today I learned ... and I will use “hobby” when ...”
    **Personal:** What is your one small goal?
 
 Self-check — tick the statements you can do:

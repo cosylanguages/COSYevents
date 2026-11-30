@@ -122,15 +122,15 @@ rounds:
     goal: Compare two options and choose.
     frame: I would rather… / I prefer… because… / … is better for me because…
     items:
-      - main: 'Which do you prefer: share chores equally or divide them by age? Use “chores” and “look after” in your reason.'
-        personal: What would someone who chose the opposite say about “chores”?
-      - main: 'Which do you prefer: children get an allowance or help for free? Use “household” in your reason.'
+      - main: 'Choose one: share chores equally or divide them by age. Give one reason with “chores”.'
+        personal: What would someone who chose the other option say?
+      - main: 'Choose one: children get an allowance or help for free. Use “household” in your reason.'
         personal: Has “household” always been important to you?
-      - main: 'Which do you prefer: live with grandparents or live separately? Use “share” and “responsibility” to compare the two sides.'
-        personal: Which side would matter more in “mediate a chores dispute”?
-      - main: Rank the three choices by how much “grandparent” matters to you. Explain your ranking with “cousin”.
+      - main: 'Choose one: live with grandparents or live separately. Compare the two sides with “share” and “responsibility”.'
+        personal: Which side matters more in “mediate a chores dispute”?
+      - main: Rank the three choices. Which one matters most because of “grandparent”?
         personal: What would change your ranking?
-      - main: If you had to give up “support” or “rules” for a month, which would you keep? Use “allowance” in your answer.
+      - main: Choose “support” or “rules” for one month. Use “allowance” in your answer.
         personal: What would you miss most?
   - round: 4
     title: Real-life task
@@ -138,15 +138,15 @@ rounds:
     goal: Complete a practical everyday task.
     frame: I do the cooking, so...
     items:
-      - main: 'Roleplay: Student A and Student B share a flat. They disagree about the chores. Find a fair plan. Before you start, choose two words your character would definitely use from “chores”, “look after”, “household”, “share”. Say why.'
+      - main: 'Roleplay: Student A and Student B share a flat. They disagree about the chores. Find a fair plan. Choose two words you will use: “chores”, “look after”, “household”, or “share”.'
         personal: Have you ever been in a similar situation?
       - main: In this roleplay, when would you use “responsibility”? Give the exact line.
-        personal: Which frame from the box fits that line?
-      - main: Your partner uses “grandparent” in a way you did not expect. How do you respond with “cousin”?
-        personal: How do you feel when you have to improvise in English?
-      - main: 'After the roleplay, which word was most useful: “support” or “rules”? Explain with an example from your conversation.'
+        personal: Which phrase from the box fits that line?
+      - main: Your partner uses “grandparent” in an unexpected way. Respond with “cousin”.
+        personal: How do you feel when you improvise in English?
+      - main: 'After the roleplay, which word was more useful: “support” or “rules”? Give an example.'
         personal: What would you say differently next time?
-      - main: Rewrite the scenario so that “allowance” becomes the main problem. How does the conversation change?
+      - main: Change the scenario so that “allowance” is the main problem. What changes?
         personal: Which version was more interesting?
   - round: 5
     title: Plans & predictions
@@ -154,15 +154,15 @@ rounds:
     goal: Talk about plans and predictions.
     frame: This weekend we are going to… / Next month I will…
     items:
-      - main: Use the future prompt “What will you do at home this weekend?” and include “chores” and “look after” in your answer.
+      - main: “What will you do at home this weekend?” Use “chores” and “look after” in your answer.
         personal: What are you looking forward to?
-      - main: Use “Who will help?” and include “household”. Then add one condition with “share”.
+      - main: “Who will help?” Use “household”. Add one condition with “share”.
         personal: What might get in the way?
-      - main: What will you avoid next week so that “responsibility” does not become a problem? Use “grandparent” in your reason.
-        personal: Who can help you keep that boundary?
-      - main: 'Imagine “Sharing the Chores at Home” in five years. Which of these words will still matter: “cousin”, “support”, “rules”? Why?'
+      - main: What will you avoid next week so “responsibility” is not a problem? Use “grandparent”.
+        personal: Who can help you?
+      - main: 'In five years, which words will still matter: “cousin”, “support”, or “rules”? Why?'
         personal: Which word might disappear?
-      - main: 'Finish this sentence with “allowance”: “Next month, I hope ... because ...”'
+      - main: 'Finish: “Next month, I hope ... because ...” Use “allowance”.'
         personal: What is your first step?
   - round: 6
     title: Outro & takeaway
@@ -170,15 +170,15 @@ rounds:
     goal: Review one phrase and one next step.
     frame: Say one chore you do and one person who supports you.
     items:
-      - main: 'Which of the ten words was easiest to use today: “chores”, “look after”, or “household”? Say a sentence with it.'
+      - main: 'Which word was easiest today: “chores”, “look after”, or “household”? Say a sentence.'
         personal: How do you feel about your speaking today?
-      - main: 'Which word was hardest: “share”, “responsibility”, or “grandparent”? What will you do to remember it?'
+      - main: 'Which word was hardest: “share”, “responsibility”, or “grandparent”? How will you remember it?'
         personal: What helped you most?
-      - main: Use “cousin” and “support” in one sentence you are proud of from today.
+      - main: Use “cousin” and “support” in one sentence you are proud of.
         personal: What made that sentence work?
-      - main: Look at the self-check. Which statement can you now do because of “rules”? Which one still needs “allowance”?
-        personal: What will you practise before the next session?
-      - main: 'Finish the statement: “Today I learned ... and I will use “chores” when ...”'
+      - main: Which statement can you now do because of “rules”? Which one still needs “allowance”?
+        personal: What will you practise before next time?
+      - main: 'Finish: “Today I learned ... and I will use “chores” when ...”'
         personal: What is your one small goal?
 mistakes: []
 ---
@@ -246,15 +246,15 @@ Care note: Personal stories are optional. You can pass or use a fictional exampl
 
 Frames: I would rather… / I prefer… because… / … is better for me because…
 
-1. **Main:** Which do you prefer: share chores equally or divide them by age? Use “chores” and “look after” in your reason.
-   **Personal:** What would someone who chose the opposite say about “chores”?
-2. **Main:** Which do you prefer: children get an allowance or help for free? Use “household” in your reason.
+1. **Main:** Choose one: share chores equally or divide them by age. Give one reason with “chores”.
+   **Personal:** What would someone who chose the other option say?
+2. **Main:** Choose one: children get an allowance or help for free. Use “household” in your reason.
    **Personal:** Has “household” always been important to you?
-3. **Main:** Which do you prefer: live with grandparents or live separately? Use “share” and “responsibility” to compare the two sides.
-   **Personal:** Which side would matter more in “mediate a chores dispute”?
-4. **Main:** Rank the three choices by how much “grandparent” matters to you. Explain your ranking with “cousin”.
+3. **Main:** Choose one: live with grandparents or live separately. Compare the two sides with “share” and “responsibility”.
+   **Personal:** Which side matters more in “mediate a chores dispute”?
+4. **Main:** Rank the three choices. Which one matters most because of “grandparent”?
    **Personal:** What would change your ranking?
-5. **Main:** If you had to give up “support” or “rules” for a month, which would you keep? Use “allowance” in your answer.
+5. **Main:** Choose “support” or “rules” for one month. Use “allowance” in your answer.
    **Personal:** What would you miss most?
 
 Example: I would rather share chores equally because it feels fair.
@@ -263,15 +263,15 @@ Quick play: Pitch a terrible idea about Sharing the Chores at Home. The group vo
 
 ## Round 4 — Real-life task: mediate a chores dispute (15 min)
 
-1. **Main:** Roleplay: Student A and Student B share a flat. They disagree about the chores. Find a fair plan. Before you start, choose two words your character would definitely use from “chores”, “look after”, “household”, “share”. Say why.
+1. **Main:** Roleplay: Student A and Student B share a flat. They disagree about the chores. Find a fair plan. Choose two words you will use: “chores”, “look after”, “household”, or “share”.
    **Personal:** Have you ever been in a similar situation?
 2. **Main:** In this roleplay, when would you use “responsibility”? Give the exact line.
-   **Personal:** Which frame from the box fits that line?
-3. **Main:** Your partner uses “grandparent” in a way you did not expect. How do you respond with “cousin”?
-   **Personal:** How do you feel when you have to improvise in English?
-4. **Main:** After the roleplay, which word was most useful: “support” or “rules”? Explain with an example from your conversation.
+   **Personal:** Which phrase from the box fits that line?
+3. **Main:** Your partner uses “grandparent” in an unexpected way. Respond with “cousin”.
+   **Personal:** How do you feel when you improvise in English?
+4. **Main:** After the roleplay, which word was more useful: “support” or “rules”? Give an example.
    **Personal:** What would you say differently next time?
-5. **Main:** Rewrite the scenario so that “allowance” becomes the main problem. How does the conversation change?
+5. **Main:** Change the scenario so that “allowance” is the main problem. What changes?
    **Personal:** Which version was more interesting?
 
 Useful frames:
@@ -287,15 +287,15 @@ Host script: Show the model with one pair (2 min). Breakout rooms of 2 (5 min). 
 
 Frames: This weekend we are going to… / Next month I will…
 
-1. **Main:** Use the future prompt “What will you do at home this weekend?” and include “chores” and “look after” in your answer.
+1. **Main:** “What will you do at home this weekend?” Use “chores” and “look after” in your answer.
    **Personal:** What are you looking forward to?
-2. **Main:** Use “Who will help?” and include “household”. Then add one condition with “share”.
+2. **Main:** “Who will help?” Use “household”. Add one condition with “share”.
    **Personal:** What might get in the way?
-3. **Main:** What will you avoid next week so that “responsibility” does not become a problem? Use “grandparent” in your reason.
-   **Personal:** Who can help you keep that boundary?
-4. **Main:** Imagine “Sharing the Chores at Home” in five years. Which of these words will still matter: “cousin”, “support”, “rules”? Why?
+3. **Main:** What will you avoid next week so “responsibility” is not a problem? Use “grandparent”.
+   **Personal:** Who can help you?
+4. **Main:** In five years, which words will still matter: “cousin”, “support”, or “rules”? Why?
    **Personal:** Which word might disappear?
-5. **Main:** Finish this sentence with “allowance”: “Next month, I hope ... because ...”
+5. **Main:** Finish: “Next month, I hope ... because ...” Use “allowance”.
    **Personal:** What is your first step?
 
 Model: This weekend we are going to clean the kitchen together.
@@ -304,15 +304,15 @@ Model: This weekend we are going to clean the kitchen together.
 
 Say one chore you do and one person who supports you.
 
-1. **Main:** Which of the ten words was easiest to use today: “chores”, “look after”, or “household”? Say a sentence with it.
+1. **Main:** Which word was easiest today: “chores”, “look after”, or “household”? Say a sentence.
    **Personal:** How do you feel about your speaking today?
-2. **Main:** Which word was hardest: “share”, “responsibility”, or “grandparent”? What will you do to remember it?
+2. **Main:** Which word was hardest: “share”, “responsibility”, or “grandparent”? How will you remember it?
    **Personal:** What helped you most?
-3. **Main:** Use “cousin” and “support” in one sentence you are proud of from today.
+3. **Main:** Use “cousin” and “support” in one sentence you are proud of.
    **Personal:** What made that sentence work?
-4. **Main:** Look at the self-check. Which statement can you now do because of “rules”? Which one still needs “allowance”?
-   **Personal:** What will you practise before the next session?
-5. **Main:** Finish the statement: “Today I learned ... and I will use “chores” when ...”
+4. **Main:** Which statement can you now do because of “rules”? Which one still needs “allowance”?
+   **Personal:** What will you practise before next time?
+5. **Main:** Finish: “Today I learned ... and I will use “chores” when ...”
    **Personal:** What is your one small goal?
 
 Self-check — tick the statements you can do:

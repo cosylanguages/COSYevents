@@ -122,64 +122,64 @@ rounds:
     goal: Defend a position and concede a point.
     frame: I would favour… / I am inclined to… because… / On balance, … seems preferable because…
     items:
-      - main: 'Which do you prefer: say yes or protect your time? Use “boundary” and “FOMO” in your reason.'
-        personal: What would someone who chose the opposite say about “boundary”?
-      - main: 'Which do you prefer: honest decline or polite excuse? Use “commitment” in your reason.'
-        personal: Has “commitment” always been important to you?
-      - main: 'Which do you prefer: individual boundaries or collective norms? Use “burnout” and “assertiveness” to compare the two sides.'
+      - main: 'Choose one: say yes or protect your time. Take a position and use “boundary” and “FOMO” to justify it.'
+        personal: What is the strongest objection to your position?
+      - main: 'Choose one: honest decline or polite excuse. Argue for one side, then concede one point to the other. Use “commitment”.'
+        personal: What would make you switch sides?
+      - main: 'Choose one: individual boundaries or collective norms. Compare the two sides in terms of “burnout” and “assertiveness”. Which trade-off is more defensible?'
         personal: Which side would matter more in “coach a people-pleaser”?
-      - main: Rank the three choices by how much “reciprocity” matters to you. Explain your ranking with “ghosting”.
-        personal: What would change your ranking?
-      - main: If you had to give up “social battery” or “undivided attention” for a month, which would you keep? Use “decline” in your answer.
-        personal: What would you miss most?
+      - main: Rank the three choices by how much “reciprocity” should shape the decision. Justify the ranking with “ghosting”.
+        personal: What evidence would change your ranking?
+      - main: If you had to sacrifice “social battery” or “undivided attention” for a month, which would you protect, and at what cost? Use “decline”.
+        personal: What would you miss most, and why does that matter?
   - round: 4
     title: Scenario / roleplay
     minutes: 15
     goal: Handle a complex scenario.
     frame: What happens when you say yes?
     items:
-      - main: 'Roleplay: Student A is a coach. Student B cannot say no to friends. Diagnose the pattern and practise one refusal. Before you start, choose two words your character would definitely use from “boundary”, “FOMO”, “commitment”, “burnout”. Say why.'
-        personal: Have you ever been in a similar situation?
-      - main: In this roleplay, when would you use “assertiveness”? Give the exact line.
-        personal: Which frame from the box fits that line?
-      - main: Your partner uses “reciprocity” in a way you did not expect. How do you respond with “ghosting”?
-        personal: How do you feel when you have to improvise in English?
-      - main: 'After the roleplay, which word was most useful: “social battery” or “undivided attention”? Explain with an example from your conversation.'
-        personal: What would you say differently next time?
-      - main: Rewrite the scenario so that “decline” becomes the main problem. How does the conversation change?
-        personal: Which version was more interesting?
+      - main: 'Roleplay: Student A is a coach. Student B cannot say no to friends. Diagnose the pattern and practise one refusal. Choose two words your character would use to gain leverage: “boundary”, “FOMO”, “commitment”, or “burnout”. Justify the choice.'
+        personal: What is your character's hidden agenda?
+      - main: In this roleplay, use “assertiveness” to reframe the conversation. Give the exact line and explain the rhetorical effect.
+        personal: Which frame from the box best supports that move?
+      - main: Your partner uses “reciprocity” to challenge you. Respond with “ghosting”, then soften or harden your position.
+        personal: What does that response reveal about your character?
+      - main: 'After the roleplay, which word did more work: “social battery” or “undivided attention”? Analyse the power dynamic.'
+        personal: What would you say differently to change the outcome?
+      - main: Rewrite the scenario so that “decline” becomes the central conflict. How does the negotiation change?
+        personal: Which version is more realistic, and why?
   - round: 5
     title: Projection & implications
     minutes: 8
     goal: Project consequences and implications.
     frame: This may well… / The likely upshot is…
     items:
-      - main: Use the future prompt “How will social norms change?” and include “boundary” and “FOMO” in your answer.
-        personal: What are you looking forward to?
-      - main: Use “What would you negotiate?” and include “commitment”. Then add one condition with “burnout”.
-        personal: What might get in the way?
-      - main: What will you avoid next week so that “assertiveness” does not become a problem? Use “reciprocity” in your reason.
-        personal: Who can help you keep that boundary?
-      - main: 'Imagine “Boundaries, Assertiveness & the Social Contract” in five years. Which of these words will still matter: “ghosting”, “social battery”, “undivided attention”? Why?'
-        personal: Which word might disappear?
-      - main: 'Finish this sentence with “decline”: “Next month, I hope ... because ...”'
-        personal: What is your first step?
+      - main: “How will social norms change?” Take a position and use “boundary” and “FOMO” to defend it.
+        personal: What is the strongest counter-argument?
+      - main: “What would you negotiate?” Use “commitment” and add a condition with “burnout”. What would have to change for your prediction to fail?
+        personal: What evidence would you need?
+      - main: What should be avoided next week so “assertiveness” does not become a systemic problem? Use “reciprocity”.
+        personal: Who bears responsibility?
+      - main: 'Imagine “Boundaries, Assertiveness & the Social Contract” in ten years. Which words will still matter: “ghosting”, “social battery”, or “undivided attention”? Justify your forecast.'
+        personal: Which word might disappear, and what would replace it?
+      - main: 'Finish with a policy recommendation: “Next month, ... because ...” Use “decline”.'
+        personal: What is the first step, and who should take it?
   - round: 6
     title: Outro & takeaway
     minutes: 5
     goal: Refine register and repair one error.
     frame: Name one boundary and one power dynamic behind it.
     items:
-      - main: 'Which of the ten words was easiest to use today: “boundary”, “FOMO”, or “commitment”? Say a sentence with it.'
-        personal: How do you feel about your speaking today?
-      - main: 'Which word was hardest: “burnout”, “assertiveness”, or “reciprocity”? What will you do to remember it?'
+      - main: 'Which word was most useful today: “boundary”, “FOMO”, or “commitment”? Use it in a sentence with a qualification.'
+        personal: How would you rate your precision today?
+      - main: 'Which word was hardest: “burnout”, “assertiveness”, or “reciprocity”? What will you do to make it active?'
         personal: What helped you most?
-      - main: Use “ghosting” and “social battery” in one sentence you are proud of from today.
-        personal: What made that sentence work?
-      - main: Look at the self-check. Which statement can you now do because of “undivided attention”? Which one still needs “decline”?
-        personal: What will you practise before the next session?
-      - main: 'Finish the statement: “Today I learned ... and I will use “boundary” when ...”'
-        personal: What is your one small goal?
+      - main: Use “ghosting” and “social battery” in one sentence you would defend in a debate.
+        personal: What makes that sentence defensible?
+      - main: Look at the self-check. Which claim can you now substantiate with “undivided attention”? Which still needs “decline”?
+        personal: What evidence would close the gap?
+      - main: 'Finish: “Today I learned ... and I will use “boundary” when ...” Add one caveat.'
+        personal: What is your one next step?
 mistakes: []
 ---
 
@@ -252,16 +252,16 @@ Frames: I would favour… / I am inclined to… because… / On balance, … see
 
 Synonyms / antonyms: help = facilitate ≠ obstruct · think = contend ≠ dismiss · need = necessitate ≠ forgo · get = acquire ≠ forfeit · use = utilise ≠ squander · show = illustrate ≠ conceal
 
-1. **Main:** Which do you prefer: say yes or protect your time? Use “boundary” and “FOMO” in your reason.
-   **Personal:** What would someone who chose the opposite say about “boundary”?
-2. **Main:** Which do you prefer: honest decline or polite excuse? Use “commitment” in your reason.
-   **Personal:** Has “commitment” always been important to you?
-3. **Main:** Which do you prefer: individual boundaries or collective norms? Use “burnout” and “assertiveness” to compare the two sides.
+1. **Main:** Choose one: say yes or protect your time. Take a position and use “boundary” and “FOMO” to justify it.
+   **Personal:** What is the strongest objection to your position?
+2. **Main:** Choose one: honest decline or polite excuse. Argue for one side, then concede one point to the other. Use “commitment”.
+   **Personal:** What would make you switch sides?
+3. **Main:** Choose one: individual boundaries or collective norms. Compare the two sides in terms of “burnout” and “assertiveness”. Which trade-off is more defensible?
    **Personal:** Which side would matter more in “coach a people-pleaser”?
-4. **Main:** Rank the three choices by how much “reciprocity” matters to you. Explain your ranking with “ghosting”.
-   **Personal:** What would change your ranking?
-5. **Main:** If you had to give up “social battery” or “undivided attention” for a month, which would you keep? Use “decline” in your answer.
-   **Personal:** What would you miss most?
+4. **Main:** Rank the three choices by how much “reciprocity” should shape the decision. Justify the ranking with “ghosting”.
+   **Personal:** What evidence would change your ranking?
+5. **Main:** If you had to sacrifice “social battery” or “undivided attention” for a month, which would you protect, and at what cost? Use “decline”.
+   **Personal:** What would you miss most, and why does that matter?
 
 Example: On balance, I favour collective norms because individual boundary-setting cannot fix structural overload.
 
@@ -269,18 +269,18 @@ Quick play: This or that: say yes or protect your time. Which do you choose? Def
 
 ## Round 4 — Scenario / roleplay: coach a people-pleaser (15 min)
 
-Synonyms / antonyms: use = utilise ≠ squander · problem = predicament ≠ solution · choose = opt for ≠ repudiate · start = initiate ≠ terminate · say = assert ≠ suppress · change = transform ≠ perpetuate
+Synonyms / antonyms: help = facilitate ≠ obstruct · think = contend ≠ dismiss · need = necessitate ≠ forgo · get = acquire ≠ forfeit · use = utilise ≠ squander · show = illustrate ≠ conceal
 
-1. **Main:** Roleplay: Student A is a coach. Student B cannot say no to friends. Diagnose the pattern and practise one refusal. Before you start, choose two words your character would definitely use from “boundary”, “FOMO”, “commitment”, “burnout”. Say why.
-   **Personal:** Have you ever been in a similar situation?
-2. **Main:** In this roleplay, when would you use “assertiveness”? Give the exact line.
-   **Personal:** Which frame from the box fits that line?
-3. **Main:** Your partner uses “reciprocity” in a way you did not expect. How do you respond with “ghosting”?
-   **Personal:** How do you feel when you have to improvise in English?
-4. **Main:** After the roleplay, which word was most useful: “social battery” or “undivided attention”? Explain with an example from your conversation.
-   **Personal:** What would you say differently next time?
-5. **Main:** Rewrite the scenario so that “decline” becomes the main problem. How does the conversation change?
-   **Personal:** Which version was more interesting?
+1. **Main:** Roleplay: Student A is a coach. Student B cannot say no to friends. Diagnose the pattern and practise one refusal. Choose two words your character would use to gain leverage: “boundary”, “FOMO”, “commitment”, or “burnout”. Justify the choice.
+   **Personal:** What is your character's hidden agenda?
+2. **Main:** In this roleplay, use “assertiveness” to reframe the conversation. Give the exact line and explain the rhetorical effect.
+   **Personal:** Which frame from the box best supports that move?
+3. **Main:** Your partner uses “reciprocity” to challenge you. Respond with “ghosting”, then soften or harden your position.
+   **Personal:** What does that response reveal about your character?
+4. **Main:** After the roleplay, which word did more work: “social battery” or “undivided attention”? Analyse the power dynamic.
+   **Personal:** What would you say differently to change the outcome?
+5. **Main:** Rewrite the scenario so that “decline” becomes the central conflict. How does the negotiation change?
+   **Personal:** Which version is more realistic, and why?
 
 Useful frames:
 - What happens when you say yes?
@@ -295,18 +295,18 @@ Host script: Model one position (2 min). Breakout rooms of 2–3 (5 min). Swap r
 
 Frames: This may well… / The likely upshot is…
 
-Synonyms / antonyms: help = facilitate ≠ obstruct · get = acquire ≠ forfeit · use = utilise ≠ squander · problem = predicament ≠ solution · change = transform ≠ perpetuate
+Synonyms / antonyms: help = facilitate ≠ obstruct · think = contend ≠ dismiss · need = necessitate ≠ forgo · get = acquire ≠ forfeit · use = utilise ≠ squander · show = illustrate ≠ conceal
 
-1. **Main:** Use the future prompt “How will social norms change?” and include “boundary” and “FOMO” in your answer.
-   **Personal:** What are you looking forward to?
-2. **Main:** Use “What would you negotiate?” and include “commitment”. Then add one condition with “burnout”.
-   **Personal:** What might get in the way?
-3. **Main:** What will you avoid next week so that “assertiveness” does not become a problem? Use “reciprocity” in your reason.
-   **Personal:** Who can help you keep that boundary?
-4. **Main:** Imagine “Boundaries, Assertiveness & the Social Contract” in five years. Which of these words will still matter: “ghosting”, “social battery”, “undivided attention”? Why?
-   **Personal:** Which word might disappear?
-5. **Main:** Finish this sentence with “decline”: “Next month, I hope ... because ...”
-   **Personal:** What is your first step?
+1. **Main:** “How will social norms change?” Take a position and use “boundary” and “FOMO” to defend it.
+   **Personal:** What is the strongest counter-argument?
+2. **Main:** “What would you negotiate?” Use “commitment” and add a condition with “burnout”. What would have to change for your prediction to fail?
+   **Personal:** What evidence would you need?
+3. **Main:** What should be avoided next week so “assertiveness” does not become a systemic problem? Use “reciprocity”.
+   **Personal:** Who bears responsibility?
+4. **Main:** Imagine “Boundaries, Assertiveness & the Social Contract” in ten years. Which words will still matter: “ghosting”, “social battery”, or “undivided attention”? Justify your forecast.
+   **Personal:** Which word might disappear, and what would replace it?
+5. **Main:** Finish with a policy recommendation: “Next month, ... because ...” Use “decline”.
+   **Personal:** What is the first step, and who should take it?
 
 Model: The likely upshot is that explicit social contracts will become more common.
 
@@ -316,16 +316,16 @@ Name one boundary and one power dynamic behind it.
 
 Synonyms / antonyms: help = facilitate ≠ obstruct · think = contend ≠ dismiss · need = necessitate ≠ forgo · get = acquire ≠ forfeit · use = utilise ≠ squander · show = illustrate ≠ conceal
 
-1. **Main:** Which of the ten words was easiest to use today: “boundary”, “FOMO”, or “commitment”? Say a sentence with it.
-   **Personal:** How do you feel about your speaking today?
-2. **Main:** Which word was hardest: “burnout”, “assertiveness”, or “reciprocity”? What will you do to remember it?
+1. **Main:** Which word was most useful today: “boundary”, “FOMO”, or “commitment”? Use it in a sentence with a qualification.
+   **Personal:** How would you rate your precision today?
+2. **Main:** Which word was hardest: “burnout”, “assertiveness”, or “reciprocity”? What will you do to make it active?
    **Personal:** What helped you most?
-3. **Main:** Use “ghosting” and “social battery” in one sentence you are proud of from today.
-   **Personal:** What made that sentence work?
-4. **Main:** Look at the self-check. Which statement can you now do because of “undivided attention”? Which one still needs “decline”?
-   **Personal:** What will you practise before the next session?
-5. **Main:** Finish the statement: “Today I learned ... and I will use “boundary” when ...”
-   **Personal:** What is your one small goal?
+3. **Main:** Use “ghosting” and “social battery” in one sentence you would defend in a debate.
+   **Personal:** What makes that sentence defensible?
+4. **Main:** Look at the self-check. Which claim can you now substantiate with “undivided attention”? Which still needs “decline”?
+   **Personal:** What evidence would close the gap?
+5. **Main:** Finish: “Today I learned ... and I will use “boundary” when ...” Add one caveat.
+   **Personal:** What is your one next step?
 
 Self-check — tick the statements you can do:
 - I can argue a position on boundaries, assertiveness & the social contract with evidence and concession.

@@ -122,15 +122,15 @@ rounds:
     goal: Compare two options and choose.
     frame: I would rather… / I prefer… because… / … is better for me because…
     items:
-      - main: 'Which do you prefer: share dishes or order separately? Use “menu” and “order” in your reason.'
-        personal: What would someone who chose the opposite say about “menu”?
-      - main: 'Which do you prefer: a starter or no starter? Use “bill” in your reason.'
+      - main: 'Choose one: share dishes or order separately. Give one reason with “menu”.'
+        personal: What would someone who chose the other option say?
+      - main: 'Choose one: a starter or no starter. Use “bill” in your reason.'
         personal: Has “bill” always been important to you?
-      - main: 'Which do you prefer: pay together or split the bill? Use “tip” and “reservation” to compare the two sides.'
-        personal: Which side would matter more in “review a restaurant visit”?
-      - main: Rank the three choices by how much “waiter” matters to you. Explain your ranking with “starter”.
+      - main: 'Choose one: pay together or split the bill. Compare the two sides with “tip” and “reservation”.'
+        personal: Which side matters more in “review a restaurant visit”?
+      - main: Rank the three choices. Which one matters most because of “waiter”?
         personal: What would change your ranking?
-      - main: If you had to give up “main course” or “share” for a month, which would you keep? Use “split” in your answer.
+      - main: Choose “main course” or “share” for one month. Use “split” in your answer.
         personal: What would you miss most?
   - round: 4
     title: Real-life task
@@ -138,15 +138,15 @@ rounds:
     goal: Complete a practical everyday task.
     frame: The food was...
     items:
-      - main: 'Roleplay: Student A is a food blogger. Student B is a reader. Review a restaurant visit and answer questions. Before you start, choose two words your character would definitely use from “menu”, “order”, “bill”, “tip”. Say why.'
+      - main: 'Roleplay: Student A is a food blogger. Student B is a reader. Review a restaurant visit and answer questions. Choose two words you will use: “menu”, “order”, “bill”, or “tip”.'
         personal: Have you ever been in a similar situation?
       - main: In this roleplay, when would you use “reservation”? Give the exact line.
-        personal: Which frame from the box fits that line?
-      - main: Your partner uses “waiter” in a way you did not expect. How do you respond with “starter”?
-        personal: How do you feel when you have to improvise in English?
-      - main: 'After the roleplay, which word was most useful: “main course” or “share”? Explain with an example from your conversation.'
+        personal: Which phrase from the box fits that line?
+      - main: Your partner uses “waiter” in an unexpected way. Respond with “starter”.
+        personal: How do you feel when you improvise in English?
+      - main: 'After the roleplay, which word was more useful: “main course” or “share”? Give an example.'
         personal: What would you say differently next time?
-      - main: Rewrite the scenario so that “split” becomes the main problem. How does the conversation change?
+      - main: Change the scenario so that “split” is the main problem. What changes?
         personal: Which version was more interesting?
   - round: 5
     title: Plans & predictions
@@ -154,15 +154,15 @@ rounds:
     goal: Talk about plans and predictions.
     frame: Next weekend I am going to… / We will…
     items:
-      - main: Use the future prompt “Where will you eat next weekend?” and include “menu” and “order” in your answer.
+      - main: “Where will you eat next weekend?” Use “menu” and “order” in your answer.
         personal: What are you looking forward to?
-      - main: Use “What will you order?” and include “bill”. Then add one condition with “tip”.
+      - main: “What will you order?” Use “bill”. Add one condition with “tip”.
         personal: What might get in the way?
-      - main: What will you avoid next week so that “reservation” does not become a problem? Use “waiter” in your reason.
-        personal: Who can help you keep that boundary?
-      - main: 'Imagine “Sharing Dishes & Splitting the Bill” in five years. Which of these words will still matter: “starter”, “main course”, “share”? Why?'
+      - main: What will you avoid next week so “reservation” is not a problem? Use “waiter”.
+        personal: Who can help you?
+      - main: 'In five years, which words will still matter: “starter”, “main course”, or “share”? Why?'
         personal: Which word might disappear?
-      - main: 'Finish this sentence with “split”: “Next month, I hope ... because ...”'
+      - main: 'Finish: “Next month, I hope ... because ...” Use “split”.'
         personal: What is your first step?
   - round: 6
     title: Outro & takeaway
@@ -170,15 +170,15 @@ rounds:
     goal: Review one phrase and one next step.
     frame: Say one restaurant word and one dish you would order.
     items:
-      - main: 'Which of the ten words was easiest to use today: “menu”, “order”, or “bill”? Say a sentence with it.'
+      - main: 'Which word was easiest today: “menu”, “order”, or “bill”? Say a sentence.'
         personal: How do you feel about your speaking today?
-      - main: 'Which word was hardest: “tip”, “reservation”, or “waiter”? What will you do to remember it?'
+      - main: 'Which word was hardest: “tip”, “reservation”, or “waiter”? How will you remember it?'
         personal: What helped you most?
-      - main: Use “starter” and “main course” in one sentence you are proud of from today.
+      - main: Use “starter” and “main course” in one sentence you are proud of.
         personal: What made that sentence work?
-      - main: Look at the self-check. Which statement can you now do because of “share”? Which one still needs “split”?
-        personal: What will you practise before the next session?
-      - main: 'Finish the statement: “Today I learned ... and I will use “menu” when ...”'
+      - main: Which statement can you now do because of “share”? Which one still needs “split”?
+        personal: What will you practise before next time?
+      - main: 'Finish: “Today I learned ... and I will use “menu” when ...”'
         personal: What is your one small goal?
 mistakes: []
 ---
@@ -246,15 +246,15 @@ Care note: Personal stories are optional. You can pass or use a fictional exampl
 
 Frames: I would rather… / I prefer… because… / … is better for me because…
 
-1. **Main:** Which do you prefer: share dishes or order separately? Use “menu” and “order” in your reason.
-   **Personal:** What would someone who chose the opposite say about “menu”?
-2. **Main:** Which do you prefer: a starter or no starter? Use “bill” in your reason.
+1. **Main:** Choose one: share dishes or order separately. Give one reason with “menu”.
+   **Personal:** What would someone who chose the other option say?
+2. **Main:** Choose one: a starter or no starter. Use “bill” in your reason.
    **Personal:** Has “bill” always been important to you?
-3. **Main:** Which do you prefer: pay together or split the bill? Use “tip” and “reservation” to compare the two sides.
-   **Personal:** Which side would matter more in “review a restaurant visit”?
-4. **Main:** Rank the three choices by how much “waiter” matters to you. Explain your ranking with “starter”.
+3. **Main:** Choose one: pay together or split the bill. Compare the two sides with “tip” and “reservation”.
+   **Personal:** Which side matters more in “review a restaurant visit”?
+4. **Main:** Rank the three choices. Which one matters most because of “waiter”?
    **Personal:** What would change your ranking?
-5. **Main:** If you had to give up “main course” or “share” for a month, which would you keep? Use “split” in your answer.
+5. **Main:** Choose “main course” or “share” for one month. Use “split” in your answer.
    **Personal:** What would you miss most?
 
 Example: I would rather split the bill because it feels fair.
@@ -263,15 +263,15 @@ Quick play: This or that: share dishes or order separately. Which do you choose?
 
 ## Round 4 — Real-life task: review a restaurant visit (15 min)
 
-1. **Main:** Roleplay: Student A is a food blogger. Student B is a reader. Review a restaurant visit and answer questions. Before you start, choose two words your character would definitely use from “menu”, “order”, “bill”, “tip”. Say why.
+1. **Main:** Roleplay: Student A is a food blogger. Student B is a reader. Review a restaurant visit and answer questions. Choose two words you will use: “menu”, “order”, “bill”, or “tip”.
    **Personal:** Have you ever been in a similar situation?
 2. **Main:** In this roleplay, when would you use “reservation”? Give the exact line.
-   **Personal:** Which frame from the box fits that line?
-3. **Main:** Your partner uses “waiter” in a way you did not expect. How do you respond with “starter”?
-   **Personal:** How do you feel when you have to improvise in English?
-4. **Main:** After the roleplay, which word was most useful: “main course” or “share”? Explain with an example from your conversation.
+   **Personal:** Which phrase from the box fits that line?
+3. **Main:** Your partner uses “waiter” in an unexpected way. Respond with “starter”.
+   **Personal:** How do you feel when you improvise in English?
+4. **Main:** After the roleplay, which word was more useful: “main course” or “share”? Give an example.
    **Personal:** What would you say differently next time?
-5. **Main:** Rewrite the scenario so that “split” becomes the main problem. How does the conversation change?
+5. **Main:** Change the scenario so that “split” is the main problem. What changes?
    **Personal:** Which version was more interesting?
 
 Useful frames:
@@ -287,15 +287,15 @@ Host script: Show the model with one pair (2 min). Breakout rooms of 2 (5 min). 
 
 Frames: Next weekend I am going to… / We will…
 
-1. **Main:** Use the future prompt “Where will you eat next weekend?” and include “menu” and “order” in your answer.
+1. **Main:** “Where will you eat next weekend?” Use “menu” and “order” in your answer.
    **Personal:** What are you looking forward to?
-2. **Main:** Use “What will you order?” and include “bill”. Then add one condition with “tip”.
+2. **Main:** “What will you order?” Use “bill”. Add one condition with “tip”.
    **Personal:** What might get in the way?
-3. **Main:** What will you avoid next week so that “reservation” does not become a problem? Use “waiter” in your reason.
-   **Personal:** Who can help you keep that boundary?
-4. **Main:** Imagine “Sharing Dishes & Splitting the Bill” in five years. Which of these words will still matter: “starter”, “main course”, “share”? Why?
+3. **Main:** What will you avoid next week so “reservation” is not a problem? Use “waiter”.
+   **Personal:** Who can help you?
+4. **Main:** In five years, which words will still matter: “starter”, “main course”, or “share”? Why?
    **Personal:** Which word might disappear?
-5. **Main:** Finish this sentence with “split”: “Next month, I hope ... because ...”
+5. **Main:** Finish: “Next month, I hope ... because ...” Use “split”.
    **Personal:** What is your first step?
 
 Model: Next weekend I am going to try a new restaurant with a friend.
@@ -304,15 +304,15 @@ Model: Next weekend I am going to try a new restaurant with a friend.
 
 Say one restaurant word and one dish you would order.
 
-1. **Main:** Which of the ten words was easiest to use today: “menu”, “order”, or “bill”? Say a sentence with it.
+1. **Main:** Which word was easiest today: “menu”, “order”, or “bill”? Say a sentence.
    **Personal:** How do you feel about your speaking today?
-2. **Main:** Which word was hardest: “tip”, “reservation”, or “waiter”? What will you do to remember it?
+2. **Main:** Which word was hardest: “tip”, “reservation”, or “waiter”? How will you remember it?
    **Personal:** What helped you most?
-3. **Main:** Use “starter” and “main course” in one sentence you are proud of from today.
+3. **Main:** Use “starter” and “main course” in one sentence you are proud of.
    **Personal:** What made that sentence work?
-4. **Main:** Look at the self-check. Which statement can you now do because of “share”? Which one still needs “split”?
-   **Personal:** What will you practise before the next session?
-5. **Main:** Finish the statement: “Today I learned ... and I will use “menu” when ...”
+4. **Main:** Which statement can you now do because of “share”? Which one still needs “split”?
+   **Personal:** What will you practise before next time?
+5. **Main:** Finish: “Today I learned ... and I will use “menu” when ...”
    **Personal:** What is your one small goal?
 
 Self-check — tick the statements you can do:

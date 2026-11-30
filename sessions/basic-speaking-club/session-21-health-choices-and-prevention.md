@@ -122,47 +122,47 @@ rounds:
     goal: Choose between two options and say why.
     frame: I prefer… / I like [A] more than [B]. / [A] is better for me.
     items:
-      - main: 'Which do you prefer: walk every day or go to the gym? Use “sleep” and “water” in your reason.'
-        personal: What would someone who chose the opposite say about “sleep”?
-      - main: 'Which do you prefer: cook at home or order food? Use “fruit” in your reason.'
-        personal: Has “fruit” always been important to you?
-      - main: 'Which do you prefer: sleep six hours or sleep eight hours? Use “vegetables” and “walk” to compare the two sides.'
-        personal: Which side would matter more in “at the pharmacy”?
-      - main: Rank the three choices by how much “doctor” matters to you. Explain your ranking with “medicine”.
-        personal: What would change your ranking?
-      - main: If you had to give up “tired” or “rest” for a month, which would you keep? Use “every day” in your answer.
-        personal: What would you miss most?
+      - main: 'Choose one: walk every day or go to the gym.'
+        personal: Why?
+      - main: 'Choose one: cook at home or order food. Use “fruit”.'
+        personal: Is “fruit” important for you?
+      - main: 'Choose one: sleep six hours or sleep eight hours.'
+        personal: Which is easier for you?
+      - main: Say “doctor” or “medicine”. Which one do you like more?
+        personal: Why?
+      - main: 'Choose one: “tired” or “rest”. Say it in a short sentence.'
+        personal: What do you choose?
   - round: 4
     title: Real-life mini-action
     minutes: 15
     goal: Complete a short real-life exchange.
     frame: Good morning. Can I help you?
     items:
-      - main: 'Roleplay: Student A is the pharmacist. Student B has a headache. Before you start, choose two words your character would definitely use from “sleep”, “water”, “fruit”, “vegetables”. Say why.'
-        personal: Have you ever been in a similar situation?
-      - main: In this roleplay, when would you use “walk”? Give the exact line.
-        personal: Which frame from the box fits that line?
-      - main: Your partner uses “doctor” in a way you did not expect. How do you respond with “medicine”?
-        personal: How do you feel when you have to improvise in English?
-      - main: 'After the roleplay, which word was most useful: “tired” or “rest”? Explain with an example from your conversation.'
-        personal: What would you say differently next time?
-      - main: Rewrite the scenario so that “every day” becomes the main problem. How does the conversation change?
-        personal: Which version was more interesting?
+      - main: 'Roleplay: at the pharmacy. Start with “hello”.'
+        personal: Have you done this before?
+      - main: In the roleplay, use “walk” in one sentence.
+        personal: Was it easy to use?
+      - main: Your partner says “hello”. Answer with “doctor” or “medicine”.
+        personal: How do you feel?
+      - main: 'Which word was useful: “tired” or “rest”? Use it in a sentence.'
+        personal: What will you say next time?
+      - main: Say the roleplay again. Use “every day” one time.
+        personal: Which version was better?
   - round: 5
     title: Looking ahead
     minutes: 8
     goal: Say one simple plan.
     frame: Next week, I will… / This month, I want to…
     items:
-      - main: Use the future prompt “What will you do for your health next week?” and include “sleep” and “water” in your answer.
+      - main: “What will you do for your health next week?” Answer with “sleep”.
         personal: What are you looking forward to?
-      - main: Use “What do you want to change this month?” and include “fruit”. Then add one condition with “vegetables”.
-        personal: What might get in the way?
-      - main: What will you avoid next week so that “walk” does not become a problem? Use “doctor” in your reason.
-        personal: Who can help you keep that boundary?
-      - main: 'Imagine “Health Choices & Prevention” in five years. Which of these words will still matter: “medicine”, “tired”, “rest”? Why?'
-        personal: Which word might disappear?
-      - main: 'Finish this sentence with “every day”: “Next month, I hope ... because ...”'
+      - main: “What do you want to change this month?” Answer with “fruit”.
+        personal: What might be difficult?
+      - main: What will you do next week? Use “walk”.
+        personal: Who can help you?
+      - main: Next year, will “medicine” be important? Say yes or no.
+        personal: Why?
+      - main: 'Finish: “Next month, I want to ...” Use “every day”.'
         personal: What is your first step?
   - round: 6
     title: Outro & takeaway
@@ -170,15 +170,15 @@ rounds:
     goal: Keep one word and one small goal.
     frame: One word + one small health goal.
     items:
-      - main: 'Which of the ten words was easiest to use today: “sleep”, “water”, or “fruit”? Say a sentence with it.'
-        personal: How do you feel about your speaking today?
-      - main: 'Which word was hardest: “vegetables”, “walk”, or “doctor”? What will you do to remember it?'
-        personal: What helped you most?
-      - main: Use “medicine” and “tired” in one sentence you are proud of from today.
-        personal: What made that sentence work?
-      - main: Look at the self-check. Which statement can you now do because of “rest”? Which one still needs “every day”?
-        personal: What will you practise before the next session?
-      - main: 'Finish the statement: “Today I learned ... and I will use “sleep” when ...”'
+      - main: 'Which word was easy today: “sleep”, “water”, or “fruit”? Say a sentence.'
+        personal: How do you feel today?
+      - main: 'Which word was hard: “vegetables”, “walk”, or “doctor”? Say it again.'
+        personal: What will you do to remember it?
+      - main: Use “medicine” and “tired” in one sentence.
+        personal: Say your sentence again.
+      - main: Use “rest” in a short sentence.
+        personal: What will you practise?
+      - main: 'Finish: “Today I learned ... and I will use “sleep” when ...”'
         personal: What is your one small goal?
 mistakes: []
 ---
@@ -246,16 +246,16 @@ Care note: Personal stories are optional. You can pass or use a fictional exampl
 
 Frames: I prefer… / I like [A] more than [B]. / [A] is better for me.
 
-1. **Main:** Which do you prefer: walk every day or go to the gym? Use “sleep” and “water” in your reason.
-   **Personal:** What would someone who chose the opposite say about “sleep”?
-2. **Main:** Which do you prefer: cook at home or order food? Use “fruit” in your reason.
-   **Personal:** Has “fruit” always been important to you?
-3. **Main:** Which do you prefer: sleep six hours or sleep eight hours? Use “vegetables” and “walk” to compare the two sides.
-   **Personal:** Which side would matter more in “at the pharmacy”?
-4. **Main:** Rank the three choices by how much “doctor” matters to you. Explain your ranking with “medicine”.
-   **Personal:** What would change your ranking?
-5. **Main:** If you had to give up “tired” or “rest” for a month, which would you keep? Use “every day” in your answer.
-   **Personal:** What would you miss most?
+1. **Main:** Choose one: walk every day or go to the gym.
+   **Personal:** Why?
+2. **Main:** Choose one: cook at home or order food. Use “fruit”.
+   **Personal:** Is “fruit” important for you?
+3. **Main:** Choose one: sleep six hours or sleep eight hours.
+   **Personal:** Which is easier for you?
+4. **Main:** Say “doctor” or “medicine”. Which one do you like more?
+   **Personal:** Why?
+5. **Main:** Choose one: “tired” or “rest”. Say it in a short sentence.
+   **Personal:** What do you choose?
 
 Example: I prefer to cook because restaurant food has too much salt.
 
@@ -263,16 +263,16 @@ Quick play: This or that: walk every day or go to the gym. Which do you choose? 
 
 ## Round 4 — Real-life mini-action: at the pharmacy (15 min)
 
-1. **Main:** Roleplay: Student A is the pharmacist. Student B has a headache. Before you start, choose two words your character would definitely use from “sleep”, “water”, “fruit”, “vegetables”. Say why.
-   **Personal:** Have you ever been in a similar situation?
-2. **Main:** In this roleplay, when would you use “walk”? Give the exact line.
-   **Personal:** Which frame from the box fits that line?
-3. **Main:** Your partner uses “doctor” in a way you did not expect. How do you respond with “medicine”?
-   **Personal:** How do you feel when you have to improvise in English?
-4. **Main:** After the roleplay, which word was most useful: “tired” or “rest”? Explain with an example from your conversation.
-   **Personal:** What would you say differently next time?
-5. **Main:** Rewrite the scenario so that “every day” becomes the main problem. How does the conversation change?
-   **Personal:** Which version was more interesting?
+1. **Main:** Roleplay: at the pharmacy. Start with “hello”.
+   **Personal:** Have you done this before?
+2. **Main:** In the roleplay, use “walk” in one sentence.
+   **Personal:** Was it easy to use?
+3. **Main:** Your partner says “hello”. Answer with “doctor” or “medicine”.
+   **Personal:** How do you feel?
+4. **Main:** Which word was useful: “tired” or “rest”? Use it in a sentence.
+   **Personal:** What will you say next time?
+5. **Main:** Say the roleplay again. Use “every day” one time.
+   **Personal:** Which version was better?
 
 Useful frames:
 - Good morning. Can I help you?
@@ -288,15 +288,15 @@ Host script: Show the model with one pair (2 min). Breakout rooms of 2 (5 min). 
 
 Frames: Next week, I will… / This month, I want to…
 
-1. **Main:** Use the future prompt “What will you do for your health next week?” and include “sleep” and “water” in your answer.
+1. **Main:** “What will you do for your health next week?” Answer with “sleep”.
    **Personal:** What are you looking forward to?
-2. **Main:** Use “What do you want to change this month?” and include “fruit”. Then add one condition with “vegetables”.
-   **Personal:** What might get in the way?
-3. **Main:** What will you avoid next week so that “walk” does not become a problem? Use “doctor” in your reason.
-   **Personal:** Who can help you keep that boundary?
-4. **Main:** Imagine “Health Choices & Prevention” in five years. Which of these words will still matter: “medicine”, “tired”, “rest”? Why?
-   **Personal:** Which word might disappear?
-5. **Main:** Finish this sentence with “every day”: “Next month, I hope ... because ...”
+2. **Main:** “What do you want to change this month?” Answer with “fruit”.
+   **Personal:** What might be difficult?
+3. **Main:** What will you do next week? Use “walk”.
+   **Personal:** Who can help you?
+4. **Main:** Next year, will “medicine” be important? Say yes or no.
+   **Personal:** Why?
+5. **Main:** Finish: “Next month, I want to ...” Use “every day”.
    **Personal:** What is your first step?
 
 Model: Next week I will walk thirty minutes every day.
@@ -305,15 +305,15 @@ Model: Next week I will walk thirty minutes every day.
 
 One word + one small health goal.
 
-1. **Main:** Which of the ten words was easiest to use today: “sleep”, “water”, or “fruit”? Say a sentence with it.
-   **Personal:** How do you feel about your speaking today?
-2. **Main:** Which word was hardest: “vegetables”, “walk”, or “doctor”? What will you do to remember it?
-   **Personal:** What helped you most?
-3. **Main:** Use “medicine” and “tired” in one sentence you are proud of from today.
-   **Personal:** What made that sentence work?
-4. **Main:** Look at the self-check. Which statement can you now do because of “rest”? Which one still needs “every day”?
-   **Personal:** What will you practise before the next session?
-5. **Main:** Finish the statement: “Today I learned ... and I will use “sleep” when ...”
+1. **Main:** Which word was easy today: “sleep”, “water”, or “fruit”? Say a sentence.
+   **Personal:** How do you feel today?
+2. **Main:** Which word was hard: “vegetables”, “walk”, or “doctor”? Say it again.
+   **Personal:** What will you do to remember it?
+3. **Main:** Use “medicine” and “tired” in one sentence.
+   **Personal:** Say your sentence again.
+4. **Main:** Use “rest” in a short sentence.
+   **Personal:** What will you practise?
+5. **Main:** Finish: “Today I learned ... and I will use “sleep” when ...”
    **Personal:** What is your one small goal?
 
 Self-check — tick the statements you can do:

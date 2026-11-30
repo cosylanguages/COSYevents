@@ -122,47 +122,47 @@ rounds:
     goal: Choose between two options and say why.
     frame: I prefer… / I like [A] more than [B]. / [A] is better for me.
     items:
-      - main: 'Which do you prefer: a local shop or a big supermarket? Use “shop” and “buy” in your reason.'
-        personal: What would someone who chose the opposite say about “shop”?
-      - main: 'Which do you prefer: cheap things or good things? Use “local” in your reason.'
-        personal: Has “local” always been important to you?
-      - main: 'Which do you prefer: a new phone or the old phone? Use “cheap” and “expensive” to compare the two sides.'
-        personal: Which side would matter more in “ask where food is from”?
-      - main: Rank the three choices by how much “plastic bag” matters to you. Explain your ranking with “worker”.
-        personal: What would change your ranking?
-      - main: If you had to give up “receipt” or “return” for a month, which would you keep? Use “choose” in your answer.
-        personal: What would you miss most?
+      - main: 'Choose one: a local shop or a big supermarket.'
+        personal: Why?
+      - main: 'Choose one: cheap things or good things. Use “local”.'
+        personal: Is “local” important for you?
+      - main: 'Choose one: a new phone or the old phone.'
+        personal: Which is easier for you?
+      - main: Say “plastic bag” or “worker”. Which one do you like more?
+        personal: Why?
+      - main: 'Choose one: “receipt” or “return”. Say it in a short sentence.'
+        personal: What do you choose?
   - round: 4
     title: Real-life mini-action
     minutes: 15
     goal: Complete a short real-life exchange.
     frame: Where is this from?
     items:
-      - main: 'Roleplay: Student A works in a small shop. Student B asks about the food and then returns something. Before you start, choose two words your character would definitely use from “shop”, “buy”, “local”, “cheap”. Say why.'
-        personal: Have you ever been in a similar situation?
-      - main: In this roleplay, when would you use “expensive”? Give the exact line.
-        personal: Which frame from the box fits that line?
-      - main: Your partner uses “plastic bag” in a way you did not expect. How do you respond with “worker”?
-        personal: How do you feel when you have to improvise in English?
-      - main: 'After the roleplay, which word was most useful: “receipt” or “return”? Explain with an example from your conversation.'
-        personal: What would you say differently next time?
-      - main: Rewrite the scenario so that “choose” becomes the main problem. How does the conversation change?
-        personal: Which version was more interesting?
+      - main: 'Roleplay: ask where food is from. Start with “hello”.'
+        personal: Have you done this before?
+      - main: In the roleplay, use “expensive” in one sentence.
+        personal: Was it easy to use?
+      - main: Your partner says “hello”. Answer with “plastic bag” or “worker”.
+        personal: How do you feel?
+      - main: 'Which word was useful: “receipt” or “return”? Use it in a sentence.'
+        personal: What will you say next time?
+      - main: Say the roleplay again. Use “choose” one time.
+        personal: Which version was better?
   - round: 5
     title: Looking ahead
     minutes: 8
     goal: Say one simple plan.
     frame: Next month, I want to buy… / This weekend, I will…
     items:
-      - main: Use the future prompt “What do you want to buy local next month?” and include “shop” and “buy” in your answer.
+      - main: “What do you want to buy local next month?” Answer with “shop”.
         personal: What are you looking forward to?
-      - main: Use “What will you do with old things at home?” and include “local”. Then add one condition with “cheap”.
-        personal: What might get in the way?
-      - main: What will you avoid next week so that “expensive” does not become a problem? Use “plastic bag” in your reason.
-        personal: Who can help you keep that boundary?
-      - main: 'Imagine “Shopping Ethics & Consumer Choices” in five years. Which of these words will still matter: “worker”, “receipt”, “return”? Why?'
-        personal: Which word might disappear?
-      - main: 'Finish this sentence with “choose”: “Next month, I hope ... because ...”'
+      - main: “What will you do with old things at home?” Answer with “local”.
+        personal: What might be difficult?
+      - main: What will you do next week? Use “expensive”.
+        personal: Who can help you?
+      - main: Next year, will “worker” be important? Say yes or no.
+        personal: Why?
+      - main: 'Finish: “Next month, I want to ...” Use “choose”.'
         personal: What is your first step?
   - round: 6
     title: Outro & takeaway
@@ -170,15 +170,15 @@ rounds:
     goal: Keep one word and one small goal.
     frame: One word + one thing you will buy locally.
     items:
-      - main: 'Which of the ten words was easiest to use today: “shop”, “buy”, or “local”? Say a sentence with it.'
-        personal: How do you feel about your speaking today?
-      - main: 'Which word was hardest: “cheap”, “expensive”, or “plastic bag”? What will you do to remember it?'
-        personal: What helped you most?
-      - main: Use “worker” and “receipt” in one sentence you are proud of from today.
-        personal: What made that sentence work?
-      - main: Look at the self-check. Which statement can you now do because of “return”? Which one still needs “choose”?
-        personal: What will you practise before the next session?
-      - main: 'Finish the statement: “Today I learned ... and I will use “shop” when ...”'
+      - main: 'Which word was easy today: “shop”, “buy”, or “local”? Say a sentence.'
+        personal: How do you feel today?
+      - main: 'Which word was hard: “cheap”, “expensive”, or “plastic bag”? Say it again.'
+        personal: What will you do to remember it?
+      - main: Use “worker” and “receipt” in one sentence.
+        personal: Say your sentence again.
+      - main: Use “return” in a short sentence.
+        personal: What will you practise?
+      - main: 'Finish: “Today I learned ... and I will use “shop” when ...”'
         personal: What is your one small goal?
 mistakes: []
 ---
@@ -246,16 +246,16 @@ Care note: Personal stories are optional. You can pass or use a fictional exampl
 
 Frames: I prefer… / I like [A] more than [B]. / [A] is better for me.
 
-1. **Main:** Which do you prefer: a local shop or a big supermarket? Use “shop” and “buy” in your reason.
-   **Personal:** What would someone who chose the opposite say about “shop”?
-2. **Main:** Which do you prefer: cheap things or good things? Use “local” in your reason.
-   **Personal:** Has “local” always been important to you?
-3. **Main:** Which do you prefer: a new phone or the old phone? Use “cheap” and “expensive” to compare the two sides.
-   **Personal:** Which side would matter more in “ask where food is from”?
-4. **Main:** Rank the three choices by how much “plastic bag” matters to you. Explain your ranking with “worker”.
-   **Personal:** What would change your ranking?
-5. **Main:** If you had to give up “receipt” or “return” for a month, which would you keep? Use “choose” in your answer.
-   **Personal:** What would you miss most?
+1. **Main:** Choose one: a local shop or a big supermarket.
+   **Personal:** Why?
+2. **Main:** Choose one: cheap things or good things. Use “local”.
+   **Personal:** Is “local” important for you?
+3. **Main:** Choose one: a new phone or the old phone.
+   **Personal:** Which is easier for you?
+4. **Main:** Say “plastic bag” or “worker”. Which one do you like more?
+   **Personal:** Why?
+5. **Main:** Choose one: “receipt” or “return”. Say it in a short sentence.
+   **Personal:** What do you choose?
 
 Example: I prefer the local shop because the people know me.
 
@@ -263,16 +263,16 @@ Quick play: Poll: a local shop or a big supermarket; cheap things or good things
 
 ## Round 4 — Real-life mini-action: ask where food is from (15 min)
 
-1. **Main:** Roleplay: Student A works in a small shop. Student B asks about the food and then returns something. Before you start, choose two words your character would definitely use from “shop”, “buy”, “local”, “cheap”. Say why.
-   **Personal:** Have you ever been in a similar situation?
-2. **Main:** In this roleplay, when would you use “expensive”? Give the exact line.
-   **Personal:** Which frame from the box fits that line?
-3. **Main:** Your partner uses “plastic bag” in a way you did not expect. How do you respond with “worker”?
-   **Personal:** How do you feel when you have to improvise in English?
-4. **Main:** After the roleplay, which word was most useful: “receipt” or “return”? Explain with an example from your conversation.
-   **Personal:** What would you say differently next time?
-5. **Main:** Rewrite the scenario so that “choose” becomes the main problem. How does the conversation change?
-   **Personal:** Which version was more interesting?
+1. **Main:** Roleplay: ask where food is from. Start with “hello”.
+   **Personal:** Have you done this before?
+2. **Main:** In the roleplay, use “expensive” in one sentence.
+   **Personal:** Was it easy to use?
+3. **Main:** Your partner says “hello”. Answer with “plastic bag” or “worker”.
+   **Personal:** How do you feel?
+4. **Main:** Which word was useful: “receipt” or “return”? Use it in a sentence.
+   **Personal:** What will you say next time?
+5. **Main:** Say the roleplay again. Use “choose” one time.
+   **Personal:** Which version was better?
 
 Useful frames:
 - Where is this from?
@@ -288,15 +288,15 @@ Host script: Show the model with one pair (2 min). Breakout rooms of 2 (5 min). 
 
 Frames: Next month, I want to buy… / This weekend, I will…
 
-1. **Main:** Use the future prompt “What do you want to buy local next month?” and include “shop” and “buy” in your answer.
+1. **Main:** “What do you want to buy local next month?” Answer with “shop”.
    **Personal:** What are you looking forward to?
-2. **Main:** Use “What will you do with old things at home?” and include “local”. Then add one condition with “cheap”.
-   **Personal:** What might get in the way?
-3. **Main:** What will you avoid next week so that “expensive” does not become a problem? Use “plastic bag” in your reason.
-   **Personal:** Who can help you keep that boundary?
-4. **Main:** Imagine “Shopping Ethics & Consumer Choices” in five years. Which of these words will still matter: “worker”, “receipt”, “return”? Why?
-   **Personal:** Which word might disappear?
-5. **Main:** Finish this sentence with “choose”: “Next month, I hope ... because ...”
+2. **Main:** “What will you do with old things at home?” Answer with “local”.
+   **Personal:** What might be difficult?
+3. **Main:** What will you do next week? Use “expensive”.
+   **Personal:** Who can help you?
+4. **Main:** Next year, will “worker” be important? Say yes or no.
+   **Personal:** Why?
+5. **Main:** Finish: “Next month, I want to ...” Use “choose”.
    **Personal:** What is your first step?
 
 Model: Next month I want to buy local vegetables at the market.
@@ -305,15 +305,15 @@ Model: Next month I want to buy local vegetables at the market.
 
 One word + one thing you will buy locally.
 
-1. **Main:** Which of the ten words was easiest to use today: “shop”, “buy”, or “local”? Say a sentence with it.
-   **Personal:** How do you feel about your speaking today?
-2. **Main:** Which word was hardest: “cheap”, “expensive”, or “plastic bag”? What will you do to remember it?
-   **Personal:** What helped you most?
-3. **Main:** Use “worker” and “receipt” in one sentence you are proud of from today.
-   **Personal:** What made that sentence work?
-4. **Main:** Look at the self-check. Which statement can you now do because of “return”? Which one still needs “choose”?
-   **Personal:** What will you practise before the next session?
-5. **Main:** Finish the statement: “Today I learned ... and I will use “shop” when ...”
+1. **Main:** Which word was easy today: “shop”, “buy”, or “local”? Say a sentence.
+   **Personal:** How do you feel today?
+2. **Main:** Which word was hard: “cheap”, “expensive”, or “plastic bag”? Say it again.
+   **Personal:** What will you do to remember it?
+3. **Main:** Use “worker” and “receipt” in one sentence.
+   **Personal:** Say your sentence again.
+4. **Main:** Use “return” in a short sentence.
+   **Personal:** What will you practise?
+5. **Main:** Finish: “Today I learned ... and I will use “shop” when ...”
    **Personal:** What is your one small goal?
 
 Self-check — tick the statements you can do:
