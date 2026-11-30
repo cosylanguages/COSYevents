@@ -112,8 +112,8 @@ rounds:
         personal: Which word did you change?
       - main: Do you agree with the model answer? Say yes or no. Then say why.
         personal: Which word helped you say why?
-      - main: Tell a short story about “Good Days at Work”. Use “change” and “day off”.
-        personal: Was your story real or invented?
+      - main: Say two sentences about “Good Days at Work”. Use “change” and “day off”.
+        personal: Were your sentences real or invented?
       - main: 'Which word is most important for “Good Days at Work”: “start” or “happy”? Say why.'
         personal: Which word will you use again?
   - round: 3
@@ -233,8 +233,8 @@ Frames: I think… / For me… / It is good. / It is bad.
    **Personal:** Which word did you change?
 3. **Main:** Do you agree with the model answer? Say yes or no. Then say why.
    **Personal:** Which word helped you say why?
-4. **Main:** Tell a short story about “Good Days at Work”. Use “change” and “day off”.
-   **Personal:** Was your story real or invented?
+4. **Main:** Say two sentences about “Good Days at Work”. Use “change” and “day off”.
+   **Personal:** Were your sentences real or invented?
 5. **Main:** Which word is most important for “Good Days at Work”: “start” or “happy”? Say why.
    **Personal:** Which word will you use again?
 

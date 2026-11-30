@@ -373,7 +373,7 @@ function roundItems(s, cfg, n) {
         { main: `${s.question} Use one word from today. Then say which word.`, personal: `Why did you choose it?` },
         { main: `Read the model answer aloud. Then change one word.`, personal: `Which word did you change?` },
         { main: `Do you agree with the model answer? Say yes or no. Then say why.`, personal: `Which word helped you say why?` },
-        { main: `Tell a short story about “${theme}”. Use “${w(7)}” and “${w(8)}”.`, personal: `Was your story real or invented?` },
+        { main: `Say two sentences about “${theme}”. Use “${w(7)}” and “${w(8)}”.`, personal: `Were your sentences real or invented?` },
         { main: `Which word is most important for “${theme}”: “${w(9)}” or “${w(0)}”? Say why.`, personal: `Which word will you use again?` }
       ];
     }

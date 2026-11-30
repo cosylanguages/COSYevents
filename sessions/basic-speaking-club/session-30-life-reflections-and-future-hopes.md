@@ -112,8 +112,8 @@ rounds:
         personal: Which word did you change?
       - main: Do you agree with the model answer? Say yes or no. Then say why.
         personal: Which word helped you say why?
-      - main: Tell a short story about “Future Plans”. Use “plan” and “next”.
-        personal: Was your story real or invented?
+      - main: Say two sentences about “Future Plans”. Use “plan” and “next”.
+        personal: Were your sentences real or invented?
       - main: 'Which word is most important for “Future Plans”: “hope” or “year”? Say why.'
         personal: Which word will you use again?
   - round: 3
@@ -233,8 +233,8 @@ Frames: I think… / For me… / It is good. / It is bad.
    **Personal:** Which word did you change?
 3. **Main:** Do you agree with the model answer? Say yes or no. Then say why.
    **Personal:** Which word helped you say why?
-4. **Main:** Tell a short story about “Future Plans”. Use “plan” and “next”.
-   **Personal:** Was your story real or invented?
+4. **Main:** Say two sentences about “Future Plans”. Use “plan” and “next”.
+   **Personal:** Were your sentences real or invented?
 5. **Main:** Which word is most important for “Future Plans”: “hope” or “year”? Say why.
    **Personal:** Which word will you use again?
 
