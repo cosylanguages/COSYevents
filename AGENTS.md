@@ -163,6 +163,23 @@ npm run check-vendor
 node scripts/check_links.js
 ```
 
+## Karaoke discussion themes
+
+Karaoke challenge and localized root pages carry a marker comment and are
+rewritten around the song's own theme. `scripts/check_round_quality.py` fails
+if a page loses its theme angle, drops below five target words in a round, or
+brings back a generic prompt. After regenerating karaoke pages, rerun:
+
+```bash
+python3 scripts/rewrite_karaoke_challenges.py --force
+python3 scripts/rewrite_karaoke_challenges_localized.py --force
+python3 scripts/rewrite_karaoke_roots_localized.py --force
+node scripts/stamp_cms_ids.js
+```
+
+The localized scripts preserve existing song-specific Round 1 questions and
+fill only the generic slots, so they are safe to rerun.
+
 ## Speaking-club decks
 
 `scripts/build_basic_speaking_club.js` builds four level series from

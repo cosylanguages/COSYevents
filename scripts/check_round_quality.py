@@ -21,6 +21,8 @@ CINEMA = SESSIONS / "cinema-club"
 KARAOKE = SESSIONS / "karaoke-club"
 KARAOKE_CHALLENGES = KARAOKE / "challenges"
 CHALLENGE_MARKER = "<!-- karaoke-challenge-themes:v1 -->"
+CHALLENGE_LOCALIZED_MARKER = "<!-- karaoke-challenge-themes-localized:v1 -->"
+KARAOKE_ROOT_LOCALIZED_MARKER = "<!-- karaoke-root-themes-localized:v1 -->"
 
 SPEAKING_GENERIC = [
     "important in everyday life",
@@ -76,9 +78,25 @@ def vocab_words(page: str) -> list[str]:
     return words
 
 
+def normalize_vocab(value: str) -> str:
+    value = re.sub(r"\s*\([^)]*\)", "", value).strip()
+    value = re.sub(r"^l['’]\s*", "", value, flags=re.I)
+    value = re.sub(
+        r"^(?:le|la|les|un|une|des|du|de|el|los|las|il|lo|gli|ο|η|το|οι|τα)\s+",
+        "",
+        value,
+        flags=re.I,
+    )
+    return value.strip().lower()
+
+
 def has_vocab(section: str, words: list[str], minimum: int = 5) -> bool:
     lower = text(section).lower()
-    hits = sum(1 for word in words if word.lower() in lower)
+    hits = 0
+    for word in words:
+        needle = normalize_vocab(word)
+        if needle and needle in lower:
+            hits += 1
     return hits >= minimum
 
 
@@ -189,6 +207,79 @@ def check_karaoke_challenges() -> list[str]:
     return problems
 
 
+def check_karaoke_challenges_localized() -> list[str]:
+    problems = []
+    for lang in ("fr", "ru", "es", "it", "el"):
+        for path in sorted((KARAOKE_CHALLENGES / lang).glob("*/*.html")):
+            if path.name == "index.html":
+                continue
+            page = path.read_text(encoding="utf-8")
+            if CHALLENGE_LOCALIZED_MARKER not in page:
+                problems.append(f"{path.relative_to(ROOT)}: missing localized challenge marker")
+                continue
+            theme_match = re.search(r"❤️\s*(?:Theme|Thème|Тема|Tema|Θέμα)\s*:\s*(.*?)</h3>", page, re.S)
+            theme = text(theme_match.group(1)) if theme_match else ""
+            if not theme:
+                problems.append(f"{path.relative_to(ROOT)}: no localized theme heading")
+                continue
+            words = vocab_words(page)[:10]
+            if len(words) < 5:
+                continue
+            start = page.index('id="discussion"')
+            end = page.index('<div class="round-block open" id="lang-focus">', start)
+            section = page[start:end]
+            split = section.find('<div class="round-2"')
+            parts = [("Round 1", section[:split]), ("Round 2", section[split:])]
+            if theme.lower() not in text(section).lower():
+                problems.append(f"{path.relative_to(ROOT)}: theme heading missing from discussion")
+            for label, part in parts:
+                if not has_vocab(part, words):
+                    problems.append(f"{path.relative_to(ROOT)} {label}: fewer than 5 target words")
+            if "Personal reflection" in page:
+                problems.append(f"{path.relative_to(ROOT)}: untranslated “Personal reflection”")
+            if "Broad Themes &amp; Philosophy Debate" in page:
+                problems.append(f"{path.relative_to(ROOT)}: untranslated Round 2 heading")
+    return problems
+
+
+def check_karaoke_roots_localized() -> list[str]:
+    problems = []
+    for lang in ("fr", "ru", "es", "it", "el"):
+        for path in sorted((KARAOKE / lang).glob("*.html")):
+            page = path.read_text(encoding="utf-8")
+            if 'id="discussion"' not in page:
+                continue
+            if KARAOKE_ROOT_LOCALIZED_MARKER not in page:
+                problems.append(f"{path.relative_to(ROOT)}: missing localized root marker")
+                continue
+            theme_match = re.search(r"❤️\s*(?:Theme|Thème|Тема|Tema|Θέμα)\s*:\s*(.*?)</h3>", page, re.S)
+            theme = text(theme_match.group(1)) if theme_match else ""
+            if not theme:
+                problems.append(f"{path.relative_to(ROOT)}: no localized theme heading")
+                continue
+            words = vocab_words(page)
+            core = words[:10]
+            lyric = words[10:15]
+            start = page.index('id="discussion"')
+            end = page.index('<div class="round-block open" id="lang-focus">', start)
+            section = page[start:end]
+            split = section.find('<div class="round-2"')
+            r1, r2 = section[:split], section[split:]
+            if theme.lower() not in text(section).lower():
+                problems.append(f"{path.relative_to(ROOT)}: theme heading missing from discussion")
+            if not has_vocab(r1, core):
+                problems.append(f"{path.relative_to(ROOT)} Round 1: fewer than 5 target words")
+            if not has_vocab(r2, core):
+                problems.append(f"{path.relative_to(ROOT)} Round 2: fewer than 5 target words")
+            if lyric and not has_vocab(r2, lyric, minimum=2):
+                problems.append(f"{path.relative_to(ROOT)} Round 2: fewer than 2 lyric expressions")
+            if "Personal reflection" in page:
+                problems.append(f"{path.relative_to(ROOT)}: untranslated “Personal reflection”")
+            if "Broad Themes &amp; Philosophy Debate" in page:
+                problems.append(f"{path.relative_to(ROOT)}: untranslated Round 2 heading")
+    return problems
+
+
 def check_generic() -> list[str]:
     problems = []
     for directory, phrases in ((d, SPEAKING_GENERIC) for d in SPEAKING):
@@ -218,7 +309,7 @@ def check_generic() -> list[str]:
 
 
 def main() -> int:
-    problems = check_speaking() + check_cinema() + check_karaoke() + check_karaoke_challenges() + check_generic()
+    problems = check_speaking() + check_cinema() + check_karaoke() + check_karaoke_challenges() + check_karaoke_challenges_localized() + check_karaoke_roots_localized() + check_generic()
     if problems:
         print("Round quality check failed:")
         for problem in problems:
