@@ -124,7 +124,9 @@
         "definition": "a person who helps someone more senior with their work.",
         "example": "EMILY (cont'd) Miranda has two assistants first, and we 1 re interviewing second, junior assistant.",
         "source": "script",
-        "scene": ""
+        "scene": "",
+        "antonym": "boss",
+        "antonym_definition": "a person who leads or manages others."
       },
       {
         "section": "film",
@@ -160,7 +162,9 @@
         "definition": "a person’s working life.",
         "example": "UP A MONTAGE that shows that as ANDY'S career starts to take off, her relationships continue to spiral downward.",
         "source": "script",
-        "scene": ""
+        "scene": "",
+        "antonym": "retirement",
+        "antonym_definition": "the period after you stop working."
       },
       {
         "section": "film",
@@ -209,7 +213,9 @@
         "definition": "the ability to choose good things.",
         "example": "Her magazine is the Bible for anyone interested in style, taste and sophistication.",
         "source": "script",
-        "scene": ""
+        "scene": "",
+        "antonym": "distaste",
+        "antonym_definition": "a feeling of dislike."
       }
     ]
   },
@@ -312,10 +318,12 @@
       {
         "section": "film",
         "term": "barefoot",
-        "pos": "noun",
+        "pos": "adjective",
         "definition": "without shoes.",
         "example": "The family walks barefoot on paths of sand to muffle their footsteps.",
-        "source": "context"
+        "source": "context",
+        "antonym": "shod",
+        "antonym_definition": "wearing shoes."
       }
     ]
   },
@@ -426,36 +434,42 @@
         "term": "aristocracy",
         "pos": "noun",
         "definition": "the highest social class.",
-        "example": "The film contrasts the aristocracy with the poor ice sellers.",
-        "source": "context",
+        "example": "No, this is aristocracy.",
+        "source": "script",
         "antonym": "working class",
-        "antonym_definition": "the social class of people who do manual work."
+        "antonym_definition": "the social class of people who do manual work.",
+        "scene": ""
       },
       {
         "section": "film",
         "term": "brother",
         "pos": "noun",
         "definition": "a male sibling.",
-        "example": "Matvey tries to protect his younger brother.",
-        "source": "context",
+        "example": "Are you lost, brother?",
+        "source": "script",
         "antonym": "sister",
-        "antonym_definition": "a female sibling."
+        "antonym_definition": "a female sibling.",
+        "scene": ""
       },
       {
         "section": "film",
         "term": "come on",
         "pos": "phrase",
         "definition": "used to encourage someone.",
-        "example": "Come on, we can make it!",
-        "source": "context"
+        "example": "Come on. Let's go.",
+        "source": "script",
+        "scene": "",
+        "antonym": "give up",
+        "antonym_definition": "to stop trying."
       },
       {
         "section": "film",
         "term": "pickpocket",
         "pos": "noun",
         "definition": "a person who steals from pockets.",
-        "example": "The hero survives as a pickpocket on the frozen canals.",
-        "source": "context"
+        "example": "A gang of dangerous pickpockets works the fair.",
+        "source": "script",
+        "scene": ""
       },
       {
         "section": "film",
@@ -472,26 +486,29 @@
         "term": "skates",
         "pos": "noun",
         "definition": "boots with blades for ice skating.",
-        "example": "The characters race across the ice on skates.",
-        "source": "context"
+        "example": "Remember, when you gave them to me, you said they were magic skates?",
+        "source": "script",
+        "scene": ""
       },
       {
         "section": "film",
         "term": "love",
         "pos": "noun",
         "definition": "a deep feeling of affection.",
-        "example": "A forbidden love grows between the rich girl and the poor boy.",
-        "source": "context",
+        "example": "Love is nothing more than blind sexual instincts that control our behaviour.",
+        "source": "script",
         "antonym": "hate",
-        "antonym_definition": "a very strong feeling of dislike."
+        "antonym_definition": "a very strong feeling of dislike.",
+        "scene": ""
       },
       {
         "section": "film",
         "term": "ice",
         "pos": "noun",
         "definition": "water frozen in the solid state.",
-        "example": "The frozen ice of the Neva is both a road and a danger.",
-        "source": "context"
+        "example": "You can find us at the Ice Fair.",
+        "source": "script",
+        "scene": ""
       },
       {
         "section": "film",
@@ -506,10 +523,11 @@
         "term": "fate",
         "pos": "noun",
         "definition": "the things that will happen to someone.",
-        "example": "The characters try to escape their fate.",
-        "source": "context",
+        "example": "Tonight's dinner at Shuvalov's will seal my fate.",
+        "source": "script",
         "antonym": "free will",
-        "antonym_definition": "the ability to choose your own actions."
+        "antonym_definition": "the ability to choose your own actions.",
+        "scene": ""
       }
     ]
   },
@@ -640,7 +658,7 @@
         "term": "fur coat",
         "pos": "noun",
         "definition": "a coat made from animal fur.",
-        "example": "Cruella De Vil wants to make a fur coat from the puppies' spotted skin.",
+        "example": "Cruella wants to make a fur coat from the puppies.",
         "source": "context"
       },
       {
@@ -668,7 +686,7 @@
         "term": "spot",
         "pos": "noun",
         "definition": "a small round mark.",
-        "example": "She bends down and carefully wipes a spot of mud off her shoe.",
+        "example": "She wipes a spot of mud off her shoe.",
         "source": "script"
       },
       {
@@ -694,8 +712,10 @@
         "term": "henchman",
         "pos": "noun",
         "definition": "a person who helps a criminal.",
-        "example": "Cruella's henchmen steal the puppies for her.",
-        "source": "context"
+        "example": "Cruella's henchman steals the puppies for her.",
+        "source": "context",
+        "antonym": "hero",
+        "antonym_definition": "a brave person who helps others."
       },
       {
         "section": "film",
@@ -751,7 +771,9 @@
         "definition": "a social event with music and food.",
         "example": "She's probably nervous about her Sweet 16 party.",
         "scene": "",
-        "source": "script"
+        "source": "script",
+        "antonym": "solitude",
+        "antonym_definition": "the state of being alone."
       },
       {
         "section": "film",
@@ -1098,7 +1120,9 @@
         "definition": "carrying developing offspring within the body or being about to produce new life.",
         "example": "When a horse gets pregnant, it knows right away.",
         "source": "script",
-        "scene": ""
+        "scene": "",
+        "antonym": "not pregnant",
+        "antonym_definition": "not carrying a baby."
       },
       {
         "section": "film",
@@ -1126,10 +1150,12 @@
         "section": "film",
         "term": "running",
         "pos": "verb",
-        "definition": "move fast by using one's feet, with one foot off the ground at any given time.",
+        "definition": "driving through a red traffic light.",
         "example": "I'm not running the light with a pregnant lady in the car.",
         "source": "script",
-        "scene": ""
+        "scene": "",
+        "antonym": "stopping",
+        "antonym_definition": "coming to a halt."
       }
     ]
   },
@@ -1193,7 +1219,9 @@
         "definition": "performing music.",
         "example": "Queen are playing at Live Aid.",
         "source": "script",
-        "scene": "Kashmira"
+        "scene": "Kashmira",
+        "antonym": "stopping",
+        "antonym_definition": "ceasing an activity."
       },
       {
         "section": "film",
@@ -1268,7 +1296,9 @@
         "definition": "a person who writes books or stories.",
         "example": "The only writer I've ever been out with is Benny Shacklett.",
         "scene": "",
-        "source": "script"
+        "source": "script",
+        "antonym": "reader",
+        "antonym_definition": "a person who reads."
       },
       {
         "section": "film",
@@ -1277,7 +1307,9 @@
         "definition": "a social event with music and food.",
         "example": "You're breaking up a beautiful party.",
         "scene": "",
-        "source": "script"
+        "source": "script",
+        "antonym": "solitude",
+        "antonym_definition": "the state of being alone."
       },
       {
         "section": "film",
@@ -1297,7 +1329,9 @@
         "definition": "the first meal of the day (usually in the morning).",
         "example": "I don't think I've ever drunk champagne before breakfast before.",
         "source": "script",
-        "scene": ""
+        "scene": "",
+        "antonym": "dinner",
+        "antonym_definition": "the main meal of the day, usually in the evening."
       },
       {
         "section": "film",
@@ -1361,7 +1395,9 @@
         "definition": "the main meal of the day served in the evening or at midday.",
         "example": "Sweetheart, Auntie Marcella and the others are coming over for dinner.",
         "source": "script",
-        "scene": ""
+        "scene": "",
+        "antonym": "breakfast",
+        "antonym_definition": "the first meal of the day."
       },
       {
         "section": "film",
@@ -1594,7 +1630,9 @@
         "definition": "a group of people who sing together.",
         "example": "Most people who are terrified of singing don't sign up for choir.",
         "scene": "",
-        "source": "script"
+        "source": "script",
+        "antonym": "soloist",
+        "antonym_definition": "a person who sings alone."
       },
       {
         "section": "film",
@@ -1682,7 +1720,9 @@
         "definition": "a non-player character in a video game.",
         "example": "Nobody can equip an NPC skin on their avatar.",
         "scene": "",
-        "source": "script"
+        "source": "script",
+        "antonym": "player",
+        "antonym_definition": "a person who controls a character in a game."
       },
       {
         "section": "film",
@@ -1817,7 +1857,9 @@
         "definition": "the official force that investigates crimes.",
         "example": "Let the police do their jobs.",
         "scene": "",
-        "source": "script"
+        "source": "script",
+        "antonym": "criminal",
+        "antonym_definition": "a person who breaks the law."
       },
       {
         "section": "film",
@@ -1846,7 +1888,9 @@
         "definition": "carrying developing offspring within the body or being about to produce new life.",
         "example": "Did you tell them Amy was six weeks pregnant?",
         "source": "script",
-        "scene": ""
+        "scene": "",
+        "antonym": "not pregnant",
+        "antonym_definition": "not carrying a baby."
       },
       {
         "section": "film",
@@ -2022,10 +2066,12 @@
         "section": "film",
         "term": "seeing",
         "pos": "verb",
-        "definition": "perceive by sight or have the power to perceive by sight.",
+        "definition": "meeting someone regularly as a romantic partner.",
         "example": "You are going to stop seeing Noah.",
         "source": "script",
-        "scene": ""
+        "scene": "",
+        "antonym": "avoiding",
+        "antonym_definition": "keeping away from someone."
       },
       {
         "section": "film",
@@ -2177,7 +2223,9 @@
         "definition": "a person with authority in the army.",
         "example": "A German personnel carrier, an open car carrying officers, and a motorcycle and sidecar roar down the narrow street below towards the buildings at the far end.",
         "source": "script",
-        "scene": "Pov"
+        "scene": "Pov",
+        "antonym": "civilian",
+        "antonym_definition": "a person who is not in the police or army."
       },
       {
         "section": "film",
@@ -2318,16 +2366,22 @@
         "term": "princess",
         "pos": "noun",
         "definition": "a daughter of a king or queen.",
-        "example": "Princess Odette is the heroine of the story.",
-        "source": "context"
+        "example": "Then happily, a daughter was born, a Princess.",
+        "source": "script",
+        "scene": "",
+        "antonym": "commoner",
+        "antonym_definition": "a person who is not royal."
       },
       {
         "section": "film",
         "term": "prince",
         "pos": "noun",
         "definition": "a son of a king or queen.",
-        "example": "Prince Derek hopes to marry Odette.",
-        "source": "context"
+        "example": "Among them was the widow Uberta and her young son Prince Derek.",
+        "source": "script",
+        "scene": "",
+        "antonym": "commoner",
+        "antonym_definition": "a person who is not royal."
       },
       {
         "section": "film",
@@ -2344,16 +2398,18 @@
         "term": "swan",
         "pos": "noun",
         "definition": "a large white water bird.",
-        "example": "Odette becomes a swan during the day.",
-        "source": "context"
+        "example": "When the moon sets, I turn back into a swan.",
+        "source": "script",
+        "scene": ""
       },
       {
         "section": "film",
         "term": "kingdom",
         "pos": "noun",
         "definition": "a country ruled by a king or queen.",
-        "example": "The story takes place in a fairy-tale kingdom.",
-        "source": "context"
+        "example": "Welcome to our fair Kingdom dear William, and to you, young Princess.",
+        "source": "script",
+        "scene": ""
       },
       {
         "section": "film",
@@ -2369,15 +2425,18 @@
         "pos": "noun",
         "definition": "genuine romantic love.",
         "example": "True love can break the curse.",
-        "source": "context"
+        "source": "context",
+        "antonym": "hatred",
+        "antonym_definition": "a strong feeling of dislike."
       },
       {
         "section": "film",
         "term": "ball",
         "pos": "noun",
         "definition": "a formal dance.",
-        "example": "The prince searches for Odette at the ball.",
-        "source": "context"
+        "example": "They all coming to the ball.",
+        "source": "script",
+        "scene": ""
       },
       {
         "section": "film",
@@ -2394,10 +2453,11 @@
         "term": "courage",
         "pos": "noun",
         "definition": "a quality of spirit that enables you to face danger or pain without showing fear.",
-        "example": "Odette finds the courage to fight Rothbart.",
-        "source": "context",
+        "example": "You are the only one with enough, Co-Co-Co-Courage.",
+        "source": "script",
         "antonym": "fear",
-        "antonym_definition": "the feeling you get when you are afraid."
+        "antonym_definition": "the feeling you get when you are afraid.",
+        "scene": ""
       }
     ]
   },
@@ -2410,7 +2470,7 @@
         "term": "wedding",
         "pos": "noun",
         "definition": "a marriage ceremony.",
-        "example": "Sure, we're here for the wedding: -I'm BiII Anderson: -.",
+        "example": "Sure, we're here for the wedding.",
         "scene": "Bill",
         "source": "script",
         "antonym": "divorce",
@@ -2456,7 +2516,9 @@
         "definition": "the act of singing vocal music.",
         "example": "(SINGING) Is there a man out there?",
         "source": "script",
-        "scene": "All"
+        "scene": "All",
+        "antonym": "silence",
+        "antonym_definition": "the absence of sound."
       },
       {
         "section": "film",
@@ -2465,23 +2527,27 @@
         "definition": "move in a graceful and rhythmical way.",
         "example": "A fear of sIowIy dying We took a chance Like we were dancing our Iast dance.",
         "source": "script",
-        "scene": "Bill"
+        "scene": "Bill",
+        "antonym": "resting",
+        "antonym_definition": "not moving or working."
       },
       {
         "section": "film",
         "term": "chance",
         "pos": "noun",
-        "definition": "a possibility due to a favorable combination of circumstances.",
+        "definition": "a risk you take.",
         "example": "A fear of sIowIy dying We took a chance Like we were dancing our Iast dance.",
         "source": "script",
-        "scene": "Bill"
+        "scene": "Bill",
+        "antonym": "certainty",
+        "antonym_definition": "the state of being sure."
       },
       {
         "section": "film",
         "term": "funny",
         "pos": "adjective",
         "definition": "making you laugh.",
-        "example": "(SINGING) Sometimes I wish That I couId freeze the picture And save it from the funny tricks of time SIipping through my fingers.",
+        "example": "Sometimes I wish that I could freeze the picture and save it from the funny tricks of time.",
         "source": "script",
         "scene": "Both",
         "antonym": "serious",
@@ -2503,7 +2569,7 @@
         "term": "winner",
         "pos": "noun",
         "definition": "the contestant who wins the contest.",
-        "example": "The winner takes it AII (SIGHS) Donna, there you are: -It's okay: -They're my best shoes.",
+        "example": "The winner takes it all.",
         "source": "script",
         "scene": "",
         "antonym": "loser",
@@ -2551,7 +2617,9 @@
         "definition": "an object made by people in the past.",
         "example": "Yes, well, I'm hoping to find a certain artifact.",
         "scene": "",
-        "source": "script"
+        "source": "script",
+        "antonym": "natural object",
+        "antonym_definition": "an object that occurs in nature."
       },
       {
         "section": "film",
@@ -2591,7 +2659,9 @@
         "definition": "a female person who has the same parents as another person.",
         "example": "All you had to do was give him your sister.",
         "source": "script",
-        "scene": ""
+        "scene": "",
+        "antonym": "brother",
+        "antonym_definition": "a male sibling."
       },
       {
         "section": "film",
@@ -2646,7 +2716,9 @@
         "definition": "close friendship between women.",
         "example": "I say this With love compassion and true sisterhood.",
         "scene": "",
-        "source": "script"
+        "source": "script",
+        "antonym": "brotherhood",
+        "antonym_definition": "a group of men or boys."
       },
       {
         "section": "film",
@@ -2664,7 +2736,9 @@
         "definition": "a person who advises on the law.",
         "example": "After all, his lawyer told her to dispose of their common property.",
         "scene": "",
-        "source": "script"
+        "source": "script",
+        "antonym": "client",
+        "antonym_definition": "a person who pays for legal help."
       },
       {
         "section": "film",
@@ -2732,7 +2806,9 @@
         "definition": "a daughter of a king or queen.",
         "example": "I must remind you that the princess|is the direct heir to the throne.",
         "scene": "",
-        "source": "script"
+        "source": "script",
+        "antonym": "commoner",
+        "antonym_definition": "a person who is not royal."
       },
       {
         "section": "film",
@@ -2787,10 +2863,12 @@
         "section": "film",
         "term": "royal",
         "pos": "noun",
-        "definition": "a sail set next above the topgallant on a royal mast.",
+        "definition": "a member of a royal family.",
         "example": "I'll only disturb|Your Royal Highness for a moment.",
         "source": "script",
-        "scene": ""
+        "scene": "",
+        "antonym": "commoner",
+        "antonym_definition": "a person who is not royal."
       },
       {
         "section": "film",
@@ -2847,7 +2925,9 @@
         "definition": "an idea in your mind.",
         "example": "But if you tell anybody you can hear the thoughts of a French poodle.",
         "scene": "",
-        "source": "script"
+        "source": "script",
+        "antonym": "action",
+        "antonym_definition": "the process of doing something."
       },
       {
         "section": "film",
@@ -2946,8 +3026,9 @@
         "term": "journey",
         "pos": "noun",
         "definition": "a trip from one place to another.",
-        "example": "Shadow, Chance and Sassy begin a long journey home.",
-        "source": "context"
+        "example": "And so began the most perilous journey of our lives.",
+        "source": "script",
+        "scene": ""
       },
       {
         "section": "film",
@@ -2964,46 +3045,51 @@
         "term": "loyal",
         "pos": "adjective",
         "definition": "always supporting someone.",
-        "example": "Shadow is loyal to his family and never gives up.",
-        "source": "context",
+        "example": "Dogs are supposed to be faithful, loyal and true.",
+        "source": "script",
         "antonym": "disloyal",
-        "antonym_definition": "not faithful to a person or group."
+        "antonym_definition": "not faithful to a person or group.",
+        "scene": ""
       },
       {
         "section": "film",
         "term": "paw",
         "pos": "noun",
         "definition": "an animal's foot.",
-        "example": "Sassy hurts her paw during the journey.",
-        "source": "context"
+        "example": "Hey, hey, get your paws off me.",
+        "source": "script",
+        "scene": ""
       },
       {
         "section": "film",
         "term": "river",
         "pos": "noun",
         "definition": "a natural stream of water.",
-        "example": "The animals cross a river on their way home.",
-        "source": "context"
+        "example": "And steer clear of the river!",
+        "source": "script",
+        "scene": ""
       },
       {
         "section": "film",
         "term": "mountain",
         "pos": "noun",
         "definition": "a very high hill.",
-        "example": "The pets must cross a mountain range.",
-        "source": "context",
+        "example": "Home is just over that mountain.",
+        "source": "script",
         "antonym": "valley",
-        "antonym_definition": "low land between hills or mountains."
+        "antonym_definition": "low land between hills or mountains.",
+        "scene": ""
       },
       {
         "section": "film",
         "term": "lost",
         "pos": "adjective",
         "definition": "not knowing where you are.",
-        "example": "The animals get lost after escaping from the farm.",
-        "source": "context",
+        "example": "Poor thing, she's lost.",
+        "source": "script",
         "antonym": "found",
-        "antonym_definition": "discovered or located."
+        "antonym_definition": "discovered or located.",
+        "scene": ""
       },
       {
         "section": "film",
@@ -3021,7 +3107,9 @@
         "pos": "noun",
         "definition": "a close relationship.",
         "example": "The bond between the animals and their owners drives the story.",
-        "source": "context"
+        "source": "context",
+        "antonym": "separation",
+        "antonym_definition": "the state of being apart."
       },
       {
         "section": "film",
@@ -3075,7 +3163,9 @@
         "definition": "an opportunity or possibility.",
         "example": "Because of you, Bob has a real chance.",
         "scene": "",
-        "source": "script"
+        "source": "script",
+        "antonym": "certainty",
+        "antonym_definition": "the state of being sure."
       },
       {
         "section": "film",
@@ -3084,7 +3174,9 @@
         "definition": "a group of people related to each other.",
         "example": "What if I never find a forever family?",
         "scene": "",
-        "source": "script"
+        "source": "script",
+        "antonym": "stranger",
+        "antonym_definition": "a person you do not know."
       },
       {
         "section": "film",
@@ -3184,7 +3276,7 @@
         "term": "dancer",
         "pos": "noun",
         "definition": "a person who dances.",
-        "example": "The mortal woman dances through the dreamlike scenes.",
+        "example": "The dancer moves through dreamlike scenes.",
         "source": "context"
       },
       {
@@ -3311,7 +3403,9 @@
         "definition": "the ability to choose good things.",
         "example": "And second, I have a highly developed sense of taste and smell.",
         "scene": "",
-        "source": "script"
+        "source": "script",
+        "antonym": "distaste",
+        "antonym_definition": "a feeling of dislike."
       },
       {
         "section": "film",
@@ -3464,7 +3558,9 @@
         "definition": "a person’s working life.",
         "example": "Well, we were working on our pop star careers, but her voice is way better than mine.",
         "scene": "",
-        "source": "script"
+        "source": "script",
+        "antonym": "retirement",
+        "antonym_definition": "the period after you stop working."
       },
       {
         "section": "film",
@@ -3473,7 +3569,9 @@
         "definition": "carrying developing offspring within the body or being about to produce new life.",
         "example": "You've lied to me the entire time we've been together about being pregnant and now you're upset with me because I believed it?",
         "source": "script",
-        "scene": ""
+        "scene": "",
+        "antonym": "not pregnant",
+        "antonym_definition": "not carrying a baby."
       },
       {
         "section": "film",
@@ -3513,7 +3611,9 @@
         "definition": "without any others being included or involved.",
         "example": "Meg, I'm not ready to be alone.",
         "source": "script",
-        "scene": "Alice"
+        "scene": "Alice",
+        "antonym": "together",
+        "antonym_definition": "with other people."
       },
       {
         "section": "film",
@@ -3581,7 +3681,9 @@
         "definition": "an opportunity or possibility.",
         "example": "It's a chance with a great guy.",
         "scene": "",
-        "source": "script"
+        "source": "script",
+        "antonym": "certainty",
+        "antonym_definition": "the state of being sure."
       },
       {
         "section": "film",
@@ -3714,7 +3816,9 @@
         "definition": "a company that produces books.",
         "example": "And then I found a publisher, a small printer in St.",
         "scene": "",
-        "source": "script"
+        "source": "script",
+        "antonym": "author",
+        "antonym_definition": "a person who writes a book."
       },
       {
         "section": "film",
@@ -3778,7 +3882,9 @@
         "definition": "a person who serves food in a restaurant.",
         "example": "I suggest you have the waiter put it in a bag and take it home to your horses and pigs.",
         "scene": "",
-        "source": "script"
+        "source": "script",
+        "antonym": "customer",
+        "antonym_definition": "a person who buys food or services."
       },
       {
         "section": "film",
@@ -3816,7 +3922,9 @@
         "definition": "move in a graceful and rhythmical way.",
         "example": "I'll have you dancing in the streets.",
         "source": "script",
-        "scene": ""
+        "scene": "",
+        "antonym": "resting",
+        "antonym_definition": "not moving or working."
       },
       {
         "section": "film",
@@ -3847,7 +3955,9 @@
         "definition": "a polite name for any woman.",
         "example": "All lady milliners are suspected of being wicked women.",
         "source": "script",
-        "scene": ""
+        "scene": "",
+        "antonym": "gentleman",
+        "antonym_definition": "a polite name for a man."
       }
     ]
   },
@@ -4160,7 +4270,9 @@
         "definition": "be worthy or deserving.",
         "example": "I'm glad to see you This is what I mean We work hard, we deserve to have fun What do you say, Jack?",
         "source": "script",
-        "scene": ""
+        "scene": "",
+        "antonym": "forfeit",
+        "antonym_definition": "to lose the right to something."
       },
       {
         "section": "film",
@@ -4318,7 +4430,9 @@
         "definition": "a female human offspring.",
         "example": "Can you put my daughter on the phone just for a second?",
         "source": "script",
-        "scene": ""
+        "scene": "",
+        "antonym": "son",
+        "antonym_definition": "a male child."
       },
       {
         "section": "film",
@@ -4380,7 +4494,9 @@
         "definition": "a police officer who investigates crimes.",
         "example": "After that, I'll put out a call to a detective in the area who will be in touch with you.",
         "source": "script",
-        "scene": ""
+        "scene": "",
+        "antonym": "criminal",
+        "antonym_definition": "a person who breaks the law."
       },
       {
         "section": "film",
@@ -4459,7 +4575,9 @@
         "definition": "a person who is in charge.",
         "example": "Chief and I could figure out a way to entrap him.",
         "source": "script",
-        "scene": ""
+        "scene": "",
+        "antonym": "subordinate",
+        "antonym_definition": "a person with a lower rank."
       },
       {
         "section": "film",
@@ -4490,7 +4608,9 @@
         "definition": "any person in the armed services who holds a position of authority or command.",
         "example": "Odd this is one of our newer officers.",
         "source": "script",
-        "scene": ""
+        "scene": "",
+        "antonym": "civilian",
+        "antonym_definition": "a person who is not in the police or army."
       },
       {
         "section": "film",
@@ -4649,8 +4769,9 @@
         "term": "serial killer",
         "pos": "noun",
         "definition": "a person who murders repeatedly.",
-        "example": "A serial killer threatens the characters.",
-        "source": "context"
+        "example": "Serial killer Oh Young-sook sentenced to life in prison.",
+        "source": "script",
+        "scene": ""
       },
       {
         "section": "film",
@@ -4667,25 +4788,27 @@
         "term": "future",
         "pos": "noun",
         "definition": "events that have not happened yet.",
-        "example": "Young-sook calls from the future.",
-        "source": "context",
+        "example": "Your fortune says there are several deaths in your future.",
+        "source": "script",
         "antonym": "past",
-        "antonym_definition": "the time before now."
+        "antonym_definition": "the time before now.",
+        "scene": ""
       },
       {
         "section": "film",
         "term": "house",
         "pos": "noun",
         "definition": "a building where people live.",
-        "example": "The old house connects the two timelines.",
-        "source": "context"
+        "example": "I'm totally locked in this house.",
+        "source": "script",
+        "scene": ""
       },
       {
         "section": "film",
         "term": "warning",
         "pos": "noun",
         "definition": "a statement about danger.",
-        "example": "Seo-yeon tries to warn Young-sook.",
+        "example": "Seo-yeon gives Young-sook a warning.",
         "source": "context"
       },
       {
@@ -4713,10 +4836,11 @@
         "term": "fate",
         "pos": "noun",
         "definition": "the things that will happen to someone.",
-        "example": "The characters try to change their fate.",
-        "source": "context",
+        "example": "She said I was born with a brutal, atrocious fate.",
+        "source": "script",
         "antonym": "free will",
-        "antonym_definition": "the ability to choose your own actions."
+        "antonym_definition": "the ability to choose your own actions.",
+        "scene": ""
       }
     ]
   },
@@ -4752,7 +4876,9 @@
         "definition": "a person who is owned by someone.",
         "example": "Reverend Horrox say, slaves like camel, bred for desert.",
         "source": "script",
-        "scene": ""
+        "scene": "",
+        "antonym": "master",
+        "antonym_definition": "a person who owns or controls others."
       },
       {
         "section": "film",
@@ -4912,7 +5038,9 @@
         "definition": "hit with a missile from a weapon.",
         "example": "Why not shoot the cop in the head?",
         "source": "script",
-        "scene": ""
+        "scene": "",
+        "antonym": "spare",
+        "antonym_definition": "to choose not to harm someone."
       },
       {
         "section": "film",
@@ -4968,7 +5096,9 @@
         "definition": "performing music.",
         "example": "Shouldn't you two be playing footsie in a restaurant that only serves cubes and foam?",
         "source": "script",
-        "scene": ""
+        "scene": "",
+        "antonym": "stopping",
+        "antonym_definition": "ceasing an activity."
       },
       {
         "section": "film",
@@ -5032,10 +5162,12 @@
         "section": "film",
         "term": "turning",
         "pos": "verb",
-        "definition": "change orientation or direction, also in the abstract sense.",
+        "definition": "changing direction.",
         "example": "Drask's ship is definitely turning around.",
         "source": "script",
-        "scene": ""
+        "scene": "",
+        "antonym": "remaining",
+        "antonym_definition": "staying in the same direction."
       }
     ]
   },
@@ -5049,7 +5181,7 @@
         "term": "suppression",
         "pos": "noun",
         "definition": "the act of forcibly stopping, hiding, or restraining something.",
-        "example": "Where you will be provided with electro restraint, emotional suppression, and a pain -free death scenario.",
+        "example": "Where you will be provided with electro restraint, emotional suppression, and a pain-free death scenario.",
         "source": "script",
         "scene": "",
         "antonym": "expression",
@@ -5071,7 +5203,7 @@
         "term": "without",
         "pos": "word",
         "definition": "a key idea in the film.",
-        "example": "The significant breakthrough came with the isolation of the bulbar cell line, allowing effective genetic re -silencing, without triggering the systematic organ malfunction that had marked earlier attempts.",
+        "example": "The significant breakthrough came with the isolation of the bulbar cell line, allowing effective genetic re-silencing, without triggering the systematic organ malfunction that had marked earlier attempts.",
         "source": "script",
         "scene": "",
         "antonym": "with",
@@ -5492,7 +5624,9 @@
         "definition": "(weapons) deriving destructive energy from the release of atomic energy.",
         "example": "And to repeat, we appear to be talking about a nuclear device which has killed tens, if not hundreds of thousands of people in and around the capital.",
         "source": "script",
-        "scene": ""
+        "scene": "",
+        "antonym": "conventional",
+        "antonym_definition": "using ordinary weapons or energy, not nuclear."
       },
       {
         "section": "film",
@@ -5501,7 +5635,9 @@
         "definition": "liked more than others.",
         "example": "It was her favorite place.",
         "source": "script",
-        "scene": ""
+        "scene": "",
+        "antonym": "least favorite",
+        "antonym_definition": "the one you like least."
       },
       {
         "section": "film",
@@ -5652,7 +5788,9 @@
         "definition": "change orientation or direction, also in the abstract sense.",
         "example": "I'm turning around.",
         "source": "script",
-        "scene": ""
+        "scene": "",
+        "antonym": "remaining",
+        "antonym_definition": "staying in the same direction."
       },
       {
         "section": "film",
@@ -5661,7 +5799,9 @@
         "definition": "liked more than others.",
         "example": "I know your favorite dinner, Jakey.",
         "source": "script",
-        "scene": ""
+        "scene": "",
+        "antonym": "least favorite",
+        "antonym_definition": "the one you like least."
       },
       {
         "section": "film",
@@ -5690,7 +5830,9 @@
         "definition": "perceive by sight or have the power to perceive by sight.",
         "example": "Are you saying that I should just keep seeing him?",
         "source": "script",
-        "scene": ""
+        "scene": "",
+        "antonym": "avoiding",
+        "antonym_definition": "keeping away from someone."
       }
     ]
   },
@@ -5739,7 +5881,9 @@
         "definition": "put, fix, force, or implant.",
         "example": "If you want to stick with your butcher knife, that's fine.",
         "source": "script",
-        "scene": ""
+        "scene": "",
+        "antonym": "detach",
+        "antonym_definition": "to separate or remove."
       },
       {
         "section": "film",
@@ -5770,7 +5914,9 @@
         "definition": "a woman who has recently been married.",
         "example": "We've been calling her The Bride on account of the dress.",
         "source": "script",
-        "scene": ""
+        "scene": "",
+        "antonym": "groom",
+        "antonym_definition": "a man who is getting married."
       },
       {
         "section": "film",
@@ -5891,7 +6037,9 @@
         "definition": "the vertical force exerted by a mass as a result of gravity.",
         "example": "Like most things in life, it cannot stand the weight of a man.",
         "source": "script",
-        "scene": ""
+        "scene": "",
+        "antonym": "weightlessness",
+        "antonym_definition": "the state of having no weight."
       },
       {
         "section": "film",
@@ -5925,7 +6073,9 @@
         "pos": "noun",
         "definition": "the act of waiting (remaining inactive in one place while expecting something).",
         "example": "Waiting is an important idea in L'attente.",
-        "source": "context"
+        "source": "context",
+        "antonym": "action",
+        "antonym_definition": "the process of doing something."
       },
       {
         "section": "film",
@@ -6001,7 +6151,9 @@
         "pos": "noun",
         "definition": "prolonged unfulfilled desire or need.",
         "example": "Longing is an important idea in L'attente.",
-        "source": "context"
+        "source": "context",
+        "antonym": "indifference",
+        "antonym_definition": "a lack of interest or feeling."
       }
     ]
   },
@@ -6088,7 +6240,9 @@
         "definition": "a relation between people.",
         "example": "We have a happy relationship.",
         "source": "script",
-        "scene": ""
+        "scene": "",
+        "antonym": "separation",
+        "antonym_definition": "the state of being apart."
       },
       {
         "section": "film",
@@ -6289,7 +6443,9 @@
         "definition": "change orientation or direction, also in the abstract sense.",
         "example": "Yeah, and they're turning complex medical decisions - into Madison Avenue impulse buying.",
         "source": "script",
-        "scene": ""
+        "scene": "",
+        "antonym": "remaining",
+        "antonym_definition": "staying in the same direction."
       },
       {
         "section": "film",
@@ -6336,7 +6492,9 @@
         "definition": "capability to perform or produce.",
         "example": "Yet most species only use 3 to 5% of its cerebral capacity.",
         "source": "script",
-        "scene": ""
+        "scene": "",
+        "antonym": "incapacity",
+        "antonym_definition": "the lack of ability or power."
       },
       {
         "section": "film",
@@ -6376,7 +6534,9 @@
         "definition": "a person who exercises control over workers.",
         "example": "I'm here, boss.",
         "source": "script",
-        "scene": ""
+        "scene": "",
+        "antonym": "employee",
+        "antonym_definition": "a person who works for an employer."
       },
       {
         "section": "film",
@@ -6456,7 +6616,9 @@
         "definition": "the period around the summer solstice, often linked to pagan festivities.",
         "example": "I'm doing my research on European midsummer traditions, these guys are just tagging along.",
         "source": "script",
-        "scene": ""
+        "scene": "",
+        "antonym": "midwinter",
+        "antonym_definition": "the middle of winter."
       },
       {
         "section": "film",
@@ -6574,7 +6736,9 @@
         "definition": "any malignant growth or tumor caused by abnormal and uncontrolled cell division.",
         "example": "I mean, how much cancer can you have?",
         "source": "script",
-        "scene": ""
+        "scene": "",
+        "antonym": "health",
+        "antonym_definition": "the state of being well."
       },
       {
         "section": "film",
@@ -6792,7 +6956,9 @@
         "definition": "a licensed medical practitioner.",
         "example": "He said doctors were not made from people like Brinkley.",
         "source": "script",
-        "scene": ""
+        "scene": "",
+        "antonym": "patient",
+        "antonym_definition": "a person who receives medical care."
       },
       {
         "section": "film",
@@ -6830,7 +6996,9 @@
         "definition": "a person who requires medical care.",
         "example": "His patients and advocates were increasingly wealthy and respectable men.",
         "source": "script",
-        "scene": ""
+        "scene": "",
+        "antonym": "doctors",
+        "antonym_definition": "people who treat sick people."
       },
       {
         "section": "film",
@@ -6897,7 +7065,9 @@
         "definition": "a licensed medical practitioner.",
         "example": "Doctor, I'm awfully sorry, kids, really.",
         "source": "script",
-        "scene": ""
+        "scene": "",
+        "antonym": "patient",
+        "antonym_definition": "a person who receives medical care."
       },
       {
         "section": "film",
@@ -6972,7 +7142,9 @@
         "definition": "a protective covering that covers or forms the top of a building.",
         "example": "My watering can fell off the roof.",
         "source": "script",
-        "scene": ""
+        "scene": "",
+        "antonym": "floor",
+        "antonym_definition": "the lower surface of a room."
       }
     ]
   },
@@ -7017,7 +7189,9 @@
         "pos": "noun",
         "definition": "graceful and stylish beauty.",
         "example": "Elegance is an important idea in Once and Forever.",
-        "source": "context"
+        "source": "context",
+        "antonym": "vulgarity",
+        "antonym_definition": "the quality of being crude or tasteless."
       },
       {
         "section": "film",
@@ -7059,7 +7233,9 @@
         "pos": "noun",
         "definition": "for a limitless time.",
         "example": "Forever is an important idea in Once and Forever.",
-        "source": "context"
+        "source": "context",
+        "antonym": "never",
+        "antonym_definition": "not at any time."
       },
       {
         "section": "film",
@@ -7094,7 +7270,9 @@
         "definition": "a female person who has the same parents as another person.",
         "example": "We had to sneak out of the house before my sister got up.",
         "source": "script",
-        "scene": ""
+        "scene": "",
+        "antonym": "brother",
+        "antonym_definition": "a male sibling."
       },
       {
         "section": "film",
@@ -7114,7 +7292,9 @@
         "definition": "a person's partner in marriage.",
         "example": "Now, look, what do you say you and I become partners?",
         "source": "script",
-        "scene": ""
+        "scene": "",
+        "antonym": "rival",
+        "antonym_definition": "a person who competes against you."
       },
       {
         "section": "film",
@@ -7221,7 +7401,9 @@
         "definition": "stay in one place and anticipate or expect something.",
         "example": "I finished reconfiguring the embassy's computer system and now I'm just waiting for the security protocols.",
         "source": "script",
-        "scene": ""
+        "scene": "",
+        "antonym": "action",
+        "antonym_definition": "the process of doing something."
       },
       {
         "section": "film",
@@ -7330,7 +7512,9 @@
         "definition": "something done (usually as opposed to something said).",
         "example": "As for his actions as an adult and a citizen who acts in a certain way.",
         "source": "script",
-        "scene": ""
+        "scene": "",
+        "antonym": "inaction",
+        "antonym_definition": "the state of doing nothing."
       },
       {
         "section": "film",
@@ -7472,7 +7656,9 @@
         "definition": "liked more than others.",
         "example": "It's his favorite.",
         "source": "script",
-        "scene": ""
+        "scene": "",
+        "antonym": "least favorite",
+        "antonym_definition": "the one you like least."
       },
       {
         "section": "film",
@@ -7630,7 +7816,9 @@
         "definition": "any malignant growth or tumor caused by abnormal and uncontrolled cell division.",
         "example": "It was beginning to seem like we might dodge a worst-case cancer diagnosis.",
         "source": "script",
-        "scene": "Michael"
+        "scene": "Michael",
+        "antonym": "health",
+        "antonym_definition": "the state of being well."
       },
       {
         "section": "film",
@@ -7639,7 +7827,9 @@
         "definition": "liked more than others.",
         "example": "And we watched our favorite show, Drag Race.",
         "source": "script",
-        "scene": "Michael"
+        "scene": "Michael",
+        "antonym": "least favorite",
+        "antonym_definition": "the one you like least."
       },
       {
         "section": "film",
@@ -7668,7 +7858,9 @@
         "definition": "a father or mother.",
         "example": "My parents had a subscription to TV Guide.",
         "source": "script",
-        "scene": ""
+        "scene": "",
+        "antonym": "children",
+        "antonym_definition": "young people below the age of adulthood."
       },
       {
         "section": "film",
@@ -7688,7 +7880,9 @@
         "definition": "a licensed medical practitioner.",
         "example": "All these doctors are in Manhattan.",
         "source": "script",
-        "scene": ""
+        "scene": "",
+        "antonym": "patients",
+        "antonym_definition": "people who receive medical care."
       },
       {
         "section": "film",
@@ -7833,10 +8027,12 @@
         "section": "film",
         "term": "cool",
         "pos": "adjective",
-        "definition": "neither warm nor very cold.",
+        "definition": "fashionable or impressive.",
         "example": "Wouldn't it be cool if her hair came out of her armpits?",
         "source": "script",
-        "scene": ""
+        "scene": "",
+        "antonym": "uncool",
+        "antonym_definition": "not fashionable or impressive."
       }
     ]
   },
@@ -7910,7 +8106,9 @@
         "definition": "of or being or relating to or involving cognition.",
         "example": "I'm associate professor of cognitive science here at UCLA.",
         "source": "script",
-        "scene": ""
+        "scene": "",
+        "antonym": "physical",
+        "antonym_definition": "relating to the body."
       },
       {
         "section": "film",
@@ -7977,7 +8175,9 @@
         "definition": "to believe especially on uncertain or tentative grounds.",
         "example": "It's not your place to speculate on that.",
         "source": "script",
-        "scene": ""
+        "scene": "",
+        "antonym": "know",
+        "antonym_definition": "to be certain about something."
       },
       {
         "section": "film",
@@ -8106,7 +8306,9 @@
         "definition": "a person whose occupation is teaching.",
         "example": "He says you're the best teacher he's ever had.",
         "source": "script",
-        "scene": ""
+        "scene": "",
+        "antonym": "student",
+        "antonym_definition": "a person who is learning."
       },
       {
         "section": "film",
@@ -8115,7 +8317,9 @@
         "definition": "the force of policemen and officers.",
         "example": "My police chief, Capitaine Fache, had hoped.",
         "source": "script",
-        "scene": ""
+        "scene": "",
+        "antonym": "criminal",
+        "antonym_definition": "a person who breaks the law."
       },
       {
         "section": "film",
@@ -8177,8 +8381,11 @@
         "term": "quarantine",
         "pos": "noun",
         "definition": "state of isolation imposed to prevent the spread of disease.",
-        "example": "Residents adapt to strict lockdown rules during a sudden citywide quarantine.",
-        "source": "context"
+        "example": "They've set up quarantine.",
+        "source": "script",
+        "antonym": "freedom",
+        "antonym_definition": "the state of being free to move.",
+        "scene": ""
       },
       {
         "section": "film",
@@ -8196,7 +8403,9 @@
         "pos": "noun",
         "definition": "a fast spread of a disease.",
         "example": "Epidemic is an important idea in The Invasion.",
-        "source": "context"
+        "source": "context",
+        "antonym": "health",
+        "antonym_definition": "the state of being well."
       },
       {
         "section": "film",
@@ -8223,18 +8432,22 @@
         "term": "family",
         "pos": "noun",
         "definition": "a social unit living together.",
-        "example": "Family is an important idea in The Invasion.",
-        "source": "context"
+        "example": "Your family is my family now.",
+        "source": "script",
+        "antonym": "stranger",
+        "antonym_definition": "a person you do not know.",
+        "scene": ""
       },
       {
         "section": "film",
         "term": "control",
         "pos": "noun",
         "definition": "power to direct or determine.",
-        "example": "Control is an important idea in The Invasion.",
-        "source": "context",
+        "example": "The situation's under control.",
+        "source": "script",
         "antonym": "freedom",
-        "antonym_definition": "the state of being free."
+        "antonym_definition": "the state of being free.",
+        "scene": ""
       },
       {
         "section": "film",
@@ -8308,7 +8521,9 @@
         "definition": "a land mass (smaller than a continent) that is surrounded by water.",
         "example": "The Falkland islands, the British Colony in the South Atlantic, has fallen.",
         "source": "script",
-        "scene": ""
+        "scene": "",
+        "antonym": "mainland",
+        "antonym_definition": "the main area of land."
       },
       {
         "section": "film",
@@ -8443,7 +8658,9 @@
         "definition": "a female person who has the same parents as another person.",
         "example": "Hey, sister-in-law, having a good time?",
         "source": "script",
-        "scene": ""
+        "scene": "",
+        "antonym": "brother",
+        "antonym_definition": "a male sibling."
       },
       {
         "section": "film",
@@ -8474,7 +8691,9 @@
         "definition": "the main meal of the day served in the evening or at midday.",
         "example": "I hoped we could eat dinner Saturday.",
         "source": "script",
-        "scene": ""
+        "scene": "",
+        "antonym": "breakfast",
+        "antonym_definition": "the first meal of the day."
       }
     ]
   },
@@ -8544,7 +8763,9 @@
         "definition": "a person working in the service of another (especially in the household).",
         "example": "The servants had left during the night.",
         "source": "script",
-        "scene": ""
+        "scene": "",
+        "antonym": "masters",
+        "antonym_definition": "people who employ servants."
       },
       {
         "section": "film",
@@ -8601,7 +8822,9 @@
         "pos": "noun",
         "definition": "a person who looks down on others with inferior social status or taste.",
         "example": "Miranda Priestly acts as an elitist fashion snob who demands perfection.",
-        "source": "context"
+        "source": "context",
+        "antonym": "egalitarian",
+        "antonym_definition": "a person who believes everyone is equal."
       },
       {
         "section": "film",
@@ -8628,17 +8851,18 @@
         "term": "hope",
         "pos": "word",
         "definition": "a feeling of expectation and desire for a certain thing to happen",
-        "example": "Even in the darkest times, hope can light our way and prevent us from falling into absolute despair.",
-        "source": "context",
+        "example": "I sure hope i didn't embarrass you with your friend.",
+        "source": "script",
         "antonym": "despair",
-        "antonym_definition": "the feeling that there is no hope."
+        "antonym_definition": "the feeling that there is no hope.",
+        "scene": ""
       },
       {
         "section": "film",
         "term": "first",
         "pos": "noun",
         "definition": "the first or highest in an ordering or series.",
-        "example": "First is an important idea in The Owl and the Pussycat.",
+        "example": "Doris and I meet for the first time.",
         "source": "context",
         "antonym": "last",
         "antonym_definition": "coming after all others."
@@ -8657,7 +8881,9 @@
         "pos": "noun",
         "definition": "a pair who associate with one another.",
         "example": "Couple is an important idea in The Owl and the Pussycat.",
-        "source": "context"
+        "source": "context",
+        "antonym": "individual",
+        "antonym_definition": "one person alone."
       },
       {
         "section": "film",
@@ -8806,7 +9032,9 @@
         "definition": "a time when people must stay indoors.",
         "example": "A yellow-coded curfew is now in effect.",
         "source": "script",
-        "scene": ""
+        "scene": "",
+        "antonym": "freedom",
+        "antonym_definition": "the state of being free to move."
       },
       {
         "section": "film",
@@ -8815,7 +9043,9 @@
         "definition": "a long private feud.",
         "example": "The only verdict is vengeance, a vendetta.",
         "source": "script",
-        "scene": ""
+        "scene": "",
+        "antonym": "forgiveness",
+        "antonym_definition": "the act of forgiving someone."
       },
       {
         "section": "film",
@@ -8824,7 +9054,9 @@
         "definition": "the organization that is the governing authority of a political unit.",
         "example": "People should not be afraid of their governments.",
         "source": "script",
-        "scene": ""
+        "scene": "",
+        "antonym": "anarchy",
+        "antonym_definition": "a state without government."
       },
       {
         "section": "film",
