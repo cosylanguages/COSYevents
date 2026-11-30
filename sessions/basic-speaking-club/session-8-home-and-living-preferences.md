@@ -11,7 +11,7 @@ languages: 🇬🇧 English
 level: Beginner (A0–A1)
 topic: Everyday Life
 vocabulary_theme: Homes
-description: Rooms and furniture give A0 speakers something to point at and name. Card 4 turns that into a phone call about a flat.
+description: Rooms and furniture give A0 speakers something to point at and name. Round 4 turns that into a phone call about a flat.
 vocabulary:
   - word: flat
     pos: noun
@@ -185,7 +185,7 @@ mistakes: []
 
 # Session 8: Homes
 
-Rooms and furniture give A0 speakers something to point at and name. Card 4 turns that into a phone call about a flat.
+Rooms and furniture give A0 speakers something to point at and name. Round 4 turns that into a phone call about a flat.
 
 **By the end:** you can talk about homes and complete the task "call about a flat".
 

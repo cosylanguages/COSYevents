@@ -11,7 +11,7 @@ languages: 🇬🇧 English
 level: Beginner (A0–A1)
 topic: Everyday Life
 vocabulary_theme: Things at Home
-description: '"Minimalism" is a big word for a simple action: keep it or give it away. That action is Card 4.'
+description: '"Minimalism" is a big word for a simple action: keep it or give it away. That action is Round 4.'
 vocabulary:
   - word: box
     pos: noun
@@ -185,7 +185,7 @@ mistakes: []
 
 # Session 9: Things at Home
 
-"Minimalism" is a big word for a simple action: keep it or give it away. That action is Card 4.
+"Minimalism" is a big word for a simple action: keep it or give it away. That action is Round 4.
 
 **By the end:** you can talk about things at home and complete the task "give things away".
 

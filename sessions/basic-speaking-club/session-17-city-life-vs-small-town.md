@@ -11,7 +11,7 @@ languages: 🇬🇧 English
 level: Beginner (A0–A1)
 topic: Culture & Society
 vocabulary_theme: Places to Live
-description: Comparing two places is the first real opinion a beginner can defend. Card 4 adds a small map and a stranger.
+description: Comparing two places is the first real opinion a beginner can defend. Round 4 adds a small map and a stranger.
 vocabulary:
   - word: city
     pos: noun
@@ -185,7 +185,7 @@ mistakes: []
 
 # Session 17: Places to Live
 
-Comparing two places is the first real opinion a beginner can defend. Card 4 adds a small map and a stranger.
+Comparing two places is the first real opinion a beginner can defend. Round 4 adds a small map and a stranger.
 
 **By the end:** you can talk about places to live and complete the task "ask for directions".
 

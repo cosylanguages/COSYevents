@@ -11,7 +11,7 @@ languages: 🇬🇧 English
 level: Beginner (A0–A1)
 topic: Everyday Life
 vocabulary_theme: Morning Routines
-description: 'The morning is the easiest place to start speaking: everybody has one, and every action has a picture. Card 4 is breakfast at a café counter.'
+description: 'The morning is the easiest place to start speaking: everybody has one, and every action has a picture. Round 4 is breakfast at a café counter.'
 vocabulary:
   - word: alarm
     pos: noun
@@ -185,7 +185,7 @@ mistakes: []
 
 # Session 6: Morning Routines
 
-The morning is the easiest place to start speaking: everybody has one, and every action has a picture. Card 4 is breakfast at a café counter.
+The morning is the easiest place to start speaking: everybody has one, and every action has a picture. Round 4 is breakfast at a café counter.
 
 **By the end:** you can talk about morning routines and complete the task "buy breakfast".
 

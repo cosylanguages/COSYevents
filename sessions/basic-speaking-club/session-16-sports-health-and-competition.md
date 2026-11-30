@@ -11,7 +11,7 @@ languages: 🇬🇧 English
 level: Beginner (A0–A1)
 topic: Everyday Life
 vocabulary_theme: Sport and Health
-description: 'Sport gives beginners verbs they can mime: run, swim, play, win. Card 4 is a conversation at a gym desk.'
+description: 'Sport gives beginners verbs they can mime: run, swim, play, win. Round 4 is a conversation at a gym desk.'
 vocabulary:
   - word: run
     pos: verb
@@ -185,7 +185,7 @@ mistakes: []
 
 # Session 16: Sport and Health
 
-Sport gives beginners verbs they can mime: run, swim, play, win. Card 4 is a conversation at a gym desk.
+Sport gives beginners verbs they can mime: run, swim, play, win. Round 4 is a conversation at a gym desk.
 
 **By the end:** you can talk about sport and health and complete the task "join a gym".
 

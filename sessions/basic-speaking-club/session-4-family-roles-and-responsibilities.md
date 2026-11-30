@@ -11,7 +11,7 @@ languages: 🇬🇧 English
 level: Beginner (A0–A1)
 topic: Everyday Life
 vocabulary_theme: Family
-description: Family words are personal, so this session runs on photos and short answers. Card 4 is a friendly conversation, not a debate.
+description: Family words are personal, so this session runs on photos and short answers. Round 4 is a friendly conversation, not a debate.
 vocabulary:
   - word: mother
     pos: noun
@@ -185,7 +185,7 @@ mistakes: []
 
 # Session 4: Family
 
-Family words are personal, so this session runs on photos and short answers. Card 4 is a friendly conversation, not a debate.
+Family words are personal, so this session runs on photos and short answers. Round 4 is a friendly conversation, not a debate.
 
 **By the end:** you can talk about family and complete the task "ask about a family".
 

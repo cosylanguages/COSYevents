@@ -11,7 +11,7 @@ languages: 🇬🇧 English
 level: Beginner (A0–A1)
 topic: Everyday Life
 vocabulary_theme: Restaurants
-description: Ordering food is the most useful A0 conversation there is. Card 4 runs it twice, so both people get to be the waiter.
+description: Ordering food is the most useful A0 conversation there is. Round 4 runs it twice, so both people get to be the waiter.
 vocabulary:
   - word: menu
     pos: noun
@@ -185,7 +185,7 @@ mistakes: []
 
 # Session 11: Restaurants
 
-Ordering food is the most useful A0 conversation there is. Card 4 runs it twice, so both people get to be the waiter.
+Ordering food is the most useful A0 conversation there is. Round 4 runs it twice, so both people get to be the waiter.
 
 **By the end:** you can talk about restaurants and complete the task "order a meal".
 
@@ -334,4 +334,4 @@ Host recap: ask each person for one sentence they are proud of. Type three good 
 | Preference | This. That. | I prefer this one. | I prefer a quiet restaurant because I can talk. |
 | Future | Tomorrow — home. | Tomorrow I will go home. | Tonight I will cook pasta. Next weekend I want to eat in a new restaurant. |
 
-Weaker group: use two choices in Card 3, and let Card 4 be read word for word. Stronger group: the dish is finished, so the customer must choose again — "Do you have soup? No? OK, I want the salad."
+Weaker group: use two choices in Round 3, and let Round 4 be read word for word. Stronger group: the dish is finished, so the customer must choose again — "Do you have soup? No? OK, I want the salad."

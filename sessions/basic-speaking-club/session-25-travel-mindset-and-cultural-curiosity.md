@@ -11,7 +11,7 @@ languages: 🇬🇧 English
 level: Beginner (A0–A1)
 topic: Culture & Society
 vocabulary_theme: Travel
-description: Travel gives beginners a reason to ask questions. Card 4 is a hotel desk, where every sentence is short and useful.
+description: Travel gives beginners a reason to ask questions. Round 4 is a hotel desk, where every sentence is short and useful.
 vocabulary:
   - word: travel
     pos: verb
@@ -185,7 +185,7 @@ mistakes: []
 
 # Session 25: Travel
 
-Travel gives beginners a reason to ask questions. Card 4 is a hotel desk, where every sentence is short and useful.
+Travel gives beginners a reason to ask questions. Round 4 is a hotel desk, where every sentence is short and useful.
 
 **By the end:** you can talk about travel and complete the task "check in at a hotel".
 

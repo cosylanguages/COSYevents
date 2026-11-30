@@ -11,7 +11,7 @@ languages: 🇬🇧 English
 level: Beginner (A0–A1)
 topic: Everyday Life
 vocabulary_theme: The Doctor
-description: The first real conversation many newcomers need is booking a doctor's appointment. Card 4 is exactly that phone call.
+description: The first real conversation many newcomers need is booking a doctor's appointment. Round 4 is exactly that phone call.
 vocabulary:
   - word: doctor
     pos: noun
@@ -185,7 +185,7 @@ mistakes: []
 
 # Session 24: The Doctor
 
-The first real conversation many newcomers need is booking a doctor's appointment. Card 4 is exactly that phone call.
+The first real conversation many newcomers need is booking a doctor's appointment. Round 4 is exactly that phone call.
 
 **By the end:** you can talk about the doctor and complete the task "book an appointment".
 

@@ -334,4 +334,4 @@ Host recap: ask each person for one sentence they are proud of. Type three good 
 | Preference | This. That. | I prefer this one. | I prefer a small town because it is quiet. |
 | Future | Tomorrow — home. | Tomorrow I will go home. | Next week I want to meet a new friend. |
 
-Weaker group: let Card 4 be read word for word from the card. Stronger group: add a third question — "Do you live near here?"
+Weaker group: let Round 4 be read word for word from the card. Stronger group: add a third question — "Do you live near here?"

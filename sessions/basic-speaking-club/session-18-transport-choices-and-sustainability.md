@@ -11,7 +11,7 @@ languages: 🇬🇧 English
 level: Beginner (A0–A1)
 topic: Culture & Society
 vocabulary_theme: Transport
-description: Transport is the language of getting to work on time. Card 4 is a ticket office, and the clock is the complication.
+description: Transport is the language of getting to work on time. Round 4 is a ticket office, and the clock is the complication.
 vocabulary:
   - word: bus
     pos: noun
@@ -185,7 +185,7 @@ mistakes: []
 
 # Session 18: Transport
 
-Transport is the language of getting to work on time. Card 4 is a ticket office, and the clock is the complication.
+Transport is the language of getting to work on time. Round 4 is a ticket office, and the clock is the complication.
 
 **By the end:** you can talk about transport and complete the task "buy a ticket".
 

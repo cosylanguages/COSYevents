@@ -11,7 +11,7 @@ languages: 🇬🇧 English
 level: Beginner (A0–A1)
 topic: Work & Career
 vocabulary_theme: Good Days at Work
-description: Talking about work at A0 means talking about feelings and small requests, not careers. Card 4 is asking for a day off.
+description: Talking about work at A0 means talking about feelings and small requests, not careers. Round 4 is asking for a day off.
 vocabulary:
   - word: happy
     pos: adjective
@@ -185,7 +185,7 @@ mistakes: []
 
 # Session 19: Good Days at Work
 
-Talking about work at A0 means talking about feelings and small requests, not careers. Card 4 is asking for a day off.
+Talking about work at A0 means talking about feelings and small requests, not careers. Round 4 is asking for a day off.
 
 **By the end:** you can talk about good days at work and complete the task "ask for a day off".
 

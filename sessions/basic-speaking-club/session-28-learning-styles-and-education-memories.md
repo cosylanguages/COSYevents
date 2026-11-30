@@ -11,7 +11,7 @@ languages: 🇬🇧 English
 level: Beginner (A0–A1)
 topic: Psychology & Mind
 vocabulary_theme: Learning English
-description: 'The club itself is the topic: how do you learn, and what helps? Card 4 is a short conversation about an English course.'
+description: 'The club itself is the topic: how do you learn, and what helps? Round 4 is a short conversation about an English course.'
 vocabulary:
   - word: school
     pos: noun
@@ -185,7 +185,7 @@ mistakes: []
 
 # Session 28: Learning English
 
-The club itself is the topic: how do you learn, and what helps? Card 4 is a short conversation about an English course.
+The club itself is the topic: how do you learn, and what helps? Round 4 is a short conversation about an English course.
 
 **By the end:** you can talk about learning english and complete the task "ask about an English course".
 

@@ -11,7 +11,7 @@ languages: 🇬🇧 English
 level: Beginner (A0–A1)
 topic: Everyday Life
 vocabulary_theme: Clothes
-description: Clothes are vocabulary you wear. Card 4 is a changing room, which gives every student a reason to say "too big" and "too small".
+description: Clothes are vocabulary you wear. Round 4 is a changing room, which gives every student a reason to say "too big" and "too small".
 vocabulary:
   - word: shirt
     pos: noun
@@ -185,7 +185,7 @@ mistakes: []
 
 # Session 13: Clothes
 
-Clothes are vocabulary you wear. Card 4 is a changing room, which gives every student a reason to say "too big" and "too small".
+Clothes are vocabulary you wear. Round 4 is a changing room, which gives every student a reason to say "too big" and "too small".
 
 **By the end:** you can talk about clothes and complete the task "buy a jacket".
 

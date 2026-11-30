@@ -11,7 +11,7 @@ languages: 🇬🇧 English
 level: Beginner (A0–A1)
 topic: Culture & Society
 vocabulary_theme: Being on Time
-description: 'Being late is a cultural topic you can handle with three words: sorry, bus, wait. Card 4 rehearses the apology until it feels normal.'
+description: 'Being late is a cultural topic you can handle with three words: sorry, bus, wait. Round 4 rehearses the apology until it feels normal.'
 vocabulary:
   - word: minute
     pos: noun
@@ -185,7 +185,7 @@ mistakes: []
 
 # Session 22: Being on Time
 
-Being late is a cultural topic you can handle with three words: sorry, bus, wait. Card 4 rehearses the apology until it feels normal.
+Being late is a cultural topic you can handle with three words: sorry, bus, wait. Round 4 rehearses the apology until it feels normal.
 
 **By the end:** you can talk about being on time and complete the task "you are late for a meeting".
 

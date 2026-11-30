@@ -11,7 +11,7 @@ languages: 🇬🇧 English
 level: Beginner (A0–A1)
 topic: Everyday Life
 vocabulary_theme: Finding Places
-description: 'Left, right, straight, near, far: five words that turn a lost beginner into a person who can ask. Card 4 is a small map and a stranger.'
+description: 'Left, right, straight, near, far: five words that turn a lost beginner into a person who can ask. Round 4 is a small map and a stranger.'
 vocabulary:
   - word: map
     pos: noun
@@ -185,7 +185,7 @@ mistakes: []
 
 # Session 27: Finding Places
 
-Left, right, straight, near, far: five words that turn a lost beginner into a person who can ask. Card 4 is a small map and a stranger.
+Left, right, straight, near, far: five words that turn a lost beginner into a person who can ask. Round 4 is a small map and a stranger.
 
 **By the end:** you can talk about finding places and complete the task "find the pharmacy".
 

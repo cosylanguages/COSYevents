@@ -11,7 +11,7 @@ languages: 🇬🇧 English
 level: Beginner (A0–A1)
 topic: Technology & AI
 vocabulary_theme: Phones and Help
-description: Everyone in the room has a phone, which makes this the easiest session to make concrete. Card 4 is asking for help with it.
+description: Everyone in the room has a phone, which makes this the easiest session to make concrete. Round 4 is asking for help with it.
 vocabulary:
   - word: phone
     pos: noun
@@ -185,7 +185,7 @@ mistakes: []
 
 # Session 29: Phones and Help
 
-Everyone in the room has a phone, which makes this the easiest session to make concrete. Card 4 is asking for help with it.
+Everyone in the room has a phone, which makes this the easiest session to make concrete. Round 4 is asking for help with it.
 
 **By the end:** you can talk about phones and help and complete the task "ask for help with a phone".
 

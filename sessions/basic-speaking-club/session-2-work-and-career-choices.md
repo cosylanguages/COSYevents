@@ -334,4 +334,4 @@ Host recap: ask each person for one sentence they are proud of. Type three good 
 | Preference | This. That. | I prefer this one. | I prefer a morning shift because I sleep early. |
 | Future | Tomorrow — home. | Tomorrow I will go home. | Next year I want to work in a bigger office. |
 
-Weaker group: use only three questions in Card 4 and write them on the board. Stronger group: the shop says no, so B asks about a different job — "Do you know a shop with a job?"
+Weaker group: use only three questions in Round 4 and write them on the board. Stronger group: the shop says no, so B asks about a different job — "Do you know a shop with a job?"

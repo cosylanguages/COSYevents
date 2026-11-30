@@ -117,7 +117,7 @@
       "model": "Next week I want to meet a new friend."
     },
     "takeaway": "Say your name + one word you liked today.",
-    "weaker": "let Card 4 be read word for word from the card.",
+    "weaker": "let Round 4 be read word for word from the card.",
     "stronger": "add a third question — \"Do you live near here?\"",
     "level": "A0-A1",
     "vocabulary_theme": "Meeting People",
@@ -252,7 +252,7 @@
       "model": "Next year I want to work in a bigger office."
     },
     "takeaway": "One word from today + one job you want.",
-    "weaker": "use only three questions in Card 4 and write them on the board.",
+    "weaker": "use only three questions in Round 4 and write them on the board.",
     "stronger": "the shop says no, so B asks about a different job — \"Do you know a shop with a job?\"",
     "level": "A0-A1",
     "vocabulary_theme": "Jobs",
@@ -411,7 +411,7 @@
     "date": "5 February 2027",
     "topic": "Everyday Life",
     "sub_theme": "social-issues",
-    "lead": "Family words are personal, so this session runs on photos and short answers. Card 4 is a friendly conversation, not a debate.",
+    "lead": "Family words are personal, so this session runs on photos and short answers. Round 4 is a friendly conversation, not a debate.",
     "warmup": "Show a photo on your phone. Who is in the photo? Say one word.",
     "say": "This is my sister. / She lives in my city.",
     "words": [
@@ -681,7 +681,7 @@
     "date": "19 February 2027",
     "topic": "Everyday Life",
     "sub_theme": "routines",
-    "lead": "The morning is the easiest place to start speaking: everybody has one, and every action has a picture. Card 4 is breakfast at a café counter.",
+    "lead": "The morning is the easiest place to start speaking: everybody has one, and every action has a picture. Round 4 is breakfast at a café counter.",
     "warmup": "Mime one morning action. Your partner says the word.",
     "say": "I wake up at seven. / I drink coffee.",
     "words": [
@@ -950,7 +950,7 @@
     "date": "5 March 2027",
     "topic": "Everyday Life",
     "sub_theme": "home",
-    "lead": "Rooms and furniture give A0 speakers something to point at and name. Card 4 turns that into a phone call about a flat.",
+    "lead": "Rooms and furniture give A0 speakers something to point at and name. Round 4 turns that into a phone call about a flat.",
     "warmup": "Point to three things in this room. Name them.",
     "say": "There is a kitchen. / My flat is small.",
     "words": [
@@ -1085,7 +1085,7 @@
     "date": "12 March 2027",
     "topic": "Everyday Life",
     "sub_theme": "home",
-    "lead": "\"Minimalism\" is a big word for a simple action: keep it or give it away. That action is Card 4.",
+    "lead": "\"Minimalism\" is a big word for a simple action: keep it or give it away. That action is Round 4.",
     "warmup": "Look in your bag. What do you keep and never use? Say one thing.",
     "say": "I keep this. / I don't need this.",
     "words": [
@@ -1354,7 +1354,7 @@
     "date": "26 March 2027",
     "topic": "Everyday Life",
     "sub_theme": "dining-food",
-    "lead": "Ordering food is the most useful A0 conversation there is. Card 4 runs it twice, so both people get to be the waiter.",
+    "lead": "Ordering food is the most useful A0 conversation there is. Round 4 runs it twice, so both people get to be the waiter.",
     "warmup": "Look at the menu on your table. Point to one food. What is it?",
     "say": "It is a menu. / This is water. / I like soup.",
     "words": [
@@ -1465,7 +1465,7 @@
       "model": "Tonight I will cook pasta. Next weekend I want to eat in a new restaurant."
     },
     "takeaway": "One word from today + one place you want to eat next week.",
-    "weaker": "use two choices in Card 3, and let Card 4 be read word for word.",
+    "weaker": "use two choices in Round 3, and let Round 4 be read word for word.",
     "stronger": "the dish is finished, so the customer must choose again — \"Do you have soup? No? OK, I want the salad.\"",
     "level": "A0-A1",
     "vocabulary_theme": "Restaurants",
@@ -1624,7 +1624,7 @@
     "date": "9 April 2027",
     "topic": "Everyday Life",
     "sub_theme": "hobbies",
-    "lead": "Clothes are vocabulary you wear. Card 4 is a changing room, which gives every student a reason to say \"too big\" and \"too small\".",
+    "lead": "Clothes are vocabulary you wear. Round 4 is a changing room, which gives every student a reason to say \"too big\" and \"too small\".",
     "warmup": "Look at your partner's shoes. Say the colour.",
     "say": "I wear black shoes. / This is my size.",
     "words": [
@@ -2028,7 +2028,7 @@
     "date": "30 April 2027",
     "topic": "Everyday Life",
     "sub_theme": "hobbies",
-    "lead": "Sport gives beginners verbs they can mime: run, swim, play, win. Card 4 is a conversation at a gym desk.",
+    "lead": "Sport gives beginners verbs they can mime: run, swim, play, win. Round 4 is a conversation at a gym desk.",
     "warmup": "Mime one sport. Your partner says the word.",
     "say": "I play football. / I go swimming.",
     "words": [
@@ -2163,7 +2163,7 @@
     "date": "7 May 2027",
     "topic": "Culture & Society",
     "sub_theme": "travel",
-    "lead": "Comparing two places is the first real opinion a beginner can defend. Card 4 adds a small map and a stranger.",
+    "lead": "Comparing two places is the first real opinion a beginner can defend. Round 4 adds a small map and a stranger.",
     "warmup": "Name one place near your home: a park, a shop, a café.",
     "say": "There is a park near my home.",
     "words": [
@@ -2298,7 +2298,7 @@
     "date": "14 May 2027",
     "topic": "Culture & Society",
     "sub_theme": "travel",
-    "lead": "Transport is the language of getting to work on time. Card 4 is a ticket office, and the clock is the complication.",
+    "lead": "Transport is the language of getting to work on time. Round 4 is a ticket office, and the clock is the complication.",
     "warmup": "Mime how you came here today. The group guesses: bus, bike, walk.",
     "say": "I come by bus. / The bus is late.",
     "words": [
@@ -2433,7 +2433,7 @@
     "date": "21 May 2027",
     "topic": "Work & Career",
     "sub_theme": "business",
-    "lead": "Talking about work at A0 means talking about feelings and small requests, not careers. Card 4 is asking for a day off.",
+    "lead": "Talking about work at A0 means talking about feelings and small requests, not careers. Round 4 is asking for a day off.",
     "warmup": "Say one good thing and one bad thing about your job. One word each.",
     "say": "My job is good. / The money is bad.",
     "words": [
@@ -2837,7 +2837,7 @@
     "date": "11 June 2027",
     "topic": "Culture & Society",
     "sub_theme": "perspectives",
-    "lead": "Being late is a cultural topic you can handle with three words: sorry, bus, wait. Card 4 rehearses the apology until it feels normal.",
+    "lead": "Being late is a cultural topic you can handle with three words: sorry, bus, wait. Round 4 rehearses the apology until it feels normal.",
     "warmup": "Look at your phone. Say the time. Now say a time you are usually busy.",
     "say": "I am sorry I am late. / The bus was late.",
     "words": [
@@ -3106,7 +3106,7 @@
     "date": "25 June 2027",
     "topic": "Everyday Life",
     "sub_theme": "mental-health",
-    "lead": "The first real conversation many newcomers need is booking a doctor's appointment. Card 4 is exactly that phone call.",
+    "lead": "The first real conversation many newcomers need is booking a doctor's appointment. Round 4 is exactly that phone call.",
     "warmup": "Point to the body words: head, stomach, throat, back. Say them with your partner.",
     "say": "I want an appointment. / I have a pain here.",
     "words": [
@@ -3241,7 +3241,7 @@
     "date": "2 July 2027",
     "topic": "Culture & Society",
     "sub_theme": "travel",
-    "lead": "Travel gives beginners a reason to ask questions. Card 4 is a hotel desk, where every sentence is short and useful.",
+    "lead": "Travel gives beginners a reason to ask questions. Round 4 is a hotel desk, where every sentence is short and useful.",
     "warmup": "Show one travel photo on your phone. Say where it is.",
     "say": "I have a reservation. / My name is Ana Silva.",
     "words": [
@@ -3511,7 +3511,7 @@
     "date": "16 July 2027",
     "topic": "Everyday Life",
     "sub_theme": "travel",
-    "lead": "Left, right, straight, near, far: five words that turn a lost beginner into a person who can ask. Card 4 is a small map and a stranger.",
+    "lead": "Left, right, straight, near, far: five words that turn a lost beginner into a person who can ask. Round 4 is a small map and a stranger.",
     "warmup": "Point left. Point right. Say the words. Your partner does the same.",
     "say": "Go left, then right. / It is near the park.",
     "words": [
@@ -3646,7 +3646,7 @@
     "date": "23 July 2027",
     "topic": "Psychology & Mind",
     "sub_theme": "mental-health",
-    "lead": "The club itself is the topic: how do you learn, and what helps? Card 4 is a short conversation about an English course.",
+    "lead": "The club itself is the topic: how do you learn, and what helps? Round 4 is a short conversation about an English course.",
     "warmup": "Say one word you learned in English this month.",
     "say": "I learn English at the club. / It is difficult but good.",
     "words": [
@@ -3781,7 +3781,7 @@
     "date": "30 July 2027",
     "topic": "Technology & AI",
     "sub_theme": "digital-lifestyle",
-    "lead": "Everyone in the room has a phone, which makes this the easiest session to make concrete. Card 4 is asking for help with it.",
+    "lead": "Everyone in the room has a phone, which makes this the easiest session to make concrete. Round 4 is asking for help with it.",
     "warmup": "Look at your phone. How many hours yesterday? Say the number.",
     "say": "I use my phone a lot. / My phone is off.",
     "words": [
