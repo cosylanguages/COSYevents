@@ -7,7 +7,7 @@ date: 20 September 2027
 theme_class: theme-c1-c2-speaking
 decorator_icon: 🧠
 duration: 60 minutes
-languages: 🇬🇧 English
+languages: English
 level: Advanced (C1–C2)
 topic: Psychology & Mind
 vocabulary_theme: Metacognition, Assessment & the Reproduction of Inequality

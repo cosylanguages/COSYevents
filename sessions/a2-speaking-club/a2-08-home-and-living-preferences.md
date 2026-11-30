@@ -7,7 +7,7 @@ date: 5 March 2027
 theme_class: theme-a2-speaking
 decorator_icon: 🌿
 duration: 60 minutes
-languages: 🇬🇧 English
+languages: English
 level: Elementary (A2)
 topic: Everyday Life
 vocabulary_theme: Renting, Buying & Feeling at Home

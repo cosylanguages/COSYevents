@@ -6,37 +6,4 @@ METHOD:PUBLISH
 X-WR-CALNAME:COSYevents — Greek
 X-WR-CALDESC:Greek language events from COSYevents.
 X-WR-TIMEZONE:Europe/Paris
-BEGIN:VEVENT
-UID:evt-2025-004@cosyevents
-DTSTAMP:20260926T160000Z
-DTSTART:20250518T170000Z
-DTEND:20250518T180000Z
-SUMMARY:Polyglot Language Exchange & Trivia Night
-DESCRIPTION:Multi-table interactive game evening featuring trivia rounds
-  in Greek\, Italian\, and English. · Greek · B1 · Host: JY DM
-URL:https://cosylanguages.github.io/COSYevents/game-evenings.html
-CATEGORIES:special-event
-END:VEVENT
-BEGIN:VEVENT
-UID:evt-2025-010@cosyevents
-DTSTAMP:20260926T160000Z
-DTSTART:20250602T160000Z
-DTEND:20250602T170000Z
-SUMMARY:Greek Mythology & Modern Philosophy
-DESCRIPTION:Explore ancient Greek myths as allegories for contemporary p
- sychological and political dilemmas. · Greek · B2 · Host: JY DM
-URL:https://cosylanguages.github.io/COSYevents/sessions/the-greatest-quotes/wisdom-of-socrates.html
-CATEGORIES:speaking-club
-END:VEVENT
-BEGIN:VEVENT
-UID:evt-2026-006@cosyevents
-DTSTAMP:20260926T160000Z
-DTSTART:20260926T160000Z
-DTEND:20260926T170000Z
-SUMMARY:Greek Philosophy & Everyday Ethics Discussion
-DESCRIPTION:Explore Socratic questions and ancient Greek wisdom applied 
- to modern daily choices. · Greek · B1 · Host: JY DM
-URL:https://cosylanguages.github.io/COSYevents/sessions/the-greatest-quotes/wisdom-of-socrates.html
-CATEGORIES:speaking-club
-END:VEVENT
 END:VCALENDAR

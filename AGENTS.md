@@ -95,6 +95,13 @@ it in `scripts/` before assuming the move is complete:
 
 ## Brand
 
+Titles take two shapes. A session deck is `Session 7: Switching Off After Work —
+Basic Speaking Club (A0–A1)`, because the club and level are what a search
+result needs. Every other indexable page ends with ` : COSYlanguages`, the
+convention 617 pages follow. Redirect stubs, `templates/`, the homepage and the
+localized roots are exempt: a stub says what moved, and the product-first titles
+read better than a suffix.
+
 - `#0abbb5` — primary, from the COSYlanguages logo. Already canonical as
   `--cosy-signal`.
 - `#0ca2b0` — secondary. Already canonical as `--cosy-signal-secondary`.
@@ -244,6 +251,13 @@ learner subscribes once and later sessions appear on their own. The Subscribe
 control on `index.html` is a `<details>` menu over those six files; add a
 language to `LANGUAGES` and to that menu together.
 
+`events.json` holds upcoming sessions only. A finished event left in it keeps
+being published as `EventScheduled` with its seat count intact, which is what
+the schema block did for fifteen events from May 2025 to October 2026. Move
+finished events to `past-events.json` with `python3 scripts/prune_past_events.py`
+before regenerating; the archive keeps them for the record and nothing else
+reads it.
+
 Times in the data are Paris wall-clock, and `timezone` must match the date
 (`CEST` from late March to late October, `CET` otherwise) because the hero card
 and the event cards print that field verbatim. The feed does not trust it: it
@@ -345,6 +359,10 @@ committing.
 `data/b1-b2-speaking-club-sessions.json` and `data/c1-c2-speaking-club-sessions.json`.
 Every deck is six rounds and ten vocabulary units. Regenerate with
 `node scripts/build_basic_speaking_club.js`; `--check` must pass in CI.
+
+Each deck also carries a `Course` JSON-LD block from `structuredData()`: it
+names the club, the CEFR level, the ten words under `teaches` and the 60-minute
+online instance. Change the shape there, not in the template.
 
 The level hubs (`a2-speaking-club.html`, `b1-b2-speaking-club.html`,
 `c1-c2-speaking-club.html`) are static and list every deck, so edit them when the

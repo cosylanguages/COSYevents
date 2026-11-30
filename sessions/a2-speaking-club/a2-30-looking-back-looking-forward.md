@@ -7,7 +7,7 @@ date: 6 August 2027
 theme_class: theme-a2-speaking
 decorator_icon: 🌿
 duration: 60 minutes
-languages: 🇬🇧 English
+languages: English
 level: Elementary (A2)
 topic: Philosophy & Ethics
 vocabulary_theme: Looking Back, Looking Forward

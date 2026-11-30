@@ -7,7 +7,7 @@ date: 6 September 2027
 theme_class: theme-b1-b2-speaking
 decorator_icon: 🚀
 duration: 60 minutes
-languages: 🇬🇧 English
+languages: English
 level: Intermediate (B1–B2)
 topic: Philosophy & Ethics
 vocabulary_theme: Purpose, Regret & the Good Life

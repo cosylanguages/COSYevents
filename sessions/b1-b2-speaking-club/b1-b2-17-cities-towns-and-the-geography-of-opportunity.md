@@ -7,7 +7,7 @@ date: 7 June 2027
 theme_class: theme-b1-b2-speaking
 decorator_icon: 🚀
 duration: 60 minutes
-languages: 🇬🇧 English
+languages: English
 level: Intermediate (B1–B2)
 topic: Culture & Society
 vocabulary_theme: Cities, Towns & the Geography of Opportunity

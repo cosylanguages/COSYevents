@@ -7,7 +7,7 @@ date: 26 February 2027
 theme_class: theme-basic-speaking
 decorator_icon: 🌱
 duration: 60 minutes
-languages: 🇬🇧 English
+languages: English
 level: Beginner (A0–A1)
 topic: Everyday Life
 vocabulary_theme: Evenings and Rest

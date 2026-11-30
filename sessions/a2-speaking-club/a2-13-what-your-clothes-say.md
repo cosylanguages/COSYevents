@@ -7,7 +7,7 @@ date: 9 April 2027
 theme_class: theme-a2-speaking
 decorator_icon: 🌿
 duration: 60 minutes
-languages: 🇬🇧 English
+languages: English
 level: Elementary (A2)
 topic: Everyday Life
 vocabulary_theme: What Your Clothes Say

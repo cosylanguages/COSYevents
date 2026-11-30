@@ -7,7 +7,7 @@ date: 16 April 2027
 theme_class: theme-basic-speaking
 decorator_icon: 🌱
 duration: 60 minutes
-languages: 🇬🇧 English
+languages: English
 level: Beginner (A0–A1)
 topic: Nature & Science
 vocabulary_theme: Weather

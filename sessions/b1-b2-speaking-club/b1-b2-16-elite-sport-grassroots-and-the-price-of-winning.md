@@ -7,7 +7,7 @@ date: 31 May 2027
 theme_class: theme-b1-b2-speaking
 decorator_icon: 🚀
 duration: 60 minutes
-languages: 🇬🇧 English
+languages: English
 level: Intermediate (B1–B2)
 topic: Culture & Society
 vocabulary_theme: Elite Sport, Grassroots & the Price of Winning

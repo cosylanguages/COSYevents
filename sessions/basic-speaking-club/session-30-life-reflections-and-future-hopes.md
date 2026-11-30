@@ -7,7 +7,7 @@ date: 6 August 2027
 theme_class: theme-basic-speaking
 decorator_icon: 🌱
 duration: 60 minutes
-languages: 🇬🇧 English
+languages: English
 level: Beginner (A0–A1)
 topic: Philosophy & Ethics
 vocabulary_theme: Future Plans

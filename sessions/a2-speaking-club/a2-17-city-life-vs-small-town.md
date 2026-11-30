@@ -7,7 +7,7 @@ date: 7 May 2027
 theme_class: theme-a2-speaking
 decorator_icon: 🌿
 duration: 60 minutes
-languages: 🇬🇧 English
+languages: English
 level: Elementary (A2)
 topic: Culture & Society
 vocabulary_theme: City Comforts & Small-Town Calm

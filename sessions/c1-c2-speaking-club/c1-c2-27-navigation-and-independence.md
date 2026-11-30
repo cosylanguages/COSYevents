@@ -7,7 +7,7 @@ date: 13 September 2027
 theme_class: theme-c1-c2-speaking
 decorator_icon: 🧠
 duration: 60 minutes
-languages: 🇬🇧 English
+languages: English
 level: Advanced (C1–C2)
 topic: Everyday Life
 vocabulary_theme: Wayfinding, Access & the Meaning of Independence

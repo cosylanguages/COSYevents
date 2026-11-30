@@ -7,7 +7,7 @@ date: 7 May 2027
 theme_class: theme-basic-speaking
 decorator_icon: 🌱
 duration: 60 minutes
-languages: 🇬🇧 English
+languages: English
 level: Beginner (A0–A1)
 topic: Culture & Society
 vocabulary_theme: Places to Live

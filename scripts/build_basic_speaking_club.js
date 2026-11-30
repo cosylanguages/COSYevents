@@ -37,7 +37,7 @@ const LEVELS = [
     themeClass: 'theme-basic-speaking',
     decorator: '🌱',
     duration: '60 minutes',
-    languages: '🇬🇧 English',
+    languages: 'English',
     hero: 'linear-gradient(135deg, #087A80, #0B4749)',
     defaultTopic: 'Everyday Life',
     wordLevel: 'A1',
@@ -81,7 +81,7 @@ const LEVELS = [
     themeClass: 'theme-a2-speaking',
     decorator: '🌿',
     duration: '60 minutes',
-    languages: '🇬🇧 English',
+    languages: 'English',
     hero: 'linear-gradient(135deg, #0F6E56, #064E4A)',
     defaultTopic: 'Everyday Life',
     wordLevel: 'A2',
@@ -125,7 +125,7 @@ const LEVELS = [
     themeClass: 'theme-b1-b2-speaking',
     decorator: '🚀',
     duration: '60 minutes',
-    languages: '🇬🇧 English',
+    languages: 'English',
     hero: 'linear-gradient(135deg, #1e2f6b, #0F6E56)',
     defaultTopic: 'Culture & Society',
     wordLevel: 'B1',
@@ -169,7 +169,7 @@ const LEVELS = [
     themeClass: 'theme-c1-c2-speaking',
     decorator: '🧠',
     duration: '60 minutes',
-    languages: '🇬🇧 English',
+    languages: 'English',
     hero: 'linear-gradient(135deg, #3b1f4d, #7A280B)',
     defaultTopic: 'Philosophy & Ethics',
     wordLevel: 'C1',
@@ -821,10 +821,33 @@ ${ladder(s, cfg)}
         </div>`;
 }
 
+function structuredData(s, cfg) {
+  const data = {
+    '@context': 'https://schema.org',
+    '@type': 'Course',
+    name: sessionHeading(s),
+    description: s.lead,
+    url: `${SITE}/${cfg.out}/${s.slug}.html`,
+    inLanguage: 'en',
+    educationalLevel: `${cfg.levelRange} (CEFR)`,
+    teaches: s.words.map(w => w[0]),
+    isPartOf: {
+      '@type': 'Course',
+      name: cfg.clubLabel,
+      url: `${SITE}/${cfg.hub}.html`
+    },
+    provider: { '@type': 'Organization', name: 'COSYevents', url: `${SITE}/` },
+    hasCourseInstance: { '@type': 'CourseInstance', courseMode: 'online', courseWorkload: 'PT1H' }
+  };
+  const json = JSON.stringify(data, null, 2).replace(/</g, '\\u003c');
+  return `<script type="application/ld+json">\n${json}\n</script>`;
+}
+
 function renderHtml(s, cfg, template) {
   const html = template
     .replace(/{{PAGE_TITLE}}/g, () => attr(pageTitle(s, cfg)))
     .replace(/{{CANONICAL_URL}}/g, () => `${SITE}/${cfg.out}/${s.slug}.html`)
+    .replace(/{{JSON_LD}}/g, () => structuredData(s, cfg))
     .replace(/{{DESCRIPTION}}/g, () => attr(`${sessionHeading(s)} — ${s.date}. ${cfg.clubLabel} ${cfg.teacherLed ? 'teacher-led' : 'self-run'} session with vocabulary, discussion questions and free materials.`))
     .replace(/{{FORMAT}}/g, () => esc(cfg.teacherLed ? 'Teacher-led' : 'Self-run'))
     .replace(/{{TITLE}}/g, () => esc(sessionHeading(s)))

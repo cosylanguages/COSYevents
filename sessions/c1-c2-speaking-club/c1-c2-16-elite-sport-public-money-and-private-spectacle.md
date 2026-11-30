@@ -7,7 +7,7 @@ date: 28 June 2027
 theme_class: theme-c1-c2-speaking
 decorator_icon: 🧠
 duration: 60 minutes
-languages: 🇬🇧 English
+languages: English
 level: Advanced (C1–C2)
 topic: Culture & Society
 vocabulary_theme: Elite Sport, Public Money & Private Spectacle

@@ -7,7 +7,7 @@ date: 12 April 2027
 theme_class: theme-c1-c2-speaking
 decorator_icon: 🧠
 duration: 60 minutes
-languages: 🇬🇧 English
+languages: English
 level: Advanced (C1–C2)
 topic: Culture & Society
 vocabulary_theme: Appearance Bias, Objectification & the Politics of Dress

@@ -7,7 +7,7 @@ date: 22 March 2027
 theme_class: theme-c1-c2-speaking
 decorator_icon: 🧠
 duration: 60 minutes
-languages: 🇬🇧 English
+languages: English
 level: Advanced (C1–C2)
 topic: Work & Career
 vocabulary_theme: Portfolio Careers, Precarity & the Future of Work

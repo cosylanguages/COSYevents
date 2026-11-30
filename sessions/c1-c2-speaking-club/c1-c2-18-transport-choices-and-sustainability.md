@@ -7,7 +7,7 @@ date: 12 July 2027
 theme_class: theme-c1-c2-speaking
 decorator_icon: 🧠
 duration: 60 minutes
-languages: 🇬🇧 English
+languages: English
 level: Advanced (C1–C2)
 topic: Nature & Science
 vocabulary_theme: Transport Policy, Behaviour & the Politics of Mobility

@@ -290,7 +290,7 @@
       '<header class="ce-session-nav">' +
         '<a class="ce-nav-brand" href="' + root + 'index.html">' +
           '<img src="' + root + 'shared/images/logo-96.png" alt="COSYlanguages logo" />' +
-          '<span>COSY Events</span>' +
+          '<span>COSYevents</span>' +
         '</a>' +
         '<div class="ce-clubs-disclosure">' +
           '<button class="ce-clubs-btn" type="button" aria-expanded="false" aria-controls="ce-clubs-panel">' +
