@@ -7,6 +7,8 @@ import re
 import sys
 from pathlib import Path
 
+from karaoke_challenge_themes import THEMES
+
 ROOT = Path(__file__).resolve().parent.parent
 SESSIONS = ROOT / "sessions"
 SPEAKING = [
@@ -17,6 +19,8 @@ SPEAKING = [
 ]
 CINEMA = SESSIONS / "cinema-club"
 KARAOKE = SESSIONS / "karaoke-club"
+KARAOKE_CHALLENGES = KARAOKE / "challenges"
+CHALLENGE_MARKER = "<!-- karaoke-challenge-themes:v1 -->"
 
 SPEAKING_GENERIC = [
     "important in everyday life",
@@ -48,11 +52,13 @@ KARAOKE_GENERIC = [
     "How would the song change if the idea of",
     "What personal experience with",
     "Which character or narrator in the song needs",
-    "The song uses",
+    "to build its emotional argument",
     "is the emotional centre of this song",
     "Which lyric best expresses",
     "This song shows that",
     "mean the same thing in your culture",
+    "How important is this discussion theme in your daily life?",
+    "What kind of emotions does this style of music bring to you?",
 ]
 
 
@@ -152,6 +158,37 @@ def check_karaoke() -> list[str]:
     return problems
 
 
+def check_karaoke_challenges() -> list[str]:
+    problems = []
+    for path in sorted(KARAOKE_CHALLENGES.glob("*/*.html")):
+        if path.name == "index.html" or path.parent.name in {"fr", "ru", "es", "it", "el"}:
+            continue
+        key = f"{path.parent.name}/{path.stem}"
+        meta = THEMES.get(key)
+        if not meta:
+            problems.append(f"{path.relative_to(ROOT)}: no theme entry")
+            continue
+        page = path.read_text(encoding="utf-8")
+        if CHALLENGE_MARKER not in page:
+            problems.append(f"{path.relative_to(ROOT)}: missing challenge theme marker")
+            continue
+        words = vocab_words(page)[:10]
+        if len(words) < 5:
+            continue
+        start = page.index('id="discussion"')
+        end = page.index('<div class="round-block open" id="lang-focus">', start)
+        section = page[start:end]
+        split = section.find('<div class="round-2"')
+        parts = [("Round 1", section[:split]), ("Round 2", section[split:])]
+        combined = text(section).lower()
+        if not any(angle.lower() in combined for angle in meta["angles"]):
+            problems.append(f"{path.relative_to(ROOT)}: no song-specific theme angle in discussion")
+        for label, part in parts:
+            if not has_vocab(part, words):
+                problems.append(f"{path.relative_to(ROOT)} {label}: fewer than 5 target words")
+    return problems
+
+
 def check_generic() -> list[str]:
     problems = []
     for directory, phrases in ((d, SPEAKING_GENERIC) for d in SPEAKING):
@@ -170,11 +207,18 @@ def check_generic() -> list[str]:
             for phrase in phrases:
                 if phrase.lower() in lower:
                     problems.append(f"{path.relative_to(ROOT)}: generic phrase “{phrase}”")
+    for path in sorted(KARAOKE_CHALLENGES.glob("*/*.html")):
+        if path.name == "index.html" or path.parent.name in {"fr", "ru", "es", "it", "el"}:
+            continue
+        lower = text(path.read_text(encoding="utf-8")).lower()
+        for phrase in KARAOKE_GENERIC:
+            if phrase.lower() in lower:
+                problems.append(f"{path.relative_to(ROOT)}: generic phrase “{phrase}”")
     return problems
 
 
 def main() -> int:
-    problems = check_speaking() + check_cinema() + check_karaoke() + check_generic()
+    problems = check_speaking() + check_cinema() + check_karaoke() + check_karaoke_challenges() + check_generic()
     if problems:
         print("Round quality check failed:")
         for problem in problems:

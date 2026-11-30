@@ -115,6 +115,31 @@ def build_round(core: list[dict], lyric: list[dict], song: str) -> str:
     )
 
 
+
+def parse_theme(page: str) -> str:
+    match = re.search(r"❤️ Theme:\s*(.*?)</h3>", page, re.S)
+    return text(match.group(1)) if match else "the song's main idea"
+
+
+def rewrite_warm(page: str, title: str, theme: str, core: list[dict]) -> str:
+    start = page.index('id="s-warm"')
+    end = page.index('<div class="round-block open" id="vocabulary">', start)
+    section = page[start:end]
+    match = re.search(r'<ul class="round-questions">.*?</ul>', section, re.S)
+    if not match:
+        return page
+    values = {"song": esc(title), "theme": esc(theme), "term": esc(core[0]["term"])}
+    templates = [
+        "Look at the title “{song}”. What do you expect the song to say about {theme}?",
+        "The song is often described as being about {theme}. Which word from today's list do you expect to hear: <strong>{term}</strong> or another?",
+        "Before listening, what is your own experience with {theme}?",
+    ]
+    rows = "\n".join(f"<li>{template.format(**values)}</li>" for template in templates)
+    new_ul = f'<ul class="round-questions">\n{rows}\n</ul>'
+    new_section = section[:match.start()] + new_ul + section[match.end():]
+    return page[:start] + new_section + page[end:]
+
+
 def main() -> int:
     force = "--force" in sys.argv
     changed = 0
@@ -135,6 +160,8 @@ def main() -> int:
             skipped += 1
             continue
         title = text(re.search(r"<h1[^>]*>(.*?)</h1>", page, re.S).group(1))
+        theme = parse_theme(page)
+        page = rewrite_warm(page, title, theme, core)
         block = build_round(core, lyric, title)
         start = page.index('<div class="round-2"')
         end = page.index('<div class="round-block open" id="lang-focus">', start)
