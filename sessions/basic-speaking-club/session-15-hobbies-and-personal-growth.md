@@ -1,7 +1,7 @@
 ---
-title: 'Session 15: Hobbies & Personal Growth'
-page_title: 'Session 15: Hobbies & Personal Growth — Basic Speaking Club (A0–A1)'
-breadcrumbs_current: 'Session 15: Hobbies & Personal Growth'
+title: 'Session 15: Hobbies'
+page_title: 'Session 15: Hobbies — Basic Speaking Club (A0–A1)'
+breadcrumbs_current: 'Session 15: Hobbies'
 club_tag: Basic Speaking Club
 date: 23 April 2027
 theme_class: theme-basic-speaking
@@ -10,7 +10,7 @@ duration: 60 minutes
 languages: 🇬🇧 English
 level: Beginner (A0–A1)
 topic: Arts & Entertainment
-vocabulary_theme: Hobbies & Personal Growth
+vocabulary_theme: Hobbies
 description: Everyone has one thing they do for free. This session finds it, names it, and puts it in a sentence.
 vocabulary:
   - word: hobby
@@ -112,9 +112,9 @@ rounds:
         personal: Which word did you change?
       - main: Do you agree with the model answer? Say yes or no. Then say why.
         personal: Which word helped you say why?
-      - main: Tell a short story about “Hobbies & Personal Growth”. Use “learn” and “class”.
+      - main: Tell a short story about “Hobbies”. Use “learn” and “class”.
         personal: Was your story real or invented?
-      - main: 'Which word is most important for “Hobbies & Personal Growth”: “free time” or “hobby”? Say why.'
+      - main: 'Which word is most important for “Hobbies”: “free time” or “hobby”? Say why.'
         personal: Which word will you use again?
   - round: 3
     title: This or that + preference chunks
@@ -183,11 +183,11 @@ rounds:
 mistakes: []
 ---
 
-# Session 15: Hobbies & Personal Growth
+# Session 15: Hobbies
 
 Everyone has one thing they do for free. This session finds it, names it, and puts it in a sentence.
 
-**By the end:** you can talk about hobbies & personal growth and complete the task "ask about a class".
+**By the end:** you can talk about hobbies and complete the task "ask about a class".
 
 **Grammar focus (target):** Will for plans and offers — e.g. I will dance tonight. I will call you after.
 
@@ -233,9 +233,9 @@ Frames: I think… / For me… / It is good. / It is bad.
    **Personal:** Which word did you change?
 3. **Main:** Do you agree with the model answer? Say yes or no. Then say why.
    **Personal:** Which word helped you say why?
-4. **Main:** Tell a short story about “Hobbies & Personal Growth”. Use “learn” and “class”.
+4. **Main:** Tell a short story about “Hobbies”. Use “learn” and “class”.
    **Personal:** Was your story real or invented?
-5. **Main:** Which word is most important for “Hobbies & Personal Growth”: “free time” or “hobby”? Say why.
+5. **Main:** Which word is most important for “Hobbies”: “free time” or “hobby”? Say why.
    **Personal:** Which word will you use again?
 
 Model: I would say I draw in my free time because it is quiet.
@@ -317,7 +317,7 @@ One word + one thing you want to learn.
    **Personal:** What is your one small goal?
 
 Self-check — tick the statements you can do:
-- I can say the ten words for hobbies & personal growth.
+- I can say the ten words for hobbies.
 - I can ask and answer: What do you do in your free time?
 - I can complete the task: ask about a class.
 - I can use: Will for plans and offers.

@@ -1,7 +1,7 @@
 ---
-title: 'Session 27: Navigation & Independence'
-page_title: 'Session 27: Navigation & Independence — Basic Speaking Club (A0–A1)'
-breadcrumbs_current: 'Session 27: Navigation & Independence'
+title: 'Session 27: Finding Places'
+page_title: 'Session 27: Finding Places — Basic Speaking Club (A0–A1)'
+breadcrumbs_current: 'Session 27: Finding Places'
 club_tag: Basic Speaking Club
 date: 16 July 2027
 theme_class: theme-basic-speaking
@@ -10,7 +10,7 @@ duration: 60 minutes
 languages: 🇬🇧 English
 level: Beginner (A0–A1)
 topic: Everyday Life
-vocabulary_theme: Navigation & Independence
+vocabulary_theme: Finding Places
 description: 'Left, right, straight, near, far: five words that turn a lost beginner into a person who can ask. Card 4 is a small map and a stranger.'
 vocabulary:
   - word: map
@@ -112,9 +112,9 @@ rounds:
         personal: Which word did you change?
       - main: Do you agree with the model answer? Say yes or no. Then say why.
         personal: Which word helped you say why?
-      - main: Tell a short story about “Navigation & Independence”. Use “bus stop” and “ask”.
+      - main: Tell a short story about “Finding Places”. Use “bus stop” and “ask”.
         personal: Was your story real or invented?
-      - main: 'Which word is most important for “Navigation & Independence”: “lost” or “map”? Say why.'
+      - main: 'Which word is most important for “Finding Places”: “lost” or “map”? Say why.'
         personal: Which word will you use again?
   - round: 3
     title: This or that + preference chunks
@@ -183,11 +183,11 @@ rounds:
 mistakes: []
 ---
 
-# Session 27: Navigation & Independence
+# Session 27: Finding Places
 
 Left, right, straight, near, far: five words that turn a lost beginner into a person who can ask. Card 4 is a small map and a stranger.
 
-**By the end:** you can talk about navigation & independence and complete the task "find the pharmacy".
+**By the end:** you can talk about finding places and complete the task "find the pharmacy".
 
 **Grammar focus (target):** Will for plans and offers — e.g. I will ask for directions tomorrow. I will call you.
 
@@ -233,9 +233,9 @@ Frames: I think… / For me… / It is good. / It is bad.
    **Personal:** Which word did you change?
 3. **Main:** Do you agree with the model answer? Say yes or no. Then say why.
    **Personal:** Which word helped you say why?
-4. **Main:** Tell a short story about “Navigation & Independence”. Use “bus stop” and “ask”.
+4. **Main:** Tell a short story about “Finding Places”. Use “bus stop” and “ask”.
    **Personal:** Was your story real or invented?
-5. **Main:** Which word is most important for “Navigation & Independence”: “lost” or “map”? Say why.
+5. **Main:** Which word is most important for “Finding Places”: “lost” or “map”? Say why.
    **Personal:** Which word will you use again?
 
 Model: In my opinion, the map is good because I am often lost.
@@ -317,7 +317,7 @@ One direction word + one place you will go next week.
    **Personal:** What is your one small goal?
 
 Self-check — tick the statements you can do:
-- I can say the ten words for navigation & independence.
+- I can say the ten words for finding places.
 - I can ask and answer: When do you use a map on your phone? Why?
 - I can complete the task: find the pharmacy.
 - I can use: Will for plans and offers.

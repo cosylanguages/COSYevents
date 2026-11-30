@@ -1,7 +1,7 @@
 ---
-title: 'Session 5: Appearance & First Judgments'
-page_title: 'Session 5: Appearance & First Judgments — Basic Speaking Club (A0–A1)'
-breadcrumbs_current: 'Session 5: Appearance & First Judgments'
+title: 'Session 5: Looks and Glasses'
+page_title: 'Session 5: Looks and Glasses — Basic Speaking Club (A0–A1)'
+breadcrumbs_current: 'Session 5: Looks and Glasses'
 club_tag: Basic Speaking Club
 date: 12 February 2027
 theme_class: theme-basic-speaking
@@ -10,7 +10,7 @@ duration: 60 minutes
 languages: 🇬🇧 English
 level: Beginner (A0–A1)
 topic: Everyday Life
-vocabulary_theme: Appearance & First Judgments
+vocabulary_theme: Looks and Glasses
 description: 'Describing people needs only two patterns: is and has. Ten words, three choices, and one quick look in the mirror.'
 vocabulary:
   - word: hair
@@ -112,9 +112,9 @@ rounds:
         personal: Which word did you change?
       - main: Do you agree with the model answer? Say yes or no. Then say why.
         personal: Which word helped you say why?
-      - main: Tell a short story about “Appearance & First Judgments”. Use “glasses” and “clothes”.
+      - main: Tell a short story about “Looks and Glasses”. Use “glasses” and “clothes”.
         personal: Was your story real or invented?
-      - main: 'Which word is most important for “Appearance & First Judgments”: “beard” or “hair”? Say why.'
+      - main: 'Which word is most important for “Looks and Glasses”: “beard” or “hair”? Say why.'
         personal: Which word will you use again?
   - round: 3
     title: This or that + preference chunks
@@ -183,11 +183,11 @@ rounds:
 mistakes: []
 ---
 
-# Session 5: Appearance & First Judgments
+# Session 5: Looks and Glasses
 
 Describing people needs only two patterns: is and has. Ten words, three choices, and one quick look in the mirror.
 
-**By the end:** you can talk about appearance & first judgments and complete the task "at the optician".
+**By the end:** you can talk about looks and glasses and complete the task "at the optician".
 
 **Grammar focus (target):** There is / there are; imperatives — e.g. There is a mirror in the hall. Please look at your hair.
 
@@ -233,9 +233,9 @@ Frames: I think… / For me… / It is good. / It is bad.
    **Personal:** Which word did you change?
 3. **Main:** Do you agree with the model answer? Say yes or no. Then say why.
    **Personal:** Which word helped you say why?
-4. **Main:** Tell a short story about “Appearance & First Judgments”. Use “glasses” and “clothes”.
+4. **Main:** Tell a short story about “Looks and Glasses”. Use “glasses” and “clothes”.
    **Personal:** Was your story real or invented?
-5. **Main:** Which word is most important for “Appearance & First Judgments”: “beard” or “hair”? Say why.
+5. **Main:** Which word is most important for “Looks and Glasses”: “beard” or “hair”? Say why.
    **Personal:** Which word will you use again?
 
 Model: I would say I don't like my photo because my eyes are closed.
@@ -317,7 +317,7 @@ One word + one thing you will wear tomorrow.
    **Personal:** What is your one small goal?
 
 Self-check — tick the statements you can do:
-- I can say the ten words for appearance & first judgments.
+- I can say the ten words for looks and glasses.
 - I can ask and answer: How do you feel about your photo? Why?
 - I can complete the task: at the optician.
 - I can use: There is / there are; imperatives.

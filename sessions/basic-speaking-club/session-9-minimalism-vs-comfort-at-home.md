@@ -1,7 +1,7 @@
 ---
-title: 'Session 9: Minimalism vs Comfort at Home'
-page_title: 'Session 9: Minimalism vs Comfort at Home — Basic Speaking Club (A0–A1)'
-breadcrumbs_current: 'Session 9: Minimalism vs Comfort at Home'
+title: 'Session 9: Things at Home'
+page_title: 'Session 9: Things at Home — Basic Speaking Club (A0–A1)'
+breadcrumbs_current: 'Session 9: Things at Home'
 club_tag: Basic Speaking Club
 date: 12 March 2027
 theme_class: theme-basic-speaking
@@ -10,7 +10,7 @@ duration: 60 minutes
 languages: 🇬🇧 English
 level: Beginner (A0–A1)
 topic: Everyday Life
-vocabulary_theme: Minimalism vs Comfort at Home
+vocabulary_theme: Things at Home
 description: '"Minimalism" is a big word for a simple action: keep it or give it away. That action is Card 4.'
 vocabulary:
   - word: box
@@ -112,9 +112,9 @@ rounds:
         personal: Which word did you change?
       - main: Do you agree with the model answer? Say yes or no. Then say why.
         personal: Which word helped you say why?
-      - main: Tell a short story about “Minimalism vs Comfort at Home”. Use “full” and “empty”.
+      - main: Tell a short story about “Things at Home”. Use “full” and “empty”.
         personal: Was your story real or invented?
-      - main: 'Which word is most important for “Minimalism vs Comfort at Home”: “buy” or “box”? Say why.'
+      - main: 'Which word is most important for “Things at Home”: “buy” or “box”? Say why.'
         personal: Which word will you use again?
   - round: 3
     title: This or that + preference chunks
@@ -183,11 +183,11 @@ rounds:
 mistakes: []
 ---
 
-# Session 9: Minimalism vs Comfort at Home
+# Session 9: Things at Home
 
 "Minimalism" is a big word for a simple action: keep it or give it away. That action is Card 4.
 
-**By the end:** you can talk about minimalism vs comfort at home and complete the task "give things away".
+**By the end:** you can talk about things at home and complete the task "give things away".
 
 **Grammar focus (target):** Will for plans and offers — e.g. I will keep this chair. I will throw away the old box.
 
@@ -233,9 +233,9 @@ Frames: I think… / For me… / It is good. / It is bad.
    **Personal:** Which word did you change?
 3. **Main:** Do you agree with the model answer? Say yes or no. Then say why.
    **Personal:** Which word helped you say why?
-4. **Main:** Tell a short story about “Minimalism vs Comfort at Home”. Use “full” and “empty”.
+4. **Main:** Tell a short story about “Things at Home”. Use “full” and “empty”.
    **Personal:** Was your story real or invented?
-5. **Main:** Which word is most important for “Minimalism vs Comfort at Home”: “buy” or “box”? Say why.
+5. **Main:** Which word is most important for “Things at Home”: “buy” or “box”? Say why.
    **Personal:** Which word will you use again?
 
 Model: For me, my home is full, and I think it is too much.
@@ -259,7 +259,7 @@ Frames: I prefer… / I like [A] more than [B]. / [A] is better for me.
 
 Example: I prefer few things because I can clean fast.
 
-Quick play: Two truths and a lie about Minimalism vs Comfort at Home. Your group guesses the lie.
+Quick play: Two truths and a lie about Things at Home. Your group guesses the lie.
 
 ## Round 4 — Real-life mini-action: give things away (15 min)
 
@@ -316,7 +316,7 @@ One word + one thing you will give away.
    **Personal:** What is your one small goal?
 
 Self-check — tick the statements you can do:
-- I can say the ten words for minimalism vs comfort at home.
+- I can say the ten words for things at home.
 - I can ask and answer: Look around your home. What do you have too much of?
 - I can complete the task: give things away.
 - I can use: Will for plans and offers.

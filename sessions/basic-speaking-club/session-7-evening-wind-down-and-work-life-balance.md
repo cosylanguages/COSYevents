@@ -1,7 +1,7 @@
 ---
-title: 'Session 7: Evening Wind-Down & Work-Life Balance'
-page_title: 'Session 7: Evening Wind-Down & Work-Life Balance — Basic Speaking Club (A0–A1)'
-breadcrumbs_current: 'Session 7: Evening Wind-Down & Work-Life Balance'
+title: 'Session 7: Evenings and Rest'
+page_title: 'Session 7: Evenings and Rest — Basic Speaking Club (A0–A1)'
+breadcrumbs_current: 'Session 7: Evenings and Rest'
 club_tag: Basic Speaking Club
 date: 26 February 2027
 theme_class: theme-basic-speaking
@@ -10,7 +10,7 @@ duration: 60 minutes
 languages: 🇬🇧 English
 level: Beginner (A0–A1)
 topic: Everyday Life
-vocabulary_theme: Evening Wind-Down & Work-Life Balance
+vocabulary_theme: Evenings and Rest
 description: After work is when adults actually have time to talk. This session keeps the language small so the conversation can be long.
 vocabulary:
   - word: evening
@@ -112,9 +112,9 @@ rounds:
         personal: Which word did you change?
       - main: Do you agree with the model answer? Say yes or no. Then say why.
         personal: Which word helped you say why?
-      - main: Tell a short story about “Evening Wind-Down & Work-Life Balance”. Use “tea” and “music”.
+      - main: Tell a short story about “Evenings and Rest”. Use “tea” and “music”.
         personal: Was your story real or invented?
-      - main: 'Which word is most important for “Evening Wind-Down & Work-Life Balance”: “bed” or “evening”? Say why.'
+      - main: 'Which word is most important for “Evenings and Rest”: “bed” or “evening”? Say why.'
         personal: Which word will you use again?
   - round: 3
     title: This or that + preference chunks
@@ -183,11 +183,11 @@ rounds:
 mistakes: []
 ---
 
-# Session 7: Evening Wind-Down & Work-Life Balance
+# Session 7: Evenings and Rest
 
 After work is when adults actually have time to talk. This session keeps the language small so the conversation can be long.
 
-**By the end:** you can talk about evening wind-down & work-life balance and complete the task "invite a friend for dinner".
+**By the end:** you can talk about evenings and rest and complete the task "invite a friend for dinner".
 
 **Grammar focus (target):** Present simple: be, like, want, need — e.g. I need a quiet evening. I want to rest after work.
 
@@ -233,9 +233,9 @@ Frames: I think… / For me… / It is good. / It is bad.
    **Personal:** Which word did you change?
 3. **Main:** Do you agree with the model answer? Say yes or no. Then say why.
    **Personal:** Which word helped you say why?
-4. **Main:** Tell a short story about “Evening Wind-Down & Work-Life Balance”. Use “tea” and “music”.
+4. **Main:** Tell a short story about “Evenings and Rest”. Use “tea” and “music”.
    **Personal:** Was your story real or invented?
-5. **Main:** Which word is most important for “Evening Wind-Down & Work-Life Balance”: “bed” or “evening”? Say why.
+5. **Main:** Which word is most important for “Evenings and Rest”: “bed” or “evening”? Say why.
    **Personal:** Which word will you use again?
 
 Model: In my job, my evening is good because I walk and then relax.
@@ -316,7 +316,7 @@ One word + one thing you will do tonight.
    **Personal:** What is your one small goal?
 
 Self-check — tick the statements you can do:
-- I can say the ten words for evening wind-down & work-life balance.
+- I can say the ten words for evenings and rest.
 - I can ask and answer: What do you do in the evening? Is it good for you?
 - I can complete the task: invite a friend for dinner.
 - I can use: Present simple: be, like, want, need.

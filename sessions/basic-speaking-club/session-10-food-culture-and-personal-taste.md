@@ -1,7 +1,7 @@
 ---
-title: 'Session 10: Food Culture & Personal Taste'
-page_title: 'Session 10: Food Culture & Personal Taste — Basic Speaking Club (A0–A1)'
-breadcrumbs_current: 'Session 10: Food Culture & Personal Taste'
+title: 'Session 10: Food'
+page_title: 'Session 10: Food — Basic Speaking Club (A0–A1)'
+breadcrumbs_current: 'Session 10: Food'
 club_tag: Basic Speaking Club
 date: 19 March 2027
 theme_class: theme-basic-speaking
@@ -10,7 +10,7 @@ duration: 60 minutes
 languages: 🇬🇧 English
 level: Beginner (A0–A1)
 topic: Everyday Life
-vocabulary_theme: Food Culture & Personal Taste
+vocabulary_theme: Food
 description: 'Food is the safest topic in any language: everyone has an opinion and a photo. This session uses both.'
 vocabulary:
   - word: rice
@@ -112,9 +112,9 @@ rounds:
         personal: Which word did you change?
       - main: Do you agree with the model answer? Say yes or no. Then say why.
         personal: Which word helped you say why?
-      - main: Tell a short story about “Food Culture & Personal Taste”. Use “salt” and “cook”.
+      - main: Tell a short story about “Food”. Use “salt” and “cook”.
         personal: Was your story real or invented?
-      - main: 'Which word is most important for “Food Culture & Personal Taste”: “taste” or “rice”? Say why.'
+      - main: 'Which word is most important for “Food”: “taste” or “rice”? Say why.'
         personal: Which word will you use again?
   - round: 3
     title: This or that + preference chunks
@@ -183,11 +183,11 @@ rounds:
 mistakes: []
 ---
 
-# Session 10: Food Culture & Personal Taste
+# Session 10: Food
 
 Food is the safest topic in any language: everyone has an opinion and a photo. This session uses both.
 
-**By the end:** you can talk about food culture & personal taste and complete the task "talk about food from your country".
+**By the end:** you can talk about food and complete the task "talk about food from your country".
 
 **Grammar focus (target):** Past simple: was / were — e.g. Yesterday I was hungry. The rice was good.
 
@@ -233,9 +233,9 @@ Frames: I think… / For me… / It is good. / It is bad.
    **Personal:** Which word did you change?
 3. **Main:** Do you agree with the model answer? Say yes or no. Then say why.
    **Personal:** Which word helped you say why?
-4. **Main:** Tell a short story about “Food Culture & Personal Taste”. Use “salt” and “cook”.
+4. **Main:** Tell a short story about “Food”. Use “salt” and “cook”.
    **Personal:** Was your story real or invented?
-5. **Main:** Which word is most important for “Food Culture & Personal Taste”: “taste” or “rice”? Say why.
+5. **Main:** Which word is most important for “Food”: “taste” or “rice”? Say why.
    **Personal:** Which word will you use again?
 
 Model: Personally, soup is good because it is hot and cheap.
@@ -317,7 +317,7 @@ One food word + one dish you will eat this week.
    **Personal:** What is your one small goal?
 
 Self-check — tick the statements you can do:
-- I can say the ten words for food culture & personal taste.
+- I can say the ten words for food.
 - I can ask and answer: Which food makes you feel good? Why?
 - I can complete the task: talk about food from your country.
 - I can use: Past simple: was / were.

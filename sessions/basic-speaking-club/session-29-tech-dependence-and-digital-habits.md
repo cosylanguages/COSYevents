@@ -1,7 +1,7 @@
 ---
-title: 'Session 29: Tech Dependence & Digital Habits'
-page_title: 'Session 29: Tech Dependence & Digital Habits — Basic Speaking Club (A0–A1)'
-breadcrumbs_current: 'Session 29: Tech Dependence & Digital Habits'
+title: 'Session 29: Phones and Help'
+page_title: 'Session 29: Phones and Help — Basic Speaking Club (A0–A1)'
+breadcrumbs_current: 'Session 29: Phones and Help'
 club_tag: Basic Speaking Club
 date: 30 July 2027
 theme_class: theme-basic-speaking
@@ -10,7 +10,7 @@ duration: 60 minutes
 languages: 🇬🇧 English
 level: Beginner (A0–A1)
 topic: Technology & AI
-vocabulary_theme: Tech Dependence & Digital Habits
+vocabulary_theme: Phones and Help
 description: Everyone in the room has a phone, which makes this the easiest session to make concrete. Card 4 is asking for help with it.
 vocabulary:
   - word: phone
@@ -112,9 +112,9 @@ rounds:
         personal: Which word did you change?
       - main: Do you agree with the model answer? Say yes or no. Then say why.
         personal: Which word helped you say why?
-      - main: Tell a short story about “Tech Dependence & Digital Habits”. Use “on” and “night”.
+      - main: Tell a short story about “Phones and Help”. Use “on” and “night”.
         personal: Was your story real or invented?
-      - main: 'Which word is most important for “Tech Dependence & Digital Habits”: “quiet” or “phone”? Say why.'
+      - main: 'Which word is most important for “Phones and Help”: “quiet” or “phone”? Say why.'
         personal: Which word will you use again?
   - round: 3
     title: This or that + preference chunks
@@ -183,11 +183,11 @@ rounds:
 mistakes: []
 ---
 
-# Session 29: Tech Dependence & Digital Habits
+# Session 29: Phones and Help
 
 Everyone in the room has a phone, which makes this the easiest session to make concrete. Card 4 is asking for help with it.
 
-**By the end:** you can talk about tech dependence & digital habits and complete the task "ask for help with a phone".
+**By the end:** you can talk about phones and help and complete the task "ask for help with a phone".
 
 **Grammar focus (target):** There is / there are; imperatives — e.g. There is a phone on the table. Please charge it.
 
@@ -233,9 +233,9 @@ Frames: I think… / For me… / It is good. / It is bad.
    **Personal:** Which word did you change?
 3. **Main:** Do you agree with the model answer? Say yes or no. Then say why.
    **Personal:** Which word helped you say why?
-4. **Main:** Tell a short story about “Tech Dependence & Digital Habits”. Use “on” and “night”.
+4. **Main:** Tell a short story about “Phones and Help”. Use “on” and “night”.
    **Personal:** Was your story real or invented?
-5. **Main:** Which word is most important for “Tech Dependence & Digital Habits”: “quiet” or “phone”? Say why.
+5. **Main:** Which word is most important for “Phones and Help”: “quiet” or “phone”? Say why.
    **Personal:** Which word will you use again?
 
 Model: I feel four hours is too much because I sleep late.
@@ -259,7 +259,7 @@ Frames: I prefer… / I like [A] more than [B]. / [A] is better for me.
 
 Example: I prefer a call because messages are slow.
 
-Quick play: Two truths and a lie about Tech Dependence & Digital Habits. Your group guesses the lie.
+Quick play: Two truths and a lie about Phones and Help. Your group guesses the lie.
 
 ## Round 4 — Real-life mini-action: ask for help with a phone (15 min)
 
@@ -317,7 +317,7 @@ One word + one thing you will do without your phone.
    **Personal:** What is your one small goal?
 
 Self-check — tick the statements you can do:
-- I can say the ten words for tech dependence & digital habits.
+- I can say the ten words for phones and help.
 - I can ask and answer: How many hours do you use your phone? What would you change?
 - I can complete the task: ask for help with a phone.
 - I can use: There is / there are; imperatives.

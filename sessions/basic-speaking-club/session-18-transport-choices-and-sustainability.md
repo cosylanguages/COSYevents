@@ -1,7 +1,7 @@
 ---
-title: 'Session 18: Transport Choices & Sustainability'
-page_title: 'Session 18: Transport Choices & Sustainability — Basic Speaking Club (A0–A1)'
-breadcrumbs_current: 'Session 18: Transport Choices & Sustainability'
+title: 'Session 18: Transport'
+page_title: 'Session 18: Transport — Basic Speaking Club (A0–A1)'
+breadcrumbs_current: 'Session 18: Transport'
 club_tag: Basic Speaking Club
 date: 14 May 2027
 theme_class: theme-basic-speaking
@@ -10,7 +10,7 @@ duration: 60 minutes
 languages: 🇬🇧 English
 level: Beginner (A0–A1)
 topic: Culture & Society
-vocabulary_theme: Transport Choices & Sustainability
+vocabulary_theme: Transport
 description: Transport is the language of getting to work on time. Card 4 is a ticket office, and the clock is the complication.
 vocabulary:
   - word: bus
@@ -112,9 +112,9 @@ rounds:
         personal: Which word did you change?
       - main: Do you agree with the model answer? Say yes or no. Then say why.
         personal: Which word helped you say why?
-      - main: Tell a short story about “Transport Choices & Sustainability”. Use “cheap” and “fast”.
+      - main: Tell a short story about “Transport”. Use “cheap” and “fast”.
         personal: Was your story real or invented?
-      - main: 'Which word is most important for “Transport Choices & Sustainability”: “late” or “bus”? Say why.'
+      - main: 'Which word is most important for “Transport”: “late” or “bus”? Say why.'
         personal: Which word will you use again?
   - round: 3
     title: This or that + preference chunks
@@ -183,11 +183,11 @@ rounds:
 mistakes: []
 ---
 
-# Session 18: Transport Choices & Sustainability
+# Session 18: Transport
 
 Transport is the language of getting to work on time. Card 4 is a ticket office, and the clock is the complication.
 
-**By the end:** you can talk about transport choices & sustainability and complete the task "buy a ticket".
+**By the end:** you can talk about transport and complete the task "buy a ticket".
 
 **Grammar focus (target):** Would like + noun; polite requests — e.g. I would like a ticket, please. Would you like to take the bus?
 
@@ -233,9 +233,9 @@ Frames: I think… / For me… / It is good. / It is bad.
    **Personal:** Which word did you change?
 3. **Main:** Do you agree with the model answer? Say yes or no. Then say why.
    **Personal:** Which word helped you say why?
-4. **Main:** Tell a short story about “Transport Choices & Sustainability”. Use “cheap” and “fast”.
+4. **Main:** Tell a short story about “Transport”. Use “cheap” and “fast”.
    **Personal:** Was your story real or invented?
-5. **Main:** Which word is most important for “Transport Choices & Sustainability”: “late” or “bus”? Say why.
+5. **Main:** Which word is most important for “Transport”: “late” or “bus”? Say why.
    **Personal:** Which word will you use again?
 
 Model: For me, the bike is good because it is cheap and fast.
@@ -317,7 +317,7 @@ One transport word + one place you will go next week.
    **Personal:** What is your one small goal?
 
 Self-check — tick the statements you can do:
-- I can say the ten words for transport choices & sustainability.
+- I can say the ten words for transport.
 - I can ask and answer: How do you travel to work? What is good or bad about it?
 - I can complete the task: buy a ticket.
 - I can use: Would like + noun; polite requests.

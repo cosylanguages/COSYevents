@@ -41,6 +41,12 @@ four speaking-club levels. Every round branches on `cfg.key`, so A0–A1 gets
 short concrete tasks while C1–C2 gets evaluative ones. Change a prompt template
 there, then regenerate all levels.
 
+A0–A1 titles and hub card descriptions must stay concrete ("Phones and Help"),
+not abstract ("Tech Dependence & Digital Habits"). The same session may carry an
+abstract A2+ title; do not copy it down. The hub is hand-maintained, so update
+`basic-speaking-club.html` and rerun `scripts/build_speaking_club_theme_bank.py`
+when a title changes.
+
 ## Tooling with hardcoded paths
 
 Several scripts list asset paths literally. If you move a shared file, grep for

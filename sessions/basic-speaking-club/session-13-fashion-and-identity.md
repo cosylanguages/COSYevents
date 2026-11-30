@@ -1,7 +1,7 @@
 ---
-title: 'Session 13: Fashion & Identity'
-page_title: 'Session 13: Fashion & Identity — Basic Speaking Club (A0–A1)'
-breadcrumbs_current: 'Session 13: Fashion & Identity'
+title: 'Session 13: Clothes'
+page_title: 'Session 13: Clothes — Basic Speaking Club (A0–A1)'
+breadcrumbs_current: 'Session 13: Clothes'
 club_tag: Basic Speaking Club
 date: 9 April 2027
 theme_class: theme-basic-speaking
@@ -10,7 +10,7 @@ duration: 60 minutes
 languages: 🇬🇧 English
 level: Beginner (A0–A1)
 topic: Everyday Life
-vocabulary_theme: Fashion & Identity
+vocabulary_theme: Clothes
 description: Clothes are vocabulary you wear. Card 4 is a changing room, which gives every student a reason to say "too big" and "too small".
 vocabulary:
   - word: shirt
@@ -112,9 +112,9 @@ rounds:
         personal: Which word did you change?
       - main: Do you agree with the model answer? Say yes or no. Then say why.
         personal: Which word helped you say why?
-      - main: Tell a short story about “Fashion & Identity”. Use “buy” and “old”.
+      - main: Tell a short story about “Clothes”. Use “buy” and “old”.
         personal: Was your story real or invented?
-      - main: 'Which word is most important for “Fashion & Identity”: “new” or “shirt”? Say why.'
+      - main: 'Which word is most important for “Clothes”: “new” or “shirt”? Say why.'
         personal: Which word will you use again?
   - round: 3
     title: This or that + preference chunks
@@ -183,11 +183,11 @@ rounds:
 mistakes: []
 ---
 
-# Session 13: Fashion & Identity
+# Session 13: Clothes
 
 Clothes are vocabulary you wear. Card 4 is a changing room, which gives every student a reason to say "too big" and "too small".
 
-**By the end:** you can talk about fashion & identity and complete the task "buy a jacket".
+**By the end:** you can talk about clothes and complete the task "buy a jacket".
 
 **Grammar focus (target):** Present simple: be, like, want, need — e.g. I need a shirt. I want to buy a jacket.
 
@@ -233,9 +233,9 @@ Frames: I think… / For me… / It is good. / It is bad.
    **Personal:** Which word did you change?
 3. **Main:** Do you agree with the model answer? Say yes or no. Then say why.
    **Personal:** Which word helped you say why?
-4. **Main:** Tell a short story about “Fashion & Identity”. Use “buy” and “old”.
+4. **Main:** Tell a short story about “Clothes”. Use “buy” and “old”.
    **Personal:** Was your story real or invented?
-5. **Main:** Which word is most important for “Fashion & Identity”: “new” or “shirt”? Say why.
+5. **Main:** Which word is most important for “Clothes”: “new” or “shirt”? Say why.
    **Personal:** Which word will you use again?
 
 Model: For me, clothes say a lot because I wear a uniform.
@@ -317,7 +317,7 @@ One word + one thing you will wear tomorrow.
    **Personal:** What is your one small goal?
 
 Self-check — tick the statements you can do:
-- I can say the ten words for fashion & identity.
+- I can say the ten words for clothes.
 - I can ask and answer: What do clothes say about a person? Give an example.
 - I can complete the task: buy a jacket.
 - I can use: Present simple: be, like, want, need.

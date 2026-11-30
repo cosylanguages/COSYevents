@@ -1,7 +1,7 @@
 ---
-title: 'Session 2: Work & Career Choices'
-page_title: 'Session 2: Work & Career Choices — Basic Speaking Club (A0–A1)'
-breadcrumbs_current: 'Session 2: Work & Career Choices'
+title: 'Session 2: Jobs'
+page_title: 'Session 2: Jobs — Basic Speaking Club (A0–A1)'
+breadcrumbs_current: 'Session 2: Jobs'
 club_tag: Basic Speaking Club
 date: 22 January 2027
 theme_class: theme-basic-speaking
@@ -10,7 +10,7 @@ duration: 60 minutes
 languages: 🇬🇧 English
 level: Beginner (A0–A1)
 topic: Work & Career
-vocabulary_theme: Work & Career Choices
+vocabulary_theme: Jobs
 description: Ten work words, one opinion question, and a small conversation at a shop counter. No grammar lecture — just frames people can use on Monday.
 vocabulary:
   - word: job
@@ -112,9 +112,9 @@ rounds:
         personal: Which word did you change?
       - main: Do you agree with the model answer? Say yes or no. Then say why.
         personal: Which word helped you say why?
-      - main: Tell a short story about “Work & Career Choices”. Use “email” and “break”.
+      - main: Tell a short story about “Jobs”. Use “email” and “break”.
         personal: Was your story real or invented?
-      - main: 'Which word is most important for “Work & Career Choices”: “start” or “job”? Say why.'
+      - main: 'Which word is most important for “Jobs”: “start” or “job”? Say why.'
         personal: Which word will you use again?
   - round: 3
     title: This or that + preference chunks
@@ -183,11 +183,11 @@ rounds:
 mistakes: []
 ---
 
-# Session 2: Work & Career Choices
+# Session 2: Jobs
 
 Ten work words, one opinion question, and a small conversation at a shop counter. No grammar lecture — just frames people can use on Monday.
 
-**By the end:** you can talk about work & career choices and complete the task "ask about a job".
+**By the end:** you can talk about jobs and complete the task "ask about a job".
 
 **Grammar focus (target):** Can for ability and requests — e.g. I can start work at nine. Can you help me with the computer?
 
@@ -233,9 +233,9 @@ Frames: I think… / For me… / It is good. / It is bad.
    **Personal:** Which word did you change?
 3. **Main:** Do you agree with the model answer? Say yes or no. Then say why.
    **Personal:** Which word helped you say why?
-4. **Main:** Tell a short story about “Work & Career Choices”. Use “email” and “break”.
+4. **Main:** Tell a short story about “Jobs”. Use “email” and “break”.
    **Personal:** Was your story real or invented?
-5. **Main:** Which word is most important for “Work & Career Choices”: “start” or “job”? Say why.
+5. **Main:** Which word is most important for “Jobs”: “start” or “job”? Say why.
    **Personal:** Which word will you use again?
 
 Model: In my job, my job is good because the people are nice.
@@ -317,7 +317,7 @@ One word from today + one job you want.
    **Personal:** What is your one small goal?
 
 Self-check — tick the statements you can do:
-- I can say the ten words for work & career choices.
+- I can say the ten words for jobs.
 - I can ask and answer: What do you like or dislike about your job?
 - I can complete the task: ask about a job.
 - I can use: Can for ability and requests.

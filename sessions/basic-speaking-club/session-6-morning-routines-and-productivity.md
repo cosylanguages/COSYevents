@@ -1,7 +1,7 @@
 ---
-title: 'Session 6: Morning Routines & Productivity'
-page_title: 'Session 6: Morning Routines & Productivity — Basic Speaking Club (A0–A1)'
-breadcrumbs_current: 'Session 6: Morning Routines & Productivity'
+title: 'Session 6: Morning Routines'
+page_title: 'Session 6: Morning Routines — Basic Speaking Club (A0–A1)'
+breadcrumbs_current: 'Session 6: Morning Routines'
 club_tag: Basic Speaking Club
 date: 19 February 2027
 theme_class: theme-basic-speaking
@@ -10,7 +10,7 @@ duration: 60 minutes
 languages: 🇬🇧 English
 level: Beginner (A0–A1)
 topic: Everyday Life
-vocabulary_theme: Morning Routines & Productivity
+vocabulary_theme: Morning Routines
 description: 'The morning is the easiest place to start speaking: everybody has one, and every action has a picture. Card 4 is breakfast at a café counter.'
 vocabulary:
   - word: alarm
@@ -112,9 +112,9 @@ rounds:
         personal: Which word did you change?
       - main: Do you agree with the model answer? Say yes or no. Then say why.
         personal: Which word helped you say why?
-      - main: Tell a short story about “Morning Routines & Productivity”. Use “work” and “early”.
+      - main: Tell a short story about “Morning Routines”. Use “work” and “early”.
         personal: Was your story real or invented?
-      - main: 'Which word is most important for “Morning Routines & Productivity”: “tired” or “alarm”? Say why.'
+      - main: 'Which word is most important for “Morning Routines”: “tired” or “alarm”? Say why.'
         personal: Which word will you use again?
   - round: 3
     title: This or that + preference chunks
@@ -183,11 +183,11 @@ rounds:
 mistakes: []
 ---
 
-# Session 6: Morning Routines & Productivity
+# Session 6: Morning Routines
 
 The morning is the easiest place to start speaking: everybody has one, and every action has a picture. Card 4 is breakfast at a café counter.
 
-**By the end:** you can talk about morning routines & productivity and complete the task "buy breakfast".
+**By the end:** you can talk about morning routines and complete the task "buy breakfast".
 
 **Grammar focus (target):** Would like + noun; polite requests — e.g. I would like an alarm at six, please. Would you like some breakfast?
 
@@ -233,9 +233,9 @@ Frames: I think… / For me… / It is good. / It is bad.
    **Personal:** Which word did you change?
 3. **Main:** Do you agree with the model answer? Say yes or no. Then say why.
    **Personal:** Which word helped you say why?
-4. **Main:** Tell a short story about “Morning Routines & Productivity”. Use “work” and “early”.
+4. **Main:** Tell a short story about “Morning Routines”. Use “work” and “early”.
    **Personal:** Was your story real or invented?
-5. **Main:** Which word is most important for “Morning Routines & Productivity”: “tired” or “alarm”? Say why.
+5. **Main:** Which word is most important for “Morning Routines”: “tired” or “alarm”? Say why.
    **Personal:** Which word will you use again?
 
 Model: I think my morning is good because I have time for coffee.
@@ -317,7 +317,7 @@ One word + one thing you will do tomorrow morning.
    **Personal:** What is your one small goal?
 
 Self-check — tick the statements you can do:
-- I can say the ten words for morning routines & productivity.
+- I can say the ten words for morning routines.
 - I can ask and answer: Describe your morning. What is good or bad about it?
 - I can complete the task: buy breakfast.
 - I can use: Would like + noun; polite requests.

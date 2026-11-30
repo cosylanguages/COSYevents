@@ -1,7 +1,7 @@
 ---
-title: 'Session 4: Family Roles & Responsibilities'
-page_title: 'Session 4: Family Roles & Responsibilities — Basic Speaking Club (A0–A1)'
-breadcrumbs_current: 'Session 4: Family Roles & Responsibilities'
+title: 'Session 4: Family'
+page_title: 'Session 4: Family — Basic Speaking Club (A0–A1)'
+breadcrumbs_current: 'Session 4: Family'
 club_tag: Basic Speaking Club
 date: 5 February 2027
 theme_class: theme-basic-speaking
@@ -10,7 +10,7 @@ duration: 60 minutes
 languages: 🇬🇧 English
 level: Beginner (A0–A1)
 topic: Everyday Life
-vocabulary_theme: Family Roles & Responsibilities
+vocabulary_theme: Family
 description: Family words are personal, so this session runs on photos and short answers. Card 4 is a friendly conversation, not a debate.
 vocabulary:
   - word: mother
@@ -112,9 +112,9 @@ rounds:
         personal: Which word did you change?
       - main: Do you agree with the model answer? Say yes or no. Then say why.
         personal: Which word helped you say why?
-      - main: Tell a short story about “Family Roles & Responsibilities”. Use “help” and “visit”.
+      - main: Tell a short story about “Family”. Use “help” and “visit”.
         personal: Was your story real or invented?
-      - main: 'Which word is most important for “Family Roles & Responsibilities”: “home” or “mother”? Say why.'
+      - main: 'Which word is most important for “Family”: “home” or “mother”? Say why.'
         personal: Which word will you use again?
   - round: 3
     title: This or that + preference chunks
@@ -183,11 +183,11 @@ rounds:
 mistakes: []
 ---
 
-# Session 4: Family Roles & Responsibilities
+# Session 4: Family
 
 Family words are personal, so this session runs on photos and short answers. Card 4 is a friendly conversation, not a debate.
 
-**By the end:** you can talk about family roles & responsibilities and complete the task "ask about a family".
+**By the end:** you can talk about family and complete the task "ask about a family".
 
 **Grammar focus (target):** Past simple: was / were — e.g. Yesterday I was busy. My mother was at home.
 
@@ -233,9 +233,9 @@ Frames: I think… / For me… / It is good. / It is bad.
    **Personal:** Which word did you change?
 3. **Main:** Do you agree with the model answer? Say yes or no. Then say why.
    **Personal:** Which word helped you say why?
-4. **Main:** Tell a short story about “Family Roles & Responsibilities”. Use “help” and “visit”.
+4. **Main:** Tell a short story about “Family”. Use “help” and “visit”.
    **Personal:** Was your story real or invented?
-5. **Main:** Which word is most important for “Family Roles & Responsibilities”: “home” or “mother”? Say why.
+5. **Main:** Which word is most important for “Family”: “home” or “mother”? Say why.
    **Personal:** Which word will you use again?
 
 Model: I feel I cook, and my sister cleans.
@@ -259,7 +259,7 @@ Frames: I prefer… / I like [A] more than [B]. / [A] is better for me.
 
 Example: I prefer a small family because it is quiet.
 
-Quick play: Two truths and a lie about Family Roles & Responsibilities. Your group guesses the lie.
+Quick play: Two truths and a lie about Family. Your group guesses the lie.
 
 ## Round 4 — Real-life mini-action: ask about a family (15 min)
 
@@ -317,7 +317,7 @@ One word + one person you will see this week.
    **Personal:** What is your one small goal?
 
 Self-check — tick the statements you can do:
-- I can say the ten words for family roles & responsibilities.
+- I can say the ten words for family.
 - I can ask and answer: Who cooks in your home?
 - I can complete the task: ask about a family.
 - I can use: Past simple: was / were.

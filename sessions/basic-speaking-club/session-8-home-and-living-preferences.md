@@ -1,7 +1,7 @@
 ---
-title: 'Session 8: Home & Living Preferences'
-page_title: 'Session 8: Home & Living Preferences — Basic Speaking Club (A0–A1)'
-breadcrumbs_current: 'Session 8: Home & Living Preferences'
+title: 'Session 8: Homes'
+page_title: 'Session 8: Homes — Basic Speaking Club (A0–A1)'
+breadcrumbs_current: 'Session 8: Homes'
 club_tag: Basic Speaking Club
 date: 5 March 2027
 theme_class: theme-basic-speaking
@@ -10,7 +10,7 @@ duration: 60 minutes
 languages: 🇬🇧 English
 level: Beginner (A0–A1)
 topic: Everyday Life
-vocabulary_theme: Home & Living Preferences
+vocabulary_theme: Homes
 description: Rooms and furniture give A0 speakers something to point at and name. Card 4 turns that into a phone call about a flat.
 vocabulary:
   - word: flat
@@ -112,9 +112,9 @@ rounds:
         personal: Which word did you change?
       - main: Do you agree with the model answer? Say yes or no. Then say why.
         personal: Which word helped you say why?
-      - main: Tell a short story about “Home & Living Preferences”. Use “street” and “neighbour”.
+      - main: Tell a short story about “Homes”. Use “street” and “neighbour”.
         personal: Was your story real or invented?
-      - main: 'Which word is most important for “Home & Living Preferences”: “keys” or “flat”? Say why.'
+      - main: 'Which word is most important for “Homes”: “keys” or “flat”? Say why.'
         personal: Which word will you use again?
   - round: 3
     title: This or that + preference chunks
@@ -183,11 +183,11 @@ rounds:
 mistakes: []
 ---
 
-# Session 8: Home & Living Preferences
+# Session 8: Homes
 
 Rooms and furniture give A0 speakers something to point at and name. Card 4 turns that into a phone call about a flat.
 
-**By the end:** you can talk about home & living preferences and complete the task "call about a flat".
+**By the end:** you can talk about homes and complete the task "call about a flat".
 
 **Grammar focus (target):** Can for ability and requests — e.g. I can help with the cleaning. Can you open the window?
 
@@ -233,9 +233,9 @@ Frames: I think… / For me… / It is good. / It is bad.
    **Personal:** Which word did you change?
 3. **Main:** Do you agree with the model answer? Say yes or no. Then say why.
    **Personal:** Which word helped you say why?
-4. **Main:** Tell a short story about “Home & Living Preferences”. Use “street” and “neighbour”.
+4. **Main:** Tell a short story about “Homes”. Use “street” and “neighbour”.
    **Personal:** Was your story real or invented?
-5. **Main:** Which word is most important for “Home & Living Preferences”: “keys” or “flat”? Say why.
+5. **Main:** Which word is most important for “Homes”: “keys” or “flat”? Say why.
    **Personal:** Which word will you use again?
 
 Model: I think I like my home because it is quiet and near the bus.
@@ -317,7 +317,7 @@ One word + one thing you want in your next home.
    **Personal:** What is your one small goal?
 
 Self-check — tick the statements you can do:
-- I can say the ten words for home & living preferences.
+- I can say the ten words for homes.
 - I can ask and answer: What do you like about your home? What would you change?
 - I can complete the task: call about a flat.
 - I can use: Can for ability and requests.

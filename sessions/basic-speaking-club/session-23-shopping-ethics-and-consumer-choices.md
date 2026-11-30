@@ -1,7 +1,7 @@
 ---
-title: 'Session 23: Shopping Ethics & Consumer Choices'
-page_title: 'Session 23: Shopping Ethics & Consumer Choices — Basic Speaking Club (A0–A1)'
-breadcrumbs_current: 'Session 23: Shopping Ethics & Consumer Choices'
+title: 'Session 23: Shopping'
+page_title: 'Session 23: Shopping — Basic Speaking Club (A0–A1)'
+breadcrumbs_current: 'Session 23: Shopping'
 club_tag: Basic Speaking Club
 date: 18 June 2027
 theme_class: theme-basic-speaking
@@ -10,7 +10,7 @@ duration: 60 minutes
 languages: 🇬🇧 English
 level: Beginner (A0–A1)
 topic: Culture & Society
-vocabulary_theme: Shopping Ethics & Consumer Choices
+vocabulary_theme: Shopping
 description: '"Ethics" becomes speakable at A0 when it turns into three questions: where is it from, who made it, and can I return it.'
 vocabulary:
   - word: shop
@@ -112,9 +112,9 @@ rounds:
         personal: Which word did you change?
       - main: Do you agree with the model answer? Say yes or no. Then say why.
         personal: Which word helped you say why?
-      - main: Tell a short story about “Shopping Ethics & Consumer Choices”. Use “receipt” and “return”.
+      - main: Tell a short story about “Shopping”. Use “receipt” and “return”.
         personal: Was your story real or invented?
-      - main: 'Which word is most important for “Shopping Ethics & Consumer Choices”: “choose” or “shop”? Say why.'
+      - main: 'Which word is most important for “Shopping”: “choose” or “shop”? Say why.'
         personal: Which word will you use again?
   - round: 3
     title: This or that + preference chunks
@@ -183,11 +183,11 @@ rounds:
 mistakes: []
 ---
 
-# Session 23: Shopping Ethics & Consumer Choices
+# Session 23: Shopping
 
 "Ethics" becomes speakable at A0 when it turns into three questions: where is it from, who made it, and can I return it.
 
-**By the end:** you can talk about shopping ethics & consumer choices and complete the task "ask where food is from".
+**By the end:** you can talk about shopping and complete the task "ask where food is from".
 
 **Grammar focus (target):** There is / there are; imperatives — e.g. There is a local shop near me. Please buy the cheap one.
 
@@ -233,9 +233,9 @@ Frames: I think… / For me… / It is good. / It is bad.
    **Personal:** Which word did you change?
 3. **Main:** Do you agree with the model answer? Say yes or no. Then say why.
    **Personal:** Which word helped you say why?
-4. **Main:** Tell a short story about “Shopping Ethics & Consumer Choices”. Use “receipt” and “return”.
+4. **Main:** Tell a short story about “Shopping”. Use “receipt” and “return”.
    **Personal:** Was your story real or invented?
-5. **Main:** Which word is most important for “Shopping Ethics & Consumer Choices”: “choose” or “shop”? Say why.
+5. **Main:** Which word is most important for “Shopping”: “choose” or “shop”? Say why.
    **Personal:** Which word will you use again?
 
 Model: For me, I buy local food because it is fresh.
@@ -317,7 +317,7 @@ One word + one thing you will buy locally.
    **Personal:** What is your one small goal?
 
 Self-check — tick the statements you can do:
-- I can say the ten words for shopping ethics & consumer choices.
+- I can say the ten words for shopping.
 - I can ask and answer: How often do you buy local food? Why?
 - I can complete the task: ask where food is from.
 - I can use: There is / there are; imperatives.

@@ -1,7 +1,7 @@
 ---
-title: 'Session 30: Life Reflections & Future Hopes'
-page_title: 'Session 30: Life Reflections & Future Hopes — Basic Speaking Club (A0–A1)'
-breadcrumbs_current: 'Session 30: Life Reflections & Future Hopes'
+title: 'Session 30: Future Plans'
+page_title: 'Session 30: Future Plans — Basic Speaking Club (A0–A1)'
+breadcrumbs_current: 'Session 30: Future Plans'
 club_tag: Basic Speaking Club
 date: 6 August 2027
 theme_class: theme-basic-speaking
@@ -10,7 +10,7 @@ duration: 60 minutes
 languages: 🇬🇧 English
 level: Beginner (A0–A1)
 topic: Philosophy & Ethics
-vocabulary_theme: Life Reflections & Future Hopes
+vocabulary_theme: Future Plans
 description: 'The last session of the course, so the language looks backwards and forwards: what was good this year, and what comes next.'
 vocabulary:
   - word: year
@@ -112,9 +112,9 @@ rounds:
         personal: Which word did you change?
       - main: Do you agree with the model answer? Say yes or no. Then say why.
         personal: Which word helped you say why?
-      - main: Tell a short story about “Life Reflections & Future Hopes”. Use “plan” and “next”.
+      - main: Tell a short story about “Future Plans”. Use “plan” and “next”.
         personal: Was your story real or invented?
-      - main: 'Which word is most important for “Life Reflections & Future Hopes”: “hope” or “year”? Say why.'
+      - main: 'Which word is most important for “Future Plans”: “hope” or “year”? Say why.'
         personal: Which word will you use again?
   - round: 3
     title: This or that + preference chunks
@@ -183,11 +183,11 @@ rounds:
 mistakes: []
 ---
 
-# Session 30: Life Reflections & Future Hopes
+# Session 30: Future Plans
 
 The last session of the course, so the language looks backwards and forwards: what was good this year, and what comes next.
 
-**By the end:** you can talk about life reflections & future hopes and complete the task "tell a friend your plan".
+**By the end:** you can talk about future plans and complete the task "tell a friend your plan".
 
 **Grammar focus (target):** Would like + noun; polite requests — e.g. I would like a fresh start, please. Would you like to hear my plan?
 
@@ -233,9 +233,9 @@ Frames: I think… / For me… / It is good. / It is bad.
    **Personal:** Which word did you change?
 3. **Main:** Do you agree with the model answer? Say yes or no. Then say why.
    **Personal:** Which word helped you say why?
-4. **Main:** Tell a short story about “Life Reflections & Future Hopes”. Use “plan” and “next”.
+4. **Main:** Tell a short story about “Future Plans”. Use “plan” and “next”.
    **Personal:** Was your story real or invented?
-5. **Main:** Which word is most important for “Life Reflections & Future Hopes”: “hope” or “year”? Say why.
+5. **Main:** Which word is most important for “Future Plans”: “hope” or “year”? Say why.
    **Personal:** Which word will you use again?
 
 Model: I would say this year was good because I met new people.
@@ -317,7 +317,7 @@ One word from the course + one thing you will do next year.
    **Personal:** What is your one small goal?
 
 Self-check — tick the statements you can do:
-- I can say the ten words for life reflections & future hopes.
+- I can say the ten words for future plans.
 - I can ask and answer: What was good this year?
 - I can complete the task: tell a friend your plan.
 - I can use: Would like + noun; polite requests.

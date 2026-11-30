@@ -1,7 +1,7 @@
 ---
-title: 'Session 12: Money Habits & Spending Priorities'
-page_title: 'Session 12: Money Habits & Spending Priorities — Basic Speaking Club (A0–A1)'
-breadcrumbs_current: 'Session 12: Money Habits & Spending Priorities'
+title: 'Session 12: Money and Shops'
+page_title: 'Session 12: Money and Shops — Basic Speaking Club (A0–A1)'
+breadcrumbs_current: 'Session 12: Money and Shops'
 club_tag: Basic Speaking Club
 date: 2 April 2027
 theme_class: theme-basic-speaking
@@ -10,7 +10,7 @@ duration: 60 minutes
 languages: 🇬🇧 English
 level: Beginner (A0–A1)
 topic: Everyday Life
-vocabulary_theme: Money Habits & Spending Priorities
+vocabulary_theme: Money and Shops
 description: Prices are numbers you already know. This session puts them to work at a shop counter, with no grammar beyond "how much".
 vocabulary:
   - word: money
@@ -112,9 +112,9 @@ rounds:
         personal: Which word did you change?
       - main: Do you agree with the model answer? Say yes or no. Then say why.
         personal: Which word helped you say why?
-      - main: Tell a short story about “Money Habits & Spending Priorities”. Use “save” and “spend”.
+      - main: Tell a short story about “Money and Shops”. Use “save” and “spend”.
         personal: Was your story real or invented?
-      - main: 'Which word is most important for “Money Habits & Spending Priorities”: “bank” or “money”? Say why.'
+      - main: 'Which word is most important for “Money and Shops”: “bank” or “money”? Say why.'
         personal: Which word will you use again?
   - round: 3
     title: This or that + preference chunks
@@ -183,11 +183,11 @@ rounds:
 mistakes: []
 ---
 
-# Session 12: Money Habits & Spending Priorities
+# Session 12: Money and Shops
 
 Prices are numbers you already know. This session puts them to work at a shop counter, with no grammar beyond "how much".
 
-**By the end:** you can talk about money habits & spending priorities and complete the task "pay in a shop".
+**By the end:** you can talk about money and shops and complete the task "pay in a shop".
 
 **Grammar focus (target):** Would like + noun; polite requests — e.g. I would like a new card, please. Would you like to pay in cash?
 
@@ -233,9 +233,9 @@ Frames: I think… / For me… / It is good. / It is bad.
    **Personal:** Which word did you change?
 3. **Main:** Do you agree with the model answer? Say yes or no. Then say why.
    **Personal:** Which word helped you say why?
-4. **Main:** Tell a short story about “Money Habits & Spending Priorities”. Use “save” and “spend”.
+4. **Main:** Tell a short story about “Money and Shops”. Use “save” and “spend”.
    **Personal:** Was your story real or invented?
-5. **Main:** Which word is most important for “Money Habits & Spending Priorities”: “bank” or “money”? Say why.
+5. **Main:** Which word is most important for “Money and Shops”: “bank” or “money”? Say why.
    **Personal:** Which word will you use again?
 
 Model: In my opinion, it is difficult because the city is expensive.
@@ -317,7 +317,7 @@ One word + one thing you will not buy this month.
    **Personal:** What is your one small goal?
 
 Self-check — tick the statements you can do:
-- I can say the ten words for money habits & spending priorities.
+- I can say the ten words for money and shops.
 - I can ask and answer: How easy is it to save money where you live? What makes it hard?
 - I can complete the task: pay in a shop.
 - I can use: Would like + noun; polite requests.

@@ -1,7 +1,7 @@
 ---
-title: 'Session 26: Social Plans & Boundaries'
-page_title: 'Session 26: Social Plans & Boundaries — Basic Speaking Club (A0–A1)'
-breadcrumbs_current: 'Session 26: Social Plans & Boundaries'
+title: 'Session 26: Plans with Friends'
+page_title: 'Session 26: Plans with Friends — Basic Speaking Club (A0–A1)'
+breadcrumbs_current: 'Session 26: Plans with Friends'
 club_tag: Basic Speaking Club
 date: 9 July 2027
 theme_class: theme-basic-speaking
@@ -10,7 +10,7 @@ duration: 60 minutes
 languages: 🇬🇧 English
 level: Beginner (A0–A1)
 topic: Culture & Society
-vocabulary_theme: Social Plans & Boundaries
+vocabulary_theme: Plans with Friends
 description: Saying no politely is the hardest A0 skill and the most useful. This session practises it until it is easy.
 vocabulary:
   - word: plan
@@ -112,9 +112,9 @@ rounds:
         personal: Which word did you change?
       - main: Do you agree with the model answer? Say yes or no. Then say why.
         personal: Which word helped you say why?
-      - main: Tell a short story about “Social Plans & Boundaries”. Use “time” and “yes”.
+      - main: Tell a short story about “Plans with Friends”. Use “time” and “yes”.
         personal: Was your story real or invented?
-      - main: 'Which word is most important for “Social Plans & Boundaries”: “no” or “plan”? Say why.'
+      - main: 'Which word is most important for “Plans with Friends”: “no” or “plan”? Say why.'
         personal: Which word will you use again?
   - round: 3
     title: This or that + preference chunks
@@ -183,11 +183,11 @@ rounds:
 mistakes: []
 ---
 
-# Session 26: Social Plans & Boundaries
+# Session 26: Plans with Friends
 
 Saying no politely is the hardest A0 skill and the most useful. This session practises it until it is easy.
 
-**By the end:** you can talk about social plans & boundaries and complete the task "invite and say no politely".
+**By the end:** you can talk about plans with friends and complete the task "invite and say no politely".
 
 **Grammar focus (target):** Can for ability and requests — e.g. I can invite a friend. Can you help me say no?
 
@@ -233,9 +233,9 @@ Frames: I think… / For me… / It is good. / It is bad.
    **Personal:** Which word did you change?
 3. **Main:** Do you agree with the model answer? Say yes or no. Then say why.
    **Personal:** Which word helped you say why?
-4. **Main:** Tell a short story about “Social Plans & Boundaries”. Use “time” and “yes”.
+4. **Main:** Tell a short story about “Plans with Friends”. Use “time” and “yes”.
    **Personal:** Was your story real or invented?
-5. **Main:** Which word is most important for “Social Plans & Boundaries”: “no” or “plan”? Say why.
+5. **Main:** Which word is most important for “Plans with Friends”: “no” or “plan”? Say why.
    **Personal:** Which word will you use again?
 
 Model: I think it is difficult because I don't want to be rude.
@@ -317,7 +317,7 @@ One word + one plan you will make this week.
    **Personal:** What is your one small goal?
 
 Self-check — tick the statements you can do:
-- I can say the ten words for social plans & boundaries.
+- I can say the ten words for plans with friends.
 - I can ask and answer: How easy is it to say no to friends? What happens when you do?
 - I can complete the task: invite and say no politely.
 - I can use: Can for ability and requests.

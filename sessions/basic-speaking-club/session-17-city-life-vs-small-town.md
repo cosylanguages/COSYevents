@@ -1,7 +1,7 @@
 ---
-title: 'Session 17: City Life vs Small Town'
-page_title: 'Session 17: City Life vs Small Town — Basic Speaking Club (A0–A1)'
-breadcrumbs_current: 'Session 17: City Life vs Small Town'
+title: 'Session 17: Places to Live'
+page_title: 'Session 17: Places to Live — Basic Speaking Club (A0–A1)'
+breadcrumbs_current: 'Session 17: Places to Live'
 club_tag: Basic Speaking Club
 date: 7 May 2027
 theme_class: theme-basic-speaking
@@ -10,7 +10,7 @@ duration: 60 minutes
 languages: 🇬🇧 English
 level: Beginner (A0–A1)
 topic: Culture & Society
-vocabulary_theme: City Life vs Small Town
+vocabulary_theme: Places to Live
 description: Comparing two places is the first real opinion a beginner can defend. Card 4 adds a small map and a stranger.
 vocabulary:
   - word: city
@@ -112,9 +112,9 @@ rounds:
         personal: Which word did you change?
       - main: Do you agree with the model answer? Say yes or no. Then say why.
         personal: Which word helped you say why?
-      - main: Tell a short story about “City Life vs Small Town”. Use “people” and “walk”.
+      - main: Tell a short story about “Places to Live”. Use “people” and “walk”.
         personal: Was your story real or invented?
-      - main: 'Which word is most important for “City Life vs Small Town”: “live” or “city”? Say why.'
+      - main: 'Which word is most important for “Places to Live”: “live” or “city”? Say why.'
         personal: Which word will you use again?
   - round: 3
     title: This or that + preference chunks
@@ -183,11 +183,11 @@ rounds:
 mistakes: []
 ---
 
-# Session 17: City Life vs Small Town
+# Session 17: Places to Live
 
 Comparing two places is the first real opinion a beginner can defend. Card 4 adds a small map and a stranger.
 
-**By the end:** you can talk about city life vs small town and complete the task "ask for directions".
+**By the end:** you can talk about places to live and complete the task "ask for directions".
 
 **Grammar focus (target):** There is / there are; imperatives — e.g. There is a park in my city. Please walk with me.
 
@@ -233,9 +233,9 @@ Frames: I think… / For me… / It is good. / It is bad.
    **Personal:** Which word did you change?
 3. **Main:** Do you agree with the model answer? Say yes or no. Then say why.
    **Personal:** Which word helped you say why?
-4. **Main:** Tell a short story about “City Life vs Small Town”. Use “people” and “walk”.
+4. **Main:** Tell a short story about “Places to Live”. Use “people” and “walk”.
    **Personal:** Was your story real or invented?
-5. **Main:** Which word is most important for “City Life vs Small Town”: “live” or “city”? Say why.
+5. **Main:** Which word is most important for “Places to Live”: “live” or “city”? Say why.
    **Personal:** Which word will you use again?
 
 Model: Where I live, the city is good because everything is near.
@@ -317,7 +317,7 @@ One place word + one place you will go this weekend.
    **Personal:** What is your one small goal?
 
 Self-check — tick the statements you can do:
-- I can say the ten words for city life vs small town.
+- I can say the ten words for places to live.
 - I can ask and answer: What is good or bad about city life for you?
 - I can complete the task: ask for directions.
 - I can use: There is / there are; imperatives.

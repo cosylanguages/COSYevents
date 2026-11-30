@@ -1,7 +1,7 @@
 ---
-title: 'Session 19: Job Satisfaction & Motivation'
-page_title: 'Session 19: Job Satisfaction & Motivation — Basic Speaking Club (A0–A1)'
-breadcrumbs_current: 'Session 19: Job Satisfaction & Motivation'
+title: 'Session 19: Good Days at Work'
+page_title: 'Session 19: Good Days at Work — Basic Speaking Club (A0–A1)'
+breadcrumbs_current: 'Session 19: Good Days at Work'
 club_tag: Basic Speaking Club
 date: 21 May 2027
 theme_class: theme-basic-speaking
@@ -10,7 +10,7 @@ duration: 60 minutes
 languages: 🇬🇧 English
 level: Beginner (A0–A1)
 topic: Work & Career
-vocabulary_theme: Job Satisfaction & Motivation
+vocabulary_theme: Good Days at Work
 description: Talking about work at A0 means talking about feelings and small requests, not careers. Card 4 is asking for a day off.
 vocabulary:
   - word: happy
@@ -112,9 +112,9 @@ rounds:
         personal: Which word did you change?
       - main: Do you agree with the model answer? Say yes or no. Then say why.
         personal: Which word helped you say why?
-      - main: Tell a short story about “Job Satisfaction & Motivation”. Use “change” and “day off”.
+      - main: Tell a short story about “Good Days at Work”. Use “change” and “day off”.
         personal: Was your story real or invented?
-      - main: 'Which word is most important for “Job Satisfaction & Motivation”: “start” or “happy”? Say why.'
+      - main: 'Which word is most important for “Good Days at Work”: “start” or “happy”? Say why.'
         personal: Which word will you use again?
   - round: 3
     title: This or that + preference chunks
@@ -183,11 +183,11 @@ rounds:
 mistakes: []
 ---
 
-# Session 19: Job Satisfaction & Motivation
+# Session 19: Good Days at Work
 
 Talking about work at A0 means talking about feelings and small requests, not careers. Card 4 is asking for a day off.
 
-**By the end:** you can talk about job satisfaction & motivation and complete the task "ask for a day off".
+**By the end:** you can talk about good days at work and complete the task "ask for a day off".
 
 **Grammar focus (target):** Present simple: be, like, want, need — e.g. I need a break. I want to ask my boss for a day off.
 
@@ -233,9 +233,9 @@ Frames: I think… / For me… / It is good. / It is bad.
    **Personal:** Which word did you change?
 3. **Main:** Do you agree with the model answer? Say yes or no. Then say why.
    **Personal:** Which word helped you say why?
-4. **Main:** Tell a short story about “Job Satisfaction & Motivation”. Use “change” and “day off”.
+4. **Main:** Tell a short story about “Good Days at Work”. Use “change” and “day off”.
    **Personal:** Was your story real or invented?
-5. **Main:** Which word is most important for “Job Satisfaction & Motivation”: “start” or “happy”? Say why.
+5. **Main:** Which word is most important for “Good Days at Work”: “start” or “happy”? Say why.
    **Personal:** Which word will you use again?
 
 Model: For me, I am happy at work because my team is friendly.
@@ -259,7 +259,7 @@ Frames: I prefer… / I like [A] more than [B]. / [A] is better for me.
 
 Example: I prefer a good team because the days are fast.
 
-Quick play: Two truths and a lie about Job Satisfaction & Motivation. Your group guesses the lie.
+Quick play: Two truths and a lie about Good Days at Work. Your group guesses the lie.
 
 ## Round 4 — Real-life mini-action: ask for a day off (15 min)
 
@@ -316,7 +316,7 @@ One word + one thing you want to change at work.
    **Personal:** What is your one small goal?
 
 Self-check — tick the statements you can do:
-- I can say the ten words for job satisfaction & motivation.
+- I can say the ten words for good days at work.
 - I can ask and answer: What makes you happy or unhappy at work?
 - I can complete the task: ask for a day off.
 - I can use: Present simple: be, like, want, need.

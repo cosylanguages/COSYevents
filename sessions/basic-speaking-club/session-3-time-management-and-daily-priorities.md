@@ -1,7 +1,7 @@
 ---
-title: 'Session 3: Time Management & Daily Priorities'
-page_title: 'Session 3: Time Management & Daily Priorities — Basic Speaking Club (A0–A1)'
-breadcrumbs_current: 'Session 3: Time Management & Daily Priorities'
+title: 'Session 3: Time and Appointments'
+page_title: 'Session 3: Time and Appointments — Basic Speaking Club (A0–A1)'
+breadcrumbs_current: 'Session 3: Time and Appointments'
 club_tag: Basic Speaking Club
 date: 29 January 2027
 theme_class: theme-basic-speaking
@@ -10,7 +10,7 @@ duration: 60 minutes
 languages: 🇬🇧 English
 level: Beginner (A0–A1)
 topic: Everyday Life
-vocabulary_theme: Time Management & Daily Priorities
+vocabulary_theme: Time and Appointments
 description: 'Time words are the easiest words to use at A0: today, tomorrow, nine o''clock. This session turns them into appointments and plans.'
 vocabulary:
   - word: time
@@ -112,9 +112,9 @@ rounds:
         personal: Which word did you change?
       - main: Do you agree with the model answer? Say yes or no. Then say why.
         personal: Which word helped you say why?
-      - main: Tell a short story about “Time Management & Daily Priorities”. Use “dinner” and “sleep”.
+      - main: Tell a short story about “Time and Appointments”. Use “dinner” and “sleep”.
         personal: Was your story real or invented?
-      - main: 'Which word is most important for “Time Management & Daily Priorities”: “plan” or “time”? Say why.'
+      - main: 'Which word is most important for “Time and Appointments”: “plan” or “time”? Say why.'
         personal: Which word will you use again?
   - round: 3
     title: This or that + preference chunks
@@ -183,11 +183,11 @@ rounds:
 mistakes: []
 ---
 
-# Session 3: Time Management & Daily Priorities
+# Session 3: Time and Appointments
 
 Time words are the easiest words to use at A0: today, tomorrow, nine o'clock. This session turns them into appointments and plans.
 
-**By the end:** you can talk about time management & daily priorities and complete the task "make an appointment".
+**By the end:** you can talk about time and appointments and complete the task "make an appointment".
 
 **Grammar focus (target):** Will for plans and offers — e.g. I will sleep early tonight. I will call you in the morning.
 
@@ -233,9 +233,9 @@ Frames: I think… / For me… / It is good. / It is bad.
    **Personal:** Which word did you change?
 3. **Main:** Do you agree with the model answer? Say yes or no. Then say why.
    **Personal:** Which word helped you say why?
-4. **Main:** Tell a short story about “Time Management & Daily Priorities”. Use “dinner” and “sleep”.
+4. **Main:** Tell a short story about “Time and Appointments”. Use “dinner” and “sleep”.
    **Personal:** Was your story real or invented?
-5. **Main:** Which word is most important for “Time Management & Daily Priorities”: “plan” or “time”? Say why.
+5. **Main:** Which word is most important for “Time and Appointments”: “plan” or “time”? Say why.
    **Personal:** Which word will you use again?
 
 Model: For me, I am busy every day because I work and cook.
@@ -317,7 +317,7 @@ One word + one time you will do something tomorrow.
    **Personal:** What is your one small goal?
 
 Self-check — tick the statements you can do:
-- I can say the ten words for time management & daily priorities.
+- I can say the ten words for time and appointments.
 - I can ask and answer: How busy is your week? What fills your time?
 - I can complete the task: make an appointment.
 - I can use: Will for plans and offers.

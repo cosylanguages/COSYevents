@@ -1,7 +1,7 @@
 ---
-title: 'Session 14: Weather & Lifestyle Choices'
-page_title: 'Session 14: Weather & Lifestyle Choices — Basic Speaking Club (A0–A1)'
-breadcrumbs_current: 'Session 14: Weather & Lifestyle Choices'
+title: 'Session 14: Weather'
+page_title: 'Session 14: Weather — Basic Speaking Club (A0–A1)'
+breadcrumbs_current: 'Session 14: Weather'
 club_tag: Basic Speaking Club
 date: 16 April 2027
 theme_class: theme-basic-speaking
@@ -10,7 +10,7 @@ duration: 60 minutes
 languages: 🇬🇧 English
 level: Beginner (A0–A1)
 topic: Nature & Science
-vocabulary_theme: Weather & Lifestyle Choices
+vocabulary_theme: Weather
 description: Weather is the one topic every stranger shares. Ten words, three choices, and a short conversation about plans that depend on the sky.
 vocabulary:
   - word: sun
@@ -112,9 +112,9 @@ rounds:
         personal: Which word did you change?
       - main: Do you agree with the model answer? Say yes or no. Then say why.
         personal: Which word helped you say why?
-      - main: Tell a short story about “Weather & Lifestyle Choices”. Use “umbrella” and “summer”.
+      - main: Tell a short story about “Weather”. Use “umbrella” and “summer”.
         personal: Was your story real or invented?
-      - main: 'Which word is most important for “Weather & Lifestyle Choices”: “winter” or “sun”? Say why.'
+      - main: 'Which word is most important for “Weather”: “winter” or “sun”? Say why.'
         personal: Which word will you use again?
   - round: 3
     title: This or that + preference chunks
@@ -183,11 +183,11 @@ rounds:
 mistakes: []
 ---
 
-# Session 14: Weather & Lifestyle Choices
+# Session 14: Weather
 
 Weather is the one topic every stranger shares. Ten words, three choices, and a short conversation about plans that depend on the sky.
 
-**By the end:** you can talk about weather & lifestyle choices and complete the task "make a plan about the weather".
+**By the end:** you can talk about weather and complete the task "make a plan about the weather".
 
 **Grammar focus (target):** Can for ability and requests — e.g. I can walk in the rain. Can you bring an umbrella?
 
@@ -233,9 +233,9 @@ Frames: I think… / For me… / It is good. / It is bad.
    **Personal:** Which word did you change?
 3. **Main:** Do you agree with the model answer? Say yes or no. Then say why.
    **Personal:** Which word helped you say why?
-4. **Main:** Tell a short story about “Weather & Lifestyle Choices”. Use “umbrella” and “summer”.
+4. **Main:** Tell a short story about “Weather”. Use “umbrella” and “summer”.
    **Personal:** Was your story real or invented?
-5. **Main:** Which word is most important for “Weather & Lifestyle Choices”: “winter” or “sun”? Say why.
+5. **Main:** Which word is most important for “Weather”: “winter” or “sun”? Say why.
    **Personal:** Which word will you use again?
 
 Model: I feel today is good because it is not too hot.
@@ -259,7 +259,7 @@ Frames: I prefer… / I like [A] more than [B]. / [A] is better for me.
 
 Example: I prefer winter because I can wear my coat.
 
-Quick play: Two truths and a lie about Weather & Lifestyle Choices. Your group guesses the lie.
+Quick play: Two truths and a lie about Weather. Your group guesses the lie.
 
 ## Round 4 — Real-life mini-action: make a plan about the weather (15 min)
 
@@ -316,7 +316,7 @@ One weather word + one plan for the weekend.
    **Personal:** What is your one small goal?
 
 Self-check — tick the statements you can do:
-- I can say the ten words for weather & lifestyle choices.
+- I can say the ten words for weather.
 - I can ask and answer: How does today's weather make you feel?
 - I can complete the task: make a plan about the weather.
 - I can use: Can for ability and requests.

@@ -1,7 +1,7 @@
 ---
-title: 'Session 11: Restaurants & Social Eating'
-page_title: 'Session 11: Restaurants & Social Eating — Basic Speaking Club (A0–A1)'
-breadcrumbs_current: 'Session 11: Restaurants & Social Eating'
+title: 'Session 11: Restaurants'
+page_title: 'Session 11: Restaurants — Basic Speaking Club (A0–A1)'
+breadcrumbs_current: 'Session 11: Restaurants'
 club_tag: Basic Speaking Club
 date: 26 March 2027
 theme_class: theme-basic-speaking
@@ -10,7 +10,7 @@ duration: 60 minutes
 languages: 🇬🇧 English
 level: Beginner (A0–A1)
 topic: Everyday Life
-vocabulary_theme: Restaurants & Social Eating
+vocabulary_theme: Restaurants
 description: Ordering food is the most useful A0 conversation there is. Card 4 runs it twice, so both people get to be the waiter.
 vocabulary:
   - word: menu
@@ -112,9 +112,9 @@ rounds:
         personal: Which word did you change?
       - main: Do you agree with the model answer? Say yes or no. Then say why.
         personal: Which word helped you say why?
-      - main: Tell a short story about “Restaurants & Social Eating”. Use “cheap” and “expensive”.
+      - main: Tell a short story about “Restaurants”. Use “cheap” and “expensive”.
         personal: Was your story real or invented?
-      - main: 'Which word is most important for “Restaurants & Social Eating”: “delicious” or “menu”? Say why.'
+      - main: 'Which word is most important for “Restaurants”: “delicious” or “menu”? Say why.'
         personal: Which word will you use again?
   - round: 3
     title: This or that + preference chunks
@@ -183,11 +183,11 @@ rounds:
 mistakes: []
 ---
 
-# Session 11: Restaurants & Social Eating
+# Session 11: Restaurants
 
 Ordering food is the most useful A0 conversation there is. Card 4 runs it twice, so both people get to be the waiter.
 
-**By the end:** you can talk about restaurants & social eating and complete the task "order a meal".
+**By the end:** you can talk about restaurants and complete the task "order a meal".
 
 **Grammar focus (target):** There is / there are; imperatives — e.g. There is a menu on the table. Please order the soup.
 
@@ -233,9 +233,9 @@ Frames: I think… / For me… / It is good. / It is bad.
    **Personal:** Which word did you change?
 3. **Main:** Do you agree with the model answer? Say yes or no. Then say why.
    **Personal:** Which word helped you say why?
-4. **Main:** Tell a short story about “Restaurants & Social Eating”. Use “cheap” and “expensive”.
+4. **Main:** Tell a short story about “Restaurants”. Use “cheap” and “expensive”.
    **Personal:** Was your story real or invented?
-5. **Main:** Which word is most important for “Restaurants & Social Eating”: “delicious” or “menu”? Say why.
+5. **Main:** Which word is most important for “Restaurants”: “delicious” or “menu”? Say why.
    **Personal:** Which word will you use again?
 
 Model: For me, a restaurant is good because the food is delicious.
@@ -317,7 +317,7 @@ One word from today + one place you want to eat next week.
    **Personal:** What is your one small goal?
 
 Self-check — tick the statements you can do:
-- I can say the ten words for restaurants & social eating.
+- I can say the ten words for restaurants.
 - I can ask and answer: When do you enjoy a restaurant? Why?
 - I can complete the task: order a meal.
 - I can use: There is / there are; imperatives.

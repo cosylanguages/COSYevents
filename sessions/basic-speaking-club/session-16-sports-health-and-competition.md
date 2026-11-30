@@ -1,7 +1,7 @@
 ---
-title: 'Session 16: Sports, Health & Competition'
-page_title: 'Session 16: Sports, Health & Competition — Basic Speaking Club (A0–A1)'
-breadcrumbs_current: 'Session 16: Sports, Health & Competition'
+title: 'Session 16: Sport and Health'
+page_title: 'Session 16: Sport and Health — Basic Speaking Club (A0–A1)'
+breadcrumbs_current: 'Session 16: Sport and Health'
 club_tag: Basic Speaking Club
 date: 30 April 2027
 theme_class: theme-basic-speaking
@@ -10,7 +10,7 @@ duration: 60 minutes
 languages: 🇬🇧 English
 level: Beginner (A0–A1)
 topic: Everyday Life
-vocabulary_theme: Sports, Health & Competition
+vocabulary_theme: Sport and Health
 description: 'Sport gives beginners verbs they can mime: run, swim, play, win. Card 4 is a conversation at a gym desk.'
 vocabulary:
   - word: run
@@ -112,9 +112,9 @@ rounds:
         personal: Which word did you change?
       - main: Do you agree with the model answer? Say yes or no. Then say why.
         personal: Which word helped you say why?
-      - main: Tell a short story about “Sports, Health & Competition”. Use “tired” and “strong”.
+      - main: Tell a short story about “Sport and Health”. Use “tired” and “strong”.
         personal: Was your story real or invented?
-      - main: 'Which word is most important for “Sports, Health & Competition”: “match” or “run”? Say why.'
+      - main: 'Which word is most important for “Sport and Health”: “match” or “run”? Say why.'
         personal: Which word will you use again?
   - round: 3
     title: This or that + preference chunks
@@ -183,11 +183,11 @@ rounds:
 mistakes: []
 ---
 
-# Session 16: Sports, Health & Competition
+# Session 16: Sport and Health
 
 Sport gives beginners verbs they can mime: run, swim, play, win. Card 4 is a conversation at a gym desk.
 
-**By the end:** you can talk about sports, health & competition and complete the task "join a gym".
+**By the end:** you can talk about sport and health and complete the task "join a gym".
 
 **Grammar focus (target):** Past simple: was / were — e.g. Yesterday I was tired. The football match was long.
 
@@ -233,9 +233,9 @@ Frames: I think… / For me… / It is good. / It is bad.
    **Personal:** Which word did you change?
 3. **Main:** Do you agree with the model answer? Say yes or no. Then say why.
    **Personal:** Which word helped you say why?
-4. **Main:** Tell a short story about “Sports, Health & Competition”. Use “tired” and “strong”.
+4. **Main:** Tell a short story about “Sport and Health”. Use “tired” and “strong”.
    **Personal:** Was your story real or invented?
-5. **Main:** Which word is most important for “Sports, Health & Competition”: “match” or “run”? Say why.
+5. **Main:** Which word is most important for “Sport and Health”: “match” or “run”? Say why.
    **Personal:** Which word will you use again?
 
 Model: I think sport is good because I sleep better after it.
@@ -317,7 +317,7 @@ One sport word + one thing you will do next week.
    **Personal:** What is your one small goal?
 
 Self-check — tick the statements you can do:
-- I can say the ten words for sports, health & competition.
+- I can say the ten words for sport and health.
 - I can ask and answer: What sport do you enjoy, or why not?
 - I can complete the task: join a gym.
 - I can use: Past simple: was / were.

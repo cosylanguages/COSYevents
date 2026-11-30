@@ -1,7 +1,7 @@
 ---
-title: 'Session 24: Healthcare Access & Expectations'
-page_title: 'Session 24: Healthcare Access & Expectations — Basic Speaking Club (A0–A1)'
-breadcrumbs_current: 'Session 24: Healthcare Access & Expectations'
+title: 'Session 24: The Doctor'
+page_title: 'Session 24: The Doctor — Basic Speaking Club (A0–A1)'
+breadcrumbs_current: 'Session 24: The Doctor'
 club_tag: Basic Speaking Club
 date: 25 June 2027
 theme_class: theme-basic-speaking
@@ -10,7 +10,7 @@ duration: 60 minutes
 languages: 🇬🇧 English
 level: Beginner (A0–A1)
 topic: Everyday Life
-vocabulary_theme: Healthcare Access & Expectations
+vocabulary_theme: The Doctor
 description: The first real conversation many newcomers need is booking a doctor's appointment. Card 4 is exactly that phone call.
 vocabulary:
   - word: doctor
@@ -112,9 +112,9 @@ rounds:
         personal: Which word did you change?
       - main: Do you agree with the model answer? Say yes or no. Then say why.
         personal: Which word helped you say why?
-      - main: Tell a short story about “Healthcare Access & Expectations”. Use “closed” and “hurt”.
+      - main: Tell a short story about “The Doctor”. Use “closed” and “hurt”.
         personal: Was your story real or invented?
-      - main: 'Which word is most important for “Healthcare Access & Expectations”: “help” or “doctor”? Say why.'
+      - main: 'Which word is most important for “The Doctor”: “help” or “doctor”? Say why.'
         personal: Which word will you use again?
   - round: 3
     title: This or that + preference chunks
@@ -183,11 +183,11 @@ rounds:
 mistakes: []
 ---
 
-# Session 24: Healthcare Access & Expectations
+# Session 24: The Doctor
 
 The first real conversation many newcomers need is booking a doctor's appointment. Card 4 is exactly that phone call.
 
-**By the end:** you can talk about healthcare access & expectations and complete the task "book an appointment".
+**By the end:** you can talk about the doctor and complete the task "book an appointment".
 
 **Grammar focus (target):** Would like + noun; polite requests — e.g. I would like a doctor's appointment, please. Would you like to wait?
 
@@ -233,9 +233,9 @@ Frames: I think… / For me… / It is good. / It is bad.
    **Personal:** Which word did you change?
 3. **Main:** Do you agree with the model answer? Say yes or no. Then say why.
    **Personal:** Which word helped you say why?
-4. **Main:** Tell a short story about “Healthcare Access & Expectations”. Use “closed” and “hurt”.
+4. **Main:** Tell a short story about “The Doctor”. Use “closed” and “hurt”.
    **Personal:** Was your story real or invented?
-5. **Main:** Which word is most important for “Healthcare Access & Expectations”: “help” or “doctor”? Say why.
+5. **Main:** Which word is most important for “The Doctor”: “help” or “doctor”? Say why.
    **Personal:** Which word will you use again?
 
 Model: I feel it is difficult because the doctor is very busy.
@@ -259,7 +259,7 @@ Frames: I prefer… / I like [A] more than [B]. / [A] is better for me.
 
 Example: I prefer a morning appointment because I work in the evening.
 
-Quick play: Two truths and a lie about Healthcare Access & Expectations. Your group guesses the lie.
+Quick play: Two truths and a lie about The Doctor. Your group guesses the lie.
 
 ## Round 4 — Real-life mini-action: book an appointment (15 min)
 
@@ -317,7 +317,7 @@ One word + one appointment you need this month.
    **Personal:** What is your one small goal?
 
 Self-check — tick the statements you can do:
-- I can say the ten words for healthcare access & expectations.
+- I can say the ten words for the doctor.
 - I can ask and answer: How easy is it to see a doctor where you live? Why?
 - I can complete the task: book an appointment.
 - I can use: Would like + noun; polite requests.

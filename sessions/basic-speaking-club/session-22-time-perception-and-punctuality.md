@@ -1,7 +1,7 @@
 ---
-title: 'Session 22: Time Perception & Punctuality'
-page_title: 'Session 22: Time Perception & Punctuality — Basic Speaking Club (A0–A1)'
-breadcrumbs_current: 'Session 22: Time Perception & Punctuality'
+title: 'Session 22: Being on Time'
+page_title: 'Session 22: Being on Time — Basic Speaking Club (A0–A1)'
+breadcrumbs_current: 'Session 22: Being on Time'
 club_tag: Basic Speaking Club
 date: 11 June 2027
 theme_class: theme-basic-speaking
@@ -10,7 +10,7 @@ duration: 60 minutes
 languages: 🇬🇧 English
 level: Beginner (A0–A1)
 topic: Culture & Society
-vocabulary_theme: Time Perception & Punctuality
+vocabulary_theme: Being on Time
 description: 'Being late is a cultural topic you can handle with three words: sorry, bus, wait. Card 4 rehearses the apology until it feels normal.'
 vocabulary:
   - word: minute
@@ -112,9 +112,9 @@ rounds:
         personal: Which word did you change?
       - main: Do you agree with the model answer? Say yes or no. Then say why.
         personal: Which word helped you say why?
-      - main: Tell a short story about “Time Perception & Punctuality”. Use “hurry” and “sorry”.
+      - main: Tell a short story about “Being on Time”. Use “hurry” and “sorry”.
         personal: Was your story real or invented?
-      - main: 'Which word is most important for “Time Perception & Punctuality”: “on time” or “minute”? Say why.'
+      - main: 'Which word is most important for “Being on Time”: “on time” or “minute”? Say why.'
         personal: Which word will you use again?
   - round: 3
     title: This or that + preference chunks
@@ -183,11 +183,11 @@ rounds:
 mistakes: []
 ---
 
-# Session 22: Time Perception & Punctuality
+# Session 22: Being on Time
 
 Being late is a cultural topic you can handle with three words: sorry, bus, wait. Card 4 rehearses the apology until it feels normal.
 
-**By the end:** you can talk about time perception & punctuality and complete the task "you are late for a meeting".
+**By the end:** you can talk about being on time and complete the task "you are late for a meeting".
 
 **Grammar focus (target):** Past simple: was / were — e.g. Yesterday I was early. The bus was late.
 
@@ -233,9 +233,9 @@ Frames: I think… / For me… / It is good. / It is bad.
    **Personal:** Which word did you change?
 3. **Main:** Do you agree with the model answer? Say yes or no. Then say why.
    **Personal:** Which word helped you say why?
-4. **Main:** Tell a short story about “Time Perception & Punctuality”. Use “hurry” and “sorry”.
+4. **Main:** Tell a short story about “Being on Time”. Use “hurry” and “sorry”.
    **Personal:** Was your story real or invented?
-5. **Main:** Which word is most important for “Time Perception & Punctuality”: “on time” or “minute”? Say why.
+5. **Main:** Which word is most important for “Being on Time”: “on time” or “minute”? Say why.
    **Personal:** Which word will you use again?
 
 Model: In my opinion, I am usually early because I don't like to hurry.
@@ -316,7 +316,7 @@ One time word + one time you will arrive tomorrow.
    **Personal:** What is your one small goal?
 
 Self-check — tick the statements you can do:
-- I can say the ten words for time perception & punctuality.
+- I can say the ten words for being on time.
 - I can ask and answer: Are you usually early or late? Give an example.
 - I can complete the task: you are late for a meeting.
 - I can use: Past simple: was / were.

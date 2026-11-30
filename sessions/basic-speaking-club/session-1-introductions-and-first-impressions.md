@@ -1,7 +1,7 @@
 ---
-title: 'Session 1: Introductions & First Impressions'
-page_title: 'Session 1: Introductions & First Impressions — Basic Speaking Club (A0–A1)'
-breadcrumbs_current: 'Session 1: Introductions & First Impressions'
+title: 'Session 1: Meeting People'
+page_title: 'Session 1: Meeting People — Basic Speaking Club (A0–A1)'
+breadcrumbs_current: 'Session 1: Meeting People'
 club_tag: Basic Speaking Club
 date: 15 January 2027
 theme_class: theme-basic-speaking
@@ -10,7 +10,7 @@ duration: 60 minutes
 languages: 🇬🇧 English
 level: Beginner (A0–A1)
 topic: Everyday Life
-vocabulary_theme: Introductions & First Impressions
+vocabulary_theme: Meeting People
 description: You are at the club for the first time. Someone says hello. What do you say next? This session gives you the words.
 vocabulary:
   - word: name
@@ -112,9 +112,9 @@ rounds:
         personal: Which word did you change?
       - main: Do you agree with the model answer? Say yes or no. Then say why.
         personal: Which word helped you say why?
-      - main: Tell a short story about “Introductions & First Impressions”. Use “hobby” and “phone”.
+      - main: Tell a short story about “Meeting People”. Use “hobby” and “phone”.
         personal: Was your story real or invented?
-      - main: 'Which word is most important for “Introductions & First Impressions”: “photo” or “name”? Say why.'
+      - main: 'Which word is most important for “Meeting People”: “photo” or “name”? Say why.'
         personal: Which word will you use again?
   - round: 3
     title: This or that + preference chunks
@@ -183,11 +183,11 @@ rounds:
 mistakes: []
 ---
 
-# Session 1: Introductions & First Impressions
+# Session 1: Meeting People
 
 You are at the club for the first time. Someone says hello. What do you say next? This session gives you the words.
 
-**By the end:** you can talk about introductions & first impressions and complete the task "meet someone new".
+**By the end:** you can talk about meeting people and complete the task "meet someone new".
 
 **Grammar focus (target):** Present simple: be, like, want, need — e.g. I am new here. I need a name and a phone number.
 
@@ -233,9 +233,9 @@ Frames: I think… / For me… / It is good. / It is bad.
    **Personal:** Which word did you change?
 3. **Main:** Do you agree with the model answer? Say yes or no. Then say why.
    **Personal:** Which word helped you say why?
-4. **Main:** Tell a short story about “Introductions & First Impressions”. Use “hobby” and “phone”.
+4. **Main:** Tell a short story about “Meeting People”. Use “hobby” and “phone”.
    **Personal:** Was your story real or invented?
-5. **Main:** Which word is most important for “Introductions & First Impressions”: “photo” or “name”? Say why.
+5. **Main:** Which word is most important for “Meeting People”: “photo” or “name”? Say why.
    **Personal:** Which word will you use again?
 
 Model: I think my city is friendly because people say hello.
@@ -317,7 +317,7 @@ Say your name + one word you liked today.
    **Personal:** What is your one small goal?
 
 Self-check — tick the statements you can do:
-- I can say the ten words for introductions & first impressions.
+- I can say the ten words for meeting people.
 - I can ask and answer: How friendly is your city? Give one example.
 - I can complete the task: meet someone new.
 - I can use: Present simple: be, like, want, need.

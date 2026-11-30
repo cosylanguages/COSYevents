@@ -1,7 +1,7 @@
 ---
-title: 'Session 25: Travel Mindset & Cultural Curiosity'
-page_title: 'Session 25: Travel Mindset & Cultural Curiosity — Basic Speaking Club (A0–A1)'
-breadcrumbs_current: 'Session 25: Travel Mindset & Cultural Curiosity'
+title: 'Session 25: Travel'
+page_title: 'Session 25: Travel — Basic Speaking Club (A0–A1)'
+breadcrumbs_current: 'Session 25: Travel'
 club_tag: Basic Speaking Club
 date: 2 July 2027
 theme_class: theme-basic-speaking
@@ -10,7 +10,7 @@ duration: 60 minutes
 languages: 🇬🇧 English
 level: Beginner (A0–A1)
 topic: Culture & Society
-vocabulary_theme: Travel Mindset & Cultural Curiosity
+vocabulary_theme: Travel
 description: Travel gives beginners a reason to ask questions. Card 4 is a hotel desk, where every sentence is short and useful.
 vocabulary:
   - word: travel
@@ -112,9 +112,9 @@ rounds:
         personal: Which word did you change?
       - main: Do you agree with the model answer? Say yes or no. Then say why.
         personal: Which word helped you say why?
-      - main: Tell a short story about “Travel Mindset & Cultural Curiosity”. Use “ask” and “city”.
+      - main: Tell a short story about “Travel”. Use “ask” and “city”.
         personal: Was your story real or invented?
-      - main: 'Which word is most important for “Travel Mindset & Cultural Curiosity”: “help” or “travel”? Say why.'
+      - main: 'Which word is most important for “Travel”: “help” or “travel”? Say why.'
         personal: Which word will you use again?
   - round: 3
     title: This or that + preference chunks
@@ -183,11 +183,11 @@ rounds:
 mistakes: []
 ---
 
-# Session 25: Travel Mindset & Cultural Curiosity
+# Session 25: Travel
 
 Travel gives beginners a reason to ask questions. Card 4 is a hotel desk, where every sentence is short and useful.
 
-**By the end:** you can talk about travel mindset & cultural curiosity and complete the task "check in at a hotel".
+**By the end:** you can talk about travel and complete the task "check in at a hotel".
 
 **Grammar focus (target):** Present simple: be, like, want, need — e.g. I need a ticket. I want to check in at the hotel.
 
@@ -233,9 +233,9 @@ Frames: I think… / For me… / It is good. / It is bad.
    **Personal:** Which word did you change?
 3. **Main:** Do you agree with the model answer? Say yes or no. Then say why.
    **Personal:** Which word helped you say why?
-4. **Main:** Tell a short story about “Travel Mindset & Cultural Curiosity”. Use “ask” and “city”.
+4. **Main:** Tell a short story about “Travel”. Use “ask” and “city”.
    **Personal:** Was your story real or invented?
-5. **Main:** Which word is most important for “Travel Mindset & Cultural Curiosity”: “help” or “travel”? Say why.
+5. **Main:** Which word is most important for “Travel”: “help” or “travel”? Say why.
    **Personal:** Which word will you use again?
 
 Model: I would say travel is good because I see new food and new streets.
@@ -317,7 +317,7 @@ One word + one place you want to see.
    **Personal:** What is your one small goal?
 
 Self-check — tick the statements you can do:
-- I can say the ten words for travel mindset & cultural curiosity.
+- I can say the ten words for travel.
 - I can ask and answer: What do you like or dislike about travel?
 - I can complete the task: check in at a hotel.
 - I can use: Present simple: be, like, want, need.
