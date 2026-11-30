@@ -231,6 +231,19 @@ so `element.style.display = 'none'` from a filter never hides a card. Toggle
 `.history-session`. `.pinned-challenges-section` accepts the same class, which stops an
 emptied pinned block from showing its dashed frame with no cards in it.
 
+## Calendar feed
+
+`shared/calendar-data/events.json` is the source of truth for the public
+calendar. `python3 scripts/build_calendar_feed.py` writes two things from it:
+`events.ics` at the repository root, and the `ItemList` of `Event` objects in the
+`<!-- cosy-calendar-schema:start -->` block of `index.html`. Run it after editing
+events; `--check` runs in `npm test`.
+
+Times in the data are local Brussels/Paris wall-clock with the label `CET`, which
+is wrong for the summer half of the year, so the generator converts from
+`Europe/Paris` and writes UTC in the feed. `DTSTAMP` is the latest event start,
+not the build time, so an unchanged data file produces an unchanged feed.
+
 ## Verification
 
 ```bash
