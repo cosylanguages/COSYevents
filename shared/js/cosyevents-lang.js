@@ -39,7 +39,7 @@
 
   var UI_STRINGS = {
     en: {
-      practise_label: "Practise in",
+      practise_label: "Practise in:",
       menu_header: "Practise Languages",
       trigger_aria: "All languages menu",
       remove_btn: "Remove",

@@ -59,6 +59,26 @@ script plus stylesheets inside `<head>`. `node scripts/check_doctype.js` (part o
 `npm test`) fails on any page that does not. It skips `templates/`, whose files
 are fragments spliced into pages and therefore have no doctype of their own.
 
+### Icons and Open Graph
+
+`shared/images/logo.png` is the 1500×1500 brand master and must never be used
+as an icon or a small brand mark: it is 334 KB for a 30 px slot. Use
+`shared/assets/favicon-32.png` for `rel="icon"` and `shared/images/logo-96.png`
+for the nav and footer mark. Templates and generators carry the same paths, so
+regenerating a deck keeps them.
+
+Indexable pages carry Open Graph and Twitter Card tags after their description:
+title, description and URL are the page's own, `og:image` is
+`shared/assets/og-image.png`, and `og:locale` follows `<html lang>`. Sessions
+are shared mostly through WhatsApp and Telegram, so a page without them renders
+as a bare URL.
+
+### Untranslated sessions
+
+`ru/sessions/i-couldnt-help-but-wonder/` still carries the English rounds and
+grammar drill under a Russian hero and intro, on 20 pages. Translating those
+decks is content work, not a mechanical rewrite: do not machine-translate them.
+
 ## Tooling with hardcoded paths
 
 Several scripts list asset paths literally. If you move a shared file, grep for
