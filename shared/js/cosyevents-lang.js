@@ -526,10 +526,10 @@
 
     // Dropdown Menu Trigger
     html += '<div class="ce-lang-menu-wrapper">';
-    html += '<button type="button" class="ce-lang-trigger" aria-expanded="false" aria-haspopup="true" aria-label="' + getUiString('trigger_aria', currentLang) + '">🌐</button>';
+    html += '<button type="button" class="ce-lang-trigger" aria-expanded="false" aria-controls="ce-lang-menu" aria-label="' + getUiString('trigger_aria', currentLang) + '">🌐</button>';
 
     // Dropdown Menu Content
-    html += '<div class="ce-lang-menu" role="menu" hidden>';
+    html += '<div class="ce-lang-menu" id="ce-lang-menu" hidden>';
     html += '<div class="ce-menu-header">' + getUiString('menu_header', currentLang) + '</div>';
 
     for (var j = 0; j < LANG_ORDER.length; j++) {
@@ -542,7 +542,7 @@
       var showCheckBadge = (inMyLangs && myLangs.length >= 2);
 
       html += '<div class="ce-menu-item' + (isCur ? ' is-current' : '') + '">';
-      html += '<a href="' + tHref + '" class="ce-menu-link" role="menuitem" data-lang="' + code + '">' +
+      html += '<a href="' + tHref + '" class="ce-menu-link" data-lang="' + code + '">' +
               '<span class="ce-menu-name">' + lCfg.nativeName + '</span>' +
               (showCheckBadge ? ' <span class="ce-menu-badge" aria-label="' + getUiString('in_your_langs', currentLang) + '">✓</span>' : '') +
               '</a>';
@@ -569,6 +569,8 @@
         if (open) {
           menu.removeAttribute('hidden');
           trigger.setAttribute('aria-expanded', 'true');
+          var firstLink = menu.querySelector('.ce-menu-link');
+          if (firstLink) firstLink.focus();
         } else {
           menu.setAttribute('hidden', '');
           trigger.setAttribute('aria-expanded', 'false');
