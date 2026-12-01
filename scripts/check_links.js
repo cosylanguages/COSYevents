@@ -130,6 +130,11 @@ function checkLinks() {
     }
   }
 
+  // Data files reference decks and assets too, and those paths are not links in
+  // any HTML, so nothing else would notice a rename leaving a schedule entry
+  // pointing at a page that no longer exists.
+  for (const item of checkDataReferences()) brokenLinks.push(item);
+
   // Summary grouped by directory
   const summaryByDir = {};
   for (const item of brokenLinks) {
@@ -153,6 +158,52 @@ function checkLinks() {
   return brokenLinks.length;
 }
 
+// Only repo-relative asset paths; external URLs and prose are ignored.
+const DATA_PATH = /^(sessions|shared|data)\/[\w\-./]+\.(html|css|js|json|png|jpg|jpeg|webp|svg|mp3|woff2)$/;
+
+function getDataFiles(dir) {
+  if (!fs.existsSync(dir)) return [];
+  let out = [];
+  for (const entry of fs.readdirSync(dir, { withFileTypes: true })) {
+    const full = path.join(dir, entry.name);
+    if (entry.isDirectory()) out = out.concat(getDataFiles(full));
+    else if (entry.name.endsWith('.json')) out.push(full);
+  }
+  return out;
+}
+
+function checkDataReferences() {
+  const broken = [];
+  const files = getDataFiles(path.join(ROOT_DIR, 'data'));
+  const publicVocab = path.join(ROOT_DIR, 'public-events-vocab.json');
+  if (fs.existsSync(publicVocab)) files.push(publicVocab);
+
+  let checked = 0;
+  for (const file of files) {
+    let json;
+    try {
+      json = JSON.parse(fs.readFileSync(file, 'utf-8'));
+    } catch (e) {
+      continue;
+    }
+    const collect = (node) => {
+      if (Array.isArray(node)) return node.forEach(collect);
+      if (node && typeof node === 'object') return Object.values(node).forEach(collect);
+      if (typeof node !== 'string') return;
+      const value = node.trim();
+      if (!DATA_PATH.test(value)) return;
+      checked++;
+      if (!fs.existsSync(path.join(ROOT_DIR, value))) {
+        broken.push({ file: path.relative(ROOT_DIR, file), tag: 'data', url: value });
+      }
+    };
+    collect(json);
+  }
+
+  console.log(`Data files: ${checked} repo path(s) referenced from data/*.json`);
+  return broken;
+}
+
 if (require.main === module) {
   const brokenCount = checkLinks();
   if (brokenCount > 0) {
@@ -163,4 +214,4 @@ if (require.main === module) {
   }
 }
 
-module.exports = { checkLinks, getHtmlFiles };
+module.exports = { checkLinks, getHtmlFiles, checkDataReferences };

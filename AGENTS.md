@@ -614,6 +614,12 @@ npm run check-reachability   # no readable page may be unreachable from the hubs
 node scripts/check_links.js
 ```
 
+`scripts/check_links.js` also reads `data/**/*.json` and `public-events-vocab.json`
+for repo-relative paths (860 of them: deck URLs in the event schedules, poster
+and audio references) and fails if one no longer exists. Nothing else would
+notice: those paths are not links in any HTML, so a renamed deck would leave a
+dated schedule entry pointing at a page that returns 404.
+
 `scripts/check_reachability.js` walks the link graph from the five locale
 homepages. Redirect stubs and `noindex` utility pages are exempt; anything else
 that nothing links to fails the build. It exists because `browse.html` — a

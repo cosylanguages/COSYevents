@@ -76,15 +76,22 @@ nothing.
 
 ## URL naming
 
-Two different pages answer to the same name, and neither says which is which:
+Two different pages answer to the same name:
 
 - `speaking-clubs.html` — "Thematic Speaking Clubs": the decks, grouped by level.
-- `speaking-clubs/index.html` — "Speaking Club Schedule": upcoming, archive,
-  all sessions.
+- `speaking-clubs/index.html` — the schedule: upcoming, archive, all sessions.
 
-A reader cannot tell them apart from the URL. Keep one canonical address per
-concept. Suggestion: `speaking-clubs.html` stays the hub, `speaking-clubs/`
-becomes `speaking-clubs/schedule.html` with a redirect from the old path.
+They do link to each other, from the hero and from the "Thematic Clubs" nav
+pill, so a reader who lands on the wrong one can leave it. The confusion sat
+above that: the schedule page's `<title>` said "Speaking Club Schedule" while
+its `<h1>` said "Speaking Clubs Hub", so the heading named the topic rather
+than the page. The `<h1>` matches the title now.
+
+The URLs are still two doors onto one concept. If they are ever merged,
+`speaking-clubs.html` stays and `speaking-clubs/index.html` becomes
+`speaking-clubs/schedule.html` with a redirect from the old path — a change
+with 736 sitemap URLs and both locale trees behind it, so it needs a reason
+beyond tidiness.
 
 Three URLs also exist for Game Evenings — `game-evenings.html` (real page),
 `game-evenings/` and `game-evening/` (stubs) — for a club with **one** session
@@ -191,7 +198,7 @@ contact. What is missing, and cheap:
 | # | Change | Effort | Effect |
 |---|---|---|---|
 | 1 | `date` + `status` on the catalogue, generate the past/upcoming lists | medium | kills the drift between four catalogues |
-| 2 | One canonical URL per speaking-clubs concept | small | removes two confusable doors |
+| 2 | One canonical URL per speaking-clubs concept | small | two doors onto one idea; the headings now differ honestly |
 | 3 | Rename or fold the single-session club | small | stops a hub reading as abandoned |
 | 4 | Rewrite the 35 cinema descriptions as real one-liners | medium | cleans the source of truth |
 | 5 | Localise the 22 missing French funnel pages | large | makes French a real locale |
