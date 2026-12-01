@@ -119,8 +119,17 @@ switcher should say so before the click, not after. Two options that cost little
   missing.
 
 The funnel list from `npm run report:locales` is the worklist: 22 pages for
-French, 23 for Russian. The hub pages are better value than any individual
-session, because they are the pages a new learner actually lands on.
+French, 23 for Russian, 25 for Italian and Greek. The order matters more than
+the count: `browse.html` and the four level hubs come first, because they are
+what every club page links up to, and the club hubs after them.
+
+The interface switcher is on 13 pages: the five locale homepages, both privacy
+pages, account, login, how-we-teach, past events, special events and the
+speaking-club schedule. A French reader can therefore change language from
+`fr/index.html` or `fr/privacy.html` and nowhere else; from a French session
+page the path back is its hub. That is survivable, but it means the switcher is
+a homepage feature rather than a site feature, which is a decision nobody wrote
+down.
 
 ## Content that needs a decision
 

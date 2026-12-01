@@ -587,6 +587,21 @@ that variable works everywhere, not just in the two that happened to support it.
   `studio.html` pushing 1033px at tablet width, because its header toolbar only
   wrapped below 700px; the breakpoint is now 900px.
 
+### Pages that need JavaScript
+
+`browse.html`, `today.html`, `login.html`, `account.html` and `live-classroom.html`
+draw their point from scripting, so each carries a `<noscript>` that still gets
+the reader somewhere. `browse.html` is the one that matters: it is the only page
+listing all 705 sessions, and with scripting off it showed a heading and no
+links. Its fallback lists every club hub plus special and past events, and that
+list is hand-maintained beside the directory, so a new club hub needs a line
+there too.
+
+`today.html` lists the seven-week rotation statically, and the three account
+pages say what needs the script and link out instead of leaving a form that
+cannot submit. Everything else on the site renders from HTML; if a new page
+draws its main content from JS, give it a fallback rather than an empty `<main>`.
+
 ## Verification
 
 ```bash
