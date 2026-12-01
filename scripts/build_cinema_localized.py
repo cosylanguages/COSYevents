@@ -109,8 +109,8 @@ def render_page(film):
     variety = esc(film["variety"])
     slate, final = film["slate"], film["final"]
     vocab = '    <div class="vocab-grid-10">\n' + "\n".join(vocab_card(u, ui) for u in film["vocab"]) + '\n    </div>'
-    part1 = render_part("part1", film, ui, ui["part1_title"], f"{ui['part1_instr']} : <strong>{esc(film.get('grammar_inline', film['grammar_focus']))}</strong>.", ui["screenplay"])
-    part2 = render_part("part2", film, ui, ui["part2_title"], f"{ui['part2_instr']} : <strong>{esc(film.get('grammar_inline', film['grammar_focus']))}</strong>.", ui["artistic"])
+    part1 = render_part("part1", film, ui, ui["part1_title"], f"{ui['part1_instr']}: <strong>{esc(film.get('grammar_inline', film['grammar_focus']))}</strong>.", ui["screenplay"])
+    part2 = render_part("part2", film, ui, ui["part2_title"], f"{ui['part2_instr']}: <strong>{esc(film.get('grammar_inline', film['grammar_focus']))}</strong>.", ui["artistic"])
     corrections = "\n".join(
         f'          <div class="mistake-item"><span class="mistake-wrong">{esc(c["wrong"])}</span><span class="mistake-arrow">→</span><span class="mistake-right">{esc(c["right"])}</span><span class="mistake-note-text">{esc(c["note"])}</span></div>'
         for c in film["corrections"]
@@ -130,12 +130,12 @@ def render_page(film):
 <link rel="stylesheet" href="../../shared/css/clubs/cinema-club.css">
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>{title} ({level}) : COSYlanguages</title>
+<title>{title} ({level}): COSYlanguages</title>
 <link rel="canonical" href="https://cosylanguages.github.io/COSYevents/sessions/cinema-club/{film['id']}.html"/>
 <meta name="description" content="{title} — {variety} • {level}. {ui['club']}. {ui['meta_description']}"/>
 <meta property="og:type" content="article">
 <meta property="og:site_name" content="COSYevents">
-<meta property="og:title" content="{title} ({level}) : COSYlanguages">
+<meta property="og:title" content="{title} ({level}): COSYlanguages">
 <meta property="og:description" content="{title} — {variety} • {level}. {ui['club']}. {ui['meta_description']}">
 <meta property="og:url" content="https://cosylanguages.github.io/COSYevents/sessions/cinema-club/{film['id']}.html"/>
 <meta property="og:image" content="https://cosylanguages.github.io/COSYevents/shared/assets/og-image.png">
@@ -241,7 +241,7 @@ def render_page(film):
             <div style="background: white; border: 1px solid #FFE0B2; padding: 1rem; border-radius: 8px; box-shadow: var(--shadow-sm);"><strong style="color: #A5650F; display: block; margin-bottom: 0.5rem; font-size: 0.95rem;">{ui['final_soundtrack']}</strong>{ui['final_sound_text']}</div>
             <div style="background: white; border: 1px solid #FFE0B2; padding: 1rem; border-radius: 8px; box-shadow: var(--shadow-sm);"><strong style="color: #A5650F; display: block; margin-bottom: 0.5rem; font-size: 0.95rem;">{ui['final_protagonist']}</strong>{final_protagonist}</div>
           </div>
-          <p style="margin-bottom: 0; font-style: italic; color: var(--ink-soft); font-size: 0.92rem; line-height: 1.5;"><strong>{ui['final_assignment']}</strong> : <strong>{esc(film.get('grammar_inline', film['grammar_focus']))}</strong>.</p>
+          <p style="margin-bottom: 0; font-style: italic; color: var(--ink-soft); font-size: 0.92rem; line-height: 1.5;"><strong>{ui['final_assignment']}</strong>: <strong>{esc(film.get('grammar_inline', film['grammar_focus']))}</strong>.</p>
         </div>
       </div>
 
