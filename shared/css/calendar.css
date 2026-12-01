@@ -359,7 +359,7 @@
 /* Event Type Color Badges */
 .badge-speaking-club { background-color: var(--cosy-track-general, #087a80); }
 .badge-cinema-night  { background-color: var(--cosy-track-spoken, #087A80); }
-.badge-special-event { background-color: var(--cosy-track-relocation, #d66161); }
+.badge-special-event { background-color: var(--cosy-track-relocation, #C24141); } /* white label needs 4.5:1 */
 
 /* ── Section Container ─────────────────────────────────────────────── */
 .calendar-section {

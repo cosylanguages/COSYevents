@@ -53,7 +53,7 @@
     --cosy-color-green-light:            #e5f4ec;
 
     /* Track 5: Relocation Course — Warm Rust / Amber */
-    --cosy-track-relocation:             #d66161;
+    --cosy-track-relocation:             #C24141;
     --cosy-track-relocation-light:       #fcebeb;
     --cosy-color-warm-rust:              #d66161;
     --cosy-color-amber:                  #945e05;
@@ -68,19 +68,8 @@
     --cosy-color-plum-light:             #f5ede0;
 
     /* ── 2. Neutral & Surface Palette ────────────────────────────────────── */
-    --cosy-color-cream:                  #fdfcf8;
-    --cosy-color-cream-dark:             #f5ede0;
-    --cosy-color-warm-white:             #FFFEFB;
-    --cosy-color-surface:                #FFFFFF;
 
-    --cosy-color-ink:                    #2a2a2a;
-    --cosy-color-ink-soft:               #4a4a4a;
-    --cosy-color-ink-muted:              #4a4a4a;
-    --cosy-color-ink-faint:              #5c5957;
-    --cosy-color-muted:                  #5c5957;
 
-    --cosy-color-border:                 rgba(74, 107, 80, 0.12);
-    --cosy-color-border-hover:           rgba(74, 107, 80, 0.25);
 
     /* Auxiliary UI Colors */
     --cosy-color-honey:                  #945e05;
@@ -234,19 +223,8 @@
 
 /* ── 8. Dark Mode Theme Overrides ────────────────────────────────────────── */
 html[data-theme="dark"], body.theme-dark {
-    --cosy-color-cream:                  #1a1f1a;
-    --cosy-color-cream-dark:             #141914;
-    --cosy-color-warm-white:             #222b22;
-    --cosy-color-surface:                #222b22;
 
-    --cosy-color-ink:                    #d6f7f5;
-    --cosy-color-ink-soft:               #c9e9e7;
-    --cosy-color-ink-muted:              #c9e9e7;
-    --cosy-color-ink-faint:              #8fb3b1;
-    --cosy-color-muted:                  #8fb3b1;
 
-    --cosy-color-border:                 rgba(107, 143, 113, 0.2);
-    --cosy-color-border-hover:           rgba(107, 143, 113, 0.35);
 
     --cosy-color-sage:                   #3fd6ce;
     --cosy-color-sage-dark:              #8fb3b1;
@@ -942,6 +920,22 @@ footer {
     --a2-tag-color: #8A5200;
     --sensitive-tag-bg: #FFF5F5;
     --sensitive-tag-color: #B91C1C;
+}
+
+/* Sensitive-topic chips are written inline as red-500 on red-50, which measures
+   3.86:1. The token pair above is the accessible one, so the inline copy is
+   re-pointed at it instead of editing 59 pages. */
+:is([style*="background:#FFF5F5" i], [style*="background: #FFF5F5" i])[style*="color:#E53E3E" i],
+:is([style*="background:#FFF5F5" i], [style*="background: #FFF5F5" i])[style*="color: #E53E3E" i] {
+  color: var(--sensitive-tag-color) !important;
+}
+
+/* The chip keeps its inline red-50 fill, so in dark mode the ink is the light
+   pink the dark remap already picks; the fill has to follow it. */
+html[data-theme="dark"] :is([style*="background:#FFF5F5" i], [style*="background: #FFF5F5" i]) {
+  background-color: #3A1D1D !important;
+  border-color: #6B3A3A !important;
+  color: #FCA5A5 !important;
 }
 
 html[data-theme="dark"], body.theme-dark {
@@ -3439,8 +3433,8 @@ body.theme-dark .session-mini-nav .sd-jump-link.active {
 .sensitive-topic-warning.tier-2 {
     margin-bottom: 2rem;
     padding: 1.25rem;
-    background: rgba(63, 43, 150, 0.05);
-    border-left: 4px solid #087A80;
+    background: rgba(8, 122, 128, 0.05);
+    border-left: 4px solid var(--cosy-signal-800);
     border-radius: 12px;
     font-size: 0.92rem;
     line-height: 1.5;
@@ -3453,7 +3447,8 @@ body.theme-dark .session-mini-nav .sd-jump-link.active {
 
 .discussion-topic-warning strong,
 .sensitive-topic-warning.tier-2 strong {
-    color: #087A80;
+    /* --cosy-signal-700 is 4.4:1 on the tinted surface this box paints. */
+    color: var(--cosy-signal-800);
 }
 
 html[data-theme="dark"] .sensitive-topic-warning,
@@ -3476,7 +3471,7 @@ html[data-theme="dark"] .discussion-topic-warning,
 html[data-theme="dark"] .sensitive-topic-warning.tier-2,
 body.theme-dark .discussion-topic-warning,
 body.theme-dark .sensitive-topic-warning.tier-2 {
-    background: rgba(139, 92, 246, 0.12);
+    background: rgba(63, 214, 201, 0.10);
     border-left-color: #A7DBDE;
     color: #E1F3F3;
 }
@@ -7347,18 +7342,20 @@ html[data-theme="dark"] body.theme-karaoke {
   --surface-color: #1E292A !important;
 }
 
-/* inline brand text colours -> lighter tints on dark */
-html[data-theme="dark"] [style*="color: #0B4749"], html[data-theme="dark"] [style*="color:#0B4749"] { color: #9DD7DA !important; }
-html[data-theme="dark"] [style*="color: #087A80"], html[data-theme="dark"] [style*="color:#087A80"] { color: #6DE3DE !important; }
-html[data-theme="dark"] [style*="color: #0B4749"], html[data-theme="dark"] [style*="color:#0B4749"] { color: #E2F3F4 !important; }
-html[data-theme="dark"] [style*="color: #0F6E56"], html[data-theme="dark"] [style*="color:#0F6E56"] { color: #6fd1b4 !important; }
-html[data-theme="dark"] [style*="color: #07372b"], html[data-theme="dark"] [style*="color:#07372b"] { color: #a8e6d2 !important; }
-html[data-theme="dark"] [style*="color: #29696D"], html[data-theme="dark"] [style*="color:#29696D"] { color: #ACDDDF !important; }
-html[data-theme="dark"] [style*="color: #399195"], html[data-theme="dark"] [style*="color:#399195"] { color: #B3E0E2 !important; }
-html[data-theme="dark"] [style*="color: #23595B"], html[data-theme="dark"] [style*="color:#23595B"] { color: #74C6CA !important; }
-html[data-theme="dark"] [style*="color: #375B5D"], html[data-theme="dark"] [style*="color:#375B5D"] { color: #B4D7D9 !important; }
-html[data-theme="dark"] [style*="color: #1A4346"], html[data-theme="dark"] [style*="color:#1A4346"] { color: #B6DFE1 !important; }
-html[data-theme="dark"] [style*="color: var(--muted)"] { color: #b9c6ba !important; }
+/* Inline brand text colours -> lighter tints on dark.
+   `[style*="color: #087A80"]` also matches `background-color: #087A80`, which
+   repainted white labels on teal CTAs to a 3.33:1 tint. These selectors start at
+   a declaration boundary, so a fill can no longer be mistaken for an ink. */
+html[data-theme="dark"] :is([style^="color: #0B4749"], [style^="color:#0B4749"], [style*="; color: #0B4749"], [style*=";color: #0B4749"], [style*="; color:#0B4749"], [style*=";color:#0B4749"]) { color: #E2F3F4 !important; }
+html[data-theme="dark"] :is([style^="color: #087A80"], [style^="color:#087A80"], [style*="; color: #087A80"], [style*=";color: #087A80"], [style*="; color:#087A80"], [style*=";color:#087A80"]) { color: #6DE3DE !important; }
+html[data-theme="dark"] :is([style^="color: #0F6E56"], [style^="color:#0F6E56"], [style*="; color: #0F6E56"], [style*=";color: #0F6E56"], [style*="; color:#0F6E56"], [style*=";color:#0F6E56"]) { color: #6fd1b4 !important; }
+html[data-theme="dark"] :is([style^="color: #07372b"], [style^="color:#07372b"], [style*="; color: #07372b"], [style*=";color: #07372b"], [style*="; color:#07372b"], [style*=";color:#07372b"]) { color: #a8e6d2 !important; }
+html[data-theme="dark"] :is([style^="color: #29696D"], [style^="color:#29696D"], [style*="; color: #29696D"], [style*=";color: #29696D"], [style*="; color:#29696D"], [style*=";color:#29696D"]) { color: #ACDDDF !important; }
+html[data-theme="dark"] :is([style^="color: #399195"], [style^="color:#399195"], [style*="; color: #399195"], [style*=";color: #399195"], [style*="; color:#399195"], [style*=";color:#399195"]) { color: #B3E0E2 !important; }
+html[data-theme="dark"] :is([style^="color: #23595B"], [style^="color:#23595B"], [style*="; color: #23595B"], [style*=";color: #23595B"], [style*="; color:#23595B"], [style*=";color:#23595B"]) { color: #74C6CA !important; }
+html[data-theme="dark"] :is([style^="color: #375B5D"], [style^="color:#375B5D"], [style*="; color: #375B5D"], [style*=";color: #375B5D"], [style*="; color:#375B5D"], [style*=";color:#375B5D"]) { color: #B4D7D9 !important; }
+html[data-theme="dark"] :is([style^="color: #1A4346"], [style^="color:#1A4346"], [style*="; color: #1A4346"], [style*=";color: #1A4346"], [style*="; color:#1A4346"], [style*=";color:#1A4346"]) { color: #B6DFE1 !important; }
+html[data-theme="dark"] :is([style^="color: var(--muted)"], [style^="color:var(--muted)"], [style*="; color: var(--muted)"], [style*=";color: var(--muted)"], [style*="; color:var(--muted)"], [style*=";color:var(--muted)"]) { color: #b9c6ba !important; }
 
 html[data-theme="dark"] .sd-breadcrumbs a,
 html[data-theme="dark"] .breadcrumb a { color: #8fd0c8; }

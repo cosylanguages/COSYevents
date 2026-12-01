@@ -277,7 +277,7 @@ html[data-theme="dark"] body[class*="theme-celebrate-"]::after {
 /* Ensure readable breadcrumbs & back link for all Celebrate themes */
 body[class*="theme-celebrate-"] .back-link,
 body[class*="theme-celebrate-"] .cosy-breadcrumbs a {
-  color: var(--celebrate-theme-accent) !important;
+  color: var(--celebrate-theme-accent-ink) !important;
 }
 
 /* Main Box overrides to ensure high contrast and beautiful cozy aesthetics */
@@ -291,7 +291,7 @@ body[class*="theme-celebrate-"] .celebrate-theme-box {
 }
 
 body[class*="theme-celebrate-"] .vocab-word {
-  color: var(--celebrate-theme-accent) !important;
+  color: var(--celebrate-theme-accent-ink) !important;
   font-weight: 700;
 }
 
@@ -308,7 +308,7 @@ body[class*="theme-celebrate-"] .btn-primary {
 
 body[class*="theme-celebrate-"] .celebrate-theme-box h3,
 body[class*="theme-celebrate-"] .celebrate-theme-box .box-title {
-  color: var(--celebrate-theme-accent) !important;
+  color: var(--celebrate-theme-accent-ink) !important;
 }
 
 body[class*="theme-celebrate-"] .celebrate-theme-box::before {
@@ -582,4 +582,26 @@ body[class*="theme-celebrate-"] {
   --celebrate-theme-card-bg: #FFFFFF;
   --celebrate-theme-hero: linear-gradient(135deg, #087A80, #0B4749);
   --celebrate-theme-text: #1C2B2C;
+}
+
+/* Accents are chosen for light cards. As text they measure under 3.6:1 on the
+   dark card, so text uses a lightened mix while fills keep the plain accent. */
+body[class*="theme-celebrate-"] {
+  --celebrate-theme-accent-ink: var(--celebrate-theme-accent);
+}
+
+/* The theme override above pins a near-white deck in both modes, so dark mode
+   left the deck light while the page chrome around it used light inks: 1.1:1.
+   The dark block below keeps the deck's own contrast story and repaints it. */
+html[data-theme="dark"] body[class*="theme-celebrate-"],
+body.theme-dark[class*="theme-celebrate-"] {
+  --celebrate-theme-bg: #0E1C1D;
+  --celebrate-theme-card-bg: #16292A;
+  --celebrate-theme-border: #1E4344;
+  --celebrate-theme-text: #E6F2F1;
+  --celebrate-theme-hero: linear-gradient(135deg, #0B4749, #052E2F);
+}
+
+html[data-theme="dark"] body[class*="theme-celebrate-"] {
+  --celebrate-theme-accent-ink: color-mix(in srgb, var(--celebrate-theme-accent) 32%, #ffffff);
 }

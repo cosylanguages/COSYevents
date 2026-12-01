@@ -146,3 +146,135 @@ Eleven source URLs returned HTTP 404 and were not present in the Wayback Machine
 | `sciencedaily.com/releases/2026/08/260826180519.htm` | `keeping-up-with-science.html`; `screen-time-kids-8-years-intermediate.html` |
 
 Environment-blocked checks (not code defects): `npm run test-db` needs `DATABASE_URL`; `npm run test:video-meetings` needs a running Docker daemon.
+
+---
+
+## 8. Whole-site review (November 2026)
+
+A second full pass over every page, stylesheet and script, prompted by the
+dark-mode contrast work. Everything below was measured against the live tree;
+counts are from this pass, not from September.
+
+### Measured state
+
+| Surface | Count |
+|---|---|
+| HTML pages (excl. `templates/`) | 860 |
+| Session decks that are real content | 620 |
+| Session files that only redirect (merged levels, renamed titles) | 92 |
+| Legacy URL stubs recorded in `data/redirect-stubs.json` | 113 |
+| Catalogue entries in `data/sessions.json` | 705 |
+| Sitemap URLs | 736 |
+| Inline `style="…"` attributes | 40 712 (≈3.45 MB) |
+| Inline `<style>` blocks | 175 (≈0.52 MB) |
+| Inline declarations that override shared CSS | 660 in 139 pages |
+| `scripts/` files | 117 |
+
+### Defects found and fixed in this pass
+
+- **Contrast (whole site, both themes).** Remaining classes were all inline
+  palettes that never saw a token: indigo `#3F2B96` in the Wonder decks
+  (1.57:1), the sensitive-topic chip `#E53E3E` on `#FFF5F5` (3.86:1), the
+  gold `--life-theme-accent-contrast` (4.48:1), the mint B1 chip over a dark
+  card (4.49:1), and the Special Event pill (white on vendored `#D66161`,
+  3.66:1). Fixed by scoping the dark remap to the deck body, re-pointing the
+  chip at its own token, and overriding the vendored rust in the product layer.
+- **Audit coverage.** `scripts/audit_page_contrast.js` now also skips
+  `docs/design/teal-preview.html` (an intentional A/B palette sheet) and
+  `templates/` (rendered at a different depth, never served), so the run no
+  longer reports phantom classes from authoring files.
+- **Dark decks.** The brand theme override pinned a near-white deck in both
+  modes, while the page chrome around it kept the dark theme's light inks, so
+  three decks (Italian Gastronomy, both Dalai Lama quotes pages) rendered at
+  1.1:1. The five themed clubs now carry a proper dark block, and the session
+  directory's JS-injected theme and wishlist chips get dark inks.
+- **Verification.** `npm test` is green and a full 859-page audit now reports
+  "No low-contrast text found" in both themes.
+
+### Second pass: tokens, chips and a drift budget
+
+The first pass fixed the symptoms. This pass found the cause: the product token
+layer was being overwritten, on 712 pages, by a copy of the vendored table.
+
+- **`shared/css/sessions.css` repeated the vendored tokens.** Its `:root` and
+  dark blocks redeclared 175 token names with the vendored sage values, and the
+  file loads after `tokens.css`, so on every session page it undid the product
+  layer: `--cosy-color-cream` came back as the vendored `#fdfcf8` instead of
+  `#FAF7F2`, dark surfaces were the green-tinted `#222b22`, and hairline
+  borders were sage at 12% alpha. The 22 neutral declarations are gone, so
+  session pages and hubs now resolve the same cream, surface, ink, muted and
+  border values. `--cosy-color-muted` had no product-layer dark value, so it is
+  defined there now rather than patched locally.
+- **Light mode had sage hairlines.** The product layer only remapped
+  `--cosy-color-border` inside its dark blocks, so light pages drew
+  `rgba(74,107,80,.12)`. Remapped to the signal hue at the same alpha.
+- **120 inline `.vocab-item` blocks used tokens that never existed.** They ask
+  for `--color-background-soft`, `--color-border` and `--color-primary-dark`
+  with sage fallbacks; none of those names was defined anywhere, so the sage
+  fallback always won and the cards had no dark-mode counterpart. Three aliases
+  in `product-tokens.css` make the blocks follow the brand and the theme
+  without editing 120 hand-authored pages. Measured on
+  `a2-09-tidy-homes-clear-minds.html`: `.vocab-item` was sage-on-white in both
+  themes, is now `#FFFFFF` / `#242E30` with ink `#2A2A2A` / `#DFE9E0`.
+- **Chip labels.** `scripts/stamp_chip_labels.js` stamped 526 chips: 484 CEFR
+  levels now expose `aria-label="CEFR level B1"` instead of being announced as
+  a bare "B1", and 42 sensitive-topic chips expose
+  `aria-label="Sensitive topics, adults 18 and over"` with the emoji hidden
+  from assistive tech. It also normalised five pages that read
+  "🔞 18+ / Sensible". `--check` runs in `npm test`.
+- **A warning box failed by 0.1.** Once the neutrals were unified, the
+  `.discussion-topic-warning` strong line (`#087A80` on the indigo 5% tint it
+  paints, 4.4:1) surfaced in two Wonder decks. Its ink is now
+  `--cosy-signal-800` and the box uses a teal tint instead of the old indigo
+  one, in both themes.
+- **Colour drift is now a budget.** `report_inline_css_drift.js --check` fails
+  when a page starts declaring a colour inline that was not already there,
+  against a 658-entry baseline. Verified by adding a synthetic page with
+  `.vocab-item{background:#ff0000}`: the gate failed, and passed again once
+  the file was removed. This is the gate that would have caught every contrast
+  bug in the first pass before it shipped.
+
+Verification after this pass: `npm test` green (including the two new gates), 19/19
+contrast pairs, brand-colour guard clean, 0 orphan classes, no new isolation
+coupling, and a full 859-page audit reporting "No low-contrast text found" in
+both themes.
+
+### Backlog, ordered by payoff
+
+1. **Delete the 120 inline copies of `.vocab-item`, `.vocab-word`, `.vocab-def`,
+   `.frame-box`, `.question-card`.** They no longer break the theme — the
+   legacy aliases handle that — but they are still the largest single class of
+   inline drift and they carry stale sage fallbacks. `npm run report:css-drift`
+   lists them; remove after a screenshot diff (`npm run test:hubs`) and shrink
+   the baseline.
+2. **Translate the funnel, not the sessions.** Coverage is fr 4/26, ru 3/26,
+   it 1/26, el 1/26 of the funnel pages (`npm run report:locales`). A visitor
+   who picks Italian gets a translated homepage and then English club hubs.
+   Translating the 22 hub/legal pages per locale unlocks the switcher; more
+   session translations do not.
+3. **Finish splitting `shared/css/sessions.css`.** 7 421 lines, 79 selectors
+   declared more than once, `--sensitive-tag-color` in two `:root` blocks, and
+   a duplicate table that still holds 130 sage-family names with hand-applied
+   teal values. Those should move into the product layer, after which the table
+   goes; then split rounds, catalogue and deck chrome into separate files.
+4. **Give the clubs a data model.** Club name, slug, accent, CEFR range and hub
+   path are currently spread across CSS theme blocks, root catalogues and
+   `data/events/*.json`. One `data/clubs.json` would let the hubs, the sitemap
+   and the theme tokens be generated from a single source.
+5. **Give the remaining chips context.** CEFR levels and the sensitive chip
+   are labelled now; the theme chips on karaoke and quotes decks ("Isolation",
+   "obsession") and the 143 "Karaoke Club" tags still read as bare fragments
+   next to a title. The same stamping script is the place to extend.
+6. **Audio.** `shared/audio/wonder/` (7.2 MB) holds 18 drafts still marked
+   `pending_human_confirmation` in `data/needs-review.json`, and
+   `shared/audio/music/` costs 24 MB for a background playlist. Wire the drafts
+   into the Wonder decks (listening is the missing skill everywhere else) and
+   re-encode the playlist to mono 96 kbps loops.
+7. **Put the contrast audit in CI.** It now runs four pages in parallel by
+   default (`--workers=N`), which takes the whole tree from a serial quarter of
+   an hour to a couple of minutes, so a nightly job is feasible. What is still
+   missing is a served copy of the site in CI; the audit needs `AUDIT_BASE`.
+8. **Fold the long tail.** `if-you-were` (5 decks) and `long-reads` (4) are
+   thin for a club shelf: either grow them to ten or group them as short
+   formats. 92 redirect files exist for 51 renamed speaking decks and 41
+   merged cinema levels; once analytics show no inbound traffic they can go.

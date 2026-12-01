@@ -186,19 +186,29 @@ injected session bar is a `<nav aria-label>` rather than a second `<header>`.
 `studio.html` carries its `h1` as the brand wordmark, styled by `.studio-brand-title`
 so the type does not move.
 
-Heading order is guarded but not yet fixed: `check_heading_order.js` compares each
-page against `reports/heading-order-baseline.json` (1203 skipped levels across 728
-pages) and fails when a page gets worse or a new page arrives with the defect.
-Fixing pages is always allowed; `--update` shrinks the baseline. Re-levelling a
-heading means touching CSS that selects it by tag (`.meta-item h4`,
-`.footer-links-col h5`), and `data-cms-id` must be carried over so saved studio
-edits keep applying.
+Heading order is a hard gate now: the migration finished, so
+`reports/heading-order-baseline.json` is `{}` and `check_heading_order.js` fails on
+any skip on any page. Re-levelling still means touching CSS that selects a heading
+by tag (`.meta-item h4`, `.footer-links-col h5`), and `data-cms-id` must be carried
+over so saved studio edits keep applying. When a page needs a heading that the
+visual design does not want, use `.sr-only` or a non-heading element rather than
+reintroducing a skip.
 
 `npm run audit:contrast` renders real pages in both themes and measures text
 against the element's own background. It needs a browser (set `CHROMIUM_PATH`
 for a system Chromium) and a served copy of the site (`AUDIT_BASE`), so it is
 not in CI. Run it after any palette change; it is what found the dark-mode
-fill/ink mismatches that token checks cannot see.
+fill/ink mismatches that token checks cannot see. It runs four pages in
+parallel by default (`--workers=N` or `AUDIT_WORKERS`); a serial pass over the
+whole tree used to take about a quarter of an hour, and eight workers cut that
+to roughly two minutes on a laptop.
+
+The audit walks every page in the tree, not just the root ones. It used to read
+only root-level files, which is how `it/index.html` and `el/index.html` kept a
+hard-coded `background: white` table under dark-mode ink: their rows measured
+1.15:1. A fixed light surface in a page whose ink flips is a dark-mode bug by
+construction, so ask for `var(--cosy-color-surface)` (or `-raised`) instead of
+`white`, `#fff` or a sage tint.
 
 The audit walks up to the first painted ancestor and composites translucent
 layers, so it reads the colour that is actually behind the glyph, not the one the
@@ -392,6 +402,13 @@ the rules in its `GUARDED` list must stay at zero. Contrast is separate
 (`check-contrast` plus the rendered audit); focus order and `aria-hidden` need
 computed styles and are checked in the browser.
 
+CEFR chips carry an accessible name. A `.club-tag` reading "B1" between a
+title and a date is announced as a bare "B1", and the sensitive-topic chip puts
+its meaning in an emoji. `node scripts/stamp_chip_labels.js` adds
+`aria-label="CEFR level B1"` and `aria-label="Sensitive topics, adults 18 and
+over"`; `--check` is part of `npm test`, so a new hub page must be stamped.
+It is idempotent and skips any chip that already has a label.
+
 Heading order is guarded by `check_heading_order.js`; see Headings below. Two
 browser-only checks need a Chromium binary, so they are not in CI: `npm run
 audit:contrast` for page text, and `scripts/check_hero_contrast.js` for the
@@ -410,6 +427,26 @@ backdrop, because clubs name their hero differently (`.session-hero`,
 measured at every colour stop and the worst one decides, so a light end cannot
 hide behind a dark start. A hero painted with a background photo is skipped
 rather than guessed at.
+
+## Inline CSS
+
+Session pages are hand-authored, so a page-level `<style>` block wins over the
+shared stylesheet and a colour written there never sees the dark-mode token
+overrides. That is how three decks ended up at 1.1:1 with a near-white card on
+a dark page.
+
+`node scripts/report_inline_css_drift.js` lists every collision. Colour drift is
+now a budget: `--check` (in `npm test`) fails when a page or selector starts
+declaring a colour inline that was not already there, against
+`reports/inline-css-colour-baseline.json`. Fold the rule into shared CSS, then
+run `--update` and say in the PR that the baseline shrank. Layout-only drift is
+reported but not gated.
+
+`shared/css/sessions.css` used to repeat the vendored token table, and because
+it loads after `tokens.css` it silently undid the product layer: session pages
+had sage hairlines and green-tinted dark surfaces while the hubs were teal. The
+neutral block is gone, so those tokens now come from `product-tokens.css` for
+every page. When adding a token, define it there and not in `sessions.css`.
 
 ## Language switcher
 
@@ -527,6 +564,30 @@ npm run check-isolation
 npm run check-vendor
 node scripts/check_links.js
 ```
+
+## Language switching
+
+`shared/js/cosyevents-lang.js` decides what a same-site link should do on a
+translated page. A deep page sends an untranslated target to its own locale hub
+with `?ui=<lang>`, so the reader never lands on English content by surprise.
+
+The hub itself cannot bounce anywhere, so a hub link to an untranslated page
+opens the English page and appends `?ui=<lang>`; `renderNotAvailableNotice()`
+then explains the switch in a dismissible banner. Before this, clicking a club
+chip on `it/index.html` or `el/index.html` rewrote the href to the page the
+reader was already on: a chip that looks live and does nothing.
+
+`markEnglishLinks()` runs after the rewrite and badges every same-site link that
+still lands on English: a visible `EN` chip, `hreflang="en"`, and a
+screen-reader-only "(in English)" in the page's language. The chip inherits the
+link's colour so it needs no palette pair of its own; do not fade it with
+`opacity`, which is what dropped it to 3.87:1 in the first audit run. The styles
+and `.ce-sr-only` live in `shared/css/lang.css`. The Italian and Greek hubs are
+one page each, so most of their chips carry the badge; that is honest, not a bug.
+
+`scripts/test_lang.js` covers the path maths, the hub fallback and the English
+target test, and runs in `npm test`. `npm run report:locales` prints how much of
+the 26-page English funnel each locale covers, with `--json` for the full list.
 
 ## Karaoke discussion themes
 

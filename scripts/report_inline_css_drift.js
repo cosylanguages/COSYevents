@@ -19,7 +19,14 @@
  * @keyframes are skipped: "from, to { background: transparent }" is an
  * animation step, not a selector.
  *
- * Usage: node scripts/report_inline_css_drift.js [--json]
+ * Colours are the part that hurts. An inline palette never sees the dark-mode
+ * token overrides, which is how half this site ended up with 1.1:1 text, so
+ * `--check` treats *colour* drift as a budget: new pages or selectors that
+ * declare a colour inline fail, against reports/inline-css-colour-baseline.json.
+ * Clear the baseline entry when the rule is folded into shared CSS, then
+ * `--update` shrinks it.
+ *
+ * Usage: node scripts/report_inline_css_drift.js [--json | --check | --update]
  */
 
 const fs = require('fs');
@@ -114,6 +121,44 @@ function main() {
 
   const duplicates = findings.filter((f) => f.kind === 'duplicate');
   const drift = findings.filter((f) => f.kind === 'drift');
+
+  // A colour is any literal colour or a token that resolves to one; layout
+  // drift is tolerable, colour drift is what breaks the theme.
+  const COLOUR = /#[0-9a-f]{3,8}\b|\brgba?\(|\bhsla?\(|var\(--[\w-]*(?:color|colour|bg|ink|accent|surface|border|text)[\w-]*/i;
+  const colourDrift = drift.filter((f) => COLOUR.test(f.body));
+  const budget = new Map();
+  for (const f of colourDrift) {
+    const key = `${f.page}::${f.selector}`;
+    budget.set(key, (budget.get(key) || 0) + 1);
+  }
+
+  const baselineFile = path.join(ROOT, 'reports', 'inline-css-colour-baseline.json');
+  if (process.argv.includes('--check') || process.argv.includes('--update')) {
+    const baseline = fs.existsSync(baselineFile)
+      ? JSON.parse(fs.readFileSync(baselineFile, 'utf-8'))
+      : {};
+    const current = Object.fromEntries([...budget.entries()].sort());
+
+    if (process.argv.includes('--update')) {
+      fs.mkdirSync(path.dirname(baselineFile), { recursive: true });
+      fs.writeFileSync(baselineFile, JSON.stringify(current, null, 2) + '\n');
+      console.log(`wrote ${path.relative(ROOT, baselineFile)} (${Object.keys(current).length} entries)`);
+      return;
+    }
+
+    const added = Object.entries(current).filter(([key, n]) => (baseline[key] || 0) < n);
+    const removed = Object.keys(baseline).filter((key) => !(key in current));
+    if (added.length) {
+      console.error(`New inline colour drift on ${added.length} page/selector pair(s):`);
+      for (const [key, n] of added.slice(0, 20)) {
+        console.error(`  ${key}  (${baseline[key] || 0} -> ${n})`);
+      }
+      console.error('Move the colour into shared CSS or a token; if it must stay, run --update and say why in the PR.');
+      process.exit(1);
+    }
+    console.log(`Inline colour drift within budget (${Object.keys(current).length} entries${removed.length ? `, ${removed.length} now clear` : ''}).`);
+    return;
+  }
 
   if (process.argv.includes('--json')) {
     const out = path.join(ROOT, 'reports', 'inline-css-drift.json');

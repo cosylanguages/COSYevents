@@ -260,7 +260,7 @@ html[data-theme="dark"] body[class*="theme-mind-"]::after {
 /* Breadcrumbs & links color synchronization */
 body[class*="theme-mind-"] .back-link,
 body[class*="theme-mind-"] .cosy-breadcrumbs a {
-  color: var(--mind-theme-accent) !important;
+  color: var(--mind-theme-accent-ink) !important;
 }
 
 /* Main Box container styling to ensure beautiful persistent cozy contrast */
@@ -278,7 +278,7 @@ body[class*="theme-mind-"] .mistake-block {
 }
 
 body[class*="theme-mind-"] .vocab-word {
-  color: var(--mind-theme-accent) !important;
+  color: var(--mind-theme-accent-ink) !important;
   font-weight: 700;
 }
 
@@ -296,16 +296,17 @@ body[class*="theme-mind-"] .btn-primary {
 
 body[class*="theme-mind-"] .mind-profile-box h3,
 body[class*="theme-mind-"] .mind-profile-box .box-title {
-  color: var(--mind-theme-accent) !important;
+  color: var(--mind-theme-accent-ink) !important;
 }
 
 body[class*="theme-mind-"] .mind-profile-box::before {
   background: var(--mind-theme-accent) !important;
 }
 
+/* No opacity here: an 85% fade dropped the label to 3.89:1 on the white card.
+   The accent itself measures 5.07:1 there, so it stays legible unfaded. */
 body[class*="theme-mind-"] .mind-profile-item strong {
-  color: var(--mind-theme-accent) !important;
-  opacity: 0.85;
+  color: var(--mind-theme-accent-ink) !important;
 }
 
 body[class*="theme-mind-"] .round-block.grammar {
@@ -882,4 +883,26 @@ body.theme-dark[class*="theme-mind-"] {
   --mind-theme-border-dark: #2F3D3E;
   --mind-theme-card-bg-dark: #1F2A2B;
   --mind-theme-text-dark: #E9F2F1;
+}
+
+/* Accents are chosen for light cards. As text they measure under 3.6:1 on the
+   dark card, so text uses a lightened mix while fills keep the plain accent. */
+body[class*="theme-mind-"] {
+  --mind-theme-accent-ink: var(--mind-theme-accent);
+}
+
+/* The theme override above pins a near-white deck in both modes, so dark mode
+   left the deck light while the page chrome around it used light inks: 1.1:1.
+   The dark block below keeps the deck's own contrast story and repaints it. */
+html[data-theme="dark"] body[class*="theme-mind-"],
+body.theme-dark[class*="theme-mind-"] {
+  --mind-theme-bg: #0E1C1D;
+  --mind-theme-card-bg: #16292A;
+  --mind-theme-border: #1E4344;
+  --mind-theme-text: #E6F2F1;
+  --mind-theme-hero: linear-gradient(135deg, #0B4749, #052E2F);
+}
+
+html[data-theme="dark"] body[class*="theme-mind-"] {
+  --mind-theme-accent-ink: color-mix(in srgb, var(--mind-theme-accent) 32%, #ffffff);
 }

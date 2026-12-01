@@ -246,6 +246,24 @@ body.theme-dark .cta-section {
   background: #0A3B3D;
 }
 
+/* ── Inline light card fills ───────────────────────────────────────────────
+   1,544 pages declare `background:#FFFDF9` inline, and another 300 use a short
+   `#fff`. A token cannot reach those, so the dark theme left a cream card under
+   ink that had flipped to a light tint: 1.14:1 on the wonder vocabulary lists.
+   Matching the six-digit creams by value (they cannot prefix-match another
+   colour) and the short whites only at a declaration boundary keeps a peach
+   chip such as `#fff0e0` out of the sweep. */
+html[data-theme="dark"] :is(
+  [style*="background:#FFFDF9" i], [style*="background: #FFFDF9" i],
+  [style*="background:#FFFDF5" i], [style*="background: #FFFDF5" i],
+  [style$="background:#fff" i], [style*="background:#fff;" i],
+  [style$="background:#ffffff" i], [style*="background:#ffffff;" i],
+  [style$="background:white" i], [style*="background:white;" i],
+  [style$="background: white" i], [style*="background: white;" i]
+) {
+  background-color: var(--cosy-color-surface) !important;
+}
+
 /* ── Inline inks inside cards that are dark in both themes ────────────────
    These cards (club history rows, film slates, wonder panels, ledgers) hold
    inline colours picked for a white card. The card never turns light, so in
@@ -257,7 +275,7 @@ html[data-theme="dark"] .life-balance-card [style*="color: #1A7A4A" i],
 html[data-theme="dark"] .life-balance-card [style*="color:#1A7A4A" i],
 body.theme-dark .history-session [style*="color: #1A7A4A" i],
 body.theme-dark .life-balance-card [style*="color: #1A7A4A" i] {
-  color: #4DE39A !important; /* 5.4:1 on the mint chip over a dark card */
+  color: #6FF0B6 !important; /* 5.1:1 on the mint chip over a dark card */
 }
 
 /* .club-tag chips in those rows keep their mint fill inline, which the rule
@@ -297,6 +315,19 @@ html[data-theme="dark"] .wonder-about-card [style*="color:#1F104D" i],
 body.theme-dark .history-session [style*="color: #3F2B96" i],
 body.theme-dark .wonder-about-card [style*="color: #3F2B96" i],
 body.theme-dark .wonder-about-card [style*="color: #1F104D" i] {
+  color: #B9AEE8 !important;
+}
+
+/* Wonder decks paint their indigo inline on the cream card, and the deck body
+   is the only wrapper: the .wonder-about-card scope above never reaches it. */
+html[data-theme="dark"] body[class*="theme-wonder-"] :is(
+  [style^="color: #3F2B96"], [style^="color:#3F2B96"],
+  [style*="; color: #3F2B96"], [style*=";color: #3F2B96"],
+  [style*="; color:#3F2B96"], [style*=";color:#3F2B96"],
+  [style^="color: #1F104D"], [style^="color:#1F104D"],
+  [style*="; color: #1F104D"], [style*=";color: #1F104D"],
+  [style*="; color:#1F104D"], [style*=";color:#1F104D"]
+) {
   color: #B9AEE8 !important;
 }
 
@@ -397,3 +428,15 @@ body.theme-dark .celebrate-card-view { color: #E88E15; }
 /* The localized homepages put the card CTA in a footer span, not the anchor. */
 html[data-theme="dark"] .explore-card-footer span,
 body.theme-dark .explore-card-footer span { color: #7AAE84; }
+
+/* session-directory.js writes these two chips with an inline palette, so their
+   ink never followed the dark surface underneath: 2.1:1 and 2.2:1. */
+html[data-theme="dark"] .sd-badge-theme,
+body.theme-dark .sd-badge-theme {
+  color: #6FE3D6 !important;
+}
+
+html[data-theme="dark"] .sd-pill-wishlist,
+body.theme-dark .sd-pill-wishlist {
+  color: #F0B860 !important;
+}

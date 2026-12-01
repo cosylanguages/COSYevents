@@ -472,7 +472,7 @@ body[class*="theme-quotes-"] .round-block {
 /* Specific elements inside main boxes */
 body[class*="theme-quotes-"] .philosophers-ledger h4,
 body[class*="theme-quotes-"] .philosophers-ledger .box-title {
-  color: var(--quotes-theme-accent) !important;
+  color: var(--quotes-theme-accent-ink) !important;
 }
 
 body[class*="theme-quotes-"] .btn-primary {
@@ -482,14 +482,14 @@ body[class*="theme-quotes-"] .btn-primary {
 }
 
 body[class*="theme-quotes-"] .vocab-word {
-  color: var(--quotes-theme-accent) !important;
+  color: var(--quotes-theme-accent-ink) !important;
   font-weight: 700;
 }
 
 /* Ensure readable breadcrumbs & back link */
 body[class*="theme-quotes-"] .back-link,
 body[class*="theme-quotes-"] .cosy-breadcrumbs a {
-  color: var(--quotes-theme-accent) !important;
+  color: var(--quotes-theme-accent-ink) !important;
 }
 
 body[class*="theme-quotes"]::after {
@@ -666,4 +666,26 @@ body[class*="theme-quotes-"] {
   --quotes-theme-card-bg: #FFFFFF;
   --quotes-theme-hero: linear-gradient(135deg, #087A80, #0B4749);
   --quotes-theme-text: #1C2B2C;
+}
+
+/* Accents are chosen for light cards. As text they measure under 3.6:1 on the
+   dark card, so text uses a lightened mix while fills keep the plain accent. */
+body[class*="theme-quotes-"] {
+  --quotes-theme-accent-ink: var(--quotes-theme-accent);
+}
+
+/* The theme override above pins a near-white deck in both modes, so dark mode
+   left the deck light while the page chrome around it used light inks: 1.1:1.
+   The dark block below keeps the deck's own contrast story and repaints it. */
+html[data-theme="dark"] body[class*="theme-quotes-"],
+body.theme-dark[class*="theme-quotes-"] {
+  --quotes-theme-bg: #0E1C1D;
+  --quotes-theme-card-bg: #16292A;
+  --quotes-theme-border: #1E4344;
+  --quotes-theme-text: #E6F2F1;
+  --quotes-theme-hero: linear-gradient(135deg, #0B4749, #052E2F);
+}
+
+html[data-theme="dark"] body[class*="theme-quotes-"] {
+  --quotes-theme-accent-ink: color-mix(in srgb, var(--quotes-theme-accent) 32%, #ffffff);
 }

@@ -121,7 +121,7 @@ body.theme-life-celebrity {
   --life-theme-border: #D5EEEF;
   --life-theme-watermark: "🌟";
   --life-theme-hero: linear-gradient(135deg, #C2185B, #4A121A);
-  --life-theme-accent-contrast: #8C721E;
+  --life-theme-accent-contrast: #6F5A12;
   --life-theme-column-bg: rgba(194, 24, 91, 0.02);
 }
 body.theme-life-diversity {
@@ -164,11 +164,14 @@ body.theme-life-skyscrapers {
 }
 html[data-theme="dark"],
 html[data-theme="dark"] body {
-  --life-theme-accent-ink: var(--life-theme-accent);
+  /* The accent is a fill: on the dark card its own value reads 1.9:1. */
+  --life-theme-accent-ink: color-mix(in srgb, var(--life-theme-accent) 32%, #ffffff);
 }
 @media (prefers-color-scheme: dark) {
   html:not([data-theme="light"]),
-  html:not([data-theme="light"]) body { --life-theme-accent-ink: var(--life-theme-accent); }
+  html:not([data-theme="light"]) body {
+    --life-theme-accent-ink: color-mix(in srgb, var(--life-theme-accent) 32%, #ffffff);
+  }
 }
 body.theme-life-holidays {
   --life-theme-bg: #FFFDF2;
@@ -233,7 +236,7 @@ body.theme-life-series {
   --life-theme-border: #DFEFF0;
   --life-theme-watermark: "📺";
   --life-theme-hero: linear-gradient(135deg, #8E44AD, #3D1B3D);
-  --life-theme-accent-contrast: #8C721E;
+  --life-theme-accent-contrast: #6F5A12;
   --life-theme-column-bg: rgba(142, 68, 173, 0.02);
 }
 body.theme-life-social-media {

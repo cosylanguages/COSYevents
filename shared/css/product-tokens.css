@@ -109,6 +109,30 @@ html[data-cosy-theme="dark"] .cosy-ecosystem-strip.cosy-ecosystem-strip {
     --cosy-strip-bg: #0B2E2E;
 }
 
+/* ── Legacy COSYlanguages aliases ───────────────────────────────────────────
+ * 120 session pages carry an inline `.vocab-item` block whose fallbacks are
+ * `#f0f4f1`, `#e0e8e3` and `#1c3b2b`. Those token names were never defined
+ * here, so the sage fallbacks always won: sage cards on a teal site, and no
+ * dark-mode counterpart at all. Aliasing the names is enough for the inline
+ * blocks to follow the brand and the theme without touching the pages.
+ * ------------------------------------------------------------------------ */
+
+:root {
+    --color-background-soft: var(--cosy-color-surface-raised);
+    --color-border:          var(--cosy-color-border);
+    --color-primary-dark:    var(--cosy-color-ink);
+}
+
+/* ── Track accents ─────────────────────────────────────────────────────────
+ * The vendored rust is #D66161, which carries the Special Event pill's white
+ * label at only 3.66:1. Same hue, darkened to clear 4.5:1; the light tint
+ * keeps its role as a surface, not ink.
+ * ------------------------------------------------------------------------ */
+
+:root {
+    --cosy-track-relocation: #C24141;
+}
+
 /* ── Brand teal ────────────────────────────────────────────────────────────
    The sage family is the legacy ground colour and is not part of the COSY
    palette. Remap it to the signal teal here rather than editing the
@@ -142,6 +166,12 @@ html[data-cosy-theme="dark"] .cosy-ecosystem-strip.cosy-ecosystem-strip {
     --cosy-primary-dark:      #0B4749;
     --cosy-primary-light:     #D6F7F5;
     --cosy-primary-soft:      #0CA2B0;
+
+    /* The vendored hairline is sage (rgba(74,107,80,.12)) and only the dark
+       blocks above replaced it, so light mode drew green borders on a teal
+       site. Same alpha, signal hue. */
+    --cosy-color-border:       rgba(107, 143, 146, 0.20);
+    --cosy-color-border-hover: rgba(107, 143, 146, 0.35);
 }
 
 @media (prefers-color-scheme: dark) {
@@ -211,6 +241,9 @@ html[data-cosy-theme="dark"] {
     --cosy-color-ink-soft:       #C6DAD9;
     --cosy-color-ink-muted:      #A6BAB9;
     --cosy-color-ink-faint:      #88A09F;
+    /* The vendored dark muted is a sage grey; sessions.css used to patch it
+       locally, so it is defined here for every page instead. */
+    --cosy-color-muted:          #A6BAB9;
     --cosy-color-border:         rgba(107, 143, 146, 0.20);
     --cosy-color-border-hover:   rgba(107, 143, 146, 0.35);
 }
@@ -226,6 +259,9 @@ html[data-cosy-theme="dark"] {
         --cosy-color-ink-soft:       #C6DAD9;
         --cosy-color-ink-muted:      #A6BAB9;
         --cosy-color-ink-faint:      #88A09F;
+        /* The vendored dark muted is a sage grey; sessions.css used to patch
+           it locally, so it is defined here for every page. */
+        --cosy-color-muted:          #A6BAB9;
         --cosy-color-border:         rgba(107, 143, 146, 0.20);
         --cosy-color-border-hover:   rgba(107, 143, 146, 0.35);
     }
