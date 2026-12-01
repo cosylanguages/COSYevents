@@ -136,7 +136,7 @@
               color: #333;
               max-width: 130px;
               display: ${audioPath ? 'none' : 'block'};
-            " title="Select Voice Fallback"></select>
+            " title="Select Voice Fallback" aria-label="Select voice for narration"></select>
           </div>
         `;
 

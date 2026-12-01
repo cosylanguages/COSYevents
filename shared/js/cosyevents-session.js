@@ -143,6 +143,7 @@
       nav_games: 'Games 🎮',
       today_wheel: '🎡 Today\'s wheel',
       clubs_panel_label: 'Event categories',
+      deck_controls_label: 'Presentation controls',
       browse_all: '🗂️ All sessions',
       footer_fb_p: 'Your friendly corner to master new languages and connect with the world. 🌍',
       footer_h5_courses: 'Courses',
@@ -205,6 +206,7 @@
       nav_games: 'Jeux 🎮',
       today_wheel: '🎡 La roue du jour',
       clubs_panel_label: 'Catégories d’événements',
+      deck_controls_label: 'Commandes de présentation',
       browse_all: '🗂️ Toutes les séances',
       footer_fb_p: 'Votre coin sympa pour maîtriser de nouvelles langues et vous ouvrir au monde. 🌍',
       footer_h5_courses: 'Cours',
@@ -267,6 +269,7 @@
       nav_games: 'Giochi 🎮',
       today_wheel: '🎡 La ruota del giorno',
       clubs_panel_label: 'Categorie di eventi',
+      deck_controls_label: 'Controlli della presentazione',
       browse_all: '🗂️ Tutte le sessioni',
       footer_fb_p: 'Il tuo angolo accogliente per padroneggiare nuove lingue e connetterti con il mondo. 🌍',
       footer_h5_courses: 'Corsi',
@@ -329,6 +332,7 @@
       nav_games: 'Juegos 🎮',
       today_wheel: '🎡 La ruleta del día',
       clubs_panel_label: 'Categorías de eventos',
+      deck_controls_label: 'Controles de la presentación',
       browse_all: '🗂️ Todas las sesiones',
       footer_fb_p: 'Tu rincón acogedor para dominar nuevos idiomas y conectar con el mundo. 🌍',
       footer_h5_courses: 'Cursos',
@@ -391,6 +395,7 @@
       nav_games: 'Игры 🎮',
       today_wheel: '🎡 Колесо дня',
       clubs_panel_label: 'Категории мероприятий',
+      deck_controls_label: 'Управление презентацией',
       browse_all: '🗂️ Все занятия',
       footer_fb_p: 'Уютное место, где вы осваиваете новые языки и открываете мир. 🌍',
       footer_h5_courses: 'Курсы',
@@ -453,6 +458,7 @@
       nav_games: 'Παιχνίδια 🎮',
       today_wheel: '🎡 Ο τροχός της ημέρας',
       clubs_panel_label: 'Κατηγορίες εκδηλώσεων',
+      deck_controls_label: 'Στοιχεία ελέγχου της παρουσίασης',
       browse_all: '🗂️ Όλες οι συνεδρίες',
       footer_fb_p: 'Η φιλική σας γωνιά για να κατακτήσετε νέες γλώσσες και να συνδεθείτε με τον κόσμο. 🌍',
       footer_h5_courses: 'Μαθήματα',
@@ -799,6 +805,10 @@
     // Create Slide Navigation Controls Container
     var deckControls = document.createElement('div');
     deckControls.className = 'ce-slide-deck-bar';
+    // Sits between the hero and <main>, so without a landmark its controls
+    // float loose on the page for a screen reader.
+    deckControls.setAttribute('role', 'region');
+    deckControls.setAttribute('aria-label', t('deck_controls_label'));
 
     var currentSlideIndex = 0;
     var isSlideMode = true; // Default view mode: Slide presentation mode
@@ -1113,12 +1123,14 @@
       playBtn.className = 'edv-timer-btn';
       playBtn.textContent = '▶';
       playBtn.title = 'Start / Pause Timer';
+      playBtn.setAttribute('aria-label', 'Start or pause the timer');
 
       var resetBtn = document.createElement('button');
       resetBtn.type = 'button';
       resetBtn.className = 'edv-timer-btn';
       resetBtn.textContent = '↺';
       resetBtn.title = 'Reset Timer';
+      resetBtn.setAttribute('aria-label', 'Reset the timer');
 
       function formatTime(s) {
         var m = Math.floor(s / 60);

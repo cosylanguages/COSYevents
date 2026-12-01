@@ -182,7 +182,7 @@ def hub_main(page, page_path):
 
     return f'''<main class="content-container">
 {MARKER}
-<nav class="cosy-breadcrumbs">
+<nav class="cosy-breadcrumbs" aria-label="Breadcrumb">
 <a href="{home_href}">{esc(labels['home'])}</a> <span class="sep">/</span>
 <a href="{events_href}">{esc(labels['events'])}</a> <span class="sep">/</span>
 <a href="{club_href}">{esc(labels['club'])}</a> <span class="sep">/</span>

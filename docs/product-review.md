@@ -157,13 +157,31 @@ down.
   extracts CEFR tokens), but the data is telling at least four different stories
   about what a level is. Normalise to `levels: []` with CEFR items and let the
   UI group them.
-- **Content notes, but not an age flag.** Some decks are built on material a
-  teacher would want to know about before the room fills: `incendies` (war and
-  sexual violence), `kill-bill` (graphic violence), `assisted-dying`,
-  `does-euthanasia-reduce-suicide-rates`, `robin-williams-quote-intermediate`
-  (suicide in the quote's context), `sex-with-a-stranger` and the two other
-  *Crazy Ex-Girlfriend* songs (explicit lyrics), `sexual content` in
-  `is-it-possible-to-find-love-without-sex`, childhood trauma in
+- **The 18+ marking exists, and it is drifting.** I said last round that
+  nothing records sensitive material. That was wrong: `cinema-club.html` carries
+  a "🔞 18+ / Sensitive" chip on 32 films, `karaoke-club.html` on 10 songs, and
+  33 cinema decks carry the same chip on their own page.
+
+  The two copies disagree on 31 of those films. Fifteen are marked on the hub
+  and unmarked on the page that a search visitor lands on (`the-notebook`,
+  `about-time`, `kinky-boots`, `the-iron-lady`, `101-and-102-dalmatians` and ten
+  more). Sixteen are marked on their page and unmarked on the hub
+  (`hereditary`, `bird-box`, `love-and-other-drugs`, `death-becomes-her`,
+  `the-substance`, `the-shape-of-water` and ten more). Only 17 agree. And
+  `incendies` — rape and torture as plot — carries no chip anywhere, while
+  `the-notebook` carries one.
+
+  So the question is not whether to invent a flag, it is which copy is
+  authoritative. Both are hand-written, so neither is. The fix is one
+  `sensitive: true` on the catalogue entry and one renderer for the chip; the
+  marking then follows the record instead of two lists that age apart. Which
+  films belong in the set is the owner's call, not mine — but a deck whose page
+  warns and whose hub card does not, or the reverse, is a bug either way.
+
+  The rest of the earlier list still holds as candidates where no chip exists:
+  `assisted-dying`, `does-euthanasia-reduce-suicide-rates`,
+  `robin-williams-quote-intermediate`, `sex-with-a-stranger` and the other two
+  *Crazy Ex-Girlfriend* songs, `is-it-possible-to-find-love-without-sex`,
   `broken-children-grown-bodies`.
 
   I would not ship the `sensitive: true` flag I first suggested. Two reasons.
@@ -216,6 +234,6 @@ contact. What is missing, and cheap:
 | 3 | Rename or fold the single-session club | small | stops a hub reading as abandoned |
 | 4 | Rewrite the 35 cinema descriptions as real one-liners | medium | cleans the source of truth |
 | 5 | Localise the 22 missing French funnel pages | large | makes French a real locale |
-| 6 | Per-deck content notes on the dozen or so that need them | small | a teacher knows before the room fills, nobody gets labelled |
+| 6 | One `sensitive` field feeding both chip copies | small | today the hub and the deck disagree on 19 films |
 | 7 | A named host and a "why this word" note per hub | small | the human layer, in code |
 | 8 | A real nav on the homepage (levels, directory, events, account) | small | readers can leave the landing page |

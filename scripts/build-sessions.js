@@ -485,7 +485,7 @@ ${item.personal ? `<div class="round-item-personal">${item.personal}</div>` : ''
   <link rel="stylesheet" href="../../shared/css/dark-fixes.css">
 </head>
 <body class="${themeClass}" data-product="social">
-<nav id="cosy-nav"></nav>
+<div id="cosy-nav"></div>
 <header class="session-hero"${heroStyle}>
 <div class="club-tag">${clubTag}</div>
 <div class="session-decorator-icon">${decoratorIcon}</div>
@@ -493,7 +493,7 @@ ${item.personal ? `<div class="round-item-personal">${item.personal}</div>` : ''
 <p class="session-date">${data.date}</p>
 </header>
 <main class="content-container">
-<nav class="cosy-breadcrumbs">
+<nav class="cosy-breadcrumbs" aria-label="Breadcrumb">
 <a href="../../index.html">Home</a> <span class="sep">/</span>
 <a href="../../">Events</a> <span class="sep">/</span>
 <a href="${config.href}">${clubTag}</a> <span class="sep">/</span>

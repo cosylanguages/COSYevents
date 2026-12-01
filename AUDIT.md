@@ -452,6 +452,27 @@ resolved. It now says "Today's speaking wheel" until the script names the day.
 - Every club hub lists every deck it owns: all fifteen club directories, 100%
   coverage against `data/sessions.json`. Nothing has quietly fallen off a hub.
 - `data/sessions.json`: 705 entries, 705 files, no duplicates, no dangling href.
+- The one violation axe still reports is `heading-order` on karaoke song pages,
+  and it is a consequence of the layout, not of the markup. The six stage
+  rounds are collapsed to headings-only until clicked, so the visible sequence
+  is `<h1>` then the footer's `<h3> Courses`; a level is skipped. The source
+  order is h1 → h2 → h3 throughout and `check_heading_order.js` is right to
+  pass it. Fixing it means making the footer's four column headings `<h2>` and
+  demoting the toolkit block below them, which is a footer rewrite across every
+  page for a best-practice rule, so it is recorded rather than done.
+- A 122-page axe sample (every root page, 12 locale pages, 100 random decks)
+  leaves one violation, the documented karaoke heading-order. The contrast ones
+  it did find were invisible rather than subtle: `body.theme-wonder-watched` is
+  a dark page by design and its spotlight box still had white cards, so the
+  inherited `#f1f0f3` text sat on white at 1.13:1 and the violet accents at
+  1.62:1. `.ledger-hint` was 4.26:1. Both are fixed.
+- axe-core, which reads the live DOM rather than the source, returns zero
+  violations on the homepage, both locale homes, `browse.html`, three hub
+  pages and three decks. It took four fixes: named regions for the deck bar and
+  the homepage topbar, a `<div>` instead of the empty outer `<nav>` on 739
+  pages, an `aria-label` on 620 breadcrumb navs, and `.sr-only` text replacing
+  an `aria-label` that ARIA forbids on a bare `<span>` in 526 chips. Chip
+  geometry is byte-identical before and after, measured per chip.
 - Titles and `<h1>`s agree on 851 of 858 pages; the seven that share no word
   are deck pages whose `<title>` is the poem and whose `<h1>` is the question,
   plus `live-classroom.html` ("Join the conversation"). None is a mistake.

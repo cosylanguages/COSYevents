@@ -4,12 +4,19 @@
  *
  * A `.club-tag` reading "B1" between a session title and a date is announced as
  * a bare "B1" by a screen reader. The level is meaningful, so it is spelled out
- * in an aria-label while the visible text stays as designed.
+ * while the visible text stays as designed.
+ *
+ * The spelling out is done in `.sr-only` text, not in an `aria-label`. A bare
+ * `<span>` is a generic element and ARIA 1.2 forbids naming one, so the label
+ * this script used to write was ignored by browsers (axe reports
+ * `aria-prohibited-attr`) and every chip still read as "B1". Real text inside
+ * the chip survives that rule, and `.sr-only` keeps it off the screen.
  *
  * The sensitive-topic chip is the same problem in reverse: the emoji carries
- * the meaning, so it is hidden from assistive tech and the label states it.
+ * the meaning, so it is hidden from assistive tech and the text states it.
  *
- * Idempotent. Run with --check to fail when a page is out of date.
+ * Idempotent, including pages still carrying the old aria-label form.
+ * Run with --check to fail when a page is out of date.
  */
 
 const fs = require('fs');
@@ -22,23 +29,44 @@ const CEFR = /^(A1|A2|B1|B2|C1|C2)(?:–(A1|A2|B1|B2|C1|C2))?$/;
 const CEFR_NAMED = /^(Elementary|Intermediate|Upper-Intermediate|Advanced)(?: \((A1|A2|B1|B2|C1|C2)\))?$/;
 const SENSITIVE = /^🔞\s*18\+\s*\/\s*Sensitiv(e|ity|le)$/;
 
-const CHIP = /<span class="(club-tag[^"]*)"([^>]*)>([\s\S]*?)<\/span>/g;
 
 function visibleText(html) {
   return html.replace(/<[^>]+>/g, '').replace(/\s+/g, ' ').trim();
 }
 
-function decorate(cls, attrs, inner) {
-  if (/\baria-label=/.test(attrs)) return null;
+const LEGACY_LABEL = /\s*aria-label="([^"]+)"/;
+const SR_ONLY = /^<span class="sr-only">([^<]*)<\/span>([\s\S]*)$/;
 
+function decorate(cls, attrs, inner) {
+  const already = inner.match(SR_ONLY);
+  if (already) {
+    const rest = already[2].trim();
+    if (/^<span aria-hidden="true">/.test(rest)) return null;
+    return {
+      cls,
+      attrs,
+      inner: `<span class="sr-only">${already[1]}</span><span aria-hidden="true">${rest}</span>`,
+      label: null,
+    };
+  }
+
+  const legacy = attrs.match(LEGACY_LABEL);
   const text = visibleText(inner);
+
+  if (legacy) {
+    const label = legacy[1];
+    if (!/^CEFR level /.test(label) && !/^Sensitive topics/.test(label)) return null;
+    return { cls, attrs: attrs.replace(LEGACY_LABEL, ''), inner, label };
+  }
 
   if (CEFR.test(text)) {
     return { cls, attrs, inner: `<span aria-hidden="true">${text}</span>`, label: `CEFR level ${text}` };
   }
 
   if (CEFR_NAMED.test(text)) {
-    return { cls, attrs, inner, label: `CEFR level ${text}` };
+    // The words are visible here, so they must leave the accessibility tree too,
+    // or the label and the words are announced twice.
+    return { cls, attrs, inner: `<span aria-hidden="true">${inner}</span>`, label: `CEFR level ${text}` };
   }
 
   if (SENSITIVE.test(text)) {
@@ -55,12 +83,63 @@ function decorate(cls, attrs, inner) {
 
 function rewrite(html) {
   let changed = 0;
-  const out = html.replace(CHIP, (match, cls, attrs, inner) => {
-    const d = decorate(cls, attrs, inner);
-    if (!d) return match;
-    changed += 1;
-    return `<span class="${d.cls}"${d.attrs} aria-label="${d.label}">${d.inner}</span>`;
-  });
+  let out = '';
+  let i = 0;
+
+  // A chip now contains spans of its own, so the chip is found by walking to
+  // its matching </span> rather than by a non-greedy regex that would stop at
+  // the first nested close tag.
+  while (true) {
+    const start = html.indexOf('<span class="club-tag', i);
+    if (start === -1) {
+      out += html.slice(i);
+      break;
+    }
+    out += html.slice(i, start);
+
+    const tagEnd = html.indexOf('>', start);
+    const openTag = html.slice(start, tagEnd + 1);
+    const m = openTag.match(/^<span class="(club-tag[^"]*)"([^>]*)>$/);
+    if (!m) {
+      out += openTag;
+      i = tagEnd + 1;
+      continue;
+    }
+
+    let depth = 1;
+    let end = -1;
+    const re = /<span\b|<\/span>/g;
+    re.lastIndex = tagEnd + 1;
+    let mm;
+    while ((mm = re.exec(html))) {
+      if (mm[0].startsWith('</span>')) {
+        depth -= 1;
+        if (depth === 0) {
+          end = mm.index;
+          break;
+        }
+      } else {
+        depth += 1;
+      }
+    }
+    if (end === -1) {
+      out += openTag;
+      i = tagEnd + 1;
+      continue;
+    }
+
+    const inner = html.slice(tagEnd + 1, end);
+    const d = decorate(m[1], m[2], inner);
+    if (!d) {
+      out += html.slice(start, end + '</span>'.length);
+    } else {
+      changed += 1;
+      const srText = d.label ? `<span class="sr-only">${d.label}</span>` : '';
+      out += `<span class="${d.cls}"${d.attrs}>${srText}${d.inner}</span>`;
+    }
+    i = end + '</span>'.length;
+  }
+
   return { out, changed };
 }
 

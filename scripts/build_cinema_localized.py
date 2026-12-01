@@ -137,14 +137,14 @@ def render_page(film):
 <!-- cinema-themes:v1 -->
 </head>
 <body class="theme-cinema" data-product="social">
-<nav id="cosy-nav"></nav>
+<div id="cosy-nav"></div>
 <header class="session-hero" style="background: linear-gradient(135deg, #087A80, #0B4749);">
   <div class="club-tag">{ui['club']}</div>
   <h1>{title}</h1>
   <p class="session-date">{variety} • {level}</p>
 </header>
 <main class="content-container">
-  <nav class="cosy-breadcrumbs">
+  <nav class="cosy-breadcrumbs" aria-label="Breadcrumb">
     <a href="../../index.html">{ui['home']}</a> <span class="sep">/</span>
     <a href="../../">{ui['events']}</a> <span class="sep">/</span>
     <a href="../../cinema-club.html">{ui['club']}</a> <span class="sep">/</span>

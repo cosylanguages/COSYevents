@@ -621,6 +621,33 @@ and audio references) and fails if one no longer exists. Nothing else would
 notice: those paths are not links in any HTML, so a renamed deck would leave a
 dated schedule entry pointing at a page that returns 404.
 
+`axe-core` found four things the static `check-a11y` cannot see, all now fixed
+and worth not regressing. Run it the same way after touching markup:
+`npm install --no-save --no-package-lock axe-core`, then inject
+`node_modules/axe-core/axe.min.js` into a page in Playwright and call
+`axe.run(document)`. A clean page reports zero violations.
+
+- A bare `<span>` is generic, and ARIA 1.2 forbids naming one. The CEFR and
+  18+ chips used to carry `aria-label="CEFR level B1"`, which browsers dropped,
+  so every chip still read as "B1". `scripts/stamp_chip_labels.js` now writes
+  `<span class="sr-only">CEFR level B1</span>` inside the chip instead, which
+  also keeps the visible text. Do not put `aria-label` back on `.club-tag`.
+- `#cosy-nav` is a `<div>`, not a `<nav>`. The script fills it with its own
+  labelled `<nav class="ce-session-nav">`, and a second unnamed navigation
+  landmark made both unreadable in a landmark list.
+- `.cosy-breadcrumbs` carries `aria-label="Breadcrumb"`, for the same reason.
+- The deck bar that `cosyevents-session.js` inserts between the hero and
+  `<main>` is a labelled region; its controls otherwise sat outside every
+  landmark. Its timer buttons carry `aria-label` because "▶" and "↺" are not
+  names. The voice `<select>` in `wonder-voiceover.js` carries one too, since
+  `title` alone does not label a control.
+- axe also measures text against its real background, which the token checks
+  cannot. It found `.ledger-hint` at 4.26:1 (now `#846252`, 5.03:1) and, on the
+  one page whose theme is dark by design, `body.theme-wonder-watched`, a
+  spotlight box still holding white cards: inherited `#f1f0f3` text on white at
+  1.13:1, and `#3F2B96` accents at 1.62:1 on the dark background. Dark decks need
+  their inline card backgrounds rewritten, not just their tokens.
+
 `scripts/check_reachability.js` walks the link graph from the five locale
 homepages. Redirect stubs and `noindex` utility pages are exempt; anything else
 that nothing links to fails the build. It exists because `browse.html` — a

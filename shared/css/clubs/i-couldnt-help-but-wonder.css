@@ -1428,3 +1428,21 @@ body[class*="theme-wonder"]::after {
 body[class*="theme-wonder-"] {
   --wonder-theme-hero: linear-gradient(135deg, #087A80, #0B4749);
 }
+
+/* The "Always Watched" page is a dark page by design, but the spotlight box
+   kept the white cards of its light-theme siblings, so the text it inherits
+   (#f1f0f3) sat on white at 1.13:1. The cards go dark and the violet accents
+   lift to a shade that survives on them; #3F2B96 is 1.62:1 on this background. */
+body.theme-wonder-watched .linguistic-spotlight-box {
+  background: #0C1313 !important;
+  border-color: #2D494A !important;
+}
+body.theme-wonder-watched .linguistic-spotlight-box div[style*="background: white"] {
+  background: #131E1F !important;
+  border-color: #2D494A !important;
+}
+body.theme-wonder-watched .linguistic-spotlight-box h3,
+body.theme-wonder-watched .linguistic-spotlight-box h4,
+body.theme-wonder-watched .linguistic-spotlight-box strong {
+  color: #b6acf2 !important;
+}
