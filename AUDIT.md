@@ -274,6 +274,33 @@ contrast pairs, brand-colour guard clean, 0 orphan classes, no new isolation
 coupling, and a full 859-page audit reporting "No low-contrast text found" in
 both themes.
 
+### Third pass: is anything unreachable?
+
+Colour and markup were checked; nothing had asked whether a page can be
+*arrived at*. A link-graph walk from the five locale homepages over all 858
+pages answers it: 742 reachable, 116 not. Of those 116, 109 are redirect stubs
+for renamed decks and merged cinema levels (a bookmarked URL still has to land
+somewhere) and 6 are `noindex` utility pages reached by form or app route
+(`404.html`, `login.html`, `account.html`, `studio.html`, `live-classroom.html`,
+`admin/session-links.html`). That leaves **one**: `browse.html`.
+
+- **`browse.html` was a finished feature nobody could find.** It is the master
+  directory — 705 sessions rendered with filters for event type, level and
+  language, in the sitemap, with a canonical URL and a working script — and no
+  page in the repository linked to it. It is now in the clubs panel of the
+  shared navigation (`shared/js/cosyevents-session.js`, so it appears on 740
+  pages) with a label in all six dictionaries, and on the homepage next to
+  "See past events".
+- **Its name was corporate.** "Master Session Directory" is not the voice of a
+  site whose own copy says "your friendly corner". The page is now "All
+  Sessions", and the h1, `<title>`, `og:title` and both descriptions follow.
+- **The gate.** `scripts/check_reachability.js` walks `<a href>` and
+  meta-refresh targets from the locale homepages, ignores stubs and `noindex`
+  pages, and fails listing any readable page nothing links to. Wired into
+  `npm test`; verified by neutralising the homepage link, which made it exit 1
+  and name `browse.html`. This is the check that would have caught the
+  directory sitting invisible in the sitemap for as long as it did.
+
 ### Backlog, ordered by payoff
 
 1. **Fold the last 58 drift entries into shared CSS.** The 600 that came from
@@ -306,7 +333,12 @@ both themes.
    `python3 -m http.server` and sweeps it in both themes on any page or
    stylesheet change. It is scoped by path because a copy-only change cannot
    move a colour, and the job takes minutes rather than seconds.
-8. **Fold the long tail.** `if-you-were` (5 decks) and `long-reads` (4) are
+8. **Localise the directory.** `browse.html` is English-only: the filter
+   labels, the card chrome and the "Showing 705 sessions" line. The nav entry
+   is translated but the destination is not, which is the same mismatch as the
+   funnel. It is one page and one script, so it is the cheapest place to prove
+   the localisation pattern before repeating it on the hubs.
+9. **Fold the long tail.** `if-you-were` (5 decks) and `long-reads` (4) are
    thin for a club shelf: either grow them to ten or group them as short
    formats. 92 redirect files exist for 51 renamed speaking decks and 41
    merged cinema levels; once analytics show no inbound traffic they can go.

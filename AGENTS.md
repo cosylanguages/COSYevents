@@ -589,8 +589,14 @@ npm test        # includes the i18n fallback, image and drift gates
 npm run check-sitemap   # CI runs this; npm test does not
 npm run check-isolation
 npm run check-vendor
+npm run check-reachability   # no readable page may be unreachable from the hubs
 node scripts/check_links.js
 ```
+
+`scripts/check_reachability.js` walks the link graph from the five locale
+homepages. Redirect stubs and `noindex` utility pages are exempt; anything else
+that nothing links to fails the build. It exists because `browse.html` — a
+working 705-session directory — sat in the sitemap with zero inbound links.
 
 ## Language switching
 

@@ -143,6 +143,7 @@
       nav_games: 'Games 🎮',
       today_wheel: '🎡 Today\'s wheel',
       clubs_panel_label: 'Event categories',
+      browse_all: '🗂️ All sessions',
       footer_fb_p: 'Your friendly corner to master new languages and connect with the world. 🌍',
       footer_h5_courses: 'Courses',
       footer_h5_explore: 'Explore',
@@ -204,6 +205,7 @@
       nav_games: 'Jeux 🎮',
       today_wheel: '🎡 La roue du jour',
       clubs_panel_label: 'Catégories d’événements',
+      browse_all: '🗂️ Toutes les séances',
       footer_fb_p: 'Votre coin sympa pour maîtriser de nouvelles langues et vous ouvrir au monde. 🌍',
       footer_h5_courses: 'Cours',
       footer_h5_explore: 'Explorer',
@@ -265,6 +267,7 @@
       nav_games: 'Giochi 🎮',
       today_wheel: '🎡 La ruota del giorno',
       clubs_panel_label: 'Categorie di eventi',
+      browse_all: '🗂️ Tutte le sessioni',
       footer_fb_p: 'Il tuo angolo accogliente per padroneggiare nuove lingue e connetterti con il mondo. 🌍',
       footer_h5_courses: 'Corsi',
       footer_h5_explore: 'Esplora',
@@ -326,6 +329,7 @@
       nav_games: 'Juegos 🎮',
       today_wheel: '🎡 La ruleta del día',
       clubs_panel_label: 'Categorías de eventos',
+      browse_all: '🗂️ Todas las sesiones',
       footer_fb_p: 'Tu rincón acogedor para dominar nuevos idiomas y conectar con el mundo. 🌍',
       footer_h5_courses: 'Cursos',
       footer_h5_explore: 'Explorar',
@@ -387,6 +391,7 @@
       nav_games: 'Игры 🎮',
       today_wheel: '🎡 Колесо дня',
       clubs_panel_label: 'Категории мероприятий',
+      browse_all: '🗂️ Все занятия',
       footer_fb_p: 'Уютное место, где вы осваиваете новые языки и открываете мир. 🌍',
       footer_h5_courses: 'Курсы',
       footer_h5_explore: 'Разделы',
@@ -448,6 +453,7 @@
       nav_games: 'Παιχνίδια 🎮',
       today_wheel: '🎡 Ο τροχός της ημέρας',
       clubs_panel_label: 'Κατηγορίες εκδηλώσεων',
+      browse_all: '🗂️ Όλες οι συνεδρίες',
       footer_fb_p: 'Η φιλική σας γωνιά για να κατακτήσετε νέες γλώσσες και να συνδεθείτε με τον κόσμο. 🌍',
       footer_h5_courses: 'Μαθήματα',
       footer_h5_explore: 'Εξερεύνηση',
@@ -556,6 +562,7 @@
           '<div id="ce-clubs-panel" class="ce-clubs-panel" role="region" aria-label="' + t('clubs_panel_label') + '" hidden>' +
             '<div class="ce-clubs-grid">' +
               '<a class="ce-club-link ce-club-link-today" href="' + root + 'today.html">' + t('today_wheel') + '</a>' +
+              '<a class="ce-club-link" href="' + root + 'browse.html">' + t('browse_all') + '</a>' +
               clubs.map(function (c) {
                 var targetRel = c[1];
                 if (window.CosyLang && window.CosyLang.equivalentPath) {
