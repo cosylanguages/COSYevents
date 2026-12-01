@@ -54,6 +54,26 @@ Recommended, in this order:
    points (a few highlighted rows plus a link into the filtered directory),
    not parallel catalogues.
 
+## Wayfinding on the homepage
+
+`index.html` is a landing page rather than a home. Its only navigation is a
+hero, a "Join now" button, and five chips (Speaking Clubs, Cinema, Karaoke,
+Games, Long Reads, How we teach). There is no link to the four level hubs, to
+the session directory, to events or past events, to the account, or to privacy.
+Until this pass there was no link to `browse.html` at all, which is why the
+705-session directory was unreachable by any path a reader could follow.
+
+Two of those chips also lead somewhere slightly unexpected: "Speaking Clubs"
+points at `speaking-clubs/index.html`, the schedule, not at the level catalogue
+in `speaking-clubs.html`.
+
+Nine hub pages carry a `[data-cosy-account]` chip that needs the Supabase SDK to
+render, which is a fair trade for a hub. The English homepage has neither the
+chip nor the script, so a signed-in learner loses every sign of their account
+the moment they land on it. Decide one way: either the homepage gets a plain
+"Log in" link (no SDK, no weight) or it gets the chip and the 110 KB, but not
+nothing.
+
 ## URL naming
 
 Two different pages answer to the same name, and neither says which is which:
@@ -168,3 +188,4 @@ contact. What is missing, and cheap:
 | 5 | Localise the 22 missing French funnel pages | large | makes French a real locale |
 | 6 | `sensitive` flag plus a directory filter | small | keeps adult topics adult |
 | 7 | A named host and a "why this word" note per hub | small | the human layer, in code |
+| 8 | A real nav on the homepage (levels, directory, events, account) | small | readers can leave the landing page |
