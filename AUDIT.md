@@ -647,3 +647,58 @@ browser.
   at 1280 px. The scan forces the light theme; dark mode is measured by
   `npm run audit:contrast`, which needs a served copy and a browser and is
   therefore not in CI.
+
+## Ninth pass: the fonts, and a look at what the tree actually contains
+
+**Fixed**
+
+1. **397 pages named fonts the site no longer ships.** When the Google Fonts
+   dependency went, `'Playfair Display'`, `'DM Sans'` and `'Nunito'` were mapped
+   to Fraunces and Commissioner — but only inside the vendored token file. The
+   inline `<style>` blocks and `style=""` attributes on 397 pages still ask for
+   the old families by name, and `fonts.css` ships only Fraunces, Literata and
+   Commissioner, so every one of those 1,632 serif and 437 sans declarations
+   fell through to the generic fallback. A club card title rendered in Georgia
+   sat directly under a hero set in Fraunces on the same page; `a2-speaking-club.html`
+   measured 32 headings on `"Playfair Display", serif` and 3 on the real stack.
+   They now name `'Fraunces', 'Literata', Georgia, serif` and
+   `'Commissioner', system-ui, …`, and the four generators that emit those
+   strings (`build-sessions.js`, `apply_cinema_vocabulary.js`,
+   `build_cinema_localized.py`, `apply_karaoke_lyric_expressions.py`) plus the
+   `daily-wheel.js` widget were changed in the same pass, so regenerating
+   cannot bring the old names back. The rule is recorded in `AGENTS.md`.
+2. **`check_orphan_classes.js` was red on the four locale homes.** The tariff
+   link added in the seventh pass carries `ce-en-link`, which
+   `cosyevents-lang.js` reads as a marker rather than a style hook, so the
+   checker counted it as an orphan class. It is now on the checker's
+   JS-marker list.
+
+**Measured, found clean**
+
+- **Reachability.** Crawling all 857 pages from the five homes plus
+  `sitemap.xml` leaves 114 pages unvisited: 109 of them are registered
+  redirect stubs (`data/redirect-stubs.json` holds 113, so four are also
+  linked directly) and 5 are utility pages that are only meant to be reached
+  directly — `404.html`, `login.html`, `account.html`, `studio.html`,
+  `live-classroom.html`. There is no orphaned content in the tree.
+- **Duplicate session numbers are stubs, not duplicates.** 51 speaking-club
+  decks share a number with another deck (`a2-03-…` twice, and so on). Each
+  second copy is a "Session moved" stub that redirects to the published deck
+  and is absent from `data/sessions.json`, the level hub and the sitemap.
+  Same for the 39 retired TV-series pages under `sessions/cinema-club/`.
+
+**Open, and why**
+
+- **120 decks carry the same 2.5 KB inline stylesheet.** `.card-grid`, `.card`,
+  `.card-head` and friends are pasted verbatim into every speaking-club deck by
+  `scripts/build_basic_speaking_club.js` — 300 KB of duplication in the
+  repository, and 120 copies to edit whenever one of those rules changes. The
+  fix is a `shared/css/speaking-deck.css` plus one `<link>` in the generator,
+  and it needs a visual check of one deck from each level.
+- **The club heroes and deck buttons are green, the brand is teal.** 201 pages
+  use `#0F6E56`/`#07382c` and `#064E4A` gradients for the club hero and its
+  primary button. `check_brand_colours.js` passes because these are not the
+  retired sage hexes, and per-club hues may be deliberate — but on a page whose
+  h1 is teal and whose links are teal, a dark-green CTA reads as a second
+  palette. This is a design decision, not a bug: either the club hue gets a
+  documented token (`--club-accent`) or it moves onto the signal ramp.

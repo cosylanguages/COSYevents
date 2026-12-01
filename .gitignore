@@ -9,3 +9,7 @@ verification/
 test-results/
 __pycache__/
 *.pyc
+
+# scratch output from local audit runs
+.agent_tmp/
+.tmp-*

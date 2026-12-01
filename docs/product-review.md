@@ -258,6 +258,72 @@ contact. What is missing, and cheap:
 - The three placeholder pages, the `noindex` utility pages and the design
   previews are all correctly kept out of the sitemap. Nothing to prune there.
 
+## The five-language promise, measured
+
+The site offers five practice languages and links an `EN | FR | IT | RU | EL`
+switcher on thirteen pages. Behind that switcher:
+
+| locale | pages carrying translated prose |
+|---|---|
+| EN | ~700 decks and hubs |
+| FR | 47 (a hub plus 42 decks) |
+| RU | 44 (a hub plus 41 decks) |
+| IT | 1 landing page |
+| EL | 1 landing page |
+
+The Italian and Greek landings are real translations — `Parla con gli altri,
+dal vivo.` — and both then hand the reader to the English club pages, the
+English calendar and the English decks. That is a defensible reading of the
+monolingual method (you practise *in* the language, and the interface is the
+language you came in with), but it is not what a five-language switcher
+promises. Two honest options: say so on the landing pages ("you will continue
+in English"), or commit to translated decks for Italian and Greek the way
+French and Russian already have 41–42 of them. Translating a landing page is a
+day's work; translating 40 decks is a project, so the first option is the one
+that can ship.
+
+Romanian and Polish do not appear anywhere and nothing claims them, which is
+consistent. Spanish is the odd one: three karaoke songs and one film are marked
+`lang="es"` and carry Spanish lyrics or dialogue, but there is no `es/` locale,
+no Spanish landing and no `hreflang="es"`, so a Spanish reader following the
+switcher cannot go anywhere in their own language.
+
+## The community layer is one Telegram link
+
+728 of 857 pages link `t.me/cosylanguagesproject`. That single link is the
+entire community surface: there is no newsletter, no mailing list, no Discord,
+no member profile beyond `login.html`/`account.html`, and no place on the site
+where a learner can meet another learner. For a product whose whole premise is
+"language lovers, teachers who love languages, cosy and non-discriminative",
+the community is the most under-built part of the site — it lives in Telegram,
+off-site, and the site does not even say what is in the channel.
+
+Reviews are the exception and the model to copy: `data/club-reviews.json` holds
+12 hand-authored learner reviews with names, levels and dates, rendered as a
+carousel by `shared/js/club-reviews.js` on the home page, `speaking-clubs.html`
+and two locale hubs. Twelve is thin for 171 decks — the cinema, karaoke,
+science and quotes clubs have none — and three of the twelve still reference
+retired club slugs (`intermediate-speaking-club`, `french-speaking-club`). The
+cheapest human-touch win in the repository is asking each club for three
+reviews and letting the carousel show them.
+
+## The magazine has no home here
+
+The ecosystem strip lists nine products (COSYlanguages, COSYevents, COSYdata,
+COSYtools, COSYpractice, COSYgames, COSYmagazine, COSYplatform, COSYmanuals),
+and COSYmagazine is the only one of the three named products that this
+repository does not host a page for. That is fine if the magazine is a sibling
+site — the strip links it. It is a gap if the magazine is meant to have an
+editorial surface inside COSYevents, because the closest thing here is
+`long-reads/`, four decks on attention, algorithms and the like, which is
+exactly the material a language-learning magazine wants: a 700-word text, ten
+words worth keeping, and six discussion rounds.
+
+If the magazine should live here, `long-reads/` is the seed: rename it
+`magazine/`, give it an issue index, and let each issue be three decks plus one
+long text. If it should not, say so on `long-reads.html`, which currently reads
+like a club that never fills.
+
 ## Priority
 
 | # | Change | Effort | Effect |
@@ -270,3 +336,9 @@ contact. What is missing, and cheap:
 | 6 | One record behind the 18+ marking, or drop the hub badge | small | the hub and the deck disagree on 31 of 48 films |
 | 7 | A named host and a "why this word" note per hub | small | the human layer, in code |
 | 8 | A real nav on the homepage (levels, directory, events, account) | small | readers can leave the landing page |
+| 9 | A `--club-accent` token, or move the club heroes onto the signal ramp | medium | 201 pages currently read as a green site with teal links |
+| 10 | Extract the 2.5 KB deck stylesheet into `shared/css/speaking-deck.css` | small | one rule to edit instead of 120 copies |
+| 11 | Three reviews per club, and retire the `intermediate-`/`french-` slugs in `club-reviews.json` | small | the human layer, and it is already built |
+| 12 | Tell IT and EL readers they continue in English, or fund translated decks | small / large | a five-language switcher that lands two locales in English |
+| 13 | A page naming the teachers, with one sentence each | medium | the "teachers who love languages" premise has no page |
+| 14 | Decide whether the magazine lives in `long-reads/` | small | four decks that read like a club nobody runs |

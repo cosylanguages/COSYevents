@@ -152,6 +152,15 @@ Before this import existed, only the 5 homepage variants loaded fonts and the
 other 706 pages silently fell back to Georgia and system-ui, because the
 canonical stacks name fonts that were never actually fetched.
 
+The same trap caught the inline styles: 397 pages declared
+`font-family: 'Playfair Display', serif` in their own `<style>` blocks, a
+family that stopped being fetched with the Google Fonts dependency. Every one
+of them rendered Georgia, next to a hero set in Fraunces on the same page. The
+declarations now name `'Fraunces', 'Literata', Georgia, serif` and
+`'Commissioner', system-ui, …`. Never name a family that `fonts.css` does not
+ship; if a page needs the display face, ask for that stack, not for a font that
+used to exist.
+
 Chrome fetches every subset of a family it uses, so a first visit costs about
 360 KB of woff2 regardless of `unicode-range`. They are cached afterwards and
 `font-display: swap` keeps text visible, so this is accepted rather than
