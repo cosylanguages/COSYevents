@@ -6,6 +6,7 @@ const cssFiles = [
   'shared/css/cosy-icons.css',
   'shared/css/lang.css',
   'shared/css/tokens.css',
+  'shared/css/skip-link.css',
   'shared/css/sessions.css',
   'shared/css/calendar.css',
   'shared/css/home.css',

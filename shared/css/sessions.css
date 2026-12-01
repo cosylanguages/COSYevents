@@ -7168,9 +7168,10 @@ body.theme-dark .session-jump-link.active {
 
 /* Floating / Expandable Useful Phrases & Frames Drawer */
 .edv-phrases-fab {
+  --edv-chat-icon: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M3 4a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2v9a2 2 0 0 1-2 2H9l-6 5V4z'/%3E%3C/svg%3E");
   position: fixed;
-  bottom: 2rem;
-  right: 5.5rem;
+  bottom: 1rem;
+  right: 1rem;
   z-index: 1040;
   background: var(--cosy-color-credible-navy, #1e2f6b);
   color: #ffffff;
@@ -7198,6 +7199,37 @@ body.theme-dark .session-jump-link.active {
    copyright - text that could not be read or clicked. Reserve that band instead. */
 body.ce-has-float-controls footer {
   padding-bottom: 7rem;
+}
+
+/* At the end of a page the last lines of a section also ended up behind the
+   button, so reserve the same band inside the content column. */
+body.ce-has-float-controls main {
+  padding-bottom: 4.5rem;
+}
+
+/* Below 1100px the pill covered the ends of the lines it sat on, so it shrinks
+   to the icon. The label stays in the accessibility tree. */
+@media (max-width: 1100px) {
+  .edv-phrases-fab {
+    width: 44px;
+    height: 44px;
+    padding: 0;
+    border-radius: 50%;
+    justify-content: center;
+    overflow: hidden;
+    font-size: 0;
+  }
+
+  /* A masked glyph rather than the emoji: without an emoji font the emoji
+     degrades to a tofu box, and this button is the only way to the drawer. */
+  .edv-phrases-fab::after {
+    content: "";
+    width: 20px;
+    height: 20px;
+    background-color: currentColor;
+    -webkit-mask: var(--edv-chat-icon) center / contain no-repeat;
+    mask: var(--edv-chat-icon) center / contain no-repeat;
+  }
 }
 
 .edv-phrases-drawer {
