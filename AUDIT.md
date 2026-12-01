@@ -712,7 +712,7 @@ now exist, and the drill was driven end to end on a Russian and an English deck.
 elements at once. It now sits in the corner, the content column reserves the band
 it occupies, and below 1100 px it collapses to a 44 px circle.
 
-**Open: 14 Russian decks are still mostly English.** The Russian wonder decks are
+**Open: 13 Russian decks are still mostly English.** The Russian wonder decks are
 Russian-language lessons, not Russian chrome around English content: their
 vocabulary cards already hold Russian units with Russian definitions. Twenty of
 the twenty-three had an English body from the perspective mirror down.
@@ -725,6 +725,7 @@ in `common.json`; a session's own strings go in `decks/<slug>.json`.
 | Deck | English strings left | Cyrillic |
 | --- | --- | --- |
 | youtube-shorts-app-trend | 1 | 97.3% |
+| why-is-everyone-copying-me | 1 | 97.6% |
 | feeling-empty-after-series | 1 | 97.6% |
 | does-euthanasia-reduce-suicide-rates | 1 | 97.6% |
 | why-do-i-spend-more-when-i-earn-more | 1 | 97.7% |
@@ -741,7 +742,6 @@ in `common.json`; a session's own strings go in `decks/<slug>.json`.
 | are-traditions-hidden-monogamy-upper-intermediate | 487 | 16.0% |
 | whether-raindrops-select-where-to-fall | 489 | 17.4% |
 | do-insects-hide-when-it-rains | 501 | 16.9% |
-| why-is-everyone-copying-me | 502 | 17.2% |
 | is-bad-weather-gods-anger | 533 | 15.6% |
 | ugly-produce-anti-waste | 647 | 16.3% |
 | i-have-no-time-for-it | 653 | 15.1% |
