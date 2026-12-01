@@ -606,42 +606,24 @@ browser.
 
 **Open, and why**
 
-- **135 session pages have one round block nested inside another.** The
-  unclosed `<div>` is almost always the grammar block's, which swallows
-  `s-r1`, `s-lst`, `s-r2` and `s-mistakes`. The same pages therefore also render
-  Round 2 *inside* the grammar card in scroll view, and `docs`-style validation
-  does not catch it because the markup is still well-formed enough to parse.
-  Counts by club: `the-greatest-quotes` 52, `debatable-relatable` 22,
-  `lets-celebrate` 21, `my-life-with-without` 15, `karaoke-club` 11,
-  `cinema-club` 7, `if-you-were` 5, `ru/i-couldnt-help-but-wonder` 2. The deck
-  compensates at runtime, but the honest fix is closing the divs at the
-  generator, which changes the layout of 135 pages and needs a visual pass of
-  its own. To list them again:
-
-  ```bash
-  python3 - <<'PY'
-  import glob, io
-  from html.parser import HTMLParser
-  class P(HTMLParser):
-      def __init__(self):
-          super().__init__(); self.stack = []; self.bad = False
-      def handle_starttag(self, tag, attrs):
-          if tag in ('div', 'section'):
-              cls = dict(attrs).get('class') or ''
-              if ('round-block' in cls or 'mistake-block' in cls) and \
-                 any('round-block' in c or 'mistake-block' in c for _, c, _ in self.stack):
-                  self.bad = True
-              self.stack.append((tag, cls, ''))
-      def handle_endtag(self, tag):
-          for i in range(len(self.stack) - 1, -1, -1):
-              if self.stack[i][0] == tag:
-                  del self.stack[i:]; break
-  for f in sorted(glob.glob('*/sessions/**/*.html', recursive=True)):
-      p = P(); p.feed(io.open(f, encoding='utf-8', errors='replace').read())
-      if p.bad: print(f)
-  PY
-  ```
-
+- **Nested round blocks: fixed in the tenth pass.** The audit had counted 135
+  decks with a round block inside another; by the time the pass started only two
+  remained, both Russian *I Couldn't Help But Wonder* decks
+  (`do-insects-hide-when-it-rains.html` and
+  `is-marketing-making-sedentary-lifestyle-a-new-normality.html`). In both, Round
+  2 never closed, so the Teacher's Note (`#s-mistakes`) rendered as the last
+  child of Round 2 rather than a sibling, and the slide wrapper marked it
+  `ce-slide-hidden` — the note existed but was invisible in slide mode. One
+  `</div>` per file restores the sibling relationship; the checker below now
+  reports zero across all session pages.
+- **20 of the 22 Russian wonder decks are English bodies.** Measured by letter
+  ratio: `ru/sessions/i-couldnt-help-but-wonder/*` is 13–17 % Cyrillic, because
+  the hero, the vocabulary words and a few headings are translated while the
+  rounds, the speaker cards and the starters stay English. A Russian reader
+  lands on a Russian page and then discusses in English. That may be a
+  deliberate "practice material in English, interface in Russian" choice, but
+  nothing on the page says so, and it reads as an unfinished translation. Same
+  measurement on `fr/sessions/**` finds no deck below 60 % French.
 - **Four pages still report violations, all deliberately out of scope.**
   `docs/design/colors.html` (`aria-allowed-attr`, `color-contrast`, `label`)
   and `docs/design/teal-preview.html` (`landmark-one-main`, `region`) are the
