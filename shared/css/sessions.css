@@ -7453,3 +7453,53 @@ html[data-theme="dark"] .hybrid-badge { color: #f0c36b !important; }
   text-decoration: underline;
   text-underline-offset: 2px;
 }
+
+/* ─── Grammar drill states ───
+   The chips, gaps and Check button in the wonder decks had no styling for any
+   interaction state, so a picked chip and a verified answer looked exactly like
+   an untouched one. Colours come from the semantic success/error pair so dark
+   mode follows the theme. */
+.grammar-tap-chip:focus-visible,
+.grammar-chip:focus-visible,
+.grammar-gap:focus-visible {
+  outline: 2px solid var(--cosy-signal, #0abbb5);
+  outline-offset: 2px;
+}
+
+.grammar-tap-chip.selected,
+.grammar-chip.selected {
+  background: #3f2b96 !important;
+  border-color: #3f2b96 !important;
+  color: #ffffff !important;
+}
+
+.grammar-gap.filled {
+  color: #3f2b96;
+  font-weight: 700;
+}
+
+.grammar-gap.correct {
+  background: color-mix(in srgb, #0f6b35 14%, transparent);
+  border-bottom-color: #0f6b35;
+  border-radius: 6px;
+  color: #0f6b35;
+}
+
+.grammar-gap.incorrect {
+  background: color-mix(in srgb, #b42318 12%, transparent);
+  border-bottom-color: #b42318;
+  border-radius: 6px;
+  color: #b42318;
+}
+
+html[data-theme="dark"] .grammar-gap.filled {
+  color: #cfc2ff;
+}
+
+html[data-theme="dark"] .grammar-gap.correct {
+  color: #7be3a0;
+}
+
+html[data-theme="dark"] .grammar-gap.incorrect {
+  color: #ffb4ab;
+}

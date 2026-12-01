@@ -26,8 +26,124 @@
         var open = body.style.display !== 'none';
         body.style.display = open ? 'none' : 'block';
         if (toggle) toggle.textContent = open ? '▼' : '▲';
+      },
+
+      // The grammar drills wire these four names into inline onclick handlers,
+      // and nothing ever defined them: every chip, gap and Check button on the
+      // wonder decks was inert. A chip is picked, then tapped into a gap; the
+      // gap remembers what it accepted through data-answer.
+      selectGrammarChip: function (chip) {
+        if (!chip) return;
+        var chips = document.querySelectorAll('.grammar-tap-chip.selected, .grammar-chip.selected');
+        for (var i = 0; i < chips.length; i++) {
+          if (chips[i] === chip) continue;
+          chips[i].classList.remove('selected');
+          chips[i].setAttribute('aria-pressed', 'false');
+        }
+        var on = chip.classList.toggle('selected');
+        chip.setAttribute('aria-pressed', on ? 'true' : 'false');
+        cosySelectedChip = on ? chip : null;
+      },
+
+      placeGrammarChip: function (gap) {
+        if (!gap) return;
+        if (!cosySelectedChip) {
+          cosyAnnounce(t('grammar_pick_first'));
+          return;
+        }
+        var word = (cosySelectedChip.textContent || '').trim();
+        gap.textContent = word;
+        gap.classList.add('filled');
+        gap.classList.remove('correct', 'incorrect');
+        gap.setAttribute('aria-label', word);
+        cosyAnnounce(word);
+        cosySelectedChip.classList.remove('selected');
+        cosySelectedChip.setAttribute('aria-pressed', 'false');
+        cosySelectedChip = null;
+      },
+
+      verifyGrammarGame: function (btn) {
+        var scope = (btn && btn.closest && btn.closest('.grammar-interactive-game')) || document;
+        var gaps = scope.querySelectorAll('.grammar-gap');
+        var right = 0;
+        for (var i = 0; i < gaps.length; i++) {
+          var gap = gaps[i];
+          var want = (gap.getAttribute('data-answer') || '').trim();
+          var got = (gap.textContent || '').trim();
+          var filled = got && got !== '_____';
+          var ok = filled && got === want;
+          gap.classList.toggle('correct', ok);
+          gap.classList.toggle('incorrect', filled && !ok);
+          if (ok) right++;
+        }
+        cosyAnnounce(t('grammar_score')
+          .replace('{right}', String(right))
+          .replace('{total}', String(gaps.length)));
+      },
+
+      resetGrammarGame: function (btn) {
+        var scope = (btn && btn.closest && btn.closest('.grammar-interactive-game')) || document;
+        var gaps = scope.querySelectorAll('.grammar-gap');
+        for (var i = 0; i < gaps.length; i++) {
+          gaps[i].textContent = '_____';
+          gaps[i].className = gaps[i].className.replace(/\s*(filled|correct|incorrect)/g, '');
+          gaps[i].removeAttribute('aria-label');
+        }
+        var chips = scope.querySelectorAll('.grammar-tap-chip.selected');
+        for (var j = 0; j < chips.length; j++) {
+          chips[j].classList.remove('selected');
+          chips[j].setAttribute('aria-pressed', 'false');
+        }
+        cosySelectedChip = null;
+        cosyAnnounce(t('grammar_reset'));
       }
     };
+  }
+
+  var cosySelectedChip = null;
+
+  function cosyAnnounce(message) {
+    if (!message) return;
+    var live = document.getElementById('cosy-grammar-status');
+    if (!live) {
+      live = document.createElement('p');
+      live.id = 'cosy-grammar-status';
+      live.className = 'sr-only';
+      live.setAttribute('aria-live', 'polite');
+      document.body.appendChild(live);
+    }
+    live.textContent = message;
+  }
+
+  function cosyWireGrammar() {
+    var gaps = document.querySelectorAll('.grammar-gap');
+    for (var i = 0; i < gaps.length; i++) {
+      if (!gaps[i].hasAttribute('tabindex')) gaps[i].setAttribute('tabindex', '0');
+      if (!gaps[i].hasAttribute('role')) gaps[i].setAttribute('role', 'button');
+    }
+    var chips = document.querySelectorAll('.grammar-tap-chip, .grammar-chip');
+    for (var j = 0; j < chips.length; j++) {
+      chips[j].setAttribute('aria-pressed', 'false');
+    }
+  }
+
+  // Chips and gaps are spans, so Enter and Space have to be forwarded to the
+  // click handler the markup already carries.
+  document.addEventListener('keydown', function (e) {
+    if (e.key !== 'Enter' && e.key !== ' ' && e.key !== 'Spacebar') return;
+    var el = e.target;
+    if (!el || !el.classList) return;
+    if (el.classList.contains('grammar-tap-chip') || el.classList.contains('grammar-chip') ||
+        el.classList.contains('grammar-gap')) {
+      e.preventDefault();
+      el.click();
+    }
+  });
+
+  if (document.readyState === 'loading') {
+    document.addEventListener('DOMContentLoaded', cosyWireGrammar);
+  } else {
+    cosyWireGrammar();
   }
 
   function rootPrefix() {
@@ -114,6 +230,9 @@
 
   var DICTIONARY = {
     en: {
+      grammar_pick_first: "Pick a word chip first, then tap a gap.",
+      grammar_score: "Correct answers: {right} of {total}.",
+      grammar_reset: "Board cleared.",
       clubs: 'Clubs',
       overview: 'Overview',
       vocabulary: 'Vocabulary',
@@ -177,6 +296,9 @@
       frame_time_3: 'Could you give a concrete example?',
     },
     fr: {
+      grammar_pick_first: "Choisissez d’abord une étiquette, puis touchez un blanc.",
+      grammar_score: "Bonnes réponses : {right} sur {total}.",
+      grammar_reset: "Tableau réinitialisé.",
       clubs: 'Clubs',
       overview: 'Aperçu',
       vocabulary: 'Vocabulaire',
@@ -240,6 +362,9 @@
       frame_time_3: 'Pourriez-vous donner un exemple concret ?',
     },
     it: {
+      grammar_pick_first: "Scegli prima una parola, poi tocca uno spazio.",
+      grammar_score: "Risposte corrette: {right} su {total}.",
+      grammar_reset: "Tabella azzerata.",
       clubs: 'Club',
       overview: 'Panoramica',
       vocabulary: 'Vocabolario',
@@ -303,6 +428,9 @@
       frame_time_3: 'Potresti fare un esempio concreto?',
     },
     es: {
+      grammar_pick_first: "Elige primero una palabra y luego toca un hueco.",
+      grammar_score: "Respuestas correctas: {right} de {total}.",
+      grammar_reset: "Tablero reiniciado.",
       clubs: 'Clubes',
       overview: 'Resumen',
       vocabulary: 'Vocabulario',
@@ -366,6 +494,9 @@
       frame_time_3: '¿Podrías dar un ejemplo concreto?',
     },
     ru: {
+      grammar_pick_first: "Сначала выберите слово, затем нажмите на пропуск.",
+      grammar_score: "Верных ответов: {right} из {total}.",
+      grammar_reset: "Доска очищена.",
       clubs: 'Клубы',
       overview: 'Обзор',
       vocabulary: 'Словарь',
@@ -429,6 +560,9 @@
       frame_time_3: 'Можете привести конкретный пример?',
     },
     el: {
+      grammar_pick_first: "Διάλεξε πρώτα μια λέξη και μετά πάτησε ένα κενό.",
+      grammar_score: "Σωστές απαντήσεις: {right} από {total}.",
+      grammar_reset: "Ο πίνακας καθαρίστηκε.",
       clubs: 'Λέσχες',
       overview: 'Επισκόπηση',
       vocabulary: 'Λεξιλόγιο',
