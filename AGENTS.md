@@ -816,6 +816,17 @@ target, and the inventory still matches `data/redirect-stubs.json`. Eighteen
 legacy hub stubs (`cinema-club/index.html`, the old `events/...` paths) had no
 `noindex`, so a crawler could index a 900-byte redirect page as a duplicate.
 
+## Authoring notes stay out of the pages
+
+`<div class="vim-instruction">` holds the line a learner reads before a round
+("Analyze your initial reactions..."). Content generators also wrote their own
+instructions there - "10 items required. Use .round-item-main and
+.round-item-personal.", "Calibrate vocabulary for B1-C2 level..." - and 142 of
+them were rendering on 65 pages, templates included, in front of learners.
+`scripts/strip_authoring_notes.py` removes the second kind and keeps the first;
+`--check` in `npm test` fails if one comes back. If a generator needs to record
+how many items it expects, that belongs in `data/`, not in the page.
+
 ## Wonder decks: grammar drill and Russian text
 
 The grammar practice block on every wonder deck is interactive: chips, gaps,
