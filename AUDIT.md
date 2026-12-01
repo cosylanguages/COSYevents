@@ -408,3 +408,44 @@ to their target, directory pages to the trailing-slash form, and the three
    thin for a club shelf: either grow them to ten or group them as short
    formats. 92 redirect files exist for 51 renamed speaking decks and 41
    merged cinema levels; once analytics show no inbound traffic they can go.
+
+## Sixth pass: what a reader sees with scripting off
+
+Measured by loading all 745 pages in Chromium with JavaScript disabled and
+reading the visible text of `<main>`:
+
+| Page | Links in main, JS off | Before | After |
+|---|---|---|---|
+| `browse.html` | 19 | 0 | links to all 17 club hubs, special and past events |
+| `today.html` | 12 | 3 dead `#` links | the seven-week rotation as plain links |
+| `login.html` | 3 | 1 | note plus a way out |
+| `account.html` | 7 | 5 | note plus a way out |
+| `live-classroom.html` | 2 | 0 | note plus a way out |
+
+Nothing else needed a fallback: 738 pages render their content from HTML.
+`browse.html` was the real loss, since it is the only page that lists all 705
+sessions and, with scripting off, it showed a heading and nothing else.
+The fallback list is inside `<noscript>`, so it is invisible when JavaScript
+runs; verified both ways, 705 cards either way with JS on.
+
+`today.html` also opened with an `<h1>` reading "Loading…" that only JavaScript
+replaced, so a scripting-off reader's first line was a spinner that never
+resolved. It now says "Today's speaking wheel" until the script names the day.
+
+## What was checked and found clean
+
+- `hreflang`: 137 pages carry alternates; every group is reciprocal, every
+  group has `x-default`, every target exists. The earlier "20 non-reciprocal"
+  count compared `el/` against `el/index.html`; normalising directory URLs
+  clears it.
+- Canonical: the 145 apparent mismatches are all deliberate: redirect stubs
+  point at their target, directory URLs canonicalise to the trailing slash,
+  and the three French placeholders canonicalise to the English original.
+- `<html lang>`: 858 pages, zero mismatches with the URL prefix.
+- Duplicate `id`: 0. `aria-*` pointing at a missing id: 0. In-page anchors
+  that resolve to nothing: 0.
+- Sitemap: 736 URLs, none `noindex`, every one exists on disk.
+- Duplicate titles: 0 among pages that are not redirect stubs.
+- YouTube: 119 embeds, all `loading="lazy"`, all sandboxed, all on
+  `www.youtube.com/embed`. `AGENTS.md` still said 205; corrected.
+- Browser run over 745 pages: no JavaScript exception, no failed request.

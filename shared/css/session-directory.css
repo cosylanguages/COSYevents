@@ -927,3 +927,24 @@ body.theme-dark .sd-badge-lang {
   color: #CEEBEC;
   border-color: rgba(195, 207, 247, 0.28);
 }
+
+/* The directory is rendered by JS, so the no-JS fallback in browse.html is the
+   only list a scripting-off visitor gets. Keep it readable without new colours. */
+.dir-fallback {
+  margin: 1rem 0 2rem;
+}
+.dir-fallback p {
+  margin: 0 0 0.75rem;
+}
+.dir-fallback ul {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(15rem, 1fr));
+  gap: 0.35rem 1.25rem;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+.dir-fallback a {
+  text-decoration: underline;
+  text-underline-offset: 0.15em;
+}
