@@ -301,10 +301,11 @@ both themes.
    `shared/audio/music/` costs 24 MB for a background playlist. Wire the drafts
    into the Wonder decks (listening is the missing skill everywhere else) and
    re-encode the playlist to mono 96 kbps loops.
-7. **Put the contrast audit in CI.** It now runs four pages in parallel by
-   default (`--workers=N`), which takes the whole tree from a serial quarter of
-   an hour to a couple of minutes, so a nightly job is feasible. What is still
-   missing is a served copy of the site in CI; the audit needs `AUDIT_BASE`.
+7. ~~**Put the contrast audit in CI.**~~ Done:
+   `.github/workflows/contrast-audit.yml` serves the tree with
+   `python3 -m http.server` and sweeps it in both themes on any page or
+   stylesheet change. It is scoped by path because a copy-only change cannot
+   move a colour, and the job takes minutes rather than seconds.
 8. **Fold the long tail.** `if-you-were` (5 decks) and `long-reads` (4) are
    thin for a club shelf: either grow them to ten or group them as short
    formats. 92 redirect files exist for 51 renamed speaking decks and 41

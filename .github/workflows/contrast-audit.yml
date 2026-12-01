@@ -1,0 +1,65 @@
+name: Contrast Audit
+
+# Renders every page in both themes and measures each text node against the
+# surface it actually sits on. The token checks in `npm test` compare declared
+# colours; only this sees what the browser computes after the cascade, the
+# dark-mode remaps and the inline styles have all been applied.
+#
+# It is scoped to changes that can move a colour: pages and stylesheets. A
+# copy-only change cannot affect contrast, and this job takes minutes, not
+# seconds.
+
+on:
+  push:
+    branches: [ main ]
+    paths:
+      - '**/*.html'
+      - '**/*.css'
+      - 'scripts/audit_page_contrast.js'
+      - 'scripts/check_contrast.js'
+      - '.github/workflows/contrast-audit.yml'
+  pull_request:
+    paths:
+      - '**/*.html'
+      - '**/*.css'
+      - 'scripts/audit_page_contrast.js'
+      - 'scripts/check_contrast.js'
+      - '.github/workflows/contrast-audit.yml'
+  workflow_dispatch:
+
+jobs:
+  audit:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+          cache: 'npm'
+
+      - name: Install dependencies
+        run: npm ci
+
+      - name: Install Chromium
+        run: npx playwright install --with-deps chromium
+
+      # Pin the audit to the browser this job just installed, so a missing
+      # download fails here with a clear message rather than inside the sweep.
+      - name: Resolve Chromium path
+        run: echo "CHROMIUM_PATH=$(node -p 'require("playwright").chromium.executablePath()')" >> "$GITHUB_ENV"
+
+      - name: Serve the site
+        run: |
+          python3 -m http.server 12000 --bind 127.0.0.1 &
+          for i in $(seq 1 30); do
+            curl -sf http://127.0.0.1:12000/index.html > /dev/null && break
+            sleep 1
+          done
+
+      - name: Audit every page in light and dark
+        env:
+          AUDIT_BASE: http://127.0.0.1:12000
+          AUDIT_WORKERS: 4
+        run: node scripts/audit_page_contrast.js

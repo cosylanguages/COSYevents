@@ -196,9 +196,10 @@ reintroducing a skip.
 
 `npm run audit:contrast` renders real pages in both themes and measures text
 against the element's own background. It needs a browser (set `CHROMIUM_PATH`
-for a system Chromium) and a served copy of the site (`AUDIT_BASE`), so it is
-not in CI. Run it after any palette change; it is what found the dark-mode
-fill/ink mismatches that token checks cannot see. It runs four pages in
+for a system Chromium) and a served copy of the site (`AUDIT_BASE`). CI runs it
+in `.github/workflows/contrast-audit.yml` on any page or stylesheet change;
+locally a full sweep is a couple of minutes with `--workers=8`. It is what
+found the dark-mode fill/ink mismatches that token checks cannot see. It runs four pages in
 parallel by default (`--workers=N` or `AUDIT_WORKERS`); a serial pass over the
 whole tree used to take about a quarter of an hour, and eight workers cut that
 to roughly two minutes on a laptop.
