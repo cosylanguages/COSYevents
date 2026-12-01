@@ -38,6 +38,12 @@ Specifications, guides and reference material for COSYevents. Start with the
 | [supabase-session-publishing.md](supabase-session-publishing.md) | Repository-first session storage |
 | [SUPABASE_SETUP.md](SUPABASE_SETUP.md) | Supabase project setup checklist |
 
+## Review
+
+| Document | What it covers |
+|---|---|
+| [product-review.md](product-review.md) | Whole-site read as a product: information architecture, the localisation funnel, content decisions, pruning candidates |
+
 ## Historical
 
 | Document | Note |

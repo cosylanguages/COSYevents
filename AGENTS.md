@@ -268,7 +268,7 @@ design decision and are allowed to disagree with the file.
 
 ### YouTube embeds
 
-All 205 embeds use `www.youtube.com/embed/...` with `loading="lazy"` and a
+All 119 embeds use `www.youtube.com/embed/...` with `loading="lazy"` and a
 `sandbox` attribute, so an off-screen player is not requested until it nears the
 viewport. Keep both attributes.
 

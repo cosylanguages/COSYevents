@@ -1,0 +1,170 @@
+# Whole-site review
+
+A read of the site as a product: what the code confirms, what a learner meets,
+and what is worth changing. Facts come from the runs recorded in
+[`AUDIT.md`](../AUDIT.md); each claim is something a script or a browser
+measured, not an impression.
+
+Scope at the time of writing: 858 pages, 705 session decks, 736 sitemap URLs,
+six languages (en, fr, it, es, ru, el), 113 redirect stubs.
+
+## What already works
+
+Say this first, because most of it is better than comparable club sites.
+
+- **Every session is a real, self-contained lesson.** Vocabulary with
+  definitions and examples, six rounds, model answers, a self-check that mirrors
+  the task. 705 decks is an enormous body of handcrafted material.
+- **The method is monolingual in practice.** Definitions and examples stay in
+  the target language; the interface is translated, the lesson is not.
+- **The gates are honest.** Contrast, brand colour, vendor pinning, isolation,
+  reachability, sitemap, canonical, `hreflang` reciprocity, link checks, image
+  dimensions, orphan CSS classes, redirect stubs, copyright year. Most sites
+  this size have none of them, and the ones here fail loudly.
+- **The "coming soon" page is a model of restraint.** The three untranslated
+  French sessions explain why an approximate translation is worse than none,
+  link the English original, and invite a WhatsApp message to vote for the next
+  translation. That is the human touch in one page. Use it as the template for
+  every other gap.
+- **No JavaScript exceptions across 745 pages**, no broken asset, no dead
+  in-page anchor, no page with a wrong `lang`, no non-reciprocal `hreflang`.
+
+## The one structural problem: four doors to the same room
+
+There are four ways to find a session, and they are maintained separately:
+
+| Door | What it is | Data source |
+|---|---|---|
+| `browse.html` | 705 decks, filters for type, level, language | `data/sessions.json` |
+| `past-events/index.html` | "Past Events & Learning Materials" (22 KB) | hand-written |
+| `speaking-clubs/index.html` | upcoming, past archive, "all speaking club sessions" | hand-written |
+| `events/index.html` | policy plus club taxonomy | hand-written |
+
+The duplication is not cosmetic: `data/sessions.json` has **no `date` field**,
+so "upcoming" and "past" cannot be derived and therefore live in hand-written
+lists that drift from the catalogue. The catalogue also carries `format`
+(Cinema Club, Speaking Club, Karaoke Club, Long Read, Games) but not a status.
+
+Recommended, in this order:
+
+1. Add `date` and `status` (`upcoming` / `past` / `evergreen`) to
+   `data/sessions.json`, and generate the three hand-written lists from it.
+2. Make `browse.html` the single directory, with date/status as filters.
+3. Turn `past-events/` and `speaking-clubs/index.html` into curated entry
+   points (a few highlighted rows plus a link into the filtered directory),
+   not parallel catalogues.
+
+## URL naming
+
+Two different pages answer to the same name, and neither says which is which:
+
+- `speaking-clubs.html` — "Thematic Speaking Clubs": the decks, grouped by level.
+- `speaking-clubs/index.html` — "Speaking Club Schedule": upcoming, archive,
+  all sessions.
+
+A reader cannot tell them apart from the URL. Keep one canonical address per
+concept. Suggestion: `speaking-clubs.html` stays the hub, `speaking-clubs/`
+becomes `speaking-clubs/schedule.html` with a redirect from the old path.
+
+Three URLs also exist for Game Evenings — `game-evenings.html` (real page),
+`game-evenings/` and `game-evening/` (stubs) — for a club with **one** session
+in the catalogue and no date on it. Either give it a season or fold it into
+"special events"; a club with a single undated session is a page that tells a
+visitor the club is not running.
+
+`intermediate-speaking-club.html` survives as a stub while
+`b1-b2-speaking-club.html` is the real hub. Stubs are correct for old links, but
+this one is a *level name* people may still search for, so it deserves a line of
+copy pointing at all four level hubs rather than a bare redirect.
+
+## Localisation funnel
+
+Coverage is lopsided, and the gap is in the funnel, not the catalogue:
+
+| Locale | Funnel pages translated | Localised session pages |
+|---|---|---|
+| fr | 4 / 26 | 47 |
+| ru | 3 / 26 | 44 |
+| el | 1 / 26 | 1 |
+| it | 1 / 26 | 1 |
+
+A reader who picks Italian gets a translated homepage and then English club
+pages. If Italian is not a priority yet, that is fine — but then the language
+switcher should say so before the click, not after. Two options that cost little:
+
+- Label the switcher with the real state ("Italiano — home page only"), which
+  is honest and avoids the small disappointment.
+- Or hide a locale until at least its hub pages exist, and let the three
+  "coming soon" pages carry the message for individual sessions that are
+  missing.
+
+The funnel list from `npm run report:locales` is the worklist: 22 pages for
+French, 23 for Russian. The hub pages are better value than any individual
+session, because they are the pages a new learner actually lands on.
+
+## Content that needs a decision
+
+- **35 Cinema films carry a machine-generated question dump where a description
+  should be.** `data/cinema-vocabulary.json` stores 2–3.5 KB of concatenated
+  Round 2 questions, separated by `★`, in a field named `description`; the other
+  50 films have an empty one. No page renders it, but
+  `scripts/verify_cinema_scripts.py` reads it to pick theme words, so it cannot
+  simply be deleted. Replace it with the one-line thematic focus the page already
+  states in its metadata. That is better for the verifier *and* leaves a field
+  that could honestly be shown to a reader.
+- **Nine clubs have fewer than six sessions** (Long Reads 4, If You Were 5,
+  My Life With & Without 19, Debatable & Relatable 29, Game Evenings 1). A hub
+  with four sessions reads as abandoned. Consider grouping the small clubs under
+  one "short series" hub, or marking them as a series rather than a club.
+- **Level strings are inconsistent in the data**: `A0–A1`, `A1`, `A2`, `B1`,
+  `B1–B2`, `B2`, `B2–C1`, `C1`, `C1–C2`, `C2`, `A2–C1`. The filter copes (it
+  extracts CEFR tokens), but the data is telling at least four different stories
+  about what a level is. Normalise to `levels: []` with CEFR items and let the
+  UI group them.
+- **Sensitive topics deserve a field, not a convention.** Sessions built on
+  grief, addiction or violence are appropriate for an adult club and not
+  necessarily for a 16-year-old. Nothing in the catalogue records that today.
+  A `sensitive: true` flag, surfaced as a quiet chip and a filter in the
+  directory, would let the site keep its adult conversations without ambushing a
+  younger reader or a teacher browsing with a class.
+
+## The human layer
+
+The philosophy is strong on the page and thin in the code. What exists: club
+reviews (`docs/club-reviews.md`), club rules, a teacher manual, WhatsApp
+contact. What is missing, and cheap:
+
+- **Named humans.** "Teachers themselves are interested in languages" is the
+  promise; a sentence about who runs a club, what they read and which language
+  they are learning would do more than any feature. One short block per hub.
+- **A place for the nerds.** The best monolingual material here is the
+  vocabulary work (definitions, opposites, collocations). A "why this word"
+  note on a handful of units would reward the reader who came for language, not
+  for a schedule.
+- **Long Reads as the magazine.** `long-reads.html` is a book club; the magazine
+  is a separate product with no home in this repo. If COSYmagazine should be
+  part of the site, the book club is its natural front door, and the name should
+  say so.
+
+## Housekeeping and pruning
+
+- 113 redirect stubs are correct and should stay; they are how old links keep
+  working. Do not delete them.
+- `shared/audio/` is 24 MB of music and voiceover assets. It is legitimate
+  content, but it is the largest thing in the repo after `node_modules`, and
+  nothing documents which page needs which file. A short inventory would stop it
+  growing by accident.
+- The three placeholder pages, the `noindex` utility pages and the design
+  previews are all correctly kept out of the sitemap. Nothing to prune there.
+
+## Priority
+
+| # | Change | Effort | Effect |
+|---|---|---|---|
+| 1 | `date` + `status` on the catalogue, generate the past/upcoming lists | medium | kills the drift between four catalogues |
+| 2 | One canonical URL per speaking-clubs concept | small | removes two confusable doors |
+| 3 | Rename or fold the single-session club | small | stops a hub reading as abandoned |
+| 4 | Rewrite the 35 cinema descriptions as real one-liners | medium | cleans the source of truth |
+| 5 | Localise the 22 missing French funnel pages | large | makes French a real locale |
+| 6 | `sensitive` flag plus a directory filter | small | keeps adult topics adult |
+| 7 | A named host and a "why this word" note per hub | small | the human layer, in code |
