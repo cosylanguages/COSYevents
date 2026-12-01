@@ -93,9 +93,19 @@ def render_part(part, film, ui, label, instruction, badge):
       </div>'''
 
 
+SKIP_LABELS = {
+    "fr": "Aller au contenu",
+    "it": "Vai al contenuto",
+    "es": "Ir al contenido",
+    "ru": "Перейти к содержанию",
+    "el": "Μετάβαση στο περιεχόμενο",
+}
+
+
 def render_page(film):
     ui = UI[film["lang"]]
     lang, title, level = film["lang"], esc(film["title"]), esc(film["level"])
+    skip_label = SKIP_LABELS.get(lang, "Skip to content")
     variety = esc(film["variety"])
     slate, final = film["slate"], film["final"]
     vocab = '    <div class="vocab-grid-10">\n' + "\n".join(vocab_card(u, ui) for u in film["vocab"]) + '\n    </div>'
@@ -137,13 +147,14 @@ def render_page(film):
 <!-- cinema-themes:v1 -->
 </head>
 <body class="theme-cinema" data-product="social">
+<a class="skip-link" href="#main">{skip_label}</a>
 <div id="cosy-nav"></div>
 <header class="session-hero" style="background: linear-gradient(135deg, #087A80, #0B4749);">
   <div class="club-tag">{ui['club']}</div>
   <h1>{title}</h1>
   <p class="session-date">{variety} • {level}</p>
 </header>
-<main class="content-container">
+<main class="content-container" id="main" tabindex="-1">
   <nav class="cosy-breadcrumbs" aria-label="Breadcrumb">
     <a href="../../index.html">{ui['home']}</a> <span class="sep">/</span>
     <a href="../../">{ui['events']}</a> <span class="sep">/</span>

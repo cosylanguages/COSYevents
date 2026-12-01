@@ -1,0 +1,45 @@
+/**
+ * Skip link — the first focusable element on every page.
+ *
+ * It sits off-screen until it takes focus, then pins itself over the sticky
+ * nav so a keyboard or screen reader user can jump past the navigation instead
+ * of tabbing through it on every page.
+ *
+ * White on --cosy-signal-800 is the pair check_contrast already asserts at
+ * 7.42:1 for the ecosystem strip, so the link reuses it rather than inventing a
+ * colour that would need its own ratio.
+ */
+
+.skip-link {
+  position: fixed;
+  top: 0;
+  left: 0;
+  z-index: 9999;
+  padding: 0.75rem 1.25rem;
+  background: var(--cosy-signal-800, #0a5f63);
+  color: #ffffff;
+  font: inherit;
+  font-weight: 700;
+  text-decoration: none;
+  border-radius: 0 0 8px 0;
+  transform: translateY(-120%);
+  transition: transform 120ms ease-out;
+}
+
+.skip-link:focus,
+.skip-link:focus-visible {
+  transform: translateY(0);
+  outline: 3px solid #ffffff;
+  outline-offset: 2px;
+}
+
+/* The sticky nav would otherwise cover the heading the link lands on. */
+main[id] {
+  scroll-margin-top: 5rem;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .skip-link {
+    transition: none;
+  }
+}

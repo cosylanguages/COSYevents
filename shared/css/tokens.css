@@ -9,9 +9,11 @@
  *   2. Canonical COSY design system — vendored byte-for-byte, do not edit.
  *      Refresh with `node scripts/vendor_cosylanguages.js`.
  *   3. COSYevents product layer — the place to edit product-specific tokens.
+ *   4. The skip link — one global affordance, kept out of the token layers.
  */
 
 @import url("../vendor/cosylanguages/css/fonts.css");
 @import url("./product-fonts.css");
 @import url("../vendor/cosylanguages/shared/css/tokens.css");
 @import url("./product-tokens.css");
+@import url("./skip-link.css");
