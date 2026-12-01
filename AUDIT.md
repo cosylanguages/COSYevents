@@ -695,6 +695,13 @@ browser.
   repository, and 120 copies to edit whenever one of those rules changes. The
   fix is a `shared/css/speaking-deck.css` plus one `<link>` in the generator,
   and it needs a visual check of one deck from each level.
+- **Two floating pills sit in the reading area of every deck.** `Phrases` and
+  `Play Background Music` are fixed to the bottom-right at all times; the footer
+  band is reserved for them (`body.ce-has-float-controls footer`), but mid-page
+  they cover the third column of a card — on `sessions/mind-matters/limerence.html`
+  at 1200 px the music pill sits over "PSYCHOLOGICAL PHENOMENON". A deck is a
+  reading surface, so either the controls collapse to one pill on scroll or the
+  music toggle moves into the deck header.
 - **The club heroes and deck buttons are green, the brand is teal.** 201 pages
   use `#0F6E56`/`#07382c` and `#064E4A` gradients for the club hero and its
   primary button. `check_brand_colours.js` passes because these are not the
