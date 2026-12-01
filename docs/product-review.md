@@ -157,12 +157,26 @@ down.
   extracts CEFR tokens), but the data is telling at least four different stories
   about what a level is. Normalise to `levels: []` with CEFR items and let the
   UI group them.
-- **Sensitive topics deserve a field, not a convention.** Sessions built on
-  grief, addiction or violence are appropriate for an adult club and not
-  necessarily for a 16-year-old. Nothing in the catalogue records that today.
-  A `sensitive: true` flag, surfaced as a quiet chip and a filter in the
-  directory, would let the site keep its adult conversations without ambushing a
-  younger reader or a teacher browsing with a class.
+- **Content notes, but not an age flag.** Some decks are built on material a
+  teacher would want to know about before the room fills: `incendies` (war and
+  sexual violence), `kill-bill` (graphic violence), `assisted-dying`,
+  `does-euthanasia-reduce-suicide-rates`, `robin-williams-quote-intermediate`
+  (suicide in the quote's context), `sex-with-a-stranger` and the two other
+  *Crazy Ex-Girlfriend* songs (explicit lyrics), `sexual content` in
+  `is-it-possible-to-find-love-without-sex`, childhood trauma in
+  `broken-children-grown-bodies`.
+
+  I would not ship the `sensitive: true` flag I first suggested. Two reasons.
+  A keyword scan of the 705 titles returned 54 hits, and most were noise
+  ("Family Food", "the Right to Move", "Skyscrapers"). Worse, the believable
+  hits included `do-bisexuals-have-to-choose` and `accept-gay-child`: labelling
+  those as adult content would encode the exact judgement this project exists to
+  refuse. The line is not *who is in the deck*, it is *what the deck depicts*.
+
+  So: a per-deck content note, written by a human, shown as one line at the top
+  of that deck ("Content note: graphic violence"), and never a badge in the
+  directory and never a filter. A teacher scanning the room gets the warning; a
+  reader who is gay, bisexual or curious sees nothing pointed at them.
 
 ## The human layer
 
@@ -202,6 +216,6 @@ contact. What is missing, and cheap:
 | 3 | Rename or fold the single-session club | small | stops a hub reading as abandoned |
 | 4 | Rewrite the 35 cinema descriptions as real one-liners | medium | cleans the source of truth |
 | 5 | Localise the 22 missing French funnel pages | large | makes French a real locale |
-| 6 | `sensitive` flag plus a directory filter | small | keeps adult topics adult |
+| 6 | Per-deck content notes on the dozen or so that need them | small | a teacher knows before the room fills, nobody gets labelled |
 | 7 | A named host and a "why this word" note per hub | small | the human layer, in code |
 | 8 | A real nav on the homepage (levels, directory, events, account) | small | readers can leave the landing page |

@@ -203,4 +203,31 @@ assert.ok(
   'Scoped karaoke must stay karaoke even with a format param'
 );
 
+// browse.html is the only page that lists all 705 sessions, and it fills itself
+// from JavaScript. Its <noscript> list of club hubs is therefore hand-written,
+// and a new club would silently leave scripting-off readers with no way in.
+const browseHtml = fs.readFileSync(path.join(__dirname, '../browse.html'), 'utf8');
+const noscript = (browseHtml.match(/<noscript>([\s\S]*?)<\/noscript>/i) || [])[1] || '';
+const clubDirs = new Set(
+  sessions
+    .map(s => (s.href || '').match(/^sessions\/([^/]+)\//))
+    .filter(Boolean)
+    .map(m => m[1])
+);
+const hubFor = (dir) => {
+  const asFile = `${dir}.html`;
+  const asIndex = `${dir}/index.html`;
+  const root = path.join(__dirname, '..');
+  if (fs.existsSync(path.join(root, asFile))) return asFile;
+  if (fs.existsSync(path.join(root, asIndex))) return asIndex;
+  return null;
+};
+const hubs = [...clubDirs].map(hubFor).filter(Boolean);
+const missingHubs = hubs.filter(hub => !noscript.includes(`href="${hub}"`));
+assert.deepStrictEqual(
+  missingHubs,
+  [],
+  `browse.html noscript list must name every club hub; missing: ${missingHubs.join(', ')}`
+);
+
 console.log('✅ All session directory filter tests passed successfully!');

@@ -452,6 +452,11 @@ resolved. It now says "Today's speaking wheel" until the script names the day.
 - Every club hub lists every deck it owns: all fifteen club directories, 100%
   coverage against `data/sessions.json`. Nothing has quietly fallen off a hub.
 - `data/sessions.json`: 705 entries, 705 files, no duplicates, no dangling href.
+- Titles and `<h1>`s agree on 851 of 858 pages; the seven that share no word
+  are deck pages whose `<title>` is the poem and whose `<h1>` is the question,
+  plus `live-classroom.html` ("Join the conversation"). None is a mistake.
+- Meta descriptions: 856 of 858 pages have one, zero duplicates. The two
+  without are `login.html` and `account.html`, which are `noindex`.
 - `shared/audio/`: 27 MP3 files, all referenced (9 background tracks by
   `club-music.js`, 18 voiceover drafts by `SESSION_AUDIO_MAP`), and none is
   fetched before the reader presses play: both players construct `new Audio`
