@@ -696,3 +696,66 @@ browser.
   h1 is teal and whose links are teal, a dark-green CTA reads as a second
   palette. This is a design decision, not a bug: either the club hue gets a
   documented token (`--club-accent`) or it moves onto the signal ramp.
+
+## Session 3 — dead drills, floating controls, Russian decks
+
+**Fixed: the grammar drills never worked.** 230 pages wire chips and gaps to
+`COSY.selectGrammarChip`, `COSY.placeGrammarChip`, `COSY.verifyGrammarGame` and
+`COSY.resetGrammarGame` from inline `onclick` handlers, and none of the four was
+defined anywhere in the repository — `window.COSY` only carried `toggleRound` and
+`toggleBlock`. Every click threw `COSY.selectGrammarChip is not a function`. The
+handlers, the four missing interaction styles and the six-locale feedback strings
+now exist, and the drill was driven end to end on a Russian and an English deck.
+
+**Fixed: the floating pills sat on the text.** `Phrases` was a 110×36 pill at
+`right: 5.5rem` and overlapped body copy on every page measured, up to six
+elements at once. It now sits in the corner, the content column reserves the band
+it occupies, and below 1100 px it collapses to a 44 px circle.
+
+**Open: 19 Russian decks are still mostly English.** The Russian wonder decks are
+Russian-language lessons, not Russian chrome around English content: their
+vocabulary cards already hold Russian units with Russian definitions. Twenty of
+the twenty-three had an English body from the perspective mirror down.
+
+The Russian text now lives in `data/i18n/wonder-ru/` and is rendered by
+`scripts/apply_wonder_ru.py` (part of `npm test` as `--check`), so the remaining
+work is writing Russian, not editing markup. Shared labels for the whole club are
+in `common.json`; a session's own strings go in `decks/<slug>.json`.
+
+| Deck | English strings left | Cyrillic |
+| --- | --- | --- |
+| is-marketing-making-sedentary-lifestyle-a-new-normality | 1 | 95.6% |
+| youtube-shorts-app-trend | 1 | 95.7% |
+| is-it-possible-to-find-love-without-sex | 4 | 95.7% |
+| avoiding-things-for-free | 416 | 17.1% |
+| collective-guilt-global-crisis | 422 | 15.0% |
+| feeling-empty-after-series | 435 | 16.9% |
+| does-euthanasia-reduce-suicide-rates | 445 | 16.4% |
+| is-parenting-instinct-a-real-thing-or-scam | 453 | 17.1% |
+| does-inclusive-language-make-us-equal | 465 | 16.7% |
+| appreciating-amy-winehouse-after-death | 466 | 16.7% |
+| are-traditions-hidden-monogamy | 469 | 14.9% |
+| death-of-the-album | 471 | 16.3% |
+| always-watched-in-a-crowd | 479 | 17.4% |
+| are-traditions-hidden-monogamy-upper-intermediate | 487 | 14.8% |
+| whether-raindrops-select-where-to-fall | 489 | 16.0% |
+| why-do-i-spend-more-when-i-earn-more | 493 | 16.1% |
+| do-insects-hide-when-it-rains | 501 | 15.6% |
+| why-is-everyone-copying-me | 502 | 15.8% |
+| is-bad-weather-gods-anger | 533 | 14.3% |
+| ugly-produce-anti-waste | 649 | 14.9% |
+| i-have-no-time-for-it | 653 | 14.0% |
+| why-do-we-try-to-relate-to-adhd | 658 | 14.9% |
+
+The counts are elements, not sentences: a question with its target word wrapped
+in `<strong>` is one entry, and a label repeated four times is one entry. The
+same club in French (`fr/sessions/i-couldnt-help-but-wonder/`, 11 decks) has no
+translation data at all and no pipeline; it needs the same treatment.
+
+**Open: the Russian vocabulary and the questions disagree.** The Russian vocab
+cards for the marketing deck list гиподинамия, маркетинг, комфорт, автоматизация,
+экранное время, зависимость, отождествление, здоровье, привычка, нормализация,
+while the English deck's questions highlight sedentary, inertia, convenience,
+seductive, normality, consumerism, ubiquitous, status symbol, conditioning,
+vitality. The translated deck now drives its questions from the Russian cards;
+every other deck still pairs English questions with a Russian word list.
