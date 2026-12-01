@@ -712,7 +712,7 @@ now exist, and the drill was driven end to end on a Russian and an English deck.
 elements at once. It now sits in the corner, the content column reserves the band
 it occupies, and below 1100 px it collapses to a 44 px circle.
 
-**Open: 16 Russian decks are still mostly English.** The Russian wonder decks are
+**Open: 15 Russian decks are still mostly English.** The Russian wonder decks are
 Russian-language lessons, not Russian chrome around English content: their
 vocabulary cards already hold Russian units with Russian definitions. Twenty of
 the twenty-three had an English body from the perspective mirror down.
@@ -726,11 +726,11 @@ in `common.json`; a session's own strings go in `decks/<slug>.json`.
 | --- | --- | --- |
 | youtube-shorts-app-trend | 1 | 97.3% |
 | feeling-empty-after-series | 1 | 97.6% |
+| does-euthanasia-reduce-suicide-rates | 1 | 97.6% |
 | is-marketing-making-sedentary-lifestyle-a-new-normality | 1 | 97.7% |
 | avoiding-things-for-free | 1 | 97.8% |
 | collective-guilt-global-crisis | 1 | 98.0% |
 | is-it-possible-to-find-love-without-sex | 1 | 98.1% |
-| does-euthanasia-reduce-suicide-rates | 444 | 17.9% |
 | is-parenting-instinct-a-real-thing-or-scam | 453 | 18.6% |
 | appreciating-amy-winehouse-after-death | 465 | 18.1% |
 | does-inclusive-language-make-us-equal | 465 | 18.2% |
@@ -758,3 +758,47 @@ while the English deck's questions highlight sedentary, inertia, convenience,
 seductive, normality, consumerism, ubiquitous, status symbol, conditioning,
 vitality. The translated deck now drives its questions from the Russian cards;
 every other deck still pairs English questions with a Russian word list.
+
+**Open: the diary carousel quotes are copied from one deck to another.** The
+three lines in the carousel under the hero - "If we can magically find two hours
+to binge-watch a new TV series, do we really get to claim that we are too busy
+to call a friend?" - belong to `i-have-no-time-for-it`, and they are also
+rendering on 33 other pages, French and Russian included. They are string
+literals inside an inline `<script>`, which is why the translation pass and the
+element scanner both missed them; `scripts/apply_wonder_ru.py` now has a `js` map
+for exactly this. The two decks translated so far have their own quotes. The
+rest, by file:
+
+- `fr/sessions/i-couldnt-help-but-wonder/death-of-the-album.html`
+- `fr/sessions/i-couldnt-help-but-wonder/feeling-empty-after-series.html`
+- `fr/sessions/i-couldnt-help-but-wonder/is-parenting-instinct-a-real-thing-or-scam.html`
+- `fr/sessions/i-couldnt-help-but-wonder/ugly-produce-anti-waste.html`
+- `fr/sessions/i-couldnt-help-but-wonder/why-do-we-try-to-relate-to-adhd.html`
+- `ru/sessions/i-couldnt-help-but-wonder/always-watched-in-a-crowd.html`
+- `ru/sessions/i-couldnt-help-but-wonder/appreciating-amy-winehouse-after-death.html`
+- `ru/sessions/i-couldnt-help-but-wonder/are-traditions-hidden-monogamy-upper-intermediate.html`
+- `ru/sessions/i-couldnt-help-but-wonder/are-traditions-hidden-monogamy.html`
+- `ru/sessions/i-couldnt-help-but-wonder/death-of-the-album.html`
+- `ru/sessions/i-couldnt-help-but-wonder/do-insects-hide-when-it-rains.html`
+- `ru/sessions/i-couldnt-help-but-wonder/does-euthanasia-reduce-suicide-rates.html`
+- `ru/sessions/i-couldnt-help-but-wonder/is-bad-weather-gods-anger.html`
+- `ru/sessions/i-couldnt-help-but-wonder/is-parenting-instinct-a-real-thing-or-scam.html`
+- `ru/sessions/i-couldnt-help-but-wonder/ugly-produce-anti-waste.html`
+- `ru/sessions/i-couldnt-help-but-wonder/whether-raindrops-select-where-to-fall.html`
+- `ru/sessions/i-couldnt-help-but-wonder/why-do-we-try-to-relate-to-adhd.html`
+- `ru/sessions/i-couldnt-help-but-wonder/why-is-everyone-copying-me.html`
+- `sessions/i-couldnt-help-but-wonder/always-watched-in-a-crowd.html`
+- `sessions/i-couldnt-help-but-wonder/appreciating-amy-winehouse-after-death.html`
+- `sessions/i-couldnt-help-but-wonder/are-traditions-hidden-monogamy-upper-intermediate.html`
+- `sessions/i-couldnt-help-but-wonder/are-traditions-hidden-monogamy.html`
+- `sessions/i-couldnt-help-but-wonder/collective-guilt-global-crisis.html`
+- `sessions/i-couldnt-help-but-wonder/death-of-the-album.html`
+- `sessions/i-couldnt-help-but-wonder/do-insects-hide-when-it-rains.html`
+- `sessions/i-couldnt-help-but-wonder/does-euthanasia-reduce-suicide-rates.html`
+- `sessions/i-couldnt-help-but-wonder/feeling-empty-after-series.html`
+- `sessions/i-couldnt-help-but-wonder/is-bad-weather-gods-anger.html`
+- `sessions/i-couldnt-help-but-wonder/is-parenting-instinct-a-real-thing-or-scam.html`
+- `sessions/i-couldnt-help-but-wonder/ugly-produce-anti-waste.html`
+- `sessions/i-couldnt-help-but-wonder/whether-raindrops-select-where-to-fall.html`
+- `sessions/i-couldnt-help-but-wonder/why-do-we-try-to-relate-to-adhd.html`
+- `sessions/i-couldnt-help-but-wonder/why-is-everyone-copying-me.html`
