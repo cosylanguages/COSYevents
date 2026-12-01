@@ -58,7 +58,7 @@ def escape(s):
 
 
 def load_data(slug):
-    data = {'text': {}, 'html': {}, 'rules': [], 'attrs': {}}
+    data = {'text': {}, 'html': {}, 'rules': [], 'attrs': {}, 'js': {}}
     for path in (DATA / 'common.json', DATA / 'decks' / f'{slug}.json'):
         if not path.exists():
             continue
@@ -66,6 +66,8 @@ def load_data(slug):
         for key in data:
             if key == 'rules':
                 data['rules'].extend(blob.get('rules', []))
+            elif key == 'js':
+                data['js'].update(blob.get('js', {}))
             elif key == 'attrs':
                 for attr, mapping in blob.get('attrs', {}).items():
                     data['attrs'].setdefault(attr, {}).update(mapping)
@@ -150,6 +152,11 @@ def process(path):
     for attr, mapping in data['attrs'].items():
         for old, new in mapping.items():
             out = out.replace(f'{attr}="{old}"', f'{attr}="{new}"')
+
+    # A few blocks live inside <script> as string literals (the diary carousel,
+    # the honesty commentary), so they cannot be reached element by element.
+    for old, new in data['js'].items():
+        out = out.replace(old, new)
 
     remaining = sum(
         1 for _, _, inner in leaf_elements(out[out.find('<main'):out.rfind('</main>')])

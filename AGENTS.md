@@ -836,8 +836,21 @@ never a fragment, so a missing key leaves a sentence in English rather than half
 a sentence in each language; the three kinds are plain text, inner markup for
 sentences whose target word is wrapped in `<strong>`, and regex rules for labels
 that carry a count or a level. Rules chain, so a label that needs two steps
-settles in one pass. Run the script without arguments to see how many English
-strings each deck still has.
+settles in one pass, and they run on elements that contain inline markup too, so
+a rule can reach `<strong>Рамка темы:</strong> ...` where a text key cannot. Run
+the script without arguments to see how many English strings each deck still
+has.
+
+Three things resist element-by-element translation and need the other maps: a
+grammar topic name arrives after the shared prefix rule has already run, so its
+per-deck key is the translated form (`⚡ Грамматика : Focus Adverbs`); the diary
+carousel quotes and the honesty commentary are string literals inside an inline
+`<script>`, which the `js` map replaces verbatim; and a drill's expected answers
+live in `data-answer` attributes, which the `attrs` map rewrites.
+
+Check the deck in a browser after translating, not just the percentage: two
+drills per deck mean two chips banks, and a drill whose answers were translated
+but whose chips were not marks every answer wrong.
 
 The club name "I Couldn't Help But Wonder" stays English in the breadcrumb, as
 it does on the decks that were translated before the pipeline existed. The French

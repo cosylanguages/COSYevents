@@ -712,7 +712,7 @@ now exist, and the drill was driven end to end on a Russian and an English deck.
 elements at once. It now sits in the corner, the content column reserves the band
 it occupies, and below 1100 px it collapses to a 44 px circle.
 
-**Open: 18 Russian decks are still mostly English.** The Russian wonder decks are
+**Open: 17 Russian decks are still mostly English.** The Russian wonder decks are
 Russian-language lessons, not Russian chrome around English content: their
 vocabulary cards already hold Russian units with Russian definitions. Twenty of
 the twenty-three had an English body from the perspective mirror down.
@@ -727,8 +727,8 @@ in `common.json`; a session's own strings go in `decks/<slug>.json`.
 | youtube-shorts-app-trend | 1 | 97.3% |
 | is-marketing-making-sedentary-lifestyle-a-new-normality | 1 | 97.7% |
 | avoiding-things-for-free | 1 | 97.8% |
-| is-it-possible-to-find-love-without-sex | 4 | 97.3% |
-| collective-guilt-global-crisis | 422 | 16.2% |
+| collective-guilt-global-crisis | 1 | 98.0% |
+| is-it-possible-to-find-love-without-sex | 1 | 98.1% |
 | feeling-empty-after-series | 435 | 18.2% |
 | does-euthanasia-reduce-suicide-rates | 445 | 17.8% |
 | is-parenting-instinct-a-real-thing-or-scam | 453 | 18.5% |
