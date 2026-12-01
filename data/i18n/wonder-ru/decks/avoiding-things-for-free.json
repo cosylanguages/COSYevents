@@ -95,7 +95,10 @@
   "I pay money <strong>to subscribe to</strong> music.": "Я плачу деньги <strong>за подписку на</strong> музыку.",
   "<span class=\"mistake-wrong\">This app is <u>very commercialized</u>.</span> <span class=\"mistake-arrow\">→</span> <span class=\"mistake-right\">This app is highly <strong>monetized</strong>.</span> <span class=\"mistake-note-text\">('Monetized' refers specifically to converting features into revenue streams)</span>": "<span class=\"mistake-wrong\">Это приложение <u>очень коммерческое</u>.</span> <span class=\"mistake-arrow\">→</span> <span class=\"mistake-right\">Это приложение <strong>сильно монетизировано</strong>.</span> <span class=\"mistake-note-text\">(«Монетизировано» точнее: речь о превращении функций в источник дохода)</span>",
   "This app is <u>very commercialized</u>.": "Это приложение <u>очень коммерческое</u>.",
-  "This app is highly <strong>monetized</strong>.": "Это приложение <strong>сильно монетизировано</strong>."
+  "This app is highly <strong>monetized</strong>.": "Это приложение <strong>сильно монетизировано</strong>.",
+  "Эта реакция — <span class=\"grammar-gap\" data-answer=\"лишь\" onclick=\"COSY.placeGrammarChip(this)\">_____</span> поверхностное наблюдение.": "Бесплатный сыр — <span class=\"grammar-gap\" data-answer=\"лишь\" onclick=\"COSY.placeGrammarChip(this)\">_____</span> приманка в маркетинговой воронке.",
+  "Мы говорим об этом <span class=\"grammar-gap\" data-answer=\"именно\" onclick=\"COSY.placeGrammarChip(this)\">_____</span> потому, что тема касается каждого.": "Не покупать <span class=\"grammar-gap\" data-answer=\"просто\" onclick=\"COSY.placeGrammarChip(this)\">_____</span> — это уже позиция, а не пассивность.",
+  "Не стоит судить об этом <span class=\"grammar-gap\" data-answer=\"исключительно\" onclick=\"COSY.placeGrammarChip(this)\">_____</span> по первым впечатлениям.": "Не стоит оценивать услугу <span class=\"grammar-gap\" data-answer=\"исключительно\" onclick=\"COSY.placeGrammarChip(this)\">_____</span> по цене."
  },
  "attrs": {
   "data-answer": {

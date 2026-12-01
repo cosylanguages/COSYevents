@@ -116,7 +116,10 @@
   "The legislation was debated <strong>for months</strong>.": "Закон обсуждали <strong>месяцами</strong>.",
   "<span class=\"mistake-wrong\">The doctor's explanation was <span class=\"mistake-highlight\">very clear</span>.</span> <span class=\"mistake-arrow\">→</span> <span class=\"mistake-right\">The doctor's explanation was <strong>exceptionally lucid / crystal clear / highly articulate</strong>.</span> <span class=\"mistake-note-text\">(Elevating basic vocabulary with sophisticated adjectives that fit formal debate registers.)</span>": "<span class=\"mistake-wrong\">Объяснение врача было <u>очень понятным</u>.</span> <span class=\"mistake-arrow\">→</span> <span class=\"mistake-right\">Объяснение врача было <strong>предельно ясным</strong>.</span> <span class=\"mistake-note-text\">(В формальном споре избегайте «очень» с простым прилагательным)</span>",
   "The doctor's explanation was <span class=\"mistake-highlight\">very clear</span>.": "Объяснение врача было <u>очень понятным</u>.",
-  "The doctor's explanation was <strong>exceptionally lucid / crystal clear / highly articulate</strong>.": "Объяснение врача было <strong>предельно ясным</strong>."
+  "The doctor's explanation was <strong>exceptionally lucid / crystal clear / highly articulate</strong>.": "Объяснение врача было <strong>предельно ясным</strong>.",
+  "Эта реакция — <span class=\"grammar-gap\" data-answer=\"лишь\" onclick=\"COSY.placeGrammarChip(this)\">_____</span> поверхностное наблюдение.": "Боль — <span class=\"grammar-gap\" data-answer=\"лишь\" onclick=\"COSY.placeGrammarChip(this)\">_____</span> одна из причин такого решения.",
+  "Мы говорим об этом <span class=\"grammar-gap\" data-answer=\"именно\" onclick=\"COSY.placeGrammarChip(this)\">_____</span> потому, что тема касается каждого.": "Разговор о выборе меняет <span class=\"grammar-gap\" data-answer=\"именно\" onclick=\"COSY.placeGrammarChip(this)\">_____</span> доступность паллиативной помощи.",
+  "Не стоит судить об этом <span class=\"grammar-gap\" data-answer=\"исключительно\" onclick=\"COSY.placeGrammarChip(this)\">_____</span> по первым впечатлениям.": "Не стоит обсуждать эту тему <span class=\"grammar-gap\" data-answer=\"исключительно\" onclick=\"COSY.placeGrammarChip(this)\">_____</span> в юридических терминах."
  },
  "attrs": {
   "data-answer": {
