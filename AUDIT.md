@@ -712,7 +712,7 @@ now exist, and the drill was driven end to end on a Russian and an English deck.
 elements at once. It now sits in the corner, the content column reserves the band
 it occupies, and below 1100 px it collapses to a 44 px circle.
 
-**Open: 7 Russian decks are still mostly English.** The Russian wonder decks are
+**Open: 6 Russian decks are still mostly English.** The Russian wonder decks are
 Russian-language lessons, not Russian chrome around English content: their
 vocabulary cards already hold Russian units with Russian definitions. Twenty of
 the twenty-three had an English body from the perspective mirror down.
@@ -731,6 +731,7 @@ in `common.json`; a session's own strings go in `decks/<slug>.json`.
 | why-do-i-spend-more-when-i-earn-more | 1 | 97.7% |
 | whether-raindrops-select-where-to-fall | 1 | 97.7% |
 | is-marketing-making-sedentary-lifestyle-a-new-normality | 1 | 97.7% |
+| is-parenting-instinct-a-real-thing-or-scam | 1 | 97.7% |
 | do-insects-hide-when-it-rains | 1 | 97.7% |
 | are-traditions-hidden-monogamy-upper-intermediate | 1 | 97.8% |
 | are-traditions-hidden-monogamy | 1 | 97.8% |
@@ -739,7 +740,6 @@ in `common.json`; a session's own strings go in `decks/<slug>.json`.
 | is-bad-weather-gods-anger | 1 | 98.0% |
 | collective-guilt-global-crisis | 1 | 98.0% |
 | is-it-possible-to-find-love-without-sex | 1 | 98.1% |
-| is-parenting-instinct-a-real-thing-or-scam | 453 | 18.6% |
 | appreciating-amy-winehouse-after-death | 465 | 18.1% |
 | does-inclusive-language-make-us-equal | 465 | 18.2% |
 | death-of-the-album | 465 | 18.2% |
