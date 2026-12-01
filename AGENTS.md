@@ -309,6 +309,12 @@ Third-party scripts are vendored too: `@supabase/supabase-js` lives in
 never use a floating range such as `@2` - `live-classroom.html` did, which
 meant an arbitrary future release executed on the page.
 
+The SDK is 110 KB, so `shared/js/cms-boot.js` does not load it for readers. It
+asks `cms_page_overrides` whether this path carries stored edits and only then
+loads the SDK; a signed-in founder gets it immediately. Do not "simplify" that
+into a session check alone: `Cms.init` applies stored overrides for every
+visitor, so gating on a session would hide edited copy from readers.
+
 `npm run check-external-assets` also scans `.js`, because a loader can pull a CDN
 script by assigning `script.src` where no markup scan will see it.
 `shared/js/cms-boot.js` and `auth-sso.js` both fetched Supabase from jsDelivr

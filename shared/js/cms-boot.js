@@ -48,8 +48,36 @@
     loadScript(ROOT + 'shared/vendor/supabase.js', function (ok) { cb(ok ? window.supabase : null); });
   }
 
-  loadConfig(function (cfg) {
-    if (!cfg || !cfg.enabled) return;
+  // A signed-in founder needs the SDK straight away to render the toolbar.
+  function hasStoredSession() {
+    try {
+      for (var i = 0; i < localStorage.length; i++) {
+        var key = localStorage.key(i);
+        if (key && key.indexOf('cosy-auth') === 0 && (localStorage.getItem(key) || '').length > 20) return true;
+      }
+    } catch (e) { /* storage blocked: treat as anonymous */ }
+    return false;
+  }
+
+  // Readers only need the SDK when this page actually carries stored edits. Ask the
+  // REST endpoint directly (the anon key is already public) and skip the 110 KB
+  // vendor bundle when the answer is "no edits", which is every page today.
+  function probeOverrides(cfg, cb) {
+    var url = String(cfg.url).replace(/\/+$/, '') + '/rest/v1/cms_page_overrides?select=content&page_path=eq.'
+      + encodeURIComponent(window.location.pathname);
+    fetch(url, { headers: { apikey: cfg.anonKey, Authorization: 'Bearer ' + cfg.anonKey } })
+      .then(function (r) { return r.ok ? r.json() : null; })
+      .then(function (rows) {
+        var content = rows && rows[0] && rows[0].content;
+        cb(content && typeof content === 'object' && Object.keys(content).length > 0);
+      })
+      .catch(function () { cb(false); });
+  }
+
+  var booted = false;
+  function boot(cfg) {
+    if (booted) return;
+    booted = true;
     window.COSY_CMS_NO_AUTOINIT = true; // we start it ourselves, with this site's client
     loadScript(ROOT + 'shared/js/cms-editor.js', function (ok) {
       if (!ok || !window.CosyCms) return;
@@ -68,6 +96,16 @@
           });
         });
       });
+    });
+  }
+
+  loadConfig(function (cfg) {
+    if (!cfg || !cfg.enabled) return;
+    if (hasStoredSession()) return boot(cfg);
+    probeOverrides(cfg, function (hasEdits) {
+      if (hasEdits) return boot(cfg);
+      // Logging in on this page must still reveal the toolbar, so boot on demand.
+      window.addEventListener('cosy:auth', function () { boot(cfg); }, { once: true });
     });
   });
 })();

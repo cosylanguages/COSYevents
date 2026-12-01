@@ -325,6 +325,43 @@ differing.
   teal or terracotta is the founders' call. They are one table now, so the
   decision is a one-file change instead of fifteen.
 
+### Fifth pass: what a page actually costs, and what a browser actually does
+
+Two sweeps that had never been run: load every page in a real browser and
+record console errors and failed requests, then measure what each page type
+weighs.
+
+- **745 pages, no JavaScript exceptions.** Two findings, both benign:
+  `404.html` requests its assets as `/COSYevents/...` (correct on the project
+  Pages path, unstyled if the file is opened locally, which is inherent to a
+  404 page being served at an arbitrary depth), and one karaoke song logs a
+  Permissions Policy notice because the YouTube iframe asks for the Compute
+  Pressure API we deliberately do not grant it.
+- **The homepage paid 110 KB for an editor nobody was using.** `cms-boot.js`
+  loaded the vendored Supabase SDK and created a client on every visit so that
+  a founder could see the edit toolbar — and, since `Cms.init` also applies
+  stored content overrides for *readers*, the SDK could not simply be gated on
+  a session. It now asks the REST endpoint directly, with the anon key that is
+  already public in the page, whether this path has overrides; if not, no SDK.
+  Signed-in founders still get it immediately, and a `cosy:auth` event boots it
+  on demand. Verified all three paths in a browser: anonymous with no edits
+  loads no SDK, an injected override row still renders (delivery preserved),
+  and a stored session still loads the SDK. Homepage transfer fell by 110 KB.
+- **The karaoke song page weighs 5 MB, 3.9 MB of it YouTube's own player.** Our
+  side of that page is about 600 KB. The embeds already carry `loading="lazy"`
+  and `sandbox`, which is the mitigation; nothing here is worth changing.
+- **The rest of the site is honest.** A hub or deck is 200–350 KB gzipped
+  including fonts, and CSS coverage shows no dead stylesheet being shipped on a
+  page type that cannot use it.
+
+Also checked and clean: `hreflang` is reciprocal across all 137 pages that
+declare it, every alternate resolves, every block has `x-default`, `<html lang>`
+matches the folder on all 858 pages, no page has duplicate ids or a dangling
+`aria-controls`/`aria-labelledby`, and no in-page anchor points at a missing id.
+The 145 canonical "mismatches" are all deliberate: redirect stubs canonicalise
+to their target, directory pages to the trailing-slash form, and the three
+"Bientôt en français" placeholders to the English original.
+
 ### Backlog, ordered by payoff
 
 1. **Fold the last 58 drift entries into shared CSS.** The 600 that came from
