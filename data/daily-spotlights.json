@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-11-30T14:45:11.429Z",
-  "display_date": "November 30, 2026",
-  "date": "2026-11-30",
-  "day": 30,
-  "month": 11,
+  "updated_at": "2026-12-01T22:05:56.828Z",
+  "display_date": "December 1, 2026",
+  "date": "2026-12-01",
+  "day": 1,
+  "month": 12,
   "items": {
     "celebration": {
       "category": "celebration",
@@ -42,182 +42,107 @@
     "science": {
       "category": "science",
       "categoryTitle": "Today in Science",
-      "title": "Artificial heart",
+      "title": "Arecibo telescope collapse",
       "year": "",
       "badge": "Research & Discovery",
-      "description": "(source) In 2001, Robert Tools, 59, the first person in the world to receive a fully self-contained artificial heart, died in Louisville, Ky. Five months earlier, on 2 Jul 2001, doctors at Jewish Hospital in Louisville had implanted the AbioCor heart replacement.",
+      "description": "(source) In 2020, the equipment platform suspended over the radio telescope dish of the Arecibo Observatory, Puerto Rico, collapsed. One of its main suspension cables had snapped early in the previous August, leaving it in a dangerous unstable condition.",
       "clubLink": "keeping-up-with-science.html",
       "clubName": "Keeping Up with Science",
       "source": "Today in Science History",
-      "sourceUrl": "https://todayinsci.com/11/11_30.htm",
+      "sourceUrl": "https://todayinsci.com/12/12_01.htm",
       "i18n": {
         "en": {
-          "title": "Artificial heart",
-          "description": "(source) In 2001, Robert Tools, 59, the first person in the world to receive a fully self-contained artificial heart, died in Louisville, Ky. Five months earlier, on 2 Jul 2001, doctors at Jewish Hospital in Louisville had implanted the AbioCor heart replacement."
+          "title": "Arecibo telescope collapse",
+          "description": "(source) In 2020, the equipment platform suspended over the radio telescope dish of the Arecibo Observatory, Puerto Rico, collapsed. One of its main suspension cables had snapped early in the previous August, leaving it in a dangerous unstable condition."
         },
         "fr": {
-          "title": "Coeur artificiel",
-          "description": "(source) En 2001, Robert Tools, 59 ans, la première personne au monde à recevoir un cœur artificiel entièrement autonome, est décédé à Louisville, dans le Kentucky. Cinq mois plus tôt, le 2 juillet 2001, les médecins du Jewish Hospital de Louisville lui avaient implanté le cœur artificiel AbioCor."
+          "title": "Effondrement du télescope d'Arecibo",
+          "description": "(source) En 2020, la plateforme d'équipement suspendue au-dessus de l'antenne du radiotélescope de l'observatoire d'Arecibo, à Porto Rico, s'est effondrée. L'un de ses principaux câbles de suspension s'était rompu au début du mois d'août précédent, le laissant dans un état d'instabilité dangereux."
         },
         "it": {
-          "title": "Cuore artificiale",
-          "description": "(fonte) Nel 2001, Robert Tools, 59 anni, la prima persona al mondo a ricevere un cuore artificiale completamente autonomo, è morto a Louisville, Kentucky. Cinque mesi prima, il 2 luglio 2001, i medici del Jewish Hospital di Louisville avevano impiantato il cuore artificiale AbioCor."
+          "title": "Crollo del radiotelescopio di Arecibo",
+          "description": "(fonte) Nel 2020, la piattaforma di supporto sospesa sopra la parabola del radiotelescopio dell'Osservatorio di Arecibo, a Porto Rico, è crollata. Uno dei suoi cavi di sospensione principali si era spezzato all'inizio dell'agosto precedente, lasciandola in una condizione di pericolosa instabilità."
         },
         "ru": {
-          "title": "SERDTSE ISKUSSTVENNOE",
-          "description": "(источник) В 2001 году в Луисвилле, штат Кентукки, скончался 59-летний Роберт Тулс, первый в мире человек, которому было имплантировано полностью автономное искусственное сердце."
+          "title": "Обрушение телескопа Аресибо",
+          "description": "(источник) В 2020 году платформа с оборудованием, подвешенная над антенной радиотелескопа обсерватории Аресибо в Пуэрто-Рико, обрушилась. Один из его основных подвесных тросов оборвался в начале августа прошлого года, в результате чего платформа оказалась в опасном неустойчивом состоянии."
         },
         "el": {
-          "title": "Τεχνητή καρδιά",
-          "description": "(πηγή) Το 2001, ο Robert Tools, 59 ετών, το πρώτο άτομο στον κόσμο που έλαβε μια πλήρως αυτόνομη τεχνητή καρδιά, απεβίωσε στο Λούισβιλ του Κεντάκι. Πέντε μήνες νωρίτερα, στις 2 Ιουλίου 2001, οι ιατροί του Εβραϊκού Νοσοκομείου του Λούισβιλ είχαν εμφυτεύσει την τεχνητή καρδιά AbioCor."
+          "title": "Κατάρρευση του τηλεσκοπίου Αρεσίμπο",
+          "description": "(πηγή) Το 2020, η πλατφόρμα εξοπλισμού που ήταν αναρτημένη πάνω από το πιάτο του ραδιοτηλεσκοπίου του Αστεροσκοπείου Αρεσίμπο στο Πουέρτο Ρίκο κατέρρευσε. Ένα από τα κύρια καλώδια ανάρτησής της είχε κοπεί στις αρχές του προηγούμενου Αυγούστου, αφήνοντάς την σε επικίνδυνη ασταθή κατάσταση."
         }
       }
     },
     "music": {
       "category": "music",
       "categoryTitle": "Today in Music",
-      "title": "Le Cid",
-      "year": "1885",
+      "title": "Franz Liszt, aged 11, debuts as...",
+      "year": "1822",
       "badge": "Music History",
-      "description": "Jules Massenet's opera \"Le Cid\" premieres at the Paris Opéra",
+      "description": "Franz Liszt, aged 11, debuts as a pianist in Vienna",
       "clubLink": "karaoke-club.html",
       "clubName": "Karaoke Club",
       "source": "On This Day - Today in Music",
       "sourceUrl": "https://www.onthisday.com/music/",
       "i18n": {
         "en": {
-          "title": "Le Cid",
-          "description": "Jules Massenet's opera \"Le Cid\" premieres at the Paris Opéra"
+          "title": "Franz Liszt, aged 11, debuts as...",
+          "description": "Franz Liszt, aged 11, debuts as a pianist in Vienna"
         },
         "fr": {
-          "title": "Le Cid",
-          "description": "L'opéra « Le Cid » de Jules Massenet est créé à l'Opéra de Paris"
+          "title": "Franz Liszt, âgé de 11 ans, fait ses débuts en tant que...",
+          "description": "Franz Liszt, âgé de 11 ans, fait ses débuts en tant que pianiste à Vienne"
         },
         "it": {
-          "title": "Il Cid",
-          "description": "Va in scena l'opera \"Le Cid\" di Jules Massenet all'Opéra di Parigi"
+          "title": "Franz Liszt, all'età di 11 anni, debutta come...",
+          "description": "Franz Liszt, a 11 anni, debutta come pianista a Vienna"
         },
         "ru": {
-          "title": "«Сид»",
-          "description": "Премьера оперы Жюля Массне «Сид» в Парижской опере"
+          "title": "Франц Лист, 11 лет, дебютирует в качестве...",
+          "description": "Франц Лист в возрасте 11 лет дебютирует как пианист в Вене"
         },
         "el": {
-          "title": "Ο Σιντ",
-          "description": "Πρώτη παράσταση της όπερας «Ο Σιδ» του Ζυλ Μασνέ στην Όπερα του Παρισιού"
+          "title": "Ο Φραντς Λιστ, σε ηλικία 11 ετών, κάνει το ντεμπούτο του ως...",
+          "description": "Ο Φραντς Λιστ, σε ηλικία 11 ετών, κάνει το ντεμπούτο του ως πιανίστας στη Βιέννη"
         }
       }
     },
     "film": {
       "category": "film",
       "categoryTitle": "Today in Film & TV",
-      "title": "Mornings at 7",
-      "year": "1939",
+      "title": "The Great Train Robbery,",
+      "year": "1903",
       "badge": "Cinema & Screen",
-      "description": "Paul Osborn's \"Mornings at 7\" premieres in New York City",
+      "description": "The first Western film, \"The Great Train Robbery,\" is released, starring Justus D. Barnes and G. M. Anderson",
       "clubLink": "cinema-club.html",
       "clubName": "Cinema Club",
       "source": "On This Day - Today in Film & TV",
       "sourceUrl": "https://www.onthisday.com/film-tv/",
       "i18n": {
         "en": {
-          "title": "Mornings at 7",
-          "description": "Paul Osborn's \"Mornings at 7\" premieres in New York City"
+          "title": "The Great Train Robbery,",
+          "description": "The first Western film, \"The Great Train Robbery,\" is released, starring Justus D. Barnes and G. M. Anderson"
         },
         "fr": {
-          "title": "Le matin à 7 h",
-          "description": "« Mornings at 7 » de Paul Osborn est créé à New York"
+          "title": "Le Grand Vol du Train,",
+          "description": "Le premier film western, « Le Vol du train », sort en salles, avec Justus D. Barnes et G. M. Anderson"
         },
         "it": {
-          "title": "Al mattino alle 7:00",
-          "description": "A New York va in scena la prima di \"Mornings at 7\" di Paul Osborn"
+          "title": "La grande rapina al treno,",
+          "description": "Viene distribuito il primo film western, \"La grande rapina al treno\", con Justus D. Barnes e G. M. Anderson"
         },
         "ru": {
-          "title": "Утром в 7:00",
-          "description": "Премьера пьесы Пола Осборна «Утро в 7» в Нью-Йорке"
+          "title": "Великое ограбление поезда",
+          "description": "Вышел первый вестерн «Большое ограбление поезда» с Джастусом Д. Барнсом и Г. М. Андерсоном в главных ролях."
         },
         "el": {
-          "title": "Πρωινά στις 7",
-          "description": "Πρεμιέρα του έργου «Mornings at 7» του Πολ Όσμπορν στη Νέα Υόρκη"
+          "title": "Η Μεγάλη Ληστεία του Τρένου,",
+          "description": "Κυκλοφορεί η πρώτη ταινία γουέστερν, «Η μεγάλη ληστεία του τρένου», με πρωταγωνιστές τους Τζάστους Ντ. Μπαρνς και Γ. Μ. Άντερσον."
         }
       }
     }
   },
   "days": {
-    "2026-11-29": {
-      "display_date": "November 29, 2026",
-      "day": 29,
-      "month": 11,
-      "items": {
-        "celebration": {
-          "category": "celebration",
-          "categoryTitle": "Holiday of the Day",
-          "title": "World Kindness & Cultural Exchange Day",
-          "badge": "Celebration",
-          "description": "A global occasion celebrating unity, cross-cultural appreciation, and community traditions around the world.",
-          "details": "International Day of Global Friendship & Cultural Understanding",
-          "clubLink": "lets-celebrate.html",
-          "clubName": "Let's Celebrate",
-          "source": "Global Traditions & Festivals",
-          "sourceUrl": "https://cosylanguages.github.io/COSYevents/lets-celebrate.html",
-          "i18n": {
-            "en": {
-              "title": "World Kindness & Cultural Exchange Day",
-              "description": "A global occasion celebrating unity, cross-cultural appreciation, and community traditions around the world."
-            },
-            "fr": {
-              "title": "Journée mondiale de la bienveillance et des échanges culturels",
-              "description": "Une célébration planétaire dédiée à l’amitié, au dialogue interculturel et à la découverte des traditions de chaque pays."
-            },
-            "it": {
-              "title": "Giornata mondiale della gentilezza e dello scambio culturale",
-              "description": "Un momento globale per celebrare l’amicizia tra i popoli, il dialogo interculturale e le tradizioni della comunità."
-            },
-            "ru": {
-              "title": "Всемирный день доброты и культурного обмена",
-              "description": "Праздник взаимопонимания, межкультурного общения и уважения к традициям разных народов мира."
-            },
-            "el": {
-              "title": "Παγκόσμια Ημέρα Καλοσύνης και Πολιτιστικής Ανταλλαγής",
-              "description": "Μια παγκόσμια γιορτή αφιερωμένη στην αλληλοκατανόηση, τον διαπολιτισμικό διάλογο και τις κοινές παραδόσεις."
-            }
-          }
-        },
-        "science": {
-          "category": "science",
-          "categoryTitle": "Today in Science",
-          "title": "Concorde",
-          "year": "",
-          "badge": "Research & Discovery",
-          "description": "(source) In 1962, the British Aircraft Corporation and the major French airline company, Sud Aviation, agreed to jointly design and manufacture a 100-seat supersonic passenger airliner.",
-          "clubLink": "keeping-up-with-science.html",
-          "clubName": "Keeping Up with Science",
-          "source": "Today in Science History",
-          "sourceUrl": "https://todayinsci.com/11/11_29.htm",
-          "i18n": {
-            "en": {
-              "title": "Concorde",
-              "description": "(source) In 1962, the British Aircraft Corporation and the major French airline company, Sud Aviation, agreed to jointly design and manufacture a 100-seat supersonic passenger airliner."
-            },
-            "fr": {
-              "title": "Concorde",
-              "description": "(source) En 1962, la British Aircraft Corporation et la grande compagnie aérienne française Sud Aviation ont convenu de concevoir et de fabriquer conjointement un avion de ligne supersonique de 100 sièges."
-            },
-            "it": {
-              "title": "Concorde.",
-              "description": "(fonte) Nel 1962, la British Aircraft Corporation e la principale compagnia aerea francese, Sud Aviation, concordarono di progettare e produrre congiuntamente un aereo di linea passeggeri supersonico da 100 posti."
-            },
-            "ru": {
-              "title": "Concorde",
-              "description": "(источник) В 1962 году британская авиастроительная корпорация British Aircraft Corporation и крупная французская авиакомпания Sud Aviation договорились о совместной разработке и производстве сверхзвукового пассажирского авиалайнера на 100 мест."
-            },
-            "el": {
-              "title": "Concorde",
-              "description": "(πηγή) Το 1962, η British Aircraft Corporation και η μεγάλη γαλλική αεροπορική εταιρεία Sud Aviation συμφώνησαν να σχεδιάσουν και να κατασκευάσουν από κοινού ένα υπερηχητικό επιβατικό αεροσκάφος 100 θέσεων."
-            }
-          }
-        }
-      }
-    },
     "2026-11-30": {
       "display_date": "November 30, 2026",
       "day": 30,
@@ -275,7 +200,7 @@
             },
             "fr": {
               "title": "Coeur artificiel",
-              "description": "(source) En 2001, Robert Tools, 59 ans, la première personne au monde à recevoir un cœur artificiel entièrement autonome, est décédé à Louisville, dans le Kentucky. Cinq mois plus tôt, le 2 juillet 2001, les médecins du Jewish Hospital de Louisville lui avaient implanté le cœur artificiel AbioCor."
+              "description": "(source) En 2001, Robert Tools, 59 ans, la première personne au monde à recevoir un cœur artificiel entièrement autonome, est décédé à Louisville, dans le Kentucky. Cinq mois plus tôt, le 2 juillet 2001, les médecins de l'hôpital juif de Louisville lui avaient implanté le cœur artificiel AbioCor."
             },
             "it": {
               "title": "Cuore artificiale",
@@ -288,74 +213,6 @@
             "el": {
               "title": "Τεχνητή καρδιά",
               "description": "(πηγή) Το 2001, ο Robert Tools, 59 ετών, το πρώτο άτομο στον κόσμο που έλαβε μια πλήρως αυτόνομη τεχνητή καρδιά, απεβίωσε στο Λούισβιλ του Κεντάκι. Πέντε μήνες νωρίτερα, στις 2 Ιουλίου 2001, οι ιατροί του Εβραϊκού Νοσοκομείου του Λούισβιλ είχαν εμφυτεύσει την τεχνητή καρδιά AbioCor."
-            }
-          }
-        },
-        "music": {
-          "category": "music",
-          "categoryTitle": "Today in Music",
-          "title": "Le Cid",
-          "year": "1885",
-          "badge": "Music History",
-          "description": "Jules Massenet's opera \"Le Cid\" premieres at the Paris Opéra",
-          "clubLink": "karaoke-club.html",
-          "clubName": "Karaoke Club",
-          "source": "On This Day - Today in Music",
-          "sourceUrl": "https://www.onthisday.com/music/",
-          "i18n": {
-            "en": {
-              "title": "Le Cid",
-              "description": "Jules Massenet's opera \"Le Cid\" premieres at the Paris Opéra"
-            },
-            "fr": {
-              "title": "Le Cid",
-              "description": "L'opéra « Le Cid » de Jules Massenet est créé à l'Opéra de Paris"
-            },
-            "it": {
-              "title": "Il Cid",
-              "description": "Va in scena l'opera \"Le Cid\" di Jules Massenet all'Opéra di Parigi"
-            },
-            "ru": {
-              "title": "«Сид»",
-              "description": "Премьера оперы Жюля Массне «Сид» в Парижской опере"
-            },
-            "el": {
-              "title": "Ο Σιντ",
-              "description": "Πρώτη παράσταση της όπερας «Ο Σιδ» του Ζυλ Μασνέ στην Όπερα του Παρισιού"
-            }
-          }
-        },
-        "film": {
-          "category": "film",
-          "categoryTitle": "Today in Film & TV",
-          "title": "Mornings at 7",
-          "year": "1939",
-          "badge": "Cinema & Screen",
-          "description": "Paul Osborn's \"Mornings at 7\" premieres in New York City",
-          "clubLink": "cinema-club.html",
-          "clubName": "Cinema Club",
-          "source": "On This Day - Today in Film & TV",
-          "sourceUrl": "https://www.onthisday.com/film-tv/",
-          "i18n": {
-            "en": {
-              "title": "Mornings at 7",
-              "description": "Paul Osborn's \"Mornings at 7\" premieres in New York City"
-            },
-            "fr": {
-              "title": "Le matin à 7 h",
-              "description": "« Mornings at 7 » de Paul Osborn est créé à New York"
-            },
-            "it": {
-              "title": "Al mattino alle 7:00",
-              "description": "A New York va in scena la prima di \"Mornings at 7\" di Paul Osborn"
-            },
-            "ru": {
-              "title": "Утром в 7:00",
-              "description": "Премьера пьесы Пола Осборна «Утро в 7» в Нью-Йорке"
-            },
-            "el": {
-              "title": "Πρωινά στις 7",
-              "description": "Πρεμιέρα του έργου «Mornings at 7» του Πολ Όσμπορν στη Νέα Υόρκη"
             }
           }
         }
@@ -418,10 +275,10 @@
             },
             "fr": {
               "title": "Effondrement du télescope d'Arecibo",
-              "description": "(source) En 2020, la plateforme d'équipement suspendue au-dessus de l'antenne du radiotélescope de l'observatoire d'Arecibo, à Porto Rico, s'est effondrée. L'un de ses principaux câbles de suspension s'était rompu au début du mois d'août précédent, la laissant dans un état d'instabilité dangereux."
+              "description": "(source) En 2020, la plateforme d'équipement suspendue au-dessus de l'antenne du radiotélescope de l'observatoire d'Arecibo, à Porto Rico, s'est effondrée. L'un de ses principaux câbles de suspension s'était rompu au début du mois d'août précédent, le laissant dans un état d'instabilité dangereux."
             },
             "it": {
-              "title": "Crollo del telescopio di Arecibo",
+              "title": "Crollo del radiotelescopio di Arecibo",
               "description": "(fonte) Nel 2020, la piattaforma di supporto sospesa sopra la parabola del radiotelescopio dell'Osservatorio di Arecibo, a Porto Rico, è crollata. Uno dei suoi cavi di sospensione principali si era spezzato all'inizio dell'agosto precedente, lasciandola in una condizione di pericolosa instabilità."
             },
             "ru": {
@@ -430,7 +287,150 @@
             },
             "el": {
               "title": "Κατάρρευση του τηλεσκοπίου Αρεσίμπο",
-              "description": "(πηγή) Το 2020, η πλατφόρμα εξοπλισμού που ήταν αναρτημένη πάνω από το πιάτο του ραδιοτηλεσκοπίου του Αστεροσκοπείου Αρεσίμπο στο Πουέρτο Ρίκο κατέρρευσε. Ένα από τα κύρια καλώδια ανάρτησής της είχε κοπεί στις αρχές του προηγούμενου Αυγούστου, αφήνοντάς την σε επικίνδυνη, ασταθή κατάσταση."
+              "description": "(πηγή) Το 2020, η πλατφόρμα εξοπλισμού που ήταν αναρτημένη πάνω από το πιάτο του ραδιοτηλεσκοπίου του Αστεροσκοπείου Αρεσίμπο στο Πουέρτο Ρίκο κατέρρευσε. Ένα από τα κύρια καλώδια ανάρτησής της είχε κοπεί στις αρχές του προηγούμενου Αυγούστου, αφήνοντάς την σε επικίνδυνη ασταθή κατάσταση."
+            }
+          }
+        },
+        "music": {
+          "category": "music",
+          "categoryTitle": "Today in Music",
+          "title": "Franz Liszt, aged 11, debuts as...",
+          "year": "1822",
+          "badge": "Music History",
+          "description": "Franz Liszt, aged 11, debuts as a pianist in Vienna",
+          "clubLink": "karaoke-club.html",
+          "clubName": "Karaoke Club",
+          "source": "On This Day - Today in Music",
+          "sourceUrl": "https://www.onthisday.com/music/",
+          "i18n": {
+            "en": {
+              "title": "Franz Liszt, aged 11, debuts as...",
+              "description": "Franz Liszt, aged 11, debuts as a pianist in Vienna"
+            },
+            "fr": {
+              "title": "Franz Liszt, âgé de 11 ans, fait ses débuts en tant que...",
+              "description": "Franz Liszt, âgé de 11 ans, fait ses débuts en tant que pianiste à Vienne"
+            },
+            "it": {
+              "title": "Franz Liszt, all'età di 11 anni, debutta come...",
+              "description": "Franz Liszt, a 11 anni, debutta come pianista a Vienna"
+            },
+            "ru": {
+              "title": "Франц Лист, 11 лет, дебютирует в качестве...",
+              "description": "Франц Лист в возрасте 11 лет дебютирует как пианист в Вене"
+            },
+            "el": {
+              "title": "Ο Φραντς Λιστ, σε ηλικία 11 ετών, κάνει το ντεμπούτο του ως...",
+              "description": "Ο Φραντς Λιστ, σε ηλικία 11 ετών, κάνει το ντεμπούτο του ως πιανίστας στη Βιέννη"
+            }
+          }
+        },
+        "film": {
+          "category": "film",
+          "categoryTitle": "Today in Film & TV",
+          "title": "The Great Train Robbery,",
+          "year": "1903",
+          "badge": "Cinema & Screen",
+          "description": "The first Western film, \"The Great Train Robbery,\" is released, starring Justus D. Barnes and G. M. Anderson",
+          "clubLink": "cinema-club.html",
+          "clubName": "Cinema Club",
+          "source": "On This Day - Today in Film & TV",
+          "sourceUrl": "https://www.onthisday.com/film-tv/",
+          "i18n": {
+            "en": {
+              "title": "The Great Train Robbery,",
+              "description": "The first Western film, \"The Great Train Robbery,\" is released, starring Justus D. Barnes and G. M. Anderson"
+            },
+            "fr": {
+              "title": "Le Grand Vol du Train,",
+              "description": "Le premier film western, « Le Vol du train », sort en salles, avec Justus D. Barnes et G. M. Anderson"
+            },
+            "it": {
+              "title": "La grande rapina al treno,",
+              "description": "Viene distribuito il primo film western, \"La grande rapina al treno\", con Justus D. Barnes e G. M. Anderson"
+            },
+            "ru": {
+              "title": "Великое ограбление поезда",
+              "description": "Вышел первый вестерн «Большое ограбление поезда» с Джастусом Д. Барнсом и Г. М. Андерсоном в главных ролях."
+            },
+            "el": {
+              "title": "Η Μεγάλη Ληστεία του Τρένου,",
+              "description": "Κυκλοφορεί η πρώτη ταινία γουέστερν, «Η μεγάλη ληστεία του τρένου», με πρωταγωνιστές τους Τζάστους Ντ. Μπαρνς και Γ. Μ. Άντερσον."
+            }
+          }
+        }
+      }
+    },
+    "2026-12-02": {
+      "display_date": "December 2, 2026",
+      "day": 2,
+      "month": 12,
+      "items": {
+        "celebration": {
+          "category": "celebration",
+          "categoryTitle": "Holiday of the Day",
+          "title": "World Kindness & Cultural Exchange Day",
+          "badge": "Celebration",
+          "description": "A global occasion celebrating unity, cross-cultural appreciation, and community traditions around the world.",
+          "details": "International Day of Global Friendship & Cultural Understanding",
+          "clubLink": "lets-celebrate.html",
+          "clubName": "Let's Celebrate",
+          "source": "Global Traditions & Festivals",
+          "sourceUrl": "https://cosylanguages.github.io/COSYevents/lets-celebrate.html",
+          "i18n": {
+            "en": {
+              "title": "World Kindness & Cultural Exchange Day",
+              "description": "A global occasion celebrating unity, cross-cultural appreciation, and community traditions around the world."
+            },
+            "fr": {
+              "title": "Journée mondiale de la bienveillance et des échanges culturels",
+              "description": "Une célébration planétaire dédiée à l’amitié, au dialogue interculturel et à la découverte des traditions de chaque pays."
+            },
+            "it": {
+              "title": "Giornata mondiale della gentilezza e dello scambio culturale",
+              "description": "Un momento globale per celebrare l’amicizia tra i popoli, il dialogo interculturale e le tradizioni della comunità."
+            },
+            "ru": {
+              "title": "Всемирный день доброты и культурного обмена",
+              "description": "Праздник взаимопонимания, межкультурного общения и уважения к традициям разных народов мира."
+            },
+            "el": {
+              "title": "Παγκόσμια Ημέρα Καλοσύνης και Πολιτιστικής Ανταλλαγής",
+              "description": "Μια παγκόσμια γιορτή αφιερωμένη στην αλληλοκατανόηση, τον διαπολιτισμικό διάλογο και τις κοινές παραδόσεις."
+            }
+          }
+        },
+        "science": {
+          "category": "science",
+          "categoryTitle": "Today in Science",
+          "title": "China first lunar landing probe launched",
+          "year": "",
+          "badge": "Research & Discovery",
+          "description": "(source) In 2013, China launched the Chang'e-3 lunar probe, carrying the Jade Rabbit rover. The spacecraft headed into orbit and then on to the Moon. This was hoped to become the country's first extraterrestrial landing craft, and a showcase for China's rising technological abilities.",
+          "clubLink": "keeping-up-with-science.html",
+          "clubName": "Keeping Up with Science",
+          "source": "Today in Science History",
+          "sourceUrl": "https://todayinsci.com/12/12_02.htm",
+          "i18n": {
+            "en": {
+              "title": "China first lunar landing probe launched",
+              "description": "(source) In 2013, China launched the Chang'e-3 lunar probe, carrying the Jade Rabbit rover. The spacecraft headed into orbit and then on to the Moon. This was hoped to become the country's first extraterrestrial landing craft, and a showcase for China's rising technological abilities."
+            },
+            "fr": {
+              "title": "Lancement de la première sonde d'alunissage chinoise",
+              "description": "(source) En 2013, la Chine a lancé la sonde lunaire Chang'e-3, qui transportait le rover Lapin de jade. L'engin spatial s'est mis en orbite, puis a pris la direction de la Lune."
+            },
+            "it": {
+              "title": "Lanciata la prima sonda cinese per l'atterraggio lunare",
+              "description": "(fonte) Nel 2013, la Cina ha lanciato la sonda lunare Chang'e-3, che trasportava il rover Coniglio di Giada. Il veicolo spaziale si è diretto in orbita e poi verso la Luna."
+            },
+            "ru": {
+              "title": "Запущен первый китайский зонд для посадки на Луну",
+              "description": "(источник) В 2013 году Китай запустил лунный зонд «Чанъэ-3» с луноходом «Нефритовый заяц». Космический аппарат вышел на орбиту, а затем направился к Луне. Ожидалось, что это будет первый в стране космический посадочный модуль, а также демонстрация растущих технологических возможностей Китая."
+            },
+            "el": {
+              "title": "Εκτοξεύτηκε το πρώτο κινεζικό διαστημικό σκάφος για προσσελήνωση",
+              "description": "(πηγή) Το 2013, η Κίνα εκτόξευσε το σεληνιακό σκάφος Chang'e-3, το οποίο μετέφερε το διαστημικό όχημα Jade Rabbit. Το διαστημικό σκάφος κατευθύνθηκε σε τροχιά και στη συνέχεια στη Σελήνη."
             }
           }
         }
