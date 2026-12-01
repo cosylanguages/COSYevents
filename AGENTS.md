@@ -816,3 +816,29 @@ target, and the inventory still matches `data/redirect-stubs.json`. Eighteen
 legacy hub stubs (`cinema-club/index.html`, the old `events/...` paths) had no
 `noindex`, so a crawler could index a 900-byte redirect page as a duplicate.
 
+## Wonder decks: grammar drill and Russian text
+
+The grammar practice block on every wonder deck is interactive: chips, gaps,
+Check and Reset. The markup calls four functions from inline handlers -
+`COSY.selectGrammarChip`, `COSY.placeGrammarChip`, `COSY.verifyGrammarGame`,
+`COSY.resetGrammarGame` - and they must stay defined in
+`shared/js/cosyevents-session.js`, because nothing else provides them. The gap
+carries its expected answer in `data-answer`, so translating a drill means
+translating the chips **and** that attribute; `scripts/apply_wonder_ru.py` does
+both through its `attrs` map. Chips exist in two vintages, `.grammar-tap-chip`
+and the older `.grammar-chip`; any new selector has to cover both.
+
+Russian wonder decks keep their text in `data/i18n/wonder-ru/`, not in the
+markup: `common.json` holds the labels every deck repeats, `decks/<slug>.json`
+one session's own strings. `scripts/apply_wonder_ru.py` renders them and
+`--check` (in `npm test`) fails on a stale page. Entries match a whole element,
+never a fragment, so a missing key leaves a sentence in English rather than half
+a sentence in each language; the three kinds are plain text, inner markup for
+sentences whose target word is wrapped in `<strong>`, and regex rules for labels
+that carry a count or a level. Rules chain, so a label that needs two steps
+settles in one pass. Run the script without arguments to see how many English
+strings each deck still has.
+
+The club name "I Couldn't Help But Wonder" stays English in the breadcrumb, as
+it does on the decks that were translated before the pipeline existed. The French
+decks of the same club have no translation data and no pipeline yet.
