@@ -114,12 +114,53 @@ assert.strictEqual(
   'mind-matters.html'
 );
 
-// When pointing to English page without equivalent, append ?ui=fr
+// From a deep page, an untranslated target bounces to the locale hub with ?ui=fr,
+// so the reader stays in their language instead of landing on English content.
+assert.strictEqual(
+  CosyLang.localizeTarget('fr', '../../../cinema-club.html', 'fr/sessions/mind-matters/x.html', manifest, aliases),
+  '../../index.html?ui=fr'
+);
+
+// The hub link above, clicked while already on that hub, used to bounce to itself
+// and read as a dead chip. It now opens the English page, tagged with ?ui=.
 assert.strictEqual(
   CosyLang.localizeTarget('fr', '../sessions/unknown/page.html', 'fr/index.html', manifest, aliases),
-  'index.html?ui=fr'
+  '../sessions/unknown/page.html?ui=fr'
+);
+
+// A hub link clicked on that same hub must not bounce back to itself: it would
+// read as a dead chip. Send the reader to the English page instead, still tagged
+// with ?ui= so the language notice explains the switch.
+assert.strictEqual(
+  CosyLang.localizeTarget('it', '../speaking-clubs/index.html', 'it/index.html', manifest, aliases),
+  '../speaking-clubs/index.html?ui=it'
+);
+assert.strictEqual(
+  CosyLang.localizeTarget('el', '../cinema-club.html', 'el/index.html', manifest, aliases),
+  '../cinema-club.html?ui=el'
 );
 console.log('✔ Passed Target Localization tests.');
+
+// Test 6b: Link resolution, which markEnglishLinks() uses to badge links
+console.log('\nTest 6b: Same-site link resolution');
+assert.deepStrictEqual(
+  CosyLang.resolveHref('it/index.html', '../speaking-clubs/index.html'),
+  { external: false, path: 'speaking-clubs/index.html', query: '', hash: '' }
+);
+assert.deepStrictEqual(
+  CosyLang.resolveHref('fr/sessions/x/y.html', '../../privacy.html#top'),
+  { external: false, path: 'fr/privacy.html', query: '', hash: '#top' }
+);
+assert.strictEqual(CosyLang.resolveHref('it/index.html', 'https://example.com/a.html').external, true);
+assert.strictEqual(CosyLang.resolveHref('it/index.html', '#calendar-controls').external, true);
+
+assert.strictEqual(CosyLang.isEnglishTarget('it/index.html', '../cinema-club.html'), true);
+assert.strictEqual(CosyLang.isEnglishTarget('it/index.html', 'index.html'), false, 'the locale hub is not English');
+assert.strictEqual(CosyLang.isEnglishTarget('fr/index.html', 'mind-matters.html'), false, 'translated page');
+// markEnglishLinks() never runs on an English page, so English targets there
+// are reported as English and simply left alone.
+assert.strictEqual(CosyLang.isEnglishTarget('index.html', 'cinema-club.html'), true);
+console.log('✔ Passed link resolution tests.');
 
 // Test 7: My Languages Operations
 console.log('\nTest 7: My Languages Storage Operations');

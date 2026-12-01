@@ -47,7 +47,9 @@
       also_available: "Also available in:",
       in_your_langs: "In your languages",
       resume_text: "Continue in {lang} →",
-      dismiss_aria: "Dismiss"
+      dismiss_aria: "Dismiss",
+      english_page: "(in English)",
+      english_page_badge: "EN"
     },
     fr: {
       practise_label: "Je pratique :",
@@ -58,7 +60,9 @@
       also_available: "Aussi disponible en :",
       in_your_langs: "Dans vos langues",
       resume_text: "Continuer en {lang} →",
-      dismiss_aria: "Masquer"
+      dismiss_aria: "Masquer",
+      english_page: "(en anglais)",
+      english_page_badge: "EN"
     },
     it: {
       practise_label: "Pratico :",
@@ -69,7 +73,9 @@
       also_available: "Disponibile anche in:",
       in_your_langs: "Nelle tue lingue",
       resume_text: "Continua in {lang} →",
-      dismiss_aria: "Ignora"
+      dismiss_aria: "Ignora",
+      english_page: "(in inglese)",
+      english_page_badge: "EN"
     },
     ru: {
       practise_label: "Я практикую:",
@@ -80,7 +86,9 @@
       also_available: "Также доступно на:",
       in_your_langs: "В ваших языках",
       resume_text: "Продолжить на {lang} →",
-      dismiss_aria: "Скрыть"
+      dismiss_aria: "Скрыть",
+      english_page: "(на английском)",
+      english_page_badge: "EN"
     },
     el: {
       practise_label: "Εξασκούμαι σε:",
@@ -91,7 +99,9 @@
       also_available: "Διαθέσιμο επίσης σε:",
       in_your_langs: "Στις γλώσσες σας",
       resume_text: "Συνέχεια στα {lang} →",
-      dismiss_aria: "Απόκρυψη"
+      dismiss_aria: "Απόκρυψη",
+      english_page: "(στα αγγλικά)",
+      english_page_badge: "EN"
     }
   };
 
@@ -357,6 +367,49 @@
     return result || './';
   }
 
+  /**
+   * Resolves a same-site href against the current page, so a runtime check can
+   * ask "where does this link actually land". Mirrors the path maths in
+   * localizeTarget, kept separate so the link marker does not repeat it.
+   */
+  function resolveHref(currentPath, linkHref) {
+    if (!linkHref) return null;
+    var trimmed = String(linkHref).trim();
+    if (trimmed.charAt(0) === '#' || /^(?:https?:|\/\/|mailto:|tel:|data:|javascript:)/i.test(trimmed)) {
+      return { external: true, path: '', query: '', hash: '' };
+    }
+    var hashParts = trimmed.split('#');
+    var hash = hashParts.length > 1 ? '#' + hashParts[1] : '';
+    var queryParts = hashParts[0].split('?');
+    var cleanPath = queryParts[0];
+    var query = queryParts.length > 1 ? queryParts[1] : '';
+    if (!cleanPath) return { external: false, path: normalizeRelPath(currentPath), query: query, hash: hash };
+
+    var stack = normalizeRelPath(currentPath).split('/');
+    stack.pop();
+    var parts = cleanPath.split('/');
+    for (var i = 0; i < parts.length; i++) {
+      var part = parts[i];
+      if (part === '' || part === '.') continue;
+      if (part === '..') {
+        if (stack.length > 0) stack.pop();
+      } else {
+        stack.push(part);
+      }
+    }
+    var path = stack.join('/');
+    if (!path || path.charAt(path.length - 1) === '/') path += 'index.html';
+    return { external: false, path: path, query: query, hash: hash };
+  }
+
+  /** True when a same-site href lands on an English page. */
+  function isEnglishTarget(currentPath, linkHref) {
+    var resolved = resolveHref(currentPath, linkHref);
+    if (!resolved || resolved.external) return false;
+    if (!/\.html$/.test(resolved.path)) return false;
+    return detectPageLang(resolved.path) === 'en';
+  }
+
   function localizeTarget(targetLang, linkHref, currentPath, manifest, aliases) {
     if (!linkHref) return linkHref;
     var trimmed = linkHref.trim();
@@ -423,6 +476,14 @@
         }
         var newQuery = qParams.join('&');
         var relHub = relativeUrl(currentPath, hub);
+        var hubResolved = resolveHref(currentPath, relHub);
+        if (hubResolved && !hubResolved.external &&
+            normalizeRelPath(hubResolved.path) === normalizeRelPath(currentPath)) {
+          // The hub is this very page, so bouncing would look like a dead chip.
+          // Hand over the English page instead and let the notice explain why.
+          var relTarget = relativeUrl(currentPath, absTargetPath);
+          return relTarget + (newQuery ? '?' + newQuery : '') + hash;
+        }
         return relHub + (newQuery ? '?' + newQuery : '') + hash;
       }
     }
@@ -770,6 +831,42 @@
     });
   }
 
+  /**
+   * A localized page can only reach some destinations in English. Mark those
+   * links so nobody changes language by accident: a visible EN chip for sighted
+   * readers, "(in English)" for screen readers, hreflang for crawlers. Links
+   * that resolve inside the current locale are left alone, as are icon-only
+   * links and the home page, where the "not available" notice already explains.
+   */
+  function markEnglishLinks() {
+    if (state.pageLang === 'en' || typeof document === 'undefined') return;
+    var links = document.querySelectorAll('a[href]');
+    links.forEach(function (a) {
+      if (a.hasAttribute('data-no-localize') || a.closest('[data-ce-lang-switcher]')) return;
+      if (a.querySelector('.ce-lang-badge')) return;
+      if (!a.textContent.trim() && !a.querySelector('img[alt]')) return;
+      var resolved = resolveHref(state.currentRelPath, a.getAttribute('href'));
+      if (!resolved || resolved.external) return;
+      if (resolved.path === 'index.html') return;
+      if (!isEnglishTarget(state.currentRelPath, a.getAttribute('href'))) return;
+
+      a.setAttribute('hreflang', 'en');
+      a.classList.add('ce-en-link');
+
+      var badge = document.createElement('span');
+      badge.className = 'ce-lang-badge';
+      badge.setAttribute('aria-hidden', 'true');
+      badge.textContent = getUiString('english_page_badge', state.pageLang);
+
+      var spoken = document.createElement('span');
+      spoken.className = 'ce-sr-only';
+      spoken.textContent = ' ' + getUiString('english_page', state.pageLang);
+
+      a.appendChild(badge);
+      a.appendChild(spoken);
+    });
+  }
+
   function init(options) {
     if (options && options.rootUrl) {
       state.rootUrl = options.rootUrl;
@@ -786,6 +883,7 @@
       renderNotAvailableNotice();
       renderResumeLine();
       rewriteSameSiteLinks();
+      markEnglishLinks();
     });
   }
 
@@ -805,6 +903,8 @@
     equivalentPath: equivalentPath,
     relativeUrl: relativeUrl,
     localizeTarget: localizeTarget,
+    resolveHref: resolveHref,
+    isEnglishTarget: isEnglishTarget,
     state: state
   };
 }));

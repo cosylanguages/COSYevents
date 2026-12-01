@@ -347,3 +347,34 @@
   .sd-header-inner .ce-also-available { flex-wrap: wrap; flex-direction: row; gap: 0.35rem 0.6rem; width: 100%; padding: 0.5rem 0.75rem; font-size: 0.8rem; }
   .sd-header-inner .ce-also-available * { white-space: nowrap; }
 }
+
+/* --- Links that leave the page's language ---
+   markEnglishLinks() flags same-site links that land on an English page. The chip
+   inherits the link's own colour, so it needs no palette pair of its own: if the
+   link is readable, the chip is too. Attach it with .sr-only text for readers. */
+.ce-lang-badge {
+  display: inline-block;
+  margin-inline-start: 0.35em;
+  padding: 0 0.3em;
+  border: 1px solid currentColor;
+  border-radius: 4px;
+  font-size: 0.68em;
+  font-weight: 700;
+  font-style: normal;
+  letter-spacing: 0.04em;
+  line-height: 1.5;
+  vertical-align: 0.08em;
+  white-space: nowrap;
+}
+
+.ce-sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0 0 0 0);
+  white-space: nowrap;
+  border: 0;
+}
