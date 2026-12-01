@@ -877,50 +877,6 @@ footer {
                            : Contextual layout and state utility modifiers
    ───────────────────────────────────────────────────────────────────────────── */
 
-:root {
-    /* Button System Variables */
-    --btn-font-sans: var(--font-sans, var(--cosy-font-sans, system-ui, sans-serif), var(--cosy-font-sans, system-ui, sans-serif), sans-serif);
-    --btn-primary-bg: var(--sage, #087a80);
-    --btn-primary-color: #ffffff;
-    --btn-primary-hover-bg: var(--sage-dark, #0b4749);
-    --btn-primary-hover-color: #ffffff;
-    --btn-primary-radius: 100px;
-    --btn-primary-padding: 14px 32px;
-    --btn-primary-weight: 800;
-    --btn-primary-shadow: 0 4px 14px rgba(46,74,51,0.15);
-    --btn-primary-hover-shadow: 0 6px 20px rgba(46,74,51,0.25);
-
-    --btn-secondary-bg: transparent;
-    --btn-secondary-border: 1.5px solid var(--sage-soft, #0ca2b0);
-    --btn-secondary-color: var(--sage-dark, #0b4749);
-    --btn-secondary-hover-bg: var(--sage-light, #d6f7f5);
-    --btn-secondary-hover-color: var(--sage-deep, #062b2d);
-    --btn-secondary-radius: 100px;
-    --btn-secondary-padding: 13px 28px;
-    --btn-secondary-weight: 600;
-
-    --btn-tertiary-color: var(--sage-dark, #0b4749);
-    --btn-tertiary-hover-color: var(--sage-deep, #062b2d);
-    --btn-tertiary-weight: 700;
-
-    /* Dictionary Panel Variables */
-    --dict-panel-bg:       rgba(255, 255, 255, 0.95);
-    --harvest-card-bg:     rgba(255, 255, 255, 0.98);
-
-    /* Common Base variables relocated from shared tokens */
-    --primary-color:   var(--sage, #087a80);
-    --secondary-color: var(--honey, #945e05);
-    --vocab-color:     var(--sage, #087a80);
-    --grammar-color:   var(--honey, #945e05);
-    --speaking-color:  var(--honey, #945e05);
-    --group-note-bg:   #fff8e7;
-
-    /* Tag Colors for accessibility */
-    --a2-tag-bg: #FAF0E6;
-    --a2-tag-color: #8A5200;
-    --sensitive-tag-bg: #FFF5F5;
-    --sensitive-tag-color: #B91C1C;
-}
 
 /* Sensitive-topic chips are written inline as red-500 on red-50, which measures
    3.86:1. The token pair above is the accessible one, so the inline copy is

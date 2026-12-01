@@ -232,6 +232,14 @@ layer was being overwritten, on 712 pages, by a copy of the vendored table.
   was a literal `#F8FAF9` with a `#0F6E56` edge, i.e. a fixed light surface
   that stayed light in dark mode, and is now the surface token with the signal
   edge. The drift budget went from 658 entries to 58.
+- **One token block was declared twice in `sessions.css`.** A second `:root`
+  600 lines later re-declared 33 names, this time with literals instead of the
+  `--cosy-*` indirection: `--a2-tag-bg`, `--sensitive-tag-*`,
+  `--group-note-bg`, the button radii and weights. Values happened to match
+  the vendored ones, so nothing looked wrong — but any future product-layer
+  override of those nine tokens would have been silently ignored. The block is
+  gone; the dark overrides it carried stay. Every one of 18 tokens on three
+  page types resolves to the same computed value before and after.
 - **A warning box failed by 0.1.** Once the neutrals were unified, the
   `.discussion-topic-warning` strong line (`#087A80` on the indigo 5% tint it
   paints, 4.4:1) surfaced in two Wonder decks. Its ink is now
@@ -259,11 +267,10 @@ both themes.
    who picks Italian gets a translated homepage and then English club hubs.
    Translating the 22 hub/legal pages per locale unlocks the switcher; more
    session translations do not.
-3. **Finish splitting `shared/css/sessions.css`.** 7 421 lines, 79 selectors
-   declared more than once, `--sensitive-tag-color` in two `:root` blocks, and
-   a duplicate table that still holds 130 sage-family names with hand-applied
-   teal values. Those should move into the product layer, after which the table
-   goes; then split rounds, catalogue and deck chrome into separate files.
+3. **Split `shared/css/sessions.css`.** 7 388 lines after the duplicate table
+   went. The splits worth making are rounds, catalogue and deck chrome, and
+   each needs every one of the 712 pages that links the file to be re-checked,
+   because a section that moves earlier in the cascade can lose a tie.
 4. **Give the clubs a data model.** Club name, slug, accent, CEFR range and hub
    path are currently spread across CSS theme blocks, root catalogues and
    `data/events/*.json`. One `data/clubs.json` would let the hubs, the sitemap
