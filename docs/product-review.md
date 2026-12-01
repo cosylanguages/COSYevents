@@ -170,15 +170,13 @@ languages is the next honest step, and a cheaper one than translating 22 pages.
   My Life With & Without 19, Debatable & Relatable 29, Game Evenings 1). A hub
   with four sessions reads as abandoned. Consider grouping the small clubs under
   one "short series" hub, or marking them as a series rather than a club.
-- **The "Subconscious Mind Profile" box is English on 12 French and 2 Russian
-  decks.** Labels and values alike: `Core Human Tendency`, `Subconscious
-  Trigger`, `Psychological Phenomenon`, `Self-Reflection Anchor`, then a phrase
-  per deck ("Desire for External Validation & Direction"). The prose around it
-  is translated, so the box reads as a hole. It is a translation job with the
-  owner's voice, not a string swap: the values are per-deck summaries, and
-  translating only the labels would leave French headings over English values.
-  Same story, smaller, for the two English "Discussion Note" blocks that were
-  on French decks, now translated.
+- **The "Subconscious Mind Profile" box is now translated** on the 12 French
+  and 2 Russian decks it had been missed on: four labels and 48 per-deck values,
+  in the deck's language. The French heading is `Profil de l'inconscient`;
+  `Ancrage de réflexion personnelle` carries "Self-Reflection Anchor" without
+  the calque. A native read is still worth having, since these are model lines
+  a learner will read aloud. The two English "Discussion Note" blocks on French
+  decks were translated in an earlier pass.
 - **Level strings are inconsistent in the data**: `A0–A1`, `A1`, `A2`, `B1`,
   `B1–B2`, `B2`, `B2–C1`, `C1`, `C1–C2`, `C2`, `A2–C1`. The filter copes (it
   extracts CEFR tokens), but the data is telling at least four different stories

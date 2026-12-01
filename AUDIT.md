@@ -521,15 +521,19 @@ Fixes first, then what is still open and why.
 
 **Open, and why**
 
-- **The "Subconscious Mind Profile" box is English on 12 French and 2 Russian
-  decks.** Labels (`Core Human Tendency`, `Subconscious Trigger`, `Psychological
-  Phenomenon`, `Self-Reflection Anchor`) and values are both English, on pages
-  whose surrounding prose is translated. This is the largest remaining
-  half-translated block in the tree. It is a translation job, not a code job:
-  the values are per-deck psychology summaries ("Desire for External Validation
-  & Direction"), so they need the owner's voice rather than a string swap.
-  Translating the labels alone would leave a French heading over an English
-  value, which is worse than a coherent English box.
+- **The "Subconscious Mind Profile" box was English on 12 French and 2 Russian
+  decks — translated in the tenth pass.** Labels and values are now French and
+  Russian throughout: `Tendance humaine fondamentale` / `Déclencheur
+  inconscient` / `Phénomène psychologique` / `Ancrage de réflexion personnelle`
+  and `Профиль подсознания` / `Основная человеческая склонность` /
+  `Подсознательный триггер` / `Психологический феномен` / `Точка опоры для
+  саморефлексии`. The 48 values were translated per deck rather than swapped:
+  "Intermittent Reinforcement & Distance" became "Renforcement intermittent et
+  distance", "Affective Filter Hypothesis" became "Гипотеза аффективного
+  фильтра". No layout change was needed — the grid wraps the longer French
+  strings without overflow at 390 px and 1280 px. A native read on the French
+  and Russian is still worth having, because these are learner-facing model
+  lines.
 - **The language switcher is a 13-page feature.** `fr/index.html`,
   `fr/privacy.html`, the four locale homes, `privacy.html`, `account.html`,
   `login.html`, `how-we-teach.html`, `past-events/`, `speaking-clubs/` and
