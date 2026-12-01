@@ -17,6 +17,43 @@ body.session-page .session-hero {
   margin: 15px 0;
 }
 
+/* Card-style vocabulary used by the four level decks. These rules used to live
+   in templates/basic-speaking-club-session.html, which meant 120 pages each
+   carried a copy of the palette inline. */
+.vocab-item {
+  background-color: var(--color-background-soft, #f0f4f1);
+  border: 1px solid var(--color-border, #e0e8e3);
+  border-radius: 10px;
+  padding: 10px 12px;
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.vocab-word {
+  font-weight: 700;
+  font-size: 1rem;
+  color: var(--color-primary-dark, #1c3b2b);
+}
+
+.vocab-cue {
+  font-size: 0.8rem;
+  color: var(--muted, #5c6b63);
+}
+
+.vocab-def {
+  font-size: 0.82rem;
+  line-height: 1.4;
+  margin-left: 0;
+  color: var(--ink-soft, #3d4a42);
+}
+
+.vocab-pron {
+  font-size: 0.78rem;
+  font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+  color: var(--teal, #0F6E56);
+}
+
 .vocab-pill {
   background-color: var(--color-background-soft, #f0f4f1);
   color: var(--color-primary-dark, #1c3b2b);
@@ -28,8 +65,8 @@ body.session-page .session-hero {
 }
 
 .frame-box {
-  background-color: #f8faf9;
-  border-left: 4px solid #0F6E56;
+  background-color: var(--surface-color, #f8faf9);
+  border-left: 4px solid var(--teal, #0F6E56);
   padding: 15px;
   margin: 15px 0;
   border-radius: 0 8px 8px 0;
@@ -45,9 +82,9 @@ body.session-page .session-hero {
   box-shadow: 0 2px 4px rgba(0,0,0,0.02);
 }
 
-html[data-theme="dark"] .frame-box { background-color: #232a25; }
+html[data-theme="dark"] .frame-box { background-color: var(--cosy-color-surface-raised); }
 html[data-theme="dark"] .question-card {
-  background: #232a25;
-  border-color: #3a4640;
-  color: #d6f7f5;
+  background: var(--cosy-color-surface-raised);
+  border-color: var(--cosy-color-border);
+  color: var(--cosy-color-ink);
 }

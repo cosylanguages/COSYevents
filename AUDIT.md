@@ -222,6 +222,16 @@ layer was being overwritten, on 712 pages, by a copy of the vendored table.
   `aria-label="Sensitive topics, adults 18 and over"` with the emoji hidden
   from assistive tech. It also normalised five pages that read
   "🔞 18+ / Sensible". `--check` runs in `npm test`.
+- **The 120 deck pages carried their own palette.** The five vocab-card rules
+  and two card rules were in `templates/basic-speaking-club-session.html`, so
+  every generated deck shipped a ~4 KB inline `<style>` and the drift report
+  listed 600 entries that all said the same thing. The rules now live in
+  `shared/css/clubs/basic-speaking-club.css` (the stylesheet those pages
+  already link) and the template is regenerated. Computed styles on two decks
+  in both themes are unchanged except where the copy was worse: `.frame-box`
+  was a literal `#F8FAF9` with a `#0F6E56` edge, i.e. a fixed light surface
+  that stayed light in dark mode, and is now the surface token with the signal
+  edge. The drift budget went from 658 entries to 58.
 - **A warning box failed by 0.1.** Once the neutrals were unified, the
   `.discussion-topic-warning` strong line (`#087A80` on the indigo 5% tint it
   paints, 4.4:1) surfaced in two Wonder decks. Its ink is now
@@ -241,12 +251,9 @@ both themes.
 
 ### Backlog, ordered by payoff
 
-1. **Delete the 120 inline copies of `.vocab-item`, `.vocab-word`, `.vocab-def`,
-   `.frame-box`, `.question-card`.** They no longer break the theme — the
-   legacy aliases handle that — but they are still the largest single class of
-   inline drift and they carry stale sage fallbacks. `npm run report:css-drift`
-   lists them; remove after a screenshot diff (`npm run test:hubs`) and shrink
-   the baseline.
+1. **Fold the last 58 drift entries into shared CSS.** The 600 that came from
+   the four level decks are gone; what is left is one-off rules on about a
+   dozen pages (`.ledger-hint`, the karaoke `.line` rows, the cinema grid).
 2. **Translate the funnel, not the sessions.** Coverage is fr 4/26, ru 3/26,
    it 1/26, el 1/26 of the funnel pages (`npm run report:locales`). A visitor
    who picks Italian gets a translated homepage and then English club hubs.
