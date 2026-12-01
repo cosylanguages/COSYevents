@@ -1,0 +1,124 @@
+{
+ "text": {
+  "📰 PERSPECTIVE MIRROR": "📰 ЗЕРКАЛО ПЕРСПЕКТИВЫ",
+  "Urban Setting": "Городская локация",
+  "The Romantic Metaphor": "Романтическая метафора",
+  "The Introspective Query": "Философский вопрос",
+  "Linguistic Focus": "Языковой фокус",
+  "📖 Session Vocabulary": "📖 Словарь сессии",
+  "🎙️ Discussion Structure": "🎙️ Структура обсуждения",
+  "🟠 Warm-up : The Relationship Question": "🟠 Разминка : Вопрос об отношениях",
+  "🧩 Interactive Word Bank:": "🧩 Интерактивный банк слов:",
+  "Tap a word chip below, then tap any empty bracket [_____] to place it!": "Нажмите на слово ниже, затем нажмите на пустую скобку [_____], чтобы вставить его!",
+  "Check Answers": "Проверить ответы",
+  "Reset Board": "Сбросить доску",
+  "Questions": "Вопросы",
+  "Debate": "Дебаты",
+  "Topic Frame:": "Рамка темы:",
+  "🌱 Warm-Up Prompts": "🌱 Вопросы для разминки",
+  "Goal:": "Цель:",
+  "Goal: Activate schema and build personal connection. Focus on starting the conversational flow.": "Цель: активировать знания и настроить личный контакт. Главное — запустить разговор.",
+  "Goal: Introduce, check pronunciation, and encourage personalized use of core vocabulary.": "Цель: ввести лексику, проверить произношение и помочь использовать ключевые слова в личных примерах.",
+  "🌱 Initial Spark": "🌱 Первая искра",
+  "📖 Vocabulary Catalyst (Selected Units)": "📖 Лексический катализатор (избранные единицы)",
+  "📰 Contextual Scenario": "📰 Контекстная ситуация",
+  "🎙️ Dialogue Development": "🎙️ Развитие диалога",
+  "📝 Task: Contextual Clout": "📝 Задание: контекстная сила",
+  "🔮 Introspective Horizon": "🔮 Горизонт саморефлексии",
+  "🧭 Perspective Alignment": "🧭 Сверка перспектив",
+  "🟠 UNIT 1: Frame the Dialogue (Introduction & Vocabulary)": "🟠 РАЗДЕЛ 1: Рамка диалога (введение и лексика)",
+  "🔵 UNIT 2: Core Philosophical Premise": "🔵 РАЗДЕЛ 2: Основная философская посылка",
+  "🔵 UNIT 3: Topic-Specific Exploration": "🔵 РАЗДЕЛ 3: Исследование темы",
+  "🔵 UNIT 4: Contrasting Perspectives": "🔵 РАЗДЕЛ 4: Противоположные взгляды",
+  "🔵 UNIT 5: Social Responsibility & Practical Action": "🔵 РАЗДЕЛ 5: Социальная ответственность и практика",
+  "🟢 UNIT 6: Future Horizon & Speculations": "🟢 РАЗДЕЛ 6: Горизонт будущего и предположения",
+  "🟣 Let's Speak Together : The Ultimate Speculation": "🟣 Давайте говорить вместе : Главное размышление",
+  "✏️ Teacher's Note (Linguistic Corrections)": "✏️ Заметки преподавателя (исправление ошибок)",
+  "⚖️ Activity 2: The Honesty Spectrum": "⚖️ Активность 2: Спектр искренности",
+  "🧭 Activity 3: The Final Decision": "🧭 Активность 3: Итоговый выбор",
+  "⚡ Activity 1: The Priority Tier": "⚡ Активность 1: Приоритеты причин",
+  "Reset Profile 🔄": "Сбросить профиль 🔄",
+  "Which path would you rather walk? Why?": "Какой путь вам ближе? Почему?",
+  "Why do we perform these behaviors? Tap on the choices below to assemble your personal psychological profile!": "Почему мы так поступаем? Нажимайте на варианты ниже, чтобы собрать свой психологический профиль!",
+  "In adult communication, we often soften our realities. Tap on either statement in each pair to choose the one that sounds more honest.": "В общении взрослые часто смягчают реальность. В каждой паре нажмите на утверждение, которое звучит честнее.",
+  "⏱️ 5 mins": "⏱️ 5 мин",
+  "⏱️ 10 mins": "⏱️ 10 мин",
+  "⏱️ 15 mins": "⏱️ 15 мин",
+  "⏱️ 10–15 mins": "⏱️ 10–15 мин",
+  "⏱️ 5–10 mins": "⏱️ 5–10 мин",
+  "⏱️ 10–20 mins": "⏱️ 10–20 мин",
+  "🗣️ Task 2 : Interactive Speaking:": "🗣️ Задание 2 : Интерактивная речь:",
+  "📝 Task 1 : Part A: Rule Formulation:": "📝 Задание 1 : Часть А: Формулирование правила:",
+  "📝 Task 1 : Part B: Structured Practice:": "📝 Задание 1 : Часть Б: Структурированная практика:"
+ },
+ "rules": [
+  [
+   "\\((\\d+) Questions\\)",
+   "(\\1 вопросов)"
+  ],
+  [
+   "\\((\\d+) Statements\\)",
+   "(\\1 утверждений)"
+  ],
+  [
+   "^🔵 Round 1 : Column Analysis( \\(.*\\))?( ▲)?$",
+   "🔵 Раунд 1 : Анализ темы\\1\\2"
+  ],
+  [
+   "^🟢 Round 2 : Deep Speculation: Agree or Disagree\\?( \\(.*\\))?( ▲)?$",
+   "🟢 Раунд 2 : Глубокие размышления: согласны или нет?\\1\\2"
+  ],
+  [
+   "^⚡ Grammar Explanation \\(Elementary \\(A2\\)\\)( ▲)?$",
+   "⚡ Грамматическое объяснение (Элементарный уровень (A2))\\1"
+  ],
+  [
+   "^⚡ Grammar Explanation \\(Pre-Intermediate \\(A2/B1\\)\\)( ▲)?$",
+   "⚡ Грамматическое объяснение (Ниже среднего (A2/B1))\\1"
+  ],
+  [
+   "^⚡ Grammar Explanation \\(Intermediate \\(B1\\)\\)( ▲)?$",
+   "⚡ Грамматическое объяснение (Средний уровень (B1))\\1"
+  ],
+  [
+   "^⚡ Grammar Explanation \\(Upper Intermediate \\(B2\\)\\)( ▲)?$",
+   "⚡ Грамматическое объяснение (Выше среднего (B2))\\1"
+  ],
+  [
+   "^⚡ Grammar Explanation \\(Advanced \\(C1\\)\\)( ▲)?$",
+   "⚡ Грамматическое объяснение (Высокий уровень (C1))\\1"
+  ],
+  [
+   "^⚡ Grammar Explanation \\(Proficiency \\(C2\\)\\)( ▲)?$",
+   "⚡ Грамматическое объяснение (Продвинутый уровень (C2))\\1"
+  ],
+  [
+   "^⚡ Grammar Practice : (.*?)( ▲)?$",
+   "⚡ Грамматика : \\1\\2"
+  ],
+  [
+   "^🎯 90-Second Speech Run: (.*?)( ▲)?$",
+   "🎯 Речь на 90 секунд: \\1\\2"
+  ],
+  [
+   "^🔑 (Host|Teacher) Tool( ▲)?$",
+   "🔑 Инструмент ведущего\\2"
+  ],
+  [
+   "^Share this session link with your students:$",
+   "Поделитесь ссылкой на сессию со студентами:"
+  ],
+  [
+   "^Share this lesson with your learner:$",
+   "Поделитесь этим уроком с вашим учеником:"
+  ],
+  [
+   "^🔗 Copy Link$",
+   "🔗 Скопировать ссылку"
+  ],
+  [
+   "^← Back to (.*)$",
+   "← Назад в \\1"
+  ]
+ ]
+}
