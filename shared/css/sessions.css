@@ -3739,6 +3739,41 @@ vim-choice { margin-bottom: 1.5rem; }
   box-shadow: var(--shadow-sm);
 }
 
+/* Club hub chips. Fifteen hubs each carried a copy of these rules inline and
+   they had drifted: 20px corners on one, a different transition on another,
+   and eleven hand-picked accents, three of them legacy sage greens and two
+   straight out of other products' palettes. The shape lives here once; a hub
+   sets one custom property. Review the accents below as a set before adding
+   another: the brand has three colours, not eleven. */
+.club-hub .filter-btn {
+  padding: 0.5rem 1rem;
+  border-radius: 20px;
+  background: var(--cream, #FAF7F2);
+  transition: all 0.2s ease;
+}
+.club-hub .filter-btn:hover {
+  background: var(--border);
+}
+.club-hub .filter-btn.active {
+  background: var(--club-accent, var(--cosy-primary-fill, #087a80));
+  border-color: var(--club-accent, var(--cosy-primary-fill, #087a80));
+  color: #fff;
+}
+
+body.club-mind-matters { --club-accent: #993556; }
+body.club-the-greatest-quotes { --club-accent: #5D4037; }
+body.club-i-couldnt-help-but-wonder { --club-accent: #3F2B96; }
+body.club-if-you-were { --club-accent: #4F46E5; }
+body.club-debatable-relatable { --club-accent: #0B4749; }
+body.club-lets-celebrate { --club-accent: #C0392B; }
+body.club-long-reads { --club-accent: #7A1C1C; }
+body.club-my-life-with-without { --club-accent: #3B6D11; }
+body.club-a2-speaking-club,
+body.club-b1-b2-speaking-club,
+body.club-basic-speaking-club,
+body.club-c1-c2-speaking-club,
+body.club-keeping-up-with-science { --club-accent: #0F6E56; }
+
 /* ── Interactive View Buttons & Cards Visual Upgrades ── */
 .view-btn {
   transition: all 0.25s cubic-bezier(0.4, 0, 0.2, 1) !important;

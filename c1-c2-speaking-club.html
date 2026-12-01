@@ -14,18 +14,6 @@
   .club-hero { background: linear-gradient(135deg, #0F6E56, #07382c); color: white; padding: 4rem 2rem; text-align: center; }
   .club-hero h1 { font-size: clamp(2rem, 5vw, 3rem); margin-bottom: 1rem; }
   .club-hero p { max-width: 600px; margin: 0 auto; opacity: 0.9; }
-  .filter-btn {
-    padding: 0.5rem 1rem;
-    border-radius: 20px;
-    border: 1px solid var(--border);
-    background: var(--cream, #FAF7F2);
-    cursor: pointer;
-    font-size: 0.85rem;
-    font-weight: 600;
-    transition: all 0.2s ease;
-  }
-  .filter-btn:hover { background: var(--border); }
-  .filter-btn.active { background: #0F6E56; color: white; border-color: #0F6E56; }
   .basic-session-grid {
     display: grid;
     grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
@@ -59,7 +47,7 @@
   <link rel="stylesheet" href="shared/vendor/cosylanguages/css/ecosystem-strip.css">
   <link rel="stylesheet" href="shared/css/dark-fixes.css">
 </head>
-<body data-product="social">
+<body class="club-hub club-c1-c2-speaking-club" data-product="social">
 <div data-ecosystem-strip data-self="events"></div>
 
 <nav id="cosy-nav"></nav>

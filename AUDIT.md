@@ -301,6 +301,30 @@ somewhere) and 6 are `noindex` utility pages reached by form or app route
   and name `browse.html`. This is the check that would have caught the
   directory sitting invisible in the sitemap for as long as it did.
 
+### Fourth pass: the club chips
+
+The drift report's last big cluster was `.filter-btn`, copied into fifteen club
+hubs. It was not pure duplication: each hub re-themed the active chip with its
+own accent, so the same three rules existed fifteen times with one colour
+differing.
+
+- **The shape is shared now.** `.club-hub .filter-btn` in `sessions.css` holds
+  padding, 20px corners, cream fill, the hover fill and the 0.2s transition.
+  Each hub sets `--club-accent` and nothing else; the accents sit in one table
+  next to the rule. Drift fell from 60 entries to 12, and the colour baseline
+  from 58 to 10. Verified by stashing the change and measuring 15 hubs in both
+  themes in three states: 12 computed properties per chip, zero differences.
+- **`karaoke-club.html` carried dead chip CSS.** Three `.filter-btn` rules and
+  no `.filter-btn` element anywhere on the page. Removed with the rest.
+- **The accents need a design decision, not a refactor.** Eleven hues are in
+  that table: `#993556` plum, `#3F2B96` indigo, `#4F46E5` (Tailwind
+  indigo-600), `#4A154B` (Slack's aubergine), `#C0392B` (Flat UI
+  "pomegranate"), `#5D4037` brown, `#7A1C1C` maroon, and three legacy sage-era
+  greens including `#0F6E56` on five hubs. The brand has three colours. I did
+  not repaint them: each is a club identity and choosing which club becomes
+  teal or terracotta is the founders' call. They are one table now, so the
+  decision is a one-file change instead of fifteen.
+
 ### Backlog, ordered by payoff
 
 1. **Fold the last 58 drift entries into shared CSS.** The 600 that came from
@@ -333,12 +357,17 @@ somewhere) and 6 are `noindex` utility pages reached by form or app route
    `python3 -m http.server` and sweeps it in both themes on any page or
    stylesheet change. It is scoped by path because a copy-only change cannot
    move a colour, and the job takes minutes rather than seconds.
-8. **Localise the directory.** `browse.html` is English-only: the filter
+8. **Decide the club accents.** Eleven hues for three brand colours, in one
+   table in `sessions.css` after the fourth pass. Either each club keeps a
+   distinct hue chosen from a documented extended palette, or the accents
+   collapse onto teal and terracotta with the club identity carried by the
+   accent bar and headings instead.
+9. **Localise the directory.** `browse.html` is English-only: the filter
    labels, the card chrome and the "Showing 705 sessions" line. The nav entry
    is translated but the destination is not, which is the same mismatch as the
    funnel. It is one page and one script, so it is the cheapest place to prove
    the localisation pattern before repeating it on the hubs.
-9. **Fold the long tail.** `if-you-were` (5 decks) and `long-reads` (4) are
+10. **Fold the long tail.** `if-you-were` (5 decks) and `long-reads` (4) are
    thin for a club shelf: either grow them to ten or group them as short
    formats. 92 redirect files exist for 51 renamed speaking decks and 41
    merged cinema levels; once analytics show no inbound traffic they can go.
