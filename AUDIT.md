@@ -759,46 +759,17 @@ seductive, normality, consumerism, ubiquitous, status symbol, conditioning,
 vitality. The translated deck now drives its questions from the Russian cards;
 every other deck still pairs English questions with a Russian word list.
 
-**Open: the diary carousel quotes are copied from one deck to another.** The
-three lines in the carousel under the hero - "If we can magically find two hours
-to binge-watch a new TV series, do we really get to claim that we are too busy
-to call a friend?" - belong to `i-have-no-time-for-it`, and they are also
-rendering on 33 other pages, French and Russian included. They are string
-literals inside an inline `<script>`, which is why the translation pass and the
-element scanner both missed them; `scripts/apply_wonder_ru.py` now has a `js` map
-for exactly this. The two decks translated so far have their own quotes. The
-rest, by file:
+**Resolved: the carousel quotes were copied from one deck to another.** The
+three lines in the diary carousel - "If we can magically find two hours to
+binge-watch a new TV series..." - belonged to `i-have-no-time-for-it` and sat on
+34 other pages, French and Russian included. Every deck now has its own three
+lines, in its own language: `death-of-the-album` opens with "An album asks for
+forty minutes of your attention; a playlist asks for three", `ugly-produce` with
+"A carrot with two legs is still a carrot".
 
-- `fr/sessions/i-couldnt-help-but-wonder/death-of-the-album.html`
-- `fr/sessions/i-couldnt-help-but-wonder/feeling-empty-after-series.html`
-- `fr/sessions/i-couldnt-help-but-wonder/is-parenting-instinct-a-real-thing-or-scam.html`
-- `fr/sessions/i-couldnt-help-but-wonder/ugly-produce-anti-waste.html`
-- `fr/sessions/i-couldnt-help-but-wonder/why-do-we-try-to-relate-to-adhd.html`
-- `ru/sessions/i-couldnt-help-but-wonder/always-watched-in-a-crowd.html`
-- `ru/sessions/i-couldnt-help-but-wonder/appreciating-amy-winehouse-after-death.html`
-- `ru/sessions/i-couldnt-help-but-wonder/are-traditions-hidden-monogamy-upper-intermediate.html`
-- `ru/sessions/i-couldnt-help-but-wonder/are-traditions-hidden-monogamy.html`
-- `ru/sessions/i-couldnt-help-but-wonder/death-of-the-album.html`
-- `ru/sessions/i-couldnt-help-but-wonder/do-insects-hide-when-it-rains.html`
-- `ru/sessions/i-couldnt-help-but-wonder/does-euthanasia-reduce-suicide-rates.html`
-- `ru/sessions/i-couldnt-help-but-wonder/is-bad-weather-gods-anger.html`
-- `ru/sessions/i-couldnt-help-but-wonder/is-parenting-instinct-a-real-thing-or-scam.html`
-- `ru/sessions/i-couldnt-help-but-wonder/ugly-produce-anti-waste.html`
-- `ru/sessions/i-couldnt-help-but-wonder/whether-raindrops-select-where-to-fall.html`
-- `ru/sessions/i-couldnt-help-but-wonder/why-do-we-try-to-relate-to-adhd.html`
-- `ru/sessions/i-couldnt-help-but-wonder/why-is-everyone-copying-me.html`
-- `sessions/i-couldnt-help-but-wonder/always-watched-in-a-crowd.html`
-- `sessions/i-couldnt-help-but-wonder/appreciating-amy-winehouse-after-death.html`
-- `sessions/i-couldnt-help-but-wonder/are-traditions-hidden-monogamy-upper-intermediate.html`
-- `sessions/i-couldnt-help-but-wonder/are-traditions-hidden-monogamy.html`
-- `sessions/i-couldnt-help-but-wonder/collective-guilt-global-crisis.html`
-- `sessions/i-couldnt-help-but-wonder/death-of-the-album.html`
-- `sessions/i-couldnt-help-but-wonder/do-insects-hide-when-it-rains.html`
-- `sessions/i-couldnt-help-but-wonder/does-euthanasia-reduce-suicide-rates.html`
-- `sessions/i-couldnt-help-but-wonder/feeling-empty-after-series.html`
-- `sessions/i-couldnt-help-but-wonder/is-bad-weather-gods-anger.html`
-- `sessions/i-couldnt-help-but-wonder/is-parenting-instinct-a-real-thing-or-scam.html`
-- `sessions/i-couldnt-help-but-wonder/ugly-produce-anti-waste.html`
-- `sessions/i-couldnt-help-but-wonder/whether-raindrops-select-where-to-fall.html`
-- `sessions/i-couldnt-help-but-wonder/why-do-we-try-to-relate-to-adhd.html`
-- `sessions/i-couldnt-help-but-wonder/why-is-everyone-copying-me.html`
+**Open: neither carousel renders.** The scripts look for `#diary-quote` (42
+pages) and `#ledger-quote` (53 pages), and no page contains either element, so
+both blocks are dead code that runs, finds nothing and returns. The quotes are
+good content with nowhere to appear. Either the container markup was lost in a
+refactor and should come back, or the scripts and their arrays should go; that is
+a design decision, not a cleanup, so nothing was deleted.
