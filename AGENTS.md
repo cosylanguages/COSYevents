@@ -584,7 +584,7 @@ that variable works everywhere, not just in the two that happened to support it.
 
 ```bash
 npm ci          # node_modules is not committed
-npm test
+npm test        # includes the i18n fallback, image and drift gates
 npm run check-sitemap   # CI runs this; npm test does not
 npm run check-isolation
 npm run check-vendor
