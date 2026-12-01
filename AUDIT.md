@@ -240,6 +240,15 @@ layer was being overwritten, on 712 pages, by a copy of the vendored table.
   override of those nine tokens would have been silently ignored. The block is
   gone; the dark overrides it carried stay. Every one of 18 tokens on three
   page types resolves to the same computed value before and after.
+- **The no-JS language switcher had no test.** The fallback markup was right on
+  all thirteen pages, and a real browser with scripting off does follow
+  fr/index.html → ru/ and lands on a 200 whose title is Russian. Nothing
+  guarded it: the links sit inside `<noscript>`, where the ordinary link
+  checker does not look, and the only rule was a sentence in `AGENTS.md`.
+  `scripts/check_lang_switch_fallback.js` now resolves each link and fails on a
+  404, a missing language or missing styling; it is wired into `npm test`, and
+  was verified by pointing the Russian link at `../RX/` — the gate reported
+  both the dead link and the missing language.
 - **A warning box failed by 0.1.** Once the neutrals were unified, the
   `.discussion-topic-warning` strong line (`#087A80` on the indigo 5% tint it
   paints, 4.4:1) surfaced in two Wonder decks. Its ink is now

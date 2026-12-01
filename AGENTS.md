@@ -468,6 +468,13 @@ stylesheet has to travel with the markup, because `lang.css` only arrives with
 the script. Add the block when a new page gains a switcher, and keep the link
 prefix right for the page's depth.
 
+`npm run check-lang-fallback` enforces that: it finds every page that mounts the
+switcher and fails unless the fallback links all five languages, resolves each
+one to a real file, and brings its own styling. Depth is the trap it exists
+for — a page that copies a root page's `href="ru/"` two folders down links to a
+404 that nothing else catches, because the links are inside `<noscript>` where
+the ordinary link checker does not look.
+
 ### Static chrome translation
 
 Session pages, hubs and challenge pages tag footer and club-nav text with
