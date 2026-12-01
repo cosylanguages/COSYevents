@@ -449,3 +449,10 @@ resolved. It now says "Today's speaking wheel" until the script names the day.
 - YouTube: 119 embeds, all `loading="lazy"`, all sandboxed, all on
   `www.youtube.com/embed`. `AGENTS.md` still said 205; corrected.
 - Browser run over 745 pages: no JavaScript exception, no failed request.
+- Every club hub lists every deck it owns: all fifteen club directories, 100%
+  coverage against `data/sessions.json`. Nothing has quietly fallen off a hub.
+- `data/sessions.json`: 705 entries, 705 files, no duplicates, no dangling href.
+- `shared/audio/`: 27 MP3 files, all referenced (9 background tracks by
+  `club-music.js`, 18 voiceover drafts by `SESSION_AUDIO_MAP`), and none is
+  fetched before the reader presses play: both players construct `new Audio`
+  inside the click handler.
