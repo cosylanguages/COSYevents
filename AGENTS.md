@@ -203,6 +203,12 @@ parallel by default (`--workers=N` or `AUDIT_WORKERS`); a serial pass over the
 whole tree used to take about a quarter of an hour, and eight workers cut that
 to roughly two minutes on a laptop.
 
+It waits for `document.getAnimations()` to drain before sampling. The switch
+into dark mode starts the site's own 300 ms colour transitions, and a fixed
+250 ms wait sometimes landed inside one: an unchanged A2 chip on
+`debatable-relatable.html` measured 3.27:1, 4.3:1 and clean across three runs
+of the same command. A gate that fails on timing is worse than no gate.
+
 The audit walks every page in the tree, not just the root ones. It used to read
 only root-level files, which is how `it/index.html` and `el/index.html` kept a
 hard-coded `background: white` table under dark-mode ink: their rows measured
@@ -245,6 +251,19 @@ button before this was checked.
 
 Semantic greens are allowed and must stay: `#0f6b35`/`#25d366` for WhatsApp,
 greens for success and correct-answer states.
+
+### Image dimensions
+
+Every local `<img>` carries `width` and `height` equal to the file's intrinsic
+size, stamped by `node scripts/stamp_img_dimensions.js`; `--check` runs in
+`npm test`. Without them the browser reserves no space and the page jumps when
+the photo lands: on a Wonder session page the logo shifted everything below it
+by 230px, which is exactly the box the attributes now reserve. CSS still decides
+the rendered size, so the layout is unchanged once the file arrives.
+
+The stamper skips SVG, remote URLs, `srcset` images (the chosen candidate has
+its own size) and any `width`/`height` already declared, because those are a
+design decision and are allowed to disagree with the file.
 
 ### YouTube embeds
 

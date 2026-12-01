@@ -249,6 +249,14 @@ layer was being overwritten, on 712 pages, by a copy of the vendored table.
   404, a missing language or missing styling; it is wired into `npm test`, and
   was verified by pointing the Russian link at `../RX/` — the gate reported
   both the dead link and the missing language.
+- **The contrast audit was racy.** It switched the theme, waited a fixed
+  250 ms and measured — but the site's own colour transitions are 300 ms, and
+  the injected `transition:none` does not retract a transition that has already
+  started. The same A2 chip on `debatable-relatable.html` read 3.27:1, 4.3:1
+  and passing across three runs of the same command, which is how a green gate
+  can be a lie in both directions. The audit now waits for
+  `document.getAnimations()` to drain (3 s cap) before sampling; five repeated
+  runs of the same command now agree.
 - **A warning box failed by 0.1.** Once the neutrals were unified, the
   `.discussion-topic-warning` strong line (`#087A80` on the indigo 5% tint it
   paints, 4.4:1) surfaced in two Wonder decks. Its ink is now

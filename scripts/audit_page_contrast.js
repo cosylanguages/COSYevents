@@ -228,7 +228,17 @@ const auditFn = () => {
         s.textContent = '*,*::before,*::after{transition:none!important;animation:none!important}';
         document.head.appendChild(s);
       }, theme);
-      await page.waitForTimeout(250);
+      // The theme switch starts the site's own 0.3s colour transitions, and the
+      // injected `transition:none` does not retract one that already began.
+      // Sampling inside that window measured a blend: the same chip read
+      // 3.27:1, 4.3:1 and passing across three runs. Wait for the running
+      // animations to drain, then take the settled value.
+      await page.waitForFunction(
+        () => document.getAnimations().length === 0,
+        null,
+        { timeout: 3000, polling: 50 },
+      ).catch(() => {});
+      await page.waitForTimeout(150);
 
       const seen = new Set();
       const bad = (await page.evaluate(auditFn)).filter(b => {
