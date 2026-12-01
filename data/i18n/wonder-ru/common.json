@@ -119,6 +119,18 @@
   [
    "^← Back to (.*)$",
    "← Назад в \\1"
+  ],
+  [
+   "^<strong>Рамка темы:</strong> As I pondered (.*?), I couldn't help but wonder about the hidden forces shaping our daily lives\\.\\.\\.$",
+   "<strong>Рамка темы:</strong> Размышляя о том, \\1, я не могла не задуматься о скрытых силах, формирующих нашу повседневность..."
+  ],
+  [
+   "^\"As I pondered (.*?), I couldn't help but wonder about the hidden forces shaping our daily lives\\.\\.\\.\"$",
+   "\"Размышляя о том, \\1, я не могла не задуматься о скрытых силах, формирующих нашу повседневность...\""
   ]
- ]
+ ],
+ "html": {
+  "<strong>Цель:</strong> Activate schema and build personal connection. Focus on starting the conversational flow.": "<strong>Цель:</strong> Активировать фоновые знания и наладить личный контакт. Сосредоточиться на запуске разговора.",
+  "<strong>Цель:</strong> Introduce, check pronunciation, and encourage personalized use of core vocabulary.": "<strong>Цель:</strong> Ввести лексику, проверить произношение и побудить использовать её в личных примерах."
+ }
 }

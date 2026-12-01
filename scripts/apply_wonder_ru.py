@@ -107,8 +107,6 @@ def translate(inner, data):
     text = key_of(inner)
     if text in data['html']:
         return escape(data['html'][text])
-    if not is_leaf_text(inner):
-        return None
     if text in data['text']:
         return escape(data['text'][text])
     # Rules chain, so a label that needs two steps ("Round 1 : Column
