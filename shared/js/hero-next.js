@@ -6,11 +6,11 @@
 
   var lang = (document.documentElement.lang || 'en').slice(0, 2);
   var STR = {
-    en: { none: 'No session is scheduled right now.', ask: 'Ask on WhatsApp', join: 'Join', down: 'The schedule is unavailable right now.', wa: 'Hi! When is the next COSYevents session?' },
-    fr: { none: 'Aucune session n’est programmée pour le moment.', ask: 'Demander sur WhatsApp', join: 'Rejoindre', down: 'Le programme est indisponible pour le moment.', wa: 'Bonjour ! Quand est la prochaine session COSYevents ?' },
-    it: { none: 'Nessuna sessione in programma al momento.', ask: 'Chiedi su WhatsApp', join: 'Partecipa', down: 'Il programma non è disponibile al momento.', wa: 'Ciao! Quando è la prossima sessione COSYevents?' },
-    ru: { none: 'Сейчас нет запланированных сессий.', ask: 'Спросить в WhatsApp', join: 'Записаться', down: 'Расписание сейчас недоступно.', wa: 'Здравствуйте! Когда следующая сессия COSYevents?' },
-    el: { none: 'Δεν υπάρχει προγραμματισμένη συνεδρία αυτή τη στιγμή.', ask: 'Ρωτήστε στο WhatsApp', join: 'Συμμετοχή', down: 'Το πρόγραμμα δεν είναι διαθέσιμο αυτή τη στιγμή.', wa: 'Γεια σας! Πότε είναι η επόμενη συνεδρία COSYevents;' }
+    en: { none: 'No session is scheduled right now.', ask: 'Ask on WhatsApp', join: 'Join', down: 'The schedule is unavailable right now.', ics: 'Download the schedule (.ics)', wa: 'Hi! When is the next COSYevents session?' },
+    fr: { none: 'Aucune session n’est programmée pour le moment.', ask: 'Demander sur WhatsApp', join: 'Rejoindre', down: 'Le programme est indisponible pour le moment.', ics: 'Télécharger le programme (.ics)', wa: 'Bonjour ! Quand est la prochaine session COSYevents ?' },
+    it: { none: 'Nessuna sessione in programma al momento.', ask: 'Chiedi su WhatsApp', join: 'Partecipa', down: 'Il programma non è disponibile al momento.', ics: 'Scarica il programma (.ics)', wa: 'Ciao! Quando è la prossima sessione COSYevents?' },
+    ru: { none: 'Сейчас нет запланированных сессий.', ask: 'Спросить в WhatsApp', join: 'Записаться', down: 'Расписание сейчас недоступно.', ics: 'Скачать расписание (.ics)', wa: 'Здравствуйте! Когда следующая сессия COSYevents?' },
+    el: { none: 'Δεν υπάρχει προγραμματισμένη συνεδρία αυτή τη στιγμή.', ask: 'Ρωτήστε στο WhatsApp', join: 'Συμμετοχή', down: 'Το πρόγραμμα δεν είναι διαθέσιμο αυτή τη στιγμή.', ics: 'Κατεβάστε το πρόγραμμα (.ics)', wa: 'Γεια σας! Πότε είναι η επόμενη συνεδρία COSYevents;' }
   };
   var str = STR[lang] || STR.en;
   var scriptSrc = document.currentScript && document.currentScript.src ? document.currentScript.src : location.href;
@@ -35,6 +35,10 @@
     a.target = '_blank';
     a.rel = 'noopener';
     li.append(a);
+
+    var ics = el('a', '', str.ics);
+    ics.href = new URL('../../events-' + (STR[lang] ? lang : 'en') + '.ics', scriptSrc).href;
+    li.append(document.createTextNode(' \u00b7 '), ics);
     list.append(li);
   }
   function render(events) {

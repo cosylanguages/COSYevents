@@ -737,6 +737,9 @@
       // Check Strategy B: standard COSYevents sessions with rounds / vocabulary / meta
       var roundBlocks = Array.from(container.querySelectorAll('.round-block, .mistake-block'));
       var vocabSection = container.querySelector('#vocabulary, .vocab-grid-10');
+      // On song decks the vocabulary block is itself a round block, which is already a
+      // slide; counting it twice added an empty "Vocabulary" slide.
+      if (vocabSection && vocabSection.closest('.round-block, .mistake-block')) vocabSection = null;
 
       // Group 0: Overview (meta grid, debate duel box, snapshot, intro text)
       var metaGrid = container.querySelector('.session-meta-grid, .debate-duel-box, .theme-box, .perspective-mirror-box, .science-journal-box, .life-ledger-box, .mind-profile-box, .wonder-column-box');
@@ -747,7 +750,10 @@
 
         var stopsAt = vocabSection || (roundBlocks.length > 0 ? roundBlocks[0] : null);
         var current = container.firstElementChild;
-        while (current && current !== stopsAt) {
+        // Stop at the container that holds the first round too: taking it into the
+        // overview made every round slide a child of a hidden wrapper, so slides 2+
+        // rendered blank.
+        while (current && current !== stopsAt && !(stopsAt && current.contains(stopsAt))) {
           var next = current.nextElementSibling;
           if (!current.classList.contains('cosy-breadcrumbs') &&
               !current.classList.contains('back-link') &&
@@ -763,6 +769,12 @@
           overviewChildren.forEach(function (child) {
             overviewWrapper.appendChild(child);
           });
+          // The overview slide has no heading of its own, so a heading-order jump lands on the
+          // footer. Name the slide for screen readers without adding anything visible.
+          var overviewHeading = document.createElement('h2');
+          overviewHeading.className = 'sr-only';
+          overviewHeading.textContent = t('overview');
+          overviewWrapper.insertBefore(overviewHeading, overviewWrapper.firstChild);
           slides.push({
             element: overviewWrapper,
             title: t('overview')
@@ -794,7 +806,39 @@
       }
     }
 
+    // A malformed page can leave a captured block outside the document, or nest one
+    // round inside another (an unclosed div). Either way a tab for it opens on nothing,
+    // because its ancestor slide is hidden; the block still shows with its parent.
+    var capturedSlides = slides;
+    slides = slides.filter(function (s) {
+      if (!s.element || !s.element.isConnected) return false;
+      return !capturedSlides.some(function (other) {
+        return other !== s && other.element && other.element.contains(s.element);
+      });
+    });
+
     if (slides.length <= 1) return; // Not enough content to warrant a slide deck
+
+    // Blocks that sit between rounds without being round blocks (the science
+    // evaluation box, the final-challenge box) were never hidden, so they showed on
+    // every slide and their h4 skipped the round's hidden h3. They belong to the
+    // round above them.
+    var slideElements = slides.map(function (s) { return s.element; });
+    slides.forEach(function (slide) {
+      var sibling = slide.element.nextElementSibling;
+      while (sibling && slideElements.indexOf(sibling) === -1) {
+        var wrapsSlide = slideElements.some(function (el) { return el !== sibling && sibling.contains(el); });
+        if (sibling.nodeType === 1 && !wrapsSlide &&
+            sibling.tagName !== 'NAV' && sibling.tagName !== 'SCRIPT' &&
+            sibling.tagName !== 'STYLE' && sibling.tagName !== 'LINK' &&
+            !sibling.classList.contains('cosy-breadcrumbs') &&
+            !sibling.classList.contains('back-link') &&
+            !sibling.classList.contains('section-title')) {
+          (slide.extras = slide.extras || []).push(sibling);
+        }
+        sibling = sibling.nextElementSibling;
+      }
+    });
 
     // Tag slides with classes
     slides.forEach(function (item, idx) {
@@ -874,10 +918,15 @@
 
       bodyElem.classList.add('ce-slide-mode-active');
 
+      slides.forEach(function (s) {
+        (s.extras || []).forEach(function (extra) { extra.classList.add('ce-slide-hidden'); });
+      });
+
       slides.forEach(function (s, idx) {
         if (idx === currentSlideIndex) {
           s.element.classList.add('ce-slide-active');
           s.element.classList.remove('ce-slide-hidden');
+          (s.extras || []).forEach(function (extra) { extra.classList.remove('ce-slide-hidden'); });
           if (s.element.classList.contains('round-block') || s.element.classList.contains('mistake-block')) {
             s.element.classList.add('open');
             var body = s.element.querySelector('.round-body, .mistake-body');

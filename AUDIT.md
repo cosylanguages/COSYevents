@@ -452,14 +452,15 @@ resolved. It now says "Today's speaking wheel" until the script names the day.
 - Every club hub lists every deck it owns: all fifteen club directories, 100%
   coverage against `data/sessions.json`. Nothing has quietly fallen off a hub.
 - `data/sessions.json`: 705 entries, 705 files, no duplicates, no dangling href.
-- The one violation axe still reports is `heading-order` on karaoke song pages,
-  and it is a consequence of the layout, not of the markup. The six stage
-  rounds are collapsed to headings-only until clicked, so the visible sequence
-  is `<h1>` then the footer's `<h3> Courses`; a level is skipped. The source
-  order is h1 → h2 → h3 throughout and `check_heading_order.js` is right to
-  pass it. Fixing it means making the footer's four column headings `<h2>` and
-  demoting the toolkit block below them, which is a footer rewrite across every
-  page for a best-practice rule, so it is recorded rather than done.
+- `heading-order` on karaoke song pages was recorded here as a layout artefact
+  and left alone, on the assumption that the fix meant rewriting the footer on
+  every page. That was wrong, and the real cause was narrower: `initSlideDeck()`
+  synthesises the "Overview" slide at runtime by wrapping the pre-round blocks,
+  and the wrapper it creates has no heading. Slide 1 therefore showed `<h1>`
+  then the footer's `<h3> Courses`. The deck now prepends a `.sr-only` `<h2>`
+  carrying the translated "Overview" label, which fixes 101 decks at the source
+  without touching the footer, adding a visible element or changing the reading
+  order in scroll mode.
 - A 122-page axe sample (every root page, 12 locale pages, 100 random decks)
   leaves one violation, the documented karaoke heading-order. The contrast ones
   it did find were invisible rather than subtle: `body.theme-wonder-watched` is
@@ -482,3 +483,167 @@ resolved. It now says "Today's speaking wheel" until the script names the day.
   `club-music.js`, 18 voiceover drafts by `SESSION_AUDIO_MAP`), and none is
   fetched before the reader presses play: both players construct `new Audio`
   inside the click handler.
+
+## Seventh pass: the funnel, the fallbacks and the untranslated furniture
+
+A rendered axe run over every page in the tree (860 files, 113 of them
+meta-refresh stubs), plus a read of the copy each locale actually receives.
+Fixes first, then what is still open and why.
+
+**Fixed**
+
+1. **No route to prices from any locale homepage.** The tariff calculator is
+   the only place a visitor can learn what a session costs, and it lives on
+   `index.html`. The four locale homepages had no link to it, so a French
+   reader had to leave the locale to find out the price. Each now carries
+   `Tarifs` / `Цены` / `Tariffe` / `Τιμές` beside `Avis`, with the same `EN`
+   badge the site already puts on English-only destinations, `hreflang="en"`,
+   and `(en anglais)` text for screen readers. The language module keeps the
+   reader's interface language through `?ui=`, so the landing is the English
+   calculator with a French top bar, which is the honest version of the offer.
+2. **"Next up" said "Loading the schedule…" forever with scripting off.** The
+   card is filled by `hero-next.js`; without JavaScript, or when the schedule
+   fetch fails, the placeholder stayed. It now says the list needs JavaScript
+   and links `events-<lang>.ics`, which is a static file and needs no script.
+   The failure path inside the script offers the same file, so a reader whose
+   network blocks `calendar-data/events.json` still gets the dates.
+3. **Twelve French Mind Matters decks ended with a WhatsApp button after
+   `</footer>`**, outside every landmark, so axe reported `region`. The block
+   is now a `<section aria-label="Inscription via WhatsApp">` in the same place
+   with the same margins, so nothing moves and the CTA has a name.
+   `limerence.html` also carried a stray `</div>` after that block; removed.
+4. **Two French decks carried an English discussion note.** `Discussion Note:`
+   and its English sentence on `fear-of-love-control.html` and
+   `limerence.html` are now French, matching the `Note sur les thèmes
+   sensibles :` register the other ten decks already use.
+5. **The overview slide had no heading** (see the corrected karaoke entry
+   above): a `.sr-only` `<h2>` now names it, in the deck's own language.
+
+**Open, and why**
+
+- **The "Subconscious Mind Profile" box is English on 12 French and 2 Russian
+  decks.** Labels (`Core Human Tendency`, `Subconscious Trigger`, `Psychological
+  Phenomenon`, `Self-Reflection Anchor`) and values are both English, on pages
+  whose surrounding prose is translated. This is the largest remaining
+  half-translated block in the tree. It is a translation job, not a code job:
+  the values are per-deck psychology summaries ("Desire for External Validation
+  & Direction"), so they need the owner's voice rather than a string swap.
+  Translating the labels alone would leave a French heading over an English
+  value, which is worse than a coherent English box.
+- **The language switcher is a 13-page feature.** `fr/index.html`,
+  `fr/privacy.html`, the four locale homes, `privacy.html`, `account.html`,
+  `login.html`, `how-we-teach.html`, `past-events/`, `speaking-clubs/` and
+  `special-events/` mount it; the other 845 pages, including `browse.html` and
+  every deck, do not. The session nav those pages render already contains an
+  empty `[data-ce-lang-switcher]`, so the module would light it up if the page
+  loaded `cosyevents-lang.js`. Doing that would also switch on its same-site
+  link rewriting (`?ui=`), which is the right behaviour but needs its own test
+  pass over the 705 decks and the directory's filters, so it is not a
+  drive-by change. Every page that mounts the switcher has the `<noscript>`
+  fallback nav with all five locales, so the no-JS case is covered where the
+  switcher exists.
+- **No skip link on 734 pages.** Landmarks satisfy WCAG 2.4.1 and axe's
+  `bypass` rule, so this is an enhancement rather than a defect: a keyboard
+  user tabs the topbar, the ecosystem strip and the club disclosure before
+  reaching `<main>`. Adding one means a `.sr-only`-until-focused link as the
+  first child of `<body>` on every page, plus the generators that emit those
+  pages, which is a 740-file change that deserves its own pass.
+- **Two design previews fail axe on purpose.** `docs/design/colors.html`
+  demonstrates bad contrast (`.btn-bad`) and `teal-preview.html` has no
+  `<main>`; both are `noindex` references for the palette, not pages anyone
+  reads as a lesson. Any future scan should exclude `docs/design/`.
+- **`games/index.html` and `practice/index.html` are redirect stubs.** A scan
+  that follows `<meta http-equiv="refresh">` measures the external COSYgames
+  and COSYlanguages sites, not this repository: the first full run of this pass
+  attributed 63 `region` violations and a missing `<main>` to
+  `games/index.html` before the cause was clear. Exclude stubs before
+  attributing anything to a page.
+
+## Eighth pass: the slide deck, and what it was hiding
+
+A rendered axe run over all 860 pages, then every page it flagged, re-run after
+each change. The scan is only half the story: the deck script runs after the
+markup has been parsed, so a page can be valid on disk and broken in the
+browser.
+
+**Fixed**
+
+1. **Heading order was a deck problem, not a markup problem.**
+   `node scripts/check_heading_order.js` reports zero skips in the static HTML,
+   yet the rendered scan flagged 240 pages. `initSlideDeck` hides every round
+   block in slide mode, but only the elements it knew about: the science
+   evaluation box and the final-challenge box sit beside the rounds, so they
+   stayed visible on every slide, and their `<h4>` came after the previous
+   `<h2>` with the round's `<h3>` hidden in between. Those loose blocks now
+   follow the round above them (`slide.extras`), so the box appears on its own
+   round's slide, under that round's `h3`.
+2. **Every song deck had blank slides from slide 2 onwards.** The overview
+   wrapper took `.rounds-container` with it, because the loop that collects
+   overview content stopped only when it *reached* the first round block, and
+   that block lives inside the container. The wrapper was then hidden for every
+   other slide, taking all six rounds with it. The loop now stops at any
+   ancestor of the first round block. `sessions/karaoke-club/california-dreaming.html`
+   goes from one usable slide to eight.
+3. **Song decks carried an empty "Vocabulary" tab.** On those pages
+   `#vocabulary` *is* a round block, so it entered the deck twice: once as the
+   round, once as the "vocabulary section". It is now only a slide when it is
+   not already inside a round.
+4. **A tab for a nested round opened on nothing.** On 135 pages an unclosed
+   `<div>` puts one round block inside another (see the open item below). The
+   outer block is hidden while its tab is not active, so the inner block's tab
+   rendered blank. Blocks that are nested inside another block, or no longer in
+   the document, are now merged into the tab of the block that contains them.
+   `sessions/debatable-relatable/4-day-work-week.html` goes from eight tabs, two
+   of them dead, to four tabs that all show content.
+5. **`scripts/check_heading_order.js` and `scripts/check_lang_switch_fallback.js`
+   now run in `npm test`.** Both were one-off checks in the previous pass; a
+   regression in either would have been invisible.
+
+**Open, and why**
+
+- **135 session pages have one round block nested inside another.** The
+  unclosed `<div>` is almost always the grammar block's, which swallows
+  `s-r1`, `s-lst`, `s-r2` and `s-mistakes`. The same pages therefore also render
+  Round 2 *inside* the grammar card in scroll view, and `docs`-style validation
+  does not catch it because the markup is still well-formed enough to parse.
+  Counts by club: `the-greatest-quotes` 52, `debatable-relatable` 22,
+  `lets-celebrate` 21, `my-life-with-without` 15, `karaoke-club` 11,
+  `cinema-club` 7, `if-you-were` 5, `ru/i-couldnt-help-but-wonder` 2. The deck
+  compensates at runtime, but the honest fix is closing the divs at the
+  generator, which changes the layout of 135 pages and needs a visual pass of
+  its own. To list them again:
+
+  ```bash
+  python3 - <<'PY'
+  import glob, io
+  from html.parser import HTMLParser
+  class P(HTMLParser):
+      def __init__(self):
+          super().__init__(); self.stack = []; self.bad = False
+      def handle_starttag(self, tag, attrs):
+          if tag in ('div', 'section'):
+              cls = dict(attrs).get('class') or ''
+              if ('round-block' in cls or 'mistake-block' in cls) and \
+                 any('round-block' in c or 'mistake-block' in c for _, c, _ in self.stack):
+                  self.bad = True
+              self.stack.append((tag, cls, ''))
+      def handle_endtag(self, tag):
+          for i in range(len(self.stack) - 1, -1, -1):
+              if self.stack[i][0] == tag:
+                  del self.stack[i:]; break
+  for f in sorted(glob.glob('*/sessions/**/*.html', recursive=True)):
+      p = P(); p.feed(io.open(f, encoding='utf-8', errors='replace').read())
+      if p.bad: print(f)
+  PY
+  ```
+
+- **Four pages still report violations, all deliberately out of scope.**
+  `docs/design/colors.html` (`aria-allowed-attr`, `color-contrast`, `label`)
+  and `docs/design/teal-preview.html` (`landmark-one-main`, `region`) are the
+  palette references; `games/index.html` (`heading-order`,
+  `landmark-one-main`, `region`) and `practice/index.html`
+  (`label-content-name-mismatch`, `region`) are `noindex` meta-refresh stubs
+  that forward to sibling sites. Everything else in the 860-page tree is clean
+  at 1280 px. The scan forces the light theme; dark mode is measured by
+  `npm run audit:contrast`, which needs a served copy and a browser and is
+  therefore not in CI.

@@ -138,6 +138,24 @@ page the path back is its hub. That is survivable, but it means the switcher is
 a homepage feature rather than a site feature, which is a decision nobody wrote
 down.
 
+Two things about that switcher are worth knowing before anyone extends it. The
+`<noscript>` fallback beside it is complete: all 13 pages carry a plain nav with
+the five locales, so a reader without JavaScript can still change language, and
+the fallback and the switcher appear on exactly the same 13 pages. And the
+session nav that the other 845 pages render already contains an empty
+`[data-ce-lang-switcher]`, so the module would light it up if those pages loaded
+`cosyevents-lang.js`. It is the module's link rewriting (`?ui=`) that makes this
+a job rather than a line: it would touch every link on 705 decks and the
+directory's filters, so it needs its own pass.
+
+The price is the other half of the funnel. `index.html` carries the only tariff
+calculator, and the four locale homepages had no link to it at all, so an
+Italian reader could read a translated homepage and never learn what a session
+costs. They now carry `Tariffe` / `Tarifs` / `Цены` / `Τιμές` with the same `EN`
+badge the site uses for English-only destinations. The calculator itself is
+still English: translating its labels, plan names and result lines into four
+languages is the next honest step, and a cheaper one than translating 22 pages.
+
 ## Content that needs a decision
 
 - **35 Cinema films carry a machine-generated question dump where a description
@@ -152,6 +170,15 @@ down.
   My Life With & Without 19, Debatable & Relatable 29, Game Evenings 1). A hub
   with four sessions reads as abandoned. Consider grouping the small clubs under
   one "short series" hub, or marking them as a series rather than a club.
+- **The "Subconscious Mind Profile" box is English on 12 French and 2 Russian
+  decks.** Labels and values alike: `Core Human Tendency`, `Subconscious
+  Trigger`, `Psychological Phenomenon`, `Self-Reflection Anchor`, then a phrase
+  per deck ("Desire for External Validation & Direction"). The prose around it
+  is translated, so the box reads as a hole. It is a translation job with the
+  owner's voice, not a string swap: the values are per-deck summaries, and
+  translating only the labels would leave French headings over English values.
+  Same story, smaller, for the two English "Discussion Note" blocks that were
+  on French decks, now translated.
 - **Level strings are inconsistent in the data**: `A0–A1`, `A1`, `A2`, `B1`,
   `B1–B2`, `B2`, `B2–C1`, `C1`, `C1–C2`, `C2`, `A2–C1`. The filter copes (it
   extracts CEFR tokens), but the data is telling at least four different stories
@@ -218,6 +245,12 @@ contact. What is missing, and cheap:
 
 - 113 redirect stubs are correct and should stay; they are how old links keep
   working. Do not delete them.
+- 135 session pages nest one round block inside another because of an unclosed
+  `<div>`, usually the grammar block's. In scroll view Round 2 renders inside
+  the grammar card; in slide view the inner round's tab used to open on nothing.
+  The deck now merges those blocks into their parent's tab, but the markup
+  itself still needs closing at the generator (see the eighth pass in
+  `AUDIT.md`).
 - `shared/audio/` is 24 MB of music and voiceover assets. It is legitimate
   content, but it is the largest thing in the repo after `node_modules`, and
   nothing documents which page needs which file. A short inventory would stop it
@@ -234,6 +267,6 @@ contact. What is missing, and cheap:
 | 3 | Rename or fold the single-session club | small | stops a hub reading as abandoned |
 | 4 | Rewrite the 35 cinema descriptions as real one-liners | medium | cleans the source of truth |
 | 5 | Localise the 22 missing French funnel pages | large | makes French a real locale |
-| 6 | One `sensitive` field feeding both chip copies | small | today the hub and the deck disagree on 19 films |
+| 6 | One record behind the 18+ marking, or drop the hub badge | small | the hub and the deck disagree on 31 of 48 films |
 | 7 | A named host and a "why this word" note per hub | small | the human layer, in code |
 | 8 | A real nav on the homepage (levels, directory, events, account) | small | readers can leave the landing page |
