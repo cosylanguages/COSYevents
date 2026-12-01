@@ -180,7 +180,7 @@ def render_page(film):
 
   <section id="vocabulary">
     <h2 class="section-title">{ui['vocab_title']}</h2>
-    <h3 class="vocab-subtitle" style="margin-top: 2rem; margin-bottom: 1rem; font-family: 'Playfair Display', serif; color: #3D2B1F;">{ui['vocab_subtitle']}</h3>
+    <h3 class="vocab-subtitle" style="margin-top: 2rem; margin-bottom: 1rem; font-family: 'Fraunces', 'Literata', Georgia, serif; color: #3D2B1F;">{ui['vocab_subtitle']}</h3>
 {vocab}
   </section>
 
@@ -223,7 +223,7 @@ def render_page(film):
           <span>{ui['final_title']}</span><span class="round-toggle">▲</span>
         </h3>
         <div class="round-body" style="display:block; background: #FFFDF5; border: 1px solid #FFE0B2; border-radius: 12px; padding: 1.5rem; margin-top: 1rem;">
-          <p style="font-weight: 600; margin-top: 0; color: #E65100; font-size: 1.1rem; font-family: 'Playfair Display', serif;">{ui['final_intro']}</p>
+          <p style="font-weight: 600; margin-top: 0; color: #E65100; font-size: 1.1rem; font-family: 'Fraunces', 'Literata', Georgia, serif;">{ui['final_intro']}</p>
           <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 1rem; margin-bottom: 1.5rem; margin-top: 1rem;">
             <div style="background: white; border: 1px solid #FFE0B2; padding: 1rem; border-radius: 8px; box-shadow: var(--shadow-sm);"><strong style="color: #A5650F; display: block; margin-bottom: 0.5rem; font-size: 0.95rem;">{ui['final_setting']}</strong>{final_setting}</div>
             <div style="background: white; border: 1px solid #FFE0B2; padding: 1rem; border-radius: 8px; box-shadow: var(--shadow-sm);"><strong style="color: #A5650F; display: block; margin-bottom: 0.5rem; font-size: 0.95rem;">{ui['final_ending']}</strong>{final_ending}</div>

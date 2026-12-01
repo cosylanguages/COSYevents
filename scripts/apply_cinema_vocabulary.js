@@ -41,12 +41,12 @@ function renderVocabulary(film) {
   const filmUnits = film.units.filter(unit => unit.section === 'film');
   const slangUnits = film.units.filter(unit => unit.section === 'slang');
   const parts = [
-    `    <h3 class="vocab-subtitle" style="margin-top: 2rem; margin-bottom: 1rem; font-family: 'Playfair Display', serif; color: #3D2B1F;">1. Film Vocabulary</h3>`,
+    `    <h3 class="vocab-subtitle" style="margin-top: 2rem; margin-bottom: 1rem; font-family: 'Fraunces', 'Literata', Georgia, serif; color: #3D2B1F;">1. Film Vocabulary</h3>`,
     renderGrid(filmUnits),
   ];
   if (slangUnits.length) {
     parts.push(
-      `    <h3 class="vocab-subtitle" style="margin-top: 3.5rem; margin-bottom: 1rem; font-family: 'Playfair Display', serif; color: #3D2B1F;">2. Authentic Film Quotes &amp; Slang</h3>`,
+      `    <h3 class="vocab-subtitle" style="margin-top: 3.5rem; margin-bottom: 1rem; font-family: 'Fraunces', 'Literata', Georgia, serif; color: #3D2B1F;">2. Authentic Film Quotes &amp; Slang</h3>`,
       renderGrid(slangUnits)
     );
   }

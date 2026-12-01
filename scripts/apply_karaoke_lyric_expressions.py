@@ -66,19 +66,19 @@ def update_word_bank(page, grid_end, terms):
     if not match:
         return page
     pos = grid_end + match.start()
-    start = page.find("<div style=\"display: flex; flex-wrap: wrap; gap: 0.75rem; font-family: 'Nunito', sans-serif;\">", pos)
+    start = page.find("<div style=\"display: flex; flex-wrap: wrap; gap: 0.75rem; font-family: 'Commissioner', system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;\">", pos)
     if start == -1:
         return page
     end = find_div_end(page, start)
     inner = ''.join(f'<span class="club-tag" style="background: white; border-color: var(--border);">{esc(bank_tag(t))}</span>\n' for t in terms)
-    return page[:start] + "<div style=\"display: flex; flex-wrap: wrap; gap: 0.75rem; font-family: 'Nunito', sans-serif;\">\n" + inner + page[end-len('</div>'):]
+    return page[:start] + "<div style=\"display: flex; flex-wrap: wrap; gap: 0.75rem; font-family: 'Commissioner', system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;\">\n" + inner + page[end-len('</div>'):]
 
 def lyric_cards(expressions, lang):
     heading = HEADINGS[lang]
     label = OPPOSITE_LABELS[lang]
     template = CARD if lang == 'en' else CARD_NO_DEF
     cards = ''.join(template.format(term=esc(e['term']), definition=esc(e['definition']), example=esc(e['example']), opposite=esc(e['opposite']), opposite_label=label) for e in expressions)
-    return f'<h3 style="grid-column: 1 / -1; margin-top: 1rem; margin-bottom: 0.5rem; font-family:\'Playfair Display\', serif; font-size:1.1rem; color:var(--indigo);">{heading}</h3>\n' + cards
+    return f'<h3 style="grid-column: 1 / -1; margin-top: 1rem; margin-bottom: 0.5rem; font-family:\'Fraunces\', \'Literata\', Georgia, serif; font-size:1.1rem; color:var(--indigo);">{heading}</h3>\n' + cards
 
 def apply_to_grid(page, grid_start, expressions, lang):
     grid_end = find_div_end(page, grid_start)

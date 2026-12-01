@@ -30,7 +30,9 @@ const jsIgnoredClasses = new Set([
   'today', 'other-month', 'converted', 'planned', 'active', 'open',
   'seat-pill-ok', 'seat-pill-low', 'seat-pill-medium', 'badge-speaking-club',
   'badge-cinema-night', 'badge-special-event', 'is-current',
-  'view-details-btn', 'cosy-strip-link'
+  'view-details-btn', 'cosy-strip-link',
+  // marker the language module puts on links that leave the locale, not a style hook
+  'ce-en-link'
 ]);
 
 const pages = ['fr/index.html', 'ru/index.html', 'it/index.html', 'el/index.html'];
