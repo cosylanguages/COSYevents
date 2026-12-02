@@ -1663,8 +1663,8 @@ textarea.form-control {
   font-weight: 750;
 }
 .center-tab-btn.is-active {
-  color: #087a80;
-  border-bottom-color: #087a80;
+  color: #077276;
+  border-bottom-color: #077276;
 }
 .studio-preview {
   background: #0b2f31;
@@ -1727,4 +1727,35 @@ textarea.form-control {
   .flowrail-title strong { font-size: 16px; }
   .flowrail-card { min-width: 134px; padding: 8px 10px; }
   .flowrail-card small { display: none; }
+}
+
+/* The warm paper palette is light-mode only; dark mode keeps the token surfaces. */
+html[data-theme="dark"] .studio-body,
+html[data-theme="dark"] .studio-workspace { background: var(--st-bg); }
+html[data-theme="dark"] .studio-sidebar {
+  background: var(--st-chrome);
+  border-right-color: var(--st-line);
+}
+html[data-theme="dark"] .studio-center { background: var(--st-surface); }
+html[data-theme="dark"] .center-tabs-bar {
+  background: var(--st-chrome);
+  border-bottom-color: var(--st-line);
+}
+html[data-theme="dark"] .center-tab-btn.is-active {
+  color: var(--st-primary-ink);
+  border-bottom-color: var(--st-primary-ink);
+}
+html[data-theme="dark"] .block-toolbar-box {
+  background: var(--st-sunken);
+  border-color: var(--st-line);
+}
+html[data-theme="dark"] .block-toolbar-actions .btn-tool {
+  background: var(--st-surface);
+  border-color: var(--st-line);
+  color: var(--st-ink);
+}
+html[data-theme="dark"] .slide-canvas { background: var(--st-paper); }
+html[data-theme="dark"] .slide-instructions {
+  background: var(--st-sunken);
+  border-left-color: var(--st-primary-ink);
 }
