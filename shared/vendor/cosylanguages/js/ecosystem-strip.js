@@ -72,7 +72,7 @@
             panelTitle: 'Ecosystem',
             close: 'Close ecosystem menu',
             here: 'You are here',
-            intro: 'A quiet map of every COSY site.',
+            intro: 'A quiet map of the COSYlanguages ecosystem.',
             note: 'Every site stays independent. Your data stays where it belongs.',
             nav: { label: 'COSYlanguages ecosystem', languages: 'Languages', events: 'Clubs & events', magazine: 'Magazine', practice: 'Practice', login: 'Log in', contact: 'Contact us' },
             groups: { learn: 'Learn & explore', live: 'Live & play', space: 'Your space' }
@@ -85,7 +85,7 @@
             panelTitle: 'Écosystème',
             close: 'Fermer le menu de l’écosystème',
             here: 'Vous êtes ici',
-            intro: 'Une carte tranquille de tous les sites COSY.',
+            intro: 'Une carte tranquille de tous les sites COSYlanguages.',
             note: 'Chaque site reste indépendant. Vos données restent là où elles doivent être.',
             nav: { label: 'Écosystème COSYlanguages', languages: 'Langues', events: 'Clubs et événements', magazine: 'Magazine', practice: 'Pratique', login: 'Connexion', contact: 'Nous contacter' },
             groups: { learn: 'Apprendre et explorer', live: 'Vivre et jouer', space: 'Votre espace' }
@@ -98,7 +98,7 @@
             panelTitle: 'Ecosistema',
             close: 'Chiudi il menu dell’ecosistema',
             here: 'Sei qui',
-            intro: 'Una mappa tranquilla di tutti i siti COSY.',
+            intro: 'Una mappa tranquilla di tutti i siti COSYlanguages.',
             note: 'Ogni sito resta indipendente. I tuoi dati restano dove devono stare.',
             nav: { label: 'Ecosistema COSYlanguages', languages: 'Lingue', events: 'Club ed eventi', magazine: 'Rivista', practice: 'Pratica', login: 'Accedi', contact: 'Contattaci' },
             groups: { learn: 'Impara ed esplora', live: 'Vivi e gioca', space: 'Il tuo spazio' }
@@ -111,7 +111,7 @@
             panelTitle: 'Экосистема',
             close: 'Закрыть меню экосистемы',
             here: 'Вы здесь',
-            intro: 'Тихая карта всех сайтов COSY.',
+            intro: 'Тихая карта всех сайтов COSYlanguages.',
             note: 'Каждый сайт остаётся независимым. Ваши данные остаются там, где им место.',
             nav: { label: 'Экосистема COSYlanguages', languages: 'Языки', events: 'Клубы и события', magazine: 'Журнал', practice: 'Практика', login: 'Войти', contact: 'Связаться' },
             groups: { learn: 'Учиться и исследовать', live: 'Жить и играть', space: 'Ваше пространство' }
@@ -124,7 +124,7 @@
             panelTitle: 'Οικοσύστημα',
             close: 'Κλείσιμο μενού οικοσυστήματος',
             here: 'Είστε εδώ',
-            intro: 'Ένας ήρεμος χάρτης όλων των ιστότοπων COSY.',
+            intro: 'Ένας ήρεμος χάρτης όλων των ιστότοπων COSYlanguages.',
             note: 'Κάθε ιστότοπος παραμένει ανεξάρτητος. Τα δεδομένα σας μένουν εκεί που ανήκουν.',
             nav: { label: 'Οικοσύστημα COSYlanguages', languages: 'Γλώσσες', events: 'Λέσχες και εκδηλώσεις', magazine: 'Περιοδικό', practice: 'Εξάσκηση', login: 'Σύνδεση', contact: 'Επικοινωνία' },
             groups: { learn: 'Μάθετε και εξερευνήστε', live: 'Ζήστε και παίξτε', space: 'Ο χώρος σας' }
