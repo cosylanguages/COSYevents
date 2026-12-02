@@ -215,7 +215,7 @@ body.theme-dark .daily-directory-chip {
     color: inherit;
 }
 
-@media (max-width: 900px) {
+@media (max-width: 1024px) {
     .daily-directory--compact { grid-template-columns: repeat(auto-fit, minmax(140px, 1fr)); }
     .daily-directory-chip { min-width: 0; white-space: normal; text-align: center; }
 }
