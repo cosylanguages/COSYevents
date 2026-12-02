@@ -13,7 +13,7 @@
   <!-- Core & Studio Styles -->
   <script src="shared/js/cosy-theme.js"></script>
   <link rel="stylesheet" href="shared/css/tokens.css">
-  <link rel="stylesheet" href="shared/css/studio.css?v=20261202c">
+  <link rel="stylesheet" href="shared/css/studio.css?v=20261202d">
 
   <!-- Supabase JS Client SDK -->
   <script src="shared/vendor/supabase.js"></script>
@@ -646,6 +646,7 @@
           if (action === 'presets') click('#btn-presets-menu');
           if (action === 'source') click('#btn-open-catalog');
           if (action === 'write') {
+            click('#tab-card-content');
             const editor = document.querySelector('#textarea-card-content');
             if (editor) { editor.focus(); editor.scrollIntoView({ behavior: 'smooth', block: 'center' }); }
           }
