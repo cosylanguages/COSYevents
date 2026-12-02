@@ -541,3 +541,151 @@ html[data-cosy-theme="dark"] .cosy-ecosystem-strip {
     display: none !important;
   }
 }
+
+/* ── Top-bar mode ───────────────────────────────────────────────────────────── */
+/* A host can make its own brand the trigger. The dock hides and the panel becomes a
+   centred mega menu below the brand, matching the hub navigation. */
+
+@media (min-width: 768px) {
+  .cosy-ecosystem-strip.has-topbar-trigger .cosy-eco-dock {
+    display: none;
+  }
+}
+
+.cosy-ecosystem-strip.has-topbar-trigger .cosy-eco-panel {
+  position: fixed;
+  top: var(--cosy-topbar-offset, 64px);
+  left: 50%;
+  right: auto;
+  bottom: auto;
+  width: min(1040px, calc(100vw - 32px));
+  max-height: calc(100vh - 96px);
+  transform: translate(-50%, -8px) scale(0.985);
+  transform-origin: top center;
+}
+
+.cosy-ecosystem-strip.has-topbar-trigger .cosy-eco-panel.open {
+  transform: translate(-50%, 0) scale(1);
+}
+
+.cosy-ecosystem-strip.has-topbar-trigger .cosy-eco-panel::after {
+  display: none;
+}
+
+.cosy-ecosystem-strip.has-topbar-trigger .cosy-eco-panel-body {
+  flex-direction: row;
+  flex-wrap: wrap;
+  gap: 18px;
+}
+
+.cosy-ecosystem-strip.has-topbar-trigger .cosy-eco-group {
+  flex: 1 1 240px;
+}
+
+.cosy-ecosystem-strip.has-topbar-trigger .cosy-eco-grid {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+
+/* ── Global top-bar links ───────────────────────────────────────────────────── */
+
+.cosy-global-links {
+  display: flex;
+  align-items: center;
+  gap: 2px;
+  min-width: 0;
+  margin-left: auto;
+}
+
+.cosy-global-link,
+.cosy-global-login,
+.cosy-global-contact {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 7px 9px;
+  border: 0;
+  border-radius: 999px;
+  background: transparent;
+  color: inherit;
+  font: inherit;
+  font-size: 0.82rem;
+  font-weight: 600;
+  line-height: 1.1;
+  text-decoration: none;
+  white-space: nowrap;
+  cursor: pointer;
+  transition: background-color 0.18s ease, opacity 0.18s ease;
+}
+
+.cosy-global-link {
+  opacity: 0.82;
+}
+
+.cosy-global-link:hover,
+.cosy-global-link:focus-visible,
+.cosy-global-login:hover,
+.cosy-global-login:focus-visible,
+.cosy-global-contact:hover,
+.cosy-global-contact:focus-visible {
+  opacity: 1;
+  background: rgba(0, 0, 0, 0.06);
+  outline: none;
+}
+
+.cosy-global-tools {
+  display: flex;
+  align-items: center;
+  gap: 2px;
+}
+
+.cosy-global-contact {
+  border: 1px solid currentColor;
+}
+
+.cosy-global-link-icon {
+  font-size: 0.95rem;
+  line-height: 1;
+}
+
+@media (max-width: 1180px) {
+  .cosy-global-link,
+  .cosy-global-login,
+  .cosy-global-contact {
+    padding: 7px;
+  }
+
+  .cosy-global-link-label {
+    display: none;
+  }
+}
+
+@media (max-width: 900px) {
+  .cosy-global-links {
+    display: none;
+  }
+}
+
+@media (max-width: 767px) {
+  .cosy-ecosystem-strip.has-topbar-trigger .cosy-eco-panel {
+    top: auto;
+    right: 0;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    max-height: 88vh;
+    transform: translateY(100%);
+    transform-origin: bottom center;
+  }
+
+  .cosy-ecosystem-strip.has-topbar-trigger .cosy-eco-panel.open {
+    transform: translateY(0);
+  }
+
+  .cosy-ecosystem-strip.has-topbar-trigger .cosy-eco-panel-body {
+    flex-direction: column;
+  }
+
+  .cosy-ecosystem-strip.has-topbar-trigger .cosy-eco-grid {
+    grid-template-columns: 1fr;
+  }
+}

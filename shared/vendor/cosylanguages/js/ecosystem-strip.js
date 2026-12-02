@@ -50,6 +50,15 @@
         { key: 'space', label: 'Your space' }
     ];
 
+    // The four public entry points every host can show in its top bar. They mirror the hub
+    // navigation so a visitor can move between sites without opening the ecosystem panel.
+    var GLOBAL_LINKS = [
+        { key: 'languages', icon: '🌍', url: BASE + 'COSYlanguages/index.html#languages' },
+        { key: 'events',    icon: '🎉', url: BASE + 'COSYevents/' },
+        { key: 'magazine',  icon: '📰', url: BASE + 'COSYmagazine/' },
+        { key: 'practice',  icon: '💡', url: BASE + 'COSYpractice/' }
+    ];
+
     var AUTH_STORAGE_KEY = 'cosy-auth';
 
     // UI chrome translated for the languages the ecosystem ships. Destination promises stay
@@ -65,6 +74,7 @@
             here: 'You are here',
             intro: 'A quiet map of every COSY site.',
             note: 'Every site stays independent. Your data stays where it belongs.',
+            nav: { label: 'COSYlanguages ecosystem', languages: 'Languages', events: 'Clubs & events', magazine: 'Magazine', practice: 'Practice', login: 'Log in', contact: 'Contact us' },
             groups: { learn: 'Learn & explore', live: 'Live & play', space: 'Your space' }
         },
         fr: {
@@ -77,6 +87,7 @@
             here: 'Vous êtes ici',
             intro: 'Une carte tranquille de tous les sites COSY.',
             note: 'Chaque site reste indépendant. Vos données restent là où elles doivent être.',
+            nav: { label: 'Écosystème COSYlanguages', languages: 'Langues', events: 'Clubs et événements', magazine: 'Magazine', practice: 'Pratique', login: 'Connexion', contact: 'Nous contacter' },
             groups: { learn: 'Apprendre et explorer', live: 'Vivre et jouer', space: 'Votre espace' }
         },
         it: {
@@ -89,6 +100,7 @@
             here: 'Sei qui',
             intro: 'Una mappa tranquilla di tutti i siti COSY.',
             note: 'Ogni sito resta indipendente. I tuoi dati restano dove devono stare.',
+            nav: { label: 'Ecosistema COSYlanguages', languages: 'Lingue', events: 'Club ed eventi', magazine: 'Rivista', practice: 'Pratica', login: 'Accedi', contact: 'Contattaci' },
             groups: { learn: 'Impara ed esplora', live: 'Vivi e gioca', space: 'Il tuo spazio' }
         },
         ru: {
@@ -101,6 +113,7 @@
             here: 'Вы здесь',
             intro: 'Тихая карта всех сайтов COSY.',
             note: 'Каждый сайт остаётся независимым. Ваши данные остаются там, где им место.',
+            nav: { label: 'Экосистема COSYlanguages', languages: 'Языки', events: 'Клубы и события', magazine: 'Журнал', practice: 'Практика', login: 'Войти', contact: 'Связаться' },
             groups: { learn: 'Учиться и исследовать', live: 'Жить и играть', space: 'Ваше пространство' }
         },
         el: {
@@ -113,6 +126,7 @@
             here: 'Είστε εδώ',
             intro: 'Ένας ήρεμος χάρτης όλων των ιστότοπων COSY.',
             note: 'Κάθε ιστότοπος παραμένει ανεξάρτητος. Τα δεδομένα σας μένουν εκεί που ανήκουν.',
+            nav: { label: 'Οικοσύστημα COSYlanguages', languages: 'Γλώσσες', events: 'Λέσχες και εκδηλώσεις', magazine: 'Περιοδικό', practice: 'Εξάσκηση', login: 'Σύνδεση', contact: 'Επικοινωνία' },
             groups: { learn: 'Μάθετε και εξερευνήστε', live: 'Ζήστε και παίξτε', space: 'Ο χώρος σας' }
         }
     };
@@ -129,6 +143,61 @@
             .replace(/>/g, '&gt;')
             .replace(/"/g, '&quot;')
             .replace(/'/g, '&#39;');
+    }
+
+    function loginUrl() {
+        var redirect = '';
+        try {
+            if (window.location && window.location.href) {
+                redirect = '?redirect=' + encodeURIComponent(window.location.href);
+            }
+        } catch (e) {}
+        return BASE + 'COSYlanguages/login.html' + redirect;
+    }
+
+    function globalLinksHTML(t) {
+        var nav = t.nav || STRINGS.en.nav;
+        return GLOBAL_LINKS.map(function (link) {
+            return '<a class="cosy-global-link" href="' + escapeHTML(link.url) + '">' +
+                '<span class="cosy-global-link-icon" aria-hidden="true">' + escapeHTML(link.icon) + '</span>' +
+                '<span class="cosy-global-link-label">' + escapeHTML(nav[link.key] || link.key) + '</span>' +
+            '</a>';
+        }).join('');
+    }
+
+    function globalToolsHTML(t) {
+        var nav = t.nav || STRINGS.en.nav;
+        return '<a class="cosy-global-login" href="' + escapeHTML(loginUrl()) + '">' +
+                '<span aria-hidden="true">🔐</span><span class="cosy-global-link-label">' + escapeHTML(nav.login) + '</span>' +
+            '</a>' +
+            '<a class="cosy-global-contact" href="https://wa.me/330766784195?text=Hi!" target="_blank" rel="noopener">' +
+                '<span aria-hidden="true">💬</span><span class="cosy-global-link-label">' + escapeHTML(nav.contact) + '</span>' +
+            '</a>';
+    }
+
+    // Fill the optional nav/tools placeholders a host puts in its own top bar. The
+    // placeholders are outside [data-ecosystem-strip], so this runs independently.
+    function hydrateGlobalChrome() {
+        if (!document.querySelectorAll) return;
+        var t = stringsFor((document.documentElement && document.documentElement.lang) || 'en');
+        var links = document.querySelectorAll('[data-ecosystem-links]');
+        Array.prototype.forEach.call(links || [], function (el) {
+            if (!el || !el.hasAttribute || !el.hasAttribute('data-ecosystem-links')) return;
+            if (el.getAttribute && el.getAttribute('data-filled') === 'true') return;
+            el.innerHTML = globalLinksHTML(t);
+            if (el.setAttribute) el.setAttribute('data-filled', 'true');
+        });
+        var tools = document.querySelectorAll('[data-ecosystem-tools]');
+        Array.prototype.forEach.call(tools || [], function (el) {
+            if (!el || !el.hasAttribute || !el.hasAttribute('data-ecosystem-tools')) return;
+            if (el.getAttribute && el.getAttribute('data-filled') === 'true') return;
+            el.innerHTML = globalToolsHTML(t);
+            if (el.setAttribute) el.setAttribute('data-filled', 'true');
+        });
+    }
+
+    function hasTopbarTrigger() {
+        return !!(document.querySelector && document.querySelector('[data-ecosystem-trigger]'));
     }
 
     // A stored Supabase session is a JSON object with access_token and a future expiry. Anything
@@ -245,8 +314,10 @@
         var id = panelId(host);
 
         host.classList.add('cosy-ecosystem-strip');
+        if (hasTopbarTrigger()) host.classList.add('has-topbar-trigger');
         host.setAttribute('role', 'navigation');
         host.setAttribute('aria-label', t.label);
+        hydrateGlobalChrome();
 
         // On a later refresh, update the panel body in place so the dock, focus and any host
         // control already moved into it keep their listeners.
@@ -299,6 +370,15 @@
             return !panel.hasAttribute('hidden') && panel.classList.contains('open');
         }
 
+        function setExpanded(value) {
+            var state = value ? 'true' : 'false';
+            if (trigger && trigger.setAttribute) trigger.setAttribute('aria-expanded', state);
+            var external = document.querySelectorAll ? document.querySelectorAll('[data-ecosystem-trigger]') : [];
+            Array.prototype.forEach.call(external || [], function (el) {
+                if (el && el.setAttribute) el.setAttribute('aria-expanded', state);
+            });
+        }
+
         function showBackdrop() {
             if (backdrop && mobile()) backdrop.removeAttribute('hidden');
         }
@@ -307,16 +387,22 @@
             if (backdrop) backdrop.setAttribute('hidden', '');
         }
 
-        function open(by) {
+        function open(by, sourceEl) {
             if (isOpen()) return;
             clearTimeout(closeTimer);
+            if (sourceEl && sourceEl.getBoundingClientRect) {
+                try {
+                    var rect = sourceEl.getBoundingClientRect();
+                    document.documentElement.style.setProperty('--cosy-topbar-offset', Math.round(rect.bottom + 10) + 'px');
+                } catch (e) {}
+            }
             panel.removeAttribute('hidden');
             if (window.requestAnimationFrame) {
                 window.requestAnimationFrame(function () { panel.classList.add('open'); });
             } else {
                 panel.classList.add('open');
             }
-            trigger.setAttribute('aria-expanded', 'true');
+            setExpanded(true);
             openedBy = by;
             showBackdrop();
             if (by !== 'hover') {
@@ -332,7 +418,7 @@
             clearTimeout(hoverTimer);
             panel.classList.remove('open');
             panel.setAttribute('hidden', '');
-            trigger.setAttribute('aria-expanded', 'false');
+            setExpanded(false);
             hideBackdrop();
             var hadFocus = panel.contains && panel.contains(document.activeElement);
             openedBy = null;
@@ -370,6 +456,50 @@
                 e.preventDefault();
                 open('keyboard');
             }
+        });
+
+        // A host top bar can make its own brand the trigger. On desktop the panel opens on
+        // hover; on touch it opens on tap so the brand never navigates away by accident.
+        var externalTriggers = document.querySelectorAll ? document.querySelectorAll('[data-ecosystem-trigger]') : [];
+        Array.prototype.forEach.call(externalTriggers || [], function (ext) {
+            if (!ext || ext.__cosyEcoTriggerBound) return;
+            ext.__cosyEcoTriggerBound = true;
+            if (ext.setAttribute) {
+                ext.setAttribute('aria-haspopup', 'dialog');
+                ext.setAttribute('aria-expanded', 'false');
+            }
+            var extHoverTimer = null;
+            ext.addEventListener('mouseenter', function () {
+                if (mobile()) return;
+                clearTimeout(closeTimer);
+                clearTimeout(extHoverTimer);
+                extHoverTimer = setTimeout(function () { open('hover', ext); }, 140);
+            });
+            ext.addEventListener('mouseleave', function () {
+                if (mobile()) return;
+                clearTimeout(extHoverTimer);
+                closeTimer = setTimeout(function () { close(false); }, 420);
+            });
+            // On touch the brand keeps its normal home link; the small dock stays visible
+            // as the ecosystem trigger, so the brand never traps navigation.
+            ext.addEventListener('click', function (e) {
+                if (mobile() && isOpen()) close(true);
+            });
+            ext.addEventListener('keydown', function (e) {
+                if (e.key === 'ArrowDown') {
+                    e.preventDefault();
+                    if (isOpen()) close(true);
+                    else open('keyboard', ext);
+                }
+            });
+        });
+
+        panel.addEventListener('mouseenter', function () {
+            clearTimeout(closeTimer);
+        });
+        panel.addEventListener('mouseleave', function () {
+            if (mobile()) return;
+            closeTimer = setTimeout(function () { close(false); }, 420);
         });
 
         if (closeBtn) {
@@ -410,6 +540,7 @@
         document.addEventListener('click', function (e) {
             if (!isOpen()) return;
             if (host.contains && host.contains(e.target)) return;
+            if (e.target && e.target.closest && e.target.closest('[data-ecosystem-trigger]')) return;
             close(false);
         });
 
