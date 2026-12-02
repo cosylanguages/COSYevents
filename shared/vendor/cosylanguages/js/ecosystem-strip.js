@@ -1,24 +1,24 @@
 /**
- * COSYlanguages Ecosystem Strip (shared)
+ * COSYlanguages Ecosystem Dock (shared)
  * File: js/ecosystem-strip.js
  *
- * One shared "🌐 COSYlanguages Ecosystem" bar for every COSYlanguages site except the COSYlanguages hub itself.
- * It links to the sibling repositories; it never copies their content.
+ * A compact, hover-or-tap ecosystem launcher for every COSYlanguages site except the hub.
+ * It replaces the old always-open link bar with a small dock in the bottom-right corner.
+ * The dock is always present, but it only takes space when the visitor opens it.
  *
  * Hosts mount it with:
  *   <link rel="stylesheet" href="https://cosylanguages.github.io/COSYlanguages/css/ecosystem-strip.css">
  *   <div data-ecosystem-strip data-self="events"></div>
  *   <script src="https://cosylanguages.github.io/COSYlanguages/js/ecosystem-strip.js" defer></script>
  *
- * `data-self` (languages|events|data|tools|practice|games|platform|manuals|studio) removes the host's
- * own link. COSYplatform and COSYmanuals are shown only to signed-in visitors; the session is read
- * from the shared Supabase storage key "cosy-auth" (same key every COSYlanguages site writes), and the bar
+ * `data-self` (languages|events|data|tools|practice|games|magazine|manuals|platform|world)
+ * removes the host's own link. COSYplatform is gated; the session is read from the shared
+ * Supabase storage key "cosy-auth" (same key every COSYlanguages site writes), and the dock
  * updates live when the visitor signs in or out in another tab.
  *
- * Add `data-theme-toggle` to the mount to opt into the shared theme engine (dark mode): the saved or
- * system theme is applied on load and, when the page has no theme control of its own, a toggle is
- * added to the bar's trailing slot. Pages without the attribute are not touched in any way, and a
- * page that already ships its own control is left alone so no second toggle is ever added.
+ * Add `data-theme-toggle` to the mount to opt into the shared theme engine (dark mode): the
+ * saved or system theme is applied on load and, when the page has no theme control of its own,
+ * a toggle is added to the dock's trailing slot. Pages without the attribute are not touched.
  */
 
 (function () {
@@ -28,30 +28,93 @@
 
     // Public sites every visitor sees, in canonical order. The host's own entry is dropped via data-self.
     var PUBLIC_DESTINATIONS = [
-        { key: 'languages', label: 'COSYlanguages', icon: '🏠', url: BASE + 'COSYlanguages/' },
-        { key: 'events',    label: 'COSYevents',    icon: '🎉', url: BASE + 'COSYevents/' },
-        { key: 'data',      label: 'COSYdata',      icon: '📊', url: BASE + 'COSYdata/' },
-        { key: 'tools',     label: 'COSYtools',     icon: '🔎', url: BASE + 'COSYtools/' },
-        { key: 'practice',  label: 'COSYpractice',  icon: '🗣️', url: BASE + 'COSYpractice/' },
-        { key: 'games',     label: 'COSYgames',     icon: '🎮', url: BASE + 'COSYgames/' },
-        { key: 'magazine',  label: 'COSYmagazine',  icon: '📰', url: BASE + 'COSYmagazine/' }
+        { key: 'languages', label: 'COSYlanguages', icon: '🏠', url: BASE + 'COSYlanguages/', promise: 'Lessons, teachers and the whole map', group: 'learn' },
+        { key: 'data',      label: 'COSYdata',      icon: '📊', url: BASE + 'COSYdata/',      promise: 'Vocabulary, dictionaries and open data', group: 'learn' },
+        { key: 'tools',     label: 'COSYtools',     icon: '🔎', url: BASE + 'COSYtools/',     promise: 'Conjugation, grammar and reference tools', group: 'learn' },
+        { key: 'practice',  label: 'COSYpractice',  icon: '🗣️', url: BASE + 'COSYpractice/',  promise: 'Daily drills and speaking prompts', group: 'learn' },
+        { key: 'manuals',   label: 'COSYmanuals',   icon: '📖', url: BASE + 'COSYmanuals/',   promise: 'Grammar manuals and textbooks', group: 'learn' },
+        { key: 'events',    label: 'COSYevents',    icon: '🎉', url: BASE + 'COSYevents/',    promise: 'Speaking clubs and live workshops', group: 'live' },
+        { key: 'games',     label: 'COSYgames',     icon: '🎮', url: BASE + 'COSYgames/',     promise: 'Games that make practice feel like play', group: 'live' },
+        { key: 'magazine',  label: 'COSYmagazine',  icon: '📰', url: BASE + 'COSYmagazine/',  promise: 'Articles, guides and podcasts', group: 'live' },
+        { key: 'world',     label: 'COSYworld',     icon: '🧭', url: BASE + 'COSYworld/',     promise: 'An open world for language adventures', group: 'live' }
     ];
 
     // Gated / account areas, revealed only to signed-in visitors.
     var MEMBER_DESTINATIONS = [
-        { key: 'platform', label: 'COSYplatform', icon: '🧑‍🏫', url: BASE + 'COSYplatform/' },
-        { key: 'manuals',  label: 'COSYmanuals',  icon: '📖', url: BASE + 'COSYmanuals/' }
+        { key: 'platform', label: 'COSYplatform', icon: '🧑‍🏫', url: BASE + 'COSYplatform/', promise: 'Your courses, progress and class space', group: 'space', isGated: true }
+    ];
+
+    var GROUPS = [
+        { key: 'learn', label: 'Learn & explore' },
+        { key: 'live',  label: 'Live & play' },
+        { key: 'space', label: 'Your space' }
     ];
 
     var AUTH_STORAGE_KEY = 'cosy-auth';
 
-    // The brand phrase and accessible name, translated for the languages the ecosystem ships.
+    // UI chrome translated for the languages the ecosystem ships. Destination promises stay
+    // in English because the product names and the ecosystem vocabulary are English.
     var STRINGS = {
-        en: { brand: '🌐 COSYlanguages Ecosystem:', label: 'COSYlanguages Ecosystem products' },
-        fr: { brand: '🌐 Écosystème COSYlanguages :', label: 'Produits de l\u2019écosystème COSYlanguages' },
-        it: { brand: '🌐 Ecosistema COSYlanguages:', label: 'Prodotti dell\u2019ecosistema COSYlanguages' },
-        ru: { brand: '🌐 Экосистема COSYlanguages:', label: 'Продукты экосистемы COSYlanguages' },
-        el: { brand: '🌐 Οικοσύστημα COSYlanguages:', label: 'Προϊόντα οικοσυστήματος COSYlanguages' }
+        en: {
+            brand: '🌐 COSYlanguages Ecosystem:',
+            label: 'COSYlanguages Ecosystem products',
+            trigger: 'Ecosystem',
+            menuLabel: 'COSYlanguages ecosystem navigation',
+            panelTitle: 'Ecosystem',
+            close: 'Close ecosystem menu',
+            here: 'You are here',
+            intro: 'A quiet map of every COSY site.',
+            note: 'Every site stays independent. Your data stays where it belongs.',
+            groups: { learn: 'Learn & explore', live: 'Live & play', space: 'Your space' }
+        },
+        fr: {
+            brand: '🌐 Écosystème COSYlanguages :',
+            label: 'Produits de l’écosystème COSYlanguages',
+            trigger: 'Écosystème',
+            menuLabel: 'Navigation de l’écosystème COSYlanguages',
+            panelTitle: 'Écosystème',
+            close: 'Fermer le menu de l’écosystème',
+            here: 'Vous êtes ici',
+            intro: 'Une carte tranquille de tous les sites COSY.',
+            note: 'Chaque site reste indépendant. Vos données restent là où elles doivent être.',
+            groups: { learn: 'Apprendre et explorer', live: 'Vivre et jouer', space: 'Votre espace' }
+        },
+        it: {
+            brand: '🌐 Ecosistema COSYlanguages:',
+            label: 'Prodotti dell’ecosistema COSYlanguages',
+            trigger: 'Ecosistema',
+            menuLabel: 'Navigazione dell’ecosistema COSYlanguages',
+            panelTitle: 'Ecosistema',
+            close: 'Chiudi il menu dell’ecosistema',
+            here: 'Sei qui',
+            intro: 'Una mappa tranquilla di tutti i siti COSY.',
+            note: 'Ogni sito resta indipendente. I tuoi dati restano dove devono stare.',
+            groups: { learn: 'Impara ed esplora', live: 'Vivi e gioca', space: 'Il tuo spazio' }
+        },
+        ru: {
+            brand: '🌐 Экосистема COSYlanguages:',
+            label: 'Продукты экосистемы COSYlanguages',
+            trigger: 'Экосистема',
+            menuLabel: 'Навигация по экосистеме COSYlanguages',
+            panelTitle: 'Экосистема',
+            close: 'Закрыть меню экосистемы',
+            here: 'Вы здесь',
+            intro: 'Тихая карта всех сайтов COSY.',
+            note: 'Каждый сайт остаётся независимым. Ваши данные остаются там, где им место.',
+            groups: { learn: 'Учиться и исследовать', live: 'Жить и играть', space: 'Ваше пространство' }
+        },
+        el: {
+            brand: '🌐 Οικοσύστημα COSYlanguages:',
+            label: 'Προϊόντα οικοσυστήματος COSYlanguages',
+            trigger: 'Οικοσύστημα',
+            menuLabel: 'Πλοήγηση στο οικοσύστημα COSYlanguages',
+            panelTitle: 'Οικοσύστημα',
+            close: 'Κλείσιμο μενού οικοσυστήματος',
+            here: 'Είστε εδώ',
+            intro: 'Ένας ήρεμος χάρτης όλων των ιστότοπων COSY.',
+            note: 'Κάθε ιστότοπος παραμένει ανεξάρτητος. Τα δεδομένα σας μένουν εκεί που ανήκουν.',
+            groups: { learn: 'Μάθετε και εξερευνήστε', live: 'Ζήστε και παίξτε', space: 'Ο χώρος σας' }
+        }
     };
 
     function stringsFor(lang) {
@@ -88,24 +151,89 @@
         }
     }
 
-    function linkHTML(dest) {
-        return '<a class="cosy-strip-link" href="' + escapeHTML(dest.url) + '">' +
-            escapeHTML(dest.label) + ' ' + escapeHTML(dest.icon) + '</a>';
+    function labelFor(key) {
+        var all = PUBLIC_DESTINATIONS.concat(MEMBER_DESTINATIONS);
+        for (var i = 0; i < all.length; i++) {
+            if (all[i].key === key) return all[i].label;
+        }
+        return key ? key.charAt(0).toUpperCase() + key.slice(1) : '';
     }
 
-    function linksHTML(selfKey) {
+    function destinationsFor(selfKey) {
         var destinations = PUBLIC_DESTINATIONS.slice();
         if (isSignedIn()) destinations = destinations.concat(MEMBER_DESTINATIONS);
+        return destinations.filter(function (dest) { return dest.key !== selfKey; });
+    }
 
-        // The host's own site is left out of the bar entirely.
-        destinations = destinations.filter(function (dest) { return dest.key !== selfKey; });
+    function cardHTML(dest) {
+        var lock = dest.isGated ? ' <span class="cosy-eco-card-lock" aria-label="Members">🔒</span>' : '';
+        return '<a class="cosy-strip-link cosy-eco-card" href="' + escapeHTML(dest.url) + '" data-key="' + escapeHTML(dest.key) + '"' +
+            (dest.isGated ? ' data-gated="true"' : '') + '>' +
+            '<span class="cosy-eco-card-icon" aria-hidden="true">' + escapeHTML(dest.icon) + '</span>' +
+            '<span class="cosy-eco-card-body">' +
+                '<span class="cosy-eco-card-title">' + escapeHTML(dest.label) + lock + '</span>' +
+                '<span class="cosy-eco-card-promise" lang="en">' + escapeHTML(dest.promise) + '</span>' +
+            '</span>' +
+            '<span class="cosy-eco-card-arrow" aria-hidden="true">↗</span>' +
+            '</a>';
+    }
 
-        return destinations.map(function (dest) {
-            return '<li>' + linkHTML(dest) + '</li>';
+    function groupsHTML(selfKey, t) {
+        var destinations = destinationsFor(selfKey);
+        return GROUPS.map(function (group) {
+            var items = destinations.filter(function (dest) { return dest.group === group.key; });
+            if (!items.length) return '';
+            var title = (t.groups && t.groups[group.key]) || group.label;
+            return '<section class="cosy-eco-group" data-accent="' + escapeHTML(group.key) + '">' +
+                '<h3 class="cosy-eco-group-title">' + escapeHTML(title) + '</h3>' +
+                '<div class="cosy-eco-grid">' + items.map(cardHTML).join('') + '</div>' +
+                '</section>';
         }).join('');
     }
 
-    // Hosts may keep their own trailing control (e.g. COSYtools' theme toggle) inside the bar:
+    function introHTML(selfKey, t) {
+        var selfLabel = labelFor(selfKey);
+        if (!selfLabel) return escapeHTML(t.intro);
+        return escapeHTML(t.intro) + ' <span class="cosy-eco-here-inline">' + escapeHTML(t.here) + ': <strong>' + escapeHTML(selfLabel) + '</strong></span>';
+    }
+
+    var uid = 0;
+    function panelId(host) {
+        if (!host.__cosyEcoPanelId) {
+            uid += 1;
+            host.__cosyEcoPanelId = 'cosy-eco-panel-' + uid;
+        }
+        return host.__cosyEcoPanelId;
+    }
+
+    function dockHTML(id, t) {
+        return '<div class="cosy-eco-dock">' +
+            '<button type="button" class="cosy-eco-trigger" aria-expanded="false" aria-controls="' + escapeHTML(id) + '" aria-haspopup="dialog">' +
+                '<span class="cosy-eco-trigger-icon" aria-hidden="true">🌐</span>' +
+                '<span class="cosy-eco-trigger-label">' + escapeHTML(t.trigger) + '</span>' +
+                '<span class="cosy-eco-trigger-chevron" aria-hidden="true">▾</span>' +
+            '</button>' +
+            '<span class="cosy-strip-extra"></span>' +
+            '</div>';
+    }
+
+    function panelHTML(selfKey, id, t) {
+        return '<div class="cosy-eco-backdrop" hidden aria-hidden="true"></div>' +
+            '<div class="cosy-eco-panel" id="' + escapeHTML(id) + '" role="dialog" aria-label="' + escapeHTML(t.menuLabel) + '" hidden>' +
+                '<div class="cosy-eco-panel-head">' +
+                    '<div class="cosy-eco-panel-heading">' +
+                        '<span class="cosy-eco-eyebrow cosy-strip-brand">' + escapeHTML(t.brand) + '</span>' +
+                        '<h2 class="cosy-eco-panel-title">' + escapeHTML(t.panelTitle) + '</h2>' +
+                    '</div>' +
+                    '<button type="button" class="cosy-eco-close" aria-label="' + escapeHTML(t.close) + '">✕</button>' +
+                '</div>' +
+                '<p class="cosy-eco-panel-intro">' + introHTML(selfKey, t) + '</p>' +
+                '<div class="cosy-eco-panel-body">' + groupsHTML(selfKey, t) + '</div>' +
+                '<div class="cosy-eco-panel-foot"><span class="cosy-eco-foot-note">' + escapeHTML(t.note) + '</span></div>' +
+            '</div>';
+    }
+
+    // Hosts may keep their own trailing control (e.g. COSYtools' theme toggle) inside the dock:
     //   <div data-ecosystem-strip data-self="tools"><button id="cosy-theme-toggle">…</button></div>
     var EXTRA_SELECTOR = '[data-strip-extra], #cosy-theme-toggle';
 
@@ -114,33 +242,190 @@
         var lang = host.getAttribute('data-lang') ||
             (document.documentElement && document.documentElement.lang) || 'en';
         var t = stringsFor(lang);
+        var id = panelId(host);
+
         host.classList.add('cosy-ecosystem-strip');
         host.setAttribute('role', 'navigation');
         host.setAttribute('aria-label', t.label);
 
-        // On a later refresh, update the brand and links in place so any host control we already
-        // moved into the bar keeps its event listeners.
-        var inner = host.querySelector('.cosy-strip-inner');
-        if (inner) {
-            var brandEl = inner.querySelector('.cosy-strip-brand');
-            if (brandEl) brandEl.textContent = t.brand;
-            var listEl = inner.querySelector('.cosy-strip-links');
-            if (listEl) listEl.innerHTML = linksHTML(selfKey);
+        // On a later refresh, update the panel body in place so the dock, focus and any host
+        // control already moved into it keep their listeners.
+        var existingPanel = host.querySelector && host.querySelector('.cosy-eco-panel');
+        if (existingPanel) {
+            var body = existingPanel.querySelector && existingPanel.querySelector('.cosy-eco-panel-body');
+            if (body) body.innerHTML = groupsHTML(selfKey, t);
+            var intro = existingPanel.querySelector && existingPanel.querySelector('.cosy-eco-panel-intro');
+            if (intro) intro.innerHTML = introHTML(selfKey, t);
+            var brand = existingPanel.querySelector && existingPanel.querySelector('.cosy-strip-brand');
+            if (brand) brand.textContent = t.brand;
+            var title = existingPanel.querySelector && existingPanel.querySelector('.cosy-eco-panel-title');
+            if (title) title.textContent = t.panelTitle;
             return;
         }
 
-        var extra = host.querySelector(EXTRA_SELECTOR);
-        host.innerHTML = '<div class="cosy-strip-inner">' +
-            '<span class="cosy-strip-brand">' + escapeHTML(t.brand) + '</span>' +
-            '<ul class="cosy-strip-links">' + linksHTML(selfKey) + '</ul>' +
-            '<span class="cosy-strip-extra"></span>' +
-            '</div>';
+        var extra = host.querySelector ? host.querySelector(EXTRA_SELECTOR) : null;
+        host.innerHTML = dockHTML(id, t) + panelHTML(selfKey, id, t);
 
         // Move the live node (not a copy) into the trailing slot so it keeps its listeners.
-        if (extra) {
-            var slot = host.querySelector('.cosy-strip-extra');
-            if (slot && slot.appendChild) slot.appendChild(extra);
+        var slot = host.querySelector && host.querySelector('.cosy-strip-extra');
+        if (extra && slot && slot.appendChild) slot.appendChild(extra);
+
+        bind(host);
+    }
+
+    function bind(host) {
+        if (!host.addEventListener || host.__cosyEcoBound) return;
+        host.__cosyEcoBound = true;
+
+        var trigger = host.querySelector('.cosy-eco-trigger');
+        var panel = host.querySelector('.cosy-eco-panel');
+        var closeBtn = host.querySelector('.cosy-eco-close');
+        var backdrop = host.querySelector('.cosy-eco-backdrop');
+        if (!trigger || !panel) return;
+
+        var hoverTimer = null;
+        var closeTimer = null;
+        var openedBy = null;
+
+        function mobile() {
+            try {
+                return !!(window.matchMedia && window.matchMedia('(max-width: 767px)').matches);
+            } catch (e) {
+                return false;
+            }
         }
+
+        function isOpen() {
+            return !panel.hasAttribute('hidden') && panel.classList.contains('open');
+        }
+
+        function showBackdrop() {
+            if (backdrop && mobile()) backdrop.removeAttribute('hidden');
+        }
+
+        function hideBackdrop() {
+            if (backdrop) backdrop.setAttribute('hidden', '');
+        }
+
+        function open(by) {
+            if (isOpen()) return;
+            clearTimeout(closeTimer);
+            panel.removeAttribute('hidden');
+            if (window.requestAnimationFrame) {
+                window.requestAnimationFrame(function () { panel.classList.add('open'); });
+            } else {
+                panel.classList.add('open');
+            }
+            trigger.setAttribute('aria-expanded', 'true');
+            openedBy = by;
+            showBackdrop();
+            if (by !== 'hover') {
+                var first = panel.querySelector('.cosy-eco-card, .cosy-eco-close');
+                if (first && first.focus) {
+                    try { first.focus({ preventScroll: true }); } catch (e) { first.focus(); }
+                }
+            }
+        }
+
+        function close(returnFocus) {
+            if (!isOpen()) return;
+            clearTimeout(hoverTimer);
+            panel.classList.remove('open');
+            panel.setAttribute('hidden', '');
+            trigger.setAttribute('aria-expanded', 'false');
+            hideBackdrop();
+            var hadFocus = panel.contains && panel.contains(document.activeElement);
+            openedBy = null;
+            if (returnFocus && hadFocus && trigger.focus) trigger.focus();
+        }
+
+        function toggle() {
+            if (isOpen()) close(true);
+            else open('click');
+        }
+
+        trigger.addEventListener('click', function (e) {
+            e.preventDefault();
+            toggle();
+        });
+
+        trigger.addEventListener('mouseenter', function () {
+            if (mobile()) return;
+            clearTimeout(closeTimer);
+            hoverTimer = setTimeout(function () { open('hover'); }, 140);
+        });
+
+        host.addEventListener('mouseenter', function () {
+            clearTimeout(closeTimer);
+        });
+
+        host.addEventListener('mouseleave', function () {
+            if (mobile()) return;
+            clearTimeout(hoverTimer);
+            closeTimer = setTimeout(function () { close(false); }, 240);
+        });
+
+        trigger.addEventListener('keydown', function (e) {
+            if (e.key === 'ArrowDown') {
+                e.preventDefault();
+                open('keyboard');
+            }
+        });
+
+        if (closeBtn) {
+            closeBtn.addEventListener('click', function (e) {
+                e.preventDefault();
+                close(true);
+            });
+        }
+
+        if (backdrop) {
+            backdrop.addEventListener('click', function () { close(true); });
+        }
+
+        panel.addEventListener('keydown', function (e) {
+            if (e.key !== 'Tab' || openedBy === 'hover') return;
+            var focusables = Array.prototype.slice.call(
+                panel.querySelectorAll('a[href], button:not([disabled]), [tabindex="0"]')
+            ).filter(function (el) { return el.offsetParent !== null; });
+            if (!focusables.length) return;
+            var first = focusables[0];
+            var last = focusables[focusables.length - 1];
+            if (e.shiftKey && document.activeElement === first) {
+                e.preventDefault();
+                last.focus();
+            } else if (!e.shiftKey && document.activeElement === last) {
+                e.preventDefault();
+                first.focus();
+            }
+        });
+
+        document.addEventListener('keydown', function (e) {
+            if (e.key === 'Escape' && isOpen()) {
+                e.preventDefault();
+                close(true);
+            }
+        });
+
+        document.addEventListener('click', function (e) {
+            if (!isOpen()) return;
+            if (host.contains && host.contains(e.target)) return;
+            close(false);
+        });
+
+        try {
+            if (window.matchMedia) {
+                var mq = window.matchMedia('(max-width: 767px)');
+                if (mq.addEventListener) {
+                    mq.addEventListener('change', function () {
+                        if (isOpen()) {
+                            if (mobile()) showBackdrop();
+                            else hideBackdrop();
+                        }
+                    });
+                }
+            }
+        } catch (e) {}
     }
 
     // ── Shared theme engine (opt-in via data-theme-toggle on the mount) ──────────────
@@ -149,7 +434,7 @@
     var THEME_KEY = 'cosy.theme';
     var THEME_LEGACY = ['cosy_theme', 'ce-theme'];
 
-    // Any control a page already ships. If one is present the bar never adds a second toggle.
+    // Any control a page already ships. If one is present the dock never adds a second toggle.
     var THEME_CONTROL_SELECTOR = '[data-cosy-theme-toggle], #cosy-theme-toggle, #bn-theme, ' +
         '.theme-toggle-btn, .cosy-theme-btn, .cosy-theme-toggle-btn, .cg-theme-btn, .ev-theme-btn, .dh-theme-btn';
 
@@ -276,7 +561,7 @@
         });
     }
 
-    // Re-render every mounted strip when the session changes in this tab or another one.
+    // Re-render every mounted dock when the session changes in this tab or another one.
     function refreshAll() {
         Array.prototype.forEach.call(document.querySelectorAll('[data-ecosystem-strip]'), function (el) {
             render(el);

@@ -11,16 +11,16 @@
       "bytes": 3506
     },
     "css/ecosystem-strip.css": {
-      "sha256": "531c7612c02c499c0c7aed668f662a64de0bccf693aba81687a1b0216479d66e",
-      "bytes": 3562
+      "sha256": "ac1b4ecd0507c88c2b21b44eb997d8dc522c265967772acb1bbfc0791cb15b14",
+      "bytes": 13395
     },
     "css/daily-directory.css": {
       "sha256": "b6f5767ce32a685675f26006fa6e19033b68d8ff76341b8429db05be42c930d9",
       "bytes": 6251
     },
     "js/ecosystem-strip.js": {
-      "sha256": "f6ff05cd1d6c27cdeb449926e926ef2455d72c380310504b4b39ed3a1d3cc2ab",
-      "bytes": 13640
+      "sha256": "548d8c8d7a409fbca0da889db7ab26a29de63de302fd2ab38af422aa4f0fe24b",
+      "bytes": 26789
     },
     "js/daily-directory.js": {
       "sha256": "c4a9cee81c3abfa593ca089683a6092790471e5dbd2ecb05bd66dd517059630f",
