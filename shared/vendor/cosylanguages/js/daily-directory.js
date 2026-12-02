@@ -56,11 +56,12 @@
             key: 'languages', repo: 'COSYlanguages', icon: '🌍',
             title: 'Daily Strip',
             url: BASE + 'COSYlanguages/',
-            description: 'The hub daily strip: word, verb, speaking and writing prompts, and a fun fact, with level filtering.',
+            description: 'The hub daily strip: word, verb, speaking and writing prompts, a fun fact and a tongue twister, with level filtering.',
             slots: [
                 { label: 'Word & Verb', icon: '📖' },
                 { label: 'Speaking & Writing', icon: '✍️' },
-                { label: 'Fun Fact', icon: '💡' }
+                { label: 'Fun Fact', icon: '💡' },
+                { label: 'Tongue Twister', icon: '👅' }
             ]
         },
         {
@@ -84,6 +85,15 @@
                 { label: 'Conjugation Drill', icon: '🔤' },
                 { label: 'Preposition Drill', icon: '🎯' }
             ]
+        },
+        {
+            key: 'platform', repo: 'COSYplatform', icon: '👅',
+            title: 'Tongue Twister & Pronunciation',
+            url: BASE + 'COSYplatform/profile.html',
+            description: 'A level-aware tongue twister on your student profile, with a listen-and-repeat warm-up.',
+            slots: [
+                { label: 'Tongue Twister of the Day', icon: '👅' }
+            ]
         }
     ];
 
@@ -102,30 +112,34 @@
         fr: {
             data: { title: 'Vocabulaire du jour', description: 'Mot, verbe, verbe + préposition, verbe à particule et expression du jour, générés à partir du dictionnaire.' },
             practice: { title: 'Expression orale et écrite', description: "Invites quotidiennes d'expression orale et écrite, plus le Défi du jour avec séries." },
-            languages: { title: 'Bandeau quotidien', description: "Le bandeau quotidien du hub : mot, verbe, invites d'oral et d'écrit, et une anecdote, avec filtre par niveau." },
+            languages: { title: 'Bandeau quotidien', description: "Le bandeau quotidien du hub : mot, verbe, invites d'oral et d'écrit, une anecdote et un virelangue, avec filtre par niveau." },
             events: { title: 'Culture et événements', description: 'Projecteurs du jour : fête du jour, science, musique, cinéma et télévision.' },
-            tools: { title: 'Exercices quotidiens', description: "Entraînez la conjugaison du verbe du jour et devinez la préposition, en lien avec le vocabulaire du jour." }
+            tools: { title: 'Exercices quotidiens', description: "Entraînez la conjugaison du verbe du jour et devinez la préposition, en lien avec le vocabulaire du jour." },
+            platform: { title: 'Virelangue et prononciation', description: "Un virelangue adapté à votre niveau sur votre profil étudiant, avec un échauffement écouter-et-répéter." }
         },
         it: {
             data: { title: 'Vocabolario del giorno', description: 'Parola, verbo, verbo + preposizione, phrasal verb e modo di dire del giorno, generati dal dizionario.' },
             practice: { title: 'Parlato e scritto', description: 'Spunti quotidiani di speaking e writing più la Sfida del giorno con le serie.' },
-            languages: { title: 'Striscia quotidiana', description: "La striscia quotidiana dell'hub: parola, verbo, spunti di speaking e writing e una curiosità, con filtro per livello." },
+            languages: { title: 'Striscia quotidiana', description: "La striscia quotidiana dell'hub: parola, verbo, spunti di speaking e writing, una curiosità e uno scioglilingua, con filtro per livello." },
             events: { title: 'Cultura ed eventi', description: 'Riflettori del giorno: festa del giorno, scienza, musica, cinema e TV.' },
-            tools: { title: 'Esercizi quotidiani', description: 'Esercita la coniugazione del verbo del giorno e indovina la preposizione, in linea con il vocabolario del giorno.' }
+            tools: { title: 'Esercizi quotidiani', description: 'Esercita la coniugazione del verbo del giorno e indovina la preposizione, in linea con il vocabolario del giorno.' },
+            platform: { title: 'Scioglilingua e pronuncia', description: 'Uno scioglilingua adatto al tuo livello nel profilo studente, con un riscaldamento ascolta-e-ripeti.' }
         },
         ru: {
             data: { title: 'Слово дня', description: 'Слово, глагол, глагол + предлог, фразовый глагол и идиома дня — генерируются из словаря.' },
             practice: { title: 'Говорение и письмо', description: 'Ежедневные задания на говорение и письмо плюс «Вызов дня» с сериями.' },
-            languages: { title: 'Дневная лента', description: 'Дневная лента хаба: слово, глагол, задания на говорение и письмо и интересный факт, с фильтром по уровню.' },
+            languages: { title: 'Дневная лента', description: 'Дневная лента хаба: слово, глагол, задания на говорение и письмо, интересный факт и скороговорка, с фильтром по уровню.' },
             events: { title: 'Культура и события', description: 'Ежедневные подборки: праздник дня, наука, музыка, кино и ТВ.' },
-            tools: { title: 'Ежедневные упражнения', description: 'Тренируйте спряжение глагола дня и угадывайте предлог — в связке со словарём дня.' }
+            tools: { title: 'Ежедневные упражнения', description: 'Тренируйте спряжение глагола дня и угадывайте предлог — в связке со словарём дня.' },
+            platform: { title: 'Скороговорка и произношение', description: 'Скороговорка по вашему уровню в профиле ученика с разминкой «слушай и повторяй».' }
         },
         el: {
             data: { title: 'Λέξη της ημέρας', description: 'Λέξη, ρήμα, ρήμα + πρόθεση, phrasal verb και ιδιωτισμός της ημέρας, από το λεξικό.' },
             practice: { title: 'Ομιλία και γραφή', description: 'Καθημερινά θέματα ομιλίας και γραφής και η Πρόκληση της ημέρας με σερί.' },
-            languages: { title: 'Καθημερινή λωρίδα', description: 'Η καθημερινή λωρίδα του κόμβου: λέξη, ρήμα, θέματα ομιλίας και γραφής και μια διασκεδαστική πληροφορία, με φίλτρο επιπέδου.' },
+            languages: { title: 'Καθημερινή λωρίδα', description: 'Η καθημερινή λωρίδα του κόμβου: λέξη, ρήμα, θέματα ομιλίας και γραφής, μια διασκεδαστική πληροφορία και ένας γλωσσοδέτης, με φίλτρο επιπέδου.' },
             events: { title: 'Πολιτισμός και εκδηλώσεις', description: 'Καθημερινά στιγμιότυπα: γιορτή της ημέρας, επιστήμη, μουσική, κινηματογράφος και τηλεόραση.' },
-            tools: { title: 'Καθημερινές ασκήσεις', description: 'Εξασκηθείτε στην κλίση του ρήματος της ημέρας και μαντέψτε την πρόθεση, με βάση το λεξικό της ημέρας.' }
+            tools: { title: 'Καθημερινές ασκήσεις', description: 'Εξασκηθείτε στην κλίση του ρήματος της ημέρας και μαντέψτε την πρόθεση, με βάση το λεξικό της ημέρας.' },
+            platform: { title: 'Γλωσσοδέτης και προφορά', description: 'Ένας γλωσσοδέτης για το επίπεδό σας στο προφίλ μαθητή, με προθέρμανση ακούω-και-επαναλαμβάνω.' }
         }
     };
 
