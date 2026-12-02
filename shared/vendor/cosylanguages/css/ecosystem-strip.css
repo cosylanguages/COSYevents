@@ -261,6 +261,10 @@
 }
 
 .cosy-eco-group-title {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  flex-wrap: wrap;
   margin: 0;
   padding-left: 2px;
   color: var(--cosy-color-sage, #416b49);
@@ -268,6 +272,24 @@
   font-weight: 800;
   letter-spacing: 0.08em;
   text-transform: uppercase;
+}
+
+.cosy-eco-tier-badge {
+  display: inline-flex;
+  align-items: center;
+  padding: 3px 7px;
+  border-radius: 999px;
+  background: rgba(65, 107, 73, 0.12);
+  color: var(--cosy-color-sage-deep, #2f5136);
+  font-size: 0.58rem;
+  font-weight: 800;
+  letter-spacing: 0.06em;
+  white-space: nowrap;
+}
+
+.cosy-eco-group[data-tier="member"] .cosy-eco-tier-badge {
+  background: rgba(148, 94, 5, 0.14);
+  color: var(--cosy-color-amber, #945e05);
 }
 
 .cosy-eco-group[data-accent="live"] .cosy-eco-group-title {
@@ -362,6 +384,54 @@
   transform: translate(0, 0);
 }
 
+.cosy-ecosystem-strip .cosy-eco-card.is-locked {
+  border-style: dashed;
+  background: transparent;
+}
+
+.cosy-ecosystem-strip .cosy-eco-card.is-locked .cosy-eco-card-promise,
+.cosy-ecosystem-strip .cosy-eco-card.is-locked .cosy-eco-card-arrow {
+  opacity: 0.72;
+}
+
+.cosy-eco-member-cta {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  margin-top: 14px;
+  padding: 11px 12px;
+  border: 1px solid var(--cosy-strip-border);
+  border-radius: 13px;
+  background: var(--cosy-strip-card);
+}
+
+.cosy-eco-member-note {
+  color: var(--cosy-strip-muted);
+  font-size: 0.72rem;
+  line-height: 1.35;
+}
+
+.cosy-eco-member-link {
+  flex: 0 0 auto;
+  display: inline-flex;
+  align-items: center;
+  padding: 7px 12px;
+  border-radius: 999px;
+  background: var(--cosy-color-sage, #416b49);
+  color: #ffffff;
+  font-size: 0.72rem;
+  font-weight: 800;
+  text-decoration: none;
+  white-space: nowrap;
+}
+
+.cosy-eco-member-link:hover,
+.cosy-eco-member-link:focus-visible {
+  background: var(--cosy-color-sage-deep, #2f5136);
+  outline: none;
+}
+
 .cosy-eco-panel-foot {
   display: flex;
   align-items: center;
@@ -434,6 +504,13 @@ html[data-cosy-theme="dark"] .cosy-ecosystem-strip {
   --cosy-color-amber: #fcd34d;
   --cosy-color-terracotta: #fdba74;
   --cosy-color-lamp: #fcd34d;
+}
+
+html[data-theme="dark"] .cosy-eco-member-link,
+body.theme-dark .cosy-eco-member-link,
+html[data-cosy-theme="dark"] .cosy-eco-member-link {
+  background: var(--cosy-color-sage, #86efac);
+  color: #141a15;
 }
 
 /* ── Responsive ─────────────────────────────────────────────────────────────── */
@@ -597,6 +674,7 @@ html[data-cosy-theme="dark"] .cosy-ecosystem-strip {
 }
 
 .cosy-global-link,
+.cosy-global-ecosystem,
 .cosy-global-login,
 .cosy-global-contact {
   display: inline-flex;
@@ -623,6 +701,8 @@ html[data-cosy-theme="dark"] .cosy-ecosystem-strip {
 
 .cosy-global-link:hover,
 .cosy-global-link:focus-visible,
+.cosy-global-ecosystem:hover,
+.cosy-global-ecosystem:focus-visible,
 .cosy-global-login:hover,
 .cosy-global-login:focus-visible,
 .cosy-global-contact:hover,
@@ -649,6 +729,7 @@ html[data-cosy-theme="dark"] .cosy-ecosystem-strip {
 
 @media (max-width: 1180px) {
   .cosy-global-link,
+  .cosy-global-ecosystem,
   .cosy-global-login,
   .cosy-global-contact {
     padding: 7px;
