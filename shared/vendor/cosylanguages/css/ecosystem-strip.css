@@ -546,7 +546,7 @@ html[data-cosy-theme="dark"] .cosy-ecosystem-strip {
 /* A host can make its own brand the trigger. The dock hides and the panel becomes a
    centred mega menu below the brand, matching the hub navigation. */
 
-@media (min-width: 768px) {
+@media (min-width: 901px) {
   .cosy-ecosystem-strip.has-topbar-trigger .cosy-eco-dock {
     display: none;
   }
