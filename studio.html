@@ -13,7 +13,7 @@
   <!-- Core & Studio Styles -->
   <script src="shared/js/cosy-theme.js"></script>
   <link rel="stylesheet" href="shared/css/tokens.css">
-  <link rel="stylesheet" href="shared/css/studio.css">
+  <link rel="stylesheet" href="shared/css/studio.css?v=20261202b">
 
   <!-- Supabase JS Client SDK -->
   <script src="shared/vendor/supabase.js"></script>
@@ -108,7 +108,7 @@
 
       <!-- Save / Publish Button -->
       <button type="button" id="btn-save-session" class="btn btn-save" title="Publish session (Founder only)">
-        <span>Сохранить</span>
+        <span>Save session</span>
       </button>
 
       <!-- Keyboard Shortcuts Cheatsheet Button -->
@@ -130,6 +130,40 @@
       </div>
     </div>
   </header>
+
+  <!-- Production rail: the run of show from plan to publish -->
+  <nav class="studio-flowrail" aria-label="Session production tools">
+    <div class="flowrail-title">
+      <span class="flowrail-kicker">Run of show</span>
+      <strong>Session board</strong>
+    </div>
+    <div class="flowrail-tools">
+      <button type="button" class="flowrail-card" data-flow="presets">
+        <span class="flowrail-num">01</span>
+        <span><strong>Plan</strong><small>Presets &amp; structure</small></span>
+      </button>
+      <button type="button" class="flowrail-card" data-flow="source">
+        <span class="flowrail-num">02</span>
+        <span><strong>Source</strong><small>Catalog &amp; references</small></span>
+      </button>
+      <button type="button" class="flowrail-card" data-flow="write">
+        <span class="flowrail-num">03</span>
+        <span><strong>Write</strong><small>Pages, prompts, media</small></span>
+      </button>
+      <button type="button" class="flowrail-card" data-flow="rehearse">
+        <span class="flowrail-num">04</span>
+        <span><strong>Rehearse</strong><small>Presenter deck</small></span>
+      </button>
+      <button type="button" class="flowrail-card" data-flow="publish">
+        <span class="flowrail-num">05</span>
+        <span><strong>Publish</strong><small>Validate &amp; ship</small></span>
+      </button>
+    </div>
+    <div class="flowrail-status" aria-hidden="true">
+      <span class="flowrail-pulse"></span>
+      <span>Live draft</span>
+    </div>
+  </nav>
 
   <!-- Lock Notice Banner for non-founders -->
   <div id="lock-banner" class="lock-banner" role="region" aria-label="Studio access notice" hidden>
@@ -596,5 +630,30 @@
   <!-- Scripts -->
   <script src="shared/js/cosy-auth.js"></script>
   <script src="shared/js/studio.js"></script>
+
+  <script>
+    // The production rail opens the same controls the header exposes.
+    (function () {
+      const click = (selector) => {
+        const el = document.querySelector(selector);
+        if (el) el.click();
+      };
+      const cards = Array.from(document.querySelectorAll('.flowrail-card'));
+      document.querySelectorAll('[data-flow]').forEach((card) => {
+        card.addEventListener('click', () => {
+          cards.forEach((item) => item.classList.toggle('is-active', item === card));
+          const action = card.dataset.flow;
+          if (action === 'presets') click('#btn-presets-menu');
+          if (action === 'source') click('#btn-open-catalog');
+          if (action === 'write') {
+            const editor = document.querySelector('#textarea-card-content');
+            if (editor) { editor.focus(); editor.scrollIntoView({ behavior: 'smooth', block: 'center' }); }
+          }
+          if (action === 'rehearse') click('#btn-present-mode');
+          if (action === 'publish') click('#btn-save-session');
+        });
+      });
+    })();
+  </script>
 </body>
 </html>
