@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-03T03:19:58.140Z",
-  "display_date": "December 3, 2026",
-  "date": "2026-12-03",
-  "day": 3,
+  "updated_at": "2026-12-04T04:55:02.687Z",
+  "display_date": "December 4, 2026",
+  "date": "2026-12-04",
+  "day": 4,
   "month": 12,
   "items": {
     "celebration": {
@@ -42,182 +42,107 @@
     "science": {
       "category": "science",
       "categoryTitle": "Today in Science",
-      "title": "Bhopal chemical leak",
-      "year": "1984",
+      "title": "Space station",
+      "year": "1998",
       "badge": "Research & Discovery",
-      "description": "In 1984, shortly after midnight, the inhabitants of the city of Bhopal, India, became victims of the world's worst industrial disaster. Over 40 tonnes of highly poisonous methyl isocyanate gas leaked out of the Union Carbide pesticide factory. Poisonous gases enveloped an area of 40 sq.kms.",
+      "description": "In 1998, the space shuttle Endeavour and a crew of six blasted off on the first mission to begin assembling the international space station.",
       "clubLink": "keeping-up-with-science.html",
       "clubName": "Keeping Up with Science",
       "source": "Today in Science History",
-      "sourceUrl": "https://todayinsci.com/12/12_03.htm",
+      "sourceUrl": "https://todayinsci.com/12/12_04.htm",
       "i18n": {
         "en": {
-          "title": "Bhopal chemical leak",
-          "description": "In 1984, shortly after midnight, the inhabitants of the city of Bhopal, India, became victims of the world's worst industrial disaster. Over 40 tonnes of highly poisonous methyl isocyanate gas leaked out of the Union Carbide pesticide factory. Poisonous gases enveloped an area of 40 sq.kms."
+          "title": "Space station",
+          "description": "In 1998, the space shuttle Endeavour and a crew of six blasted off on the first mission to begin assembling the international space station."
         },
         "fr": {
-          "title": "Fuite de produits chimiques à Bhopal",
-          "description": "En 1984, peu après minuit, les habitants de la ville de Bhopal, en Inde, ont été victimes de la plus grave catastrophe industrielle au monde. Plus de 40 tonnes de gaz d'isocyanate de méthyle hautement toxique se sont échappées de l'usine de pesticides d'Union Carbide."
+          "title": "Station spatiale",
+          "description": "En 1998, la navette spatiale Endeavour et un équipage de six personnes ont décollé pour la première mission visant à commencer l'assemblage de la Station spatiale internationale."
         },
         "it": {
-          "title": "Fuga di sostanze chimiche a Bhopal",
-          "description": "Nel 1984, poco dopo la mezzanotte, gli abitanti della città di Bhopal, in India, furono vittime del peggior disastro industriale del mondo. Oltre 40 tonnellate di gas di isocianato di metile altamente velenoso sono fuoriuscite dallo stabilimento di pesticidi della Union Carbide."
+          "title": "Stazione spaziale",
+          "description": "Nel 1998, lo space shuttle Endeavour e un equipaggio di sei persone decollarono per la prima missione volta a iniziare l'assemblaggio della Stazione Spaziale Internazionale."
         },
         "ru": {
-          "title": "Утечка химикатов в Бхопале",
-          "description": "В 1984 году вскоре после полуночи жители города Бхопал в Индии стали жертвами самой страшной промышленной катастрофы в мире. Более 40 тонн высокотоксичного газа метилизоцианата вытекло из завода по производству пестицидов компании Union Carbide. Ядовитые газы окутали территорию площадью 40 кв. км."
+          "title": "Орбитальная станция",
+          "description": "В 1998 году космический челнок «Индевор» с экипажем из шести человек стартовал в первую миссию, чтобы начать сборку Международной космической станции."
         },
         "el": {
-          "title": "Διαρροή χημικών ουσιών στο Μποπάλ",
-          "description": "Το 1984, λίγο μετά τα μεσάνυχτα, οι κάτοικοι της πόλης Μποπάλ της Ινδίας έπεσαν θύματα της χειρότερης βιομηχανικής καταστροφής στον κόσμο. Πάνω από 40 τόνοι εξαιρετικά τοξικού αερίου ισοκυανικού μεθυλίου διέρρευσαν από το εργοστάσιο παραγωγής φυτοφαρμάκων της Union Carbide."
+          "title": "Διαστημικός σταθμός",
+          "description": "Το 1998, το διαστημικό λεωφορείο Endeavour και ένα πλήρωμα έξι ατόμων εκτοξεύτηκαν στην πρώτη αποστολή για την έναρξη της συναρμολόγησης του Διεθνούς Διαστημικού Σταθμού."
         }
       }
     },
     "music": {
       "category": "music",
       "categoryTitle": "Today in Music",
-      "title": "La Favorita",
-      "year": "1840",
+      "title": "Edward Elgar's Symphony No. 1 in...",
+      "year": "1908",
       "badge": "Music History",
-      "description": "Gaetano Donizetti's opera \"La Favorita\" premieres in Paris",
+      "description": "Edward Elgar's Symphony No. 1 in A is first performed by the Hallé Orchestra, conducted by Hans Richter, premiering in Manchester, England",
       "clubLink": "karaoke-club.html",
       "clubName": "Karaoke Club",
       "source": "On This Day - Today in Music",
       "sourceUrl": "https://www.onthisday.com/music/",
       "i18n": {
         "en": {
-          "title": "La Favorita",
-          "description": "Gaetano Donizetti's opera \"La Favorita\" premieres in Paris"
+          "title": "Edward Elgar's Symphony No. 1 in...",
+          "description": "Edward Elgar's Symphony No. 1 in A is first performed by the Hallé Orchestra, conducted by Hans Richter, premiering in Manchester, England"
         },
         "fr": {
-          "title": "La Favorita",
-          "description": "L'opéra « La Favorite » de Gaetano Donizetti est créé à Paris"
+          "title": "Symphonie n° 1 d'Edward Elgar en...",
+          "description": "La Symphonie nº 1 en la majeur d’Edward Elgar est interprétée pour la première fois par l’Orchestre Hallé, dirigé par Hans Richter, lors de sa création à Manchester, en Angleterre."
         },
         "it": {
-          "title": "LA FAVORITA",
-          "description": "L'opera \"La Favorita\" di Gaetano Donizetti debutta a Parigi"
+          "title": "Sinfonia n. 1 di Edward Elgar in...",
+          "description": "La Sinfonia n. 1 in La maggiore di Edward Elgar viene eseguita per la prima volta dalla Hallé Orchestra, diretta da Hans Richter, in anteprima a Manchester, in Inghilterra"
         },
         "ru": {
-          "title": "Ла Фаворита",
-          "description": "В Париже состоялась премьера оперы Гаэтано Доницетти «Фаворитка»"
+          "title": "Симфония № 1 Эдварда Элгара в...",
+          "description": "Симфония № 1 ля мажор Эдварда Элгара впервые исполнена оркестром «Халле» под управлением Ханса Рихтера в Манчестере, Англия."
         },
         "el": {
-          "title": "La Favorita",
-          "description": "Πρεμιέρα της όπερας «La Favorita» του Γκαετάνο Ντονιτσέτι στο Παρίσι"
+          "title": "Η Συμφωνία Αρ. 1 του Έντουαρντ Έλγκαρ σε...",
+          "description": "Η Συμφωνία Αρ. 1 σε Λα μείζονα του Έντουαρντ Έλγκαρ παρουσιάζεται για πρώτη φορά από την Ορχήστρα Hallé, υπό τη διεύθυνση του Χανς Ρίχτερ, με πρεμιέρα στο Μάντσεστερ της Αγγλίας"
         }
       }
     },
     "film": {
       "category": "film",
       "categoryTitle": "Today in Film & TV",
-      "title": "Adventures of Charlie Chan",
-      "year": "1932",
+      "title": "Colley Cibber is appointed British Poet...",
+      "year": "1730",
       "badge": "Cinema & Screen",
-      "description": "\"Adventures of Charlie Chan\" is first heard on NBC-Blue radio network",
+      "description": "Colley Cibber is appointed British Poet Laureate under King George II",
       "clubLink": "cinema-club.html",
       "clubName": "Cinema Club",
       "source": "On This Day - Today in Film & TV",
       "sourceUrl": "https://www.onthisday.com/film-tv/",
       "i18n": {
         "en": {
-          "title": "Adventures of Charlie Chan",
-          "description": "\"Adventures of Charlie Chan\" is first heard on NBC-Blue radio network"
+          "title": "Colley Cibber is appointed British Poet...",
+          "description": "Colley Cibber is appointed British Poet Laureate under King George II"
         },
         "fr": {
-          "title": "Les aventures de Charlie Chan",
-          "description": "« Les aventures de Charlie Chan » sont diffusées pour la première fois sur le réseau de radio NBC-Blue"
+          "title": "Colley Cibber est nommé poète britannique...",
+          "description": "Colley Cibber est nommé poète lauréat britannique sous le règne du roi George II"
         },
         "it": {
-          "title": "Le avventure di Charlie Chan",
-          "description": "\"Le avventure di Charlie Chan\" vengono trasmesse per la prima volta sulla rete radiofonica NBC-Blue"
+          "title": "Colley Cibber viene nominato Poeta Laureato...",
+          "description": "Colley Cibber viene nominato poeta laureato britannico sotto il re Giorgio II"
         },
         "ru": {
-          "title": "Приключения Чарли Чана",
-          "description": "Радиосеть NBC-Blue впервые транслирует «Приключения Чарли Чана»"
+          "title": "Колли Сиббера назначают поэтом-лауреатом Великобритании...",
+          "description": "Колли Сиббер назначен поэтом-лауреатом Великобритании при короле Георге II."
         },
         "el": {
-          "title": "Οι περιπέτειες του Τσάρλι Τσαν",
-          "description": "Η ραδιοφωνική σειρά «Οι περιπέτειες του Τσάρλι Τσαν» ακούγεται για πρώτη φορά στο ραδιοφωνικό δίκτυο NBC-Blue"
+          "title": "Ο Κόλεϊ Σίμπερ διορίζεται Βρετανός Ποιητής...",
+          "description": "Ο Κόλεϊ Σίμπερ διορίζεται Βρετανός ποιητής-δαφνοστεφανωμένος υπό τον βασιλιά Γεώργιο Β΄"
         }
       }
     }
   },
   "days": {
-    "2026-12-02": {
-      "display_date": "December 2, 2026",
-      "day": 2,
-      "month": 12,
-      "items": {
-        "celebration": {
-          "category": "celebration",
-          "categoryTitle": "Holiday of the Day",
-          "title": "Armed Forces Day",
-          "badge": "Celebration",
-          "description": "An Armed Forces Day, alongside its branch-specific variants often referred to as Army or Soldier's Day, Navy or Sailor's Day, and Air Force or Aviator's Day, is a holiday dedicated to honoring the armed forces, or one of their branches, of a sovereign state, including their personnel, history,…",
-          "details": "Armed Forces Day (Cuba)",
-          "clubLink": "lets-celebrate.html",
-          "clubName": "Let's Celebrate",
-          "source": "International & Cultural Observances",
-          "sourceUrl": "https://en.wikipedia.org/wiki/Portal:Current_events",
-          "i18n": {
-            "en": {
-              "title": "Armed Forces Day",
-              "description": "An Armed Forces Day, alongside its branch-specific variants often referred to as Army or Soldier's Day, Navy or Sailor's Day, and Air Force or Aviator's Day, is a holiday dedicated to honoring the armed forces, or one of their branches, of a sovereign state, including their personnel, history,…"
-            },
-            "fr": {
-              "title": "Jour des forces armées",
-              "description": "La Journée des forces armées, ainsi que ses variantes spécifiques à chaque branche, souvent appelées Journée de l'armée ou du soldat, Journée de la marine ou du marin et Journée de l'armée de l'air ou de l'aviateur, est une fête consacrée à l'hommage aux forces armées, ou à l'une de leurs branches,…"
-            },
-            "it": {
-              "title": "Giornata Forze armate",
-              "description": "La Giornata delle Forze Armate, insieme alle sue varianti specifiche per ciascun corpo, spesso denominate Giornata dell'Esercito o del Soldato, Giornata della Marina o del Marinaio e Giornata dell'Aeronautica o dell'Aviatore, è una festa dedicata a onorare le forze armate, o uno dei loro corpi, di…"
-            },
-            "ru": {
-              "title": "Вооруженные силы",
-              "description": "День Вооруженных Сил, наряду с его вариантами, посвященными конкретным родам войск и часто называемыми Днем армии или Днем солдата, Днем военно-морского флота или Днем моряка, Днем военно-воздушных сил или Днем авиатора, — это праздник, посвященный чествованию Вооруженных Сил или одного из их родов…"
-            },
-            "el": {
-              "title": "Ένοπλες δυνάμεις",
-              "description": "Η Ημέρα των Ενόπλων Δυνάμεων, μαζί με τις παραλλαγές της που αφορούν συγκεκριμένα σώματα και συχνά αναφέρονται ως Ημέρα του Στρατού Ξηράς ή του Στρατιώτη, Ημέρα του Πολεμικού Ναυτικού ή του Ναύτη και Ημέρα της Πολεμικής Αεροπορίας ή του Αεροπόρου, είναι μια εορτή αφιερωμένη στην τιμή των ενόπλων…"
-            }
-          }
-        },
-        "science": {
-          "category": "science",
-          "categoryTitle": "Today in Science",
-          "title": "China first lunar landing probe launched",
-          "year": "",
-          "badge": "Research & Discovery",
-          "description": "(source) In 2013, China launched the Chang'e-3 lunar probe, carrying the Jade Rabbit rover. The spacecraft headed into orbit and then on to the Moon. This was hoped to become the country's first extraterrestrial landing craft, and a showcase for China's rising technological abilities.",
-          "clubLink": "keeping-up-with-science.html",
-          "clubName": "Keeping Up with Science",
-          "source": "Today in Science History",
-          "sourceUrl": "https://todayinsci.com/12/12_02.htm",
-          "i18n": {
-            "en": {
-              "title": "China first lunar landing probe launched",
-              "description": "(source) In 2013, China launched the Chang'e-3 lunar probe, carrying the Jade Rabbit rover. The spacecraft headed into orbit and then on to the Moon. This was hoped to become the country's first extraterrestrial landing craft, and a showcase for China's rising technological abilities."
-            },
-            "fr": {
-              "title": "Lancement de la première sonde d'alunissage chinoise",
-              "description": "(source) En 2013, la Chine a lancé la sonde lunaire Chang'e-3, transportant le rover Lapin de Jade. L'engin spatial s'est mis en orbite, puis s'est dirigé vers la Lune."
-            },
-            "it": {
-              "title": "Lanciata la prima sonda cinese per l'atterraggio lunare",
-              "description": "(fonte) Nel 2013, la Cina ha lanciato la sonda lunare Chang'e-3, che trasportava il rover Coniglio di Giada. Il veicolo spaziale si è diretto in orbita e poi verso la Luna."
-            },
-            "ru": {
-              "title": "Китай запустил первый зонд для посадки на Луну",
-              "description": "(источник) В 2013 году Китай запустил лунный зонд «Чанъэ-3» с луноходом «Нефритовый заяц». Космический аппарат вышел на орбиту, а затем направился к Луне."
-            },
-            "el": {
-              "title": "Εκτοξεύτηκε το πρώτο κινεζικό διαστημικό σκάφος για προσσελήνωση",
-              "description": "(πηγή) Το 2013, η Κίνα εκτόξευσε το σεληνιακό σκάφος Chang'e-3, το οποίο μετέφερε το διαστημικό όχημα Jade Rabbit. Το διαστημικό σκάφος κατευθύνθηκε σε τροχιά και στη συνέχεια στη Σελήνη."
-            }
-          }
-        }
-      }
-    },
     "2026-12-03": {
       "display_date": "December 3, 2026",
       "day": 3,
@@ -275,87 +200,19 @@
             },
             "fr": {
               "title": "Fuite de produits chimiques à Bhopal",
-              "description": "En 1984, peu après minuit, les habitants de la ville de Bhopal, en Inde, ont été victimes de la plus grave catastrophe industrielle au monde. Plus de 40 tonnes de gaz d'isocyanate de méthyle hautement toxique se sont échappées de l'usine de pesticides d'Union Carbide."
+              "description": "En 1984, peu après minuit, les habitants de la ville de Bhopal, en Inde, ont été victimes de la pire catastrophe industrielle au monde. Plus de 40 tonnes de gaz d'isocyanate de méthyle hautement toxique se sont échappées de l'usine de pesticides Union Carbide."
             },
             "it": {
               "title": "Fuga di sostanze chimiche a Bhopal",
-              "description": "Nel 1984, poco dopo la mezzanotte, gli abitanti della città di Bhopal, in India, furono vittime del peggior disastro industriale del mondo. Oltre 40 tonnellate di gas di isocianato di metile altamente velenoso sono fuoriuscite dallo stabilimento di pesticidi della Union Carbide."
+              "description": "Nel 1984, poco dopo la mezzanotte, gli abitanti della città di Bhopal, in India, divennero vittime del peggior disastro industriale del mondo. Oltre 40 tonnellate di gas di isocianato di metile altamente velenoso sono fuoriuscite dallo stabilimento di pesticidi Union Carbide."
             },
             "ru": {
               "title": "Утечка химикатов в Бхопале",
-              "description": "В 1984 году вскоре после полуночи жители города Бхопал в Индии стали жертвами самой страшной промышленной катастрофы в мире. Более 40 тонн высокотоксичного газа метилизоцианата вытекло из завода по производству пестицидов компании Union Carbide. Ядовитые газы окутали территорию площадью 40 кв. км."
+              "description": "В 1984 году, вскоре после полуночи, жители города Бхопал в Индии стали жертвами крупнейшей в мире промышленной катастрофы. Более 40 тонн высокотоксичного газа метилизоцианата вырвались из резервуара завода по производству пестицидов компании Union Carbide."
             },
             "el": {
               "title": "Διαρροή χημικών ουσιών στο Μποπάλ",
-              "description": "Το 1984, λίγο μετά τα μεσάνυχτα, οι κάτοικοι της πόλης Μποπάλ της Ινδίας έπεσαν θύματα της χειρότερης βιομηχανικής καταστροφής στον κόσμο. Πάνω από 40 τόνοι εξαιρετικά τοξικού αερίου ισοκυανικού μεθυλίου διέρρευσαν από το εργοστάσιο παραγωγής φυτοφαρμάκων της Union Carbide."
-            }
-          }
-        },
-        "music": {
-          "category": "music",
-          "categoryTitle": "Today in Music",
-          "title": "La Favorita",
-          "year": "1840",
-          "badge": "Music History",
-          "description": "Gaetano Donizetti's opera \"La Favorita\" premieres in Paris",
-          "clubLink": "karaoke-club.html",
-          "clubName": "Karaoke Club",
-          "source": "On This Day - Today in Music",
-          "sourceUrl": "https://www.onthisday.com/music/",
-          "i18n": {
-            "en": {
-              "title": "La Favorita",
-              "description": "Gaetano Donizetti's opera \"La Favorita\" premieres in Paris"
-            },
-            "fr": {
-              "title": "La Favorita",
-              "description": "L'opéra « La Favorite » de Gaetano Donizetti est créé à Paris"
-            },
-            "it": {
-              "title": "LA FAVORITA",
-              "description": "L'opera \"La Favorita\" di Gaetano Donizetti debutta a Parigi"
-            },
-            "ru": {
-              "title": "Ла Фаворита",
-              "description": "В Париже состоялась премьера оперы Гаэтано Доницетти «Фаворитка»"
-            },
-            "el": {
-              "title": "La Favorita",
-              "description": "Πρεμιέρα της όπερας «La Favorita» του Γκαετάνο Ντονιτσέτι στο Παρίσι"
-            }
-          }
-        },
-        "film": {
-          "category": "film",
-          "categoryTitle": "Today in Film & TV",
-          "title": "Adventures of Charlie Chan",
-          "year": "1932",
-          "badge": "Cinema & Screen",
-          "description": "\"Adventures of Charlie Chan\" is first heard on NBC-Blue radio network",
-          "clubLink": "cinema-club.html",
-          "clubName": "Cinema Club",
-          "source": "On This Day - Today in Film & TV",
-          "sourceUrl": "https://www.onthisday.com/film-tv/",
-          "i18n": {
-            "en": {
-              "title": "Adventures of Charlie Chan",
-              "description": "\"Adventures of Charlie Chan\" is first heard on NBC-Blue radio network"
-            },
-            "fr": {
-              "title": "Les aventures de Charlie Chan",
-              "description": "« Les aventures de Charlie Chan » sont diffusées pour la première fois sur le réseau de radio NBC-Blue"
-            },
-            "it": {
-              "title": "Le avventure di Charlie Chan",
-              "description": "\"Le avventure di Charlie Chan\" vengono trasmesse per la prima volta sulla rete radiofonica NBC-Blue"
-            },
-            "ru": {
-              "title": "Приключения Чарли Чана",
-              "description": "Радиосеть NBC-Blue впервые транслирует «Приключения Чарли Чана»"
-            },
-            "el": {
-              "title": "Οι περιπέτειες του Τσάρλι Τσαν",
-              "description": "Η ραδιοφωνική σειρά «Οι περιπέτειες του Τσάρλι Τσαν» ακούγεται για πρώτη φορά στο ραδιοφωνικό δίκτυο NBC-Blue"
+              "description": "Το 1984, λίγο μετά τα μεσάνυχτα, οι κάτοικοι της πόλης Μποπάλ της Ινδίας έπεσαν θύματα της χειρότερης βιομηχανικής καταστροφής στον κόσμο. Πάνω από 40 τόνοι εξαιρετικά τοξικού αερίου ισοκυανικού μεθυλίου διέρρευσαν από το εργοστάσιο παρασκευής φυτοφαρμάκων της Union Carbide."
             }
           }
         }
@@ -431,6 +288,149 @@
             "el": {
               "title": "Διαστημικός σταθμός",
               "description": "Το 1998, το διαστημικό λεωφορείο Endeavour και ένα πλήρωμα έξι ατόμων εκτοξεύτηκαν στην πρώτη αποστολή για την έναρξη της συναρμολόγησης του Διεθνούς Διαστημικού Σταθμού."
+            }
+          }
+        },
+        "music": {
+          "category": "music",
+          "categoryTitle": "Today in Music",
+          "title": "Edward Elgar's Symphony No. 1 in...",
+          "year": "1908",
+          "badge": "Music History",
+          "description": "Edward Elgar's Symphony No. 1 in A is first performed by the Hallé Orchestra, conducted by Hans Richter, premiering in Manchester, England",
+          "clubLink": "karaoke-club.html",
+          "clubName": "Karaoke Club",
+          "source": "On This Day - Today in Music",
+          "sourceUrl": "https://www.onthisday.com/music/",
+          "i18n": {
+            "en": {
+              "title": "Edward Elgar's Symphony No. 1 in...",
+              "description": "Edward Elgar's Symphony No. 1 in A is first performed by the Hallé Orchestra, conducted by Hans Richter, premiering in Manchester, England"
+            },
+            "fr": {
+              "title": "Symphonie n° 1 d'Edward Elgar en...",
+              "description": "La Symphonie nº 1 en la majeur d’Edward Elgar est interprétée pour la première fois par l’Orchestre Hallé, dirigé par Hans Richter, lors de sa création à Manchester, en Angleterre."
+            },
+            "it": {
+              "title": "Sinfonia n. 1 di Edward Elgar in...",
+              "description": "La Sinfonia n. 1 in La maggiore di Edward Elgar viene eseguita per la prima volta dalla Hallé Orchestra, diretta da Hans Richter, in anteprima a Manchester, in Inghilterra"
+            },
+            "ru": {
+              "title": "Симфония № 1 Эдварда Элгара в...",
+              "description": "Симфония № 1 ля мажор Эдварда Элгара впервые исполнена оркестром «Халле» под управлением Ханса Рихтера в Манчестере, Англия."
+            },
+            "el": {
+              "title": "Η Συμφωνία Αρ. 1 του Έντουαρντ Έλγκαρ σε...",
+              "description": "Η Συμφωνία Αρ. 1 σε Λα μείζονα του Έντουαρντ Έλγκαρ παρουσιάζεται για πρώτη φορά από την Ορχήστρα Hallé, υπό τη διεύθυνση του Χανς Ρίχτερ, με πρεμιέρα στο Μάντσεστερ της Αγγλίας"
+            }
+          }
+        },
+        "film": {
+          "category": "film",
+          "categoryTitle": "Today in Film & TV",
+          "title": "Colley Cibber is appointed British Poet...",
+          "year": "1730",
+          "badge": "Cinema & Screen",
+          "description": "Colley Cibber is appointed British Poet Laureate under King George II",
+          "clubLink": "cinema-club.html",
+          "clubName": "Cinema Club",
+          "source": "On This Day - Today in Film & TV",
+          "sourceUrl": "https://www.onthisday.com/film-tv/",
+          "i18n": {
+            "en": {
+              "title": "Colley Cibber is appointed British Poet...",
+              "description": "Colley Cibber is appointed British Poet Laureate under King George II"
+            },
+            "fr": {
+              "title": "Colley Cibber est nommé poète britannique...",
+              "description": "Colley Cibber est nommé poète lauréat britannique sous le règne du roi George II"
+            },
+            "it": {
+              "title": "Colley Cibber viene nominato Poeta Laureato...",
+              "description": "Colley Cibber viene nominato poeta laureato britannico sotto il re Giorgio II"
+            },
+            "ru": {
+              "title": "Колли Сиббера назначают поэтом-лауреатом Великобритании...",
+              "description": "Колли Сиббер назначен поэтом-лауреатом Великобритании при короле Георге II."
+            },
+            "el": {
+              "title": "Ο Κόλεϊ Σίμπερ διορίζεται Βρετανός Ποιητής...",
+              "description": "Ο Κόλεϊ Σίμπερ διορίζεται Βρετανός ποιητής-δαφνοστεφανωμένος υπό τον βασιλιά Γεώργιο Β΄"
+            }
+          }
+        }
+      }
+    },
+    "2026-12-05": {
+      "display_date": "December 5, 2026",
+      "day": 5,
+      "month": 12,
+      "items": {
+        "celebration": {
+          "category": "celebration",
+          "categoryTitle": "Holiday of the Day",
+          "title": "World Kindness & Cultural Exchange Day",
+          "badge": "Celebration",
+          "description": "A global occasion celebrating unity, cross-cultural appreciation, and community traditions around the world.",
+          "details": "International Day of Global Friendship & Cultural Understanding",
+          "clubLink": "lets-celebrate.html",
+          "clubName": "Let's Celebrate",
+          "source": "Global Traditions & Festivals",
+          "sourceUrl": "https://cosylanguages.github.io/COSYevents/lets-celebrate.html",
+          "i18n": {
+            "en": {
+              "title": "World Kindness & Cultural Exchange Day",
+              "description": "A global occasion celebrating unity, cross-cultural appreciation, and community traditions around the world."
+            },
+            "fr": {
+              "title": "Journée mondiale de la bienveillance et des échanges culturels",
+              "description": "Une célébration planétaire dédiée à l’amitié, au dialogue interculturel et à la découverte des traditions de chaque pays."
+            },
+            "it": {
+              "title": "Giornata mondiale della gentilezza e dello scambio culturale",
+              "description": "Un momento globale per celebrare l’amicizia tra i popoli, il dialogo interculturale e le tradizioni della comunità."
+            },
+            "ru": {
+              "title": "Всемирный день доброты и культурного обмена",
+              "description": "Праздник взаимопонимания, межкультурного общения и уважения к традициям разных народов мира."
+            },
+            "el": {
+              "title": "Παγκόσμια Ημέρα Καλοσύνης και Πολιτιστικής Ανταλλαγής",
+              "description": "Μια παγκόσμια γιορτή αφιερωμένη στην αλληλοκατανόηση, τον διαπολιτισμικό διάλογο και τις κοινές παραδόσεις."
+            }
+          }
+        },
+        "science": {
+          "category": "science",
+          "categoryTitle": "Today in Science",
+          "title": "ARPANET linked four nodes",
+          "year": "",
+          "badge": "Research & Discovery",
+          "description": "(source) In 1969, the nacent ARPANET grew to four nodes when ARPA (the U.S.",
+          "clubLink": "keeping-up-with-science.html",
+          "clubName": "Keeping Up with Science",
+          "source": "Today in Science History",
+          "sourceUrl": "https://todayinsci.com/12/12_05.htm",
+          "i18n": {
+            "en": {
+              "title": "ARPANET linked four nodes",
+              "description": "(source) In 1969, the nacent ARPANET grew to four nodes when ARPA (the U.S."
+            },
+            "fr": {
+              "title": "L’ARPANET reliait quatre nœuds",
+              "description": "(source) En 1969, le réseau ARPANET naissant s'est étendu à quatre nœuds lorsque l'ARPA (l'Agence américaine"
+            },
+            "it": {
+              "title": "ARPANET collegava quattro nodi",
+              "description": "(fonte) Nel 1969, la nascente ARPANET crebbe fino a quattro nodi quando l'ARPA (l'Agenzia per i progetti di ricerca avanzata"
+            },
+            "ru": {
+              "title": "ARPANET объединила четыре узла",
+              "description": "(Источник) В 1969 году сеть ARPANET, находящаяся на стадии становления, расширилась до четырех узлов, когда Агентство передовых оборонных исследовательских проектов США (ARPA)"
+            },
+            "el": {
+              "title": "Το ARPANET συνέδεσε τέσσερις κόμβους",
+              "description": "(πηγή) Το 1969, το νεοσύστατο ARPANET επεκτάθηκε σε τέσσερις κόμβους, όταν η ARPA (η Υπηρεσία Προηγμένων Ερευνητικών Έργων των ΗΠΑ)"
             }
           }
         }
