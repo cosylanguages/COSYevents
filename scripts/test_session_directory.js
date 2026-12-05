@@ -94,9 +94,9 @@ const wonderClub = filterSessions(sessions, { selectedType: 'Speaking Club', sel
 assert.strictEqual(wonderClub.length, sessions.filter(s => s.format === 'Speaking Club' && s.club === "I Couldn't Help But Wonder").length, "I Couldn't Help But Wonder count mismatch");
 
 // 3. Test Level Filtering
-const a0a1 = filterSessions(sessions, { selectedLevel: 'A1' });
-assert.ok(a0a1.length > 0, 'A1 should have sessions');
-assert.ok(a0a1.every(s => /\b(A1|A1)\b/.test(s.level)), 'A1 level regex check');
+const a1Sessions = filterSessions(sessions, { selectedLevel: 'A1' });
+assert.ok(a1Sessions.length > 0, 'A1 should have sessions');
+assert.ok(a1Sessions.every(s => /\b(A1|A1)\b/.test(s.level)), 'A1 level regex check');
 
 const a2 = filterSessions(sessions, { selectedLevel: 'A2' });
 assert.ok(a2.length > 0, 'A2 should have sessions');

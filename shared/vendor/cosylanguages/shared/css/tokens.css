@@ -375,9 +375,9 @@
        One hue per level, aliased from the existing palette so the accent budget
        does not grow. *-fill stays dark in both themes (white text sits on it);
        *-soft and *-ink flip with the theme (chips, headings). */
-    --cosy-level-a0a1-fill:              var(--cosy-color-green);
-    --cosy-level-a0a1-soft:              var(--cosy-color-green-light);
-    --cosy-level-a0a1-ink:               var(--cosy-ink-green);
+    --cosy-level-a1-fill:              var(--cosy-color-green);
+    --cosy-level-a1-soft:              var(--cosy-color-green-light);
+    --cosy-level-a1-ink:               var(--cosy-ink-green);
     --cosy-level-a2-fill:                var(--cosy-color-honey);
     --cosy-level-a2-soft:                var(--cosy-color-honey-pale);
     --cosy-level-a2-ink:                 var(--cosy-ink-honey);
@@ -397,8 +397,8 @@
     /* CEFR band bar: the footer tint on single-purpose pages (marathon levels,
        pronunciation hub). Fixed fill with a fixed light ink, so the band reads
        the same in either theme and the page need not paint it inline. */
-    --cosy-cefr-a0a1-bar:                #1b4332;
-    --cosy-cefr-a0a1-bar-ink:            #d8f3dc;
+    --cosy-cefr-a1-bar:                #1b4332;
+    --cosy-cefr-a1-bar-ink:            #d8f3dc;
     --cosy-cefr-a2-bar:                  #854d0e;
     --cosy-cefr-a2-bar-ink:              #fef08a;
     --cosy-cefr-b1-bar:                  #c2410c;
