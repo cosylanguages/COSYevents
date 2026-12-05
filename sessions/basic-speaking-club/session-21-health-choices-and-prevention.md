@@ -1,6 +1,6 @@
 ---
 title: 'Session 21: Health'
-page_title: 'Session 21: Health — Basic Speaking Club (A0–A1)'
+page_title: 'Session 21: Health — Basic Speaking Club (A1)'
 breadcrumbs_current: 'Session 21: Health'
 club_tag: Basic Speaking Club
 date: 4 June 2027
@@ -8,10 +8,10 @@ theme_class: theme-basic-speaking
 decorator_icon: 🌱
 duration: 60 minutes
 languages: English
-level: Beginner (A0–A1)
+level: Beginner (A1)
 topic: Everyday Life
 vocabulary_theme: Health
-description: Health talk at A0 is a shopping list of small habits. Ten words, three choices, and a pharmacy conversation everyone will need eventually.
+description: Health talk at A1 is a shopping list of small habits. Ten words, three choices, and a pharmacy conversation everyone will need eventually.
 vocabulary:
   - word: sleep
     pos: noun
@@ -185,7 +185,7 @@ mistakes: []
 
 # Session 21: Health
 
-Health talk at A0 is a shopping list of small habits. Ten words, three choices, and a pharmacy conversation everyone will need eventually.
+Health talk at A1 is a shopping list of small habits. Ten words, three choices, and a pharmacy conversation everyone will need eventually.
 
 **By the end:** you can buy medicine at the pharmacy and ask how to take it.
 
@@ -328,7 +328,7 @@ Host recap: ask each person for one sentence they are proud of. Type three good 
 
 ## Helper sheet — the language ladder
 
-| Function | A0 | A0+ | A1 |
+| Function | A1 | A1+ | A1 |
 |---|---|---|---|
 | Opinion | Good. Bad. | I think it is good. | I think walking is good because it is free and easy. |
 | Preference | This. That. | I prefer this one. | I prefer to cook because restaurant food has too much salt. |

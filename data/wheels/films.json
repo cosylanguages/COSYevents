@@ -5,7 +5,7 @@
   "subtitle": "Talk about a film as if the others have not seen it",
   "lang": "en",
   "bands": [
-    "a0-a1",
+    "a1",
     "a2",
     "b1-b2",
     "c1-c2"
@@ -21,7 +21,7 @@
   },
   "prompts": [
     {
-      "band": "a0-a1",
+      "band": "a1",
       "prompt": "A film you love.",
       "follow_ups": [
         "Who do you watch it with?"
@@ -34,11 +34,11 @@
         "love",
         "story"
       ],
-      "id": "en:wheel-films:a0-a1:01",
+      "id": "en:wheel-films:a1:01",
       "lang": "en"
     },
     {
-      "band": "a0-a1",
+      "band": "a1",
       "prompt": "A funny film.",
       "follow_ups": [
         "What is the funniest part?"
@@ -52,11 +52,11 @@
         "laugh",
         "scene"
       ],
-      "id": "en:wheel-films:a0-a1:02",
+      "id": "en:wheel-films:a1:02",
       "lang": "en"
     },
     {
-      "band": "a0-a1",
+      "band": "a1",
       "prompt": "A film for children.",
       "follow_ups": [
         "Did you watch it as a child?"
@@ -69,11 +69,11 @@
         "cartoon",
         "family"
       ],
-      "id": "en:wheel-films:a0-a1:03",
+      "id": "en:wheel-films:a1:03",
       "lang": "en"
     },
     {
-      "band": "a0-a1",
+      "band": "a1",
       "prompt": "A film with animals.",
       "follow_ups": [
         "Which animal is the best?"
@@ -87,11 +87,11 @@
         "dog",
         "wild"
       ],
-      "id": "en:wheel-films:a0-a1:04",
+      "id": "en:wheel-films:a1:04",
       "lang": "en"
     },
     {
-      "band": "a0-a1",
+      "band": "a1",
       "prompt": "A film you watched many times.",
       "follow_ups": [
         "How many times?"
@@ -105,11 +105,11 @@
         "favourite",
         "repeat"
       ],
-      "id": "en:wheel-films:a0-a1:05",
+      "id": "en:wheel-films:a1:05",
       "lang": "en"
     },
     {
-      "band": "a0-a1",
+      "band": "a1",
       "prompt": "A film that made you cry.",
       "follow_ups": [
         "Why did it make you cry?"
@@ -123,11 +123,11 @@
         "sad",
         "ending"
       ],
-      "id": "en:wheel-films:a0-a1:06",
+      "id": "en:wheel-films:a1:06",
       "lang": "en"
     },
     {
-      "band": "a0-a1",
+      "band": "a1",
       "prompt": "A film you did not like.",
       "follow_ups": [
         "Why not?"
@@ -141,11 +141,11 @@
         "slow",
         "bad"
       ],
-      "id": "en:wheel-films:a0-a1:07",
+      "id": "en:wheel-films:a1:07",
       "lang": "en"
     },
     {
-      "band": "a0-a1",
+      "band": "a1",
       "prompt": "A film with a happy ending.",
       "follow_ups": [
         "What happens at the end?"
@@ -159,11 +159,11 @@
         "happy",
         "wedding"
       ],
-      "id": "en:wheel-films:a0-a1:08",
+      "id": "en:wheel-films:a1:08",
       "lang": "en"
     },
     {
-      "band": "a0-a1",
+      "band": "a1",
       "prompt": "A film about a family.",
       "follow_ups": [
         "Is your family like that?"
@@ -177,11 +177,11 @@
         "home",
         "together"
       ],
-      "id": "en:wheel-films:a0-a1:09",
+      "id": "en:wheel-films:a1:09",
       "lang": "en"
     },
     {
-      "band": "a0-a1",
+      "band": "a1",
       "prompt": "A film you want to watch tonight.",
       "follow_ups": [
         "Who will you watch it with?"
@@ -195,7 +195,7 @@
         "choose",
         "watch"
       ],
-      "id": "en:wheel-films:a0-a1:10",
+      "id": "en:wheel-films:a1:10",
       "lang": "en"
     },
     {

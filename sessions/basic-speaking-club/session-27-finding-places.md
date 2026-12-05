@@ -1,6 +1,6 @@
 ---
 title: 'Session 27: Finding Places'
-page_title: 'Session 27: Finding Places — Basic Speaking Club (A0–A1)'
+page_title: 'Session 27: Finding Places — Basic Speaking Club (A1)'
 breadcrumbs_current: 'Session 27: Finding Places'
 club_tag: Basic Speaking Club
 date: 16 July 2027
@@ -8,7 +8,7 @@ theme_class: theme-basic-speaking
 decorator_icon: 🌱
 duration: 60 minutes
 languages: English
-level: Beginner (A0–A1)
+level: Beginner (A1)
 topic: Everyday Life
 vocabulary_theme: Finding Places
 description: 'Left, right, straight, near, far: five words that turn a lost beginner into a person who can ask. Round 4 is a small map and a stranger.'
@@ -328,7 +328,7 @@ Host recap: ask each person for one sentence they are proud of. Type three good 
 
 ## Helper sheet — the language ladder
 
-| Function | A0 | A0+ | A1 |
+| Function | A1 | A1+ | A1 |
 |---|---|---|---|
 | Opinion | Good. Bad. | I think it is good. | I use a map when I am lost because I don't know the city. |
 | Preference | This. That. | I prefer this one. | I prefer to ask a person because it is faster. |

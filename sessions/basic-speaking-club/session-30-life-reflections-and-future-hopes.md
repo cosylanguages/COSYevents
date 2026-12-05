@@ -1,6 +1,6 @@
 ---
 title: 'Session 30: Future Plans'
-page_title: 'Session 30: Future Plans — Basic Speaking Club (A0–A1)'
+page_title: 'Session 30: Future Plans — Basic Speaking Club (A1)'
 breadcrumbs_current: 'Session 30: Future Plans'
 club_tag: Basic Speaking Club
 date: 6 August 2027
@@ -8,7 +8,7 @@ theme_class: theme-basic-speaking
 decorator_icon: 🌱
 duration: 60 minutes
 languages: English
-level: Beginner (A0–A1)
+level: Beginner (A1)
 topic: Philosophy & Ethics
 vocabulary_theme: Future Plans
 description: 'The last session of the course, so the language looks backwards and forwards: what was good this year, and what comes next.'
@@ -328,7 +328,7 @@ Host recap: ask each person for one sentence they are proud of. Type three good 
 
 ## Helper sheet — the language ladder
 
-| Function | A0 | A0+ | A1 |
+| Function | A1 | A1+ | A1 |
 |---|---|---|---|
 | Opinion | Good. Bad. | I think it is good. | This year was good because I met new people. Next year, I hope to learn English. |
 | Preference | This. That. | I prefer this one. | I prefer to learn now because I have time. |

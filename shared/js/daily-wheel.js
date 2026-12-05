@@ -19,7 +19,7 @@
     'use strict';
 
     var LEXICON_SCRIPT = 'https://cosylanguages.github.io/COSYtools/shared/js/vocabulary-relations.js';
-    var BANDS = ['a0-a1', 'a2', 'b1-b2', 'c1-c2'];
+    var BANDS = ['a1', 'a2', 'b1-b2', 'c1-c2'];
     var DECK_SIZE = 8;
 
     // One wheel a day, so nobody has to choose. Monday first.
@@ -44,7 +44,7 @@
     function normaliseBand(value) {
         var raw = String(value || '').trim().toLowerCase();
         if (BANDS.indexOf(raw) !== -1) return raw;
-        if (raw === 'a0' || raw === 'a1') return 'a0-a1';
+        if (raw === 'a1' || raw === 'a1') return 'a1';
         if (raw === 'b1' || raw === 'b2') return 'b1-b2';
         if (raw === 'c1' || raw === 'c2') return 'c1-c2';
         return '';

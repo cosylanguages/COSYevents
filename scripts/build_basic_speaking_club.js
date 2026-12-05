@@ -24,15 +24,15 @@ const ROUND_MINUTES = [10, 10, 10, 15, 8, 5];
 
 const LEVELS = [
   {
-    key: 'A0-A1',
+    key: 'A1',
     roundMinutes: [12, 10, 8, 15, 8, 5],
     data: 'data/basic-speaking-club-sessions.json',
     out: 'sessions/basic-speaking-club',
     hub: 'basic-speaking-club',
     clubTag: 'Basic Speaking Club',
-    clubLabel: 'Basic Speaking Club (A0–A1)',
-    levelLabel: 'Beginner (A0–A1)',
-    levelRange: 'A0–A1',
+    clubLabel: 'Basic Speaking Club (A1)',
+    levelLabel: 'Beginner (A1)',
+    levelRange: 'A1',
     teacherLed: false,
     themeClass: 'theme-basic-speaking',
     decorator: '🌱',
@@ -60,7 +60,7 @@ const LEVELS = [
       'Say one simple plan.',
       'Keep one word and one small goal.'
     ],
-    ladderHeaders: ['Function', 'A0', 'A0+', 'A1'],
+    ladderHeaders: ['Function', 'A1', 'A1+', 'A1'],
     ladderRows: s => [
       ['Opinion', 'Good. Bad.', 'I think it is good.', s.model],
       ['Preference', 'This. That.', 'I prefer this one.', s.pref_example],
@@ -203,21 +203,21 @@ const LEVELS = [
 
 
 const ROUND_SKILLS = {
-  'A0-A1': ['Notice & repeat', 'Say your opinion', 'Choose & say why', 'Mini-action roleplay', 'One simple plan', 'Reflect & self-check'],
+  'A1': ['Notice & repeat', 'Say your opinion', 'Choose & say why', 'Mini-action roleplay', 'One simple plan', 'Reflect & self-check'],
   'A2': ['Words in context', 'Opinion with reason', 'Compare & choose', 'Everyday task', 'Plans & predictions', 'Reflect & self-check'],
   'B1-B2': ['Collocation & nuance', 'Argument with hedging', 'Dilemma & stance', 'Negotiation / mediation', 'Speculation & projection', 'Reflect & self-check'],
   'C1-C2': ['Nuance & register', 'Structured argument', 'Concession & rebuttal', 'Mediation / complex scenario', 'Implications & stance', 'Reflect & self-check']
 };
 
 const HOST_CARDS = {
-  'A0-A1': '1. Say hello. 2. Read the words. 3. Ask the question. 4. Start the timer. 5. Say "two stars and a wish".',
+  'A1': '1. Say hello. 2. Read the words. 3. Ask the question. 4. Start the timer. 5. Say "two stars and a wish".',
   'A2': '1. Say hello. 2. Read the words. 3. Ask for a reason. 4. Start the timer. 5. Say "two stars and a wish".',
   'B1-B2': '1. Say hello. 2. Read the words. 3. Ask for a claim and a hedge. 4. Start the timer. 5. Say "two stars and a wish".',
   'C1-C2': '1. Say hello. 2. Read the items. 3. Ask for a claim, evidence and a concession. 4. Start the timer. 5. Say "two stars and a wish".'
 };
 
 const HOST_SCRIPTS = {
-  'A0-A1': [
+  'A1': [
     'Read the ten words. Repeat each one. Then each person says one sentence with a word.',
     'Read the question and the model. 30 seconds to think. Each person answers. Then compare.',
     'Read the choice. Each person chooses and says why. Use the frame.',
@@ -340,7 +340,7 @@ function roundItems(s, cfg, n) {
   const roleScenario = s.roleplay && s.roleplay.scenario ? s.roleplay.scenario : s.question;
   const roleScenarioQuote = String(roleScenario).replace(/\.$/, '');
   if (n === 1) {
-    if (cfg.key === 'A0-A1') {
+    if (cfg.key === 'A1') {
       return [
         { main: `Say “${w(0)}”. Say “${w(1)}”. Which one do you like more?`, personal: `Why?` },
         { main: `Use “${w(2)}” in one short sentence. Then use “${w(3)}” in one short sentence.`, personal: `Which sentence was easier?` },
@@ -376,7 +376,7 @@ function roundItems(s, cfg, n) {
     ];
   }
   if (n === 2) {
-    if (cfg.key === 'A0-A1') {
+    if (cfg.key === 'A1') {
       return [
         { main: `${s.question} Use one word from today. Then say which word.`, personal: `Why did you choose it?` },
         { main: `Read the model answer aloud. Then change one word.`, personal: `Which word did you change?` },
@@ -414,7 +414,7 @@ function roundItems(s, cfg, n) {
   if (n === 3) {
     const choices = (s.choices || []).slice(0, 3);
     const choice = i => choices[i % Math.max(choices.length, 1)] || lower;
-    if (cfg.key === 'A0-A1') {
+    if (cfg.key === 'A1') {
       return [
         { main: `Choose one: ${choice(0)}.`, personal: `Why?` },
         { main: `Choose one: ${choice(1)}. Use “${w(2)}”.`, personal: `Is “${w(2)}” important for you?` },
@@ -450,7 +450,7 @@ function roundItems(s, cfg, n) {
     ];
   }
   if (n === 4) {
-    if (cfg.key === 'A0-A1') {
+    if (cfg.key === 'A1') {
       return [
         { main: `Roleplay: ${roleTitle}. Start with “hello”.`, personal: `Have you done this before?` },
         { main: `In the roleplay, use “${w(4)}” in one sentence.`, personal: `Was it easy to use?` },
@@ -488,7 +488,7 @@ function roundItems(s, cfg, n) {
   if (n === 5) {
     const prompts = splitQuestions(s.future && s.future.prompts).slice(0, 2);
     while (prompts.length < 2) prompts.push(`What will you do next week?`);
-    if (cfg.key === 'A0-A1') {
+    if (cfg.key === 'A1') {
       return [
         { main: `“${prompts[0]}” Answer with “${w(0)}”.`, personal: `What are you looking forward to?` },
         { main: `“${prompts[1]}” Answer with “${w(2)}”.`, personal: `What might be difficult?` },
@@ -523,7 +523,7 @@ function roundItems(s, cfg, n) {
       { main: `Finish this sentence with “${w(9)}”: “Next month, I hope ... because ...”`, personal: `What is your first step?` }
     ];
   }
-  if (cfg.key === 'A0-A1') {
+  if (cfg.key === 'A1') {
     return [
       { main: `Which word was easy today: “${w(0)}”, “${w(1)}”, or “${w(2)}”? Say a sentence.`, personal: `How do you feel today?` },
       { main: `Which word was hard: “${w(3)}”, “${w(4)}”, or “${w(5)}”? Say it again.`, personal: `What will you do to remember it?` },
@@ -726,7 +726,7 @@ function runSheetBody(cfg, skills, script) {
   const leader = led ? 'teacher' : 'host';
   const Leader = led ? 'Teacher' : 'Host';
 
-  if (cfg.key === 'A0-A1') {
+  if (cfg.key === 'A1') {
     const open = led
       ? `<p><strong>Before you start.</strong> The teacher leads. A volunteer keeps time. Check your mic and chat. Speak English. Help each other. Do not interrupt. You can pass. Share only what you want.</p>`
       : `<p><strong>Before you start.</strong> Choose a host. Choose a timekeeper. Check your mic and chat. Speak English. Help each other. Do not interrupt. You can pass. Share only what you want.</p>`;

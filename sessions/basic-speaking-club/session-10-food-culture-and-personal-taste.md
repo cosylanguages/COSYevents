@@ -1,6 +1,6 @@
 ---
 title: 'Session 10: Food'
-page_title: 'Session 10: Food — Basic Speaking Club (A0–A1)'
+page_title: 'Session 10: Food — Basic Speaking Club (A1)'
 breadcrumbs_current: 'Session 10: Food'
 club_tag: Basic Speaking Club
 date: 19 March 2027
@@ -8,7 +8,7 @@ theme_class: theme-basic-speaking
 decorator_icon: 🌱
 duration: 60 minutes
 languages: English
-level: Beginner (A0–A1)
+level: Beginner (A1)
 topic: Everyday Life
 vocabulary_theme: Food
 description: 'Food is the safest topic in any language: everyone has an opinion and a photo. This session uses both.'
@@ -328,7 +328,7 @@ Host recap: ask each person for one sentence they are proud of. Type three good 
 
 ## Helper sheet — the language ladder
 
-| Function | A0 | A0+ | A1 |
+| Function | A1 | A1+ | A1 |
 |---|---|---|---|
 | Opinion | Good. Bad. | I think it is good. | For me, soup is good because it is hot and cheap. |
 | Preference | This. That. | I prefer this one. | I prefer home food because I know the salt. |

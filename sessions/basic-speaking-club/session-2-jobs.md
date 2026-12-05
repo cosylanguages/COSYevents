@@ -1,6 +1,6 @@
 ---
 title: 'Session 2: Jobs'
-page_title: 'Session 2: Jobs — Basic Speaking Club (A0–A1)'
+page_title: 'Session 2: Jobs — Basic Speaking Club (A1)'
 breadcrumbs_current: 'Session 2: Jobs'
 club_tag: Basic Speaking Club
 date: 22 January 2027
@@ -8,7 +8,7 @@ theme_class: theme-basic-speaking
 decorator_icon: 🌱
 duration: 60 minutes
 languages: English
-level: Beginner (A0–A1)
+level: Beginner (A1)
 topic: Work & Career
 vocabulary_theme: Jobs
 description: Ten work words, one opinion question, and a small conversation at a shop counter. No grammar lecture — just frames people can use on Monday.
@@ -328,7 +328,7 @@ Host recap: ask each person for one sentence they are proud of. Type three good 
 
 ## Helper sheet — the language ladder
 
-| Function | A0 | A0+ | A1 |
+| Function | A1 | A1+ | A1 |
 |---|---|---|---|
 | Opinion | Good. Bad. | I think it is good. | I like my job because the people are nice. |
 | Preference | This. That. | I prefer this one. | I prefer a morning shift because I sleep early. |

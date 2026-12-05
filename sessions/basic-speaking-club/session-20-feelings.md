@@ -1,6 +1,6 @@
 ---
 title: 'Session 20: Feelings'
-page_title: 'Session 20: Feelings — Basic Speaking Club (A0–A1)'
+page_title: 'Session 20: Feelings — Basic Speaking Club (A1)'
 breadcrumbs_current: 'Session 20: Feelings'
 club_tag: Basic Speaking Club
 date: 28 May 2027
@@ -8,10 +8,10 @@ theme_class: theme-basic-speaking
 decorator_icon: 🌱
 duration: 60 minutes
 languages: English
-level: Beginner (A0–A1)
+level: Beginner (A1)
 topic: Psychology & Mind
 vocabulary_theme: Feelings
-description: 'Feelings are A0 grammar with a big payoff: "I am tired" is a full conversation opener. Keep the session light and practical.'
+description: 'Feelings are A1 grammar with a big payoff: "I am tired" is a full conversation opener. Keep the session light and practical.'
 vocabulary:
   - word: happy
     pos: adjective
@@ -185,7 +185,7 @@ mistakes: []
 
 # Session 20: Feelings
 
-Feelings are A0 grammar with a big payoff: "I am tired" is a full conversation opener. Keep the session light and practical.
+Feelings are A1 grammar with a big payoff: "I am tired" is a full conversation opener. Keep the session light and practical.
 
 **By the end:** you can ask a friend how they are and say how you feel.
 
@@ -328,7 +328,7 @@ Host recap: ask each person for one sentence they are proud of. Type three good 
 
 ## Helper sheet — the language ladder
 
-| Function | A0 | A0+ | A1 |
+| Function | A1 | A1+ | A1 |
 |---|---|---|---|
 | Opinion | Good. Bad. | I think it is good. | I walk when I am worried because it helps. |
 | Preference | This. That. | I prefer this one. | I prefer to talk because my friend is a good listener. |

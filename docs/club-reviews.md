@@ -103,7 +103,7 @@ by language of instruction, not by level: `basic-speaking-club` and
 `intermediate-speaking-club` both read "English Speaking Club", and the
 `level` badge on the card carries the learner's level (A1, B1, …). This keeps
 the label meaningful on its own; the site pages keep their level-based names
-("Basic Speaking Club (A0–A1)"). Every review carries its
+("Basic Speaking Club (A1)"). Every review carries its
 own text in all five languages, so the carousel is fully translated as soon as
 the visitor picks a language. The review year is shown as-is (no localized month
 name).

@@ -9,7 +9,7 @@ const path = require('path');
 
 const wheel = require('../shared/js/daily-wheel.js');
 
-const BANDS = ['a0-a1', 'a2', 'b1-b2', 'c1-c2'];
+const BANDS = ['a1', 'a2', 'b1-b2', 'c1-c2'];
 const WHEELS = [
     { id: 'mind-matters', page: 'mind-matters.html' },
     { id: 'debates', page: 'debatable-relatable.html', needsSides: true },
@@ -121,7 +121,7 @@ console.log(`  PASS: ${WHEELS.length} club pages mount their wheel inside the he
 // Deep links: band, date and prompt in the query string
 assert.deepStrictEqual(wheel.parseQuery('?band=B2&date=2026-11-26&prompt=3'),
     { band: 'b1-b2', dateKey: '2026-11-26', prompt: 3 }, 'valid query parses');
-assert.deepStrictEqual(wheel.parseQuery('?band=a1'), { band: 'a0-a1' }, 'a1 maps to a0-a1');
+assert.deepStrictEqual(wheel.parseQuery('?band=a1'), { band: 'a1' }, 'a1 maps to a1');
 assert.deepStrictEqual(wheel.parseQuery('?band=c2'), { band: 'c1-c2' }, 'c2 maps to c1-c2');
 assert.deepStrictEqual(wheel.parseQuery('?band=nonsense&date=yesterday&prompt=99'), {}, 'junk is dropped');
 assert.deepStrictEqual(wheel.parseQuery(''), {}, 'empty query is empty');

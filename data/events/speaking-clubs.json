@@ -5,12 +5,12 @@
   "clubs": [
     {
       "id": "basic-speaking-club",
-      "title": "Basic Speaking Club (A0–A1)",
+      "title": "Basic Speaking Club (A1)",
       "description": "Safe, structured, beginner-friendly adult discussion sessions covering high-utility vocabulary, daily routines, work choices, food, money, and personal choices.",
-      "level_range": "A0–A1",
+      "level_range": "A1",
       "prompts": [
         {
-          "level": "A0",
+          "level": "A1",
           "category": "Introductions & First Impressions",
           "text": "How friendly is your city? Give one example."
         },
@@ -27,131 +27,131 @@
       ],
       "pinnedBatches": [
         {
-          "title": "🌱 A0–A1 Adult Foundations Series",
+          "title": "🌱 A1 Adult Foundations Series",
           "description": "Thirty six-round decks for adult beginners: ten core words, opinion frames, a real-life task and a takeaway.",
           "levels": [
-            "A0",
+            "A1",
             "A1"
           ],
           "sessions": [
             {
-              "title": "Session 1: Introductions & First Impressions (A0–A1)",
+              "title": "Session 1: Introductions & First Impressions (A1)",
               "href": "../sessions/basic-speaking-club/session-1-meeting-people.html"
             },
             {
-              "title": "Session 2: Work & Career Choices (A0–A1)",
+              "title": "Session 2: Work & Career Choices (A1)",
               "href": "../sessions/basic-speaking-club/session-2-jobs.html"
             },
             {
-              "title": "Session 3: Time Management & Daily Priorities (A0–A1)",
+              "title": "Session 3: Time Management & Daily Priorities (A1)",
               "href": "../sessions/basic-speaking-club/session-3-time-management-and-daily-priorities.html"
             },
             {
-              "title": "Session 4: Family Roles & Responsibilities (A0–A1)",
+              "title": "Session 4: Family Roles & Responsibilities (A1)",
               "href": "../sessions/basic-speaking-club/session-4-family-roles-and-responsibilities.html"
             },
             {
-              "title": "Session 5: Appearance & First Judgments (A0–A1)",
+              "title": "Session 5: Appearance & First Judgments (A1)",
               "href": "../sessions/basic-speaking-club/session-5-looks-and-glasses.html"
             },
             {
-              "title": "Session 6: Morning Routines & Productivity (A0–A1)",
+              "title": "Session 6: Morning Routines & Productivity (A1)",
               "href": "../sessions/basic-speaking-club/session-6-morning-routines-and-productivity.html"
             },
             {
-              "title": "Session 7: Evening Wind-Down & Work-Life Balance (A0–A1)",
+              "title": "Session 7: Evening Wind-Down & Work-Life Balance (A1)",
               "href": "../sessions/basic-speaking-club/session-7-evenings-and-rest.html"
             },
             {
-              "title": "Session 8: Home & Living Preferences (A0–A1)",
+              "title": "Session 8: Home & Living Preferences (A1)",
               "href": "../sessions/basic-speaking-club/session-8-homes.html"
             },
             {
-              "title": "Session 9: Minimalism vs Comfort at Home (A0–A1)",
+              "title": "Session 9: Minimalism vs Comfort at Home (A1)",
               "href": "../sessions/basic-speaking-club/session-9-minimalism-vs-comfort-at-home.html"
             },
             {
-              "title": "Session 10: Food Culture & Personal Taste (A0–A1)",
+              "title": "Session 10: Food Culture & Personal Taste (A1)",
               "href": "../sessions/basic-speaking-club/session-10-food-culture-and-personal-taste.html"
             },
             {
-              "title": "Session 11: Restaurants & Social Eating (A0–A1)",
+              "title": "Session 11: Restaurants & Social Eating (A1)",
               "href": "../sessions/basic-speaking-club/session-11-restaurants-and-social-eating.html"
             },
             {
-              "title": "Session 12: Money Habits & Spending Priorities (A0–A1)",
+              "title": "Session 12: Money Habits & Spending Priorities (A1)",
               "href": "../sessions/basic-speaking-club/session-12-money-habits-and-spending-priorities.html"
             },
             {
-              "title": "Session 13: Fashion & Identity (A0–A1)",
+              "title": "Session 13: Fashion & Identity (A1)",
               "href": "../sessions/basic-speaking-club/session-13-clothes.html"
             },
             {
-              "title": "Session 14: Weather & Lifestyle Choices (A0–A1)",
+              "title": "Session 14: Weather & Lifestyle Choices (A1)",
               "href": "../sessions/basic-speaking-club/session-14-weather-and-lifestyle-choices.html"
             },
             {
-              "title": "Session 15: Hobbies & Personal Growth (A0–A1)",
+              "title": "Session 15: Hobbies & Personal Growth (A1)",
               "href": "../sessions/basic-speaking-club/session-15-hobbies-and-personal-growth.html"
             },
             {
-              "title": "Session 16: Sports, Health & Competition (A0–A1)",
+              "title": "Session 16: Sports, Health & Competition (A1)",
               "href": "../sessions/basic-speaking-club/session-16-sports-health-and-competition.html"
             },
             {
-              "title": "Session 17: City Life vs Small Town (A0–A1)",
+              "title": "Session 17: City Life vs Small Town (A1)",
               "href": "../sessions/basic-speaking-club/session-17-places-to-live.html"
             },
             {
-              "title": "Session 18: Transport Choices & Sustainability (A0–A1)",
+              "title": "Session 18: Transport Choices & Sustainability (A1)",
               "href": "../sessions/basic-speaking-club/session-18-transport-choices-and-sustainability.html"
             },
             {
-              "title": "Session 19: Job Satisfaction & Motivation (A0–A1)",
+              "title": "Session 19: Job Satisfaction & Motivation (A1)",
               "href": "../sessions/basic-speaking-club/session-19-good-days-at-work.html"
             },
             {
-              "title": "Session 20: Emotions & Mental Wellbeing (A0–A1)",
+              "title": "Session 20: Emotions & Mental Wellbeing (A1)",
               "href": "../sessions/basic-speaking-club/session-20-feelings.html"
             },
             {
-              "title": "Session 21: Health Choices & Prevention (A0–A1)",
+              "title": "Session 21: Health Choices & Prevention (A1)",
               "href": "../sessions/basic-speaking-club/session-21-health-choices-and-prevention.html"
             },
             {
-              "title": "Session 22: Time Perception & Punctuality (A0–A1)",
+              "title": "Session 22: Time Perception & Punctuality (A1)",
               "href": "../sessions/basic-speaking-club/session-22-time-perception-and-punctuality.html"
             },
             {
-              "title": "Session 23: Shopping Ethics & Consumer Choices (A0–A1)",
+              "title": "Session 23: Shopping Ethics & Consumer Choices (A1)",
               "href": "../sessions/basic-speaking-club/session-23-shopping-ethics-and-consumer-choices.html"
             },
             {
-              "title": "Session 24: Healthcare Access & Expectations (A0–A1)",
+              "title": "Session 24: Healthcare Access & Expectations (A1)",
               "href": "../sessions/basic-speaking-club/session-24-the-doctor.html"
             },
             {
-              "title": "Session 25: Travel Mindset & Cultural Curiosity (A0–A1)",
+              "title": "Session 25: Travel Mindset & Cultural Curiosity (A1)",
               "href": "../sessions/basic-speaking-club/session-25-travel-mindset-and-cultural-curiosity.html"
             },
             {
-              "title": "Session 26: Social Plans & Boundaries (A0–A1)",
+              "title": "Session 26: Social Plans & Boundaries (A1)",
               "href": "../sessions/basic-speaking-club/session-26-social-plans-and-boundaries.html"
             },
             {
-              "title": "Session 27: Navigation & Independence (A0–A1)",
+              "title": "Session 27: Navigation & Independence (A1)",
               "href": "../sessions/basic-speaking-club/session-27-finding-places.html"
             },
             {
-              "title": "Session 28: Learning Styles & Education Memories (A0–A1)",
+              "title": "Session 28: Learning Styles & Education Memories (A1)",
               "href": "../sessions/basic-speaking-club/session-28-learning-styles-and-education-memories.html"
             },
             {
-              "title": "Session 29: Tech Dependence & Digital Habits (A0–A1)",
+              "title": "Session 29: Tech Dependence & Digital Habits (A1)",
               "href": "../sessions/basic-speaking-club/session-29-phones-and-help.html"
             },
             {
-              "title": "Session 30: Life Reflections & Future Hopes (A0–A1)",
+              "title": "Session 30: Life Reflections & Future Hopes (A1)",
               "href": "../sessions/basic-speaking-club/session-30-life-reflections-and-future-hopes.html"
             }
           ]

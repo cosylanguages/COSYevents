@@ -5,7 +5,7 @@
 COSYevents is the central practice, event, and session hub within the COSYlanguages static web application ecosystem. The design philosophy centers on **warm, calm, distraction-free language practice** ("Cosy Immersion").
 
 ### Core UX Principles
-1. **Low Cognitive Load & Clarity:** Beginners (A0–A1) and advanced learners alike should focus on conversation, prompt cards, and practice exercises without visual clutter or intrusive UI elements.
+1. **Low Cognitive Load & Clarity:** Beginners (A1) and advanced learners alike should focus on conversation, prompt cards, and practice exercises without visual clutter or intrusive UI elements.
 2. **Predictable Navigation & Flow:** Standardized session layouts (Hero → Metadata → Step Tabs / Slides → Content Sections → Linguistic Corrections / Teacher's Note) ensure instant familiarity across every event format.
 3. **Inclusive & Accessible (WCAG 2.1 AA):** High contrast ratios, accessible focus rings, keyboard navigation (tabbing, arrow key controls), and dark mode support guarantee comfortable use across desktop, tablet, and mobile devices.
 4. **Cohesive Ecosystem Harmony:** COSYevents inherits master tokens and design rules from COSYlanguages while maintaining tailored event theme accents (e.g. Sage Green for Speaking Clubs, Warm Terracotta for Cinema, Deep Purple for Karaoke).

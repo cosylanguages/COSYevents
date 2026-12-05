@@ -49,13 +49,13 @@ SCRIPT_FILMS = {
 LOCAL_SCRIPT_FILMS = {'the-substance', 'the-devil-wears-prada', 'the-pianist'}
 
 BAND_ZIPF = {
-    'A0–A1': (5.4, 7.0),
+    'A1': (5.4, 7.0),
     'A2': (4.9, 5.8),
     'B1–B2': (3.9, 5.5),
     'C1–C2': (2.8, 4.6),
 }
 
-BAND_MAX_WORDS = {'A0–A1': 12, 'A2': 16, 'B1–B2': 28, 'C1–C2': 34}
+BAND_MAX_WORDS = {'A1': 12, 'A2': 16, 'B1–B2': 28, 'C1–C2': 34}
 
 POS_NAME = {'n': 'noun', 'v': 'verb', 'a': 'adjective', 's': 'adjective', 'r': 'adverb'}
 POS_FROM_NAME = {'noun': 'n', 'verb': 'v', 'adjective': 'a', 'adverb': 'r'}
@@ -1225,7 +1225,7 @@ def candidates(text, band, existing, theme_words, blocked=()):
             continue
         if pos in ('n', 'a', 'r') and definition.startswith('to '):
             continue
-        if band in ('A0–A1', 'A2') and len(definition.split()) > 14:
+        if band in ('A1', 'A2') and len(definition.split()) > 14:
             continue
         if theme_words and len(theme_words) >= 5:
             if word not in theme_words and word not in MANUAL_ANTONYMS and count < 6:

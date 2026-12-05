@@ -1,6 +1,6 @@
 ---
 title: 'Session 3: Time and Appointments'
-page_title: 'Session 3: Time and Appointments — Basic Speaking Club (A0–A1)'
+page_title: 'Session 3: Time and Appointments — Basic Speaking Club (A1)'
 breadcrumbs_current: 'Session 3: Time and Appointments'
 club_tag: Basic Speaking Club
 date: 29 January 2027
@@ -8,10 +8,10 @@ theme_class: theme-basic-speaking
 decorator_icon: 🌱
 duration: 60 minutes
 languages: English
-level: Beginner (A0–A1)
+level: Beginner (A1)
 topic: Everyday Life
 vocabulary_theme: Time and Appointments
-description: 'Time words are the easiest words to use at A0: today, tomorrow, nine o''clock. This session turns them into appointments and plans.'
+description: 'Time words are the easiest words to use at A1: today, tomorrow, nine o''clock. This session turns them into appointments and plans.'
 vocabulary:
   - word: time
     pos: noun
@@ -185,7 +185,7 @@ mistakes: []
 
 # Session 3: Time and Appointments
 
-Time words are the easiest words to use at A0: today, tomorrow, nine o'clock. This session turns them into appointments and plans.
+Time words are the easiest words to use at A1: today, tomorrow, nine o'clock. This session turns them into appointments and plans.
 
 **By the end:** you can make an appointment and say a time.
 
@@ -328,7 +328,7 @@ Host recap: ask each person for one sentence they are proud of. Type three good 
 
 ## Helper sheet — the language ladder
 
-| Function | A0 | A0+ | A1 |
+| Function | A1 | A1+ | A1 |
 |---|---|---|---|
 | Opinion | Good. Bad. | I think it is good. | For me, I am busy every day because I work and cook. |
 | Preference | This. That. | I prefer this one. | I prefer a free day because I can sleep. |

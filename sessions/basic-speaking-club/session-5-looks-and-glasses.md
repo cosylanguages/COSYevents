@@ -1,6 +1,6 @@
 ---
 title: 'Session 5: Looks and Glasses'
-page_title: 'Session 5: Looks and Glasses — Basic Speaking Club (A0–A1)'
+page_title: 'Session 5: Looks and Glasses — Basic Speaking Club (A1)'
 breadcrumbs_current: 'Session 5: Looks and Glasses'
 club_tag: Basic Speaking Club
 date: 12 February 2027
@@ -8,7 +8,7 @@ theme_class: theme-basic-speaking
 decorator_icon: 🌱
 duration: 60 minutes
 languages: English
-level: Beginner (A0–A1)
+level: Beginner (A1)
 topic: Everyday Life
 vocabulary_theme: Looks and Glasses
 description: 'Describing people needs only two patterns: is and has. Ten words, three choices, and one quick look in the mirror.'
@@ -328,7 +328,7 @@ Host recap: ask each person for one sentence they are proud of. Type three good 
 
 ## Helper sheet — the language ladder
 
-| Function | A0 | A0+ | A1 |
+| Function | A1 | A1+ | A1 |
 |---|---|---|---|
 | Opinion | Good. Bad. | I think it is good. | I don't like my photo because my eyes are closed. |
 | Preference | This. That. | I prefer this one. | I prefer comfortable clothes because I walk a lot. |

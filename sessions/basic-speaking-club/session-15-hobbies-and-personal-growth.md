@@ -1,6 +1,6 @@
 ---
 title: 'Session 15: Hobbies'
-page_title: 'Session 15: Hobbies — Basic Speaking Club (A0–A1)'
+page_title: 'Session 15: Hobbies — Basic Speaking Club (A1)'
 breadcrumbs_current: 'Session 15: Hobbies'
 club_tag: Basic Speaking Club
 date: 23 April 2027
@@ -8,7 +8,7 @@ theme_class: theme-basic-speaking
 decorator_icon: 🌱
 duration: 60 minutes
 languages: English
-level: Beginner (A0–A1)
+level: Beginner (A1)
 topic: Arts & Entertainment
 vocabulary_theme: Hobbies
 description: Everyone has one thing they do for free. This session finds it, names it, and puts it in a sentence.
@@ -328,7 +328,7 @@ Host recap: ask each person for one sentence they are proud of. Type three good 
 
 ## Helper sheet — the language ladder
 
-| Function | A0 | A0+ | A1 |
+| Function | A1 | A1+ | A1 |
 |---|---|---|---|
 | Opinion | Good. Bad. | I think it is good. | I draw in my free time because it is quiet. |
 | Preference | This. That. | I prefer this one. | I prefer a class because I meet people. |

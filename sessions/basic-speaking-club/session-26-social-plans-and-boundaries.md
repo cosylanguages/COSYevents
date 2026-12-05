@@ -1,6 +1,6 @@
 ---
 title: 'Session 26: Plans with Friends'
-page_title: 'Session 26: Plans with Friends — Basic Speaking Club (A0–A1)'
+page_title: 'Session 26: Plans with Friends — Basic Speaking Club (A1)'
 breadcrumbs_current: 'Session 26: Plans with Friends'
 club_tag: Basic Speaking Club
 date: 9 July 2027
@@ -8,10 +8,10 @@ theme_class: theme-basic-speaking
 decorator_icon: 🌱
 duration: 60 minutes
 languages: English
-level: Beginner (A0–A1)
+level: Beginner (A1)
 topic: Culture & Society
 vocabulary_theme: Plans with Friends
-description: Saying no politely is the hardest A0 skill and the most useful. This session practises it until it is easy.
+description: Saying no politely is the hardest A1 skill and the most useful. This session practises it until it is easy.
 vocabulary:
   - word: plan
     pos: noun
@@ -185,7 +185,7 @@ mistakes: []
 
 # Session 26: Plans with Friends
 
-Saying no politely is the hardest A0 skill and the most useful. This session practises it until it is easy.
+Saying no politely is the hardest A1 skill and the most useful. This session practises it until it is easy.
 
 **By the end:** you can invite a friend and say no politely.
 
@@ -328,7 +328,7 @@ Host recap: ask each person for one sentence they are proud of. Type three good 
 
 ## Helper sheet — the language ladder
 
-| Function | A0 | A0+ | A1 |
+| Function | A1 | A1+ | A1 |
 |---|---|---|---|
 | Opinion | Good. Bad. | I think it is good. | I think it is difficult because I want to be nice. |
 | Preference | This. That. | I prefer this one. | I prefer a small group because I can talk to everybody. |

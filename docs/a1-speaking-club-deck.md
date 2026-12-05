@@ -1,8 +1,8 @@
-# A0–A1 Speaking Club — Six-Round Deck (themes and worked sessions)
+# A1 Speaking Club — Six-Round Deck (themes and worked sessions)
 
 Working document for the club rewrite. The delivery rules, the chunk ladder and the
 60-minute timings live in [basic-speaking-club-teacher-manual.md](basic-speaking-club-teacher-manual.md);
-this file is the theme bank for the 30-session A0–A1 series.
+this file is the theme bank for the 30-session A1 series.
 
 Each session follows the same six rounds: ten words, one opinion question, three
 this-or-that choices, one real-life mini-action, one forward-looking frame, and a
@@ -139,7 +139,7 @@ spicy food?"
 | spicy noodles | a sweet dessert |
 | street food | a sit-down restaurant |
 
-"Never Monday, always Friday" is a useful extra frame here — it lets A0 students
+"Never Monday, always Friday" is a useful extra frame here — it lets A1 students
 answer with a day instead of a reason.
 
 ### Round 4 — Real-life mini-action (15 min)

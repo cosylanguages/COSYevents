@@ -31,7 +31,7 @@ Users in `public.profiles` have one of three roles in `profiles.role`:
 ## CEFR Ranks & Level Matching
 
 Levels are represented by ISO CEFR codes and mapped to integer ranks via `level_rank(text)`:
-- `A0` = 0
+- `A1` = 0
 - `A1` = 1
 - `A2` = 2
 - `B1` = 3

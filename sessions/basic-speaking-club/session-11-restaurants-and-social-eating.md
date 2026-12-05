@@ -1,6 +1,6 @@
 ---
 title: 'Session 11: Restaurants'
-page_title: 'Session 11: Restaurants — Basic Speaking Club (A0–A1)'
+page_title: 'Session 11: Restaurants — Basic Speaking Club (A1)'
 breadcrumbs_current: 'Session 11: Restaurants'
 club_tag: Basic Speaking Club
 date: 26 March 2027
@@ -8,10 +8,10 @@ theme_class: theme-basic-speaking
 decorator_icon: 🌱
 duration: 60 minutes
 languages: English
-level: Beginner (A0–A1)
+level: Beginner (A1)
 topic: Everyday Life
 vocabulary_theme: Restaurants
-description: Ordering food is the most useful A0 conversation there is. Round 4 runs it twice, so both people get to be the waiter.
+description: Ordering food is the most useful A1 conversation there is. Round 4 runs it twice, so both people get to be the waiter.
 vocabulary:
   - word: menu
     pos: noun
@@ -185,7 +185,7 @@ mistakes: []
 
 # Session 11: Restaurants
 
-Ordering food is the most useful A0 conversation there is. Round 4 runs it twice, so both people get to be the waiter.
+Ordering food is the most useful A1 conversation there is. Round 4 runs it twice, so both people get to be the waiter.
 
 **By the end:** you can order a meal and ask for the bill.
 
@@ -328,7 +328,7 @@ Host recap: ask each person for one sentence they are proud of. Type three good 
 
 ## Helper sheet — the language ladder
 
-| Function | A0 | A0+ | A1 |
+| Function | A1 | A1+ | A1 |
 |---|---|---|---|
 | Opinion | Good. Bad. | I think it is good. | Yes, I like restaurants because the food is delicious. |
 | Preference | This. That. | I prefer this one. | I prefer a quiet restaurant because I can talk. |

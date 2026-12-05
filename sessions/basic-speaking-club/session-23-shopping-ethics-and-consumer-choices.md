@@ -1,6 +1,6 @@
 ---
 title: 'Session 23: Shopping'
-page_title: 'Session 23: Shopping — Basic Speaking Club (A0–A1)'
+page_title: 'Session 23: Shopping — Basic Speaking Club (A1)'
 breadcrumbs_current: 'Session 23: Shopping'
 club_tag: Basic Speaking Club
 date: 18 June 2027
@@ -8,10 +8,10 @@ theme_class: theme-basic-speaking
 decorator_icon: 🌱
 duration: 60 minutes
 languages: English
-level: Beginner (A0–A1)
+level: Beginner (A1)
 topic: Culture & Society
 vocabulary_theme: Shopping
-description: '"Ethics" becomes speakable at A0 when it turns into three questions: where is it from, who made it, and can I return it.'
+description: '"Ethics" becomes speakable at A1 when it turns into three questions: where is it from, who made it, and can I return it.'
 vocabulary:
   - word: shop
     pos: noun
@@ -185,7 +185,7 @@ mistakes: []
 
 # Session 23: Shopping
 
-"Ethics" becomes speakable at A0 when it turns into three questions: where is it from, who made it, and can I return it.
+"Ethics" becomes speakable at A1 when it turns into three questions: where is it from, who made it, and can I return it.
 
 **By the end:** you can ask where food is from and return something.
 
@@ -328,7 +328,7 @@ Host recap: ask each person for one sentence they are proud of. Type three good 
 
 ## Helper sheet — the language ladder
 
-| Function | A0 | A0+ | A1 |
+| Function | A1 | A1+ | A1 |
 |---|---|---|---|
 | Opinion | Good. Bad. | I think it is good. | Yes, I buy local food because it is fresh. |
 | Preference | This. That. | I prefer this one. | I prefer the local shop because the people know me. |

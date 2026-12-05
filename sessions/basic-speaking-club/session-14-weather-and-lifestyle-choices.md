@@ -1,6 +1,6 @@
 ---
 title: 'Session 14: Weather'
-page_title: 'Session 14: Weather — Basic Speaking Club (A0–A1)'
+page_title: 'Session 14: Weather — Basic Speaking Club (A1)'
 breadcrumbs_current: 'Session 14: Weather'
 club_tag: Basic Speaking Club
 date: 16 April 2027
@@ -8,7 +8,7 @@ theme_class: theme-basic-speaking
 decorator_icon: 🌱
 duration: 60 minutes
 languages: English
-level: Beginner (A0–A1)
+level: Beginner (A1)
 topic: Nature & Science
 vocabulary_theme: Weather
 description: Weather is the one topic every stranger shares. Ten words, three choices, and a short conversation about plans that depend on the sky.
@@ -327,7 +327,7 @@ Host recap: ask each person for one sentence they are proud of. Type three good 
 
 ## Helper sheet — the language ladder
 
-| Function | A0 | A0+ | A1 |
+| Function | A1 | A1+ | A1 |
 |---|---|---|---|
 | Opinion | Good. Bad. | I think it is good. | The weather is good today. I like it because it is not too hot. |
 | Preference | This. That. | I prefer this one. | I prefer winter because I can wear my coat. |

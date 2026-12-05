@@ -1,13 +1,13 @@
-# COSYlanguages Basic Speaking Club Teacher & Host Manual (A0–A1)
+# COSYlanguages Basic Speaking Club Teacher & Host Manual (A1)
 
 ## Part 1. Teaching Philosophy, Classroom Management & Lesson Delivery System
 
-This is the teacher-facing layer of the entire A0–A1 speaking ecosystem.
+This is the teacher-facing layer of the entire A1 speaking ecosystem.
 
 The goal is not simply to "teach vocabulary". The teacher's mission is:
 > Create a safe environment where beginners produce meaningful language every lesson.
 
-At A0–A1, learners should gradually move from:
+At A1, learners should gradually move from:
 1. Recognising words
 2. Producing short phrases
 3. Answering questions
@@ -33,7 +33,7 @@ A COSYlanguages teacher IS:
 
 ---
 
-### Part 1. The Golden Rules of A0–A1 Teaching
+### Part 1. The Golden Rules of A1 Teaching
 
 #### Rule 1. Speaking Time > Teacher Time
 - **Teacher:** 30%
@@ -94,7 +94,7 @@ round that gets more time when the group is slow. For a 90-minute club, run the 
 rounds first and add a second round of Round 4 with new partners.
 
 **How to run Round 4:** demo with one strong student (2 min) → pairs (5 min) →
-swap roles (5 min) → one pair performs for the room (3 min). Without the demo, A0
+swap roles (5 min) → one pair performs for the room (3 min). Without the demo, A1
 pairs freeze on the first line.
 
 ### Part 2b. The Chunk Ladder
@@ -102,7 +102,7 @@ pairs freeze on the first line.
 Do not pick one difficulty level for the room. Put all three rungs on the table card
 and let people climb when they are ready. Never ask which rung someone is on.
 
-| Function | A0 (survival) | A0+ (sentence) | A1 (reason) |
+| Function | A1 (survival) | A1+ (sentence) | A1 (reason) |
 |---|---|---|---|
 | Opinion | Good. Bad. I like it. | I think it is good. For me, it is noisy. | I think it is good because it is quiet. |
 | Preference | This. That. I like this. | I prefer coffee. I like tea more. | I prefer tea because coffee is too hot for me. |
@@ -110,7 +110,7 @@ and let people climb when they are ready. Never ask which rung someone is on.
 
 Two rules keep the ladder honest:
 
-1. **One frame per round is compulsory.** The A0 rung is the minimum, never the fallback.
+1. **One frame per round is compulsory.** The A1 rung is the minimum, never the fallback.
 2. **The A1 rung is offered, not taught.** Say it once, write it on the board, leave it there.
 
 ### Part 2c. Delivery Routines
@@ -143,7 +143,7 @@ Two rules keep the ladder honest:
 4. **Personalise:** "Do you have a...?" → "I have a..."
 
 ### Scaffolding Discussion Frames
-Display these frames on the board for adult A0–A1 discussions:
+Display these frames on the board for adult A1 discussions:
 - `"I prefer _ to _ because ."`
 - `"In my opinion, _ is good/bad because ."`
 - `"I agree / I disagree because ."`
@@ -158,7 +158,7 @@ Display these frames on the board for adult A0–A1 discussions:
 30 adult-centered, discussion-focused sessions covering everyday preferences, lifestyle choices, habits, work, money, technology, health, and travel.
 
 The grammar column below is the **A1 rung** of the chunk ladder for that session. The
-A0 rung is always a shorter version of the same frame (for example `I want…` before
+A1 rung is always a shorter version of the same frame (for example `I want…` before
 `I would like…`), so a session never depends on a structure the group has not met yet.
 
 1. **Session 1:** Introductions & First Impressions (*to be + adjectives*)
@@ -196,7 +196,7 @@ A0 rung is always a shorter version of the same frame (for example `I want…` b
 
 ## Part 4. Self-run and online mode
 
-A0–A1 decks can be used without a teacher; A2, B1–B2 and C1–C2 are teacher-led. Each A0–A1 page opens with a collapsible **Run this session without a teacher** panel and a visible **Host card**; teacher-led pages show a **Session plan for the teacher** panel and a **Teacher card** instead.
+A1 decks can be used without a teacher; A2, B1–B2 and C1–C2 are teacher-led. Each A1 page opens with a collapsible **Run this session without a teacher** panel and a visible **Host card**; teacher-led pages show a **Session plan for the teacher** panel and a **Teacher card** instead.
 
 ### Before the session
 
@@ -222,7 +222,7 @@ A0–A1 decks can be used without a teacher; A2, B1–B2 and C1–C2 are teacher
 
 | Level | Round 1 | Round 2 | Round 3 | Round 4 | Round 5 | Round 6 |
 |---|---|---|---|---|---|---|
-| A0–A1 | Notice & repeat | Say your opinion | Choose & say why | Mini-action roleplay | One simple plan | Reflect & self-check |
+| A1 | Notice & repeat | Say your opinion | Choose & say why | Mini-action roleplay | One simple plan | Reflect & self-check |
 | A2 | Words in context | Opinion with reason | Compare & choose | Everyday task | Plans & predictions | Reflect & self-check |
 | B1–B2 | Collocation & nuance | Argument with hedging | Dilemma & stance | Negotiation / mediation | Speculation & projection | Reflect & self-check |
 | C1–C2 | Nuance & register | Structured argument | Concession & rebuttal | Mediation / complex scenario | Implications & stance | Reflect & self-check |

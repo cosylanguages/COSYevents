@@ -1,6 +1,6 @@
 ---
 title: 'Session 8: Homes'
-page_title: 'Session 8: Homes — Basic Speaking Club (A0–A1)'
+page_title: 'Session 8: Homes — Basic Speaking Club (A1)'
 breadcrumbs_current: 'Session 8: Homes'
 club_tag: Basic Speaking Club
 date: 5 March 2027
@@ -8,10 +8,10 @@ theme_class: theme-basic-speaking
 decorator_icon: 🌱
 duration: 60 minutes
 languages: English
-level: Beginner (A0–A1)
+level: Beginner (A1)
 topic: Everyday Life
 vocabulary_theme: Homes
-description: Rooms and furniture give A0 speakers something to point at and name. Round 4 turns that into a phone call about a flat.
+description: Rooms and furniture give A1 speakers something to point at and name. Round 4 turns that into a phone call about a flat.
 vocabulary:
   - word: flat
     pos: noun
@@ -185,7 +185,7 @@ mistakes: []
 
 # Session 8: Homes
 
-Rooms and furniture give A0 speakers something to point at and name. Round 4 turns that into a phone call about a flat.
+Rooms and furniture give A1 speakers something to point at and name. Round 4 turns that into a phone call about a flat.
 
 **By the end:** you can call about a flat and ask three questions.
 
@@ -328,7 +328,7 @@ Host recap: ask each person for one sentence they are proud of. Type three good 
 
 ## Helper sheet — the language ladder
 
-| Function | A0 | A0+ | A1 |
+| Function | A1 | A1+ | A1 |
 |---|---|---|---|
 | Opinion | Good. Bad. | I think it is good. | I like my home because it is quiet. I want a bigger kitchen. |
 | Preference | This. That. | I prefer this one. | I prefer an old building because the rooms are big. |

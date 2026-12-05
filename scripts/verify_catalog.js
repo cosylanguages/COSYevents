@@ -34,7 +34,7 @@ function getExplicitSessionLevels(filePath) {
   }
 
   const text = levelTexts.join(' ').replace(/<[^>]*>/g, ' ').replace(/&[^;]+;/g, ' ');
-  return [...new Set([...text.matchAll(/\b(A0|A1|A2|B1|B2|C1|C2)\b/g)].map(level => level[1]))];
+  return [...new Set([...text.matchAll(/\b(A1|A1|A2|B1|B2|C1|C2)\b/g)].map(level => level[1]))];
 }
 
 const allSessionFilesOnDisk = [
@@ -82,7 +82,7 @@ for (let i = 0; i < sessionsJson.length; i++) {
       errors++;
     }
     const pageLevels = getExplicitSessionLevels(item.href);
-    const catalogLevels = [...new Set((item.level || '').match(/\b(A0|A1|A2|B1|B2|C1|C2)\b/g) || [])];
+    const catalogLevels = [...new Set((item.level || '').match(/\b(A1|A1|A2|B1|B2|C1|C2)\b/g) || [])];
     if (pageLevels.length > 0 && (
       pageLevels.length !== catalogLevels.length ||
       pageLevels.some(level => !catalogLevels.includes(level))

@@ -38,7 +38,7 @@ function extractFromMarkdown(filepath, relPath) {
   const clubDir = path.basename(path.dirname(filepath));
   const sessionId = `session-${clubDir}-${slug}`;
   const lang = mapLanguageCode(data.languages || data.lang || 'en');
-  const cefr = (data.level || 'B1').match(/A0|A1|A2|B1|B2|C1|C2/i)?.[0]?.toLowerCase() || 'b1';
+  const cefr = (data.level || 'B1').match(/A1|A1|A2|B1|B2|C1|C2/i)?.[0]?.toLowerCase() || 'b1';
 
   const vocab = (data.vocabulary || []).map(v => ({
     word: cleanText(v.word),
@@ -107,7 +107,7 @@ function extractFromHtml(filepath, catalogEntry) {
   const sessionId = `session-${relPath.replace(/\.html?$/i, '').replace(/[^a-zA-Z0-9]+/g, '-').replace(/-+/g, '-').replace(/-$/g, '')}`;
 
   const lang = mapLanguageCode(catalogEntry.lang || 'en');
-  const cefr = (catalogEntry.level || 'B1').match(/A0|A1|A2|B1|B2|C1|C2/i)?.[0]?.toLowerCase() || 'b1';
+  const cefr = (catalogEntry.level || 'B1').match(/A1|A1|A2|B1|B2|C1|C2/i)?.[0]?.toLowerCase() || 'b1';
 
   const vocab = [];
   $('.vocab-card').each((_, el) => {

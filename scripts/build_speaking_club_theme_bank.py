@@ -12,7 +12,7 @@ START = "<!-- modern-theme-bank:start -->"
 END = "<!-- modern-theme-bank:end -->"
 
 LEVELS = [
-    ("A0–A1", "data/basic-speaking-club-sessions.json", "sessions/basic-speaking-club"),
+    ("A1", "data/basic-speaking-club-sessions.json", "sessions/basic-speaking-club"),
     ("A2", "data/a2-speaking-club-sessions.json", "sessions/a2-speaking-club"),
     ("B1–B2", "data/b1-b2-speaking-club-sessions.json", "sessions/b1-b2-speaking-club"),
     ("C1–C2", "data/c1-c2-speaking-club-sessions.json", "sessions/c1-c2-speaking-club"),
@@ -76,7 +76,7 @@ def build_section():
   @media (max-width: 700px) {{ .theme-bank-table {{ font-size: 0.8rem; }} }}
 </style>
 <h2 style="font-family: var(--font-serif); font-size: 1.7rem; margin-bottom: 0.5rem; color: var(--ink);">Modern theme bank: 120 adult sessions</h2>
-<p style="max-width: 780px; color: var(--muted); line-height: 1.65; margin-bottom: 1.25rem;">Every level has 30 sessions. Each session focuses on one vocabulary theme, includes 10 vocabulary units, and runs in six rounds: vocabulary, discussion, this-or-that, roleplay, future plans, and reflection. The A0–A1 decks are built to run without a teacher; A2 and above are led by a COSYlanguages teacher.</p>
+<p style="max-width: 780px; color: var(--muted); line-height: 1.65; margin-bottom: 1.25rem;">Every level has 30 sessions. Each session focuses on one vocabulary theme, includes 10 vocabulary units, and runs in six rounds: vocabulary, discussion, this-or-that, roleplay, future plans, and reflection. The A1 decks are built to run without a teacher; A2 and above are led by a COSYlanguages teacher.</p>
 <div class="theme-bank-wrap">
 <table class="theme-bank-table">
 <thead><tr><th>#</th>{head}</tr></thead>

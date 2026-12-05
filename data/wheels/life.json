@@ -5,7 +5,7 @@
   "subtitle": "Two lives, one choice: take a side and defend it",
   "lang": "en",
   "bands": [
-    "a0-a1",
+    "a1",
     "a2",
     "b1-b2",
     "c1-c2"
@@ -21,7 +21,7 @@
   },
   "prompts": [
     {
-      "band": "a0-a1",
+      "band": "a1",
       "prompt": "Life with a pet, or life without it? Choose and defend your choice.",
       "side_a": "With a pet",
       "side_b": "Without a pet",
@@ -37,11 +37,11 @@
         "animal",
         "home"
       ],
-      "id": "en:wheel-life:a0-a1:01",
+      "id": "en:wheel-life:a1:01",
       "lang": "en"
     },
     {
-      "band": "a0-a1",
+      "band": "a1",
       "prompt": "Life with a car, or life without it? Choose and defend your choice.",
       "side_a": "With a car",
       "side_b": "Without a car",
@@ -57,11 +57,11 @@
         "bus",
         "drive"
       ],
-      "id": "en:wheel-life:a0-a1:02",
+      "id": "en:wheel-life:a1:02",
       "lang": "en"
     },
     {
-      "band": "a0-a1",
+      "band": "a1",
       "prompt": "Life with a phone, or life without it? Choose and defend your choice.",
       "side_a": "With a phone",
       "side_b": "Without a phone",
@@ -76,11 +76,11 @@
         "call",
         "screen"
       ],
-      "id": "en:wheel-life:a0-a1:03",
+      "id": "en:wheel-life:a1:03",
       "lang": "en"
     },
     {
-      "band": "a0-a1",
+      "band": "a1",
       "prompt": "Life with a garden, or life without it? Choose and defend your choice.",
       "side_a": "With a garden",
       "side_b": "Without a garden",
@@ -95,11 +95,11 @@
         "plant",
         "outside"
       ],
-      "id": "en:wheel-life:a0-a1:04",
+      "id": "en:wheel-life:a1:04",
       "lang": "en"
     },
     {
-      "band": "a0-a1",
+      "band": "a1",
       "prompt": "Life with brothers and sisters, or life without it? Choose and defend your choice.",
       "side_a": "With brothers and sisters",
       "side_b": "Without brothers and sisters",
@@ -115,11 +115,11 @@
         "sister",
         "family"
       ],
-      "id": "en:wheel-life:a0-a1:05",
+      "id": "en:wheel-life:a1:05",
       "lang": "en"
     },
     {
-      "band": "a0-a1",
+      "band": "a1",
       "prompt": "Life with a job, or life without it? Choose and defend your choice.",
       "side_a": "With a job",
       "side_b": "Without a job",
@@ -135,11 +135,11 @@
         "work",
         "money"
       ],
-      "id": "en:wheel-life:a0-a1:06",
+      "id": "en:wheel-life:a1:06",
       "lang": "en"
     },
     {
-      "band": "a0-a1",
+      "band": "a1",
       "prompt": "Life with a bike, or life without it? Choose and defend your choice.",
       "side_a": "With a bike",
       "side_b": "Without a bike",
@@ -154,11 +154,11 @@
         "ride",
         "city"
       ],
-      "id": "en:wheel-life:a0-a1:07",
+      "id": "en:wheel-life:a1:07",
       "lang": "en"
     },
     {
-      "band": "a0-a1",
+      "band": "a1",
       "prompt": "Life with a TV, or life without it? Choose and defend your choice.",
       "side_a": "With a TV",
       "side_b": "Without a TV",
@@ -173,11 +173,11 @@
         "film",
         "news"
       ],
-      "id": "en:wheel-life:a0-a1:08",
+      "id": "en:wheel-life:a1:08",
       "lang": "en"
     },
     {
-      "band": "a0-a1",
+      "band": "a1",
       "prompt": "Life with a best friend, or life without it? Choose and defend your choice.",
       "side_a": "With a best friend",
       "side_b": "Without a best friend",
@@ -192,11 +192,11 @@
         "together",
         "talk"
       ],
-      "id": "en:wheel-life:a0-a1:09",
+      "id": "en:wheel-life:a1:09",
       "lang": "en"
     },
     {
-      "band": "a0-a1",
+      "band": "a1",
       "prompt": "Life with a computer, or life without it? Choose and defend your choice.",
       "side_a": "With a computer",
       "side_b": "Without a computer",
@@ -212,7 +212,7 @@
         "work",
         "internet"
       ],
-      "id": "en:wheel-life:a0-a1:10",
+      "id": "en:wheel-life:a1:10",
       "lang": "en"
     },
     {

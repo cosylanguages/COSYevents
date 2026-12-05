@@ -15,13 +15,12 @@ IMMUTABLE
 PARALLEL SAFE
 AS $$
   SELECT CASE upper(trim(p_level))
-    WHEN 'A0' THEN 0
-    WHEN 'A1' THEN 1
-    WHEN 'A2' THEN 2
-    WHEN 'B1' THEN 3
-    WHEN 'B2' THEN 4
-    WHEN 'C1' THEN 5
-    WHEN 'C2' THEN 6
+    WHEN 'A1' THEN 0
+    WHEN 'A2' THEN 1
+    WHEN 'B1' THEN 2
+    WHEN 'B2' THEN 3
+    WHEN 'C1' THEN 4
+    WHEN 'C2' THEN 5
     ELSE NULL
   END;
 $$;

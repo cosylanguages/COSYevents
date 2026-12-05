@@ -8,7 +8,7 @@ Specifications, guides and reference material for COSYevents. Start with the
 | Document | What it covers |
 |---|---|
 | [speaking-clubs-spec.md](speaking-clubs-spec.md) | Club formats, templates and session structure |
-| [basic-speaking-club-teacher-manual.md](basic-speaking-club-teacher-manual.md) | Teacher manual for the A0–A1 basic speaking club |
+| [basic-speaking-club-teacher-manual.md](basic-speaking-club-teacher-manual.md) | Teacher manual for the A1 basic speaking club |
 | [rules-template.md](rules-template.md) | Club rules and visual guidelines |
 | [speaking-club-video-calls.md](speaking-club-video-calls.md) | Video calls, breakout rooms and seating |
 | [club-reviews.md](club-reviews.md) | How learner reviews are added and rendered |

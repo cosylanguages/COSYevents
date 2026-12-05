@@ -1,6 +1,6 @@
 ---
 title: 'Session 4: Family'
-page_title: 'Session 4: Family — Basic Speaking Club (A0–A1)'
+page_title: 'Session 4: Family — Basic Speaking Club (A1)'
 breadcrumbs_current: 'Session 4: Family'
 club_tag: Basic Speaking Club
 date: 5 February 2027
@@ -8,7 +8,7 @@ theme_class: theme-basic-speaking
 decorator_icon: 🌱
 duration: 60 minutes
 languages: English
-level: Beginner (A0–A1)
+level: Beginner (A1)
 topic: Everyday Life
 vocabulary_theme: Family
 description: Family words are personal, so this session runs on photos and short answers. Round 4 is a friendly conversation, not a debate.
@@ -328,7 +328,7 @@ Host recap: ask each person for one sentence they are proud of. Type three good 
 
 ## Helper sheet — the language ladder
 
-| Function | A0 | A0+ | A1 |
+| Function | A1 | A1+ | A1 |
 |---|---|---|---|
 | Opinion | Good. Bad. | I think it is good. | My mother cooks, and I clean. |
 | Preference | This. That. | I prefer this one. | I prefer a small family because it is quiet. |

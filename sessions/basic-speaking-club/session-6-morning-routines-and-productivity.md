@@ -1,6 +1,6 @@
 ---
 title: 'Session 6: Morning Routines'
-page_title: 'Session 6: Morning Routines — Basic Speaking Club (A0–A1)'
+page_title: 'Session 6: Morning Routines — Basic Speaking Club (A1)'
 breadcrumbs_current: 'Session 6: Morning Routines'
 club_tag: Basic Speaking Club
 date: 19 February 2027
@@ -8,7 +8,7 @@ theme_class: theme-basic-speaking
 decorator_icon: 🌱
 duration: 60 minutes
 languages: English
-level: Beginner (A0–A1)
+level: Beginner (A1)
 topic: Everyday Life
 vocabulary_theme: Morning Routines
 description: 'The morning is the easiest place to start speaking: everybody has one, and every action has a picture. Round 4 is breakfast at a café counter.'
@@ -328,7 +328,7 @@ Host recap: ask each person for one sentence they are proud of. Type three good 
 
 ## Helper sheet — the language ladder
 
-| Function | A0 | A0+ | A1 |
+| Function | A1 | A1+ | A1 |
 |---|---|---|---|
 | Opinion | Good. Bad. | I think it is good. | I drink coffee and go to work. My morning is good. |
 | Preference | This. That. | I prefer this one. | I prefer to walk because the bus is late. |

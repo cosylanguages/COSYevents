@@ -1,6 +1,6 @@
 ---
 title: 'Session 7: Evenings and Rest'
-page_title: 'Session 7: Evenings and Rest — Basic Speaking Club (A0–A1)'
+page_title: 'Session 7: Evenings and Rest — Basic Speaking Club (A1)'
 breadcrumbs_current: 'Session 7: Evenings and Rest'
 club_tag: Basic Speaking Club
 date: 26 February 2027
@@ -8,7 +8,7 @@ theme_class: theme-basic-speaking
 decorator_icon: 🌱
 duration: 60 minutes
 languages: English
-level: Beginner (A0–A1)
+level: Beginner (A1)
 topic: Everyday Life
 vocabulary_theme: Evenings and Rest
 description: After work is when adults actually have time to talk. This session keeps the language small so the conversation can be long.
@@ -327,7 +327,7 @@ Host recap: ask each person for one sentence they are proud of. Type three good 
 
 ## Helper sheet — the language ladder
 
-| Function | A0 | A0+ | A1 |
+| Function | A1 | A1+ | A1 |
 |---|---|---|---|
 | Opinion | Good. Bad. | I think it is good. | In the evening, I walk and then relax. I feel good. |
 | Preference | This. That. | I prefer this one. | I prefer a book because the TV is too loud. |

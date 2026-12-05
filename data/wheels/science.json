@@ -5,7 +5,7 @@
   "subtitle": "Explain a scientific idea so a curious friend understands it",
   "lang": "en",
   "bands": [
-    "a0-a1",
+    "a1",
     "a2",
     "b1-b2",
     "c1-c2"
@@ -21,7 +21,7 @@
   },
   "prompts": [
     {
-      "band": "a0-a1",
+      "band": "a1",
       "prompt": "Why do we sleep?",
       "follow_ups": [
         "How many hours do you sleep?"
@@ -35,11 +35,11 @@
         "tired",
         "dream"
       ],
-      "id": "en:wheel-science:a0-a1:01",
+      "id": "en:wheel-science:a1:01",
       "lang": "en"
     },
     {
-      "band": "a0-a1",
+      "band": "a1",
       "prompt": "Why is the sky blue?",
       "follow_ups": [
         "What colour is the sky at night?"
@@ -53,11 +53,11 @@
         "light",
         "colour"
       ],
-      "id": "en:wheel-science:a0-a1:02",
+      "id": "en:wheel-science:a1:02",
       "lang": "en"
     },
     {
-      "band": "a0-a1",
+      "band": "a1",
       "prompt": "Why does ice melt?",
       "follow_ups": [
         "What happens to water in the freezer?"
@@ -71,11 +71,11 @@
         "melt",
         "cold"
       ],
-      "id": "en:wheel-science:a0-a1:03",
+      "id": "en:wheel-science:a1:03",
       "lang": "en"
     },
     {
-      "band": "a0-a1",
+      "band": "a1",
       "prompt": "Why do plants need the sun?",
       "follow_ups": [
         "What happens to a plant in a dark room?"
@@ -89,11 +89,11 @@
         "sun",
         "grow"
       ],
-      "id": "en:wheel-science:a0-a1:04",
+      "id": "en:wheel-science:a1:04",
       "lang": "en"
     },
     {
-      "band": "a0-a1",
+      "band": "a1",
       "prompt": "Why does it rain?",
       "follow_ups": [
         "What do you use when it rains?"
@@ -107,11 +107,11 @@
         "cloud",
         "water"
       ],
-      "id": "en:wheel-science:a0-a1:05",
+      "id": "en:wheel-science:a1:05",
       "lang": "en"
     },
     {
-      "band": "a0-a1",
+      "band": "a1",
       "prompt": "Why do we get hungry?",
       "follow_ups": [
         "What do you eat when you are very hungry?"
@@ -125,11 +125,11 @@
         "food",
         "stomach"
       ],
-      "id": "en:wheel-science:a0-a1:06",
+      "id": "en:wheel-science:a1:06",
       "lang": "en"
     },
     {
-      "band": "a0-a1",
+      "band": "a1",
       "prompt": "Why do we sneeze?",
       "follow_ups": [
         "What do you say after a sneeze?"
@@ -143,11 +143,11 @@
         "nose",
         "dust"
       ],
-      "id": "en:wheel-science:a0-a1:07",
+      "id": "en:wheel-science:a1:07",
       "lang": "en"
     },
     {
-      "band": "a0-a1",
+      "band": "a1",
       "prompt": "Why is the sea salty?",
       "follow_ups": [
         "Do you like swimming in the sea?"
@@ -161,11 +161,11 @@
         "salt",
         "water"
       ],
-      "id": "en:wheel-science:a0-a1:08",
+      "id": "en:wheel-science:a1:08",
       "lang": "en"
     },
     {
-      "band": "a0-a1",
+      "band": "a1",
       "prompt": "Why do cats purr?",
       "follow_ups": [
         "Do you have a cat or a dog?"
@@ -179,11 +179,11 @@
         "sound",
         "happy"
       ],
-      "id": "en:wheel-science:a0-a1:09",
+      "id": "en:wheel-science:a1:09",
       "lang": "en"
     },
     {
-      "band": "a0-a1",
+      "band": "a1",
       "prompt": "Why do we have teeth?",
       "follow_ups": [
         "How many times a day do you brush them?"
@@ -197,7 +197,7 @@
         "eat",
         "smile"
       ],
-      "id": "en:wheel-science:a0-a1:10",
+      "id": "en:wheel-science:a1:10",
       "lang": "en"
     },
     {

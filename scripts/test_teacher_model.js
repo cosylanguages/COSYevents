@@ -1,6 +1,6 @@
 /**
  * scripts/test_teacher_model.js
- * Guards the delivery model: only the A0–A1 Basic Speaking Club runs without a
+ * Guards the delivery model: only the A1 Basic Speaking Club runs without a
  * teacher. A2, B1–B2 and C1–C2 are teacher-led, and no other club may claim
  * self-run delivery.
  */
@@ -42,14 +42,14 @@ function expect(condition, message) {
 
 console.log('Testing the teacher-led vs self-run delivery model...\n');
 
-console.log('Test 1: A0–A1 decks are self-run');
+console.log('Test 1: A1 decks are self-run');
 for (const file of decks(SELF_RUN.dir)) {
   const html = read(file);
   expect(html.includes('Run this session without a teacher'), `${file} must offer the self-run panel`);
   expect(html.includes('<strong>Format:</strong> Self-run'), `${file} must state Format: Self-run`);
   expect(!html.includes('Session plan for the teacher'), `${file} must not be presented as a teacher plan`);
 }
-console.log(`PASS: ${decks(SELF_RUN.dir).length} A0–A1 decks are self-run.\n`);
+console.log(`PASS: ${decks(SELF_RUN.dir).length} A1 decks are self-run.\n`);
 
 console.log('Test 2: A2, B1–B2 and C1–C2 decks are teacher-led');
 for (const { dir } of TEACHER_LED) {

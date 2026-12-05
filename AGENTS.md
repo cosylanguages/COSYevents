@@ -37,11 +37,11 @@ node scripts/build_basic_speaking_club.js --check  # must be up to date
 `npm test` runs that check, which is how a template depth mismatch surfaces.
 
 `scripts/build_basic_speaking_club.js` holds the six-round structure for all
-four speaking-club levels. Every round branches on `cfg.key`, so A0–A1 gets
+four speaking-club levels. Every round branches on `cfg.key`, so A1 gets
 short concrete tasks while C1–C2 gets evaluative ones. Change a prompt template
 there, then regenerate all levels.
 
-A0–A1 titles and hub card descriptions must stay concrete ("Phones and Help"),
+A1 titles and hub card descriptions must stay concrete ("Phones and Help"),
 not abstract ("Tech Dependence & Digital Habits"). The same session may carry an
 abstract A2+ title; do not copy it down. The hub is hand-maintained, so update
 `basic-speaking-club.html` and rerun `scripts/build_speaking_club_theme_bank.py`
@@ -112,7 +112,7 @@ COSYstudio's copy. Legacy naming is worth grepping for when a page looks off:
 `COSY Facilitator`, `COSY Passport`, `COSY Editorial Team` all shipped once.
 
 Titles take two shapes. A session deck is `Session 7: Switching Off After Work —
-Basic Speaking Club (A0–A1)`, because the club and level are what a search
+Basic Speaking Club (A1)`, because the club and level are what a search
 result needs. Every other indexable page ends with ` : COSYlanguages`, the
 convention 617 pages follow. Redirect stubs, `templates/`, the homepage and the
 localized roots are exempt: a stub says what moved, and the product-first titles
@@ -343,7 +343,7 @@ those pages.
 
 ## Speaking clubs
 
-Only the A0–A1 Basic Speaking Club runs without a teacher. Every other event —
+Only the A1 Basic Speaking Club runs without a teacher. Every other event —
 A2, B1–B2 and C1–C2 decks, cinema, karaoke, games, long reads and special
 events — is teacher-led. `scripts/build_basic_speaking_club.js` carries this as
 `cfg.teacherLed`, which switches the run-sheet panel ("Run this session without
@@ -723,7 +723,7 @@ committing.
 ## Speaking-club decks
 
 `scripts/build_basic_speaking_club.js` builds four level series from
-`data/basic-speaking-club-sessions.json` (A0–A1), `data/a2-speaking-club-sessions.json`,
+`data/basic-speaking-club-sessions.json` (A1), `data/a2-speaking-club-sessions.json`,
 `data/b1-b2-speaking-club-sessions.json` and `data/c1-c2-speaking-club-sessions.json`.
 Every deck is six rounds and ten vocabulary units. Regenerate with
 `node scripts/build_basic_speaking_club.js`; `--check` must pass in CI.
@@ -756,7 +756,7 @@ feeds the club name on the carousel, so they still render.
 
 In the builder, `clubTag` is the badge on the session page and `clubLabel` is
 what goes into titles, `og:title` and descriptions. They differ only for
-A0–A1, where the label adds the range: the other three already carry their
+A1, where the label adds the range: the other three already carry their
 level in the name, so appending `levelRange` again produced "A2 Speaking Club
 (A2)" on 90 pages.
 

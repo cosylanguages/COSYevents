@@ -1,6 +1,6 @@
 ---
 title: 'Session 28: Learning English'
-page_title: 'Session 28: Learning English — Basic Speaking Club (A0–A1)'
+page_title: 'Session 28: Learning English — Basic Speaking Club (A1)'
 breadcrumbs_current: 'Session 28: Learning English'
 club_tag: Basic Speaking Club
 date: 23 July 2027
@@ -8,7 +8,7 @@ theme_class: theme-basic-speaking
 decorator_icon: 🌱
 duration: 60 minutes
 languages: English
-level: Beginner (A0–A1)
+level: Beginner (A1)
 topic: Psychology & Mind
 vocabulary_theme: Learning English
 description: 'The club itself is the topic: how do you learn, and what helps? Round 4 is a short conversation about an English course.'
@@ -328,7 +328,7 @@ Host recap: ask each person for one sentence they are proud of. Type three good 
 
 ## Helper sheet — the language ladder
 
-| Function | A0 | A0+ | A1 |
+| Function | A1 | A1+ | A1 |
 |---|---|---|---|
 | Opinion | Good. Bad. | I think it is good. | For me, music helps because I remember the words. |
 | Preference | This. That. | I prefer this one. | I prefer a class because I can speak with people. |

@@ -5,7 +5,7 @@
   "subtitle": "Take the quote apart, then agree or disagree with it",
   "lang": "en",
   "bands": [
-    "a0-a1",
+    "a1",
     "a2",
     "b1-b2",
     "c1-c2"
@@ -21,7 +21,7 @@
   },
   "prompts": [
     {
-      "band": "a0-a1",
+      "band": "a1",
       "prompt": "Practice makes perfect.",
       "attribution": "English proverb",
       "follow_ups": [
@@ -35,11 +35,11 @@
         "perfect",
         "skill"
       ],
-      "id": "en:wheel-quotes:a0-a1:01",
+      "id": "en:wheel-quotes:a1:01",
       "lang": "en"
     },
     {
-      "band": "a0-a1",
+      "band": "a1",
       "prompt": "Better late than never.",
       "attribution": "English proverb",
       "follow_ups": [
@@ -53,11 +53,11 @@
         "never",
         "better"
       ],
-      "id": "en:wheel-quotes:a0-a1:02",
+      "id": "en:wheel-quotes:a1:02",
       "lang": "en"
     },
     {
-      "band": "a0-a1",
+      "band": "a1",
       "prompt": "Home is where the heart is.",
       "attribution": "English proverb",
       "follow_ups": [
@@ -72,11 +72,11 @@
         "heart",
         "family"
       ],
-      "id": "en:wheel-quotes:a0-a1:03",
+      "id": "en:wheel-quotes:a1:03",
       "lang": "en"
     },
     {
-      "band": "a0-a1",
+      "band": "a1",
       "prompt": "Laughter is the best medicine.",
       "attribution": "English proverb",
       "follow_ups": [
@@ -90,11 +90,11 @@
         "medicine",
         "best"
       ],
-      "id": "en:wheel-quotes:a0-a1:04",
+      "id": "en:wheel-quotes:a1:04",
       "lang": "en"
     },
     {
-      "band": "a0-a1",
+      "band": "a1",
       "prompt": "Actions speak louder than words.",
       "attribution": "English proverb",
       "follow_ups": [
@@ -108,11 +108,11 @@
         "word",
         "loud"
       ],
-      "id": "en:wheel-quotes:a0-a1:05",
+      "id": "en:wheel-quotes:a1:05",
       "lang": "en"
     },
     {
-      "band": "a0-a1",
+      "band": "a1",
       "prompt": "Every cloud has a silver lining.",
       "attribution": "English proverb",
       "follow_ups": [
@@ -126,11 +126,11 @@
         "hope",
         "good"
       ],
-      "id": "en:wheel-quotes:a0-a1:06",
+      "id": "en:wheel-quotes:a1:06",
       "lang": "en"
     },
     {
-      "band": "a0-a1",
+      "band": "a1",
       "prompt": "Honesty is the best policy.",
       "attribution": "English proverb",
       "follow_ups": [
@@ -145,11 +145,11 @@
         "policy",
         "truth"
       ],
-      "id": "en:wheel-quotes:a0-a1:07",
+      "id": "en:wheel-quotes:a1:07",
       "lang": "en"
     },
     {
-      "band": "a0-a1",
+      "band": "a1",
       "prompt": "Time flies.",
       "attribution": "English proverb",
       "follow_ups": [
@@ -163,11 +163,11 @@
         "fast",
         "year"
       ],
-      "id": "en:wheel-quotes:a0-a1:08",
+      "id": "en:wheel-quotes:a1:08",
       "lang": "en"
     },
     {
-      "band": "a0-a1",
+      "band": "a1",
       "prompt": "Two heads are better than one.",
       "attribution": "English proverb",
       "follow_ups": [
@@ -181,11 +181,11 @@
         "idea",
         "together"
       ],
-      "id": "en:wheel-quotes:a0-a1:09",
+      "id": "en:wheel-quotes:a1:09",
       "lang": "en"
     },
     {
-      "band": "a0-a1",
+      "band": "a1",
       "prompt": "Never give up.",
       "attribution": "English proverb",
       "follow_ups": [
@@ -200,7 +200,7 @@
         "try",
         "again"
       ],
-      "id": "en:wheel-quotes:a0-a1:10",
+      "id": "en:wheel-quotes:a1:10",
       "lang": "en"
     },
     {

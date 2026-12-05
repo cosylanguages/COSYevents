@@ -1,6 +1,6 @@
 ---
 title: 'Session 25: Travel'
-page_title: 'Session 25: Travel — Basic Speaking Club (A0–A1)'
+page_title: 'Session 25: Travel — Basic Speaking Club (A1)'
 breadcrumbs_current: 'Session 25: Travel'
 club_tag: Basic Speaking Club
 date: 2 July 2027
@@ -8,7 +8,7 @@ theme_class: theme-basic-speaking
 decorator_icon: 🌱
 duration: 60 minutes
 languages: English
-level: Beginner (A0–A1)
+level: Beginner (A1)
 topic: Culture & Society
 vocabulary_theme: Travel
 description: Travel gives beginners a reason to ask questions. Round 4 is a hotel desk, where every sentence is short and useful.
@@ -328,7 +328,7 @@ Host recap: ask each person for one sentence they are proud of. Type three good 
 
 ## Helper sheet — the language ladder
 
-| Function | A0 | A0+ | A1 |
+| Function | A1 | A1+ | A1 |
 |---|---|---|---|
 | Opinion | Good. Bad. | I think it is good. | I think travel is good because I see new food and new streets. |
 | Preference | This. That. | I prefer this one. | I prefer a flat because I can cook. |

@@ -5,7 +5,7 @@
   "subtitle": "Name the song, sing a line, then talk about it",
   "lang": "en",
   "bands": [
-    "a0-a1",
+    "a1",
     "a2",
     "b1-b2",
     "c1-c2"
@@ -21,7 +21,7 @@
   },
   "prompts": [
     {
-      "band": "a0-a1",
+      "band": "a1",
       "prompt": "A song for a birthday.",
       "sing": "Sing the first line of “Happy Birthday”.",
       "follow_ups": [
@@ -35,11 +35,11 @@
         "sing",
         "party"
       ],
-      "id": "en:wheel-karaoke:a0-a1:01",
+      "id": "en:wheel-karaoke:a1:01",
       "lang": "en"
     },
     {
-      "band": "a0-a1",
+      "band": "a1",
       "prompt": "A song about love.",
       "sing": "Sing one word from the song.",
       "follow_ups": [
@@ -53,11 +53,11 @@
         "song",
         "words"
       ],
-      "id": "en:wheel-karaoke:a0-a1:02",
+      "id": "en:wheel-karaoke:a1:02",
       "lang": "en"
     },
     {
-      "band": "a0-a1",
+      "band": "a1",
       "prompt": "A song you know in English.",
       "sing": "Sing the part you know best.",
       "follow_ups": [
@@ -71,11 +71,11 @@
         "learn",
         "English"
       ],
-      "id": "en:wheel-karaoke:a0-a1:03",
+      "id": "en:wheel-karaoke:a1:03",
       "lang": "en"
     },
     {
-      "band": "a0-a1",
+      "band": "a1",
       "prompt": "A song from your childhood.",
       "sing": "Sing one line from memory.",
       "follow_ups": [
@@ -89,11 +89,11 @@
         "memory",
         "family"
       ],
-      "id": "en:wheel-karaoke:a0-a1:04",
+      "id": "en:wheel-karaoke:a1:04",
       "lang": "en"
     },
     {
-      "band": "a0-a1",
+      "band": "a1",
       "prompt": "A song with a colour in the title.",
       "sing": "Sing the title.",
       "follow_ups": [
@@ -107,11 +107,11 @@
         "title",
         "song"
       ],
-      "id": "en:wheel-karaoke:a0-a1:05",
+      "id": "en:wheel-karaoke:a1:05",
       "lang": "en"
     },
     {
-      "band": "a0-a1",
+      "band": "a1",
       "prompt": "A song for a party.",
       "sing": "Sing the chorus, even badly.",
       "follow_ups": [
@@ -126,11 +126,11 @@
         "dance",
         "chorus"
       ],
-      "id": "en:wheel-karaoke:a0-a1:06",
+      "id": "en:wheel-karaoke:a1:06",
       "lang": "en"
     },
     {
-      "band": "a0-a1",
+      "band": "a1",
       "prompt": "A song that makes you dance.",
       "sing": "Sing and move a little.",
       "follow_ups": [
@@ -144,11 +144,11 @@
         "move",
         "music"
       ],
-      "id": "en:wheel-karaoke:a0-a1:07",
+      "id": "en:wheel-karaoke:a1:07",
       "lang": "en"
     },
     {
-      "band": "a0-a1",
+      "band": "a1",
       "prompt": "A song about the weather.",
       "sing": "Sing the line about the weather.",
       "follow_ups": [
@@ -162,11 +162,11 @@
         "sun",
         "wind"
       ],
-      "id": "en:wheel-karaoke:a0-a1:08",
+      "id": "en:wheel-karaoke:a1:08",
       "lang": "en"
     },
     {
-      "band": "a0-a1",
+      "band": "a1",
       "prompt": "A song you sing in the shower.",
       "sing": "Sing it now, no excuses.",
       "follow_ups": [
@@ -180,11 +180,11 @@
         "loud",
         "funny"
       ],
-      "id": "en:wheel-karaoke:a0-a1:09",
+      "id": "en:wheel-karaoke:a1:09",
       "lang": "en"
     },
     {
-      "band": "a0-a1",
+      "band": "a1",
       "prompt": "A song with a number in it.",
       "sing": "Sing the number line.",
       "follow_ups": [
@@ -198,7 +198,7 @@
         "two",
         "number"
       ],
-      "id": "en:wheel-karaoke:a0-a1:10",
+      "id": "en:wheel-karaoke:a1:10",
       "lang": "en"
     },
     {

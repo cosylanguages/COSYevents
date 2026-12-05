@@ -5,7 +5,7 @@
   "subtitle": "Psychological questions to explain, illustrate and reflect on",
   "lang": "en",
   "bands": [
-    "a0-a1",
+    "a1",
     "a2",
     "b1-b2",
     "c1-c2"
@@ -21,7 +21,7 @@
   },
   "prompts": [
     {
-      "band": "a0-a1",
+      "band": "a1",
       "prompt": "What makes you happy? Give two examples.",
       "follow_ups": [
         "Is it the same for your family?"
@@ -34,11 +34,11 @@
         "hobby",
         "friend"
       ],
-      "id": "en:wheel-mind-matters:a0-a1:01",
+      "id": "en:wheel-mind-matters:a1:01",
       "lang": "en"
     },
     {
-      "band": "a0-a1",
+      "band": "a1",
       "prompt": "When do you feel tired? What do you do then?",
       "follow_ups": [
         "What time do you go to bed?"
@@ -52,11 +52,11 @@
         "rest",
         "early"
       ],
-      "id": "en:wheel-mind-matters:a0-a1:02",
+      "id": "en:wheel-mind-matters:a1:02",
       "lang": "en"
     },
     {
-      "band": "a0-a1",
+      "band": "a1",
       "prompt": "What helps you sleep well?",
       "follow_ups": [
         "Do you use your phone in bed?"
@@ -70,11 +70,11 @@
         "quiet",
         "bedroom"
       ],
-      "id": "en:wheel-mind-matters:a0-a1:03",
+      "id": "en:wheel-mind-matters:a1:03",
       "lang": "en"
     },
     {
-      "band": "a0-a1",
+      "band": "a1",
       "prompt": "Do you have a good habit? Tell us about it.",
       "follow_ups": [
         "When did you start?"
@@ -88,11 +88,11 @@
         "every day",
         "healthy"
       ],
-      "id": "en:wheel-mind-matters:a0-a1:04",
+      "id": "en:wheel-mind-matters:a1:04",
       "lang": "en"
     },
     {
-      "band": "a0-a1",
+      "band": "a1",
       "prompt": "What makes you laugh?",
       "follow_ups": [
         "Who makes you laugh most?"
@@ -105,11 +105,11 @@
         "joke",
         "smile"
       ],
-      "id": "en:wheel-mind-matters:a0-a1:05",
+      "id": "en:wheel-mind-matters:a1:05",
       "lang": "en"
     },
     {
-      "band": "a0-a1",
+      "band": "a1",
       "prompt": "Are you sometimes afraid? What of?",
       "follow_ups": [
         "What do you do when you are afraid?"
@@ -123,11 +123,11 @@
         "dark",
         "alone"
       ],
-      "id": "en:wheel-mind-matters:a0-a1:06",
+      "id": "en:wheel-mind-matters:a1:06",
       "lang": "en"
     },
     {
-      "band": "a0-a1",
+      "band": "a1",
       "prompt": "How do you remember new words?",
       "follow_ups": [
         "Do you write them down?"
@@ -141,11 +141,11 @@
         "word",
         "notebook"
       ],
-      "id": "en:wheel-mind-matters:a0-a1:07",
+      "id": "en:wheel-mind-matters:a1:07",
       "lang": "en"
     },
     {
-      "band": "a0-a1",
+      "band": "a1",
       "prompt": "Do you like being alone? When?",
       "follow_ups": [
         "What do you do alone?"
@@ -159,11 +159,11 @@
         "quiet",
         "music"
       ],
-      "id": "en:wheel-mind-matters:a0-a1:08",
+      "id": "en:wheel-mind-matters:a1:08",
       "lang": "en"
     },
     {
-      "band": "a0-a1",
+      "band": "a1",
       "prompt": "What do you do when you are angry?",
       "follow_ups": [
         "Does it help?"
@@ -177,11 +177,11 @@
         "breathe",
         "walk"
       ],
-      "id": "en:wheel-mind-matters:a0-a1:09",
+      "id": "en:wheel-mind-matters:a1:09",
       "lang": "en"
     },
     {
-      "band": "a0-a1",
+      "band": "a1",
       "prompt": "Who do you talk to when you are sad?",
       "follow_ups": [
         "What do they say to you?"
@@ -195,7 +195,7 @@
         "talk",
         "listen"
       ],
-      "id": "en:wheel-mind-matters:a0-a1:10",
+      "id": "en:wheel-mind-matters:a1:10",
       "lang": "en"
     },
     {

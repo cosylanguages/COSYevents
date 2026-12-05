@@ -1,6 +1,6 @@
 ---
 title: 'Session 17: Places to Live'
-page_title: 'Session 17: Places to Live — Basic Speaking Club (A0–A1)'
+page_title: 'Session 17: Places to Live — Basic Speaking Club (A1)'
 breadcrumbs_current: 'Session 17: Places to Live'
 club_tag: Basic Speaking Club
 date: 7 May 2027
@@ -8,7 +8,7 @@ theme_class: theme-basic-speaking
 decorator_icon: 🌱
 duration: 60 minutes
 languages: English
-level: Beginner (A0–A1)
+level: Beginner (A1)
 topic: Culture & Society
 vocabulary_theme: Places to Live
 description: Comparing two places is the first real opinion a beginner can defend. Round 4 adds a small map and a stranger.
@@ -328,7 +328,7 @@ Host recap: ask each person for one sentence they are proud of. Type three good 
 
 ## Helper sheet — the language ladder
 
-| Function | A0 | A0+ | A1 |
+| Function | A1 | A1+ | A1 |
 |---|---|---|---|
 | Opinion | Good. Bad. | I think it is good. | The city is good because everything is near. |
 | Preference | This. That. | I prefer this one. | I prefer a small town because it is quiet. |

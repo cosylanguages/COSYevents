@@ -1,6 +1,6 @@
 ---
 title: 'Session 19: Good Days at Work'
-page_title: 'Session 19: Good Days at Work — Basic Speaking Club (A0–A1)'
+page_title: 'Session 19: Good Days at Work — Basic Speaking Club (A1)'
 breadcrumbs_current: 'Session 19: Good Days at Work'
 club_tag: Basic Speaking Club
 date: 21 May 2027
@@ -8,10 +8,10 @@ theme_class: theme-basic-speaking
 decorator_icon: 🌱
 duration: 60 minutes
 languages: English
-level: Beginner (A0–A1)
+level: Beginner (A1)
 topic: Work & Career
 vocabulary_theme: Good Days at Work
-description: Talking about work at A0 means talking about feelings and small requests, not careers. Round 4 is asking for a day off.
+description: Talking about work at A1 means talking about feelings and small requests, not careers. Round 4 is asking for a day off.
 vocabulary:
   - word: happy
     pos: adjective
@@ -185,7 +185,7 @@ mistakes: []
 
 # Session 19: Good Days at Work
 
-Talking about work at A0 means talking about feelings and small requests, not careers. Round 4 is asking for a day off.
+Talking about work at A1 means talking about feelings and small requests, not careers. Round 4 is asking for a day off.
 
 **By the end:** you can ask for a day off and give a reason.
 
@@ -327,7 +327,7 @@ Host recap: ask each person for one sentence they are proud of. Type three good 
 
 ## Helper sheet — the language ladder
 
-| Function | A0 | A0+ | A1 |
+| Function | A1 | A1+ | A1 |
 |---|---|---|---|
 | Opinion | Good. Bad. | I think it is good. | For me, I am happy at work because my team is friendly. |
 | Preference | This. That. | I prefer this one. | I prefer a good team because the days are fast. |

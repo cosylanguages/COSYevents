@@ -177,7 +177,7 @@ languages is the next honest step, and a cheaper one than translating 22 pages.
   the calque. A native read is still worth having, since these are model lines
   a learner will read aloud. The two English "Discussion Note" blocks on French
   decks were translated in an earlier pass.
-- **Level strings are inconsistent in the data**: `A0–A1`, `A1`, `A2`, `B1`,
+- **Level strings are inconsistent in the data**: `A1`, `A1`, `A2`, `B1`,
   `B1–B2`, `B2`, `B2–C1`, `C1`, `C1–C2`, `C2`, `A2–C1`. The filter copes (it
   extracts CEFR tokens), but the data is telling at least four different stories
   about what a level is. Normalise to `levels: []` with CEFR items and let the

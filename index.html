@@ -45,12 +45,12 @@
       "position": 1,
       "item": {
         "@type": "Event",
-        "name": "A0–A1 Basic Speaking Club Launch",
+        "name": "A1 Basic Speaking Club Launch",
         "startDate": "2027-01-15T18:00:00+01:00",
         "endDate": "2027-01-15T19:00:00+01:00",
         "eventStatus": "https://schema.org/EventScheduled",
         "eventAttendanceMode": "https://schema.org/OnlineEventAttendanceMode",
-        "description": "Launch session for the A0–A1 Basic Adult Speaking Club curriculum covering introductions, career choices, daily schedules, and guided adult conversation.",
+        "description": "Launch session for the A1 Basic Adult Speaking Club curriculum covering introductions, career choices, daily schedules, and guided adult conversation.",
         "url": "https://cosylanguages.github.io/COSYevents/basic-speaking-club.html",
         "image": "https://cosylanguages.github.io/COSYevents/shared/assets/og-image.png",
         "inLanguage": "English",
@@ -373,10 +373,10 @@
 
         <div id="quiz-result-box" style="margin-top: 1.5rem; background: rgba(255,255,255,0.15); border: 1px solid rgba(255,255,255,0.25); border-radius: 20px; padding: 1.5rem; text-align: center;">
           <h3 id="quiz-result-title" style="font-size: 1.25rem; font-weight: 800; color: #ffffff; margin-bottom: 0.5rem;">
-            🌱 Recommended Level: Beginner (A0–A1)
+            🌱 Recommended Level: Beginner (A1)
           </h3>
           <p id="quiz-result-desc" style="font-size: 0.9rem; opacity: 0.95; line-height: 1.5; margin-bottom: 1rem; max-width: 580px; margin-left: auto; margin-right: auto;">
-            We recommend starting with our <strong>Basic Speaking Club (A0–A1)</strong> or <strong>Let's Celebrate</strong>. You'll enjoy guided visual prompts and low-pressure conversation.
+            We recommend starting with our <strong>Basic Speaking Club (A1)</strong> or <strong>Let's Celebrate</strong>. You'll enjoy guided visual prompts and low-pressure conversation.
           </p>
           <button id="quiz-apply-btn" type="button" class="btn-primary" style="background: #0f6b35; color: #ffffff; font-weight: 800; border: none; padding: 0.75rem 1.5rem; border-radius: 100px; cursor: pointer;">
             👉 Apply Level to Pricing Calculator Below
@@ -401,7 +401,7 @@
           <div class="calc-chip-item">
             <span class="chip-lbl">1. LEVEL:</span>
             <select id="calc-level-select" class="calc-chip-select" aria-label="Level">
-              <option value="beginner">🌱 Beginner (A0–A1)</option>
+              <option value="beginner">🌱 Beginner (A1)</option>
               <option value="a2">🌿 Elementary (A2)</option>
               <option value="intermediate" selected>🚀 Intermediate (B1–B2)</option>
               <option value="advanced">🧠 Advanced (C1–C2)</option>
@@ -509,7 +509,7 @@
           const waBtn = document.getElementById('calc-wa-btn');
 
           let levelLabel = 'Intermediate (B1–B2)';
-          if (level === 'beginner') levelLabel = 'Beginner (A0–A1)';
+          if (level === 'beginner') levelLabel = 'Beginner (A1)';
           if (level === 'a2') levelLabel = 'Elementary (A2)';
           if (level === 'advanced') levelLabel = 'Advanced (C1–C2)';
 
@@ -587,8 +587,8 @@
             quizDesc.innerHTML = 'We recommend <strong>Debatable &amp; Relatable</strong>, <strong>My Life With/Without</strong>, and <strong>Cinema Club</strong>. Great for idiom expansion and natural conversation flow.';
           } else {
             recommendedLevelVal = 'beginner';
-            quizTitle.textContent = '🌱 Recommended Level: Beginner (A0–A1)';
-            quizDesc.innerHTML = 'We recommend starting with our <strong>Basic Speaking Club (A0–A1)</strong> or <strong>Let\'s Celebrate</strong>. Enjoy guided visual prompts and low-pressure conversation.';
+            quizTitle.textContent = '🌱 Recommended Level: Beginner (A1)';
+            quizDesc.innerHTML = 'We recommend starting with our <strong>Basic Speaking Club (A1)</strong> or <strong>Let\'s Celebrate</strong>. Enjoy guided visual prompts and low-pressure conversation.';
           }
         }
 

@@ -174,7 +174,7 @@
         )
       ).sort();
       const levelGroups = [
-        { label: 'A0–A1', value: 'A0-A1' },
+        { label: 'A1', value: 'A1' },
         { label: 'A2', value: 'A2' },
         { label: 'B1', value: 'B1' },
         { label: 'B2', value: 'B2' },
@@ -518,7 +518,7 @@
           isActive = (lvl === 'ALL');
         } else if (Array.isArray(this.state.selectedLevel)) {
           const serialized = this.state.selectedLevel.join('-');
-          isActive = (lvl === serialized || (lvl === 'A0-A1' && serialized === 'A0-A1') || (lvl === 'C1-C2' && serialized === 'C1-C2'));
+          isActive = (lvl === serialized || (lvl === 'A1' && serialized === 'A1') || (lvl === 'C1-C2' && serialized === 'C1-C2'));
         } else {
           isActive = (lvl === this.state.selectedLevel);
         }
@@ -597,12 +597,12 @@
         // Level filter
         if (selectedLevel !== null) {
           const sessionLevels = session.level
-            ? String(session.level).match(/\b(A0|A1|A2|B1|B2|C1|C2)\b/g) || []
+            ? String(session.level).match(/\b(A1|A1|A2|B1|B2|C1|C2)\b/g) || []
             : [];
           if (selectedLevel === 'UNSPECIFIED') {
             if (sessionLevels.length > 0) return false;
-          } else if (selectedLevel === 'A0-A1') {
-            if (!sessionLevels.some(l => l === 'A0' || l === 'A1')) return false;
+          } else if (selectedLevel === 'A1') {
+            if (!sessionLevels.some(l => l === 'A1' || l === 'A1')) return false;
           } else if (selectedLevel === 'C1-C2') {
             if (!sessionLevels.some(l => l === 'C1' || l === 'C2')) return false;
           } else if (Array.isArray(selectedLevel)) {

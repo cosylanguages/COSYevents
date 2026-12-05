@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Collapse Cinema Club levels to A0-A1, A2, B1-B2 and C1-C2."""
+"""Collapse Cinema Club levels to A1, A2, B1-B2 and C1-C2."""
 import json
 import os
 import re
@@ -27,7 +27,7 @@ PAIRS = {
     'what-women-want': ('what-women-want-intermediate', 'what-women-want-upper-intermediate'),
 }
 
-A0_A1 = {
+A1 = {
     '101-and-102-dalmatians',
     'destino',
     'homeward-bound',
@@ -41,8 +41,8 @@ A2 = {
     'ratatouille-french',
 }
 
-BAND_SLUG = {'A0–A1': 'a0-a1', 'A2': 'a2', 'B1–B2': 'b1-b2', 'C1–C2': 'c1-c2'}
-BAND_CLASS = {'A0–A1': 'tag-a1', 'A2': 'tag-a2', 'B1–B2': 'tag-b1', 'C1–C2': 'tag-c1'}
+BAND_SLUG = {'A1': 'a1', 'A2': 'a2', 'B1–B2': 'b1-b2', 'C1–C2': 'c1-c2'}
+BAND_CLASS = {'A1': 'tag-a1', 'A2': 'tag-a2', 'B1–B2': 'tag-b1', 'C1–C2': 'tag-c1'}
 
 
 def read(path):
@@ -70,7 +70,7 @@ def set_title_band(html, band):
     def replace(match):
         title = match.group(1)
         title = re.sub(r'\s*\((?:Upper[- ]Intermediate|Intermediate)\)', '', title, flags=re.I)
-        title = re.sub(r'\s*\((?:A0|A1|A2|B1|B2|C1|C2)(?:[-–](?:A1|A2|B1|B2|C1|C2))?\)', '', title)
+        title = re.sub(r'\s*\((?:A1|A1|A2|B1|B2|C1|C2)(?:[-–](?:A1|A2|B1|B2|C1|C2))?\)', '', title)
         title = re.sub(r'\s*:\s*COSYlanguages\s*$', '', title, flags=re.I)
         return f'<title>{title} ({band}) : COSYlanguages</title>'
     return re.sub(r'<title>(.*?)</title>', replace, html, count=1, flags=re.S | re.I)
@@ -78,7 +78,7 @@ def set_title_band(html, band):
 
 def set_meta_band(html, band):
     html = re.sub(
-        r'•\s*(?:A0|A1|A2|B1|B2|C1|C2)(?:\s*[/\-–]\s*(?:A0|A1|A2|B1|B2|C1|C2))?\.',
+        r'•\s*(?:A1|A1|A2|B1|B2|C1|C2)(?:\s*[/\-–]\s*(?:A1|A1|A2|B1|B2|C1|C2))?\.',
         f'• {band}.',
         html,
         count=1,
@@ -90,7 +90,7 @@ def set_meta_band(html, band):
         flags=re.I,
     )
     html = re.sub(
-        r'\((?:A0|A1|A2|B1|B2|C1|C2)(?:[-–](?:A1|A2|B1|B2|C1|C2))? level\)',
+        r'\((?:A1|A1|A2|B1|B2|C1|C2)(?:[-–](?:A1|A2|B1|B2|C1|C2))? level\)',
         f'({band} level)',
         html,
         count=1,
@@ -137,8 +137,8 @@ def stub(target, title):
 
 
 def band_for(level, sid):
-    if sid in A0_A1:
-        return 'A0–A1'
+    if sid in A1:
+        return 'A1'
     if sid in A2:
         return 'A2'
     value = (level or '').upper().replace('–', '-')
@@ -148,8 +148,8 @@ def band_for(level, sid):
         return 'B1–B2'
     if 'A2' in value:
         return 'A2'
-    if 'A0' in value or 'A1' in value:
-        return 'A0–A1'
+    if 'A1' in value or 'A1' in value:
+        return 'A1'
     return 'B1–B2'
 
 
@@ -210,7 +210,7 @@ def set_badge(card, band):
         )
         card = re.sub(level_pattern, '', card)
     card = re.sub(
-        r'(<span class="club-tag"[^>]*>)\s*(?:A0|A1|A2|B1|B2|C1|C2)\s*(</span>)',
+        r'(<span class="club-tag"[^>]*>)\s*(?:A1|A1|A2|B1|B2|C1|C2)\s*(</span>)',
         lambda match: match.group(1) + band + match.group(2),
         card,
     )
@@ -335,7 +335,7 @@ def main():
 
     hub = read(HUB_PATH)
     buttons = '''<button class="filter-btn active" data-level-filter="all">All</button>
-          <button class="filter-btn" data-level-filter="a0-a1">A0–A1</button>
+          <button class="filter-btn" data-level-filter="a1">A1</button>
           <button class="filter-btn" data-level-filter="a2">A2</button>
           <button class="filter-btn" data-level-filter="b1-b2">B1–B2</button>
           <button class="filter-btn" data-level-filter="c1-c2">C1–C2</button>'''

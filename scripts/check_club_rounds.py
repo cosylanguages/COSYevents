@@ -25,7 +25,7 @@ ITEM_PERSONAL = re.compile(r'class="round-item-personal"')
 ITEM_TEXT = re.compile(r'class="round-item-main">(.*?)</div>', re.S)
 VOCAB_ITEM = re.compile(r'class="vocab-item"')
 RUN_SHEET_MARKERS = (
-    "Run this session without a teacher",  # A0–A1 self-run decks
+    "Run this session without a teacher",  # A1 self-run decks
     "Session plan for the teacher",  # A2 and above, teacher-led
 )
 
