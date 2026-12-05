@@ -15,7 +15,7 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - name: Checkout COSYevents
-        uses: actions/checkout@v3
+        uses: actions/checkout@v7
 
       - name: Set up Python
         uses: actions/setup-python@v4
@@ -31,7 +31,7 @@ jobs:
           done
 
       - name: Checkout COSYdata Repository
-        uses: actions/checkout@v3
+        uses: actions/checkout@v7
         with:
           repository: 'cosylanguages/COSYdata'
           token: ${{ secrets.COSYDATA_PAT || secrets.GITHUB_TOKEN }}
