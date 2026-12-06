@@ -33,6 +33,25 @@
 /* Section headings keep the accent but at a night-legible lightness */
 :root[data-theme="dark"] body[class*="theme-"] .section-title { color: #b7dcc0 !important; }
 
+/* Science decks paint a dark gradient in both themes, but the discussion
+   note and transcript summary kept their light-page inks: #0B4749 on the
+   night surface was unreadable. */
+body[class*="theme-science-"]:not(.theme-science-light) .discussion-topic-warning {
+  background: rgba(63, 214, 201, 0.10) !important;
+  border-left-color: #A7DBDE !important;
+  color: #E1F3F3 !important;
+}
+body[class*="theme-science-"]:not(.theme-science-light) .discussion-topic-warning strong {
+  color: #C8E8EA !important;
+}
+body[class*="theme-science-"]:not(.theme-science-light) .transcript-details summary {
+  color: #C9B8FF !important;
+}
+
+/* Cinema decks are dark in both themes. The inline brown subtitle sits
+   directly on the night gradient, so it needs a light ink of its own. */
+body.theme-cinema .vocab-subtitle { color: #f5efe6 !important; }
+
 /* ── Inks that never got a night value ── */
 :root[data-theme="dark"] .error-links a,
 body.theme-dark .error-links a { color: #9fd3aa !important; }
