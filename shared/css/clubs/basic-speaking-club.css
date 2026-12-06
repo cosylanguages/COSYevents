@@ -11,10 +11,15 @@ body.session-page .session-hero {
 
 /* Custom styles for Basic Speaking Club cards */
 .vocab-grid {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 10px;
-  margin: 15px 0;
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  grid-auto-rows: 1fr;
+  gap: 0.6rem;
+  margin: 1rem 0;
+  align-items: stretch;
+}
+@media (min-width: 900px) {
+  .vocab-grid { grid-template-columns: repeat(5, minmax(0, 1fr)); }
 }
 
 /* Card-style vocabulary used by the four level decks. These rules used to live
@@ -28,6 +33,7 @@ body.session-page .session-hero {
   display: flex;
   flex-direction: column;
   gap: 2px;
+  min-height: 100%;
 }
 
 .vocab-word {
@@ -204,4 +210,12 @@ html[data-theme="dark"] .question-card {
   font-size: 0.85rem;
   color: var(--muted, #5c6b63);
   margin-top: 0.5rem;
+}
+
+/* Speaking application box replaces the old grammar-lesson box. */
+.speaking-box .speaking-hint {
+  display: block;
+  margin-top: 0.45rem;
+  font-size: 0.8rem;
+  color: var(--muted, #5c6b63);
 }

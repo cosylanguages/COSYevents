@@ -17,6 +17,7 @@
   .basic-session-grid {
     display: grid;
     grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+    grid-auto-rows: 1fr;
     gap: 1.25rem;
     margin-top: 1.5rem;
   }
@@ -28,6 +29,7 @@
     display: flex;
     flex-direction: column;
     justify-content: space-between;
+    height: 100%;
     transition: transform 0.2s, box-shadow 0.2s;
   }
   .basic-card:hover { transform: translateY(-3px); box-shadow: var(--shadow-md, 0 10px 20px rgba(0,0,0,0.08)); }

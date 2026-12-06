@@ -619,8 +619,9 @@ ${roundHead(cfg, 2)}
             <div class="frame-box">
               <strong>Opinion frames:</strong> <code>${esc(cfg.opinionChunks)}</code>
             </div>
-${s.grammar_example ? `            <div class="frame-box grammar-box">
-              <strong>Grammar focus — ${esc(s.grammar_focus || '')}</strong> <code>${esc(s.grammar_example)}</code>
+${s.grammar_example ? `            <div class="frame-box speaking-box">
+              <strong>Say it in your answer:</strong> <code>${esc(s.grammar_example)}</code> ${sayBtn(s.grammar_example)}
+              <span class="speaking-hint">Use this sentence at least twice when you speak in Round 2 or Round 5.</span>
             </div>
 ` : ''}${synonymBox(cfg, prompts, s)}
 ${roundItemsHtml(prompts)}
@@ -681,6 +682,13 @@ ${roundItemsHtml(prompts)}
           </section>`;
 }
 
+function speakingSelfCheck(line, s) {
+  if (/^I can use( the target grammar)?:/i.test(line)) {
+    return `I can use this when I speak: “${s.grammar_example || ''}”`;
+  }
+  return line;
+}
+
 function round6(s, cfg) {
   const prompts = roundItems(s, cfg, 6);
   return `          <section class="card">
@@ -691,7 +699,7 @@ ${roundItemsHtml(prompts)}
 ${Array.isArray(s.self_check) && s.self_check.length ? `            <div class="question-card">
               <p><strong>Self-check:</strong> tick the statements you can do.</p>
               <ul>
-${s.self_check.map(x => `                <li>${esc(x)}</li>`).join('\n')}
+${s.self_check.map(x => `                <li>${esc(speakingSelfCheck(x, s))}</li>`).join('\n')}
               </ul>
             </div>` : ''}
             <div class="question-card">
@@ -738,7 +746,7 @@ function runSheetBody(cfg, skills, script) {
             <p><strong>If you get stuck.</strong> <em>Can you repeat that? · What does … mean? · How do you say …? · Can you speak more slowly? · I don't understand.</em></p>
             <p><strong>Round map and skills.</strong></p>
             <ul>${skills}</ul>
-            <p><strong>${Leader} script.</strong> The ${leader} reads the round goal. The ${leader} starts the timer. The ${leader} brings everyone back. <strong>Grammar challenge:</strong> use the Round 2 grammar focus two times in Round 2 or Round 5.</p>
+            <p><strong>${Leader} script.</strong> The ${leader} reads the round goal. The ${leader} starts the timer. The ${leader} brings everyone back. <strong>Speaking challenge:</strong> use the Round 2 model sentence two times in Round 2 or Round 5.</p>
             <ul>${script}</ul>
             ${close}`;
   }
@@ -754,7 +762,7 @@ function runSheetBody(cfg, skills, script) {
             <p><strong>If you get stuck.</strong> <em>Can you repeat that? · What does … mean? · How do you say …? · Can you speak more slowly? · I don't understand.</em></p>
             <p><strong>Round map and skills.</strong></p>
             <ul>${skills}</ul>
-            <p><strong>${Leader} script.</strong> The ${leader} reads the round goal. The ${leader} starts the timer. The ${leader} brings everyone back. <strong>Grammar challenge:</strong> use the Round 2 grammar focus at least twice in Round 2 or Round 5.</p>
+            <p><strong>${Leader} script.</strong> The ${leader} reads the round goal. The ${leader} starts the timer. The ${leader} brings everyone back. <strong>Speaking challenge:</strong> use the Round 2 model sentence at least twice in Round 2 or Round 5.</p>
             <ul>${script}</ul>
             ${close}`;
   }
@@ -798,7 +806,7 @@ function contentHtml(s, cfg) {
         <div class="frame-box session-meta">
           <p><strong>Format:</strong> ${cfg.teacherLed ? 'Teacher-led · max 10 people' : 'Self-run · max 10 people'}</p>
           <p><strong>By the end:</strong> ${esc(s.can_do || '')}</p>
-          <p><strong>Grammar focus (target):</strong> ${esc(s.grammar_focus || '')} — e.g. ${esc(s.grammar_example || '')} ${sayBtn(s.grammar_example || '')}</p>
+          <p><strong>Say it in the session:</strong> ${esc(s.grammar_example || '')} ${sayBtn(s.grammar_example || '')}</p>
           <p><strong>Pronunciation:</strong> ${esc(s.pronunciation || '')}</p>
         </div>
 

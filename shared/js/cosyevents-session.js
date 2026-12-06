@@ -989,7 +989,9 @@
     deckControls.setAttribute('aria-label', t('deck_controls_label'));
 
     var currentSlideIndex = 0;
-    var isSlideMode = true; // Default view mode: Slide presentation mode
+    // Readers land on the full session, not on one slide with the rest hidden.
+    // The slide view stays available from the deck bar.
+    var isSlideMode = false;
 
     var tabPillsHtml = slides.map(function (s, idx) {
       // Clean up title for pill display (remove leading numbers, dots, spaces)
@@ -1007,8 +1009,8 @@
           '<div class="ce-slide-tabs">' + tabPillsHtml + '</div>' +
         '</div>' +
         '<div class="ce-slide-mode-toggle">' +
-          '<button type="button" class="ce-view-btn ce-btn-slides active" title="' + t('slides_title') + '">' + t('slides_btn') + '</button>' +
-          '<button type="button" class="ce-view-btn ce-btn-scroll" title="' + t('scroll_title') + '">' + t('scroll_btn') + '</button>' +
+          '<button type="button" class="ce-view-btn ce-btn-slides" title="' + t('slides_title') + '">' + t('slides_btn') + '</button>' +
+          '<button type="button" class="ce-view-btn ce-btn-scroll active" title="' + t('scroll_title') + '">' + t('scroll_btn') + '</button>' +
         '</div>' +
       '</div>' +
       '<div class="ce-slide-progress-track">' +
@@ -1046,6 +1048,11 @@
         bodyElem.classList.remove('ce-slide-mode-active');
         slides.forEach(function (s) {
           s.element.classList.remove('ce-slide-active', 'ce-slide-hidden');
+          (s.extras || []).forEach(function (extra) { extra.classList.remove('ce-slide-hidden'); });
+          if (s.element.classList.contains('round-block') || s.element.classList.contains('mistake-block')) {
+            var body = s.element.querySelector('.round-body, .mistake-body');
+            if (body) body.style.display = 'block';
+          }
         });
         return;
       }
@@ -1100,6 +1107,11 @@
     // Event Listeners for Slide Deck
     tabs.forEach(function (tab) {
       tab.addEventListener('click', function () {
+        if (!isSlideMode) {
+          isSlideMode = true;
+          slidesBtn.classList.add('active');
+          scrollBtn.classList.remove('active');
+        }
         var idx = parseInt(tab.getAttribute('data-slide-goto'), 10);
         goToSlide(idx);
       });
@@ -1214,28 +1226,131 @@
                     document.querySelector('main');
     if (!container) return;
 
-    // 1. Upgrade discussion round items into modern prompt cards if not already converted
+    // 1. Put consecutive prompt rows into one grid so cards line up in equal columns.
+    function wrapRoundItemRuns() {
+      var items = Array.from(container.querySelectorAll('.round-item:not(.edv-converted)'));
+      var parents = [];
+      items.forEach(function (item) {
+        if (item.parentElement && parents.indexOf(item.parentElement) === -1) {
+          parents.push(item.parentElement);
+        }
+      });
+      parents.forEach(function (parent) {
+        if (parent.classList.contains('round-items')) return;
+        var run = [];
+        Array.from(parent.children).forEach(function (child) {
+          if (child.classList && child.classList.contains('round-item')) {
+            run.push(child);
+          } else {
+            flushRun(run, parent);
+            run = [];
+          }
+        });
+        flushRun(run, parent);
+      });
+      function flushRun(run, parent) {
+        if (run.length < 2) return;
+        var wrapper = document.createElement('div');
+        wrapper.className = 'round-items edv-round-items';
+        parent.insertBefore(wrapper, run[0]);
+        run.forEach(function (el) { wrapper.appendChild(el); });
+      }
+    }
+    wrapRoundItemRuns();
+
+    // One line of starters per round, not three chips repeated on every card.
+    function roundStarters(owner) {
+      var scope = owner.closest('.card, .round-block, section') || owner;
+      var boxes = Array.from(scope.querySelectorAll('.frame-box'));
+      for (var i = 0; i < boxes.length; i++) {
+        var box = boxes[i];
+        if (owner.contains(box)) continue;
+        var labelEl = box.querySelector('strong');
+        var label = labelEl ? labelEl.textContent : '';
+        if (!/frame|say it|useful/i.test(label)) continue;
+        var phrases = [];
+        var code = box.querySelector('code');
+        if (code) {
+          phrases = code.textContent.split(/\s*\/\s*|\s*·\s*/);
+        } else {
+          phrases = Array.from(box.querySelectorAll('li')).map(function (li) {
+            return li.textContent;
+          });
+        }
+        phrases = phrases
+          .map(function (phrase) {
+            return phrase.replace(/^[\s“”"']+|[\s“”"']+$/g, '').replace(/[.;,]+$/, '').trim();
+          })
+          .filter(function (phrase) {
+            return phrase.length > 2 && phrase.length < 70 && !/^[_…]+$/.test(phrase);
+          });
+        if (phrases.length) return phrases.slice(0, 3);
+      }
+      return ['In my opinion...', 'As far as I know...', 'Speaking from experience...'];
+    }
+
+    function addStarterChip(bar, starter) {
+      var chip = document.createElement('button');
+      chip.type = 'button';
+      chip.className = 'edv-starter-chip';
+      chip.textContent = starter;
+      chip.addEventListener('click', function () {
+        try {
+          navigator.clipboard.writeText(starter + ' ');
+          chip.textContent = '✓ Copied!';
+          setTimeout(function () { chip.textContent = starter; }, 1500);
+        } catch (e) {}
+      });
+      bar.appendChild(chip);
+    }
+
+    function ensureStartersBar(item) {
+      var owner = item.closest('.round-items, .round-body, .round-questions') || item.parentElement;
+      if (!owner || owner.dataset.edvStarters === '1') return;
+      owner.dataset.edvStarters = '1';
+      var bar = document.createElement('div');
+      bar.className = 'edv-round-starters';
+      var label = document.createElement('span');
+      label.className = 'edv-starters-label';
+      label.textContent = 'Starters:';
+      bar.appendChild(label);
+      roundStarters(owner).forEach(function (starter) {
+        addStarterChip(bar, starter);
+      });
+      if (owner.classList.contains('round-items')) {
+        // Keep the bar outside the grid so the last odd card can span a full row.
+        owner.parentNode.insertBefore(bar, owner);
+      } else {
+        var first = owner.querySelector('.round-item');
+        owner.insertBefore(bar, first || owner.firstChild);
+      }
+    }
+
+    // 2. Upgrade discussion round items into compact prompt cards.
     var roundItems = container.querySelectorAll('.round-item:not(.edv-converted)');
-    roundItems.forEach(function (item, idx) {
+    roundItems.forEach(function (item) {
       item.classList.add('edv-converted');
+      ensureStartersBar(item);
       var mainTextEl = item.querySelector('.round-item-main');
       var personalEl = item.querySelector('.round-item-personal');
+      var siblings = item.parentElement.querySelectorAll('.round-item');
+      var qIndex = Array.prototype.indexOf.call(siblings, item);
 
       var promptCard = document.createElement('div');
       promptCard.className = 'edv-prompt-card';
 
-      // Header with Turn-taking Speaker chip and Question Number
+      // Header with turn-taking speaker chip and question number.
       var header = document.createElement('div');
       header.className = 'edv-prompt-header';
 
       var speakerChip = document.createElement('span');
-      var isSpeakerA = idx % 2 === 0;
+      var isSpeakerA = qIndex % 2 === 0;
       speakerChip.className = 'edv-speaker-chip ' + (isSpeakerA ? 'speaker-a' : 'speaker-b');
       speakerChip.textContent = isSpeakerA ? '👤 Speaker A' : '👥 Speaker B';
 
       var numBadge = document.createElement('span');
       numBadge.className = 'edv-prompt-num';
-      numBadge.textContent = 'Q' + (idx + 1);
+      numBadge.textContent = 'Q' + (qIndex + 1);
 
       header.appendChild(speakerChip);
       header.appendChild(numBadge);
@@ -1254,35 +1369,6 @@
         pDiv.textContent = personalEl.textContent.trim();
         promptCard.appendChild(pDiv);
       }
-
-      // Sentence Starter suggestions
-      var startersWrap = document.createElement('div');
-      startersWrap.className = 'edv-starters-wrap';
-      var startersLabel = document.createElement('span');
-      startersLabel.className = 'edv-starters-label';
-      startersLabel.textContent = 'Starters:';
-      startersWrap.appendChild(startersLabel);
-
-      var sampleStarters = isSpeakerA
-        ? ['In my opinion...', 'As far as I know...', 'Speaking from experience...']
-        : ['I see your point, but...', 'Adding to what you said...', 'From another angle...'];
-
-      sampleStarters.forEach(function (starter) {
-        var chip = document.createElement('button');
-        chip.type = 'button';
-        chip.className = 'edv-starter-chip';
-        chip.textContent = starter;
-        chip.addEventListener('click', function () {
-          try {
-            navigator.clipboard.writeText(starter + ' ');
-            chip.textContent = '✓ Copied!';
-            setTimeout(function () { chip.textContent = starter; }, 1500);
-          } catch (e) {}
-        });
-        startersWrap.appendChild(chip);
-      });
-
-      promptCard.appendChild(startersWrap);
 
       item.textContent = '';
       item.appendChild(promptCard);
