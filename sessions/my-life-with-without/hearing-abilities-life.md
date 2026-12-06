@@ -46,12 +46,17 @@ warm_up:
   instruction: ''
   questions: []
 grammar_html: |-
-  <div class="round-block grammar open" id="s-grammar">
-  <div class="round-header" onclick="COSY.toggleRound('s-grammar')" style="background:#EEEDFE; border-left: 5px solid #2563EB;">
-  <span>⚡ Grammar Practice : Expressing Preferences & Contrast (B1-B2)</span><span class="round-toggle">▲</span>
+    <div class="round-block grammar speaking-practice-block open" id="s-grammar">
+  <div class="round-header speaking-practice-header" onclick="COSY.toggleRound('s-grammar')">
+  <span>🗣️ Speaking Practice : Expressing Preferences & Contrast (B1-B2)</span><span class="round-toggle">▲</span>
   </div>
-  <div class="round-body" style="display:block; padding:1.5rem;">
-  <div style="font-size:0.95rem; line-height:1.6; color:var(--ink-soft);">Use contrastive markers to compare soundscapes: <em>"Whereas city streets present constant overstimulation, rural retreats offer peaceful silence."</em></div>
+  <div class="round-body speaking-practice-body" style="display:block;">
+  <p class="round-instruction">Use the language in speech, not as a rule to analyse. Say your answer out loud, then make it longer.</p>
+  <div class="speaking-task-grid">
+  <div class="speaking-task-card"><strong>🎯 First answer:</strong> <p>Talk for one minute about this session's topic. Use expressing preferences & contrast (b1-b2) in your answer.</p></div>
+  <div class="speaking-task-card"><strong>🔁 Partner round:</strong> <p>Ask your partner the same question. Listen for one interesting phrase, then answer again with one new detail, one example, and one reason.</p></div>
+  <div class="speaking-task-card"><strong>⚡ 30-second stretch:</strong> <p>Say three more sentences about your own life on this topic. Use the target language naturally, and keep going if you make a mistake.</p></div>
+  </div>
   </div>
   </div>
 round_1:

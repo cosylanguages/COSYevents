@@ -419,3 +419,9 @@ body.theme-dark[class*="theme-debate-"] {
 html[data-theme="dark"] body[class*="theme-debate-"] {
   --debate-theme-accent-ink: color-mix(in srgb, var(--debate-theme-accent) 32%, #ffffff);
 }
+
+/* Verify controls carry white text; the light teal accent is only 2.6:1. */
+body[class*="theme-debate-"] .btn-verify {
+  background-color: #0B5F4A !important;
+  border-color: #0B5F4A !important;
+}

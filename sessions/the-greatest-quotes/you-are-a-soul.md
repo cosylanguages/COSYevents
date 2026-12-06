@@ -54,53 +54,16 @@ warm_up:
     - When do you feel most "disconnected" from your physical body?
     - Do you think of your mind and your body as two separate things, or as one unit?
 grammar_html: |-
-  <div class="round-block grammar open" id="s-grammar">
-  <div class="round-header" onclick="COSY.toggleRound('s-grammar')" style="background:#EFEBE9; border-left: 5px solid #5D4037;">
-  <span>⚡ Grammar Practice : Subjunctive Mood for Deep Reflection</span><span class="round-toggle">▲</span>
+    <div class="round-block grammar speaking-practice-block open" id="s-grammar">
+  <div class="round-header speaking-practice-header" onclick="COSY.toggleRound('s-grammar')">
+  <span>🗣️ Speaking Practice : Wishes and Deep Reflection</span><span class="round-toggle">▲</span>
   </div>
-  <div class="round-body" style="display:block; padding:1.5rem 1.25rem;">
-  <div class="grammar-interactive-game" style="position:relative; z-index:2;">
-  <h3>⚡ Grammar Explanation (Advanced (C1))</h3>
-  <p style="margin-bottom: 1.5rem; line-height: 1.6; color: var(--ink-soft); font-size: 0.95rem;">
-  Use the <strong>subjunctive mood</strong> (<em>I wish I were, it is essential that he be, if only she had</em>) to express hypothetical wishes, urgent recommendations, or regrets about life.
-  </p>
-  <div style="background: rgba(93, 64, 55, 0.03); border: 1px dashed rgba(93, 64, 55, 0.3); padding: 1.25rem; border-radius: 12px; margin-bottom: 1.5rem;">
-  <strong style="display: block; margin-bottom: 0.5rem; color: #3E2723;">🧩 Interactive Word Bank:</strong>
-  <p style="font-size:0.82rem; color:var(--muted); margin:0 0 0.75rem 0;">Tap a word chip below, then tap any empty bracket <code>[_____]</code> to place it!</p>
-  <div class="grammar-word-bank" style="display:flex; flex-wrap:wrap; gap:8px;">
-  <span class="grammar-tap-chip" onclick="COSY.selectGrammarChip(this)" style="background:#FFFDF9; border:1px solid #5D4037; padding:5px 12px; border-radius:20px; cursor:pointer; font-weight:600; color:#5D4037; font-size:0.85rem; user-select:none; transition:all 0.2s;">contemplate</span>
-  <span class="grammar-tap-chip" onclick="COSY.selectGrammarChip(this)" style="background:#FFFDF9; border:1px solid #5D4037; padding:5px 12px; border-radius:20px; cursor:pointer; font-weight:600; color:#5D4037; font-size:0.85rem; user-select:none; transition:all 0.2s;">be</span>
-  <span class="grammar-tap-chip" onclick="COSY.selectGrammarChip(this)" style="background:#FFFDF9; border:1px solid #5D4037; padding:5px 12px; border-radius:20px; cursor:pointer; font-weight:600; color:#5D4037; font-size:0.85rem; user-select:none; transition:all 0.2s;">had accepted</span>
-  <span class="grammar-tap-chip" onclick="COSY.selectGrammarChip(this)" style="background:#FFFDF9; border:1px solid #5D4037; padding:5px 12px; border-radius:20px; cursor:pointer; font-weight:600; color:#5D4037; font-size:0.85rem; user-select:none; transition:all 0.2s;">were</span>
-  <span class="grammar-tap-chip" onclick="COSY.selectGrammarChip(this)" style="background:#FFFDF9; border:1px solid #5D4037; padding:5px 12px; border-radius:20px; cursor:pointer; font-weight:600; color:#5D4037; font-size:0.85rem; user-select:none; transition:all 0.2s;">respect</span>
-  <span class="grammar-tap-chip" onclick="COSY.selectGrammarChip(this)" style="background:#FFFDF9; border:1px solid #5D4037; padding:5px 12px; border-radius:20px; cursor:pointer; font-weight:600; color:#5D4037; font-size:0.85rem; user-select:none; transition:all 0.2s;">base form</span>
-  <span class="grammar-tap-chip" onclick="COSY.selectGrammarChip(this)" style="background:#FFFDF9; border:1px solid #5D4037; padding:5px 12px; border-radius:20px; cursor:pointer; font-weight:600; color:#5D4037; font-size:0.85rem; user-select:none; transition:all 0.2s;">have</span>
-  </div>
-  </div>
-  <div class="grammar-task-item" style="background: rgba(93, 64, 55, 0.04); padding: 1.25rem; border-radius: 12px; border-left: 4px solid #5D4037; box-shadow: var(--shadow-sm); margin-bottom:1.5rem;">
-  <strong style="display: block; margin-bottom: 0.5rem; color: #3E2723;">📝 Task 1 : Part A: Rule Formulation:</strong>
-  <p style="margin: 0; font-size: 0.95rem; color: var(--ink); line-height: 1.8;">
-  Complete the rule: After verbs of demanding, recommending or wishing, the subjunctive uses the <span class="grammar-gap" data-answer="base form" onclick="COSY.placeGrammarChip(this)">_____</span> of the verb (e.g. 'be', 'understand'). For hypothetical regrets about the past, use past modal + <span class="grammar-gap" data-answer="have" onclick="COSY.placeGrammarChip(this)">_____</span> + past participle.
-  </p>
-  </div>
-  <div class="grammar-task-item" style="background: rgba(93, 64, 55, 0.04); padding: 1.25rem; border-radius: 12px; border-left: 4px solid #5D4037; box-shadow: var(--shadow-sm); margin-bottom:1.5rem;">
-  <strong style="display: block; margin-bottom: 0.5rem; color: #3E2723;">📝 Task 1 : Part B: Structured Practice:</strong>
-  <ol style="margin: 0; padding-left: 1.2rem; font-size: 0.95rem; color: var(--ink); line-height: 2.0;">
-  <li>It is essential that we <span class="grammar-gap" data-answer="be" onclick="COSY.placeGrammarChip(this)">_____</span> true to ourselves rather than convenient.</li>
-  <li>I wish our society <span class="grammar-gap" data-answer="were" onclick="COSY.placeGrammarChip(this)">_____</span> more focused on spiritual growth.</li>
-  <li>If only he <span class="grammar-gap" data-answer="had accepted" onclick="COSY.placeGrammarChip(this)">_____</span> his vulnerability before it was too late.</li>
-  <li>They recommended that she <span class="grammar-gap" data-answer="contemplate" onclick="COSY.placeGrammarChip(this)">_____</span> the nature of her soul in silence.</li>
-  <li>We demanded that the organization <span class="grammar-gap" data-answer="respect" onclick="COSY.placeGrammarChip(this)">_____</span> individual human dignity.</li></ol>
-  </div>
-  <div style="display:flex; gap:10px; margin-bottom:1.5rem;">
-  <button class="btn-verify" onclick="COSY.verifyGrammarGame(this)" style="background:#5D4037; color:white; border:none; padding:10px 20px; border-radius:30px; cursor:pointer; font-weight:700; font-size:0.9rem; transition:all 0.2s;">Check Answers</button>
-  <button class="btn-reset" onclick="COSY.resetGrammarGame(this)" style="background:transparent; border:1px solid var(--border); color:var(--muted); padding:10px 20px; border-radius:30px; cursor:pointer; font-weight:700; font-size:0.9rem; transition:all 0.2s;">Reset Board</button>
-  </div>
-  <div class="grammar-task-item" style="background: rgba(93, 64, 55, 0.04); padding: 1.25rem; border-radius: 12px; border-left: 4px solid #5D4037; box-shadow: var(--shadow-sm);">
-  <strong style="display: block; margin-bottom: 0.5rem; color: #3E2723;">🗣️ Task 2 : Interactive Speaking:</strong>
-  <p style="margin: 0; font-size: 0.95rem; color: var(--ink); line-height: 1.6;">
-  If you could wish for one permanent shift in human consciousness, what would you wish for? Use the subjunctive mood.
-  </p>
+  <div class="round-body speaking-practice-body" style="display:block;">
+  <p class="round-instruction">Use the language in speech, not as a rule to analyse. Say your answer out loud, then make it longer.</p>
+  <div class="speaking-task-grid">
+  <div class="speaking-task-card"><strong>🎯 First answer:</strong> <p>If you could wish for one permanent shift in human consciousness, what would you wish for? Use the subjunctive mood.</p></div>
+  <div class="speaking-task-card"><strong>🔁 Partner round:</strong> <p>Ask your partner the same question. Listen for one interesting phrase, then answer again with one new detail, one example, and one reason.</p></div>
+  <div class="speaking-task-card"><strong>⚡ 30-second stretch:</strong> <p>Say three more sentences about your own life on this topic. Use the target language naturally, and keep going if you make a mistake.</p></div>
   </div>
   </div>
   </div>
@@ -132,11 +95,18 @@ round_1:
 lets_speak_together:
   title: 'Let''s Speak Together : The Essence of Self: Hypothetical Scenarios 🌌'
   note: |-
-    <p class="round-note" style="margin-bottom:1.5rem; font-weight:600; color:#3F2B96;">Discuss with your partner: In which scenario is a person closest to experiencing their true "soul"? Rank them from most spiritual to most material:</p>
+    <p data-cms-id="p-10-2da9f2" class="round-note" style="margin-bottom:1.5rem; font-weight:600; color:#3F2B96;">Discuss with your partner: In which scenario is a person closest to experiencing their true "soul"? Rank them from most spiritual to most material:</p>
     <div class="lst-grid" style="display:grid; grid-template-columns:1fr 1fr; gap:15px; margin-bottom:1.5rem;">
     <div class="lst-item" onclick="this.style.background='#EEEDFE';" style="border: 1px solid #EEEDFE; padding: 1.25rem; border-radius: 12px; background: rgba(238, 237, 254, 0.2); transition: transform 0.2s; cursor: pointer;">
     <span style="font-size:2rem; display:block; margin-bottom:0.5rem;">🪐 Digital Transcendence</span>
     <div style="font-size:0.9rem; line-height:1.5;">Uploading your entire intangible consciousness into a digital, virtual sky, leaving all physical bodies behind.
+    </div>
+    </div>
+    <div class="lst-item" onclick="this.style.background='#EEEDFE';" style="border: 1px solid #EEEDFE; padding: 1.25rem; border-radius: 12px; background: rgba(238, 237, 254, 0.2); transition: transform 0.2s; cursor: pointer;">
+    <span style="font-size:2rem; display:block; margin-bottom:0.5rem;">🔄 The Alternative</span>
+    <div style="font-size:0.9rem; line-height:1.5;">The other side of the comparison: follow this priority and see which approach works better for the group.</div>
+    </div>
+    </div>
 round_2:
   title: 'Round 2 : Speculating on the Future'
   badge: ''

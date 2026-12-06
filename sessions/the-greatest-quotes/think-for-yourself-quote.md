@@ -54,53 +54,16 @@ warm_up:
     - How often do you question the source of your opinions?
     - Is it possible to have a completely independent thought in the digital age?
 grammar_html: |-
-  <div class="round-block grammar open" id="s-grammar">
-  <div class="round-header" onclick="COSY.toggleRound('s-grammar')" style="background:#EFEBE9; border-left: 5px solid #5D4037;">
-  <span>⚡ Grammar Practice : Passive Voice with Reporting Verbs</span><span class="round-toggle">▲</span>
+    <div class="round-block grammar speaking-practice-block open" id="s-grammar">
+  <div class="round-header speaking-practice-header" onclick="COSY.toggleRound('s-grammar')">
+  <span>🗣️ Speaking Practice : Reporting What People Say</span><span class="round-toggle">▲</span>
   </div>
-  <div class="round-body" style="display:block; padding:1.5rem 1.25rem;">
-  <div class="grammar-interactive-game" style="position:relative; z-index:2;">
-  <h3>⚡ Grammar Explanation (Intermediate (B1))</h3>
-  <p style="margin-bottom: 1.5rem; line-height: 1.6; color: var(--ink-soft); font-size: 0.95rem;">
-  Use <strong>passive voice with reporting verbs</strong> (<em>it is said, is believed to be, is thought that</em>) to discuss public opinions, social conditioning, and rumors objectively.
-  </p>
-  <div style="background: rgba(93, 64, 55, 0.03); border: 1px dashed rgba(93, 64, 55, 0.3); padding: 1.25rem; border-radius: 12px; margin-bottom: 1.5rem;">
-  <strong style="display: block; margin-bottom: 0.5rem; color: #3E2723;">🧩 Interactive Word Bank:</strong>
-  <p style="font-size:0.82rem; color:var(--muted); margin:0 0 0.75rem 0;">Tap a word chip below, then tap any empty bracket <code>[_____]</code> to place it!</p>
-  <div class="grammar-word-bank" style="display:flex; flex-wrap:wrap; gap:8px;">
-  <span class="grammar-tap-chip" onclick="COSY.selectGrammarChip(this)" style="background:#FFFDF9; border:1px solid #5D4037; padding:5px 12px; border-radius:20px; cursor:pointer; font-weight:600; color:#5D4037; font-size:0.85rem; user-select:none; transition:all 0.2s;">believed</span>
-  <span class="grammar-tap-chip" onclick="COSY.selectGrammarChip(this)" style="background:#FFFDF9; border:1px solid #5D4037; padding:5px 12px; border-radius:20px; cursor:pointer; font-weight:600; color:#5D4037; font-size:0.85rem; user-select:none; transition:all 0.2s;">thought</span>
-  <span class="grammar-tap-chip" onclick="COSY.selectGrammarChip(this)" style="background:#FFFDF9; border:1px solid #5D4037; padding:5px 12px; border-radius:20px; cursor:pointer; font-weight:600; color:#5D4037; font-size:0.85rem; user-select:none; transition:all 0.2s;">to-infinitive</span>
-  <span class="grammar-tap-chip" onclick="COSY.selectGrammarChip(this)" style="background:#FFFDF9; border:1px solid #5D4037; padding:5px 12px; border-radius:20px; cursor:pointer; font-weight:600; color:#5D4037; font-size:0.85rem; user-select:none; transition:all 0.2s;">said</span>
-  <span class="grammar-tap-chip" onclick="COSY.selectGrammarChip(this)" style="background:#FFFDF9; border:1px solid #5D4037; padding:5px 12px; border-radius:20px; cursor:pointer; font-weight:600; color:#5D4037; font-size:0.85rem; user-select:none; transition:all 0.2s;">known</span>
-  <span class="grammar-tap-chip" onclick="COSY.selectGrammarChip(this)" style="background:#FFFDF9; border:1px solid #5D4037; padding:5px 12px; border-radius:20px; cursor:pointer; font-weight:600; color:#5D4037; font-size:0.85rem; user-select:none; transition:all 0.2s;">reported</span>
-  <span class="grammar-tap-chip" onclick="COSY.selectGrammarChip(this)" style="background:#FFFDF9; border:1px solid #5D4037; padding:5px 12px; border-radius:20px; cursor:pointer; font-weight:600; color:#5D4037; font-size:0.85rem; user-select:none; transition:all 0.2s;">past participle</span>
-  </div>
-  </div>
-  <div class="grammar-task-item" style="background: rgba(93, 64, 55, 0.04); padding: 1.25rem; border-radius: 12px; border-left: 4px solid #5D4037; box-shadow: var(--shadow-sm); margin-bottom:1.5rem;">
-  <strong style="display: block; margin-bottom: 0.5rem; color: #3E2723;">📝 Task 1 : Part A: Rule Formulation:</strong>
-  <p style="margin: 0; font-size: 0.95rem; color: var(--ink); line-height: 1.8;">
-  Complete the rule: When using reporting verbs in the passive, we can use 'It is + <span class="grammar-gap" data-answer="past participle" onclick="COSY.placeGrammarChip(this)">_____</span> + that clause' or 'Subject + is/are + past participle + <span class="grammar-gap" data-answer="to-infinitive" onclick="COSY.placeGrammarChip(this)">_____</span>'.
-  </p>
-  </div>
-  <div class="grammar-task-item" style="background: rgba(93, 64, 55, 0.04); padding: 1.25rem; border-radius: 12px; border-left: 4px solid #5D4037; box-shadow: var(--shadow-sm); margin-bottom:1.5rem;">
-  <strong style="display: block; margin-bottom: 0.5rem; color: #3E2723;">📝 Task 1 : Part B: Structured Practice:</strong>
-  <ol style="margin: 0; padding-left: 1.2rem; font-size: 0.95rem; color: var(--ink); line-height: 2.0;">
-  <li>It is <span class="grammar-gap" data-answer="believed" onclick="COSY.placeGrammarChip(this)">_____</span> that propaganda can easily alter public perception.</li>
-  <li>The media is often <span class="grammar-gap" data-answer="said" onclick="COSY.placeGrammarChip(this)">_____</span> to manipulate societal values.</li>
-  <li>Many people are <span class="grammar-gap" data-answer="thought" onclick="COSY.placeGrammarChip(this)">_____</span> to accept opinions without questioning them.</li>
-  <li>It is <span class="grammar-gap" data-answer="reported" onclick="COSY.placeGrammarChip(this)">_____</span> that social media algorithms reinforce biases.</li>
-  <li>Human cognitive biases are <span class="grammar-gap" data-answer="known" onclick="COSY.placeGrammarChip(this)">_____</span> to hinder independent logic.</li></ol>
-  </div>
-  <div style="display:flex; gap:10px; margin-bottom:1.5rem;">
-  <button class="btn-verify" onclick="COSY.verifyGrammarGame(this)" style="background:#5D4037; color:white; border:none; padding:10px 20px; border-radius:30px; cursor:pointer; font-weight:700; font-size:0.9rem; transition:all 0.2s;">Check Answers</button>
-  <button class="btn-reset" onclick="COSY.resetGrammarGame(this)" style="background:transparent; border:1px solid var(--border); color:var(--muted); padding:10px 20px; border-radius:30px; cursor:pointer; font-weight:700; font-size:0.9rem; transition:all 0.2s;">Reset Board</button>
-  </div>
-  <div class="grammar-task-item" style="background: rgba(93, 64, 55, 0.04); padding: 1.25rem; border-radius: 12px; border-left: 4px solid #5D4037; box-shadow: var(--shadow-sm);">
-  <strong style="display: block; margin-bottom: 0.5rem; color: #3E2723;">🗣️ Task 2 : Interactive Speaking:</strong>
-  <p style="margin: 0; font-size: 0.95rem; color: var(--ink); line-height: 1.6;">
-  Is most of what we believe to be true just reported to us by others? How can we separate facts from beliefs?
-  </p>
+  <div class="round-body speaking-practice-body" style="display:block;">
+  <p class="round-instruction">Use the language in speech, not as a rule to analyse. Say your answer out loud, then make it longer.</p>
+  <div class="speaking-task-grid">
+  <div class="speaking-task-card"><strong>🎯 First answer:</strong> <p>Is most of what we believe to be true just reported to us by others? How can we separate facts from beliefs?</p></div>
+  <div class="speaking-task-card"><strong>🔁 Partner round:</strong> <p>Ask your partner the same question. Listen for one interesting phrase, then answer again with one new detail, one example, and one reason.</p></div>
+  <div class="speaking-task-card"><strong>⚡ 30-second stretch:</strong> <p>Say three more sentences about your own life on this topic. Use the target language naturally, and keep going if you make a mistake.</p></div>
   </div>
   </div>
   </div>
@@ -132,11 +95,18 @@ round_1:
 lets_speak_together:
   title: 'Let''s Speak Together : The Opinion Matrix 🧠'
   note: |-
-    <p class="round-note" style="margin-bottom:1.5rem; font-weight:600; color:#3F2B96;">Discuss with your partner: In which scenario is it most difficult to think independently and resist social conditioning? Rank them:</p>
+    <p data-cms-id="p-10-be5156" class="round-note" style="margin-bottom:1.5rem; font-weight:600; color:#3F2B96;">Discuss with your partner: In which scenario is it most difficult to think independently and resist social conditioning? Rank them:</p>
     <div class="lst-grid" style="display:grid; grid-template-columns:1fr 1fr; gap:15px; margin-bottom:1.5rem;">
     <div class="lst-item" onclick="this.style.background='#EEEDFE';" style="border: 1px solid #EEEDFE; padding: 1.25rem; border-radius: 12px; background: rgba(238, 237, 254, 0.2); transition: transform 0.2s; cursor: pointer;">
     <span style="font-size:2rem; display:block; margin-bottom:0.5rem;">🏢 Corporate Meetings</span>
     <div style="font-size:0.9rem; line-height:1.5;">When your boss and colleagues all share an opinion that you believe is completely wrong.
+    </div>
+    </div>
+    <div class="lst-item" onclick="this.style.background='#EEEDFE';" style="border: 1px solid #EEEDFE; padding: 1.25rem; border-radius: 12px; background: rgba(238, 237, 254, 0.2); transition: transform 0.2s; cursor: pointer;">
+    <span style="font-size:2rem; display:block; margin-bottom:0.5rem;">🔄 The Alternative</span>
+    <div style="font-size:0.9rem; line-height:1.5;">The other side of the comparison: follow this priority and see which approach works better for the group.</div>
+    </div>
+    </div>
 round_2:
   title: 'Round 2 : Speculating on the Future'
   badge: ''

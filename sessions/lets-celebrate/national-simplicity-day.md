@@ -53,54 +53,16 @@ warm_up:
     - What is the most relaxing part of your day?
     - Do you have too many things in your bedroom or house?
 grammar_html: |-
-  <div class="round-block grammar open" id="s-grammar">
-  <div class="round-header" onclick="COSY.toggleRound('s-grammar')" style="background:#FFF3E0; border-left: 5px solid #BA7517;">
-  <span>⚡ Grammar Practice : Simple Present Structure</span><span class="round-toggle">▲</span>
+    <div class="round-block grammar speaking-practice-block open" id="s-grammar">
+  <div class="round-header speaking-practice-header" onclick="COSY.toggleRound('s-grammar')">
+  <span>🗣️ Speaking Practice : Talking About Your Routine</span><span class="round-toggle">▲</span>
   </div>
-  <div class="round-body" style="display:block; padding:1.5rem 1.25rem;">
-  <div class="grammar-interactive-game" style="position:relative; z-index:2;">
-  <h3>⚡ Grammar Explanation (Beginner (A1))</h3>
-  <p style="margin-bottom: 1.5rem; line-height: 1.6; color: var(--ink-soft); font-size: 0.95rem;">
-  The <strong>simple present structure</strong> is used to talk about regular habits, routines, and permanent facts.
-  </p>
-  <div style="background: rgba(186, 117, 23, 0.03); border: 1px dashed rgba(186, 117, 23, 0.3); padding: 1.25rem; border-radius: 12px; margin-bottom: 1.5rem;">
-  <strong style="display: block; margin-bottom: 0.5rem; color: #5c390b;">🧩 Interactive Word Bank:</strong>
-  <p style="font-size:0.82rem; color:var(--muted); margin:0 0 0.75rem 0;">Tap a word chip below, then tap any empty bracket <code>[_____]</code> to place it!</p>
-  <div class="grammar-word-bank" style="display:flex; flex-wrap:wrap; gap:8px;">
-  <span class="grammar-tap-chip" onclick="COSY.selectGrammarChip(this)" style="background:#FFFDF9; border:1px solid #BA7517; padding:5px 12px; border-radius:20px; cursor:pointer; font-weight:600; color:#BA7517; font-size:0.85rem; user-select:none; transition:all 0.2s;">do</span>
-  <span class="grammar-tap-chip" onclick="COSY.selectGrammarChip(this)" style="background:#FFFDF9; border:1px solid #BA7517; padding:5px 12px; border-radius:20px; cursor:pointer; font-weight:600; color:#BA7517; font-size:0.85rem; user-select:none; transition:all 0.2s;">do not like</span>
-  <span class="grammar-tap-chip" onclick="COSY.selectGrammarChip(this)" style="background:#FFFDF9; border:1px solid #BA7517; padding:5px 12px; border-radius:20px; cursor:pointer; font-weight:600; color:#BA7517; font-size:0.85rem; user-select:none; transition:all 0.2s;">tidies</span>
-  <span class="grammar-tap-chip" onclick="COSY.selectGrammarChip(this)" style="background:#FFFDF9; border:1px solid #BA7517; padding:5px 12px; border-radius:20px; cursor:pointer; font-weight:600; color:#BA7517; font-size:0.85rem; user-select:none; transition:all 0.2s;">is</span>
-  <span class="grammar-tap-chip" onclick="COSY.selectGrammarChip(this)" style="background:#FFFDF9; border:1px solid #BA7517; padding:5px 12px; border-radius:20px; cursor:pointer; font-weight:600; color:#BA7517; font-size:0.85rem; user-select:none; transition:all 0.2s;">has</span>
-  <span class="grammar-tap-chip" onclick="COSY.selectGrammarChip(this)" style="background:#FFFDF9; border:1px solid #BA7517; padding:5px 12px; border-radius:20px; cursor:pointer; font-weight:600; color:#BA7517; font-size:0.85rem; user-select:none; transition:all 0.2s;">spend</span>
-  <span class="grammar-tap-chip" onclick="COSY.selectGrammarChip(this)" style="background:#FFFDF9; border:1px solid #BA7517; padding:5px 12px; border-radius:20px; cursor:pointer; font-weight:600; color:#BA7517; font-size:0.85rem; user-select:none; transition:all 0.2s;">does</span>
-  <span class="grammar-tap-chip" onclick="COSY.selectGrammarChip(this)" style="background:#FFFDF9; border:1px solid #BA7517; padding:5px 12px; border-radius:20px; cursor:pointer; font-weight:600; color:#BA7517; font-size:0.85rem; user-select:none; transition:all 0.2s;">-s/-es</span>
-  </div>
-  </div>
-  <div class="grammar-task-item" style="background: rgba(186, 117, 23, 0.04); padding: 1.25rem; border-radius: 12px; border-left: 4px solid #BA7517; box-shadow: var(--shadow-sm); margin-bottom:1.5rem;">
-  <strong style="display: block; margin-bottom: 0.5rem; color: #5c390b;">📝 Task 1 : Part A: Rule Formulation:</strong>
-  <p style="margin: 0; font-size: 0.95rem; color: var(--ink); line-height: 1.8;">
-  Complete the rule: For general habits or routines, we use the Simple Present. For third-person singular (he/she/it), we add <span class="grammar-gap" data-answer="-s/-es" onclick="COSY.placeGrammarChip(this)">_____</span> to the base verb. We use the auxiliary verb <span class="grammar-gap" data-answer="do" onclick="COSY.placeGrammarChip(this)">_____</span> or <span class="grammar-gap" data-answer="does" onclick="COSY.placeGrammarChip(this)">_____</span> for questions and negatives.
-  </p>
-  </div>
-  <div class="grammar-task-item" style="background: rgba(186, 117, 23, 0.04); padding: 1.25rem; border-radius: 12px; border-left: 4px solid #BA7517; box-shadow: var(--shadow-sm); margin-bottom:1.5rem;">
-  <strong style="display: block; margin-bottom: 0.5rem; color: #5c390b;">📝 Task 1 : Part B: Structured Practice:</strong>
-  <ol style="margin: 0; padding-left: 1.2rem; font-size: 0.95rem; color: var(--ink); line-height: 2.0;">
-  <li>She <span class="grammar-gap" data-answer="tidies" onclick="COSY.placeGrammarChip(this)">_____</span> her room every Saturday morning.</li>
-  <li>They <span class="grammar-gap" data-answer="do not like" onclick="COSY.placeGrammarChip(this)">_____</span> busy city noise.</li>
-  <li>Do you <span class="grammar-gap" data-answer="spend" onclick="COSY.placeGrammarChip(this)">_____</span> time in nature often?</li>
-  <li>He <span class="grammar-gap" data-answer="has" onclick="COSY.placeGrammarChip(this)">_____</span> a very simple daily routine.</li>
-  <li>My neighborhood <span class="grammar-gap" data-answer="is" onclick="COSY.placeGrammarChip(this)">_____</span> exceptionally peaceful and quiet.</li></ol>
-  </div>
-  <div style="display:flex; gap:10px; margin-bottom:1.5rem;">
-  <button class="btn-verify" onclick="COSY.verifyGrammarGame(this)" style="background:#0F6E56; color:white; border:none; padding:10px 20px; border-radius:30px; cursor:pointer; font-weight:700; font-size:0.9rem; transition:all 0.2s;">Check Answers</button>
-  <button class="btn-reset" onclick="COSY.resetGrammarGame(this)" style="background:transparent; border:1px solid var(--border); color:var(--muted); padding:10px 20px; border-radius:30px; cursor:pointer; font-weight:700; font-size:0.9rem; transition:all 0.2s;">Reset Board</button>
-  </div>
-  <div class="grammar-task-item" style="background: rgba(186, 117, 23, 0.04); padding: 1.25rem; border-radius: 12px; border-left: 4px solid #BA7517; box-shadow: var(--shadow-sm);">
-  <strong style="display: block; margin-bottom: 0.5rem; color: #5c390b;">🗣️ Task 2 : Interactive Speaking:</strong>
-  <p style="margin: 0; font-size: 0.95rem; color: var(--ink); line-height: 1.6;">
-  Describe your daily morning routine to your partner in 3 simple sentences using the Simple Present tense.
-  </p>
+  <div class="round-body speaking-practice-body" style="display:block;">
+  <p class="round-instruction">Use the language in speech, not as a rule to analyse. Say your answer out loud, then make it longer.</p>
+  <div class="speaking-task-grid">
+  <div class="speaking-task-card"><strong>🎯 First answer:</strong> <p>Describe your daily morning routine to your partner in 3 simple sentences using the Simple Present tense.</p></div>
+  <div class="speaking-task-card"><strong>🔁 Partner round:</strong> <p>Ask your partner the same question. Listen for one interesting phrase, then answer again with one new detail, one example, and one reason.</p></div>
+  <div class="speaking-task-card"><strong>⚡ 30-second stretch:</strong> <p>Say three more sentences about your own life on this topic. Use the target language naturally, and keep going if you make a mistake.</p></div>
   </div>
   </div>
   </div>
@@ -133,20 +95,23 @@ lets_speak_together:
   title: 'Let''s Speak Together : Collaborative Activities'
   note: |-
     <div style="background: rgba(99, 102, 241, 0.03); border: 1px solid rgba(99, 102, 241, 0.2); padding: 1.25rem; border-radius: 12px; margin-bottom: 1.5rem; box-shadow: var(--shadow-sm);">
-    <h4 style="margin: 0 0 0.5rem 0; color: #4f46e5; display: flex; align-items: center; gap: 8px;">🌀 Activity 1: Minimalist Desk vs Cluttered Desk</h4>
-    <p style="margin: 0 0 1rem 0; font-size: 0.9rem; line-height: 1.5; color: var(--ink-soft);">
+    <h4 data-cms-id="h4-4-e33e3f" style="margin: 0 0 0.5rem 0; color: #4f46e5; display: flex; align-items: center; gap: 8px;">🌀 Activity 1: Minimalist Desk vs Cluttered Desk</h4>
+    <p data-cms-id="p-9-f349b8" style="margin: 0 0 1rem 0; font-size: 0.9rem; line-height: 1.5; color: var(--ink-soft);">
     Where do you work best? Together with your partner, compare these two physical workspaces. Talk about what is on each desk. Practice using the Simple Present tense (<em>I see...</em>, <em>I prefer...</em>):
     </p>
     <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 1rem; margin-top: 1rem;">
     <div style="background: #ffffff; border: 1px solid var(--border); border-radius: 8px; padding: 1rem; text-align: center; box-shadow: var(--shadow-sm);">
     <span style="font-size: 2rem;">📅</span>
-    <h5 style="margin: 0.5rem 0 0.25rem 0; font-size: 0.95rem;">📅 The Perfect Plan (Minimalist)</h5>
-    <p style="margin: 0; font-size: 0.8rem; color: var(--muted);">Only a single laptop, a glass of water, and absolute quiet focus.</p>
+    <h5 data-cms-id="h5-1-3a6f1d" style="margin: 0.5rem 0 0.25rem 0; font-size: 0.95rem;">📅 The Perfect Plan (Minimalist)</h5>
+    <p data-cms-id="p-10-bb1ffd" style="margin: 0; font-size: 0.8rem; color: var(--muted);">Only a single laptop, a glass of water, and absolute quiet focus.</p>
     </div>
     <div style="background: #ffffff; border: 1px solid var(--border); border-radius: 8px; padding: 1rem; text-align: center; box-shadow: var(--shadow-sm);">
     <span style="font-size: 2rem;">🌀</span>
-    <h5 style="margin: 0.5rem 0 0.25rem 0; font-size: 0.95rem;">🌀 The Happy Accident (Cluttered)</h5>
-    <p style="margin: 0; font-size: 0.8rem; color: var(--muted);">Filled with colorful markers, notebooks, coffee cups, and spontaneous ideas.</p>
+    <h5 data-cms-id="h5-2-1d99f2" style="margin: 0.5rem 0 0.25rem 0; font-size: 0.95rem;">🌀 The Happy Accident (Cluttered)</h5>
+    <p data-cms-id="p-11-14b817" style="margin: 0; font-size: 0.8rem; color: var(--muted);">Filled with colorful markers, notebooks, coffee cups, and spontaneous ideas.</p>
+    </div>
+    </div>
+    </div>
 round_2:
   title: 'Round 2 : Agree or Disagree: The Future'
   badge: Predictions

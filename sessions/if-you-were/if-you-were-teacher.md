@@ -82,17 +82,19 @@ round_1:
 lets_speak_together:
   title: Let's Speak Together
   note: |-
-    <p class="round-instruction">Choose which professional persona you would align with more:</p>
+    <p data-cms-id="p-8-dbedc2" class="round-instruction">Choose which professional persona you would align with more:</p>
               <div style="display:flex; justify-content:center; gap:2rem; flex-wrap:wrap; margin-top:1rem;">
                 <div style="background:#FAF7F2; border:1px solid var(--border); border-radius:12px; padding:1rem; text-align:center; flex:1; min-width:200px;">
                   <span style="font-size:2rem; display:block; margin-bottom:0.5rem;">⚖️</span>
                   <strong>the strict authority</strong>
-                  <p style="font-size:0.8rem; color:var(--muted); margin:0.5rem 0 0;">Enforcing strict rules, protecting order, preparing for exams, and keeping professional distances.</p>
+                  <p data-cms-id="p-9-3cc484" style="font-size:0.8rem; color:var(--muted); margin:0.5rem 0 0;">Enforcing strict rules, protecting order, preparing for exams, and keeping professional distances.</p>
                 </div>
                 <div style="background:#FAF7F2; border:1px solid var(--border); border-radius:12px; padding:1rem; text-align:center; flex:1; min-width:200px;">
                   <span style="font-size:2rem; display:block; margin-bottom:0.5rem;">🔥</span>
                   <strong>the spark-igniter</strong>
-                  <p style="font-size:0.8rem; color:var(--muted); margin:0.5rem 0 0;">Allowing creative chaos, letting kids co-design assignments, focusing heavily on emotional support and curiosity.</p>
+                  <p data-cms-id="p-10-5fa8b7" style="font-size:0.8rem; color:var(--muted); margin:0.5rem 0 0;">Allowing creative chaos, letting kids co-design assignments, focusing heavily on emotional support and curiosity.</p>
+    </div>
+    </div>
 round_2:
   title: 'Round 2 : Speculative Analysis'
   badge: Projections

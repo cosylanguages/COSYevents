@@ -337,12 +337,12 @@ html[data-theme="dark"], body.theme-dark {
     --mistake-header-text: #8c2e2e;
     --mistake-wrong-color: #C0392B;
     --mistake-right-color: #1A7A4A;
-    --mistake-null-color:  #9CA3AF;
-    --mistake-subj-color:  #2B6CB0;
+    --mistake-null-color:  #4B5563;
+    --mistake-subj-color:  #1D4ED8;
     --mistake-verb-color:  #0F766E;
-    --mistake-obj-color:   #087A80;
-    --mistake-mod-color:   #C05621;
-    --mistake-other-color: #B45309;
+    --mistake-obj-color:   #0B5F63;
+    --mistake-mod-color:   #8A3E14;
+    --mistake-other-color: #8A3E14;
 
     /* ── Dictionary Panel variables ── */
     --dict-panel-bg:       rgba(255, 255, 255, 0.95);
@@ -3484,10 +3484,123 @@ html[data-theme="dark"], body.theme-dark {
 .session-info td { padding: .18rem 0; vertical-align: top; }
 .session-info td:first-child { color: var(--muted); width: 86px; }
 
+.session-info-card {
+  max-width: 760px;
+  padding: 1.25rem 1.5rem;
+  background: var(--cosy-color-surface-raised, #fff);
+  border: 1px solid var(--border);
+  border-left: 4px solid var(--cosy-signal);
+  border-radius: 16px;
+  box-shadow: var(--shadow-sm);
+}
+.session-info-kicker {
+  margin: 0;
+  color: var(--ink-muted, var(--muted));
+  font-size: .72rem;
+  font-weight: 700;
+  letter-spacing: .08em;
+  text-transform: uppercase;
+}
+.session-info-title {
+  margin: .25rem 0 .5rem;
+  font-family: 'Fraunces', 'Literata', Georgia, serif;
+  font-size: 1.3rem;
+  line-height: 1.25;
+  color: var(--ink);
+}
+.session-info-desc {
+  margin: 0;
+  color: var(--ink-soft, var(--muted));
+  font-size: .92rem;
+  line-height: 1.55;
+}
+.session-info-meta {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 1rem;
+  margin: 1rem 0 0;
+}
+.session-info-meta dt {
+  color: var(--ink-muted, var(--muted));
+  font-size: .7rem;
+  font-weight: 700;
+  letter-spacing: .06em;
+  text-transform: uppercase;
+}
+.session-info-meta dd {
+  margin: .2rem 0 0;
+  color: var(--ink);
+  font-size: .9rem;
+  font-weight: 600;
+}
+@media (max-width: 640px) {
+  .session-info-card { padding: 1rem 1.1rem; }
+  .session-info-meta { grid-template-columns: 1fr; gap: .7rem; }
+}
+
 /* Discussion Rounds */
 .round-block { border: 1px solid var(--border); border-radius: 24px; overflow: hidden; margin-bottom: 1rem; background: var(--surface-color); box-shadow: 0 2px 8px rgba(0,0,0,0.02); transition: all 0.2s; }
 .round-block:hover { box-shadow: 0 4px 12px rgba(0,0,0,0.05); }
 .round-header { display: flex; align-items: center; justify-content: space-between; padding: .8rem 1.2rem; margin: 0; font-family: inherit; cursor: pointer; user-select: none; font-size: .85rem; font-weight: 700; transition: background 0.2s; }
+
+.speaking-practice-header {
+  background: var(--cosy-color-surface-raised, #FBFBF9);
+  border-left: 5px solid var(--cosy-signal);
+}
+.speaking-practice-body { padding: 1.25rem; }
+.speaking-task-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 1rem;
+  margin-top: 1rem;
+}
+.speaking-task-card {
+  /* Tint with the page ink so the card follows bespoke dark decks that paint
+     their own night surface without overriding the shared surface token. */
+  background: color-mix(in srgb, var(--ink) 5%, transparent);
+  border: 1px solid var(--border);
+  border-left: 4px solid var(--cosy-signal);
+  border-radius: 12px;
+  padding: 1rem;
+  box-shadow: var(--shadow-sm);
+}
+.speaking-task-card strong {
+  display: block;
+  margin-bottom: .5rem;
+  color: var(--ink);
+  font-size: .95rem;
+}
+.speaking-task-card p {
+  margin: 0;
+  font-size: .92rem;
+  color: var(--ink-soft);
+  line-height: 1.55;
+}
+
+.speaking-practice-lead {
+  margin: 0;
+  color: var(--ink-soft);
+  font-size: .95rem;
+  line-height: 1.55;
+}
+.speaking-task-card .speaking-card-prompt {
+  margin: 0 0 .75rem;
+  color: var(--ink);
+  font-size: .95rem;
+  line-height: 1.55;
+}
+.speaking-task-card .speaking-card-followup {
+  margin: 0;
+  padding-top: .65rem;
+  border-top: 1px solid var(--border);
+  color: var(--ink-soft);
+  font-size: .88rem;
+  line-height: 1.45;
+}
+@media (max-width: 760px) {
+  .speaking-task-grid { grid-template-columns: 1fr; }
+  .speaking-task-card { padding: .9rem; }
+}
 .round-toggle { font-size: .72rem; color: var(--muted); transition: transform .2s; }
 .round-block.open .round-toggle { transform: rotate(180deg); }
 .round-body { display: none; padding: .7rem 1rem 1rem; border-top: 1px solid var(--border); }
@@ -3502,7 +3615,7 @@ html[data-theme="dark"], body.theme-dark {
 
 /* Let's Speak Together grid */
 .lst-grid { margin-top: .8rem; }
-.lst-item { background: var(--surface-color); padding: 1rem; border-radius: 16px; border: 1px solid var(--border); transition: transform 0.2s; }
+.lst-item { background: #ffffff !important; color: #1C1917 !important; padding: 1rem; border-radius: 16px; border: 1px solid var(--border); transition: transform 0.2s; }
 .lst-item:hover { transform: scale(1.02); border-color: var(--teal-light); }
 
 /* Mistake Notes - Cosy "Teacher's Note" Style */
@@ -7568,3 +7681,48 @@ html[data-theme="dark"] .grammar-gap.incorrect {
 }
 .edv-round-starters .edv-starters-label { margin-right: 0.2rem; }
 .edv-prompt-card .edv-starters-wrap { display: none; }
+
+/* Speaking extension that replaces the old grammar drill on thematic decks. */
+.speaking-extension-lead {
+  margin: 0 0 0.75rem;
+  color: var(--ink-muted);
+  font-size: 0.92rem;
+  line-height: 1.5;
+}
+
+
+/* Verification controls are painted by deck scripts; a darker green keeps the
+   white label readable in both themes. */
+.btn-verify {
+  background: #0B5F4A !important;
+  border-color: #0B5F4A !important;
+  color: #ffffff !important;
+}
+.btn-verify:hover {
+  background: #084C3B !important;
+  border-color: #084C3B !important;
+}
+
+
+/* List items are rankable cards, so the light fill is deliberate even inside a
+   themed dark deck. Keep their ink dark in light mode, and flip only in dark mode. */
+html[data-theme="dark"] .lst-item,
+body.theme-dark .lst-item {
+  background: #222b22 !important;
+  color: #d6f7f5 !important;
+}
+html[data-theme="dark"] .lst-item div,
+body.theme-dark .lst-item div {
+  color: #d6f7f5 !important;
+}
+body.theme-wonder-amy .lst-item,
+body.theme-wonder-album .lst-item,
+body.theme-wonder-watched .lst-item {
+  background: #141C1C !important;
+  color: #f1f0f3 !important;
+}
+body.theme-wonder-amy .lst-item div,
+body.theme-wonder-album .lst-item div,
+body.theme-wonder-watched .lst-item div {
+  color: #f1f0f3 !important;
+}

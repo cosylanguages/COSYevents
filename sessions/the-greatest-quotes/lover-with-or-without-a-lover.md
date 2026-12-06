@@ -54,45 +54,16 @@ warm_up:
     - What does being "a loving person" mean to you in everyday life?
     - Do you think society puts too much pressure on people to be in a romantic relationship?
 grammar_html: |-
-  <div class="round-block grammar open" id="s-grammar">
-  <div class="round-header" onclick="COSY.toggleRound('s-grammar')" style="background:#E1BEE7; border-left: 5px solid #7B1FA2;">
-  <span>⚡ Grammar Practice : Relative Clauses (who, which, that, where)</span><span class="round-toggle">▲</span>
+    <div class="round-block grammar speaking-practice-block open" id="s-grammar">
+  <div class="round-header speaking-practice-header" onclick="COSY.toggleRound('s-grammar')">
+  <span>🗣️ Speaking Practice : Relative Clauses (who, which, that, where)</span><span class="round-toggle">▲</span>
   </div>
-  <div class="round-body" style="display:block; padding:1.5rem 1.25rem;">
-  <div class="grammar-interactive-game" style="position:relative; z-index:2;">
-  <h3>⚡ Grammar Explanation (Intermediate (B1))</h3>
-  <p style="margin-bottom: 1.5rem; line-height: 1.6; color: var(--ink-soft); font-size: 0.95rem;">
-  Use <strong>who</strong> for people, <strong>which</strong> for things/ideas, <strong>where</strong> for places, and <strong>that</strong> for both people and things in defining clauses.
-  </p>
-  <div style="background: rgba(123, 31, 162, 0.03); border: 1px dashed rgba(123, 31, 162, 0.3); padding: 1.25rem; border-radius: 12px; margin-bottom: 1.5rem;">
-  <strong style="display: block; margin-bottom: 0.5rem; color: #4A148C;">🧩 Interactive Word Bank:</strong>
-  <p style="font-size:0.82rem; color:var(--muted); margin:0 0 0.75rem 0;">Tap a word chip below, then tap any empty bracket <code>[_____]</code> to place it!</p>
-  <div class="grammar-word-bank" style="display:flex; flex-wrap:wrap; gap:8px;">
-  <span class="grammar-tap-chip" onclick="COSY.selectGrammarChip(this)" style="background:#FFFDF9; border:1px solid #7B1FA2; padding:5px 12px; border-radius:20px; cursor:pointer; font-weight:600; color:#7B1FA2; font-size:0.85rem; user-select:none; transition:all 0.2s;">who</span>
-  <span class="grammar-tap-chip" onclick="COSY.selectGrammarChip(this)" style="background:#FFFDF9; border:1px solid #7B1FA2; padding:5px 12px; border-radius:20px; cursor:pointer; font-weight:600; color:#7B1FA2; font-size:0.85rem; user-select:none; transition:all 0.2s;">which</span>
-  <span class="grammar-tap-chip" onclick="COSY.selectGrammarChip(this)" style="background:#FFFDF9; border:1px solid #7B1FA2; padding:5px 12px; border-radius:20px; cursor:pointer; font-weight:600; color:#7B1FA2; font-size:0.85rem; user-select:none; transition:all 0.2s;">where</span>
-  <span class="grammar-tap-chip" onclick="COSY.selectGrammarChip(this)" style="background:#FFFDF9; border:1px solid #7B1FA2; padding:5px 12px; border-radius:20px; cursor:pointer; font-weight:600; color:#7B1FA2; font-size:0.85rem; user-select:none; transition:all 0.2s;">that</span>
-  <span class="grammar-tap-chip" onclick="COSY.selectGrammarChip(this)" style="background:#FFFDF9; border:1px solid #7B1FA2; padding:5px 12px; border-radius:20px; cursor:pointer; font-weight:600; color:#7B1FA2; font-size:0.85rem; user-select:none; transition:all 0.2s;">defining</span>
-  </div>
-  </div>
-  <div class="grammar-task-item" style="background: rgba(123, 31, 162, 0.04); padding: 1.25rem; border-radius: 12px; border-left: 4px solid #7B1FA2; box-shadow: var(--shadow-sm); margin-bottom:1.5rem;">
-  <strong style="display: block; margin-bottom: 0.5rem; color: #4A148C;">📝 Task 1 : Structured Practice:</strong>
-  <ol style="margin: 0; padding-left: 1.2rem; font-size: 0.95rem; color: var(--ink); line-height: 2.0;">
-  <li>A person <span class="grammar-gap" data-answer="who" onclick="COSY.placeGrammarChip(this)">_____</span> feels complete on their own does not seek desperate validation.</li>
-  <li>Love is an internal state <span class="grammar-gap" data-answer="which" onclick="COSY.placeGrammarChip(this)">_____</span> cannot be taken away by external circumstances.</li>
-  <li>Solitude is a peaceful space <span class="grammar-gap" data-answer="where" onclick="COSY.placeGrammarChip(this)">_____</span> we can connect with our true identity.</li>
-  <li>The warmth <span class="grammar-gap" data-answer="that" onclick="COSY.placeGrammarChip(this)">_____</span> we share with others comes from inside us.</li>
-  </ol>
-  </div>
-  <div style="display:flex; gap:10px; margin-bottom:1.5rem;">
-  <button class="btn-verify" onclick="COSY.verifyGrammarGame(this)" style="background:#7B1FA2; color:white; border:none; padding:10px 20px; border-radius:30px; cursor:pointer; font-weight:700; font-size:0.9rem; transition:all 0.2s;">Check Answers</button>
-  <button class="btn-reset" onclick="COSY.resetGrammarGame(this)" style="background:transparent; border:1px solid var(--border); color:var(--muted); padding:10px 20px; border-radius:30px; cursor:pointer; font-weight:700; font-size:0.9rem; transition:all 0.2s;">Reset Board</button>
-  </div>
-  <div class="grammar-task-item" style="background: rgba(123, 31, 162, 0.04); padding: 1.25rem; border-radius: 12px; border-left: 4px solid #7B1FA2; box-shadow: var(--shadow-sm);">
-  <strong style="display: block; margin-bottom: 0.5rem; color: #4A148C;">🗣️ Task 2 : Interactive Speaking:</strong>
-  <p style="margin: 0; font-size: 0.95rem; color: var(--ink); line-height: 1.6;">
-  Describe a person who has made a lasting positive impact on your life using relative clauses!
-  </p>
+  <div class="round-body speaking-practice-body" style="display:block;">
+  <p class="round-instruction">Use the language in speech, not as a rule to analyse. Say your answer out loud, then make it longer.</p>
+  <div class="speaking-task-grid">
+  <div class="speaking-task-card"><strong>🎯 First answer:</strong> <p>Describe a person who has made a lasting positive impact on your life using relative clauses!</p></div>
+  <div class="speaking-task-card"><strong>🔁 Partner round:</strong> <p>Ask your partner the same question. Listen for one interesting phrase, then answer again with one new detail, one example, and one reason.</p></div>
+  <div class="speaking-task-card"><strong>⚡ 30-second stretch:</strong> <p>Say three more sentences about your own life on this topic. Use the target language naturally, and keep going if you make a mistake.</p></div>
   </div>
   </div>
   </div>
@@ -124,11 +95,18 @@ round_1:
 lets_speak_together:
   title: 'Let''s Speak Together : Expressions of Love 💖🌱'
   note: |-
-    <p class="round-note" style="margin-bottom:1.5rem; font-weight:600; color:#3F2B96;">Discuss with your partner: Which way of living "as a lover" without a romantic partner is most powerful? Rank them from most to least transformative:</p>
+    <p data-cms-id="p-10-764833" class="round-note" style="margin-bottom:1.5rem; font-weight:600; color:#3F2B96;">Discuss with your partner: Which way of living "as a lover" without a romantic partner is most powerful? Rank them from most to least transformative:</p>
     <div class="lst-grid" style="display:grid; grid-template-columns:1fr 1fr; gap:15px; margin-bottom:1.5rem;">
     <div class="lst-item" onclick="this.style.background='#EEEDFE';" style="border: 1px solid #EEEDFE; padding: 1.25rem; border-radius: 12px; background: rgba(238, 237, 254, 0.2); transition: transform 0.2s; cursor: pointer;">
     <span style="font-size:2rem; display:block; margin-bottom:0.5rem;">🎨 Creative Art &amp; Passions</span>
     <div style="font-size:0.9rem; line-height:1.5;">Pouring care and emotion into art, writing, music, or gardening that brightens the world.
+    </div>
+    </div>
+    <div class="lst-item" onclick="this.style.background='#EEEDFE';" style="border: 1px solid #EEEDFE; padding: 1.25rem; border-radius: 12px; background: rgba(238, 237, 254, 0.2); transition: transform 0.2s; cursor: pointer;">
+    <span style="font-size:2rem; display:block; margin-bottom:0.5rem;">🔄 The Alternative</span>
+    <div style="font-size:0.9rem; line-height:1.5;">The other side of the comparison: follow this priority and see which approach works better for the group.</div>
+    </div>
+    </div>
 round_2:
   title: 'Round 2 : Speculating on the Future'
   badge: ''

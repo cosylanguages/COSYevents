@@ -53,54 +53,16 @@ warm_up:
     - What is the most beautiful festival you have ever seen?
     - Do you usually light candles or lamps at home?
 grammar_html: |-
-  <div class="round-block grammar open" id="s-grammar">
-  <div class="round-header" onclick="COSY.toggleRound('s-grammar')" style="background:#FFF3E0; border-left: 5px solid #BA7517;">
-  <span>⚡ Grammar Practice : Narrative Past Tenses</span><span class="round-toggle">▲</span>
+    <div class="round-block grammar speaking-practice-block open" id="s-grammar">
+  <div class="round-header speaking-practice-header" onclick="COSY.toggleRound('s-grammar')">
+  <span>🗣️ Speaking Practice : Telling Stories</span><span class="round-toggle">▲</span>
   </div>
-  <div class="round-body" style="display:block; padding:1.5rem 1.25rem;">
-  <div class="grammar-interactive-game" style="position:relative; z-index:2;">
-  <h3>⚡ Grammar Explanation (Intermediate (B1))</h3>
-  <p style="margin-bottom: 1.5rem; line-height: 1.6; color: var(--ink-soft); font-size: 0.95rem;">
-  Use <strong>past simple</strong>, <strong>past continuous</strong>, and <strong>past perfect</strong> to tell historical or personal past stories.
-  </p>
-  <div style="background: rgba(186, 117, 23, 0.03); border: 1px dashed rgba(186, 117, 23, 0.3); padding: 1.25rem; border-radius: 12px; margin-bottom: 1.5rem;">
-  <strong style="display: block; margin-bottom: 0.5rem; color: #5c390b;">🧩 Interactive Word Bank:</strong>
-  <p style="font-size:0.82rem; color:var(--muted); margin:0 0 0.75rem 0;">Tap a word chip below, then tap any empty bracket <code>[_____]</code> to place it!</p>
-  <div class="grammar-word-bank" style="display:flex; flex-wrap:wrap; gap:8px;">
-  <span class="grammar-tap-chip" onclick="COSY.selectGrammarChip(this)" style="background:#FFFDF9; border:1px solid #BA7517; padding:5px 12px; border-radius:20px; cursor:pointer; font-weight:600; color:#BA7517; font-size:0.85rem; user-select:none; transition:all 0.2s;">Past Perfect</span>
-  <span class="grammar-tap-chip" onclick="COSY.selectGrammarChip(this)" style="background:#FFFDF9; border:1px solid #BA7517; padding:5px 12px; border-radius:20px; cursor:pointer; font-weight:600; color:#BA7517; font-size:0.85rem; user-select:none; transition:all 0.2s;">had already cleansed</span>
-  <span class="grammar-tap-chip" onclick="COSY.selectGrammarChip(this)" style="background:#FFFDF9; border:1px solid #BA7517; padding:5px 12px; border-radius:20px; cursor:pointer; font-weight:600; color:#BA7517; font-size:0.85rem; user-select:none; transition:all 0.2s;">Past Continuous</span>
-  <span class="grammar-tap-chip" onclick="COSY.selectGrammarChip(this)" style="background:#FFFDF9; border:1px solid #BA7517; padding:5px 12px; border-radius:20px; cursor:pointer; font-weight:600; color:#BA7517; font-size:0.85rem; user-select:none; transition:all 0.2s;">celebrated</span>
-  <span class="grammar-tap-chip" onclick="COSY.selectGrammarChip(this)" style="background:#FFFDF9; border:1px solid #BA7517; padding:5px 12px; border-radius:20px; cursor:pointer; font-weight:600; color:#BA7517; font-size:0.85rem; user-select:none; transition:all 0.2s;">told</span>
-  <span class="grammar-tap-chip" onclick="COSY.selectGrammarChip(this)" style="background:#FFFDF9; border:1px solid #BA7517; padding:5px 12px; border-radius:20px; cursor:pointer; font-weight:600; color:#BA7517; font-size:0.85rem; user-select:none; transition:all 0.2s;">was decorating</span>
-  <span class="grammar-tap-chip" onclick="COSY.selectGrammarChip(this)" style="background:#FFFDF9; border:1px solid #BA7517; padding:5px 12px; border-radius:20px; cursor:pointer; font-weight:600; color:#BA7517; font-size:0.85rem; user-select:none; transition:all 0.2s;">Past Simple</span>
-  <span class="grammar-tap-chip" onclick="COSY.selectGrammarChip(this)" style="background:#FFFDF9; border:1px solid #BA7517; padding:5px 12px; border-radius:20px; cursor:pointer; font-weight:600; color:#BA7517; font-size:0.85rem; user-select:none; transition:all 0.2s;">were lighting</span>
-  </div>
-  </div>
-  <div class="grammar-task-item" style="background: rgba(186, 117, 23, 0.04); padding: 1.25rem; border-radius: 12px; border-left: 4px solid #BA7517; box-shadow: var(--shadow-sm); margin-bottom:1.5rem;">
-  <strong style="display: block; margin-bottom: 0.5rem; color: #5c390b;">📝 Task 1 : Part A: Rule Formulation:</strong>
-  <p style="margin: 0; font-size: 0.95rem; color: var(--ink); line-height: 1.8;">
-  Complete the rule: Use <span class="grammar-gap" data-answer="Past Simple" onclick="COSY.placeGrammarChip(this)">_____</span> for completed past actions, <span class="grammar-gap" data-answer="Past Continuous" onclick="COSY.placeGrammarChip(this)">_____</span> for background actions in progress, and <span class="grammar-gap" data-answer="Past Perfect" onclick="COSY.placeGrammarChip(this)">_____</span> for actions that occurred before another past action.
-  </p>
-  </div>
-  <div class="grammar-task-item" style="background: rgba(186, 117, 23, 0.04); padding: 1.25rem; border-radius: 12px; border-left: 4px solid #BA7517; box-shadow: var(--shadow-sm); margin-bottom:1.5rem;">
-  <strong style="display: block; margin-bottom: 0.5rem; color: #5c390b;">📝 Task 1 : Part B: Structured Practice:</strong>
-  <ol style="margin: 0; padding-left: 1.2rem; font-size: 0.95rem; color: var(--ink); line-height: 2.0;">
-  <li>While she <span class="grammar-gap" data-answer="was decorating" onclick="COSY.placeGrammarChip(this)">_____</span> the floor with rangoli, guests arrived.</li>
-  <li>We <span class="grammar-gap" data-answer="had already cleansed" onclick="COSY.placeGrammarChip(this)">_____</span> the entire house before the festival started.</li>
-  <li>Last year, they <span class="grammar-gap" data-answer="celebrated" onclick="COSY.placeGrammarChip(this)">_____</span> Diwali with a grand feast.</li>
-  <li>When we arrived, they <span class="grammar-gap" data-answer="were lighting" onclick="COSY.placeGrammarChip(this)">_____</span> dozens of colorful diyas.</li>
-  <li>My grandfather <span class="grammar-gap" data-answer="told" onclick="COSY.placeGrammarChip(this)">_____</span> us many myths that he had learned in his youth.</li></ol>
-  </div>
-  <div style="display:flex; gap:10px; margin-bottom:1.5rem;">
-  <button class="btn-verify" onclick="COSY.verifyGrammarGame(this)" style="background:#0F6E56; color:white; border:none; padding:10px 20px; border-radius:30px; cursor:pointer; font-weight:700; font-size:0.9rem; transition:all 0.2s;">Check Answers</button>
-  <button class="btn-reset" onclick="COSY.resetGrammarGame(this)" style="background:transparent; border:1px solid var(--border); color:var(--muted); padding:10px 20px; border-radius:30px; cursor:pointer; font-weight:700; font-size:0.9rem; transition:all 0.2s;">Reset Board</button>
-  </div>
-  <div class="grammar-task-item" style="background: rgba(186, 117, 23, 0.04); padding: 1.25rem; border-radius: 12px; border-left: 4px solid #BA7517; box-shadow: var(--shadow-sm);">
-  <strong style="display: block; margin-bottom: 0.5rem; color: #5c390b;">🗣️ Task 2 : Interactive Speaking:</strong>
-  <p style="margin: 0; font-size: 0.95rem; color: var(--ink); line-height: 1.6;">
-  Describe a memorable holiday celebration from your childhood. What were you doing when it started, and what had your family prepared beforehand?
-  </p>
+  <div class="round-body speaking-practice-body" style="display:block;">
+  <p class="round-instruction">Use the language in speech, not as a rule to analyse. Say your answer out loud, then make it longer.</p>
+  <div class="speaking-task-grid">
+  <div class="speaking-task-card"><strong>🎯 First answer:</strong> <p>Describe a memorable holiday celebration from your childhood. What were you doing when it started, and what had your family prepared beforehand?</p></div>
+  <div class="speaking-task-card"><strong>🔁 Partner round:</strong> <p>Ask your partner the same question. Listen for one interesting phrase, then answer again with one new detail, one example, and one reason.</p></div>
+  <div class="speaking-task-card"><strong>⚡ 30-second stretch:</strong> <p>Say three more sentences about your own life on this topic. Use the target language naturally, and keep going if you make a mistake.</p></div>
   </div>
   </div>
   </div>
@@ -133,25 +95,28 @@ lets_speak_together:
   title: 'Let''s Speak Together : Collaborative Activities'
   note: |-
     <div style="background: rgba(99, 102, 241, 0.03); border: 1px solid rgba(99, 102, 241, 0.2); padding: 1.25rem; border-radius: 12px; margin-bottom: 1.5rem; box-shadow: var(--shadow-sm);">
-    <h4 style="margin: 0 0 0.5rem 0; color: #4f46e5; display: flex; align-items: center; gap: 8px;">🎨 Activity 1: The Rangoli Collaborative Masterpiece</h4>
-    <p style="margin: 0 0 1rem 0; font-size: 0.9rem; line-height: 1.5; color: var(--ink-soft);">
+    <h4 data-cms-id="h4-4-7a1d74" style="margin: 0 0 0.5rem 0; color: #4f46e5; display: flex; align-items: center; gap: 8px;">🎨 Activity 1: The Rangoli Collaborative Masterpiece</h4>
+    <p data-cms-id="p-9-dc6e31" style="margin: 0 0 1rem 0; font-size: 0.9rem; line-height: 1.5; color: var(--ink-soft);">
     A Rangoli is a geometric floor design made to welcome guests. Together with your partner, choose the design elements, colors, and patterns for your communal Rangoli. Practice using narrative past tenses to describe the traditional patterns your families used to prepare:
     </p>
     <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 1rem; margin-top: 1rem;">
     <div style="background: #ffffff; border: 1px solid var(--border); border-radius: 8px; padding: 1rem; text-align: center; box-shadow: var(--shadow-sm);">
     <span style="font-size: 2rem;">🌀</span>
-    <h5 style="margin: 0.5rem 0 0.25rem 0; font-size: 0.95rem;">Geometric Mandala</h5>
-    <p style="margin: 0; font-size: 0.8rem; color: var(--muted);">Representing cosmic harmony, symmetry, and infinite prosperity.</p>
+    <h5 data-cms-id="h5-1-05bc77" style="margin: 0.5rem 0 0.25rem 0; font-size: 0.95rem;">Geometric Mandala</h5>
+    <p data-cms-id="p-10-2972e7" style="margin: 0; font-size: 0.8rem; color: var(--muted);">Representing cosmic harmony, symmetry, and infinite prosperity.</p>
     </div>
     <div style="background: #ffffff; border: 1px solid var(--border); border-radius: 8px; padding: 1rem; text-align: center; box-shadow: var(--shadow-sm);">
     <span style="font-size: 2rem;">🦚</span>
-    <h5 style="margin: 0.5rem 0 0.25rem 0; font-size: 0.95rem;">Peacock Motif</h5>
-    <p style="margin: 0; font-size: 0.8rem; color: var(--muted);">A vibrant symbol of grace, luck, and natural beauty.</p>
+    <h5 data-cms-id="h5-2-07b95f" style="margin: 0.5rem 0 0.25rem 0; font-size: 0.95rem;">Peacock Motif</h5>
+    <p data-cms-id="p-11-1893fc" style="margin: 0; font-size: 0.8rem; color: var(--muted);">A vibrant symbol of grace, luck, and natural beauty.</p>
     </div>
     <div style="background: #ffffff; border: 1px solid var(--border); border-radius: 8px; padding: 1rem; text-align: center; box-shadow: var(--shadow-sm);">
     <span style="font-size: 2rem;">🌸</span>
-    <h5 style="margin: 0.5rem 0 0.25rem 0; font-size: 0.95rem;">Lotus Flower Base</h5>
-    <p style="margin: 0; font-size: 0.8rem; color: var(--muted);">Symbolizing spiritual purity and a clean heart welcoming prosperity.</p>
+    <h5 data-cms-id="h5-3-8abe83" style="margin: 0.5rem 0 0.25rem 0; font-size: 0.95rem;">Lotus Flower Base</h5>
+    <p data-cms-id="p-12-03176c" style="margin: 0; font-size: 0.8rem; color: var(--muted);">Symbolizing spiritual purity and a clean heart welcoming prosperity.</p>
+    </div>
+    </div>
+    </div>
 round_2:
   title: 'Round 2 : The Future: Agree or Disagree?'
   badge: Agree or Disagree

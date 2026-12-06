@@ -54,54 +54,16 @@ warm_up:
     - What is the first thing that comes to your mind when you think of "outer space"?
     - Would you ever want to travel to space if you had the chance?
 grammar_html: |-
-  <div class="round-block grammar open" id="s-grammar">
-  <div class="round-header" onclick="COSY.toggleRound('s-grammar')" style="background:#FFF3E0; border-left: 5px solid #BA7517;">
-  <span>⚡ Grammar Practice : Speculative Future Predictions</span><span class="round-toggle">▲</span>
+    <div class="round-block grammar speaking-practice-block open" id="s-grammar">
+  <div class="round-header speaking-practice-header" onclick="COSY.toggleRound('s-grammar')">
+  <span>🗣️ Speaking Practice : Predicting the Future</span><span class="round-toggle">▲</span>
   </div>
-  <div class="round-body" style="display:block; padding:1.5rem 1.25rem;">
-  <div class="grammar-interactive-game" style="position:relative; z-index:2;">
-  <h3>⚡ Grammar Explanation (Intermediate (B1))</h3>
-  <p style="margin-bottom: 1.5rem; line-height: 1.6; color: var(--ink-soft); font-size: 0.95rem;">
-  To make speculative future predictions, we use modal verbs like <strong>will</strong>, <strong>may</strong>, <strong>might</strong>, or the phrase <strong>is/are likely to</strong>.
-  </p>
-  <div style="background: rgba(186, 117, 23, 0.03); border: 1px dashed rgba(186, 117, 23, 0.3); padding: 1.25rem; border-radius: 12px; margin-bottom: 1.5rem;">
-  <strong style="display: block; margin-bottom: 0.5rem; color: #5c390b;">🧩 Interactive Word Bank:</strong>
-  <p style="font-size:0.82rem; color:var(--muted); margin:0 0 0.75rem 0;">Tap a word chip below, then tap any empty bracket <code>[_____]</code> to place it!</p>
-  <div class="grammar-word-bank" style="display:flex; flex-wrap:wrap; gap:8px;">
-  <span class="grammar-tap-chip" onclick="COSY.selectGrammarChip(this)" style="background:#FFFDF9; border:1px solid #BA7517; padding:5px 12px; border-radius:20px; cursor:pointer; font-weight:600; color:#BA7517; font-size:0.85rem; user-select:none; transition:all 0.2s;">might cause</span>
-  <span class="grammar-tap-chip" onclick="COSY.selectGrammarChip(this)" style="background:#FFFDF9; border:1px solid #BA7517; padding:5px 12px; border-radius:20px; cursor:pointer; font-weight:600; color:#BA7517; font-size:0.85rem; user-select:none; transition:all 0.2s;">will detect</span>
-  <span class="grammar-tap-chip" onclick="COSY.selectGrammarChip(this)" style="background:#FFFDF9; border:1px solid #BA7517; padding:5px 12px; border-radius:20px; cursor:pointer; font-weight:600; color:#BA7517; font-size:0.85rem; user-select:none; transition:all 0.2s;">might</span>
-  <span class="grammar-tap-chip" onclick="COSY.selectGrammarChip(this)" style="background:#FFFDF9; border:1px solid #BA7517; padding:5px 12px; border-radius:20px; cursor:pointer; font-weight:600; color:#BA7517; font-size:0.85rem; user-select:none; transition:all 0.2s;">will</span>
-  <span class="grammar-tap-chip" onclick="COSY.selectGrammarChip(this)" style="background:#FFFDF9; border:1px solid #BA7517; padding:5px 12px; border-radius:20px; cursor:pointer; font-weight:600; color:#BA7517; font-size:0.85rem; user-select:none; transition:all 0.2s;">will probably discover</span>
-  <span class="grammar-tap-chip" onclick="COSY.selectGrammarChip(this)" style="background:#FFFDF9; border:1px solid #BA7517; padding:5px 12px; border-radius:20px; cursor:pointer; font-weight:600; color:#BA7517; font-size:0.85rem; user-select:none; transition:all 0.2s;">is</span>
-  <span class="grammar-tap-chip" onclick="COSY.selectGrammarChip(this)" style="background:#FFFDF9; border:1px solid #BA7517; padding:5px 12px; border-radius:20px; cursor:pointer; font-weight:600; color:#BA7517; font-size:0.85rem; user-select:none; transition:all 0.2s;">may</span>
-  <span class="grammar-tap-chip" onclick="COSY.selectGrammarChip(this)" style="background:#FFFDF9; border:1px solid #BA7517; padding:5px 12px; border-radius:20px; cursor:pointer; font-weight:600; color:#BA7517; font-size:0.85rem; user-select:none; transition:all 0.2s;">might not colonize</span>
-  </div>
-  </div>
-  <div class="grammar-task-item" style="background: rgba(186, 117, 23, 0.04); padding: 1.25rem; border-radius: 12px; border-left: 4px solid #BA7517; box-shadow: var(--shadow-sm); margin-bottom:1.5rem;">
-  <strong style="display: block; margin-bottom: 0.5rem; color: #5c390b;">📝 Task 1 : Part A: Rule Formulation:</strong>
-  <p style="margin: 0; font-size: 0.95rem; color: var(--ink); line-height: 1.8;">
-  Complete the rule: To express absolute future certainty, we use <span class="grammar-gap" data-answer="will" onclick="COSY.placeGrammarChip(this)">_____</span>. For less certain predictions or speculations, we use <span class="grammar-gap" data-answer="may" onclick="COSY.placeGrammarChip(this)">_____</span> or <span class="grammar-gap" data-answer="might" onclick="COSY.placeGrammarChip(this)">_____</span>.
-  </p>
-  </div>
-  <div class="grammar-task-item" style="background: rgba(186, 117, 23, 0.04); padding: 1.25rem; border-radius: 12px; border-left: 4px solid #BA7517; box-shadow: var(--shadow-sm); margin-bottom:1.5rem;">
-  <strong style="display: block; margin-bottom: 0.5rem; color: #5c390b;">📝 Task 1 : Part B: Structured Practice:</strong>
-  <ol style="margin: 0; padding-left: 1.2rem; font-size: 0.95rem; color: var(--ink); line-height: 2.0;">
-  <li>Scientists <span class="grammar-gap" data-answer="will probably discover" onclick="COSY.placeGrammarChip(this)">_____</span> a new asteroid next year.</li>
-  <li>We <span class="grammar-gap" data-answer="might not colonize" onclick="COSY.placeGrammarChip(this)">_____</span> Mars in this century, but it is possible.</li>
-  <li>Space tourism <span class="grammar-gap" data-answer="is" onclick="COSY.placeGrammarChip(this)">_____</span> likely to become cheaper soon.</li>
-  <li>A major collision <span class="grammar-gap" data-answer="might cause" onclick="COSY.placeGrammarChip(this)">_____</span> global climate changes.</li>
-  <li>Astronomers <span class="grammar-gap" data-answer="will detect" onclick="COSY.placeGrammarChip(this)">_____</span> small objects using the new telescope.</li></ol>
-  </div>
-  <div style="display:flex; gap:10px; margin-bottom:1.5rem;">
-  <button class="btn-verify" onclick="COSY.verifyGrammarGame(this)" style="background:#0F6E56; color:white; border:none; padding:10px 20px; border-radius:30px; cursor:pointer; font-weight:700; font-size:0.9rem; transition:all 0.2s;">Check Answers</button>
-  <button class="btn-reset" onclick="COSY.resetGrammarGame(this)" style="background:transparent; border:1px solid var(--border); color:var(--muted); padding:10px 20px; border-radius:30px; cursor:pointer; font-weight:700; font-size:0.9rem; transition:all 0.2s;">Reset Board</button>
-  </div>
-  <div class="grammar-task-item" style="background: rgba(186, 117, 23, 0.04); padding: 1.25rem; border-radius: 12px; border-left: 4px solid #BA7517; box-shadow: var(--shadow-sm);">
-  <strong style="display: block; margin-bottom: 0.5rem; color: #5c390b;">🗣️ Task 2 : Interactive Speaking:</strong>
-  <p style="margin: 0; font-size: 0.95rem; color: var(--ink); line-height: 1.6;">
-  Share 2 speculative predictions about what space exploration and planet protection will look like in 50 years using 'might' and 'will'.
-  </p>
+  <div class="round-body speaking-practice-body" style="display:block;">
+  <p class="round-instruction">Use the language in speech, not as a rule to analyse. Say your answer out loud, then make it longer.</p>
+  <div class="speaking-task-grid">
+  <div class="speaking-task-card"><strong>🎯 First answer:</strong> <p>Share 2 speculative predictions about what space exploration and planet protection will look like in 50 years using 'might' and 'will'.</p></div>
+  <div class="speaking-task-card"><strong>🔁 Partner round:</strong> <p>Ask your partner the same question. Listen for one interesting phrase, then answer again with one new detail, one example, and one reason.</p></div>
+  <div class="speaking-task-card"><strong>⚡ 30-second stretch:</strong> <p>Say three more sentences about your own life on this topic. Use the target language naturally, and keep going if you make a mistake.</p></div>
   </div>
   </div>
   </div>
@@ -134,11 +96,14 @@ lets_speak_together:
   title: 'Let''s Speak Together : The Planetary Defense Hub'
   note: |-
     <div style="margin-bottom: 2rem;">
-    <h3 style="color:#BA7517; margin-bottom:0.5rem;">🛰️ Visual Contrast: Planetary Defense Systems</h3>
-    <p class="round-note" style="margin-top:0;">Compare two active strategies to deal with hazardous space threats:</p>
+    <h3 data-cms-id="h3-3-6f8378" style="color:#A5650F; margin-bottom:0.5rem;">🛰️ Visual Contrast: Planetary Defense Systems</h3>
+    <p data-cms-id="p-10-c5a5db" class="round-note" style="margin-top:0;">Compare two active strategies to deal with hazardous space threats:</p>
     <div class="lst-grid" style="display:grid; grid-template-columns:1fr 1fr; gap:15px;">
-    <div class="lst-item" style="text-align:center; padding: 1rem; border: 1px solid var(--border); border-radius: 8px; background: rgba(0,0,0,0.02);"><span style="font-size:2.5rem;">🚀</span><div style="font-weight:600; margin-top:0.5rem;">Kinetic Impactor</div><p style="font-size:0.85rem; color:var(--ink-soft); margin:5px 0 0 0;">Crashing a heavy rocket directly into the rock to shift its orbit.</p></div>
-    <div class="lst-item" style="text-align:center; padding: 1rem; border: 1px solid var(--border); border-radius: 8px; background: rgba(186, 117, 23, 0.05); border-color: rgba(186, 117, 23, 0.3);"><span style="font-size:2.5rem;">🛰️</span><div style="font-weight:600; margin-top:0.5rem; color: #5c390b;">Gravity Tractor</div><p style="font-size:0.85rem; color:var(--ink-soft); margin:5px 0 0 0;">Using a nearby satellite's gravity to gently pull the asteroid away.</p>
+    <div class="lst-item" style="text-align:center; padding: 1rem; border: 1px solid var(--border); border-radius: 8px; background: rgba(0,0,0,0.02);"><span style="font-size:2.5rem;">🚀</span><div style="font-weight:600; margin-top:0.5rem;">Kinetic Impactor</div><p data-cms-id="p-11-a6aaa6" style="font-size:0.85rem; color:var(--ink-soft); margin:5px 0 0 0;">Crashing a heavy rocket directly into the rock to shift its orbit.</p></div>
+    <div class="lst-item" style="text-align:center; padding: 1rem; border: 1px solid var(--border); border-radius: 8px; background: rgba(186, 117, 23, 0.05); border-color: rgba(186, 117, 23, 0.3);"><span style="font-size:2.5rem;">🛰️</span><div style="font-weight:600; margin-top:0.5rem; color: #5c390b;">Gravity Tractor</div><p data-cms-id="p-12-b88430" style="font-size:0.85rem; color:var(--ink-soft); margin:5px 0 0 0;">Using a nearby satellite's gravity to gently pull the asteroid away.</p>
+    </div>
+    </div>
+    </div>
 round_2:
   title: 'Round 2 : Agree or Disagree: The Future'
   badge: Debate

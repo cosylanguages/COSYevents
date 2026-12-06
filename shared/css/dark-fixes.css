@@ -440,3 +440,39 @@ html[data-theme="dark"] .sd-pill-wishlist,
 body.theme-dark .sd-pill-wishlist {
   color: #F0B860 !important;
 }
+
+/* Speaker chips keep their light pastel fills, so the blanket night ink rule
+   above turns their labels near-white on near-white. Give each chip a night fill. */
+:root[data-theme="dark"] .edv-speaker-chip.speaker-a {
+  background: #22304f !important;
+  color: #e6ecff !important;
+  border-color: rgba(230, 236, 255, 0.35) !important;
+}
+:root[data-theme="dark"] .edv-speaker-chip.speaker-b {
+  background: #123b3d !important;
+  color: #d6f7f5 !important;
+  border-color: rgba(214, 247, 245, 0.35) !important;
+}
+:root[data-theme="dark"] .edv-speaker-chip.group-mode {
+  background: #1e3a2a !important;
+  color: #d9f7e4 !important;
+  border-color: rgba(217, 247, 228, 0.35) !important;
+}
+
+/* Karaoke lyric panels and if-you-were choice cards are painted with light
+   inline fills. In dark mode their inherited ink flips to cream, so the fill
+   has to flip too. */
+html[data-theme="dark"] .lyrics-container {
+  background: var(--cosy-color-surface-raised, #222b22) !important;
+}
+html[data-theme="dark"] .lyrics-checkpoint {
+  background: var(--cosy-color-surface-raised, #222b22) !important;
+}
+html[data-theme="dark"] .lyrics-checkpoint strong,
+html[data-theme="dark"] .lyrics-checkpoint em {
+  color: var(--ink) !important;
+}
+html[data-theme="dark"] .round-block.lst [style*="background:#FAF7F2"],
+html[data-theme="dark"] .round-block.lst [style*="background: #FAF7F2"] {
+  background: var(--cosy-color-surface-raised, #222b22) !important;
+}
