@@ -7726,3 +7726,15 @@ body.theme-wonder-album .lst-item div,
 body.theme-wonder-watched .lst-item div {
   color: #f1f0f3 !important;
 }
+
+/* Inline prose links need a non-colour cue (axe link-in-text-block). */
+p a:not(.btn):not(.button) {
+  text-decoration: underline;
+  text-underline-offset: 0.15em;
+}
+
+.breadcrumb a,
+.cosy-breadcrumbs a {
+  text-decoration: underline;
+  text-underline-offset: 0.15em;
+}
