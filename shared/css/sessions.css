@@ -6783,6 +6783,12 @@ body.theme-dark .session-jump-link.active {
   .ce-slide-tabs { flex-wrap: wrap; }
 }
 
+@media (max-width: 640px) {
+  .ce-slide-deck-header { flex-direction: column; align-items: stretch; }
+  .ce-slide-tabs-scroll { min-width: 0; width: 100%; }
+  .ce-slide-mode-toggle { align-self: flex-end; }
+}
+
 .ce-slide-tab {
   background: var(--cosy-color-cream, #fdfcf8);
   border: 1px solid var(--cosy-color-border, rgba(74, 107, 80, 0.15));
@@ -7592,6 +7598,7 @@ html[data-theme="dark"] .hybrid-badge { color: #f0c36b !important; }
   .ce-theme-btn { width: 34px; height: 34px; }
   .sd-jump-links { flex-wrap: wrap; overflow-x: visible; white-space: normal; }
   .sd-jump-link { flex-shrink: 1; }
+  .session-hero .session-date { font-size: clamp(0.72rem, 3.2vw, 1.05rem); white-space: nowrap; }
 }
 
 /* Club pages: stack content and sidebar on tablets/phones */

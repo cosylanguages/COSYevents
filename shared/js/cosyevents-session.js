@@ -252,7 +252,7 @@
       gated_desc: 'Access to facilitator notes and session recordings is reserved for enrolled students and teachers.',
       gated_btn: 'Register / Login via COSYlanguages 🔐',
       access_gate_title: 'Log in to continue',
-      access_gate_body: 'The vocabulary is free to preview. Log in to open the discussion rounds and speaking tasks.',
+      access_gate_body: 'This preview is free. Log in to open the discussion rounds and speaking tasks.',
       access_login_btn: 'Log in',
       access_locked: 'Locked',
       privacy_text: 'Privacy &amp; legal notice',
@@ -322,7 +322,7 @@
       gated_desc: 'L’accès aux notes de l’animateur et aux enregistrements est réservé aux élèves inscrits et aux enseignants.',
       gated_btn: 'S’inscrire / Se connecter via COSYlanguages 🔐',
       access_gate_title: 'Connectez-vous pour continuer',
-      access_gate_body: 'Le vocabulaire est libre à la prévisualisation. Connectez-vous pour ouvrir les discussions et les tâches orales.',
+      access_gate_body: 'Cet aperçu est gratuit. Connectez-vous pour ouvrir les discussions et les tâches orales.',
       access_login_btn: 'Se connecter',
       access_locked: 'Verrouillé',
       privacy_text: 'Politique de confidentialité &amp; mentions légales',
@@ -392,7 +392,7 @@
       gated_desc: 'L’accesso alle note del facilitatore e alle registrazioni è riservato agli studenti iscritti e agli insegnanti.',
       gated_btn: 'Registrati / Accedi via COSYlanguages 🔐',
       access_gate_title: 'Accedi per continuare',
-      access_gate_body: 'Il vocabolario è libero da consultare. Accedi per aprire le discussioni e le attività orali.',
+      access_gate_body: 'Questa anteprima è gratuita. Accedi per aprire le discussioni e le attività orali.',
       access_login_btn: 'Accedi',
       access_locked: 'Bloccato',
       privacy_text: 'Informativa sulla privacy &amp; note legali',
@@ -462,7 +462,7 @@
       gated_desc: 'El acceso a las notas del facilitador y a las grabaciones está reservado a estudiantes matriculados y docentes.',
       gated_btn: 'Registrarse / Iniciar sesión con COSYlanguages 🔐',
       access_gate_title: 'Inicia sesión para continuar',
-      access_gate_body: 'El vocabulario se puede consultar gratis. Inicia sesión para abrir las conversaciones y las tareas orales.',
+      access_gate_body: 'Esta vista previa es gratuita. Inicia sesión para abrir las conversaciones y las tareas orales.',
       access_login_btn: 'Iniciar sesión',
       access_locked: 'Bloqueado',
       privacy_text: 'Política de privacidad y aviso legal',
@@ -532,7 +532,7 @@
       gated_desc: 'Доступ к заметкам ведущего и записям сессий ограничен зачисленными студентами и преподавателями.',
       gated_btn: 'Зарегистрироваться / Войти через COSYlanguages 🔐',
       access_gate_title: 'Войдите, чтобы продолжить',
-      access_gate_body: 'Словарь можно смотреть свободно. Войдите, чтобы открыть обсуждения и разговорные задания.',
+      access_gate_body: 'Этот предварительный просмотр бесплатный. Войдите, чтобы открыть обсуждения и разговорные задания.',
       access_login_btn: 'Войти',
       access_locked: 'Закрыто',
       privacy_text: 'Политика конфиденциальности и правовая информация',
@@ -602,7 +602,7 @@
       gated_desc: 'Η πρόσβαση στις σημειώσεις συντονιστή και στις εγγραφές προορίζεται αποκλειστικά για εγγεγραμμένους μαθητές και καθηγητές.',
       gated_btn: 'Εγγραφή / Σύνδεση μέσω COSYlanguages 🔐',
       access_gate_title: 'Συνδεθείτε για να συνεχίσετε',
-      access_gate_body: 'Το λεξιλόγιο είναι ελεύθερο για προεπισκόπηση. Συνδεθείτε για να ανοίξετε τις συζητήσεις και τις προφορικές εργασίες.',
+      access_gate_body: 'Αυτή η προεπισκόπηση είναι δωρεάν. Συνδεθείτε για να ανοίξετε τις συζητήσεις και τις προφορικές εργασίες.',
       access_login_btn: 'Σύνδεση',
       access_locked: 'Κλειδωμένο',
       privacy_text: 'Πολιτική απορρήτου &amp; νομική σημείωση',
@@ -1037,8 +1037,13 @@
     var isSlideMode = false;
 
     var tabPillsHtml = slides.map(function (s, idx) {
-      // Clean up title for pill display (remove leading numbers, dots, spaces)
+      // Pill labels stay short: the index is already in its own chip, and a
+      // "Round 1 — " prefix or a colon subtitle only pushes the row to wrap.
       var shortTitle = s.title.replace(/^[0-9\.\s:]+/, '').trim();
+      shortTitle = shortTitle.replace(/^[^\p{L}\p{N}]+/u, '');
+      shortTitle = shortTitle.replace(/^Round\s+\d+\s*(?:[—–-]|:)\s*/i, '');
+      shortTitle = shortTitle.split(/\s+[—–-]\s+/)[0];
+      shortTitle = shortTitle.split(/\s*[:+]\s*/)[0].trim();
       if (!shortTitle) shortTitle = s.title.trim();
       if (shortTitle.length > 25) shortTitle = shortTitle.substring(0, 22) + '...';
       return '<button type="button" class="ce-slide-tab ' + (idx === 0 ? 'active' : '') + '" data-slide-goto="' + idx + '">' +
