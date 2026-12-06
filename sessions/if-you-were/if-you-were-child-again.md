@@ -82,17 +82,19 @@ round_1:
 lets_speak_together:
   title: Let's Speak Together
   note: |-
-    <p class="round-instruction">Choose which childhood environment you would prefer to return to:</p>
+    <p data-cms-id="p-8-ff5e27" class="round-instruction">Choose which childhood environment you would prefer to return to:</p>
               <div style="display:flex; justify-content:center; gap:2rem; flex-wrap:wrap; margin-top:1rem;">
                 <div style="background:#FAF7F2; border:1px solid var(--border); border-radius:12px; padding:1rem; text-align:center; flex:1; min-width:200px;">
                   <span style="font-size:2rem; display:block; margin-bottom:0.5rem;">🌴</span>
                   <strong>the carefree sandbox</strong>
-                  <p style="font-size:0.8rem; color:var(--muted); margin:0.5rem 0 0;">Infinite unscheduled play hours, roaming the neighborhood with sticks, and absolute spontaneous naive joy.</p>
+                  <p data-cms-id="p-9-a586a5" style="font-size:0.8rem; color:var(--muted); margin:0.5rem 0 0;">Infinite unscheduled play hours, roaming the neighborhood with sticks, and absolute spontaneous naive joy.</p>
                 </div>
                 <div style="background:#FAF7F2; border:1px solid var(--border); border-radius:12px; padding:1rem; text-align:center; flex:1; min-width:200px;">
                   <span style="font-size:2rem; display:block; margin-bottom:0.5rem;">📚</span>
                   <strong>the high-stakes prep</strong>
-                  <p style="font-size:0.8rem; color:var(--muted); margin:0.5rem 0 0;">Structured sports, reading books, learning musical instruments, and early training for future adult accomplishments.</p>
+                  <p data-cms-id="p-10-f00a7f" style="font-size:0.8rem; color:var(--muted); margin:0.5rem 0 0;">Structured sports, reading books, learning musical instruments, and early training for future adult accomplishments.</p>
+    </div>
+    </div>
 round_2:
   title: 'Round 2 : Speculative Analysis'
   badge: Projections

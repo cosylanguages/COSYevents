@@ -90,7 +90,7 @@ lets_speak_together:
     </ul>
     </div>
 round_2:
-  title: "Round 2 : Conditional Practices"
+  title: "Round 2 : What Would You Do?"
   badge: "Conditionals"
   items:
     - main: "If you could completely block your body's physical absorption of <strong>adrenaline</strong> during arguments, you would find it much easier to stay calm. (Second Conditional)"

@@ -54,52 +54,16 @@ warm_up:
     - What does "unconditional love" mean to you in practice?
     - Should a parent's beliefs ever come before their child's happiness?
 grammar_html: |-
-  <div class="round-block grammar open" id="s-grammar">
-  <div class="round-header" onclick="COSY.toggleRound('s-grammar')" style="background:#EFEBE9; border-left: 5px solid #5D4037;">
-  <span>⚡ Grammar Practice : Modal Verbs of Obligation &amp; Permission</span><span class="round-toggle">▲</span>
+    <div class="round-block grammar speaking-practice-block open" id="s-grammar">
+  <div class="round-header speaking-practice-header" onclick="COSY.toggleRound('s-grammar')">
+  <span>🗣️ Speaking Practice : Rules and Permission</span><span class="round-toggle">▲</span>
   </div>
-  <div class="round-body" style="display:block; padding:1.5rem 1.25rem;">
-  <div class="grammar-interactive-game" style="position:relative; z-index:2;">
-  <h3>⚡ Grammar Explanation (Advanced (C1))</h3>
-  <p style="margin-bottom: 1.5rem; line-height: 1.6; color: var(--ink-soft); font-size: 0.95rem;">
-  Use modal verbs (<strong>must</strong>, <strong>should</strong>, <strong>have to</strong>, <strong>needn't</strong>, <strong>ought to</strong>) to discuss rules, expectations, and educational autonomy.
-  </p>
-  <div style="background: rgba(93, 64, 55, 0.03); border: 1px dashed rgba(93, 64, 55, 0.3); padding: 1.25rem; border-radius: 12px; margin-bottom: 1.5rem;">
-  <strong style="display: block; margin-bottom: 0.5rem; color: #3E2723;">🧩 Interactive Word Bank:</strong>
-  <p style="font-size:0.82rem; color:var(--muted); margin:0 0 0.75rem 0;">Tap a word chip below, then tap any empty bracket <code>[_____]</code> to place it!</p>
-  <div class="grammar-word-bank" style="display:flex; flex-wrap:wrap; gap:8px;">
-  <span class="grammar-tap-chip" onclick="COSY.selectGrammarChip(this)" style="background:#FFFDF9; border:1px solid #5D4037; padding:5px 12px; border-radius:20px; cursor:pointer; font-weight:600; color:#5D4037; font-size:0.85rem; user-select:none; transition:all 0.2s;">needn't</span>
-  <span class="grammar-tap-chip" onclick="COSY.selectGrammarChip(this)" style="background:#FFFDF9; border:1px solid #5D4037; padding:5px 12px; border-radius:20px; cursor:pointer; font-weight:600; color:#5D4037; font-size:0.85rem; user-select:none; transition:all 0.2s;">must not</span>
-  <span class="grammar-tap-chip" onclick="COSY.selectGrammarChip(this)" style="background:#FFFDF9; border:1px solid #5D4037; padding:5px 12px; border-radius:20px; cursor:pointer; font-weight:600; color:#5D4037; font-size:0.85rem; user-select:none; transition:all 0.2s;">ought to</span>
-  <span class="grammar-tap-chip" onclick="COSY.selectGrammarChip(this)" style="background:#FFFDF9; border:1px solid #5D4037; padding:5px 12px; border-radius:20px; cursor:pointer; font-weight:600; color:#5D4037; font-size:0.85rem; user-select:none; transition:all 0.2s;">don't have to</span>
-  <span class="grammar-tap-chip" onclick="COSY.selectGrammarChip(this)" style="background:#FFFDF9; border:1px solid #5D4037; padding:5px 12px; border-radius:20px; cursor:pointer; font-weight:600; color:#5D4037; font-size:0.85rem; user-select:none; transition:all 0.2s;">should be</span>
-  <span class="grammar-tap-chip" onclick="COSY.selectGrammarChip(this)" style="background:#FFFDF9; border:1px solid #5D4037; padding:5px 12px; border-radius:20px; cursor:pointer; font-weight:600; color:#5D4037; font-size:0.85rem; user-select:none; transition:all 0.2s;">have to</span>
-  </div>
-  </div>
-  <div class="grammar-task-item" style="background: rgba(93, 64, 55, 0.04); padding: 1.25rem; border-radius: 12px; border-left: 4px solid #5D4037; box-shadow: var(--shadow-sm); margin-bottom:1.5rem;">
-  <strong style="display: block; margin-bottom: 0.5rem; color: #3E2723;">📝 Task 1 : Part A: Rule Formulation:</strong>
-  <p style="margin: 0; font-size: 0.95rem; color: var(--ink); line-height: 1.8;">
-  Complete the rule: To express ethical obligation or soft advice, we use <span class="grammar-gap" data-answer="ought to" onclick="COSY.placeGrammarChip(this)">_____</span> or 'should'. To show absence of obligation, we use 'don't have to' or <span class="grammar-gap" data-answer="needn't" onclick="COSY.placeGrammarChip(this)">_____</span>.
-  </p>
-  </div>
-  <div class="grammar-task-item" style="background: rgba(93, 64, 55, 0.04); padding: 1.25rem; border-radius: 12px; border-left: 4px solid #5D4037; box-shadow: var(--shadow-sm); margin-bottom:1.5rem;">
-  <strong style="display: block; margin-bottom: 0.5rem; color: #3E2723;">📝 Task 1 : Part B: Structured Practice:</strong>
-  <ol style="margin: 0; padding-left: 1.2rem; font-size: 0.95rem; color: var(--ink); line-height: 2.0;">
-  <li>A child <span class="grammar-gap" data-answer="should be" onclick="COSY.placeGrammarChip(this)">_____</span> allowed to express their authentic personality.</li>
-  <li>Parents <span class="grammar-gap" data-answer="must not" onclick="COSY.placeGrammarChip(this)">_____</span> force absolute conformity on their children.</li>
-  <li>We <span class="grammar-gap" data-answer="ought to" onclick="COSY.placeGrammarChip(this)">_____</span> listen to a child's resistance with empathy.</li>
-  <li>They <span class="grammar-gap" data-answer="don't have to" onclick="COSY.placeGrammarChip(this)">_____</span> suppress their emotions just to be convenient.</li>
-  <li>Does a teacher <span class="grammar-gap" data-answer="have to" onclick="COSY.placeGrammarChip(this)">_____</span> demand unconditional obedience in class?</li></ol>
-  </div>
-  <div style="display:flex; gap:10px; margin-bottom:1.5rem;">
-  <button class="btn-verify" onclick="COSY.verifyGrammarGame(this)" style="background:#5D4037; color:white; border:none; padding:10px 20px; border-radius:30px; cursor:pointer; font-weight:700; font-size:0.9rem; transition:all 0.2s;">Check Answers</button>
-  <button class="btn-reset" onclick="COSY.resetGrammarGame(this)" style="background:transparent; border:1px solid var(--border); color:var(--muted); padding:10px 20px; border-radius:30px; cursor:pointer; font-weight:700; font-size:0.9rem; transition:all 0.2s;">Reset Board</button>
-  </div>
-  <div class="grammar-task-item" style="background: rgba(93, 64, 55, 0.04); padding: 1.25rem; border-radius: 12px; border-left: 4px solid #5D4037; box-shadow: var(--shadow-sm);">
-  <strong style="display: block; margin-bottom: 0.5rem; color: #3E2723;">🗣️ Task 2 : Interactive Speaking:</strong>
-  <p style="margin: 0; font-size: 0.95rem; color: var(--ink); line-height: 1.6;">
-  How should parents balance the need for structure with the child's natural demand for autonomy?
-  </p>
+  <div class="round-body speaking-practice-body" style="display:block;">
+  <p class="round-instruction">Use the language in speech, not as a rule to analyse. Say your answer out loud, then make it longer.</p>
+  <div class="speaking-task-grid">
+  <div class="speaking-task-card"><strong>🎯 First answer:</strong> <p>How should parents balance the need for structure with the child's natural demand for autonomy?</p></div>
+  <div class="speaking-task-card"><strong>🔁 Partner round:</strong> <p>Ask your partner the same question. Listen for one interesting phrase, then answer again with one new detail, one example, and one reason.</p></div>
+  <div class="speaking-task-card"><strong>⚡ 30-second stretch:</strong> <p>Say three more sentences about your own life on this topic. Use the target language naturally, and keep going if you make a mistake.</p></div>
   </div>
   </div>
   </div>
@@ -133,6 +97,10 @@ lets_speak_together:
   note: |-
     <div class="lst-grid" style="display:grid; grid-template-columns:1fr 1fr; gap:15px;">
     <div class="lst-item" style="text-align:center;"><span style="font-size:2.5rem;">❤️</span><div style="font-weight:600;">Personal Love
+    </div>
+    </div>
+    <div class="lst-item" style="text-align:center;"><span style="font-size:2.5rem;">🔄</span><div style="font-weight:600;">The Alternative</div></div>
+    </div>
 round_2:
   title: 'Round 2 : The Future: Agree or Disagree?'
   badge: ''

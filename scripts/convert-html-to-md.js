@@ -210,16 +210,23 @@ function parseSessionHtml(htmlContent) {
     const lstBlock = lstBlockMatch[1];
     const headerTitle = extractMatch(lstBlock, /<(?:div|h[23]) class="round-header"[^>]*>\s*<span>([\s\S]*?)<\/span>/i);
     const lstTitle = headerTitle ? headerTitle.replace(/^🟣\s*/, '').trim() : "Let's Speak Together";
-    const bodyMatch = lstBlock.match(/<div class="round-body"[^>]*>([\s\S]*?)<\/div>\s*<\/div>/i);
     let note = '';
-    if (bodyMatch) {
-      note = bodyMatch[1].trim();
-    } else {
-      const fallbackMatch = lstBlock.match(/<div class="round-body"[^>]*>([\s\S]*?)$/i);
-      note = fallbackMatch ? fallbackMatch[1].trim() : '';
+    const bodyStart = lstBlock.search(/<div class="round-body"[^>]*>/i);
+    if (bodyStart !== -1) {
+      const openEnd = lstBlock.indexOf('>', bodyStart) + 1;
+      const tagRe = /<div\b[^>]*>|<\/div>/gi;
+      tagRe.lastIndex = openEnd;
+      let depth = 1;
+      let tag;
+      while ((tag = tagRe.exec(lstBlock))) {
+        depth += tag[0].toLowerCase().startsWith('<div') ? 1 : -1;
+        if (depth === 0) {
+          note = lstBlock.slice(openEnd, tag.index).trim();
+          break;
+        }
+      }
     }
-    // Remove any trailing unclosed div tags or comment markers
-    note = note.replace(/<!--[\s\S]*?-->/g, '').replace(/<\/div>\s*$/, '').trim();
+    note = note.replace(/<!--[\s\S]*?-->/g, '').trim();
     letsSpeakTogether = { title: lstTitle, note };
   }
 

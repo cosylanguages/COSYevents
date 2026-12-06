@@ -55,25 +55,16 @@ warm_up:
     - What is one modern freedom you wish you had when you were younger?
     - In one word, how would you describe your childhood upbringing?
 grammar_html: |-
-  <div class="round-block grammar open" id="s-grammar">
-  <div class="round-header" onclick="COSY.toggleRound('s-grammar')" style="background:#FAEEE8;">
-  <span>🎯 Linguistic Focus (Interactive Grammar)</span><span class="round-toggle">▲</span>
+    <div class="round-block grammar speaking-practice-block open" id="s-grammar">
+  <div class="round-header speaking-practice-header" onclick="COSY.toggleRound('s-grammar')">
+  <span>🗣️ Speaking Practice : Old and Modern Upbringing</span><span class="round-toggle">▲</span>
   </div>
-  <div class="round-body" style="display:block; padding: 1.5rem;">
-  <p class="round-note" style="margin-top: 0; font-size: 1rem; line-height: 1.6; color: var(--ink);">
-  Use <strong>used to + infinitive</strong> for past states or habits that are no longer true, and <strong>would + infinitive</strong> only for repetitive past actions.
-  </p>
-  <div style="margin: 1.5rem 0;">
-  <div class="grammar-word-bank" style="background: #FFFDF9; border: 2px dashed #993C1D; padding: 1.25rem; border-radius: 12px; min-height: 50px;">
-  <strong style="display: block; margin-bottom: 0.75rem; color: #993C1D; font-size: 0.9rem; text-transform: uppercase; letter-spacing: 0.05em;">📦 Word Bank (Tap to select)</strong>
-  <div class="grammar-chips-container" style="display: flex; flex-wrap: wrap; gap: 8px;">
-  <span class="grammar-tap-chip" onclick="COSY.selectGrammarChip(this)" style="background:#FFFDF9; border:1px solid #993C1D; padding:5px 12px; border-radius:20px; cursor:pointer; font-weight:600; color:#993C1D; font-size:0.85rem; user-select:none; transition:all 0.2s;">worry</span>
-  <span class="grammar-tap-chip" onclick="COSY.selectGrammarChip(this)" style="background:#FFFDF9; border:1px solid #993C1D; padding:5px 12px; border-radius:20px; cursor:pointer; font-weight:600; color:#993C1D; font-size:0.85rem; user-select:none; transition:all 0.2s;">give</span>
-  <span class="grammar-tap-chip" onclick="COSY.selectGrammarChip(this)" style="background:#FFFDF9; border:1px solid #993C1D; padding:5px 12px; border-radius:20px; cursor:pointer; font-weight:600; color:#993C1D; font-size:0.85rem; user-select:none; transition:all 0.2s;">have</span>
-  <span class="grammar-tap-chip" onclick="COSY.selectGrammarChip(this)" style="background:#FFFDF9; border:1px solid #993C1D; padding:5px 12px; border-radius:20px; cursor:pointer; font-weight:600; color:#993C1D; font-size:0.85rem; user-select:none; transition:all 0.2s;">be</span>
-  <span class="grammar-tap-chip" onclick="COSY.selectGrammarChip(this)" style="background:#FFFDF9; border:1px solid #993C1D; padding:5px 12px; border-radius:20px; cursor:pointer; font-weight:600; color:#993C1D; font-size:0.85rem; user-select:none; transition:all 0.2s;">actions</span>
-  <span class="grammar-tap-chip" onclick="COSY.selectGrammarChip(this)" style="background:#FFFDF9; border:1px solid #993C1D; padding:5px 12px; border-radius:20px; cursor:pointer; font-weight:600; color:#993C1D; font-size:0.85rem; user-select:none; transition:all 0.2s;">states</span>
-  <span class="grammar-tap-chip" onclick="COSY.selectGrammarChip(this)" style="background:#FFFDF9; border:1px solid #993C1D; padding:5px 12px; border-radius:20px; cursor:pointer; font-weight:600; color:#993C1D; font-size:0.85rem; user-select:none; transition:all 0.2s;">encourage</span>
+  <div class="round-body speaking-practice-body" style="display:block;">
+  <p class="round-instruction">Use the language in speech, not as a rule to analyse. Say your answer out loud, then make it longer.</p>
+  <div class="speaking-task-grid">
+  <div class="speaking-task-card"><strong>🎯 First answer:</strong> <p>Talk for one minute about this topic. Give one example from your own life and explain why it matters to you.</p></div>
+  <div class="speaking-task-card"><strong>🔁 Partner round:</strong> <p>Ask your partner the same question. Listen for one interesting phrase, then answer again with one new detail, one example, and one reason.</p></div>
+  <div class="speaking-task-card"><strong>⚡ 30-second stretch:</strong> <p>Say three more sentences about your own life on this topic. Use the target language naturally, and keep going if you make a mistake.</p></div>
   </div>
   </div>
   </div>
@@ -105,25 +96,27 @@ round_1:
 lets_speak_together:
   title: Let's Speak Together
   note: |-
-    <p class="round-note">Can you create a perfect "Hybrid" upbringing?</p>
+    <p data-cms-id="p-8-eedb05" class="round-note">Can you create a perfect "Hybrid" upbringing?</p>
     <div style="display:grid; grid-template-columns: 1fr 1fr; gap: 20px; margin-top: 15px;">
     <div style="background: white; padding: 15px; border-radius: 10px; border: 1px dashed var(--indigo);">
-    <h4 style="margin-top:0; color:var(--indigo);">The "Old" Pack</h4>
+    <h4 data-cms-id="h4-5-8f88b2" style="margin-top:0; color:var(--indigo);">The "Old" Pack</h4>
     <ul style="margin-bottom:0; font-size: 0.9rem;">
-    <li>Discipline &amp; Rules</li>
-    <li>Respect for Elders</li>
-    <li>Early Responsibility</li>
-    <li>Family Structure</li>
+    <li data-cms-id="li-4-7d5a53">Discipline &amp; Rules</li>
+    <li data-cms-id="li-5-0b008b">Respect for Elders</li>
+    <li data-cms-id="li-6-58ee77">Early Responsibility</li>
+    <li data-cms-id="li-7-a0c7d5">Family Structure</li>
     </ul>
     </div>
     <div style="background: white; padding: 15px; border-radius: 10px; border: 1px dashed var(--indigo);">
-    <h4 style="margin-top:0; color:var(--indigo);">The "Modern" Pack</h4>
+    <h4 data-cms-id="h4-6-03e081" style="margin-top:0; color:var(--indigo);">The "Modern" Pack</h4>
     <ul style="margin-bottom:0; font-size: 0.9rem;">
-    <li>Self-expression</li>
-    <li>Emotional Support</li>
-    <li>Independence</li>
-    <li>Creative Freedom</li>
+    <li data-cms-id="li-8-982020">Self-expression</li>
+    <li data-cms-id="li-9-d9f481">Emotional Support</li>
+    <li data-cms-id="li-10-1db51a">Independence</li>
+    <li data-cms-id="li-11-2c058a">Creative Freedom</li>
     </ul>
+    </div>
+    </div>
 round_2:
   title: 'Round 2 : Disadvantages (A/B Ideas)'
   badge: Debate

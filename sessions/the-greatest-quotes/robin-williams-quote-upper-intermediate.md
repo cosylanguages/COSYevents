@@ -53,54 +53,16 @@ warm_up:
     - How do you usually answer when someone asks "How are you?"
     - Do you think people are generally comfortable sharing their true feelings?
 grammar_html: |-
-  <div class="round-block grammar open" id="s-grammar">
-  <div class="round-header" onclick="COSY.toggleRound('s-grammar')" style="background:#EFEBE9; border-left: 5px solid #5D4037;">
-  <span>⚡ Grammar Practice : Second Conditional</span><span class="round-toggle">▲</span>
+    <div class="round-block grammar speaking-practice-block open" id="s-grammar">
+  <div class="round-header speaking-practice-header" onclick="COSY.toggleRound('s-grammar')">
+  <span>🗣️ Speaking Practice : Imaginary Situations</span><span class="round-toggle">▲</span>
   </div>
-  <div class="round-body" style="display:block; padding:1.5rem 1.25rem;">
-  <div class="grammar-interactive-game" style="position:relative; z-index:2;">
-  <h3>⚡ Grammar Explanation (Upper-Intermediate (B2))</h3>
-  <p style="margin-bottom: 1.5rem; line-height: 1.6; color: var(--ink-soft); font-size: 0.95rem;">
-  Use the <strong>second conditional</strong> (<em>if + past, would + base verb</em>) to speculate about hypothetical relationships, trust, and vulnerability.
-  </p>
-  <div style="background: rgba(93, 64, 55, 0.03); border: 1px dashed rgba(93, 64, 55, 0.3); padding: 1.25rem; border-radius: 12px; margin-bottom: 1.5rem;">
-  <strong style="display: block; margin-bottom: 0.5rem; color: #3E2723;">🧩 Interactive Word Bank:</strong>
-  <p style="font-size:0.82rem; color:var(--muted); margin:0 0 0.75rem 0;">Tap a word chip below, then tap any empty bracket <code>[_____]</code> to place it!</p>
-  <div class="grammar-word-bank" style="display:flex; flex-wrap:wrap; gap:8px;">
-  <span class="grammar-tap-chip" onclick="COSY.selectGrammarChip(this)" style="background:#FFFDF9; border:1px solid #5D4037; padding:5px 12px; border-radius:20px; cursor:pointer; font-weight:600; color:#5D4037; font-size:0.85rem; user-select:none; transition:all 0.2s;">would share</span>
-  <span class="grammar-tap-chip" onclick="COSY.selectGrammarChip(this)" style="background:#FFFDF9; border:1px solid #5D4037; padding:5px 12px; border-radius:20px; cursor:pointer; font-weight:600; color:#5D4037; font-size:0.85rem; user-select:none; transition:all 0.2s;">could build</span>
-  <span class="grammar-tap-chip" onclick="COSY.selectGrammarChip(this)" style="background:#FFFDF9; border:1px solid #5D4037; padding:5px 12px; border-radius:20px; cursor:pointer; font-weight:600; color:#5D4037; font-size:0.85rem; user-select:none; transition:all 0.2s;">would you do</span>
-  <span class="grammar-tap-chip" onclick="COSY.selectGrammarChip(this)" style="background:#FFFDF9; border:1px solid #5D4037; padding:5px 12px; border-radius:20px; cursor:pointer; font-weight:600; color:#5D4037; font-size:0.85rem; user-select:none; transition:all 0.2s;">were</span>
-  <span class="grammar-tap-chip" onclick="COSY.selectGrammarChip(this)" style="background:#FFFDF9; border:1px solid #5D4037; padding:5px 12px; border-radius:20px; cursor:pointer; font-weight:600; color:#5D4037; font-size:0.85rem; user-select:none; transition:all 0.2s;">trusted</span>
-  <span class="grammar-tap-chip" onclick="COSY.selectGrammarChip(this)" style="background:#FFFDF9; border:1px solid #5D4037; padding:5px 12px; border-radius:20px; cursor:pointer; font-weight:600; color:#5D4037; font-size:0.85rem; user-select:none; transition:all 0.2s;">Past Simple</span>
-  <span class="grammar-tap-chip" onclick="COSY.selectGrammarChip(this)" style="background:#FFFDF9; border:1px solid #5D4037; padding:5px 12px; border-radius:20px; cursor:pointer; font-weight:600; color:#5D4037; font-size:0.85rem; user-select:none; transition:all 0.2s;">could</span>
-  <span class="grammar-tap-chip" onclick="COSY.selectGrammarChip(this)" style="background:#FFFDF9; border:1px solid #5D4037; padding:5px 12px; border-radius:20px; cursor:pointer; font-weight:600; color:#5D4037; font-size:0.85rem; user-select:none; transition:all 0.2s;">would</span>
-  </div>
-  </div>
-  <div class="grammar-task-item" style="background: rgba(93, 64, 55, 0.04); padding: 1.25rem; border-radius: 12px; border-left: 4px solid #5D4037; box-shadow: var(--shadow-sm); margin-bottom:1.5rem;">
-  <strong style="display: block; margin-bottom: 0.5rem; color: #3E2723;">📝 Task 1 : Part A: Rule Formulation:</strong>
-  <p style="margin: 0; font-size: 0.95rem; color: var(--ink); line-height: 1.8;">
-  Complete the rule: In the Second Conditional, the if-clause uses the <span class="grammar-gap" data-answer="Past Simple" onclick="COSY.placeGrammarChip(this)">_____</span> tense, and the main clause uses <span class="grammar-gap" data-answer="would" onclick="COSY.placeGrammarChip(this)">_____</span> or <span class="grammar-gap" data-answer="could" onclick="COSY.placeGrammarChip(this)">_____</span> + base verb.
-  </p>
-  </div>
-  <div class="grammar-task-item" style="background: rgba(93, 64, 55, 0.04); padding: 1.25rem; border-radius: 12px; border-left: 4px solid #5D4037; box-shadow: var(--shadow-sm); margin-bottom:1.5rem;">
-  <strong style="display: block; margin-bottom: 0.5rem; color: #3E2723;">📝 Task 1 : Part B: Structured Practice:</strong>
-  <ol style="margin: 0; padding-left: 1.2rem; font-size: 0.95rem; color: var(--ink); line-height: 2.0;">
-  <li>If we <span class="grammar-gap" data-answer="trusted" onclick="COSY.placeGrammarChip(this)">_____</span> each other more, we would feel less vulnerable.</li>
-  <li>I <span class="grammar-gap" data-answer="would share" onclick="COSY.placeGrammarChip(this)">_____</span> my secrets if you promised to remain silent.</li>
-  <li>If they <span class="grammar-gap" data-answer="were" onclick="COSY.placeGrammarChip(this)">_____</span> here, they would offer unconditional support.</li>
-  <li>We <span class="grammar-gap" data-answer="could build" onclick="COSY.placeGrammarChip(this)">_____</span> a deep connection if we stopped pretending.</li>
-  <li>What <span class="grammar-gap" data-answer="would you do" onclick="COSY.placeGrammarChip(this)">_____</span> if someone betrayed your absolute trust?</li></ol>
-  </div>
-  <div style="display:flex; gap:10px; margin-bottom:1.5rem;">
-  <button class="btn-verify" onclick="COSY.verifyGrammarGame(this)" style="background:#5D4037; color:white; border:none; padding:10px 20px; border-radius:30px; cursor:pointer; font-weight:700; font-size:0.9rem; transition:all 0.2s;">Check Answers</button>
-  <button class="btn-reset" onclick="COSY.resetGrammarGame(this)" style="background:transparent; border:1px solid var(--border); color:var(--muted); padding:10px 20px; border-radius:30px; cursor:pointer; font-weight:700; font-size:0.9rem; transition:all 0.2s;">Reset Board</button>
-  </div>
-  <div class="grammar-task-item" style="background: rgba(93, 64, 55, 0.04); padding: 1.25rem; border-radius: 12px; border-left: 4px solid #5D4037; box-shadow: var(--shadow-sm);">
-  <strong style="display: block; margin-bottom: 0.5rem; color: #3E2723;">🗣️ Task 2 : Interactive Speaking:</strong>
-  <p style="margin: 0; font-size: 0.95rem; color: var(--ink); line-height: 1.6;">
-  If you could meet someone with absolute empathy and sincerity, what deep thoughts would you share with them?
-  </p>
+  <div class="round-body speaking-practice-body" style="display:block;">
+  <p class="round-instruction">Use the language in speech, not as a rule to analyse. Say your answer out loud, then make it longer.</p>
+  <div class="speaking-task-grid">
+  <div class="speaking-task-card"><strong>🎯 First answer:</strong> <p>If you could meet someone with absolute empathy and sincerity, what deep thoughts would you share with them?</p></div>
+  <div class="speaking-task-card"><strong>🔁 Partner round:</strong> <p>Ask your partner the same question. Listen for one interesting phrase, then answer again with one new detail, one example, and one reason.</p></div>
+  <div class="speaking-task-card"><strong>⚡ 30-second stretch:</strong> <p>Say three more sentences about your own life on this topic. Use the target language naturally, and keep going if you make a mistake.</p></div>
   </div>
   </div>
   </div>
@@ -132,9 +94,13 @@ round_1:
 lets_speak_together:
   title: Let's Speak Together
   note: |-
-    <p class="round-note">Visual prompt: Mental Health vs Facade.</p>
+    <p data-cms-id="p-9-ce8419" class="round-note">Visual prompt: Mental Health vs Facade.</p>
     <div class="lst-grid" style="display:grid; grid-template-columns:1fr 1fr; gap:15px;">
     <div class="lst-item" style="text-align:center;"><span style="font-size:2.5rem;">😊</span><div style="font-weight:600;">Being Okay (Expected)
+    </div>
+    </div>
+    <div class="lst-item" style="text-align:center;"><span style="font-size:2.5rem;">🔄</span><div style="font-weight:600;">Facade</div></div>
+    </div>
 round_2:
   title: 'Round 2 : The Future: Agree or Disagree?'
   badge: Debate

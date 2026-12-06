@@ -73,13 +73,13 @@ function renderLetsSpeakTogether(lst) {
   if (!lst) return '';
   if (typeof lst === 'string') return lst;
   if (lst.task_title || lst.task_description) {
-    let grammarHtml = '';
+    let focusHtml = '';
     if (lst.grammar_requirements) {
       const items = Array.isArray(lst.grammar_requirements)
         ? lst.grammar_requirements
         : [lst.grammar_requirements];
-      grammarHtml = `
-<strong style="display:block; margin-bottom:0.5rem; color:#3b368c;">Your Synthesizing Task:</strong>
+      focusHtml = `
+<strong style="display:block; margin-bottom:0.5rem; color:#3b368c;">Use these targets in your answer:</strong>
 <ul style="margin:0; padding-left:1.5rem; font-size:0.92rem; color:var(--ink); line-height:1.8;">
 ${items.map(req => `<li>${req}</li>`).join('\n')}
 </ul>`;
@@ -89,7 +89,7 @@ ${items.map(req => `<li>${req}</li>`).join('\n')}
 <div style="background:#fff; border:1px solid #534AB7; border-radius:12px; padding:1.25rem; box-shadow: var(--shadow-sm);">
 <h4 style="margin:0 0 0.75rem 0; color:#534AB7;">🗣️ ${lst.task_title || "The Integration Challenge"}:</h4>
 <p style="margin:0 0 1rem 0; font-size:0.95rem; line-height:1.6; color:var(--ink);">${lst.task_description || ''}</p>
-${grammarHtml}
+${focusHtml}
 </div>`;
   }
   return lst.note || '';
@@ -288,16 +288,16 @@ function renderFormatProfile(data, clubSlug = '', slug = '') {
 </div>` : '';
     return `
 <div class="perspective-mirror-box">
-<h3 style="margin-top:0; margin-bottom:1rem; font-family:'Fraunces', 'Literata', Georgia, serif; font-size:1.3rem; display:flex; align-items:center; gap:0.5rem; color:#4F46E5;">
+<h2 style="margin-top:0; margin-bottom:1rem; font-family:'Fraunces', 'Literata', Georgia, serif; font-size:1.3rem; display:flex; align-items:center; gap:0.5rem; color:#4F46E5;">
 <span>⚖️</span> ${p.title || 'Perspective Mirror Box'}
-</h3>
+</h2>
 <div class="perspective-mirror-grid">
 <div class="pm-col">
-<h5>${p.col1_title || 'Screen Gaze (With Sight)'}</h5>
+<h3>${p.col1_title || 'Screen Gaze (With Sight)'}</h3>
 <p>${p.col1_content || ''}</p>
 </div>
 <div class="pm-col">
-<h5>${p.col2_title || 'Echo Mapping (Without Sight)'}</h5>
+<h3>${p.col2_title || 'Echo Mapping (Without Sight)'}</h3>
 <p>${p.col2_content || ''}</p>
 </div>
 </div>${anchorHtml}
@@ -556,7 +556,7 @@ ${round2Instruction}${round2ItemsHtml}
 </div>${closingHtml}
 <div class="mistake-block open" id="s-mistakes">
 <div class="mistake-header" onclick="COSY.toggleBlock('s-mistakes')">
-<span>✏️ Teacher's Note (Linguistic Corrections)</span><span class="round-toggle">▲</span>
+<span>🗣️ Speaking Fixes: Say It Better</span><span class="round-toggle">▲</span>
 </div>
 <div class="mistake-body" style="display:block;">${mistakesHtml}
 </div>
@@ -574,7 +574,7 @@ ${round2Instruction}${round2ItemsHtml}
 <p data-translate-key="footer_fb_p">Your friendly corner to master new languages and connect with the world. 🌍</p>
 </div>
 <div class="footer-links-col">
-<h5 data-translate-key="footer_h5_courses">Courses</h5>
+<h3 data-translate-key="footer_h5_courses">Courses</h3>
 <a data-translate-key="course_general" href="https://cosylanguages.github.io/COSYlanguages/courses/general.html">General Course 📖</a>
 <a data-translate-key="course_spoken" href="https://cosylanguages.github.io/COSYlanguages/courses/spoken.html">Spoken Course 🗣️</a>
 <a data-translate-key="course_exam" href="https://cosylanguages.github.io/COSYlanguages/courses/exam-preparation.html">Exam Preparation 📝</a>
@@ -583,18 +583,18 @@ ${round2Instruction}${round2ItemsHtml}
 <a data-translate-key="course_relocation" href="https://cosylanguages.github.io/COSYlanguages/courses/relocation.html">Relocation Course 🏡</a>
 </div>
 <div class="footer-links-col">
-<h5 data-translate-key="footer_h5_explore">Explore</h5>
+<h3 data-translate-key="footer_h5_explore">Explore</h3>
 <a data-translate-key="nav_languages" href="../../../#languages">Languages 🌍</a>
 <a data-translate-key="nav_practice" href="../../practice/index.html">Free Practice 💡</a>
 <a data-translate-key="nav_events" href="../../index.html">Events 🎉</a>
 <a data-translate-key="nav_games" href="../../games/index.html">Games 🎮</a>
 </div>
 <div class="footer-links-col">
-<h5>Project</h5>
+<h3>Project</h3>
 <a href="../../privacy.html" data-translate-key="footer_privacy">Privacy &amp; Safety 🛡️</a>
 </div>
 <div class="footer-links-col">
-<h5 data-translate-key="footer_h5_contact">Contact</h5>
+<h3 data-translate-key="footer_h5_contact">Contact</h3>
 <a href="https://wa.me/330766784195">WhatsApp 📱</a>
 <a href="https://t.me/cosylanguagesproject">Telegram ✈️</a>
 <a href="mailto:cosylanguages@gmail.com">cosylanguages@gmail.com ✉️</a>
@@ -625,7 +625,7 @@ function updateCatalog(clubSlug, slug, sessionData) {
 
     const existingIndex = sessions.findIndex(item => item.href === relHtmlPath);
     const catalogItem = {
-      title: `${sessionData.title} : COSYlanguages`,
+      title: sessionData.title,
       href: relHtmlPath,
       level: levelCode,
       lang: 'English',
@@ -634,7 +634,10 @@ function updateCatalog(clubSlug, slug, sessionData) {
     };
 
     if (existingIndex >= 0) {
-      sessions[existingIndex] = { ...sessions[existingIndex], ...catalogItem };
+      // Catalog titles are curated labels, not the page's SEO title, so keep
+      // the existing one unless the entry is new.
+      const existing = sessions[existingIndex];
+      sessions[existingIndex] = { ...existing, ...catalogItem, title: existing.title || catalogItem.title };
     } else {
       sessions.push(catalogItem);
     }

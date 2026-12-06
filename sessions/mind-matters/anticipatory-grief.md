@@ -80,9 +80,9 @@ round_1:
       personal: "★ What temporary, fleeting aspect of your daily routine do you appreciate the most?"
 lets_speak_together:
   title: "Let's Speak Together"
-  note: '<p class="round-note">The Long Goodbye: Imagine you are speaking at a support group for families facing terminal diagnoses. Deliver a monologue offering perspective, using at least one second conditional, one third conditional, and one mixed conditional.</p>'
+  note: '<p class="round-note">The Long Goodbye: Imagine you are speaking at a support group for families facing terminal diagnoses. Deliver a monologue offering perspective, using real examples from your past, present, and imagined future.</p>'
 round_2:
-  title: "Round 2 : Conditional Scenarios"
+  title: "Round 2 : What Would You Do?"
   badge: "Dilemmas & Projections"
   instruction: "10 items required. Speculate, brainstorm, and share your personal opinions and ideas."
   items:

@@ -780,7 +780,7 @@ function runSheetBody(cfg, skills, script) {
             <p><strong>Repair kit.</strong> Use these when you get stuck: <em>Can you repeat that? · What does … mean? · How do you say …? · Can you speak more slowly? · I don't understand.</em></p>
             <p><strong>Round map and skills.</strong></p>
             <ul>${skills}</ul>
-            <p><strong>${Leader} script.</strong> The ${leader} reads the round goal, starts the timer, and brings everyone back. <strong>Grammar challenge:</strong> use the Round 2 grammar focus at least twice in Round 2 or Round 5.</p>
+            <p><strong>${Leader} script.</strong> The ${leader} reads the round goal, starts the timer, and brings everyone back. <strong>Speaking challenge:</strong> use the Round 2 model sentence at least twice in Round 2 or Round 5.</p>
             <ul>${script}</ul>
             ${close}`;
 }

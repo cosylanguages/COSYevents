@@ -54,51 +54,16 @@ warm_up:
     - Would you accept a 20% salary cut in exchange for a three-day weekend?
     - What is the most expensive luxury item you have purchased recently? Did it bring you long-term peace?
 grammar_html: |-
-  <div class="round-block grammar open" id="s-grammar">
-  <div class="round-header" onclick="COSY.toggleRound('s-grammar')" style="background:#EEEDFE; border-left: 5px solid #993C1D;">
-  <span>⚡ Grammar Practice : Focus Adverbs</span><span class="round-toggle">▲</span>
+    <div class="round-block grammar speaking-practice-block open" id="s-grammar">
+  <div class="round-header speaking-practice-header" onclick="COSY.toggleRound('s-grammar')">
+  <span>🗣️ Speaking Practice : Adding Emphasis</span><span class="round-toggle">▲</span>
   </div>
-  <div class="round-body" style="display:block; padding:1.5rem 1.25rem;">
-  <div class="grammar-interactive-game" style="position:relative; z-index:2;">
-  <h3>⚡ Grammar Explanation (Intermediate (B1))</h3>
-  <p style="margin-bottom: 1.5rem; line-height: 1.6; color: var(--ink-soft); font-size: 0.95rem;">
-  Use <strong>focus adverbs</strong> (<em>particularly, merely, simply, solely, precisely</em>) to limit, emphasize, or draw attention to specific parts of your statements regarding your schedule and wealth.
-  </p>
-  <div style="background: rgba(153, 60, 29, 0.03); border: 1px dashed rgba(153, 60, 29, 0.3); padding: 1.25rem; border-radius: 12px; margin-bottom: 1.5rem;">
-  <strong style="display: block; margin-bottom: 0.5rem; color: #993C1D;">🧩 Interactive Word Bank:</strong>
-  <p style="font-size:0.82rem; color:var(--muted); margin:0 0 0.75rem 0;">Tap a word chip below, then tap any empty bracket <code>[_____]</code> to place it!</p>
-  <div class="grammar-word-bank" style="display:flex; flex-wrap:wrap; gap:8px;">
-  <span class="grammar-tap-chip" onclick="COSY.selectGrammarChip(this)" style="background:#FFFDF9; border:1px solid #993C1D; padding:5px 12px; border-radius:20px; cursor:pointer; font-weight:600; color:#993C1D; font-size:0.85rem; user-select:none; transition:all 0.2s;">particularly</span>
-  <span class="grammar-tap-chip" onclick="COSY.selectGrammarChip(this)" style="background:#FFFDF9; border:1px solid #993C1D; padding:5px 12px; border-radius:20px; cursor:pointer; font-weight:600; color:#993C1D; font-size:0.85rem; user-select:none; transition:all 0.2s;">merely</span>
-  <span class="grammar-tap-chip" onclick="COSY.selectGrammarChip(this)" style="background:#FFFDF9; border:1px solid #993C1D; padding:5px 12px; border-radius:20px; cursor:pointer; font-weight:600; color:#993C1D; font-size:0.85rem; user-select:none; transition:all 0.2s;">precisely</span>
-  <span class="grammar-tap-chip" onclick="COSY.selectGrammarChip(this)" style="background:#FFFDF9; border:1px solid #993C1D; padding:5px 12px; border-radius:20px; cursor:pointer; font-weight:600; color:#993C1D; font-size:0.85rem; user-select:none; transition:all 0.2s;">solely</span>
-  <span class="grammar-tap-chip" onclick="COSY.selectGrammarChip(this)" style="background:#FFFDF9; border:1px solid #993C1D; padding:5px 12px; border-radius:20px; cursor:pointer; font-weight:600; color:#993C1D; font-size:0.85rem; user-select:none; transition:all 0.2s;">simply</span>
-  </div>
-  </div>
-  <div class="grammar-task-item" style="background: rgba(153, 60, 29, 0.04); padding: 1.25rem; border-radius: 12px; border-left: 4px solid #993C1D; box-shadow: var(--shadow-sm); margin-bottom:1.5rem;">
-  <strong style="display: block; margin-bottom: 0.5rem; color: #993C1D;">📝 Task 1 : Part A: Rule Formulation:</strong>
-  <p style="margin: 0; font-size: 0.95rem; color: var(--ink); line-height: 1.8;">
-  Complete the rule: We use <span class="grammar-gap" data-answer="merely" onclick="COSY.placeGrammarChip(this)">_____</span> to emphasize how small or unimportant something is. We use <span class="grammar-gap" data-answer="precisely" onclick="COSY.placeGrammarChip(this)">_____</span> to add exact emphasis or to show total agreement.
-  </p>
-  </div>
-  <div class="grammar-task-item" style="background: rgba(153, 60, 29, 0.04); padding: 1.25rem; border-radius: 12px; border-left: 4px solid #993C1D; box-shadow: var(--shadow-sm); margin-bottom:1.5rem;">
-  <strong style="display: block; margin-bottom: 0.5rem; color: #993C1D;">📝 Task 1 : Part B: Structured Practice:</strong>
-  <ol style="margin: 0; padding-left: 1.2rem; font-size: 0.95rem; color: var(--ink); line-height: 2.0;">
-  <li>Accumulating expensive possessions is <span class="grammar-gap" data-answer="merely" onclick="COSY.placeGrammarChip(this)">_____</span> a superficial band-aid for existential boredom.</li>
-  <li>She accepted the grueling working hours <span class="grammar-gap" data-answer="solely" onclick="COSY.placeGrammarChip(this)">_____</span> to pay off her student loans.</li>
-  <li>Some managers are <span class="grammar-gap" data-answer="simply" onclick="COSY.placeGrammarChip(this)">_____</span> unable to understand why employees value their leisure time.</li>
-  <li>Building financial security is <span class="grammar-gap" data-answer="particularly" onclick="COSY.placeGrammarChip(this)">_____</span> difficult during times of high inflation.</li>
-  <li>Finding balance between earning and living is <span class="grammar-gap" data-answer="precisely" onclick="COSY.placeGrammarChip(this)">_____</span> what makes a healthy adult life.</li></ol>
-  </div>
-  <div style="display:flex; gap:10px; margin-bottom:1.5rem;">
-  <button class="btn-verify" onclick="COSY.verifyGrammarGame(this)" style="background:#993C1D; color:white; border:none; padding:10px 20px; border-radius:30px; cursor:pointer; font-weight:700; font-size:0.9rem; transition:all 0.2s;">Check Answers</button>
-  <button class="btn-reset" onclick="COSY.resetGrammarGame(this)" style="background:transparent; border:1px solid var(--border); color:var(--muted); padding:10px 20px; border-radius:30px; cursor:pointer; font-weight:700; font-size:0.9rem; transition:all 0.2s;">Reset Board</button>
-  </div>
-  <div class="grammar-task-item" style="background: rgba(153, 60, 29, 0.04); padding: 1.25rem; border-radius: 12px; border-left: 4px solid #993C1D; box-shadow: var(--shadow-sm);">
-  <strong style="display: block; margin-bottom: 0.5rem; color: #993C1D;">🗣️ Task 2 : Interactive Speaking:</strong>
-  <p style="margin: 0; font-size: 0.95rem; color: var(--ink); line-height: 1.6;">
-  Discuss your current schedule. Use focus adverbs to explain whether you are solely focused on work or simply prioritizing leisure.
-  </p>
+  <div class="round-body speaking-practice-body" style="display:block;">
+  <p class="round-instruction">Use the language in speech, not as a rule to analyse. Say your answer out loud, then make it longer.</p>
+  <div class="speaking-task-grid">
+  <div class="speaking-task-card"><strong>🎯 First answer:</strong> <p>Discuss your current schedule. Use focus adverbs to explain whether you are solely focused on work or simply prioritizing leisure.</p></div>
+  <div class="speaking-task-card"><strong>🔁 Partner round:</strong> <p>Ask your partner the same question. Listen for one interesting phrase, then answer again with one new detail, one example, and one reason.</p></div>
+  <div class="speaking-task-card"><strong>⚡ 30-second stretch:</strong> <p>Say three more sentences about your own life on this topic. Use the target language naturally, and keep going if you make a mistake.</p></div>
   </div>
   </div>
   </div>
@@ -130,9 +95,13 @@ round_1:
 lets_speak_together:
   title: 'Let''s Speak Together : The Lifestyle Balance'
   note: |-
-    <p class="round-note">Visual comparison: High-powered boardroom vs Peaceful mountain retreat.</p>
+    <p data-cms-id="p-10-d747f0" class="round-note">Visual comparison: High-powered boardroom vs Peaceful mountain retreat.</p>
     <div class="lst-grid" style="display:grid; grid-template-columns:1fr 1fr; gap:15px;">
     <div class="lst-item" style="text-align:center;"><span style="font-size:2.5rem;">💼</span><div style="font-weight:600;">Corporate Executive (High Income, 80-hour week)
+    </div>
+    </div>
+    <div class="lst-item" style="text-align:center;"><span style="font-size:2.5rem;">🔄</span><div style="font-weight:600;">Peaceful mountain retreat</div></div>
+    </div>
 round_2:
   title: 'Round 2 : Disadvantages (A/B Ideas)'
   badge: Debate

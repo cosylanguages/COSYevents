@@ -54,25 +54,16 @@ warm_up:
     - Have you ever used ChatGPT or other AI to help you learn a language? How?
     - In your opinion, what is the most difficult type of student to teach?
 grammar_html: |-
-  <div class="round-block grammar open" id="s-grammar">
-  <div class="round-header" onclick="COSY.toggleRound('s-grammar')" style="background:#FAEEE8;">
-  <span>🎯 Linguistic Focus (Interactive Grammar)</span><span class="round-toggle">▲</span>
+    <div class="round-block grammar speaking-practice-block open" id="s-grammar">
+  <div class="round-header speaking-practice-header" onclick="COSY.toggleRound('s-grammar')">
+  <span>🗣️ Speaking Practice : The Future of Education</span><span class="round-toggle">▲</span>
   </div>
-  <div class="round-body" style="display:block; padding: 1.5rem;">
-  <p class="round-note" style="margin-top: 0; font-size: 1rem; line-height: 1.6; color: var(--ink);">
-  Use proportional <strong>double comparatives</strong> (<em>the more... the better...</em>) to describe educational cause-and-effect and pedagogical trends.
-  </p>
-  <div style="margin: 1.5rem 0;">
-  <div class="grammar-word-bank" style="background: #FFFDF9; border: 2px dashed #993C1D; padding: 1.25rem; border-radius: 12px; min-height: 50px;">
-  <strong style="display: block; margin-bottom: 0.75rem; color: #993C1D; font-size: 0.9rem; text-transform: uppercase; letter-spacing: 0.05em;">📦 Word Bank (Tap to select)</strong>
-  <div class="grammar-chips-container" style="display: flex; flex-wrap: wrap; gap: 8px;">
-  <span class="grammar-tap-chip" onclick="COSY.selectGrammarChip(this)" style="background:#FFFDF9; border:1px solid #993C1D; padding:5px 12px; border-radius:20px; cursor:pointer; font-weight:600; color:#993C1D; font-size:0.85rem; user-select:none; transition:all 0.2s;">harder</span>
-  <span class="grammar-tap-chip" onclick="COSY.selectGrammarChip(this)" style="background:#FFFDF9; border:1px solid #993C1D; padding:5px 12px; border-radius:20px; cursor:pointer; font-weight:600; color:#993C1D; font-size:0.85rem; user-select:none; transition:all 0.2s;">more personalized</span>
-  <span class="grammar-tap-chip" onclick="COSY.selectGrammarChip(this)" style="background:#FFFDF9; border:1px solid #993C1D; padding:5px 12px; border-radius:20px; cursor:pointer; font-weight:600; color:#993C1D; font-size:0.85rem; user-select:none; transition:all 0.2s;">comparative</span>
-  <span class="grammar-tap-chip" onclick="COSY.selectGrammarChip(this)" style="background:#FFFDF9; border:1px solid #993C1D; padding:5px 12px; border-radius:20px; cursor:pointer; font-weight:600; color:#993C1D; font-size:0.85rem; user-select:none; transition:all 0.2s;">earlier</span>
-  <span class="grammar-tap-chip" onclick="COSY.selectGrammarChip(this)" style="background:#FFFDF9; border:1px solid #993C1D; padding:5px 12px; border-radius:20px; cursor:pointer; font-weight:600; color:#993C1D; font-size:0.85rem; user-select:none; transition:all 0.2s;">comparative</span>
-  <span class="grammar-tap-chip" onclick="COSY.selectGrammarChip(this)" style="background:#FFFDF9; border:1px solid #993C1D; padding:5px 12px; border-radius:20px; cursor:pointer; font-weight:600; color:#993C1D; font-size:0.85rem; user-select:none; transition:all 0.2s;">more open</span>
-  <span class="grammar-tap-chip" onclick="COSY.selectGrammarChip(this)" style="background:#FFFDF9; border:1px solid #993C1D; padding:5px 12px; border-radius:20px; cursor:pointer; font-weight:600; color:#993C1D; font-size:0.85rem; user-select:none; transition:all 0.2s;">greater</span>
+  <div class="round-body speaking-practice-body" style="display:block;">
+  <p class="round-instruction">Use the language in speech, not as a rule to analyse. Say your answer out loud, then make it longer.</p>
+  <div class="speaking-task-grid">
+  <div class="speaking-task-card"><strong>🎯 First answer:</strong> <p>Talk for one minute about this topic. Give one example from your own life and explain why it matters to you.</p></div>
+  <div class="speaking-task-card"><strong>🔁 Partner round:</strong> <p>Ask your partner the same question. Listen for one interesting phrase, then answer again with one new detail, one example, and one reason.</p></div>
+  <div class="speaking-task-card"><strong>⚡ 30-second stretch:</strong> <p>Say three more sentences about your own life on this topic. Use the target language naturally, and keep going if you make a mistake.</p></div>
   </div>
   </div>
   </div>

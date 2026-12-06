@@ -54,58 +54,16 @@ warm_up:
     - Would you like to have your own honey garden?
     - Do you find bees interesting or dangerous?
 grammar_html: |-
-  <div class="round-block grammar open" id="s-grammar">
-  <div class="round-header" onclick="COSY.toggleRound('s-grammar')" style="background:#FFF3E0; border-left: 5px solid #BA7517;">
-  <span>⚡ Grammar Practice : Adverbs of Frequency &amp; Prepositions of Place</span><span class="round-toggle">▲</span>
+    <div class="round-block grammar speaking-practice-block open" id="s-grammar">
+  <div class="round-header speaking-practice-header" onclick="COSY.toggleRound('s-grammar')">
+  <span>🗣️ Speaking Practice : Daily Routines and Places</span><span class="round-toggle">▲</span>
   </div>
-  <div class="round-body" style="display:block; padding:1.5rem 1.25rem;">
-  <div class="grammar-interactive-game" style="position:relative; z-index:2;">
-  <h3>⚡ Grammar Explanation (Elementary (A2))</h3>
-  <p style="margin-bottom: 1.5rem; line-height: 1.6; color: var(--ink-soft); font-size: 0.95rem;">
-  <strong>adverbs of frequency</strong> describe how often we do things, and <strong>prepositions of place</strong> show where things are.
-  </p>
-  <div style="background: rgba(186, 117, 23, 0.03); border: 1px dashed rgba(186, 117, 23, 0.3); padding: 1.25rem; border-radius: 12px; margin-bottom: 1.5rem;">
-  <strong style="display: block; margin-bottom: 0.5rem; color: #5c390b;">🧩 Interactive Word Bank:</strong>
-  <p style="font-size:0.82rem; color:var(--muted); margin:0 0 0.75rem 0;">Tap a word chip below, then tap any empty bracket <code>[_____]</code> to place it!</p>
-  <div class="grammar-word-bank" style="display:flex; flex-wrap:wrap; gap:8px;">
-  <span class="grammar-tap-chip" onclick="COSY.selectGrammarChip(this)" style="background:#FFFDF9; border:1px solid #BA7517; padding:5px 12px; border-radius:20px; cursor:pointer; font-weight:600; color:#BA7517; font-size:0.85rem; user-select:none; transition:all 0.2s;">under</span>
-  <span class="grammar-tap-chip" onclick="COSY.selectGrammarChip(this)" style="background:#FFFDF9; border:1px solid #BA7517; padding:5px 12px; border-radius:20px; cursor:pointer; font-weight:600; color:#BA7517; font-size:0.85rem; user-select:none; transition:all 0.2s;">often</span>
-  <span class="grammar-tap-chip" onclick="COSY.selectGrammarChip(this)" style="background:#FFFDF9; border:1px solid #BA7517; padding:5px 12px; border-radius:20px; cursor:pointer; font-weight:600; color:#BA7517; font-size:0.85rem; user-select:none; transition:all 0.2s;">never</span>
-  <span class="grammar-tap-chip" onclick="COSY.selectGrammarChip(this)" style="background:#FFFDF9; border:1px solid #BA7517; padding:5px 12px; border-radius:20px; cursor:pointer; font-weight:600; color:#BA7517; font-size:0.85rem; user-select:none; transition:all 0.2s;">after</span>
-  <span class="grammar-tap-chip" onclick="COSY.selectGrammarChip(this)" style="background:#FFFDF9; border:1px solid #BA7517; padding:5px 12px; border-radius:20px; cursor:pointer; font-weight:600; color:#BA7517; font-size:0.85rem; user-select:none; transition:all 0.2s;">on</span>
-  <span class="grammar-tap-chip" onclick="COSY.selectGrammarChip(this)" style="background:#FFFDF9; border:1px solid #BA7517; padding:5px 12px; border-radius:20px; cursor:pointer; font-weight:600; color:#BA7517; font-size:0.85rem; user-select:none; transition:all 0.2s;">in</span>
-  <span class="grammar-tap-chip" onclick="COSY.selectGrammarChip(this)" style="background:#FFFDF9; border:1px solid #BA7517; padding:5px 12px; border-radius:20px; cursor:pointer; font-weight:600; color:#BA7517; font-size:0.85rem; user-select:none; transition:all 0.2s;">next to</span>
-  <span class="grammar-tap-chip" onclick="COSY.selectGrammarChip(this)" style="background:#FFFDF9; border:1px solid #BA7517; padding:5px 12px; border-radius:20px; cursor:pointer; font-weight:600; color:#BA7517; font-size:0.85rem; user-select:none; transition:all 0.2s;">at</span>
-  <span class="grammar-tap-chip" onclick="COSY.selectGrammarChip(this)" style="background:#FFFDF9; border:1px solid #BA7517; padding:5px 12px; border-radius:20px; cursor:pointer; font-weight:600; color:#BA7517; font-size:0.85rem; user-select:none; transition:all 0.2s;">sometimes</span>
-  <span class="grammar-tap-chip" onclick="COSY.selectGrammarChip(this)" style="background:#FFFDF9; border:1px solid #BA7517; padding:5px 12px; border-radius:20px; cursor:pointer; font-weight:600; color:#BA7517; font-size:0.85rem; user-select:none; transition:all 0.2s;">where</span>
-  <span class="grammar-tap-chip" onclick="COSY.selectGrammarChip(this)" style="background:#FFFDF9; border:1px solid #BA7517; padding:5px 12px; border-radius:20px; cursor:pointer; font-weight:600; color:#BA7517; font-size:0.85rem; user-select:none; transition:all 0.2s;">always</span>
-  <span class="grammar-tap-chip" onclick="COSY.selectGrammarChip(this)" style="background:#FFFDF9; border:1px solid #BA7517; padding:5px 12px; border-radius:20px; cursor:pointer; font-weight:600; color:#BA7517; font-size:0.85rem; user-select:none; transition:all 0.2s;">before</span>
-  </div>
-  </div>
-  <div class="grammar-task-item" style="background: rgba(186, 117, 23, 0.04); padding: 1.25rem; border-radius: 12px; border-left: 4px solid #BA7517; box-shadow: var(--shadow-sm); margin-bottom:1.5rem;">
-  <strong style="display: block; margin-bottom: 0.5rem; color: #5c390b;">📝 Task 1 : Part A: Rule Formulation:</strong>
-  <p style="margin: 0; font-size: 0.95rem; color: var(--ink); line-height: 1.8;">
-  Complete the rule: Adverbs of frequency go <span class="grammar-gap" data-answer="before" onclick="COSY.placeGrammarChip(this)">_____</span> the main verb, but <span class="grammar-gap" data-answer="after" onclick="COSY.placeGrammarChip(this)">_____</span> the verb 'to be'. Prepositions of place show <span class="grammar-gap" data-answer="where" onclick="COSY.placeGrammarChip(this)">_____</span> something is located.
-  </p>
-  </div>
-  <div class="grammar-task-item" style="background: rgba(186, 117, 23, 0.04); padding: 1.25rem; border-radius: 12px; border-left: 4px solid #BA7517; box-shadow: var(--shadow-sm); margin-bottom:1.5rem;">
-  <strong style="display: block; margin-bottom: 0.5rem; color: #5c390b;">📝 Task 1 : Part B: Structured Practice:</strong>
-  <ol style="margin: 0; padding-left: 1.2rem; font-size: 0.95rem; color: var(--ink); line-height: 2.0;">
-  <li>Bees are <span class="grammar-gap" data-answer="often" onclick="COSY.placeGrammarChip(this)">_____</span> found <span class="grammar-gap" data-answer="in" onclick="COSY.placeGrammarChip(this)">_____</span> beautiful gardens.</li>
-  <li>He <span class="grammar-gap" data-answer="never" onclick="COSY.placeGrammarChip(this)">_____</span> puts honey <span class="grammar-gap" data-answer="on" onclick="COSY.placeGrammarChip(this)">_____</span> his warm toast.</li>
-  <li>We <span class="grammar-gap" data-answer="sometimes" onclick="COSY.placeGrammarChip(this)">_____</span> sit <span class="grammar-gap" data-answer="under" onclick="COSY.placeGrammarChip(this)">_____</span> the big green tree.</li>
-  <li>The beekeeper <span class="grammar-gap" data-answer="always" onclick="COSY.placeGrammarChip(this)">_____</span> works <span class="grammar-gap" data-answer="at" onclick="COSY.placeGrammarChip(this)">_____</span> the hive.</li>
-  <li>There is a sweet flower <span class="grammar-gap" data-answer="next to" onclick="COSY.placeGrammarChip(this)">_____</span> the wooden box.</li></ol>
-  </div>
-  <div style="display:flex; gap:10px; margin-bottom:1.5rem;">
-  <button class="btn-verify" onclick="COSY.verifyGrammarGame(this)" style="background:#0F6E56; color:white; border:none; padding:10px 20px; border-radius:30px; cursor:pointer; font-weight:700; font-size:0.9rem; transition:all 0.2s;">Check Answers</button>
-  <button class="btn-reset" onclick="COSY.resetGrammarGame(this)" style="background:transparent; border:1px solid var(--border); color:var(--muted); padding:10px 20px; border-radius:30px; cursor:pointer; font-weight:700; font-size:0.9rem; transition:all 0.2s;">Reset Board</button>
-  </div>
-  <div class="grammar-task-item" style="background: rgba(186, 117, 23, 0.04); padding: 1.25rem; border-radius: 12px; border-left: 4px solid #BA7517; box-shadow: var(--shadow-sm);">
-  <strong style="display: block; margin-bottom: 0.5rem; color: #5c390b;">🗣️ Task 2 : Interactive Speaking:</strong>
-  <p style="margin: 0; font-size: 0.95rem; color: var(--ink); line-height: 1.6;">
-  Describe where you usually keep honey and plants in your home using frequency adverbs and prepositions of place (e.g., 'I always keep flowers on the table').
-  </p>
+  <div class="round-body speaking-practice-body" style="display:block;">
+  <p class="round-instruction">Use the language in speech, not as a rule to analyse. Say your answer out loud, then make it longer.</p>
+  <div class="speaking-task-grid">
+  <div class="speaking-task-card"><strong>🎯 First answer:</strong> <p>Describe where you usually keep honey and plants in your home using frequency adverbs and prepositions of place (e.g., 'I always keep flowers on the table').</p></div>
+  <div class="speaking-task-card"><strong>🔁 Partner round:</strong> <p>Ask your partner the same question. Listen for one interesting phrase, then answer again with one new detail, one example, and one reason.</p></div>
+  <div class="speaking-task-card"><strong>⚡ 30-second stretch:</strong> <p>Say three more sentences about your own life on this topic. Use the target language naturally, and keep going if you make a mistake.</p></div>
   </div>
   </div>
   </div>
@@ -138,11 +96,14 @@ lets_speak_together:
   title: 'Let''s Speak Together : The Balcony Garden Blueprint'
   note: |-
     <div style="margin-bottom: 2rem;">
-    <h3 style="color:#BA7517; margin-bottom:0.5rem;">🌻 Visual Layout: The Bee Friendly Balcony</h3>
-    <p class="round-note" style="margin-top:0;">Look at the layout of a modern green balcony and name the prepositions of place:</p>
+    <h3 data-cms-id="h3-3-7ef41c" style="color:#A5650F; margin-bottom:0.5rem;">🌻 Visual Layout: The Bee Friendly Balcony</h3>
+    <p data-cms-id="p-10-785a6f" class="round-note" style="margin-top:0;">Look at the layout of a modern green balcony and name the prepositions of place:</p>
     <div class="lst-grid" style="display:grid; grid-template-columns:1fr 1fr; gap:15px;">
-    <div class="lst-item" style="text-align:center; padding: 1rem; border: 1px solid var(--border); border-radius: 8px; background: rgba(0,0,0,0.02);"><span style="font-size:2.5rem;">🌻</span><div style="font-weight:600; margin-top:0.5rem;">The Flower Pots</div><p style="font-size:0.85rem; color:var(--ink-soft); margin:5px 0 0 0;">Yellow sunflowers <strong>on</strong> the wooden table.</p></div>
-    <div class="lst-item" style="text-align:center; padding: 1rem; border: 1px solid var(--border); border-radius: 8px; background: rgba(186, 117, 23, 0.05); border-color: rgba(186, 117, 23, 0.3);"><span style="font-size:2.5rem;">🪵</span><div style="font-weight:600; margin-top:0.5rem; color: #5c390b;">The Bee Hotel</div><p style="font-size:0.85rem; color:var(--ink-soft); margin:5px 0 0 0;">A cozy wooden house hanging <strong>above</strong> the plants.</p>
+    <div class="lst-item" style="text-align:center; padding: 1rem; border: 1px solid var(--border); border-radius: 8px; background: rgba(0,0,0,0.02);"><span style="font-size:2.5rem;">🌻</span><div style="font-weight:600; margin-top:0.5rem;">The Flower Pots</div><p data-cms-id="p-11-27514c" style="font-size:0.85rem; color:var(--ink-soft); margin:5px 0 0 0;">Yellow sunflowers <strong>on</strong> the wooden table.</p></div>
+    <div class="lst-item" style="text-align:center; padding: 1rem; border: 1px solid var(--border); border-radius: 8px; background: rgba(186, 117, 23, 0.05); border-color: rgba(186, 117, 23, 0.3);"><span style="font-size:2.5rem;">🪵</span><div style="font-weight:600; margin-top:0.5rem; color: #5c390b;">The Bee Hotel</div><p data-cms-id="p-12-3f8976" style="font-size:0.85rem; color:var(--ink-soft); margin:5px 0 0 0;">A cozy wooden house hanging <strong>above</strong> the plants.</p>
+    </div>
+    </div>
+    </div>
 round_2:
   title: 'Round 2 : Agree or Disagree: The Future'
   badge: Predictions

@@ -79,9 +79,9 @@ round_1:
       personal: "★ How do you motivate yourself to <strong>Cooperate</strong> with someone whose personality you deeply dislike?"
 lets_speak_together:
   title: "Let's Speak Together"
-  note: '<p class="round-note">The Chemistry Formula: Imagine you are a negotiator trying to reconcile two bitter corporate founders. Design a strategy to build a connection using at least one second conditional, one third conditional, and one mixed conditional.</p>'
+  note: '<p class="round-note">The Chemistry Formula: Imagine you are a negotiator trying to reconcile two bitter corporate founders. Design a strategy to build a connection using real examples from your past, present, and imagined future.</p>'
 round_2:
-  title: "Round 2 : Conditional Scenarios"
+  title: "Round 2 : What Would You Do?"
   badge: "Dilemmas & Projections"
   instruction: "10 items required. Speculate, brainstorm, and share your personal opinions and ideas."
   items:

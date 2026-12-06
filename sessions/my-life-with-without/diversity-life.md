@@ -80,8 +80,8 @@ round_1:
 lets_speak_together:
   title: Let's Speak Together
   note: |-
-    <p><strong>activity: the perfect global neighborhood</strong></p>
-    <p>Imagine you are designing a neighborhood for 1,000 people from 50 different countries. What rules, buildings, or spaces would it need to be truly inclusive and successful?</p>
+    <p data-cms-id="p-8-8a4198"><strong>activity: the perfect global neighborhood</strong></p>
+    <p data-cms-id="p-9-056c9e">Imagine you are designing a neighborhood for 1,000 people from 50 different countries. What rules, buildings, or spaces would it need to be truly inclusive and successful?</p>
 round_2:
   title: 'Round 2 : Life Without'
   badge: Dilemmas
