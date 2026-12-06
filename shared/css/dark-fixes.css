@@ -35,10 +35,10 @@
 
 /* Breadcrumbs and the back link keep the light-page teal (#01696F) on the
    dark science and cinema gradients, where it measures about 2.3:1. */
-body.theme-cinema .cosy-breadcrumbs a,
-body.theme-cinema .back-link,
-body[class*="theme-science-"]:not(.theme-science-light) .cosy-breadcrumbs a,
-body[class*="theme-science-"]:not(.theme-science-light) .back-link {
+body.theme-cinema.ce-slide-deck-present .cosy-breadcrumbs a,
+body.theme-cinema.ce-slide-deck-present .back-link,
+body[class*="theme-science-"]:not(.theme-science-light).ce-slide-deck-present .cosy-breadcrumbs a,
+body[class*="theme-science-"]:not(.theme-science-light).ce-slide-deck-present .back-link {
   color: #93D3D6 !important;
 }
 body[class*="theme-science-"]:not(.theme-science-light) .science-journal-title {
