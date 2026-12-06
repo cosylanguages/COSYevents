@@ -189,7 +189,7 @@ Weather is the one topic every stranger shares. Ten words, three choices, and a 
 
 **By the end:** you can talk about the weather and choose a plan.
 
-**Grammar focus (target):** Can for ability and requests — e.g. I can walk in the rain. Can you bring an umbrella?
+**Language to use in speech:** Can for ability and requests — e.g. I can walk in the rain. Can you bring an umbrella?
 
 **Pronunciation:** Stress practice: sun, rayn, hot. Say each word, then use it in a sentence.
 

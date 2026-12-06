@@ -189,7 +189,7 @@ Your task today: cross-examine a fashion brand. What language do you need? In th
 
 **By the end:** you can discuss ethical fashion & the supply chain and manage "cross-examine a fashion brand" with reasons and examples.
 
-**Grammar focus (target):** Present perfect simple and continuous — e.g. The brand was criticised by the campaigners. She said she would change the supply chain.
+**Language to use in speech:** Present perfect simple and continuous — e.g. The brand was criticised by the campaigners. She said she would change the supply chain.
 
 **Pronunciation:** Stress practice: fast FASH-un, suh-STAY-nuh-bul, KAP-sul WOR-drohb. Say each word, then use it in a sentence.
 

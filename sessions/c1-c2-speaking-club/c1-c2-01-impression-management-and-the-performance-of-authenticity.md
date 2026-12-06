@@ -189,7 +189,7 @@ You meet someone new and wonder which version of you they are seeing. In this se
 
 **By the end:** you can discuss impression management & the performance of authenticity and lead "host a podcast on charisma" with evidence and concession.
 
-**Grammar focus (target):** Inversion for emphasis: Not only..., Rarely... — e.g. Not only did the interview expose charisma, but it also questioned authenticity. Rarely have I seen such performance.
+**Language to use in speech:** Inversion for emphasis: Not only..., Rarely... — e.g. Not only did the interview expose charisma, but it also questioned authenticity. Rarely have I seen such performance.
 
 **Pronunciation:** Stress practice: im-PRESH-un MAN-ij-munt, self prez-un-TAY-shun, SOH-shul KAP-i-tul. Say each word, then use it in a sentence.
 

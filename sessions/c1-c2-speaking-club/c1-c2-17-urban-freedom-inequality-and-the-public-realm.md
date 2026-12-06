@@ -189,7 +189,7 @@ You love the city and fear the rent. Over six rounds, you will debate the city a
 
 **By the end:** you can discuss urban freedom, inequality & the public realm and lead "interview a city planner" with evidence and concession.
 
-**Grammar focus (target):** Passive and nominalisation — e.g. The density was necessary, albeit unequal. Whereas some thrived, others were priced out.
+**Language to use in speech:** Passive and nominalisation — e.g. The density was necessary, albeit unequal. Whereas some thrived, others were priced out.
 
 **Pronunciation:** Stress practice: ur-bun-i-ZAY-shun, kost of LIV-ing, IN-fruh-struk-chur. Say each word, then use it in a sentence.
 

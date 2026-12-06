@@ -189,7 +189,7 @@ Picture the scene: you have to host a workplace podcast. What comes next? In thi
 
 **By the end:** you can discuss dress codes, bias & self-expression and manage "host a workplace podcast" with reasons and examples.
 
-**Grammar focus (target):** Modals of deduction: must, might, could — e.g. The dress code was criticised by the staff. She said she would challenge it.
+**Language to use in speech:** Modals of deduction: must, might, could — e.g. The dress code was criticised by the staff. She said she would challenge it.
 
 **Pronunciation:** Stress practice: STER-ee-uh-typ, BY-us, GROO-ming. Say each word, then use it in a sentence.
 

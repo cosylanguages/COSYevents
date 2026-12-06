@@ -189,7 +189,7 @@ Your task today: advise a home buyer. What language do you need? By the end, you
 
 **By the end:** you can discuss housing, density & the cost of belonging and manage "advise a home buyer" with reasons and examples.
 
-**Grammar focus (target):** First and second conditionals — e.g. The flat that we rented was expensive. However, I still recommend the area.
+**Language to use in speech:** First and second conditionals — e.g. The flat that we rented was expensive. However, I still recommend the area.
 
 **Pronunciation:** Stress practice: uh-FOR-duh-bul, MOR-gij, NAY-buh-hood. Say each word, then use it in a sentence.
 

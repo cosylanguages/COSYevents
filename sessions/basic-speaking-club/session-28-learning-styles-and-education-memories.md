@@ -189,7 +189,7 @@ The club itself is the topic: how do you learn, and what helps? Round 4 is a sho
 
 **By the end:** you can ask about an English course and talk about how you learn.
 
-**Grammar focus (target):** Past simple: was / were — e.g. Yesterday I was tired. The class was difficult.
+**Language to use in speech:** Past simple: was / were — e.g. Yesterday I was tired. The class was difficult.
 
 **Pronunciation:** Stress practice: skool, TEE-cher, buk. Say each word, then use it in a sentence.
 

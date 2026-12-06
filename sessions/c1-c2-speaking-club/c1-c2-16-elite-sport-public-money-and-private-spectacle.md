@@ -189,7 +189,7 @@ A stadium roars while the local pitch loses its funding. In this session, you wi
 
 **By the end:** you can discuss elite sport, public money & private spectacle and lead "testify at a sports funding inquiry" with evidence and concession.
 
-**Grammar focus (target):** Subjunctive and formal stance: It is essential that..., Were I to... — e.g. Not only did the stadium roar, but it also drained the grassroots. Rarely have I seen such spectacle.
+**Language to use in speech:** Subjunctive and formal stance: It is essential that..., Were I to... — e.g. Not only did the stadium roar, but it also drained the grassroots. Rarely have I seen such spectacle.
 
 **Pronunciation:** Stress practice: pur-FOR-muns MET-riks, ri-KUV-uh-ree, SPON-sur-ship. Say each word, then use it in a sentence.
 

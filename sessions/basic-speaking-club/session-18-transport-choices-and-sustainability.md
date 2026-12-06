@@ -189,7 +189,7 @@ Transport is the language of getting to work on time. Round 4 is a ticket office
 
 **By the end:** you can buy a ticket and ask about the time.
 
-**Grammar focus (target):** Would like + noun; polite requests — e.g. I would like a ticket, please. Would you like to take the bus?
+**Language to use in speech:** Would like + noun; polite requests — e.g. I would like a ticket, please. Would you like to take the bus?
 
 **Pronunciation:** Stress practice: bus, trayn, bighk. Say each word, then use it in a sentence.
 

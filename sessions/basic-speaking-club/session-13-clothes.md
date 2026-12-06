@@ -189,7 +189,7 @@ Clothes are vocabulary you wear. Round 4 is a changing room, which gives every s
 
 **By the end:** you can buy a jacket and ask for your size.
 
-**Grammar focus (target):** Present simple: be, like, want, need — e.g. I need a shirt. I want to buy a jacket.
+**Language to use in speech:** Present simple: be, like, want, need — e.g. I need a shirt. I want to buy a jacket.
 
 **Pronunciation:** Stress practice: shert, shooz, JAK-it. Say each word, then use it in a sentence.
 

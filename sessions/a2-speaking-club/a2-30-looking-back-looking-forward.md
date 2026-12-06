@@ -189,7 +189,7 @@ Picture the scene: you have to talk about a goal. What comes next? Over six roun
 
 **By the end:** you can handle "talk about a goal" and discuss looking back, looking forward in short turns.
 
-**Grammar focus (target):** First conditional and because clauses — e.g. I am going to set a new goal this week. I think it will help.
+**Language to use in speech:** First conditional and because clauses — e.g. I am going to set a new goal this week. I think it will help.
 
 **Pronunciation:** Stress practice: gohl, dreem, ik-SPEER-ee-uns. Say each word, then use it in a sentence.
 

@@ -189,7 +189,7 @@ What would you say if you had to host a tiny-home tour? In this session, you wil
 
 **By the end:** you can handle "host a tiny-home tour" and discuss tidy homes, clear minds in short turns.
 
-**Grammar focus (target):** Past simple for stories — e.g. I have thrown away old things before. Have you ever tidied a room?
+**Language to use in speech:** Past simple for stories — e.g. I have thrown away old things before. Have you ever tidied a room?
 
 **Pronunciation:** Stress practice: KLUT-ur, throh uh-WAY, STOR-ij. Say each word, then use it in a sentence.
 

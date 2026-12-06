@@ -189,7 +189,7 @@ You are about to network at an event. What do you say first? In this session, yo
 
 **By the end:** you can discuss rapport, small talk & professional networking and manage "network at an event" with reasons and examples.
 
-**Grammar focus (target):** Present perfect simple and continuous — e.g. I have networked at events for years. I have been building rapport lately.
+**Language to use in speech:** Present perfect simple and continuous — e.g. I have networked at events for years. I have been building rapport lately.
 
 **Pronunciation:** Stress practice: first im-PRESH-un, smawl tawk, ra-POR. Say each word, then use it in a sentence.
 

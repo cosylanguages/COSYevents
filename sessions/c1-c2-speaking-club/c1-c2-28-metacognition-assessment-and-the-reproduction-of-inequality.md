@@ -189,7 +189,7 @@ You remember a teacher who made you feel clever, or the opposite. Today, you wil
 
 **By the end:** you can discuss metacognition, assessment & the reproduction of inequality and lead "pitch an assessment reform" with evidence and concession.
 
-**Grammar focus (target):** Subjunctive and formal stance: It is essential that..., Were I to... — e.g. Not only did the assessment reproduce inequality, but it also rewarded memory. Rarely have I seen such a gap.
+**Language to use in speech:** Subjunctive and formal stance: It is essential that..., Were I to... — e.g. Not only did the assessment reproduce inequality, but it also rewarded memory. Rarely have I seen such a gap.
 
 **Pronunciation:** Stress practice: met-uh-KOG-nish-un, ri-TREE-vul PRAK-tis, spayst rep-i-TISH-un. Say each word, then use it in a sentence.
 

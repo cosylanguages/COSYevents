@@ -189,7 +189,7 @@ Your task today: ask about a flat. What language do you need? By the end, you wi
 
 **By the end:** you can handle "ask about a flat" and discuss renting, buying & feeling at home in short turns.
 
-**Grammar focus (target):** Going to and will for plans and predictions — e.g. This flat is cheaper, but that one is better.
+**Language to use in speech:** Going to and will for plans and predictions — e.g. This flat is cheaper, but that one is better.
 
 **Pronunciation:** Stress practice: flat, rent, LAND-lord. Say each word, then use it in a sentence.
 

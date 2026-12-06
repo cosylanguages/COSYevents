@@ -189,7 +189,7 @@ Everyone has one thing they do for free. This session finds it, names it, and pu
 
 **By the end:** you can ask about a class and say what you like.
 
-**Grammar focus (target):** Will for plans and offers — e.g. I will dance tonight. I will call you later.
+**Language to use in speech:** Will for plans and offers — e.g. I will dance tonight. I will call you later.
 
 **Pronunciation:** Stress practice: HOB-ee, MYOO-zik, gi-TAR. Say each word, then use it in a sentence.
 

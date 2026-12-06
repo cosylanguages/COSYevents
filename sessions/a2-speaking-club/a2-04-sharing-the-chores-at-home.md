@@ -189,7 +189,7 @@ What would you say if you had to mediate a chores dispute? By the end, you will 
 
 **By the end:** you can handle "mediate a chores dispute" and discuss sharing the chores at home in short turns.
 
-**Grammar focus (target):** Comparatives and superlatives — e.g. This plan is cheaper, but that one is better.
+**Language to use in speech:** Comparatives and superlatives — e.g. This plan is cheaper, but that one is better.
 
 **Pronunciation:** Stress practice: chorz, look AF-tur, HOWS-hohld. Say each word, then use it in a sentence.
 

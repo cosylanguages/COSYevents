@@ -189,7 +189,7 @@ A meeting starts late and someone is blamed for the culture. Over six rounds, yo
 
 **By the end:** you can discuss time discipline, power & temporal flexibility and lead "mediate a cross-cultural conflict" with evidence and concession.
 
-**Grammar focus (target):** Subjunctive and formal stance: It is essential that..., Were I to... — e.g. The deadline was set after the meeting. The enforcement of time discipline was contested.
+**Language to use in speech:** Subjunctive and formal stance: It is essential that..., Were I to... — e.g. The deadline was set after the meeting. The enforcement of time discipline was contested.
 
 **Pronunciation:** Stress practice: DED-lyn, tym PRESH-ur, proh-kras-ti-NAY-shun. Say each word, then use it in a sentence.
 

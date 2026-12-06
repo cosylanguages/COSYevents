@@ -189,7 +189,7 @@ Imagine you have to interview for a weekend job. Where do you start? Over six ro
 
 **By the end:** you can handle "interview for a weekend job" and discuss jobs, hours & remote work in short turns.
 
-**Grammar focus (target):** Going to and will for plans and predictions — e.g. I am going to ask about the job this week. I think it will help.
+**Language to use in speech:** Going to and will for plans and predictions — e.g. I am going to ask about the job this week. I think it will help.
 
 **Pronunciation:** Stress practice: shift, SAL-uh-ree, OF-is. Say each word, then use it in a sentence.
 

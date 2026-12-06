@@ -189,7 +189,7 @@ You order a meal and wonder who grew it, shipped it and cooked it. This deck giv
 
 **By the end:** you can discuss food, identity & the political plate and lead "debate a food policy" with evidence and concession.
 
-**Grammar focus (target):** Subjunctive and formal stance: It is essential that..., Were I to... — e.g. Not only did the meal satisfy, but it also carried politics. Rarely have I seen such a plate.
+**Language to use in speech:** Subjunctive and formal stance: It is essential that..., Were I to... — e.g. Not only did the meal satisfy, but it also carried politics. Rarely have I seen such a plate.
 
 **Pronunciation:** Stress practice: gas-TRON-uh-mee, tair-WAHR, food SOV-ur-un-tee. Say each word, then use it in a sentence.
 

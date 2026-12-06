@@ -189,7 +189,7 @@ You are about to mediate a social-energy conflict. What do you say first? Over s
 
 **By the end:** you can discuss boundaries, reciprocity & social energy and manage "mediate a social-energy conflict" with reasons and examples.
 
-**Grammar focus (target):** First and second conditionals — e.g. It seems that people tend to protect their time, although the friendship is strong.
+**Language to use in speech:** First and second conditionals — e.g. It seems that people tend to protect their time, although the friendship is strong.
 
 **Pronunciation:** Stress practice: BOWN-duh-ree, FOH-moh, kuh-MIT-munt. Say each word, then use it in a sentence.
 

@@ -189,7 +189,7 @@ Imagine you have to negotiate a job offer. Where do you start? Over six rounds, 
 
 **By the end:** you can discuss salary, security & the shape of a career and manage "negotiate a job offer" with reasons and examples.
 
-**Grammar focus (target):** First and second conditionals — e.g. If I negotiate the offer, I will ask for more. If I had more security, I would take the risk.
+**Language to use in speech:** First and second conditionals — e.g. If I negotiate the offer, I will ask for more. If I had more security, I would take the risk.
 
 **Pronunciation:** Stress practice: wurk-lyf BAL-uns, BURN-owt, FLEK-si-bul. Say each word, then use it in a sentence.
 

@@ -189,7 +189,7 @@ Your phone knows the way; you no longer do. Over six rounds, you will examine wa
 
 **By the end:** you can discuss wayfinding, access & the meaning of independence and lead "design an accessible route" with evidence and concession.
 
-**Grammar focus (target):** Concessive clauses: albeit, whereas, notwithstanding — e.g. The app may well guide, though it could conceivably weaken memory. Independence tends to fade slowly.
+**Language to use in speech:** Concessive clauses: albeit, whereas, notwithstanding — e.g. The app may well guide, though it could conceivably weaken memory. Independence tends to fade slowly.
 
 **Pronunciation:** Stress practice: WAY-fynd-ing, aw-TON-uh-mee, SPAY-shul LIT-ur-uh-see. Say each word, then use it in a sentence.
 

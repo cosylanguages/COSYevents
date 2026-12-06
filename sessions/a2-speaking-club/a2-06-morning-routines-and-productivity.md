@@ -189,7 +189,7 @@ You are about to plan a better morning. What do you say first? Over six rounds, 
 
 **By the end:** you can handle "plan a better morning" and discuss building a better morning in short turns.
 
-**Grammar focus (target):** First conditional and because clauses — e.g. I am going to build a better morning. I think it will help.
+**Language to use in speech:** First conditional and because clauses — e.g. I am going to build a better morning. I think it will help.
 
 **Pronunciation:** Stress practice: uh-LARM, get up, kuh-MYOOT. Say each word, then use it in a sentence.
 

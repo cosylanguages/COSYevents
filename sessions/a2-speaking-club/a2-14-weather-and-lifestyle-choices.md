@@ -189,7 +189,7 @@ What would you say if you had to plan for the weather? Over six rounds, you will
 
 **By the end:** you can handle "plan for the weather" and discuss weather, mood & daily plans in short turns.
 
-**Grammar focus (target):** Going to and will for plans and predictions — e.g. I am going to plan for the weather this week. I think it will help.
+**Language to use in speech:** Going to and will for plans and predictions — e.g. I am going to plan for the weather this week. I think it will help.
 
 **Pronunciation:** Stress practice: FOR-kast, TEM-pur-uh-chur, HYOO-mid. Say each word, then use it in a sentence.
 

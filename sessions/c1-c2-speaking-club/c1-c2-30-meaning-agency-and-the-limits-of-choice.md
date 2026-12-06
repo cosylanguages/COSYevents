@@ -189,7 +189,7 @@ You look back and wonder how much of your life you chose. This deck gives you th
 
 **By the end:** you can discuss meaning, agency & the limits of choice and lead "give a commencement speech" with evidence and concession.
 
-**Grammar focus (target):** Hedging and modality: may well, could conceivably, tends to — e.g. The choice may well matter, though it could conceivably be circumstance. Agency tends to shift slowly.
+**Language to use in speech:** Hedging and modality: may well, could conceivably, tends to — e.g. The choice may well matter, though it could conceivably be circumstance. Agency tends to shift slowly.
 
 **Pronunciation:** Stress practice: LEG-uh-see, PUR-pus, ri-GRET. Say each word, then use it in a sentence.
 

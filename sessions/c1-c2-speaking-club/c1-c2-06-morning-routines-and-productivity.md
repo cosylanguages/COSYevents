@@ -189,7 +189,7 @@ You wake up, scroll, stretch, journal and still feel behind. In this session, yo
 
 **By the end:** you can discuss the cult of the morning routine and lead "interrogate a productivity guru" with evidence and concession.
 
-**Grammar focus (target):** Hedging and modality: may well, could conceivably, tends to — e.g. Not only did the routine fail, but it also increased anxiety. Rarely have I seen such a cult.
+**Language to use in speech:** Hedging and modality: may well, could conceivably, tends to — e.g. Not only did the routine fail, but it also increased anxiety. Rarely have I seen such a cult.
 
 **Pronunciation:** Stress practice: sur-KAY-dee-un RITH-um, KRON-oh-typ, KOG-ni-tiv peek. Say each word, then use it in a sentence.
 

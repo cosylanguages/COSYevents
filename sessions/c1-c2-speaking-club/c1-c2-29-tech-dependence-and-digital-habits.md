@@ -189,7 +189,7 @@ Your screen time report arrives like a verdict. By the end, you will examine the
 
 **By the end:** you can discuss attention economies, algorithms & digital minimalism and lead "testify before a tech committee" with evidence and concession.
 
-**Grammar focus (target):** Passive and nominalisation — e.g. What matters is not the screen but the attention. It was the algorithm that decided.
+**Language to use in speech:** Passive and nominalisation — e.g. What matters is not the screen but the attention. It was the algorithm that decided.
 
 **Pronunciation:** Stress practice: uh-TEN-shun i-KON-uh-mee, al-guh-RITH-mik kyur-AY-shun, DIJ-i-tul MIN-i-muh-liz-um. Say each word, then use it in a sentence.
 

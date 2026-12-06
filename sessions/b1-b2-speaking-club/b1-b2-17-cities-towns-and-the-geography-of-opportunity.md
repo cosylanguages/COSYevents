@@ -189,7 +189,7 @@ Imagine you have to debate a city plan. Where do you start? In this session, you
 
 **By the end:** you can discuss cities, towns & the geography of opportunity and manage "debate a city plan" with reasons and examples.
 
-**Grammar focus (target):** Modals of deduction: must, might, could — e.g. The city plan was rejected by residents. She said she would consult again.
+**Language to use in speech:** Modals of deduction: must, might, could — e.g. The city plan was rejected by residents. She said she would consult again.
 
 **Pronunciation:** Stress practice: ur-bun-i-ZAY-shun, kost of LIV-ing, IN-fruh-struk-chur. Say each word, then use it in a sentence.
 

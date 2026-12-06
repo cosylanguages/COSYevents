@@ -189,7 +189,7 @@ Imagine you have to test a navigation app. Where do you start? Today, you will a
 
 **By the end:** you can handle "test a navigation app" and discuss maps, landmarks & finding your way in short turns.
 
-**Grammar focus (target):** Past simple for stories — e.g. Last week I tested a navigation app. We got lost together.
+**Language to use in speech:** Past simple for stories — e.g. Last week I tested a navigation app. We got lost together.
 
 **Pronunciation:** Stress practice: di-REK-shun, map, LAND-mark. Say each word, then use it in a sentence.
 

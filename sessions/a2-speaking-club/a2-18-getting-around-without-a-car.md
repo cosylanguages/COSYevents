@@ -189,7 +189,7 @@ Your task today: plan a journey. What language do you need? Over six rounds, you
 
 **By the end:** you can handle "plan a journey" and discuss getting around without a car in short turns.
 
-**Grammar focus (target):** First conditional and because clauses — e.g. If I take the bus, I will arrive because it is faster.
+**Language to use in speech:** First conditional and because clauses — e.g. If I take the bus, I will arrive because it is faster.
 
 **Pronunciation:** Stress practice: bus pas, SY-kul layn, fair. Say each word, then use it in a sentence.
 

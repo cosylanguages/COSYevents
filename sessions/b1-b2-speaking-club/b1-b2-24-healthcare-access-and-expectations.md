@@ -189,7 +189,7 @@ What would you say if you had to debate a health budget? By the end, you will de
 
 **By the end:** you can discuss rationing, fairness & the healthcare queue and manage "debate a health budget" with reasons and examples.
 
-**Grammar focus (target):** Hedging and concession: seem, tend, although — e.g. If we debate the health budget, we will disagree. If I had more evidence, I would decide.
+**Language to use in speech:** Hedging and concession: seem, tend, although — e.g. If we debate the health budget, we will disagree. If I had more evidence, I would decide.
 
 **Pronunciation:** Stress practice: yoo-ni-VUR-sul HELTH-kair, WAY-ting tymz, PRY-vut kair. Say each word, then use it in a sentence.
 

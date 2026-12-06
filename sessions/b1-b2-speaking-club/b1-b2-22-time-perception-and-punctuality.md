@@ -189,7 +189,7 @@ Imagine you have to explain a cultural difference. Where do you start? Over six 
 
 **By the end:** you can discuss punctuality, power & cultural time and manage "explain a cultural difference" with reasons and examples.
 
-**Grammar focus (target):** Relative clauses and discourse markers — e.g. The difference that we discussed was cultural. However, I still see a pattern.
+**Language to use in speech:** Relative clauses and discourse markers — e.g. The difference that we discussed was cultural. However, I still see a pattern.
 
 **Pronunciation:** Stress practice: DED-lyn, tym PRESH-ur, proh-kras-ti-NAY-shun. Say each word, then use it in a sentence.
 

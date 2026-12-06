@@ -189,7 +189,7 @@ You are told to budget better while rent rises faster than your pay. Over six ro
 
 **By the end:** you can discuss financialisation, precarity & the limits of advice and lead "interview a debt counsellor" with evidence and concession.
 
-**Grammar focus (target):** Hedging and modality: may well, could conceivably, tends to — e.g. The advice was necessary, albeit inadequate. Whereas some saved, others were blamed.
+**Language to use in speech:** Hedging and modality: may well, could conceivably, tends to — e.g. The advice was necessary, albeit inadequate. Whereas some saved, others were blamed.
 
 **Pronunciation:** Stress practice: fi-nan-shuh-li-ZAY-shun, pri-KAIR-i-tee, kun-SPIK-yoo-us kun-SUMP-shun. Say each word, then use it in a sentence.
 

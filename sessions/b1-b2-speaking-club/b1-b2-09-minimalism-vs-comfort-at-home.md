@@ -189,7 +189,7 @@ What would you say if you had to mediate a flatmate clutter dispute? In this ses
 
 **By the end:** you can discuss minimalism and manage "mediate a flatmate clutter dispute" with reasons and examples.
 
-**Grammar focus (target):** Passive voice and reported speech — e.g. If I declutter the room, I will feel calmer. If I had more space, I would keep it.
+**Language to use in speech:** Passive voice and reported speech — e.g. If I declutter the room, I will feel calmer. If I had more space, I would keep it.
 
 **Pronunciation:** Stress practice: dee-KLUT-ur, kun-SYOO-mur-iz-um, sen-ti-MEN-tul. Say each word, then use it in a sentence.
 

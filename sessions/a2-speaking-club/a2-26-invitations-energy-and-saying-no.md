@@ -189,7 +189,7 @@ You are about to practise saying no to a friend. What do you say first? Over six
 
 **By the end:** you can handle "practise saying no to a friend" and discuss invitations, energy & saying no in short turns.
 
-**Grammar focus (target):** Going to and will for plans and predictions — e.g. I usually say yes, but today I am practising a polite no.
+**Language to use in speech:** Going to and will for plans and predictions — e.g. I usually say yes, but today I am practising a polite no.
 
 **Pronunciation:** Stress practice: in-VYT, KAN-sul, ik-SKYOOZ. Say each word, then use it in a sentence.
 

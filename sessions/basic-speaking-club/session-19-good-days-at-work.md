@@ -189,7 +189,7 @@ Talking about work at A1 means talking about feelings and small requests, not ca
 
 **By the end:** you can ask for a day off and give a reason.
 
-**Grammar focus (target):** Present simple: be, like, want, need — e.g. I need a break. I want to ask my boss for a day off.
+**Language to use in speech:** Present simple: be, like, want, need — e.g. I need a break. I want to ask my boss for a day off.
 
 **Pronunciation:** Stress practice: HAP-ee, TIGH-erd, bos. Say each word, then use it in a sentence.
 

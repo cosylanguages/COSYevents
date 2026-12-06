@@ -189,7 +189,7 @@ Your task today: shop for an outfit. What language do you need? In this session,
 
 **By the end:** you can handle "shop for an outfit" and discuss what your clothes say in short turns.
 
-**Grammar focus (target):** Present simple and continuous — e.g. I usually wear simple clothes, but today I am wearing something new.
+**Language to use in speech:** Present simple and continuous — e.g. I usually wear simple clothes, but today I am wearing something new.
 
 **Pronunciation:** Stress practice: OWT-fit, trend, brand. Say each word, then use it in a sentence.
 

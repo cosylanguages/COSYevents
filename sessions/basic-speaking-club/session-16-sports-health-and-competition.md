@@ -189,7 +189,7 @@ Sport gives beginners verbs they can mime: run, swim, play, win. Round 4 is a co
 
 **By the end:** you can join a gym and ask about the price.
 
-**Grammar focus (target):** Past simple: was / were — e.g. Yesterday I was tired. The football match was long.
+**Language to use in speech:** Past simple: was / were — e.g. Yesterday I was tired. The football match was long.
 
 **Pronunciation:** Stress practice: run, swim, FOOT-bawl. Say each word, then use it in a sentence.
 

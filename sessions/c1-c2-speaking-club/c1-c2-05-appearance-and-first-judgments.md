@@ -189,7 +189,7 @@ You have five seconds to judge a face. What are you actually judging? This deck 
 
 **By the end:** you can discuss appearance bias, objectification & the politics of dress and lead "debate a dress code" with evidence and concession.
 
-**Grammar focus (target):** Passive and nominalisation — e.g. What matters is not the dress code but the bias. It was the judgment that hurt.
+**Language to use in speech:** Passive and nominalisation — e.g. What matters is not the dress code but the bias. It was the judgment that hurt.
 
 **Pronunciation:** Stress practice: im-PLIS-it BY-us, es-THET-ik JUJ-munt, self prez-un-TAY-shun. Say each word, then use it in a sentence.
 

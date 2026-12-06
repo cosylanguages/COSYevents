@@ -189,7 +189,7 @@ Feelings are A1 grammar with a big payoff: "I am tired" is a full conversation o
 
 **By the end:** you can ask a friend how they are and say how you feel.
 
-**Grammar focus (target):** Can for ability and requests — e.g. I can talk about my feelings. Can you help me?
+**Language to use in speech:** Can for ability and requests — e.g. I can talk about my feelings. Can you help me?
 
 **Pronunciation:** Stress practice: HAP-ee, sad, TIGH-erd. Say each word, then use it in a sentence.
 

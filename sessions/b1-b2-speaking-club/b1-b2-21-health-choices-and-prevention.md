@@ -189,7 +189,7 @@ You are about to interview a public health doctor. What do you say first? In thi
 
 **By the end:** you can discuss prevention, regulation & public health and manage "interview a public health doctor" with reasons and examples.
 
-**Grammar focus (target):** Passive voice and reported speech — e.g. The campaign was launched by the health team. She said she would evaluate it.
+**Language to use in speech:** Passive voice and reported speech — e.g. The campaign was launched by the health team. She said she would evaluate it.
 
 **Pronunciation:** Stress practice: pri-VEN-tiv kair, SKREE-ning, LYF-styl. Say each word, then use it in a sentence.
 

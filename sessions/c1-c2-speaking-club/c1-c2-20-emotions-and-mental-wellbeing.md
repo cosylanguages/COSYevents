@@ -189,7 +189,7 @@ You are told to be resilient while the workload stays the same. This deck gives 
 
 **By the end:** you can discuss resilience, stigma & the politics of mental health and lead "mediate a return-to-work plan" with evidence and concession.
 
-**Grammar focus (target):** Cleft sentences: What matters is..., It is ... that... — e.g. The programme may well help, though it could conceivably hide the workload. Resilience tends to shift blame slowly.
+**Language to use in speech:** Cleft sentences: What matters is..., It is ... that... — e.g. The programme may well help, though it could conceivably hide the workload. Resilience tends to shift blame slowly.
 
 **Pronunciation:** Stress practice: ri-ZIL-yuns, ang-ZY-uh-tee, THER-uh-pee. Say each word, then use it in a sentence.
 

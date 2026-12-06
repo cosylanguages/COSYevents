@@ -189,7 +189,7 @@ Your task today: redesign a lesson. What language do you need? By the end, you w
 
 **By the end:** you can discuss memory, assessment & the education system and manage "redesign a lesson" with reasons and examples.
 
-**Grammar focus (target):** Relative clauses and discourse markers — e.g. The lesson was redesigned by the teacher. She said she would assess understanding.
+**Language to use in speech:** Relative clauses and discourse markers — e.g. The lesson was redesigned by the teacher. She said she would assess understanding.
 
 **Pronunciation:** Stress practice: LUR-ning STRAT-uh-jeez, ri-TREE-vul PRAK-tis, spayst rep-i-TISH-un. Say each word, then use it in a sentence.
 

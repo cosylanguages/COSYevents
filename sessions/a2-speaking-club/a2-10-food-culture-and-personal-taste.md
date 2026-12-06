@@ -189,7 +189,7 @@ Picture the scene: you have to pitch a family menu. What comes next? Over six ro
 
 **By the end:** you can handle "pitch a family menu" and discuss flavours, ingredients & family food in short turns.
 
-**Grammar focus (target):** Comparatives and superlatives — e.g. I have cooked this dish before. Have you ever tried it?
+**Language to use in speech:** Comparatives and superlatives — e.g. I have cooked this dish before. Have you ever tried it?
 
 **Pronunciation:** Stress practice: in-GREE-dee-unt, RES-i-pee, SPY-see. Say each word, then use it in a sentence.
 

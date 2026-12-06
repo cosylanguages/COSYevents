@@ -189,7 +189,7 @@ Picture the scene: you have to pitch a side project. What comes next? Today, you
 
 **By the end:** you can discuss mastery, flow & the meaning of leisure and manage "pitch a side project" with reasons and examples.
 
-**Grammar focus (target):** Passive voice and reported speech — e.g. If I start a side project, I will protect my evenings. If I had more time, I would pitch it.
+**Language to use in speech:** Passive voice and reported speech — e.g. If I start a side project, I will protect my evenings. If I had more time, I would pitch it.
 
 **Pronunciation:** Stress practice: syd PROJ-ekt, MAS-tuh-ree, di-LIB-ur-ut PRAK-tis. Say each word, then use it in a sentence.
 

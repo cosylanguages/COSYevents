@@ -189,7 +189,7 @@ After work is when adults actually have time to talk. This session keeps the lan
 
 **By the end:** you can invite a friend for dinner and say what to bring.
 
-**Grammar focus (target):** Present simple: be, like, want, need — e.g. I need a quiet evening. I want to rest after work.
+**Language to use in speech:** Present simple: be, like, want, need — e.g. I need a quiet evening. I want to rest after work.
 
 **Pronunciation:** Stress practice: EEV-ning, DIN-er, tee-VEE. Say each word, then use it in a sentence.
 

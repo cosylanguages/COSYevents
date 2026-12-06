@@ -189,7 +189,7 @@ What would you say if you had to call a clinic to change an appointment? By the 
 
 **By the end:** you can handle "call a clinic to change an appointment" and discuss getting care when you need it in short turns.
 
-**Grammar focus (target):** First conditional and because clauses — e.g. I have booked an appointment before. Have you ever changed one?
+**Language to use in speech:** First conditional and because clauses — e.g. I have booked an appointment before. Have you ever changed one?
 
 **Pronunciation:** Stress practice: KLIN-ik, uh-POYNT-munt, WAY-ting list. Say each word, then use it in a sentence.
 

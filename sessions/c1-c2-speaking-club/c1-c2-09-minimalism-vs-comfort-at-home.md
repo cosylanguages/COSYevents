@@ -189,7 +189,7 @@ You own one chair and three plants. Is that freedom or a look? By the end, you w
 
 **By the end:** you can discuss minimalism and lead "pitch a minimalism documentary" with evidence and concession.
 
-**Grammar focus (target):** Concessive clauses: albeit, whereas, notwithstanding — e.g. What matters is not the object but the privilege. It was the aesthetic that sold.
+**Language to use in speech:** Concessive clauses: albeit, whereas, notwithstanding — e.g. What matters is not the object but the privilege. It was the aesthetic that sold.
 
 **Pronunciation:** Stress practice: uh-SET-i-siz-um, kyur-AY-shun, kun-SYOO-mur-iz-um. Say each word, then use it in a sentence.
 

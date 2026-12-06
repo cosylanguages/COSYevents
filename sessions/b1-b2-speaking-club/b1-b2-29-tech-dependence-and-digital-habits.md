@@ -189,7 +189,7 @@ What would you say if you had to audit your phone? In this session, you will exa
 
 **By the end:** you can discuss attention, algorithms & digital habits and manage "audit your phone" with reasons and examples.
 
-**Grammar focus (target):** Modals of deduction: must, might, could — e.g. I have audited my phone for years. I have been limiting screen time lately.
+**Language to use in speech:** Modals of deduction: must, might, could — e.g. I have audited my phone for years. I have been limiting screen time lately.
 
 **Pronunciation:** Stress practice: uh-TEN-shun i-KON-uh-mee, al-guh-RITH-mik feed, DIJ-i-tul MIN-i-muh-liz-um. Say each word, then use it in a sentence.
 

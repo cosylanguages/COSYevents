@@ -189,7 +189,7 @@ You have three clients, no single employer and no fixed office. Over six rounds,
 
 **By the end:** you can discuss portfolio careers, precarity & the future of work and lead "mediate a freelance contract dispute" with evidence and concession.
 
-**Grammar focus (target):** Cleft sentences: What matters is..., It is ... that... — e.g. What matters is not the contract but the precarity. It was the portfolio that exposed it.
+**Language to use in speech:** Cleft sentences: What matters is..., It is ... that... — e.g. What matters is not the contract but the precarity. It was the portfolio that exposed it.
 
 **Pronunciation:** Stress practice: pri-KAIR-i-tee, port-FOH-lee-oh kuh-REER, ri-myoo-nur-AY-shun. Say each word, then use it in a sentence.
 
