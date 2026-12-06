@@ -1535,5 +1535,4 @@ body .debate-history-grid > .pinned-challenges-section {
 body .wonder-history-grid > .pinned-challenges-section,
 body .debate-history-grid > .pinned-challenges-section {
     grid-column: 1 / -1;
-    order: -1;
 }
