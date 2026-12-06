@@ -1083,6 +1083,19 @@
     bodyElem.classList.add('ce-slide-deck-present');
 
     var tabs = deckControls.querySelectorAll('.ce-slide-tab');
+    var tabsScroll = deckControls.querySelector('.ce-slide-tabs-scroll');
+
+    function updateTabScrollState() {
+      if (!tabsScroll) return;
+      var max = tabsScroll.scrollWidth - tabsScroll.clientWidth;
+      tabsScroll.classList.toggle('is-scrollable', max > 2);
+      tabsScroll.classList.toggle('is-at-start', tabsScroll.scrollLeft <= 2);
+      tabsScroll.classList.toggle('is-at-end', max <= 2 || tabsScroll.scrollLeft >= max - 2);
+    }
+    tabsScroll.addEventListener('scroll', updateTabScrollState, { passive: true });
+    window.addEventListener('resize', updateTabScrollState);
+    window.setTimeout(updateTabScrollState, 300);
+
     var prevBtn = deckControls.querySelector('.ce-prev-btn');
     var nextBtn = deckControls.querySelector('.ce-next-btn');
     var counterNum = deckControls.querySelector('.ce-curr-num');
@@ -1368,6 +1381,7 @@
 
     // Initialize display state
     updateSlideDisplay();
+    updateTabScrollState();
   }
 
   // Lighter Footer Note for Gated Session Pages

@@ -6759,14 +6759,15 @@ body.theme-dark .session-jump-link.active {
 
 .ce-slide-deck-header {
   display: flex;
-  justify-content: space-between;
-  align-items: center;
-  gap: 1rem;
-  flex-wrap: wrap;
+  flex-direction: column;
+  align-items: stretch;
+  gap: 0.5rem;
 }
 
+/* One row of tabs that scrolls sideways. Wrapping eleven round names into
+   four rows made the bar taller than the content it navigates. */
 .ce-slide-tabs-scroll {
-  flex: 1;
+  width: 100%;
   overflow-x: auto;
   scrollbar-width: thin;
   -webkit-overflow-scrolling: touch;
@@ -6774,20 +6775,25 @@ body.theme-dark .session-jump-link.active {
 
 .ce-slide-tabs {
   display: flex;
+  flex-wrap: nowrap;
   gap: 0.5rem;
   padding-bottom: 2px;
 }
 
-@media (min-width: 900px) {
-  .ce-slide-tabs-scroll { overflow: visible; }
-  .ce-slide-tabs { flex-wrap: wrap; }
+.ce-slide-tabs-scroll.is-scrollable {
+  -webkit-mask-image: linear-gradient(to right, #000 0, #000 calc(100% - 28px), transparent 100%);
+  mask-image: linear-gradient(to right, #000 0, #000 calc(100% - 28px), transparent 100%);
+}
+.ce-slide-tabs-scroll.is-scrollable:not(.is-at-start) {
+  -webkit-mask-image: linear-gradient(to right, transparent 0, #000 28px, #000 calc(100% - 28px), transparent 100%);
+  mask-image: linear-gradient(to right, transparent 0, #000 28px, #000 calc(100% - 28px), transparent 100%);
+}
+.ce-slide-tabs-scroll.is-scrollable.is-at-end {
+  -webkit-mask-image: linear-gradient(to right, transparent 0, #000 28px, #000 100%);
+  mask-image: linear-gradient(to right, transparent 0, #000 28px, #000 100%);
 }
 
-@media (max-width: 640px) {
-  .ce-slide-deck-header { flex-direction: column; align-items: stretch; }
-  .ce-slide-tabs-scroll { min-width: 0; width: 100%; }
-  .ce-slide-mode-toggle { align-self: flex-end; }
-}
+.ce-slide-mode-toggle { align-self: flex-end; }
 
 .ce-slide-tab {
   background: var(--cosy-color-cream, #fdfcf8);
