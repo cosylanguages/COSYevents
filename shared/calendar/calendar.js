@@ -443,7 +443,7 @@
 
       const flag = LANG_FLAGS[code] || '';
       const localizedName = getLocalizedLangName(code);
-      btn.setAttribute('aria-label', t('lang_chip_aria', { lang: localizedName }));
+      btn.setAttribute('aria-label', t('lang_chip_aria', { lang: localizedName }) + ' ' + flag + ' ' + code.toUpperCase());
       btn.setAttribute('title', localizedName);
       btn.innerHTML = `<span class="chip-flag" aria-hidden="true">${flag}</span> <span class="chip-label-full">${escapeHtml(localizedName)}</span><span class="chip-label-short">${code.toUpperCase()}</span>`;
 

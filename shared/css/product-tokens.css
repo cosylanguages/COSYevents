@@ -266,3 +266,38 @@ html[data-cosy-theme="dark"] {
         --cosy-color-border-hover:   rgba(107, 143, 146, 0.35);
     }
 }
+
+/* Compact ecosystem chrome hides its text labels on small screens. Keep the
+   label in the accessibility tree so icon-only buttons and links keep a name. */
+@media (max-width: 1180px) {
+    .cosy-global-link .cosy-global-link-label,
+    .cosy-global-ecosystem .cosy-global-link-label,
+    .cosy-global-login .cosy-global-link-label,
+    .cosy-global-contact .cosy-global-link-label {
+        position: absolute !important;
+        width: 1px !important;
+        height: 1px !important;
+        padding: 0 !important;
+        margin: -1px !important;
+        overflow: hidden !important;
+        clip: rect(0 0 0 0) !important;
+        white-space: nowrap !important;
+        border: 0 !important;
+        display: inline !important;
+    }
+}
+
+@media (max-width: 767px) {
+    .cosy-eco-trigger .cosy-eco-trigger-label {
+        position: absolute !important;
+        width: 1px !important;
+        height: 1px !important;
+        padding: 0 !important;
+        margin: -1px !important;
+        overflow: hidden !important;
+        clip: rect(0 0 0 0) !important;
+        white-space: nowrap !important;
+        border: 0 !important;
+        display: inline !important;
+    }
+}
