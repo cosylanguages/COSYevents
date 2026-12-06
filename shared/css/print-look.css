@@ -230,3 +230,18 @@ html:not([data-theme="dark"]) .hub-nav-link:hover {
   background: var(--pl-ink) !important;
   color: var(--pl-paper) !important;
 }
+
+/* The paper theme repaints the review card light, so the white carousel ink
+   from club-reviews.css has to move to paper ink on every child. */
+html:not([data-theme="dark"]) .club-review-card-inner { color: var(--pl-ink) !important; }
+html:not([data-theme="dark"]) .club-review-card-inner .club-review-author,
+html:not([data-theme="dark"]) .club-review-card-inner .club-review-text { color: var(--pl-ink) !important; }
+html:not([data-theme="dark"]) .club-review-card-inner .club-review-club,
+html:not([data-theme="dark"]) .club-review-card-inner .club-review-date,
+html:not([data-theme="dark"]) .club-review-card-inner .club-review-counter,
+html:not([data-theme="dark"]) .club-review-card-inner .club-review-quote { color: var(--pl-muted) !important; }
+html:not([data-theme="dark"]) .club-review-card-inner .club-review-level {
+  background: var(--pl-rule) !important;
+  color: var(--pl-ink) !important;
+}
+html:not([data-theme="dark"]) .club-review-card-inner .club-review-divider { background: var(--pl-rule) !important; }
