@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-05T12:48:39.463Z",
-  "display_date": "December 5, 2026",
-  "date": "2026-12-05",
-  "day": 5,
+  "updated_at": "2026-12-06T12:46:40.750Z",
+  "display_date": "December 6, 2026",
+  "date": "2026-12-06",
+  "day": 6,
   "month": 12,
   "items": {
     "celebration": {
@@ -42,182 +42,107 @@
     "science": {
       "category": "science",
       "categoryTitle": "Today in Science",
-      "title": "ARPANET linked four nodes",
-      "year": "",
+      "title": "International Space Station",
+      "year": "1998",
       "badge": "Research & Discovery",
-      "description": "(source) In 1969, the nacent ARPANET grew to four nodes when ARPA (the U.S.",
+      "description": "In 1998, astronauts aboard the space shuttle Endeavour in orbit over the southern Pacific Ocean used a robot arm to begin assembly of the International Space Station.",
       "clubLink": "keeping-up-with-science.html",
       "clubName": "Keeping Up with Science",
       "source": "Today in Science History",
-      "sourceUrl": "https://todayinsci.com/12/12_05.htm",
+      "sourceUrl": "https://todayinsci.com/12/12_06.htm",
       "i18n": {
         "en": {
-          "title": "ARPANET linked four nodes",
-          "description": "(source) In 1969, the nacent ARPANET grew to four nodes when ARPA (the U.S."
+          "title": "International Space Station",
+          "description": "In 1998, astronauts aboard the space shuttle Endeavour in orbit over the southern Pacific Ocean used a robot arm to begin assembly of the International Space Station."
         },
         "fr": {
-          "title": "L’ARPANET reliait quatre nœuds",
-          "description": "(source) En 1969, le réseau ARPANET naissant s'est étendu à quatre nœuds lorsque l'ARPA (l'Agence américaine"
+          "title": "Station spatiale internationale",
+          "description": "En 1998, les astronautes à bord de la navette spatiale Endeavour, en orbite au-dessus du Pacifique Sud, ont utilisé un bras robotisé pour commencer l'assemblage de la Station spatiale internationale."
         },
         "it": {
-          "title": "ARPANET collegava quattro nodi",
-          "description": "(fonte) Nel 1969, la nascente ARPANET crebbe fino a quattro nodi quando l'ARPA (l'Agenzia per i progetti di ricerca avanzata"
+          "title": "Stazione Spaziale Internazionale",
+          "description": "Nel 1998, gli astronauti a bordo dello space shuttle Endeavour in orbita sopra l'Oceano Pacifico meridionale hanno utilizzato un braccio robotico per iniziare l'assemblaggio della Stazione Spaziale Internazionale."
         },
         "ru": {
-          "title": "ARPANET объединяла четыре узла",
-          "description": "(Источник) В 1969 году сеть ARPANET, находившаяся на стадии становления, расширилась до четырех узлов, когда Агентство передовых оборонных исследовательских проектов США (ARPA)"
+          "title": "Международная космическая станция",
+          "description": "В 1998 году астронавты на борту космического корабля «Индевор», находящегося на орбите над южной частью Тихого океана, использовали роботизированную руку, чтобы начать сборку Международной космической станции."
         },
         "el": {
-          "title": "Το ARPANET συνέδεσε τέσσερις κόμβους",
-          "description": "(πηγή) Το 1969, το νεοσύστατο ARPANET επεκτάθηκε σε τέσσερις κόμβους, όταν η ARPA (η Υπηρεσία Προηγμένων Ερευνητικών Έργων των ΗΠΑ)"
+          "title": "Διεθνής Διαστημικός Σταθμός (ISS)",
+          "description": "Το 1998, οι αστροναύτες που επέβαιναν στο διαστημικό λεωφορείο Endeavour σε τροχιά πάνω από τον νότιο Ειρηνικό Ωκεανό χρησιμοποίησαν έναν ρομποτικό βραχίονα για να ξεκινήσουν τη συναρμολόγηση του Διεθνούς Διαστημικού Σταθμού."
         }
       }
     },
     "music": {
       "category": "music",
       "categoryTitle": "Today in Music",
-      "title": "Euridice",
-      "year": "1602",
+      "title": "Robert Schumann's Symphony No. 4 in...",
+      "year": "1841",
       "badge": "Music History",
-      "description": "Giulio Caccini and Ottario Rinuccini's opera \"Euridice\" premieres at the Pitti Palace, in Florence, Grand Duchy of Tuscany",
+      "description": "Robert Schumann's Symphony No. 4 in D minor premieres",
       "clubLink": "karaoke-club.html",
       "clubName": "Karaoke Club",
       "source": "On This Day - Today in Music",
       "sourceUrl": "https://www.onthisday.com/music/",
       "i18n": {
         "en": {
-          "title": "Euridice",
-          "description": "Giulio Caccini and Ottario Rinuccini's opera \"Euridice\" premieres at the Pitti Palace, in Florence, Grand Duchy of Tuscany"
+          "title": "Robert Schumann's Symphony No. 4 in...",
+          "description": "Robert Schumann's Symphony No. 4 in D minor premieres"
         },
         "fr": {
-          "title": "Euridice",
-          "description": "L’opéra « Euridice » de Giulio Caccini et Ottario Rinuccini est créé au palais Pitti, à Florence, dans le Grand-Duché de Toscane."
+          "title": "La Symphonie n° 4 de Robert Schumann en...",
+          "description": "Création de la Symphonie nº 4 en ré mineur de Robert Schumann"
         },
         "it": {
-          "title": "Euridice",
-          "description": "L'opera \"Euridice\" di Giulio Caccini e Ottario Rinuccini va in scena per la prima volta a Palazzo Pitti, a Firenze, nel Granducato di Toscana"
+          "title": "Sinfonia n. 4 di Robert Schumann in...",
+          "description": "Prima esecuzione della Sinfonia n. 4 in re minore di Robert Schumann"
         },
         "ru": {
-          "title": "Эвридика",
-          "description": "Во дворце Питти во Флоренции, Великое герцогство Тоскана, состоялась премьера оперы Джулио Каччини и Оттарио Ринуччини «Эвридика»"
+          "title": "Симфония № 4 Роберта Шумана в...",
+          "description": "Состоялась премьера Симфонии № 4 ре минор Роберта Шумана"
         },
         "el": {
-          "title": "Euridice",
-          "description": "Πρεμιέρα της όπερας «Ευρυδίκη» των Τζούλιο Κατσίνι και Οττάριο Ρινουτίνι στο Παλάτι Πίτι, στη Φλωρεντία, Μεγάλο Δουκάτο της Τοσκάνης"
+          "title": "Η Συμφωνία Αρ. 4 του Ρόμπερτ Σούμαν σε...",
+          "description": "Πρώτη εκτέλεση της Συμφωνίας Αρ. 4 σε Ρε ελάσσονα του Ρόμπερτ Σούμαν"
         }
       }
     },
     "film": {
       "category": "film",
       "categoryTitle": "Today in Film & TV",
-      "title": "The Octaroon",
-      "year": "1859",
+      "title": "The $64,000 Question",
+      "year": "1955",
       "badge": "Cinema & Screen",
-      "description": "Dion Boucicault's stage melodrama \"The Octaroon\" opens at The Winter Garden Theatre, NYC",
+      "description": "New York psychologist Dr. Joyce Brothers wins the top prize of $64,000 on the TV game show \"The $64,000 Question\" with her expert knowledge of boxing, a subject she initially knew little about",
       "clubLink": "cinema-club.html",
       "clubName": "Cinema Club",
       "source": "On This Day - Today in Film & TV",
       "sourceUrl": "https://www.onthisday.com/film-tv/",
       "i18n": {
         "en": {
-          "title": "The Octaroon",
-          "description": "Dion Boucicault's stage melodrama \"The Octaroon\" opens at The Winter Garden Theatre, NYC"
+          "title": "The $64,000 Question",
+          "description": "New York psychologist Dr. Joyce Brothers wins the top prize of $64,000 on the TV game show \"The $64,000 Question\" with her expert knowledge of boxing, a subject she initially knew little about"
         },
         "fr": {
-          "title": "L'Octarone",
-          "description": "Le mélodrame scénique de Dion Boucicault, « The Octoroon », est présenté au Winter Garden Theatre de New York."
+          "title": "La question à 64 000 dollars",
+          "description": "La psychologue new-yorkaise Dr Joyce Brothers remporte le premier prix de 64 000 $ dans le jeu télévisé « The $64,000 Question » grâce à ses connaissances approfondies en boxe, un sujet dont elle ne savait initialement que peu de choses."
         },
         "it": {
-          "title": "L'ottavone",
-          "description": "Il melodramma teatrale di Dion Boucicault \"The Octaroon\" debutta al Winter Garden Theatre di New York"
+          "title": "La domanda da 64.000 dollari",
+          "description": "La psicologa newyorkese dottoressa Joyce Brothers vince il primo premio di 64.000 dollari al quiz televisivo \"The $64,000 Question\" grazie alle sue conoscenze specialistiche sulla boxe, un argomento di cui inizialmente sapeva poco"
         },
         "ru": {
-          "title": "Октарон",
-          "description": "В театре «Уинтер-Гарден» в Нью-Йорке состоялась премьера сценической мелодрамы Диона Бусико «Октарон»."
+          "title": "Вопрос на 64 000 долларов",
+          "description": "Нью-йоркский психолог доктор Джойс Бразерс выиграла главный приз в размере 64 000 долларов в телевизионной игре «Вопрос на 64 000 долларов», продемонстрировав свои глубокие знания в области бокса — темы, о которой она изначально мало что знала."
         },
         "el": {
-          "title": "Ο Οκταβόλιος",
-          "description": "Το θεατρικό μελόδραμα του Ντιόν Μπουσικό «Το οκταβό» κάνει πρεμιέρα στο θέατρο Winter Garden της Νέας Υόρκης"
+          "title": "Η ερώτηση των 64.000 δολαρίων",
+          "description": "Η ψυχολόγος από τη Νέα Υόρκη, Δρ Τζόις Μπράδερς, κερδίζει το πρώτο βραβείο των 64.000 δολαρίων στο τηλεοπτικό παιχνίδι «The $64,000 Question» χάρη στις εξειδικευμένες γνώσεις της για την πυγμαχία, ένα θέμα για το οποίο αρχικά γνώριζε ελάχιστα."
         }
       }
     }
   },
   "days": {
-    "2026-12-04": {
-      "display_date": "December 4, 2026",
-      "day": 4,
-      "month": 12,
-      "items": {
-        "celebration": {
-          "category": "celebration",
-          "categoryTitle": "Holiday of the Day",
-          "title": "World Kindness & Cultural Exchange Day",
-          "badge": "Celebration",
-          "description": "A global occasion celebrating unity, cross-cultural appreciation, and community traditions around the world.",
-          "details": "International Day of Global Friendship & Cultural Understanding",
-          "clubLink": "lets-celebrate.html",
-          "clubName": "Let's Celebrate",
-          "source": "Global Traditions & Festivals",
-          "sourceUrl": "https://cosylanguages.github.io/COSYevents/lets-celebrate.html",
-          "i18n": {
-            "en": {
-              "title": "World Kindness & Cultural Exchange Day",
-              "description": "A global occasion celebrating unity, cross-cultural appreciation, and community traditions around the world."
-            },
-            "fr": {
-              "title": "Journée mondiale de la bienveillance et des échanges culturels",
-              "description": "Une célébration planétaire dédiée à l’amitié, au dialogue interculturel et à la découverte des traditions de chaque pays."
-            },
-            "it": {
-              "title": "Giornata mondiale della gentilezza e dello scambio culturale",
-              "description": "Un momento globale per celebrare l’amicizia tra i popoli, il dialogo interculturale e le tradizioni della comunità."
-            },
-            "ru": {
-              "title": "Всемирный день доброты и культурного обмена",
-              "description": "Праздник взаимопонимания, межкультурного общения и уважения к традициям разных народов мира."
-            },
-            "el": {
-              "title": "Παγκόσμια Ημέρα Καλοσύνης και Πολιτιστικής Ανταλλαγής",
-              "description": "Μια παγκόσμια γιορτή αφιερωμένη στην αλληλοκατανόηση, τον διαπολιτισμικό διάλογο και τις κοινές παραδόσεις."
-            }
-          }
-        },
-        "science": {
-          "category": "science",
-          "categoryTitle": "Today in Science",
-          "title": "Space station",
-          "year": "1998",
-          "badge": "Research & Discovery",
-          "description": "In 1998, the space shuttle Endeavour and a crew of six blasted off on the first mission to begin assembling the international space station.",
-          "clubLink": "keeping-up-with-science.html",
-          "clubName": "Keeping Up with Science",
-          "source": "Today in Science History",
-          "sourceUrl": "https://todayinsci.com/12/12_04.htm",
-          "i18n": {
-            "en": {
-              "title": "Space station",
-              "description": "In 1998, the space shuttle Endeavour and a crew of six blasted off on the first mission to begin assembling the international space station."
-            },
-            "fr": {
-              "title": "Station spatiale",
-              "description": "En 1998, la navette spatiale Endeavour et un équipage de six personnes ont décollé pour la première mission visant à commencer l'assemblage de la Station spatiale internationale."
-            },
-            "it": {
-              "title": "Stazione spaziale",
-              "description": "Nel 1998, lo space shuttle Endeavour e un equipaggio di sei persone decollarono per la prima missione volta a iniziare l'assemblaggio della Stazione Spaziale Internazionale."
-            },
-            "ru": {
-              "title": "Орбитальная станция",
-              "description": "В 1998 году космический челнок «Индевор» с экипажем из шести человек отправился в первую миссию, чтобы начать сборку Международной космической станции."
-            },
-            "el": {
-              "title": "Διαστημικός σταθμός",
-              "description": "Το 1998, το διαστημικό λεωφορείο Endeavour και ένα πλήρωμα έξι ατόμων εκτοξεύτηκαν στην πρώτη αποστολή για την έναρξη της συναρμολόγησης του Διεθνούς Διαστημικού Σταθμού."
-            }
-          }
-        }
-      }
-    },
     "2026-12-05": {
       "display_date": "December 5, 2026",
       "day": 5,
@@ -283,79 +208,11 @@
             },
             "ru": {
               "title": "ARPANET объединяла четыре узла",
-              "description": "(Источник) В 1969 году сеть ARPANET, находившаяся на стадии становления, расширилась до четырех узлов, когда Агентство передовых оборонных исследовательских проектов США (ARPA)"
+              "description": "(Источник) В 1969 году сеть ARPANET, находившаяся на стадии становления, расширилась до четырех узлов, когда Агентство по перспективным оборонным научно-исследовательским разработкам США (ARPA)"
             },
             "el": {
               "title": "Το ARPANET συνέδεσε τέσσερις κόμβους",
               "description": "(πηγή) Το 1969, το νεοσύστατο ARPANET επεκτάθηκε σε τέσσερις κόμβους, όταν η ARPA (η Υπηρεσία Προηγμένων Ερευνητικών Έργων των ΗΠΑ)"
-            }
-          }
-        },
-        "music": {
-          "category": "music",
-          "categoryTitle": "Today in Music",
-          "title": "Euridice",
-          "year": "1602",
-          "badge": "Music History",
-          "description": "Giulio Caccini and Ottario Rinuccini's opera \"Euridice\" premieres at the Pitti Palace, in Florence, Grand Duchy of Tuscany",
-          "clubLink": "karaoke-club.html",
-          "clubName": "Karaoke Club",
-          "source": "On This Day - Today in Music",
-          "sourceUrl": "https://www.onthisday.com/music/",
-          "i18n": {
-            "en": {
-              "title": "Euridice",
-              "description": "Giulio Caccini and Ottario Rinuccini's opera \"Euridice\" premieres at the Pitti Palace, in Florence, Grand Duchy of Tuscany"
-            },
-            "fr": {
-              "title": "Euridice",
-              "description": "L’opéra « Euridice » de Giulio Caccini et Ottario Rinuccini est créé au palais Pitti, à Florence, dans le Grand-Duché de Toscane."
-            },
-            "it": {
-              "title": "Euridice",
-              "description": "L'opera \"Euridice\" di Giulio Caccini e Ottario Rinuccini va in scena per la prima volta a Palazzo Pitti, a Firenze, nel Granducato di Toscana"
-            },
-            "ru": {
-              "title": "Эвридика",
-              "description": "Во дворце Питти во Флоренции, Великое герцогство Тоскана, состоялась премьера оперы Джулио Каччини и Оттарио Ринуччини «Эвридика»"
-            },
-            "el": {
-              "title": "Euridice",
-              "description": "Πρεμιέρα της όπερας «Ευρυδίκη» των Τζούλιο Κατσίνι και Οττάριο Ρινουτίνι στο Παλάτι Πίτι, στη Φλωρεντία, Μεγάλο Δουκάτο της Τοσκάνης"
-            }
-          }
-        },
-        "film": {
-          "category": "film",
-          "categoryTitle": "Today in Film & TV",
-          "title": "The Octaroon",
-          "year": "1859",
-          "badge": "Cinema & Screen",
-          "description": "Dion Boucicault's stage melodrama \"The Octaroon\" opens at The Winter Garden Theatre, NYC",
-          "clubLink": "cinema-club.html",
-          "clubName": "Cinema Club",
-          "source": "On This Day - Today in Film & TV",
-          "sourceUrl": "https://www.onthisday.com/film-tv/",
-          "i18n": {
-            "en": {
-              "title": "The Octaroon",
-              "description": "Dion Boucicault's stage melodrama \"The Octaroon\" opens at The Winter Garden Theatre, NYC"
-            },
-            "fr": {
-              "title": "L'Octarone",
-              "description": "Le mélodrame scénique de Dion Boucicault, « The Octoroon », est présenté au Winter Garden Theatre de New York."
-            },
-            "it": {
-              "title": "L'ottavone",
-              "description": "Il melodramma teatrale di Dion Boucicault \"The Octaroon\" debutta al Winter Garden Theatre di New York"
-            },
-            "ru": {
-              "title": "Октарон",
-              "description": "В театре «Уинтер-Гарден» в Нью-Йорке состоялась премьера сценической мелодрамы Диона Бусико «Октарон»."
-            },
-            "el": {
-              "title": "Ο Οκταβόλιος",
-              "description": "Το θεατρικό μελόδραμα του Ντιόν Μπουσικό «Το οκταβό» κάνει πρεμιέρα στο θέατρο Winter Garden της Νέας Υόρκης"
             }
           }
         }
@@ -426,11 +283,154 @@
             },
             "ru": {
               "title": "Международная космическая станция",
-              "description": "В 1998 году астронавты на борту космического корабля «Индевор», находящегося на орбите над южной частью Тихого океана, с помощью роботизированной руки начали сборку Международной космической станции."
+              "description": "В 1998 году астронавты на борту космического корабля «Индевор», находящегося на орбите над южной частью Тихого океана, использовали роботизированную руку, чтобы начать сборку Международной космической станции."
             },
             "el": {
               "title": "Διεθνής Διαστημικός Σταθμός (ISS)",
-              "description": "Το 1998, οι αστροναύτες που επέβαιναν στο διαστημικό λεωφορείο Endeavour σε τροχιά πάνω από τον Νότιο Ειρηνικό Ωκεανό χρησιμοποίησαν έναν ρομποτικό βραχίονα για να ξεκινήσουν τη συναρμολόγηση του Διεθνούς Διαστημικού Σταθμού."
+              "description": "Το 1998, οι αστροναύτες που επέβαιναν στο διαστημικό λεωφορείο Endeavour σε τροχιά πάνω από τον νότιο Ειρηνικό Ωκεανό χρησιμοποίησαν έναν ρομποτικό βραχίονα για να ξεκινήσουν τη συναρμολόγηση του Διεθνούς Διαστημικού Σταθμού."
+            }
+          }
+        },
+        "music": {
+          "category": "music",
+          "categoryTitle": "Today in Music",
+          "title": "Robert Schumann's Symphony No. 4 in...",
+          "year": "1841",
+          "badge": "Music History",
+          "description": "Robert Schumann's Symphony No. 4 in D minor premieres",
+          "clubLink": "karaoke-club.html",
+          "clubName": "Karaoke Club",
+          "source": "On This Day - Today in Music",
+          "sourceUrl": "https://www.onthisday.com/music/",
+          "i18n": {
+            "en": {
+              "title": "Robert Schumann's Symphony No. 4 in...",
+              "description": "Robert Schumann's Symphony No. 4 in D minor premieres"
+            },
+            "fr": {
+              "title": "La Symphonie n° 4 de Robert Schumann en...",
+              "description": "Création de la Symphonie nº 4 en ré mineur de Robert Schumann"
+            },
+            "it": {
+              "title": "Sinfonia n. 4 di Robert Schumann in...",
+              "description": "Prima esecuzione della Sinfonia n. 4 in re minore di Robert Schumann"
+            },
+            "ru": {
+              "title": "Симфония № 4 Роберта Шумана в...",
+              "description": "Состоялась премьера Симфонии № 4 ре минор Роберта Шумана"
+            },
+            "el": {
+              "title": "Η Συμφωνία Αρ. 4 του Ρόμπερτ Σούμαν σε...",
+              "description": "Πρώτη εκτέλεση της Συμφωνίας Αρ. 4 σε Ρε ελάσσονα του Ρόμπερτ Σούμαν"
+            }
+          }
+        },
+        "film": {
+          "category": "film",
+          "categoryTitle": "Today in Film & TV",
+          "title": "The $64,000 Question",
+          "year": "1955",
+          "badge": "Cinema & Screen",
+          "description": "New York psychologist Dr. Joyce Brothers wins the top prize of $64,000 on the TV game show \"The $64,000 Question\" with her expert knowledge of boxing, a subject she initially knew little about",
+          "clubLink": "cinema-club.html",
+          "clubName": "Cinema Club",
+          "source": "On This Day - Today in Film & TV",
+          "sourceUrl": "https://www.onthisday.com/film-tv/",
+          "i18n": {
+            "en": {
+              "title": "The $64,000 Question",
+              "description": "New York psychologist Dr. Joyce Brothers wins the top prize of $64,000 on the TV game show \"The $64,000 Question\" with her expert knowledge of boxing, a subject she initially knew little about"
+            },
+            "fr": {
+              "title": "La question à 64 000 dollars",
+              "description": "La psychologue new-yorkaise Dr Joyce Brothers remporte le premier prix de 64 000 $ dans le jeu télévisé « The $64,000 Question » grâce à ses connaissances approfondies en boxe, un sujet dont elle ne savait initialement que peu de choses."
+            },
+            "it": {
+              "title": "La domanda da 64.000 dollari",
+              "description": "La psicologa newyorkese dottoressa Joyce Brothers vince il primo premio di 64.000 dollari al quiz televisivo \"The $64,000 Question\" grazie alle sue conoscenze specialistiche sulla boxe, un argomento di cui inizialmente sapeva poco"
+            },
+            "ru": {
+              "title": "Вопрос на 64 000 долларов",
+              "description": "Нью-йоркский психолог доктор Джойс Бразерс выиграла главный приз в размере 64 000 долларов в телевизионной игре «Вопрос на 64 000 долларов», продемонстрировав свои глубокие знания в области бокса — темы, о которой она изначально мало что знала."
+            },
+            "el": {
+              "title": "Η ερώτηση των 64.000 δολαρίων",
+              "description": "Η ψυχολόγος από τη Νέα Υόρκη, Δρ Τζόις Μπράδερς, κερδίζει το πρώτο βραβείο των 64.000 δολαρίων στο τηλεοπτικό παιχνίδι «The $64,000 Question» χάρη στις εξειδικευμένες γνώσεις της για την πυγμαχία, ένα θέμα για το οποίο αρχικά γνώριζε ελάχιστα."
+            }
+          }
+        }
+      }
+    },
+    "2026-12-07": {
+      "display_date": "December 7, 2026",
+      "day": 7,
+      "month": 12,
+      "items": {
+        "celebration": {
+          "category": "celebration",
+          "categoryTitle": "Holiday of the Day",
+          "title": "World Kindness & Cultural Exchange Day",
+          "badge": "Celebration",
+          "description": "A global occasion celebrating unity, cross-cultural appreciation, and community traditions around the world.",
+          "details": "International Day of Global Friendship & Cultural Understanding",
+          "clubLink": "lets-celebrate.html",
+          "clubName": "Let's Celebrate",
+          "source": "Global Traditions & Festivals",
+          "sourceUrl": "https://cosylanguages.github.io/COSYevents/lets-celebrate.html",
+          "i18n": {
+            "en": {
+              "title": "World Kindness & Cultural Exchange Day",
+              "description": "A global occasion celebrating unity, cross-cultural appreciation, and community traditions around the world."
+            },
+            "fr": {
+              "title": "Journée mondiale de la bienveillance et des échanges culturels",
+              "description": "Une célébration planétaire dédiée à l’amitié, au dialogue interculturel et à la découverte des traditions de chaque pays."
+            },
+            "it": {
+              "title": "Giornata mondiale della gentilezza e dello scambio culturale",
+              "description": "Un momento globale per celebrare l’amicizia tra i popoli, il dialogo interculturale e le tradizioni della comunità."
+            },
+            "ru": {
+              "title": "Всемирный день доброты и культурного обмена",
+              "description": "Праздник взаимопонимания, межкультурного общения и уважения к традициям разных народов мира."
+            },
+            "el": {
+              "title": "Παγκόσμια Ημέρα Καλοσύνης και Πολιτιστικής Ανταλλαγής",
+              "description": "Μια παγκόσμια γιορτή αφιερωμένη στην αλληλοκατανόηση, τον διαπολιτισμικό διάλογο και τις κοινές παραδόσεις."
+            }
+          }
+        },
+        "science": {
+          "category": "science",
+          "categoryTitle": "Today in Science",
+          "title": "Galileo spacecraft orbits Jupiter",
+          "year": "",
+          "badge": "Research & Discovery",
+          "description": "(NASA)(source) In 1995, the Galileo spacecraft arrived at Jupiter and entered orbit after 6 years years of travel including a flyby of Venus and two asteroids, Gaspra and Ida.",
+          "clubLink": "keeping-up-with-science.html",
+          "clubName": "Keeping Up with Science",
+          "source": "Today in Science History",
+          "sourceUrl": "https://todayinsci.com/12/12_07.htm",
+          "i18n": {
+            "en": {
+              "title": "Galileo spacecraft orbits Jupiter",
+              "description": "(NASA)(source) In 1995, the Galileo spacecraft arrived at Jupiter and entered orbit after 6 years years of travel including a flyby of Venus and two asteroids, Gaspra and Ida."
+            },
+            "fr": {
+              "title": "La sonde spatiale Galileo en orbite autour de Jupiter",
+              "description": "(NASA)(source) En 1995, la sonde spatiale Galileo est arrivée à Jupiter et est entrée en orbite après 6 ans de voyage, au cours duquel elle a survolé Vénus et deux astéroïdes, Gaspra et Ida."
+            },
+            "it": {
+              "title": "La sonda spaziale Galileo orbita intorno a Giove",
+              "description": "(NASA)(fonte) Nel 1995, la sonda spaziale Galileo è arrivata su Giove ed è entrata in orbita dopo 6 anni di viaggio, che hanno incluso un sorvolo di Venere e di due asteroidi, Gaspra e Ida."
+            },
+            "ru": {
+              "title": "Космический аппарат «Галилео» на орбите Юпитера",
+              "description": "(НАСА) (источник) В 1995 году космический аппарат «Галилео» прибыл к Юпитеру и вышел на орбиту после 6 лет полета, включая пролет мимо Венеры и двух астероидов — Гаспры и Иды."
+            },
+            "el": {
+              "title": "Το διαστημικό σκάφος Γαλιλαίος σε τροχιά γύρω από τον Δία",
+              "description": "(NASA)(πηγή) Το 1995, το διαστημικό σκάφος Γαλιλαίος έφτασε στον Δία και μπήκε σε τροχιά μετά από 6 χρόνια ταξιδιού, συμπεριλαμβανομένης μιας υπερπτήσης της Αφροδίτης και δύο αστεροειδών, του Γκάσπρα και της Ίδας."
             }
           }
         }
