@@ -1520,3 +1520,20 @@ body .pinned-challenges-section > div[style*="grid-template-columns: 1fr"] {
     grid-template-columns: repeat(auto-fit, minmax(min(280px, 100%), 1fr)) !important;
     align-items: stretch;
 }
+
+/* A pinned bank shares a row with session cards on Wonder and Debate hubs.
+   Its authored bottom margin made the frame stop short even though grid
+   stretch had already matched the row height. */
+body .wonder-history-grid > .pinned-challenges-section,
+body .debate-history-grid > .pinned-challenges-section {
+    margin-bottom: 0 !important;
+}
+
+/* A pinned bank is a section, not a session card: give it the full row so
+   its own collection grid can breathe instead of stacking inside one column
+   and stretching the neighbouring cards to match. */
+body .wonder-history-grid > .pinned-challenges-section,
+body .debate-history-grid > .pinned-challenges-section {
+    grid-column: 1 / -1;
+    order: -1;
+}
