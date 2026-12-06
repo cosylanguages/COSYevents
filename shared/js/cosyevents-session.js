@@ -240,6 +240,9 @@
       slides_title: 'Slide Presentation Mode',
       scroll_btn: '📜 Scroll',
       scroll_title: 'Scroll View Mode',
+      call_view_btn: 'Call view',
+      exit_call_btn: 'Exit call view',
+      call_view_title: 'Leave room for the video-call camera boxes and show one slide at a time',
       prev_btn: '← Previous',
       next_btn: 'Next →',
       fullscreen_btn: '⛶ Fullscreen',
@@ -310,6 +313,9 @@
       slides_title: 'Mode présentation par diapositives',
       scroll_btn: '📜 Défilement',
       scroll_title: 'Mode vue défilante',
+      call_view_btn: 'Vue appel',
+      exit_call_btn: 'Quitter la vue appel',
+      call_view_title: 'Laisser de la place aux caméras de l’appel et afficher une diapositive à la fois',
       prev_btn: '← Précédent',
       next_btn: 'Suivant →',
       fullscreen_btn: '⛶ Plein écran',
@@ -380,6 +386,9 @@
       slides_title: 'Modalità presentazione diapositive',
       scroll_btn: '📜 Scorrimento',
       scroll_title: 'Modalità vista a scorrimento',
+      call_view_btn: 'Vista chiamata',
+      exit_call_btn: 'Esci dalla vista chiamata',
+      call_view_title: 'Lascia spazio alle videocamere della chiamata e mostra una diapositiva alla volta',
       prev_btn: '← Precedente',
       next_btn: 'Successivo →',
       fullscreen_btn: '⛶ Schermo intero',
@@ -450,6 +459,9 @@
       slides_title: 'Modo presentación de diapositivas',
       scroll_btn: '📜 Desplazar',
       scroll_title: 'Modo de vista con desplazamiento',
+      call_view_btn: 'Vista llamada',
+      exit_call_btn: 'Salir de la vista llamada',
+      call_view_title: 'Deja espacio para las cámaras de la videollamada y muestra una diapositiva a la vez',
       prev_btn: '← Anterior',
       next_btn: 'Siguiente →',
       fullscreen_btn: '⛶ Pantalla completa',
@@ -520,6 +532,9 @@
       slides_title: 'Режим презентации слайдов',
       scroll_btn: '📜 Прокрутка',
       scroll_title: 'Режим непрерывного просмотра',
+      call_view_btn: 'Режим звонка',
+      exit_call_btn: 'Выйти из режима звонка',
+      call_view_title: 'Оставьте место для камер видеозвонка и показывайте по одному слайду',
       prev_btn: '← Назад',
       next_btn: 'Вперед →',
       fullscreen_btn: '⛶ Полноэкранный режим',
@@ -590,6 +605,9 @@
       slides_title: 'Λειτουργία παρουσίασης διαφανειών',
       scroll_btn: '📜 Κύλιση',
       scroll_title: 'Λειτουργία προβολής κύλισης',
+      call_view_btn: 'Προβολή κλήσης',
+      exit_call_btn: 'Έξοδος από την προβολή κλήσης',
+      call_view_title: 'Αφήστε χώρο για τις κάμερες της βιντεοκλήσης και δείξτε μία διαφάνεια κάθε φορά',
       prev_btn: '← Προηγούμενο',
       next_btn: 'Επόμενο →',
       fullscreen_btn: '⛶ Πλήρης οθόνη',
@@ -1034,7 +1052,9 @@
     var currentSlideIndex = 0;
     // Readers land on the full session, not on one slide with the rest hidden.
     // The slide view stays available from the deck bar.
-    var isSlideMode = false;
+    var callView = false;
+    try { callView = window.localStorage.getItem('cosy.callView') === '1'; } catch (e) {}
+    var isSlideMode = callView;
 
     var tabPillsHtml = slides.map(function (s, idx) {
       // Pill labels stay short: the index is already in its own chip, and a
@@ -1056,9 +1076,12 @@
         '<div class="ce-slide-tabs-scroll">' +
           '<div class="ce-slide-tabs">' + tabPillsHtml + '</div>' +
         '</div>' +
-        '<div class="ce-slide-mode-toggle">' +
-          '<button type="button" class="ce-view-btn ce-btn-slides" title="' + t('slides_title') + '">' + t('slides_btn') + '</button>' +
-          '<button type="button" class="ce-view-btn ce-btn-scroll active" title="' + t('scroll_title') + '">' + t('scroll_btn') + '</button>' +
+        '<div class="ce-slide-view-actions">' +
+          '<div class="ce-slide-mode-toggle">' +
+            '<button type="button" class="ce-view-btn ce-btn-slides" title="' + t('slides_title') + '">' + t('slides_btn') + '</button>' +
+            '<button type="button" class="ce-view-btn ce-btn-scroll active" title="' + t('scroll_title') + '">' + t('scroll_btn') + '</button>' +
+          '</div>' +
+          '<button type="button" class="ce-call-view-btn" aria-pressed="false" title="' + t('call_view_title') + '">' + t('call_view_btn') + '</button>' +
         '</div>' +
       '</div>' +
       '<div class="ce-slide-progress-track">' +
@@ -1102,7 +1125,38 @@
     var progressFill = deckControls.querySelector('.ce-slide-progress-fill');
     var slidesBtn = deckControls.querySelector('.ce-btn-slides');
     var scrollBtn = deckControls.querySelector('.ce-btn-scroll');
+    var callBtn = deckControls.querySelector('.ce-call-view-btn');
     var fsBtn = deckControls.querySelector('.ce-slide-fs-btn');
+
+    function applyCallView() {
+      bodyElem.classList.toggle('ce-call-view', callView);
+      if (callBtn) {
+        callBtn.setAttribute('aria-pressed', callView ? 'true' : 'false');
+        callBtn.textContent = callView ? t('exit_call_btn') : t('call_view_btn');
+        callBtn.title = t('call_view_title');
+      }
+      if (callView) {
+        isSlideMode = true;
+        slidesBtn.classList.add('active');
+        scrollBtn.classList.remove('active');
+      }
+      updateSlideDisplay();
+      updateTabScrollState();
+    }
+
+    if (callBtn) {
+      callBtn.addEventListener('click', function () {
+        callView = !callView;
+        try { window.localStorage.setItem('cosy.callView', callView ? '1' : '0'); } catch (e) {}
+        if (!callView) {
+          isSlideMode = false;
+          scrollBtn.classList.add('active');
+          slidesBtn.classList.remove('active');
+        }
+        applyCallView();
+        deckControls.scrollIntoView({ behavior: 'smooth', block: 'start' });
+      });
+    }
 
     var hasLockedSlides = slides.some(function (s) { return !s.free; });
     var accessUnlocked = !!(window.CosyAuth && window.CosyAuth.getSession && window.CosyAuth.getSession());
@@ -1382,6 +1436,7 @@
     // Initialize display state
     updateSlideDisplay();
     updateTabScrollState();
+    applyCallView();
   }
 
   // Lighter Footer Note for Gated Session Pages
