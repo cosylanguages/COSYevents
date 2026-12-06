@@ -251,6 +251,10 @@
       gated_default_title: 'Exclusive Session Content',
       gated_desc: 'Access to facilitator notes and session recordings is reserved for enrolled students and teachers.',
       gated_btn: 'Register / Login via COSYlanguages 🔐',
+      access_gate_title: 'Log in to continue',
+      access_gate_body: 'The vocabulary is free to preview. Log in to open the discussion rounds and speaking tasks.',
+      access_login_btn: 'Log in',
+      access_locked: 'Locked',
       privacy_text: 'Privacy &amp; legal notice',
       ecosystem_note_part: 'Part of the',
       ecosystem_note_explore: 'Explore',
@@ -317,6 +321,10 @@
       gated_default_title: 'Contenu réservé de la session',
       gated_desc: 'L’accès aux notes de l’animateur et aux enregistrements est réservé aux élèves inscrits et aux enseignants.',
       gated_btn: 'S’inscrire / Se connecter via COSYlanguages 🔐',
+      access_gate_title: 'Connectez-vous pour continuer',
+      access_gate_body: 'Le vocabulaire est libre à la prévisualisation. Connectez-vous pour ouvrir les discussions et les tâches orales.',
+      access_login_btn: 'Se connecter',
+      access_locked: 'Verrouillé',
       privacy_text: 'Politique de confidentialité &amp; mentions légales',
       ecosystem_note_part: 'Fait partie de l’écosystème',
       ecosystem_note_explore: 'Explorer',
@@ -383,6 +391,10 @@
       gated_default_title: 'Contenuto esclusivo della sessione',
       gated_desc: 'L’accesso alle note del facilitatore e alle registrazioni è riservato agli studenti iscritti e agli insegnanti.',
       gated_btn: 'Registrati / Accedi via COSYlanguages 🔐',
+      access_gate_title: 'Accedi per continuare',
+      access_gate_body: 'Il vocabolario è libero da consultare. Accedi per aprire le discussioni e le attività orali.',
+      access_login_btn: 'Accedi',
+      access_locked: 'Bloccato',
       privacy_text: 'Informativa sulla privacy &amp; note legali',
       ecosystem_note_part: 'Parte dell’ecosistema',
       ecosystem_note_explore: 'Esplora',
@@ -449,6 +461,10 @@
       gated_default_title: 'Contenido exclusivo de la sesión',
       gated_desc: 'El acceso a las notas del facilitador y a las grabaciones está reservado a estudiantes matriculados y docentes.',
       gated_btn: 'Registrarse / Iniciar sesión con COSYlanguages 🔐',
+      access_gate_title: 'Inicia sesión para continuar',
+      access_gate_body: 'El vocabulario se puede consultar gratis. Inicia sesión para abrir las conversaciones y las tareas orales.',
+      access_login_btn: 'Iniciar sesión',
+      access_locked: 'Bloqueado',
       privacy_text: 'Política de privacidad y aviso legal',
       ecosystem_note_part: 'Forma parte del ecosistema',
       ecosystem_note_explore: 'Explorar',
@@ -515,6 +531,10 @@
       gated_default_title: 'Эксклюзивный контент сессии',
       gated_desc: 'Доступ к заметкам ведущего и записям сессий ограничен зачисленными студентами и преподавателями.',
       gated_btn: 'Зарегистрироваться / Войти через COSYlanguages 🔐',
+      access_gate_title: 'Войдите, чтобы продолжить',
+      access_gate_body: 'Словарь можно смотреть свободно. Войдите, чтобы открыть обсуждения и разговорные задания.',
+      access_login_btn: 'Войти',
+      access_locked: 'Закрыто',
       privacy_text: 'Политика конфиденциальности и правовая информация',
       ecosystem_note_part: 'Часть экосистемы',
       ecosystem_note_explore: 'Исследовать',
@@ -581,6 +601,10 @@
       gated_default_title: 'Αποκλειστικό περιεχόμενο συνεδρίας',
       gated_desc: 'Η πρόσβαση στις σημειώσεις συντονιστή και στις εγγραφές προορίζεται αποκλειστικά για εγγεγραμμένους μαθητές και καθηγητές.',
       gated_btn: 'Εγγραφή / Σύνδεση μέσω COSYlanguages 🔐',
+      access_gate_title: 'Συνδεθείτε για να συνεχίσετε',
+      access_gate_body: 'Το λεξιλόγιο είναι ελεύθερο για προεπισκόπηση. Συνδεθείτε για να ανοίξετε τις συζητήσεις και τις προφορικές εργασίες.',
+      access_login_btn: 'Σύνδεση',
+      access_locked: 'Κλειδωμένο',
       privacy_text: 'Πολιτική απορρήτου &amp; νομική σημείωση',
       ecosystem_note_part: 'Μέρος του οικοσυστήματος',
       ecosystem_note_explore: 'Εξερευνήστε',
@@ -856,10 +880,14 @@
 
     var slides = [];
 
-    // Check Strategy A: explicit .session-section elements (e.g. Basic Speaking Club)
+    // Check Strategy A: explicit .session-section elements, or the round cards
+    // used by the speaking-club decks. Both are already one section per page.
     var explicitSections = container.querySelectorAll('.session-section');
-    if (explicitSections.length > 1) {
-      explicitSections.forEach(function (el, idx) {
+    var cardSections = document.querySelector('.session-hero') ?
+      container.querySelectorAll('.card-grid > .card') : [];
+    if (explicitSections.length > 1 || cardSections.length > 1) {
+      var sectionList = explicitSections.length > 1 ? explicitSections : cardSections;
+      sectionList.forEach(function (el, idx) {
         var h = el.querySelector('h1, h2, h3, h4');
         var title = h ? h.textContent.trim() : (t('slide_counter_prefix') + ' ' + (idx + 1));
         slides.push({
@@ -951,7 +979,22 @@
       });
     });
 
-    if (slides.length <= 1) return; // Not enough content to warrant a slide deck
+    if (slides.length === 0) return;
+
+    // The vocabulary slide is the free preview: it is the preparation page a
+    // student needs before the session. Every other slide needs a signed-in
+    // account. Pages without a vocabulary slide still get one free slide so the
+    // deck is not a blank wall.
+    var hasVocabularySlide = slides.some(function (s) {
+      return s.title === t('vocabulary') || !!s.element.querySelector('.vocab-grid, .vocab-grid-10');
+    });
+    slides.forEach(function (s, idx) {
+      s.free = s.title === t('vocabulary') || s.title === t('overview') ||
+               !!s.element.querySelector('.vocab-grid, .vocab-grid-10') ||
+               (!hasVocabularySlide && idx === 0);
+    });
+
+    if (slides.length === 1 && slides[0].free) return;
 
     // Blocks that sit between rounds without being round blocks (the science
     // evaluation box, the final-challenge box) were never hidden, so they showed on
@@ -1043,6 +1086,116 @@
     var scrollBtn = deckControls.querySelector('.ce-btn-scroll');
     var fsBtn = deckControls.querySelector('.ce-slide-fs-btn');
 
+    var hasLockedSlides = slides.some(function (s) { return !s.free; });
+    var accessUnlocked = !!(window.CosyAuth && window.CosyAuth.getSession && window.CosyAuth.getSession());
+    var accessGateActive = false;
+    var accessGate = null;
+
+    function getLoginUrl() {
+      var base = '../../';
+      if (window.CosyAuth && window.CosyAuth._state && window.CosyAuth._state.baseUrl) {
+        base = window.CosyAuth._state.baseUrl;
+      } else {
+        var scripts = document.querySelectorAll('script[src]');
+        for (var i = 0; i < scripts.length; i++) {
+          var src = scripts[i].getAttribute('src') || '';
+          var idx = src.indexOf('shared/js/');
+          if (idx !== -1) { base = src.substring(0, idx); break; }
+        }
+      }
+      var next = window.location.pathname + window.location.search + window.location.hash;
+      return base + 'login.html?v=20261125-1&next=' + encodeURIComponent(next);
+    }
+
+    function buildAccessGate() {
+      if (!hasLockedSlides) return;
+      accessGate = document.createElement('div');
+      accessGate.className = 'ce-access-gate';
+      accessGate.setAttribute('role', 'region');
+      accessGate.setAttribute('aria-label', t('access_gate_title'));
+
+      var title = document.createElement('p');
+      title.className = 'ce-access-gate-title';
+      title.textContent = t('access_gate_title');
+
+      var body = document.createElement('p');
+      body.className = 'ce-access-gate-body';
+      body.textContent = t('access_gate_body');
+
+      var login = document.createElement('a');
+      login.className = 'ce-access-login-btn';
+      login.href = getLoginUrl();
+      login.textContent = t('access_login_btn');
+
+      accessGate.appendChild(title);
+      accessGate.appendChild(body);
+      accessGate.appendChild(login);
+
+      var firstLocked = slides.filter(function (s) { return !s.free; })[0];
+      if (firstLocked && firstLocked.element.parentNode) {
+        firstLocked.element.parentNode.insertBefore(accessGate, firstLocked.element);
+      } else {
+        container.appendChild(accessGate);
+      }
+    }
+
+    function applyAccessVisibility() {
+      if (!accessGate) return;
+      var locked = !accessUnlocked;
+      bodyElem.classList.toggle('ce-access-locked', locked);
+      bodyElem.classList.toggle('ce-access-gate-active', locked && accessGateActive);
+
+      slides.forEach(function (s) {
+        var hide = locked && (!s.free || accessGateActive);
+        s.element.classList.toggle('ce-access-hidden', hide);
+        (s.extras || []).forEach(function (extra) {
+          extra.classList.toggle('ce-access-hidden', hide);
+        });
+      });
+
+      if (locked && accessGateActive) {
+        accessGate.hidden = false;
+      } else if (locked && !isSlideMode) {
+        accessGate.hidden = false;
+      } else {
+        accessGate.hidden = true;
+      }
+
+      tabs.forEach(function (tab, idx) {
+        var lockedTab = locked && !slides[idx].free;
+        tab.classList.toggle('ce-access-tab-locked', lockedTab);
+        tab.setAttribute('aria-disabled', lockedTab ? 'true' : 'false');
+        var lock = tab.querySelector('.ce-tab-lock');
+        if (lockedTab && !lock) {
+          lock = document.createElement('span');
+          lock.className = 'ce-tab-lock';
+          lock.textContent = '🔒';
+          lock.setAttribute('aria-label', t('access_locked'));
+          tab.appendChild(lock);
+        } else if (!lockedTab && lock) {
+          lock.remove();
+        }
+      });
+    }
+
+    function showAccessGate() {
+      if (accessUnlocked || !accessGate) return;
+      accessGateActive = true;
+      isSlideMode = true;
+      slidesBtn.classList.add('active');
+      scrollBtn.classList.remove('active');
+      updateSlideDisplay();
+      accessGate.scrollIntoView({ behavior: 'smooth', block: 'center' });
+    }
+
+    function refreshAccessState() {
+      if (!accessGate) return;
+      if (!accessUnlocked && currentSlideIndex >= 0 && !slides[currentSlideIndex].free) {
+        accessGateActive = true;
+      }
+      updateSlideDisplay();
+    }
+
     function updateSlideDisplay() {
       if (!isSlideMode) {
         bodyElem.classList.remove('ce-slide-mode-active');
@@ -1054,6 +1207,7 @@
             if (body) body.style.display = 'block';
           }
         });
+        applyAccessVisibility();
         return;
       }
 
@@ -1094,15 +1248,28 @@
       nextBtn.disabled = currentSlideIndex === slides.length - 1;
       counterNum.textContent = currentSlideIndex + 1;
       progressFill.style.width = Math.round((currentSlideIndex + 1) / slides.length * 100) + '%';
+      applyAccessVisibility();
     }
 
     function goToSlide(idx) {
       if (idx < 0 || idx >= slides.length) return;
+      if (!accessUnlocked && !slides[idx].free) {
+        showAccessGate();
+        return;
+      }
+      if (!isSlideMode) {
+        isSlideMode = true;
+        slidesBtn.classList.add('active');
+        scrollBtn.classList.remove('active');
+      }
+      accessGateActive = false;
       currentSlideIndex = idx;
       updateSlideDisplay();
 
       deckControls.scrollIntoView({ behavior: 'smooth', block: 'start' });
     }
+
+    buildAccessGate();
 
     // Event Listeners for Slide Deck
     tabs.forEach(function (tab) {
@@ -1127,6 +1294,7 @@
 
     slidesBtn.addEventListener('click', function () {
       isSlideMode = true;
+      accessGateActive = false;
       slidesBtn.classList.add('active');
       scrollBtn.classList.remove('active');
       updateSlideDisplay();
@@ -1134,6 +1302,7 @@
 
     scrollBtn.addEventListener('click', function () {
       isSlideMode = false;
+      accessGateActive = false;
       scrollBtn.classList.add('active');
       slidesBtn.classList.remove('active');
       updateSlideDisplay();
@@ -1170,6 +1339,27 @@
         }
       }
     });
+
+    function handleAuthState(event) {
+      var session = event && event.detail ? event.detail.session : null;
+      accessUnlocked = !!session;
+      if (accessUnlocked) accessGateActive = false;
+      refreshAccessState();
+    }
+    window.addEventListener('cosy:auth', handleAuthState);
+
+    // CosyAuth loads asynchronously from this script. If auth is disabled (a
+    // local copy without Supabase), do not lock the page forever; otherwise a
+    // null session is the honest answer and the gate stays.
+    window.setTimeout(function () {
+      if (window.CosyAuth && window.CosyAuth._state && window.CosyAuth._state.enabled === false) {
+        accessUnlocked = true;
+        refreshAccessState();
+      } else if (window.CosyAuth && window.CosyAuth.getSession && window.CosyAuth.getSession()) {
+        accessUnlocked = true;
+        refreshAccessState();
+      }
+    }, 1500);
 
     // Initialize display state
     updateSlideDisplay();
@@ -1658,12 +1848,35 @@
     }
   }
 
+  // Localized quote decks sometimes carry one quote and no handler, so the
+  // "Next Page in Ledger" button is a control that cannot do anything. Hide it
+  // rather than leave a dead button on the page.
+  function hideDeadLedgerButton() {
+    var btn = document.getElementById('ledger-next-btn');
+    if (!btn) return;
+    var hasClickHandler = false;
+    var scripts = document.querySelectorAll('script:not([src])');
+    for (var i = 0; i < scripts.length; i++) {
+      var text = scripts[i].textContent || '';
+      if (/nextBtn\.addEventListener\s*\(\s*['"]click/.test(text)) {
+        hasClickHandler = true;
+        break;
+      }
+    }
+    if (!hasClickHandler) {
+      btn.hidden = true;
+      btn.style.display = 'none';
+      btn.setAttribute('aria-hidden', 'true');
+    }
+  }
+
   window.initSlideDeck = initSlideDeck;
   window.initClassroomWidgets = initClassroomWidgets;
 
   document.addEventListener('cosy:session-rendered', function () {
     initSlideDeck();
     initClassroomWidgets();
+    hideDeadLedgerButton();
   });
 
   if (document.readyState === 'loading') {
@@ -1672,6 +1885,7 @@
       checkEventConversion();
       initSlideDeck();
       initClassroomWidgets();
+      hideDeadLedgerButton();
       renderGatedFooterNote();
       checkWonderVoiceover();
 
@@ -1681,6 +1895,7 @@
     checkEventConversion();
     initSlideDeck();
     initClassroomWidgets();
+    hideDeadLedgerButton();
     renderGatedFooterNote();
     checkWonderVoiceover();
 

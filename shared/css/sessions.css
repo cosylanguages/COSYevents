@@ -6748,12 +6748,13 @@ body.theme-dark .session-jump-link.active {
   background: var(--cosy-color-surface, #ffffff);
   border: 1px solid var(--cosy-color-border, rgba(74, 107, 80, 0.12));
   border-radius: var(--cosy-radius-base, 18px);
-  padding: 1rem 1.25rem;
-  margin: 1.5rem 0 2rem;
+  padding: 0.85rem 1rem;
+  margin: 1.25rem auto 1.75rem;
+  max-width: 980px;
   box-shadow: var(--cosy-shadow-sm, 0 2px 12px rgba(46, 74, 51, 0.07));
   display: flex;
   flex-direction: column;
-  gap: 0.75rem;
+  gap: 0.65rem;
 }
 
 .ce-slide-deck-header {
@@ -6775,6 +6776,11 @@ body.theme-dark .session-jump-link.active {
   display: flex;
   gap: 0.5rem;
   padding-bottom: 2px;
+}
+
+@media (min-width: 900px) {
+  .ce-slide-tabs-scroll { overflow: visible; }
+  .ce-slide-tabs { flex-wrap: wrap; }
 }
 
 .ce-slide-tab {
@@ -6913,6 +6919,47 @@ body.theme-dark .session-jump-link.active {
   display: block !important;
   animation: slideFadeIn 0.3s ease-out;
 }
+
+/* Vocabulary is the free preview; later slides wait for a signed-in account. */
+.ce-access-hidden { display: none !important; }
+.ce-access-tab-locked { opacity: 0.72; }
+.ce-tab-lock { font-size: 0.72rem; line-height: 1; }
+.ce-access-gate {
+  grid-column: 1 / -1;
+  max-width: 640px;
+  margin: 1.5rem auto;
+  padding: 1.5rem;
+  background: var(--cosy-color-surface, #ffffff);
+  border: 1px solid var(--cosy-color-border, rgba(74, 107, 80, 0.15));
+  border-radius: var(--cosy-radius-base, 18px);
+  box-shadow: var(--cosy-shadow-sm, 0 2px 12px rgba(46, 74, 51, 0.07));
+  text-align: center;
+}
+.ce-access-gate[hidden] { display: none !important; }
+.ce-access-gate-title {
+  margin: 0 0 0.5rem;
+  font-family: var(--cosy-font-display, 'Fraunces', 'Literata', Georgia, serif);
+  font-size: 1.2rem;
+  font-weight: 700;
+  color: var(--cosy-color-ink, #222222);
+}
+.ce-access-gate-body {
+  margin: 0 auto 1rem;
+  max-width: 48ch;
+  font-size: 0.95rem;
+  line-height: 1.55;
+  color: var(--cosy-color-ink-soft, #4a4a4a);
+}
+.ce-access-login-btn {
+  display: inline-block;
+  padding: 0.65rem 1.2rem;
+  border-radius: var(--cosy-radius-full, 100px);
+  background: var(--cosy-primary-fill, #087a80);
+  color: #ffffff;
+  font-weight: 700;
+  text-decoration: none;
+}
+.ce-access-login-btn:hover { background: var(--cosy-primary-fill-hover, #0b4749); }
 
 @keyframes slideFadeIn {
   from { opacity: 0; transform: translateY(6px); }
