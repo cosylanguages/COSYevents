@@ -32,12 +32,11 @@
             key: 'data', repo: 'COSYdata', icon: '📖',
             title: 'Vocabulary of the Day',
             url: BASE + 'COSYdata/',
-            description: 'Word, verb, verb + preposition, phrasal verb and idiom of the day, generated from the dictionary.',
+            description: 'Noun, verb, adjective and idiom of the day, generated from the dictionary.',
             slots: [
-                { label: 'Word of the Day', icon: '📖' },
+                { label: 'Noun of the Day', icon: '📖' },
                 { label: 'Verb of the Day', icon: '🔤' },
-                { label: 'Verb + Preposition', icon: '🧩' },
-                { label: 'Phrasal Verb of the Day', icon: '🔗' },
+                { label: 'Adjective of the Day', icon: '🎨' },
                 { label: 'Idiom of the Day', icon: '💬' }
             ]
         },
@@ -56,12 +55,11 @@
             key: 'languages', repo: 'COSYlanguages', icon: '🌍',
             title: 'Daily Strip',
             url: BASE + 'COSYlanguages/',
-            description: 'The hub daily strip: word, verb, speaking and writing prompts, a fun fact and a tongue twister, with level filtering.',
+            description: 'The hub daily strip: word, verb, speaking and writing prompts and a fun fact, with level filtering.',
             slots: [
                 { label: 'Word & Verb', icon: '📖' },
                 { label: 'Speaking & Writing', icon: '✍️' },
-                { label: 'Fun Fact', icon: '💡' },
-                { label: 'Tongue Twister', icon: '👅' }
+                { label: 'Fun Fact', icon: '💡' }
             ]
         },
         {
@@ -79,27 +77,26 @@
         {
             key: 'tools', repo: 'COSYtools', icon: '🛠️',
             title: 'Daily Drills',
-            url: BASE + 'COSYtools/practice/daily/',
+            url: BASE + 'COSYtools/#daily',
             description: 'Drill today\'s verb conjugation and guess the preposition, tuned to the vocabulary of the day.',
             slots: [
                 { label: 'Conjugation Drill', icon: '🔤' },
                 { label: 'Preposition Drill', icon: '🎯' }
             ]
-        },
-        {
-            key: 'platform', repo: 'COSYplatform', icon: '👅',
-            title: 'Tongue Twister & Pronunciation',
-            url: BASE + 'COSYplatform/profile.html',
-            description: 'A level-aware tongue twister on your student profile, with a listen-and-repeat warm-up.',
-            slots: [
-                { label: 'Tongue Twister of the Day', icon: '👅' }
-            ]
         }
     ];
+
+    // The gateway does not advertise the COSYplatform tongue-twister surface.
+    // The registry can still list it, so every render path drops it.
+    var HIDDEN_DESTINATIONS = ['platform'];
+    function isVisibleDestination(dest) {
+        return HIDDEN_DESTINATIONS.indexOf(dest.key) === -1;
+    }
 
     var I18N = {
         en: { more: 'More dailies across COSYlanguages', heading: 'Daily across the COSYlanguages ecosystem', sub: 'Every daily element stays in the repository that owns it — follow a card to read it there.', self: 'You are here', open: 'Open' },
         fr: { more: 'Plus de quotidiens dans COSYlanguages', heading: 'Le quotidien dans l\'écosystème COSYlanguages', sub: 'Chaque élément quotidien reste dans le dépôt qui le possède — suivez une carte pour le lire là-bas.', self: 'Vous êtes ici', open: 'Ouvrir' },
+        de: { more: 'Mehr Tägliches in COSYlanguages', heading: 'Täglich im COSYlanguages-Ökosystem', sub: 'Jedes tägliche Element bleibt in dem Repository, dem es gehört — folgen Sie einer Karte, um es dort zu lesen.', self: 'Sie sind hier', open: 'Öffnen' },
         it: { more: 'Altri quotidiani in COSYlanguages', heading: 'Il quotidiano nell\'ecosistema COSYlanguages', sub: 'Ogni elemento quotidiano resta nel repository che lo possiede — segui una scheda per leggerlo lì.', self: 'Sei qui', open: 'Apri' },
         ru: { more: 'Ещё ежедневное в COSYlanguages', heading: 'Ежедневное в экосистеме COSYlanguages', sub: 'Каждый ежедневный элемент остаётся в своём репозитории — откройте карточку, чтобы прочитать его там.', self: 'Вы здесь', open: 'Открыть' },
         el: { more: 'Περισσότερα καθημερινά στο COSYlanguages', heading: 'Καθημερινά στο οικοσύστημα COSYlanguages', sub: 'Κάθε καθημερινό στοιχείο μένει στο αποθετήριο που το κατέχει — ακολουθήστε μια κάρτα για να το διαβάσετε εκεί.', self: 'Είστε εδώ', open: 'Άνοιγμα' }
@@ -110,36 +107,39 @@
     var CARD_I18N = {
         en: {},
         fr: {
-            data: { title: 'Vocabulaire du jour', description: 'Mot, verbe, verbe + préposition, verbe à particule et expression du jour, générés à partir du dictionnaire.' },
+            data: { title: 'Vocabulaire du jour', description: 'Nom, verbe, adjectif et expression du jour, générés à partir du dictionnaire.' },
             practice: { title: 'Expression orale et écrite', description: "Invites quotidiennes d'expression orale et écrite, plus le Défi du jour avec séries." },
-            languages: { title: 'Bandeau quotidien', description: "Le bandeau quotidien du hub : mot, verbe, invites d'oral et d'écrit, une anecdote et un virelangue, avec filtre par niveau." },
+            languages: { title: 'Bandeau quotidien', description: "Le bandeau quotidien du hub : mot, verbe, invites d'oral et d'écrit et une anecdote, avec filtre par niveau." },
             events: { title: 'Culture et événements', description: 'Projecteurs du jour : fête du jour, science, musique, cinéma et télévision.' },
             tools: { title: 'Exercices quotidiens', description: "Entraînez la conjugaison du verbe du jour et devinez la préposition, en lien avec le vocabulaire du jour." },
-            platform: { title: 'Virelangue et prononciation', description: "Un virelangue adapté à votre niveau sur votre profil étudiant, avec un échauffement écouter-et-répéter." }
+        },
+        de: {
+            data: { title: 'Wort des Tages', description: 'Substantiv, Verb, Adjektiv und Redewendung des Tages, aus dem Wörterbuch erzeugt.' },
+            practice: { title: 'Sprechen und Schreiben', description: 'Tägliche Sprech- und Schreibimpulse plus die Tagesherausforderung mit Serien.' },
+            languages: { title: 'Tägliche Übung', description: 'Die tägliche Übung des Hubs: Wort, Verb, Sprech- und Schreibimpulse und eine Fun Fact, mit Niveaufilter.' },
+            events: { title: 'Kultur und Veranstaltungen', description: 'Tägliche Spotlights: Feiertag des Tages, Wissenschaft, Musik, Film und TV.' },
+            tools: { title: 'Tägliche Übungen', description: 'Üben Sie die Konjugation des Verbs des Tages und erraten Sie die Präposition, passend zum Wort des Tages.' },
         },
         it: {
-            data: { title: 'Vocabolario del giorno', description: 'Parola, verbo, verbo + preposizione, phrasal verb e modo di dire del giorno, generati dal dizionario.' },
+            data: { title: 'Vocabolario del giorno', description: 'Nome, verbo, aggettivo e modo di dire del giorno, generati dal dizionario.' },
             practice: { title: 'Parlato e scritto', description: 'Spunti quotidiani di speaking e writing più la Sfida del giorno con le serie.' },
-            languages: { title: 'Striscia quotidiana', description: "La striscia quotidiana dell'hub: parola, verbo, spunti di speaking e writing, una curiosità e uno scioglilingua, con filtro per livello." },
+            languages: { title: 'Striscia quotidiana', description: "La striscia quotidiana dell'hub: parola, verbo, spunti di speaking e writing e una curiosità, con filtro per livello." },
             events: { title: 'Cultura ed eventi', description: 'Riflettori del giorno: festa del giorno, scienza, musica, cinema e TV.' },
             tools: { title: 'Esercizi quotidiani', description: 'Esercita la coniugazione del verbo del giorno e indovina la preposizione, in linea con il vocabolario del giorno.' },
-            platform: { title: 'Scioglilingua e pronuncia', description: 'Uno scioglilingua adatto al tuo livello nel profilo studente, con un riscaldamento ascolta-e-ripeti.' }
         },
         ru: {
-            data: { title: 'Слово дня', description: 'Слово, глагол, глагол + предлог, фразовый глагол и идиома дня — генерируются из словаря.' },
+            data: { title: 'Слово дня', description: 'Существительное, глагол, прилагательное и идиома дня — генерируются из словаря.' },
             practice: { title: 'Говорение и письмо', description: 'Ежедневные задания на говорение и письмо плюс «Вызов дня» с сериями.' },
-            languages: { title: 'Дневная лента', description: 'Дневная лента хаба: слово, глагол, задания на говорение и письмо, интересный факт и скороговорка, с фильтром по уровню.' },
+            languages: { title: 'Дневная лента', description: 'Дневная лента хаба: слово, глагол, задания на говорение и письмо и интересный факт, с фильтром по уровню.' },
             events: { title: 'Культура и события', description: 'Ежедневные подборки: праздник дня, наука, музыка, кино и ТВ.' },
             tools: { title: 'Ежедневные упражнения', description: 'Тренируйте спряжение глагола дня и угадывайте предлог — в связке со словарём дня.' },
-            platform: { title: 'Скороговорка и произношение', description: 'Скороговорка по вашему уровню в профиле ученика с разминкой «слушай и повторяй».' }
         },
         el: {
-            data: { title: 'Λέξη της ημέρας', description: 'Λέξη, ρήμα, ρήμα + πρόθεση, phrasal verb και ιδιωτισμός της ημέρας, από το λεξικό.' },
+            data: { title: 'Λέξη της ημέρας', description: 'Ουσιαστικό, ρήμα, επίθετο και ιδιωτισμός της ημέρας, από το λεξικό.' },
             practice: { title: 'Ομιλία και γραφή', description: 'Καθημερινά θέματα ομιλίας και γραφής και η Πρόκληση της ημέρας με σερί.' },
-            languages: { title: 'Καθημερινή λωρίδα', description: 'Η καθημερινή λωρίδα του κόμβου: λέξη, ρήμα, θέματα ομιλίας και γραφής, μια διασκεδαστική πληροφορία και ένας γλωσσοδέτης, με φίλτρο επιπέδου.' },
+            languages: { title: 'Καθημερινή λωρίδα', description: 'Η καθημερινή λωρίδα του κόμβου: λέξη, ρήμα, θέματα ομιλίας και γραφής και μια διασκεδαστική πληροφορία, με φίλτρο επιπέδου.' },
             events: { title: 'Πολιτισμός και εκδηλώσεις', description: 'Καθημερινά στιγμιότυπα: γιορτή της ημέρας, επιστήμη, μουσική, κινηματογράφος και τηλεόραση.' },
             tools: { title: 'Καθημερινές ασκήσεις', description: 'Εξασκηθείτε στην κλίση του ρήματος της ημέρας και μαντέψτε την πρόθεση, με βάση το λεξικό της ημέρας.' },
-            platform: { title: 'Γλωσσοδέτης και προφορά', description: 'Ένας γλωσσοδέτης για το επίπεδό σας στο προφίλ μαθητή, με προθέρμανση ακούω-και-επαναλαμβάνω.' }
         }
     };
 
@@ -192,8 +192,11 @@
 
     // Compact form for embedding under another daily surface (the hub strip): one line of chips
     // linking to the other owners. Hover or focus a chip to see what that owner publishes each day.
-    function compactHTML(selfKey, t, lang) {
-        var chips = DESTINATIONS.filter(function (d) { return d.key !== selfKey; }).map(function (d) {
+    function compactHTML(selfKey, t, lang, exclude) {
+        var hidden = exclude || [];
+        var chips = DESTINATIONS.filter(function (d) {
+            return d.key !== selfKey && hidden.indexOf(d.key) === -1 && isVisibleDestination(d);
+        }).map(function (d) {
             var tip = d.slots.map(function (s) { return s.label; }).join(' · ');
             var copy = cardCopy(lang, d);
             return '<a class="daily-directory-chip" href="' + escapeHTML(d.url) + '" target="_blank" rel="noopener" title="' + escapeHTML(tip) + '">' +
@@ -212,7 +215,10 @@
         var lang = (host.getAttribute('data-lang') || document.documentElement.lang || 'en').slice(0, 2);
         var t = stringsFor(lang);
         if (host.getAttribute('data-compact') === 'true') {
-            host.innerHTML = compactHTML(selfKey, t, lang);
+            var exclude = (host.getAttribute('data-exclude') || '').split(',')
+                .map(function (key) { return key.trim(); })
+                .filter(Boolean);
+            host.innerHTML = compactHTML(selfKey, t, lang, exclude);
             return;
         }
         var titleId = 'daily-directory-title-' + (++instanceSeq);
@@ -224,7 +230,7 @@
                     '<p class="daily-directory-sub">' + escapeHTML(t.sub) + '</p>' +
                 '</header>' +
                 '<div class="daily-directory-grid">' +
-                    DESTINATIONS.map(function (d) { return cardHTML(d, selfKey, t, lang); }).join('') +
+                    DESTINATIONS.filter(isVisibleDestination).map(function (d) { return cardHTML(d, selfKey, t, lang); }).join('') +
                 '</div>' +
             '</section>';
     }
@@ -234,7 +240,7 @@
         if (!manifest || !Array.isArray(manifest.directory) || !manifest.directory.length) return null;
         var byId = {};
         (manifest.elements || []).forEach(function (el) { byId[el.id] = el; });
-        return manifest.directory.map(function (host) {
+        return manifest.directory.filter(function (host) { return HIDDEN_DESTINATIONS.indexOf(host.key) === -1; }).map(function (host) {
             return {
                 key: host.key,
                 repo: host.repo,
@@ -307,7 +313,7 @@
         render: render,
         renderCompact: function (host) { host.setAttribute('data-compact', 'true'); render(host); host.__dailyDirectoryRendered = true; },
         destinations: function () {
-            return DESTINATIONS.map(function (d) {
+            return DESTINATIONS.filter(isVisibleDestination).map(function (d) {
                 return {
                     key: d.key, repo: d.repo, title: d.title, icon: d.icon, url: d.url,
                     description: d.description,

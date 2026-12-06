@@ -1,6 +1,6 @@
 {
   "source": "https://cosylanguages.github.io/COSYlanguages/",
-  "fetchedAt": "2026-12-02T13:02:11.658Z",
+  "fetchedAt": "2026-12-06T23:01:19.203Z",
   "files": {
     "shared/css/tokens.css": {
       "sha256": "161b50daccd225d4b06fff4bcddcc77bebce4c48e0deace1edec875f2c223551",
@@ -23,8 +23,8 @@
       "bytes": 38114
     },
     "js/daily-directory.js": {
-      "sha256": "28e4318eb384bd0df7e8b5ae7248d318891c563a4d933aaa73f9a60d62db85b0",
-      "bytes": 19392
+      "sha256": "d9a290d794c0d268719d0d513f212e6e6d903df34f19bd8e5d0a04a1ac0fab3c",
+      "bytes": 19587
     },
     "fonts/fraunces-latin-soft-normal.woff2": {
       "sha256": "9fc3a8586b9152f25ffb3627789e5b1b4a9437b2bf67fb1bee275833bf05fcaa",
