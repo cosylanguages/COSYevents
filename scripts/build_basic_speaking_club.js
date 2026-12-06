@@ -397,7 +397,7 @@ function roundItems(s, cfg, n) {
     if (cfg.key === 'C1-C2') {
       return [
         { main: `${s.question} Take a position and use “${w(0)}” and “${w(1)}” to defend it.`, personal: `What is the strongest counter-argument?` },
-        { main: `The model answer is “${mq}”. Rewrite it for a sceptical academic audience, keeping “${w(2)}”.`, personal: `What did you change: lexis, grammar, or tone?` },
+        { main: `The model answer is “${mq}”. Rewrite it for a sceptical academic audience, keeping “${w(2)}”.`, personal: `Which words or tone did you change? Say the new version aloud.` },
         { main: `Some people say “${mq}”. Use “${w(3)}” or “${w(4)}” to challenge the claim, then qualify your challenge.`, personal: `What evidence would you need?` },
         { main: `Tell a short case study about “${theme}” using “${w(5)}”, “${w(6)}”, and “${w(7)}”. End with a policy implication.`, personal: `Who would benefit from your proposal?` },
         { main: `Which of the ten words is most contested in “${theme}”? Choose one and explain the disagreement.`, personal: `Which stakeholder would disagree most?` }

@@ -109,7 +109,7 @@ rounds:
       - main: How is food both a private pleasure and a political act? Take a position and use “gastronomy” and “terroir” to defend it.
         personal: What is the strongest counter-argument?
       - main: 'The model answer is “A defensible view is that every meal is both: it expresses taste and it participates in a system of production and power”. Rewrite it for a sceptical academic audience, keeping “food sovereignty”.'
-        personal: 'What did you change: lexis, grammar, or tone?'
+        personal: Which words or tone did you change? Say the new version aloud.
       - main: 'Some people say “A defensible view is that every meal is both: it expresses taste and it participates in a system of production and power”. Use “ultra-processed” or “provenance” to challenge the claim, then qualify your challenge.'
         personal: What evidence would you need?
       - main: Tell a short case study about “Food, Identity & the Political Plate” using “conviviality”, “cultural hybridity”, and “scarcity”. End with a policy implication.
@@ -234,7 +234,7 @@ Synonyms / antonyms: need = necessitate ≠ forgo · use = utilise ≠ squander 
 1. **Main:** How is food both a private pleasure and a political act? Take a position and use “gastronomy” and “terroir” to defend it.
    **Personal:** What is the strongest counter-argument?
 2. **Main:** The model answer is “A defensible view is that every meal is both: it expresses taste and it participates in a system of production and power”. Rewrite it for a sceptical academic audience, keeping “food sovereignty”.
-   **Personal:** What did you change: lexis, grammar, or tone?
+   **Personal:** Which words or tone did you change? Say the new version aloud.
 3. **Main:** Some people say “A defensible view is that every meal is both: it expresses taste and it participates in a system of production and power”. Use “ultra-processed” or “provenance” to challenge the claim, then qualify your challenge.
    **Personal:** What evidence would you need?
 4. **Main:** Tell a short case study about “Food, Identity & the Political Plate” using “conviviality”, “cultural hybridity”, and “scarcity”. End with a policy implication.

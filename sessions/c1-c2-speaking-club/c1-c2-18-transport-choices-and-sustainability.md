@@ -109,7 +109,7 @@ rounds:
       - main: How do transport policy and behaviour shape each other? Take a position and use “congestion” and “emissions” to defend it.
         personal: What is the strongest counter-argument?
       - main: The model answer is “My own view is that infrastructure shapes behaviour more reliably than persuasion, so policy must lead”. Rewrite it for a sceptical academic audience, keeping “infrastructure”.
-        personal: 'What did you change: lexis, grammar, or tone?'
+        personal: Which words or tone did you change? Say the new version aloud.
       - main: Some people say “My own view is that infrastructure shapes behaviour more reliably than persuasion, so policy must lead”. Use “subsidy” or “electric vehicle” to challenge the claim, then qualify your challenge.
         personal: What evidence would you need?
       - main: Tell a short case study about “Transport Policy, Behaviour & the Politics of Mobility” using “urban planning”, “last mile”, and “active travel”. End with a policy implication.
@@ -234,7 +234,7 @@ Synonyms / antonyms: need = necessitate ≠ forgo · use = utilise ≠ squander 
 1. **Main:** How do transport policy and behaviour shape each other? Take a position and use “congestion” and “emissions” to defend it.
    **Personal:** What is the strongest counter-argument?
 2. **Main:** The model answer is “My own view is that infrastructure shapes behaviour more reliably than persuasion, so policy must lead”. Rewrite it for a sceptical academic audience, keeping “infrastructure”.
-   **Personal:** What did you change: lexis, grammar, or tone?
+   **Personal:** Which words or tone did you change? Say the new version aloud.
 3. **Main:** Some people say “My own view is that infrastructure shapes behaviour more reliably than persuasion, so policy must lead”. Use “subsidy” or “electric vehicle” to challenge the claim, then qualify your challenge.
    **Personal:** What evidence would you need?
 4. **Main:** Tell a short case study about “Transport Policy, Behaviour & the Politics of Mobility” using “urban planning”, “last mile”, and “active travel”. End with a policy implication.

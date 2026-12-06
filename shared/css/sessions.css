@@ -6748,24 +6748,26 @@ body.theme-dark .session-jump-link.active {
   background: var(--cosy-color-surface, #ffffff);
   border: 1px solid var(--cosy-color-border, rgba(74, 107, 80, 0.12));
   border-radius: var(--cosy-radius-base, 18px);
-  padding: 1rem 1.25rem;
-  margin: 1.5rem 0 2rem;
+  padding: 0.85rem 1rem;
+  margin: 1.25rem auto 1.75rem;
+  max-width: 980px;
   box-shadow: var(--cosy-shadow-sm, 0 2px 12px rgba(46, 74, 51, 0.07));
   display: flex;
   flex-direction: column;
-  gap: 0.75rem;
+  gap: 0.65rem;
 }
 
 .ce-slide-deck-header {
   display: flex;
-  justify-content: space-between;
-  align-items: center;
-  gap: 1rem;
-  flex-wrap: wrap;
+  flex-direction: column;
+  align-items: stretch;
+  gap: 0.5rem;
 }
 
+/* One row of tabs that scrolls sideways. Wrapping eleven round names into
+   four rows made the bar taller than the content it navigates. */
 .ce-slide-tabs-scroll {
-  flex: 1;
+  width: 100%;
   overflow-x: auto;
   scrollbar-width: thin;
   -webkit-overflow-scrolling: touch;
@@ -6773,9 +6775,25 @@ body.theme-dark .session-jump-link.active {
 
 .ce-slide-tabs {
   display: flex;
+  flex-wrap: nowrap;
   gap: 0.5rem;
   padding-bottom: 2px;
 }
+
+.ce-slide-tabs-scroll.is-scrollable {
+  -webkit-mask-image: linear-gradient(to right, #000 0, #000 calc(100% - 28px), transparent 100%);
+  mask-image: linear-gradient(to right, #000 0, #000 calc(100% - 28px), transparent 100%);
+}
+.ce-slide-tabs-scroll.is-scrollable:not(.is-at-start) {
+  -webkit-mask-image: linear-gradient(to right, transparent 0, #000 28px, #000 calc(100% - 28px), transparent 100%);
+  mask-image: linear-gradient(to right, transparent 0, #000 28px, #000 calc(100% - 28px), transparent 100%);
+}
+.ce-slide-tabs-scroll.is-scrollable.is-at-end {
+  -webkit-mask-image: linear-gradient(to right, transparent 0, #000 28px, #000 100%);
+  mask-image: linear-gradient(to right, transparent 0, #000 28px, #000 100%);
+}
+
+.ce-slide-mode-toggle { align-self: flex-end; }
 
 .ce-slide-tab {
   background: var(--cosy-color-cream, #fdfcf8);
@@ -6913,6 +6931,47 @@ body.theme-dark .session-jump-link.active {
   display: block !important;
   animation: slideFadeIn 0.3s ease-out;
 }
+
+/* Vocabulary is the free preview; later slides wait for a signed-in account. */
+.ce-access-hidden { display: none !important; }
+.ce-access-tab-locked { opacity: 0.72; }
+.ce-tab-lock { font-size: 0.72rem; line-height: 1; }
+.ce-access-gate {
+  grid-column: 1 / -1;
+  max-width: 640px;
+  margin: 1.5rem auto;
+  padding: 1.5rem;
+  background: var(--cosy-color-surface, #ffffff);
+  border: 1px solid var(--cosy-color-border, rgba(74, 107, 80, 0.15));
+  border-radius: var(--cosy-radius-base, 18px);
+  box-shadow: var(--cosy-shadow-sm, 0 2px 12px rgba(46, 74, 51, 0.07));
+  text-align: center;
+}
+.ce-access-gate[hidden] { display: none !important; }
+.ce-access-gate-title {
+  margin: 0 0 0.5rem;
+  font-family: var(--cosy-font-display, 'Fraunces', 'Literata', Georgia, serif);
+  font-size: 1.2rem;
+  font-weight: 700;
+  color: var(--cosy-color-ink, #222222);
+}
+.ce-access-gate-body {
+  margin: 0 auto 1rem;
+  max-width: 48ch;
+  font-size: 0.95rem;
+  line-height: 1.55;
+  color: var(--cosy-color-ink-soft, #4a4a4a);
+}
+.ce-access-login-btn {
+  display: inline-block;
+  padding: 0.65rem 1.2rem;
+  border-radius: var(--cosy-radius-full, 100px);
+  background: var(--cosy-primary-fill, #087a80);
+  color: #ffffff;
+  font-weight: 700;
+  text-decoration: none;
+}
+.ce-access-login-btn:hover { background: var(--cosy-primary-fill-hover, #0b4749); }
 
 @keyframes slideFadeIn {
   from { opacity: 0; transform: translateY(6px); }
@@ -7543,6 +7602,9 @@ html[data-theme="dark"] .hybrid-badge { color: #f0c36b !important; }
   .ce-nav-right .cosy-account-login-btn { padding: 0.35rem 0.55rem; font-size: 0.8rem; white-space: nowrap; }
   .ce-nav-right .ce-lang-label { display: none; }
   .ce-theme-btn { width: 34px; height: 34px; }
+  .sd-jump-links { flex-wrap: wrap; overflow-x: visible; white-space: normal; }
+  .sd-jump-link { flex-shrink: 1; }
+  .session-hero .session-date { font-size: clamp(0.72rem, 3.2vw, 1.05rem); white-space: nowrap; }
 }
 
 /* Club pages: stack content and sidebar on tablets/phones */
@@ -7619,6 +7681,21 @@ html[data-theme="dark"] .grammar-gap.correct {
 
 html[data-theme="dark"] .grammar-gap.incorrect {
   color: #ffb4ab;
+}
+
+/* Bare session sections (vocabulary, structure, rounds) do not need the
+   generic 3rem section padding plus the title's own 3rem margin: together
+   they left ~128px of empty air between a card and the next heading. */
+.content-container > section#vocabulary,
+.content-container > section#structure,
+.content-container > section#rounds {
+  padding-top: 1.25rem;
+  padding-bottom: 1.25rem;
+}
+.content-container > section#vocabulary > .section-title:first-child,
+.content-container > section#structure > .section-title:first-child,
+.content-container > section#rounds > .section-title:first-child {
+  margin-top: 0;
 }
 
 /* ─── Equal, compact session cards ─── */

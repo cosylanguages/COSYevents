@@ -109,7 +109,7 @@ rounds:
       - main: When is engagement a meaningful ideal, and when is it a managerial demand? Take a position and use “autonomy” and “recognition” to defend it.
         personal: What is the strongest counter-argument?
       - main: The model answer is “It could be contended that engagement discourse often shifts responsibility onto workers while leaving structures intact”. Rewrite it for a sceptical academic audience, keeping “purpose”.
-        personal: 'What did you change: lexis, grammar, or tone?'
+        personal: Which words or tone did you change? Say the new version aloud.
       - main: Some people say “It could be contended that engagement discourse often shifts responsibility onto workers while leaving structures intact”. Use “micromanagement” or “career capital” to challenge the claim, then qualify your challenge.
         personal: What evidence would you need?
       - main: Tell a short case study about “Engagement, Autonomy & the Managerial Ideal” using “feedback”, “intrinsic motivation”, and “work culture”. End with a policy implication.
@@ -234,7 +234,7 @@ Synonyms / antonyms: need = necessitate ≠ forgo · use = utilise ≠ squander 
 1. **Main:** When is engagement a meaningful ideal, and when is it a managerial demand? Take a position and use “autonomy” and “recognition” to defend it.
    **Personal:** What is the strongest counter-argument?
 2. **Main:** The model answer is “It could be contended that engagement discourse often shifts responsibility onto workers while leaving structures intact”. Rewrite it for a sceptical academic audience, keeping “purpose”.
-   **Personal:** What did you change: lexis, grammar, or tone?
+   **Personal:** Which words or tone did you change? Say the new version aloud.
 3. **Main:** Some people say “It could be contended that engagement discourse often shifts responsibility onto workers while leaving structures intact”. Use “micromanagement” or “career capital” to challenge the claim, then qualify your challenge.
    **Personal:** What evidence would you need?
 4. **Main:** Tell a short case study about “Engagement, Autonomy & the Managerial Ideal” using “feedback”, “intrinsic motivation”, and “work culture”. End with a policy implication.

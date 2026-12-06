@@ -463,6 +463,27 @@ measured at every colour stop and the worst one decides, so a light end cannot
 hide behind a dark start. A hero painted with a background photo is skipped
 rather than guessed at.
 
+## Session access preview
+
+The deck bar is both navigation and the free preview. `initSlideDeck()` marks the
+overview and any slide containing `.vocab-grid` / `.vocab-grid-10` as free; every
+other slide is locked until `CosyAuth` reports a session. The gate card links to
+`login.html?next=...`, and the deck listens for `cosy:auth` so the page unlocks
+without a reload. This is a reader-facing gate, not a security boundary: the
+markup is still in the page. Use the token-gated template when the content must
+actually be private.
+
+Speaking-club decks use `.card-grid > .card` as their slides, so they get the
+same Next/Previous navigation and the same vocabulary preview. The deck bar is
+capped at 980px so it lines up with `.content-container`; tabs wrap on desktop
+and scroll horizontally on phones.
+
+`goToSlide()` must switch `isSlideMode` on. Next/Previous are visible in scroll
+mode, and without that switch `updateSlideDisplay()` returned early and the
+counter moved while the page did not. `hideDeadLedgerButton()` hides the
+localized quote-deck button when no inline script attached a click handler,
+because a visible control that cannot change the quote reads as broken.
+
 ## Inline CSS
 
 Session pages are hand-authored, so a page-level `<style>` block wins over the
