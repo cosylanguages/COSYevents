@@ -230,3 +230,27 @@ html:not([data-theme="dark"]) .hub-nav-link:hover {
   background: var(--pl-ink) !important;
   color: var(--pl-paper) !important;
 }
+
+/* daily culture pulse: a printed index card */
+html:not([data-theme="dark"]) .daily-spotlights-container {
+  background: var(--pl-paper) !important;
+  border: 2px solid var(--pl-ink) !important;
+  border-radius: 3px !important;
+  box-shadow: 6px 6px 0 rgba(28, 25, 23, .14) !important;
+}
+html:not([data-theme="dark"]) .daily-spotlight-card {
+  background: var(--pl-card) !important;
+  border: 2px solid var(--pl-ink) !important;
+  border-radius: 3px !important;
+  box-shadow: 4px 4px 0 rgba(28, 25, 23, .12) !important;
+}
+html:not([data-theme="dark"]) .daily-spotlights-date-badge {
+  background: #f2ece0 !important;
+  border: 1px solid var(--pl-ink) !important;
+  border-radius: 2px !important;
+  color: var(--pl-ink) !important;
+}
+html:not([data-theme="dark"]) .spotlight-badge,
+html:not([data-theme="dark"]) .spotlight-year-badge {
+  border-radius: 2px !important;
+}

@@ -35,7 +35,7 @@
       n.setAttribute('aria-pressed', dark ? 'true' : 'false');
       n.setAttribute('aria-label', dark ? 'Switch to light theme' : 'Switch to dark theme');
       n.setAttribute('title', dark ? 'Switch to light theme' : 'Switch to dark theme');
-      if (!n.hasAttribute('data-keep-label')) n.textContent = dark ? '☀️' : '🌙';
+      if (!n.hasAttribute('data-keep-label')) n.textContent = dark ? '☀' : '☾';
     }
   }
 
