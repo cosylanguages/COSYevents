@@ -587,7 +587,7 @@
 
     // Dropdown Menu Trigger
     html += '<div class="ce-lang-menu-wrapper">';
-    html += '<button type="button" class="ce-lang-trigger" aria-expanded="false" aria-controls="ce-lang-menu" aria-label="' + getUiString('trigger_aria', currentLang) + '">🌐</button>';
+    html += '<button type="button" class="ce-lang-trigger" aria-expanded="false" aria-controls="ce-lang-menu" aria-label="' + getUiString('trigger_aria', currentLang) + '">' + String(currentLang || 'EN').toUpperCase() + '</button>';
 
     // Dropdown Menu Content
     html += '<div class="ce-lang-menu" id="ce-lang-menu" hidden>';
