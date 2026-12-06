@@ -109,7 +109,7 @@ rounds:
       - main: What happens when leisure is expected to be productive? Take a position and use “mastery” and “deliberate practice” to defend it.
         personal: What is the strongest counter-argument?
       - main: The model answer is “It seems to me that making leisure productive destroys the very thing that makes it restorative”. Rewrite it for a sceptical academic audience, keeping “flow”.
-        personal: 'What did you change: lexis, grammar, or tone?'
+        personal: Which words or tone did you change? Say the new version aloud.
       - main: Some people say “It seems to me that making leisure productive destroys the very thing that makes it restorative”. Use “plateau” or “transfer” to challenge the claim, then qualify your challenge.
         personal: What evidence would you need?
       - main: Tell a short case study about “Leisure, Productivity & the Instrumentalisation of Play” using “motivation”, “social fabric”, and “burnout”. End with a policy implication.
@@ -234,7 +234,7 @@ Synonyms / antonyms: need = necessitate ≠ forgo · use = utilise ≠ squander 
 1. **Main:** What happens when leisure is expected to be productive? Take a position and use “mastery” and “deliberate practice” to defend it.
    **Personal:** What is the strongest counter-argument?
 2. **Main:** The model answer is “It seems to me that making leisure productive destroys the very thing that makes it restorative”. Rewrite it for a sceptical academic audience, keeping “flow”.
-   **Personal:** What did you change: lexis, grammar, or tone?
+   **Personal:** Which words or tone did you change? Say the new version aloud.
 3. **Main:** Some people say “It seems to me that making leisure productive destroys the very thing that makes it restorative”. Use “plateau” or “transfer” to challenge the claim, then qualify your challenge.
    **Personal:** What evidence would you need?
 4. **Main:** Tell a short case study about “Leisure, Productivity & the Instrumentalisation of Play” using “motivation”, “social fabric”, and “burnout”. End with a policy implication.

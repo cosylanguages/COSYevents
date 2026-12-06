@@ -10,15 +10,15 @@
   'use strict';
 
   var CATEGORY_ICONS = {
-    celebration: '🎊',
-    science: '🔬',
-    music: '🎵',
-    film: '🎬'
+    celebration: '<span class="cosy-icon icon-sparkle" aria-hidden="true"></span>',
+    science: '<span class="cosy-icon icon-search" aria-hidden="true"></span>',
+    music: '<span class="cosy-icon icon-mic" aria-hidden="true"></span>',
+    film: '<span class="cosy-icon icon-film" aria-hidden="true"></span>'
   };
 
   var SPOTLIGHT_I18N = {
     en: {
-      tag: '✨ Daily Culture & Science Pulse',
+      tag: 'Daily Culture & Science Pulse',
       heading: 'Today in Culture, Science & Arts',
       sub: 'Daily conversation starters for {date}, mapped directly to our live speaking clubs.',
       discuss_prefix: 'Discuss in',
@@ -44,7 +44,7 @@
       }
     },
     fr: {
-      tag: '✨ Pulsations Quotidiennes Culture & Sciences',
+      tag: 'Pulsations Quotidiennes Culture & Sciences',
       heading: 'Aujourd\'hui dans la Culture, les Sciences et les Arts',
       sub: 'Sujets de conversation du jour pour le {date}, reliés directement à nos clubs de conversation.',
       discuss_prefix: 'Discuter dans',
@@ -70,7 +70,7 @@
       }
     },
     it: {
-      tag: '✨ Battito Quotidiano di Cultura e Scienza',
+      tag: 'Battito Quotidiano di Cultura e Scienza',
       heading: 'Oggi nella Cultura, Scienza e Spettacolo',
       sub: 'Spunti di conversazione per il {date}, collegati direttamente ai nostri club di conversazione.',
       discuss_prefix: 'Discuti in',
@@ -96,7 +96,7 @@
       }
     },
     ru: {
-      tag: '✨ Ежедневный пульс культуры и науки',
+      tag: 'Ежедневный пульс культуры и науки',
       heading: 'Сегодня в культуре, науке и искусстве',
       sub: 'Темы для живого обсуждения на {date}, напрямую связанные с нашими разговорными клубами.',
       discuss_prefix: 'Обсудить в',
@@ -122,7 +122,7 @@
       }
     },
     el: {
-      tag: '✨ Καθημερινός Παλμός Πολιτισμού & Επιστήμης',
+      tag: 'Καθημερινός Παλμός Πολιτισμού & Επιστήμης',
       heading: 'Σήμερα στον Πολιτισμό, την Επιστήμη & τις Τέχνες',
       sub: 'Θέματα συζήτησης για {date}, συνδεδεμένα άμεσα με τις λέσχες συνομιλίας μας.',
       discuss_prefix: 'Συζητήστε στο',
@@ -267,7 +267,7 @@
     pathPrefix = pathPrefix || '';
 
     var i18n = SPOTLIGHT_I18N[lang] || SPOTLIGHT_I18N.en;
-    var icon = CATEGORY_ICONS[key] || '✨';
+    var icon = CATEGORY_ICONS[key] || '';
     var catTitle = (i18n.categories && i18n.categories[key]) || item.categoryTitle || 'Daily Highlight';
     var badge = (i18n.badges && i18n.badges[key]) || item.badge || '';
     var clubName = (i18n.clubs && i18n.clubs[key]) || item.clubName || 'Club';
@@ -351,8 +351,8 @@
               sanitizeHtml(subText) +
             '</p>' +
           '</div>' +
-          '<span class="daily-spotlights-date-badge">📅 ' + sanitizeHtml(localizedDate) + '</span>' +
-          (stale ? '<span class="daily-spotlights-stale-badge">⚠️ ' + sanitizeHtml(staleI18n.updated) + '</span>' : '') +
+          '<span class="daily-spotlights-date-badge"><span class="cosy-icon icon-calendar" aria-hidden="true"></span> ' + sanitizeHtml(localizedDate) + '</span>' +
+          (stale ? '<span class="daily-spotlights-stale-badge">' + sanitizeHtml(staleI18n.updated) + '</span>' : '') +
         '</div>' +
         '<div class="daily-spotlights-grid">' +
           renderCard('celebration', items.celebration, lang, pathPrefix) +

@@ -109,7 +109,7 @@ rounds:
       - main: Where does prevention sit between personal responsibility and state obligation? Take a position and use “preventive care” and “screening” to defend it.
         personal: What is the strongest counter-argument?
       - main: The model answer is “It seems to me that prevention is a state obligation, because individual choices are constrained by the environments people live in”. Rewrite it for a sceptical academic audience, keeping “lifestyle”.
-        personal: 'What did you change: lexis, grammar, or tone?'
+        personal: Which words or tone did you change? Say the new version aloud.
       - main: Some people say “It seems to me that prevention is a state obligation, because individual choices are constrained by the environments people live in”. Use “chronic” or “vaccination” to challenge the claim, then qualify your challenge.
         personal: What evidence would you need?
       - main: Tell a short case study about “Prevention, Responsibility & the State” using “nutrition”, “sedentary”, and “sleep hygiene”. End with a policy implication.
@@ -234,7 +234,7 @@ Synonyms / antonyms: need = necessitate ≠ forgo · use = utilise ≠ squander 
 1. **Main:** Where does prevention sit between personal responsibility and state obligation? Take a position and use “preventive care” and “screening” to defend it.
    **Personal:** What is the strongest counter-argument?
 2. **Main:** The model answer is “It seems to me that prevention is a state obligation, because individual choices are constrained by the environments people live in”. Rewrite it for a sceptical academic audience, keeping “lifestyle”.
-   **Personal:** What did you change: lexis, grammar, or tone?
+   **Personal:** Which words or tone did you change? Say the new version aloud.
 3. **Main:** Some people say “It seems to me that prevention is a state obligation, because individual choices are constrained by the environments people live in”. Use “chronic” or “vaccination” to challenge the claim, then qualify your challenge.
    **Personal:** What evidence would you need?
 4. **Main:** Tell a short case study about “Prevention, Responsibility & the State” using “nutrition”, “sedentary”, and “sleep hygiene”. End with a policy implication.

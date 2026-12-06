@@ -109,7 +109,7 @@ rounds:
       - main: When does filial piety become a virtue, and when does it become an unfair burden? Take a position and use “intergenerational” and “care burden” to defend it.
         personal: What is the strongest counter-argument?
       - main: The model answer is “A defensible view is that filial piety is valuable when it is chosen, but harmful when it is imposed without support”. Rewrite it for a sceptical academic audience, keeping “filial piety”.
-        personal: 'What did you change: lexis, grammar, or tone?'
+        personal: Which words or tone did you change? Say the new version aloud.
       - main: Some people say “A defensible view is that filial piety is valuable when it is chosen, but harmful when it is imposed without support”. Use “dependency ratio” or “emotional labour” to challenge the claim, then qualify your challenge.
         personal: What evidence would you need?
       - main: Tell a short case study about “Filial Piety, Care & the Family Burden” using “obligation”, “reciprocity”, and “kinship”. End with a policy implication.
@@ -234,7 +234,7 @@ Synonyms / antonyms: need = necessitate ≠ forgo · use = utilise ≠ squander 
 1. **Main:** When does filial piety become a virtue, and when does it become an unfair burden? Take a position and use “intergenerational” and “care burden” to defend it.
    **Personal:** What is the strongest counter-argument?
 2. **Main:** The model answer is “A defensible view is that filial piety is valuable when it is chosen, but harmful when it is imposed without support”. Rewrite it for a sceptical academic audience, keeping “filial piety”.
-   **Personal:** What did you change: lexis, grammar, or tone?
+   **Personal:** Which words or tone did you change? Say the new version aloud.
 3. **Main:** Some people say “A defensible view is that filial piety is valuable when it is chosen, but harmful when it is imposed without support”. Use “dependency ratio” or “emotional labour” to challenge the claim, then qualify your challenge.
    **Personal:** What evidence would you need?
 4. **Main:** Tell a short case study about “Filial Piety, Care & the Family Burden” using “obligation”, “reciprocity”, and “kinship”. End with a policy implication.

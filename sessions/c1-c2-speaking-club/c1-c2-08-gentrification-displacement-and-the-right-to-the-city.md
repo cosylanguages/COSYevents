@@ -109,7 +109,7 @@ rounds:
       - main: Under what conditions is gentrification harmful, and when might it help? Take a position and use “gentrification” and “housing affordability” to defend it.
         personal: What is the strongest counter-argument?
       - main: The model answer is “One could argue that investment can improve services, but when it displaces the people who made a place liveable, the harm outweighs the gain”. Rewrite it for a sceptical academic audience, keeping “spatial justice”.
-        personal: 'What did you change: lexis, grammar, or tone?'
+        personal: Which words or tone did you change? Say the new version aloud.
       - main: Some people say “One could argue that investment can improve services, but when it displaces the people who made a place liveable, the harm outweighs the gain”. Use “place attachment” or “density” to challenge the claim, then qualify your challenge.
         personal: What evidence would you need?
       - main: Tell a short case study about “Gentrification, Displacement & the Right to the City” using “public realm”, “tenure”, and “displacement”. End with a policy implication.
@@ -234,7 +234,7 @@ Synonyms / antonyms: help = facilitate ≠ obstruct · need = necessitate ≠ fo
 1. **Main:** Under what conditions is gentrification harmful, and when might it help? Take a position and use “gentrification” and “housing affordability” to defend it.
    **Personal:** What is the strongest counter-argument?
 2. **Main:** The model answer is “One could argue that investment can improve services, but when it displaces the people who made a place liveable, the harm outweighs the gain”. Rewrite it for a sceptical academic audience, keeping “spatial justice”.
-   **Personal:** What did you change: lexis, grammar, or tone?
+   **Personal:** Which words or tone did you change? Say the new version aloud.
 3. **Main:** Some people say “One could argue that investment can improve services, but when it displaces the people who made a place liveable, the harm outweighs the gain”. Use “place attachment” or “density” to challenge the claim, then qualify your challenge.
    **Personal:** What evidence would you need?
 4. **Main:** Tell a short case study about “Gentrification, Displacement & the Right to the City” using “public realm”, “tenure”, and “displacement”. End with a policy implication.

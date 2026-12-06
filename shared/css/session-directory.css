@@ -845,6 +845,12 @@ main.content-container:has(.sd-container) {
     flex-direction: column;
     align-items: stretch;
     width: 100%;
+    flex-grow: 0;
+  }
+
+  .sd-search-wrapper {
+    flex: 0 0 auto;
+    min-width: 0;
   }
 
   .sd-search-wrapper,
