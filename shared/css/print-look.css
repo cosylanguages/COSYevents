@@ -1,0 +1,232 @@
+/* ==========================================================================
+   Print layer: COSYevents as a printed programme, not a SaaS dashboard.
+   Loaded last so it can square the existing rounded components. Colour work
+   is scoped to light mode; dark mode keeps its own tokens.
+   ========================================================================== */
+:root {
+  --pl-paper: #faf7f2;
+  --pl-card: #fffdf8;
+  --pl-ink: #1c1917;
+  --pl-ink2: #44403c;
+  --pl-muted: #6f6862;
+  --pl-rule: #e2dacd;
+  --pl-strong: #292524;
+  --pl-accent: #0d6e66;
+  --pl-grain: url("data:image/svg+xml,%3Csvg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.8' numOctaves='2' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='.05'/%3E%3C/svg%3E");
+}
+
+html:not([data-theme="dark"]) body {
+  background-color: var(--pl-paper) !important;
+  background-image: var(--pl-grain);
+}
+
+html:not([data-theme="dark"]) .ev-hero {
+  background: none !important;
+}
+
+/* masthead eyebrow: a ruled label, not a pill */
+html:not([data-theme="dark"]) .ev-eyebrow {
+  padding: 0 !important;
+  border-radius: 0 !important;
+  background: none !important;
+  color: var(--pl-accent) !important;
+  border-bottom: 2px solid var(--pl-accent);
+  letter-spacing: .16em !important;
+  font-size: .72rem !important;
+}
+
+/* hand-drawn underline under the italic word */
+.ev-title em {
+  padding-bottom: .08em;
+  background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 120 12'%3E%3Cpath d='M2 8q15-8 30 0t30 0t30 0t26 0' fill='none' stroke='%230d6e66' stroke-width='2.5' stroke-linecap='round'/%3E%3C/svg%3E") no-repeat left bottom / 100% .18em;
+}
+
+/* square every capsule */
+.ev-btn, .ev-chip, .ev-next-join, .ev-next-date, .ev-next-icon, .ev-next,
+.ev-next-item, .today-banner a, .tb-cta, .explore-card, .explore-card-icon,
+.calc-card, .calc-chip-item, .calc-tag, .calc-badge, .filter-btn, .nav-btn,
+.lang-chip, .type-pill, .club-reviews-nav-btn, .btn-primary, .btn-outline,
+.daily-spotlight-card, .event-card-item, .live-event-card,
+.club-review-card-inner, .ev-theme-btn {
+  border-radius: 3px !important;
+}
+
+html:not([data-theme="dark"]) .ev-btn,
+html:not([data-theme="dark"]) .ev-chip,
+html:not([data-theme="dark"]) .ev-next,
+html:not([data-theme="dark"]) .explore-card,
+html:not([data-theme="dark"]) .calc-card,
+html:not([data-theme="dark"]) .filter-btn,
+html:not([data-theme="dark"]) .nav-btn,
+html:not([data-theme="dark"]) .lang-chip,
+html:not([data-theme="dark"]) .type-pill,
+html:not([data-theme="dark"]) .btn-primary,
+html:not([data-theme="dark"]) .btn-outline,
+html:not([data-theme="dark"]) .daily-spotlight-card,
+html:not([data-theme="dark"]) .event-card-item,
+html:not([data-theme="dark"]) .live-event-card,
+html:not([data-theme="dark"]) .club-review-card-inner,
+html:not([data-theme="dark"]) .ev-theme-btn {
+  border: 2px solid var(--pl-strong) !important;
+}
+
+html:not([data-theme="dark"]) .ev-btn,
+html:not([data-theme="dark"]) .ev-chip,
+html:not([data-theme="dark"]) .ev-next,
+html:not([data-theme="dark"]) .explore-card,
+html:not([data-theme="dark"]) .calc-card,
+html:not([data-theme="dark"]) .filter-btn,
+html:not([data-theme="dark"]) .btn-primary,
+html:not([data-theme="dark"]) .btn-outline,
+html:not([data-theme="dark"]) .daily-spotlight-card,
+html:not([data-theme="dark"]) .event-card-item,
+html:not([data-theme="dark"]) .live-event-card,
+html:not([data-theme="dark"]) .club-review-card-inner {
+  box-shadow: 3px 3px 0 rgba(28, 25, 23, .16) !important;
+}
+
+html:not([data-theme="dark"]) .ev-btn-primary {
+  background: var(--pl-ink) !important;
+  color: var(--pl-paper) !important;
+}
+html:not([data-theme="dark"]) .ev-btn-secondary {
+  background: var(--pl-card) !important;
+  color: var(--pl-ink) !important;
+}
+.ev-btn:hover, .ev-chip:hover, .explore-card:hover, .filter-btn:hover {
+  transform: translate(-1px, -1px);
+}
+
+html:not([data-theme="dark"]) .ev-chip {
+  padding: .3rem .6rem !important;
+  background: var(--pl-card) !important;
+  color: var(--pl-ink2) !important;
+  font-size: .72rem !important;
+  letter-spacing: .08em;
+  text-transform: uppercase;
+}
+
+html:not([data-theme="dark"]) .ev-next::before { display: none !important; }
+html:not([data-theme="dark"]) .ev-next-item {
+  border: 2px solid var(--pl-strong) !important;
+  border-left: 6px solid var(--pl-accent) !important;
+}
+html:not([data-theme="dark"]) .ev-next-icon {
+  background: var(--pl-paper) !important;
+  border: 2px solid var(--pl-strong);
+  color: var(--pl-accent);
+}
+html:not([data-theme="dark"]) .ev-next-join {
+  background: var(--pl-ink) !important;
+  border: 2px solid var(--pl-strong);
+  color: var(--pl-paper) !important;
+}
+html:not([data-theme="dark"]) .ev-theme-btn {
+  background: var(--pl-card) !important;
+  color: var(--pl-ink) !important;
+}
+.ev-brand img { border-radius: 2px !important; }
+
+/* the daily wheel banner is an inline gradient: flatten it */
+html:not([data-theme="dark"]) .today-banner a {
+  background: var(--pl-ink) !important;
+  border: 2px solid var(--pl-strong);
+  box-shadow: 4px 4px 0 rgba(28, 25, 23, .18);
+}
+html:not([data-theme="dark"]) .today-banner .tb-cta {
+  border: 2px solid var(--pl-paper);
+  background: transparent !important;
+  border-radius: 2px !important;
+}
+
+/* cards and shelves */
+html:not([data-theme="dark"]) .explore-card { background: var(--pl-card) !important; }
+html:not([data-theme="dark"]) .explore-card-icon {
+  color: var(--pl-accent) !important;
+}
+html:not([data-theme="dark"]) .calc-card { background: var(--pl-card) !important; }
+html:not([data-theme="dark"]) .calc-card[style*="linear-gradient"] {
+  background: var(--pl-ink) !important;
+  color: var(--pl-paper) !important;
+}
+#quiz-result-box { border-radius: 3px !important; }
+html:not([data-theme="dark"]) .calc-tag,
+html:not([data-theme="dark"]) .calc-badge {
+  border: 2px solid var(--pl-strong);
+  background: var(--pl-paper) !important;
+  color: var(--pl-ink) !important;
+}
+html:not([data-theme="dark"]) .filter-btn {
+  background: var(--pl-card) !important;
+  color: var(--pl-ink) !important;
+}
+html:not([data-theme="dark"]) .filter-btn.active {
+  background: var(--pl-ink) !important;
+  color: var(--pl-paper) !important;
+}
+html:not([data-theme="dark"]) .section-title {
+  border-bottom: 3px double var(--pl-strong);
+  padding-bottom: .4rem;
+}
+html:not([data-theme="dark"]) .day-cell { border-radius: 2px !important; }
+
+/* reviews */
+html:not([data-theme="dark"]) .club-review-card-inner { background: var(--pl-card) !important; }
+html:not([data-theme="dark"]) .club-reviews-nav-btn {
+  border: 2px solid var(--pl-strong) !important;
+  background: var(--pl-card) !important;
+  color: var(--pl-ink) !important;
+}
+
+@media print {
+  body { background: #fff !important; }
+  .ev-hero, .ev-next, .explore-card, .calc-card, .daily-spotlight-card {
+    box-shadow: none !important;
+  }
+}
+
+/* capacity dot instead of an emoji traffic light */
+.seat-dot {
+  display: inline-block;
+  width: .6em;
+  height: .6em;
+  margin-right: .35em;
+  border-radius: 50%;
+  background: currentColor;
+  vertical-align: middle;
+}
+
+/* calendar as a ruled table */
+html:not([data-theme="dark"]) .calendar-grid-container {
+  border: 2px solid var(--pl-strong) !important;
+  border-radius: 3px !important;
+  box-shadow: 4px 4px 0 rgba(28, 25, 23, .16);
+}
+html:not([data-theme="dark"]) .calendar-weekdays,
+html:not([data-theme="dark"]) .calendar-days-grid { border-radius: 0 !important; }
+html:not([data-theme="dark"]) .day-cell { border-color: var(--pl-rule) !important; }
+
+/* hub/club mastheads: paper instead of a teal gradient */
+html:not([data-theme="dark"]) .hub-header {
+  background: var(--pl-paper) !important;
+  color: var(--pl-ink) !important;
+  border-bottom: 3px double var(--pl-strong);
+}
+html:not([data-theme="dark"]) .hub-brand { color: var(--pl-accent) !important; }
+html:not([data-theme="dark"]) .hub-title { color: var(--pl-ink) !important; }
+html:not([data-theme="dark"]) .hub-subtitle { color: var(--pl-ink2) !important; }
+html:not([data-theme="dark"]) .hub-nav-link {
+  border: 2px solid var(--pl-strong) !important;
+  border-radius: 2px !important;
+  background: var(--pl-card) !important;
+  color: var(--pl-ink) !important;
+  box-shadow: 2px 2px 0 rgba(28, 25, 23, .16);
+  font-size: .72rem !important;
+  letter-spacing: .08em;
+  text-transform: uppercase;
+  font-weight: 800;
+}
+html:not([data-theme="dark"]) .hub-nav-link:hover {
+  background: var(--pl-ink) !important;
+  color: var(--pl-paper) !important;
+}

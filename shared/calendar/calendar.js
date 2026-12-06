@@ -46,11 +46,11 @@
   };
 
   const LANG_FLAGS = {
-    en: '🇬🇧',
-    fr: '🇫🇷',
-    it: '🇮🇹',
-    ru: '🇷🇺',
-    el: '🇬🇷'
+    en: 'EN',
+    fr: 'FR',
+    it: 'IT',
+    ru: 'RU',
+    el: 'EL'
   };
 
   function langNameToCode(name) {
@@ -808,10 +808,10 @@
         <h3 class="event-card-title">${escapeHtml(titleText)}</h3>
         ${conversionBannerHtml}
         <div class="event-datetime-info">
-          <span>📅 ${escapeHtml(evt.date || '')}</span>
-          <span>⏰ ${escapeHtml(evt.time || '')} ${escapeHtml(parisLabel)} (${escapeHtml(convertedTime)} ${escapeHtml(userTimezone)})</span>
+          <span><span class="cosy-icon icon-calendar" aria-hidden="true"></span> ${escapeHtml(evt.date || '')}</span>
+          <span>${escapeHtml(evt.time || '')} ${escapeHtml(parisLabel)} (${escapeHtml(convertedTime)} ${escapeHtml(userTimezone)})</span>
         </div>
-        <div class="event-host-info">🎙️ ${escapeHtml(t('host_label'))} <strong>${escapeHtml(evt.host || '')}</strong></div>
+        <div class="event-host-info"><span class="cosy-icon icon-mic" aria-hidden="true"></span> ${escapeHtml(t('host_label'))} <strong>${escapeHtml(evt.host || '')}</strong></div>
         <p class="event-card-desc">${escapeHtml(descText)}</p>
         <div class="event-card-actions">
           ${regButtonHtml}
@@ -837,13 +837,13 @@
     }
     const seats = evt.available_seats;
     const capacity = typeof evt.capacity === 'number' ? evt.capacity : (evt.max_capacity || 10);
-    let capacityDot = '🟢';
+    let capacityDot = '<span class="seat-dot"></span>';
     let seatClass = 'seat-pill-ok';
     if (seats <= 2) {
-      capacityDot = '🔥';
+      capacityDot = '<span class="seat-dot"></span>';
       seatClass = 'seat-pill-low';
     } else if (seats <= 4) {
-      capacityDot = '🟡';
+      capacityDot = '<span class="seat-dot"></span>';
       seatClass = 'seat-pill-medium';
     }
     const seatsText = t('seats_left', { n: seats, total: capacity });
@@ -950,7 +950,7 @@
 
       const gCalUrl = generateGoogleCalendarUrl(evt);
       if (gcalBtn) {
-        gcalBtn.textContent = `📅 ${t('modal_gcal')}`;
+        gcalBtn.textContent = t('modal_gcal');
         gcalBtn.href = gCalUrl;
         gcalBtn.style.display = 'inline-flex';
       }
@@ -969,7 +969,7 @@
         gcalBtn.parentNode.appendChild(icsBtn);
       }
       if (icsBtn) {
-        icsBtn.textContent = '📥 Download .ics File';
+        icsBtn.textContent = 'Download .ics File';
         icsBtn.onclick = () => downloadIcsFile(evt);
         icsBtn.style.display = 'inline-flex';
       }
