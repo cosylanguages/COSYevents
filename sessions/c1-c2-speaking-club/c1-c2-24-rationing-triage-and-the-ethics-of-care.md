@@ -109,7 +109,7 @@ rounds:
       - main: Why is rationing in healthcare inevitable, and how should it be decided? Take a position and use “universal healthcare” and “waiting times” to defend it.
         personal: What is the strongest counter-argument?
       - main: The model answer is “My own view is that rationing is inevitable, but the real question is whether it is explicit, fair and democratic”. Rewrite it for a sceptical academic audience, keeping “two-tier care”.
-        personal: 'What did you change: lexis, grammar, or tone?'
+        personal: Which words or tone did you change? Say the new version aloud.
       - main: Some people say “My own view is that rationing is inevitable, but the real question is whether it is explicit, fair and democratic”. Use “insurance” or “triage” to challenge the claim, then qualify your challenge.
         personal: What evidence would you need?
       - main: Tell a short case study about “Rationing, Triage & the Ethics of Care” using “primary care”, “mental health services”, and “ageing population”. End with a policy implication.
@@ -234,7 +234,7 @@ Synonyms / antonyms: need = necessitate ≠ forgo · use = utilise ≠ squander 
 1. **Main:** Why is rationing in healthcare inevitable, and how should it be decided? Take a position and use “universal healthcare” and “waiting times” to defend it.
    **Personal:** What is the strongest counter-argument?
 2. **Main:** The model answer is “My own view is that rationing is inevitable, but the real question is whether it is explicit, fair and democratic”. Rewrite it for a sceptical academic audience, keeping “two-tier care”.
-   **Personal:** What did you change: lexis, grammar, or tone?
+   **Personal:** Which words or tone did you change? Say the new version aloud.
 3. **Main:** Some people say “My own view is that rationing is inevitable, but the real question is whether it is explicit, fair and democratic”. Use “insurance” or “triage” to challenge the claim, then qualify your challenge.
    **Personal:** What evidence would you need?
 4. **Main:** Tell a short case study about “Rationing, Triage & the Ethics of Care” using “primary care”, “mental health services”, and “ageing population”. End with a policy implication.

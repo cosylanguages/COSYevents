@@ -7590,6 +7590,8 @@ html[data-theme="dark"] .hybrid-badge { color: #f0c36b !important; }
   .ce-nav-right .cosy-account-login-btn { padding: 0.35rem 0.55rem; font-size: 0.8rem; white-space: nowrap; }
   .ce-nav-right .ce-lang-label { display: none; }
   .ce-theme-btn { width: 34px; height: 34px; }
+  .sd-jump-links { flex-wrap: wrap; overflow-x: visible; white-space: normal; }
+  .sd-jump-link { flex-shrink: 1; }
 }
 
 /* Club pages: stack content and sidebar on tablets/phones */

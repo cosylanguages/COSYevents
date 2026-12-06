@@ -109,7 +109,7 @@ rounds:
       - main: What would fair judgment of appearance require? Take a position and use “implicit bias” and “aesthetic judgement” to defend it.
         personal: What is the strongest counter-argument?
       - main: The model answer is “The stronger argument is that judgement is unavoidable, but fairness requires awareness of the biases that shape it”. Rewrite it for a sceptical academic audience, keeping “self-presentation”.
-        personal: 'What did you change: lexis, grammar, or tone?'
+        personal: Which words or tone did you change? Say the new version aloud.
       - main: Some people say “The stronger argument is that judgement is unavoidable, but fairness requires awareness of the biases that shape it”. Use “objectification” or “conformity” to challenge the claim, then qualify your challenge.
         personal: What evidence would you need?
       - main: Tell a short case study about “Appearance Bias, Objectification & the Politics of Dress” using “subversion”, “dress code”, and “identity performance”. End with a policy implication.
@@ -234,7 +234,7 @@ Synonyms / antonyms: need = necessitate ≠ forgo · use = utilise ≠ squander 
 1. **Main:** What would fair judgment of appearance require? Take a position and use “implicit bias” and “aesthetic judgement” to defend it.
    **Personal:** What is the strongest counter-argument?
 2. **Main:** The model answer is “The stronger argument is that judgement is unavoidable, but fairness requires awareness of the biases that shape it”. Rewrite it for a sceptical academic audience, keeping “self-presentation”.
-   **Personal:** What did you change: lexis, grammar, or tone?
+   **Personal:** Which words or tone did you change? Say the new version aloud.
 3. **Main:** Some people say “The stronger argument is that judgement is unavoidable, but fairness requires awareness of the biases that shape it”. Use “objectification” or “conformity” to challenge the claim, then qualify your challenge.
    **Personal:** What evidence would you need?
 4. **Main:** Tell a short case study about “Appearance Bias, Objectification & the Politics of Dress” using “subversion”, “dress code”, and “identity performance”. End with a policy implication.

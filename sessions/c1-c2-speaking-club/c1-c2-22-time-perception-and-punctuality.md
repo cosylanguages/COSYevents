@@ -109,7 +109,7 @@ rounds:
       - main: How does punctuality function as a form of power? Take a position and use “deadline” and “time pressure” to defend it.
         personal: What is the strongest counter-argument?
       - main: The model answer is “A defensible view is that punctuality is presented as neutral, but it encodes particular cultural and economic assumptions”. Rewrite it for a sceptical academic audience, keeping “procrastination”.
-        personal: 'What did you change: lexis, grammar, or tone?'
+        personal: Which words or tone did you change? Say the new version aloud.
       - main: Some people say “A defensible view is that punctuality is presented as neutral, but it encodes particular cultural and economic assumptions”. Use “time discipline” or “temporal flexibility” to challenge the claim, then qualify your challenge.
         personal: What evidence would you need?
       - main: Tell a short case study about “Time Discipline, Power & Temporal Flexibility” using “flexible hours”, “urgency”, and “attention span”. End with a policy implication.
@@ -234,7 +234,7 @@ Synonyms / antonyms: need = necessitate ≠ forgo · use = utilise ≠ squander 
 1. **Main:** How does punctuality function as a form of power? Take a position and use “deadline” and “time pressure” to defend it.
    **Personal:** What is the strongest counter-argument?
 2. **Main:** The model answer is “A defensible view is that punctuality is presented as neutral, but it encodes particular cultural and economic assumptions”. Rewrite it for a sceptical academic audience, keeping “procrastination”.
-   **Personal:** What did you change: lexis, grammar, or tone?
+   **Personal:** Which words or tone did you change? Say the new version aloud.
 3. **Main:** Some people say “A defensible view is that punctuality is presented as neutral, but it encodes particular cultural and economic assumptions”. Use “time discipline” or “temporal flexibility” to challenge the claim, then qualify your challenge.
    **Personal:** What evidence would you need?
 4. **Main:** Tell a short case study about “Time Discipline, Power & Temporal Flexibility” using “flexible hours”, “urgency”, and “attention span”. End with a policy implication.

@@ -109,7 +109,7 @@ rounds:
       - main: How does technology both expand and contract our independence? Take a position and use “wayfinding” and “autonomy” to defend it.
         personal: What is the strongest counter-argument?
       - main: The model answer is “It seems to me that technology expands reach while contracting competence, so independence depends on how it is used”. Rewrite it for a sceptical academic audience, keeping “spatial literacy”.
-        personal: 'What did you change: lexis, grammar, or tone?'
+        personal: Which words or tone did you change? Say the new version aloud.
       - main: Some people say “It seems to me that technology expands reach while contracting competence, so independence depends on how it is used”. Use “GPS dependence” or “landmark” to challenge the claim, then qualify your challenge.
         personal: What evidence would you need?
       - main: Tell a short case study about “Wayfinding, Access & the Meaning of Independence” using “mobility”, “confidence”, and “risk assessment”. End with a policy implication.
@@ -234,7 +234,7 @@ Synonyms / antonyms: need = necessitate ≠ forgo · use = utilise ≠ squander 
 1. **Main:** How does technology both expand and contract our independence? Take a position and use “wayfinding” and “autonomy” to defend it.
    **Personal:** What is the strongest counter-argument?
 2. **Main:** The model answer is “It seems to me that technology expands reach while contracting competence, so independence depends on how it is used”. Rewrite it for a sceptical academic audience, keeping “spatial literacy”.
-   **Personal:** What did you change: lexis, grammar, or tone?
+   **Personal:** Which words or tone did you change? Say the new version aloud.
 3. **Main:** Some people say “It seems to me that technology expands reach while contracting competence, so independence depends on how it is used”. Use “GPS dependence” or “landmark” to challenge the claim, then qualify your challenge.
    **Personal:** What evidence would you need?
 4. **Main:** Tell a short case study about “Wayfinding, Access & the Meaning of Independence” using “mobility”, “confidence”, and “risk assessment”. End with a policy implication.

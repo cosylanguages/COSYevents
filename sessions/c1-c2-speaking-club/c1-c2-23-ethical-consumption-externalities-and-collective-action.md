@@ -109,7 +109,7 @@ rounds:
       - main: When does ethical consumption become politics rather than lifestyle? Take a position and use “supply chain” and “greenwashing” to defend it.
         personal: What is the strongest counter-argument?
       - main: The model answer is “The stronger argument is that ethical consumption becomes political only when it is collective; otherwise it is a lifestyle”. Rewrite it for a sceptical academic audience, keeping “circular economy”.
-        personal: 'What did you change: lexis, grammar, or tone?'
+        personal: Which words or tone did you change? Say the new version aloud.
       - main: Some people say “The stronger argument is that ethical consumption becomes political only when it is collective; otherwise it is a lifestyle”. Use “fair wage” or “carbon footprint” to challenge the claim, then qualify your challenge.
         personal: What evidence would you need?
       - main: Tell a short case study about “Ethical Consumption, Externalities & Collective Action” using “durability”, “consumer power”, and “boycott”. End with a policy implication.
@@ -234,7 +234,7 @@ Synonyms / antonyms: need = necessitate ≠ forgo · use = utilise ≠ squander 
 1. **Main:** When does ethical consumption become politics rather than lifestyle? Take a position and use “supply chain” and “greenwashing” to defend it.
    **Personal:** What is the strongest counter-argument?
 2. **Main:** The model answer is “The stronger argument is that ethical consumption becomes political only when it is collective; otherwise it is a lifestyle”. Rewrite it for a sceptical academic audience, keeping “circular economy”.
-   **Personal:** What did you change: lexis, grammar, or tone?
+   **Personal:** Which words or tone did you change? Say the new version aloud.
 3. **Main:** Some people say “The stronger argument is that ethical consumption becomes political only when it is collective; otherwise it is a lifestyle”. Use “fair wage” or “carbon footprint” to challenge the claim, then qualify your challenge.
    **Personal:** What evidence would you need?
 4. **Main:** Tell a short case study about “Ethical Consumption, Externalities & Collective Action” using “durability”, “consumer power”, and “boycott”. End with a policy implication.
