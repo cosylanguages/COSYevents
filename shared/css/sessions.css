@@ -7677,6 +7677,21 @@ html[data-theme="dark"] .grammar-gap.incorrect {
   color: #ffb4ab;
 }
 
+/* Bare session sections (vocabulary, structure, rounds) do not need the
+   generic 3rem section padding plus the title's own 3rem margin: together
+   they left ~128px of empty air between a card and the next heading. */
+.content-container > section#vocabulary,
+.content-container > section#structure,
+.content-container > section#rounds {
+  padding-top: 1.25rem;
+  padding-bottom: 1.25rem;
+}
+.content-container > section#vocabulary > .section-title:first-child,
+.content-container > section#structure > .section-title:first-child,
+.content-container > section#rounds > .section-title:first-child {
+  margin-top: 0;
+}
+
 /* ─── Equal, compact session cards ─── */
 
 /* Ten vocabulary units fill a 5x2 block on desktop and a 2x5 block below it,
