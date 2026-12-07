@@ -2,13 +2,13 @@
   {
     "number": 1,
     "slug": "session-1-meeting-people",
-    "title": "Meeting People",
+    "title": "Meeting People & Countries",
     "date": "15 January 2027",
     "topic": "Everyday Life",
     "sub_theme": "routines",
-    "lead": "You are at the club for the first time. Someone says hello. What do you say next? This session gives you the words.",
-    "warmup": "Point to your name on your phone. Say it to your partner.",
-    "say": "My name is Ana. / Nice to meet you.",
+    "lead": "You are at the club for the first time. Someone says hello. Where are you from? This session gives you the words for people, countries and nationalities.",
+    "warmup": "Point to your country on a map or phone. Say its name. Then say your nationality.",
+    "say": "I am from Brazil. I am Brazilian. I speak Portuguese.",
     "words": [
       [
         "name",
@@ -91,23 +91,25 @@
         "This is a photo of my family."
       ]
     ],
-    "question": "Is your city friendly? Give one example.",
-    "model": "I think my city is friendly because people say hello.",
+    "question": "Which country would you like to visit? Say why.",
+    "model": "I would like to visit Japan because I want to try the food.",
     "choices": [
-      "a big city or a small town",
-      "talk to new people or stay with friends",
-      "a morning person or an evening person"
+      "a big country or a small country",
+      "learn a language at home or abroad",
+      "live in your country or another country"
     ],
-    "pref_example": "I prefer a small town because it is quiet.",
+    "pref_example": "I prefer a small country because it is quiet.",
     "roleplay": {
       "title": "meet someone new",
-      "scenario": "Student A is new at the club, Student B is a member. Say your name and ask two questions.",
+      "scenario": "Student A is new at the club, Student B is a member. Say your name, your country and your nationality. Ask two questions.",
       "frames": [
         "Hello. My name is…",
         "Nice to meet you.",
         "Where are you from?",
         "I am from…",
-        "What is your job?",
+        "I am … (nationality).",
+        "Which languages do you speak?",
+        "I speak…",
         "See you next week."
       ]
     },
@@ -116,23 +118,169 @@
       "prompts": "Who will you meet tomorrow? What do you want to do next week?",
       "model": "Next week I want to meet a new friend."
     },
-    "takeaway": "Say your name + one word you liked today.",
+    "takeaway": "Say your name, your country and one word you liked today.",
     "weaker": "let Round 4 be read word for word from the card.",
-    "stronger": "add a third question — \"Do you live near here?\"",
+    "stronger": "add a third question — \"Which countries have you visited?\"",
     "level": "A1",
-    "vocabulary_theme": "Meeting People",
+    "vocabulary_theme": "Meeting People & Countries",
     "primary_theme": "everyday-life",
     "play": "This or that: a big city or a small town. Which do you choose? Tell your partner why.",
-    "can_do": "you can meet someone new and ask two simple questions.",
-    "grammar_focus": "Present simple: be, like, want, need",
-    "pronunciation": "Stress practice: naym, he-LO, frend. Say each word, then use it in a sentence.",
-    "grammar_example": "I am new here. I want to meet people.",
+    "can_do": "you can meet someone new, say where you are from and ask two simple questions.",
+    "grammar_focus": "Useful patterns: I am from… / I speak…",
+    "pronunciation": "Stress practice: BRA-zil, Bra-ZIL-ian, Por-tu-GUESE. Say each one, then use it in a sentence.",
+    "grammar_example": "I am from Brazil. I speak Portuguese.",
     "self_check": [
-      "I can say the ten words for meeting people.",
-      "I can ask and answer: Is your city friendly? Give one example.",
-      "I can complete the task: meet someone new and ask two simple questions.",
-      "I can use: Present simple: be, like, want, need."
-    ]
+      "I can say the ten words for meeting people and countries.",
+      "I can ask and answer: Which country would you like to visit? Say why.",
+      "I can complete the task: meet someone new, say where you are from and ask two simple questions.",
+      "I can use: I am from… / I speak…"
+    ],
+    "country_bank": {
+      "title": "Countries, nationalities and languages",
+      "note": "Say the country, then the nationality, then a language people speak there. Many countries have more than one language; these are common examples.",
+      "items": [
+        [
+          "France",
+          "French",
+          "French"
+        ],
+        [
+          "Italy",
+          "Italian",
+          "Italian"
+        ],
+        [
+          "Spain",
+          "Spanish",
+          "Spanish"
+        ],
+        [
+          "Portugal",
+          "Portuguese",
+          "Portuguese"
+        ],
+        [
+          "Germany",
+          "German",
+          "German"
+        ],
+        [
+          "Greece",
+          "Greek",
+          "Greek"
+        ],
+        [
+          "Poland",
+          "Polish",
+          "Polish"
+        ],
+        [
+          "Netherlands",
+          "Dutch",
+          "Dutch"
+        ],
+        [
+          "Sweden",
+          "Swedish",
+          "Swedish"
+        ],
+        [
+          "Ireland",
+          "Irish",
+          "English and Irish"
+        ],
+        [
+          "Brazil",
+          "Brazilian",
+          "Portuguese"
+        ],
+        [
+          "Mexico",
+          "Mexican",
+          "Spanish"
+        ],
+        [
+          "Argentina",
+          "Argentinian",
+          "Spanish"
+        ],
+        [
+          "Canada",
+          "Canadian",
+          "English and French"
+        ],
+        [
+          "United States",
+          "American",
+          "English"
+        ],
+        [
+          "Morocco",
+          "Moroccan",
+          "Arabic and French"
+        ],
+        [
+          "Nigeria",
+          "Nigerian",
+          "English"
+        ],
+        [
+          "Kenya",
+          "Kenyan",
+          "English and Swahili"
+        ],
+        [
+          "Egypt",
+          "Egyptian",
+          "Arabic"
+        ],
+        [
+          "South Africa",
+          "South African",
+          "English and ten other official languages"
+        ],
+        [
+          "India",
+          "Indian",
+          "Hindi and English"
+        ],
+        [
+          "China",
+          "Chinese",
+          "Mandarin"
+        ],
+        [
+          "Japan",
+          "Japanese",
+          "Japanese"
+        ],
+        [
+          "South Korea",
+          "Korean",
+          "Korean"
+        ],
+        [
+          "Vietnam",
+          "Vietnamese",
+          "Vietnamese"
+        ],
+        [
+          "Turkey",
+          "Turkish",
+          "Turkish"
+        ],
+        [
+          "Australia",
+          "Australian",
+          "English"
+        ],
+        [
+          "New Zealand",
+          "New Zealander",
+          "English and Māori"
+        ]
+      ]
+    }
   },
   {
     "number": 2,

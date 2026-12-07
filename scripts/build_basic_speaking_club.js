@@ -586,6 +586,23 @@ function synonymBox(cfg, items, s) {
 }
 
 
+function countryBank(s) {
+  const bank = s.country_bank;
+  if (!bank || !Array.isArray(bank.items) || !bank.items.length) return '';
+  const cards = bank.items.map(([country, nationality, language]) => `              <div class="country-card">
+                <span class="country-name">${esc(country)} ${sayBtn(country)}</span>
+                <span class="country-meta"><strong>${esc(nationality)}</strong> · ${esc(language)}</span>
+              </div>`).join('\n');
+  return `            <details class="country-bank">
+              <summary class="country-bank-title">${esc(bank.title || 'Countries and nationalities')} (${bank.items.length})</summary>
+              <p class="country-bank-note">${esc(bank.note || '')}</p>
+              <div class="country-grid">
+${cards}
+              </div>
+            </details>
+`;
+}
+
 function round1(s, cfg) {
   const items = s.words.map(w => `              <div class="vocab-item">
                 <span class="vocab-word">${esc(w[0])} ${sayBtn(w[0])}</span>
@@ -600,7 +617,7 @@ ${roundHead(cfg, 1)}
             <div class="vocab-grid">
 ${items}
             </div>
-${synonymBox(cfg, prompts, s)}
+${countryBank(s)}${synonymBox(cfg, prompts, s)}
             <div class="question-card">
               <p><strong>Warm-up:</strong> ${esc(s.warmup)}</p>
             </div>
