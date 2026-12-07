@@ -83,7 +83,7 @@
         const playerCard = document.createElement('div');
         playerCard.className = 'wonder-voiceover-player';
         playerCard.style.cssText = `
-          background: linear-gradient(135deg, rgba(63,43,150,0.06), rgba(31,16,77,0.03));
+          background: rgba(63,43,150,0.05);
           border: 1px solid var(--cosy-border, #E2D9C8);
           border-radius: 12px;
           padding: 1rem 1.25rem;

@@ -425,23 +425,23 @@ html[data-theme="dark"] body.theme-quotes-digital {
 
 /* 🎨 Hero styles for each theme class */
 body[class*="theme-quotes-"] {
-  --quotes-theme-hero: linear-gradient(135deg, #1A365D, #0A192F);
+  --quotes-theme-hero: #1A365D;
 }
 
 body[class*="theme-quotes-"] .session-hero {
-  background: var(--quotes-theme-hero, linear-gradient(135deg, #1A365D, #0A192F)) !important;
+  background: #1A365D !important;
 }
 
-body.theme-quotes-critical .session-hero { background: linear-gradient(135deg, #4A5568, #1A202C) !important; }
-body.theme-quotes-art .session-hero { background: linear-gradient(135deg, #741B28, #3A050E) !important; }
-body.theme-quotes-intellect .session-hero { background: linear-gradient(135deg, #1A365D, #0A192F) !important; }
-body.theme-quotes-nostalgia .session-hero { background: linear-gradient(135deg, #9C4221, #481E0C) !important; }
-body.theme-quotes-parenting .session-hero { background: linear-gradient(135deg, #276749, #123420) !important; }
-body.theme-quotes-relationships .session-hero { background: linear-gradient(135deg, #6B21A8, #3B0D66) !important; }
-body.theme-quotes-justice .session-hero { background: linear-gradient(135deg, #744210, #3A1F05) !important; }
-body.theme-quotes-empathy .session-hero { background: linear-gradient(135deg, #0B6E67, #07525A) !important; }
-body.theme-quotes-existential .session-hero { background: linear-gradient(135deg, #3B0764, #0F0E26) !important; }
-body.theme-quotes-digital .session-hero { background: linear-gradient(135deg, #065F46, #022C22) !important; }
+body.theme-quotes-critical .session-hero { background: #4A5568 !important; }
+body.theme-quotes-art .session-hero { background: #741B28 !important; }
+body.theme-quotes-intellect .session-hero { background: #1A365D !important; }
+body.theme-quotes-nostalgia .session-hero { background: #9C4221 !important; }
+body.theme-quotes-parenting .session-hero { background: #276749 !important; }
+body.theme-quotes-relationships .session-hero { background: #6B21A8 !important; }
+body.theme-quotes-justice .session-hero { background: #744210 !important; }
+body.theme-quotes-empathy .session-hero { background: #0B6E67 !important; }
+body.theme-quotes-existential .session-hero { background: #3B0764 !important; }
+body.theme-quotes-digital .session-hero { background: #065F46 !important; }
 
 /* ☕ Custom background watermarks */
 body[class*="theme-quotes-"]::after {
@@ -664,7 +664,7 @@ body[class*="theme-quotes-"] {
   --quotes-theme-bg: #F7FEFD;
   --quotes-theme-border: #CFE9E7;
   --quotes-theme-card-bg: #FFFFFF;
-  --quotes-theme-hero: linear-gradient(135deg, #087A80, #0B4749);
+  --quotes-theme-hero: #087A80;
   --quotes-theme-text: #1C2B2C;
 }
 
@@ -683,7 +683,7 @@ body.theme-dark[class*="theme-quotes-"] {
   --quotes-theme-card-bg: #16292A;
   --quotes-theme-border: #1E4344;
   --quotes-theme-text: #E6F2F1;
-  --quotes-theme-hero: linear-gradient(135deg, #0B4749, #052E2F);
+  --quotes-theme-hero: #0B4749;
 }
 
 html[data-theme="dark"] body[class*="theme-quotes-"] {

@@ -1681,9 +1681,7 @@ textarea.form-control {
 .preview-progress-track { background: #145456; }
 .preview-progress-fill { background: #d8b26a; }
 .preview-stage {
-  background:
-    radial-gradient(circle at 50% 12%, rgba(216, 178, 106, 0.1), transparent 45%),
-    #0b2f31;
+  background: #0b2f31;
 }
 .slide-canvas {
   background: #fffdf7;

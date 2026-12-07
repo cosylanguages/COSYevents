@@ -510,7 +510,7 @@
 }
 
 .calc-result-box {
-  background: linear-gradient(135deg, var(--cosy-color-sage-dark, #0b4749), var(--cosy-color-sage-deep, #062b2d));
+  background: var(--cosy-color-sage-dark, #0b4749);
   color: #ffffff;
   border-radius: var(--cosy-radius-lg, 22px);
   padding: 2rem;

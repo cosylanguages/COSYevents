@@ -100,7 +100,7 @@ body {
 
 /* Header & Banner */
 .hub-header {
-  background: linear-gradient(135deg, var(--cosy-primary-dark) 0%, var(--cosy-primary) 100%);
+  background: var(--cosy-primary-dark);
   color: #ffffff;
   padding: 3rem 1.5rem 2.5rem;
   text-align: center;
@@ -205,7 +205,7 @@ body {
   align-items: center;
   gap: 2rem;
   padding: 2.25rem;
-  background: linear-gradient(120deg, var(--cosy-primary-dark, #1a2b1d) 0%, var(--cosy-primary, #2f4a36) 100%);
+  background: var(--cosy-primary-dark, #1a2b1d);
   color: #fff;
   border-color: transparent;
 }
@@ -475,4 +475,19 @@ body {
   .event-card-featured .event-name {
     font-size: 1.4rem;
   }
+}
+
+
+/* hand-drawn envelope above the footer contact line */
+:root { --cosy-doodle-envelope: url("data:image/svg+xml,%3Csvg%20xmlns%3D'http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg'%20viewBox%3D'0%200%2060%2040'%20fill%3D'none'%20stroke%3D'%23000'%20stroke-width%3D'3'%20stroke-linecap%3D'round'%20stroke-linejoin%3D'round'%3E%3Cpath%20d%3D'M6%208h48v26H6z%20M6%2010l24%2016%2024-16%20M18%2034l12-10M42%2034l-12-10'%2F%3E%3C%2Fsvg%3E"); }
+.hub-footer::before {
+  content: "";
+  display: block;
+  width: 34px;
+  height: 24px;
+  margin: 0 auto 0.8rem;
+  background: var(--cosy-event-accent-ink, #087a80);
+  opacity: 0.35;
+  -webkit-mask: var(--cosy-doodle-envelope) no-repeat center / contain;
+  mask: var(--cosy-doodle-envelope) no-repeat center / contain;
 }

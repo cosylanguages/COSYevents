@@ -644,10 +644,7 @@ body.theme-contrast {
     padding: 7rem 2rem 7rem;
     position: relative;
     overflow: hidden;
-    background:
-        radial-gradient(ellipse at 80% 20%, rgba(143,177,147,.35) 0%, transparent 55%),
-        radial-gradient(ellipse at 15% 80%, rgba(232,168,56,.18) 0%, transparent 50%),
-        linear-gradient(160deg, var(--sage-dark) 0%, var(--sage) 100%);
+    background: var(--sage-dark);
     color: #fff;
     text-align: left;
 }
@@ -1390,7 +1387,7 @@ body.theme-dark #cosy-nav {
 
 /* Hybrid Sub-Pages & Events Clean CSS Classes */
 .speak-badge-plum {
-  background: linear-gradient(135deg, #7c4a24, #3d2310);
+  background: #7c4a24;
 }
 .btn-disabled-stub {
   opacity: 0.6;
@@ -1420,7 +1417,7 @@ body.theme-dark #cosy-nav {
   color: #78350f;
 }
 .radio-purple-badge {
-  background: linear-gradient(135deg, #5b3554, #2c1629);
+  background: #5b3554;
 }
 .radio-coming-soon {
   font-weight: bold;
@@ -1798,7 +1795,7 @@ body.theme-dark #cosy-nav {
 .chc-add-btn {
   width: 100%;
   padding: 8px 12px;
-  background: linear-gradient(135deg, var(--sage-dark), var(--sage-deep));
+  background: var(--sage-dark);
   color: #fff;
   border: none;
   border-radius: 20px;
@@ -1830,7 +1827,7 @@ body.theme-dark #cosy-nav {
   left: 2rem;
   z-index: 600;
   padding: 12px 22px;
-  background: linear-gradient(135deg, var(--sage-deep, #2a412e), var(--sage-dark, #1f3022));
+  background: var(--sage-deep, #2a412e);
   color: #faf7f2;
   border: none;
   border-radius: 50px;
@@ -2279,7 +2276,7 @@ body.theme-dark #cosy-nav {
   justify-content: center;
   gap: 0.75rem;
   padding: 1rem 1.25rem;
-  background: linear-gradient(135deg, var(--cream, #F4EFEB), #EFE9E4);
+  background: var(--cream, #F4EFEB);
   border: 1px solid var(--border);
   border-radius: 24px;
   box-shadow: inset 0 2px 4px rgba(0,0,0,0.02);
@@ -2747,7 +2744,7 @@ body.theme-dark .session-mini-nav .sd-jump-link.active {
   flex-wrap: wrap;
 }
 .speak-badge-sage {
-  background: linear-gradient(135deg, var(--sage-deep), #223826);
+  background: var(--sage-deep);
 }
 .hybrid-prose-summary {
   background: rgba(255, 255, 255, 0.08);
@@ -2821,15 +2818,15 @@ body.theme-dark .session-mini-nav .sd-jump-link.active {
   line-height: 1.5;
 }
 .course-card-bridge {
-  background: linear-gradient(135deg, #2b4836, #16281c);
+  background: #2b4836;
   color: white;
 }
 .course-card-zine {
-  background: linear-gradient(135deg, #7c4a24, #44240e);
+  background: #7c4a24;
   color: white;
 }
 .course-card-radio {
-  background: linear-gradient(135deg, #5b3554, #2c1629);
+  background: #5b3554;
   color: white;
 }
 .cc-icon-lg {
@@ -2937,26 +2934,26 @@ body.theme-dark .session-mini-nav .sd-jump-link.active {
 
 /* Premium Courses Hub Clean CSS Classes */
 .course-card-general {
-  background: linear-gradient(135deg, var(--sage-deep), #1a2a1d);
+  background: var(--sage-deep);
 }
 .course-card-spoken {
-  background: linear-gradient(135deg, var(--coral), #8a3a1d);
+  background: var(--coral);
   color: white;
 }
 .course-card-exam {
-  background: linear-gradient(135deg, var(--plum), #4a3a2a);
+  background: var(--plum);
   color: white;
 }
 .course-card-travelling {
-  background: linear-gradient(135deg, var(--green), #2a4a33);
+  background: var(--green);
   color: white;
 }
 .course-card-professional {
-  background: linear-gradient(135deg, var(--navy), #0a112b);
+  background: var(--navy);
   color: white;
 }
 .course-card-relocation {
-  background: linear-gradient(135deg, #d66161, #8a2a2a);
+  background: #d66161;
   color: white;
 }
 .course-card-upcoming {
@@ -3233,7 +3230,7 @@ body.theme-dark .session-mini-nav .sd-jump-link.active {
   right: 0;
   bottom: 0;
   width: 24px;
-  background: linear-gradient(to right, transparent, rgba(0, 0, 0, 0.05));
+  background: transparent;
   pointer-events: none;
 }
 
@@ -3648,7 +3645,7 @@ html[data-theme="dark"], body.theme-dark {
 
 /* ── Club Specific Hero ── */
 .club-hero { position: relative; overflow: hidden; }
-.club-hero::before { content: ''; position: absolute; top: 0; left: 0; right: 0; bottom: 0; background: radial-gradient(circle at 70% 30%, rgba(255,255,255,0.15), transparent); pointer-events: none; }
+.club-hero::before { content: ''; position: absolute; top: 0; left: 0; right: 0; bottom: 0; background: transparent; pointer-events: none; }
 .club-hero .club-hero-inner { position: relative; z-index: 1; max-width: 1180px; margin: 0 auto; display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 460px); gap: 2.5rem; align-items: start; text-align: left; }
 .club-hero .club-hero-copy h1 { margin-bottom: .75rem; }
 .club-hero .club-hero-copy p { max-width: 46ch; margin: 0; opacity: .9; }
@@ -4347,7 +4344,7 @@ body.club-keeping-up-with-science { --club-accent: #0F6E56; }
 }
 
 .cinema-ticket-banner {
-  background: linear-gradient(135deg, #3D2B1F, #1F140D);
+  background: #3D2B1F;
   padding: 0.8rem 1.2rem;
   color: white;
   font-size: 0.75rem;
@@ -4401,7 +4398,7 @@ body.club-keeping-up-with-science { --club-accent: #0F6E56; }
 
 /* ─── Cinema Parent & Session Theme Overrides (.theme-cinema) ─── */
 .theme-cinema .club-hero {
-  background: linear-gradient(135deg, #1F3C3D, #0D1E1F);
+  background: #1F3C3D;
   color: #FAF7F2;
   padding: 4rem 2rem;
   text-align: center;
@@ -4517,13 +4514,7 @@ body.club-keeping-up-with-science { --club-accent: #0F6E56; }
 /* Clapperboard Strip top bar with diagonal stripes */
 .clapper-strip {
   height: 28px;
-  background: repeating-linear-gradient(
-    45deg,
-    #3D2B1F,
-    #3D2B1F 12px,
-    #FAF7F2 12px,
-    #FAF7F2 24px
-  );
+  background: #3D2B1F;
   border-bottom: 2px solid #3D2B1F;
   display: flex;
   justify-content: space-between;
@@ -4726,9 +4717,7 @@ body.club-keeping-up-with-science { --club-accent: #0F6E56; }
 
 .science-card {
   background: var(--surface-color, #FFF);
-  background-image:
-    linear-gradient(var(--border) 1px, transparent 1px),
-    linear-gradient(90deg, var(--border) 1px, transparent 1px);
+  background-image: none;
   background-size: 15px 15px;
   border: 1px solid var(--border);
   border-radius: 16px;
@@ -4768,12 +4757,7 @@ body.club-keeping-up-with-science { --club-accent: #0F6E56; }
   left: 0;
   width: 100%;
   height: 100%;
-  background-image: repeating-linear-gradient(
-    transparent,
-    transparent 9px,
-    rgba(15, 110, 86, 0.3) 9px,
-    rgba(15, 110, 86, 0.3) 10px
-  );
+  background-image: none;
 }
 
 .science-ruler::after {
@@ -4783,12 +4767,7 @@ body.club-keeping-up-with-science { --club-accent: #0F6E56; }
   left: 0;
   width: 100%;
   height: 100%;
-  background-image: repeating-linear-gradient(
-    transparent,
-    transparent 49px,
-    rgba(15, 110, 86, 0.6) 49px,
-    rgba(15, 110, 86, 0.6) 50px
-  );
+  background-image: none;
 }
 
 /* Level tags styled as Periodic Table element squares */
@@ -4898,8 +4877,7 @@ body.club-keeping-up-with-science { --club-accent: #0F6E56; }
   padding: 1.25rem 1.5rem;
   margin-top: 1.5rem;
   margin-bottom: 2rem;
-  background-image:
-    linear-gradient(rgba(15, 110, 86, 0.02) 1px, transparent 1px);
+  background-image: none;
   background-size: 100% 20px;
 }
 
@@ -4972,7 +4950,7 @@ body.club-keeping-up-with-science { --club-accent: #0F6E56; }
   bottom: 0;
   left: 50%;
   width: 1px;
-  background: repeating-linear-gradient(to bottom, var(--border), var(--border) 4px, transparent 4px, transparent 8px);
+  background: var(--border);
   opacity: 0.5;
 }
 
@@ -5155,7 +5133,7 @@ body.theme-dark .life-ledger-box {
 
 html[data-theme="dark"] .life-balance-card::before,
 body.theme-dark .life-balance-card::before {
-  background: repeating-linear-gradient(to bottom, #2d332f, #2d332f 4px, transparent 4px, transparent 8px);
+  background: #2d332f;
 }
 
 html[data-theme="dark"] .life-balance-title,
@@ -5403,7 +5381,7 @@ body.theme-dark .life-ledger-column.without .box-title {
 
 .wonder-card {
   background: var(--surface-color, #FFF);
-  background-image: radial-gradient(rgba(139, 92, 246, 0.05) 1px, transparent 1px);
+  background-image: none;
   background-size: 16px 16px;
   border: 2px dashed rgba(139, 92, 246, 0.25);
   border-radius: 16px;
@@ -5620,7 +5598,7 @@ body.theme-dark .life-ledger-column.without .box-title {
   position: absolute;
   top: 1rem;
   right: 1rem;
-  background: linear-gradient(135deg, #0B4749, #4d1e0f);
+  background: #0B4749;
   color: white;
   font-weight: 800;
   font-size: 0.72rem;
@@ -6114,7 +6092,7 @@ body.theme-dark .session-jump-link.active {
 
 /* Event Category Clean CSS Classes */
 .game-hero-dark {
-  background: linear-gradient(135deg, #1b263b, #0d1b2a);
+  background: #1b263b;
   color: white;
 }
 .game-ev-icon-lg {
@@ -6354,7 +6332,7 @@ body.theme-dark .session-jump-link.active {
 }
 .event-type-card:hover { transform: translateY(-4px); border-color: var(--border-hover); }
 .event-type-card-speaking {
-  background: linear-gradient(135deg, #fdfcf8, #effcfb);
+  background: #fdfcf8;
 }
 .etc-icon { font-size: 2.5rem; margin-bottom: 1.2rem; }
 .etc-icon-img {
@@ -6431,43 +6409,43 @@ body.theme-dark .session-jump-link.active {
 .club-desc { font-size: 0.88rem; color: var(--muted); line-height: 1.6; margin-bottom: 1rem; flex-grow: 1; }
 
 .club-card-basic {
-  background: linear-gradient(135deg, #0F6E56, #0A5F63);
+  background: #0F6E56;
   color: white;
 }
 .club-card-science {
-  background: linear-gradient(135deg, #0F6E56, #073b2d);
+  background: #0F6E56;
   color: white;
 }
 .club-card-celebrate {
-  background: linear-gradient(135deg, #BA7517, #5c390b);
+  background: #BA7517;
   color: white;
 }
 .club-card-quotes {
-  background: linear-gradient(135deg, #5D4037, #3E2723);
+  background: #5D4037;
   color: white;
 }
 .club-card-mind {
-  background: linear-gradient(135deg, #993556, #4d1a2b);
+  background: #993556;
   color: white;
 }
 .club-card-life {
-  background: linear-gradient(135deg, #3B6D11, #1d3608);
+  background: #3B6D11;
   color: white;
 }
 .club-card-debate {
-  background: linear-gradient(135deg, #0B4749, #4d1e0f);
+  background: #0B4749;
   color: white;
 }
 .club-card-wonder {
-  background: linear-gradient(135deg, #087A80, #0B4749);
+  background: #087A80;
   color: white;
 }
 .club-card-ifyouwere {
-  background: linear-gradient(135deg, #4F46E5, #1e1b4b);
+  background: #4F46E5;
   color: white;
 }
 .club-card-longreads {
-  background: linear-gradient(135deg, #7A1C1C, #3E0F0F);
+  background: #7A1C1C;
   color: white;
 }
 
@@ -6782,16 +6760,10 @@ body.theme-dark .session-jump-link.active {
 }
 
 .ce-slide-tabs-scroll.is-scrollable {
-  -webkit-mask-image: linear-gradient(to right, #000 0, #000 calc(100% - 28px), transparent 100%);
-  mask-image: linear-gradient(to right, #000 0, #000 calc(100% - 28px), transparent 100%);
 }
 .ce-slide-tabs-scroll.is-scrollable:not(.is-at-start) {
-  -webkit-mask-image: linear-gradient(to right, transparent 0, #000 28px, #000 calc(100% - 28px), transparent 100%);
-  mask-image: linear-gradient(to right, transparent 0, #000 28px, #000 calc(100% - 28px), transparent 100%);
 }
 .ce-slide-tabs-scroll.is-scrollable.is-at-end {
-  -webkit-mask-image: linear-gradient(to right, transparent 0, #000 28px, #000 100%);
-  mask-image: linear-gradient(to right, transparent 0, #000 28px, #000 100%);
 }
 
 .ce-slide-mode-toggle { align-self: flex-end; }
@@ -7531,7 +7503,7 @@ body.ce-has-float-controls main {
 .join-btn:hover { background: #146637; }
 
 html[data-theme="dark"] body.theme-karaoke {
-  background: radial-gradient(circle at top right, rgba(214, 170, 195, 0.10), transparent), #131B1B !important;
+  background: #131B1B !important;
   color: #E4F2F3 !important;
   --ink: #f3e4ec !important;
   --ink-soft: #e0cbd7 !important;
@@ -7581,16 +7553,13 @@ html[data-theme="dark"] .life-balance-view[style*="#66C0C5" i] { color: #BCE4E6 
 
 /* Hub pages, dark mode: hero + calculator controls */
 html[data-theme="dark"] .hero {
-  background:
-    radial-gradient(ellipse at 80% 20%, rgba(111,209,180,.16) 0%, transparent 55%),
-    radial-gradient(ellipse at 15% 80%, rgba(232,168,56,.10) 0%, transparent 50%),
-    linear-gradient(160deg, #1b2a22 0%, #16201b 100%);
+  background: #1b2a22;
 }
 html[data-theme="dark"] .hero-tag { background: rgba(111,209,180,.14); color: #8fd0c8; border-color: rgba(111,209,180,.3); }
 html[data-theme="dark"] .calc-chip-item { background: #262b27 !important; }
 html[data-theme="dark"] .calc-chip-select { color: #d6f7f5 !important; }
 html[data-theme="dark"] .calc-chip-select option { background: #262b27; color: #d6f7f5; }
-html[data-theme="dark"] .calc-result-box { background: linear-gradient(135deg, var(--cosy-primary-fill, #0a5f63), var(--cosy-primary-fill-hover, #087a80)) !important; }
+html[data-theme="dark"] .calc-result-box { background: var(--cosy-primary-fill, #0a5f63) !important; }
 html[data-theme="dark"] .power-feature-title-teal { color: #6fd1b4 !important; }
 html[data-theme="dark"] .power-feature-title-coral { color: #f2a085 !important; }
 html[data-theme="dark"] .hybrid-badge { color: #f0c36b !important; }

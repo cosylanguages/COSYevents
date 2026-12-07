@@ -312,3 +312,96 @@ html:not([data-theme="dark"]) [data-ecosystem-trigger] {
   font-family: 'Fraunces', Georgia, serif !important;
   font-weight: 600 !important;
 }
+
+
+/* hand-drawn conversation doodle: two voices and a cup */
+:root { --cosy-doodle-conversation: url("data:image/svg+xml,%3Csvg%20xmlns%3D'http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg'%20viewBox%3D'0%200%20260%20180'%20fill%3D'none'%20stroke%3D'%231c1917'%20stroke-width%3D'3'%20stroke-linecap%3D'round'%20stroke-linejoin%3D'round'%3E%3Cpath%20d%3D'M18%2020h142v78H84l-26%2024V98H18z'%2F%3E%3Cpath%20d%3D'M120%2064h124v64h-54l-22%2022v-22h-48z'%2F%3E%3Cpath%20d%3D'M38%2044h88M38%2062h62'%2F%3E%3Cpath%20d%3D'M140%2086h72M140%20104h48'%2F%3E%3Cpath%20d%3D'M48%20138h34v18a17%2017%200%200%201-34%200z'%2F%3E%3Cpath%20d%3D'M82%20144h8a7%207%200%200%201%200%2014h-8'%2F%3E%3Cpath%20d%3D'M58%20130c-5-8%205-12%200-20M72%20130c-5-8%205-12%200-20'%2F%3E%3Cpath%20d%3D'M218%2022l4%2012%2012%204-12%204-4%2012-4-12-12-4%2012-4z'%2F%3E%3C%2Fsvg%3E"); }
+.ev-hero-copy { position: relative; }
+.ev-hero-copy::after {
+  content: "";
+  position: absolute;
+  top: -10px;
+  right: -60px;
+  width: 280px;
+  height: 196px;
+  background: var(--cosy-doodle-conversation) no-repeat center / contain;
+  opacity: 0.09;
+  pointer-events: none;
+  z-index: 0;
+}
+.ev-hero-copy > * { position: relative; z-index: 1; }
+@media (max-width: 900px) {
+  .ev-hero-copy::after { display: none; }
+}
+
+
+/* hand-drawn squiggle after section headings */
+:root { --cosy-doodle-squiggle: url("data:image/svg+xml,%3Csvg%20xmlns%3D'http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg'%20viewBox%3D'0%200%20120%2024'%20fill%3D'none'%20stroke%3D'%23000'%20stroke-width%3D'4'%20stroke-linecap%3D'round'%3E%3Cpath%20d%3D'M6%2014c10-10%2018%208%2028%200s18%208%2028%200%2018%208%2028%200%2014%202%2020-2'%2F%3E%3C%2Fsvg%3E"); }
+.section-title::after,
+.calc-title::after,
+.month-title::after,
+.daily-spotlights-heading::after {
+  content: "";
+  display: inline-block;
+  width: 2.2em;
+  height: 0.38em;
+  margin-left: 0.35em;
+  vertical-align: 0.08em;
+  background: currentColor;
+  opacity: 0.55;
+  -webkit-mask: var(--cosy-doodle-squiggle) no-repeat center / contain;
+  mask: var(--cosy-doodle-squiggle) no-repeat center / contain;
+}
+
+
+/* small hand-drawn marks in the corners of event cards */
+:root { --cosy-doodle-star: url("data:image/svg+xml,%3Csvg%20xmlns%3D'http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg'%20viewBox%3D'0%200%2040%2040'%20fill%3D'none'%20stroke%3D'%23000'%20stroke-width%3D'3'%20stroke-linecap%3D'round'%20stroke-linejoin%3D'round'%3E%3Cpath%20d%3D'M20%204l4%2012%2013%201-10%208%203%2013-10-7-10%207%203-13-10-8%2013-1z'%2F%3E%3C%2Fsvg%3E");
+--cosy-doodle-ticket: url("data:image/svg+xml,%3Csvg%20xmlns%3D'http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg'%20viewBox%3D'0%200%2080%2040'%20fill%3D'none'%20stroke%3D'%23000'%20stroke-width%3D'3'%20stroke-linecap%3D'round'%20stroke-linejoin%3D'round'%3E%3Cpath%20d%3D'M6%208h68v8a6%206%200%200%200%200%208v8H6v-8a6%206%200%200%200%200-8z%20M58%208v24%20M16%2016h30M16%2024h20'%2F%3E%3C%2Fsvg%3E"); }
+.explore-card,
+.event-card-item { position: relative; }
+.explore-card::after,
+.event-card-item::after {
+  content: "";
+  position: absolute;
+  right: 12px;
+  bottom: 12px;
+  width: 22px;
+  height: 22px;
+  background: var(--cosy-event-accent-ink, #087a80);
+  opacity: 0.18;
+  pointer-events: none;
+  -webkit-mask: var(--cosy-doodle-star) no-repeat center / contain;
+  mask: var(--cosy-doodle-star) no-repeat center / contain;
+}
+.event-card-item::after {
+  background: var(--cosy-color-ink, #1c1917);
+  opacity: 0.12;
+  -webkit-mask-image: var(--cosy-doodle-ticket);
+  mask-image: var(--cosy-doodle-ticket);
+}
+
+
+/* hand-drawn envelope in the footer and ink marks on club headings */
+.hub-title::after {
+  content: "";
+  display: inline-block;
+  width: 2.2em;
+  height: 0.38em;
+  margin-left: 0.35em;
+  vertical-align: 0.08em;
+  background: currentColor;
+  opacity: 0.55;
+  -webkit-mask: var(--cosy-doodle-squiggle) no-repeat center / contain;
+  mask: var(--cosy-doodle-squiggle) no-repeat center / contain;
+}
+.club-hero h1::after {
+  content: "";
+  display: block;
+  width: 3.2em;
+  height: 0.28em;
+  margin-top: 0.18em;
+  background: currentColor;
+  opacity: 0.5;
+  -webkit-mask: var(--cosy-doodle-squiggle) no-repeat center / contain;
+  mask: var(--cosy-doodle-squiggle) no-repeat center / contain;
+}
