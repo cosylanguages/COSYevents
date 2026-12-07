@@ -1,4 +1,5 @@
 @import "tokens.css";
+@import "cosy-icons.css";
 
 /* COSYevents sessions.css — vendored from COSYlanguages legacy CSS. */
 /* 1. cosy-tokens (was @import in tokens.css) */
@@ -7835,4 +7836,48 @@ html:not([data-theme="dark"]) [data-ecosystem-trigger] {
   box-shadow: 3px 3px 0 var(--pl-strong, #1c1917) !important;
   font-family: 'Fraunces', Georgia, serif !important;
   font-weight: 600 !important;
+}
+
+/* ─── Session shell polish ─────────────────────────────────────────────
+   Session pages share one shell, but their metadata has three, four, five
+   or six items. A fixed auto-fit grid left the last row half empty and the
+   cards unequal, so size the grid to the number of items actually present. */
+@media (min-width: 721px) {
+  .session-meta-grid {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    align-items: stretch;
+  }
+  .session-meta-grid:has(> :nth-child(1):last-child) { grid-template-columns: minmax(0, 1fr); }
+  .session-meta-grid:has(> :nth-child(2):last-child) { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .session-meta-grid:has(> :nth-child(3):last-child) { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+  .session-meta-grid:has(> :nth-child(5):last-child) { grid-template-columns: repeat(5, minmax(0, 1fr)); }
+  .session-meta-grid:has(> :nth-child(6):last-child) { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+  .session-meta-grid .meta-item {
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    min-width: 0;
+  }
+}
+
+/* A phone is too narrow for two vocabulary columns: equal-height rows made
+   every short card as tall as the longest card in its row, leaving large
+   blank blocks. One natural-height column keeps the deck readable. */
+@media (max-width: 600px) {
+  .vocab-grid-10 {
+    grid-template-columns: minmax(0, 1fr);
+    grid-auto-rows: auto;
+  }
+  .vocab-grid-10 > .vocab-card:nth-last-child(-n + 2) { grid-column: auto; }
+}
+
+/* The session hero does not need a full 5rem of air above and below the
+   title; that pushed the actual session controls below the first screen. */
+.session-hero {
+  padding: clamp(2.75rem, 6vw, 4rem) 1.5rem;
+}
+
+.speaking-task-grid {
+  grid-auto-rows: 1fr;
+  align-items: stretch;
 }
