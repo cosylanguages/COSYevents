@@ -160,7 +160,7 @@
           type: 'round_1',
           title: 'Page 2: Research Study Analysis',
           instructions: 'Debate the research findings and discuss whether deliberate struggle accelerates retention.',
-          content: '<div class="card-links-box">\n  <a class="card-link-item" href="https://www.nature.com/articles/neuroscience-example" target="_blank" rel="noopener noreferrer">\n    <div class="card-link-meta">\n      <span class="card-link-title">📄 Nature Neuroscience Publication</span>\n      <span class="card-link-desc">Primary Study: Synaptic remodeling during language acquisition</span>\n    </div>\n    <span style="font-size: 0.8rem; color: var(--st-accent);">↗</span>\n  </a>\n</div>\n\n<ol>\n  <li>What was the key independent variable in the neuroimaging study?</li>\n  <li>Why does frustration during learning signal neurochemical priming rather than failure?</li>\n</ol>'
+          content: '<div class="card-links-box">\n  <a class="card-link-item" href="https://www.nature.com/articles/neuroscience-example" target="_blank" rel="noopener noreferrer">\n    <div class="card-link-meta">\n      <span class="card-link-title">Nature Neuroscience Publication</span>\n      <span class="card-link-desc">Primary Study: Synaptic remodeling during language acquisition</span>\n    </div>\n    <span style="font-size: 0.8rem; color: var(--st-accent);">↗</span>\n  </a>\n</div>\n\n<ol>\n  <li>What was the key independent variable in the neuroimaging study?</li>\n  <li>Why does frustration during learning signal neurochemical priming rather than failure?</li>\n</ol>'
         },
         {
           type: 'round_2',

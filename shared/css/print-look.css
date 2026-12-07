@@ -272,3 +272,14 @@ html:not([data-theme="dark"]) .club-review-card-inner .club-review-level {
   color: var(--pl-ink) !important;
 }
 html:not([data-theme="dark"]) .club-review-card-inner .club-review-divider { background: var(--pl-rule) !important; }
+
+/* floating music control: a small printed tab, not a teal pill */
+html:not([data-theme="dark"]) .cosy-club-music-btn {
+  border-radius: 2px !important;
+  border: 2px solid var(--pl-strong) !important;
+  background: var(--pl-card) !important;
+  color: var(--pl-ink) !important;
+  box-shadow: 3px 3px 0 var(--pl-strong) !important;
+  font-family: 'Fraunces', Georgia, serif !important;
+  font-weight: 600 !important;
+}
