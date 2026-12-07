@@ -97,30 +97,30 @@
 
 /* ─── CLASS-BASED BACKGROUND GRADIENTS FOR SESSION HEROS ─── */
 body[class*="theme-longreads-"] {
-  --longreads-theme-hero: linear-gradient(135deg, #7A1C1C, #3E0F0F);
+  --longreads-theme-hero: #7A1C1C;
 }
 
 body[class*="theme-longreads-"] .session-hero {
-  background: var(--longreads-theme-hero, linear-gradient(135deg, #7A1C1C, #3E0F0F)) !important;
+  background: #7A1C1C !important;
 }
 
 body.theme-longreads-addict .session-hero {
-  background: linear-gradient(135deg, #29696D, #153638) !important;
+  background: #29696D !important;
   border-bottom: 2px solid #4E9FA3;
 }
 
 body.theme-longreads-attention .session-hero {
-  background: linear-gradient(135deg, #1A4345, #0C1F20) !important;
+  background: #1A4345 !important;
   border-bottom: 2px solid #2B6D70;
 }
 
 body.theme-longreads-brains .session-hero {
-  background: linear-gradient(135deg, #1E3A3B, #102829) !important;
+  background: #1E3A3B !important;
   border-bottom: 2px solid #335355;
 }
 
 body.theme-longreads-breakup .session-hero {
-  background: linear-gradient(135deg, #2F797D, #143436) !important;
+  background: #2F797D !important;
   border-bottom: 2px solid #399195;
 }
 
@@ -150,5 +150,5 @@ body.theme-longreads-breakup::after { content: "💔"; }
  * ------------------------------------------------------------------ */
 
 body[class*="theme-longreads-"] {
-  --longreads-theme-hero: linear-gradient(135deg, #087A80, #0B4749);
+  --longreads-theme-hero: #087A80;
 }

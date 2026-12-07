@@ -100,7 +100,7 @@ body {
 
 /* Header & Banner */
 .hub-header {
-  background: linear-gradient(135deg, var(--cosy-primary-dark) 0%, var(--cosy-primary) 100%);
+  background: var(--cosy-primary-dark);
   color: #ffffff;
   padding: 3rem 1.5rem 2.5rem;
   text-align: center;
@@ -205,7 +205,7 @@ body {
   align-items: center;
   gap: 2rem;
   padding: 2.25rem;
-  background: linear-gradient(120deg, var(--cosy-primary-dark, #1a2b1d) 0%, var(--cosy-primary, #2f4a36) 100%);
+  background: var(--cosy-primary-dark, #1a2b1d);
   color: #fff;
   border-color: transparent;
 }

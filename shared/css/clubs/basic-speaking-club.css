@@ -1,12 +1,12 @@
 /* Basic Speaking Club Stylesheet */
 body.theme-basic-speaking,
 body.session-page {
-  --basic-speaking-theme-hero: linear-gradient(135deg, #0F6E56, #0A4737);
+  --basic-speaking-theme-hero: #0F6E56;
 }
 
 body.theme-basic-speaking .session-hero,
 body.session-page .session-hero {
-  background: var(--basic-speaking-theme-hero, linear-gradient(135deg, #0F6E56, #0A4737)) !important;
+  background: #0F6E56 !important;
 }
 
 /* Custom styles for Basic Speaking Club cards */

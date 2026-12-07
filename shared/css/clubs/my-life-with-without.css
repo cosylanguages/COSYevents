@@ -83,11 +83,11 @@ body[class*="theme-life-"] .round-block.grammar {
 }
 
 body[class*="theme-life-"] {
-  --life-theme-hero: linear-gradient(135deg, #1E2D38, #0F172A);
+  --life-theme-hero: #1E2D38;
 }
 
 body[class*="theme-life-"] .session-hero {
-  background: var(--life-theme-hero, linear-gradient(135deg, #1E2D38, #0F172A)) !important;
+  background: #1E2D38 !important;
 }
 
 /* ─── Light Mode Definitions ─── */
@@ -98,7 +98,7 @@ body.theme-life-airplane {
   --life-theme-accent: #2B6CB0;
   --life-theme-border: #D2EBEC;
   --life-theme-watermark: "✈️";
-  --life-theme-hero: linear-gradient(135deg, #2B6CB0, #1E2D38);
+  --life-theme-hero: #2B6CB0;
   --life-theme-accent-contrast: #B25E14;
   --life-theme-column-bg: rgba(43, 108, 176, 0.02);
 }
@@ -109,7 +109,7 @@ body.theme-life-car {
   --life-theme-accent: #D4AF37;
   --life-theme-border: #E5E5E0;
   --life-theme-watermark: "🚗";
-  --life-theme-hero: linear-gradient(135deg, #2C3539, #151B1D);
+  --life-theme-hero: #2C3539;
   --life-theme-accent-contrast: #3B6D11;
   --life-theme-column-bg: rgba(212, 175, 55, 0.02);
 }
@@ -120,7 +120,7 @@ body.theme-life-celebrity {
   --life-theme-accent: #C2185B;
   --life-theme-border: #D5EEEF;
   --life-theme-watermark: "🌟";
-  --life-theme-hero: linear-gradient(135deg, #C2185B, #4A121A);
+  --life-theme-hero: #C2185B;
   --life-theme-accent-contrast: #6F5A12;
   --life-theme-column-bg: rgba(194, 24, 91, 0.02);
 }
@@ -131,7 +131,7 @@ body.theme-life-diversity {
   --life-theme-accent: #3E7D58;
   --life-theme-border: #DCEBEC;
   --life-theme-watermark: "🌍";
-  --life-theme-hero: linear-gradient(135deg, #3E7D58, #1E2D24);
+  --life-theme-hero: #3E7D58;
   --life-theme-accent-contrast: #8C6239;
   --life-theme-column-bg: rgba(62, 125, 88, 0.02);
 }
@@ -142,7 +142,7 @@ body.theme-life-fridge {
   --life-theme-accent: #319795;
   --life-theme-border: #CBECEB;
   --life-theme-watermark: "🧊";
-  --life-theme-hero: linear-gradient(135deg, #0B6E67, #1A3533);
+  --life-theme-hero: #0B6E67;
   --life-theme-accent-contrast: #B25E14;
   --life-theme-column-bg: rgba(49, 151, 149, 0.02);
 }
@@ -153,7 +153,7 @@ body.theme-life-skyscrapers {
   --life-theme-accent: #5C4A9E;
   --life-theme-border: #E2ECEC;
   --life-theme-watermark: "🏙️";
-  --life-theme-hero: linear-gradient(135deg, #5C4A9E, #2C3E50);
+  --life-theme-hero: #5C4A9E;
   --life-theme-accent-contrast: #3B6D11;
   --life-theme-column-bg: rgba(92, 74, 158, 0.02);
 }
@@ -180,7 +180,7 @@ body.theme-life-holidays {
   --life-theme-accent: #D4AF37;
   --life-theme-border: #D6EEF0;
   --life-theme-watermark: "🏖️";
-  --life-theme-hero: linear-gradient(135deg, #8C7010, #423212);
+  --life-theme-hero: #8C7010;
   --life-theme-accent-contrast: #2B6CB0;
   --life-theme-column-bg: rgba(212, 175, 55, 0.02);
 }
@@ -191,7 +191,7 @@ body.theme-life-gestures {
   --life-theme-accent: #A0522D;
   --life-theme-border: #DAF0F1;
   --life-theme-watermark: "🤌";
-  --life-theme-hero: linear-gradient(135deg, #A0522D, #4A3319);
+  --life-theme-hero: #A0522D;
   --life-theme-accent-contrast: #3E7D58;
   --life-theme-column-bg: rgba(160, 82, 45, 0.02);
 }
@@ -202,7 +202,7 @@ body.theme-life-obsolete-jobs {
   --life-theme-accent: #8C6239;
   --life-theme-border: #D8E7E8;
   --life-theme-watermark: "⏳";
-  --life-theme-hero: linear-gradient(135deg, #8C6239, #3B2F2F);
+  --life-theme-hero: #8C6239;
   --life-theme-accent-contrast: #5C4A9E;
   --life-theme-column-bg: rgba(140, 98, 57, 0.02);
 }
@@ -213,7 +213,7 @@ body.theme-life-pets {
   --life-theme-accent: #8D6E63;
   --life-theme-border: #C3E4E6;
   --life-theme-watermark: "🐾";
-  --life-theme-hero: linear-gradient(135deg, #8D6E63, #42301B);
+  --life-theme-hero: #8D6E63;
   --life-theme-accent-contrast: #3B6D11;
   --life-theme-column-bg: rgba(141, 110, 99, 0.02);
 }
@@ -224,7 +224,7 @@ body.theme-life-private-cars {
   --life-theme-accent: #3B6D11;
   --life-theme-border: #D2E5E6;
   --life-theme-watermark: "🚘";
-  --life-theme-hero: linear-gradient(135deg, #3B6D11, #1C332A);
+  --life-theme-hero: #3B6D11;
   --life-theme-accent-contrast: #B25E14;
   --life-theme-column-bg: rgba(59, 109, 17, 0.02);
 }
@@ -235,7 +235,7 @@ body.theme-life-series {
   --life-theme-accent: #8E44AD;
   --life-theme-border: #DFEFF0;
   --life-theme-watermark: "📺";
-  --life-theme-hero: linear-gradient(135deg, #8E44AD, #3D1B3D);
+  --life-theme-hero: #8E44AD;
   --life-theme-accent-contrast: #6F5A12;
   --life-theme-column-bg: rgba(142, 68, 173, 0.02);
 }
@@ -246,7 +246,7 @@ body.theme-life-social-media {
   --life-theme-accent: #3F51B5;
   --life-theme-border: #E0F2F3;
   --life-theme-watermark: "📱";
-  --life-theme-hero: linear-gradient(135deg, #3F51B5, #1B2A4A);
+  --life-theme-hero: #3F51B5;
   --life-theme-accent-contrast: #B25E14;
   --life-theme-column-bg: rgba(63, 81, 181, 0.02);
 }
@@ -419,7 +419,7 @@ body[class*="theme-life-"] {
   --life-theme-bg: #F7FEFD;
   --life-theme-border: #CFE9E7;
   --life-theme-card-bg: #FFFFFF;
-  --life-theme-hero: linear-gradient(135deg, #087A80, #0B4749);
+  --life-theme-hero: #087A80;
   --life-theme-text: #1C2B2C;
 }
 

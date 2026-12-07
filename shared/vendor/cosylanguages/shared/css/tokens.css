@@ -355,8 +355,8 @@
     --cosy-signal-deep:                  #087A80;   /* 5.11:1 on white */
     --cosy-signal-soft:                  #DFFAF8;
     --cosy-signal-ink:                   var(--cosy-signal-deep);
-    --cosy-signal-gradient:              linear-gradient(135deg, #0ABBB5 0%, #0CA2B0 100%);
-    --cosy-signal-gradient-hover:        linear-gradient(135deg, #16CFC9 0%, #0FB2C0 100%);
+    --cosy-signal-gradient: #0ABBB5;
+    --cosy-signal-gradient-hover: #16CFC9;
     --cosy-signal-soft-hover:            #C7F2EF;
 
     /* Signal fills carry dark ink, never white: #0ABBB5 is 2.4:1 on white but

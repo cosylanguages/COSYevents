@@ -3,7 +3,7 @@
 
 /* 1. Bad Weather Gods Anger */
 body.theme-wonder-weather {
-  background: radial-gradient(circle at top right, rgba(157, 129, 217, 0.25), transparent), linear-gradient(to bottom, #ede9fe, #fbfafc) !important;
+  background: #ede9fe !important;
 }
 body.theme-wonder-weather .section-title {
   color: #0B5F63 !important;
@@ -30,7 +30,7 @@ body.theme-wonder-weather .cosy-breadcrumbs .current {
   color: #087A80 !important;
 }
 .theme-wonder-weather .wonder-column-box {
-  background: linear-gradient(135deg, rgba(63, 43, 150, 0.04), rgba(31, 16, 77, 0.08));
+  background: transparent;
   border: 1px solid rgba(63, 43, 150, 0.3);
   border-left: 5px solid #5ABBC1;
   box-shadow: inset 0 0 15px rgba(255, 159, 28, 0.05);
@@ -43,7 +43,7 @@ body.theme-wonder-weather .cosy-breadcrumbs .current {
 
 /* 2. Do Insects Hide When It Rains */
 body.theme-wonder-insects {
-  background: radial-gradient(circle at bottom left, rgba(34, 197, 94, 0.2), transparent), linear-gradient(to bottom, #f0fdf4, #fcfdfa) !important;
+  background: #f0fdf4 !important;
 }
 body.theme-wonder-insects .section-title {
   color: #14585B !important;
@@ -82,7 +82,7 @@ body.theme-wonder-insects .cosy-breadcrumbs .current {
 
 /* 3. Ugly Produce Anti-waste */
 body.theme-wonder-organic {
-  background: radial-gradient(circle at top left, rgba(234, 179, 8, 0.2), transparent), linear-gradient(to bottom, #fefce8, #fffdf5) !important;
+  background: #fefce8 !important;
 }
 body.theme-wonder-organic .section-title {
   color: #14585B !important;
@@ -172,8 +172,7 @@ body.theme-wonder-amy .cosy-breadcrumbs .current {
 
 /* 5. ADHD Neurodiversity */
 body.theme-wonder-adhd {
-  background: linear-gradient(rgba(6, 182, 212, 0.08) 1px, transparent 1px) 0 0 / 20px 20px,
-              linear-gradient(90deg, rgba(6, 182, 212, 0.08) 1px, #f0fdfa 1px) 0 0 / 20px 20px !important;
+  background: #f0fdfa !important;
 }
 body.theme-wonder-adhd .section-title {
   color: #0B5F63 !important;
@@ -212,7 +211,7 @@ body.theme-wonder-adhd .cosy-breadcrumbs .current {
 
 /* 6. Euthanasia */
 body.theme-wonder-euthanasia {
-  background: radial-gradient(circle at center, rgba(14, 165, 233, 0.15), transparent), linear-gradient(to bottom, #E8F5F6, #f8fafc) !important;
+  background: #E8F5F6 !important;
 }
 body.theme-wonder-euthanasia .section-title {
   color: #14585B !important;
@@ -302,7 +301,7 @@ body.theme-wonder-album .cosy-breadcrumbs .current {
 
 /* 8. Feeling Empty After Series */
 body.theme-wonder-series {
-  background: radial-gradient(circle at top left, rgba(236, 72, 153, 0.2), transparent), linear-gradient(to bottom, #fce7f3, #fff1f2) !important;
+  background: #fce7f3 !important;
 }
 body.theme-wonder-series .section-title {
   color: #0B5F63 !important;
@@ -341,7 +340,7 @@ body.theme-wonder-series .cosy-breadcrumbs .current {
 
 /* 9. Why is Everyone Copying Me */
 body.theme-wonder-copying {
-  background: radial-gradient(#087A80 10%, transparent 10%) 0 0 / 18px 16px, #faf5ff !important;
+  background: #087A80 !important;
 }
 body.theme-wonder-copying .section-title {
   color: #0B5F63 !important;
@@ -368,7 +367,7 @@ body.theme-wonder-copying .cosy-breadcrumbs .current {
   color: #5CBCC1 !important;
 }
 .theme-wonder-copying .wonder-column-box {
-  background: linear-gradient(90deg, rgba(139, 92, 246, 0.02) 50%, rgba(236, 72, 153, 0.02) 50%);
+  background: transparent;
   border: 1px solid rgba(139, 92, 246, 0.2);
   border-left: 5px solid #087A80;
   box-shadow: 4px 4px 0px rgba(139, 92, 246, 0.08);
@@ -432,9 +431,7 @@ body.theme-wonder-watched .cosy-breadcrumbs .current {
 
 /* 11. Whether Raindrops Select Where to Fall */
 body.theme-wonder-raindrops {
-  background: linear-gradient(to bottom, rgba(59, 130, 246, 0.12), transparent),
-              repeating-linear-gradient(45deg, rgba(59, 130, 246, 0.03) 0px, rgba(59, 130, 246, 0.03) 2px, transparent 2px, transparent 10px),
-              #dbeafe !important;
+  background: #dbeafe !important;
 }
 body.theme-wonder-raindrops .section-title {
   color: #0B5F63 !important;
@@ -473,7 +470,7 @@ body.theme-wonder-raindrops .cosy-breadcrumbs .current {
 
 /* 12. I Have No Time For It */
 body.theme-wonder-time {
-  background: radial-gradient(circle at bottom right, rgba(249, 115, 22, 0.2), transparent), linear-gradient(to bottom, #E1F3F3, #fff7ed) !important;
+  background: #E1F3F3 !important;
 }
 body.theme-wonder-time .section-title {
   color: #0B5F63 !important;
@@ -512,7 +509,7 @@ body.theme-wonder-time .cosy-breadcrumbs .current {
 
 /* 13. Are Traditions Hidden Monogamy - B2 */
 body.theme-wonder-monogamy-b2 {
-  background: radial-gradient(circle at top right, rgba(244, 63, 94, 0.18), transparent), linear-gradient(to bottom, #ffe4e6, #fff1f2) !important;
+  background: #ffe4e6 !important;
 }
 body.theme-wonder-monogamy-b2 .section-title {
   color: #0B5F63 !important;
@@ -551,7 +548,7 @@ body.theme-wonder-monogamy-b2 .cosy-breadcrumbs .current {
 
 /* 14. Are Traditions Hidden Monogamy - C1 */
 body.theme-wonder-monogamy-c1 {
-  background: radial-gradient(circle at bottom left, rgba(120, 113, 108, 0.15), transparent), linear-gradient(to bottom, #f5f5f4, #fafaf9) !important;
+  background: #f5f5f4 !important;
 }
 body.theme-wonder-monogamy-c1 .section-title {
   color: #44403c !important;
@@ -590,7 +587,7 @@ body.theme-wonder-monogamy-c1 .cosy-breadcrumbs .current {
 
 /* 15. Collective Guilt / Global Crisis */
 body.theme-wonder-collective {
-  background: linear-gradient(to bottom, #fee2e2, #fef2f2), radial-gradient(circle at top left, rgba(220, 38, 38, 0.15), transparent) !important;
+  background: #fee2e2 !important;
 }
 body.theme-wonder-collective .section-title {
   color: #0B5F63 !important;
@@ -629,7 +626,7 @@ body.theme-wonder-collective .cosy-breadcrumbs .current {
 
 /* 16. Parenting Instinct */
 body.theme-wonder-parenting {
-  background: linear-gradient(135deg, #fce7f3 0%, #E3F4F5 100%) !important;
+  background: #fce7f3 !important;
 }
 body.theme-wonder-parenting .section-title {
   color: #0B5F63 !important;
@@ -714,7 +711,7 @@ body.theme-wonder-watched {
 
 /* 4. Appreciating Amy Winehouse (Contrast & Background Overrides) */
 body.theme-wonder-amy {
-  background: radial-gradient(circle at 50% 15%, #11292A 0%, #0d0812 60%, #050307 100%) !important;
+  background: #11292A !important;
 }
 body.theme-wonder-amy .vocab-card,
 body.theme-wonder-amy .round-block {
@@ -741,7 +738,7 @@ body.theme-wonder-amy .wonder-column-box {
 
 /* 7. Death of the Album (Contrast & Background Overrides) */
 body.theme-wonder-album {
-  background: radial-gradient(circle at 50% 15%, #143132 0%, #090812 60%, #040408 100%) !important;
+  background: #143132 !important;
 }
 body.theme-wonder-album .vocab-card,
 body.theme-wonder-album .round-block {
@@ -768,7 +765,7 @@ body.theme-wonder-album .wonder-column-box {
 
 /* 10. Always Watched in a Crowd (Contrast & Background Overrides) */
 body.theme-wonder-watched {
-  background: radial-gradient(circle at 50% 15%, #05241b 0%, #050a09 60%, #020404 100%) !important;
+  background: #05241b !important;
 }
 body.theme-wonder-watched .vocab-card,
 body.theme-wonder-watched .round-block {
@@ -1021,13 +1018,11 @@ html[data-theme="dark"] .wonder-polaroid-frame {
 }
 .wonder-polaroid-frame .washi-tape::before {
   left: -2px;
-  background-image: linear-gradient(135deg, transparent 50%, rgba(230, 215, 185, 0.55) 50%),
-                    linear-gradient(225deg, transparent 50%, rgba(230, 215, 185, 0.55) 50%);
+  background-image: none;
 }
 .wonder-polaroid-frame .washi-tape::after {
   right: -2px;
-  background-image: linear-gradient(45deg, rgba(230, 215, 185, 0.55) 50%, transparent 50%),
-                    linear-gradient(315deg, rgba(230, 215, 185, 0.55) 50%, transparent 50%);
+  background-image: none;
 }
 
 /* Individual Polaroid scattered rotation angles */
@@ -1049,27 +1044,27 @@ html[data-theme="dark"] .wonder-polaroid-frame {
 /* ─── CLASS-BASED BACKGROUND GRADIENTS FOR SESSION HEROS ─── */
 
 body[class*="theme-wonder-"] {
-  --wonder-theme-hero: linear-gradient(135deg, #1E1B4B, #0F0E26);
+  --wonder-theme-hero: #1E1B4B;
 }
 
 body[class*="theme-wonder-"] .session-hero {
-  background: var(--wonder-theme-hero, linear-gradient(135deg, #1E1B4B, #0F0E26)) !important;
+  background: #1E1B4B !important;
 }
 
 body.theme-wonder-organic .session-hero {
-  background: linear-gradient(135deg, #143334, #1C1917) !important; /* Sun-dappled rich wood, cider apples */
+  background: #143334 !important; /* Sun-dappled rich wood, cider apples */
   border-bottom: 2px solid #0B5F63;
 }
 body.theme-wonder-euthanasia .session-hero {
-  background: linear-gradient(135deg, #1E3A3B, #102829) !important; /* Twilight ocean cliff fog in Rennes */
+  background: #1E3A3B !important; /* Twilight ocean cliff fog in Rennes */
   border-bottom: 2px solid #476769;
 }
 body.theme-wonder-collective .session-hero {
-  background: linear-gradient(135deg, #0D5257, #102829) !important; /* Deep sea emerald & wild coastline, Brest */
+  background: #0D5257 !important; /* Deep sea emerald & wild coastline, Brest */
   border-bottom: 2px solid #0D9488;
 }
 body.theme-wonder-copying .session-hero {
-  background: linear-gradient(135deg, #143436, #0C0402) !important; /* Cozy warm espresso, candlelight & brass frames, Rennes */
+  background: #143436 !important; /* Cozy warm espresso, candlelight & brass frames, Rennes */
   border-bottom: 2px solid #44ADB2;
 }
 
@@ -1137,7 +1132,7 @@ body.theme-wonder-watched .teacher-note-panel {
   display: flex;
   justify-content: space-between;
   align-items: center;
-  background: linear-gradient(135deg, rgba(63, 43, 150, 0.08), rgba(31, 16, 77, 0.08));
+  background: transparent;
   border: 2px dashed #087A80;
   border-radius: 16px;
   padding: 1.25rem 1.5rem;
@@ -1230,7 +1225,7 @@ body.theme-wonder-watched .teacher-note-panel {
 body.theme-wonder-amy .host-utility-bar,
 body.theme-wonder-album .host-utility-bar,
 body.theme-wonder-watched .host-utility-bar {
-  background: linear-gradient(135deg, rgba(139, 92, 246, 0.1), rgba(63, 43, 150, 0.1));
+  background: transparent;
   border-color: #087A80;
 }
 
@@ -1426,7 +1421,7 @@ body[class*="theme-wonder"]::after {
  * ------------------------------------------------------------------ */
 
 body[class*="theme-wonder-"] {
-  --wonder-theme-hero: linear-gradient(135deg, #087A80, #0B4749);
+  --wonder-theme-hero: #087A80;
 }
 
 /* The "Always Watched" page is a dark page by design, but the spotlight box

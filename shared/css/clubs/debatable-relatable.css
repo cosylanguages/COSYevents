@@ -60,11 +60,11 @@ body[class*="theme-debate-"] .btn-verify {
 }
 
 body[class*="theme-debate-"] {
-  --debate-theme-hero: linear-gradient(135deg, #1E3A8A, #0F172A);
+  --debate-theme-hero: #1E3A8A;
 }
 
 body[class*="theme-debate-"] .session-hero {
-  background: var(--debate-theme-hero, linear-gradient(135deg, #1E3A8A, #0F172A)) !important;
+  background: #1E3A8A !important;
 }
 
 body[class*="theme-debate-"] .debate-duel-box h3,
@@ -139,7 +139,7 @@ body.theme-debate-work-week {
   --debate-theme-accent: #2E7D32;
   --debate-theme-border: #C8E4E6;
   --debate-theme-watermark: "📆";
-  --debate-theme-hero: linear-gradient(135deg, #2E7D32, #1B5E20);
+  --debate-theme-hero: #2E7D32;
   --debate-theme-round-header-bg: #E8F5E9;
 }
 body.theme-debate-ai-art {
@@ -149,7 +149,7 @@ body.theme-debate-ai-art {
   --debate-theme-accent: #BF360C;
   --debate-theme-border: #CEEBED;
   --debate-theme-watermark: "🎨";
-  --debate-theme-hero: linear-gradient(135deg, #9A2C0D, #5D4037);
+  --debate-theme-hero: #9A2C0D;
   --debate-theme-round-header-bg: #FBE9E7;
 }
 body.theme-debate-assisted-dying {
@@ -159,7 +159,7 @@ body.theme-debate-assisted-dying {
   --debate-theme-accent: #00838F;
   --debate-theme-border: #B2EBF2;
   --debate-theme-watermark: "🕊️";
-  --debate-theme-hero: linear-gradient(135deg, #00838F, #004D40);
+  --debate-theme-hero: #00838F;
   --debate-theme-round-header-bg: #E0F7FA;
 }
 body.theme-debate-homework-ban {
@@ -169,7 +169,7 @@ body.theme-debate-homework-ban {
   --debate-theme-accent: #B45309;
   --debate-theme-border: #A4DADD;
   --debate-theme-watermark: "🎒";
-  --debate-theme-hero: linear-gradient(135deg, #994000, #4E342E);
+  --debate-theme-hero: #994000;
   --debate-theme-round-header-bg: #FFF8E1;
 }
 body.theme-debate-human-cloning {
@@ -179,7 +179,7 @@ body.theme-debate-human-cloning {
   --debate-theme-accent: #2E7D32;
   --debate-theme-border: #A5D4D6;
   --debate-theme-watermark: "🧬";
-  --debate-theme-hero: linear-gradient(135deg, #2E7D32, #0D5325);
+  --debate-theme-hero: #2E7D32;
   --debate-theme-round-header-bg: #E8F5E9;
 }
 body.theme-debate-meta-subscriptions {
@@ -189,7 +189,7 @@ body.theme-debate-meta-subscriptions {
   --debate-theme-accent: #1E3A8A;
   --debate-theme-border: #CBE0E1;
   --debate-theme-watermark: "💳";
-  --debate-theme-hero: linear-gradient(135deg, #1E3A8A, #0F172A);
+  --debate-theme-hero: #1E3A8A;
   --debate-theme-round-header-bg: #EFF6FF;
 }
 body.theme-debate-money-time {
@@ -199,7 +199,7 @@ body.theme-debate-money-time {
   --debate-theme-accent: #B25E00;
   --debate-theme-border: #B9E2E5;
   --debate-theme-watermark: "💰";
-  --debate-theme-hero: linear-gradient(135deg, #B25E00, #3E2400);
+  --debate-theme-hero: #B25E00;
   --debate-theme-round-header-bg: #FFFDF9;
 }
 body.theme-debate-music-songs {
@@ -209,7 +209,7 @@ body.theme-debate-music-songs {
   --debate-theme-accent: #9C27B0;
   --debate-theme-border: #BEE5E7;
   --debate-theme-watermark: "🎵";
-  --debate-theme-hero: linear-gradient(135deg, #9C27B0, #4A148C);
+  --debate-theme-hero: #9C27B0;
   --debate-theme-round-header-bg: #F3E5F5;
 }
 body.theme-debate-education {
@@ -219,7 +219,7 @@ body.theme-debate-education {
   --debate-theme-accent: #1565C0;
   --debate-theme-border: #CBEAEB;
   --debate-theme-watermark: "🎓";
-  --debate-theme-hero: linear-gradient(135deg, #1565C0, #0D47A1);
+  --debate-theme-hero: #1565C0;
   --debate-theme-round-header-bg: #E3F2FD;
 }
 body.theme-debate-holidays {
@@ -229,7 +229,7 @@ body.theme-debate-holidays {
   --debate-theme-accent: #00695C;
   --debate-theme-border: #B2DFDB;
   --debate-theme-watermark: "🌴";
-  --debate-theme-hero: linear-gradient(135deg, #00695C, #004D40);
+  --debate-theme-hero: #00695C;
   --debate-theme-round-header-bg: #E0F2F1;
 }
 body.theme-debate-typing-writing {
@@ -239,7 +239,7 @@ body.theme-debate-typing-writing {
   --debate-theme-accent: #8D6E63;
   --debate-theme-border: #C8D6D7;
   --debate-theme-watermark: "✍️";
-  --debate-theme-hero: linear-gradient(135deg, #8D6E63, #4E342E);
+  --debate-theme-hero: #8D6E63;
   --debate-theme-round-header-bg: #EFEBE9;
 }
 body.theme-debate-upbringing {
@@ -249,7 +249,7 @@ body.theme-debate-upbringing {
   --debate-theme-accent: #BF360C;
   --debate-theme-border: #D7EFF0;
   --debate-theme-watermark: "🧒";
-  --debate-theme-hero: linear-gradient(135deg, #9A2C0D, #4E2314);
+  --debate-theme-hero: #9A2C0D;
   --debate-theme-round-header-bg: #FDF2EB;
 }
 
@@ -386,7 +386,7 @@ body[class*="theme-debate-"] {
   --debate-theme-bg: #F7FEFD;
   --debate-theme-border: #CFE9E7;
   --debate-theme-card-bg: #FFFFFF;
-  --debate-theme-hero: linear-gradient(135deg, #087A80, #0B4749);
+  --debate-theme-hero: #087A80;
   --debate-theme-text: #1C2B2C;
 }
 
@@ -413,7 +413,7 @@ body.theme-dark[class*="theme-debate-"] {
   --debate-theme-card-bg: #16292A;
   --debate-theme-border: #1E4344;
   --debate-theme-text: #E6F2F1;
-  --debate-theme-hero: linear-gradient(135deg, #0B4749, #052E2F);
+  --debate-theme-hero: #0B4749;
 }
 
 html[data-theme="dark"] body[class*="theme-debate-"] {

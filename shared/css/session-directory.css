@@ -503,7 +503,7 @@ main.content-container:has(.sd-container) {
 .sd-card[data-club="Cinema Club"],
 .sd-card[data-format="Cinema Club"] {
   border-top-color: #d97706;
-  background: linear-gradient(180deg, rgba(217, 119, 6, 0.03) 0%, var(--warm-white) 40%);
+  background: var(--warm-white);
 }
 .sd-card[data-club="Cinema Club"] .sd-card-club,
 .sd-card[data-format="Cinema Club"] .sd-card-club {
@@ -514,7 +514,7 @@ main.content-container:has(.sd-container) {
 .sd-card[data-club="Karaoke Club"],
 .sd-card[data-format="Karaoke Club"] {
   border-top-color: #087A80;
-  background: linear-gradient(180deg, rgba(139, 92, 246, 0.03) 0%, var(--warm-white) 40%);
+  background: var(--warm-white);
 }
 .sd-card[data-club="Karaoke Club"] .sd-card-club,
 .sd-card[data-format="Karaoke Club"] .sd-card-club {
@@ -525,7 +525,7 @@ main.content-container:has(.sd-container) {
 .sd-card[data-club="Long Reads"],
 .sd-card[data-format="Long Read"] {
   border-top-color: #7a1c1c;
-  background: linear-gradient(180deg, rgba(122, 28, 28, 0.03) 0%, var(--warm-white) 40%);
+  background: var(--warm-white);
 }
 .sd-card[data-club="Long Reads"] .sd-card-club,
 .sd-card[data-format="Long Read"] .sd-card-club {
@@ -536,7 +536,7 @@ main.content-container:has(.sd-container) {
 .sd-card[data-club="Game Evenings"],
 .sd-card[data-format="Games"] {
   border-top-color: #059669;
-  background: linear-gradient(180deg, rgba(5, 150, 105, 0.03) 0%, var(--warm-white) 40%);
+  background: var(--warm-white);
 }
 .sd-card[data-club="Game Evenings"] .sd-card-club,
 .sd-card[data-format="Games"] .sd-card-club {
@@ -546,7 +546,7 @@ main.content-container:has(.sd-container) {
 /* 5. Keeping Up with Science */
 .sd-card[data-club="Keeping Up with Science"] {
   border-top-color: #0F6E56;
-  background: linear-gradient(180deg, rgba(15, 110, 86, 0.04) 0%, var(--warm-white) 40%);
+  background: var(--warm-white);
 }
 .sd-card[data-club="Keeping Up with Science"] .sd-card-club {
   color: #0F6E56;
@@ -555,7 +555,7 @@ main.content-container:has(.sd-container) {
 /* 6. I Couldn't Help But Wonder */
 .sd-card[data-club="I Couldn't Help But Wonder"] {
   border-top-color: #7c2d12;
-  background: linear-gradient(180deg, rgba(124, 45, 18, 0.03) 0%, var(--warm-white) 40%);
+  background: var(--warm-white);
 }
 .sd-card[data-club="I Couldn't Help But Wonder"] .sd-card-club {
   color: #9a3412;
@@ -564,7 +564,7 @@ main.content-container:has(.sd-container) {
 /* 7. Debatable & Relatable */
 .sd-card[data-club="Debatable & Relatable"] {
   border-top-color: #0B4749;
-  background: linear-gradient(180deg, rgba(153, 60, 29, 0.03) 0%, var(--warm-white) 40%);
+  background: var(--warm-white);
 }
 .sd-card[data-club="Debatable & Relatable"] .sd-card-club {
   color: #0B4749;
@@ -573,7 +573,7 @@ main.content-container:has(.sd-container) {
 /* 8. Mind Matters */
 .sd-card[data-club="Mind Matters"] {
   border-top-color: #993556;
-  background: linear-gradient(180deg, rgba(153, 53, 86, 0.03) 0%, var(--warm-white) 40%);
+  background: var(--warm-white);
 }
 .sd-card[data-club="Mind Matters"] .sd-card-club {
   color: #993556;
@@ -582,7 +582,7 @@ main.content-container:has(.sd-container) {
 /* 9. The Greatest Quotes */
 .sd-card[data-club="The Greatest Quotes"] {
   border-top-color: #087A80;
-  background: linear-gradient(180deg, rgba(83, 74, 183, 0.03) 0%, var(--warm-white) 40%);
+  background: var(--warm-white);
 }
 .sd-card[data-club="The Greatest Quotes"] .sd-card-club {
   color: #087A80;
@@ -591,7 +591,7 @@ main.content-container:has(.sd-container) {
 /* 10. Let's Celebrate */
 .sd-card[data-club="Let's Celebrate"] {
   border-top-color: #BA7517;
-  background: linear-gradient(180deg, rgba(186, 117, 23, 0.03) 0%, var(--warm-white) 40%);
+  background: var(--warm-white);
 }
 .sd-card[data-club="Let's Celebrate"] .sd-card-club {
   color: #BA7517;
@@ -600,7 +600,7 @@ main.content-container:has(.sd-container) {
 /* 11. My Life With & Without */
 .sd-card[data-club="My Life With & Without"] {
   border-top-color: #3B6D11;
-  background: linear-gradient(180deg, rgba(59, 109, 17, 0.03) 0%, var(--warm-white) 40%);
+  background: var(--warm-white);
 }
 .sd-card[data-club="My Life With & Without"] .sd-card-club {
   color: #3B6D11;
@@ -609,7 +609,7 @@ main.content-container:has(.sd-container) {
 /* 12. If You Were */
 .sd-card[data-club="If You Were"] {
   border-top-color: #2563EB;
-  background: linear-gradient(180deg, rgba(37, 99, 235, 0.03) 0%, var(--warm-white) 40%);
+  background: var(--warm-white);
 }
 .sd-card[data-club="If You Were"] .sd-card-club {
   color: #1d4ed8;
@@ -618,7 +618,7 @@ main.content-container:has(.sd-container) {
 /* 13. Basic Speaking Club */
 .sd-card[data-club="Basic Speaking Club"] {
   border-top-color: #0D9488;
-  background: linear-gradient(180deg, rgba(13, 148, 136, 0.03) 0%, var(--warm-white) 40%);
+  background: var(--warm-white);
 }
 .sd-card[data-club="Basic Speaking Club"] .sd-card-club {
   color: #0f766e;

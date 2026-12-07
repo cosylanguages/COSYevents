@@ -1,7 +1,7 @@
 
 /* ─── Cinema Club Cinematic Aesthetic (Chalk & Gold) ─── */
 body.theme-cinema {
-  background: radial-gradient(circle at 50% 15%, #122B2C 0%, #0d0906 60%, #040302 100%) !important;
+  background: #122B2C !important;
   color: #FAF7F2 !important;
 }
 
@@ -31,13 +31,7 @@ body.theme-cinema {
 }
 .clapper-strip {
   height: 28px;
-  background: repeating-linear-gradient(
-    45deg,
-    #3D2B1F,
-    #3D2B1F 12px,
-    #FAF7F2 12px,
-    #FAF7F2 24px
-  );
+  background: #3D2B1F;
   border-bottom: 2px solid #3D2B1F;
   display: flex;
   justify-content: space-between;

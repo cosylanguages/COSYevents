@@ -35,35 +35,35 @@
 
 /* ─── CLASS-BASED BACKGROUND GRADIENTS FOR SESSION HEROS ─── */
 body[class*="theme-ifyouwere-"] {
-  --ifyouwere-theme-hero: linear-gradient(135deg, #312E81, #1E1B4B);
+  --ifyouwere-theme-hero: #312E81;
 }
 
 body[class*="theme-ifyouwere-"] .session-hero {
-  background: var(--ifyouwere-theme-hero, linear-gradient(135deg, #312E81, #1E1B4B)) !important;
+  background: #312E81 !important;
 }
 
 body.theme-ifyouwere-blind .session-hero {
-  background: linear-gradient(135deg, #307B7F, #1C484A) !important;
+  background: #307B7F !important;
   border-bottom: 2px solid #66C0C5;
 }
 
 body.theme-ifyouwere-deaf .session-hero {
-  background: linear-gradient(135deg, #0F766E, #134E4A) !important;
+  background: #0F766E !important;
   border-bottom: 2px solid #0D9488;
 }
 
 body.theme-ifyouwere-child-again .session-hero {
-  background: linear-gradient(135deg, #2E7A7E, #276467) !important;
+  background: #2E7A7E !important;
   border-bottom: 2px solid #44ADB2;
 }
 
 body.theme-ifyouwere-parent-to-yourself .session-hero {
-  background: linear-gradient(135deg, #047857, #064E3B) !important;
+  background: #047857 !important;
   border-bottom: 2px solid #10B981;
 }
 
 body.theme-ifyouwere-teacher .session-hero {
-  background: linear-gradient(135deg, #2B6D70, #183D3F) !important;
+  background: #2B6D70 !important;
   border-bottom: 2px solid #3B969B;
 }
 
@@ -94,5 +94,5 @@ body.theme-ifyouwere-teacher::after { content: "🏫"; }
  * ------------------------------------------------------------------ */
 
 body[class*="theme-ifyouwere-"] {
-  --ifyouwere-theme-hero: linear-gradient(135deg, #087A80, #0B4749);
+  --ifyouwere-theme-hero: #087A80;
 }

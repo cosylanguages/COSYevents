@@ -800,19 +800,19 @@
 }
 
 .live-event-card.card-speaking {
-  background: linear-gradient(135deg, #2563EB, #1D4ED8);
+  background: #2563EB;
 }
 
 .live-event-card.card-cinema {
-  background: linear-gradient(135deg, #087A80, #0B4749);
+  background: #087A80;
 }
 
 .live-event-card.card-karaoke {
-  background: linear-gradient(135deg, #DB2777, #BE185D);
+  background: #DB2777;
 }
 
 .live-event-card.card-games {
-  background: linear-gradient(135deg, #059669, #047857);
+  background: #059669;
 }
 
 .live-card-icon {
