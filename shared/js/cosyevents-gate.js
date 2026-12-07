@@ -29,7 +29,7 @@
       expired: "This access link has expired.",
       revoked: "This access link has been revoked.",
       unavailable: "Access verification service is currently unavailable.",
-      whatsapp_btn: "Message us on WhatsApp 📱"
+      whatsapp_btn: "Message us on WhatsApp "
     },
     fr: {
       loading: "Chargement du contenu de la session...",
@@ -38,7 +38,7 @@
       expired: "Ce lien d'accès a expiré.",
       revoked: "Ce lien d'accès a été révoqué.",
       unavailable: "Le service de vérification d'accès est actuellement indisponible.",
-      whatsapp_btn: "Écrivez-nous sur WhatsApp 📱"
+      whatsapp_btn: "Écrivez-nous sur WhatsApp "
     },
     it: {
       loading: "Caricamento del contenuto della sessione...",
@@ -47,7 +47,7 @@
       expired: "Questo link di accesso è scaduto.",
       revoked: "Questo link di accesso è stato revocato.",
       unavailable: "Il servizio di verifica degli accessi non è al momento disponibile.",
-      whatsapp_btn: "Contattaci su WhatsApp 📱"
+      whatsapp_btn: "Contattaci su WhatsApp "
     },
     ru: {
       loading: "Загрузка материалов сессии...",
@@ -56,7 +56,7 @@
       expired: "Срок действия ссылки доступа истек.",
       revoked: "Ссылка доступа была отозвана.",
       unavailable: "Сервис проверки доступа временно недоступен.",
-      whatsapp_btn: "Написать нам в WhatsApp 📱"
+      whatsapp_btn: "Написать нам в WhatsApp "
     },
     el: {
       loading: "Φόρτωση περιεχομένου συνεδρίας...",
@@ -65,7 +65,7 @@
       expired: "Αυτός ο σύνδεσμος πρόσβασης έχει λήξει.",
       revoked: "Αυτός ο σύνδεσμος πρόσβασης έχει ανακληθεί.",
       unavailable: "Η υπηρεσία επαλήθευσης πρόσβασης δεν είναι διαθέσιμη προς το παρόν.",
-      whatsapp_btn: "Στείλτε μας μήνυμα στο WhatsApp 📱"
+      whatsapp_btn: "Στείλτε μας μήνυμα στο WhatsApp "
     }
   };
 

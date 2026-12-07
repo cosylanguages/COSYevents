@@ -688,13 +688,13 @@
         accessLink.href = accountUrl;
         accessLink.className = 'cosy-account-menu-item';
         accessLink.setAttribute('role', 'menuitem');
-        accessLink.textContent = '📜 ' + getTranslation('my_access', pageLang);
+        accessLink.textContent = '' + getTranslation('my_access', pageLang);
 
         var logoutBtn = document.createElement('button');
         logoutBtn.type = 'button';
         logoutBtn.className = 'cosy-account-logout-btn';
         logoutBtn.setAttribute('role', 'menuitem');
-        logoutBtn.textContent = '🚪 ' + getTranslation('logout', pageLang);
+        logoutBtn.textContent = '' + getTranslation('logout', pageLang);
 
         menu.appendChild(menuHeader);
         menu.appendChild(accessLink);

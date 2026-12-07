@@ -111,7 +111,7 @@
       var vocabSection = createElement('section');
       vocabSection.id = 'vocabulary';
 
-      var vocabTitle = createElement('h2', 'section-title', '📖 Session Vocabulary');
+      var vocabTitle = createElement('h2', 'section-title', 'Session Vocabulary');
       vocabSection.appendChild(vocabTitle);
 
       var vocabGrid = createElement('div', 'vocab-grid-10');
@@ -148,7 +148,7 @@
       var structSection = createElement('section');
       structSection.id = 'structure';
 
-      var structTitle = createElement('h2', 'section-title', '🎙️ Discussion Structure');
+      var structTitle = createElement('h2', 'section-title', '▸ Discussion Structure');
       structSection.appendChild(structTitle);
 
       var roundsContainer = createElement('div', 'rounds-container');
@@ -160,7 +160,7 @@
           var gBlock = createElement('div', 'round-block open');
           var gHeader = createElement('div', 'round-header');
           gHeader.style.background = '#EFFCFB';
-          gHeader.appendChild(createElement('span', null, '📚 ' + (gItem.title || 'Grammar Focus')));
+          gHeader.appendChild(createElement('span', null, '' + (gItem.title || 'Grammar Focus')));
           gHeader.appendChild(createElement('span', 'round-toggle', '▲'));
 
           var gBody = createElement('div', 'round-body');
@@ -181,7 +181,7 @@
 
           var rHeader = createElement('div', 'round-header');
           rHeader.style.background = rIdx % 2 === 0 ? '#E1F5EE' : '#EAF3DE';
-          rHeader.appendChild(createElement('span', null, '🎙️ ' + (r.title || ('Round ' + (rIdx + 1)))));
+          rHeader.appendChild(createElement('span', null, '▸ ' + (r.title || ('Round ' + (rIdx + 1)))));
           rHeader.appendChild(createElement('span', 'round-toggle', '▲'));
 
           var rBody = createElement('div', 'round-body');
@@ -227,7 +227,7 @@
 
           var rHeader = createElement('div', 'round-header');
           rHeader.style.background = rIdx % 2 === 0 ? '#E1F5EE' : '#EAF3DE';
-          rHeader.appendChild(createElement('span', null, '🎙️ ' + rName));
+          rHeader.appendChild(createElement('span', null, '▸ ' + rName));
           rHeader.appendChild(createElement('span', 'round-toggle', '▲'));
 
           var rBody = createElement('div', 'round-body');
@@ -262,7 +262,7 @@
       notesSection.id = 'facilitator-notes';
       notesSection.className = 'ce-gated-visible';
 
-      var notesHeader = createElement('h3', 'section-title', '📝 Facilitator Notes');
+      var notesHeader = createElement('h3', 'section-title', 'Facilitator Notes');
       var notesBody = createElement('div', 'ce-notes-body', fullNotes);
 
       notesSection.appendChild(notesHeader);
@@ -276,7 +276,7 @@
       recSection.id = 'recording-url';
       recSection.className = 'ce-gated-visible';
 
-      var recHeader = createElement('h3', 'section-title', '📹 Session Recording');
+      var recHeader = createElement('h3', 'section-title', 'Session Recording');
       var videoWrapper = createElement('div', 'cosy-video-wrapper');
       var videoContainer = createElement('div', 'cosy-video-container');
 
@@ -298,7 +298,7 @@
       var sourcesSection = createElement('section');
       sourcesSection.id = 'sources';
 
-      var sourcesHeader = createElement('h3', 'section-title', '🔗 Sources & References');
+      var sourcesHeader = createElement('h3', 'section-title', 'Sources & References');
       var sourcesList = createElement('ul');
       sourcesList.style.cssText = 'padding-left: 1.25rem; line-height: 1.8;';
 
