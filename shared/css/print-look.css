@@ -283,3 +283,6 @@ html:not([data-theme="dark"]) .cosy-club-music-btn {
   font-family: 'Fraunces', Georgia, serif !important;
   font-weight: 600 !important;
 }
+
+/* emoji-free templates leave empty icon slots; collapse them */
+.session-decorator-icon:empty, .mn-icon:empty, .game-ev-icon:empty { display: none !important; }
