@@ -352,3 +352,30 @@ html:not([data-theme="dark"]) [data-ecosystem-trigger] {
   -webkit-mask: var(--cosy-doodle-squiggle) no-repeat center / contain;
   mask: var(--cosy-doodle-squiggle) no-repeat center / contain;
 }
+
+
+/* small hand-drawn marks in the corners of event cards */
+:root { --cosy-doodle-star: url("data:image/svg+xml,%3Csvg%20xmlns%3D'http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg'%20viewBox%3D'0%200%2040%2040'%20fill%3D'none'%20stroke%3D'%23000'%20stroke-width%3D'3'%20stroke-linecap%3D'round'%20stroke-linejoin%3D'round'%3E%3Cpath%20d%3D'M20%204l4%2012%2013%201-10%208%203%2013-10-7-10%207%203-13-10-8%2013-1z'%2F%3E%3C%2Fsvg%3E");
+--cosy-doodle-ticket: url("data:image/svg+xml,%3Csvg%20xmlns%3D'http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg'%20viewBox%3D'0%200%2080%2040'%20fill%3D'none'%20stroke%3D'%23000'%20stroke-width%3D'3'%20stroke-linecap%3D'round'%20stroke-linejoin%3D'round'%3E%3Cpath%20d%3D'M6%208h68v8a6%206%200%200%200%200%208v8H6v-8a6%206%200%200%200%200-8z%20M58%208v24%20M16%2016h30M16%2024h20'%2F%3E%3C%2Fsvg%3E"); }
+.explore-card,
+.event-card-item { position: relative; }
+.explore-card::after,
+.event-card-item::after {
+  content: "";
+  position: absolute;
+  right: 12px;
+  bottom: 12px;
+  width: 22px;
+  height: 22px;
+  background: var(--cosy-event-accent-ink, #087a80);
+  opacity: 0.18;
+  pointer-events: none;
+  -webkit-mask: var(--cosy-doodle-star) no-repeat center / contain;
+  mask: var(--cosy-doodle-star) no-repeat center / contain;
+}
+.event-card-item::after {
+  background: var(--cosy-color-ink, #1c1917);
+  opacity: 0.12;
+  -webkit-mask-image: var(--cosy-doodle-ticket);
+  mask-image: var(--cosy-doodle-ticket);
+}
