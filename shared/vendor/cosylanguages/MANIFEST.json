@@ -3,8 +3,8 @@
   "fetchedAt": "2026-12-07T09:13:17.588Z",
   "files": {
     "shared/css/tokens.css": {
-      "sha256": "161b50daccd225d4b06fff4bcddcc77bebce4c48e0deace1edec875f2c223551",
-      "bytes": 38248
+      "sha256": "16c1a75436dcd65eade83407aa9de4abd974d0dc6a2548294c97ec3ae3e25f15",
+      "bytes": 38144
     },
     "css/fonts.css": {
       "sha256": "773f6ca77eb89d65f7fa83cb7b26080eeea4f539b45b3f2d5943afc3ef0d255d",
@@ -19,12 +19,12 @@
       "bytes": 6463
     },
     "js/ecosystem-strip.js": {
-      "sha256": "4b0eb4e545e516af43ac0460309bd50e6a382494d9e1bd48532ea3331d6af30a",
-      "bytes": 38114
+      "sha256": "7601b1ecaacd44bb578821c257997c1db84581332e1bf43deca936b55104d11d",
+      "bytes": 38007
     },
     "js/daily-directory.js": {
-      "sha256": "d9a290d794c0d268719d0d513f212e6e6d903df34f19bd8e5d0a04a1ac0fab3c",
-      "bytes": 19587
+      "sha256": "d39d0b0734639163287b80f610fe6d4c76e818f63a7cbc63f3e4650bae3112b7",
+      "bytes": 19835
     },
     "fonts/fraunces-latin-soft-normal.woff2": {
       "sha256": "9fc3a8586b9152f25ffb3627789e5b1b4a9437b2bf67fb1bee275833bf05fcaa",
