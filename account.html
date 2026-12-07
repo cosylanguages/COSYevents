@@ -134,7 +134,7 @@
 
         var btnGlobal = document.getElementById('btn-sign-out-global');
         if (btnGlobal) {
-          btnGlobal.textContent = '🌐 ' + t('sign_out_all');
+          btnGlobal.textContent = '' + t('sign_out_all');
           btnGlobal.onclick = function () {
             window.CosyAuth.signOut({ scope: 'global' }).then(function () {
               window.location.href = 'login.html?v=20261125-1';
