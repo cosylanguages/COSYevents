@@ -21,11 +21,9 @@
 <link rel="alternate" hreflang="x-default" href="https://cosylanguages.github.io/COSYevents/sessions/i-couldnt-help-but-wonder/death-of-the-album.html"/>
 <link href="../../../shared/assets/favicon-32.png" rel="icon"/>
 <link rel="apple-touch-icon" href="../../../shared/assets/apple-touch-icon.png">
-<script src="../../../shared/js/cosy-theme.js?v=20261206-2"></script>
 <link rel="stylesheet" href="../../../shared/css/tokens.css?v=20261207-1">
-  <link rel="stylesheet" href="../../../shared/css/sessions.css?v=20261207-2">
+  <link rel="stylesheet" href="../../../shared/css/sessions.css?v=20261208-1">
 <link rel="stylesheet" href="../../../shared/css/clubs/i-couldnt-help-but-wonder.css?v=20261207-1">
-  <link rel="stylesheet" href="../../../shared/css/dark-fixes.css?v=20261207-1">
 </head>
 <body class="theme-wonder-album" data-product="social">
 <a class="skip-link" href="#main">Перейти к содержанию</a>
@@ -193,7 +191,7 @@
 <div class="round-body" style="display:block;">
 <!-- PRIORITY COPE SCALE -->
 <div class="activity-box" style="background: rgba(63, 43, 150, 0.03); border: 2px solid rgba(63, 43, 150, 0.15); border-radius: 16px; padding: 1.5rem; margin-bottom: 1.5rem; box-shadow: var(--shadow-sm);">
-<h4 data-cms-id="h4-2-14dfca" style="margin: 0 0 1rem 0; font-family: var(--font-serif); font-size: 1.2rem; color: #1F104D;">⚡ Активность 1: Приоритеты причин</h4>
+<h4 data-cms-id="h4-2-14dfca" style="margin: 0 0 1rem 0; font-family: var(--font-serif); font-size: 1.2rem; color: #1F104D;">Активность 1: Приоритеты причин</h4>
 <p data-cms-id="p-11-fcdd55" style="font-size: 0.92rem; color: var(--ink-soft); margin-bottom: 1rem; line-height: 1.5;">
 Why do we perform these behaviors? Tap on the choices below to assemble your personal psychological priority profile!
 </p>
@@ -223,17 +221,17 @@ Why do we perform these behaviors? Tap on the choices below to assemble your per
 </div>
 <!-- COINCIDENCE DECODER -->
 <div class="activity-box" style="background: rgba(63, 43, 150, 0.03); border: 2px solid rgba(63, 43, 150, 0.15); border-radius: 16px; padding: 1.5rem; margin-bottom: 1.5rem; box-shadow: var(--shadow-sm);">
-<h4 data-cms-id="h4-3-2674ee" style="margin: 0 0 1rem 0; font-family: var(--font-serif); font-size: 1.2rem; color: #1F104D;">⚖ Активность 2: Спектр искренности</h4>
+<h4 data-cms-id="h4-3-2674ee" style="margin: 0 0 1rem 0; font-family: var(--font-serif); font-size: 1.2rem; color: #1F104D;">Активность 2: Спектр искренности</h4>
 <p data-cms-id="p-12-4417f3" style="font-size: 0.92rem; color: var(--ink-soft); margin-bottom: 1rem; line-height: 1.5;">
 In adult communication, we often soften our realities. Tap on either statement in each pair to choose which one is genuinely more honest, and read Carrie's secret commentary!
 </p>
-<div class="honesty-spectrums-grid" style="display: flex; flex-direction: column; gap: 15px;">
-<div class="honesty-pair" style="background: white; border: 1px solid var(--border); border-radius: 12px; padding: 1rem;">
+<div class="honesty-spectrums-grid">
+<div class="honesty-pair">
 <div style="display: flex; gap: 10px; justify-content: stretch; align-items: stretch; flex-wrap: wrap;">
-<button class="honesty-btn" onclick="revealHonestyComment(this, 1, 'polite')" style="flex: 1; min-width: 200px; padding: 10px; border: 1px solid #3F2B96; background: transparent; color: #3F2B96; font-weight: 500; border-radius: 8px; cursor: pointer; transition: all 0.2s;">"I love discovering new artists on Spotify."</button>
-<button class="honesty-btn" onclick="revealHonestyComment(this, 1, 'raw')" style="flex: 1; min-width: 200px; padding: 10px; border: 1px solid #3F2B96; background: transparent; color: #3F2B96; font-weight: 500; border-radius: 8px; cursor: pointer; transition: all 0.2s;">"I skip tracks after ten seconds because my attention has been ruined."</button>
+<button class="honesty-btn" onclick="revealHonestyComment(this, 1, 'polite')">"I love discovering new artists on Spotify."</button>
+<button class="honesty-btn" onclick="revealHonestyComment(this, 1, 'raw')">"I skip tracks after ten seconds because my attention has been ruined."</button>
 </div>
-<div class="comment-reveal-box" id="comment-1" style="max-height: 0; overflow: hidden; transition: max-height 0.3s ease-out; margin-top: 0; font-family: var(--font-serif); font-style: italic; color: #4c3185; font-size: 0.95rem; padding-left: 0.5rem; border-left: 2px dashed #9d81d9;"></div>
+<div class="comment-reveal-box" aria-live="polite" id="comment-1"></div>
 </div>
 </div>
 </div>
@@ -884,26 +882,21 @@ document.addEventListener('DOMContentLoaded', () => {
   };
 
   // Honesty Spectrum logic
-  const honestyComments = {1: {'polite': "✍️ Carrie's thought: 'We say we are exploring, but really we are letting a machine feed us dopamine. It is a very polite form of surrender.'", 'raw': "✍️ Carrie's thought: 'Ouch. If we cannot sit through a four-minute song, how do we expect to survive a forty-year commitment?'"}};
+  const honestyComments = {1: {'polite': "Carrie's thought: 'We say we are exploring, but really we are letting a machine feed us dopamine. It is a very polite form of surrender.'", 'raw': "Carrie's thought: 'Ouch. If we cannot sit through a four-minute song, how do we expect to survive a forty-year commitment?'"}};
 
   window.revealHonestyComment = function(btn, pairId, type) {
     // Reset other button styles in the same pair
     const pairContainer = btn.closest('.honesty-pair');
     const buttons = pairContainer.querySelectorAll('.honesty-btn');
-    buttons.forEach(b => {
-      b.style.background = 'transparent';
-      b.style.color = '#3F2B96';
-    });
+    buttons.forEach(b => b.classList.remove('is-selected'));
 
     // Highlight the clicked button
-    btn.style.background = '#3F2B96';
-    btn.style.color = 'white';
+    btn.classList.add('is-selected');
 
     const commentBox = pairContainer.querySelector('.comment-reveal-box');
     if (commentBox) {
       commentBox.innerText = honestyComments[pairId][type];
-      commentBox.style.marginTop = '1rem';
-      commentBox.style.maxHeight = '200px';
+      commentBox.classList.add('is-open');
     }
   };
 });

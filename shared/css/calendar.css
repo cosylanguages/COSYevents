@@ -899,17 +899,3 @@
   border-color: var(--cosy-signal-ink, #087A80);
   box-shadow: 0 0 0 3px color-mix(in srgb, var(--cosy-signal-ink, #087A80) 30%, transparent);
 }
-
-html[data-theme="dark"] .calendar-select,
-body.theme-dark .calendar-select {
-  background-color: var(--cosy-color-warm-white, #222b22);
-  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='16' height='16' viewBox='0 0 24 24' fill='none' stroke='%23e8f0e9' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpolyline points='6 9 12 15 18 9'%3E%3C/polyline%3E%3C/svg%3E");
-  color: var(--cosy-color-ink, #d6f7f5);
-  border-color: var(--cosy-color-border, rgba(107, 143, 113, 0.3));
-}
-
-/* Dark mode darkens the warning fill but keeps the dark honey ink. */
-html[data-theme="dark"] .conversion-banner,
-body.theme-dark .conversion-banner,
-html[data-theme="dark"] .conversion-banner a,
-body.theme-dark .conversion-banner a { color: #A4DADD; }

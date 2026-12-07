@@ -3,7 +3,7 @@
  * Page-level contrast audit.
  *
  * `check-contrast` validates the token pairs in CSS. This walks real rendered
- * pages in both themes and measures the contrast of text against the element's
+ * pages and measures the contrast of text against the element's
  * own opaque background, which is how the dark-mode bugs were found: a pale
  * chip whose background darkened while its ink stayed dark, and white text on
  * the light-teal primary.
@@ -207,7 +207,7 @@ const auditFn = () => {
   const browser = await chromium.launch(launchOpts);
 
   const tasks = [];
-  for (const theme of ['light', 'dark']) for (const p of pages) tasks.push({ theme, p });
+  for (const p of pages) tasks.push({ theme: 'light', p });
 
   // Each worker keeps one page open and drains the queue, printing each
   // finding as it is measured.
@@ -236,15 +236,13 @@ const auditFn = () => {
         lines.push(`SKIP ${theme} ${p} (redirects to ${page.url()})`);
         return { lines, count };
       }
-      await page.evaluate(t => {
-        document.documentElement.setAttribute('data-theme', t);
-        document.body.classList.toggle('theme-dark', t === 'dark');
+      await page.evaluate(() => {
         // Measuring mid-transition reports blended colours that never settle.
         const s = document.createElement('style');
         s.textContent = '*,*::before,*::after{transition:none!important;animation:none!important}';
         document.head.appendChild(s);
-      }, theme);
-      // The theme switch starts the site's own 0.3s colour transitions, and the
+      });
+      // The page's own 0.3s colour transitions can still be running, and the
       // injected `transition:none` does not retract one that already began.
       // Sampling inside that window measured a blend: the same chip read
       // 3.27:1, 4.3:1 and passing across three runs. Wait for the running

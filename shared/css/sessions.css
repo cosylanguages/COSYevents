@@ -222,55 +222,7 @@
     --orange-light: #FFEDD5;
 }
 
-/* ── 8. Dark Mode Theme Overrides ────────────────────────────────────────── */
-html[data-theme="dark"], body.theme-dark {
 
-
-
-    --cosy-color-sage:                   #3fd6ce;
-    --cosy-color-sage-dark:              #8fb3b1;
-    --cosy-color-sage-deep:              #d6f7f5;
-    --cosy-color-sage-pale:              #0b2e2e;
-    --cosy-color-sage-mist:              #0a2a2b;
-    --cosy-color-sage-light:             #0b2e2e;
-
-    --cosy-color-honey-pale:             #172C2D;
-    --cosy-color-honey-mid:              #1B3435;
-    --cosy-color-coral-light:            #152C2D;
-    --cosy-color-plum-light:             #1A2526;
-    --cosy-color-blue-light:             #1A2C2D;
-    --cosy-color-green-light:            #152324;
-    --cosy-color-rose-light:             #152C2D;
-    --cosy-color-navy-light:             #142829;
-    --indigo: #4F46E5;
-    --indigo-light: #2A2F55;
-    --orange: #C2410C;
-    --orange-light: #3A2417;
-
-    --cosy-color-honey-dark: #96D4D7;
-    --cosy-color-amber-dark: #96D4D7;
-    --cosy-color-honey: #8BCFD3;
-    --cosy-color-coral: #87CED1;
-    --cosy-color-navy: #A9DCDE;
-    --cosy-color-green: #8FB5B7;
-    --cosy-color-blue: #A9DCDE;
-    --cosy-color-plum: #8FD1D4;
-    --cosy-color-rose: #9FD8DB;
-    --cosy-color-forest-green: #9FD0D3;
-    --cosy-color-sage-soft: #8FB5B7;
-    --cosy-track-general: #3F7A50;
-    --cosy-track-spoken: #A34A28;
-    --cosy-track-professional: #3A4E8C;
-    --cosy-track-travelling: #4A6B50;
-    --cosy-track-relocation: #B04A4A;
-    --cosy-track-exam: #7A5C3A;
-    --cosy-track-general-light: #1f2b21;
-    --cosy-track-spoken-light: #2d1a15;
-    --cosy-track-professional-light: #1a202d;
-    --cosy-track-travelling-light: #15241b;
-    --cosy-track-relocation-light: #2d1515;
-    --cosy-track-exam-light: #2a2118;
-}
 
 /* 2. tokens */
 
@@ -430,78 +382,7 @@ html[data-theme="dark"], body.theme-dark {
     --ire-col: #9B59B6;
 }
 
-html[data-theme="dark"], body.theme-dark {
-    --cream:      var(--cosy-color-cream, #1a1f1a);
-    --cream-dark: var(--cosy-color-cream-dark, #141914);
-    --warm-white: var(--cosy-color-warm-white, #222b22);
-    --ink:        var(--cosy-color-ink, #d6f7f5);
-    --ink-soft:   var(--cosy-color-ink-soft, #c9e9e7);
-    --ink-muted:  var(--cosy-color-ink-muted, #c9e9e7);
-    --ink-faint:  var(--cosy-color-ink-faint, #8fb3b1);
-    --muted:      var(--cosy-color-muted, #8fb3b1);
-    --border:     var(--cosy-color-border, rgba(107,143,113,.2));
-    --border-hover: var(--cosy-color-border-hover, rgba(107,143,113,.35));
 
-    /* Sage Theme dark variations */
-    --sage:       var(--cosy-color-sage, #3fd6ce);
-    --sage-dark:  var(--cosy-color-sage-dark, #8fb3b1);
-    --sage-deep:  var(--cosy-color-sage-deep, #d6f7f5);
-    --sage-pale:  var(--cosy-color-sage-pale, #0b2e2e);
-    --sage-mist:  var(--cosy-color-sage-mist, #0a2a2b);
-    --sage-light: var(--cosy-color-sage-light, #0b2e2e);
-
-    --paper-bg:   #1a1f1a;
-    --paper-txt:  #d6f7f5;
-
-    --ink-deep:   var(--cosy-color-ink, #d6f7f5);
-    --ink-sage:   #9fd3aa;
-
-    --background-color: var(--cream);
-    --surface-color:    #222b22;
-    --text-color:       var(--ink);
-    --light-gray:       var(--cream-dark);
-
-    /* ── Dark overrides for light color tints ── */
-    --honey-pale:  var(--cosy-color-honey-pale, #172C2D);
-    --honey-mid:   var(--cosy-color-honey-mid, #1B3435);
-    --coral-light: var(--cosy-color-coral-light, #152C2D);
-    --gold-light:  var(--cosy-color-honey-pale, #172C2D);
-    --plum-light:  var(--cosy-color-plum-light, #1A2526);
-    --blue-light:  var(--cosy-color-blue-light, #1A2C2D);
-    --green-light: var(--cosy-color-green-light, #152324);
-    --rose-light:  var(--cosy-color-rose-light, #152C2D);
-    --navy-light:  var(--cosy-color-navy-light, #142829);
-
-    /* ── Mistake block variables ── */
-    --mistake-bg:          #241a15;
-    --mistake-header-bg:   #2e211a;
-    --mistake-header-text: #fca5a5;
-    --mistake-wrong-color: #93D3D6;
-    --mistake-right-color: #64BFC4;
-    --mistake-null-color:  #C1C7D0;
-    --mistake-subj-color:  #81CBCF;
-    --mistake-verb-color:  #2DD4BF;
-    --mistake-obj-color:   #A7DBDE;
-    --mistake-mod-color:   #7DCACE;
-    --mistake-other-color: #5DBDC2;
-
-    /* ── Dictionary Panel variables ── */
-    --dict-panel-bg:       rgba(34, 43, 34, 0.95);
-    --harvest-card-bg:     rgba(34, 43, 34, 0.98);
-
-    /* ── Homepage Note variables ── */
-    --group-note-bg:       #2d261a;
-
-    /* ── Cosy Button System Dark Overrides ──────────────── */
-    --btn-primary-bg: var(--sage);
-    --btn-primary-hover-bg: var(--sage-dark);
-    --btn-secondary-border: 1.5px solid var(--sage-soft);
-    --btn-secondary-color: var(--sage-deep);
-    --btn-secondary-hover-bg: rgba(107,143,113,0.15);
-    --btn-secondary-hover-color: #ffffff;
-    --btn-tertiary-color: var(--sage-deep);
-    --btn-tertiary-hover-color: #ffffff;
-}
 
 /* 3. base */
 *, *::before, *::after {
@@ -884,32 +765,9 @@ footer {
   color: var(--sensitive-tag-color) !important;
 }
 
-/* The chip keeps its inline red-50 fill, so in dark mode the ink is the light
-   pink the dark remap already picks; the fill has to follow it. */
-html[data-theme="dark"] :is([style*="background:#FFF5F5" i], [style*="background: #FFF5F5" i]) {
-  background-color: #3A1D1D !important;
-  border-color: #6B3A3A !important;
-  color: #FCA5A5 !important;
-}
 
-html[data-theme="dark"], body.theme-dark {
-    /* Cosy Button System Dark Overrides */
-    --btn-primary-bg: var(--sage, #6c9172);
-    --btn-primary-hover-bg: var(--sage-dark, #a8c0ab);
-    --btn-secondary-border: 1.5px solid var(--sage-soft, #0ca2b0);
-    --btn-secondary-color: var(--sage-dark, #A8BFC0);
-    --btn-secondary-hover-bg: rgba(107,143,113,0.15);
-    --btn-secondary-hover-color: #ffffff;
-    --btn-tertiary-color: var(--sage-dark, #A8BFC0);
-    --btn-tertiary-hover-color: #ffffff;
 
-    /* Dictionary Panel Dark Overrides */
-    --dict-panel-bg:       rgba(34, 43, 34, 0.95);
-    --harvest-card-bg:     rgba(34, 43, 34, 0.98);
 
-    /* Dark Overrides for Base variables */
-    --group-note-bg:       #2d261a;
-}
 
 /* ── Navigation ────────────────────────────────────── */
 #cosy-nav {
@@ -929,11 +787,7 @@ html[data-theme="dark"], body.theme-dark {
   gap: 1rem;
 }
 
-html[data-theme="dark"] #cosy-nav,
-body.theme-dark #cosy-nav {
-  background: rgba(22, 26, 23, 0.95) !important;
-  border-color: #323A34 !important;
-}
+
 .nav-container {
   display: flex;
   align-items: center;
@@ -2621,37 +2475,13 @@ body.theme-dark #cosy-nav {
   outline-offset: 2px;
 }
 
-/* Dark Mode Support for In-Page Jump Navigation */
-html[data-theme="dark"] .session-mini-nav,
-body.theme-dark .session-mini-nav {
-  background: rgba(30, 36, 32, 0.95) !important;
-  border-color: #38423b !important;
-  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.4) !important;
-}
 
-html[data-theme="dark"] .sd-jump-link,
-body.theme-dark .sd-jump-link,
-html[data-theme="dark"] .session-mini-nav .sd-jump-link,
-body.theme-dark .session-mini-nav .sd-jump-link {
-  color: #c2cfc5 !important;
-}
 
-html[data-theme="dark"] .sd-jump-link:hover,
-body.theme-dark .sd-jump-link:hover,
-html[data-theme="dark"] .session-mini-nav .sd-jump-link:hover,
-body.theme-dark .session-mini-nav .sd-jump-link:hover {
-  color: #ffffff !important;
-  background: rgba(255, 255, 255, 0.1) !important;
-}
 
-html[data-theme="dark"] .sd-jump-link.active,
-body.theme-dark .sd-jump-link.active,
-html[data-theme="dark"] .session-mini-nav .sd-jump-link.active,
-body.theme-dark .session-mini-nav .sd-jump-link.active {
-  color: #ffffff !important;
-  background: var(--indigo, #66C0C5) !important;
-  box-shadow: 0 2px 8px rgba(79, 70, 229, 0.4);
-}
+
+
+
+
 
 /* Mobile Responsive Adaptation */
 @media (max-width: 640px) {
@@ -3405,49 +3235,15 @@ body.theme-dark .session-mini-nav .sd-jump-link.active {
     color: var(--cosy-signal-800);
 }
 
-html[data-theme="dark"] .sensitive-topic-warning,
-html[data-theme="dark"] .sensitive-topic-warning.tier-1,
-body.theme-dark .sensitive-topic-warning,
-body.theme-dark .sensitive-topic-warning.tier-1 {
-    background: rgba(229, 62, 62, 0.12);
-    border-left-color: #93D3D6;
-    color: #D8EFF0;
-}
 
-html[data-theme="dark"] .sensitive-topic-warning strong,
-html[data-theme="dark"] .sensitive-topic-warning.tier-1 strong,
-body.theme-dark .sensitive-topic-warning strong,
-body.theme-dark .sensitive-topic-warning.tier-1 strong {
-    color: #93D3D6;
-}
 
-html[data-theme="dark"] .discussion-topic-warning,
-html[data-theme="dark"] .sensitive-topic-warning.tier-2,
-body.theme-dark .discussion-topic-warning,
-body.theme-dark .sensitive-topic-warning.tier-2 {
-    background: rgba(63, 214, 201, 0.10);
-    border-left-color: #A7DBDE;
-    color: #E1F3F3;
-}
 
-html[data-theme="dark"] .discussion-topic-warning strong,
-html[data-theme="dark"] .sensitive-topic-warning.tier-2 strong,
-body.theme-dark .discussion-topic-warning strong,
-body.theme-dark .sensitive-topic-warning.tier-2 strong {
-    color: #C8E8EA;
-}
 
-html[data-theme="dark"], body.theme-dark {
-    /* Mistake block variables */
-    --mistake-bg:          #241a15;
-    --mistake-header-bg:   #2e211a;
-    --mistake-header-text: #fca5a5;
-    --mistake-wrong-color: #93D3D6;
-    --mistake-right-color: #64BFC4;
 
-    /* Dark Overrides for Base variables */
-    --group-note-bg:       #2d261a;
-}
+
+
+
+
 
 /* ── Events Hub Specifics ─────────────────────────── */
 .coming-soon-note { font-size: .8rem; color: var(--muted); display: flex; align-items: center; gap: .4rem; padding-top: .6rem; border-top: 1px solid var(--border); margin-top: .5rem; }
@@ -5122,44 +4918,17 @@ body.club-keeping-up-with-science { --club-accent: #0F6E56; }
   color: var(--indigo);
 }
 
-/* Dark mode override for high contrast compatibility */
-html[data-theme="dark"] .life-balance-card,
-body.theme-dark .life-balance-card,
-html[data-theme="dark"] .life-ledger-box,
-body.theme-dark .life-ledger-box {
-  background: #1a1e1b;
-  border-color: #2d332f;
-}
 
-html[data-theme="dark"] .life-balance-card::before,
-body.theme-dark .life-balance-card::before {
-  background: #2d332f;
-}
 
-html[data-theme="dark"] .life-balance-title,
-body.theme-dark .life-balance-title {
-  color: #ffffff;
-}
 
-html[data-theme="dark"] .life-ledger-column,
-body.theme-dark .life-ledger-column {
-  background: rgba(255, 255, 255, 0.02);
-  border-color: #2d332f;
-}
 
-html[data-theme="dark"] .life-ledger-column.with h5,
-html[data-theme="dark"] .life-ledger-column.with .box-title,
-body.theme-dark .life-ledger-column.with h5,
-body.theme-dark .life-ledger-column.with .box-title {
-  color: #a3e4d7;
-}
 
-html[data-theme="dark"] .life-ledger-column.without h5,
-html[data-theme="dark"] .life-ledger-column.without .box-title,
-body.theme-dark .life-ledger-column.without h5,
-body.theme-dark .life-ledger-column.without .box-title {
-  color: #6EC3C8;
-}
+
+
+
+
+
+
 
 /* 🧠 MIND MATTERS: Clinical Case Study Folder Index Grid */
 .mind-history-grid {
@@ -5654,20 +5423,10 @@ body.theme-dark .life-ledger-column.without .box-title {
   gap: 4px;
 }
 
-/* Dark mode support */
-html[data-theme="dark"] .debate-placard-card {
-  background: #252220;
-}
-html[data-theme="dark"] .debate-placard-card::before {
-  background: rgba(153, 60, 29, 0.08);
-  border-right-color: rgba(153, 60, 29, 0.3);
-}
-html[data-theme="dark"] .debate-placard-card::after {
-  background: rgba(43, 108, 176, 0.05);
-}
-html[data-theme="dark"] .debate-card-title {
-  color: #FAF7F2;
-}
+
+
+
+
 
 /* ─── Premium Debatable & Relatable Custom Theme Duel Arena Box ─── */
 .debate-duel-box {
@@ -5727,16 +5486,9 @@ html[data-theme="dark"] .debate-card-title {
   color: var(--ink-soft, #44403C);
 }
 
-html[data-theme="dark"] .debate-duel-box {
-  background: #252220;
-}
-html[data-theme="dark"] .debate-duel-box h3,
-html[data-theme="dark"] .debate-duel-box .box-title {
-  color: #FAF7F2;
-}
-html[data-theme="dark"] .debate-duel-item span {
-  color: #E7E5E4;
-}
+
+
+
 
 
 
@@ -5976,27 +5728,11 @@ body.theme-cinema::after {
   z-index: -1;
 }
 
-/* ─── Global Dark Theme Overrides for Event Hubs & Sessions ─── */
 
-html[data-theme="dark"] .history-session,
-body.theme-dark .history-session {
-  background: #1f2320 !important;
-  border-color: #38423b !important;
-  color: #f3f5f3 !important;
-}
 
-html[data-theme="dark"] .history-session h3,
-html[data-theme="dark"] .history-session h4,
-body.theme-dark .history-session h3,
-body.theme-dark .history-session h4 {
-  color: #ffffff !important;
-}
 
-html[data-theme="dark"] .pinned-challenges-section,
-body.theme-dark .pinned-challenges-section {
-  background: rgba(153, 53, 86, 0.12) !important;
-  border-color: #4DAEB3 !important;
-}
+
+
 
 /* ─── Session Sticky Quick-Jump Bar ─── */
 .session-jump-bar {
@@ -6066,29 +5802,13 @@ body.theme-dark .pinned-challenges-section {
   box-shadow: 0 2px 6px rgba(79, 70, 229, 0.25);
 }
 
-html[data-theme="dark"] .session-jump-bar,
-body.theme-dark .session-jump-bar {
-  background: rgba(28, 32, 29, 0.95) !important;
-  border-color: #323A34 !important;
-}
 
-html[data-theme="dark"] .session-jump-link,
-body.theme-dark .session-jump-link {
-  color: #d1d5db !important;
-  background: rgba(255, 255, 255, 0.06) !important;
-}
 
-html[data-theme="dark"] .session-jump-link:hover,
-body.theme-dark .session-jump-link:hover {
-  background: rgba(255, 255, 255, 0.12) !important;
-  color: #ffffff !important;
-}
 
-html[data-theme="dark"] .session-jump-link.active,
-body.theme-dark .session-jump-link.active {
-  background: var(--indigo, #84CCD0) !important;
-  color: #ffffff !important;
-}
+
+
+
+
 
 /* Event Category Clean CSS Classes */
 .game-hero-dark {
@@ -6574,7 +6294,7 @@ body.theme-dark .session-jump-link.active {
   background: rgba(247,246,242,0.95); backdrop-filter: blur(10px);
   border-bottom: 1px solid var(--border, #d4d1ca);
 }
-:root[data-theme="dark"] .ce-session-nav { background: rgba(23,22,20,0.95); border-bottom-color: #393836; }
+
 .ce-nav-brand {
   display: inline-flex; align-items: center; gap: 0.5rem; text-decoration: none;
   font-family: var(--cosy-font-serif, 'Fraunces', Georgia, serif), serif; font-weight: 700; font-size: 1.1rem;
@@ -6601,9 +6321,7 @@ body.theme-dark .session-jump-link.active {
   background: #ffffff; border: 1px solid #d4d1ca; border-radius: 12px;
   box-shadow: 0 10px 30px rgba(0,0,0,0.12); padding: 0.75rem; z-index: 200;
 }
-:root[data-theme="dark"] .ce-clubs-panel {
-  background: #1e1d1a; border-color: #393836; box-shadow: 0 10px 30px rgba(0,0,0,0.5);
-}
+
 
 .ce-clubs-grid {
   display: grid; grid-template-columns: repeat(3, 1fr); gap: 0.35rem;
@@ -6625,10 +6343,8 @@ body.theme-dark .session-jump-link.active {
 .ce-club-link:hover, .ce-club-link:focus {
   background: #e6efe6; color: #01696f; outline: none;
 }
-:root[data-theme="dark"] .ce-club-link { color: #cdccca; }
-:root[data-theme="dark"] .ce-club-link:hover, :root[data-theme="dark"] .ce-club-link:focus {
-  background: #2a2925; color: #fff;
-}
+
+
 
 .ce-nav-right { display: flex; align-items: center; gap: 0.5rem; margin-left: auto; flex-shrink: 0; }
 .ce-session-nav .cosy-account-login-btn {
@@ -6640,17 +6356,8 @@ body.theme-dark .session-jump-link.active {
   text-decoration: none;
 }
 .ce-nav-right-switcher { display: flex; align-items: center; }
-.ce-theme-btn {
-  background: none; border: 1px solid #d4d1ca; border-radius: 50%;
-  width: 38px; height: 38px; font-size: 1rem; cursor: pointer; color: #28251d;
-  display: inline-flex; align-items: center; justify-content: center; transition: all .18s ease; flex-shrink: 0;
-}
-.ce-theme-btn:hover { border-color: #01696f; color: #01696f; }
-:root[data-theme="dark"] .ce-nav-brand, :root[data-theme="dark"] .ce-clubs-btn,
-:root[data-theme="dark"] .ce-theme-btn { color: #cdccca; border-color: #393836; }
-:root[data-theme="dark"] .ce-clubs-btn:hover, :root[data-theme="dark"] .ce-theme-btn:hover {
-  border-color: #01696f; color: #fff;
-}
+
+
 
 @media (max-width: 480px) {
   .ce-session-nav { padding: 0 0.75rem; gap: 0.4rem; }
@@ -7510,67 +7217,10 @@ body.ce-has-float-controls main {
 .join-btn { background: #1a7f45; }   /* white on WhatsApp green was 2:1 in both themes */
 .join-btn:hover { background: #146637; }
 
-html[data-theme="dark"] body.theme-karaoke {
-  background: #131B1B !important;
-  color: #E4F2F3 !important;
-  --ink: #f3e4ec !important;
-  --ink-soft: #e0cbd7 !important;
-  --ink-muted: #c7aebb !important;
-  --muted: #b295a6 !important;
-  --border: rgba(214, 170, 195, 0.22) !important;
-  --cream: #241a20 !important;
-  --surface-color: #1E292A !important;
-}
 
-/* Inline brand text colours -> lighter tints on dark.
-   `[style*="color: #087A80"]` also matches `background-color: #087A80`, which
-   repainted white labels on teal CTAs to a 3.33:1 tint. These selectors start at
-   a declaration boundary, so a fill can no longer be mistaken for an ink. */
-html[data-theme="dark"] :is([style^="color: #0B4749"], [style^="color:#0B4749"], [style*="; color: #0B4749"], [style*=";color: #0B4749"], [style*="; color:#0B4749"], [style*=";color:#0B4749"]) { color: #E2F3F4 !important; }
-html[data-theme="dark"] :is([style^="color: #087A80"], [style^="color:#087A80"], [style*="; color: #087A80"], [style*=";color: #087A80"], [style*="; color:#087A80"], [style*=";color:#087A80"]) { color: #6DE3DE !important; }
-html[data-theme="dark"] :is([style^="color: #0F6E56"], [style^="color:#0F6E56"], [style*="; color: #0F6E56"], [style*=";color: #0F6E56"], [style*="; color:#0F6E56"], [style*=";color:#0F6E56"]) { color: #6fd1b4 !important; }
-html[data-theme="dark"] :is([style^="color: #07372b"], [style^="color:#07372b"], [style*="; color: #07372b"], [style*=";color: #07372b"], [style*="; color:#07372b"], [style*=";color:#07372b"]) { color: #a8e6d2 !important; }
-html[data-theme="dark"] :is([style^="color: #29696D"], [style^="color:#29696D"], [style*="; color: #29696D"], [style*=";color: #29696D"], [style*="; color:#29696D"], [style*=";color:#29696D"]) { color: #ACDDDF !important; }
-html[data-theme="dark"] :is([style^="color: #399195"], [style^="color:#399195"], [style*="; color: #399195"], [style*=";color: #399195"], [style*="; color:#399195"], [style*=";color:#399195"]) { color: #B3E0E2 !important; }
-html[data-theme="dark"] :is([style^="color: #23595B"], [style^="color:#23595B"], [style*="; color: #23595B"], [style*=";color: #23595B"], [style*="; color:#23595B"], [style*=";color:#23595B"]) { color: #74C6CA !important; }
-html[data-theme="dark"] :is([style^="color: #375B5D"], [style^="color:#375B5D"], [style*="; color: #375B5D"], [style*=";color: #375B5D"], [style*="; color:#375B5D"], [style*=";color:#375B5D"]) { color: #B4D7D9 !important; }
-html[data-theme="dark"] :is([style^="color: #1A4346"], [style^="color:#1A4346"], [style*="; color: #1A4346"], [style*=";color: #1A4346"], [style*="; color:#1A4346"], [style*=";color:#1A4346"]) { color: #B6DFE1 !important; }
-html[data-theme="dark"] :is([style^="color: var(--muted)"], [style^="color:var(--muted)"], [style*="; color: var(--muted)"], [style*=";color: var(--muted)"], [style*="; color:var(--muted)"], [style*=";color:var(--muted)"]) { color: #b9c6ba !important; }
 
-html[data-theme="dark"] .sd-breadcrumbs a,
-html[data-theme="dark"] .breadcrumb a { color: #8fd0c8; }
-html[data-theme="dark"] .mind-card-view { color: #B3E0E2; }
-html[data-theme="dark"] .debate-card-footer .view-link { color: #9DD7DA; }
-html[data-theme="dark"] .keyboard-hint { color: #6DE3DE; }
-html[data-theme="dark"] .edv-drawer-title { color: #E8F5F6; }
-html[data-theme="dark"] .back-link { color: #b9c6ba; }
-html[data-theme="dark"] .sd-card-club { color: #71C5C9; }
-html[data-theme="dark"] [style*="color: #0f6e56" i], html[data-theme="dark"] [style*="color:#0f6e56" i] { color: #6fd1b4 !important; }
 
-/* Dark-mode repairs (round 2) */
-html[data-theme="dark"] .cosy-breadcrumbs a { color: #8fd0c8; }
-html[data-theme="dark"] .life-balance-card[style*="background: white"] { background: #1f2320 !important; }
-html[data-theme="dark"] .sd-badge-format,
-html[data-theme="dark"] .sd-badge-lang { color: #E8EEEE; background: rgba(255,255,255,0.12); }
-html[data-theme="dark"] .sd-card .sd-card-club, html[data-theme="dark"] .sd-card[data-club] .sd-card-club, html[data-theme="dark"] .sd-card[data-format] .sd-card-club { color: #ACDDDF !important; }
-html[data-theme="dark"] a[href*="mave.stream"][style] { background: #1D292A !important; border-color: #6fd1b4 !important; color: #6fd1b4 !important; }
-html[data-theme="dark"] .life-balance-footer[style*="#FAF7F2" i] { background: #262b27 !important; }
-html[data-theme="dark"] a[style*="#FFFDF9" i][style*="border"] { background: #1D292A !important; border-color: #6fd1b4 !important; }
-html[data-theme="dark"] .target-grammar, html[data-theme="dark"] [style*="background: #F8FAF9" i] strong { color: #1a1f1a !important; }
-html[data-theme="dark"] .life-balance-view[style*="#66C0C5" i] { color: #BCE4E6 !important; }
 
-/* Hub pages, dark mode: hero + calculator controls */
-html[data-theme="dark"] .hero {
-  background: #1b2a22;
-}
-html[data-theme="dark"] .hero-tag { background: rgba(111,209,180,.14); color: #8fd0c8; border-color: rgba(111,209,180,.3); }
-html[data-theme="dark"] .calc-chip-item { background: #262b27 !important; }
-html[data-theme="dark"] .calc-chip-select { color: #d6f7f5 !important; }
-html[data-theme="dark"] .calc-chip-select option { background: #262b27; color: #d6f7f5; }
-html[data-theme="dark"] .calc-result-box { background: #0A5F63 !important; }
-html[data-theme="dark"] .power-feature-title-teal { color: #6fd1b4 !important; }
-html[data-theme="dark"] .power-feature-title-coral { color: #f2a085 !important; }
-html[data-theme="dark"] .hybrid-badge { color: #f0c36b !important; }
 
 /* Phone: keep Log in, language and theme controls reachable */
 @media (max-width: 560px) {
@@ -7579,8 +7229,7 @@ html[data-theme="dark"] .hybrid-badge { color: #f0c36b !important; }
   .ce-nav-right { gap: 0.3rem; }
   .ce-nav-right .cosy-account-login-btn { padding: 0.35rem 0.55rem; font-size: 0.8rem; white-space: nowrap; }
   .ce-nav-right .ce-lang-label { display: none; }
-  .ce-theme-btn { width: 34px; height: 34px; }
-  .sd-jump-links { flex-wrap: wrap; overflow-x: visible; white-space: normal; }
+    .sd-jump-links { flex-wrap: wrap; overflow-x: visible; white-space: normal; }
   .sd-jump-link { flex-shrink: 1; }
   .session-hero .session-date { font-size: clamp(0.72rem, 3.2vw, 1.05rem); white-space: nowrap; }
 }
@@ -7649,17 +7298,11 @@ html[data-theme="dark"] .hybrid-badge { color: #f0c36b !important; }
   color: #b42318;
 }
 
-html[data-theme="dark"] .grammar-gap.filled {
-  color: #cfc2ff;
-}
 
-html[data-theme="dark"] .grammar-gap.correct {
-  color: #7be3a0;
-}
 
-html[data-theme="dark"] .grammar-gap.incorrect {
-  color: #ffb4ab;
-}
+
+
+
 
 /* Bare session sections (vocabulary, structure, rounds) do not need the
    generic 3rem section padding plus the title's own 3rem margin: together
@@ -7760,17 +7403,8 @@ html[data-theme="dark"] .grammar-gap.incorrect {
 }
 
 
-/* List items are rankable cards, so the light fill is deliberate even inside a
-   themed dark deck. Keep their ink dark in light mode, and flip only in dark mode. */
-html[data-theme="dark"] .lst-item,
-body.theme-dark .lst-item {
-  background: #222b22 !important;
-  color: #d6f7f5 !important;
-}
-html[data-theme="dark"] .lst-item div,
-body.theme-dark .lst-item div {
-  color: #d6f7f5 !important;
-}
+
+
 body.theme-wonder-amy .lst-item,
 body.theme-wonder-album .lst-item,
 body.theme-wonder-watched .lst-item {
@@ -7804,8 +7438,8 @@ body.theme-wonder-watched .lst-item div {
 }
 
 /* floating session controls: printed tabs */
-html:not([data-theme="dark"]) .edv-phrases-fab,
-html:not([data-theme="dark"]) [data-ecosystem-trigger] {
+html .edv-phrases-fab,
+html [data-ecosystem-trigger] {
   border-radius: 2px !important;
   border: 2px solid var(--pl-strong, #1c1917) !important;
   background: var(--pl-card, #faf7f2) !important;
@@ -7878,3 +7512,181 @@ html:not([data-theme="dark"]) [data-ecosystem-trigger] {
     letter-spacing: 0.04em;
   }
 }
+
+/* Honesty-spectrum commentary: editorial quote block, no emoji or fixed-height clipping. */
+.honesty-spectrums-grid {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+.honesty-pair {
+  background: #fffdf8;
+  border: 1px solid var(--border, #e2d9c8);
+  border-radius: 12px;
+  padding: 1rem;
+}
+.honesty-btn {
+  flex: 1 1 200px;
+  min-width: 0;
+  padding: 10px 14px;
+  border: 1px solid #3f2b96;
+  background: transparent;
+  color: #3f2b96;
+  font: inherit;
+  font-weight: 500;
+  line-height: 1.35;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background-color .18s ease, color .18s ease, transform .18s ease;
+}
+.honesty-btn:hover,
+.honesty-btn:focus-visible {
+  background: #f1edff;
+  outline: none;
+  box-shadow: 0 0 0 3px rgba(63, 43, 150, .16);
+}
+.honesty-btn.is-selected {
+  background: #3f2b96;
+  color: #fff;
+}
+.comment-reveal-box {
+  max-height: 0;
+  overflow: hidden;
+  margin-top: 0;
+  padding: 0 0 0 .9rem;
+  border-left: 2px dashed #9d81d9;
+  color: #3b2a63;
+  font-family: var(--font-serif, Georgia, serif);
+  font-style: italic;
+  font-size: .95rem;
+  line-height: 1.55;
+  transition: max-height .3s ease-out, margin-top .3s ease-out, padding .3s ease-out, background-color .3s ease-out;
+}
+.comment-reveal-box.is-open {
+  max-height: 40rem;
+  margin-top: 1rem;
+  padding: .7rem .9rem;
+  background: #f7f3ff;
+  border-left: 3px solid #6b4cb8;
+  border-radius: 0 10px 10px 0;
+}
+
+/* ── Deck contrast on dark-by-design and pastel session themes ──
+   These decks paint their own page background, so the shared light-page
+   inks do not always land on a surface they contrast with. */
+body[class*="theme-wonder-"] .cosy-breadcrumbs .current,
+body[class*="theme-wonder-"] .cosy-gated-ecosystem-note a,
+body[class*="theme-wonder-"] .cosy-eco-panel a,
+.wonder-voiceover-player [style*="color: #087A80"],
+.wonder-voiceover-player [style*="color:#087A80"] {
+  color: #0B5F63 !important;
+}
+body[class*="theme-wonder-"] .speech-status-text { color: #555 !important; }
+body[class*="theme-wonder-"] .footer-bottom,
+body[class*="theme-science-"] .footer-bottom { color: #4A4A4A !important; }
+
+body.theme-wonder-amy .cosy-breadcrumbs a,
+body.theme-wonder-amy .cosy-breadcrumbs .current,
+body.theme-wonder-album .cosy-breadcrumbs a,
+body.theme-wonder-album .cosy-breadcrumbs .current,
+body.theme-wonder-watched .cosy-breadcrumbs a,
+body.theme-wonder-watched .cosy-breadcrumbs .current,
+body.theme-cinema .cosy-breadcrumbs a,
+body.theme-cinema .cosy-breadcrumbs .current,
+body.theme-cinema .back-link,
+body[class*="theme-science-"]:not(.theme-science-light) .cosy-breadcrumbs a,
+body[class*="theme-science-"]:not(.theme-science-light) .cosy-breadcrumbs .current,
+body[class*="theme-science-"]:not(.theme-science-light) .back-link {
+  color: #93D3D6 !important;
+}
+
+body.theme-wonder-amy .cosy-gated-ecosystem-note a,
+body.theme-wonder-album .cosy-gated-ecosystem-note a,
+body.theme-wonder-watched .cosy-gated-ecosystem-note a,
+body.theme-cinema .cosy-gated-ecosystem-note a,
+body[class*="theme-science-"]:not(.theme-science-light) .cosy-gated-ecosystem-note a {
+  color: #8FD0C8 !important;
+}
+
+body.theme-wonder-amy .speech-status-text,
+body.theme-wonder-album .speech-status-text,
+body.theme-wonder-watched .speech-status-text { color: #b8c4bd !important; }
+
+body.theme-wonder-amy .wonder-voiceover-player [style*="color: #087A80"],
+body.theme-wonder-amy .wonder-voiceover-player [style*="color:#087A80"],
+body.theme-wonder-album .wonder-voiceover-player [style*="color: #087A80"],
+body.theme-wonder-album .wonder-voiceover-player [style*="color:#087A80"],
+body.theme-wonder-watched .wonder-voiceover-player [style*="color: #087A80"],
+body.theme-wonder-watched .wonder-voiceover-player [style*="color:#087A80"] {
+  color: #8FD0C8 !important;
+}
+
+body.theme-wonder-amy .footer-bottom,
+body.theme-wonder-album .footer-bottom,
+body.theme-wonder-watched .footer-bottom,
+body.theme-cinema .footer-bottom,
+body[class*="theme-science-"]:not(.theme-science-light) .footer-bottom {
+  color: #a9bcac !important;
+}
+
+body.theme-cinema .vocab-subtitle { color: #F1E6D6 !important; }
+body[class*="theme-science-"]:not(.theme-science-light) .science-journal-title { color: #8FD0C8 !important; }
+body[class*="theme-science-"]:not(.theme-science-light) .transcript-details summary { color: #C7B8FF !important; }
+
+body.theme-cinema .sensitive-topic-warning,
+body.theme-cinema .sensitive-topic-warning strong,
+body.theme-wonder-amy .sensitive-topic-warning,
+body.theme-wonder-amy .sensitive-topic-warning strong,
+body.theme-wonder-album .sensitive-topic-warning,
+body.theme-wonder-album .sensitive-topic-warning strong,
+body.theme-wonder-watched .sensitive-topic-warning,
+body.theme-wonder-watched .sensitive-topic-warning strong {
+  background: #3A2020 !important;
+  color: #F0A0A0 !important;
+}
+
+body.theme-wonder-amy .cosy-perspective-panel,
+body.theme-wonder-album .cosy-perspective-panel,
+body.theme-wonder-watched .cosy-perspective-panel,
+body.theme-cinema .cosy-perspective-panel,
+body[class*="theme-science-"]:not(.theme-science-light) .cosy-perspective-panel {
+  color: #3A3330 !important;
+}
+body.theme-wonder-amy .cosy-perspective-panel *,
+body.theme-wonder-album .cosy-perspective-panel *,
+body.theme-wonder-watched .cosy-perspective-panel *,
+body.theme-cinema .cosy-perspective-panel *,
+body[class*="theme-science-"]:not(.theme-science-light) .cosy-perspective-panel * {
+  color: #3A3330 !important;
+}
+body.theme-wonder-amy .cosy-perspective-panel .box-title,
+body.theme-wonder-album .cosy-perspective-panel .box-title,
+body.theme-wonder-watched .cosy-perspective-panel .box-title,
+body.theme-cinema .cosy-perspective-panel .box-title,
+body[class*="theme-science-"]:not(.theme-science-light) .cosy-perspective-panel .box-title {
+  color: #5A4F66 !important;
+}
+
+html body[class*="theme-wonder-"] .cosy-breadcrumbs .current { color: #0B5F63 !important; }
+html body.theme-wonder-amy .cosy-breadcrumbs .current,
+html body.theme-wonder-album .cosy-breadcrumbs .current,
+html body.theme-wonder-watched .cosy-breadcrumbs .current { color: #93D3D6 !important; }
+
+html body.theme-wonder-amy .section-title,
+html body.theme-wonder-album .section-title,
+html body.theme-wonder-watched .section-title { color: #b7dcc0 !important; }
+
+html body.theme-wonder-amy .vocab-def,
+html body.theme-wonder-album .vocab-def,
+html body.theme-wonder-watched .vocab-def { color: #d6f7f5 !important; }
+
+html body.theme-wonder-amy .speech-mode-badge,
+html body.theme-wonder-album .speech-mode-badge,
+html body.theme-wonder-watched .speech-mode-badge {
+  background: #232c24 !important;
+  color: #d6f7f5 !important;
+}
+
+html body.theme-wonder-amy footer h3,
+html body.theme-wonder-album footer h3,
+html body.theme-wonder-watched footer h3 { color: #d6f7f5 !important; }

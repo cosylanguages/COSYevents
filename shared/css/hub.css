@@ -64,20 +64,7 @@
     --cosy-font-serif:     'Fraunces', 'Literata', Georgia, 'Times New Roman', serif;
 }
 
-html[data-theme="dark"], body.theme-dark {
-    --paper-bg:            #1a1f1a;
-    --paper-txt:           #d6f7f5;
 
-    --mistake-bg:          #241a15;
-    --mistake-header-bg:   #2e211a;
-    --mistake-header-text: #fca5a5;
-    --mistake-wrong-color: #93D3D6;
-    --mistake-right-color: #64BFC4;
-
-    --dict-panel-bg:       rgba(34, 43, 34, 0.95);
-    --harvest-card-bg:     rgba(34, 43, 34, 0.98);
-    --group-note-bg:       #2d261a;
-}
 
 /* ==========================================================================
    COSYevents Hub Stylesheet

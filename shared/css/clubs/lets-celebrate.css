@@ -270,9 +270,7 @@ body[class*="theme-celebrate-"]::after {
   z-index: -1;
   transition: content 0.3s ease;
 }
-html[data-theme="dark"] body[class*="theme-celebrate-"]::after {
-  opacity: 0.02 !important;
-}
+
 
 /* Ensure readable breadcrumbs & back link for all Celebrate themes */
 body[class*="theme-celebrate-"] .back-link,
@@ -460,111 +458,19 @@ body.theme-celebrate-nature {
   --celebrate-theme-hero: #3E7D58;
 }
 
-/* Theme variables overrides for Dark Mode */
-html[data-theme="dark"] body.theme-celebrate-lunar {
-  --celebrate-theme-bg: #1F1111;
-  --celebrate-theme-text: #FCE8E8;
-  --celebrate-theme-card-bg: #2D1818;
-  --celebrate-theme-accent: #FF6B6B;
-  --celebrate-theme-border: #23484A;
-  --celebrate-theme-hero: #8A1515;
-}
-html[data-theme="dark"] body.theme-celebrate-diwali {
-  --celebrate-theme-bg: #1C160E;
-  --celebrate-theme-text: #FCEFD9;
-  --celebrate-theme-card-bg: #2A2015;
-  --celebrate-theme-accent: #F5B041;
-  --celebrate-theme-border: #254244;
-  --celebrate-theme-hero: #8C520C;
-}
-html[data-theme="dark"] body.theme-celebrate-simplicity {
-  --celebrate-theme-bg: #121A15;
-  --celebrate-theme-text: #EAF2EB;
-  --celebrate-theme-card-bg: #1B261F;
-  --celebrate-theme-accent: #8FBC8F;
-  --celebrate-theme-border: #2D3D3E;
-  --celebrate-theme-hero: #33503E;
-}
-html[data-theme="dark"] body.theme-celebrate-workaholics {
-  --celebrate-theme-bg: #1A1513;
-  --celebrate-theme-text: #EFEAE6;
-  --celebrate-theme-card-bg: #261E1A;
-  --celebrate-theme-accent: #C69C6D;
-  --celebrate-theme-border: #2A3C3D;
-  --celebrate-theme-hero: #5C3D20;
-}
-html[data-theme="dark"] body.theme-celebrate-remittances {
-  --celebrate-theme-bg: #131819;
-  --celebrate-theme-text: #E8F0F1;
-  --celebrate-theme-card-bg: #1C2426;
-  --celebrate-theme-accent: #8AB8B9;
-  --celebrate-theme-border: #2D393C;
-  --celebrate-theme-hero: #32585B;
-}
-html[data-theme="dark"] body.theme-celebrate-beekeeping {
-  --celebrate-theme-bg: #1F1A0F;
-  --celebrate-theme-text: #FFF4D1;
-  --celebrate-theme-card-bg: #2E2514;
-  --celebrate-theme-accent: #E5C158;
-  --celebrate-theme-border: #1F4547;
-  --celebrate-theme-hero: #846711;
-}
-html[data-theme="dark"] body.theme-celebrate-someone {
-  --celebrate-theme-bg: #241115;
-  --celebrate-theme-text: #FCEAEF;
-  --celebrate-theme-card-bg: #351A20;
-  --celebrate-theme-accent: #E57388;
-  --celebrate-theme-border: #254B4D;
-  --celebrate-theme-hero: #8E2D3E;
-}
-html[data-theme="dark"] body.theme-celebrate-pandemonium {
-  --celebrate-theme-bg: #1D121D;
-  --celebrate-theme-text: #F6ECF6;
-  --celebrate-theme-card-bg: #2D1C2D;
-  --celebrate-theme-accent: #BB8FCE;
-  --celebrate-theme-border: #2E494A;
-  --celebrate-theme-hero: #5E2777;
-}
-html[data-theme="dark"] body.theme-celebrate-peace {
-  --celebrate-theme-bg: #15121F;
-  --celebrate-theme-text: #EDEAFA;
-  --celebrate-theme-card-bg: #221C33;
-  --celebrate-theme-accent: #9B8EE3;
-  --celebrate-theme-border: #2A4B4D;
-  --celebrate-theme-hero: #3E2F75;
-}
-html[data-theme="dark"] body.theme-celebrate-asteroid {
-  --celebrate-theme-bg: #0F141F;
-  --celebrate-theme-text: #E2EAF5;
-  --celebrate-theme-card-bg: #172030;
-  --celebrate-theme-accent: #5D9CEC;
-  --celebrate-theme-border: #274B4D;
-  --celebrate-theme-hero: #243D50;
-}
-html[data-theme="dark"] body.theme-celebrate-womens {
-  --celebrate-theme-bg: #261310;
-  --celebrate-theme-text: #FCEBE8;
-  --celebrate-theme-card-bg: #361D19;
-  --celebrate-theme-accent: #E68A7A;
-  --celebrate-theme-border: #244D4F;
-  --celebrate-theme-hero: #963C2B;
-}
-html[data-theme="dark"] body.theme-celebrate-family {
-  --celebrate-theme-bg: #1A110B;
-  --celebrate-theme-text: #EFE6E0;
-  --celebrate-theme-card-bg: #261910;
-  --celebrate-theme-accent: #C6926A;
-  --celebrate-theme-border: #1B3C3E;
-  --celebrate-theme-hero: #5E3A20;
-}
-html[data-theme="dark"] body.theme-celebrate-nature {
-  --celebrate-theme-bg: #111C15;
-  --celebrate-theme-text: #EBF5F0;
-  --celebrate-theme-card-bg: #18291F;
-  --celebrate-theme-accent: #62C288;
-  --celebrate-theme-border: #253C3D;
-  --celebrate-theme-hero: #2A5A3E;
-}
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 /* ---------------------------------------------------------------------
  * BRAND THEME OVERRIDE
@@ -588,20 +494,4 @@ body[class*="theme-celebrate-"] {
    dark card, so text uses a lightened mix while fills keep the plain accent. */
 body[class*="theme-celebrate-"] {
   --celebrate-theme-accent-ink: var(--celebrate-theme-accent);
-}
-
-/* The theme override above pins a near-white deck in both modes, so dark mode
-   left the deck light while the page chrome around it used light inks: 1.1:1.
-   The dark block below keeps the deck's own contrast story and repaints it. */
-html[data-theme="dark"] body[class*="theme-celebrate-"],
-body.theme-dark[class*="theme-celebrate-"] {
-  --celebrate-theme-bg: #0E1C1D;
-  --celebrate-theme-card-bg: #16292A;
-  --celebrate-theme-border: #1E4344;
-  --celebrate-theme-text: #E6F2F1;
-  --celebrate-theme-hero: #0B4749;
-}
-
-html[data-theme="dark"] body[class*="theme-celebrate-"] {
-  --celebrate-theme-accent-ink: color-mix(in srgb, var(--celebrate-theme-accent) 32%, #ffffff);
 }

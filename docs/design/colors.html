@@ -335,17 +335,6 @@
 
   </div>
 
-  <h2>Dark mode</h2>
-  <p>The aliases point at canonical semantic tokens, so <code>--product-signal-text</code> and <code>--product-signal-tint</code> follow the design system's dark overrides. The numeric ramp does not flip; use it for decoration only in dark mode.</p>
-  <p style="margin-bottom:0">
-    <button class="btn btn-secondary" id="theme-toggle" type="button">Toggle dark mode</button>
-  </p>
 </main>
-<script>
-  document.getElementById('theme-toggle').addEventListener('click', function () {
-    var root = document.documentElement;
-    root.dataset.theme = root.dataset.theme === 'dark' ? 'light' : 'dark';
-  });
-</script>
 </body>
 </html>

@@ -101,26 +101,12 @@
   text-decoration: underline;
 }
 
-/* Dark theme overrides */
-html[data-theme="dark"] .quotes-card {
-  background: var(--surface-color, #2D1E1B);
-  border-color: #8D6E63;
-}
-html[data-theme="dark"] .quotes-card::after {
-  border-color: rgba(245, 235, 230, 0.06);
-}
-html[data-theme="dark"] .quotes-card-quote {
-  color: #F5EBE6;
-}
-html[data-theme="dark"] .quotes-card-desc {
-  color: #D7CCC8;
-}
-html[data-theme="dark"] .quotes-card-view {
-  color: #D7CCC8;
-}
-html[data-theme="dark"] .quotes-card-view:hover {
-  color: #F5EBE6;
-}
+
+
+
+
+
+
 
 /* Level badge helper classes for Quotes */
 .quotes-card .tag-a1, .quotes-card .tag-a2 {
@@ -221,21 +207,11 @@ html[data-theme="dark"] .quotes-card-view:hover {
   margin-bottom: 1rem;
 }
 
-/* Dark theme overrides for Philosophers' Ledger */
-html[data-theme="dark"] .philosophers-ledger {
-  background: #2D1E1B !important;
-  border-color: #8D6E63 !important;
-  color: #F5EBE6 !important;
-}
 
-html[data-theme="dark"] .philosophers-ledger h4,
-html[data-theme="dark"] .philosophers-ledger .box-title {
-  color: #D7CCC8 !important;
-}
 
-html[data-theme="dark"] .philosophers-ledger::after {
-  border-color: rgba(245, 235, 230, 0.05);
-}
+
+
+
 
 /* ☕ Theme Stamp inside Café Ledger */
 .quotes-theme-stamp {
@@ -253,12 +229,8 @@ html[data-theme="dark"] .philosophers-ledger::after {
 .philosophers-ledger:hover .quotes-theme-stamp {
   opacity: 0.35;
 }
-html[data-theme="dark"] .quotes-theme-stamp {
-  opacity: 0.12;
-}
-html[data-theme="dark"] .philosophers-ledger:hover .quotes-theme-stamp {
-  opacity: 0.28;
-}
+
+
 
 /* ─── THE GREATEST QUOTES: VISUAL THEME OVERLAYS ─── */
 
@@ -351,77 +323,16 @@ body.theme-quotes-digital {
   --quotes-theme-watermark: "💾";
 }
 
-/* Theme variables overrides for Dark Mode */
-html[data-theme="dark"] body.theme-quotes-critical {
-  --quotes-theme-bg: #1A202C;
-  --quotes-theme-text: #E2E8F0;
-  --quotes-theme-card-bg: #2D3748;
-  --quotes-theme-accent: #90CDF4;
-  --quotes-theme-border: #4A6668;
-}
-html[data-theme="dark"] body.theme-quotes-art {
-  --quotes-theme-bg: #1C0D0F;
-  --quotes-theme-text: #FED7D7;
-  --quotes-theme-card-bg: #2D1215;
-  --quotes-theme-accent: #FC8181;
-  --quotes-theme-border: #2B6F73;
-}
-html[data-theme="dark"] body.theme-quotes-intellect {
-  --quotes-theme-bg: #0B132B;
-  --quotes-theme-text: #E2E8F0;
-  --quotes-theme-card-bg: #1C2541;
-  --quotes-theme-accent: #63B3ED;
-  --quotes-theme-border: #2A6265;
-}
-html[data-theme="dark"] body.theme-quotes-nostalgia {
-  --quotes-theme-bg: #23120A;
-  --quotes-theme-text: #FEEBC8;
-  --quotes-theme-card-bg: #341B10;
-  --quotes-theme-accent: #F6AD55;
-  --quotes-theme-border: #1E4D50;
-}
-html[data-theme="dark"] body.theme-quotes-parenting {
-  --quotes-theme-bg: #0B1F17;
-  --quotes-theme-text: #C6F6D5;
-  --quotes-theme-card-bg: #143528;
-  --quotes-theme-accent: #68D391;
-  --quotes-theme-border: #225254;
-}
-html[data-theme="dark"] body.theme-quotes-relationships {
-  --quotes-theme-bg: #120626;
-  --quotes-theme-text: #E9D8FD;
-  --quotes-theme-card-bg: #1F0E3D;
-  --quotes-theme-accent: #B794F4;
-  --quotes-theme-border: #33767A;
-}
-html[data-theme="dark"] body.theme-quotes-justice {
-  --quotes-theme-bg: #1C1504;
-  --quotes-theme-text: #FEFCBF;
-  --quotes-theme-card-bg: #2D2306;
-  --quotes-theme-accent: #F6E05E;
-  --quotes-theme-border: #1E4D4F;
-}
-html[data-theme="dark"] body.theme-quotes-empathy {
-  --quotes-theme-bg: #041F1E;
-  --quotes-theme-text: #CCFBF1;
-  --quotes-theme-card-bg: #0C3E3A;
-  --quotes-theme-accent: #4FD1C5;
-  --quotes-theme-border: #115E59;
-}
-html[data-theme="dark"] body.theme-quotes-existential {
-  --quotes-theme-bg: #070617;
-  --quotes-theme-text: #DDD6FE;
-  --quotes-theme-card-bg: #110F2E;
-  --quotes-theme-accent: #C4B5FD;
-  --quotes-theme-border: #307B7F;
-}
-html[data-theme="dark"] body.theme-quotes-digital {
-  --quotes-theme-bg: #011C15;
-  --quotes-theme-text: #A7F3D0;
-  --quotes-theme-card-bg: #023D31;
-  --quotes-theme-accent: #34D399;
-  --quotes-theme-border: #064E3B;
-}
+
+
+
+
+
+
+
+
+
+
 
 /* 🎨 Hero styles for each theme class */
 body[class*="theme-quotes-"] {
@@ -455,9 +366,7 @@ body[class*="theme-quotes-"]::after {
   z-index: -1;
   transition: content 0.3s ease;
 }
-html[data-theme="dark"] body[class*="theme-quotes-"]::after {
-  opacity: 0.03 !important;
-}
+
 
 /* 🏛️ Main Box overrides to ensure high contrast and beautiful cozy aesthetics */
 body[class*="theme-quotes-"] .philosophers-ledger,
@@ -595,45 +504,23 @@ body[class*="theme-quotes"]::after {
   color: #2E7D32;
 }
 
-/* Dark mode support */
-html[data-theme="dark"] .quote-author-profile {
-  background: var(--surface-color, #2D1E1B);
-  border-color: #5D4037;
-  border-left-color: #8D6E63;
-}
 
-html[data-theme="dark"] .quote-author-avatar-wrap {
-  border-color: #8D6E63;
-  background: #1F1513;
-}
 
-html[data-theme="dark"] .quote-author-name {
-  color: #F5EBE6;
-}
 
-html[data-theme="dark"] .quote-author-years {
-  color: #D7CCC8;
-}
 
-html[data-theme="dark"] .quote-author-job {
-  color: #EFEBE9;
-}
 
-html[data-theme="dark"] .quote-author-fact {
-  color: #D7CCC8;
-}
 
-html[data-theme="dark"] .quote-author-fact strong {
-  color: #F5EBE6;
-}
 
-html[data-theme="dark"] .quote-author-fact-first strong {
-  color: #81C784;
-}
 
-html[data-theme="dark"] .quote-author-fact-first {
-  border-top-color: #5D4037;
-}
+
+
+
+
+
+
+
+
+
 
 @media (max-width: 640px) {
   .quote-author-profile {
@@ -672,20 +559,4 @@ body[class*="theme-quotes-"] {
    dark card, so text uses a lightened mix while fills keep the plain accent. */
 body[class*="theme-quotes-"] {
   --quotes-theme-accent-ink: var(--quotes-theme-accent);
-}
-
-/* The theme override above pins a near-white deck in both modes, so dark mode
-   left the deck light while the page chrome around it used light inks: 1.1:1.
-   The dark block below keeps the deck's own contrast story and repaints it. */
-html[data-theme="dark"] body[class*="theme-quotes-"],
-body.theme-dark[class*="theme-quotes-"] {
-  --quotes-theme-bg: #0E1C1D;
-  --quotes-theme-card-bg: #16292A;
-  --quotes-theme-border: #1E4344;
-  --quotes-theme-text: #E6F2F1;
-  --quotes-theme-hero: #0B4749;
-}
-
-html[data-theme="dark"] body[class*="theme-quotes-"] {
-  --quotes-theme-accent-ink: color-mix(in srgb, var(--quotes-theme-accent) 32%, #ffffff);
 }

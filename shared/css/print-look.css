@@ -15,17 +15,17 @@
   --pl-grain: url("data:image/svg+xml,%3Csvg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.8' numOctaves='2' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='.05'/%3E%3C/svg%3E");
 }
 
-html:not([data-theme="dark"]) body {
+html body {
   background-color: var(--pl-paper) !important;
   background-image: var(--pl-grain);
 }
 
-html:not([data-theme="dark"]) .ev-hero {
+html .ev-hero {
   background: none !important;
 }
 
 /* masthead eyebrow: a ruled label, not a pill */
-html:not([data-theme="dark"]) .ev-eyebrow {
+html .ev-eyebrow {
   padding: 0 !important;
   border-radius: 0 !important;
   background: none !important;
@@ -47,49 +47,48 @@ html:not([data-theme="dark"]) .ev-eyebrow {
 .calc-card, .calc-chip-item, .calc-tag, .calc-badge, .filter-btn, .nav-btn,
 .lang-chip, .type-pill, .club-reviews-nav-btn, .btn-primary, .btn-outline,
 .daily-spotlight-card, .event-card-item, .live-event-card,
-.club-review-card-inner, .ev-theme-btn {
+.club-review-card-inner {
   border-radius: 3px !important;
 }
 
-html:not([data-theme="dark"]) .ev-btn,
-html:not([data-theme="dark"]) .ev-chip,
-html:not([data-theme="dark"]) .ev-next,
-html:not([data-theme="dark"]) .explore-card,
-html:not([data-theme="dark"]) .calc-card,
-html:not([data-theme="dark"]) .filter-btn,
-html:not([data-theme="dark"]) .nav-btn,
-html:not([data-theme="dark"]) .lang-chip,
-html:not([data-theme="dark"]) .type-pill,
-html:not([data-theme="dark"]) .btn-primary,
-html:not([data-theme="dark"]) .btn-outline,
-html:not([data-theme="dark"]) .daily-spotlight-card,
-html:not([data-theme="dark"]) .event-card-item,
-html:not([data-theme="dark"]) .live-event-card,
-html:not([data-theme="dark"]) .club-review-card-inner,
-html:not([data-theme="dark"]) .ev-theme-btn {
+html .ev-btn,
+html .ev-chip,
+html .ev-next,
+html .explore-card,
+html .calc-card,
+html .filter-btn,
+html .nav-btn,
+html .lang-chip,
+html .type-pill,
+html .btn-primary,
+html .btn-outline,
+html .daily-spotlight-card,
+html .event-card-item,
+html .live-event-card,
+html .club-review-card-inner {
   border: 2px solid var(--pl-strong) !important;
 }
 
-html:not([data-theme="dark"]) .ev-btn,
-html:not([data-theme="dark"]) .ev-chip,
-html:not([data-theme="dark"]) .ev-next,
-html:not([data-theme="dark"]) .explore-card,
-html:not([data-theme="dark"]) .calc-card,
-html:not([data-theme="dark"]) .filter-btn,
-html:not([data-theme="dark"]) .btn-primary,
-html:not([data-theme="dark"]) .btn-outline,
-html:not([data-theme="dark"]) .daily-spotlight-card,
-html:not([data-theme="dark"]) .event-card-item,
-html:not([data-theme="dark"]) .live-event-card,
-html:not([data-theme="dark"]) .club-review-card-inner {
+html .ev-btn,
+html .ev-chip,
+html .ev-next,
+html .explore-card,
+html .calc-card,
+html .filter-btn,
+html .btn-primary,
+html .btn-outline,
+html .daily-spotlight-card,
+html .event-card-item,
+html .live-event-card,
+html .club-review-card-inner {
   box-shadow: 3px 3px 0 rgba(28, 25, 23, .16) !important;
 }
 
-html:not([data-theme="dark"]) .ev-btn-primary {
+html .ev-btn-primary {
   background: var(--pl-ink) !important;
   color: var(--pl-paper) !important;
 }
-html:not([data-theme="dark"]) .ev-btn-secondary {
+html .ev-btn-secondary {
   background: var(--pl-card) !important;
   color: var(--pl-ink) !important;
 }
@@ -97,7 +96,7 @@ html:not([data-theme="dark"]) .ev-btn-secondary {
   transform: translate(-1px, -1px);
 }
 
-html:not([data-theme="dark"]) .ev-chip {
+html .ev-chip {
   padding: .3rem .6rem !important;
   background: var(--pl-card) !important;
   color: var(--pl-ink2) !important;
@@ -106,82 +105,78 @@ html:not([data-theme="dark"]) .ev-chip {
   text-transform: uppercase;
 }
 
-html:not([data-theme="dark"]) .ev-next::before { display: none !important; }
-html:not([data-theme="dark"]) .ev-next-item {
+html .ev-next::before { display: none !important; }
+html .ev-next-item {
   border: 2px solid var(--pl-strong) !important;
   border-left: 6px solid var(--pl-accent) !important;
 }
-html:not([data-theme="dark"]) .ev-next-icon {
+html .ev-next-icon {
   background: var(--pl-paper) !important;
   border: 2px solid var(--pl-strong);
   color: var(--pl-accent);
 }
-html:not([data-theme="dark"]) .ev-next-join {
+html .ev-next-join {
   background: var(--pl-ink) !important;
   border: 2px solid var(--pl-strong);
   color: var(--pl-paper) !important;
 }
-html:not([data-theme="dark"]) .ev-theme-btn {
-  background: var(--pl-card) !important;
-  color: var(--pl-ink) !important;
-}
 .ev-brand img { border-radius: 2px !important; }
 
 /* the daily wheel banner is an inline gradient: flatten it */
-html:not([data-theme="dark"]) .today-banner a {
+html .today-banner a {
   background: var(--pl-ink) !important;
   border: 2px solid var(--pl-strong);
   box-shadow: 4px 4px 0 rgba(28, 25, 23, .18);
 }
-html:not([data-theme="dark"]) .today-banner .tb-cta {
+html .today-banner .tb-cta {
   border: 2px solid var(--pl-paper);
   background: transparent !important;
   border-radius: 2px !important;
 }
 
 /* cards and shelves */
-html:not([data-theme="dark"]) .explore-card { background: var(--pl-card) !important; }
-html:not([data-theme="dark"]) .explore-card-icon {
+html .explore-card { background: var(--pl-card) !important; }
+html .explore-card-icon {
   color: var(--pl-accent) !important;
 }
-html:not([data-theme="dark"]) .calc-card:not([style*="background"]) { background: var(--pl-card) !important; }
-html:not([data-theme="dark"]) .calc-card[style*="linear-gradient"] {
+html .calc-card:not([style*="background"]) { background: var(--pl-card) !important; }
+html .calc-card[style*="linear-gradient"] {
   background: var(--pl-ink) !important;
   color: var(--pl-paper) !important;
 }
 #quiz-result-box { border-radius: 3px !important; }
-html:not([data-theme="dark"]) .calc-tag,
-html:not([data-theme="dark"]) .calc-badge {
+html .calc-tag,
+html .calc-badge {
   border: 2px solid var(--pl-strong);
   background: var(--pl-paper) !important;
   color: var(--pl-ink) !important;
 }
-html:not([data-theme="dark"]) .calc-card[style*="background"] .calc-tag,
-html:not([data-theme="dark"]) .calc-result-box .calc-tag {
+html .calc-card[style*="background"] .calc-tag,
+html .calc-result-box .calc-tag {
   background: transparent !important;
   color: var(--pl-paper) !important;
   border-color: rgba(255, 255, 255, .5);
 }
-html:not([data-theme="dark"]) .filter-btn {
+html .filter-btn {
   background: var(--pl-card) !important;
   color: var(--pl-ink) !important;
 }
-html:not([data-theme="dark"]) .filter-btn.active {
+html .filter-btn.active {
   background: var(--pl-ink) !important;
   color: var(--pl-paper) !important;
 }
-html:not([data-theme="dark"]) .section-title {
+html .section-title {
   border-bottom: 3px double var(--pl-strong);
   padding-bottom: .4rem;
   font-family: 'Fraunces', Georgia, serif !important;
   color: var(--pl-ink) !important;
   letter-spacing: 0 !important;
 }
-html:not([data-theme="dark"]) .day-cell { border-radius: 2px !important; }
+html .day-cell { border-radius: 2px !important; }
 
 /* reviews */
-html:not([data-theme="dark"]) .club-review-card-inner { background: var(--pl-card) !important; }
-html:not([data-theme="dark"]) .club-reviews-nav-btn {
+html .club-review-card-inner { background: var(--pl-card) !important; }
+html .club-reviews-nav-btn {
   border: 2px solid var(--pl-strong) !important;
   background: var(--pl-card) !important;
   color: var(--pl-ink) !important;
@@ -206,25 +201,25 @@ html:not([data-theme="dark"]) .club-reviews-nav-btn {
 }
 
 /* calendar as a ruled table */
-html:not([data-theme="dark"]) .calendar-grid-container {
+html .calendar-grid-container {
   border: 2px solid var(--pl-strong) !important;
   border-radius: 3px !important;
   box-shadow: 4px 4px 0 rgba(28, 25, 23, .16);
 }
-html:not([data-theme="dark"]) .calendar-weekdays,
-html:not([data-theme="dark"]) .calendar-days-grid { border-radius: 0 !important; }
-html:not([data-theme="dark"]) .day-cell { border-color: var(--pl-rule) !important; }
+html .calendar-weekdays,
+html .calendar-days-grid { border-radius: 0 !important; }
+html .day-cell { border-color: var(--pl-rule) !important; }
 
 /* hub/club mastheads: paper instead of a teal gradient */
-html:not([data-theme="dark"]) .hub-header {
+html .hub-header {
   background: var(--pl-paper) !important;
   color: var(--pl-ink) !important;
   border-bottom: 3px double var(--pl-strong);
 }
-html:not([data-theme="dark"]) .hub-brand { color: var(--pl-accent) !important; }
-html:not([data-theme="dark"]) .hub-title { color: var(--pl-ink) !important; }
-html:not([data-theme="dark"]) .hub-subtitle { color: var(--pl-ink2) !important; }
-html:not([data-theme="dark"]) .hub-nav-link {
+html .hub-brand { color: var(--pl-accent) !important; }
+html .hub-title { color: var(--pl-ink) !important; }
+html .hub-subtitle { color: var(--pl-ink2) !important; }
+html .hub-nav-link {
   border: 2px solid var(--pl-strong) !important;
   border-radius: 2px !important;
   background: var(--pl-card) !important;
@@ -235,52 +230,52 @@ html:not([data-theme="dark"]) .hub-nav-link {
   text-transform: uppercase;
   font-weight: 800;
 }
-html:not([data-theme="dark"]) .hub-nav-link:hover {
+html .hub-nav-link:hover {
   background: var(--pl-ink) !important;
   color: var(--pl-paper) !important;
 }
 
 /* daily culture pulse: a printed index card */
-html:not([data-theme="dark"]) .daily-spotlights-container {
+html .daily-spotlights-container {
   background: var(--pl-paper) !important;
   border: 2px solid var(--pl-ink) !important;
   border-radius: 3px !important;
   box-shadow: 6px 6px 0 rgba(28, 25, 23, .14) !important;
 }
-html:not([data-theme="dark"]) .daily-spotlight-card {
+html .daily-spotlight-card {
   background: var(--pl-card) !important;
   border: 2px solid var(--pl-ink) !important;
   border-radius: 3px !important;
   box-shadow: 4px 4px 0 rgba(28, 25, 23, .12) !important;
 }
-html:not([data-theme="dark"]) .daily-spotlights-date-badge {
+html .daily-spotlights-date-badge {
   background: #f2ece0 !important;
   border: 1px solid var(--pl-ink) !important;
   border-radius: 2px !important;
   color: var(--pl-ink) !important;
 }
-html:not([data-theme="dark"]) .spotlight-badge,
-html:not([data-theme="dark"]) .spotlight-year-badge {
+html .spotlight-badge,
+html .spotlight-year-badge {
   border-radius: 2px !important;
 }
 
 /* The paper theme repaints the review card light, so the white carousel ink
    from club-reviews.css has to move to paper ink on every child. */
-html:not([data-theme="dark"]) .club-review-card-inner { color: var(--pl-ink) !important; }
-html:not([data-theme="dark"]) .club-review-card-inner .club-review-author,
-html:not([data-theme="dark"]) .club-review-card-inner .club-review-text { color: var(--pl-ink) !important; }
-html:not([data-theme="dark"]) .club-review-card-inner .club-review-club,
-html:not([data-theme="dark"]) .club-review-card-inner .club-review-date,
-html:not([data-theme="dark"]) .club-review-card-inner .club-review-counter,
-html:not([data-theme="dark"]) .club-review-card-inner .club-review-quote { color: var(--pl-muted) !important; }
-html:not([data-theme="dark"]) .club-review-card-inner .club-review-level {
+html .club-review-card-inner { color: var(--pl-ink) !important; }
+html .club-review-card-inner .club-review-author,
+html .club-review-card-inner .club-review-text { color: var(--pl-ink) !important; }
+html .club-review-card-inner .club-review-club,
+html .club-review-card-inner .club-review-date,
+html .club-review-card-inner .club-review-counter,
+html .club-review-card-inner .club-review-quote { color: var(--pl-muted) !important; }
+html .club-review-card-inner .club-review-level {
   background: var(--pl-rule) !important;
   color: var(--pl-ink) !important;
 }
-html:not([data-theme="dark"]) .club-review-card-inner .club-review-divider { background: var(--pl-rule) !important; }
+html .club-review-card-inner .club-review-divider { background: var(--pl-rule) !important; }
 
 /* floating music control: a small printed tab, not a teal pill */
-html:not([data-theme="dark"]) .cosy-club-music-btn {
+html .cosy-club-music-btn {
   border-radius: 2px !important;
   border: 2px solid var(--pl-strong) !important;
   background: var(--pl-card) !important;
@@ -297,7 +292,7 @@ html:not([data-theme="dark"]) .cosy-club-music-btn {
 .sd-search-icon:empty, .sd-empty-icon:empty, .sd-structure-tag span:empty { display: none !important; }
 
 /* ecosystem strip: print tab, no pill, no empty icon slots */
-html:not([data-theme="dark"]) .cosy-global-ecosystem {
+html .cosy-global-ecosystem {
   border-radius: 2px !important;
   border: 2px solid var(--pl-strong) !important;
   background: var(--pl-card) !important;
@@ -308,8 +303,8 @@ html:not([data-theme="dark"]) .cosy-global-ecosystem {
 .cosy-eco-card-icon:empty, .cosy-eco-card-lock:empty, .cosy-global-link-icon:empty { display: none !important; }
 
 /* floating session controls: printed tabs */
-html:not([data-theme="dark"]) .edv-phrases-fab,
-html:not([data-theme="dark"]) [data-ecosystem-trigger] {
+html .edv-phrases-fab,
+html [data-ecosystem-trigger] {
   border-radius: 2px !important;
   border: 2px solid var(--pl-strong) !important;
   background: var(--pl-card) !important;

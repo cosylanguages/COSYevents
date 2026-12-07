@@ -957,12 +957,7 @@ body.theme-wonder-watched .mistake-note-text {
   z-index: 5;
 }
 
-/* Light / Dark Mode adaptive styling */
-html[data-theme="dark"] .wonder-polaroid-frame {
-  background: #ECE5D8; /* Keeps warm tactile polaroid look in dark mode, but slightly softer */
-  border-color: rgba(255, 255, 255, 0.1);
-  box-shadow: 0 12px 36px rgba(0, 0, 0, 0.6), 0 2px 4px rgba(0, 0, 0, 0.2);
-}
+
 
 .wonder-polaroid-frame .session-logo,
 .wonder-polaroid-frame .wonder-card-logo {
