@@ -2295,7 +2295,6 @@
       });
     }
 
-    // Theme toggle: handled by cosy-theme.js (the button carries data-cosy-theme-toggle)
 
     // Account pill click -> trigger sign-in modal
     if ($('btn-account-pill') || $('btn-banner-login')) {

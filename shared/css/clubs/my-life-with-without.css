@@ -20,9 +20,7 @@ body[class*="theme-life-"]::after {
   transition: content 0.3s ease;
 }
 
-html[data-theme="dark"] body[class*="theme-life-"]::after {
-  opacity: 0.025 !important;
-}
+
 
 /* Breadcrumbs & links color synchronization */
 body[class*="theme-life-"] .back-link,
@@ -162,17 +160,8 @@ body.theme-life-skyscrapers {
      cream grounds, so ink is derived from whatever accent the theme sets */
   --life-theme-accent-ink: color-mix(in srgb, var(--life-theme-accent) 58%, #000);
 }
-html[data-theme="dark"],
-html[data-theme="dark"] body {
-  /* The accent is a fill: on the dark card its own value reads 1.9:1. */
-  --life-theme-accent-ink: color-mix(in srgb, var(--life-theme-accent) 32%, #ffffff);
-}
-@media (prefers-color-scheme: dark) {
-  html:not([data-theme="light"]),
-  html:not([data-theme="light"]) body {
-    --life-theme-accent-ink: color-mix(in srgb, var(--life-theme-accent) 32%, #ffffff);
-  }
-}
+
+
 body.theme-life-holidays {
   --life-theme-bg: #FFFDF2;
   --life-theme-text: #423212;
@@ -251,136 +240,27 @@ body.theme-life-social-media {
   --life-theme-column-bg: rgba(63, 81, 181, 0.02);
 }
 
-/* ─── Dark Mode Variable Overrides for Life Club ─── */
-html[data-theme="dark"] body[class*="theme-life-"] {
-  background-color: var(--life-theme-bg-dark, #1C1919) !important;
-  color: var(--life-theme-text-dark, #FAF5F5) !important;
-}
 
-html[data-theme="dark"] body[class*="theme-life-"] .vocab-card,
-html[data-theme="dark"] body[class*="theme-life-"] .round-block,
-html[data-theme="dark"] body[class*="theme-life-"] .life-ledger-box,
-html[data-theme="dark"] body[class*="theme-life-"] .mistake-block {
-  background-color: var(--life-theme-card-bg-dark, #262222) !important;
-  border-color: var(--life-theme-border-dark, #3D3535) !important;
-  color: var(--life-theme-text-dark, #FAF5F5) !important;
-}
 
-html[data-theme="dark"] body[class*="theme-life-"] .round-header,
-html[data-theme="dark"] body[class*="theme-life-"] .mistake-header {
-  border-bottom: 1px solid var(--life-theme-border-dark, #3D3535) !important;
-  color: var(--life-theme-text-dark, #FAF5F5) !important;
-}
 
-html[data-theme="dark"] body[class*="theme-life-"] .life-ledger-column {
-  background: rgba(255, 255, 255, 0.02) !important;
-  border-color: var(--life-theme-border-dark, #3D3535) !important;
-}
 
-html[data-theme="dark"] body.theme-life-airplane {
-  --life-theme-bg-dark: #121820;
-  --life-theme-text-dark: #E2ECF4;
-  --life-theme-card-bg-dark: #1A222D;
-  --life-theme-border-dark: #2C4E50;
-  --life-theme-accent: #63B3ED;
-  --life-theme-accent-contrast: #F5B041;
-}
-html[data-theme="dark"] body.theme-life-car {
-  --life-theme-bg-dark: #15181C;
-  --life-theme-text-dark: #E1E5EA;
-  --life-theme-card-bg-dark: #1F242A;
-  --life-theme-border-dark: #333A42;
-  --life-theme-accent: #F5B041;
-  --life-theme-accent-contrast: #81C784;
-}
-html[data-theme="dark"] body.theme-life-celebrity {
-  --life-theme-bg-dark: #210B0E;
-  --life-theme-text-dark: #FCE4E7;
-  --life-theme-card-bg-dark: #2E1216;
-  --life-theme-border-dark: #25595C;
-  --life-theme-accent: #F06292;
-  --life-theme-accent-contrast: #F5B041;
-}
-html[data-theme="dark"] body.theme-life-diversity {
-  --life-theme-bg-dark: #111C15;
-  --life-theme-text-dark: #EBF5F0;
-  --life-theme-card-bg-dark: #18291F;
-  --life-theme-border-dark: #2D4344;
-  --life-theme-accent: #62C288;
-  --life-theme-accent-contrast: #D7CCC8;
-}
-html[data-theme="dark"] body.theme-life-fridge {
-  --life-theme-bg-dark: #0D1A19;
-  --life-theme-text-dark: #E0F2F1;
-  --life-theme-card-bg-dark: #142827;
-  --life-theme-border-dark: #254B4A;
-  --life-theme-accent: #4FD1C5;
-  --life-theme-accent-contrast: #F5B041;
-}
-html[data-theme="dark"] body.theme-life-skyscrapers {
-  --life-theme-bg-dark: #15121F;
-  --life-theme-text-dark: #EDEAFA;
-  --life-theme-card-bg-dark: #221C33;
-  --life-theme-border-dark: #2A4B4D;
-  --life-theme-accent: #9B8EE3;
-  --life-theme-accent-contrast: #81C784;
-}
-html[data-theme="dark"] body.theme-life-holidays {
-  --life-theme-bg-dark: #1F1A0F;
-  --life-theme-text-dark: #FFF4D1;
-  --life-theme-card-bg-dark: #2E2514;
-  --life-theme-border-dark: #1F4547;
-  --life-theme-accent: #E5C158;
-  --life-theme-accent-contrast: #63B3ED;
-}
-html[data-theme="dark"] body.theme-life-gestures {
-  --life-theme-bg-dark: #21160C;
-  --life-theme-text-dark: #FBEFE5;
-  --life-theme-card-bg-dark: #332314;
-  --life-theme-border-dark: #2B585A;
-  --life-theme-accent: #CD853F;
-  --life-theme-accent-contrast: #81C784;
-}
-html[data-theme="dark"] body.theme-life-obsolete-jobs {
-  --life-theme-bg-dark: #1A1513;
-  --life-theme-text-dark: #EFEAE6;
-  --life-theme-card-bg-dark: #261E1A;
-  --life-theme-border-dark: #2A3C3D;
-  --life-theme-accent: #C69C6D;
-  --life-theme-accent-contrast: #9B8EE3;
-}
-html[data-theme="dark"] body.theme-life-pets {
-  --life-theme-bg-dark: #1C1611;
-  --life-theme-text-dark: #EFEBE9;
-  --life-theme-card-bg-dark: #2B221B;
-  --life-theme-border-dark: #324D4E;
-  --life-theme-accent: #B0958B;
-  --life-theme-accent-contrast: #81C784;
-}
-html[data-theme="dark"] body.theme-life-private-cars {
-  --life-theme-bg-dark: #0D1C17;
-  --life-theme-text-dark: #E0F2F1;
-  --life-theme-card-bg-dark: #172F27;
-  --life-theme-border-dark: #265052;
-  --life-theme-accent: #4DB6AC;
-  --life-theme-accent-contrast: #FF8C33;
-}
-html[data-theme="dark"] body.theme-life-series {
-  --life-theme-bg-dark: #1D121D;
-  --life-theme-text-dark: #F6ECF6;
-  --life-theme-card-bg-dark: #2D1C2D;
-  --life-theme-border-dark: #2E494A;
-  --life-theme-accent: #BB8FCE;
-  --life-theme-accent-contrast: #FFE082;
-}
-html[data-theme="dark"] body.theme-life-social-media {
-  --life-theme-bg-dark: #0F121C;
-  --life-theme-text-dark: #E8EAF6;
-  --life-theme-card-bg-dark: #1B2033;
-  --life-theme-border-dark: #355D5F;
-  --life-theme-accent: #7986CB;
-  --life-theme-accent-contrast: #FF8C33;
-}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 body.theme-life-airplane::after { content: "✈️"; }
 body.theme-life-car::after { content: "🚗"; }
@@ -421,12 +301,4 @@ body[class*="theme-life-"] {
   --life-theme-card-bg: #FFFFFF;
   --life-theme-hero: #087A80;
   --life-theme-text: #1C2B2C;
-}
-
-html[data-theme="dark"] body[class*="theme-life-"],
-body.theme-dark[class*="theme-life-"] {
-  --life-theme-bg-dark: #101617;
-  --life-theme-border-dark: #2F3D3E;
-  --life-theme-card-bg-dark: #1F2A2B;
-  --life-theme-text-dark: #E9F2F1;
 }

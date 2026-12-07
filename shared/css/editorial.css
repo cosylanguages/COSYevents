@@ -34,22 +34,7 @@
     --ed-hero-accent: var(--ed-hot);
 }
 
-html[data-theme="dark"],
-body.theme-dark {
-    --ed-paper: #121715;
-    --ed-paper-raised: #1b211e;
-    --ed-ink: #f4efe3;
-    --ed-ink-soft: #c9c3b5;
-    --ed-rule: rgba(244, 239, 227, 0.18);
-    --ed-rule-strong: rgba(244, 239, 227, 0.46);
-    --ed-accent: #8fd8d3;
-    --ed-accent-soft: #0b2e2e;
-    --ed-hot: #e89a6f;
-    --ed-hot-ink: #1c211e;
-    --ed-gold: #e7b567;
-    --ed-shadow: 4px 4px 0 rgba(0, 0, 0, 0.34);
-    --ed-shadow-strong: 6px 6px 0 rgba(0, 0, 0, 0.46);
-}
+
 
 /* Dark-by-design club decks keep their mood in both themes. */
 body.theme-cinema {

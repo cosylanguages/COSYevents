@@ -52,44 +52,7 @@
   --st-shadow-lg: 0 10px 15px -3px rgba(0, 0, 0, 0.1), 0 4px 6px -4px rgba(0, 0, 0, 0.1);
 }
 
-html[data-theme="dark"] {
-  --st-bg: #121413;
-  --st-chrome: #1a1e1b;
-  --st-surface: #222724;
-  --st-sunken: #161a18;
-  --st-paper: #1c211e;
-  --st-line: #2e3530;
-  --st-line-strong: #404b44;
 
-  --st-ink: #f3f4f6;
-  --st-ink-secondary: #c7cbc8;
-  --st-ink-muted: #8b948d;
-
-  --st-primary: #0A5F63;
-  --st-primary-hover: #0B4749;
-  --st-on-primary: #ffffff;
-  --st-primary-soft: #0A2A2B;
-  --st-primary-ink: #7FE7E1;
-
-  --st-accent: #0A5F63;
-  --st-accent-hover: #087A80;
-  --st-accent-soft: #0A2A2B;
-
-  --st-danger: #f87171;
-  --st-danger-hover: #ef4444;
-  --st-danger-soft: #381a1a;
-
-  --st-warn-soft: #362912;
-  --st-warn-ink: #fde68a;
-  --st-warn-border: #854d0e;
-
-  --st-ok-soft: #14301d;
-  --st-ok-ink: #86efac;
-
-  --st-shadow-sm: 0 1px 2px rgba(0, 0, 0, 0.4);
-  --st-shadow: 0 4px 6px rgba(0, 0, 0, 0.4);
-  --st-shadow-lg: 0 10px 15px rgba(0, 0, 0, 0.5);
-}
 
 *, *::before, *::after {
   box-sizing: border-box;
@@ -1726,35 +1689,4 @@ textarea.form-control {
   .flowrail-title strong { font-size: 16px; }
   .flowrail-card { min-width: 134px; padding: 8px 10px; }
   .flowrail-card small { display: none; }
-}
-
-/* The warm paper palette is light-mode only; dark mode keeps the token surfaces. */
-html[data-theme="dark"] .studio-body,
-html[data-theme="dark"] .studio-workspace { background: var(--st-bg); }
-html[data-theme="dark"] .studio-sidebar {
-  background: var(--st-chrome);
-  border-right-color: var(--st-line);
-}
-html[data-theme="dark"] .studio-center { background: var(--st-surface); }
-html[data-theme="dark"] .center-tabs-bar {
-  background: var(--st-chrome);
-  border-bottom-color: var(--st-line);
-}
-html[data-theme="dark"] .center-tab-btn.is-active {
-  color: var(--st-primary-ink);
-  border-bottom-color: var(--st-primary-ink);
-}
-html[data-theme="dark"] .block-toolbar-box {
-  background: var(--st-sunken);
-  border-color: var(--st-line);
-}
-html[data-theme="dark"] .block-toolbar-actions .btn-tool {
-  background: var(--st-surface);
-  border-color: var(--st-line);
-  color: var(--st-ink);
-}
-html[data-theme="dark"] .slide-canvas { background: var(--st-paper); }
-html[data-theme="dark"] .slide-instructions {
-  background: var(--st-sunken);
-  border-left-color: var(--st-primary-ink);
 }

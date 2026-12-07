@@ -742,19 +742,10 @@
         '<div class="ce-nav-right">' +
           '<div class="ce-nav-right-account" data-cosy-account></div>' +
           '<div class="ce-nav-right-switcher" data-ce-lang-switcher></div>' +
-          '<button class="ce-theme-btn" type="button" data-cosy-theme-toggle aria-label="Switch theme"></button>' +
         '</div>' +
       '</nav>';
 
     nav.innerHTML = html;
-
-    // Theme: cosy-theme.js (loaded in <head>; shared by every COSY site) owns the state, the saved choice
-    // and the toggle button. Pages built before that tag existed get it loaded here, a little later.
-    if (!window.CosyTheme) {
-      var themeScript = document.createElement('script');
-      themeScript.src = root + 'shared/js/cosy-theme.js';
-      document.head.appendChild(themeScript);
-    }
 
     // Disclosure Panel logic
     var clubsBtn = nav.querySelector('.ce-clubs-btn');

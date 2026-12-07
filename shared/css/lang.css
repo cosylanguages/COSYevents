@@ -12,16 +12,7 @@
   --ce-lang-label-color: #3D3935;
 }
 
-[data-theme="dark"] {
-  --ce-lang-bg: #101617;
-  --ce-lang-border: #2F3D3E;
-  --ce-lang-text: #E9F2F1;
-  --ce-lang-muted: #9DB3B1;
-  --ce-lang-active-bg: #0A5F63;
-  --ce-lang-active-text: #FFFFFF;
-  --ce-lang-accent: #6DE3DE;
-  --ce-lang-label-color: #E9F2F1;
-}
+
 
 /* --- Language Switcher Control --- */
 .ce-lang-switcher {

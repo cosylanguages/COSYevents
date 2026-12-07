@@ -141,12 +141,8 @@ body.session-page .session-hero {
   box-shadow: 0 2px 4px rgba(0,0,0,0.02);
 }
 
-html[data-theme="dark"] .frame-box { background-color: var(--cosy-color-surface-raised); }
-html[data-theme="dark"] .question-card {
-  background: var(--cosy-color-surface-raised);
-  border-color: var(--cosy-color-border);
-  color: var(--cosy-color-ink);
-}
+
+
 
 /* Session card components
    Lived inline on all 120 level decks as an identical 2.5 KB <style> block, so

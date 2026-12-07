@@ -923,20 +923,8 @@ main.content-container:has(.sd-container) {
   }
 }
 
-/* Dark mode darkens the pale badge fills but leaves the ink dark, so the
-   language and format badges were near-invisible. Re-ink them for dark. */
-html[data-theme="dark"] .sd-badge-format,
-body.theme-dark .sd-badge-format {
-  background: rgba(245, 158, 11, 0.16);
-  color: #A4DADD;
-  border-color: rgba(246, 206, 139, 0.28);
-}
-html[data-theme="dark"] .sd-badge-lang,
-body.theme-dark .sd-badge-lang {
-  background: rgba(110, 140, 240, 0.16);
-  color: #CEEBEC;
-  border-color: rgba(195, 207, 247, 0.28);
-}
+
+
 
 /* The directory is rendered by JS, so the no-JS fallback in browse.html is the
    only list a scripting-off visitor gets. Keep it readable without new colours. */

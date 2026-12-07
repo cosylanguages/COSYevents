@@ -19,9 +19,7 @@ body[class*="theme-debate-"]::after {
   transition: content 0.3s ease;
 }
 
-html[data-theme="dark"] body[class*="theme-debate-"]::after {
-  opacity: 0.025 !important;
-}
+
 
 /* Breadcrumbs & links color synchronization */
 body[class*="theme-debate-"] .back-link,
@@ -86,23 +84,14 @@ body[class*="theme-debate-"] .grammar-word-bank {
   color: var(--debate-theme-text) !important;
 }
 
-html[data-theme="dark"] body[class*="theme-debate-"] .vim-instruction,
-html[data-theme="dark"] body[class*="theme-debate-"] .grammar-word-bank {
-  background-color: var(--debate-theme-card-bg-dark) !important;
-  border-color: var(--debate-theme-accent) !important;
-  color: var(--debate-theme-text-dark) !important;
-}
+
 
 body[class*="theme-debate-"] .grammar-task-item {
   background-color: rgba(0, 0, 0, 0.02) !important;
   border-left: 4px solid var(--debate-theme-accent) !important;
   color: var(--debate-theme-text) !important;
 }
-html[data-theme="dark"] body[class*="theme-debate-"] .grammar-task-item {
-  background-color: rgba(255, 255, 255, 0.02) !important;
-  border-left: 4px solid var(--debate-theme-accent) !important;
-  color: var(--debate-theme-text-dark) !important;
-}
+
 body[class*="theme-debate-"] .grammar-task-item strong {
   color: var(--debate-theme-accent-ink) !important;
 }
@@ -112,11 +101,7 @@ body[class*="theme-debate-"] .grammar-tap-chip {
   border: 1px solid var(--debate-theme-accent) !important;
   color: var(--debate-theme-accent-ink) !important;
 }
-html[data-theme="dark"] body[class*="theme-debate-"] .grammar-tap-chip {
-  background-color: var(--debate-theme-card-bg-dark) !important;
-  border: 1px solid var(--debate-theme-accent) !important;
-  color: var(--debate-theme-accent-ink) !important;
-}
+
 
 body[class*="theme-debate-"] .btn-verify {
   background-color: var(--debate-theme-accent) !important;
@@ -126,10 +111,7 @@ body[class*="theme-debate-"] .btn-reset {
   border: 1px solid var(--debate-theme-border) !important;
   color: var(--debate-theme-text) !important;
 }
-html[data-theme="dark"] body[class*="theme-debate-"] .btn-reset {
-  border: 1px solid var(--debate-theme-border-dark) !important;
-  color: var(--debate-theme-text-dark) !important;
-}
+
 
 /* ─── Light Mode Definitions ─── */
 body.theme-debate-work-week {
@@ -253,124 +235,24 @@ body.theme-debate-upbringing {
   --debate-theme-round-header-bg: #FDF2EB;
 }
 
-/* ─── Dark Mode Definitions ─── */
-html[data-theme="dark"] body[class*="theme-debate-"] {
-  background-color: var(--debate-theme-bg-dark, #121212) !important;
-  color: var(--debate-theme-text-dark, #ECECEC) !important;
-}
 
-html[data-theme="dark"] body[class*="theme-debate-"] .vocab-card,
-html[data-theme="dark"] body[class*="theme-debate-"] .round-block,
-html[data-theme="dark"] body[class*="theme-debate-"] .debate-duel-box,
-html[data-theme="dark"] body[class*="theme-debate-"] .mistake-block {
-  background-color: var(--debate-theme-card-bg-dark, #1E1E1E) !important;
-  border-color: var(--debate-theme-border-dark, #333333) !important;
-  color: var(--debate-theme-text-dark, #ECECEC) !important;
-}
 
-html[data-theme="dark"] body[class*="theme-debate-"] .round-header,
-html[data-theme="dark"] body[class*="theme-debate-"] .mistake-header {
-  border-bottom: 1px solid var(--debate-theme-border-dark) !important;
-  color: var(--debate-theme-text-dark) !important;
-  background-color: var(--debate-theme-round-header-bg-dark, #252525) !important;
-}
 
-html[data-theme="dark"] body.theme-debate-work-week {
-  --debate-theme-bg-dark: #0E1710;
-  --debate-theme-text-dark: #E2EDE4;
-  --debate-theme-card-bg-dark: #162319;
-  --debate-theme-border-dark: #233C3D;
-  --debate-theme-accent: #4CAF50;
-  --debate-theme-round-header-bg-dark: #1E3322;
-}
-html[data-theme="dark"] body.theme-debate-ai-art {
-  --debate-theme-bg-dark: #1A1512;
-  --debate-theme-text-dark: #EDE6E2;
-  --debate-theme-card-bg-dark: #2A201A;
-  --debate-theme-border-dark: #294142;
-  --debate-theme-accent: #FF7043;
-  --debate-theme-round-header-bg-dark: #352821;
-}
-html[data-theme="dark"] body.theme-debate-assisted-dying {
-  --debate-theme-bg-dark: #0F161A;
-  --debate-theme-text-dark: #E6ECEF;
-  --debate-theme-card-bg-dark: #1B242C;
-  --debate-theme-border-dark: #2A4647;
-  --debate-theme-accent: #26A69A;
-  --debate-theme-round-header-bg-dark: #22323D;
-}
-html[data-theme="dark"] body.theme-debate-homework-ban {
-  --debate-theme-bg-dark: #1A1710;
-  --debate-theme-text-dark: #ECE8DF;
-  --debate-theme-card-bg-dark: #2B251B;
-  --debate-theme-border-dark: #2E494A;
-  --debate-theme-accent: #FFB300;
-  --debate-theme-round-header-bg-dark: #372F21;
-}
-html[data-theme="dark"] body.theme-debate-human-cloning {
-  --debate-theme-bg-dark: #0D1610;
-  --debate-theme-text-dark: #E3ECE5;
-  --debate-theme-card-bg-dark: #16241B;
-  --debate-theme-border-dark: #283E3F;
-  --debate-theme-accent: #4CAF50;
-  --debate-theme-round-header-bg-dark: #1D3224;
-}
-html[data-theme="dark"] body.theme-debate-meta-subscriptions {
-  --debate-theme-bg-dark: #0B0F19;
-  --debate-theme-text-dark: #E2E8F0;
-  --debate-theme-card-bg-dark: #172033;
-  --debate-theme-border-dark: #2E5C5E;
-  --debate-theme-accent: #60A5FA;
-  --debate-theme-round-header-bg-dark: #1F2D47;
-}
-html[data-theme="dark"] body.theme-debate-money-time {
-  --debate-theme-bg-dark: #1A1510;
-  --debate-theme-text-dark: #EDE5DC;
-  --debate-theme-card-bg-dark: #2B221A;
-  --debate-theme-border-dark: #2F4C4E;
-  --debate-theme-accent: #FF9800;
-  --debate-theme-round-header-bg-dark: #392D21;
-}
-html[data-theme="dark"] body.theme-debate-music-songs {
-  --debate-theme-bg-dark: #171116;
-  --debate-theme-text-dark: #ECE4EB;
-  --debate-theme-card-bg-dark: #291E27;
-  --debate-theme-border-dark: #324647;
-  --debate-theme-accent: #BA68C8;
-  --debate-theme-round-header-bg-dark: #372534;
-}
-html[data-theme="dark"] body.theme-debate-education {
-  --debate-theme-bg-dark: #0E141B;
-  --debate-theme-text-dark: #E2EAF0;
-  --debate-theme-card-bg-dark: #1B2533;
-  --debate-theme-border-dark: #2A4D4F;
-  --debate-theme-accent: #42A5F5;
-  --debate-theme-round-header-bg-dark: #233245;
-}
-html[data-theme="dark"] body.theme-debate-holidays {
-  --debate-theme-bg-dark: #0D1616;
-  --debate-theme-text-dark: #E2EFEB;
-  --debate-theme-card-bg-dark: #162525;
-  --debate-theme-border-dark: #2A3E3E;
-  --debate-theme-accent: #26A69A;
-  --debate-theme-round-header-bg-dark: #1E3333;
-}
-html[data-theme="dark"] body.theme-debate-typing-writing {
-  --debate-theme-bg-dark: #1A1513;
-  --debate-theme-text-dark: #ECE5E1;
-  --debate-theme-card-bg-dark: #2B211E;
-  --debate-theme-border-dark: #314546;
-  --debate-theme-accent: #A1887F;
-  --debate-theme-round-header-bg-dark: #3A2C29;
-}
-html[data-theme="dark"] body.theme-debate-upbringing {
-  --debate-theme-bg-dark: #1B1310;
-  --debate-theme-text-dark: #EDE2DE;
-  --debate-theme-card-bg-dark: #2F201B;
-  --debate-theme-border-dark: #2B4C4E;
-  --debate-theme-accent: #FF7043;
-  --debate-theme-round-header-bg-dark: #3F2922;
-}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 /* ---------------------------------------------------------------------
  * BRAND THEME OVERRIDE
@@ -390,13 +272,7 @@ body[class*="theme-debate-"] {
   --debate-theme-text: #1C2B2C;
 }
 
-html[data-theme="dark"] body[class*="theme-debate-"],
-body.theme-dark[class*="theme-debate-"] {
-  --debate-theme-bg-dark: #101617;
-  --debate-theme-border-dark: #2F3D3E;
-  --debate-theme-card-bg-dark: #1F2A2B;
-  --debate-theme-text-dark: #E9F2F1;
-}
+
 
 /* Accents are chosen for light cards. As text they measure under 3.6:1 on the
    dark card, so text uses a lightened mix while fills keep the plain accent. */
@@ -404,21 +280,9 @@ body[class*="theme-debate-"] {
   --debate-theme-accent-ink: var(--debate-theme-accent);
 }
 
-/* The theme override above pins a near-white deck in both modes, so dark mode
-   left the deck light while the page chrome around it used light inks: 1.1:1.
-   The dark block below keeps the deck's own contrast story and repaints it. */
-html[data-theme="dark"] body[class*="theme-debate-"],
-body.theme-dark[class*="theme-debate-"] {
-  --debate-theme-bg: #0E1C1D;
-  --debate-theme-card-bg: #16292A;
-  --debate-theme-border: #1E4344;
-  --debate-theme-text: #E6F2F1;
-  --debate-theme-hero: #0B4749;
-}
 
-html[data-theme="dark"] body[class*="theme-debate-"] {
-  --debate-theme-accent-ink: color-mix(in srgb, var(--debate-theme-accent) 32%, #ffffff);
-}
+
+
 
 /* Verify controls carry white text; the light teal accent is only 2.6:1. */
 body[class*="theme-debate-"] .btn-verify {
