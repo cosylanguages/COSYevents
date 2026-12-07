@@ -304,7 +304,7 @@
     /* ── Homepage Note variables ── */
     --group-note-bg:       var(--cosy-color-honey-pale, #fff8e7);
 
-    /* ── COSY Button System ────────────────────────────── */
+    /* ── Cosy Button System ────────────────────────────── */
     --btn-font-sans: var(--font-sans);
     --btn-primary-bg: var(--sage);
     --btn-primary-color: #ffffff;
@@ -897,7 +897,7 @@ footer {
 }
 
 
-/* ── Buttons (Unified COSY Button System) ──────────── */
+/* ── Buttons (Unified Cosy Button System) ──────────── */
 .btn-primary, a.btn-primary, button.btn-primary {
   display: inline-flex;
   align-items: center;
@@ -2269,7 +2269,7 @@ footer {
     max-height: 60vh;
   }
 
-  /* COSY Tour Guide Elements */
+  /* Cosy Tour Guide Elements */
   .cosy-tour-fab {
     bottom: calc(72px + var(--safe-bottom, 0px));
     left: 1rem;
@@ -3412,7 +3412,7 @@ footer {
 .lst-item { background: #ffffff !important; color: #1C1917 !important; padding: 1rem; border-radius: 16px; border: 1px solid var(--border); transition: transform 0.2s; }
 .lst-item:hover { transform: scale(1.02); border-color: var(--teal-light); }
 
-/* Mistake Notes - COSY "Teacher's Note" Style */
+/* Mistake Notes - Cosy "Teacher's Note" Style */
 .mistake-block { border: 1px dashed #6FC4C8; border-radius: 24px; overflow: hidden; margin-top: 1.5rem; background: var(--mistake-bg); position: relative; }
 .mistake-header { display: flex; align-items: center; justify-content: space-between; padding: .8rem 1.2rem; cursor: pointer; user-select: none; font-size: .85rem; font-weight: 700; background: var(--mistake-header-bg); color: var(--mistake-header-text); }
 .mistake-body { display: none; padding: 1rem 1.2rem; border-top: 1px dashed rgba(214, 97, 97, 0.2); }

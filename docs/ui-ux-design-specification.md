@@ -96,7 +96,7 @@ COSYevents utilizes a triple-font system to balance editorial elegance with high
 
 ## 3. Component Specifications
 
-### Unified COSY Button Hierarchy
+### Unified Cosy Button Hierarchy
 
 COSYevents enforces a strict 3-tier button system across all pages:
 
