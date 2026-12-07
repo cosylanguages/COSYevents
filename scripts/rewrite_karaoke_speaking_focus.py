@@ -40,6 +40,21 @@ BLOCK_RE = re.compile(
     r'(<div class="round-block open" id="lang-focus">)(.*?)(?=<div class="round-block|</main>)',
     re.S,
 )
+STAGE3_BODY_RE = re.compile(
+    r'(<span>\s*Stage 3:\s*Listening\s*</span>.*?<div class="round-body"[^>]*>)',
+    re.S | re.I,
+)
+MISTAKE_BODY_RE = re.compile(r'(<div class="mistake-body"[^>]*>)', re.I)
+SPEAK_NOTE_CLASS = "speaking-application-note"
+STAGE3_NOTE = (
+    '<p class="speaking-application-note">Listen once without writing. Then say the '
+    'line or phrase you remember aloud, and read it to a partner before you check '
+    'the lyrics.</p>'
+)
+FIXES_NOTE = (
+    '<p class="speaking-application-note">Read each pair aloud. Say the correct line, '
+    'then use it in a new sentence about your own life.</p>'
+)
 
 TITLE_RE = re.compile(r"In the song\s+(.+?),\s+", re.I | re.S)
 
@@ -176,6 +191,14 @@ def rewrite_page(path: Path) -> bool:
 
     updated = BLOCK_RE.sub(replace_block, updated)
 
+    if SPEAK_NOTE_CLASS not in updated:
+        updated = STAGE3_BODY_RE.sub(
+            lambda m: m.group(1) + STAGE3_NOTE, updated, count=1
+        )
+        updated = MISTAKE_BODY_RE.sub(
+            lambda m: m.group(1) + FIXES_NOTE, updated, count=1
+        )
+
     if updated == source:
         return False
     path.write_text(updated, encoding="utf-8")
@@ -213,7 +236,11 @@ def main() -> int:
                 and rewrite_support_block(match.group(2))[1]
                 for match in BLOCK_RE.finditer(source)
             )
-            if changed or block_needs_work:
+            missing_note = (
+                SPEAK_NOTE_CLASS not in source
+                and (STAGE3_BODY_RE.search(source) or MISTAKE_BODY_RE.search(source))
+            )
+            if changed or block_needs_work or missing_note:
                 stale.append(path)
         elif rewrite_page(path):
             stale.append(path)

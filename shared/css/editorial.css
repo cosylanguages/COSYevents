@@ -340,7 +340,7 @@ body .club-emoji {
 /* ── Deck bar ────────────────────────────────────────────────────────────── */
 
 body.ce-slide-deck-present .ce-slide-deck-bar {
-    max-width: 1000px;
+    max-width: 980px;
     margin: 0 auto;
     padding: 0.75rem 0 0.6rem;
     border-radius: 0 !important;

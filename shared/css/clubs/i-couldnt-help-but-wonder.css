@@ -1443,3 +1443,40 @@ body.theme-wonder-album .btn-verify,
 body.theme-wonder-watched .btn-verify {
   background: #0B5F4A !important;
 }
+
+/* A poster under the title made the Wonder hero twice as tall as every other
+   club hero. Put it beside the copy on desktop and shrink it on phones. */
+@media (min-width: 900px) {
+  .session-hero:has(> .wonder-polaroid-frame) {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) minmax(180px, 240px);
+    grid-template-areas:
+      "tag poster"
+      "title poster"
+      "date poster";
+    align-items: center;
+    justify-items: start;
+    column-gap: clamp(2rem, 5vw, 4rem);
+    text-align: left;
+    padding: clamp(2.5rem, 5vw, 4rem) max(1.5rem, calc((100vw - 1000px) / 2));
+  }
+  .session-hero:has(> .wonder-polaroid-frame) > .club-tag { grid-area: tag; align-self: end; }
+  .session-hero:has(> .wonder-polaroid-frame) > h1 { grid-area: title; margin: 0; }
+  .session-hero:has(> .wonder-polaroid-frame) > .session-date { grid-area: date; align-self: start; }
+  .session-hero:has(> .wonder-polaroid-frame) > .session-decorator-icon { display: none; }
+  .session-hero:has(> .wonder-polaroid-frame) > .wonder-polaroid-frame {
+    grid-area: poster;
+    justify-self: end;
+    max-width: 240px;
+    margin: 0;
+  }
+}
+
+@media (max-width: 899px) {
+  .session-hero:has(> .wonder-polaroid-frame) > .wonder-polaroid-frame {
+    max-width: 220px;
+    margin-top: 1rem;
+    padding: 0.75rem 0.75rem 1.5rem;
+  }
+  .session-hero:has(> .wonder-polaroid-frame) .polaroid-caption { font-size: 0.72rem; }
+}
