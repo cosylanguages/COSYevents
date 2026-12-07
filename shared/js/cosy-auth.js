@@ -1,5 +1,5 @@
 /**
- * COSY Ecosystem Auth Module (window.CosyAuth)
+ * COSYlanguages ecosystem Auth Module (window.CosyAuth)
  * Shared authentication library for COSYlanguages, COSYevents, COSYplatform, etc.
  * Uses Supabase Auth & RLS without storing roles/authority in localStorage.
  */
