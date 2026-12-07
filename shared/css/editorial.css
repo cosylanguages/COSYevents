@@ -1416,6 +1416,36 @@ body .club-hero > h1 {
     max-width: 16ch;
 }
 
+/* Keep hub heroes the same height when descriptions differ in length. */
+@media (min-width: 900px) {
+    body .club-hero {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+    }
+
+    body .club-hero .club-hero-inner {
+        width: 100%;
+    }
+
+    body .club-hero > p,
+    body .club-hero .club-hero-copy > p {
+        display: -webkit-box;
+        -webkit-line-clamp: 4;
+        -webkit-box-orient: vertical;
+        overflow: hidden;
+    }
+
+    body .club-hero:has(.club-hero-wheel) {
+        min-height: 540px;
+    }
+
+    body .club-hero:not(:has(.club-hero-wheel)) {
+        min-height: 430px;
+    }
+}
+
 body .club-hero > p {
     margin-left: 0 !important;
     max-width: 60ch;
