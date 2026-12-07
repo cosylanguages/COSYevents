@@ -630,3 +630,122 @@ body.theme-cinema .pinned-challenges-section > h3,
 body[class*="theme-science"]:not(.theme-science-light) .pinned-challenges-section > h3 {
   color: #efe7da !important;
 }
+
+
+/* ── Flattened theme gradients left pastel paper under night ink ──
+   The club sheets pin a light page background with !important, while the
+   shared night layer flips links, headings and card text. Give those decks
+   the night surface so the flipped ink lands on a dark page. */
+:root[data-theme="dark"] body[class*="theme-wonder-"],
+body.theme-dark[class*="theme-wonder-"],
+:root[data-theme="dark"] body[class*="theme-science-"],
+body.theme-dark[class*="theme-science-"] {
+  background: #181c18 !important;
+}
+
+:root[data-theme="dark"] body[class*="theme-wonder-"] .cosy-breadcrumbs a,
+:root[data-theme="dark"] body[class*="theme-wonder-"] .cosy-breadcrumbs .current,
+:root[data-theme="dark"] body[class*="theme-science-"] .cosy-breadcrumbs a,
+:root[data-theme="dark"] body[class*="theme-science-"] .cosy-breadcrumbs .current,
+:root[data-theme="dark"] body[class*="theme-wonder-"] .cosy-eco-panel a,
+:root[data-theme="dark"] body[class*="theme-science-"] .cosy-eco-panel a,
+:root[data-theme="dark"] body[class*="theme-wonder-"] .back-link {
+  color: #8FD0C8 !important;
+}
+body[class*="theme-science-"]:not(.theme-science-light) .cosy-gated-ecosystem-note a {
+  color: #8FD0C8 !important;
+}
+
+:root[data-theme="dark"] .wonder-voiceover-player [style*="color: #087A80"],
+:root[data-theme="dark"] .wonder-voiceover-player [style*="color:#087A80"] {
+  color: #8FD0C8 !important;
+}
+:root[data-theme="dark"] .wonder-voiceover-player .speech-status-text { color: #b8c4bd !important; }
+
+:root[data-theme="dark"] .vocab-def { color: #d6f7f5 !important; }
+:root[data-theme="dark"] .calc-result-box { background: #0A5F63 !important; }
+
+/* Light-mode inks for the pastel wonder decks */
+html:not([data-theme="dark"]) body[class*="theme-wonder-"] .cosy-breadcrumbs .current,
+html:not([data-theme="dark"]) body[class*="theme-wonder-"] .cosy-gated-ecosystem-note a,
+html:not([data-theme="dark"]) body[class*="theme-wonder-"] .cosy-eco-panel a,
+html:not([data-theme="dark"]) .wonder-voiceover-player [style*="color: #087A80"],
+html:not([data-theme="dark"]) .wonder-voiceover-player [style*="color:#087A80"] {
+  color: #0B5F63 !important;
+}
+html:not([data-theme="dark"]) .speech-status-text { color: #555 !important; }
+html:not([data-theme="dark"]) body[class*="theme-wonder-"] .footer-bottom,
+html:not([data-theme="dark"]) body[class*="theme-science-"] .footer-bottom {
+  color: #4A4A4A !important;
+}
+
+/* Sensitive notes sit on dark paper in night mode and on the dark cinema
+   and wonder decks even in light mode. */
+:root[data-theme="dark"] .sensitive-topic-warning,
+:root[data-theme="dark"] .sensitive-topic-warning strong,
+body.theme-cinema .sensitive-topic-warning,
+body.theme-cinema .sensitive-topic-warning strong,
+body.theme-wonder-amy .sensitive-topic-warning,
+body.theme-wonder-amy .sensitive-topic-warning strong,
+body.theme-wonder-album .sensitive-topic-warning,
+body.theme-wonder-album .sensitive-topic-warning strong,
+body.theme-wonder-watched .sensitive-topic-warning,
+body.theme-wonder-watched .sensitive-topic-warning strong {
+  background: #3A2020 !important;
+  color: #F0A0A0 !important;
+}
+
+/* ── Wonder decks that are dark by design (Amy, Album, Watched) ── */
+body.theme-wonder-amy .speech-status-text,
+body.theme-wonder-album .speech-status-text,
+body.theme-wonder-watched .speech-status-text { color: #b8c4bd !important; }
+
+body.theme-wonder-amy .wonder-voiceover-player [style*="color: #087A80"],
+body.theme-wonder-amy .wonder-voiceover-player [style*="color:#087A80"],
+body.theme-wonder-album .wonder-voiceover-player [style*="color: #087A80"],
+body.theme-wonder-album .wonder-voiceover-player [style*="color:#087A80"],
+body.theme-wonder-watched .wonder-voiceover-player [style*="color: #087A80"],
+body.theme-wonder-watched .wonder-voiceover-player [style*="color:#087A80"] {
+  color: #8FD0C8 !important;
+}
+
+html:not([data-theme="dark"]) body.theme-wonder-amy .cosy-breadcrumbs a,
+html:not([data-theme="dark"]) body.theme-wonder-amy .cosy-breadcrumbs .current,
+html:not([data-theme="dark"]) body.theme-wonder-album .cosy-breadcrumbs a,
+html:not([data-theme="dark"]) body.theme-wonder-album .cosy-breadcrumbs .current,
+html:not([data-theme="dark"]) body.theme-wonder-watched .cosy-breadcrumbs a,
+html:not([data-theme="dark"]) body.theme-wonder-watched .cosy-breadcrumbs .current,
+html:not([data-theme="dark"]) body.theme-wonder-amy .cosy-gated-ecosystem-note a,
+html:not([data-theme="dark"]) body.theme-wonder-album .cosy-gated-ecosystem-note a,
+html:not([data-theme="dark"]) body.theme-wonder-watched .cosy-gated-ecosystem-note a {
+  color: #93D3D6 !important;
+}
+
+html body.theme-wonder-amy .vocab-card,
+html body.theme-wonder-album .vocab-card,
+html body.theme-wonder-watched .vocab-card {
+  background: #232c24 !important;
+  color: #d6f7f5 !important;
+}
+html body.theme-wonder-amy .vocab-card *,
+html body.theme-wonder-album .vocab-card *,
+html body.theme-wonder-watched .vocab-card * { color: #d6f7f5 !important; }
+
+html body.theme-wonder-amy .speech-mode-badge,
+html body.theme-wonder-album .speech-mode-badge,
+html body.theme-wonder-watched .speech-mode-badge {
+  background: #232c24 !important;
+  color: #d6f7f5 !important;
+}
+
+html body.theme-wonder-amy .section-title,
+html body.theme-wonder-album .section-title,
+html body.theme-wonder-watched .section-title { color: #b7dcc0 !important; }
+
+html:not([data-theme="dark"]) body.theme-wonder-amy .footer-bottom,
+html:not([data-theme="dark"]) body.theme-wonder-album .footer-bottom,
+html:not([data-theme="dark"]) body.theme-wonder-watched .footer-bottom,
+html:not([data-theme="dark"]) body[class*="theme-science-"]:not(.theme-science-light) .footer-bottom,
+html:not([data-theme="dark"]) body.theme-cinema .footer-bottom {
+  color: #a9bcac !important;
+}

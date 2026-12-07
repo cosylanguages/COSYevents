@@ -179,6 +179,10 @@ body .ce-slide-tab {
     text-transform: uppercase;
     box-shadow: 2px 2px 0 var(--ed-rule);
 }
+body .calc-card[style*="background"] .calc-tag,
+body .calc-result-box .calc-tag {
+    color: #DFFAF8 !important;
+}
 
 body .club-tag::before,
 body .hero-tag::before,

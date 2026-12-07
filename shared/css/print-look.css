@@ -144,7 +144,7 @@ html:not([data-theme="dark"]) .explore-card { background: var(--pl-card) !import
 html:not([data-theme="dark"]) .explore-card-icon {
   color: var(--pl-accent) !important;
 }
-html:not([data-theme="dark"]) .calc-card { background: var(--pl-card) !important; }
+html:not([data-theme="dark"]) .calc-card:not([style*="background"]) { background: var(--pl-card) !important; }
 html:not([data-theme="dark"]) .calc-card[style*="linear-gradient"] {
   background: var(--pl-ink) !important;
   color: var(--pl-paper) !important;
@@ -155,6 +155,12 @@ html:not([data-theme="dark"]) .calc-badge {
   border: 2px solid var(--pl-strong);
   background: var(--pl-paper) !important;
   color: var(--pl-ink) !important;
+}
+html:not([data-theme="dark"]) .calc-card[style*="background"] .calc-tag,
+html:not([data-theme="dark"]) .calc-result-box .calc-tag {
+  background: transparent !important;
+  color: var(--pl-paper) !important;
+  border-color: rgba(255, 255, 255, .5);
 }
 html:not([data-theme="dark"]) .filter-btn {
   background: var(--pl-card) !important;
