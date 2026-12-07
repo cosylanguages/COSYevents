@@ -1402,9 +1402,13 @@ body.club-hub .club-hero {
     padding-right: max(1.5rem, calc((100vw - 1000px) / 2)) !important;
 }
 
-body.club-hub .club-hero > h1 {
-    font-size: clamp(2.6rem, 5.5vw, 4.2rem) !important;
-    max-width: 22ch !important;
+body.club-hub .club-hero > h1,
+body.club-hub .club-hero .club-hero-copy h1,
+body.theme-cinema .club-hero .club-hero-copy h1,
+body.theme-karaoke .club-hero .club-hero-copy h1 {
+    font-size: clamp(2.4rem, 4.6vw, 3.6rem) !important;
+    max-width: 24ch !important;
+    line-height: 1.05;
 }
 
 body .club-hero > h1 {
