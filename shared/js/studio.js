@@ -81,13 +81,13 @@
           type: 'icebreaker',
           title: 'Page 1: Warm-up Check-in',
           instructions: 'Greet your breakout partner and answer the icebreaker questions below.',
-          content: '<div class="studio-prompt-card">\n  <span class="studio-speaker-badge speaker-a">👤 Speaker A</span>\n  <div style="font-weight:600; margin-bottom: 0.35rem;">What is the first digital device you look at in the morning?</div>\n  <span class="studio-starter-chip">To be honest...</span>\n  <span class="studio-starter-chip">I tend to check...</span>\n</div>\n\n<div class="studio-prompt-card">\n  <span class="studio-speaker-badge speaker-b">👥 Speaker B</span>\n  <div style="font-weight:600; margin-bottom: 0.35rem;">If you had to unplug completely for 24 hours, how would you feel?</div>\n  <span class="studio-starter-chip">I would probably feel...</span>\n  <span class="studio-starter-chip">It sounds like a relief because...</span>\n</div>'
+          content: '<div class="studio-prompt-card">\n  <span class="studio-speaker-badge speaker-a">Speaker A</span>\n  <div style="font-weight:600; margin-bottom: 0.35rem;">What is the first digital device you look at in the morning?</div>\n  <span class="studio-starter-chip">To be honest...</span>\n  <span class="studio-starter-chip">I tend to check...</span>\n</div>\n\n<div class="studio-prompt-card">\n  <span class="studio-speaker-badge speaker-b">Speaker B</span>\n  <div style="font-weight:600; margin-bottom: 0.35rem;">If you had to unplug completely for 24 hours, how would you feel?</div>\n  <span class="studio-starter-chip">I would probably feel...</span>\n  <span class="studio-starter-chip">It sounds like a relief because...</span>\n</div>'
         },
         {
           type: 'round_1',
           title: 'Page 2: Round 1 — Core Discussion',
           instructions: 'In small breakout rooms of 3 students, discuss how technology affects relationships.',
-          content: '<div class="studio-prompt-card">\n  <span class="studio-speaker-badge speaker-a">👤 Speaker A</span>\n  <div style="font-weight:600; margin-bottom: 0.35rem;">Has digital communication made friendships stronger or more superficial?</div>\n  <div style="font-size: 0.82rem; font-style: italic; color: #5c5957; margin-bottom: 0.35rem;">★ Personal follow-up: How often do you call friends vs text?</div>\n  <span class="studio-starter-chip">From my perspective...</span>\n  <span class="studio-starter-chip">I see it both ways because...</span>\n</div>\n\n<div class="studio-prompt-card">\n  <span class="studio-speaker-badge speaker-b">👥 Speaker B</span>\n  <div style="font-weight:600; margin-bottom: 0.35rem;">How do you set healthy boundaries with messaging apps and work emails?</div>\n  <span class="studio-starter-chip">My rule of thumb is...</span>\n  <span class="studio-starter-chip">I make sure to...</span>\n</div>\n\n<div class="card-audio-box">\n  <div class="card-audio-header">\n    <span class="card-audio-title">🎧 Native Speaker Perspective (60s)</span>\n    <span class="card-audio-badge">Audio Stream</span>\n  </div>\n  <audio class="card-audio-player" controls preload="metadata">\n    <source src="https://www.soundhelix.com/examples/mp3/SoundHelix-Song-1.mp3" type="audio/mpeg">\n  </audio>\n</div>'
+          content: '<div class="studio-prompt-card">\n  <span class="studio-speaker-badge speaker-a">Speaker A</span>\n  <div style="font-weight:600; margin-bottom: 0.35rem;">Has digital communication made friendships stronger or more superficial?</div>\n  <div style="font-size: 0.82rem; font-style: italic; color: #5c5957; margin-bottom: 0.35rem;">★ Personal follow-up: How often do you call friends vs text?</div>\n  <span class="studio-starter-chip">From my perspective...</span>\n  <span class="studio-starter-chip">I see it both ways because...</span>\n</div>\n\n<div class="studio-prompt-card">\n  <span class="studio-speaker-badge speaker-b">Speaker B</span>\n  <div style="font-weight:600; margin-bottom: 0.35rem;">How do you set healthy boundaries with messaging apps and work emails?</div>\n  <span class="studio-starter-chip">My rule of thumb is...</span>\n  <span class="studio-starter-chip">I make sure to...</span>\n</div>\n\n<div class="card-audio-box">\n  <div class="card-audio-header">\n    <span class="card-audio-title">Native Speaker Perspective (60s)</span>\n    <span class="card-audio-badge">Audio Stream</span>\n  </div>\n  <audio class="card-audio-player" controls preload="metadata">\n    <source src="https://www.soundhelix.com/examples/mp3/SoundHelix-Song-1.mp3" type="audio/mpeg">\n  </audio>\n</div>'
         },
         {
           type: 'interlude',
@@ -154,13 +154,13 @@
           type: 'icebreaker',
           title: 'Page 1: Pre-Session Science Warm-up',
           instructions: 'Review the research hypothesis with your partner and test your intuition.',
-          content: '<div class="studio-prompt-card">\n  <span class="studio-speaker-badge speaker-a">👤 Speaker A</span>\n  <div style="font-weight:600; margin-bottom: 0.35rem;">How quickly do you think the adult brain forms a new physical synaptic connection?</div>\n  <span class="studio-starter-chip">My initial hypothesis is...</span>\n  <span class="studio-starter-chip">Based on experience...</span>\n</div>\n\n<div class="studio-prompt-card">\n  <span class="studio-speaker-badge speaker-b">👥 Speaker B</span>\n  <div style="font-weight:600; margin-bottom: 0.35rem;">Have you ever successfully unlearned an ingrained automatic habit?</div>\n  <span class="studio-starter-chip">It took conscious effort to...</span>\n  <span class="studio-starter-chip">The main trigger was...</span>\n</div>'
+          content: '<div class="studio-prompt-card">\n  <span class="studio-speaker-badge speaker-a">Speaker A</span>\n  <div style="font-weight:600; margin-bottom: 0.35rem;">How quickly do you think the adult brain forms a new physical synaptic connection?</div>\n  <span class="studio-starter-chip">My initial hypothesis is...</span>\n  <span class="studio-starter-chip">Based on experience...</span>\n</div>\n\n<div class="studio-prompt-card">\n  <span class="studio-speaker-badge speaker-b">Speaker B</span>\n  <div style="font-weight:600; margin-bottom: 0.35rem;">Have you ever successfully unlearned an ingrained automatic habit?</div>\n  <span class="studio-starter-chip">It took conscious effort to...</span>\n  <span class="studio-starter-chip">The main trigger was...</span>\n</div>'
         },
         {
           type: 'round_1',
           title: 'Page 2: Research Study Analysis',
           instructions: 'Debate the research findings and discuss whether deliberate struggle accelerates retention.',
-          content: '<div class="card-links-box">\n  <a class="card-link-item" href="https://www.nature.com/articles/neuroscience-example" target="_blank" rel="noopener noreferrer">\n    <div class="card-link-meta">\n      <span class="card-link-title">📄 Nature Neuroscience Publication</span>\n      <span class="card-link-desc">Primary Study: Synaptic remodeling during language acquisition</span>\n    </div>\n    <span style="font-size: 0.8rem; color: var(--st-accent);">↗</span>\n  </a>\n</div>\n\n<ol>\n  <li>What was the key independent variable in the neuroimaging study?</li>\n  <li>Why does frustration during learning signal neurochemical priming rather than failure?</li>\n</ol>'
+          content: '<div class="card-links-box">\n  <a class="card-link-item" href="https://www.nature.com/articles/neuroscience-example" target="_blank" rel="noopener noreferrer">\n    <div class="card-link-meta">\n      <span class="card-link-title">Nature Neuroscience Publication</span>\n      <span class="card-link-desc">Primary Study: Synaptic remodeling during language acquisition</span>\n    </div>\n    <span style="font-size: 0.8rem; color: var(--st-accent);">↗</span>\n  </a>\n</div>\n\n<ol>\n  <li>What was the key independent variable in the neuroimaging study?</li>\n  <li>Why does frustration during learning signal neurochemical priming rather than failure?</li>\n</ol>'
         },
         {
           type: 'round_2',
@@ -221,7 +221,7 @@
           type: 'round_1',
           title: 'Page 2: Dialectical Inquiry',
           instructions: 'Explore the tension between belonging and genuine self-expression.',
-          content: '<div class="studio-prompt-card">\n  <span class="studio-speaker-badge speaker-a">👤 Speaker A</span>\n  <div style="font-weight:600; margin-bottom: 0.35rem;">Can a person have a stable core identity if their behavior shifts across contexts?</div>\n  <span class="studio-starter-chip">I would argue that...</span>\n  <span class="studio-starter-chip">Far from being hypocritical...</span>\n</div>\n\n<div class="studio-prompt-card">\n  <span class="studio-speaker-badge speaker-b">👥 Speaker B</span>\n  <div style="font-weight:600; margin-bottom: 0.35rem;">Does digital curation make authenticity an impossible paradox?</div>\n  <span class="studio-starter-chip">It strikes me as...</span>\n  <span class="studio-starter-chip">The moment it becomes performative...</span>\n</div>'
+          content: '<div class="studio-prompt-card">\n  <span class="studio-speaker-badge speaker-a">Speaker A</span>\n  <div style="font-weight:600; margin-bottom: 0.35rem;">Can a person have a stable core identity if their behavior shifts across contexts?</div>\n  <span class="studio-starter-chip">I would argue that...</span>\n  <span class="studio-starter-chip">Far from being hypocritical...</span>\n</div>\n\n<div class="studio-prompt-card">\n  <span class="studio-speaker-badge speaker-b">Speaker B</span>\n  <div style="font-weight:600; margin-bottom: 0.35rem;">Does digital curation make authenticity an impossible paradox?</div>\n  <span class="studio-starter-chip">It strikes me as...</span>\n  <span class="studio-starter-chip">The moment it becomes performative...</span>\n</div>'
         },
         {
           type: 'outro',
@@ -595,13 +595,13 @@
   function generateSpeakersBlock() {
     return (
       '<div class="studio-prompt-card">\n' +
-      '  <span class="edv-speaker-chip speaker-a">👤 Speaker A</span>\n' +
+      '  <span class="edv-speaker-chip speaker-a">Speaker A</span>\n' +
       '  <div style="font-weight:600; margin-bottom: 0.35rem;">What is one belief you held five years ago that you have now completely abandoned?</div>\n' +
       '  <span class="edv-starter-chip" data-copy="I used to believe that...">I used to believe that...</span>\n' +
       '  <span class="edv-starter-chip" data-copy="What shifted my thinking was...">What shifted my thinking was...</span>\n' +
       '</div>\n\n' +
       '<div class="studio-prompt-card">\n' +
-      '  <span class="edv-speaker-chip speaker-b">👥 Speaker B</span>\n' +
+      '  <span class="edv-speaker-chip speaker-b">Speaker B</span>\n' +
       '  <div style="font-weight:600; margin-bottom: 0.35rem;">How easy is it for you to admit when you were mistaken in a debate?</div>\n' +
       '  <span class="edv-starter-chip" data-copy="To be quite honest with you...">To be quite honest with you...</span>\n' +
       '  <span class="edv-starter-chip" data-copy="It depends primarily on...">It depends primarily on...</span>\n' +
@@ -653,7 +653,7 @@
     return (
       '<div class="card-audio-box">\n' +
       '  <div class="card-audio-header">\n' +
-      '    <span class="card-audio-title">🎧 ' + trackTitle + '</span>\n' +
+      '    <span class="card-audio-title">' + trackTitle + '</span>\n' +
       '    <span class="card-audio-badge">Audio Stream</span>\n' +
       '  </div>\n' +
       '  <audio class="card-audio-player" controls preload="metadata">\n' +

@@ -167,6 +167,9 @@ html:not([data-theme="dark"]) .filter-btn.active {
 html:not([data-theme="dark"]) .section-title {
   border-bottom: 3px double var(--pl-strong);
   padding-bottom: .4rem;
+  font-family: 'Fraunces', Georgia, serif !important;
+  color: var(--pl-ink) !important;
+  letter-spacing: 0 !important;
 }
 html:not([data-theme="dark"]) .day-cell { border-radius: 2px !important; }
 
@@ -269,3 +272,31 @@ html:not([data-theme="dark"]) .club-review-card-inner .club-review-level {
   color: var(--pl-ink) !important;
 }
 html:not([data-theme="dark"]) .club-review-card-inner .club-review-divider { background: var(--pl-rule) !important; }
+
+/* floating music control: a small printed tab, not a teal pill */
+html:not([data-theme="dark"]) .cosy-club-music-btn {
+  border-radius: 2px !important;
+  border: 2px solid var(--pl-strong) !important;
+  background: var(--pl-card) !important;
+  color: var(--pl-ink) !important;
+  box-shadow: 3px 3px 0 var(--pl-strong) !important;
+  font-family: 'Fraunces', Georgia, serif !important;
+  font-weight: 600 !important;
+}
+
+/* emoji-free templates leave empty icon slots; collapse them */
+.session-decorator-icon:empty, .mn-icon:empty, .game-ev-icon:empty { display: none !important; }
+
+/* empty slots left by emoji-free directory icons */
+.sd-search-icon:empty, .sd-empty-icon:empty, .sd-structure-tag span:empty { display: none !important; }
+
+/* ecosystem strip: print tab, no pill, no empty icon slots */
+html:not([data-theme="dark"]) .cosy-global-ecosystem {
+  border-radius: 2px !important;
+  border: 2px solid var(--pl-strong) !important;
+  background: var(--pl-card) !important;
+  color: var(--pl-ink) !important;
+  box-shadow: 3px 3px 0 var(--pl-strong) !important;
+  font-family: 'Fraunces', Georgia, serif !important;
+}
+.cosy-eco-card-icon:empty, .cosy-eco-card-lock:empty, .cosy-global-link-icon:empty { display: none !important; }

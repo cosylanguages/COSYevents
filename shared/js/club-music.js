@@ -49,6 +49,7 @@
       }
     }
     if (!src) return '../../';
+    src = src.split('?')[0].split('#')[0];
     return src.replace('shared/js/club-music.js', '');
   }
   var root = rootPrefix();
@@ -125,7 +126,7 @@
   // Toggle button -------------------------------------------------------------------------------
   var lang = /\/fr\//.test(pathname) ? 'fr' : /\/ru\//.test(pathname) ? 'ru' : 'en';
   var LABELS = {
-    en: { play: '\uD83C\uDFB5 Play Background Music', pause: '\uD83C\uDFB5 Pause Background Music' },
+    en: { play: 'Play Background Music', pause: 'Pause Background Music' },
     fr: { play: '\uD83C\uDFB5 Jouer la musique d\u2019ambiance', pause: '\uD83C\uDFB5 Suspendre la musique d\u2019ambiance' },
     ru: { play: '\uD83C\uDFB5 \u0412\u043A\u043B\u044E\u0447\u0438\u0442\u044C \u0444\u043E\u043D\u043E\u0432\u043E\u0435 \u0441\u043E\u043F\u0440\u043E\u0432\u043E\u0436\u0434\u0435\u043D\u0438\u0435', pause: '\uD83C\uDFB5 \u041F\u0440\u0438\u043E\u0441\u0442\u0430\u043D\u043E\u0432\u0438\u0442\u044C \u0444\u043E\u043D\u043E\u0432\u043E\u0435 \u0441\u043E\u043F\u0440\u043E\u0432\u043E\u0436\u0434\u0435\u043D\u0438\u0435' }
   }[lang];

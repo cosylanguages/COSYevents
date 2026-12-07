@@ -263,7 +263,7 @@ function attr(str) {
 }
 
 function sayBtn(text) {
-  return `<button class="say-btn" type="button" data-say="${attr(text)}" aria-label="Say: ${attr(text)}">🔊</button>`;
+  return `<button class="say-btn" type="button" data-say="${attr(text)}" aria-label="Say: ${attr(text)}">▸</button>`;
 }
 
 function sessionHeading(s) {
@@ -613,7 +613,7 @@ function round1(s, cfg) {
   const prompts = roundItems(s, cfg, 1);
   return `          <section class="card">
 ${roundHead(cfg, 1)}
-            <p>Meet the ten words. Tap 🔊 to hear each word, repeat it, then use it in a sentence with your partner.</p>
+            <p>Meet the ten words. Tap ▸ to hear each word, repeat it, then use it in a sentence with your partner.</p>
             <div class="vocab-grid">
 ${items}
             </div>
@@ -880,7 +880,7 @@ function renderHtml(s, cfg, template) {
     .replace(/{{LEVEL}}/g, () => esc(cfg.levelLabel))
     .replace(/{{BREADCRUMB}}/g, () => esc(sessionHeading(s)))
     .replace(/{{CLUB_TAG}}/g, () => esc(cfg.clubTag))
-    .replace(/{{DECORATOR}}/g, () => esc(cfg.decorator))
+    .replace(/{{DECORATOR}}/g, '')
     .replace(/{{HERO}}/g, () => cfg.hero)
     .replace(/{{THEME_CLASS}}/g, () => cfg.themeClass)
     .replace(/{{HUB}}/g, () => cfg.hub)
@@ -1034,6 +1034,7 @@ Weaker group: ${s.weaker} Stronger group: ${s.stronger}
 function build({ check = false } = {}) {
   const template = fs.readFileSync(path.join(ROOT, 'templates/basic-speaking-club-session.html'), 'utf8');
   const stale = [];
+  const normalize = text => text.replace(/\s*data-cms-id="[^"]*"/g, '');
   let total = 0;
 
   for (const cfg of LEVELS) {
@@ -1052,7 +1053,7 @@ function build({ check = false } = {}) {
 
       for (const [file, next] of [[htmlPath, html], [mdPath, md]]) {
         const current = fs.existsSync(file) ? fs.readFileSync(file, 'utf8') : null;
-        if (current === next) continue;
+        if (current !== null && normalize(current) === normalize(next)) continue;
         if (check) {
           stale.push(path.relative(ROOT, file));
         } else {

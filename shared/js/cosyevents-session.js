@@ -157,6 +157,7 @@
       }
     }
     if (!src) return '../../';
+    src = src.split('?')[0].split('#')[0];
     return src.replace('shared/js/cosyevents-session.js', '');
   }
 
@@ -1555,7 +1556,7 @@
       var speakerChip = document.createElement('span');
       var isSpeakerA = qIndex % 2 === 0;
       speakerChip.className = 'edv-speaker-chip ' + (isSpeakerA ? 'speaker-a' : 'speaker-b');
-      speakerChip.textContent = isSpeakerA ? '👤 Speaker A' : '👥 Speaker B';
+      speakerChip.textContent = isSpeakerA ? 'Speaker A' : 'Speaker B';
 
       var numBadge = document.createElement('span');
       numBadge.className = 'edv-prompt-num';

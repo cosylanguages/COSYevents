@@ -5,12 +5,12 @@ import argparse, glob, html, json, os, re, sys
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 DATA = os.path.join(ROOT, 'data', 'karaoke-lyric-expressions.json')
 HEADINGS = {
-    'en': "🎵 Lyric expressions",
-    'fr': "🎵 Expressions de la chanson",
-    'ru': "🎵 Выражения из песни",
-    'es': "🎵 Expresiones de la canción",
-    'it': "🎵 Espressioni della canzone",
-    'el': "🎵 Εκφράσεις του τραγουδιού",
+    'en': "Lyric expressions",
+    'fr': "Expressions de la chanson",
+    'ru': "Выражения из песни",
+    'es': "Expresiones de la canción",
+    'it': "Espressioni della canzone",
+    'el': "Εκφράσεις του τραγουδιού",
 }
 OPPOSITE_LABELS = {
     'en': 'Opposite:',

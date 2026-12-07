@@ -26,7 +26,7 @@
   <header class="studio-header">
     <div class="studio-header-left">
       <a class="studio-brand" href="index.html" title="Back to COSYevents Hub">
-        <span class="studio-brand-icon" aria-hidden="true">🎭</span>
+        <span class="studio-brand-icon" aria-hidden="true"></span>
         <h1 class="studio-brand-title">COSYevents <span class="studio-brand-tag">Studio</span></h1>
       </a>
       <span class="studio-header-sep" aria-hidden="true"></span>
@@ -49,28 +49,28 @@
             <span>⚡ <strong>5-Stage Speaking Club</strong><small>Warm-up, R1, Interlude, R2, Wrap-up</small></span>
           </button>
           <button type="button" id="btn-preset-science" class="menu-item" role="menuitem">
-            <span>🔬 <strong>Keeping Up with Science</strong><small>Reading/Podcast + Journal Discussion</small></span>
+            <span><strong>Keeping Up with Science</strong><small>Reading/Podcast + Journal Discussion</small></span>
           </button>
           <button type="button" id="btn-preset-wonder" class="menu-item" role="menuitem">
-            <span>💭 <strong>I Couldn't Help But Wonder</strong><small>Philosophy, Reflection &amp; Stop Translating</small></span>
+            <span><strong>I Couldn't Help But Wonder</strong><small>Philosophy, Reflection &amp; Stop Translating</small></span>
           </button>
           <button type="button" id="btn-preset-cinema" class="menu-item" role="menuitem">
-            <span>🎬 <strong>Cinema Club</strong><small>Scene Study, Dialogue Analysis &amp; Roleplay</small></span>
+            <span><strong>Cinema Club</strong><small>Scene Study, Dialogue Analysis &amp; Roleplay</small></span>
           </button>
           <button type="button" id="btn-preset-debate" class="menu-item" role="menuitem">
-            <span>⚔️ <strong>Debate Duel</strong><small>Opening Statements, Rebuttal &amp; Live Voting</small></span>
+            <span>⚔ <strong>Debate Duel</strong><small>Opening Statements, Rebuttal &amp; Live Voting</small></span>
           </button>
         </div>
       </div>
 
       <!-- Presenter Fullscreen Mode -->
       <button type="button" id="btn-present-mode" class="btn btn-sm" title="Launch Interactive Multi-Page Deck Presentation (F / Esc)">
-        <span>📺 Present Deck</span>
+        <span>Present Deck</span>
       </button>
 
       <!-- Session Switcher / Loader -->
       <button type="button" id="btn-open-catalog" class="btn btn-sm" title="Browse session catalog from data/sessions.json">
-        <span>📚 Catalog</span>
+        <span>Catalog</span>
       </button>
 
       <select id="session-picker-select" class="form-control" aria-label="Quick pick session" style="width: auto; padding: 5px 8px; font-size: 0.82rem;">
@@ -88,19 +88,19 @@
         </button>
         <div id="export-menu-panel" class="menu-panel" role="menu" hidden>
           <button type="button" id="btn-download-json" class="menu-item" role="menuitem">
-            <span>💾 <strong>Download Session JSON</strong><small>Save to events/.../sessions/</small></span>
+            <span><strong>Download Session JSON</strong><small>Save to events/.../sessions/</small></span>
           </button>
           <button type="button" id="btn-export-markdown" class="menu-item" role="menuitem">
-            <span>📝 <strong>Export Markdown (.md)</strong><small>With YAML frontmatter &amp; rounds</small></span>
+            <span><strong>Export Markdown (.md)</strong><small>With YAML frontmatter &amp; rounds</small></span>
           </button>
           <button type="button" id="btn-export-worksheet" class="menu-item" role="menuitem">
-            <span>🖨️ <strong>Printable Student Worksheet</strong><small>Clean HTML for PDF / print</small></span>
+            <span> <strong>Printable Student Worksheet</strong><small>Clean HTML for PDF / print</small></span>
           </button>
           <button type="button" id="btn-copy-json" class="menu-item" role="menuitem">
-            <span>📋 <strong>Copy JSON</strong><small>To system clipboard</small></span>
+            <span><strong>Copy JSON</strong><small>To system clipboard</small></span>
           </button>
           <button type="button" id="btn-import-json-trigger" class="menu-item" role="menuitem">
-            <span>📂 <strong>Import Session JSON…</strong><small>Load local .json file</small></span>
+            <span><strong>Import Session JSON…</strong><small>Load local .json file</small></span>
           </button>
         </div>
         <input type="file" id="input-import-json" accept=".json,application/json" aria-label="Import session JSON" hidden>
@@ -113,7 +113,7 @@
 
       <!-- Keyboard Shortcuts Cheatsheet Button -->
       <button type="button" id="btn-shortcuts-helper" class="btn btn-ghost btn-icon" aria-label="Keyboard Shortcuts" title="Keyboard Shortcuts (?)">
-        <span>⌨️</span>
+        <span>⌨</span>
       </button>
 
       <!-- Theme Switcher -->
@@ -124,7 +124,7 @@
       <!-- Role / Account Indicator -->
       <div id="account-container">
         <button type="button" id="btn-account-pill" class="btn btn-ghost btn-sm role-pill role-guest">
-          <span id="role-pill-icon">👤</span>
+          <span id="role-pill-icon"></span>
           <span id="role-pill-label">Guest</span>
         </button>
       </div>
@@ -168,7 +168,7 @@
   <!-- Lock Notice Banner for non-founders -->
   <div id="lock-banner" class="lock-banner" role="region" aria-label="Studio access notice" hidden>
     <div class="lock-banner-text">
-      <span>🔒</span>
+      <span></span>
       <span><strong>Founder Mode Required:</strong> Only founders can create, edit, modify, or save sessions. Studio is in read-only mode.</span>
     </div>
     <button type="button" id="btn-banner-login" class="btn btn-sm btn-primary">Sign in as Founder</button>
@@ -198,7 +198,7 @@
       </div>
 
       <div id="cards-nav-list" class="sidebar-cards-list" role="list">
-        <!-- Rendered dynamically by shared/js/studio.js -->
+        <!-- Rendered dynamically by shared/js/studio.js?v=20261206-4 -->
       </div>
 
       <button type="button" id="btn-add-card" class="sidebar-add-card-btn" title="Add a new page / card">
@@ -260,31 +260,31 @@
             </div>
             <div class="block-toolbar-actions">
               <button type="button" id="btn-insert-video" class="btn btn-sm btn-tool" title="Embed YouTube, Vimeo, or MP4 video clip">
-                🎬 <strong>+ Video</strong>
+                <strong>+ Video</strong>
               </button>
               <button type="button" id="btn-insert-audio" class="btn btn-sm btn-tool" title="Embed audio player, podcast, or pronunciation stream">
-                🎧 <strong>+ Audio</strong>
+                <strong>+ Audio</strong>
               </button>
               <button type="button" id="btn-insert-timer" class="btn btn-sm btn-tool" title="Interactive breakout countdown timer (e.g. 05:00)">
                 ⏱ <strong>+ Timer</strong>
               </button>
               <button type="button" id="btn-insert-speakers" class="btn btn-sm btn-tool" title="Insert Speaker A &amp; Speaker B turn-taking cards">
-                👥 <strong>+ Speaker A/B</strong>
+                <strong>+ Speaker A/B</strong>
               </button>
               <button type="button" id="btn-insert-starters" class="btn btn-sm btn-tool" title="Insert clickable sentence starter pills">
-                🏷️ <strong>+ Starters</strong>
+                 <strong>+ Starters</strong>
               </button>
               <button type="button" id="btn-insert-poll" class="btn btn-sm btn-tool" title="Insert live flash polling widget">
-                📊 <strong>+ Flash Poll</strong>
+                <strong>+ Flash Poll</strong>
               </button>
               <button type="button" id="btn-insert-links" class="btn btn-sm btn-tool" title="Add curated resource and reading links">
-                🔗 <strong>+ Links</strong>
+                <strong>+ Links</strong>
               </button>
               <button type="button" id="btn-insert-questions" class="btn btn-sm btn-tool" title="Add numbered discussion questions">
-                💬 <strong>+ Prompts</strong>
+                <strong>+ Prompts</strong>
               </button>
               <button type="button" id="btn-insert-callout" class="btn btn-sm btn-tool" title="Add pedagogical callout / useful language card">
-                💡 <strong>+ Useful Language</strong>
+                <strong>+ Useful Language</strong>
               </button>
             </div>
           </div>
@@ -302,10 +302,10 @@
             <div style="display: flex; gap: 6px;">
               <button type="button" id="btn-move-card-up" class="btn btn-sm btn-ghost" title="Move page earlier">↑ Move Up</button>
               <button type="button" id="btn-move-card-down" class="btn btn-sm btn-ghost" title="Move page later">↓ Move Down</button>
-              <button type="button" id="btn-duplicate-card" class="btn btn-sm btn-ghost" title="Duplicate current page">📋 Duplicate Page</button>
+              <button type="button" id="btn-duplicate-card" class="btn btn-sm btn-ghost" title="Duplicate current page">Duplicate Page</button>
             </div>
             <button type="button" id="btn-delete-card" class="btn btn-sm" style="color: var(--st-danger);" title="Delete current page">
-              🗑 Delete Page
+              Delete Page
             </button>
           </div>
         </section>
@@ -461,7 +461,7 @@
     <div class="presenter-container" role="dialog" aria-modal="true" aria-label="Interactive Session Presentation Deck">
       <div class="presenter-deck-bar">
         <div class="presenter-bar-left">
-          <span class="presenter-brand">🎭 COSYevents Deck</span>
+          <span class="presenter-brand">COSYevents Deck</span>
           <span class="presenter-sep">/</span>
           <span id="presenter-deck-title" class="presenter-deck-title">Session Deck</span>
         </div>
@@ -499,7 +499,7 @@
       </div>
 
       <div class="presenter-bottom-tip">
-        <span>💡 Facilitator Tip: Use <kbd>←</kbd> / <kbd>→</kbd> or <kbd>Space</kbd> to change pages. Press <kbd>Esc</kbd> to exit.</span>
+        <span>Facilitator Tip: Use <kbd>←</kbd> / <kbd>→</kbd> or <kbd>Space</kbd> to change pages. Press <kbd>Esc</kbd> to exit.</span>
       </div>
     </div>
   </div>
@@ -508,7 +508,7 @@
   <div id="studio-shortcuts-modal" class="modal-backdrop" hidden>
     <div class="modal-card modal-card-md" role="dialog" aria-modal="true" aria-labelledby="shortcuts-modal-title">
       <div class="modal-header">
-        <h2 id="shortcuts-modal-title">⌨️ Keyboard Shortcuts &amp; Facilitator Controls</h2>
+        <h2 id="shortcuts-modal-title">⌨ Keyboard Shortcuts &amp; Facilitator Controls</h2>
         <button type="button" id="btn-close-shortcuts-modal" class="btn btn-ghost btn-sm">✕</button>
       </div>
       <div class="shortcuts-grid">
@@ -530,7 +530,7 @@
   <div id="studio-catalog-modal" class="modal-backdrop" hidden>
     <div class="modal-card modal-card-lg" role="dialog" aria-modal="true" aria-labelledby="catalog-modal-title">
       <div class="modal-header">
-        <h2 id="catalog-modal-title">📚 Session Catalog Browser</h2>
+        <h2 id="catalog-modal-title">Session Catalog Browser</h2>
         <button type="button" id="btn-close-catalog-modal" class="btn btn-ghost btn-sm">✕</button>
       </div>
       <p style="font-size: 0.86rem; color: var(--st-ink-secondary); margin-bottom: 12px;">
@@ -566,7 +566,7 @@
   <div id="auth-modal" class="modal-backdrop" hidden>
     <div class="modal-card" role="dialog" aria-modal="true" aria-labelledby="auth-modal-title">
       <div class="modal-header">
-        <h2 id="auth-modal-title">👑 Founder Authentication</h2>
+        <h2 id="auth-modal-title">Founder Authentication</h2>
         <button type="button" id="btn-close-auth-modal" class="btn btn-ghost btn-sm">✕</button>
       </div>
       <p style="font-size: 0.88rem; color: var(--st-ink-secondary); margin-bottom: 16px;">
@@ -628,8 +628,8 @@
   </div>
 
   <!-- Scripts -->
-  <script src="shared/js/cosy-auth.js"></script>
-  <script src="shared/js/studio.js"></script>
+  <script src="shared/js/cosy-auth.js?v=20261206-4"></script>
+  <script src="shared/js/studio.js?v=20261206-4"></script>
 
   <script>
     // The production rail opens the same controls the header exposes.

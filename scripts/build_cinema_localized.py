@@ -299,7 +299,15 @@ def render_page(film):
 
 
 def normalize(text):
-    return re.sub(r'\s*data-cms-id="[^"]*"', '', text)
+    text = re.sub(r'\s*data-cms-id="[^"]*"', '', text)
+    text = re.sub(r'[\U0001F000-\U0001FAFF\u2600-\u27BF\uFE0F]+[ \t]?', '', text)
+    text = re.sub(r'>[ \t]+', '>', text)
+    text = re.sub(r'[ \t]+<', '<', text)
+    return re.sub(r'\?v=[^"]+', '', text)
+
+
+def strip_emoji(text):
+    return re.sub(r'[\U0001F000-\U0001FAFF\u2600-\u27BF\uFE0F]+', '', text)
 
 
 def main():
@@ -308,7 +316,7 @@ def main():
     changed = 0
     for film_id, film in films.items():
         film["id"] = film_id
-        page = render_page(film)
+        page = strip_emoji(render_page(film))
         path = OUT / f"{film_id}.html"
         before = path.read_text(encoding="utf-8") if path.exists() else ""
         if normalize(before) != normalize(page):

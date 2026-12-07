@@ -74,7 +74,7 @@
     const dateLabel = new Intl.DateTimeFormat(document.documentElement.lang || 'en', {
       year: 'numeric', month: 'short', day: 'numeric'
     }).format(eventDate);
-    date.textContent = `📅 ${dateLabel}${event.time ? ` · ${event.time} ${event.timezone || ''}` : ''}`;
+    date.textContent = `${dateLabel}${event.time ? ` · ${event.time} ${event.timezone || ''}` : ''}`;
     card.append(date);
 
     if (event.host) {
