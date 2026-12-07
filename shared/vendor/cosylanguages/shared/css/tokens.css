@@ -355,8 +355,8 @@
     --cosy-signal-deep:                  #087A80;   /* 5.11:1 on white */
     --cosy-signal-soft:                  #DFFAF8;
     --cosy-signal-ink:                   var(--cosy-signal-deep);
-    --cosy-signal-gradient: #0ABBB5;
-    --cosy-signal-gradient-hover: #16CFC9;
+    --cosy-signal-gradient:              linear-gradient(135deg, #0ABBB5 0%, #0CA2B0 100%);
+    --cosy-signal-gradient-hover:        linear-gradient(135deg, #16CFC9 0%, #0FB2C0 100%);
     --cosy-signal-soft-hover:            #C7F2EF;
 
     /* Signal fills carry dark ink, never white: #0ABBB5 is 2.4:1 on white but
@@ -578,14 +578,108 @@
 
 /* Native widgets (scrollbars, form controls) must follow the active theme. */
 :root { color-scheme: light; }
+/* Dark Mode Fallback via System Preferences when no explicit data-theme is saved */
+/* Explicit Dark Theme Selector (`html[data-theme="dark"]` / `body.theme-dark`) */
+html[data-theme="dark"], body.theme-dark {
+    --cosy-color-cream:                  #181C18;
+    --cosy-color-cream-dark:             #121512;
+    --cosy-color-warm-white:             #222B22;
+    --cosy-color-surface:                #222B22;
+    --cosy-color-surface-raised:         #262C28;
+    --cosy-footer-bg:                    #1B2A20;
 
+    --cosy-color-ink:                    #E8F0E9;
+    --cosy-color-ink-soft:               #C8D8C9;
+    --cosy-color-ink-muted:              #A8B8A9;
+    --cosy-color-ink-faint:              #8A9E8B;
+    --cosy-color-muted:                  #8A9E8B;
 
+    --cosy-color-border:                 rgba(107, 143, 113, 0.20);
+    --cosy-color-border-hover:           rgba(107, 143, 113, 0.35);
 
+    --cosy-color-sage:                   #5A7A5F;
+    --cosy-color-sage-dark:              #8A9E8B;
+    --cosy-color-sage-deep:              #E8F0E9;
+    --cosy-color-sage-pale:              #222C23;
+    --cosy-color-sage-mist:              #1F2720;
+    --cosy-color-sage-light:             #222C23;
 
+    --cosy-color-honey-pale:             #2D2417;
+    --cosy-color-honey-mid:              #35291B;
+    --cosy-color-coral-light:            #2D1A15;
+    --cosy-color-plum-light:             #26201A;
+    --cosy-color-blue-light:             #1A202D;
+    --cosy-color-green-light:            #15241B;
+    --cosy-color-rose-light:             #2D1515;
+    --cosy-color-navy-light:             #141A29;
 
+    --cosy-on-sage-dark:                 #111611;
+    --cosy-ink-sage:                     #8A9E8B;
+    --cosy-ink-coral:                    #F0906B;
+    --cosy-ink-honey:                    #E0B45C;
+    --cosy-ink-blue:                     #93B4F5;
+    --cosy-ink-navy:                     #A8BCF0;
+    --cosy-ink-rose:                     #F09A9A;
+    --cosy-ink-plum:                     #D0AE84;
+    --cosy-ink-green:                    #8FBF95;
 
+    --cosy-semantic-error:               #F87171;
+    --cosy-semantic-error-light:         #2D1515;
+    --cosy-semantic-success:             #4ADE80;
+    --cosy-semantic-success-light:       #15241B;
+    --cosy-semantic-warning:             #FBBF24;
+    --cosy-semantic-warning-light:       #2D2417;
 
+    --cosy-shadow-raised:                0 4px 12px rgba(0, 0, 0, 0.40), 0 2px 0 rgba(0, 0, 0, 0.60);
+    --cosy-shadow-pressed:               0 1px 4px rgba(0, 0, 0, 0.30), 0 0 0 rgba(0, 0, 0, 0);
 
+    --btn-primary-bg:                    var(--cosy-fill-signal);
+    --btn-primary-color:                 var(--cosy-on-signal);
+    --btn-primary-hover-bg:              var(--cosy-fill-signal-hover);
+    --btn-primary-hover-color:           var(--cosy-on-signal);
+    --btn-secondary-border:              2px solid var(--cosy-signal-ink);
+    --btn-secondary-color:               var(--cosy-signal-ink);
+    --btn-secondary-hover-bg:            var(--cosy-signal-soft);
+    --btn-secondary-hover-color:         var(--cosy-signal-ink);
+    --btn-soft-bg:                       var(--cosy-signal-soft);
+    --btn-soft-color:                    var(--cosy-signal-ink);
+    --btn-soft-hover-bg:                 rgba(127, 231, 225, 0.16);
+    --btn-soft-hover-color:              var(--cosy-signal-ink);
+    --btn-tertiary-color:                var(--cosy-signal-ink);
+    --btn-tertiary-hover-color:          var(--cosy-signal-ink);
+
+    /* Pale chip and track surfaces must darken too, otherwise a chip keeps its
+       cream fill on a dark page while its text token flips to near-white. */
+    --cosy-accent-learn-free-light:      #1C2A1F;
+    --cosy-accent-your-classes-light:    #2D1A15;
+    --cosy-accent-join-in-light:         #2D2417;
+
+    --cosy-track-general-light:          #1C2A1F;
+    --cosy-track-spoken-light:           #2D1A15;
+    --cosy-track-professional-light:     #1A202D;
+    --cosy-track-travelling-light:       #15241B;
+    --cosy-track-relocation-light:       #2D1515;
+    --cosy-track-exam-light:             #26201A;
+
+    --cosy-tag-a2-bg:                    #2D2417;
+    --cosy-tag-a2-color:                 #F0B95E;
+    --cosy-tag-sensitive-bg:             #2D1515;
+    --cosy-tag-sensitive-color:          #FCA5A5;
+
+    --cosy-color-lamp:                   #C9A455;
+    --cosy-color-lamp-soft:              #2E2716;
+
+    --cosy-signal-soft:                  #0B2E2E;
+    --cosy-signal-soft-hover:            #0E3B3B;
+    --cosy-signal-ink:                   #7FE7E1;
+    --focus-ring:                        0 0 0 3px var(--cosy-signal);
+}
+
+html[data-theme="dark"] .cosy-ecosystem-strip,
+body.theme-dark .cosy-ecosystem-strip {
+    background: #141A15;
+    border-bottom-color: rgba(255, 255, 255, 0.08);
+}
 
 /* ── 14. Product identity: application ─────────────────────────────────────
    A product opts in with data-product on <body> and inherits the form tokens

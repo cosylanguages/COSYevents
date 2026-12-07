@@ -7603,7 +7603,7 @@ body[class*="theme-science-"]:not(.theme-science-light) .back-link {
 body.theme-wonder-amy .cosy-gated-ecosystem-note a,
 body.theme-wonder-album .cosy-gated-ecosystem-note a,
 body.theme-wonder-watched .cosy-gated-ecosystem-note a,
-body.theme-cinema .cosy-gated-ecosystem-note a,
+body.theme-cinema.ce-slide-deck-present .cosy-gated-ecosystem-note a,
 body[class*="theme-science-"]:not(.theme-science-light) .cosy-gated-ecosystem-note a {
   color: #8FD0C8 !important;
 }
@@ -7690,3 +7690,23 @@ html body.theme-wonder-watched .speech-mode-badge {
 html body.theme-wonder-amy footer h3,
 html body.theme-wonder-album footer h3,
 html body.theme-wonder-watched footer h3 { color: #d6f7f5 !important; }
+
+/* Hub cards that sit on a dark editorial surface */
+body.theme-cinema .event-card-item .event-card-desc { color: #cdbfb0 !important; }
+body.theme-cinema .history-session em { color: #cdbfb0 !important; }
+body.theme-cinema .power-play-box h2,
+body.theme-cinema .game-ev-card h3,
+body.theme-cinema .club-sidebar-box h3,
+body.theme-cinema .club-sidebar-box h4 { color: #1C211E !important; }
+
+body .club-card .view-btn {
+  background: #0B5F63 !important;
+  color: #fff !important;
+}
+
+body[class*="theme-science-"]:not(.theme-science-light) strong { color: #8FD0C8 !important; }
+
+body.theme-cinema .club-sidebar-box strong { color: #4C504A !important; }
+body.theme-cinema .sd-filter-bar .sd-pills-label { color: #cdbfb0 !important; }
+body.theme-cinema .sd-card a { color: #f4ebdd !important; }
+body.theme-cinema .sd-card .sd-card-link-btn { color: #1C211E !important; }

@@ -463,11 +463,55 @@
   display: none !important;
 }
 
+/* ── Theme toggle ───────────────────────────────────────────────────────────── */
 
+.cosy-theme-toggle-btn {
+  min-width: 40px;
+  min-height: 40px;
+  padding: 0 9px;
+  border: 1px solid rgba(255, 255, 255, 0.22);
+  border-radius: 999px;
+  background: transparent;
+  color: var(--cosy-strip-fg);
+  font: inherit;
+  line-height: 1.4;
+  cursor: pointer;
+  transition: background-color 0.18s ease, border-color 0.18s ease;
+}
 
+.cosy-theme-toggle-btn:hover,
+.cosy-theme-toggle-btn:focus-visible {
+  border-color: var(--cosy-strip-accent);
+  background: rgba(255, 255, 255, 0.12);
+  outline: none;
+}
 
+/* ── Dark theme ─────────────────────────────────────────────────────────────── */
 
+html[data-theme="dark"] .cosy-ecosystem-strip,
+body.theme-dark .cosy-ecosystem-strip,
+html[data-cosy-theme="dark"] .cosy-ecosystem-strip {
+  --cosy-strip-bg: #141a15;
+  --cosy-strip-fg: #f0f4f1;
+  --cosy-strip-panel: #1b211c;
+  --cosy-strip-ink: #f0f4f1;
+  --cosy-strip-muted: #b9c4bb;
+  --cosy-strip-border: rgba(255, 255, 255, 0.14);
+  --cosy-strip-card: #232b25;
+  --cosy-color-cream-dark: #2a342c;
+  --cosy-color-sage: #86efac;
+  --cosy-color-sage-deep: #d9f99d;
+  --cosy-color-amber: #fcd34d;
+  --cosy-color-terracotta: #fdba74;
+  --cosy-color-lamp: #fcd34d;
+}
 
+html[data-theme="dark"] .cosy-eco-member-link,
+body.theme-dark .cosy-eco-member-link,
+html[data-cosy-theme="dark"] .cosy-eco-member-link {
+  background: var(--cosy-color-sage, #86efac);
+  color: #141a15;
+}
 
 /* ── Responsive ─────────────────────────────────────────────────────────────── */
 
@@ -554,6 +598,9 @@
   .cosy-eco-card,
   .cosy-eco-trigger,
   .cosy-eco-trigger-chevron,
+  .cosy-theme-toggle-btn {
+    transition: none !important;
+  }
 
   .cosy-eco-panel {
     transform: none !important;
