@@ -29,59 +29,59 @@
     // owners (COSYtools/shared/js/daily-feed.js DAILY_DESTINATIONS), since there it is the host itself.
     var DESTINATIONS = [
         {
-            key: 'data', repo: 'COSYdata', icon: '📖',
+            key: 'data', repo: 'COSYdata', icon: '',
             title: 'Vocabulary of the Day',
             url: BASE + 'COSYdata/',
             description: 'Noun, verb, adjective and idiom of the day, generated from the dictionary.',
             slots: [
-                { label: 'Noun of the Day', icon: '📖' },
-                { label: 'Verb of the Day', icon: '🔤' },
-                { label: 'Adjective of the Day', icon: '🎨' },
-                { label: 'Idiom of the Day', icon: '💬' }
+                { label: 'Noun of the Day', icon: '' },
+                { label: 'Verb of the Day', icon: '' },
+                { label: 'Adjective of the Day', icon: '' },
+                { label: 'Idiom of the Day', icon: '' }
             ]
         },
         {
-            key: 'practice', repo: 'COSYpractice', icon: '🗣️',
+            key: 'practice', repo: 'COSYpractice', icon: '',
             title: 'Speaking & Writing',
             url: BASE + 'COSYpractice/#daily-challenge',
             description: 'Daily speaking and writing prompts plus the rotating Daily Challenge with streaks.',
             slots: [
-                { label: 'Speaking Prompt', icon: '🗣️' },
-                { label: 'Writing Prompt', icon: '✍️' },
-                { label: 'Daily Challenge', icon: '🏆' }
+                { label: 'Speaking Prompt', icon: '' },
+                { label: 'Writing Prompt', icon: '✍' },
+                { label: 'Daily Challenge', icon: '' }
             ]
         },
         {
-            key: 'languages', repo: 'COSYlanguages', icon: '🌍',
+            key: 'languages', repo: 'COSYlanguages', icon: '',
             title: 'Daily Strip',
             url: BASE + 'COSYlanguages/',
             description: 'The hub daily strip: word, verb, speaking and writing prompts and a fun fact, with level filtering.',
             slots: [
-                { label: 'Word & Verb', icon: '📖' },
-                { label: 'Speaking & Writing', icon: '✍️' },
-                { label: 'Fun Fact', icon: '💡' }
+                { label: 'Word & Verb', icon: '' },
+                { label: 'Speaking & Writing', icon: '✍' },
+                { label: 'Fun Fact', icon: '' }
             ]
         },
         {
-            key: 'events', repo: 'COSYevents', icon: '🎉',
+            key: 'events', repo: 'COSYevents', icon: '',
             title: 'Culture & Events',
             url: BASE + 'COSYevents/',
             description: 'Daily spotlights: holiday of the day, today in science, music, and film & TV.',
             slots: [
-                { label: 'Holiday of the Day', icon: '🎊' },
-                { label: 'Today in Science', icon: '🔬' },
-                { label: 'Today in Music', icon: '🎵' },
-                { label: 'Today in Film & TV', icon: '🎬' }
+                { label: 'Holiday of the Day', icon: '' },
+                { label: 'Today in Science', icon: '' },
+                { label: 'Today in Music', icon: '' },
+                { label: 'Today in Film & TV', icon: '' }
             ]
         },
         {
-            key: 'tools', repo: 'COSYtools', icon: '🛠️',
+            key: 'tools', repo: 'COSYtools', icon: '',
             title: 'Daily Drills',
             url: BASE + 'COSYtools/#daily',
             description: 'Drill today\'s verb conjugation and guess the preposition, tuned to the vocabulary of the day.',
             slots: [
-                { label: 'Conjugation Drill', icon: '🔤' },
-                { label: 'Preposition Drill', icon: '🎯' }
+                { label: 'Conjugation Drill', icon: '' },
+                { label: 'Preposition Drill', icon: '' }
             ]
         }
     ];
@@ -204,7 +204,7 @@
                 ' <span class="daily-directory-ext" aria-hidden="true">↗</span></a>';
         }).join('');
         return '<nav class="daily-directory daily-directory--compact" aria-label="' + escapeHTML(t.more) + '">' +
-            '<span class="daily-directory-more">🌐 ' + escapeHTML(t.more) + '</span>' + chips + '</nav>';
+            '<span class="daily-directory-more">' + escapeHTML(t.more) + '</span>' + chips + '</nav>';
     }
 
     var rendered = [];
@@ -226,7 +226,7 @@
         host.innerHTML =
             '<section class="daily-directory" aria-labelledby="' + titleId + '">' +
                 '<header class="daily-directory-header">' +
-                    '<h2 class="daily-directory-title" id="' + titleId + '">🌐 ' + escapeHTML(t.heading) + '</h2>' +
+                    '<h2 class="daily-directory-title" id="' + titleId + '">' + escapeHTML(t.heading) + '</h2>' +
                     '<p class="daily-directory-sub">' + escapeHTML(t.sub) + '</p>' +
                 '</header>' +
                 '<div class="daily-directory-grid">' +

@@ -93,19 +93,19 @@
           type: 'interlude',
           title: 'Page 3: Interlude — Flash Debate & Vote',
           instructions: 'Vote A or B! Choose your stance in 30 seconds and defend it to the group.',
-          content: '<div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 0.85rem;">\n  <span style="font-weight:bold; font-size: 0.88rem;">Flash Vote: Quick Stance</span>\n  <span class="studio-classroom-timer-pill">⏱ 00:30 Flash Timer</span>\n</div>\n\n<ol>\n  <li><strong>Option A:</strong> Strictly ban phones during family meals and dinners.</li>\n  <li><strong>Option B:</strong> Allow flexible use as long as people are engaged.</li>\n</ol>\n\n<div class="card-links-box">\n  <a class="card-link-item" href="https://cosylanguages.github.io/COSYlanguages/" target="_blank" rel="noopener noreferrer">\n    <div class="card-link-meta">\n      <span class="card-link-title">🔗 COSYlanguages Debate Guideline & Voting Etiquette</span>\n      <span class="card-link-desc">Tips on respectful disagreement and persuasive phrasing</span>\n    </div>\n    <span style="font-size: 0.8rem; color: var(--st-accent);">↗</span>\n  </a>\n</div>'
+          content: '<div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 0.85rem;">\n  <span style="font-weight:bold; font-size: 0.88rem;">Flash Vote: Quick Stance</span>\n  <span class="studio-classroom-timer-pill">⏱ 00:30 Flash Timer</span>\n</div>\n\n<ol>\n  <li><strong>Option A:</strong> Strictly ban phones during family meals and dinners.</li>\n  <li><strong>Option B:</strong> Allow flexible use as long as people are engaged.</li>\n</ol>\n\n<div class="card-links-box">\n  <a class="card-link-item" href="https://cosylanguages.github.io/COSYlanguages/" target="_blank" rel="noopener noreferrer">\n    <div class="card-link-meta">\n      <span class="card-link-title">COSYlanguages Debate Guideline & Voting Etiquette</span>\n      <span class="card-link-desc">Tips on respectful disagreement and persuasive phrasing</span>\n    </div>\n    <span style="font-size: 0.8rem; color: var(--st-accent);">↗</span>\n  </a>\n</div>'
         },
         {
           type: 'round_2',
           title: 'Page 4: Round 2 — Future Speculation',
           instructions: 'Speculate on how AI and automation will transform work and learning in the next 10 years.',
-          content: '<ol>\n  <li>Which daily task do you hope AI completely replaces first?</li>\n  <li>Will language learning become obsolete because of real-time earpiece translation? Why or why not?</li>\n</ol>\n\n<div class="card-video-box">\n  <div class="card-video-responsive">\n    <iframe src="https://www.youtube.com/embed/dQw4w9WgXcQ" title="Video Material" loading="lazy" allowfullscreen sandbox="allow-scripts allow-same-origin allow-presentation allow-popups allow-popups-to-escape-sandbox"></iframe>\n  </div>\n  <div class="card-video-disclaimer">🎬 Educational video clip for discussion. Pause to answer comprehension prompts.</div>\n</div>'
+          content: '<ol>\n  <li>Which daily task do you hope AI completely replaces first?</li>\n  <li>Will language learning become obsolete because of real-time earpiece translation? Why or why not?</li>\n</ol>\n\n<div class="card-video-box">\n  <div class="card-video-responsive">\n    <iframe src="https://www.youtube.com/embed/dQw4w9WgXcQ" title="Video Material" loading="lazy" allowfullscreen sandbox="allow-scripts allow-same-origin allow-presentation allow-popups allow-popups-to-escape-sandbox"></iframe>\n  </div>\n  <div class="card-video-disclaimer">Educational video clip for discussion. Pause to answer comprehension prompts.</div>\n</div>'
         },
         {
           type: 'outro',
           title: 'Page 5: Wrap-up & Teacher Note',
           instructions: 'Group debrief, linguistic feedback, and personal takeaway sharing.',
-          content: '<ol>\n  <li>One new phrase or expression you used successfully today:</li>\n  <li>One goal for next week\'s speaking session:</li>\n</ol>\n\n<div class="card-callout-box">\n  <div class="card-callout-title">🌟 Facilitator Debrief Note</div>\n  <p style="margin: 0; line-height: 1.5;">\n    Great use of conditional clauses (<em>If I had to..., I would...</em>). Remember to watch subject-verb agreement with collective nouns!\n  </p>\n</div>'
+          content: '<ol>\n  <li>One new phrase or expression you used successfully today:</li>\n  <li>One goal for next week\'s speaking session:</li>\n</ol>\n\n<div class="card-callout-box">\n  <div class="card-callout-title">Facilitator Debrief Note</div>\n  <p style="margin: 0; line-height: 1.5;">\n    Great use of conditional clauses (<em>If I had to..., I would...</em>). Remember to watch subject-verb agreement with collective nouns!\n  </p>\n</div>'
         }
       ],
       vocabulary: [
@@ -166,7 +166,7 @@
           type: 'round_2',
           title: 'Page 3: Practical Laboratory Takeaway',
           instructions: 'Apply the research to your personal language routine. Formulate a 21-day experiment.',
-          content: '<ol>\n  <li>Design an optimal 20-minute daily micro-routine that leverages active recall.</li>\n  <li>How can you embrace error-correction without emotional friction?</li>\n</ol>\n\n<div class="card-callout-box">\n  <div class="card-callout-title">🔬 Science Takeaway Principle</div>\n  <p style="margin: 0; line-height: 1.5;">\n    Neuroplasticity in adults requires high alertness followed by deep rest (sleep or NSDR) where synaptic consolidation actually occurs.\n  </p>\n</div>'
+          content: '<ol>\n  <li>Design an optimal 20-minute daily micro-routine that leverages active recall.</li>\n  <li>How can you embrace error-correction without emotional friction?</li>\n</ol>\n\n<div class="card-callout-box">\n  <div class="card-callout-title">Science Takeaway Principle</div>\n  <p style="margin: 0; line-height: 1.5;">\n    Neuroplasticity in adults requires high alertness followed by deep rest (sleep or NSDR) where synaptic consolidation actually occurs.\n  </p>\n</div>'
         }
       ],
       vocabulary: [
@@ -215,7 +215,7 @@
           type: 'icebreaker',
           title: "Page 1: The Wonder Column Hook",
           instructions: 'Golden Rule: No translations, try to explain! Read the central dilemma and reflect in pairs.',
-          content: '<div class="card-callout-box">\n  <div class="card-callout-title">💭 The Carrie Bradshaw Hook</div>\n  <p style="margin: 0; font-style: italic; line-height: 1.5;">\n    "As I watched everyone curate their perfectly effortless lives, I couldn\'t help but wonder: Are our social masks protecting who we really are, or slowly replacing us?"\n  </p>\n</div>\n\n<ol>\n  <li>When did you last realize you were wearing a "persona" rather than speaking entirely candidly?</li>\n  <li>Is total radical honesty ever truly desirable in civilized society?</li>\n</ol>'
+          content: '<div class="card-callout-box">\n  <div class="card-callout-title">The Carrie Bradshaw Hook</div>\n  <p style="margin: 0; font-style: italic; line-height: 1.5;">\n    "As I watched everyone curate their perfectly effortless lives, I couldn\'t help but wonder: Are our social masks protecting who we really are, or slowly replacing us?"\n  </p>\n</div>\n\n<ol>\n  <li>When did you last realize you were wearing a "persona" rather than speaking entirely candidly?</li>\n  <li>Is total radical honesty ever truly desirable in civilized society?</li>\n</ol>'
         },
         {
           type: 'round_1',
@@ -227,7 +227,7 @@
           type: 'outro',
           title: "Page 3: Philosopher's Ledger & Personal Reflection",
           instructions: 'Synthesize your insight and record your parting thought.',
-          content: '<ol>\n  <li>What is one uncomfortable truth you encountered during today\'s exploration?</li>\n  <li>One nuance or refined expression you adopted:</li>\n</ol>\n\n<div class="card-callout-box">\n  <div class="card-callout-title">🪞 Perspective Mirror</div>\n  <p style="margin: 0; line-height: 1.5;">\n    Remember our ecosystem essay on "Stop Translating": when you lack a direct word, circumlocution is your greatest intellectual asset!\n  </p>\n</div>'
+          content: '<ol>\n  <li>What is one uncomfortable truth you encountered during today\'s exploration?</li>\n  <li>One nuance or refined expression you adopted:</li>\n</ol>\n\n<div class="card-callout-box">\n  <div class="card-callout-title">Perspective Mirror</div>\n  <p style="margin: 0; line-height: 1.5;">\n    Remember our ecosystem essay on "Stop Translating": when you lack a direct word, circumlocution is your greatest intellectual asset!\n  </p>\n</div>'
         }
       ],
       vocabulary: [
@@ -276,13 +276,13 @@
           type: 'icebreaker',
           title: 'Page 1: Scene Hook & Visual Atmosphere',
           instructions: 'Watch the selected opening sequence and discuss the cinematography.',
-          content: '<div class="card-video-box">\n  <div class="card-video-responsive">\n    <iframe src="https://www.youtube.com/embed/dQw4w9WgXcQ" title="Film Clip" loading="lazy" allowfullscreen sandbox="allow-scripts allow-same-origin allow-presentation allow-popups allow-popups-to-escape-sandbox"></iframe>\n  </div>\n  <div class="card-video-disclaimer">🎬 Film Sequence: Notice camera angle, lighting, and ambient sound cues.</div>\n</div>\n\n<ol>\n  <li>What emotions does the opening lighting palette evoke?</li>\n  <li>Do you trust the protagonist from the very first frame? Why or why not?</li>\n</ol>'
+          content: '<div class="card-video-box">\n  <div class="card-video-responsive">\n    <iframe src="https://www.youtube.com/embed/dQw4w9WgXcQ" title="Film Clip" loading="lazy" allowfullscreen sandbox="allow-scripts allow-same-origin allow-presentation allow-popups allow-popups-to-escape-sandbox"></iframe>\n  </div>\n  <div class="card-video-disclaimer">Film Sequence: Notice camera angle, lighting, and ambient sound cues.</div>\n</div>\n\n<ol>\n  <li>What emotions does the opening lighting palette evoke?</li>\n  <li>Do you trust the protagonist from the very first frame? Why or why not?</li>\n</ol>'
         },
         {
           type: 'roleplay',
           title: 'Page 2: Scene Re-enactment & Subtext Analysis',
           instructions: 'Partner up: perform the dialogue below, then analyze the unspoken emotional subtext.',
-          content: '<div class="studio-prompt-card">\n  <span class="studio-speaker-badge speaker-a">🎭 Character A (Detective)</span>\n  <div style="font-weight:600; margin-bottom: 0.35rem;">"You remember the exact time, don\'t you? Or is your memory just playing tricks on you?"</div>\n  <span class="studio-starter-chip">I have to press you on this because...</span>\n</div>\n\n<div class="studio-prompt-card">\n  <span class="studio-speaker-badge speaker-b">🎭 Character B (Witness)</span>\n  <div style="font-weight:600; margin-bottom: 0.35rem;">"Memory isn\'t a tape recorder. Sometimes what we feel is truer than what happened."</div>\n  <span class="studio-starter-chip">Look at the bigger picture...</span>\n</div>'
+          content: '<div class="studio-prompt-card">\n  <span class="studio-speaker-badge speaker-a">Character A (Detective)</span>\n  <div style="font-weight:600; margin-bottom: 0.35rem;">"You remember the exact time, don\'t you? Or is your memory just playing tricks on you?"</div>\n  <span class="studio-starter-chip">I have to press you on this because...</span>\n</div>\n\n<div class="studio-prompt-card">\n  <span class="studio-speaker-badge speaker-b">Character B (Witness)</span>\n  <div style="font-weight:600; margin-bottom: 0.35rem;">"Memory isn\'t a tape recorder. Sometimes what we feel is truer than what happened."</div>\n  <span class="studio-starter-chip">Look at the bigger picture...</span>\n</div>'
         },
         {
           type: 'outro',
@@ -335,13 +335,13 @@
           type: 'icebreaker',
           title: 'Page 1: The Motion & Stance Assignment',
           instructions: 'House Motion: "This House Would Legislate a 4-Day Workweek with 100% Salary Protection."',
-          content: '<div class="studio-prompt-card">\n  <span class="studio-speaker-badge speaker-a">🏛 Affirmative (Proposition)</span>\n  <div style="font-weight:600; margin-bottom: 0.35rem;">Argue why productivity gains and mental wellbeing justify fewer hours.</div>\n  <span class="studio-starter-chip">We maintain that...</span>\n  <span class="studio-starter-chip">The empirical trials indicate...</span>\n</div>\n\n<div class="studio-prompt-card">\n  <span class="studio-speaker-badge speaker-b">⚖️ Opposition</span>\n  <div style="font-weight:600; margin-bottom: 0.35rem;">Argue why small businesses and customer service sectors would struggle.</div>\n  <span class="studio-starter-chip">While well-intentioned, this overlooks...</span>\n  <span class="studio-starter-chip">The economic friction would...</span>\n</div>'
+          content: '<div class="studio-prompt-card">\n  <span class="studio-speaker-badge speaker-a">Affirmative (Proposition)</span>\n  <div style="font-weight:600; margin-bottom: 0.35rem;">Argue why productivity gains and mental wellbeing justify fewer hours.</div>\n  <span class="studio-starter-chip">We maintain that...</span>\n  <span class="studio-starter-chip">The empirical trials indicate...</span>\n</div>\n\n<div class="studio-prompt-card">\n  <span class="studio-speaker-badge speaker-b">⚖ Opposition</span>\n  <div style="font-weight:600; margin-bottom: 0.35rem;">Argue why small businesses and customer service sectors would struggle.</div>\n  <span class="studio-starter-chip">While well-intentioned, this overlooks...</span>\n  <span class="studio-starter-chip">The economic friction would...</span>\n</div>'
         },
         {
           type: 'round_1',
           title: 'Page 2: Cross-Examination & Rebuttal',
           instructions: '2-minute timed rounds. Point of Information (POI) allowed after the first 30 seconds.',
-          content: '<ol>\n  <li>Speaker 1: Constructive arguments (2 mins).</li>\n  <li>Speaker 2: Rebuttal & Point of Information response (2 mins).</li>\n</ol>\n\n<div class="card-callout-box">\n  <div class="card-callout-title">⚔️ Debate Etiquette & Formulations</div>\n  <p style="margin: 0; line-height: 1.5;">\n    • "With all due respect to the proposition, that premise collapses when..."<br>\n    • "Our opponents fail to account for the disproportionate burden on..."\n  </p>\n</div>'
+          content: '<ol>\n  <li>Speaker 1: Constructive arguments (2 mins).</li>\n  <li>Speaker 2: Rebuttal & Point of Information response (2 mins).</li>\n</ol>\n\n<div class="card-callout-box">\n  <div class="card-callout-title">⚔ Debate Etiquette & Formulations</div>\n  <p style="margin: 0; line-height: 1.5;">\n    • "With all due respect to the proposition, that premise collapses when..."<br>\n    • "Our opponents fail to account for the disproportionate burden on..."\n  </p>\n</div>'
         },
         {
           type: 'interlude',
@@ -570,7 +570,7 @@
       '    <iframe src="' + (url.includes('youtube') ? url.replace('watch?v=', 'embed/') : url) + '" ' +
       'title="Video Material" loading="lazy" allowfullscreen sandbox="allow-scripts allow-same-origin allow-presentation allow-popups allow-popups-to-escape-sandbox"></iframe>\n' +
       '  </div>\n' +
-      '  <div class="card-video-disclaimer">🎬 Educational video clip for discussion. Pause to answer comprehension prompts.</div>\n' +
+      '  <div class="card-video-disclaimer">Educational video clip for discussion. Pause to answer comprehension prompts.</div>\n' +
       '</div>'
     );
   }
@@ -630,7 +630,7 @@
     return (
       '<div class="edv-poll-card" data-poll-id="poll-' + Date.now() + '">\n' +
       '  <div class="edv-poll-header">\n' +
-      '    <span class="edv-poll-badge">📊 Flash Poll</span>\n' +
+      '    <span class="edv-poll-badge">Flash Poll</span>\n' +
       '    <span class="edv-poll-title">' + escapeHtml(q) + '</span>\n' +
       '  </div>\n' +
       '  <div class="edv-poll-options">\n' +
@@ -674,7 +674,7 @@
       html +=
         '  <a class="card-link-item" href="' + item.url + '" target="_blank" rel="noopener noreferrer">\n' +
         '    <div class="card-link-meta">\n' +
-        '      <span class="card-link-title">🔗 ' + item.title + '</span>\n' +
+        '      <span class="card-link-title">' + item.title + '</span>\n' +
         '      <span class="card-link-desc">' + item.desc + '</span>\n' +
         '    </div>\n' +
         '    <span style="font-size: 0.8rem; color: var(--st-accent);">↗</span>\n' +
@@ -697,7 +697,7 @@
   function generateCalloutBlock() {
     return (
       '<div class="card-callout-box">\n' +
-      '  <div class="card-callout-title">💡 Useful Language for Breakouts</div>\n' +
+      '  <div class="card-callout-title">Useful Language for Breakouts</div>\n' +
       '  <p style="margin: 0; line-height: 1.5;">\n' +
       '    • <strong>In my experience,...</strong> / <em>From my perspective,...</em><br>\n' +
       '    • <strong>I completely agree because...</strong> / <em>I see your point, but on the other hand...</em>\n' +
@@ -895,7 +895,7 @@
         '  <div style="font-style: italic; color: var(--st-ink-muted); font-size: 0.78rem;">e.g. ' + escapeHtml(v.example || '') + '</div>' +
         '</div>' +
         '<div style="display: flex; align-items: center; gap: 6px;">' +
-        '  <button type="button" class="btn-vocab-tts btn-listen-vocab" data-word="' + escapeHtml(v.word) + '" title="Listen to pronunciation">🔊 Listen</button>' +
+        '  <button type="button" class="btn-vocab-tts btn-listen-vocab" data-word="' + escapeHtml(v.word) + '" title="Listen to pronunciation">▸ Listen</button>' +
         '  <button type="button" class="btn btn-sm btn-ghost btn-del-vocab" data-index="' + idx + '" style="color: var(--st-danger); font-size: 0.8rem;">✕</button>' +
         '</div>';
 
@@ -2134,7 +2134,7 @@
     html.push('</head>');
     html.push('<body>');
     html.push('<div class="header">');
-    html.push('  <div class="brand">🎭 COSYevents Speaking Club Worksheet</div>');
+    html.push('  <div class="brand">COSYevents Speaking Club Worksheet</div>');
     html.push('  <h1>' + escapeHtml(sess.title || 'Untitled Session') + '</h1>');
     html.push('  <div class="meta">');
     html.push('    <span><strong>Language:</strong> ' + escapeHtml(sess.language || 'English') + '</span>');
@@ -2800,7 +2800,7 @@
       html.push('</head>');
       html.push('<body>');
       html.push('<div class="header">');
-      html.push('  <div class="brand">🎭 COSYevents Speaking Club Worksheet</div>');
+      html.push('  <div class="brand">COSYevents Speaking Club Worksheet</div>');
       html.push('  <h1>' + escapeHtml(s.title || 'Untitled Session') + '</h1>');
       html.push('  <div class="meta">');
       html.push('    <span><strong>Language:</strong> ' + escapeHtml(s.language || 'English') + '</span>');

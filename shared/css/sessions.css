@@ -5229,7 +5229,7 @@ body.theme-dark .life-ledger-column.without .box-title {
 
 /* Subtle subconscious watermark brain */
 .mind-card::after {
-  content: '🧠';
+  content: '◆';
   position: absolute;
   bottom: 1.5rem;
   right: 1.5rem;
@@ -5987,7 +5987,7 @@ html[data-theme="dark"] .debate-duel-item span {
 }
 
 body.theme-cinema::after {
-  content: "🎬";
+  content: "◆";
   position: fixed;
   bottom: 25px;
   right: 25px;
@@ -7823,4 +7823,16 @@ body.theme-wonder-watched .lst-item div {
     -webkit-mask-image: none;
     mask-image: none;
   }
+}
+
+/* floating session controls: printed tabs */
+html:not([data-theme="dark"]) .edv-phrases-fab,
+html:not([data-theme="dark"]) [data-ecosystem-trigger] {
+  border-radius: 2px !important;
+  border: 2px solid var(--pl-strong, #1c1917) !important;
+  background: var(--pl-card, #faf7f2) !important;
+  color: var(--pl-ink, #1c1917) !important;
+  box-shadow: 3px 3px 0 var(--pl-strong, #1c1917) !important;
+  font-family: 'Fraunces', Georgia, serif !important;
+  font-weight: 600 !important;
 }

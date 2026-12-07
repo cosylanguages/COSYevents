@@ -7,7 +7,7 @@
 <title>Speaking Clubs  : COSYlanguages</title>
 <script src="shared/js/cosy-theme.js?v=20261206-2"></script>
 <link rel="stylesheet" href="shared/css/tokens.css">
-  <link rel="stylesheet" href="shared/css/sessions.css">
+  <link rel="stylesheet" href="shared/css/sessions.css?v=20261206-3">
 <link rel="stylesheet" href="shared/css/club-reviews.css">
 <link href="shared/assets/favicon-32.png" rel="icon"/>
 <link href="manifest.json" rel="manifest"/>
@@ -698,15 +698,15 @@ document.addEventListener('DOMContentLoaded', () => {
 
       if (scores.advanced >= 2 || (scores.advanced === 1 && scores.intermediate === 1 && q1 === 'advanced')) {
         recommendedLevelVal = 'advanced';
-        quizTitle.textContent = '🧠 Recommended Level: Advanced (C1–C2)';
+        quizTitle.textContent = 'Recommended Level: Advanced (C1–C2)';
         quizDesc.innerHTML = 'We recommend <strong>Keeping Up with Science</strong>, <strong>Mind Matters</strong>, and <strong>I Couldn\'t Help But Wonder</strong>. Tackle spontaneous philosophical questions and high-level debate.';
       } else if (scores.intermediate >= 2 || scores.advanced === 1) {
         recommendedLevelVal = 'intermediate';
-        quizTitle.textContent = '🚀 Recommended Level: Intermediate (B1–B2)';
+        quizTitle.textContent = 'Recommended Level: Intermediate (B1–B2)';
         quizDesc.innerHTML = 'We recommend <strong>Debatable &amp; Relatable</strong>, <strong>My Life With/Without</strong>, and <strong>Cinema Club</strong>. Great for idiom expansion and natural conversation flow.';
       } else {
         recommendedLevelVal = 'beginner';
-        quizTitle.textContent = '🌱 Recommended Level: Beginner (A1)';
+        quizTitle.textContent = 'Recommended Level: Beginner (A1)';
         quizDesc.innerHTML = 'We recommend starting with our <strong>Basic Speaking Club (A1)</strong> or <strong>Let\'s Celebrate</strong>. Enjoy guided visual prompts and low-pressure conversation.';
       }
     }
@@ -724,8 +724,8 @@ document.addEventListener('DOMContentLoaded', () => {
   }
 });
 </script>
-<script src="shared/js/cosyevents-session.js?v=20261206-5"></script>
-<script src="shared/js/daily-wheel.js" defer></script>
+<script src="shared/js/cosyevents-session.js?v=20261206-6"></script>
+<script src="shared/js/daily-wheel.js?v=20261206-5" defer></script>
 <script src="shared/js/daily-wheel-preview.js" defer></script>
 <script src="shared/js/club-reviews.js"></script>
   <script src="shared/vendor/cosylanguages/js/ecosystem-strip.js?v=20261206-3" defer></script>

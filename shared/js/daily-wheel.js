@@ -284,11 +284,11 @@
         if (chrome === 'full') {
             head =
                 '<div class="dw-head">' +
-                    '<h2>🎡 ' + esc(data.title) + ' — daily wheel</h2>' +
+                    '<h2>' + esc(data.title) + ' — daily wheel</h2>' +
                     '<p>' + esc(data.subtitle || '') + '</p>' +
                 '</div>';
         } else if (chrome === 'compact') {
-            head = '<div class="dw-head dw-head--compact"><span class="dw-eyebrow">🎡 Daily speaking wheel</span></div>';
+            head = '<div class="dw-head dw-head--compact"><span class="dw-eyebrow">Daily speaking wheel</span></div>';
         }
 
         host.innerHTML =
@@ -398,7 +398,7 @@
                   '<p class="dw-attribution">— ' + esc(item.attribution) + '</p>'
                 : '<h3 class="dw-prompt">' + esc(item.prompt) + '</h3>';
             var sing = item.sing
-                ? '<p class="dw-sing"><strong>🎤 Sing:</strong> ' + esc(item.sing) + '</p>'
+                ? '<p class="dw-sing"><strong>Sing:</strong> ' + esc(item.sing) + '</p>'
                 : '';
 
             result.innerHTML =
