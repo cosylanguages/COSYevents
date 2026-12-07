@@ -19,6 +19,9 @@ const PRODUCTS = ['languages', 'events', 'games', 'practice', 'platform', 'data'
   'magazine', 'manuals', 'studio', 'passport', 'auth', 'clubmusic', 'vocab'];
 const ATTRIBUTES = new Set(['alt', 'title', 'aria-label', 'placeholder', 'content', 'value', 'label']);
 const TEXT_LINE = /(^|[^A-Za-z0-9_.-])COSY(?![\w-])(?!\.[A-Za-z])/;
+// Approved brand phrases: the brand stands alone on purpose in these names.
+const ALLOWED_PHRASES = ['COSY Immersion'];
+const withoutAllowed = (text) => ALLOWED_PHRASES.reduce((acc, phrase) => acc.split(phrase).join(' '), text);
 const PROSE = /\bCOSY (?=[a-z])/;
 
 function walk(dir, out = []) {
@@ -42,14 +45,14 @@ function htmlFindings(file, source) {
   const attrRe = /\b(alt|title|aria-label|placeholder|content|value|label)="([^"]*)"/g;
   for (const match of source.matchAll(attrRe)) {
     if (!ATTRIBUTES.has(match[1])) continue;
-    if (TEXT_LINE.test(match[2])) {
+    if (TEXT_LINE.test(withoutAllowed(match[2]))) {
       findings.push({ line: lineOf(source, match.index), where: `${match[1]}="${match[2].slice(0, 60)}"` });
     }
   }
   const tree = parse5.parse(source, { sourceCodeLocationInfo: true });
   const visit = (node) => {
     if (node.nodeName === 'script' || node.nodeName === 'style') return;
-    if (node.nodeName === '#text' && node.value && TEXT_LINE.test(node.value)) {
+    if (node.nodeName === '#text' && node.value && TEXT_LINE.test(withoutAllowed(node.value))) {
       const at = node.sourceCodeLocation ? node.sourceCodeLocation.startLine : 0;
       findings.push({ line: at, where: `text "${node.value.trim().replace(/\s+/g, ' ').slice(0, 60)}"` });
     }
@@ -60,7 +63,7 @@ function htmlFindings(file, source) {
   // copied into pages, so report them separately from the failing set.
   const commentHits = [];
   for (const match of source.matchAll(/<!--([\s\S]*?)-->/g)) {
-    if (TEXT_LINE.test(match[1])) commentHits.push(lineOf(source, match.index));
+    if (TEXT_LINE.test(withoutAllowed(match[1]))) commentHits.push(lineOf(source, match.index));
   }
   return { findings, commentHits, lines };
 }
@@ -99,7 +102,7 @@ function textFindings(file, source) {
   scan.split('\n').forEach((line, i) => {
     // In source files only prose counts: code such as window.COSY, cosy-*
     // classes, selector fragments or regexes must stay untouched.
-    const hit = prose ? TEXT_LINE.test(line) : PROSE.test(line);
+    const hit = prose ? TEXT_LINE.test(withoutAllowed(line)) : PROSE.test(withoutAllowed(line));
     if (hit) findings.push({ line: prose ? i + 1 : approxLine(source, line), where: line.trim().slice(0, 80) });
   });
   return findings;
