@@ -7850,6 +7850,7 @@ html:not([data-theme="dark"]) [data-ecosystem-trigger] {
   .session-meta-grid:has(> :nth-child(1):last-child) { grid-template-columns: minmax(0, 1fr); }
   .session-meta-grid:has(> :nth-child(2):last-child) { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .session-meta-grid:has(> :nth-child(3):last-child) { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+  .session-meta-grid:has(> :nth-child(4):last-child) { grid-template-columns: repeat(3, minmax(0, 1fr)) minmax(0, 2fr); }
   .session-meta-grid:has(> :nth-child(5):last-child) { grid-template-columns: repeat(5, minmax(0, 1fr)); }
   .session-meta-grid:has(> :nth-child(6):last-child) { grid-template-columns: repeat(3, minmax(0, 1fr)); }
   .session-meta-grid .meta-item {
