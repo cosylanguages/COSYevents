@@ -312,3 +312,24 @@ html:not([data-theme="dark"]) [data-ecosystem-trigger] {
   font-family: 'Fraunces', Georgia, serif !important;
   font-weight: 600 !important;
 }
+
+
+/* hand-drawn conversation doodle: two voices and a cup */
+:root { --cosy-doodle-conversation: url("data:image/svg+xml,%3Csvg%20xmlns%3D'http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg'%20viewBox%3D'0%200%20260%20180'%20fill%3D'none'%20stroke%3D'%231c1917'%20stroke-width%3D'3'%20stroke-linecap%3D'round'%20stroke-linejoin%3D'round'%3E%3Cpath%20d%3D'M18%2020h142v78H84l-26%2024V98H18z'%2F%3E%3Cpath%20d%3D'M120%2064h124v64h-54l-22%2022v-22h-48z'%2F%3E%3Cpath%20d%3D'M38%2044h88M38%2062h62'%2F%3E%3Cpath%20d%3D'M140%2086h72M140%20104h48'%2F%3E%3Cpath%20d%3D'M48%20138h34v18a17%2017%200%200%201-34%200z'%2F%3E%3Cpath%20d%3D'M82%20144h8a7%207%200%200%201%200%2014h-8'%2F%3E%3Cpath%20d%3D'M58%20130c-5-8%205-12%200-20M72%20130c-5-8%205-12%200-20'%2F%3E%3Cpath%20d%3D'M218%2022l4%2012%2012%204-12%204-4%2012-4-12-12-4%2012-4z'%2F%3E%3C%2Fsvg%3E"); }
+.ev-hero-copy { position: relative; }
+.ev-hero-copy::after {
+  content: "";
+  position: absolute;
+  top: -10px;
+  right: -30px;
+  width: 300px;
+  height: 210px;
+  background: var(--cosy-doodle-conversation) no-repeat center / contain;
+  opacity: 0.13;
+  pointer-events: none;
+  z-index: 0;
+}
+.ev-hero-copy > * { position: relative; z-index: 1; }
+@media (max-width: 900px) {
+  .ev-hero-copy::after { display: none; }
+}
