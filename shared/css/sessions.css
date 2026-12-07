@@ -7541,3 +7541,61 @@ html [data-ecosystem-trigger] {
     letter-spacing: 0.04em;
   }
 }
+
+/* Honesty-spectrum commentary: editorial quote block, no emoji or fixed-height clipping. */
+.honesty-spectrums-grid {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+.honesty-pair {
+  background: #fffdf8;
+  border: 1px solid var(--border, #e2d9c8);
+  border-radius: 12px;
+  padding: 1rem;
+}
+.honesty-btn {
+  flex: 1 1 200px;
+  min-width: 0;
+  padding: 10px 14px;
+  border: 1px solid #3f2b96;
+  background: transparent;
+  color: #3f2b96;
+  font: inherit;
+  font-weight: 500;
+  line-height: 1.35;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background-color .18s ease, color .18s ease, transform .18s ease;
+}
+.honesty-btn:hover,
+.honesty-btn:focus-visible {
+  background: #f1edff;
+  outline: none;
+  box-shadow: 0 0 0 3px rgba(63, 43, 150, .16);
+}
+.honesty-btn.is-selected {
+  background: #3f2b96;
+  color: #fff;
+}
+.comment-reveal-box {
+  max-height: 0;
+  overflow: hidden;
+  margin-top: 0;
+  padding: 0 0 0 .9rem;
+  border-left: 2px dashed #9d81d9;
+  color: #3b2a63;
+  font-family: var(--font-serif, Georgia, serif);
+  font-style: italic;
+  font-size: .95rem;
+  line-height: 1.55;
+  transition: max-height .3s ease-out, margin-top .3s ease-out, padding .3s ease-out, background-color .3s ease-out;
+}
+.comment-reveal-box.is-open {
+  max-height: 40rem;
+  margin-top: 1rem;
+  padding: .7rem .9rem;
+  background: #f7f3ff;
+  border-left: 3px solid #6b4cb8;
+  border-radius: 0 10px 10px 0;
+}

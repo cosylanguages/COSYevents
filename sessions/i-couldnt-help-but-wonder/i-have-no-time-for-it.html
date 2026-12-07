@@ -18,7 +18,7 @@
 <link href="../../shared/assets/favicon-32.png" rel="icon"/>
 <link rel="apple-touch-icon" href="../../shared/assets/apple-touch-icon.png">
 <link rel="stylesheet" href="../../shared/css/tokens.css?v=20261207-1">
-  <link rel="stylesheet" href="../../shared/css/sessions.css?v=20261207-2">
+  <link rel="stylesheet" href="../../shared/css/sessions.css?v=20261208-1">
 <link rel="stylesheet" href="../../shared/css/clubs/i-couldnt-help-but-wonder.css?v=20261207-1">
 </head>
 <body class="theme-wonder-time" data-product="social">
@@ -249,34 +249,34 @@ Why do people say "I have no time"? Tap the cards below in order of what you thi
 </div>
 <!-- HONESTY SPECTRUM ANALYZER -->
 <div class="activity-box" style="background: rgba(63, 43, 150, 0.03); border: 2px solid rgba(63, 43, 150, 0.15); border-radius: 16px; padding: 1.5rem; margin-bottom: 1.5rem; box-shadow: var(--shadow-sm);">
-<h4 data-cms-id="h4-3-2674ee" style="margin: 0 0 1rem 0; font-family: var(--font-serif); font-size: 1.2rem; color: #1F104D;">⚖ Activity 2: The Honesty Spectrum</h4>
+<h4 data-cms-id="h4-3-2674ee" style="margin: 0 0 1rem 0; font-family: var(--font-serif); font-size: 1.2rem; color: #1F104D;">Activity 2: The Honesty Spectrum</h4>
 <p data-cms-id="p-11-00c446" style="font-size: 0.92rem; color: var(--ink-soft); margin-bottom: 1rem; line-height: 1.5;">
 In adult communication, we often soften our realities. Tap on either statement in each pair to choose which one is <strong>genuinely more honest</strong> in a relationship, and read Carrie Bradshaw's secret commentary!
 </p>
-<div class="honesty-spectrums-grid" style="display: flex; flex-direction: column; gap: 15px;">
+<div class="honesty-spectrums-grid">
 <!-- Pair 1 -->
-<div class="honesty-pair" style="background: white; border: 1px solid var(--border); border-radius: 12px; padding: 1rem;">
+<div class="honesty-pair">
 <div style="display: flex; gap: 10px; justify-content: stretch; align-items: stretch; flex-wrap: wrap;">
-<button class="honesty-btn" onclick="revealHonestyComment(this, 1, 'polite')" style="flex: 1; min-width: 200px; padding: 10px; border: 1px solid #3F2B96; background: transparent; color: #3F2B96; font-weight: 500; border-radius: 8px; cursor: pointer; transition: all 0.2s;">"I don't have time."</button>
-<button class="honesty-btn" onclick="revealHonestyComment(this, 1, 'raw')" style="flex: 1; min-width: 200px; padding: 10px; border: 1px solid #3F2B96; background: transparent; color: #3F2B96; font-weight: 500; border-radius: 8px; cursor: pointer; transition: all 0.2s;">"You are not my priority."</button>
+<button class="honesty-btn" onclick="revealHonestyComment(this, 1, 'polite')">"I don't have time."</button>
+<button class="honesty-btn" onclick="revealHonestyComment(this, 1, 'raw')">"You are not my priority."</button>
 </div>
-<div class="comment-reveal-box" id="comment-1" style="max-height: 0; overflow: hidden; transition: max-height 0.3s ease-out; margin-top: 0; font-family: var(--font-serif); font-style: italic; color: #4c3185; font-size: 0.95rem; padding-left: 0.5rem; border-left: 2px dashed #9d81d9;"></div>
+<div class="comment-reveal-box" aria-live="polite" id="comment-1"></div>
 </div>
 <!-- Pair 2 -->
-<div class="honesty-pair" style="background: white; border: 1px solid var(--border); border-radius: 12px; padding: 1rem;">
+<div class="honesty-pair">
 <div style="display: flex; gap: 10px; justify-content: stretch; align-items: stretch; flex-wrap: wrap;">
-<button class="honesty-btn" onclick="revealHonestyComment(this, 2, 'polite')" style="flex: 1; min-width: 200px; padding: 10px; border: 1px solid #3F2B96; background: transparent; color: #3F2B96; font-weight: 500; border-radius: 8px; cursor: pointer; transition: all 0.2s;">"I'm too tired."</button>
-<button class="honesty-btn" onclick="revealHonestyComment(this, 2, 'raw')" style="flex: 1; min-width: 200px; padding: 10px; border: 1px solid #3F2B96; background: transparent; color: #3F2B96; font-weight: 500; border-radius: 8px; cursor: pointer; transition: all 0.2s;">"I don't feel like putting in the effort."</button>
+<button class="honesty-btn" onclick="revealHonestyComment(this, 2, 'polite')">"I'm too tired."</button>
+<button class="honesty-btn" onclick="revealHonestyComment(this, 2, 'raw')">"I don't feel like putting in the effort."</button>
 </div>
-<div class="comment-reveal-box" id="comment-2" style="max-height: 0; overflow: hidden; transition: max-height 0.3s ease-out; margin-top: 0; font-family: var(--font-serif); font-style: italic; color: #4c3185; font-size: 0.95rem; padding-left: 0.5rem; border-left: 2px dashed #9d81d9;"></div>
+<div class="comment-reveal-box" aria-live="polite" id="comment-2"></div>
 </div>
 <!-- Pair 3 -->
-<div class="honesty-pair" style="background: white; border: 1px solid var(--border); border-radius: 12px; padding: 1rem;">
+<div class="honesty-pair">
 <div style="display: flex; gap: 10px; justify-content: stretch; align-items: stretch; flex-wrap: wrap;">
-<button class="honesty-btn" onclick="revealHonestyComment(this, 3, 'polite')" style="flex: 1; min-width: 200px; padding: 10px; border: 1px solid #3F2B96; background: transparent; color: #3F2B96; font-weight: 500; border-radius: 8px; cursor: pointer; transition: all 0.2s;">"I'm overwhelmed."</button>
-<button class="honesty-btn" onclick="revealHonestyComment(this, 3, 'raw')" style="flex: 1; min-width: 200px; padding: 10px; border: 1px solid #3F2B96; background: transparent; color: #3F2B96; font-weight: 500; border-radius: 8px; cursor: pointer; transition: all 0.2s;">"I simply forgot about you."</button>
+<button class="honesty-btn" onclick="revealHonestyComment(this, 3, 'polite')">"I'm overwhelmed."</button>
+<button class="honesty-btn" onclick="revealHonestyComment(this, 3, 'raw')">"I simply forgot about you."</button>
 </div>
-<div class="comment-reveal-box" id="comment-3" style="max-height: 0; overflow: hidden; transition: max-height 0.3s ease-out; margin-top: 0; font-family: var(--font-serif); font-style: italic; color: #4c3185; font-size: 0.95rem; padding-left: 0.5rem; border-left: 2px dashed #9d81d9;"></div>
+<div class="comment-reveal-box" aria-live="polite" id="comment-3"></div>
 </div>
 </div>
 </div>
@@ -423,16 +423,16 @@ document.addEventListener('DOMContentLoaded', () => {
   // Honesty Spectrum logic
   const honestyComments = {
     1: {
-      polite: "✍️ Carrie's thought: 'Ah, the ultimate metropolitan shield. Safe, clean, and completely unprovable. But doesn't it leave a cold draft behind?'",
-      raw: "✍️ Carrie's thought: 'Brutal, raw, and absolutely freezing. It cuts clean, but is Bretagne ready for such naked truth?'"
+      polite: "Carrie's thought: 'Ah, the ultimate metropolitan shield. Safe, clean, and completely unprovable. But doesn't it leave a cold draft behind?'",
+      raw: "Carrie's thought: 'Brutal, raw, and absolutely freezing. It cuts clean, but is Bretagne ready for such naked truth?'"
     },
     2: {
-      polite: "✍️ Carrie's thought: 'We say we are tired as if sleep is our only mistress, but really we are just tired of performing. It is a quiet plea for space.'",
-      raw: "✍️ Carrie's thought: 'There is a thin line between protecting your energy and simple laziness. Are we saving our sparks for someone who actually makes our heart beat fast?'"
+      polite: "Carrie's thought: 'We say we are tired as if sleep is our only mistress, but really we are just tired of performing. It is a quiet plea for space.'",
+      raw: "Carrie's thought: 'There is a thin line between protecting your energy and simple laziness. Are we saving our sparks for someone who actually makes our heart beat fast?'"
     },
     3: {
-      polite: "✍️ Carrie's thought: 'To be overwhelmed is to be human. It wraps our forgetfulness in a blanket of sympathy. A very soft armor indeed.'",
-      raw: "✍️ Carrie's thought: 'Ouch. The ultimate act of erasure. To forget someone is to say they did not even register on your emotional radar.'"
+      polite: "Carrie's thought: 'To be overwhelmed is to be human. It wraps our forgetfulness in a blanket of sympathy. A very soft armor indeed.'",
+      raw: "Carrie's thought: 'Ouch. The ultimate act of erasure. To forget someone is to say they did not even register on your emotional radar.'"
     }
   };
 
@@ -440,14 +440,10 @@ document.addEventListener('DOMContentLoaded', () => {
     // Reset other button styles in the same pair
     const pairContainer = btn.closest('.honesty-pair');
     const buttons = pairContainer.querySelectorAll('.honesty-btn');
-    buttons.forEach(b => {
-      b.style.background = 'transparent';
-      b.style.color = '#3F2B96';
-    });
+    buttons.forEach(b => b.classList.remove('is-selected'));
 
     // Highlight the clicked button
-    btn.style.background = '#3F2B96';
-    btn.style.color = 'white';
+    btn.classList.add('is-selected');
 
     const commentBox = document.getElementById(`comment-${pairId}`);
     commentBox.innerText = honestyComments[pairId][type];
