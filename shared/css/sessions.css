@@ -7881,3 +7881,22 @@ html:not([data-theme="dark"]) [data-ecosystem-trigger] {
   grid-auto-rows: 1fr;
   align-items: stretch;
 }
+
+/* Eight-round decks wrap their last tab onto a second row at desktop width.
+   Compact only those bars; seven-tab decks keep the normal pill size. */
+@media (min-width: 900px) {
+  .ce-slide-tabs:has(> .ce-slide-tab:nth-child(8):last-child) {
+    gap: 0.15rem;
+  }
+  .ce-slide-tabs:has(> .ce-slide-tab:nth-child(8):last-child) > .ce-slide-tab {
+    padding: 0.2rem 0.3rem;
+    font-size: 0.72rem;
+    letter-spacing: 0;
+  }
+  /* Editorial pages raise tab specificity with `body .ce-slide-tab`, so the
+     compact rule has to match that specificity too. */
+  body .ce-slide-tabs:has(> .ce-slide-tab:nth-child(8):last-child) > .ce-slide-tab {
+    font-size: 0.64rem;
+    letter-spacing: 0.04em;
+  }
+}
