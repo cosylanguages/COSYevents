@@ -125,7 +125,7 @@ assert.ok(mdOutput.includes('## Activities & Rounds'), 'Markdown export should f
 
 const htmlSheet = Studio.exportToWorksheetHtml(testSession);
 assert.ok(htmlSheet.includes('<!DOCTYPE html>'), 'Worksheet export must be full valid HTML document');
-assert.ok(htmlSheet.includes('🎭 COSYevents Speaking Club Worksheet'), 'Worksheet export contains branding');
+assert.ok(htmlSheet.includes('COSYevents Speaking Club Worksheet'), 'Worksheet export contains branding');
 assert.ok(htmlSheet.includes('Useful Vocabulary'), 'Worksheet export contains vocabulary table');
 assert.ok(htmlSheet.includes('Activities &amp; Breakout Prompts'), 'Worksheet export contains breakout prompts');
 assert.ok(htmlSheet.includes('@media print'), 'Worksheet export contains print styling');

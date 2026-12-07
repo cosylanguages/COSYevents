@@ -60,6 +60,59 @@ body.session-page .session-hero {
   color: var(--teal, #0F6E56);
 }
 
+.country-bank {
+  margin: 1rem 0;
+  padding: 1rem;
+  border: 1px solid var(--color-border, #e0e8e3);
+  border-radius: 12px;
+  background: var(--surface-color, #f8faf9);
+}
+
+.country-bank-title {
+  margin: 0;
+  font-weight: 700;
+  font-size: 1rem;
+  color: var(--color-primary-dark, #1c3b2b);
+  cursor: pointer;
+}
+
+.country-bank[open] .country-bank-title { margin-bottom: 0.35rem; }
+
+.country-bank-note {
+  margin: 0 0 0.75rem;
+  font-size: 0.82rem;
+  line-height: 1.45;
+  color: var(--ink-soft, #3d4a42);
+}
+
+.country-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+  gap: 0.5rem;
+}
+
+.country-card {
+  background: var(--color-background-soft, #f0f4f1);
+  border: 1px solid var(--color-border, #e0e8e3);
+  border-radius: 8px;
+  padding: 0.55rem 0.65rem;
+}
+
+.country-name {
+  display: block;
+  font-weight: 700;
+  font-size: 0.92rem;
+  color: var(--ink);
+}
+
+.country-meta {
+  display: block;
+  margin-top: 0.1rem;
+  font-size: 0.78rem;
+  line-height: 1.35;
+  color: var(--ink-soft, #3d4a42);
+}
+
 .vocab-pill {
   background-color: var(--color-background-soft, #f0f4f1);
   color: var(--color-primary-dark, #1c3b2b);

@@ -29,23 +29,23 @@
     // Free / open sites every visitor sees, in canonical order. The host's own entry is
     // dropped via data-self.
     var PUBLIC_DESTINATIONS = [
-        { key: 'languages', label: 'COSYlanguages', icon: '', url: BASE + 'COSYlanguages/', promise: 'Lessons, teachers and the whole map', group: 'learn' },
-        { key: 'data',      label: 'COSYdata',      icon: '', url: BASE + 'COSYdata/',      promise: 'Vocabulary, dictionaries and open data', group: 'learn' },
-        { key: 'tools',     label: 'COSYtools',     icon: '', url: BASE + 'COSYtools/',     promise: 'Conjugation, grammar and reference tools', group: 'learn' },
-        { key: 'practice',  label: 'COSYpractice',  icon: '', url: BASE + 'COSYpractice/',  promise: 'Daily drills and speaking prompts', group: 'learn' },
-        { key: 'manuals',   label: 'COSYmanuals',   icon: '', url: BASE + 'COSYmanuals/',   promise: 'Grammar manuals and textbooks', group: 'learn' },
-        { key: 'events',    label: 'COSYevents',    icon: '', url: BASE + 'COSYevents/',    promise: 'Speaking clubs and live workshops', group: 'live' },
-        { key: 'games',     label: 'COSYgames',     icon: '', url: BASE + 'COSYgames/',     promise: 'Games that make practice feel like play', group: 'live' },
-        { key: 'magazine',  label: 'COSYmagazine',  icon: '', url: BASE + 'COSYmagazine/',  promise: 'Articles, guides and podcasts', group: 'live' },
-        { key: 'world',     label: 'COSYworld',     icon: '', url: BASE + 'COSYworld/',     promise: 'An open world for language adventures', group: 'live' }
+        { key: 'languages', label: 'COSYlanguages', icon: '🏠', url: BASE + 'COSYlanguages/', promise: 'Lessons, teachers and the whole map', group: 'learn' },
+        { key: 'data',      label: 'COSYdata',      icon: '📊', url: BASE + 'COSYdata/',      promise: 'Vocabulary, dictionaries and open data', group: 'learn' },
+        { key: 'tools',     label: 'COSYtools',     icon: '🔎', url: BASE + 'COSYtools/',     promise: 'Conjugation, grammar and reference tools', group: 'learn' },
+        { key: 'practice',  label: 'COSYpractice',  icon: '🗣️', url: BASE + 'COSYpractice/',  promise: 'Daily drills and speaking prompts', group: 'learn' },
+        { key: 'manuals',   label: 'COSYmanuals',   icon: '📖', url: BASE + 'COSYmanuals/',   promise: 'Grammar manuals and textbooks', group: 'learn' },
+        { key: 'events',    label: 'COSYevents',    icon: '🎉', url: BASE + 'COSYevents/',    promise: 'Speaking clubs and live workshops', group: 'live' },
+        { key: 'games',     label: 'COSYgames',     icon: '🎮', url: BASE + 'COSYgames/',     promise: 'Games that make practice feel like play', group: 'live' },
+        { key: 'magazine',  label: 'COSYmagazine',  icon: '📰', url: BASE + 'COSYmagazine/',  promise: 'Articles, guides and podcasts', group: 'live' },
+        { key: 'world',     label: 'COSYworld',     icon: '🧭', url: BASE + 'COSYworld/',     promise: 'An open world for language adventures', group: 'live' }
     ];
 
     // The reserved tier. These stay visible to everyone so the two ecosystems are legible;
     // signed-out visitors get a locked card that leads to sign-in, signed-in visitors get
     // the live link. Role checks remain on COSYplatform and the live room, not here.
     var MEMBER_DESTINATIONS = [
-        { key: 'platform', label: 'COSYplatform', icon: '', url: BASE + 'COSYplatform/hub.html', promise: 'Your courses, progress and class space', group: 'space', isGated: true },
-        { key: 'live-classroom', label: 'Live classroom', icon: '', url: BASE + 'COSYevents/live-classroom.html', promise: 'Join a booked speaking-club room', group: 'space', isGated: true }
+        { key: 'platform', label: 'COSYplatform', icon: '🧑‍🏫', url: BASE + 'COSYplatform/hub.html', promise: 'Your courses, progress and class space', group: 'space', isGated: true },
+        { key: 'live-classroom', label: 'Live classroom', icon: '🎥', url: BASE + 'COSYevents/live-classroom.html', promise: 'Join a booked speaking-club room', group: 'space', isGated: true }
     ];
 
     var GROUPS = [
@@ -60,7 +60,7 @@
     // in English because the product names and the ecosystem vocabulary are English.
     var STRINGS = {
         en: {
-            brand: 'COSYlanguages Ecosystem:',
+            brand: '🌐 COSYlanguages Ecosystem:',
             label: 'COSYlanguages Ecosystem products',
             trigger: 'Ecosystem',
             menuLabel: 'COSYlanguages ecosystem navigation',
@@ -78,7 +78,7 @@
             groups: { learn: 'Learn & explore', live: 'Live & play', space: 'Your space' }
         },
         fr: {
-            brand: 'Écosystème COSYlanguages :',
+            brand: '🌐 Écosystème COSYlanguages :',
             label: 'Produits de l’écosystème COSYlanguages',
             trigger: 'Écosystème',
             menuLabel: 'Navigation de l’écosystème COSYlanguages',
@@ -96,7 +96,7 @@
             groups: { learn: 'Apprendre et explorer', live: 'Vivre et jouer', space: 'Votre espace' }
         },
         it: {
-            brand: 'Ecosistema COSYlanguages:',
+            brand: '🌐 Ecosistema COSYlanguages:',
             label: 'Prodotti dell’ecosistema COSYlanguages',
             trigger: 'Ecosistema',
             menuLabel: 'Navigazione dell’ecosistema COSYlanguages',
@@ -114,7 +114,7 @@
             groups: { learn: 'Impara ed esplora', live: 'Vivi e gioca', space: 'Il tuo spazio' }
         },
         ru: {
-            brand: 'Экосистема COSYlanguages:',
+            brand: '🌐 Экосистема COSYlanguages:',
             label: 'Продукты экосистемы COSYlanguages',
             trigger: 'Экосистема',
             menuLabel: 'Навигация по экосистеме COSYlanguages',
@@ -132,7 +132,7 @@
             groups: { learn: 'Учиться и исследовать', live: 'Жить и играть', space: 'Ваше пространство' }
         },
         el: {
-            brand: 'Οικοσύστημα COSYlanguages:',
+            brand: '🌐 Οικοσύστημα COSYlanguages:',
             label: 'Προϊόντα οικοσυστήματος COSYlanguages',
             trigger: 'Οικοσύστημα',
             menuLabel: 'Πλοήγηση στο οικοσύστημα COSYlanguages',
@@ -178,7 +178,7 @@
     // shared panel, so the header stays quiet and the two tiers stay in one place.
     function globalTriggerHTML(t) {
         return '<button type="button" class="cosy-global-ecosystem" data-ecosystem-trigger aria-haspopup="dialog" aria-expanded="false">' +
-                '<span class="cosy-global-link-icon" aria-hidden="true"></span>' +
+                '<span class="cosy-global-link-icon" aria-hidden="true">🌐</span>' +
                 '<span class="cosy-global-link-label">' + escapeHTML(t.trigger) + '</span>' +
             '</button>';
     }
@@ -186,10 +186,10 @@
     function globalToolsHTML(t) {
         var nav = t.nav || STRINGS.en.nav;
         return '<a class="cosy-global-login" href="' + escapeHTML(loginUrl()) + '">' +
-                '<span aria-hidden="true"></span><span class="cosy-global-link-label">' + escapeHTML(nav.login) + '</span>' +
+                '<span aria-hidden="true">🔐</span><span class="cosy-global-link-label">' + escapeHTML(nav.login) + '</span>' +
             '</a>' +
             '<a class="cosy-global-contact" href="https://wa.me/330766784195?text=Hi!" target="_blank" rel="noopener">' +
-                '<span aria-hidden="true"></span><span class="cosy-global-link-label">' + escapeHTML(nav.contact) + '</span>' +
+                '<span aria-hidden="true">💬</span><span class="cosy-global-link-label">' + escapeHTML(nav.contact) + '</span>' +
             '</a>';
     }
 
@@ -255,7 +255,7 @@
     function cardHTML(dest, signedIn, t) {
         var locked = Boolean(dest.isGated && !signedIn);
         var href = locked ? loginUrl(dest.url) : dest.url;
-        var lock = locked ? ' <span class="cosy-eco-card-lock" aria-hidden="true"></span>' : '';
+        var lock = locked ? ' <span class="cosy-eco-card-lock" aria-hidden="true">🔒</span>' : '';
         var aria = locked ? ' aria-label="' + escapeHTML(t.memberCta + ' — ' + dest.label) + '"' : '';
         return '<a class="cosy-strip-link cosy-eco-card' + (locked ? ' is-locked' : '') + '" href="' + escapeHTML(href) + '" data-key="' + escapeHTML(dest.key) + '"' +
             (dest.isGated ? ' data-gated="true"' : '') + (locked ? ' data-locked="true"' : '') + aria + '>' +
@@ -312,7 +312,7 @@
     function dockHTML(id, t) {
         return '<div class="cosy-eco-dock">' +
             '<button type="button" class="cosy-eco-trigger" aria-expanded="false" aria-controls="' + escapeHTML(id) + '" aria-haspopup="dialog">' +
-                '<span class="cosy-eco-trigger-icon" aria-hidden="true"></span>' +
+                '<span class="cosy-eco-trigger-icon" aria-hidden="true">🌐</span>' +
                 '<span class="cosy-eco-trigger-label">' + escapeHTML(t.trigger) + '</span>' +
                 '<span class="cosy-eco-trigger-chevron" aria-hidden="true">▾</span>' +
             '</button>' +
@@ -673,7 +673,7 @@
             n.setAttribute('aria-pressed', dark ? 'true' : 'false');
             n.setAttribute('aria-label', label);
             n.setAttribute('title', label);
-            if (!n.hasAttribute('data-keep-label')) n.textContent = dark ? '☀' : '';
+            if (!n.hasAttribute('data-keep-label')) n.textContent = dark ? '☀️' : '🌙';
         });
     }
 
@@ -688,7 +688,7 @@
         btn.id = 'cosy-theme-toggle';
         btn.className = 'cosy-theme-toggle-btn';
         btn.setAttribute('data-cosy-theme-toggle', '');
-        btn.textContent = currentTheme() === 'dark' ? '☀' : '';
+        btn.textContent = currentTheme() === 'dark' ? '☀️' : '🌙';
         return btn;
     }
 

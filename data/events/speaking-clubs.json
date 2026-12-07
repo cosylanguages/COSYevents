@@ -35,7 +35,7 @@
           ],
           "sessions": [
             {
-              "title": "Session 1: Introductions & First Impressions (A1)",
+              "title": "Session 1: Meeting People & Countries (A1)",
               "href": "../sessions/basic-speaking-club/session-1-meeting-people.html"
             },
             {
@@ -160,9 +160,9 @@
       "sessions": [
         {
           "id": "bsc-1",
-          "title": "Introductions & First Impressions",
+          "title": "Meeting People & Countries",
           "date": "15 January 2027",
-          "topic": "Introductions & First Impressions",
+          "topic": "Meeting People & Countries",
           "url": "sessions/basic-speaking-club/session-1-meeting-people.html"
         },
         {

@@ -263,7 +263,7 @@ function attr(str) {
 }
 
 function sayBtn(text) {
-  return `<button class="say-btn" type="button" data-say="${attr(text)}" aria-label="Say: ${attr(text)}">🔊</button>`;
+  return `<button class="say-btn" type="button" data-say="${attr(text)}" aria-label="Say: ${attr(text)}">▸</button>`;
 }
 
 function sessionHeading(s) {
@@ -586,6 +586,23 @@ function synonymBox(cfg, items, s) {
 }
 
 
+function countryBank(s) {
+  const bank = s.country_bank;
+  if (!bank || !Array.isArray(bank.items) || !bank.items.length) return '';
+  const cards = bank.items.map(([country, nationality, language]) => `              <div class="country-card">
+                <span class="country-name">${esc(country)} ${sayBtn(country)}</span>
+                <span class="country-meta"><strong>${esc(nationality)}</strong> · ${esc(language)}</span>
+              </div>`).join('\n');
+  return `            <details class="country-bank">
+              <summary class="country-bank-title">${esc(bank.title || 'Countries and nationalities')} (${bank.items.length})</summary>
+              <p class="country-bank-note">${esc(bank.note || '')}</p>
+              <div class="country-grid">
+${cards}
+              </div>
+            </details>
+`;
+}
+
 function round1(s, cfg) {
   const items = s.words.map(w => `              <div class="vocab-item">
                 <span class="vocab-word">${esc(w[0])} ${sayBtn(w[0])}</span>
@@ -596,11 +613,11 @@ function round1(s, cfg) {
   const prompts = roundItems(s, cfg, 1);
   return `          <section class="card">
 ${roundHead(cfg, 1)}
-            <p>Meet the ten words. Tap 🔊 to hear each word, repeat it, then use it in a sentence with your partner.</p>
+            <p>Meet the ten words. Tap ▸ to hear each word, repeat it, then use it in a sentence with your partner.</p>
             <div class="vocab-grid">
 ${items}
             </div>
-${synonymBox(cfg, prompts, s)}
+${countryBank(s)}${synonymBox(cfg, prompts, s)}
             <div class="question-card">
               <p><strong>Warm-up:</strong> ${esc(s.warmup)}</p>
             </div>
@@ -863,7 +880,7 @@ function renderHtml(s, cfg, template) {
     .replace(/{{LEVEL}}/g, () => esc(cfg.levelLabel))
     .replace(/{{BREADCRUMB}}/g, () => esc(sessionHeading(s)))
     .replace(/{{CLUB_TAG}}/g, () => esc(cfg.clubTag))
-    .replace(/{{DECORATOR}}/g, () => esc(cfg.decorator))
+    .replace(/{{DECORATOR}}/g, '')
     .replace(/{{HERO}}/g, () => cfg.hero)
     .replace(/{{THEME_CLASS}}/g, () => cfg.themeClass)
     .replace(/{{HUB}}/g, () => cfg.hub)
@@ -1017,6 +1034,7 @@ Weaker group: ${s.weaker} Stronger group: ${s.stronger}
 function build({ check = false } = {}) {
   const template = fs.readFileSync(path.join(ROOT, 'templates/basic-speaking-club-session.html'), 'utf8');
   const stale = [];
+  const normalize = text => text.replace(/\s*data-cms-id="[^"]*"/g, '');
   let total = 0;
 
   for (const cfg of LEVELS) {
@@ -1035,7 +1053,7 @@ function build({ check = false } = {}) {
 
       for (const [file, next] of [[htmlPath, html], [mdPath, md]]) {
         const current = fs.existsSync(file) ? fs.readFileSync(file, 'utf8') : null;
-        if (current === next) continue;
+        if (current !== null && normalize(current) === normalize(next)) continue;
         if (check) {
           stale.push(path.relative(ROOT, file));
         } else {
