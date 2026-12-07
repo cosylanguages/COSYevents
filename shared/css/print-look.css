@@ -300,3 +300,15 @@ html:not([data-theme="dark"]) .cosy-global-ecosystem {
   font-family: 'Fraunces', Georgia, serif !important;
 }
 .cosy-eco-card-icon:empty, .cosy-eco-card-lock:empty, .cosy-global-link-icon:empty { display: none !important; }
+
+/* floating session controls: printed tabs */
+html:not([data-theme="dark"]) .edv-phrases-fab,
+html:not([data-theme="dark"]) [data-ecosystem-trigger] {
+  border-radius: 2px !important;
+  border: 2px solid var(--pl-strong) !important;
+  background: var(--pl-card) !important;
+  color: var(--pl-ink) !important;
+  box-shadow: 3px 3px 0 var(--pl-strong) !important;
+  font-family: 'Fraunces', Georgia, serif !important;
+  font-weight: 600 !important;
+}
