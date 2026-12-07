@@ -164,12 +164,20 @@
         return I18N[lang] || I18N.en;
     }
 
+    function cleanIcon(icon) {
+        return String(icon || '')
+            .replace(/[\u{1F000}-\u{1FAFF}\u{2600}-\u{26FF}\u{2700}-\u{27BF}\u{FE0F}\u{200D}]/gu, '')
+            .trim();
+    }
+
     function cardHTML(dest, selfKey, t, lang) {
         var isSelf = dest.key === selfKey;
         var copy = cardCopy(lang, dest);
+        var cardIcon = cleanIcon(dest.icon);
         var slotsHTML = dest.slots.map(function (s) {
+            var icon = cleanIcon(s.icon);
             return '<li class="daily-directory-slot">' +
-                (s.icon ? '<span class="daily-directory-slot-icon" aria-hidden="true">' + escapeHTML(s.icon) + '</span> ' : '') +
+                (icon ? '<span class="daily-directory-slot-icon" aria-hidden="true">' + escapeHTML(icon) + '</span> ' : '') +
                 escapeHTML(s.label) + '</li>';
         }).join('');
 
@@ -180,7 +188,7 @@
 
         return '<article class="daily-directory-card' + (isSelf ? ' is-self' : '') + '">' +
             '<h3 class="daily-directory-card-title">' +
-                '<span class="daily-directory-icon" aria-hidden="true">' + escapeHTML(dest.icon) + '</span> ' +
+                (cardIcon ? '<span class="daily-directory-icon" aria-hidden="true">' + escapeHTML(cardIcon) + '</span> ' : '') +
                 escapeHTML(copy.title || dest.title) +
             '</h3>' +
             '<p class="daily-directory-repo">' + escapeHTML(dest.repo) + '</p>' +
@@ -199,8 +207,9 @@
         }).map(function (d) {
             var tip = d.slots.map(function (s) { return s.label; }).join(' · ');
             var copy = cardCopy(lang, d);
+            var icon = cleanIcon(d.icon);
             return '<a class="daily-directory-chip" href="' + escapeHTML(d.url) + '" target="_blank" rel="noopener" title="' + escapeHTML(tip) + '">' +
-                '<span aria-hidden="true">' + escapeHTML(d.icon) + '</span> ' + escapeHTML(copy.title || d.title) +
+                (icon ? '<span aria-hidden="true">' + escapeHTML(icon) + '</span> ' : '') + escapeHTML(copy.title || d.title) +
                 ' <span class="daily-directory-ext" aria-hidden="true">↗</span></a>';
         }).join('');
         return '<nav class="daily-directory daily-directory--compact" aria-label="' + escapeHTML(t.more) + '">' +
