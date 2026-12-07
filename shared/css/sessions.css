@@ -304,7 +304,7 @@
     /* ── Homepage Note variables ── */
     --group-note-bg:       var(--cosy-color-honey-pale, #fff8e7);
 
-    /* ── Cosy Button System ────────────────────────────── */
+    /* ── COSY Button System ────────────────────────────── */
     --btn-font-sans: var(--font-sans);
     --btn-primary-bg: var(--sage);
     --btn-primary-color: #ffffff;
@@ -897,7 +897,7 @@ footer {
 }
 
 
-/* ── Buttons (Unified Cosy Button System) ──────────── */
+/* ── Buttons (Unified COSY Button System) ──────────── */
 .btn-primary, a.btn-primary, button.btn-primary {
   display: inline-flex;
   align-items: center;
