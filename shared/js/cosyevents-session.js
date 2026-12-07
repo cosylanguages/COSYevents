@@ -1555,7 +1555,7 @@
       var speakerChip = document.createElement('span');
       var isSpeakerA = qIndex % 2 === 0;
       speakerChip.className = 'edv-speaker-chip ' + (isSpeakerA ? 'speaker-a' : 'speaker-b');
-      speakerChip.textContent = isSpeakerA ? '👤 Speaker A' : '👥 Speaker B';
+      speakerChip.textContent = isSpeakerA ? 'Speaker A' : 'Speaker B';
 
       var numBadge = document.createElement('span');
       numBadge.className = 'edv-prompt-num';

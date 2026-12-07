@@ -167,6 +167,9 @@ html:not([data-theme="dark"]) .filter-btn.active {
 html:not([data-theme="dark"]) .section-title {
   border-bottom: 3px double var(--pl-strong);
   padding-bottom: .4rem;
+  font-family: 'Fraunces', Georgia, serif !important;
+  color: var(--pl-ink) !important;
+  letter-spacing: 0 !important;
 }
 html:not([data-theme="dark"]) .day-cell { border-radius: 2px !important; }
 

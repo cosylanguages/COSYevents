@@ -654,7 +654,7 @@
         var loginBtn = document.createElement('a');
         loginBtn.className = 'cosy-account-login-btn';
         loginBtn.href = loginUrl;
-        loginBtn.textContent = '👤 ' + getTranslation('login', pageLang);
+        loginBtn.textContent = getTranslation('login', pageLang);
         container.appendChild(loginBtn);
       } else {
         var accountUrl = state.baseUrl + 'account.html';
@@ -668,7 +668,7 @@
         chipBtn.setAttribute('aria-expanded', 'false');
         chipBtn.setAttribute('aria-haspopup', 'true');
 
-        chipBtn.appendChild(document.createTextNode('👤 '));
+        chipBtn.appendChild(document.createTextNode(''));
         var nameSpan = document.createElement('span');
         nameSpan.className = 'cosy-chip-name';
         nameSpan.textContent = userDisplayName;
