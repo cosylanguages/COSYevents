@@ -153,7 +153,7 @@
         this.container.innerHTML = `
           <div class="sd-container">
             <div class="sd-empty-state">
-              <span class="sd-empty-icon">⚠️</span>
+              <span class="sd-empty-icon"></span>
               <h3 class="sd-empty-title">Unable to load sessions</h3>
               <p class="sd-empty-msg">Please check your network connection or reload the page.</p>
             </div>
@@ -188,7 +188,7 @@
               <div class="sd-controls-group">
                 <!-- Search Input -->
                 <div class="sd-search-wrapper">
-                  <span class="sd-search-icon" aria-hidden="true">🔍</span>
+                  <span class="sd-search-icon" aria-hidden="true"></span>
                   <input
                     type="text"
                     id="sd-search"
@@ -283,7 +283,7 @@
                 aria-pressed="false"
                 style="margin-left: auto; background: var(--honey-pale, #fff8e7); border-color: rgba(148, 94, 5, 0.25); color: var(--honey-dark, #7d4d03);"
               >
-                ⭐ Saved (<span id="sd-wishlist-count">${this.savedHrefs.size}</span>)
+                Saved (<span id="sd-wishlist-count">${this.savedHrefs.size}</span>)
               </button>
             </div>
           </section>
@@ -630,7 +630,7 @@
         this.cardsGrid.style.display = 'block';
         this.cardsGrid.innerHTML = `
           <div class="sd-empty-state">
-            <span class="sd-empty-icon">🔎</span>
+            <span class="sd-empty-icon"></span>
             <h3 class="sd-empty-title">No matching sessions found</h3>
             <p class="sd-empty-msg">
               No sessions match those filters — try clearing the level or switching languages.
@@ -678,42 +678,42 @@
       const format = session.format || '';
 
       if (format === 'Cinema Club' || club === 'Cinema Club') {
-        return { icon: '🎬', label: 'Scene Screening & Cultural Analysis' };
+        return { icon: '', label: 'Scene Screening & Cultural Analysis' };
       }
       if (format === 'Karaoke Club' || club === 'Karaoke Club') {
-        return { icon: '🎵', label: 'Lyric Deconstruction & Rhythm Practice' };
+        return { icon: '', label: 'Lyric Deconstruction & Rhythm Practice' };
       }
       if (format === 'Long Read' || club === 'Long Reads') {
-        return { icon: '📖', label: 'Literary Parlor Ledger & Extended Text' };
+        return { icon: '', label: 'Literary Parlor Ledger & Extended Text' };
       }
       if (format === 'Games' || club === 'Game Evenings') {
-        return { icon: '🎲', label: 'Parlor Play & Boardgame Immersion' };
+        return { icon: '', label: 'Parlor Play & Boardgame Immersion' };
       }
       if (club === 'Keeping Up with Science') {
-        return { icon: '🔬', label: 'Peer-Reviewed Research & Future Speculation' };
+        return { icon: '', label: 'Peer-Reviewed Research & Future Speculation' };
       }
       if (club === "I Couldn't Help But Wonder") {
-        return { icon: '💭', label: 'Philosophical Dilemmas & Introspection' };
+        return { icon: '', label: 'Philosophical Dilemmas & Introspection' };
       }
       if (club === 'Debatable & Relatable') {
-        return { icon: '⚖️', label: 'Structured Debates & Flash Voting' };
+        return { icon: '', label: 'Structured Debates & Flash Voting' };
       }
       if (club === 'Mind Matters') {
-        return { icon: '🧠', label: 'Subconscious Profiles & Behavioral Prompts' };
+        return { icon: '', label: 'Subconscious Profiles & Behavioral Prompts' };
       }
       if (club === 'The Greatest Quotes') {
-        return { icon: '☕', label: "Café Debates & Philosophers' Ledger" };
+        return { icon: '', label: "Café Debates & Philosophers' Ledger" };
       }
       if (club === "Let's Celebrate") {
-        return { icon: '🎉', label: 'Festivity Traditions & Cultural Customs' };
+        return { icon: '', label: 'Festivity Traditions & Cultural Customs' };
       }
       if (club === 'My Life With & Without') {
-        return { icon: '🪞', label: 'Life Ledger & Counterfactual Reflections' };
+        return { icon: '', label: 'Life Ledger & Counterfactual Reflections' };
       }
       if (club === 'If You Were') {
-        return { icon: '✨', label: 'Perspective Mirror & Role Immersions' };
+        return { icon: '', label: 'Perspective Mirror & Role Immersions' };
       }
-      return { icon: '💬', label: 'Warm-up · Theoretical Rounds · Fluency Outro' };
+      return { icon: '', label: 'Warm-up · Theoretical Rounds · Fluency Outro' };
     }
 
     renderCardHTML(session) {

@@ -157,6 +157,7 @@
       }
     }
     if (!src) return '../../';
+    src = src.split('?')[0].split('#')[0];
     return src.replace('shared/js/cosyevents-session.js', '');
   }
 

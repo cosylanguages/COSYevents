@@ -286,3 +286,6 @@ html:not([data-theme="dark"]) .cosy-club-music-btn {
 
 /* emoji-free templates leave empty icon slots; collapse them */
 .session-decorator-icon:empty, .mn-icon:empty, .game-ev-icon:empty { display: none !important; }
+
+/* empty slots left by emoji-free directory icons */
+.sd-search-icon:empty, .sd-empty-icon:empty, .sd-structure-tag span:empty { display: none !important; }
