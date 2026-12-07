@@ -189,7 +189,7 @@ Your calendar is full, but your attention is not. Today, you will reframe time m
 
 **By the end:** you can discuss time, attention & the politics of productivity and lead "coach a chronic procrastinator" with evidence and concession.
 
-**Grammar focus (target):** Concessive clauses: albeit, whereas, notwithstanding — e.g. The calendar was necessary, albeit exhausting. Whereas some prioritised, others drifted.
+**Language to use in speech:** Concessive clauses: albeit, whereas, notwithstanding — e.g. The calendar was necessary, albeit exhausting. Whereas some prioritised, others drifted.
 
 **Pronunciation:** Stress practice: TEM-pur-ul SKAIR-si-tee, KOG-ni-tiv lohd, deep wurk. Say each word, then use it in a sentence.
 

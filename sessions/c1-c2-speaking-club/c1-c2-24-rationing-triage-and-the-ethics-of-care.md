@@ -189,7 +189,7 @@ Someone waits for care while someone else pays to skip the queue. By the end, yo
 
 **By the end:** you can discuss rationing, triage & the ethics of care and lead "sit on a health prioritisation panel" with evidence and concession.
 
-**Grammar focus (target):** Hedging and modality: may well, could conceivably, tends to — e.g. Not only did the queue ration care, but it also exposed triage. Rarely have I seen such inequality.
+**Language to use in speech:** Hedging and modality: may well, could conceivably, tends to — e.g. Not only did the queue ration care, but it also exposed triage. Rarely have I seen such inequality.
 
 **Pronunciation:** Stress practice: yoo-ni-VUR-sul HELTH-kair, WAY-ting tymz, too-teer kair. Say each word, then use it in a sentence.
 

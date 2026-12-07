@@ -189,7 +189,7 @@ You are asked to prevent illness but not to change the conditions that cause it.
 
 **By the end:** you can discuss prevention, responsibility & the state and lead "debate a sugar tax" with evidence and concession.
 
-**Grammar focus (target):** Concessive clauses: albeit, whereas, notwithstanding — e.g. The prevention was necessary, albeit underfunded. Whereas some acted, others waited.
+**Language to use in speech:** Concessive clauses: albeit, whereas, notwithstanding — e.g. The prevention was necessary, albeit underfunded. Whereas some acted, others waited.
 
 **Pronunciation:** Stress practice: pri-VEN-tiv kair, SKREE-ning, LYF-styl. Say each word, then use it in a sentence.
 

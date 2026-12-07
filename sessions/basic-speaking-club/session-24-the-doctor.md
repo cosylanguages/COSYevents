@@ -189,7 +189,7 @@ The first real conversation many newcomers need is booking a doctor's appointmen
 
 **By the end:** you can book an appointment and say when you are free.
 
-**Grammar focus (target):** Would like + noun; polite requests — e.g. I would like a doctor's appointment, please. Would you like to wait?
+**Language to use in speech:** Would like + noun; polite requests — e.g. I would like a doctor's appointment, please. Would you like to wait?
 
 **Pronunciation:** Stress practice: DOK-ter, a-POINT-ment, HOS-pi-tal. Say each word, then use it in a sentence.
 

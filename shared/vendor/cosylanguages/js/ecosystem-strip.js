@@ -60,7 +60,7 @@
     // in English because the product names and the ecosystem vocabulary are English.
     var STRINGS = {
         en: {
-            brand: 'COSYlanguages Ecosystem:',
+            brand: '🌐 COSYlanguages Ecosystem:',
             label: 'COSYlanguages Ecosystem products',
             trigger: 'Ecosystem',
             menuLabel: 'COSYlanguages ecosystem navigation',
@@ -78,7 +78,7 @@
             groups: { learn: 'Learn & explore', live: 'Live & play', space: 'Your space' }
         },
         fr: {
-            brand: 'Écosystème COSYlanguages :',
+            brand: '🌐 Écosystème COSYlanguages :',
             label: 'Produits de l’écosystème COSYlanguages',
             trigger: 'Écosystème',
             menuLabel: 'Navigation de l’écosystème COSYlanguages',
@@ -96,7 +96,7 @@
             groups: { learn: 'Apprendre et explorer', live: 'Vivre et jouer', space: 'Votre espace' }
         },
         it: {
-            brand: 'Ecosistema COSYlanguages:',
+            brand: '🌐 Ecosistema COSYlanguages:',
             label: 'Prodotti dell’ecosistema COSYlanguages',
             trigger: 'Ecosistema',
             menuLabel: 'Navigazione dell’ecosistema COSYlanguages',
@@ -114,7 +114,7 @@
             groups: { learn: 'Impara ed esplora', live: 'Vivi e gioca', space: 'Il tuo spazio' }
         },
         ru: {
-            brand: 'Экосистема COSYlanguages:',
+            brand: '🌐 Экосистема COSYlanguages:',
             label: 'Продукты экосистемы COSYlanguages',
             trigger: 'Экосистема',
             menuLabel: 'Навигация по экосистеме COSYlanguages',
@@ -132,7 +132,7 @@
             groups: { learn: 'Учиться и исследовать', live: 'Жить и играть', space: 'Ваше пространство' }
         },
         el: {
-            brand: 'Οικοσύστημα COSYlanguages:',
+            brand: '🌐 Οικοσύστημα COSYlanguages:',
             label: 'Προϊόντα οικοσυστήματος COSYlanguages',
             trigger: 'Οικοσύστημα',
             menuLabel: 'Πλοήγηση στο οικοσύστημα COSYlanguages',
@@ -178,6 +178,7 @@
     // shared panel, so the header stays quiet and the two tiers stay in one place.
     function globalTriggerHTML(t) {
         return '<button type="button" class="cosy-global-ecosystem" data-ecosystem-trigger aria-haspopup="dialog" aria-expanded="false">' +
+                '<span class="cosy-global-link-icon" aria-hidden="true">🌐</span>' +
                 '<span class="cosy-global-link-label">' + escapeHTML(t.trigger) + '</span>' +
             '</button>';
     }
@@ -185,10 +186,10 @@
     function globalToolsHTML(t) {
         var nav = t.nav || STRINGS.en.nav;
         return '<a class="cosy-global-login" href="' + escapeHTML(loginUrl()) + '">' +
-                '<span class="cosy-global-link-label">' + escapeHTML(nav.login) + '</span>' +
+                '<span aria-hidden="true">🔐</span><span class="cosy-global-link-label">' + escapeHTML(nav.login) + '</span>' +
             '</a>' +
             '<a class="cosy-global-contact" href="https://wa.me/330766784195?text=Hi!" target="_blank" rel="noopener">' +
-                '<span class="cosy-global-link-label">' + escapeHTML(nav.contact) + '</span>' +
+                '<span aria-hidden="true">💬</span><span class="cosy-global-link-label">' + escapeHTML(nav.contact) + '</span>' +
             '</a>';
     }
 
@@ -254,7 +255,7 @@
     function cardHTML(dest, signedIn, t) {
         var locked = Boolean(dest.isGated && !signedIn);
         var href = locked ? loginUrl(dest.url) : dest.url;
-        var lock = '';
+        var lock = locked ? ' <span class="cosy-eco-card-lock" aria-hidden="true">🔒</span>' : '';
         var aria = locked ? ' aria-label="' + escapeHTML(t.memberCta + ' — ' + dest.label) + '"' : '';
         return '<a class="cosy-strip-link cosy-eco-card' + (locked ? ' is-locked' : '') + '" href="' + escapeHTML(href) + '" data-key="' + escapeHTML(dest.key) + '"' +
             (dest.isGated ? ' data-gated="true"' : '') + (locked ? ' data-locked="true"' : '') + aria + '>' +

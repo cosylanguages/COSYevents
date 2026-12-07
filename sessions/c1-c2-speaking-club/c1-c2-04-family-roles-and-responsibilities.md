@@ -189,7 +189,7 @@ Your parents expect care; your life expects something else. By the end, you will
 
 **By the end:** you can discuss filial piety, care & the family burden and lead "mediate a family dispute" with evidence and concession.
 
-**Grammar focus (target):** Subjunctive and formal stance: It is essential that..., Were I to... — e.g. It is essential that every family voice be heard. Were I to mediate, I would start with care.
+**Language to use in speech:** Subjunctive and formal stance: It is essential that..., Were I to... — e.g. It is essential that every family voice be heard. Were I to mediate, I would start with care.
 
 **Pronunciation:** Stress practice: in-tur-jen-uh-RAY-shun-ul, kair BUR-dun, FIL-ee-ul PY-i-tee. Say each word, then use it in a sentence.
 

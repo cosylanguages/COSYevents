@@ -189,7 +189,7 @@ Imagine you have to coach a friend in debt. Where do you start? By the end, you 
 
 **By the end:** you can discuss saving, status & financial precarity and manage "coach a friend in debt" with reasons and examples.
 
-**Grammar focus (target):** Hedging and concession: seem, tend, although — e.g. I have reviewed my budget for years. I have been saving more lately.
+**Language to use in speech:** Hedging and concession: seem, tend, although — e.g. I have reviewed my budget for years. I have been saving more lately.
 
 **Pronunciation:** Stress practice: dis-POH-zuh-bul IN-kum, IM-puls PUR-chus, SAY-vingz rayt. Say each word, then use it in a sentence.
 

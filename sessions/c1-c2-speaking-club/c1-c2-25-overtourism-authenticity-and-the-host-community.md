@@ -189,7 +189,7 @@ You want to see the world without becoming part of the problem. This deck gives 
 
 **By the end:** you can discuss overtourism, authenticity & the host community and lead "chair a tourism consultation" with evidence and concession.
 
-**Grammar focus (target):** Inversion for emphasis: Not only..., Rarely... — e.g. The tourism was necessary, albeit destructive. Whereas some hosted, others were displaced.
+**Language to use in speech:** Inversion for emphasis: Not only..., Rarely... — e.g. The tourism was necessary, albeit destructive. Whereas some hosted, others were displaced.
 
 **Pronunciation:** Stress practice: oh-vur-TOOR-iz-um, KUL-chur-ul uh-proh-pree-AY-shun, aw-then-TIS-i-tee. Say each word, then use it in a sentence.
 

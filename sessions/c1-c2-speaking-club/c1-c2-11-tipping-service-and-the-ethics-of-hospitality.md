@@ -189,7 +189,7 @@ The bill arrives and the tip is already a political decision. In this session, y
 
 **By the end:** you can discuss tipping, service & the ethics of hospitality and lead "interrogate a restaurant critic" with evidence and concession.
 
-**Grammar focus (target):** Passive and nominalisation — e.g. The bill was paid after the service. The abolition of tipping was debated.
+**Language to use in speech:** Passive and nominalisation — e.g. The bill was paid after the service. The abolition of tipping was debated.
 
 **Pronunciation:** Stress practice: gas-TRON-uh-mee, kun-viv-ee-AL-i-tee, hos-pi-TAL-i-tee. Say each word, then use it in a sentence.
 

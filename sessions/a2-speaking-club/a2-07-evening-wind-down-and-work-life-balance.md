@@ -189,7 +189,7 @@ Imagine you have to protect your evening. Where do you start? Today, you will ta
 
 **By the end:** you can handle "protect your evening" and discuss switching off after work in short turns.
 
-**Grammar focus (target):** Present simple and continuous — e.g. Last week I rested after work. We switched off together.
+**Language to use in speech:** Present simple and continuous — e.g. Last week I rested after work. We switched off together.
 
 **Pronunciation:** Stress practice: rest, skreen tym, ri-LAKS. Say each word, then use it in a sentence.
 

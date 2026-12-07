@@ -189,7 +189,7 @@ You are about to review a restaurant visit. What do you say first? Today, you wi
 
 **By the end:** you can handle "review a restaurant visit" and discuss sharing dishes & splitting the bill in short turns.
 
-**Grammar focus (target):** Present perfect for experience — e.g. Last week I reviewed a restaurant. We shared the dishes together.
+**Language to use in speech:** Present perfect for experience — e.g. Last week I reviewed a restaurant. We shared the dishes together.
 
 **Pronunciation:** Stress practice: MEN-yoo, OR-dur, bil. Say each word, then use it in a sentence.
 

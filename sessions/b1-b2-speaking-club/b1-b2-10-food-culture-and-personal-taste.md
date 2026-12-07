@@ -189,7 +189,7 @@ Picture the scene: you have to plan a sustainable menu. What comes next? Over si
 
 **By the end:** you can discuss cuisine, heritage & the cost of food and manage "plan a sustainable menu" with reasons and examples.
 
-**Grammar focus (target):** Relative clauses and discourse markers — e.g. The menu was planned by the chef. She said she would use local food.
+**Language to use in speech:** Relative clauses and discourse markers — e.g. The menu was planned by the chef. She said she would use local food.
 
 **Pronunciation:** Stress practice: kwi-ZEEN, HER-i-tij, PAL-it. Say each word, then use it in a sentence.
 

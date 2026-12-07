@@ -7711,7 +7711,8 @@ html[data-theme="dark"] .grammar-gap.incorrect {
   align-items: stretch;
 }
 @media (min-width: 900px) {
-  .vocab-grid-10 { grid-template-columns: repeat(5, minmax(0, 1fr)); }
+  .vocab-grid-10 { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+  .vocab-grid-10 > .vocab-card:nth-last-child(-n + 2) { grid-column: span 2; }
 }
 .vocab-grid-10 .vocab-card { padding: 1rem; border-radius: 14px; }
 
@@ -7802,4 +7803,24 @@ body.theme-wonder-amy .lst-item div,
 body.theme-wonder-album .lst-item div,
 body.theme-wonder-watched .lst-item div {
   color: #f1f0f3 !important;
+}
+
+/* Seven round tabs fit one row at desktop width when the pills are compact;
+   the bar still scrolls on narrow screens. */
+@media (min-width: 900px) {
+  .ce-slide-tab {
+    padding: 0.35rem 0.65rem;
+    font-size: 0.76rem;
+  }
+}
+
+@media (min-width: 900px) {
+  .ce-slide-tabs-scroll { overflow-x: visible; }
+  .ce-slide-tabs { flex-wrap: wrap; }
+  .ce-slide-tabs-scroll.is-scrollable,
+  .ce-slide-tabs-scroll.is-scrollable:not(.is-at-start),
+  .ce-slide-tabs-scroll.is-scrollable.is-at-end {
+    -webkit-mask-image: none;
+    mask-image: none;
+  }
 }

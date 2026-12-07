@@ -189,7 +189,7 @@ Imagine you have to coach a friend with a money problem. Where do you start? By 
 
 **By the end:** you can handle "coach a friend with a money problem" and discuss saving, spending & enjoying money in short turns.
 
-**Grammar focus (target):** First conditional and because clauses — e.g. Last week I saved money. We spent less together.
+**Language to use in speech:** First conditional and because clauses — e.g. Last week I saved money. We spent less together.
 
 **Pronunciation:** Stress practice: BUJ-it, sayv, spend. Say each word, then use it in a sentence.
 

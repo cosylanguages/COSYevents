@@ -189,7 +189,7 @@ Imagine you have to choose where to live. Where do you start? In this session, y
 
 **By the end:** you can handle "choose where to live" and discuss city comforts & small-town calm in short turns.
 
-**Grammar focus (target):** Present perfect for experience — e.g. This city is busier, but that town is calmer.
+**Language to use in speech:** Present perfect for experience — e.g. This city is busier, but that town is calmer.
 
 **Pronunciation:** Stress practice: kuh-MYOOT, crowd, KWY-ut. Say each word, then use it in a sentence.
 

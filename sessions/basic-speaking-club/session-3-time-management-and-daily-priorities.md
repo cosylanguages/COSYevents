@@ -189,7 +189,7 @@ Time words are the easiest words to use at A1: today, tomorrow, nine o'clock. Th
 
 **By the end:** you can make an appointment and say a time.
 
-**Grammar focus (target):** Will for plans and offers — e.g. I will sleep early tonight. I will call you in the morning.
+**Language to use in speech:** Will for plans and offers — e.g. I will sleep early tonight. I will call you in the morning.
 
 **Pronunciation:** Stress practice: tighm, klok, ER-lee. Say each word, then use it in a sentence.
 

@@ -189,7 +189,7 @@ You want to buy better and wonder whether it changes anything. Today, you will e
 
 **By the end:** you can discuss ethical consumption, externalities & collective action and lead "cross-examine a brand" with evidence and concession.
 
-**Grammar focus (target):** Passive and nominalisation — e.g. What matters is not the label but the externality. It was the consumption that signalled.
+**Language to use in speech:** Passive and nominalisation — e.g. What matters is not the label but the externality. It was the consumption that signalled.
 
 **Pronunciation:** Stress practice: suh-PLY chayn, GREEN-wosh-ing, SUR-kyuh-lur i-KON-uh-mee. Say each word, then use it in a sentence.
 

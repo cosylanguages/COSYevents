@@ -2,6 +2,10 @@
    COSYlanguages — Session Directory Component Styles
    ========================================================================== */
 
+main.content-container:has(.sd-container) {
+  max-width: 1200px;
+}
+
 .sd-container {
   max-width: 1140px;
   margin: 0 auto;
@@ -476,7 +480,7 @@
 /* ── Cards Grid ────────────────────────────────────────────────────────── */
 .sd-cards-grid {
   display: grid;
-  grid-template-columns: repeat(auto-fill, minmax(min(290px, 100%), 1fr));
+  grid-template-columns: repeat(auto-fill, minmax(min(270px, 100%), 1fr));
   gap: 1.5rem;
 }
 

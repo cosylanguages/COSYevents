@@ -189,7 +189,7 @@ The engagement survey arrives. Nobody feels engaged. By the end, you will interr
 
 **By the end:** you can discuss engagement, autonomy & the managerial ideal and lead "challenge an engagement survey" with evidence and concession.
 
-**Grammar focus (target):** Inversion for emphasis: Not only..., Rarely... — e.g. What matters is not the survey but the autonomy. It was the engagement that felt hollow.
+**Language to use in speech:** Inversion for emphasis: Not only..., Rarely... — e.g. What matters is not the survey but the autonomy. It was the engagement that felt hollow.
 
 **Pronunciation:** Stress practice: aw-TON-uh-mee, rek-ug-NISH-un, PUR-pus. Say each word, then use it in a sentence.
 

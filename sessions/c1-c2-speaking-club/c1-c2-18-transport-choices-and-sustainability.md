@@ -189,7 +189,7 @@ The city wants fewer cars; the suburb wants to keep driving. Today, you will deb
 
 **By the end:** you can discuss transport policy, behaviour & the politics of mobility and lead "defend a congestion charge" with evidence and concession.
 
-**Grammar focus (target):** Hedging and modality: may well, could conceivably, tends to — e.g. The plan was pitched after the consultation. The implementation of the charge was delayed.
+**Language to use in speech:** Hedging and modality: may well, could conceivably, tends to — e.g. The plan was pitched after the consultation. The implementation of the charge was delayed.
 
 **Pronunciation:** Stress practice: kun-JES-chun, i-MISH-unz, IN-fruh-struk-chur. Say each word, then use it in a sentence.
 

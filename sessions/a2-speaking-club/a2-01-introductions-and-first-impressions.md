@@ -189,7 +189,7 @@ You are about to meet a new neighbour. What do you say first? In this session, y
 
 **By the end:** you can handle "meet a new neighbour" and discuss first impressions & small talk in short turns.
 
-**Grammar focus (target):** Present simple and continuous — e.g. I usually meet new people at work, but today I am meeting a neighbour.
+**Language to use in speech:** Present simple and continuous — e.g. I usually meet new people at work, but today I am meeting a neighbour.
 
 **Pronunciation:** Stress practice: NAY-buh, KOL-eeg, NIK-naym. Say each word, then use it in a sentence.
 

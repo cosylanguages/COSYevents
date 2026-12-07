@@ -936,7 +936,7 @@ ${s.lead}
 
 **By the end:** ${s.can_do || ''}
 
-**Grammar focus (target):** ${s.grammar_focus || ''} — e.g. ${s.grammar_example || ''}
+**Language to use in speech:** ${s.grammar_focus || ''} — e.g. ${s.grammar_example || ''}
 
 **Pronunciation:** ${s.pronunciation || ''}
 

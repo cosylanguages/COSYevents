@@ -189,7 +189,7 @@ Travel gives beginners a reason to ask questions. Round 4 is a hotel desk, where
 
 **By the end:** you can check in at a hotel and ask about breakfast.
 
-**Grammar focus (target):** Present simple: be, like, want, need — e.g. I need a ticket. I want to check in at the hotel.
+**Language to use in speech:** Present simple: be, like, want, need — e.g. I need a ticket. I want to check in at the hotel.
 
 **Pronunciation:** Stress practice: TRAV-el, TIK-it, ho-TEL. Say each word, then use it in a sentence.
 

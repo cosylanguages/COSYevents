@@ -189,7 +189,7 @@ Prices are numbers you already know. This session puts them to work at a shop co
 
 **By the end:** you can pay in a shop and ask about the price.
 
-**Grammar focus (target):** Would like + noun; polite requests — e.g. I would like a new card, please. Would you like to pay in cash?
+**Language to use in speech:** Would like + noun; polite requests — e.g. I would like a new card, please. Would you like to pay in cash?
 
 **Pronunciation:** Stress practice: MUN-ee, prighs, cheep. Say each word, then use it in a sentence.
 

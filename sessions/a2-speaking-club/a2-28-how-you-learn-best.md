@@ -189,7 +189,7 @@ Your task today: plan a study session. What language do you need? By the end, yo
 
 **By the end:** you can handle "plan a study session" and discuss how you learn best in short turns.
 
-**Grammar focus (target):** Comparatives and superlatives — e.g. I am going to plan a study session this week. I think it will help.
+**Language to use in speech:** Comparatives and superlatives — e.g. I am going to plan a study session this week. I think it will help.
 
 **Pronunciation:** Stress practice: ri-VYOO, ik-SPLAYN, PRAK-tis. Say each word, then use it in a sentence.
 

@@ -189,7 +189,7 @@ You are about to visit a pharmacy. What do you say first? In this session, you w
 
 **By the end:** you can handle "visit a pharmacy" and discuss small habits, better health in short turns.
 
-**Grammar focus (target):** Past simple for stories — e.g. I have visited a pharmacy before. Have you ever asked for medicine?
+**Language to use in speech:** Past simple for stories — e.g. I have visited a pharmacy before. Have you ever asked for medicine?
 
 **Pronunciation:** Stress practice: SIMP-tum, uh-POYNT-munt, FAR-muh-see. Say each word, then use it in a sentence.
 

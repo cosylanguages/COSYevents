@@ -189,7 +189,7 @@ Picture the scene: you have to ask a local for advice. What comes next? In this 
 
 **By the end:** you can handle "ask a local for advice" and discuss travelling with curiosity in short turns.
 
-**Grammar focus (target):** Present simple and continuous — e.g. If I ask a local, I will learn because it is friendly.
+**Language to use in speech:** Present simple and continuous — e.g. If I ask a local, I will learn because it is friendly.
 
 **Pronunciation:** Stress practice: JUR-nee, soo-vuh-NEER, loh-KUL. Say each word, then use it in a sentence.
 

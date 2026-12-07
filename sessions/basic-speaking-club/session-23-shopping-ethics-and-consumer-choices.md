@@ -189,7 +189,7 @@ mistakes: []
 
 **By the end:** you can ask where food is from and return something.
 
-**Grammar focus (target):** There is / there are; Please + verb — e.g. There is a local shop near me. Please buy the local food.
+**Language to use in speech:** There is / there are; Please + verb — e.g. There is a local shop near me. Please buy the local food.
 
 **Pronunciation:** Stress practice: shop, bigh, LOH-kul. Say each word, then use it in a sentence.
 

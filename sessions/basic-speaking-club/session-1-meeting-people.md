@@ -189,7 +189,7 @@ You are at the club for the first time. Someone says hello. What do you say next
 
 **By the end:** you can meet someone new and ask two simple questions.
 
-**Grammar focus (target):** Present simple: be, like, want, need — e.g. I am new here. I want to meet people.
+**Language to use in speech:** Present simple: be, like, want, need — e.g. I am new here. I want to meet people.
 
 **Pronunciation:** Stress practice: naym, he-LO, frend. Say each word, then use it in a sentence.
 

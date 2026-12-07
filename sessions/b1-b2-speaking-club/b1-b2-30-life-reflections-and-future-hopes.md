@@ -189,7 +189,7 @@ Picture the scene: you have to advise your younger self. What comes next? Over s
 
 **By the end:** you can discuss purpose, regret & the good life and manage "advise your younger self" with reasons and examples.
 
-**Grammar focus (target):** Hedging and concession: seem, tend, although — e.g. He must be reflective. She might change her plans. It could be true.
+**Language to use in speech:** Hedging and concession: seem, tend, although — e.g. He must be reflective. She might change her plans. It could be true.
 
 **Pronunciation:** Stress practice: LEG-uh-see, PUR-pus, ri-GRET. Say each word, then use it in a sentence.
 

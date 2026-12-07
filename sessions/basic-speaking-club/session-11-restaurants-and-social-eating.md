@@ -189,7 +189,7 @@ Ordering food is the most useful A1 conversation there is. Round 4 runs it twice
 
 **By the end:** you can order a meal and ask for the bill.
 
-**Grammar focus (target):** There is / there are; Please + verb — e.g. There is a menu on the table. Please order the soup.
+**Language to use in speech:** There is / there are; Please + verb — e.g. There is a menu on the table. Please order the soup.
 
 **Pronunciation:** Stress practice: MEN-yoo, WAY-ter, TAY-bul. Say each word, then use it in a sentence.
 

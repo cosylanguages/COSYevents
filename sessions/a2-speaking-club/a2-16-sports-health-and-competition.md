@@ -189,7 +189,7 @@ You are about to interview a club coach. What do you say first? By the end, you 
 
 **By the end:** you can handle "interview a club coach" and discuss competition, teamwork & health in short turns.
 
-**Grammar focus (target):** Comparatives and superlatives — e.g. If I join the club, I will train because it is fun.
+**Language to use in speech:** Comparatives and superlatives — e.g. If I join the club, I will train because it is fun.
 
 **Pronunciation:** Stress practice: kohch, teem, mach. Say each word, then use it in a sentence.
 

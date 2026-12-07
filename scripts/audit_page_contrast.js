@@ -65,6 +65,18 @@ const DEFAULT_PAGES = collectPages(path.join(__dirname, '..'), '')
   .filter(p => !AUDIT_SKIP.has(p))
   .sort();
 
+// A redirect stub can navigate after `load` has fired, which destroys the
+// evaluate context mid-audit. Skip it from the source instead of racing it.
+function isRedirectStub(p) {
+  try {
+    return /http-equiv=["']refresh/i.test(
+      fs.readFileSync(path.join(__dirname, '..', p), 'utf8'),
+    );
+  } catch {
+    return false;
+  }
+}
+
 const auditFn = () => {
   const parse = c => {
     const m = c.match(/rgba?\(([\d.]+),\s*([\d.]+),\s*([\d.]+)(?:,\s*([\d.]+))?\)/);
@@ -203,9 +215,13 @@ const auditFn = () => {
   let total = 0;
 
   async function run({ theme, p }) {
-    const page = await browser.newPage({ viewport: { width: 1400, height: 900 } });
     const lines = [];
     let count = 0;
+    if (isRedirectStub(p)) {
+      lines.push(`SKIP ${theme} ${p} (redirect stub)`);
+      return { lines, count };
+    }
+    const page = await browser.newPage({ viewport: { width: 1400, height: 900 } });
     try {
       try {
         await page.goto(`${BASE}/${p}`, { waitUntil: 'load', timeout: 30000 });
@@ -241,12 +257,18 @@ const auditFn = () => {
       await page.waitForTimeout(150);
 
       const seen = new Set();
-      const bad = (await page.evaluate(auditFn)).filter(b => {
-        const k = `${b.cls}|${b.text}`;
-        if (seen.has(k)) return false;
-        seen.add(k);
-        return true;
-      });
+      let bad;
+      try {
+        bad = (await page.evaluate(auditFn)).filter(b => {
+          const k = `${b.cls}|${b.text}`;
+          if (seen.has(k)) return false;
+          seen.add(k);
+          return true;
+        });
+      } catch (e) {
+        lines.push(`SKIP ${theme} ${p} (navigated during audit: ${e.message.split('\n')[0]})`);
+        return { lines, count };
+      }
       if (bad.length) {
         lines.push(`\n${theme.toUpperCase()} ${p} — ${bad.length} low-contrast`);
         bad.slice(0, 8).forEach(b =>

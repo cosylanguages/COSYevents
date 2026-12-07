@@ -189,7 +189,7 @@ Your task today: renegotiate a deadline. What language do you need? Today, you w
 
 **By the end:** you can discuss priorities, deadlines & saying no and manage "renegotiate a deadline" with reasons and examples.
 
-**Grammar focus (target):** Passive voice and reported speech — e.g. I have prioritised deadlines for years. I have been saying no lately.
+**Language to use in speech:** Passive voice and reported speech — e.g. I have prioritised deadlines for years. I have been saying no lately.
 
 **Pronunciation:** Stress practice: proh-KRAS-ti-nayt, pry-OR-i-tyz, DED-lyn. Say each word, then use it in a sentence.
 

@@ -189,7 +189,7 @@ What would you say if you had to host a work podcast? Today, you will discuss wh
 
 **By the end:** you can handle "host a work podcast" and discuss what makes work worth it in short turns.
 
-**Grammar focus (target):** Present simple and continuous — e.g. I have talked about job satisfaction before. Have you ever asked for a change?
+**Language to use in speech:** Present simple and continuous — e.g. I have talked about job satisfaction before. Have you ever asked for a change?
 
 **Pronunciation:** Stress practice: moh-ti-VAY-shun, ri-WORD, MAN-uh-jur. Say each word, then use it in a sentence.
 

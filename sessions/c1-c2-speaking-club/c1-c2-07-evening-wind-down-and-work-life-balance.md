@@ -189,7 +189,7 @@ Your phone says 'always on'. Your body says 'not again'. Over six rounds, you wi
 
 **By the end:** you can discuss work-life balance in an always-on economy and lead "mediate an always-on dispute" with evidence and concession.
 
-**Grammar focus (target):** Inversion for emphasis: Not only..., Rarely... — e.g. The policy was negotiated after the dispute. The implementation of the boundary was delayed.
+**Language to use in speech:** Inversion for emphasis: Not only..., Rarely... — e.g. The policy was negotiated after the dispute. The implementation of the boundary was delayed.
 
 **Pronunciation:** Stress practice: di-TACH-munt, roo-mi-NAY-shun, AWL-wayz-on KUL-chur. Say each word, then use it in a sentence.
 

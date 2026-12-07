@@ -189,7 +189,7 @@ Imagine you have to navigate without a phone. Where do you start? Today, you wil
 
 **By the end:** you can discuss navigation, access & independence and manage "navigate without a phone" with reasons and examples.
 
-**Grammar focus (target):** Passive voice and reported speech — e.g. I have navigated without a phone for years. I have been using landmarks lately.
+**Language to use in speech:** Passive voice and reported speech — e.g. I have navigated without a phone for years. I have been using landmarks lately.
 
 **Pronunciation:** Stress practice: sens of di-REK-shun, aw-TON-uh-mee, SPAY-shul uh-WAIR-nis. Say each word, then use it in a sentence.
 

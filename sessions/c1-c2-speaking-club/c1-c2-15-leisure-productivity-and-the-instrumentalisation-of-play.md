@@ -189,7 +189,7 @@ You finish a hobby and immediately ask whether it was productive. This deck give
 
 **By the end:** you can discuss leisure, productivity & the instrumentalisation of play and lead "coach a burnt-out hobbyist" with evidence and concession.
 
-**Grammar focus (target):** Concessive clauses: albeit, whereas, notwithstanding — e.g. What matters is not the hobby but the play. It was the productivity that ruined it.
+**Language to use in speech:** Concessive clauses: albeit, whereas, notwithstanding — e.g. What matters is not the hobby but the play. It was the productivity that ruined it.
 
 **Pronunciation:** Stress practice: MAS-tuh-ree, di-LIB-ur-ut PRAK-tis, floh. Say each word, then use it in a sentence.
 

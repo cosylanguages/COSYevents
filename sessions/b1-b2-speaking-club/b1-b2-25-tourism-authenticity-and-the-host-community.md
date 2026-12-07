@@ -189,7 +189,7 @@ Picture the scene: you have to plan a responsible trip. What comes next? In this
 
 **By the end:** you can discuss tourism, authenticity & the host community and manage "plan a responsible trip" with reasons and examples.
 
-**Grammar focus (target):** Present perfect simple and continuous — e.g. If we plan a responsible trip, we will spend locally. If I had more time, I would stay longer.
+**Language to use in speech:** Present perfect simple and continuous — e.g. If we plan a responsible trip, we will spend locally. If I had more time, I would stay longer.
 
 **Pronunciation:** Stress practice: mas TOOR-iz-um, KUL-chur-ul uh-proh-pree-AY-shun, aw-then-TIS-i-tee. Say each word, then use it in a sentence.
 

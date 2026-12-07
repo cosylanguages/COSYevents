@@ -189,7 +189,7 @@ A cafe you loved has become a boutique hotel. Today, you will debate gentrificat
 
 **By the end:** you can discuss gentrification, displacement & the right to the city and lead "argue a planning case" with evidence and concession.
 
-**Grammar focus (target):** Cleft sentences: What matters is..., It is ... that... — e.g. The consultation was necessary, albeit tense. Whereas some gained, others were displaced.
+**Language to use in speech:** Cleft sentences: What matters is..., It is ... that... — e.g. The consultation was necessary, albeit tense. Whereas some gained, others were displaced.
 
 **Pronunciation:** Stress practice: jen-tri-fi-KAY-shun, HOW-zing uh-for-duh-BIL-i-tee, SPAY-shul JUS-tis. Say each word, then use it in a sentence.
 

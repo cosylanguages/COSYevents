@@ -189,7 +189,7 @@ Ten work words, one opinion question, and a small conversation at a shop counter
 
 **By the end:** you can ask about a job and talk about hours and money.
 
-**Grammar focus (target):** Can for ability and requests — e.g. I can start work at nine. Can you help me with the computer?
+**Language to use in speech:** Can for ability and requests — e.g. I can start work at nine. Can you help me with the computer?
 
 **Pronunciation:** Stress practice: job, OF-is, bos. Say each word, then use it in a sentence.
 

@@ -514,3 +514,119 @@ html[data-theme="dark"] .round-block.lst [style*="background:#FAF7F2"],
 html[data-theme="dark"] .round-block.lst [style*="background: #FAF7F2"] {
   background: var(--cosy-color-surface-raised, #222b22) !important;
 }
+
+
+/* Dark-by-design hubs still carry light cards. The page-wide heading ink is
+   light there, so a light card needs its own dark heading ink. */
+body.theme-cinema .power-play-box h2,
+body.theme-cinema .club-sidebar-box .sidebar-title,
+body.theme-cinema .game-ev-card h3 {
+  color: var(--sage-deep, #062b2d) !important;
+}
+
+body.theme-cinema .club-sidebar-box .sec-p,
+body.theme-cinema .club-sidebar-box .sec-p strong {
+  color: var(--ink, #28251d) !important;
+}
+
+/* ─── Dark-by-design club pages ───────────────────────────────────────────
+   theme-cinema and the science decks invert the page, but a handful of
+   components keep the light palette's white surface. The editorial layer
+   then inherits the light ink onto them, which is where these pairs came
+   from. Keep the dark-page text light and the one white filter rail dark. */
+body.theme-cinema .back-link,
+body.theme-wonder-watched .back-link,
+body[class*="theme-science"]:not(.theme-science-light) .back-link {
+  color: #efe7da !important;
+}
+body.theme-cinema .history-session em,
+body[class*="theme-science"]:not(.theme-science-light) .history-session em {
+  color: #cfc3b2 !important;
+}
+body.theme-cinema .event-card-desc,
+body[class*="theme-science"]:not(.theme-science-light) .event-card-desc {
+  color: #cfc3b2 !important;
+}
+body.theme-cinema .filter-btn,
+body[class*="theme-science"]:not(.theme-science-light) .filter-btn {
+  color: #1c211e !important;
+}
+body.theme-cinema .filter-btn.active,
+body[class*="theme-science"]:not(.theme-science-light) .filter-btn.active {
+  color: #ffffff !important;
+}
+html[data-theme="dark"] body.theme-cinema .filter-btn,
+html[data-theme="dark"] body[class*="theme-science"]:not(.theme-science-light) .filter-btn {
+  color: #f4efe3 !important;
+}
+html[data-theme="dark"] body.theme-cinema .filter-btn.active,
+html[data-theme="dark"] body[class*="theme-science"]:not(.theme-science-light) .filter-btn.active {
+  color: #ffffff !important;
+}
+body.theme-cinema .sd-pills-label {
+  color: #cfc3b2 !important;
+}
+body.theme-cinema .sd-card,
+body.theme-cinema .sd-card-title a {
+  color: #f4ebdd !important;
+}
+
+/* Session cards use a teal or indigo fill with white text; a generic link
+   rule otherwise wins on the localized hubs. */
+body .view-btn {
+  color: #ffffff !important;
+}
+
+/* Live classroom panels are white surfaces in light mode. In dark mode the
+   panel itself was still white while the editorial heading switched to cream. */
+html[data-theme="dark"] .live-panel,
+html[data-theme="dark"] .live-session-panel,
+html[data-theme="dark"] .live-room-panel,
+html[data-theme="dark"] .live-status,
+body.theme-dark .live-panel,
+body.theme-dark .live-session-panel,
+body.theme-dark .live-room-panel,
+body.theme-dark .live-status {
+  background: #1b211e !important;
+  color: #f4efe3 !important;
+  border-color: rgba(244, 239, 227, 0.18) !important;
+}
+html[data-theme="dark"] .live-eyebrow,
+body.theme-dark .live-eyebrow { color: #8fd8b8 !important; }
+html[data-theme="dark"] .live-intro > p,
+body.theme-dark .live-intro > p { color: #cfc3b2 !important; }
+html[data-theme="dark"] .live-panel h2,
+body.theme-dark .live-panel h2 { color: #f4efe3 !important; }
+
+/* The session footer keeps dark ink on the dark cinema/science page. */
+body.theme-cinema footer,
+body.theme-wonder-watched footer,
+body[class*="theme-science"]:not(.theme-science-light) footer,
+body.theme-cinema footer h1,
+body.theme-cinema footer h2,
+body.theme-cinema footer h3,
+body.theme-cinema footer h4,
+body.theme-cinema footer p,
+body.theme-cinema footer a,
+body.theme-cinema footer span,
+body.theme-cinema .fb-name,
+body.theme-cinema .footer-bottom,
+body.theme-wonder-watched footer a,
+body.theme-wonder-watched footer h3,
+body.theme-wonder-watched .fb-name {
+  color: #efe7da !important;
+}
+/* Game Evenings keeps a paper footer, so the light footer ink above must not
+   follow it there. */
+body.theme-cinema footer[style*="#fdfdfd"],
+body.theme-cinema footer[style*="#fdfdfd"] * {
+  color: var(--muted, #5c5957) !important;
+}
+body.theme-cinema footer a,
+body.theme-wonder-watched footer a {
+  text-decoration-color: rgba(239, 231, 218, 0.5) !important;
+}
+body.theme-cinema .pinned-challenges-section > h3,
+body[class*="theme-science"]:not(.theme-science-light) .pinned-challenges-section > h3 {
+  color: #efe7da !important;
+}

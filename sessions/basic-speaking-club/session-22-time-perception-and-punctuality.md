@@ -189,7 +189,7 @@ Being late is a cultural topic you can handle with three words: sorry, bus, wait
 
 **By the end:** you can say sorry for being late and explain why.
 
-**Grammar focus (target):** Past simple: was / were — e.g. Yesterday I was early. The bus was late.
+**Language to use in speech:** Past simple: was / were — e.g. Yesterday I was early. The bus was late.
 
 **Pronunciation:** Stress practice: MIN-it, our, ER-lee. Say each word, then use it in a sentence.
 

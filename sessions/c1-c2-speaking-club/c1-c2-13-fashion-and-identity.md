@@ -189,7 +189,7 @@ You love a jacket and hate what its supply chain hides. Today, you will analyse 
 
 **By the end:** you can discuss ethical fashion & the contradictions of capitalism and lead "debate a fashion label" with evidence and concession.
 
-**Grammar focus (target):** Inversion for emphasis: Not only..., Rarely... — e.g. It is essential that every claim be tested. Were I to buy, I would ask for the supply chain.
+**Language to use in speech:** Inversion for emphasis: Not only..., Rarely... — e.g. It is essential that every claim be tested. Were I to buy, I would ask for the supply chain.
 
 **Pronunciation:** Stress practice: fast FASH-un, see-mee-OT-iks, SUB-kul-chur. Say each word, then use it in a sentence.
 

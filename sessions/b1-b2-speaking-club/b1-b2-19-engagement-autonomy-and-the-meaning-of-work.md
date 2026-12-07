@@ -189,7 +189,7 @@ What would you say if you had to discuss a motivation problem? Today, you will d
 
 **By the end:** you can discuss engagement, autonomy & the meaning of work and manage "discuss a motivation problem" with reasons and examples.
 
-**Grammar focus (target):** Present perfect simple and continuous — e.g. I have discussed motivation for years. I have been reviewing engagement lately.
+**Language to use in speech:** Present perfect simple and continuous — e.g. I have discussed motivation for years. I have been reviewing engagement lately.
 
 **Pronunciation:** Stress practice: aw-TON-uh-mee, rek-ug-NISH-un, PUR-pus. Say each word, then use it in a sentence.
 

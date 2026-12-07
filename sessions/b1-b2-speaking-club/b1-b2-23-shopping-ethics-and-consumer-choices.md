@@ -189,7 +189,7 @@ Your task today: question a green claim. What language do you need? Today, you w
 
 **By the end:** you can discuss supply chains, greenwashing & consumer power and manage "question a green claim" with reasons and examples.
 
-**Grammar focus (target):** Modals of deduction: must, might, could — e.g. The green claim was questioned by journalists. She said she would prove it.
+**Language to use in speech:** Modals of deduction: must, might, could — e.g. The green claim was questioned by journalists. She said she would prove it.
 
 **Pronunciation:** Stress practice: suh-PLY chayn, fols klaymz, SUR-kyuh-lur i-KON-uh-mee. Say each word, then use it in a sentence.
 

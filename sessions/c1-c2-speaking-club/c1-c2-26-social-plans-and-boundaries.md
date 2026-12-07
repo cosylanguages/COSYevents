@@ -189,7 +189,7 @@ A friend asks for your evening and you have nothing left to give. In this sessio
 
 **By the end:** you can discuss boundaries, assertiveness & the social contract and lead "coach a people-pleaser" with evidence and concession.
 
-**Grammar focus (target):** Cleft sentences: What matters is..., It is ... that... — e.g. What matters is not the boundary but the negotiation. It was the refusal that clarified.
+**Language to use in speech:** Cleft sentences: What matters is..., It is ... that... — e.g. What matters is not the boundary but the negotiation. It was the refusal that clarified.
 
 **Pronunciation:** Stress practice: BOWN-duh-ree, FOH-moh, kuh-MIT-munt. Say each word, then use it in a sentence.
 
