@@ -20,7 +20,7 @@ const PRODUCTS = ['languages', 'events', 'games', 'practice', 'platform', 'data'
 const ATTRIBUTES = new Set(['alt', 'title', 'aria-label', 'placeholder', 'content', 'value', 'label']);
 const TEXT_LINE = /(^|[^A-Za-z0-9_.-])COSY(?![\w-])(?!\.[A-Za-z])/;
 // Approved brand phrases: the brand stands alone on purpose in these names.
-const ALLOWED_PHRASES = ['COSY Immersion'];
+const ALLOWED_PHRASES = ['COSY Immersion', 'COSY Speaking Club'];
 const withoutAllowed = (text) => ALLOWED_PHRASES.reduce((acc, phrase) => acc.split(phrase).join(' '), text);
 const PROSE = /\bCOSY (?=[a-z])/;
 
