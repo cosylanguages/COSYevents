@@ -7824,3 +7824,15 @@ body.theme-wonder-watched .lst-item div {
     mask-image: none;
   }
 }
+
+/* floating session controls: printed tabs */
+html:not([data-theme="dark"]) .edv-phrases-fab,
+html:not([data-theme="dark"]) [data-ecosystem-trigger] {
+  border-radius: 2px !important;
+  border: 2px solid var(--pl-strong, #1c1917) !important;
+  background: var(--pl-card, #faf7f2) !important;
+  color: var(--pl-ink, #1c1917) !important;
+  box-shadow: 3px 3px 0 var(--pl-strong, #1c1917) !important;
+  font-family: 'Fraunces', Georgia, serif !important;
+  font-weight: 600 !important;
+}
