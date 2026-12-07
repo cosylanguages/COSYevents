@@ -2,7 +2,7 @@
 
 ## 1. Visual Identity & Design Philosophy
 
-COSYevents is the central practice, event, and session hub within the COSYlanguages static web application ecosystem. The design philosophy centers on **warm, calm, distraction-free language practice** ("Cosy Immersion").
+COSYevents is the central practice, event, and session hub within the COSYlanguages static web application ecosystem. The design philosophy centers on **warm, calm, distraction-free language practice** ("COSY Immersion").
 
 ### Core UX Principles
 1. **Low Cognitive Load & Clarity:** Beginners (A1) and advanced learners alike should focus on conversation, prompt cards, and practice exercises without visual clutter or intrusive UI elements.
