@@ -6760,16 +6760,10 @@ body.theme-dark .session-jump-link.active {
 }
 
 .ce-slide-tabs-scroll.is-scrollable {
-  -webkit-mask-image: linear-gradient(to right, #000 0, #000 calc(100% - 28px), transparent 100%);
-  mask-image: linear-gradient(to right, #000 0, #000 calc(100% - 28px), transparent 100%);
 }
 .ce-slide-tabs-scroll.is-scrollable:not(.is-at-start) {
-  -webkit-mask-image: linear-gradient(to right, transparent 0, #000 28px, #000 calc(100% - 28px), transparent 100%);
-  mask-image: linear-gradient(to right, transparent 0, #000 28px, #000 calc(100% - 28px), transparent 100%);
 }
 .ce-slide-tabs-scroll.is-scrollable.is-at-end {
-  -webkit-mask-image: linear-gradient(to right, transparent 0, #000 28px, #000 100%);
-  mask-image: linear-gradient(to right, transparent 0, #000 28px, #000 100%);
 }
 
 .ce-slide-mode-toggle { align-self: flex-end; }
