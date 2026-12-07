@@ -15,7 +15,10 @@
  * removes the host's own link. COSYplatform is gated; the session is read from the shared
  * Supabase storage key "cosy-auth" (same key every COSYlanguages site writes), and the dock
  * updates live when the visitor signs in or out in another tab.
-
+ *
+ * Add `data-theme-toggle` to the mount to opt into the shared theme engine (dark mode): the
+ * saved or system theme is applied on load and, when the page has no theme control of its own,
+ * a toggle is added to the dock's trailing slot. Pages without the attribute are not touched.
  */
 
 (function () {
@@ -26,23 +29,23 @@
     // Free / open sites every visitor sees, in canonical order. The host's own entry is
     // dropped via data-self.
     var PUBLIC_DESTINATIONS = [
-        { key: 'languages', label: 'COSYlanguages', icon: '', url: BASE + 'COSYlanguages/', promise: 'Lessons, teachers and the whole map', group: 'learn' },
-        { key: 'data',      label: 'COSYdata',      icon: '', url: BASE + 'COSYdata/',      promise: 'Vocabulary, dictionaries and open data', group: 'learn' },
-        { key: 'tools',     label: 'COSYtools',     icon: '', url: BASE + 'COSYtools/',     promise: 'Conjugation, grammar and reference tools', group: 'learn' },
-        { key: 'practice',  label: 'COSYpractice',  icon: '', url: BASE + 'COSYpractice/',  promise: 'Daily drills and speaking prompts', group: 'learn' },
-        { key: 'manuals',   label: 'COSYmanuals',   icon: '', url: BASE + 'COSYmanuals/',   promise: 'Grammar manuals and textbooks', group: 'learn' },
-        { key: 'events',    label: 'COSYevents',    icon: '', url: BASE + 'COSYevents/',    promise: 'Speaking clubs and live workshops', group: 'live' },
-        { key: 'games',     label: 'COSYgames',     icon: '', url: BASE + 'COSYgames/',     promise: 'Games that make practice feel like play', group: 'live' },
-        { key: 'magazine',  label: 'COSYmagazine',  icon: '', url: BASE + 'COSYmagazine/',  promise: 'Articles, guides and podcasts', group: 'live' },
-        { key: 'world',     label: 'COSYworld',     icon: '', url: BASE + 'COSYworld/',     promise: 'An open world for language adventures', group: 'live' }
+        { key: 'languages', label: 'COSYlanguages', icon: '🏠', url: BASE + 'COSYlanguages/', promise: 'Lessons, teachers and the whole map', group: 'learn' },
+        { key: 'data',      label: 'COSYdata',      icon: '📊', url: BASE + 'COSYdata/',      promise: 'Vocabulary, dictionaries and open data', group: 'learn' },
+        { key: 'tools',     label: 'COSYtools',     icon: '🔎', url: BASE + 'COSYtools/',     promise: 'Conjugation, grammar and reference tools', group: 'learn' },
+        { key: 'practice',  label: 'COSYpractice',  icon: '🗣️', url: BASE + 'COSYpractice/',  promise: 'Daily drills and speaking prompts', group: 'learn' },
+        { key: 'manuals',   label: 'COSYmanuals',   icon: '📖', url: BASE + 'COSYmanuals/',   promise: 'Grammar manuals and textbooks', group: 'learn' },
+        { key: 'events',    label: 'COSYevents',    icon: '🎉', url: BASE + 'COSYevents/',    promise: 'Speaking clubs and live workshops', group: 'live' },
+        { key: 'games',     label: 'COSYgames',     icon: '🎮', url: BASE + 'COSYgames/',     promise: 'Games that make practice feel like play', group: 'live' },
+        { key: 'magazine',  label: 'COSYmagazine',  icon: '📰', url: BASE + 'COSYmagazine/',  promise: 'Articles, guides and podcasts', group: 'live' },
+        { key: 'world',     label: 'COSYworld',     icon: '🧭', url: BASE + 'COSYworld/',     promise: 'An open world for language adventures', group: 'live' }
     ];
 
     // The reserved tier. These stay visible to everyone so the two ecosystems are legible;
     // signed-out visitors get a locked card that leads to sign-in, signed-in visitors get
     // the live link. Role checks remain on COSYplatform and the live room, not here.
     var MEMBER_DESTINATIONS = [
-        { key: 'platform', label: 'COSYplatform', icon: '', url: BASE + 'COSYplatform/hub.html', promise: 'Your courses, progress and class space', group: 'space', isGated: true },
-        { key: 'live-classroom', label: 'Live classroom', icon: '', url: BASE + 'COSYevents/live-classroom.html', promise: 'Join a booked speaking-club room', group: 'space', isGated: true }
+        { key: 'platform', label: 'COSYplatform', icon: '🧑‍🏫', url: BASE + 'COSYplatform/hub.html', promise: 'Your courses, progress and class space', group: 'space', isGated: true },
+        { key: 'live-classroom', label: 'Live classroom', icon: '🎥', url: BASE + 'COSYevents/live-classroom.html', promise: 'Join a booked speaking-club room', group: 'space', isGated: true }
     ];
 
     var GROUPS = [
@@ -57,7 +60,7 @@
     // in English because the product names and the ecosystem vocabulary are English.
     var STRINGS = {
         en: {
-            brand: 'COSYlanguages Ecosystem:',
+            brand: '🌐 COSYlanguages Ecosystem:',
             label: 'COSYlanguages Ecosystem products',
             trigger: 'Ecosystem',
             menuLabel: 'COSYlanguages ecosystem navigation',
@@ -75,7 +78,7 @@
             groups: { learn: 'Learn & explore', live: 'Live & play', space: 'Your space' }
         },
         fr: {
-            brand: 'Écosystème COSYlanguages :',
+            brand: '🌐 Écosystème COSYlanguages :',
             label: 'Produits de l’écosystème COSYlanguages',
             trigger: 'Écosystème',
             menuLabel: 'Navigation de l’écosystème COSYlanguages',
@@ -93,7 +96,7 @@
             groups: { learn: 'Apprendre et explorer', live: 'Vivre et jouer', space: 'Votre espace' }
         },
         it: {
-            brand: 'Ecosistema COSYlanguages:',
+            brand: '🌐 Ecosistema COSYlanguages:',
             label: 'Prodotti dell’ecosistema COSYlanguages',
             trigger: 'Ecosistema',
             menuLabel: 'Navigazione dell’ecosistema COSYlanguages',
@@ -111,7 +114,7 @@
             groups: { learn: 'Impara ed esplora', live: 'Vivi e gioca', space: 'Il tuo spazio' }
         },
         ru: {
-            brand: 'Экосистема COSYlanguages:',
+            brand: '🌐 Экосистема COSYlanguages:',
             label: 'Продукты экосистемы COSYlanguages',
             trigger: 'Экосистема',
             menuLabel: 'Навигация по экосистеме COSYlanguages',
@@ -129,7 +132,7 @@
             groups: { learn: 'Учиться и исследовать', live: 'Жить и играть', space: 'Ваше пространство' }
         },
         el: {
-            brand: 'Οικοσύστημα COSYlanguages:',
+            brand: '🌐 Οικοσύστημα COSYlanguages:',
             label: 'Προϊόντα οικοσυστήματος COSYlanguages',
             trigger: 'Οικοσύστημα',
             menuLabel: 'Πλοήγηση στο οικοσύστημα COSYlanguages',
@@ -175,7 +178,7 @@
     // shared panel, so the header stays quiet and the two tiers stay in one place.
     function globalTriggerHTML(t) {
         return '<button type="button" class="cosy-global-ecosystem" data-ecosystem-trigger aria-haspopup="dialog" aria-expanded="false">' +
-                '<span class="cosy-global-link-icon" aria-hidden="true"></span>' +
+                '<span class="cosy-global-link-icon" aria-hidden="true">🌐</span>' +
                 '<span class="cosy-global-link-label">' + escapeHTML(t.trigger) + '</span>' +
             '</button>';
     }
@@ -183,10 +186,10 @@
     function globalToolsHTML(t) {
         var nav = t.nav || STRINGS.en.nav;
         return '<a class="cosy-global-login" href="' + escapeHTML(loginUrl()) + '">' +
-                '<span aria-hidden="true"></span><span class="cosy-global-link-label">' + escapeHTML(nav.login) + '</span>' +
+                '<span aria-hidden="true">🔐</span><span class="cosy-global-link-label">' + escapeHTML(nav.login) + '</span>' +
             '</a>' +
             '<a class="cosy-global-contact" href="https://wa.me/330766784195?text=Hi!" target="_blank" rel="noopener">' +
-                '<span aria-hidden="true"></span><span class="cosy-global-link-label">' + escapeHTML(nav.contact) + '</span>' +
+                '<span aria-hidden="true">💬</span><span class="cosy-global-link-label">' + escapeHTML(nav.contact) + '</span>' +
             '</a>';
     }
 
@@ -252,7 +255,7 @@
     function cardHTML(dest, signedIn, t) {
         var locked = Boolean(dest.isGated && !signedIn);
         var href = locked ? loginUrl(dest.url) : dest.url;
-        var lock = locked ? ' <span class="cosy-eco-card-lock" aria-hidden="true"></span>' : '';
+        var lock = locked ? ' <span class="cosy-eco-card-lock" aria-hidden="true">🔒</span>' : '';
         var aria = locked ? ' aria-label="' + escapeHTML(t.memberCta + ' — ' + dest.label) + '"' : '';
         return '<a class="cosy-strip-link cosy-eco-card' + (locked ? ' is-locked' : '') + '" href="' + escapeHTML(href) + '" data-key="' + escapeHTML(dest.key) + '"' +
             (dest.isGated ? ' data-gated="true"' : '') + (locked ? ' data-locked="true"' : '') + aria + '>' +
@@ -309,7 +312,7 @@
     function dockHTML(id, t) {
         return '<div class="cosy-eco-dock">' +
             '<button type="button" class="cosy-eco-trigger" aria-expanded="false" aria-controls="' + escapeHTML(id) + '" aria-haspopup="dialog">' +
-                '<span class="cosy-eco-trigger-icon" aria-hidden="true"></span>' +
+                '<span class="cosy-eco-trigger-icon" aria-hidden="true">🌐</span>' +
                 '<span class="cosy-eco-trigger-label">' + escapeHTML(t.trigger) + '</span>' +
                 '<span class="cosy-eco-trigger-chevron" aria-hidden="true">▾</span>' +
             '</button>' +
@@ -334,7 +337,9 @@
             '</div>';
     }
 
-    var EXTRA_SELECTOR = '[data-strip-extra]';
+    // Hosts may keep their own trailing control (e.g. COSYtools' theme toggle) inside the dock:
+    //   <div data-ecosystem-strip data-self="tools"><button id="cosy-theme-toggle">…</button></div>
+    var EXTRA_SELECTOR = '[data-strip-extra], #cosy-theme-toggle';
 
     function render(host) {
         var selfKey = (host.getAttribute('data-self') || '').trim().toLowerCase();
@@ -600,10 +605,134 @@
         } catch (e) {}
     }
 
+    // ── Shared theme engine (opt-in via data-theme-toggle on the mount) ──────────────
+    // Same storage contract as the per-site cosy-theme.js: primary key "cosy.theme", with the
+    // older "cosy_theme" / "ce-theme" keys read and written so every COSYlanguages page agrees.
+    var THEME_KEY = 'cosy.theme';
+    var THEME_LEGACY = ['cosy_theme', 'ce-theme'];
+
+    // Any control a page already ships. If one is present the dock never adds a second toggle.
+    var THEME_CONTROL_SELECTOR = '[data-cosy-theme-toggle], #cosy-theme-toggle, #bn-theme, ' +
+        '.theme-toggle-btn, .cosy-theme-btn, .cosy-theme-toggle-btn, .cg-theme-btn, .ev-theme-btn, .dh-theme-btn';
+
+    function readTheme(key) {
+        try {
+            var v = window.localStorage.getItem(key);
+            return v === 'dark' || v === 'light' ? v : null;
+        } catch (e) {
+            return null;
+        }
+    }
+
+    function storedTheme() {
+        var v = readTheme(THEME_KEY);
+        for (var i = 0; !v && i < THEME_LEGACY.length; i++) v = readTheme(THEME_LEGACY[i]);
+        return v;
+    }
+
+    function systemTheme() {
+        try {
+            return window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+        } catch (e) {
+            return 'light';
+        }
+    }
+
+    function currentTheme() {
+        return document.documentElement.getAttribute('data-theme') === 'dark' ? 'dark' : 'light';
+    }
+
+    // Some hosts (and the unit-test fakes) expose getAttribute but not hasAttribute.
+    function hasAttr(el, name) {
+        if (!el) return false;
+        if (typeof el.hasAttribute === 'function') return el.hasAttribute(name);
+        return el.getAttribute(name) != null;
+    }
+
+    function applyTheme(theme) {
+        var root = document.documentElement;
+        root.setAttribute('data-theme', theme);
+        root.style.colorScheme = theme;
+        root.classList.toggle('theme-dark', theme === 'dark');
+        if (document.body) document.body.classList.toggle('theme-dark', theme === 'dark');
+        paintThemeToggles(theme);
+    }
+
+    function setTheme(theme) {
+        if (theme !== 'dark' && theme !== 'light') return;
+        [THEME_KEY].concat(THEME_LEGACY).forEach(function (k) {
+            try { window.localStorage.setItem(k, theme); } catch (e) {}
+        });
+        applyTheme(theme);
+    }
+
+    function paintThemeToggles(theme) {
+        var dark = theme === 'dark';
+        var label = dark ? 'Switch to light theme' : 'Switch to dark theme';
+        Array.prototype.forEach.call(document.querySelectorAll(THEME_CONTROL_SELECTOR), function (n) {
+            n.setAttribute('aria-pressed', dark ? 'true' : 'false');
+            n.setAttribute('aria-label', label);
+            n.setAttribute('title', label);
+            if (!n.hasAttribute('data-keep-label')) n.textContent = dark ? '☀️' : '🌙';
+        });
+    }
+
+    // A page has "opted in" when any mounted strip carries data-theme-toggle.
+    function themeOptedIn() {
+        return !!document.querySelector('[data-ecosystem-strip][data-theme-toggle]');
+    }
+
+    function makeThemeToggle() {
+        var btn = document.createElement('button');
+        btn.type = 'button';
+        btn.id = 'cosy-theme-toggle';
+        btn.className = 'cosy-theme-toggle-btn';
+        btn.setAttribute('data-cosy-theme-toggle', '');
+        btn.textContent = currentTheme() === 'dark' ? '☀️' : '🌙';
+        return btn;
+    }
+
+    function ensureThemeToggle(host) {
+        if (!hasAttr(host, 'data-theme-toggle')) return;
+        // A page that already ships its own control keeps it; we only drive it.
+        var hasOwn = document.querySelector(THEME_CONTROL_SELECTOR);
+        if (hasOwn) { paintThemeToggles(currentTheme()); return; }
+        var slot = host.querySelector('.cosy-strip-extra');
+        if (slot && slot.querySelector && !slot.querySelector('#cosy-theme-toggle')) slot.appendChild(makeThemeToggle());
+    }
+
+    function watchTheme() {
+        document.addEventListener('click', function (e) {
+            var t = e.target && e.target.closest ? e.target.closest('#cosy-theme-toggle') : null;
+            if (!t) return;
+            e.preventDefault();
+            setTheme(currentTheme() === 'dark' ? 'light' : 'dark');
+        });
+        window.addEventListener('storage', function (e) {
+            if (e.key === THEME_KEY && (e.newValue === 'dark' || e.newValue === 'light')) applyTheme(e.newValue);
+        });
+        try {
+            if (window.matchMedia) {
+                var mq = window.matchMedia('(prefers-color-scheme: dark)');
+                if (mq.addEventListener) mq.addEventListener('change', function (e) {
+                    if (!storedTheme()) applyTheme(e.matches ? 'dark' : 'light');
+                });
+            }
+        } catch (e) {}
+    }
+
+    function initTheme() {
+        if (!themeOptedIn()) return;
+        // Apply before first paint (deferred scripts run before the page is painted).
+        applyTheme(storedTheme() || systemTheme());
+        watchTheme();
+    }
+
     function initAll() {
         Array.prototype.forEach.call(document.querySelectorAll('[data-ecosystem-strip]'), function (el) {
             if (!el.__ecosystemStripRendered) {
                 render(el);
+                ensureThemeToggle(el);
                 el.__ecosystemStripRendered = true;
             }
         });
@@ -613,6 +742,7 @@
     function refreshAll() {
         Array.prototype.forEach.call(document.querySelectorAll('[data-ecosystem-strip]'), function (el) {
             render(el);
+            ensureThemeToggle(el);
         });
     }
 
@@ -625,8 +755,9 @@
     }
 
     if (document.readyState === 'loading') {
-        document.addEventListener('DOMContentLoaded', function () { initAll(); watchAuth(); });
+        document.addEventListener('DOMContentLoaded', function () { initTheme(); initAll(); watchAuth(); });
     } else {
+        initTheme();
         initAll();
         watchAuth();
     }
@@ -635,6 +766,9 @@
         render: render,
         refresh: refreshAll,
         isSignedIn: isSignedIn,
+        setTheme: setTheme,
+        getTheme: currentTheme,
+        toggleTheme: function () { setTheme(currentTheme() === 'dark' ? 'light' : 'dark'); },
         PUBLIC_DESTINATIONS: PUBLIC_DESTINATIONS,
         MEMBER_DESTINATIONS: MEMBER_DESTINATIONS
     };

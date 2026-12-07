@@ -131,13 +131,24 @@
     color: var(--cosy-color-sage-dark, #166534);
 }
 
+/* Dark values follow the visitor's explicit choice, not just the OS setting.
+   cosy-theme.js writes :root[data-theme] before first paint; the media query
+   below is only the fallback for pages that have not loaded it yet. */
+html[data-theme="dark"] .daily-directory,
+body.theme-dark .daily-directory {
+    background: var(--cosy-color-surface, #1F2421);
+    border-color: var(--cosy-color-border, rgba(255, 255, 255, 0.12));
+}
 
+html[data-theme="dark"] .daily-directory-card,
+body.theme-dark .daily-directory-card {
+    background: var(--cosy-color-surface-raised, #262C28);
+}
 
-
-
-
-
-
+html[data-theme="dark"] :is(.daily-directory-title, .daily-directory-desc),
+body.theme-dark :is(.daily-directory-title, .daily-directory-desc) {
+    color: var(--cosy-color-ink, #F5F5F4);
+}
 
 /* Compact one-line form, embedded under the hub daily strip */
 .daily-directory--compact {
@@ -185,7 +196,11 @@
     background: var(--cosy-color-warm-white, #FFFEFB);
 }
 
-
+html[data-theme="dark"] .daily-directory-chip,
+body.theme-dark .daily-directory-chip {
+    background: rgba(255, 255, 255, 0.06);
+    color: inherit;
+}
 
 @media (max-width: 1024px) {
     .daily-directory--compact { grid-template-columns: repeat(auto-fit, minmax(140px, 1fr)); }

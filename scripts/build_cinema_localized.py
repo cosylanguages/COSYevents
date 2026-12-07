@@ -124,7 +124,6 @@ def render_page(film):
     return f'''<!DOCTYPE html>
 <html lang="{lang}">
 <head>
-<script src="../../shared/js/cosy-theme.js"></script>
 <link rel="stylesheet" href="../../shared/css/tokens.css">
 <link rel="stylesheet" href="../../shared/css/sessions.css">
 <link rel="stylesheet" href="../../shared/css/clubs/cinema-club.css">
@@ -143,7 +142,6 @@ def render_page(film):
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="../../shared/assets/favicon-32.png">
 <link rel="apple-touch-icon" href="../../shared/assets/apple-touch-icon.png">
-<link rel="stylesheet" href="../../shared/css/dark-fixes.css">
 <!-- cinema-themes:v1 -->
 </head>
 <body class="theme-cinema" data-product="social">

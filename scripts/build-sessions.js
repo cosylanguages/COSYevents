@@ -481,7 +481,6 @@ ${item.personal ? `<div class="round-item-personal">${item.personal}</div>` : ''
 <link rel="stylesheet" href="../../shared/css/tokens.css">
   <link rel="stylesheet" href="../../shared/css/sessions.css">
 <link rel="stylesheet" href="${config.css}">
-  <link rel="stylesheet" href="../../shared/css/dark-fixes.css">
 </head>
 <body class="${themeClass}" data-product="social">
 <div id="cosy-nav"></div>

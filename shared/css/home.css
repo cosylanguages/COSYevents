@@ -443,6 +443,8 @@
   display: block;
   margin-bottom: 0.4rem;
 }
+.calc-result-box .calc-tag,
+.calc-card[style*="background"] .calc-tag { color: #DFFAF8; }
 
 .calc-title {
   font-family: var(--cosy-font-serif, serif);

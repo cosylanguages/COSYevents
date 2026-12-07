@@ -6347,6 +6347,14 @@ body.theme-cinema::after {
 
 
 .ce-nav-right { display: flex; align-items: center; gap: 0.5rem; margin-left: auto; flex-shrink: 0; }
+.ce-session-nav .cosy-account-login-btn {
+  color: var(--cosy-color-sage-deep, #062B2D);
+  background: var(--cosy-color-sage-mist, #f2f7f2);
+  border: 1px solid var(--cosy-color-border, #d8e0d8);
+  border-radius: var(--cosy-radius-sm, 8px);
+  padding: 0.4rem 0.85rem;
+  text-decoration: none;
+}
 .ce-nav-right-switcher { display: flex; align-items: center; }
 
 
@@ -7214,43 +7222,6 @@ body.ce-has-float-controls main {
 
 
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 /* Phone: keep Log in, language and theme controls reachable */
 @media (max-width: 560px) {
   .ce-nav-brand span { display: none; }
@@ -7598,4 +7569,218 @@ html [data-ecosystem-trigger] {
   background: #f7f3ff;
   border-left: 3px solid #6b4cb8;
   border-radius: 0 10px 10px 0;
+}
+
+/* ── Deck contrast on dark-by-design and pastel session themes ──
+   These decks paint their own page background, so the shared light-page
+   inks do not always land on a surface they contrast with. */
+body[class*="theme-wonder-"] .cosy-breadcrumbs .current,
+body[class*="theme-wonder-"] .cosy-gated-ecosystem-note a,
+body[class*="theme-wonder-"] .cosy-eco-panel a,
+.wonder-voiceover-player [style*="color: #087A80"],
+.wonder-voiceover-player [style*="color:#087A80"] {
+  color: #0B5F63 !important;
+}
+body[class*="theme-wonder-"] .speech-status-text { color: #555 !important; }
+body[class*="theme-wonder-"] .footer-bottom,
+body[class*="theme-science-"] .footer-bottom { color: #4A4A4A !important; }
+
+body.theme-wonder-amy .cosy-breadcrumbs a,
+body.theme-wonder-amy .cosy-breadcrumbs .current,
+body.theme-wonder-album .cosy-breadcrumbs a,
+body.theme-wonder-album .cosy-breadcrumbs .current,
+body.theme-wonder-watched .cosy-breadcrumbs a,
+body.theme-wonder-watched .cosy-breadcrumbs .current,
+body.theme-cinema .cosy-breadcrumbs a,
+body.theme-cinema .cosy-breadcrumbs .current,
+body.theme-cinema .back-link,
+body[class*="theme-science-"]:not(.theme-science-light) .cosy-breadcrumbs a,
+body[class*="theme-science-"]:not(.theme-science-light) .cosy-breadcrumbs .current,
+body[class*="theme-science-"]:not(.theme-science-light) .back-link {
+  color: #93D3D6 !important;
+}
+
+body.theme-wonder-amy .cosy-gated-ecosystem-note a,
+body.theme-wonder-album .cosy-gated-ecosystem-note a,
+body.theme-wonder-watched .cosy-gated-ecosystem-note a,
+body.theme-cinema.ce-slide-deck-present .cosy-gated-ecosystem-note a,
+body[class*="theme-science-"]:not(.theme-science-light) .cosy-gated-ecosystem-note a {
+  color: #8FD0C8 !important;
+}
+
+body.theme-wonder-amy .speech-status-text,
+body.theme-wonder-album .speech-status-text,
+body.theme-wonder-watched .speech-status-text { color: #b8c4bd !important; }
+
+body.theme-wonder-amy .wonder-voiceover-player [style*="color: #087A80"],
+body.theme-wonder-amy .wonder-voiceover-player [style*="color:#087A80"],
+body.theme-wonder-album .wonder-voiceover-player [style*="color: #087A80"],
+body.theme-wonder-album .wonder-voiceover-player [style*="color:#087A80"],
+body.theme-wonder-watched .wonder-voiceover-player [style*="color: #087A80"],
+body.theme-wonder-watched .wonder-voiceover-player [style*="color:#087A80"] {
+  color: #8FD0C8 !important;
+}
+
+body.theme-wonder-amy .footer-bottom,
+body.theme-wonder-album .footer-bottom,
+body.theme-wonder-watched .footer-bottom,
+body.theme-cinema .footer-bottom,
+body[class*="theme-science-"]:not(.theme-science-light) .footer-bottom {
+  color: #a9bcac !important;
+}
+
+body.theme-cinema .vocab-subtitle { color: #F1E6D6 !important; }
+body[class*="theme-science-"]:not(.theme-science-light) .science-journal-title { color: #8FD0C8 !important; }
+body[class*="theme-science-"]:not(.theme-science-light) .transcript-details summary { color: #C7B8FF !important; }
+
+body.theme-cinema .sensitive-topic-warning,
+body.theme-cinema .sensitive-topic-warning strong,
+body.theme-wonder-amy .sensitive-topic-warning,
+body.theme-wonder-amy .sensitive-topic-warning strong,
+body.theme-wonder-album .sensitive-topic-warning,
+body.theme-wonder-album .sensitive-topic-warning strong,
+body.theme-wonder-watched .sensitive-topic-warning,
+body.theme-wonder-watched .sensitive-topic-warning strong {
+  background: #3A2020 !important;
+  color: #F0A0A0 !important;
+}
+
+body.theme-wonder-amy .cosy-perspective-panel,
+body.theme-wonder-album .cosy-perspective-panel,
+body.theme-wonder-watched .cosy-perspective-panel,
+body.theme-cinema .cosy-perspective-panel,
+body[class*="theme-science-"]:not(.theme-science-light) .cosy-perspective-panel {
+  color: #3A3330 !important;
+}
+body.theme-wonder-amy .cosy-perspective-panel *,
+body.theme-wonder-album .cosy-perspective-panel *,
+body.theme-wonder-watched .cosy-perspective-panel *,
+body.theme-cinema .cosy-perspective-panel *,
+body[class*="theme-science-"]:not(.theme-science-light) .cosy-perspective-panel * {
+  color: #3A3330 !important;
+}
+body.theme-wonder-amy .cosy-perspective-panel .box-title,
+body.theme-wonder-album .cosy-perspective-panel .box-title,
+body.theme-wonder-watched .cosy-perspective-panel .box-title,
+body.theme-cinema .cosy-perspective-panel .box-title,
+body[class*="theme-science-"]:not(.theme-science-light) .cosy-perspective-panel .box-title {
+  color: #5A4F66 !important;
+}
+
+html body[class*="theme-wonder-"] .cosy-breadcrumbs .current { color: #0B5F63 !important; }
+html body.theme-wonder-amy .cosy-breadcrumbs .current,
+html body.theme-wonder-album .cosy-breadcrumbs .current,
+html body.theme-wonder-watched .cosy-breadcrumbs .current { color: #93D3D6 !important; }
+
+html body.theme-wonder-amy .section-title,
+html body.theme-wonder-album .section-title,
+html body.theme-wonder-watched .section-title { color: #b7dcc0 !important; }
+
+html body.theme-wonder-amy .vocab-def,
+html body.theme-wonder-album .vocab-def,
+html body.theme-wonder-watched .vocab-def { color: #d6f7f5 !important; }
+
+html body.theme-wonder-amy .speech-mode-badge,
+html body.theme-wonder-album .speech-mode-badge,
+html body.theme-wonder-watched .speech-mode-badge {
+  background: #232c24 !important;
+  color: #d6f7f5 !important;
+}
+
+html body.theme-wonder-amy footer h3,
+html body.theme-wonder-album footer h3,
+html body.theme-wonder-watched footer h3 { color: #d6f7f5 !important; }
+
+/* Hub cards that sit on a dark editorial surface */
+body.theme-cinema .event-card-item .event-card-desc { color: #cdbfb0 !important; }
+body.theme-cinema .history-session em { color: #cdbfb0 !important; }
+body.theme-cinema .power-play-box h2,
+body.theme-cinema .game-ev-card h3,
+body.theme-cinema .club-sidebar-box h3,
+body.theme-cinema .club-sidebar-box h4 { color: #1C211E !important; }
+
+body .club-card .view-btn {
+  background: #0B5F63 !important;
+  color: #fff !important;
+}
+
+body[class*="theme-science-"]:not(.theme-science-light) strong { color: #8FD0C8 !important; }
+
+body.theme-cinema .club-sidebar-box strong { color: #4C504A !important; }
+body.theme-cinema .sd-filter-bar .sd-pills-label { color: #cdbfb0 !important; }
+body.theme-cinema .sd-card a { color: #f4ebdd !important; }
+body.theme-cinema .sd-card .sd-card-link-btn { color: #1C211E !important; }
+
+/* Hub pages borrow the cinema palette for their hero, but the content below
+   it is light. Reset the editorial ink there, then give the dark cards their
+   own cream pair. */
+body.theme-cinema.is-club-hub .container {
+  --ed-ink: #1c211e;
+  --ed-ink-soft: #4c504a;
+  --ed-rule: rgba(28, 33, 30, 0.18);
+  --ed-rule-strong: rgba(28, 33, 30, 0.36);
+}
+body.theme-cinema.is-club-hub .cinema-clapperboard-card,
+body.theme-cinema.is-club-hub .history-session,
+body.theme-cinema.is-club-hub .event-card-item,
+body.theme-cinema.is-club-hub .sd-card {
+  --ed-ink: #f4ebdd;
+  --ed-ink-soft: #cdbfb0;
+}
+body.theme-cinema.is-club-hub .container .back-link { color: #0B5F63 !important; }
+body.theme-cinema.is-club-hub .join-btn {
+  background: var(--cosy-primary-fill, #087a80) !important;
+  border-color: var(--cosy-primary-fill, #087a80) !important;
+  color: #fff !important;
+}
+
+.speaking-application-note {
+  margin: 0 0 1rem;
+  padding: 0.7rem 0.9rem;
+  border-left: 3px solid var(--cosy-event-accent, #087a80);
+  border-radius: 0 8px 8px 0;
+  background: var(--cosy-color-surface-raised, #ffffff);
+  color: var(--cosy-color-ink-soft, #4a4a4a);
+  font-size: 0.92rem;
+  line-height: 1.55;
+}
+
+/* The deck bar sat 20px wider than the content column because its padding was
+   added outside max-width. Match the column, then trim it on a phone. */
+.ce-slide-deck-bar {
+  box-sizing: border-box;
+  width: 100%;
+}
+
+@media (max-width: 640px) {
+  body.ce-slide-deck-present .ce-slide-deck-bar {
+    padding: 0.65rem 0.7rem;
+    gap: 0.45rem;
+    margin: 0.9rem auto 1.2rem;
+    border-radius: 14px;
+  }
+  .ce-slide-nav-btn {
+    padding: 0.4rem 0.8rem;
+    font-size: 0.8rem;
+  }
+  .ce-slide-fs-btn {
+    padding: 0.35rem 0.6rem;
+    font-size: 0.75rem;
+  }
+  .ce-slide-counter {
+    font-size: 0.78rem;
+  }
+}
+
+/* Karaoke lyrics carry both <br> and source newlines, and pre-wrap rendered
+   every line twice. Keep the <br> breaks, drop the duplicate blank lines. */
+.lyrics-container p[style*="white-space: pre-wrap"] {
+  white-space: normal !important;
+  line-height: 1.6;
+}
+
+/* Long session titles wrap into ragged three-line blocks at wide widths. */
+.session-hero h1,
+.club-hero h1 {
+  text-wrap: balance;
 }

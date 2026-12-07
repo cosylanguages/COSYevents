@@ -164,6 +164,10 @@ body .ce-slide-tab {
     text-transform: uppercase;
     box-shadow: 2px 2px 0 var(--ed-rule);
 }
+body .calc-card[style*="background"] .calc-tag,
+body .calc-result-box .calc-tag {
+    color: #DFFAF8 !important;
+}
 
 body .club-tag::before,
 body .hero-tag::before,
@@ -336,7 +340,7 @@ body .club-emoji {
 /* ── Deck bar ────────────────────────────────────────────────────────────── */
 
 body.ce-slide-deck-present .ce-slide-deck-bar {
-    max-width: 1000px;
+    max-width: 980px;
     margin: 0 auto;
     padding: 0.75rem 0 0.6rem;
     border-radius: 0 !important;
