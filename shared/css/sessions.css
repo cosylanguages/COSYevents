@@ -5229,7 +5229,7 @@ body.theme-dark .life-ledger-column.without .box-title {
 
 /* Subtle subconscious watermark brain */
 .mind-card::after {
-  content: '🧠';
+  content: '◆';
   position: absolute;
   bottom: 1.5rem;
   right: 1.5rem;
@@ -5987,7 +5987,7 @@ html[data-theme="dark"] .debate-duel-item span {
 }
 
 body.theme-cinema::after {
-  content: "🎬";
+  content: "◆";
   position: fixed;
   bottom: 25px;
   right: 25px;
