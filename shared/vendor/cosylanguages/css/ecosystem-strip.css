@@ -488,8 +488,8 @@
 
 /* ── Dark theme ─────────────────────────────────────────────────────────────── */
 
-html[data-theme="dark"] .cosy-ecosystem-strip,
-body.theme-dark .cosy-ecosystem-strip,
+html[data-theme="cosy-dark-disabled"] .cosy-ecosystem-strip,
+body.cosy-dark-disabled .cosy-ecosystem-strip,
 html[data-cosy-theme="dark"] .cosy-ecosystem-strip {
   --cosy-strip-bg: #141a15;
   --cosy-strip-fg: #f0f4f1;
@@ -506,8 +506,8 @@ html[data-cosy-theme="dark"] .cosy-ecosystem-strip {
   --cosy-color-lamp: #fcd34d;
 }
 
-html[data-theme="dark"] .cosy-eco-member-link,
-body.theme-dark .cosy-eco-member-link,
+html[data-theme="cosy-dark-disabled"] .cosy-eco-member-link,
+body.cosy-dark-disabled .cosy-eco-member-link,
 html[data-cosy-theme="dark"] .cosy-eco-member-link {
   background: var(--cosy-color-sage, #86efac);
   color: #141a15;

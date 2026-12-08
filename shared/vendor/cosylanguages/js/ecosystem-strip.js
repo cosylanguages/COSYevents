@@ -650,6 +650,7 @@
     }
 
     function applyTheme(theme) {
+        theme = 'light';
         var root = document.documentElement;
         root.setAttribute('data-theme', theme);
         root.style.colorScheme = theme;
