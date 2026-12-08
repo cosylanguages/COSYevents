@@ -560,3 +560,11 @@ body[class*="theme-quotes-"] {
 body[class*="theme-quotes-"] {
   --quotes-theme-accent-ink: var(--quotes-theme-accent);
 }
+
+/* COSY badge sub-type language (canonical) */
+.quotes-card .tag-a1, .quotes-card .tag-a2, .quotes-card .tag-b1, .quotes-card .tag-b2 {
+  border-radius: 100px;
+  padding: 4px 12px;
+  font-weight: 800;
+  font-size: 0.72rem;
+}
