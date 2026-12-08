@@ -1,26 +1,26 @@
 {
   "source": "https://cosylanguages.github.io/COSYlanguages/",
-  "fetchedAt": "2026-12-07T14:18:02.935Z",
+  "fetchedAt": "2026-12-08T13:50:55.560Z",
   "files": {
     "shared/css/tokens.css": {
-      "sha256": "b00da74a8c402f74e01f5c80d4058edd249366850d1b6b40ffe62fe4d4d538b5",
-      "bytes": 33997
+      "sha256": "7cd4047a179d948fda3b545a5c6264e7a959ce8981021da5a6a025d0abc0c3e5",
+      "bytes": 34417
     },
     "css/fonts.css": {
       "sha256": "773f6ca77eb89d65f7fa83cb7b26080eeea4f539b45b3f2d5943afc3ef0d255d",
       "bytes": 3506
     },
     "css/ecosystem-strip.css": {
-      "sha256": "2b848f4896c4a8f9d95ba646768e92d51d0fe3e9ca876e8a4444d4c899df8b57",
-      "bytes": 18651
+      "sha256": "fc335856e63935ce5e329a018f7643a23b3a49b670e09653d68a133463163ffa",
+      "bytes": 18695
     },
     "css/daily-directory.css": {
-      "sha256": "9d85fba811df0ebded46fb454cb1aafc254da1afadf851c3fe30df6ecbd67b98",
-      "bytes": 5959
+      "sha256": "5b478eb446ab670ac62d7062a3c86c6ed04d2bc76fa6348b284b8087a8b5804f",
+      "bytes": 6047
     },
     "js/ecosystem-strip.js": {
-      "sha256": "4b0eb4e545e516af43ac0460309bd50e6a382494d9e1bd48532ea3331d6af30a",
-      "bytes": 38114
+      "sha256": "0564bc1ec5081dbb70495e3c9267b4087b636e19ca5432ecefdf9dd65a911f0c",
+      "bytes": 38139
     },
     "js/daily-directory.js": {
       "sha256": "8eedc7b49e5010d8cdea0d73d232ceda62a55c56399f013c396c3e4cf43725af",
