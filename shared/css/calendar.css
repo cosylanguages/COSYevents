@@ -922,3 +922,11 @@
   transform: translateY(1px);
   box-shadow: 0 1px 4px rgba(35, 56, 39, 0.15);
 }
+
+/* COSY pill/badge language (canonical, mirrors COSYlanguages) */
+.pill-sm {
+  border-radius: 100px;
+  padding: 4px 12px;
+  font-weight: 800;
+  font-size: 0.72rem;
+}
