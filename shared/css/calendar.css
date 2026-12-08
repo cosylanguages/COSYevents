@@ -480,12 +480,13 @@
   color: #ffffff;
   text-decoration: none;
   font-weight: 700;
-  font-size: 0.875rem;
-  padding: 0.6rem 1.25rem;
+  font-size: 1rem;
+  padding: 0 28px;
   border-radius: var(--cosy-radius-full, 100px);
   transition: background 0.2s ease, transform 0.2s ease;
   border: none;
   cursor: pointer;
+  min-height: 46px;
 }
 
 .btn-primary:hover {
