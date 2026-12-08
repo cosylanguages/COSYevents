@@ -1227,7 +1227,7 @@ footer {
 }
 .power-test-title {
   color: var(--honey-dark, #b7791f);
-  font-family: 'Lora', serif;
+  font-family: var(--cosy-font-serif);
   font-size: 1.45rem;
   margin-bottom: 1rem;
 }
@@ -2707,7 +2707,7 @@ footer {
 }
 .transfer-tips-title-text {
   margin: 0;
-  font-family: 'Poppins', system-ui, sans-serif;
+  font-family: var(--cosy-font-sans);
   font-size: 16px;
   color: #7a5200;
   display: flex;
