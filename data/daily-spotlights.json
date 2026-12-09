@@ -1,223 +1,148 @@
 {
-  "updated_at": "2026-12-08T15:02:27.863Z",
-  "display_date": "December 8, 2026",
-  "date": "2026-12-08",
-  "day": 8,
+  "updated_at": "2026-12-09T17:32:08.299Z",
+  "display_date": "December 9, 2026",
+  "date": "2026-12-09",
+  "day": 9,
   "month": 12,
   "items": {
     "celebration": {
       "category": "celebration",
       "categoryTitle": "Holiday of the Day",
-      "title": "Battle Day",
+      "title": "Anna's Day, marks the day to start the preparation process of the lutefisk to be consumed on Christmas Eve, as well as a Swedish name day, celebrating all people named Anna.",
       "badge": "Celebration",
-      "description": "The Battle of the Falkland Islands was a First World War naval action between the British Royal Navy and Imperial German Navy on 8 December 1914 in the South Atlantic.",
-      "details": "Battle Day (Falkland Islands)",
+      "description": "The Swedish name day calendar is a cultural tradition originating from the Christian Calendar of Saints, where specific calendar dates are associated with given names.",
+      "details": "Anna's Day, marks the day to start the preparation process of the lutefisk to be consumed on Christmas Eve, as well as a Swedish name day, celebrating all people named Anna. (Sweden and Finland)",
       "clubLink": "lets-celebrate.html",
       "clubName": "Let's Celebrate",
       "source": "International & Cultural Observances",
       "sourceUrl": "https://en.wikipedia.org/wiki/Portal:Current_events",
       "i18n": {
         "en": {
-          "title": "Battle Day",
-          "description": "The Battle of the Falkland Islands was a First World War naval action between the British Royal Navy and Imperial German Navy on 8 December 1914 in the South Atlantic."
+          "title": "Anna's Day, marks the day to start the preparation process of the lutefisk to be consumed on Christmas Eve, as well as a Swedish name day, celebrating all people named Anna.",
+          "description": "The Swedish name day calendar is a cultural tradition originating from the Christian Calendar of Saints, where specific calendar dates are associated with given names."
         },
         "fr": {
-          "title": "Jour de bataille",
-          "description": "La bataille des îles Malouines fut une bataille navale de la Première Guerre mondiale qui opposa la Royal Navy britannique à la Kaiserliche Marine allemande le 8 décembre 1914 dans l’Atlantique Sud."
+          "title": "Anna's Day, marks the day to start the preparation process of the lutefisk to be consumed on Christmas Eve, as well as a Swedish name day, celebrating all people named Anna.",
+          "description": "The Swedish name day calendar is a cultural tradition originating from the Christian Calendar of Saints, where specific calendar dates are associated with given names."
         },
         "it": {
-          "title": "Giorno della battaglia",
-          "description": "La battaglia delle Isole Falkland fu un'azione navale della Prima guerra mondiale tra la Royal Navy britannica e la Kaiserliche Marine tedesca, svoltasi l'8 dicembre 1914 nell'Atlantico meridionale."
+          "title": "Anna's Day, marks the day to start the preparation process of the lutefisk to be consumed on Christmas Eve, as well as a Swedish name day, celebrating all people named Anna.",
+          "description": "The Swedish name day calendar is a cultural tradition originating from the Christian Calendar of Saints, where specific calendar dates are associated with given names."
         },
         "ru": {
-          "title": "День битвы",
-          "description": "Фолклендское сражение — морское сражение Первой мировой войны между британским Королевским флотом и Императорским германским флотом, произошедшее 8 декабря 1914 года в Южной Атлантике."
+          "title": "Anna's Day, marks the day to start the preparation process of the lutefisk to be consumed on Christmas Eve, as well as a Swedish name day, celebrating all people named Anna.",
+          "description": "The Swedish name day calendar is a cultural tradition originating from the Christian Calendar of Saints, where specific calendar dates are associated with given names."
         },
         "el": {
-          "title": "Ημέρα μάχης",
-          "description": "Η Ναυμαχία των Νήσων Φώκλαντ ήταν μια ναυτική επιχείρηση του Α' Παγκοσμίου Πολέμου μεταξύ του Βασιλικού Ναυτικού του Ηνωμένου Βασιλείου και του Αυτοκρατορικού Γερμανικού Ναυτικού στις 8 Δεκεμβρίου 1914 στον Νότιο Ατλαντικό."
+          "title": "Anna's Day, marks the day to start the preparation process of the lutefisk to be consumed on Christmas Eve, as well as a Swedish name day, celebrating all people named Anna.",
+          "description": "The Swedish name day calendar is a cultural tradition originating from the Christian Calendar of Saints, where specific calendar dates are associated with given names."
         }
       }
     },
     "science": {
       "category": "science",
       "categoryTitle": "Today in Science",
-      "title": "Element 111",
-      "year": "1994",
+      "title": "Computer mouse",
+      "year": "",
       "badge": "Research & Discovery",
-      "description": "In 1994, approximately one month after announcing the creation of element 110, a team of German scientists led by Peter Armbruster at the Gesellschaft für schwerionenforschung (GSI) facility at Darmstadt, Germany, claimed to have created element 111.",
+      "description": "(source) In 1968, the first demonstration of the use of a computer mouse was given at the American Federation of Information Processing Societies' Fall Joint Computer Conference at Stanford University, California.",
       "clubLink": "keeping-up-with-science.html",
       "clubName": "Keeping Up with Science",
       "source": "Today in Science History",
-      "sourceUrl": "https://todayinsci.com/12/12_08.htm",
+      "sourceUrl": "https://todayinsci.com/12/12_09.htm",
       "i18n": {
         "en": {
-          "title": "Element 111",
-          "description": "In 1994, approximately one month after announcing the creation of element 110, a team of German scientists led by Peter Armbruster at the Gesellschaft für schwerionenforschung (GSI) facility at Darmstadt, Germany, claimed to have created element 111."
+          "title": "Computer mouse",
+          "description": "(source) In 1968, the first demonstration of the use of a computer mouse was given at the American Federation of Information Processing Societies' Fall Joint Computer Conference at Stanford University, California."
         },
         "fr": {
-          "title": "Élément 111.",
-          "description": "En 1994, environ un mois après avoir annoncé la création de l’élément 110, une équipe de scientifiques allemands dirigée par Peter Armbruster, au centre de recherche Gesellschaft für Schwerionenforschung (GSI) de Darmstadt, en Allemagne, a affirmé avoir créé l’élément 111."
+          "title": "Computer mouse",
+          "description": "(source) In 1968, the first demonstration of the use of a computer mouse was given at the American Federation of Information Processing Societies' Fall Joint Computer Conference at Stanford University, California."
         },
         "it": {
-          "title": "Elemento 111",
-          "description": "Nel 1994, circa un mese dopo l'annuncio della creazione dell'elemento 110, un team di scienziati tedeschi guidato da Peter Armbruster presso la struttura Gesellschaft für schwerionenforschung (GSI) di Darmstadt, in Germania, dichiarò di aver creato l'elemento 111."
+          "title": "Computer mouse",
+          "description": "(source) In 1968, the first demonstration of the use of a computer mouse was given at the American Federation of Information Processing Societies' Fall Joint Computer Conference at Stanford University, California."
         },
         "ru": {
-          "title": "Элемент 111",
-          "description": "В 1994 году, примерно через месяц после объявления о создании элемента 110, группа немецких ученых во главе с Петером Армбрустером из Центра исследований тяжелых ионов (GSI) в Дармштадте, Германия, заявила о создании элемента 111."
+          "title": "Computer mouse",
+          "description": "(source) In 1968, the first demonstration of the use of a computer mouse was given at the American Federation of Information Processing Societies' Fall Joint Computer Conference at Stanford University, California."
         },
         "el": {
-          "title": "Στοιχείο 111",
-          "description": "Το 1994, περίπου έναν μήνα μετά την ανακοίνωση της δημιουργίας του στοιχείου 110, μια ομάδα Γερμανών επιστημόνων με επικεφαλής τον Πίτερ Άμπραμστερ στις εγκαταστάσεις της Gesellschaft für schwerionenforschung (GSI) στο Ντάρμστατ της Γερμανίας, ισχυρίστηκε ότι είχε δημιουργήσει το στοιχείο 111."
+          "title": "Computer mouse",
+          "description": "(source) In 1968, the first demonstration of the use of a computer mouse was given at the American Federation of Information Processing Societies' Fall Joint Computer Conference at Stanford University, California."
         }
       }
     },
     "music": {
       "category": "music",
       "categoryTitle": "Today in Music",
-      "title": "Ludwig van Beethoven's 7th Symphony in...",
-      "year": "1813",
+      "title": "Jeux d'eau",
+      "year": "1901",
       "badge": "Music History",
-      "description": "Ludwig van Beethoven's 7th Symphony in A major premieres in Vienna, with Beethoven conducting",
+      "description": "Maurice Ravel's piano composition \"Jeux d'eau\" premieres",
       "clubLink": "karaoke-club.html",
       "clubName": "Karaoke Club",
       "source": "On This Day - Today in Music",
       "sourceUrl": "https://www.onthisday.com/music/",
       "i18n": {
         "en": {
-          "title": "Ludwig van Beethoven's 7th Symphony in...",
-          "description": "Ludwig van Beethoven's 7th Symphony in A major premieres in Vienna, with Beethoven conducting"
+          "title": "Jeux d'eau",
+          "description": "Maurice Ravel's piano composition \"Jeux d'eau\" premieres"
         },
         "fr": {
-          "title": "La 7e symphonie de Ludwig van Beethoven en...",
-          "description": "La Symphonie nº 7 en la majeur de Ludwig van Beethoven est créée à Vienne, sous la direction de Beethoven"
+          "title": "Jeux d'eau",
+          "description": "Maurice Ravel's piano composition \"Jeux d'eau\" premieres"
         },
         "it": {
-          "title": "La Sinfonia n. 7 di Ludwig van Beethoven in...",
-          "description": "A Vienna viene eseguita per la prima volta la Settima Sinfonia in la maggiore di Ludwig van Beethoven, diretta dallo stesso Beethoven"
+          "title": "Jeux d'eau",
+          "description": "Maurice Ravel's piano composition \"Jeux d'eau\" premieres"
         },
         "ru": {
-          "title": "Седьмая симфония Людвига ван Бетховена в...",
-          "description": "В Вене состоялась премьера Седьмой симфонии Людвига ван Бетховена ля мажор под управлением самого композитора"
+          "title": "Jeux d'eau",
+          "description": "Maurice Ravel's piano composition \"Jeux d'eau\" premieres"
         },
         "el": {
-          "title": "Η 7η Συμφωνία του Λούντβιχ βαν Μπετόβεν σε...",
-          "description": "Πραγματοποιείται η πρεμιέρα της 7ης Συμφωνίας του Λούντβιχ βαν Μπετόβεν σε Λα μείζονα στη Βιέννη, με τον Μπετόβεν να διευθύνει την ορχήστρα"
+          "title": "Jeux d'eau",
+          "description": "Maurice Ravel's piano composition \"Jeux d'eau\" premieres"
         }
       }
     },
     "film": {
       "category": "film",
       "categoryTitle": "Today in Film & TV",
-      "title": "The Journalists",
-      "year": "1852",
+      "title": "Gentlemen's Agreement",
+      "year": "1947",
       "badge": "Cinema & Screen",
-      "description": "Gustav Freytag's comedy play \"The Journalists\" premieres in Breslau",
+      "description": "\"Gentlemen's Agreement\" directed by Elia Kazan, and starring Gregory Peck and Dorothy McGuire, premieres in New York City (Best Picture 1948)",
       "clubLink": "cinema-club.html",
       "clubName": "Cinema Club",
       "source": "On This Day - Today in Film & TV",
       "sourceUrl": "https://www.onthisday.com/film-tv/",
       "i18n": {
         "en": {
-          "title": "The Journalists",
-          "description": "Gustav Freytag's comedy play \"The Journalists\" premieres in Breslau"
+          "title": "Gentlemen's Agreement",
+          "description": "\"Gentlemen's Agreement\" directed by Elia Kazan, and starring Gregory Peck and Dorothy McGuire, premieres in New York City (Best Picture 1948)"
         },
         "fr": {
-          "title": "les journalistes",
-          "description": "La comédie « Les Journalistes » de Gustav Freytag est créée à Breslau"
+          "title": "Gentlemen's Agreement",
+          "description": "\"Gentlemen's Agreement\" directed by Elia Kazan, and starring Gregory Peck and Dorothy McGuire, premieres in New York City (Best Picture 1948)"
         },
         "it": {
-          "title": "I giornalisti",
-          "description": "Va in scena a Breslavia la prima della commedia \"I giornalisti\" di Gustav Freytag"
+          "title": "Gentlemen's Agreement",
+          "description": "\"Gentlemen's Agreement\" directed by Elia Kazan, and starring Gregory Peck and Dorothy McGuire, premieres in New York City (Best Picture 1948)"
         },
         "ru": {
-          "title": "13:13",
-          "description": "В Бреслау состоялась премьера комедии Густава Фрейтага «Журналисты»"
+          "title": "Gentlemen's Agreement",
+          "description": "\"Gentlemen's Agreement\" directed by Elia Kazan, and starring Gregory Peck and Dorothy McGuire, premieres in New York City (Best Picture 1948)"
         },
         "el": {
-          "title": "Οι δημοσιογράφοι",
-          "description": "Πρεμιέρα της κωμωδίας του Γκούσταβ Φράιταγκ «Οι δημοσιογράφοι» στο Μπρεσλάου"
+          "title": "Gentlemen's Agreement",
+          "description": "\"Gentlemen's Agreement\" directed by Elia Kazan, and starring Gregory Peck and Dorothy McGuire, premieres in New York City (Best Picture 1948)"
         }
       }
     }
   },
   "days": {
-    "2026-12-07": {
-      "display_date": "December 7, 2026",
-      "day": 7,
-      "month": 12,
-      "items": {
-        "celebration": {
-          "category": "celebration",
-          "categoryTitle": "Holiday of the Day",
-          "title": "Armed Forces Flag Day",
-          "badge": "Celebration",
-          "description": "The Armed Forces Flag Day or the Flag Day of India is a day dedicated to honouring the soldiers and veterans of India's armed forces. It has been observed annually in India on December 7 since 1949.",
-          "details": "Armed Forces Flag Day (India)",
-          "clubLink": "lets-celebrate.html",
-          "clubName": "Let's Celebrate",
-          "source": "International & Cultural Observances",
-          "sourceUrl": "https://en.wikipedia.org/wiki/Portal:Current_events",
-          "i18n": {
-            "en": {
-              "title": "Armed Forces Flag Day",
-              "description": "The Armed Forces Flag Day or the Flag Day of India is a day dedicated to honouring the soldiers and veterans of India's armed forces. It has been observed annually in India on December 7 since 1949."
-            },
-            "fr": {
-              "title": "Journée du drapeau des forces armées",
-              "description": "La Journée du drapeau des forces armées, ou Journée du drapeau de l'Inde, est une journée consacrée à l'hommage aux soldats et aux anciens combattants des forces armées indiennes. Elle est célébrée chaque année en Inde le 7 décembre depuis 1949."
-            },
-            "it": {
-              "title": "Giornata Forze armate",
-              "description": "La Giornata della Bandiera delle Forze Armate, o Giornata della Bandiera dell'India, è una ricorrenza dedicata a onorare i soldati e i veterani delle forze armate indiane. Viene celebrata ogni anno in India il 7 dicembre dal 1949."
-            },
-            "ru": {
-              "title": "День флага Вооруженных сил",
-              "description": "День флага Вооруженных сил или День флага Индии — это день, посвященный чествованию солдат и ветеранов Вооруженных сил Индии. С 1949 года он ежегодно отмечается в Индии 7 декабря."
-            },
-            "el": {
-              "title": "Ημέρα Σημαίας των Ενόπλων Δυνάμεων",
-              "description": "Η Ημέρα της Σημαίας των Ενόπλων Δυνάμεων ή η Ημέρα της Σημαίας της Ινδίας είναι μια ημέρα αφιερωμένη στην τιμή των στρατιωτών και των βετεράνων των ενόπλων δυνάμεων της Ινδίας. Εορτάζεται κάθε χρόνο στην Ινδία στις 7 Δεκεμβρίου από το 1949."
-            }
-          }
-        },
-        "science": {
-          "category": "science",
-          "categoryTitle": "Today in Science",
-          "title": "Galileo spacecraft orbits Jupiter",
-          "year": "",
-          "badge": "Research & Discovery",
-          "description": "(NASA)(source) In 1995, the Galileo spacecraft arrived at Jupiter and entered orbit after 6 years years of travel including a flyby of Venus and two asteroids, Gaspra and Ida.",
-          "clubLink": "keeping-up-with-science.html",
-          "clubName": "Keeping Up with Science",
-          "source": "Today in Science History",
-          "sourceUrl": "https://todayinsci.com/12/12_07.htm",
-          "i18n": {
-            "en": {
-              "title": "Galileo spacecraft orbits Jupiter",
-              "description": "(NASA)(source) In 1995, the Galileo spacecraft arrived at Jupiter and entered orbit after 6 years years of travel including a flyby of Venus and two asteroids, Gaspra and Ida."
-            },
-            "fr": {
-              "title": "La sonde spatiale Galileo en orbite autour de Jupiter",
-              "description": "(NASA)(source) En 1995, la sonde spatiale Galileo est arrivée à Jupiter et est entrée en orbite après 6 ans de voyage, au cours duquel elle a survolé Vénus et deux astéroïdes, Gaspra et Ida."
-            },
-            "it": {
-              "title": "La sonda spaziale Galileo orbita intorno a Giove",
-              "description": "(NASA)(fonte) Nel 1995, la sonda spaziale Galileo raggiunse Giove ed entrò in orbita dopo 6 anni di viaggio, durante i quali sorvolò Venere e due asteroidi, Gaspra e Ida."
-            },
-            "ru": {
-              "title": "Космический аппарат «Галилео» на орбите Юпитера",
-              "description": "(НАСА) (источник) В 1995 году космический аппарат «Галилео» прибыл к Юпитеру и вышел на орбиту после 6 лет полета, включая пролет мимо Венеры и двух астероидов — Гаспры и Иды."
-            },
-            "el": {
-              "title": "Το διαστημικό σκάφος Galileo σε τροχιά γύρω από τον Δία",
-              "description": "(NASA)(πηγή) Το 1995, το διαστημικό σκάφος Γαλιλαίος έφτασε στον Δία και μπήκε σε τροχιά μετά από 6 χρόνια ταξιδιού, συμπεριλαμβανομένης μιας υπερπτήσης της Αφροδίτης και δύο αστεροειδών, του Γκάσπρα και της Ίδας."
-            }
-          }
-        }
-      }
-    },
     "2026-12-08": {
       "display_date": "December 8, 2026",
       "day": 8,
@@ -240,20 +165,20 @@
               "description": "The Battle of the Falkland Islands was a First World War naval action between the British Royal Navy and Imperial German Navy on 8 December 1914 in the South Atlantic."
             },
             "fr": {
-              "title": "Jour de bataille",
-              "description": "La bataille des îles Malouines fut une bataille navale de la Première Guerre mondiale qui opposa la Royal Navy britannique à la Kaiserliche Marine allemande le 8 décembre 1914 dans l’Atlantique Sud."
+              "title": "Battle Day",
+              "description": "The Battle of the Falkland Islands was a First World War naval action between the British Royal Navy and Imperial German Navy on 8 December 1914 in the South Atlantic."
             },
             "it": {
-              "title": "Giorno della battaglia",
-              "description": "La battaglia delle Isole Falkland fu un'azione navale della Prima guerra mondiale tra la Royal Navy britannica e la Kaiserliche Marine tedesca, svoltasi l'8 dicembre 1914 nell'Atlantico meridionale."
+              "title": "Battle Day",
+              "description": "The Battle of the Falkland Islands was a First World War naval action between the British Royal Navy and Imperial German Navy on 8 December 1914 in the South Atlantic."
             },
             "ru": {
-              "title": "День битвы",
-              "description": "Фолклендское сражение — морское сражение Первой мировой войны между британским Королевским флотом и Императорским германским флотом, произошедшее 8 декабря 1914 года в Южной Атлантике."
+              "title": "Battle Day",
+              "description": "The Battle of the Falkland Islands was a First World War naval action between the British Royal Navy and Imperial German Navy on 8 December 1914 in the South Atlantic."
             },
             "el": {
-              "title": "Ημέρα μάχης",
-              "description": "Η Ναυμαχία των Νήσων Φώκλαντ ήταν μια ναυτική επιχείρηση του Α' Παγκοσμίου Πολέμου μεταξύ του Βασιλικού Ναυτικού του Ηνωμένου Βασιλείου και του Αυτοκρατορικού Γερμανικού Ναυτικού στις 8 Δεκεμβρίου 1914 στον Νότιο Ατλαντικό."
+              "title": "Battle Day",
+              "description": "The Battle of the Falkland Islands was a First World War naval action between the British Royal Navy and Imperial German Navy on 8 December 1914 in the South Atlantic."
             }
           }
         },
@@ -274,88 +199,20 @@
               "description": "In 1994, approximately one month after announcing the creation of element 110, a team of German scientists led by Peter Armbruster at the Gesellschaft für schwerionenforschung (GSI) facility at Darmstadt, Germany, claimed to have created element 111."
             },
             "fr": {
-              "title": "Élément 111.",
-              "description": "En 1994, environ un mois après avoir annoncé la création de l’élément 110, une équipe de scientifiques allemands dirigée par Peter Armbruster, au centre de recherche Gesellschaft für Schwerionenforschung (GSI) de Darmstadt, en Allemagne, a affirmé avoir créé l’élément 111."
+              "title": "Element 111",
+              "description": "In 1994, approximately one month after announcing the creation of element 110, a team of German scientists led by Peter Armbruster at the Gesellschaft für schwerionenforschung (GSI) facility at Darmstadt, Germany, claimed to have created element 111."
             },
             "it": {
-              "title": "Elemento 111",
-              "description": "Nel 1994, circa un mese dopo l'annuncio della creazione dell'elemento 110, un team di scienziati tedeschi guidato da Peter Armbruster presso la struttura Gesellschaft für schwerionenforschung (GSI) di Darmstadt, in Germania, dichiarò di aver creato l'elemento 111."
+              "title": "Element 111",
+              "description": "In 1994, approximately one month after announcing the creation of element 110, a team of German scientists led by Peter Armbruster at the Gesellschaft für schwerionenforschung (GSI) facility at Darmstadt, Germany, claimed to have created element 111."
             },
             "ru": {
-              "title": "Элемент 111",
-              "description": "В 1994 году, примерно через месяц после объявления о создании элемента 110, группа немецких ученых во главе с Петером Армбрустером из Центра исследований тяжелых ионов (GSI) в Дармштадте, Германия, заявила о создании элемента 111."
+              "title": "Element 111",
+              "description": "In 1994, approximately one month after announcing the creation of element 110, a team of German scientists led by Peter Armbruster at the Gesellschaft für schwerionenforschung (GSI) facility at Darmstadt, Germany, claimed to have created element 111."
             },
             "el": {
-              "title": "Στοιχείο 111",
-              "description": "Το 1994, περίπου έναν μήνα μετά την ανακοίνωση της δημιουργίας του στοιχείου 110, μια ομάδα Γερμανών επιστημόνων με επικεφαλής τον Πίτερ Άμπραμστερ στις εγκαταστάσεις της Gesellschaft für schwerionenforschung (GSI) στο Ντάρμστατ της Γερμανίας, ισχυρίστηκε ότι είχε δημιουργήσει το στοιχείο 111."
-            }
-          }
-        },
-        "music": {
-          "category": "music",
-          "categoryTitle": "Today in Music",
-          "title": "Ludwig van Beethoven's 7th Symphony in...",
-          "year": "1813",
-          "badge": "Music History",
-          "description": "Ludwig van Beethoven's 7th Symphony in A major premieres in Vienna, with Beethoven conducting",
-          "clubLink": "karaoke-club.html",
-          "clubName": "Karaoke Club",
-          "source": "On This Day - Today in Music",
-          "sourceUrl": "https://www.onthisday.com/music/",
-          "i18n": {
-            "en": {
-              "title": "Ludwig van Beethoven's 7th Symphony in...",
-              "description": "Ludwig van Beethoven's 7th Symphony in A major premieres in Vienna, with Beethoven conducting"
-            },
-            "fr": {
-              "title": "La 7e symphonie de Ludwig van Beethoven en...",
-              "description": "La Symphonie nº 7 en la majeur de Ludwig van Beethoven est créée à Vienne, sous la direction de Beethoven"
-            },
-            "it": {
-              "title": "La Sinfonia n. 7 di Ludwig van Beethoven in...",
-              "description": "A Vienna viene eseguita per la prima volta la Settima Sinfonia in la maggiore di Ludwig van Beethoven, diretta dallo stesso Beethoven"
-            },
-            "ru": {
-              "title": "Седьмая симфония Людвига ван Бетховена в...",
-              "description": "В Вене состоялась премьера Седьмой симфонии Людвига ван Бетховена ля мажор под управлением самого композитора"
-            },
-            "el": {
-              "title": "Η 7η Συμφωνία του Λούντβιχ βαν Μπετόβεν σε...",
-              "description": "Πραγματοποιείται η πρεμιέρα της 7ης Συμφωνίας του Λούντβιχ βαν Μπετόβεν σε Λα μείζονα στη Βιέννη, με τον Μπετόβεν να διευθύνει την ορχήστρα"
-            }
-          }
-        },
-        "film": {
-          "category": "film",
-          "categoryTitle": "Today in Film & TV",
-          "title": "The Journalists",
-          "year": "1852",
-          "badge": "Cinema & Screen",
-          "description": "Gustav Freytag's comedy play \"The Journalists\" premieres in Breslau",
-          "clubLink": "cinema-club.html",
-          "clubName": "Cinema Club",
-          "source": "On This Day - Today in Film & TV",
-          "sourceUrl": "https://www.onthisday.com/film-tv/",
-          "i18n": {
-            "en": {
-              "title": "The Journalists",
-              "description": "Gustav Freytag's comedy play \"The Journalists\" premieres in Breslau"
-            },
-            "fr": {
-              "title": "les journalistes",
-              "description": "La comédie « Les Journalistes » de Gustav Freytag est créée à Breslau"
-            },
-            "it": {
-              "title": "I giornalisti",
-              "description": "Va in scena a Breslavia la prima della commedia \"I giornalisti\" di Gustav Freytag"
-            },
-            "ru": {
-              "title": "13:13",
-              "description": "В Бреслау состоялась премьера комедии Густава Фрейтага «Журналисты»"
-            },
-            "el": {
-              "title": "Οι δημοσιογράφοι",
-              "description": "Πρεμιέρα της κωμωδίας του Γκούσταβ Φράιταγκ «Οι δημοσιογράφοι» στο Μπρεσλάου"
+              "title": "Element 111",
+              "description": "In 1994, approximately one month after announcing the creation of element 110, a team of German scientists led by Peter Armbruster at the Gesellschaft für schwerionenforschung (GSI) facility at Darmstadt, Germany, claimed to have created element 111."
             }
           }
         }
@@ -383,20 +240,20 @@
               "description": "The Swedish name day calendar is a cultural tradition originating from the Christian Calendar of Saints, where specific calendar dates are associated with given names."
             },
             "fr": {
-              "title": "La Saint-Anne marque le jour où commence la préparation du lutefisk qui sera consommé le soir de Noël, ainsi que la fête suédoise de toutes les personnes prénommées Anna.",
-              "description": "Le calendrier des fêtes suédoises est une tradition culturelle issue du calendrier chrétien des saints, dans lequel des dates spécifiques du calendrier sont associées à des prénoms."
+              "title": "Anna's Day, marks the day to start the preparation process of the lutefisk to be consumed on Christmas Eve, as well as a Swedish name day, celebrating all people named Anna.",
+              "description": "The Swedish name day calendar is a cultural tradition originating from the Christian Calendar of Saints, where specific calendar dates are associated with given names."
             },
             "it": {
-              "title": "Il giorno di Sant'Anna segna l'inizio del processo di preparazione del lutefisk, che verrà consumato la vigilia di Natale, ed è anche l'onomastico svedese di tutte le persone di nome Anna.",
-              "description": "Il calendario dei santi svedese è una tradizione culturale che trae origine dal calendario cristiano dei santi, in cui date specifiche del calendario sono associate a determinati nomi."
+              "title": "Anna's Day, marks the day to start the preparation process of the lutefisk to be consumed on Christmas Eve, as well as a Swedish name day, celebrating all people named Anna.",
+              "description": "The Swedish name day calendar is a cultural tradition originating from the Christian Calendar of Saints, where specific calendar dates are associated with given names."
             },
             "ru": {
-              "title": "День Анны — это день начала приготовления лютефиска, который едят в канун Рождества, а также шведский день имени, когда поздравляют всех, кого зовут Анна.",
-              "description": "Шведский календарь именин — это культурная традиция, берущая свое начало в христианском календаре святых, где определенные календарные даты связаны с именами."
+              "title": "Anna's Day, marks the day to start the preparation process of the lutefisk to be consumed on Christmas Eve, as well as a Swedish name day, celebrating all people named Anna.",
+              "description": "The Swedish name day calendar is a cultural tradition originating from the Christian Calendar of Saints, where specific calendar dates are associated with given names."
             },
             "el": {
-              "title": "Η Ημέρα της Άννας σηματοδοτεί την ημέρα έναρξης της διαδικασίας προετοιμασίας του lutefisk που θα καταναλωθεί την Παραμονή των Χριστουγέννων, καθώς και τη σουηδική εορτή του ονόματος, με την οποία γιορτάζουν όλα τα άτομα που ονομάζονται Άννα.",
-              "description": "Το σουηδικό ημερολόγιο εορτασμού ονομάτων είναι μια πολιτιστική παράδοση που προέρχεται από το Χριστιανικό Ημερολόγιο των Αγίων, όπου συγκεκριμένες ημερομηνίες του ημερολογίου συνδέονται με συγκεκριμένα ονόματα."
+              "title": "Anna's Day, marks the day to start the preparation process of the lutefisk to be consumed on Christmas Eve, as well as a Swedish name day, celebrating all people named Anna.",
+              "description": "The Swedish name day calendar is a cultural tradition originating from the Christian Calendar of Saints, where specific calendar dates are associated with given names."
             }
           }
         },
@@ -417,20 +274,163 @@
               "description": "(source) In 1968, the first demonstration of the use of a computer mouse was given at the American Federation of Information Processing Societies' Fall Joint Computer Conference at Stanford University, California."
             },
             "fr": {
-              "title": "Souris d&#39;ordinateur",
-              "description": "(source) En 1968, la première démonstration de l'utilisation d'une souris d'ordinateur a eu lieu lors de la conférence conjointe d'automne sur l'informatique de l'American Federation of Information Processing Societies à l'Université de Stanford, en Californie."
+              "title": "Computer mouse",
+              "description": "(source) In 1968, the first demonstration of the use of a computer mouse was given at the American Federation of Information Processing Societies' Fall Joint Computer Conference at Stanford University, California."
             },
             "it": {
-              "title": "Mouse per computer",
-              "description": "(fonte) Nel 1968, la prima dimostrazione dell'uso di un mouse per computer fu presentata alla Fall Joint Computer Conference dell'American Federation of Information Processing Societies presso l'Università di Stanford, in California."
+              "title": "Computer mouse",
+              "description": "(source) In 1968, the first demonstration of the use of a computer mouse was given at the American Federation of Information Processing Societies' Fall Joint Computer Conference at Stanford University, California."
             },
             "ru": {
-              "title": "Компьютерная мышь",
-              "description": "(источник) В 1968 году на осенней объединенной компьютерной конференции Американской федерации обществ по обработке информации в Стэнфордском университете, штат Калифорния, была впервые продемонстрирована компьютерная мышь."
+              "title": "Computer mouse",
+              "description": "(source) In 1968, the first demonstration of the use of a computer mouse was given at the American Federation of Information Processing Societies' Fall Joint Computer Conference at Stanford University, California."
             },
             "el": {
-              "title": "Ποντίκι υπολογιστή",
-              "description": "(πηγή) Το 1968, πραγματοποιήθηκε η πρώτη επίδειξη της χρήσης ποντικιού υπολογιστή στο Φθινοπωρινό Κοινό Συνέδριο Πληροφορικής της Αμερικανικής Ομοσπονδίας Εταιρειών Επεξεργασίας Πληροφοριών στο Πανεπιστήμιο Στάνφορντ της Καλιφόρνια."
+              "title": "Computer mouse",
+              "description": "(source) In 1968, the first demonstration of the use of a computer mouse was given at the American Federation of Information Processing Societies' Fall Joint Computer Conference at Stanford University, California."
+            }
+          }
+        },
+        "music": {
+          "category": "music",
+          "categoryTitle": "Today in Music",
+          "title": "Jeux d'eau",
+          "year": "1901",
+          "badge": "Music History",
+          "description": "Maurice Ravel's piano composition \"Jeux d'eau\" premieres",
+          "clubLink": "karaoke-club.html",
+          "clubName": "Karaoke Club",
+          "source": "On This Day - Today in Music",
+          "sourceUrl": "https://www.onthisday.com/music/",
+          "i18n": {
+            "en": {
+              "title": "Jeux d'eau",
+              "description": "Maurice Ravel's piano composition \"Jeux d'eau\" premieres"
+            },
+            "fr": {
+              "title": "Jeux d'eau",
+              "description": "Maurice Ravel's piano composition \"Jeux d'eau\" premieres"
+            },
+            "it": {
+              "title": "Jeux d'eau",
+              "description": "Maurice Ravel's piano composition \"Jeux d'eau\" premieres"
+            },
+            "ru": {
+              "title": "Jeux d'eau",
+              "description": "Maurice Ravel's piano composition \"Jeux d'eau\" premieres"
+            },
+            "el": {
+              "title": "Jeux d'eau",
+              "description": "Maurice Ravel's piano composition \"Jeux d'eau\" premieres"
+            }
+          }
+        },
+        "film": {
+          "category": "film",
+          "categoryTitle": "Today in Film & TV",
+          "title": "Gentlemen's Agreement",
+          "year": "1947",
+          "badge": "Cinema & Screen",
+          "description": "\"Gentlemen's Agreement\" directed by Elia Kazan, and starring Gregory Peck and Dorothy McGuire, premieres in New York City (Best Picture 1948)",
+          "clubLink": "cinema-club.html",
+          "clubName": "Cinema Club",
+          "source": "On This Day - Today in Film & TV",
+          "sourceUrl": "https://www.onthisday.com/film-tv/",
+          "i18n": {
+            "en": {
+              "title": "Gentlemen's Agreement",
+              "description": "\"Gentlemen's Agreement\" directed by Elia Kazan, and starring Gregory Peck and Dorothy McGuire, premieres in New York City (Best Picture 1948)"
+            },
+            "fr": {
+              "title": "Gentlemen's Agreement",
+              "description": "\"Gentlemen's Agreement\" directed by Elia Kazan, and starring Gregory Peck and Dorothy McGuire, premieres in New York City (Best Picture 1948)"
+            },
+            "it": {
+              "title": "Gentlemen's Agreement",
+              "description": "\"Gentlemen's Agreement\" directed by Elia Kazan, and starring Gregory Peck and Dorothy McGuire, premieres in New York City (Best Picture 1948)"
+            },
+            "ru": {
+              "title": "Gentlemen's Agreement",
+              "description": "\"Gentlemen's Agreement\" directed by Elia Kazan, and starring Gregory Peck and Dorothy McGuire, premieres in New York City (Best Picture 1948)"
+            },
+            "el": {
+              "title": "Gentlemen's Agreement",
+              "description": "\"Gentlemen's Agreement\" directed by Elia Kazan, and starring Gregory Peck and Dorothy McGuire, premieres in New York City (Best Picture 1948)"
+            }
+          }
+        }
+      }
+    },
+    "2026-12-10": {
+      "display_date": "December 10, 2026",
+      "day": 10,
+      "month": 12,
+      "items": {
+        "celebration": {
+          "category": "celebration",
+          "categoryTitle": "Holiday of the Day",
+          "title": "Alfred Nobel Day or Nobeldagen",
+          "badge": "Celebration",
+          "description": "By an ordinance issued by the government of Sweden, a number of days of the calendar year are designated as official flag flying days when the Swedish flag is flown on all public flagpoles and buildings.",
+          "details": "Alfred Nobel Day or Nobeldagen (Sweden)",
+          "clubLink": "lets-celebrate.html",
+          "clubName": "Let's Celebrate",
+          "source": "International & Cultural Observances",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Portal:Current_events",
+          "i18n": {
+            "en": {
+              "title": "Alfred Nobel Day or Nobeldagen",
+              "description": "By an ordinance issued by the government of Sweden, a number of days of the calendar year are designated as official flag flying days when the Swedish flag is flown on all public flagpoles and buildings."
+            },
+            "fr": {
+              "title": "Alfred Nobel Day or Nobeldagen",
+              "description": "By an ordinance issued by the government of Sweden, a number of days of the calendar year are designated as official flag flying days when the Swedish flag is flown on all public flagpoles and buildings."
+            },
+            "it": {
+              "title": "Alfred Nobel Day or Nobeldagen",
+              "description": "By an ordinance issued by the government of Sweden, a number of days of the calendar year are designated as official flag flying days when the Swedish flag is flown on all public flagpoles and buildings."
+            },
+            "ru": {
+              "title": "Alfred Nobel Day or Nobeldagen",
+              "description": "By an ordinance issued by the government of Sweden, a number of days of the calendar year are designated as official flag flying days when the Swedish flag is flown on all public flagpoles and buildings."
+            },
+            "el": {
+              "title": "Alfred Nobel Day or Nobeldagen",
+              "description": "By an ordinance issued by the government of Sweden, a number of days of the calendar year are designated as official flag flying days when the Swedish flag is flown on all public flagpoles and buildings."
+            }
+          }
+        },
+        "science": {
+          "category": "science",
+          "categoryTitle": "Today in Science",
+          "title": "Hubble Telescope repaired",
+          "year": "1993",
+          "badge": "Research & Discovery",
+          "description": "In 1993, the crew of the space shuttle \"Endeavour\" deployed the repaired Hubble Space Telescope into Earth orbit.",
+          "clubLink": "keeping-up-with-science.html",
+          "clubName": "Keeping Up with Science",
+          "source": "Today in Science History",
+          "sourceUrl": "https://todayinsci.com/12/12_10.htm",
+          "i18n": {
+            "en": {
+              "title": "Hubble Telescope repaired",
+              "description": "In 1993, the crew of the space shuttle \"Endeavour\" deployed the repaired Hubble Space Telescope into Earth orbit."
+            },
+            "fr": {
+              "title": "Hubble Telescope repaired",
+              "description": "In 1993, the crew of the space shuttle \"Endeavour\" deployed the repaired Hubble Space Telescope into Earth orbit."
+            },
+            "it": {
+              "title": "Hubble Telescope repaired",
+              "description": "In 1993, the crew of the space shuttle \"Endeavour\" deployed the repaired Hubble Space Telescope into Earth orbit."
+            },
+            "ru": {
+              "title": "Hubble Telescope repaired",
+              "description": "In 1993, the crew of the space shuttle \"Endeavour\" deployed the repaired Hubble Space Telescope into Earth orbit."
+            },
+            "el": {
+              "title": "Hubble Telescope repaired",
+              "description": "In 1993, the crew of the space shuttle \"Endeavour\" deployed the repaired Hubble Space Telescope into Earth orbit."
             }
           }
         }
