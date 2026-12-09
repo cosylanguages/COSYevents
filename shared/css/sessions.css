@@ -56,7 +56,7 @@
     /* Track 5: Relocation Course — Warm Rust / Amber */
     --cosy-track-relocation:             #C24141;
     --cosy-track-relocation-light:       #fcebeb;
-    --cosy-color-warm-rust:              #d66161;
+    --cosy-color-warm-rust:              #0CA2B0;
     --cosy-color-amber:                  #945e05;
     --cosy-color-amber-dark:             #7d4d03;
     --cosy-color-amber-pale:             #fff8e7;
@@ -84,7 +84,7 @@
     --cosy-color-rose:                   #a32d2d;
     --cosy-color-rose-light:             #fcebeb;
 
-    --cosy-color-accent:                 #d66161;
+    --cosy-color-accent:                 #0CA2B0;
 
     /* Accessibility Tag Colors */
     --cosy-tag-a2-bg:                    #FAF0E6;
@@ -282,7 +282,7 @@
     --navy:       var(--cosy-color-navy, #1e2f6b);
     --navy-light: var(--cosy-color-navy-light, #e8ecf5);
 
-    --accent-color: var(--cosy-color-accent, #d66161);
+    --accent-color: var(--cosy-color-accent, #0CA2B0);
 
     /* ── Mistake block variables ── */
     --mistake-bg:          #FFFDF5;
@@ -2783,7 +2783,7 @@ footer {
   color: white;
 }
 .course-card-relocation {
-  background: #d66161;
+  background: #0CA2B0;
   color: white;
 }
 .course-card-upcoming {
@@ -2804,7 +2804,7 @@ footer {
 .btn-card-white[data-accent="plum"] { --btn-accent-color: var(--plum); }
 .btn-card-white[data-accent="green"] { --btn-accent-color: var(--green); }
 .btn-card-white[data-accent="navy"] { --btn-accent-color: var(--navy); }
-.btn-card-white[data-accent="relocation"] { --btn-accent-color: #d66161; }
+.btn-card-white[data-accent="relocation"] { --btn-accent-color: #0CA2B0; }
 
 /* Coming Soon Clean CSS Classes */
 .coming-soon-cta-sec {
@@ -3415,7 +3415,7 @@ footer {
 /* Mistake Notes - Cosy "Teacher's Note" Style */
 .mistake-block { border: 1px dashed #6FC4C8; border-radius: 24px; overflow: hidden; margin-top: 1.5rem; background: var(--mistake-bg); position: relative; }
 .mistake-header { display: flex; align-items: center; justify-content: space-between; padding: .8rem 1.2rem; cursor: pointer; user-select: none; font-size: .85rem; font-weight: 700; background: var(--mistake-header-bg); color: var(--mistake-header-text); }
-.mistake-body { display: none; padding: 1rem 1.2rem; border-top: 1px dashed rgba(214, 97, 97, 0.2); }
+.mistake-body { display: none; padding: 1rem 1.2rem; border-top: 1px dashed rgba(12, 162, 176, 0.2); }
 .mistake-block.open .mistake-body { display: block; }
 
 .mistake-item { display: flex; align-items: flex-start; gap: .6rem; margin-bottom: .65rem; font-size: .83rem; line-height: 1.5; }
@@ -6769,7 +6769,7 @@ body.theme-cinema::after {
 .edv-stage-badge.round-1   { background: #e8ecf5; color: #1e2f6b; border-color: rgba(30, 47, 107, 0.25); }
 .edv-stage-badge.interlude { background: #f5ede0; color: #7a5c3a; border-color: rgba(122, 92, 58, 0.25); }
 .edv-stage-badge.round-2   { background: #e5f4ec; color: #4a6b50; border-color: rgba(74, 107, 80, 0.25); }
-.edv-stage-badge.outro     { background: #fcebeb; color: #d66161; border-color: rgba(214, 97, 97, 0.25); }
+.edv-stage-badge.outro     { background: #fcebeb; color: #0CA2B0; border-color: rgba(12, 162, 176, 0.25); }
 
 /* Interactive Classroom Timer Widget */
 .edv-timer-widget {
@@ -6812,7 +6812,7 @@ body.theme-cinema::after {
 }
 
 .edv-timer-btn.active {
-  color: #d66161;
+  color: #0CA2B0;
 }
 
 /* Turn-Taking & Speaker Badges */
