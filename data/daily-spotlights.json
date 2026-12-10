@@ -1,223 +1,148 @@
 {
-  "updated_at": "2026-12-09T17:32:08.299Z",
-  "display_date": "December 9, 2026",
-  "date": "2026-12-09",
-  "day": 9,
+  "updated_at": "2026-12-10T19:04:56.702Z",
+  "display_date": "December 10, 2026",
+  "date": "2026-12-10",
+  "day": 10,
   "month": 12,
   "items": {
     "celebration": {
       "category": "celebration",
       "categoryTitle": "Holiday of the Day",
-      "title": "Anna's Day, marks the day to start the preparation process of the lutefisk to be consumed on Christmas Eve, as well as a Swedish name day, celebrating all people named Anna.",
+      "title": "World Kindness & Cultural Exchange Day",
       "badge": "Celebration",
-      "description": "The Swedish name day calendar is a cultural tradition originating from the Christian Calendar of Saints, where specific calendar dates are associated with given names.",
-      "details": "Anna's Day, marks the day to start the preparation process of the lutefisk to be consumed on Christmas Eve, as well as a Swedish name day, celebrating all people named Anna. (Sweden and Finland)",
+      "description": "A global occasion celebrating unity, cross-cultural appreciation, and community traditions around the world.",
+      "details": "International Day of Global Friendship & Cultural Understanding",
       "clubLink": "lets-celebrate.html",
       "clubName": "Let's Celebrate",
-      "source": "International & Cultural Observances",
-      "sourceUrl": "https://en.wikipedia.org/wiki/Portal:Current_events",
+      "source": "Global Traditions & Festivals",
+      "sourceUrl": "https://cosylanguages.github.io/COSYevents/lets-celebrate.html",
       "i18n": {
         "en": {
-          "title": "Anna's Day, marks the day to start the preparation process of the lutefisk to be consumed on Christmas Eve, as well as a Swedish name day, celebrating all people named Anna.",
-          "description": "The Swedish name day calendar is a cultural tradition originating from the Christian Calendar of Saints, where specific calendar dates are associated with given names."
+          "title": "World Kindness & Cultural Exchange Day",
+          "description": "A global occasion celebrating unity, cross-cultural appreciation, and community traditions around the world."
         },
         "fr": {
-          "title": "Anna's Day, marks the day to start the preparation process of the lutefisk to be consumed on Christmas Eve, as well as a Swedish name day, celebrating all people named Anna.",
-          "description": "The Swedish name day calendar is a cultural tradition originating from the Christian Calendar of Saints, where specific calendar dates are associated with given names."
+          "title": "Journée mondiale de la bienveillance et des échanges culturels",
+          "description": "Une célébration planétaire dédiée à l’amitié, au dialogue interculturel et à la découverte des traditions de chaque pays."
         },
         "it": {
-          "title": "Anna's Day, marks the day to start the preparation process of the lutefisk to be consumed on Christmas Eve, as well as a Swedish name day, celebrating all people named Anna.",
-          "description": "The Swedish name day calendar is a cultural tradition originating from the Christian Calendar of Saints, where specific calendar dates are associated with given names."
+          "title": "Giornata mondiale della gentilezza e dello scambio culturale",
+          "description": "Un momento globale per celebrare l’amicizia tra i popoli, il dialogo interculturale e le tradizioni della comunità."
         },
         "ru": {
-          "title": "Anna's Day, marks the day to start the preparation process of the lutefisk to be consumed on Christmas Eve, as well as a Swedish name day, celebrating all people named Anna.",
-          "description": "The Swedish name day calendar is a cultural tradition originating from the Christian Calendar of Saints, where specific calendar dates are associated with given names."
+          "title": "Всемирный день доброты и культурного обмена",
+          "description": "Праздник взаимопонимания, межкультурного общения и уважения к традициям разных народов мира."
         },
         "el": {
-          "title": "Anna's Day, marks the day to start the preparation process of the lutefisk to be consumed on Christmas Eve, as well as a Swedish name day, celebrating all people named Anna.",
-          "description": "The Swedish name day calendar is a cultural tradition originating from the Christian Calendar of Saints, where specific calendar dates are associated with given names."
+          "title": "Παγκόσμια Ημέρα Καλοσύνης και Πολιτιστικής Ανταλλαγής",
+          "description": "Μια παγκόσμια γιορτή αφιερωμένη στην αλληλοκατανόηση, τον διαπολιτισμικό διάλογο και τις κοινές παραδόσεις."
         }
       }
     },
     "science": {
       "category": "science",
       "categoryTitle": "Today in Science",
-      "title": "Computer mouse",
-      "year": "",
+      "title": "Hubble Telescope repaired",
+      "year": "1993",
       "badge": "Research & Discovery",
-      "description": "(source) In 1968, the first demonstration of the use of a computer mouse was given at the American Federation of Information Processing Societies' Fall Joint Computer Conference at Stanford University, California.",
+      "description": "In 1993, the crew of the space shuttle \"Endeavour\" deployed the repaired Hubble Space Telescope into Earth orbit.",
       "clubLink": "keeping-up-with-science.html",
       "clubName": "Keeping Up with Science",
       "source": "Today in Science History",
-      "sourceUrl": "https://todayinsci.com/12/12_09.htm",
+      "sourceUrl": "https://todayinsci.com/12/12_10.htm",
       "i18n": {
         "en": {
-          "title": "Computer mouse",
-          "description": "(source) In 1968, the first demonstration of the use of a computer mouse was given at the American Federation of Information Processing Societies' Fall Joint Computer Conference at Stanford University, California."
+          "title": "Hubble Telescope repaired",
+          "description": "In 1993, the crew of the space shuttle \"Endeavour\" deployed the repaired Hubble Space Telescope into Earth orbit."
         },
         "fr": {
-          "title": "Computer mouse",
-          "description": "(source) In 1968, the first demonstration of the use of a computer mouse was given at the American Federation of Information Processing Societies' Fall Joint Computer Conference at Stanford University, California."
+          "title": "Télescope Hubble réparé",
+          "description": "En 1993, l'équipage de la navette spatiale « Endeavour » a mis en orbite terrestre le télescope spatial Hubble, après l'avoir réparé."
         },
         "it": {
-          "title": "Computer mouse",
-          "description": "(source) In 1968, the first demonstration of the use of a computer mouse was given at the American Federation of Information Processing Societies' Fall Joint Computer Conference at Stanford University, California."
+          "title": "Telescopio Hubble riparato",
+          "description": "Nel 1993, l'equipaggio dello space shuttle \"Endeavour\" mise in orbita terrestre il telescopio spaziale Hubble riparato."
         },
         "ru": {
-          "title": "Computer mouse",
-          "description": "(source) In 1968, the first demonstration of the use of a computer mouse was given at the American Federation of Information Processing Societies' Fall Joint Computer Conference at Stanford University, California."
+          "title": "Телескоп «Хаббл» отремонтирован",
+          "description": "В 1993 году экипаж космического челнока «Индевор» вывел на орбиту Земли отремонтированный космический телескоп «Хаббл»."
         },
         "el": {
-          "title": "Computer mouse",
-          "description": "(source) In 1968, the first demonstration of the use of a computer mouse was given at the American Federation of Information Processing Societies' Fall Joint Computer Conference at Stanford University, California."
+          "title": "Επισκευάστηκε το τηλεσκόπιο Χαμπλ",
+          "description": "Το 1993, το πλήρωμα του διαστημικού λεωφορείου «Endeavour» έθεσε σε τροχιά γύρω από τη Γη το επισκευασμένο διαστημικό τηλεσκόπιο Hubble."
         }
       }
     },
     "music": {
       "category": "music",
       "categoryTitle": "Today in Music",
-      "title": "Jeux d'eau",
-      "year": "1901",
+      "title": "L'enfance du Christ (The Childhood of Christ)",
+      "year": "1854",
       "badge": "Music History",
-      "description": "Maurice Ravel's piano composition \"Jeux d'eau\" premieres",
+      "description": "Hector Berlioz premieres his oratorio \"L'enfance du Christ (The Childhood of Christ)\", conducting musicians and soloists from the Opéra-Comique, at the Salle Herz, Paris",
       "clubLink": "karaoke-club.html",
       "clubName": "Karaoke Club",
       "source": "On This Day - Today in Music",
       "sourceUrl": "https://www.onthisday.com/music/",
       "i18n": {
         "en": {
-          "title": "Jeux d'eau",
-          "description": "Maurice Ravel's piano composition \"Jeux d'eau\" premieres"
+          "title": "L'enfance du Christ (The Childhood of Christ)",
+          "description": "Hector Berlioz premieres his oratorio \"L'enfance du Christ (The Childhood of Christ)\", conducting musicians and soloists from the Opéra-Comique, at the Salle Herz, Paris"
         },
         "fr": {
-          "title": "Jeux d'eau",
-          "description": "Maurice Ravel's piano composition \"Jeux d'eau\" premieres"
+          "title": "L'Enfance du Christ",
+          "description": "Hector Berlioz crée son oratorio « L’enfance du Christ », dirigeant les musiciens et les solistes de l’Opéra-Comique, à la Salle Herz, à Paris."
         },
         "it": {
-          "title": "Jeux d'eau",
-          "description": "Maurice Ravel's piano composition \"Jeux d'eau\" premieres"
+          "title": "L'enfance du Christ (L'infanzia di Cristo)",
+          "description": "Hector Berlioz presenta in anteprima il suo oratorio \"L'enfance du Christ (L'infanzia di Cristo)\", dirigendo musicisti e solisti dell'Opéra-Comique, alla Salle Herz di Parigi"
         },
         "ru": {
-          "title": "Jeux d'eau",
-          "description": "Maurice Ravel's piano composition \"Jeux d'eau\" premieres"
+          "title": "«Детство Христа» (L'enfance du Christ)",
+          "description": "Гектор Берлиоз впервые исполняет свою ораторию «Детство Христа», дирижируя музыкантами и солистами из театра «Опера-Комик» в зале Эрца в Париже."
         },
         "el": {
-          "title": "Jeux d'eau",
-          "description": "Maurice Ravel's piano composition \"Jeux d'eau\" premieres"
+          "title": "L'enfance du Christ (Η παιδική ηλικία του Χριστού)",
+          "description": "Ο Εκτόρ Μπερλιόζ παρουσιάζει για πρώτη φορά το ορατόριό του «L'enfance du Christ» (Η παιδική ηλικία του Χριστού), διευθύνοντας τους μουσικούς και τους σολίστ της Όπερας-Κωμικής, στην αίθουσα Herz του Παρισιού."
         }
       }
     },
     "film": {
       "category": "film",
       "categoryTitle": "Today in Film & TV",
-      "title": "Gentlemen's Agreement",
-      "year": "1947",
+      "title": "Der Kammersänger",
+      "year": "1899",
       "badge": "Cinema & Screen",
-      "description": "\"Gentlemen's Agreement\" directed by Elia Kazan, and starring Gregory Peck and Dorothy McGuire, premieres in New York City (Best Picture 1948)",
+      "description": "Frank Wedekind's play \"Der Kammersänger\" (The Court-Singer) premieres in Berlin",
       "clubLink": "cinema-club.html",
       "clubName": "Cinema Club",
       "source": "On This Day - Today in Film & TV",
       "sourceUrl": "https://www.onthisday.com/film-tv/",
       "i18n": {
         "en": {
-          "title": "Gentlemen's Agreement",
-          "description": "\"Gentlemen's Agreement\" directed by Elia Kazan, and starring Gregory Peck and Dorothy McGuire, premieres in New York City (Best Picture 1948)"
+          "title": "Der Kammersänger",
+          "description": "Frank Wedekind's play \"Der Kammersänger\" (The Court-Singer) premieres in Berlin"
         },
         "fr": {
-          "title": "Gentlemen's Agreement",
-          "description": "\"Gentlemen's Agreement\" directed by Elia Kazan, and starring Gregory Peck and Dorothy McGuire, premieres in New York City (Best Picture 1948)"
+          "title": "Der Kammersänger",
+          "description": "La pièce de Frank Wedekind « Der Kammersänger » (Le chanteur de cour) est créée à Berlin"
         },
         "it": {
-          "title": "Gentlemen's Agreement",
-          "description": "\"Gentlemen's Agreement\" directed by Elia Kazan, and starring Gregory Peck and Dorothy McGuire, premieres in New York City (Best Picture 1948)"
+          "title": "Der Kammersänger",
+          "description": "A Berlino va in scena la prima dello spettacolo \"Der Kammersänger\" (Il cantante di corte) di Frank Wedekind"
         },
         "ru": {
-          "title": "Gentlemen's Agreement",
-          "description": "\"Gentlemen's Agreement\" directed by Elia Kazan, and starring Gregory Peck and Dorothy McGuire, premieres in New York City (Best Picture 1948)"
+          "title": "Камерный певец",
+          "description": "В Берлине состоялась премьера пьесы Франка Ведекинда «Камерный певец» (Der Kammersänger)"
         },
         "el": {
-          "title": "Gentlemen's Agreement",
-          "description": "\"Gentlemen's Agreement\" directed by Elia Kazan, and starring Gregory Peck and Dorothy McGuire, premieres in New York City (Best Picture 1948)"
+          "title": "Ο Kammersänger",
+          "description": "Πρεμιέρα στο Βερολίνο του θεατρικού έργου του Φρανκ Βέντεκιντ «Der Kammersänger» (Ο Αυλικός Τραγουδιστής)"
         }
       }
     }
   },
   "days": {
-    "2026-12-08": {
-      "display_date": "December 8, 2026",
-      "day": 8,
-      "month": 12,
-      "items": {
-        "celebration": {
-          "category": "celebration",
-          "categoryTitle": "Holiday of the Day",
-          "title": "Battle Day",
-          "badge": "Celebration",
-          "description": "The Battle of the Falkland Islands was a First World War naval action between the British Royal Navy and Imperial German Navy on 8 December 1914 in the South Atlantic.",
-          "details": "Battle Day (Falkland Islands)",
-          "clubLink": "lets-celebrate.html",
-          "clubName": "Let's Celebrate",
-          "source": "International & Cultural Observances",
-          "sourceUrl": "https://en.wikipedia.org/wiki/Portal:Current_events",
-          "i18n": {
-            "en": {
-              "title": "Battle Day",
-              "description": "The Battle of the Falkland Islands was a First World War naval action between the British Royal Navy and Imperial German Navy on 8 December 1914 in the South Atlantic."
-            },
-            "fr": {
-              "title": "Battle Day",
-              "description": "The Battle of the Falkland Islands was a First World War naval action between the British Royal Navy and Imperial German Navy on 8 December 1914 in the South Atlantic."
-            },
-            "it": {
-              "title": "Battle Day",
-              "description": "The Battle of the Falkland Islands was a First World War naval action between the British Royal Navy and Imperial German Navy on 8 December 1914 in the South Atlantic."
-            },
-            "ru": {
-              "title": "Battle Day",
-              "description": "The Battle of the Falkland Islands was a First World War naval action between the British Royal Navy and Imperial German Navy on 8 December 1914 in the South Atlantic."
-            },
-            "el": {
-              "title": "Battle Day",
-              "description": "The Battle of the Falkland Islands was a First World War naval action between the British Royal Navy and Imperial German Navy on 8 December 1914 in the South Atlantic."
-            }
-          }
-        },
-        "science": {
-          "category": "science",
-          "categoryTitle": "Today in Science",
-          "title": "Element 111",
-          "year": "1994",
-          "badge": "Research & Discovery",
-          "description": "In 1994, approximately one month after announcing the creation of element 110, a team of German scientists led by Peter Armbruster at the Gesellschaft für schwerionenforschung (GSI) facility at Darmstadt, Germany, claimed to have created element 111.",
-          "clubLink": "keeping-up-with-science.html",
-          "clubName": "Keeping Up with Science",
-          "source": "Today in Science History",
-          "sourceUrl": "https://todayinsci.com/12/12_08.htm",
-          "i18n": {
-            "en": {
-              "title": "Element 111",
-              "description": "In 1994, approximately one month after announcing the creation of element 110, a team of German scientists led by Peter Armbruster at the Gesellschaft für schwerionenforschung (GSI) facility at Darmstadt, Germany, claimed to have created element 111."
-            },
-            "fr": {
-              "title": "Element 111",
-              "description": "In 1994, approximately one month after announcing the creation of element 110, a team of German scientists led by Peter Armbruster at the Gesellschaft für schwerionenforschung (GSI) facility at Darmstadt, Germany, claimed to have created element 111."
-            },
-            "it": {
-              "title": "Element 111",
-              "description": "In 1994, approximately one month after announcing the creation of element 110, a team of German scientists led by Peter Armbruster at the Gesellschaft für schwerionenforschung (GSI) facility at Darmstadt, Germany, claimed to have created element 111."
-            },
-            "ru": {
-              "title": "Element 111",
-              "description": "In 1994, approximately one month after announcing the creation of element 110, a team of German scientists led by Peter Armbruster at the Gesellschaft für schwerionenforschung (GSI) facility at Darmstadt, Germany, claimed to have created element 111."
-            },
-            "el": {
-              "title": "Element 111",
-              "description": "In 1994, approximately one month after announcing the creation of element 110, a team of German scientists led by Peter Armbruster at the Gesellschaft für schwerionenforschung (GSI) facility at Darmstadt, Germany, claimed to have created element 111."
-            }
-          }
-        }
-      }
-    },
     "2026-12-09": {
       "display_date": "December 9, 2026",
       "day": 9,
@@ -226,34 +151,34 @@
         "celebration": {
           "category": "celebration",
           "categoryTitle": "Holiday of the Day",
-          "title": "Anna's Day, marks the day to start the preparation process of the lutefisk to be consumed on Christmas Eve, as well as a Swedish name day, celebrating all people named Anna.",
+          "title": "World Kindness & Cultural Exchange Day",
           "badge": "Celebration",
-          "description": "The Swedish name day calendar is a cultural tradition originating from the Christian Calendar of Saints, where specific calendar dates are associated with given names.",
-          "details": "Anna's Day, marks the day to start the preparation process of the lutefisk to be consumed on Christmas Eve, as well as a Swedish name day, celebrating all people named Anna. (Sweden and Finland)",
+          "description": "A global occasion celebrating unity, cross-cultural appreciation, and community traditions around the world.",
+          "details": "International Day of Global Friendship & Cultural Understanding",
           "clubLink": "lets-celebrate.html",
           "clubName": "Let's Celebrate",
-          "source": "International & Cultural Observances",
-          "sourceUrl": "https://en.wikipedia.org/wiki/Portal:Current_events",
+          "source": "Global Traditions & Festivals",
+          "sourceUrl": "https://cosylanguages.github.io/COSYevents/lets-celebrate.html",
           "i18n": {
             "en": {
-              "title": "Anna's Day, marks the day to start the preparation process of the lutefisk to be consumed on Christmas Eve, as well as a Swedish name day, celebrating all people named Anna.",
-              "description": "The Swedish name day calendar is a cultural tradition originating from the Christian Calendar of Saints, where specific calendar dates are associated with given names."
+              "title": "World Kindness & Cultural Exchange Day",
+              "description": "A global occasion celebrating unity, cross-cultural appreciation, and community traditions around the world."
             },
             "fr": {
-              "title": "Anna's Day, marks the day to start the preparation process of the lutefisk to be consumed on Christmas Eve, as well as a Swedish name day, celebrating all people named Anna.",
-              "description": "The Swedish name day calendar is a cultural tradition originating from the Christian Calendar of Saints, where specific calendar dates are associated with given names."
+              "title": "Journée mondiale de la bienveillance et des échanges culturels",
+              "description": "Une célébration planétaire dédiée à l’amitié, au dialogue interculturel et à la découverte des traditions de chaque pays."
             },
             "it": {
-              "title": "Anna's Day, marks the day to start the preparation process of the lutefisk to be consumed on Christmas Eve, as well as a Swedish name day, celebrating all people named Anna.",
-              "description": "The Swedish name day calendar is a cultural tradition originating from the Christian Calendar of Saints, where specific calendar dates are associated with given names."
+              "title": "Giornata mondiale della gentilezza e dello scambio culturale",
+              "description": "Un momento globale per celebrare l’amicizia tra i popoli, il dialogo interculturale e le tradizioni della comunità."
             },
             "ru": {
-              "title": "Anna's Day, marks the day to start the preparation process of the lutefisk to be consumed on Christmas Eve, as well as a Swedish name day, celebrating all people named Anna.",
-              "description": "The Swedish name day calendar is a cultural tradition originating from the Christian Calendar of Saints, where specific calendar dates are associated with given names."
+              "title": "Всемирный день доброты и культурного обмена",
+              "description": "Праздник взаимопонимания, межкультурного общения и уважения к традициям разных народов мира."
             },
             "el": {
-              "title": "Anna's Day, marks the day to start the preparation process of the lutefisk to be consumed on Christmas Eve, as well as a Swedish name day, celebrating all people named Anna.",
-              "description": "The Swedish name day calendar is a cultural tradition originating from the Christian Calendar of Saints, where specific calendar dates are associated with given names."
+              "title": "Παγκόσμια Ημέρα Καλοσύνης και Πολιτιστικής Ανταλλαγής",
+              "description": "Μια παγκόσμια γιορτή αφιερωμένη στην αλληλοκατανόηση, τον διαπολιτισμικό διάλογο και τις κοινές παραδόσεις."
             }
           }
         },
@@ -274,88 +199,20 @@
               "description": "(source) In 1968, the first demonstration of the use of a computer mouse was given at the American Federation of Information Processing Societies' Fall Joint Computer Conference at Stanford University, California."
             },
             "fr": {
-              "title": "Computer mouse",
-              "description": "(source) In 1968, the first demonstration of the use of a computer mouse was given at the American Federation of Information Processing Societies' Fall Joint Computer Conference at Stanford University, California."
+              "title": "Souris d&#39;ordinateur",
+              "description": "(source) En 1968, la première démonstration de l'utilisation d'une souris d'ordinateur a eu lieu lors de la conférence conjointe d'automne sur l'informatique de l'American Federation of Information Processing Societies à l'Université de Stanford, en Californie."
             },
             "it": {
-              "title": "Computer mouse",
-              "description": "(source) In 1968, the first demonstration of the use of a computer mouse was given at the American Federation of Information Processing Societies' Fall Joint Computer Conference at Stanford University, California."
+              "title": "Mouse per computer",
+              "description": "(fonte) Nel 1968, il primo mouse per computer fu presentato alla Fall Joint Computer Conference dell'American Federation of Information Processing Societies presso l'Università di Stanford, in California."
             },
             "ru": {
-              "title": "Computer mouse",
-              "description": "(source) In 1968, the first demonstration of the use of a computer mouse was given at the American Federation of Information Processing Societies' Fall Joint Computer Conference at Stanford University, California."
+              "title": "Компьютерная мышь",
+              "description": "(источник) В 1968 году на осенней совместной компьютерной конференции Американской федерации обществ по обработке информации в Стэнфордском университете, штат Калифорния, была впервые продемонстрирована компьютерная мышь."
             },
             "el": {
-              "title": "Computer mouse",
-              "description": "(source) In 1968, the first demonstration of the use of a computer mouse was given at the American Federation of Information Processing Societies' Fall Joint Computer Conference at Stanford University, California."
-            }
-          }
-        },
-        "music": {
-          "category": "music",
-          "categoryTitle": "Today in Music",
-          "title": "Jeux d'eau",
-          "year": "1901",
-          "badge": "Music History",
-          "description": "Maurice Ravel's piano composition \"Jeux d'eau\" premieres",
-          "clubLink": "karaoke-club.html",
-          "clubName": "Karaoke Club",
-          "source": "On This Day - Today in Music",
-          "sourceUrl": "https://www.onthisday.com/music/",
-          "i18n": {
-            "en": {
-              "title": "Jeux d'eau",
-              "description": "Maurice Ravel's piano composition \"Jeux d'eau\" premieres"
-            },
-            "fr": {
-              "title": "Jeux d'eau",
-              "description": "Maurice Ravel's piano composition \"Jeux d'eau\" premieres"
-            },
-            "it": {
-              "title": "Jeux d'eau",
-              "description": "Maurice Ravel's piano composition \"Jeux d'eau\" premieres"
-            },
-            "ru": {
-              "title": "Jeux d'eau",
-              "description": "Maurice Ravel's piano composition \"Jeux d'eau\" premieres"
-            },
-            "el": {
-              "title": "Jeux d'eau",
-              "description": "Maurice Ravel's piano composition \"Jeux d'eau\" premieres"
-            }
-          }
-        },
-        "film": {
-          "category": "film",
-          "categoryTitle": "Today in Film & TV",
-          "title": "Gentlemen's Agreement",
-          "year": "1947",
-          "badge": "Cinema & Screen",
-          "description": "\"Gentlemen's Agreement\" directed by Elia Kazan, and starring Gregory Peck and Dorothy McGuire, premieres in New York City (Best Picture 1948)",
-          "clubLink": "cinema-club.html",
-          "clubName": "Cinema Club",
-          "source": "On This Day - Today in Film & TV",
-          "sourceUrl": "https://www.onthisday.com/film-tv/",
-          "i18n": {
-            "en": {
-              "title": "Gentlemen's Agreement",
-              "description": "\"Gentlemen's Agreement\" directed by Elia Kazan, and starring Gregory Peck and Dorothy McGuire, premieres in New York City (Best Picture 1948)"
-            },
-            "fr": {
-              "title": "Gentlemen's Agreement",
-              "description": "\"Gentlemen's Agreement\" directed by Elia Kazan, and starring Gregory Peck and Dorothy McGuire, premieres in New York City (Best Picture 1948)"
-            },
-            "it": {
-              "title": "Gentlemen's Agreement",
-              "description": "\"Gentlemen's Agreement\" directed by Elia Kazan, and starring Gregory Peck and Dorothy McGuire, premieres in New York City (Best Picture 1948)"
-            },
-            "ru": {
-              "title": "Gentlemen's Agreement",
-              "description": "\"Gentlemen's Agreement\" directed by Elia Kazan, and starring Gregory Peck and Dorothy McGuire, premieres in New York City (Best Picture 1948)"
-            },
-            "el": {
-              "title": "Gentlemen's Agreement",
-              "description": "\"Gentlemen's Agreement\" directed by Elia Kazan, and starring Gregory Peck and Dorothy McGuire, premieres in New York City (Best Picture 1948)"
+              "title": "Ποντίκι υπολογιστή",
+              "description": "(πηγή) Το 1968, πραγματοποιήθηκε η πρώτη επίδειξη της χρήσης ποντικιού υπολογιστή στο Φθινοπωρινό Κοινό Συνέδριο Υπολογιστών της Αμερικανικής Ομοσπονδίας Εταιρειών Επεξεργασίας Πληροφοριών στο Πανεπιστήμιο Στάνφορντ της Καλιφόρνια."
             }
           }
         }
@@ -369,34 +226,34 @@
         "celebration": {
           "category": "celebration",
           "categoryTitle": "Holiday of the Day",
-          "title": "Alfred Nobel Day or Nobeldagen",
+          "title": "World Kindness & Cultural Exchange Day",
           "badge": "Celebration",
-          "description": "By an ordinance issued by the government of Sweden, a number of days of the calendar year are designated as official flag flying days when the Swedish flag is flown on all public flagpoles and buildings.",
-          "details": "Alfred Nobel Day or Nobeldagen (Sweden)",
+          "description": "A global occasion celebrating unity, cross-cultural appreciation, and community traditions around the world.",
+          "details": "International Day of Global Friendship & Cultural Understanding",
           "clubLink": "lets-celebrate.html",
           "clubName": "Let's Celebrate",
-          "source": "International & Cultural Observances",
-          "sourceUrl": "https://en.wikipedia.org/wiki/Portal:Current_events",
+          "source": "Global Traditions & Festivals",
+          "sourceUrl": "https://cosylanguages.github.io/COSYevents/lets-celebrate.html",
           "i18n": {
             "en": {
-              "title": "Alfred Nobel Day or Nobeldagen",
-              "description": "By an ordinance issued by the government of Sweden, a number of days of the calendar year are designated as official flag flying days when the Swedish flag is flown on all public flagpoles and buildings."
+              "title": "World Kindness & Cultural Exchange Day",
+              "description": "A global occasion celebrating unity, cross-cultural appreciation, and community traditions around the world."
             },
             "fr": {
-              "title": "Alfred Nobel Day or Nobeldagen",
-              "description": "By an ordinance issued by the government of Sweden, a number of days of the calendar year are designated as official flag flying days when the Swedish flag is flown on all public flagpoles and buildings."
+              "title": "Journée mondiale de la bienveillance et des échanges culturels",
+              "description": "Une célébration planétaire dédiée à l’amitié, au dialogue interculturel et à la découverte des traditions de chaque pays."
             },
             "it": {
-              "title": "Alfred Nobel Day or Nobeldagen",
-              "description": "By an ordinance issued by the government of Sweden, a number of days of the calendar year are designated as official flag flying days when the Swedish flag is flown on all public flagpoles and buildings."
+              "title": "Giornata mondiale della gentilezza e dello scambio culturale",
+              "description": "Un momento globale per celebrare l’amicizia tra i popoli, il dialogo interculturale e le tradizioni della comunità."
             },
             "ru": {
-              "title": "Alfred Nobel Day or Nobeldagen",
-              "description": "By an ordinance issued by the government of Sweden, a number of days of the calendar year are designated as official flag flying days when the Swedish flag is flown on all public flagpoles and buildings."
+              "title": "Всемирный день доброты и культурного обмена",
+              "description": "Праздник взаимопонимания, межкультурного общения и уважения к традициям разных народов мира."
             },
             "el": {
-              "title": "Alfred Nobel Day or Nobeldagen",
-              "description": "By an ordinance issued by the government of Sweden, a number of days of the calendar year are designated as official flag flying days when the Swedish flag is flown on all public flagpoles and buildings."
+              "title": "Παγκόσμια Ημέρα Καλοσύνης και Πολιτιστικής Ανταλλαγής",
+              "description": "Μια παγκόσμια γιορτή αφιερωμένη στην αλληλοκατανόηση, τον διαπολιτισμικό διάλογο και τις κοινές παραδόσεις."
             }
           }
         },
@@ -417,20 +274,163 @@
               "description": "In 1993, the crew of the space shuttle \"Endeavour\" deployed the repaired Hubble Space Telescope into Earth orbit."
             },
             "fr": {
-              "title": "Hubble Telescope repaired",
-              "description": "In 1993, the crew of the space shuttle \"Endeavour\" deployed the repaired Hubble Space Telescope into Earth orbit."
+              "title": "Télescope Hubble réparé",
+              "description": "En 1993, l'équipage de la navette spatiale « Endeavour » a mis en orbite terrestre le télescope spatial Hubble, après l'avoir réparé."
             },
             "it": {
-              "title": "Hubble Telescope repaired",
-              "description": "In 1993, the crew of the space shuttle \"Endeavour\" deployed the repaired Hubble Space Telescope into Earth orbit."
+              "title": "Telescopio Hubble riparato",
+              "description": "Nel 1993, l'equipaggio dello space shuttle \"Endeavour\" mise in orbita terrestre il telescopio spaziale Hubble riparato."
             },
             "ru": {
-              "title": "Hubble Telescope repaired",
-              "description": "In 1993, the crew of the space shuttle \"Endeavour\" deployed the repaired Hubble Space Telescope into Earth orbit."
+              "title": "Телескоп «Хаббл» отремонтирован",
+              "description": "В 1993 году экипаж космического челнока «Индевор» вывел на орбиту Земли отремонтированный космический телескоп «Хаббл»."
             },
             "el": {
-              "title": "Hubble Telescope repaired",
-              "description": "In 1993, the crew of the space shuttle \"Endeavour\" deployed the repaired Hubble Space Telescope into Earth orbit."
+              "title": "Επισκευάστηκε το τηλεσκόπιο Χαμπλ",
+              "description": "Το 1993, το πλήρωμα του διαστημικού λεωφορείου «Endeavour» έθεσε σε τροχιά γύρω από τη Γη το επισκευασμένο διαστημικό τηλεσκόπιο Hubble."
+            }
+          }
+        },
+        "music": {
+          "category": "music",
+          "categoryTitle": "Today in Music",
+          "title": "L'enfance du Christ (The Childhood of Christ)",
+          "year": "1854",
+          "badge": "Music History",
+          "description": "Hector Berlioz premieres his oratorio \"L'enfance du Christ (The Childhood of Christ)\", conducting musicians and soloists from the Opéra-Comique, at the Salle Herz, Paris",
+          "clubLink": "karaoke-club.html",
+          "clubName": "Karaoke Club",
+          "source": "On This Day - Today in Music",
+          "sourceUrl": "https://www.onthisday.com/music/",
+          "i18n": {
+            "en": {
+              "title": "L'enfance du Christ (The Childhood of Christ)",
+              "description": "Hector Berlioz premieres his oratorio \"L'enfance du Christ (The Childhood of Christ)\", conducting musicians and soloists from the Opéra-Comique, at the Salle Herz, Paris"
+            },
+            "fr": {
+              "title": "L'Enfance du Christ",
+              "description": "Hector Berlioz crée son oratorio « L’enfance du Christ », dirigeant les musiciens et les solistes de l’Opéra-Comique, à la Salle Herz, à Paris."
+            },
+            "it": {
+              "title": "L'enfance du Christ (L'infanzia di Cristo)",
+              "description": "Hector Berlioz presenta in anteprima il suo oratorio \"L'enfance du Christ (L'infanzia di Cristo)\", dirigendo musicisti e solisti dell'Opéra-Comique, alla Salle Herz di Parigi"
+            },
+            "ru": {
+              "title": "«Детство Христа» (L'enfance du Christ)",
+              "description": "Гектор Берлиоз впервые исполняет свою ораторию «Детство Христа», дирижируя музыкантами и солистами из театра «Опера-Комик» в зале Эрца в Париже."
+            },
+            "el": {
+              "title": "L'enfance du Christ (Η παιδική ηλικία του Χριστού)",
+              "description": "Ο Εκτόρ Μπερλιόζ παρουσιάζει για πρώτη φορά το ορατόριό του «L'enfance du Christ» (Η παιδική ηλικία του Χριστού), διευθύνοντας τους μουσικούς και τους σολίστ της Όπερας-Κωμικής, στην αίθουσα Herz του Παρισιού."
+            }
+          }
+        },
+        "film": {
+          "category": "film",
+          "categoryTitle": "Today in Film & TV",
+          "title": "Der Kammersänger",
+          "year": "1899",
+          "badge": "Cinema & Screen",
+          "description": "Frank Wedekind's play \"Der Kammersänger\" (The Court-Singer) premieres in Berlin",
+          "clubLink": "cinema-club.html",
+          "clubName": "Cinema Club",
+          "source": "On This Day - Today in Film & TV",
+          "sourceUrl": "https://www.onthisday.com/film-tv/",
+          "i18n": {
+            "en": {
+              "title": "Der Kammersänger",
+              "description": "Frank Wedekind's play \"Der Kammersänger\" (The Court-Singer) premieres in Berlin"
+            },
+            "fr": {
+              "title": "Der Kammersänger",
+              "description": "La pièce de Frank Wedekind « Der Kammersänger » (Le chanteur de cour) est créée à Berlin"
+            },
+            "it": {
+              "title": "Der Kammersänger",
+              "description": "A Berlino va in scena la prima dello spettacolo \"Der Kammersänger\" (Il cantante di corte) di Frank Wedekind"
+            },
+            "ru": {
+              "title": "Камерный певец",
+              "description": "В Берлине состоялась премьера пьесы Франка Ведекинда «Камерный певец» (Der Kammersänger)"
+            },
+            "el": {
+              "title": "Ο Kammersänger",
+              "description": "Πρεμιέρα στο Βερολίνο του θεατρικού έργου του Φρανκ Βέντεκιντ «Der Kammersänger» (Ο Αυλικός Τραγουδιστής)"
+            }
+          }
+        }
+      }
+    },
+    "2026-12-11": {
+      "display_date": "December 11, 2026",
+      "day": 11,
+      "month": 12,
+      "items": {
+        "celebration": {
+          "category": "celebration",
+          "categoryTitle": "Holiday of the Day",
+          "title": "World Kindness & Cultural Exchange Day",
+          "badge": "Celebration",
+          "description": "A global occasion celebrating unity, cross-cultural appreciation, and community traditions around the world.",
+          "details": "International Day of Global Friendship & Cultural Understanding",
+          "clubLink": "lets-celebrate.html",
+          "clubName": "Let's Celebrate",
+          "source": "Global Traditions & Festivals",
+          "sourceUrl": "https://cosylanguages.github.io/COSYevents/lets-celebrate.html",
+          "i18n": {
+            "en": {
+              "title": "World Kindness & Cultural Exchange Day",
+              "description": "A global occasion celebrating unity, cross-cultural appreciation, and community traditions around the world."
+            },
+            "fr": {
+              "title": "Journée mondiale de la bienveillance et des échanges culturels",
+              "description": "Une célébration planétaire dédiée à l’amitié, au dialogue interculturel et à la découverte des traditions de chaque pays."
+            },
+            "it": {
+              "title": "Giornata mondiale della gentilezza e dello scambio culturale",
+              "description": "Un momento globale per celebrare l’amicizia tra i popoli, il dialogo interculturale e le tradizioni della comunità."
+            },
+            "ru": {
+              "title": "Всемирный день доброты и культурного обмена",
+              "description": "Праздник взаимопонимания, межкультурного общения и уважения к традициям разных народов мира."
+            },
+            "el": {
+              "title": "Παγκόσμια Ημέρα Καλοσύνης και Πολιτιστικής Ανταλλαγής",
+              "description": "Μια παγκόσμια γιορτή αφιερωμένη στην αλληλοκατανόηση, τον διαπολιτισμικό διάλογο και τις κοινές παραδόσεις."
+            }
+          }
+        },
+        "science": {
+          "category": "science",
+          "categoryTitle": "Today in Science",
+          "title": "First Leaf EV delivered",
+          "year": "2010",
+          "badge": "Research & Discovery",
+          "description": "In 2010, the world's first customer delivery of a Nissan Leaf all-electric vehicle was made at by a dealer at Petaluma, California. It was assembled at Nissan's factory in Oppama, Japan, which started manufacturing the model on 22 Oct 2010.",
+          "clubLink": "keeping-up-with-science.html",
+          "clubName": "Keeping Up with Science",
+          "source": "Today in Science History",
+          "sourceUrl": "https://todayinsci.com/12/12_11.htm",
+          "i18n": {
+            "en": {
+              "title": "First Leaf EV delivered",
+              "description": "In 2010, the world's first customer delivery of a Nissan Leaf all-electric vehicle was made at by a dealer at Petaluma, California. It was assembled at Nissan's factory in Oppama, Japan, which started manufacturing the model on 22 Oct 2010."
+            },
+            "fr": {
+              "title": "Première Leaf EV livrée",
+              "description": "En 2010, la première livraison au monde d'un véhicule 100 % électrique Nissan Leaf à un client a été effectuée par un concessionnaire à Petaluma, en Californie. Elle a été assemblée dans l'usine Nissan d'Oppama, au Japon, qui a commencé à fabriquer le modèle le 22 octobre 2010."
+            },
+            "it": {
+              "title": "Consegnata la prima Leaf EV",
+              "description": "Nel 2010, la prima consegna al mondo di un veicolo completamente elettrico Nissan Leaf è stata effettuata da un concessionario di Petaluma, in California. L'auto era stata assemblata nello stabilimento Nissan di Oppama, in Giappone, dove la produzione del modello era iniziata il 22 ottobre 2010."
+            },
+            "ru": {
+              "title": "Доставлен первый электромобиль Leaf",
+              "description": "В 2010 году дилер в Петалуме, штат Калифорния, осуществил первую в мире поставку полностью электрического автомобиля Nissan Leaf клиенту. Автомобиль был собран на заводе Nissan в Оппаме, Япония, где производство этой модели началось 22 октября 2010 года."
+            },
+            "el": {
+              "title": "Παράδοση του πρώτου ηλεκτρικού οχήματος Leaf",
+              "description": "Το 2010, η πρώτη παράδοση στον κόσμο ενός πλήρως ηλεκτρικού οχήματος Nissan Leaf σε πελάτη πραγματοποιήθηκε από έναν αντιπρόσωπο στην Πεταλούμα της Καλιφόρνια. Συναρμολογήθηκε στο εργοστάσιο της Nissan στην Οπαμάμα της Ιαπωνίας, το οποίο ξεκίνησε την κατασκευή του μοντέλου στις 22 Οκτωβρίου 2010."
             }
           }
         }
