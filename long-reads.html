@@ -6,7 +6,7 @@
 <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
 <title>Long Reads : COSYlanguages</title>
 <link href="shared/assets/favicon-32.png" rel="icon"/>
-<link rel="stylesheet" href="shared/css/tokens.css?v=20261207-1">
+<link rel="stylesheet" href="shared/css/tokens.css?v=20261211-1">
   <link rel="stylesheet" href="shared/css/sessions.css?v=20261207-2">
   <link rel="stylesheet" href="shared/css/session-directory.css?v=20261207-1">
 <link rel="stylesheet" href="shared/css/clubs/long-reads.css?v=20261207-1">
@@ -93,13 +93,13 @@
   }
 </style>
 <style>
-</style>  <meta name="description" content="Long Reads — COSYevents: live language events in English, French, Russian, Italian and Greek.">
+</style>  <meta name="description" content="Long Reads — a reading strand of COSYevents Speaking Clubs: micro-discussions of books, audiobooks and long-form texts.">
   <link rel="icon" href="shared/assets/favicon-32.png" type="image/png" sizes="32x32">
   <link rel="apple-touch-icon" href="shared/assets/apple-touch-icon.png">
   <link rel="manifest" href="manifest.json">
   <meta name="theme-color" content="#087a80">
   <meta property="og:title" content="Long Reads : COSYlanguages">
-  <meta property="og:description" content="Public calendar and catalog for COSYevents — speaking clubs, cinema nights, karaoke, games, and long reads.">
+  <meta property="og:description" content="Long Reads: a reading strand of COSYevents Speaking Clubs. Carry vocabulary and ideas from chapter to chapter.">
   <meta property="og:type" content="website">
   <meta property="og:image" content="https://cosylanguages.github.io/COSYevents/shared/assets/og-image.png">
   <meta property="og:locale" content="en_US">
@@ -118,7 +118,7 @@
 <header class="club-hero">
 <span class="club-emoji" style="font-size: 3rem; margin-bottom: 1rem; display: block;"></span>
 <h1 data-cms-id="h1-1-727490">Long Reads</h1>
-<p data-i18n="long_reads.description">We read and discuss micro chapters of outstanding non-fiction books, audiobooks, and long-form podcasts. Explore deep ideas, deconstruct chapters, and expand your conversational limits.</p>
+<p data-i18n="long_reads.description">We read and discuss micro chapters of outstanding non-fiction books, audiobooks, and long-form podcasts. Four sessions in English (B2–C1), a reading strand of Speaking Clubs. Explore deep ideas, deconstruct chapters, and expand your conversational limits.</p>
 </header>
 <section class="container" style="padding: 2rem 1.5rem 5rem;">
 <a class="back-link" href="speaking-clubs.html" style="margin-bottom: 2rem; display: inline-flex; align-items: center; gap: 0.5rem; text-decoration: none; color: var(--muted); font-size: 0.9rem;">← All Speaking Clubs</a>
@@ -144,7 +144,7 @@
 </div>
 
 <!-- LITERARY PARLOR INTERACTIVE WIDGET -->
-<div class="parlor-ledger" id="ledger-widget">
+<div class="parlor-ledger" id="ledger-widget" data-rail-section data-rail-label="Life ledger">
 <div class="ledger-header">
 <span>Literary Parlor : Book Club Ledger</span>
 <span>Current Series: Catherine Price</span>
@@ -160,7 +160,7 @@
 </div>
 
 <!-- HISTORY -->
-<div class="history-block" id="lr-hist" style="margin-top: 3rem;">
+<div class="history-block" id="lr-hist" data-rail-section data-rail-label="History" style="margin-top: 3rem;">
 <div class="section-header" style="margin-bottom: 1.5rem;">
 <h2 data-cms-id="h2-2-64e205" style="font-size: 1.5rem;">Book Club Micro-Discussions (Series 1)</h2>
 </div>
@@ -169,7 +169,7 @@
 <button class="filter-btn" data-level="b2">Upper-Intermediate (B2)</button>
 </div>
 
-<div class="quotes-history-grid" id="lr-grid">
+<div class="quotes-history-grid" id="lr-grid" data-rail-section data-rail-label="Quotes">
       <!-- Session 1 -->
       <div class="quotes-card history-session" data-level="b2">
         <div class="quotes-card-body">
@@ -249,7 +249,7 @@
 <!-- /grid -->
 </section>
     <!-- Scoped session archive (only this event type) -->
-    <section class="calendar-section" id="session-archive">
+    <section class="calendar-section" id="session-archive" data-rail-label="Archive">
       <h2 data-cms-id="h2-3-d18205" class="section-title">All Long Reads Sessions</h2>
       <p data-cms-id="p-6-9da4c1" style="color: var(--ink-soft, #5f5e58); margin-bottom: 1.5rem;">Search and filter every long-read session by language and CEFR level.</p>
       <div id="session-directory-root" data-format="Long Read" data-base-path=""></div>
@@ -474,7 +474,8 @@ document.addEventListener('DOMContentLoaded', () => {
     }
   });
 });
-</script><script src="shared/js/cosyevents-session.js?v=20261206-6"></script>
+</script><script src="shared/js/section-rail.js?v=20261211-1" defer></script>
+<script src="shared/js/cosyevents-session.js?v=20261211-1"></script>
   <script src="shared/js/session-directory.js?v=20261206-5" defer></script>
   <script src="shared/vendor/cosylanguages/js/ecosystem-strip.js?v=20261207-2" defer></script>
 </body>

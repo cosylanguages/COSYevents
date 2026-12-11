@@ -18,6 +18,7 @@
 @import url("./product-tokens.css");
 @import url("./skip-link.css");
 @import url("./editorial.css");
+@import url("./section-rail.css");
 
 /* Light-only policy: dark mode removed; hide now-inert theme toggles. */
 #cosy-theme-toggle, .cosy-theme-toggle-btn, .cosy-theme-fab, #theme-btn,

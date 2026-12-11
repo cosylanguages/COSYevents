@@ -4,21 +4,27 @@
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
   <title>All Sessions : COSYlanguages</title>
-<link rel="stylesheet" href="shared/css/tokens.css?v=20261207-1">
+<link rel="stylesheet" href="shared/css/tokens.css?v=20261211-1">
   <link rel="stylesheet" href="shared/css/sessions.css?v=20261207-2">
   <link href="shared/css/session-directory.css?v=20261207-1" rel="stylesheet"/>
-  <meta name="description" content="Every speaking club, cinema, karaoke and long-read session in one place, filterable by level and language.">
+  <meta name="description" content="Every COSYevents session in one place: Speaking Clubs and their Long Reads strand, Cinema Nights, Karaoke Nights, Game Evenings and Special Nights. Filter by product, strand, level and language.">
   <link rel="icon" href="shared/assets/favicon-32.png" type="image/png" sizes="32x32">
   <link rel="apple-touch-icon" href="shared/assets/apple-touch-icon.png">
   <link rel="manifest" href="manifest.json">
   <meta name="theme-color" content="#087a80">
   <meta property="og:title" content="All Sessions : COSYlanguages">
-  <meta property="og:description" content="Every speaking club, cinema, karaoke and long-read session in one place, filterable by level and language.">
+  <meta property="og:description" content="Every COSYevents session in one place: Speaking Clubs and their Long Reads strand, Cinema Nights, Karaoke Nights, Game Evenings and Special Nights. Filter by product, strand, level and language.">
   <meta property="og:type" content="website">
   <meta property="og:image" content="https://cosylanguages.github.io/COSYevents/shared/assets/og-image.png">
   <meta property="og:locale" content="en_US">
   <meta name="twitter:card" content="summary_large_image">
   <link rel="canonical" href="https://cosylanguages.github.io/COSYevents/browse.html">
+  <link rel="alternate" hreflang="en" href="https://cosylanguages.github.io/COSYevents/browse.html">
+  <link rel="alternate" hreflang="fr" href="https://cosylanguages.github.io/COSYevents/fr/browse.html">
+  <link rel="alternate" hreflang="it" href="https://cosylanguages.github.io/COSYevents/it/browse.html">
+  <link rel="alternate" hreflang="ru" href="https://cosylanguages.github.io/COSYevents/ru/browse.html">
+  <link rel="alternate" hreflang="el" href="https://cosylanguages.github.io/COSYevents/el/browse.html">
+  <link rel="alternate" hreflang="x-default" href="https://cosylanguages.github.io/COSYevents/browse.html">
   <link rel="stylesheet" href="shared/vendor/cosylanguages/css/ecosystem-strip.css?v=20261207-1">
 <link rel="stylesheet" href="shared/css/print-look.css?v=20261207-10">
 </head>
@@ -32,24 +38,24 @@
 <main class="content-container" id="main" tabindex="-1">
   <div class="session-hero" style="background: #01696f;">
     <h1 data-cms-id="h1-1-7b0cb2">All Sessions</h1>
-    <p data-cms-id="p-1-99895e">Every speaking club, cinema, karaoke and long-read session in one place. Filter by level and language.</p>
+    <p data-cms-id="p-1-99895e">Every event in the COSYevents family — Speaking Clubs (including Long Reads), Cinema Nights, Karaoke Nights, Game Evenings and Special Nights. Filter by product, strand, level and language.</p>
   </div>
 
   <section id="browse-directory">
-    <h2 data-cms-id="h2-browse-directory">All sessions</h2>
+    <h2 data-cms-id="h2-browse-directory">Browse the catalogue</h2>
     <div id="session-directory-root"></div>
     <noscript>
       <div class="dir-fallback">
         <p>The filterable directory needs JavaScript. Every session is also reachable from these pages:</p>
         <ul>
-          <li><a href="speaking-clubs.html">Speaking clubs by level</a></li>
+          <li><a href="speaking-clubs.html">Speaking Clubs (by level and theme)</a></li>
           <li><a href="basic-speaking-club.html">Basic Speaking Club (A1)</a></li>
           <li><a href="a2-speaking-club.html">A2 Speaking Club</a></li>
           <li><a href="b1-b2-speaking-club.html">B1–B2 Speaking Club</a></li>
           <li><a href="c1-c2-speaking-club.html">C1–C2 Speaking Club</a></li>
-          <li><a href="cinema-club.html">Cinema Club</a></li>
-          <li><a href="karaoke-club.html">Karaoke Club</a></li>
-          <li><a href="long-reads.html">Long Reads</a></li>
+          <li><a href="cinema-club.html">Cinema Nights</a></li>
+          <li><a href="karaoke-club.html">Karaoke Nights</a></li>
+          <li><a href="long-reads.html">Long Reads (a Speaking Clubs strand)</a></li>
           <li><a href="game-evenings.html">Game Evenings</a></li>
           <li><a href="mind-matters.html">Mind Matters</a></li>
           <li><a href="the-greatest-quotes.html">The Greatest Quotes</a></li>
@@ -59,7 +65,7 @@
           <li><a href="lets-celebrate.html">Let's Celebrate</a></li>
           <li><a href="my-life-with-without.html">My Life With &amp; Without</a></li>
           <li><a href="if-you-were.html">If You Were…</a></li>
-          <li><a href="special-events/index.html">Special events</a></li>
+          <li><a href="special-events/index.html">Special Nights</a></li>
           <li><a href="past-events/index.html">Past events</a></li>
         </ul>
       </div>
@@ -102,8 +108,11 @@
   <a href="index.html" class="mobile-nav-item" id="mnav-home"><span class="mn-icon"></span><span>Home</span></a>
 </nav>
 
-<script src="shared/js/session-directory.js?v=20261206-5"></script>
-<script src="shared/js/cosyevents-session.js?v=20261206-6"></script>
+<div data-ce-lang-switcher></div>
+<noscript><style>.ce-lang-noscript{display:inline-flex;flex-wrap:wrap;align-items:center;gap:.4rem;font-size:.85rem;font-family:system-ui,sans-serif}.ce-lang-noscript a{color:inherit;text-decoration:none}.ce-lang-noscript a:hover,.ce-lang-noscript a:focus-visible{text-decoration:underline}</style><nav class="ce-lang-noscript" aria-label="Language"><a href="index.html">English</a> <span aria-hidden="true">·</span> <a href="fr/">Français</a> <span aria-hidden="true">·</span> <a href="it/">Italiano</a> <span aria-hidden="true">·</span> <a href="ru/">Русский</a> <span aria-hidden="true">·</span> <a href="el/">Ελληνικά</a></nav></noscript>
+
+<script src="shared/js/session-directory.js?v=20261212-2"></script>
+<script src="shared/js/cosyevents-session.js?v=20261211-1"></script>
   <script src="shared/vendor/cosylanguages/js/ecosystem-strip.js?v=20261207-2" defer></script>
 </body>
 </html>

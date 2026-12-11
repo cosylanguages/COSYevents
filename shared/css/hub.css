@@ -478,3 +478,5 @@ body {
   -webkit-mask: var(--cosy-doodle-envelope) no-repeat center / contain;
   mask: var(--cosy-doodle-envelope) no-repeat center / contain;
 }
+
+body.ce-has-float-controls footer { padding-bottom: 7rem; }

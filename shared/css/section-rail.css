@@ -1,0 +1,121 @@
+/**
+ * Right-edge section rail for long pages, ported from COSYlanguages'
+ * .cosy-side-dots. It is desktop-only so it never competes with the floating
+ * music and phrase controls on phones.
+ */
+.cosy-side-dots {
+  position: fixed;
+  top: 50%;
+  right: 1.25rem;
+  z-index: 990;
+  display: none;
+  flex-direction: column;
+  align-items: center;
+  gap: 2px;
+  padding: 9px 6px;
+  background: var(--cosy-color-surface, #ffffff);
+  border: 1px solid var(--cosy-color-border, rgba(74, 107, 80, 0.2));
+  border-radius: var(--cosy-radius-full, 100px);
+  box-shadow: var(--cosy-shadow-sm, 0 2px 12px rgba(46, 74, 51, 0.07));
+  transform: translateY(-50%);
+}
+
+@media (min-width: 1240px) {
+  .cosy-side-dots { display: flex; }
+}
+
+.cosy-side-dot-top,
+.cosy-side-dot {
+  position: relative;
+  display: grid;
+  place-items: center;
+  width: 24px;
+  height: 24px;
+  padding: 0;
+  background: none;
+  border: 0;
+  color: var(--cosy-color-ink-faint, #8a8886);
+  cursor: pointer;
+}
+
+.cosy-side-dot-top { margin-bottom: 6px; }
+
+.cosy-side-dot-top svg {
+  width: 12px;
+  height: 12px;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 1.6;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  transition: transform 0.2s ease;
+}
+
+.cosy-side-dot-top:hover { color: var(--cosy-event-accent-deep, #062B2D); }
+.cosy-side-dot-top:hover svg { transform: translateY(-1px); }
+
+.cosy-side-dot::before {
+  content: '';
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: var(--cosy-color-ink-faint, #8a8886);
+  transition: background-color 0.2s ease, box-shadow 0.2s ease, transform 0.2s ease;
+}
+
+.cosy-side-dot:hover::before {
+  background: var(--cosy-event-accent-deep, #062B2D);
+  transform: scale(1.25);
+}
+
+.cosy-side-dot.active::before {
+  background: var(--cosy-event-accent, #087A80);
+  box-shadow: 0 0 0 3px var(--cosy-event-accent-light, #EFFCFB);
+  transform: scale(1.4);
+}
+
+.cosy-side-dot-top:focus-visible,
+.cosy-side-dot:focus-visible {
+  border-radius: 50%;
+  outline: 2px solid var(--cosy-event-accent, #087A80);
+  outline-offset: 2px;
+}
+
+.cosy-dot-tooltip {
+  position: absolute;
+  top: 50%;
+  right: calc(100% + 10px);
+  padding: 4px 10px;
+  background: var(--cosy-color-ink, #2a2a2a);
+  border-radius: var(--cosy-radius-sm, 8px);
+  box-shadow: var(--cosy-shadow-sm, 0 2px 12px rgba(46, 74, 51, 0.07));
+  color: var(--cosy-color-cream, #FAF7F2);
+  font-size: 0.75rem;
+  font-weight: 600;
+  line-height: 1.4;
+  white-space: nowrap;
+  opacity: 0;
+  pointer-events: none;
+  transform: translate(2px, -50%);
+  transition: opacity 0.18s ease, transform 0.18s ease;
+}
+
+.cosy-side-dot:hover .cosy-dot-tooltip,
+.cosy-side-dot:focus-visible .cosy-dot-tooltip,
+.cosy-side-dot-top:hover .cosy-dot-tooltip,
+.cosy-side-dot-top:focus-visible .cosy-dot-tooltip {
+  opacity: 1;
+  transform: translate(0, -50%);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .cosy-side-dot::before,
+  .cosy-side-dot-top svg,
+  .cosy-dot-tooltip {
+    transition: none;
+  }
+}
+
+@media print {
+  .cosy-side-dots { display: none !important; }
+}

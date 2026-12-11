@@ -76,6 +76,28 @@ const flush = () => new Promise((r) => setImmediate(r));
     assert.equal(e1.store.get('cosy_wonder_music_playing'), 'true');
   });
 
+  await t('keeps music on a non-club page once the visitor has started it', () => {
+    const e = boot({ pathname: '/COSYevents/browse.html', session: { cosy_wonder_music_playing: 'true' } });
+    assert.ok(e.music, 'music should load after a club start');
+    assert.equal(e.audios.length, 1);
+  });
+
+  await t('stays silent on a first visit to a non-club page', () => {
+    const e = boot({ pathname: '/COSYevents/browse.html' });
+    assert.equal(e.music, undefined);
+    assert.equal(e.audios.length, 0);
+  });
+
+  await t('page unload saves position without forgetting the playing choice', async () => {
+    const e = boot();
+    await flush();
+    e.audios[0].paused = false;
+    e.audios[0].currentTime = 31.5;
+    e.winListeners.pagehide();
+    assert.equal(e.store.get('cosy_wonder_music_playing'), 'true');
+    assert.equal(e.store.get('cosy_wonder_music_time'), '31.5');
+  });
+
   await t('builds the track URL from the script location', () => {
     assert.match(e1.audios[0].src, /^shared\/audio\/music\/background[1-9]\.mp3$/);
     const nested = boot({ scriptSrc: '../../shared/js/club-music.js' });
@@ -210,6 +232,17 @@ const flush = () => new Promise((r) => setImmediate(r));
       const f = path.join(ROOT, 'shared/audio/music/background' + i + '.mp3');
       assert.ok(fs.existsSync(f), f); assert.ok(fs.statSync(f).size > 1_000_000, f + ' is too small');
     }
+  });
+
+  await t('the persistent player shell is wired and present', () => {
+    assert.ok(fs.existsSync(path.join(ROOT, 'player-shell.html')), 'player-shell.html exists');
+    assert.ok(fs.existsSync(path.join(ROOT, 'shared/js/player-shell.js')), 'player-shell.js exists');
+    const music = fs.readFileSync(path.join(ROOT, 'shared/js/club-music.js'), 'utf8');
+    const shell = fs.readFileSync(path.join(ROOT, 'shared/js/player-shell.js'), 'utf8');
+    assert.match(music, /player-shell\.html/);
+    assert.match(music, /COSYPlayerShell/);
+    assert.match(shell, /COSYPlayerShell/);
+    assert.match(shell, /history\.pushState/);
   });
 
   await t('loading hooks are in place (session script loader, hub tag, voiceover ducking)', () => {

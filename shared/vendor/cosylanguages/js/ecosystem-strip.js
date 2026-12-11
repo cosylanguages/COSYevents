@@ -311,7 +311,7 @@
 
     function dockHTML(id, t) {
         return '<div class="cosy-eco-dock">' +
-            '<button type="button" class="cosy-eco-trigger" aria-expanded="false" aria-controls="' + escapeHTML(id) + '" aria-haspopup="dialog">' +
+            '<button type="button" class="cosy-eco-trigger" aria-label="' + escapeHTML(t.trigger) + '" aria-expanded="false" aria-controls="' + escapeHTML(id) + '" aria-haspopup="dialog">' +
                 '<span class="cosy-eco-trigger-icon" aria-hidden="true">🌐</span>' +
                 '<span class="cosy-eco-trigger-label">' + escapeHTML(t.trigger) + '</span>' +
                 '<span class="cosy-eco-trigger-chevron" aria-hidden="true">▾</span>' +

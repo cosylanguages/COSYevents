@@ -11,11 +11,22 @@ const fs = require('fs');
 const path = require('path');
 
 const sessions = JSON.parse(fs.readFileSync(path.join(__dirname, '../data/sessions.json'), 'utf8'));
+const productConfig = JSON.parse(fs.readFileSync(path.join(__dirname, '../data/product-families.json'), 'utf8'));
+
+const familyByFormat = new Map();
+const seriesByClub = new Map();
+for (const family of productConfig.families) {
+  for (const format of family.formats || []) familyByFormat.set(format, family.id);
+  for (const strand of family.strands || []) seriesByClub.set(strand.catalog_club, strand.id);
+  if (family.catalog_club) seriesByClub.set(family.catalog_club, family.series_id || family.id);
+}
+const familyFor = session => familyByFormat.get(session.format) || null;
+const seriesFor = session => seriesByClub.get(session.club) || null;
 
 console.log('Testing session directory filter logic...');
 console.log('Total catalog entries:', sessions.length);
 
-function filterSessions(data, { searchQuery = '', selectedLang = 'ALL', selectedType = 'ALL', selectedSpeakingClub = 'ALL', selectedLevel = null, wishlistOnly = false, savedHrefs = new Set() } = {}) {
+function filterSessions(data, { searchQuery = '', selectedLang = 'ALL', selectedType = 'ALL', selectedFamily = 'ALL', selectedSeries = 'ALL', selectedSpeakingClub = 'ALL', selectedLevel = null, wishlistOnly = false, savedHrefs = new Set() } = {}) {
   return data.filter(session => {
     if (wishlistOnly && !savedHrefs.has(session.href)) {
       return false;
@@ -28,13 +39,14 @@ function filterSessions(data, { searchQuery = '', selectedLang = 'ALL', selected
       if (!matchTitle && !matchClub) return false;
     }
 
+    if (selectedFamily !== 'ALL' && familyFor(session) !== selectedFamily) return false;
+    if (selectedSeries !== 'ALL' && seriesFor(session) !== selectedSeries) return false;
+
     if (selectedType !== 'ALL') {
       if (session.format !== selectedType) return false;
-
-      if (selectedType === 'Speaking Club' && selectedSpeakingClub !== 'ALL') {
-        if (session.club !== selectedSpeakingClub) return false;
-      }
     }
+
+    if (selectedSpeakingClub !== 'ALL' && session.club !== selectedSpeakingClub) return false;
 
     if (selectedLang !== 'ALL') {
       if (session.lang !== selectedLang) return false;
@@ -85,6 +97,34 @@ const games = filterSessions(sessions, { selectedType: 'Games' });
 assert.strictEqual(games.length, sessions.filter(s => s.format === 'Games').length, 'Games count mismatch');
 assert.ok(games.every(s => s.format === 'Games'), 'Every item must be Games');
 
+// 1b. Product families and Speaking Clubs strands
+assert.ok(sessions.every(session => familyFor(session)), 'Every session must map to a product family');
+assert.ok(sessions.every(session => seriesFor(session)), 'Every session must map to a series');
+
+const familyCounts = Object.fromEntries(
+  productConfig.families.map(family => [family.id, sessions.filter(s => familyFor(s) === family.id).length])
+);
+assert.strictEqual(familyCounts['speaking-clubs'], 477, 'Speaking Clubs family count mismatch');
+assert.strictEqual(familyCounts['cinema-nights'], 85, 'Cinema Nights family count mismatch');
+assert.strictEqual(familyCounts['karaoke-nights'], 142, 'Karaoke Nights family count mismatch');
+assert.strictEqual(familyCounts['game-evenings'], 1, 'Game Evenings family count mismatch');
+assert.strictEqual(familyCounts['special-nights'], 0, 'Special Nights family count mismatch');
+
+const speakingOnly = filterSessions(sessions, { selectedFamily: 'speaking-clubs' });
+assert.strictEqual(speakingOnly.length, 477, 'Speaking Clubs family filter mismatch');
+assert.ok(speakingOnly.every(s => familyFor(s) === 'speaking-clubs'), 'Speaking Clubs family filter leaked');
+
+const longReadsFamily = filterSessions(sessions, { selectedFamily: 'speaking-clubs', selectedSeries: 'long-reads' });
+assert.strictEqual(longReadsFamily.length, 4, 'Long Reads strand count mismatch');
+assert.ok(longReadsFamily.every(s => s.format === 'Long Read'), 'Long Reads strand must only contain Long Read sessions');
+
+const mindMatters = filterSessions(sessions, { selectedSeries: 'mind-matters' });
+assert.strictEqual(mindMatters.length, 70, 'Mind Matters strand count mismatch');
+assert.ok(mindMatters.every(s => s.club === 'Mind Matters'), 'Mind Matters strand filter leaked');
+
+const cinemaFamily = filterSessions(sessions, { selectedFamily: 'cinema-nights', selectedLang: 'French' });
+assert.ok(cinemaFamily.every(s => familyFor(s) === 'cinema-nights' && s.lang === 'French'), 'Cinema + language combination leaked');
+
 // 2. Test Speaking Club Sub-selection
 const scienceClub = filterSessions(sessions, { selectedType: 'Speaking Club', selectedSpeakingClub: 'Keeping Up with Science' });
 assert.strictEqual(scienceClub.length, sessions.filter(s => s.format === 'Speaking Club' && s.club === 'Keeping Up with Science').length, 'Keeping Up with Science count mismatch');
@@ -129,6 +169,8 @@ function parseUrlParams(queryString) {
   const state = {
     searchQuery: params.get('q') ? params.get('q').trim().toLowerCase() : '',
     selectedType: params.get('format') || 'ALL',
+    selectedFamily: params.get('family') || 'ALL',
+    selectedSeries: params.get('series') || 'ALL',
     selectedSpeakingClub: params.get('club') || 'ALL',
     selectedLang: params.get('lang') || 'ALL',
     selectedLevel: params.has('level') && params.get('level') !== 'ALL' ? params.get('level') : null,
@@ -145,6 +187,13 @@ assert.strictEqual(parsedState.selectedLevel, 'B2');
 const scienceB2 = filterSessions(sessions, parsedState);
 assert.ok(scienceB2.length > 0);
 assert.ok(scienceB2.every(s => s.club === 'Keeping Up with Science' && /\bB2\b/.test(s.level)));
+
+const familyState = parseUrlParams('?family=speaking-clubs&series=mind-matters&lang=French');
+assert.strictEqual(familyState.selectedFamily, 'speaking-clubs');
+assert.strictEqual(familyState.selectedSeries, 'mind-matters');
+const familyResult = filterSessions(sessions, familyState);
+assert.ok(familyResult.length > 0);
+assert.ok(familyResult.every(s => familyFor(s) === 'speaking-clubs' && seriesFor(s) === 'mind-matters' && s.lang === 'French'));
 
 // 6. Scoped directories: each event page embeds the directory pinned to one format.
 // A scoped directory must never show another format, even if the URL asks for one.
@@ -182,6 +231,12 @@ for (const [format, page] of Object.entries(SCOPES)) {
     `${page} must load session-directory.js`
   );
 }
+
+const speakingSchedule = fs2.readFileSync(path2.join(__dirname, '../speaking-clubs/index.html'), 'utf8');
+assert.ok(
+  speakingSchedule.includes('data-scope-family="speaking-clubs"'),
+  'speaking-clubs/index.html must scope to the family so Long Reads stays in its 477 sessions'
+);
 
 // Scoped pages pin the format regardless of the URL parameter.
 function scopeState(scopedFormat, queryString) {

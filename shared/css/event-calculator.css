@@ -1,0 +1,324 @@
+/**
+ * Event-pass calculator, shared by index.html and speaking-clubs.html.
+ * Visual language follows the COSYlanguages price calculator: a collapsible
+ * card, pill-shaped selectors, and a result panel with one clear CTA.
+ */
+.ecalc-section {
+  max-width: 980px;
+  margin: 3.5rem auto 1rem;
+  padding: 0 1rem;
+}
+
+.ecalc-intro {
+  margin: 0 auto 1.75rem;
+  text-align: center;
+}
+
+.ecalc-kicker {
+  display: inline-block;
+  margin-bottom: 0.45rem;
+  color: var(--cosy-event-accent, #087A80);
+  font-size: 0.75rem;
+  font-weight: 800;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+}
+
+.ecalc-title {
+  margin: 0 0 0.65rem;
+  color: var(--cosy-color-ink, #2a2a2a);
+  font-family: var(--cosy-font-serif, 'Fraunces', Georgia, serif);
+  font-size: clamp(1.7rem, 3vw, 2.25rem);
+  line-height: 1.15;
+}
+
+.ecalc-subtitle {
+  max-width: 650px;
+  margin: 0 auto;
+  color: var(--cosy-color-ink-muted, #5c5957);
+  font-size: 0.98rem;
+  line-height: 1.6;
+}
+
+.ecalc-details {
+  overflow: hidden;
+  background: var(--cosy-color-surface, #ffffff);
+  border: 1px solid var(--cosy-color-border, rgba(74, 107, 80, 0.18));
+  border-radius: var(--cosy-radius-base, 18px);
+  box-shadow: var(--cosy-shadow-sm, 0 2px 12px rgba(46, 74, 51, 0.07));
+}
+
+.ecalc-summary {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.5rem 1rem;
+  padding: 1.1rem 1.4rem;
+  color: var(--cosy-color-ink, #2a2a2a);
+  font-weight: 700;
+  cursor: pointer;
+  list-style: none;
+}
+
+.ecalc-summary::-webkit-details-marker { display: none; }
+
+.ecalc-summary-action {
+  color: var(--cosy-event-accent, #087A80);
+  font-size: 0.86rem;
+  font-weight: 700;
+}
+
+.ecalc-card {
+  padding: 1.6rem 1.4rem 1.5rem;
+  border-top: 1px solid var(--cosy-color-border, rgba(74, 107, 80, 0.18));
+}
+
+.ecalc-controls {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  gap: 0.75rem;
+  margin-bottom: 1.5rem;
+  padding: 1rem;
+  background: var(--cosy-event-accent-light, #EFFCFB);
+  border: 1px solid var(--cosy-color-border, rgba(74, 107, 80, 0.15));
+  border-radius: var(--cosy-radius-lg, 22px);
+}
+
+.ecalc-chip {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+  min-width: 0;
+  max-width: 100%;
+  min-height: 44px;
+  padding: 4px 14px;
+  background: var(--cosy-color-surface, #ffffff);
+  border: 1.5px solid var(--cosy-color-border, rgba(74, 107, 80, 0.2));
+  border-radius: var(--cosy-radius-full, 100px);
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.03);
+  cursor: pointer;
+}
+
+.ecalc-chip-label {
+  color: var(--cosy-color-ink-muted, #5c5957);
+  font-size: 0.72rem;
+  font-weight: 800;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+  white-space: nowrap;
+}
+
+.ecalc-select {
+  min-width: 0;
+  max-width: 100%;
+  min-height: 32px;
+  padding: 0 1.25rem 0 0;
+  background-color: transparent;
+  background-image: url("data:image/svg+xml;charset=UTF-8,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23087A80' stroke-width='2.5' stroke-linecap='round' stroke-linejoin='round'%3e%3cpolyline points='6 9 12 15 18 9'%3e%3c/polyline%3e%3c/svg%3e");
+  background-repeat: no-repeat;
+  background-position: right center;
+  background-size: 0.8em;
+  border: 0;
+  color: var(--cosy-color-ink, #2a2a2a);
+  font: inherit;
+  font-weight: 700;
+  font-size: 0.9rem;
+  cursor: pointer;
+  text-overflow: ellipsis;
+}
+
+.ecalc-select:focus-visible {
+  border-radius: var(--cosy-radius-xs, 4px);
+  outline: 2px solid var(--cosy-event-accent, #087A80);
+  outline-offset: 2px;
+}
+
+.ecalc-result {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1.5rem;
+  padding: 1.5rem 1.6rem;
+  background: var(--cosy-event-accent-light, #EFFCFB);
+  border: 2px solid var(--cosy-event-accent, #087A80);
+  border-radius: var(--cosy-radius-lg, 22px);
+}
+
+.ecalc-result-main { flex: 1 1 340px; min-width: 0; }
+
+.ecalc-price-row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 0.55rem;
+  margin-bottom: 0.4rem;
+}
+
+.ecalc-price {
+  color: var(--cosy-event-accent-deep, #062B2D);
+  font-family: var(--cosy-font-serif, 'Fraunces', Georgia, serif);
+  font-size: clamp(2.2rem, 5vw, 3.2rem);
+  font-weight: 700;
+  line-height: 1;
+}
+
+.ecalc-price-period {
+  color: var(--cosy-event-accent-deep, #062B2D);
+  font-size: 0.8rem;
+  font-weight: 800;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+}
+
+.ecalc-result-title {
+  margin: 0 0 0.35rem;
+  color: var(--cosy-color-ink, #2a2a2a);
+  font-size: 1.1rem;
+  line-height: 1.35;
+}
+
+.ecalc-result-desc {
+  margin: 0 0 0.7rem;
+  color: var(--cosy-color-ink-muted, #5c5957);
+  font-size: 0.92rem;
+  line-height: 1.55;
+}
+
+.ecalc-badges {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4rem;
+}
+
+.ecalc-badge {
+  display: inline-block;
+  padding: 4px 10px;
+  background: var(--cosy-color-surface, #ffffff);
+  border: 1px solid var(--cosy-color-border, rgba(74, 107, 80, 0.18));
+  border-radius: var(--cosy-radius-full, 100px);
+  color: var(--cosy-color-ink, #2a2a2a);
+  font-size: 0.76rem;
+  font-weight: 700;
+  line-height: 1.4;
+}
+
+.ecalc-note {
+  margin: 0.65rem 0 0;
+  color: var(--cosy-event-accent-deep, #062B2D);
+  font-size: 0.78rem;
+  font-weight: 700;
+  line-height: 1.5;
+}
+
+.ecalc-actions {
+  display: flex;
+  flex: 0 1 240px;
+  flex-direction: column;
+  gap: 0.6rem;
+  min-width: 0;
+}
+
+.ecalc-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 44px;
+  padding: 0.7rem 1rem;
+  border-radius: var(--cosy-radius-full, 100px);
+  font-size: 0.86rem;
+  font-weight: 800;
+  text-align: center;
+  text-decoration: none;
+  transition: background-color 0.2s ease, transform 0.2s ease;
+}
+
+.ecalc-btn-primary {
+  background: var(--cosy-event-accent, #087A80);
+  color: #ffffff;
+}
+
+.ecalc-btn-primary:hover {
+  background: var(--cosy-event-accent-hover, #0B4749);
+  transform: translateY(-1px);
+}
+
+.ecalc-btn-secondary {
+  background: var(--cosy-color-surface, #ffffff);
+  border: 1px solid var(--cosy-color-border, rgba(74, 107, 80, 0.25));
+  color: var(--cosy-event-accent-deep, #062B2D);
+}
+
+.ecalc-btn-secondary:hover {
+  background: var(--cosy-color-surface-raised, #ffffff);
+  border-color: var(--cosy-event-accent, #087A80);
+}
+
+.ecalc-btn:focus-visible,
+.ecalc-summary:focus-visible {
+  outline: 2px solid var(--cosy-event-accent, #087A80);
+  outline-offset: 2px;
+}
+
+.ecalc-footnote {
+  margin: 1rem 0 0;
+  color: var(--cosy-color-ink-muted, #5c5957);
+  font-size: 0.82rem;
+  line-height: 1.5;
+  text-align: center;
+}
+
+.ecalc-footnote a {
+  color: var(--cosy-event-accent, #087A80);
+  font-weight: 700;
+}
+
+.ecalc-noscript {
+  margin: 0 0 1rem;
+  color: var(--cosy-color-ink-muted, #5c5957);
+  font-size: 0.9rem;
+  line-height: 1.5;
+}
+
+@media (max-width: 680px) {
+  .ecalc-section { margin-top: 2.5rem; }
+  .ecalc-card { padding: 1.1rem 0.9rem; }
+  .ecalc-summary { padding: 1rem; }
+  .ecalc-controls {
+    flex-direction: column;
+    align-items: stretch;
+    gap: 0.55rem;
+    padding: 0.75rem;
+  }
+  .ecalc-chip {
+    justify-content: space-between;
+    width: 100%;
+    border-radius: var(--cosy-radius-md, 14px);
+  }
+  .ecalc-select { flex: 1; }
+  .ecalc-result {
+    flex-direction: column;
+    align-items: stretch;
+    padding: 1.2rem 1rem;
+  }
+  .ecalc-actions { flex: 1 1 auto; width: 100%; }
+}
+
+@media (max-width: 520px) {
+  .ecalc-chip {
+    align-items: flex-start;
+    flex-direction: column;
+    gap: 0.2rem;
+  }
+
+  .ecalc-select {
+    flex: 1 1 auto;
+    width: 100%;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .ecalc-btn { transition: none; }
+}

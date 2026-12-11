@@ -78,6 +78,10 @@
 
   function getSupabaseClient(config, supabaseLib) {
     if (ssoState.client) return ssoState.client;
+    if (window.CosyAuth && window.CosyAuth.getClient) {
+      ssoState.client = window.CosyAuth.getClient() || null;
+      if (ssoState.client) return ssoState.client;
+    }
     if (!config || !config.url || !config.anonKey) return null;
     ssoState.client = supabaseLib.createClient(config.url, config.anonKey, {
       auth: {
