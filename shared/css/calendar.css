@@ -379,8 +379,17 @@
 
 .upcoming-events-grid, .archive-events-grid {
   display: grid;
-  grid-template-columns: repeat(auto-fill, minmax(min(320px, 100%), 1fr));
+  grid-template-columns: repeat(auto-fit, minmax(min(320px, 100%), 1fr));
   gap: 1.5rem;
+}
+
+/* A lone upcoming event used to sit in a 320px column with the rest of the
+   row empty, which also squeezed its date onto two lines. */
+.upcoming-events-grid > .event-card-item:only-child,
+.archive-events-grid > .event-card-item:only-child {
+  grid-column: 1 / -1;
+  justify-self: center;
+  width: min(100%, 560px);
 }
 
 .event-card-item {
@@ -443,12 +452,17 @@
 
 .event-datetime-info {
   display: flex;
+  flex-wrap: wrap;
   align-items: center;
   gap: 0.5rem;
   font-size: 0.875rem;
   font-weight: 600;
   color: var(--sage-dark, #3C6344);
   margin-bottom: 0.75rem;
+}
+
+.event-datetime-info > span {
+  white-space: nowrap;
 }
 
 .event-host-info {

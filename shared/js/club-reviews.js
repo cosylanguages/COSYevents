@@ -323,12 +323,32 @@
     var currentIndex = 0;
     var total = slides.length;
 
+    // The slides share a track, so without an explicit height the tallest
+    // review would leave a short one surrounded by empty card space.
+    function updateHeight() {
+      if (!carousel) return;
+      var activeSlide = slides[currentIndex];
+      var card = activeSlide && activeSlide.querySelector('.club-review-card-inner');
+      if (!card) return;
+      carousel.style.height = card.offsetHeight + 'px';
+    }
+
+    if (document.fonts && document.fonts.ready) {
+      document.fonts.ready.then(updateHeight);
+    }
+    var resizeTimer;
+    window.addEventListener('resize', function () {
+      window.clearTimeout(resizeTimer);
+      resizeTimer = window.setTimeout(updateHeight, 120);
+    });
+
     function goToSlide(index) {
       currentIndex = (index + total) % total;
       track.style.transform = 'translateX(-' + (currentIndex * 100) + '%)';
       for (var i = 0; i < slides.length; i++) {
         slides[i].classList.toggle('active', i === currentIndex);
       }
+      updateHeight();
     }
 
     if (prevBtn) prevBtn.addEventListener('click', function () { goToSlide(currentIndex - 1); });
@@ -354,6 +374,10 @@
     }
 
     goToSlide(0);
+    window.addEventListener('resize', updateHeight, { passive: true });
+    if (document.fonts && document.fonts.ready) {
+      document.fonts.ready.then(updateHeight);
+    }
   }
 
   // Reviews render newest first; `featured: true` floats to the top of its year. The sort is stable,
