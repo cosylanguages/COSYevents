@@ -2343,11 +2343,26 @@ footer {
   transition: all 0.2s ease;
 }
 
+html:has(link[rel="alternate"][hreflang]) .sd-header-inner:not(:has(.ce-also-available))::after {
+  content: "";
+  flex: 0 0 100%;
+  height: 50px;
+  margin-top: 0.35rem;
+}
+
+@media (max-width: 900px) {
+  .sd-header-inner .sd-jump-links {
+    flex: 1 0 100%;
+    width: 100%;
+  }
+}
+
 .sd-header-inner {
   max-width: 1140px;
   margin: 0 auto;
   padding: 0.75rem 1.5rem;
   display: flex;
+  flex-wrap: wrap;
   align-items: center;
   justify-content: space-between;
   gap: 1.25rem;
