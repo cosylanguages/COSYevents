@@ -1593,3 +1593,102 @@ body .debate-history-grid > .pinned-challenges-section {
     justify-content: center;
   }
 }
+
+/* Match the COSYlanguages ecosystem gesture: the wordmark is the trigger, the
+   panel sits under it at the hub's reading width. The vendor strip keeps the
+   dock for pages without a brand (and for phones, where the brand stays a
+   normal home link). */
+.ev-brand,
+.ce-nav-brand {
+  position: relative;
+}
+
+.ev-brand[data-ecosystem-trigger]::after,
+.ce-nav-brand[data-ecosystem-trigger]::after {
+  content: "✦";
+  display: inline-block;
+  margin-left: 0.35rem;
+  color: var(--product-signal-text, currentColor);
+  font-size: 0.72em;
+  line-height: 1;
+  opacity: 0.55;
+  transform: translateY(-0.35em);
+  transition: opacity 0.18s ease, transform 0.18s ease;
+}
+
+.ev-brand[data-ecosystem-trigger]:hover::after,
+.ev-brand[data-ecosystem-trigger]:focus-visible::after,
+.ev-brand[data-ecosystem-trigger][aria-expanded="true"]::after,
+.ce-nav-brand[data-ecosystem-trigger]:hover::after,
+.ce-nav-brand[data-ecosystem-trigger]:focus-visible::after,
+.ce-nav-brand[data-ecosystem-trigger][aria-expanded="true"]::after {
+  opacity: 1;
+  transform: translateY(-0.55em) scale(1.15);
+}
+
+@media (min-width: 901px) {
+  body .cosy-ecosystem-strip.has-topbar-trigger .cosy-eco-panel {
+    left: var(--cosy-eco-left, max(16px, calc((100vw - 1248px) / 2 + 16px)));
+    width: min(720px, calc(100vw - 32px));
+    transform: translate(0, -8px) scale(0.985);
+    transform-origin: top left;
+  }
+
+  body .cosy-ecosystem-strip.has-topbar-trigger .cosy-eco-panel.open {
+    transform: translate(0, 0) scale(1);
+  }
+
+  body .cosy-ecosystem-strip.has-topbar-trigger .cosy-eco-panel-body {
+    flex-direction: column;
+  }
+
+  body .cosy-ecosystem-strip.has-topbar-trigger .cosy-eco-group {
+    flex: 0 0 auto;
+  }
+
+  body .cosy-ecosystem-strip.has-topbar-trigger .cosy-eco-grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}
+
+/* Between the phone sheet and the desktop mega-menu the top-bar trigger is
+   hidden, so the dock is the only visible control. Let it open the same sheet
+   rather than a desktop panel at the top of the page. */
+@media (max-width: 900px) {
+  body .cosy-ecosystem-strip.has-topbar-trigger .cosy-eco-panel {
+    top: auto;
+    right: 0;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    max-height: 88vh;
+    transform: translateY(100%);
+    transform-origin: bottom center;
+  }
+
+  body .cosy-ecosystem-strip.has-topbar-trigger .cosy-eco-panel.open {
+    transform: translateY(0);
+  }
+
+  body .cosy-ecosystem-strip.has-topbar-trigger .cosy-eco-panel-body {
+    flex-direction: column;
+  }
+
+  body .cosy-ecosystem-strip.has-topbar-trigger .cosy-eco-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* The vendor fades promises inside locked cards; keep the copy readable. */
+body .cosy-ecosystem-strip .cosy-eco-card.is-locked .cosy-eco-card-promise {
+  opacity: 1;
+  color: var(--cosy-color-ink-muted, #5c5957);
+}
+
+body .cosy-ecosystem-strip .cosy-eco-tier-badge {
+  color: var(--cosy-color-ink-muted, #5c5957);
+}
+
+body .cosy-ecosystem-strip .cosy-eco-group[data-tier="member"] .cosy-eco-tier-badge {
+  color: var(--cosy-color-ink-muted, #5c5957);
+}
