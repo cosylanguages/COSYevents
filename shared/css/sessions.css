@@ -7830,3 +7830,12 @@ body.theme-cinema.is-club-hub .join-btn {
   .calc-chip-item { flex-wrap: wrap; }
   .calc-chip-select { width: 100%; }
 }
+
+/* The ecosystem dock and the floating Phrases control share the bottom-right
+   corner. Lift the dock above the control on phones and tablets so neither
+   button covers the other. */
+@media (max-width: 900px) {
+  body.ce-has-float-controls .cosy-ecosystem-strip {
+    bottom: calc(max(12px, env(safe-area-inset-bottom)) + 54px);
+  }
+}
