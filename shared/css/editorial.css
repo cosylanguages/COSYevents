@@ -1576,3 +1576,20 @@ body .debate-history-grid > .pinned-challenges-section {
     display: block !important;
   }
 }
+
+/* On phones the floating ecosystem launcher otherwise covers a wide strip of
+   the page, including hero CTAs. Keep the accessible button but make it a
+   compact 44px target. */
+@media (max-width: 700px) {
+  .cosy-ecosystem-strip .cosy-eco-trigger-label,
+  .cosy-ecosystem-strip .cosy-eco-trigger-chevron {
+    display: none;
+  }
+
+  .cosy-ecosystem-strip .cosy-eco-trigger {
+    width: 44px;
+    min-height: 44px;
+    padding: 0;
+    justify-content: center;
+  }
+}

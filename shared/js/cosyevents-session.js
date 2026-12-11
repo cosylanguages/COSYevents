@@ -211,7 +211,7 @@
   // Dynamically ensure cosyevents-lang.js, cosy-auth.js, auth-sso.js, and cms-boot.js (founder editor) are loaded
   if (!window.CosyLang && !document.querySelector('script[src*="cosyevents-lang.js"]')) {
     var langScript = document.createElement('script');
-    langScript.src = root + 'shared/js/cosyevents-lang.js';
+    langScript.src = root + 'shared/js/cosyevents-lang.js?v=20261211-4';
     langScript.defer = true;
     document.head.appendChild(langScript);
   }

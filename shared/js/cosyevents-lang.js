@@ -520,7 +520,7 @@
     if (document.querySelector('link[href*="shared/css/lang.css"]')) return;
     var link = document.createElement('link');
     link.rel = 'stylesheet';
-    link.href = state.rootUrl + 'shared/css/lang.css';
+    link.href = state.rootUrl + 'shared/css/lang.css?v=20261211-4';
     document.head.appendChild(link);
   }
 
@@ -742,7 +742,9 @@
     });
 
     if (breadcrumbs && breadcrumbs.parentNode) {
-      breadcrumbs.parentNode.insertBefore(line, breadcrumbs.nextSibling);
+      var jumpLinks = breadcrumbs.parentNode.querySelector('.sd-jump-links');
+      if (jumpLinks) jumpLinks.parentNode.insertBefore(line, jumpLinks.nextSibling);
+      else breadcrumbs.parentNode.insertBefore(line, breadcrumbs.nextSibling);
     } else if (main && main.firstChild) {
       main.insertBefore(line, main.firstChild);
     }
