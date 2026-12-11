@@ -142,7 +142,7 @@
   justify-content: space-between;
   gap: 1.5rem;
   padding: 1.5rem 1.6rem;
-  background: var(--cosy-event-accent-light, #EFFCFB);
+  background: var(--cosy-color-surface, #ffffff);
   border: 2px solid var(--cosy-event-accent, #087A80);
   border-radius: var(--cosy-radius-lg, 22px);
 }
@@ -196,7 +196,7 @@
 .ecalc-badge {
   display: inline-block;
   padding: 4px 10px;
-  background: var(--cosy-color-surface, #ffffff);
+  background: var(--cosy-event-accent-mist, #F7FEFD);
   border: 1px solid var(--cosy-color-border, rgba(74, 107, 80, 0.18));
   border-radius: var(--cosy-radius-full, 100px);
   color: var(--cosy-color-ink, #2a2a2a);
@@ -321,4 +321,36 @@
 
 @media (prefers-reduced-motion: reduce) {
   .ecalc-btn { transition: none; }
+}
+/* The self-assessment options sit on the page's centred card, so without
+   this the answer text centres line-by-line and becomes slow to scan. */
+#level-quiz-form label {
+  text-align: left;
+}
+
+#level-quiz-form label span {
+  text-align: left;
+}
+
+@media (max-width: 600px) {
+  #level-quiz-section .calc-card {
+    padding: 1.25rem 1rem !important;
+  }
+
+  #level-quiz-form {
+    gap: 0.85rem !important;
+  }
+
+  #level-quiz-form > div {
+    padding: 0.9rem 0.8rem !important;
+  }
+
+  #level-quiz-form > div > div {
+    gap: 0.3rem !important;
+    font-size: 0.85rem !important;
+  }
+
+  #quiz-result-box {
+    padding: 1rem 0.9rem !important;
+  }
 }

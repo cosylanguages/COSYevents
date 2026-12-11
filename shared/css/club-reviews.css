@@ -61,10 +61,12 @@
   width: 100%;
   overflow: hidden;
   border-radius: 24px;
+  transition: height 0.35s ease;
 }
 
 .club-reviews-track {
   display: flex;
+  align-items: flex-start;
   transition: transform 0.4s cubic-bezier(0.25, 1, 0.5, 1);
   width: 100%;
 }
@@ -73,6 +75,7 @@
   min-width: 100%;
   box-sizing: border-box;
   display: flex;
+  align-items: flex-start;
   justify-content: center;
 }
 
@@ -211,4 +214,14 @@
   .club-review-quote-bottom { bottom: 0.75rem; right: 1rem; font-size: 2rem; }
   .club-review-counter { bottom: 0.75rem; left: 1rem; }
   .club-reviews-nav-btn { font-size: 2rem; padding: 0.25rem; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .club-reviews-carousel,
+  .club-reviews-track,
+  .club-review-card-inner,
+  .club-reviews-share,
+  .club-reviews-nav-btn {
+    transition: none;
+  }
 }

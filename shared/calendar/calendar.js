@@ -808,7 +808,7 @@
         <h3 class="event-card-title">${escapeHtml(titleText)}</h3>
         ${conversionBannerHtml}
         <div class="event-datetime-info">
-          <span><span class="cosy-icon icon-calendar" aria-hidden="true"></span> ${escapeHtml(evt.date || '')}</span>
+          <span><span class="cosy-icon icon-calendar" aria-hidden="true"></span> ${escapeHtml(formatEventDate(evt.date))}</span>
           <span>${escapeHtml(evt.time || '')} ${escapeHtml(parisLabel)} (${escapeHtml(convertedTime)} ${escapeHtml(userTimezone)})</span>
         </div>
         <div class="event-host-info"><span class="cosy-icon icon-mic" aria-hidden="true"></span> ${escapeHtml(t('host_label'))} <strong>${escapeHtml(evt.host || '')}</strong></div>
@@ -924,7 +924,7 @@
     if (timeBox) {
       timeBox.innerHTML = `
         <div>
-          <strong>${escapeHtml(t('paris_time'))}:</strong> ${escapeHtml(evt.date || '')} @ ${escapeHtml(evt.time || '')} ${escapeHtml(parisLabel)}
+          <strong>${escapeHtml(t('paris_time'))}:</strong> ${escapeHtml(formatEventDate(evt.date))} @ ${escapeHtml(evt.time || '')} ${escapeHtml(parisLabel)}
         </div>
         <div>
           <strong>${escapeHtml(t('your_local_time'))}:</strong> ${escapeHtml(convertedTime)} (${escapeHtml(userTimezone)})
@@ -1122,6 +1122,19 @@
       });
     } catch (e) {
       return utcDate.toUTCString();
+    }
+  }
+
+  function formatEventDate(dateStr) {
+    const match = /^(\d{4})-(\d{2})-(\d{2})$/.exec(dateStr || '');
+    if (!match) return dateStr || '';
+    const date = new Date(Number(match[1]), Number(match[2]) - 1, Number(match[3]), 12);
+    try {
+      return new Intl.DateTimeFormat(getPageLang(), {
+        day: 'numeric', month: 'short', year: 'numeric'
+      }).format(date);
+    } catch (e) {
+      return dateStr;
     }
   }
 
