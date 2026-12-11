@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-10T19:04:56.702Z",
-  "display_date": "December 10, 2026",
-  "date": "2026-12-10",
-  "day": 10,
+  "updated_at": "2026-12-11T20:19:41.167Z",
+  "display_date": "December 11, 2026",
+  "date": "2026-12-11",
+  "day": 11,
   "month": 12,
   "items": {
     "celebration": {
@@ -42,182 +42,107 @@
     "science": {
       "category": "science",
       "categoryTitle": "Today in Science",
-      "title": "Hubble Telescope repaired",
-      "year": "1993",
+      "title": "First Leaf EV delivered",
+      "year": "2010",
       "badge": "Research & Discovery",
-      "description": "In 1993, the crew of the space shuttle \"Endeavour\" deployed the repaired Hubble Space Telescope into Earth orbit.",
+      "description": "In 2010, the world's first customer delivery of a Nissan Leaf all-electric vehicle was made at by a dealer at Petaluma, California. It was assembled at Nissan's factory in Oppama, Japan, which started manufacturing the model on 22 Oct 2010.",
       "clubLink": "keeping-up-with-science.html",
       "clubName": "Keeping Up with Science",
       "source": "Today in Science History",
-      "sourceUrl": "https://todayinsci.com/12/12_10.htm",
+      "sourceUrl": "https://todayinsci.com/12/12_11.htm",
       "i18n": {
         "en": {
-          "title": "Hubble Telescope repaired",
-          "description": "In 1993, the crew of the space shuttle \"Endeavour\" deployed the repaired Hubble Space Telescope into Earth orbit."
+          "title": "First Leaf EV delivered",
+          "description": "In 2010, the world's first customer delivery of a Nissan Leaf all-electric vehicle was made at by a dealer at Petaluma, California. It was assembled at Nissan's factory in Oppama, Japan, which started manufacturing the model on 22 Oct 2010."
         },
         "fr": {
-          "title": "Télescope Hubble réparé",
-          "description": "En 1993, l'équipage de la navette spatiale « Endeavour » a mis en orbite terrestre le télescope spatial Hubble, après l'avoir réparé."
+          "title": "Première Leaf électrique livrée",
+          "description": "En 2010, la première livraison au monde d'un véhicule 100 % électrique Nissan Leaf a été effectuée par un concessionnaire à Petaluma, en Californie. Elle a été assemblée dans l'usine Nissan d'Oppama, au Japon, qui a commencé à fabriquer le modèle le 22 octobre 2010."
         },
         "it": {
-          "title": "Telescopio Hubble riparato",
-          "description": "Nel 1993, l'equipaggio dello space shuttle \"Endeavour\" mise in orbita terrestre il telescopio spaziale Hubble riparato."
+          "title": "Consegnata la prima Leaf EV",
+          "description": "Nel 2010, la prima consegna al mondo di un veicolo completamente elettrico Nissan Leaf è stata effettuata da un concessionario di Petaluma, in California. L'auto era stata assemblata nello stabilimento Nissan di Oppama, in Giappone, che aveva avviato la produzione del modello il 22 ottobre 2010."
         },
         "ru": {
-          "title": "Телескоп «Хаббл» отремонтирован",
-          "description": "В 1993 году экипаж космического челнока «Индевор» вывел на орбиту Земли отремонтированный космический телескоп «Хаббл»."
+          "title": "Доставлен первый электромобиль Leaf",
+          "description": "В 2010 году дилер в Петалуме, штат Калифорния, осуществил первую в мире поставку клиенту полностью электрического автомобиля Nissan Leaf. Он был собран на заводе Nissan в Оппаме, Япония, который начал производство этой модели 22 октября 2010 года."
         },
         "el": {
-          "title": "Επισκευάστηκε το τηλεσκόπιο Χαμπλ",
-          "description": "Το 1993, το πλήρωμα του διαστημικού λεωφορείου «Endeavour» έθεσε σε τροχιά γύρω από τη Γη το επισκευασμένο διαστημικό τηλεσκόπιο Hubble."
+          "title": "Παράδοση του πρώτου ηλεκτρικού οχήματος Leaf",
+          "description": "Το 2010, η πρώτη παράδοση στον κόσμο ενός πλήρως ηλεκτρικού οχήματος Nissan Leaf σε πελάτη πραγματοποιήθηκε από έναν αντιπρόσωπο στην Πεταλούμα της Καλιφόρνια. Συναρμολογήθηκε στο εργοστάσιο της Nissan στην Οπαμάμα της Ιαπωνίας, το οποίο ξεκίνησε την κατασκευή του μοντέλου στις 22 Οκτωβρίου 2010."
         }
       }
     },
     "music": {
       "category": "music",
       "categoryTitle": "Today in Music",
-      "title": "L'enfance du Christ (The Childhood of Christ)",
-      "year": "1854",
+      "title": "Iolanthe",
+      "year": "1882",
       "badge": "Music History",
-      "description": "Hector Berlioz premieres his oratorio \"L'enfance du Christ (The Childhood of Christ)\", conducting musicians and soloists from the Opéra-Comique, at the Salle Herz, Paris",
+      "description": "Boston's Bijou Theatre, the first American playhouse lit exclusively by electricity, holds its first performance: W. S. Gilbert and Arthur Sullivan's comic opera \"Iolanthe\"",
       "clubLink": "karaoke-club.html",
       "clubName": "Karaoke Club",
       "source": "On This Day - Today in Music",
       "sourceUrl": "https://www.onthisday.com/music/",
       "i18n": {
         "en": {
-          "title": "L'enfance du Christ (The Childhood of Christ)",
-          "description": "Hector Berlioz premieres his oratorio \"L'enfance du Christ (The Childhood of Christ)\", conducting musicians and soloists from the Opéra-Comique, at the Salle Herz, Paris"
+          "title": "Iolanthe",
+          "description": "Boston's Bijou Theatre, the first American playhouse lit exclusively by electricity, holds its first performance: W. S. Gilbert and Arthur Sullivan's comic opera \"Iolanthe\""
         },
         "fr": {
-          "title": "L'Enfance du Christ",
-          "description": "Hector Berlioz crée son oratorio « L’enfance du Christ », dirigeant les musiciens et les solistes de l’Opéra-Comique, à la Salle Herz, à Paris."
+          "title": "Iolanthe",
+          "description": "Le Bijou Theatre de Boston, le premier théâtre américain éclairé exclusivement à l'électricité, accueille sa première représentation : l'opéra-comique « Iolanthe » de W. S. Gilbert et Arthur Sullivan."
         },
         "it": {
-          "title": "L'enfance du Christ (L'infanzia di Cristo)",
-          "description": "Hector Berlioz presenta in anteprima il suo oratorio \"L'enfance du Christ (L'infanzia di Cristo)\", dirigendo musicisti e solisti dell'Opéra-Comique, alla Salle Herz di Parigi"
+          "title": "Iolanthe",
+          "description": "Il Bijou Theatre di Boston, il primo teatro americano illuminato esclusivamente con l'elettricità, ospita la sua prima rappresentazione: l'opera comica \"Iolanthe\" di W. S. Gilbert e Arthur Sullivan"
         },
         "ru": {
-          "title": "«Детство Христа» (L'enfance du Christ)",
-          "description": "Гектор Берлиоз впервые исполняет свою ораторию «Детство Христа», дирижируя музыкантами и солистами из театра «Опера-Комик» в зале Эрца в Париже."
+          "title": "«Иоланта»",
+          "description": "В бостонском театре «Бижу», первом американском театре, освещаемом исключительно электричеством, состоялось первое представление: комическая опера Уильяма С. Гилберта и Артура Салливана «Иоланта»."
         },
         "el": {
-          "title": "L'enfance du Christ (Η παιδική ηλικία του Χριστού)",
-          "description": "Ο Εκτόρ Μπερλιόζ παρουσιάζει για πρώτη φορά το ορατόριό του «L'enfance du Christ» (Η παιδική ηλικία του Χριστού), διευθύνοντας τους μουσικούς και τους σολίστ της Όπερας-Κωμικής, στην αίθουσα Herz του Παρισιού."
+          "title": "Ιολάνθη",
+          "description": "Το θέατρο Bijou της Βοστόνης, το πρώτο αμερικανικό θέατρο που φωτίζεται αποκλειστικά με ηλεκτρικό ρεύμα, παρουσιάζει την πρώτη του παράσταση: την κωμική όπερα «Ιολάνθη» των Γουίλιαμ Σβάνκ Γκίλμπερτ και Άρθουρ Σάλιβαν"
         }
       }
     },
     "film": {
       "category": "film",
       "categoryTitle": "Today in Film & TV",
-      "title": "Der Kammersänger",
-      "year": "1899",
+      "title": "Fedora",
+      "year": "1882",
       "badge": "Cinema & Screen",
-      "description": "Frank Wedekind's play \"Der Kammersänger\" (The Court-Singer) premieres in Berlin",
+      "description": "Victorien Sardous play \"Fedora\" with Sarah Bernhardt premieres in Paris",
       "clubLink": "cinema-club.html",
       "clubName": "Cinema Club",
       "source": "On This Day - Today in Film & TV",
       "sourceUrl": "https://www.onthisday.com/film-tv/",
       "i18n": {
         "en": {
-          "title": "Der Kammersänger",
-          "description": "Frank Wedekind's play \"Der Kammersänger\" (The Court-Singer) premieres in Berlin"
+          "title": "Fedora",
+          "description": "Victorien Sardous play \"Fedora\" with Sarah Bernhardt premieres in Paris"
         },
         "fr": {
-          "title": "Der Kammersänger",
-          "description": "La pièce de Frank Wedekind « Der Kammersänger » (Le chanteur de cour) est créée à Berlin"
+          "title": "Fedora",
+          "description": "La pièce « Fédora » de Victorien Sardou avec Sarah Bernhardt est créée à Paris"
         },
         "it": {
-          "title": "Der Kammersänger",
-          "description": "A Berlino va in scena la prima dello spettacolo \"Der Kammersänger\" (Il cantante di corte) di Frank Wedekind"
+          "title": "Fedora",
+          "description": "Va in scena a Parigi la prima dell'opera teatrale \"Fedora\" di Victorien Sardou con Sarah Bernhardt"
         },
         "ru": {
-          "title": "Камерный певец",
-          "description": "В Берлине состоялась премьера пьесы Франка Ведекинда «Камерный певец» (Der Kammersänger)"
+          "title": "Fedora",
+          "description": "В Париже состоялась премьера пьесы Виктора Сарду «Федора» с Сарой Бернар в главной роли"
         },
         "el": {
-          "title": "Ο Kammersänger",
-          "description": "Πρεμιέρα στο Βερολίνο του θεατρικού έργου του Φρανκ Βέντεκιντ «Der Kammersänger» (Ο Αυλικός Τραγουδιστής)"
+          "title": "Fedora",
+          "description": "Πρεμιέρα στο Παρίσι του έργου του Βικτοριέν Σαρντού «Φεντόρα» με τη Σαρα Μπερναρ"
         }
       }
     }
   },
   "days": {
-    "2026-12-09": {
-      "display_date": "December 9, 2026",
-      "day": 9,
-      "month": 12,
-      "items": {
-        "celebration": {
-          "category": "celebration",
-          "categoryTitle": "Holiday of the Day",
-          "title": "World Kindness & Cultural Exchange Day",
-          "badge": "Celebration",
-          "description": "A global occasion celebrating unity, cross-cultural appreciation, and community traditions around the world.",
-          "details": "International Day of Global Friendship & Cultural Understanding",
-          "clubLink": "lets-celebrate.html",
-          "clubName": "Let's Celebrate",
-          "source": "Global Traditions & Festivals",
-          "sourceUrl": "https://cosylanguages.github.io/COSYevents/lets-celebrate.html",
-          "i18n": {
-            "en": {
-              "title": "World Kindness & Cultural Exchange Day",
-              "description": "A global occasion celebrating unity, cross-cultural appreciation, and community traditions around the world."
-            },
-            "fr": {
-              "title": "Journée mondiale de la bienveillance et des échanges culturels",
-              "description": "Une célébration planétaire dédiée à l’amitié, au dialogue interculturel et à la découverte des traditions de chaque pays."
-            },
-            "it": {
-              "title": "Giornata mondiale della gentilezza e dello scambio culturale",
-              "description": "Un momento globale per celebrare l’amicizia tra i popoli, il dialogo interculturale e le tradizioni della comunità."
-            },
-            "ru": {
-              "title": "Всемирный день доброты и культурного обмена",
-              "description": "Праздник взаимопонимания, межкультурного общения и уважения к традициям разных народов мира."
-            },
-            "el": {
-              "title": "Παγκόσμια Ημέρα Καλοσύνης και Πολιτιστικής Ανταλλαγής",
-              "description": "Μια παγκόσμια γιορτή αφιερωμένη στην αλληλοκατανόηση, τον διαπολιτισμικό διάλογο και τις κοινές παραδόσεις."
-            }
-          }
-        },
-        "science": {
-          "category": "science",
-          "categoryTitle": "Today in Science",
-          "title": "Computer mouse",
-          "year": "",
-          "badge": "Research & Discovery",
-          "description": "(source) In 1968, the first demonstration of the use of a computer mouse was given at the American Federation of Information Processing Societies' Fall Joint Computer Conference at Stanford University, California.",
-          "clubLink": "keeping-up-with-science.html",
-          "clubName": "Keeping Up with Science",
-          "source": "Today in Science History",
-          "sourceUrl": "https://todayinsci.com/12/12_09.htm",
-          "i18n": {
-            "en": {
-              "title": "Computer mouse",
-              "description": "(source) In 1968, the first demonstration of the use of a computer mouse was given at the American Federation of Information Processing Societies' Fall Joint Computer Conference at Stanford University, California."
-            },
-            "fr": {
-              "title": "Souris d&#39;ordinateur",
-              "description": "(source) En 1968, la première démonstration de l'utilisation d'une souris d'ordinateur a eu lieu lors de la conférence conjointe d'automne sur l'informatique de l'American Federation of Information Processing Societies à l'Université de Stanford, en Californie."
-            },
-            "it": {
-              "title": "Mouse per computer",
-              "description": "(fonte) Nel 1968, il primo mouse per computer fu presentato alla Fall Joint Computer Conference dell'American Federation of Information Processing Societies presso l'Università di Stanford, in California."
-            },
-            "ru": {
-              "title": "Компьютерная мышь",
-              "description": "(источник) В 1968 году на осенней совместной компьютерной конференции Американской федерации обществ по обработке информации в Стэнфордском университете, штат Калифорния, была впервые продемонстрирована компьютерная мышь."
-            },
-            "el": {
-              "title": "Ποντίκι υπολογιστή",
-              "description": "(πηγή) Το 1968, πραγματοποιήθηκε η πρώτη επίδειξη της χρήσης ποντικιού υπολογιστή στο Φθινοπωρινό Κοινό Συνέδριο Υπολογιστών της Αμερικανικής Ομοσπονδίας Εταιρειών Επεξεργασίας Πληροφοριών στο Πανεπιστήμιο Στάνφορντ της Καλιφόρνια."
-            }
-          }
-        }
-      }
-    },
     "2026-12-10": {
       "display_date": "December 10, 2026",
       "day": 10,
@@ -274,8 +199,8 @@
               "description": "In 1993, the crew of the space shuttle \"Endeavour\" deployed the repaired Hubble Space Telescope into Earth orbit."
             },
             "fr": {
-              "title": "Télescope Hubble réparé",
-              "description": "En 1993, l'équipage de la navette spatiale « Endeavour » a mis en orbite terrestre le télescope spatial Hubble, après l'avoir réparé."
+              "title": "Réparation du télescope Hubble",
+              "description": "En 1993, l’équipage de la navette spatiale « Endeavour » a mis en orbite terrestre le télescope spatial Hubble réparé."
             },
             "it": {
               "title": "Telescopio Hubble riparato",
@@ -287,75 +212,7 @@
             },
             "el": {
               "title": "Επισκευάστηκε το τηλεσκόπιο Χαμπλ",
-              "description": "Το 1993, το πλήρωμα του διαστημικού λεωφορείου «Endeavour» έθεσε σε τροχιά γύρω από τη Γη το επισκευασμένο διαστημικό τηλεσκόπιο Hubble."
-            }
-          }
-        },
-        "music": {
-          "category": "music",
-          "categoryTitle": "Today in Music",
-          "title": "L'enfance du Christ (The Childhood of Christ)",
-          "year": "1854",
-          "badge": "Music History",
-          "description": "Hector Berlioz premieres his oratorio \"L'enfance du Christ (The Childhood of Christ)\", conducting musicians and soloists from the Opéra-Comique, at the Salle Herz, Paris",
-          "clubLink": "karaoke-club.html",
-          "clubName": "Karaoke Club",
-          "source": "On This Day - Today in Music",
-          "sourceUrl": "https://www.onthisday.com/music/",
-          "i18n": {
-            "en": {
-              "title": "L'enfance du Christ (The Childhood of Christ)",
-              "description": "Hector Berlioz premieres his oratorio \"L'enfance du Christ (The Childhood of Christ)\", conducting musicians and soloists from the Opéra-Comique, at the Salle Herz, Paris"
-            },
-            "fr": {
-              "title": "L'Enfance du Christ",
-              "description": "Hector Berlioz crée son oratorio « L’enfance du Christ », dirigeant les musiciens et les solistes de l’Opéra-Comique, à la Salle Herz, à Paris."
-            },
-            "it": {
-              "title": "L'enfance du Christ (L'infanzia di Cristo)",
-              "description": "Hector Berlioz presenta in anteprima il suo oratorio \"L'enfance du Christ (L'infanzia di Cristo)\", dirigendo musicisti e solisti dell'Opéra-Comique, alla Salle Herz di Parigi"
-            },
-            "ru": {
-              "title": "«Детство Христа» (L'enfance du Christ)",
-              "description": "Гектор Берлиоз впервые исполняет свою ораторию «Детство Христа», дирижируя музыкантами и солистами из театра «Опера-Комик» в зале Эрца в Париже."
-            },
-            "el": {
-              "title": "L'enfance du Christ (Η παιδική ηλικία του Χριστού)",
-              "description": "Ο Εκτόρ Μπερλιόζ παρουσιάζει για πρώτη φορά το ορατόριό του «L'enfance du Christ» (Η παιδική ηλικία του Χριστού), διευθύνοντας τους μουσικούς και τους σολίστ της Όπερας-Κωμικής, στην αίθουσα Herz του Παρισιού."
-            }
-          }
-        },
-        "film": {
-          "category": "film",
-          "categoryTitle": "Today in Film & TV",
-          "title": "Der Kammersänger",
-          "year": "1899",
-          "badge": "Cinema & Screen",
-          "description": "Frank Wedekind's play \"Der Kammersänger\" (The Court-Singer) premieres in Berlin",
-          "clubLink": "cinema-club.html",
-          "clubName": "Cinema Club",
-          "source": "On This Day - Today in Film & TV",
-          "sourceUrl": "https://www.onthisday.com/film-tv/",
-          "i18n": {
-            "en": {
-              "title": "Der Kammersänger",
-              "description": "Frank Wedekind's play \"Der Kammersänger\" (The Court-Singer) premieres in Berlin"
-            },
-            "fr": {
-              "title": "Der Kammersänger",
-              "description": "La pièce de Frank Wedekind « Der Kammersänger » (Le chanteur de cour) est créée à Berlin"
-            },
-            "it": {
-              "title": "Der Kammersänger",
-              "description": "A Berlino va in scena la prima dello spettacolo \"Der Kammersänger\" (Il cantante di corte) di Frank Wedekind"
-            },
-            "ru": {
-              "title": "Камерный певец",
-              "description": "В Берлине состоялась премьера пьесы Франка Ведекинда «Камерный певец» (Der Kammersänger)"
-            },
-            "el": {
-              "title": "Ο Kammersänger",
-              "description": "Πρεμιέρα στο Βερολίνο του θεατρικού έργου του Φρανκ Βέντεκιντ «Der Kammersänger» (Ο Αυλικός Τραγουδιστής)"
+              "description": "Το 1993, το πλήρωμα του διαστημικού λεωφορείου «Endeavour» έθεσε σε τροχιά γύρω από τη Γη το επισκευασμένο διαστημικό τηλεσκόπιο Χαμπλ."
             }
           }
         }
@@ -417,20 +274,163 @@
               "description": "In 2010, the world's first customer delivery of a Nissan Leaf all-electric vehicle was made at by a dealer at Petaluma, California. It was assembled at Nissan's factory in Oppama, Japan, which started manufacturing the model on 22 Oct 2010."
             },
             "fr": {
-              "title": "Première Leaf EV livrée",
-              "description": "En 2010, la première livraison au monde d'un véhicule 100 % électrique Nissan Leaf à un client a été effectuée par un concessionnaire à Petaluma, en Californie. Elle a été assemblée dans l'usine Nissan d'Oppama, au Japon, qui a commencé à fabriquer le modèle le 22 octobre 2010."
+              "title": "Première Leaf électrique livrée",
+              "description": "En 2010, la première livraison au monde d'un véhicule 100 % électrique Nissan Leaf a été effectuée par un concessionnaire à Petaluma, en Californie. Elle a été assemblée dans l'usine Nissan d'Oppama, au Japon, qui a commencé à fabriquer le modèle le 22 octobre 2010."
             },
             "it": {
               "title": "Consegnata la prima Leaf EV",
-              "description": "Nel 2010, la prima consegna al mondo di un veicolo completamente elettrico Nissan Leaf è stata effettuata da un concessionario di Petaluma, in California. L'auto era stata assemblata nello stabilimento Nissan di Oppama, in Giappone, dove la produzione del modello era iniziata il 22 ottobre 2010."
+              "description": "Nel 2010, la prima consegna al mondo di un veicolo completamente elettrico Nissan Leaf è stata effettuata da un concessionario di Petaluma, in California. L'auto era stata assemblata nello stabilimento Nissan di Oppama, in Giappone, che aveva avviato la produzione del modello il 22 ottobre 2010."
             },
             "ru": {
               "title": "Доставлен первый электромобиль Leaf",
-              "description": "В 2010 году дилер в Петалуме, штат Калифорния, осуществил первую в мире поставку полностью электрического автомобиля Nissan Leaf клиенту. Автомобиль был собран на заводе Nissan в Оппаме, Япония, где производство этой модели началось 22 октября 2010 года."
+              "description": "В 2010 году дилер в Петалуме, штат Калифорния, осуществил первую в мире поставку клиенту полностью электрического автомобиля Nissan Leaf. Он был собран на заводе Nissan в Оппаме, Япония, который начал производство этой модели 22 октября 2010 года."
             },
             "el": {
               "title": "Παράδοση του πρώτου ηλεκτρικού οχήματος Leaf",
               "description": "Το 2010, η πρώτη παράδοση στον κόσμο ενός πλήρως ηλεκτρικού οχήματος Nissan Leaf σε πελάτη πραγματοποιήθηκε από έναν αντιπρόσωπο στην Πεταλούμα της Καλιφόρνια. Συναρμολογήθηκε στο εργοστάσιο της Nissan στην Οπαμάμα της Ιαπωνίας, το οποίο ξεκίνησε την κατασκευή του μοντέλου στις 22 Οκτωβρίου 2010."
+            }
+          }
+        },
+        "music": {
+          "category": "music",
+          "categoryTitle": "Today in Music",
+          "title": "Iolanthe",
+          "year": "1882",
+          "badge": "Music History",
+          "description": "Boston's Bijou Theatre, the first American playhouse lit exclusively by electricity, holds its first performance: W. S. Gilbert and Arthur Sullivan's comic opera \"Iolanthe\"",
+          "clubLink": "karaoke-club.html",
+          "clubName": "Karaoke Club",
+          "source": "On This Day - Today in Music",
+          "sourceUrl": "https://www.onthisday.com/music/",
+          "i18n": {
+            "en": {
+              "title": "Iolanthe",
+              "description": "Boston's Bijou Theatre, the first American playhouse lit exclusively by electricity, holds its first performance: W. S. Gilbert and Arthur Sullivan's comic opera \"Iolanthe\""
+            },
+            "fr": {
+              "title": "Iolanthe",
+              "description": "Le Bijou Theatre de Boston, le premier théâtre américain éclairé exclusivement à l'électricité, accueille sa première représentation : l'opéra-comique « Iolanthe » de W. S. Gilbert et Arthur Sullivan."
+            },
+            "it": {
+              "title": "Iolanthe",
+              "description": "Il Bijou Theatre di Boston, il primo teatro americano illuminato esclusivamente con l'elettricità, ospita la sua prima rappresentazione: l'opera comica \"Iolanthe\" di W. S. Gilbert e Arthur Sullivan"
+            },
+            "ru": {
+              "title": "«Иоланта»",
+              "description": "В бостонском театре «Бижу», первом американском театре, освещаемом исключительно электричеством, состоялось первое представление: комическая опера Уильяма С. Гилберта и Артура Салливана «Иоланта»."
+            },
+            "el": {
+              "title": "Ιολάνθη",
+              "description": "Το θέατρο Bijou της Βοστόνης, το πρώτο αμερικανικό θέατρο που φωτίζεται αποκλειστικά με ηλεκτρικό ρεύμα, παρουσιάζει την πρώτη του παράσταση: την κωμική όπερα «Ιολάνθη» των Γουίλιαμ Σβάνκ Γκίλμπερτ και Άρθουρ Σάλιβαν"
+            }
+          }
+        },
+        "film": {
+          "category": "film",
+          "categoryTitle": "Today in Film & TV",
+          "title": "Fedora",
+          "year": "1882",
+          "badge": "Cinema & Screen",
+          "description": "Victorien Sardous play \"Fedora\" with Sarah Bernhardt premieres in Paris",
+          "clubLink": "cinema-club.html",
+          "clubName": "Cinema Club",
+          "source": "On This Day - Today in Film & TV",
+          "sourceUrl": "https://www.onthisday.com/film-tv/",
+          "i18n": {
+            "en": {
+              "title": "Fedora",
+              "description": "Victorien Sardous play \"Fedora\" with Sarah Bernhardt premieres in Paris"
+            },
+            "fr": {
+              "title": "Fedora",
+              "description": "La pièce « Fédora » de Victorien Sardou avec Sarah Bernhardt est créée à Paris"
+            },
+            "it": {
+              "title": "Fedora",
+              "description": "Va in scena a Parigi la prima dell'opera teatrale \"Fedora\" di Victorien Sardou con Sarah Bernhardt"
+            },
+            "ru": {
+              "title": "Fedora",
+              "description": "В Париже состоялась премьера пьесы Виктора Сарду «Федора» с Сарой Бернар в главной роли"
+            },
+            "el": {
+              "title": "Fedora",
+              "description": "Πρεμιέρα στο Παρίσι του έργου του Βικτοριέν Σαρντού «Φεντόρα» με τη Σαρα Μπερναρ"
+            }
+          }
+        }
+      }
+    },
+    "2026-12-12": {
+      "display_date": "December 12, 2026",
+      "day": 12,
+      "month": 12,
+      "items": {
+        "celebration": {
+          "category": "celebration",
+          "categoryTitle": "Holiday of the Day",
+          "title": "World Kindness & Cultural Exchange Day",
+          "badge": "Celebration",
+          "description": "A global occasion celebrating unity, cross-cultural appreciation, and community traditions around the world.",
+          "details": "International Day of Global Friendship & Cultural Understanding",
+          "clubLink": "lets-celebrate.html",
+          "clubName": "Let's Celebrate",
+          "source": "Global Traditions & Festivals",
+          "sourceUrl": "https://cosylanguages.github.io/COSYevents/lets-celebrate.html",
+          "i18n": {
+            "en": {
+              "title": "World Kindness & Cultural Exchange Day",
+              "description": "A global occasion celebrating unity, cross-cultural appreciation, and community traditions around the world."
+            },
+            "fr": {
+              "title": "Journée mondiale de la bienveillance et des échanges culturels",
+              "description": "Une célébration planétaire dédiée à l’amitié, au dialogue interculturel et à la découverte des traditions de chaque pays."
+            },
+            "it": {
+              "title": "Giornata mondiale della gentilezza e dello scambio culturale",
+              "description": "Un momento globale per celebrare l’amicizia tra i popoli, il dialogo interculturale e le tradizioni della comunità."
+            },
+            "ru": {
+              "title": "Всемирный день доброты и культурного обмена",
+              "description": "Праздник взаимопонимания, межкультурного общения и уважения к традициям разных народов мира."
+            },
+            "el": {
+              "title": "Παγκόσμια Ημέρα Καλοσύνης και Πολιτιστικής Ανταλλαγής",
+              "description": "Μια παγκόσμια γιορτή αφιερωμένη στην αλληλοκατανόηση, τον διαπολιτισμικό διάλογο και τις κοινές παραδόσεις."
+            }
+          }
+        },
+        "science": {
+          "category": "science",
+          "categoryTitle": "Today in Science",
+          "title": "Yangtze freshwater dolphin extinct",
+          "year": "",
+          "badge": "Research & Discovery",
+          "description": "(source) In 2006, the Baiji Yangtze freshwater dolphin was presumed functionally extinct when a search expedition ended an intense six-week search for the animal without any results.",
+          "clubLink": "keeping-up-with-science.html",
+          "clubName": "Keeping Up with Science",
+          "source": "Today in Science History",
+          "sourceUrl": "https://todayinsci.com/12/12_12.htm",
+          "i18n": {
+            "en": {
+              "title": "Yangtze freshwater dolphin extinct",
+              "description": "(source) In 2006, the Baiji Yangtze freshwater dolphin was presumed functionally extinct when a search expedition ended an intense six-week search for the animal without any results."
+            },
+            "fr": {
+              "title": "Le dauphin d'eau douce du Yangtsé est éteint",
+              "description": "(source) En 2006, le dauphin d'eau douce du Yangtsé, ou Baiji, a été présumé fonctionnellement éteint lorsqu'une expédition de recherche a mis fin à une intense recherche de six semaines de l'animal sans aucun résultat."
+            },
+            "it": {
+              "title": "Il delfino d'acqua dolce dello Yangtze è estinto",
+              "description": "(fonte) Nel 2006, il delfino d'acqua dolce Baiji dello Yangtze è stato dichiarato funzionalmente estinto quando una spedizione di ricerca ha concluso una serrata ricerca di sei settimane dell'animale senza alcun risultato."
+            },
+            "ru": {
+              "title": "Вымерший пресноводный дельфин Янцзы",
+              "description": "(источник) В 2006 году было сделано предположение о функциональном вымирании пресноводного дельфина байцзи, обитавшего в реке Янцзы, после того как поисковая экспедиция завершила интенсивные шестинедельные поиски животного без каких-либо результатов."
+            },
+            "el": {
+              "title": "Το γλυκογεφικό δελφίνι του Γιανγκτσέ εξαφανίστηκε",
+              "description": "(πηγή) Το 2006, το δελφίνι του γλυκού νερού του ποταμού Γιανγκτσέ, Μπάιτζι, θεωρήθηκε λειτουργικά εξαφανισμένο όταν μια αποστολή αναζήτησης ολοκλήρωσε μια εντατική, εξαεβδομάδων αναζήτηση του ζώου χωρίς κανένα αποτέλεσμα."
             }
           }
         }
