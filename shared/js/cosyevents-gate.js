@@ -178,6 +178,11 @@
       return;
     }
 
+    if (window.CosyAuth && window.CosyAuth.getClient && window.CosyAuth.getClient()) {
+      callback(window.CosyAuth.getClient());
+      return;
+    }
+
     if (window.supabase && window.supabase.createClient) {
       var client = window.supabase.createClient(config.url, config.anonKey, {
         auth: {

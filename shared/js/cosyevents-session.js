@@ -163,9 +163,14 @@
 
   var root = rootPrefix();
 
-  // Background music inside speaking clubs (see shared/js/club-music.js; it gates itself by path).
+  // Background music inside speaking clubs, and on any page after the visitor
+  // has started it. club-music.js moves into the persistent player shell, so a
+  // normal link navigation inside that shell does not silence the audio.
   (function loadClubMusic() {
-    if (!/speaking-clubs|i-couldnt-help-but-wonder|keeping-up-with-science|lets-celebrate|the-greatest-quotes|mind-matters|my-life-with-without|debatable-relatable|if-you-were|long-reads|premium-events\/clubs\//.test(window.location.pathname)) return;
+    var clubPath = /speaking-clubs|i-couldnt-help-but-wonder|keeping-up-with-science|lets-celebrate|the-greatest-quotes|mind-matters|my-life-with-without|debatable-relatable|if-you-were|long-reads|premium-events\/clubs\//.test(window.location.pathname);
+    var playing = false;
+    try { playing = window.sessionStorage.getItem('cosy_wonder_music_playing') === 'true'; } catch (e) {}
+    if (!clubPath && !playing) return;
     if (window.COSYClubMusic || document.querySelector('script[data-cosy-club-music]')) return;
     var s = document.createElement('script');
     s.setAttribute('src', root + 'shared/js/club-music.js');
@@ -235,6 +240,15 @@
       grammar_score: "Correct answers: {right} of {total}.",
       grammar_reset: "Board cleared.",
       clubs: 'Clubs',
+      group_speaking: 'Speaking Clubs',
+      in_english: '(in English)',
+      group_nights: 'Nights & Games',
+      all_speaking: 'All Speaking Clubs',
+      long_reads_strand: 'Long Reads (English)',
+      cinema_nights: 'Cinema Nights',
+      karaoke_nights: 'Karaoke Nights',
+      game_evenings: 'Game Evenings',
+      special_nights: 'Special Nights',
       overview: 'Overview',
       vocabulary: 'Vocabulary',
       slides_btn: 'Slides',
@@ -305,6 +319,15 @@
       grammar_score: "Bonnes réponses : {right} sur {total}.",
       grammar_reset: "Tableau réinitialisé.",
       clubs: 'Clubs',
+      group_speaking: 'Clubs de conversation',
+      in_english: '(en anglais)',
+      group_nights: 'Soirées et jeux',
+      all_speaking: 'Tous les clubs de conversation',
+      long_reads_strand: 'Lectures longues (anglais)',
+      cinema_nights: 'Soirées cinéma',
+      karaoke_nights: 'Soirées karaoké',
+      game_evenings: 'Soirées jeux',
+      special_nights: 'Soirées spéciales',
       overview: 'Aperçu',
       vocabulary: 'Vocabulaire',
       slides_btn: 'Diapositives',
@@ -375,6 +398,15 @@
       grammar_score: "Risposte corrette: {right} su {total}.",
       grammar_reset: "Tabella azzerata.",
       clubs: 'Club',
+      group_speaking: 'Club di conversazione',
+      in_english: '(in inglese)',
+      group_nights: 'Serate e giochi',
+      all_speaking: 'Tutti i club di conversazione',
+      long_reads_strand: 'Letture lunghe (inglese)',
+      cinema_nights: 'Serate Cinema',
+      karaoke_nights: 'Serate Karaoke',
+      game_evenings: 'Serate Giochi',
+      special_nights: 'Serate speciali',
       overview: 'Panoramica',
       vocabulary: 'Vocabolario',
       slides_btn: 'Diapositive',
@@ -445,6 +477,15 @@
       grammar_score: "Respuestas correctas: {right} de {total}.",
       grammar_reset: "Tablero reiniciado.",
       clubs: 'Clubes',
+      group_speaking: 'Clubes de conversación',
+      in_english: '(en inglés)',
+      group_nights: 'Noches y juegos',
+      all_speaking: 'Todos los clubes de conversación',
+      long_reads_strand: 'Lecturas largas (inglés)',
+      cinema_nights: 'Noches de cine',
+      karaoke_nights: 'Noches de karaoke',
+      game_evenings: 'Noches de juegos',
+      special_nights: 'Noches especiales',
       overview: 'Resumen',
       vocabulary: 'Vocabulario',
       slides_btn: 'Diapositivas',
@@ -515,6 +556,15 @@
       grammar_score: "Верных ответов: {right} из {total}.",
       grammar_reset: "Доска очищена.",
       clubs: 'Клубы',
+      group_speaking: 'Разговорные клубы',
+      in_english: '(на английском)',
+      group_nights: 'Вечера и игры',
+      all_speaking: 'Все разговорные клубы',
+      long_reads_strand: 'Долгие чтения (на английском)',
+      cinema_nights: 'Киновечера',
+      karaoke_nights: 'Караоке-вечера',
+      game_evenings: 'Игровые вечера',
+      special_nights: 'Особые вечера',
       overview: 'Обзор',
       vocabulary: 'Словарь',
       slides_btn: 'Слайды',
@@ -585,6 +635,15 @@
       grammar_score: "Σωστές απαντήσεις: {right} από {total}.",
       grammar_reset: "Ο πίνακας καθαρίστηκε.",
       clubs: 'Λέσχες',
+      group_speaking: 'Λέσχες συζήτησης',
+      in_english: '(στα αγγλικά)',
+      group_nights: 'Βραδιές και παιχνίδια',
+      all_speaking: 'Όλες οι λέσχες συζήτησης',
+      long_reads_strand: 'Μεγάλες αναγνώσεις (στα αγγλικά)',
+      cinema_nights: 'Βραδιές κινηματογράφου',
+      karaoke_nights: 'Βραδιές καραόκε',
+      game_evenings: 'Βραδιές παιχνιδιών',
+      special_nights: 'Ειδικές βραδιές',
       overview: 'Επισκόπηση',
       vocabulary: 'Λεξιλόγιο',
       slides_btn: 'Διαφάνειες',
@@ -690,28 +749,42 @@
     }
   }
 
-  var clubs = [
-    ['Mind Matters', 'mind-matters.html'],
-    ['The Greatest Quotes', 'the-greatest-quotes.html'],
-    ["I Couldn't Help But Wonder", 'i-couldnt-help-but-wonder.html'],
-    ['Debatable & Relatable', 'debatable-relatable.html'],
-    ['Keeping Up with Science', 'keeping-up-with-science.html'],
-    ["Let's Celebrate", 'lets-celebrate.html'],
-    ['My Life With & Without', 'my-life-with-without.html'],
-    ['If You Were', 'if-you-were.html'],
-    ['Cinema Club', 'cinema-club.html'],
-    ['Karaoke Club', 'karaoke-club.html'],
-    ['Long Reads', 'long-reads.html'],
-    ['Basic Speaking Club', 'basic-speaking-club.html'],
-    ['A2 Speaking Club', 'a2-speaking-club.html'],
-    ['B1–B2 Speaking Club', 'b1-b2-speaking-club.html'],
-    ['C1–C2 Speaking Club', 'c1-c2-speaking-club.html'],
+  var clubGroups = [
+    {
+      label: t('group_speaking'),
+      links: [
+        [t('all_speaking'), 'speaking-clubs.html'],
+        ['Basic Speaking Club', 'basic-speaking-club.html'],
+        ['A2 Speaking Club', 'a2-speaking-club.html'],
+        ['B1–B2 Speaking Club', 'b1-b2-speaking-club.html'],
+        ['C1–C2 Speaking Club', 'c1-c2-speaking-club.html'],
+        ['Mind Matters', 'mind-matters.html'],
+        ['The Greatest Quotes', 'the-greatest-quotes.html'],
+        ["I Couldn't Help But Wonder", 'i-couldnt-help-but-wonder.html'],
+        ['Debatable & Relatable', 'debatable-relatable.html'],
+        ['Keeping Up with Science', 'keeping-up-with-science.html'],
+        ["Let's Celebrate", 'lets-celebrate.html'],
+        ['My Life With & Without', 'my-life-with-without.html'],
+        ['If You Were', 'if-you-were.html'],
+        [t('long_reads_strand'), 'long-reads.html', 'en'],
+      ],
+    },
+    {
+      label: t('group_nights'),
+      links: [
+        [t('cinema_nights'), 'cinema-club.html', 'en'],
+        [t('karaoke_nights'), 'karaoke-club.html', 'en'],
+        [t('game_evenings'), 'game-evenings.html', 'en'],
+        [t('special_nights'), 'special-events/index.html'],
+      ],
+    },
   ];
 
   var nav = document.getElementById('cosy-nav');
   if (nav) {
     var pageLang = getPageLang();
     var clubsLabel = t('clubs');
+    var browseHref = pageLang === 'en' ? root + 'browse.html' : root + pageLang + '/browse.html';
 
     var html =
       // A second <header> is a duplicate banner landmark; this bar is navigation.
@@ -727,14 +800,24 @@
           '<div id="ce-clubs-panel" class="ce-clubs-panel" role="region" aria-label="' + t('clubs_panel_label') + '" hidden>' +
             '<div class="ce-clubs-grid">' +
               '<a class="ce-club-link ce-club-link-today" href="' + root + 'today.html">' + t('today_wheel') + '</a>' +
-              '<a class="ce-club-link" href="' + root + 'browse.html">' + t('browse_all') + '</a>' +
-              clubs.map(function (c) {
-                var targetRel = c[1];
-                if (window.CosyLang && window.CosyLang.equivalentPath) {
-                  var eq = window.CosyLang.equivalentPath(pageLang, targetRel, window.CosyLang.state ? window.CosyLang.state.manifest : null, window.CosyLang.state ? window.CosyLang.state.aliases : null);
-                  if (eq) targetRel = eq;
-                }
-                return '<a class="ce-club-link" href="' + root + targetRel + '">' + c[0] + '</a>';
+              '<a class="ce-club-link" href="' + browseHref + '">' + t('browse_all') + '</a>' +
+              clubGroups.map(function (group) {
+                return '<div class="ce-clubs-group">' + group.label + '</div>' +
+                  group.links.map(function (c) {
+                    var targetRel = c[1];
+                    if (c[1] === 'special-events/index.html' && pageLang !== 'en') {
+                      targetRel = pageLang + '/special-events/index.html';
+                    } else if (c[2] !== 'en' && window.CosyLang && window.CosyLang.equivalentPath) {
+                      var eq = window.CosyLang.equivalentPath(pageLang, targetRel, window.CosyLang.state ? window.CosyLang.state.manifest : null, window.CosyLang.state ? window.CosyLang.state.aliases : null);
+                      if (eq) targetRel = eq;
+                    }
+                    var hreflang = c[2] ? ' hreflang="' + c[2] + '"' : '';
+                    var noLocalize = c[2] === 'en' ? ' data-no-localize' : '';
+                    var badge = c[2] === 'en' && pageLang !== 'en'
+                      ? '<span class="ce-lang-badge" aria-hidden="true">EN</span><span class="ce-sr-only">' + t('in_english') + '</span>'
+                      : '';
+                    return '<a class="ce-club-link" href="' + root + targetRel + '"' + hreflang + noLocalize + '>' + c[0] + badge + '</a>';
+                  }).join('');
               }).join('') +
             '</div>' +
           '</div>' +
@@ -1405,6 +1488,21 @@
     }
   }
 
+  function loadSectionRail() {
+    if (window.CosySectionRail) {
+      window.CosySectionRail.init();
+      return;
+    }
+    if (document.querySelector('script[src*="section-rail.js"]')) return;
+    var script = document.createElement('script');
+    script.src = root + 'shared/js/section-rail.js?v=20261211-1';
+    script.defer = true;
+    script.onload = function () {
+      if (window.CosySectionRail) window.CosySectionRail.init();
+    };
+    document.head.appendChild(script);
+  }
+
   // Auto-load wonder-voiceover.js if wonder audio placeholder is present
   function checkWonderVoiceover() {
     if (document.querySelector('.wonder-audio-player-placeholder') && !document.querySelector('script[src*="wonder-voiceover.js"]')) {
@@ -1899,6 +1997,7 @@
       hideDeadLedgerButton();
       renderGatedFooterNote();
       checkWonderVoiceover();
+      loadSectionRail();
 
     });
   } else {
@@ -1909,6 +2008,7 @@
     hideDeadLedgerButton();
     renderGatedFooterNote();
     checkWonderVoiceover();
+    loadSectionRail();
 
   }
 })();

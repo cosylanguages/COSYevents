@@ -8,9 +8,12 @@
  *   click, key press or touch.
  * - Shuffled queue, position and the on/off choice are kept in sessionStorage so the music carries
  *   from page to page inside one visit, and stays off once the visitor turns it off.
+ * - Once playback starts the visitor moves into player-shell.html, which owns the top-level audio
+ *   and loads the real page in an iframe; in-shell navigation is therefore gapless.
  * - Hub pages get a toggle button in their hero; every other club page gets a small floating
  *   toggle so the music can always be paused.
- * - Voiceovers lower the music via COSYClubMusic.duck() / unduck().
+ * - Voiceovers lower the music via COSYClubMusic.duck() / unduck(); inside the shell this is a
+ *   proxy to COSYPlayerShell.
  *
  * Loaded by shared/js/cosyevents-session.js on club paths, or directly with a <script> tag.
  */
@@ -28,7 +31,7 @@
   var K_PLAYING = 'cosy_wonder_music_playing';
 
   var pathname = window.location.pathname;
-  if (!CLUB_PATH.test(pathname)) return;
+  var clubPage = CLUB_PATH.test(pathname);
 
   function ss(method, key, value) {
     try {
@@ -37,6 +40,11 @@
     } catch (e) {}
     return null;
   }
+
+  // A visitor who started the music in a club keeps it on the next page, even
+  // when that page is not a club page. A first visit to a non-club page stays
+  // silent until the visitor asks for music there.
+  var sessionPlaying = ss('get', K_PLAYING) === 'true';
 
   function rootPrefix() {
     var me = document.currentScript;
@@ -53,6 +61,26 @@
     return src.replace('shared/js/club-music.js', '');
   }
   var root = rootPrefix();
+
+  // Inside the persistent shell the top-level player owns the audio. Expose
+  // the same small API so voiceovers can still duck/restore the shared track.
+  var shellHost = null;
+  try {
+    if (window.parent !== window) shellHost = window.parent.COSYPlayerShell || null;
+  } catch (e) {}
+  if (shellHost) {
+    window.COSYClubMusic = {
+      duck: function () { if (shellHost.duck) shellHost.duck(); },
+      unduck: function () { if (shellHost.unduck) shellHost.unduck(); },
+      isDucked: function () { return !!(shellHost.isDucked && shellHost.isDucked()); },
+      toggle: function () { if (shellHost.toggle) shellHost.toggle(); },
+      audio: shellHost.audio
+    };
+    window.cosyWonderAudio = shellHost.audio;
+    return;
+  }
+
+  if (!clubPage && !sessionPlaying) return;
 
   function shuffle(list) {
     var a = list.slice();
@@ -89,10 +117,31 @@
   var saved = parseFloat(ss('get', K_TIME) || '');
   if (!isNaN(saved) && saved > 0) {
     try { audio.currentTime = saved; } catch (e) {}
+    audio.addEventListener('loadedmetadata', function () {
+      if (audio.currentTime < 0.5) {
+        try { audio.currentTime = saved; } catch (e) {}
+      }
+    }, { once: true });
   }
 
   var ducked = false;
   var failures = 0;
+  var enteringShell = false;
+
+  function enterShell() {
+    if (enteringShell || shellHost) return;
+    enteringShell = true;
+    var target = window.location.pathname + window.location.search + window.location.hash;
+    var time = (!isNaN(saved) && saved > 0) ? String(saved) : (ss('get', K_TIME) || '0');
+    // A fresh Audio object often reports 0 before metadata arrives; prefer a
+    // non-zero saved position so the shell resumes where the visitor stopped.
+    if (!audio.paused && audio.currentTime > 0.5) time = String(audio.currentTime);
+    var url = root + 'player-shell.html?url=' + encodeURIComponent(target) +
+      '&track=' + encodeURIComponent(String(state.index)) +
+      '&time=' + encodeURIComponent(time);
+    ss('set', K_PLAYING, 'true');
+    window.location.href = url;
+  }
 
   function muted() { return ss('get', K_PLAYING) === 'false'; }
 
@@ -118,17 +167,28 @@
   audio.addEventListener('timeupdate', function () {
     if (!audio.paused) ss('set', K_TIME, String(audio.currentTime));
   });
-  window.addEventListener('beforeunload', function () {
+  function saveState() {
     if (!audio.paused) ss('set', K_TIME, String(audio.currentTime));
-    ss('set', K_PLAYING, String(!audio.paused));
+  }
+  window.addEventListener('pagehide', saveState);
+  document.addEventListener('visibilitychange', function () {
+    if (document.visibilityState === 'hidden') saveState();
   });
 
   // Toggle button -------------------------------------------------------------------------------
-  var lang = /\/fr\//.test(pathname) ? 'fr' : /\/ru\//.test(pathname) ? 'ru' : 'en';
+  var lang = /\/fr\//.test(pathname) ? 'fr'
+    : /\/it\//.test(pathname) ? 'it'
+    : /\/ru\//.test(pathname) ? 'ru'
+    : /\/el\//.test(pathname) ? 'el'
+    : /\/es\//.test(pathname) ? 'es'
+    : 'en';
   var LABELS = {
     en: { play: 'Play Background Music', pause: 'Pause Background Music' },
     fr: { play: '\uD83C\uDFB5 Jouer la musique d\u2019ambiance', pause: '\uD83C\uDFB5 Suspendre la musique d\u2019ambiance' },
-    ru: { play: '\uD83C\uDFB5 \u0412\u043A\u043B\u044E\u0447\u0438\u0442\u044C \u0444\u043E\u043D\u043E\u0432\u043E\u0435 \u0441\u043E\u043F\u0440\u043E\u0432\u043E\u0436\u0434\u0435\u043D\u0438\u0435', pause: '\uD83C\uDFB5 \u041F\u0440\u0438\u043E\u0441\u0442\u0430\u043D\u043E\u0432\u0438\u0442\u044C \u0444\u043E\u043D\u043E\u0432\u043E\u0435 \u0441\u043E\u043F\u0440\u043E\u0432\u043E\u0436\u0434\u0435\u043D\u0438\u0435' }
+    it: { play: 'Riproduci musica di sottofondo', pause: 'Metti in pausa la musica di sottofondo' },
+    ru: { play: '\uD83C\uDFB5 \u0412\u043A\u043B\u044E\u0447\u0438\u0442\u044C \u0444\u043E\u043D\u043E\u0432\u043E\u0435 \u0441\u043E\u043F\u0440\u043E\u0432\u043E\u0436\u0434\u0435\u043D\u0438\u0435', pause: '\uD83C\uDFB5 \u041F\u0440\u0438\u043E\u0441\u0442\u0430\u043D\u043E\u0432\u0438\u0442\u044C \u0444\u043E\u043D\u043E\u0432\u043E\u0435 \u0441\u043E\u043F\u0440\u043E\u0432\u043E\u0436\u0434\u0435\u043D\u0438\u0435' },
+    el: { play: '\u0391\u03BD\u03B1\u03C0\u03B1\u03C1\u03B1\u03B3\u03C9\u03B3\u03AE \u03BC\u03BF\u03C5\u03C3\u03B9\u03BA\u03AE\u03C2 \u03C5\u03C0\u03BF\u03B2\u03AC\u03B8\u03C1\u03BF\u03C5', pause: '\u03A0\u03B1\u03CD\u03C3\u03B7 \u03BC\u03BF\u03C5\u03C3\u03B9\u03BA\u03AE\u03C2 \u03C5\u03C0\u03BF\u03B2\u03AC\u03B8\u03C1\u03BF\u03C5' },
+    es: { play: 'Reproducir m\u00FAsica de fondo', pause: 'Pausar la m\u00FAsica de fondo' }
   }[lang];
 
   var buttons = [];
@@ -136,6 +196,10 @@
     var on = !audio.paused && !muted();
     for (var i = 0; i < buttons.length; i++) {
       buttons[i].textContent = on ? LABELS.pause : LABELS.play;
+      if (buttons[i].classList) {
+        if (on) buttons[i].classList.add('is-playing');
+        else buttons[i].classList.remove('is-playing');
+      }
       buttons[i].setAttribute('aria-pressed', on ? 'true' : 'false');
     }
   }
@@ -143,7 +207,7 @@
   function toggle() {
     if (audio.paused) {
       ss('set', K_PLAYING, 'true');
-      audio.play().then(paint).catch(function () { paint(); });
+      audio.play().then(function () { paint(); enterShell(); }).catch(function () { paint(); });
     } else {
       audio.pause();
       ss('set', K_PLAYING, 'false');
@@ -159,7 +223,8 @@
       '.cosy-club-music-btn{font:600 0.9rem/1.2 system-ui,sans-serif;padding:.6rem 1.1rem;border-radius:999px;border:1px solid #087A80;background:#087A80;color:#fff;cursor:pointer}' +
       '.cosy-club-music-btn:hover{background:#2e1f70}' +
       '.cosy-club-music-btn:focus-visible{outline:3px solid #FFC857;outline-offset:2px}' +
-      '.cosy-club-music-float{position:fixed;right:16px;bottom:74px;z-index:9000;box-shadow:0 4px 14px rgba(0,0,0,.25);font-size:.8rem;padding:.5rem .9rem}';
+      '.cosy-club-music-float{position:fixed;right:16px;bottom:74px;z-index:9000;box-shadow:0 4px 14px rgba(0,0,0,.25);font-size:.8rem;padding:.5rem .9rem}' +
+      '@media (max-width:1100px){.cosy-club-music-float{width:44px;height:44px;padding:0;border-radius:50%;font-size:0;display:inline-flex;align-items:center;justify-content:center}.cosy-club-music-float::before{content:"\\266B";font-size:1.15rem;line-height:1}.cosy-club-music-float.is-playing::before{content:"\\275A\\275A";font-size:.72rem;letter-spacing:.05em}}';
     document.head.appendChild(st);
   }
 
@@ -197,10 +262,18 @@
     audio.play().then(function () {
       ss('set', K_PLAYING, 'true');
       paint();
+      enterShell();
     }).catch(function () {
-      var kick = function () {
+      var kick = function (event) {
+        // Autoplay unlocks on a page gesture, not on a control. Without this,
+        // the first calculator or section-rail click moved the visitor into
+        // the player shell before the control could do its job.
+        if (event && event.target && event.target.closest &&
+            event.target.closest('a, button, select, input, textarea, summary, label, .cosy-side-dots')) {
+          return;
+        }
         if (muted()) return release();
-        audio.play().then(function () { ss('set', K_PLAYING, 'true'); paint(); release(); }).catch(function () {});
+        audio.play().then(function () { ss('set', K_PLAYING, 'true'); paint(); release(); enterShell(); }).catch(function () {});
       };
       var release = function () {
         document.removeEventListener('click', kick);
@@ -212,6 +285,10 @@
       document.addEventListener('touchstart', kick);
     });
   }
+
+  window.addEventListener('pageshow', function (event) {
+    if (event.persisted && !muted() && audio.paused) start();
+  });
 
   function init() { mountButton(); start(); }
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', init);

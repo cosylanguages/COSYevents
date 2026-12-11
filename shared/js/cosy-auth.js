@@ -381,7 +381,10 @@
       var setupClient = function () {
         if (options.client) {
           state.client = options.client;
-        } else if (typeof window !== 'undefined' && window.supabase && window.supabase.createClient) {
+        } else if (typeof window !== 'undefined' && window.AuthSSO && window.AuthSSO.getState) {
+          state.client = window.AuthSSO.getState().client || null;
+        }
+        if (!state.client && typeof window !== 'undefined' && window.supabase && window.supabase.createClient) {
           state.client = window.supabase.createClient(state.config.url, state.config.anonKey, {
             auth: {
               persistSession: true,
@@ -747,6 +750,7 @@
     init: init,
     autoInit: autoInit,
     getSession: getSession,
+    getClient: function () { return state.client; },
     signInWithEmail: signInWithEmail,
     verifyCode: verifyCode,
     signOut: signOut,

@@ -2166,6 +2166,7 @@ footer {
 }
 
 .calc-chip-select {
+  max-width: 100%;
   appearance: none;
   -webkit-appearance: none;
   background: transparent;
@@ -6317,8 +6318,9 @@ body.theme-cinema::after {
 
 .ce-clubs-panel {
   position: absolute; top: calc(100% + 8px); left: 0;
-  width: min(560px, calc(100vw - 2rem)); max-height: calc(100vh - 80px); overflow-y: auto;
-  background: #ffffff; border: 1px solid #d4d1ca; border-radius: 12px;
+  width: min(560px, calc(100vw - 4rem)); max-height: calc(100vh - 80px); overflow-y: auto;
+  background: var(--cosy-color-surface, #ffffff);
+  border: 1px solid var(--cosy-color-border, #d4d1ca); border-radius: 12px;
   box-shadow: 0 10px 30px rgba(0,0,0,0.12); padding: 0.75rem; z-index: 200;
 }
 
@@ -6326,22 +6328,43 @@ body.theme-cinema::after {
 .ce-clubs-grid {
   display: grid; grid-template-columns: repeat(3, 1fr); gap: 0.35rem;
 }
+.ce-clubs-group {
+  grid-column: 1 / -1; margin: 0.65rem 0.2rem 0.1rem;
+  font-size: 0.66rem; font-weight: 800; letter-spacing: 0.08em;
+  text-transform: uppercase; color: var(--cosy-color-ink-muted, #5C5957);
+}
+.ce-clubs-group:first-of-type { margin-top: 0.25rem; }
 @media (min-width: 900px) {
   .ce-clubs-grid { grid-template-columns: repeat(4, 1fr); }
   .ce-clubs-panel { width: 680px; }
 }
+@media (max-width: 899px) {
+  /* The panel is anchored to the Clubs button, whose left edge moves with the
+     nav. Below the desktop breakpoint anchor it to the viewport instead, so it
+     cannot run off the right edge at 320–899px. */
+  .ce-clubs-panel {
+    position: fixed;
+    top: 68px;
+    left: 1rem;
+    right: auto;
+    width: calc(100vw - 3rem);
+    max-width: 560px;
+    max-height: calc(100vh - 84px);
+  }
+}
 @media (max-width: 520px) {
   .ce-clubs-grid { grid-template-columns: repeat(2, 1fr); }
-  .ce-clubs-panel { width: min(360px, calc(100vw - 1.5rem)); left: -10px; }
 }
 
 .ce-club-link {
   display: flex; align-items: center; padding: 0.5rem 0.6rem; border-radius: 6px;
-  text-decoration: none; font-size: 0.82rem; font-weight: 600; color: #37352f;
+  text-decoration: none; font-size: 0.82rem; font-weight: 600;
+  color: var(--cosy-color-ink, #37352f);
   transition: background 0.15s ease, color 0.15s ease; min-height: 40px; box-sizing: border-box;
 }
 .ce-club-link:hover, .ce-club-link:focus {
-  background: #e6efe6; color: #01696f; outline: none;
+  background: var(--cosy-color-surface-raised, #e6efe6);
+  color: var(--cosy-color-ink, #01696f); outline: none;
 }
 
 
@@ -7783,4 +7806,12 @@ body.theme-cinema.is-club-hub .join-btn {
 .session-hero h1,
 .club-hero h1 {
   text-wrap: balance;
+}
+
+.family-directory-link { margin: 2rem 0 0; text-align: center; }
+
+@media (max-width: 680px) {
+  /* mobile: let the long tariff options wrap under their label */
+  .calc-chip-item { flex-wrap: wrap; }
+  .calc-chip-select { width: 100%; }
 }

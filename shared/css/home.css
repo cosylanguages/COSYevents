@@ -82,6 +82,12 @@
   }
 }
 
+@media (min-width: 901px) {
+  .explore-card-featured {
+    grid-column: span 2;
+  }
+}
+
 .explore-card {
   background: var(--cosy-color-surface, #ffffff);
   border: 1px solid var(--cosy-color-border, rgba(74, 107, 80, 0.12));
@@ -124,6 +130,32 @@
   line-height: 1.5;
   margin-bottom: 1.25rem;
   flex-grow: 1;
+}
+
+.explore-card-meta {
+  font-size: 0.76rem;
+  color: var(--cosy-color-muted, #5c5957);
+  letter-spacing: 0.01em;
+  line-height: 1.4;
+  margin-bottom: 1rem;
+}
+
+.explore-strand {
+  grid-column: 1 / -1;
+  margin: 0.25rem 0 0;
+  font-size: 0.88rem;
+  line-height: 1.5;
+  color: var(--cosy-color-ink-muted, #5c5957);
+}
+.explore-strand a {
+  color: inherit;
+  font-weight: 700;
+  text-decoration: underline;
+  text-underline-offset: 2px;
+}
+.explore-card > .ce-lang-badge {
+  align-self: flex-start;
+  margin: 0.35rem 0 0;
 }
 
 .explore-card-cta {
@@ -475,6 +507,7 @@
 }
 
 .calc-chip-item {
+  min-width: 0;
   display: flex;
   align-items: center;
   gap: 0.5rem;
@@ -491,6 +524,7 @@
 }
 
 .calc-chip-select {
+  max-width: 100%;
   border: none;
   background: transparent;
   font-weight: 700;
@@ -772,7 +806,15 @@
   }
 }
 
-@media (max-width: 360px) {
-  .spotlight-category-wrap { min-width: 0; }
+@media (max-width: 480px) {
+  .spotlight-category-wrap { min-width: 0; flex-wrap: wrap; }
   .spotlight-category-title { white-space: normal; overflow-wrap: anywhere; }
+}
+
+body.ce-has-float-controls footer { padding-bottom: 7rem; }
+
+@media (max-width: 680px) {
+  /* mobile: let the long tariff options wrap under their label */
+  .calc-chip-item { flex-wrap: wrap; }
+  .calc-chip-select { width: 100%; }
 }

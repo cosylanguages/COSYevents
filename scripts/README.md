@@ -22,6 +22,7 @@ Scripts marked with an npm name are exposed in `package.json`; the rest are run 
 | `publish-events.js` | `publish` | Prepares the event catalog for the static site (never uploads session content) |
 | `enrich_all_clubs_taxonomy.js` | — | Adds theme and taxonomy fields to `data/sessions.json` |
 | `vendor_supabase.js` | — | Vendors the Supabase JS bundle into `shared/vendor/` with a hash check |
+| `test_browser_matrix.js` | — | Cross-browser smoke matrix for the player and localized directory (needs a served site and Playwright browsers) |
 | `vendor_cosylanguages.js` | `vendor:cosylanguages`, `check-vendor` | Vendors the COSYlanguages CSS/JS/fonts into `shared/vendor/cosylanguages/` with a sha256 manifest; `--check` verifies the local copy is untouched |
 
 ## Check and verify

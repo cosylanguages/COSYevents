@@ -416,6 +416,7 @@
         for (var i = 0; i < mounts.length; i++) {
           render(mounts[i], reviewsForMount(reviews), lang);
         }
+        document.dispatchEvent(new CustomEvent('cosy:content-rendered'));
       })
       .catch(function (err) {
         console.warn('Club reviews failed to render:', err.message);

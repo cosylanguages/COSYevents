@@ -486,6 +486,8 @@ main.content-container:has(.sd-container) {
 
 /* Card */
 .sd-card {
+  content-visibility: auto;
+  contain-intrinsic-size: auto 320px;
   background: var(--warm-white);
   border: 1px solid var(--border);
   border-top: 4px solid var(--cosy-color-sage, #087a80);
@@ -698,6 +700,71 @@ main.content-container:has(.sd-container) {
   border: 1px solid rgba(58, 82, 152, 0.18);
 }
 
+.sd-badge-family {
+  background: var(--sage-mist);
+  color: var(--sage-deep);
+  border: 1px solid rgba(8, 122, 128, 0.2);
+}
+
+.sd-load-more-wrap {
+  grid-column: 1 / -1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.65rem;
+  padding: 1.5rem 0 0.5rem;
+}
+
+.sd-load-more-actions {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 0.6rem;
+}
+
+.sd-load-more {
+  padding: 0.8rem 1.6rem;
+  border: 1.5px solid var(--border-hover);
+  border-radius: 100px;
+  background: var(--cream);
+  color: var(--sage-deep);
+  font-family: var(--font-sans);
+  font-size: 0.92rem;
+  font-weight: 800;
+  cursor: pointer;
+  transition: background 0.2s ease, border-color 0.2s ease;
+}
+
+.sd-load-more:hover {
+  background: var(--sage-mist);
+  border-color: var(--sage);
+}
+
+.sd-load-all {
+  border-color: transparent;
+  background: transparent;
+  color: var(--ink-muted);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+.sd-load-all:hover {
+  background: transparent;
+  color: var(--sage-deep);
+}
+
+.sd-load-more:focus-visible {
+  outline: 2px solid var(--sage);
+  outline-offset: 2px;
+}
+
+.sd-load-more-note {
+  margin: 0;
+  color: var(--ink-muted);
+  font-size: 0.82rem;
+  font-weight: 600;
+}
+
 /* Card Content */
 .sd-card-club {
   font-size: 0.78rem;
@@ -864,8 +931,17 @@ main.content-container:has(.sd-container) {
     align-items: stretch;
   }
 
+  .sd-results-wrapper {
+    flex-wrap: wrap;
+    width: 100%;
+  }
+
   .sd-results-count {
     align-self: flex-start;
+  }
+
+  .sd-active-reset-btn {
+    margin-left: 0;
   }
 }
 

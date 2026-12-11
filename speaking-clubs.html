@@ -4,19 +4,20 @@
 <head>
 <meta charset="utf-8"/>
 <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
-<title>Speaking Clubs  : COSYlanguages</title>
-<link rel="stylesheet" href="shared/css/tokens.css?v=20261207-1">
+<title>Speaking Clubs : COSYlanguages</title>
+<link rel="stylesheet" href="shared/css/tokens.css?v=20261211-1">
+<link rel="stylesheet" href="shared/css/event-calculator.css?v=20261211-1">
   <link rel="stylesheet" href="shared/css/sessions.css?v=20261207-2">
 <link rel="stylesheet" href="shared/css/club-reviews.css?v=20261207-1">
 <link href="shared/assets/favicon-32.png" rel="icon"/>
 <link href="manifest.json" rel="manifest"/>
-  <meta name="description" content="Thematic Speaking Clubs — COSYevents: live language events in English, French, Russian, Italian and Greek.">
+  <meta name="description" content="Speaking Clubs — COSYevents: CEFR-calibrated conversation in English, French and Russian, including the Long Reads reading strand.">
   <link rel="icon" href="shared/assets/favicon-32.png" type="image/png" sizes="32x32">
   <link rel="apple-touch-icon" href="shared/assets/apple-touch-icon.png">
   <link rel="manifest" href="manifest.json">
   <meta name="theme-color" content="#087a80">
-  <meta property="og:title" content="Speaking Clubs  : COSYlanguages">
-  <meta property="og:description" content="Public calendar and catalog for COSYevents — speaking clubs, cinema nights, karaoke, games, and long reads.">
+  <meta property="og:title" content="Speaking Clubs : COSYlanguages">
+  <meta property="og:description" content="Speaking Clubs in COSYevents: CEFR-calibrated level and theme strands, plus the Long Reads reading strand.">
   <meta property="og:type" content="website">
   <meta property="og:image" content="https://cosylanguages.github.io/COSYevents/shared/assets/og-image.png">
   <meta property="og:locale" content="en_US">
@@ -59,7 +60,7 @@
 <div class="hero-left">
 <div class="hero-tag"> Speaking Clubs</div>
 <h1 data-cms-id="h1-1-0bac14" id="page-title">Thematic Speaking Clubs</h1>
-<p data-cms-id="p-1-e9bdc8" class="hero-sub">Up to 10 people per session on real-world topics. Level-calibrated discussions facilitated by COSYlanguages' lead facilitator across 9 dedicated themes.</p>
+<p data-cms-id="p-1-e9bdc8" class="hero-sub">Up to 10 people per session. 477 sessions across four level strands, eight theme clubs and the Long Reads reading strand, in English, French and Russian (A1–C2). Facilitated by COSYlanguages' lead facilitator.</p>
 <div class="hero-ctas">
 <a class="btn-primary" href="https://wa.me/330766784195">Join a session</a>
 <a class="btn-secondary" href="#clubs" style="color: #ffffff; border: 1.5px solid rgba(255,255,255,0.6); background: rgba(255,255,255,0.12); font-weight: 700;">Explore clubs ↓</a>
@@ -112,7 +113,7 @@
 </section>
 
 <!-- Quick-Start Guide -->
-<section id="onboarding-guide" class="onboarding-guide-box">
+<section id="onboarding-guide" class="onboarding-guide-box" data-rail-label="Quick start">
 <div class="guide-flex-wrap">
 <span class="guide-icon"></span>
 <div class="guide-content">
@@ -139,7 +140,7 @@
 </section>
 
 <!-- Self-Assessment Quiz Section -->
-<section id="level-quiz-section" class="calc-section" style="max-width: 960px; margin: 2.5rem auto 1rem; padding: 0 1rem;">
+<section id="level-quiz-section" class="calc-section" data-rail-label="Find your level" style="max-width: 960px; margin: 2.5rem auto 1rem; padding: 0 1rem;">
   <div class="calc-card" style="background: #1e2f6b; color: white; border-radius: 28px; padding: 2.5rem; box-shadow: var(--shadow-base);">
     <div style="text-align: center; margin-bottom: 1.5rem;">
       <span class="calc-tag" style="background: rgba(255,255,255,0.2); color: #ffffff;">Level Self-Assessment</span>
@@ -226,66 +227,83 @@
 </section>
 
 <!-- Tariff & Price Calculator Section -->
-<section id="tariff-calculator" class="calc-section" style="max-width: 960px; margin: 3rem auto; padding: 0 1rem;">
-  <div class="calc-card" style="background: var(--warm-white); border: 1.5px solid var(--border); border-radius: 28px; padding: 2.5rem; box-shadow: var(--shadow-base);">
-    <div style="text-align: center; margin-bottom: 2rem;">
-      <span class="sec-tag">Flexible Access Tariffs</span>
-      <h2 data-cms-id="h2-2-bbb28a" style="font-family: var(--font-serif); font-size: 2rem; margin-bottom: 0.5rem; color: var(--ink);">Event Passes &amp; Price Calculator</h2>
-      <p data-cms-id="p-7-9bf30a" style="color: var(--muted); max-width: 600px; margin: 0 auto; font-size: 0.95rem; line-height: 1.5;">
-        Select your level and desired plan to calculate your weekly/monthly live session access rights, cost per session, and savings. Max 10 participants per session.
-      </p>
-    </div>
-
-    <!-- Configurator controls bar -->
-    <div class="calc-chips-bar" style="display: flex; flex-wrap: wrap; justify-content: center; gap: 1rem; margin-bottom: 2rem; background: var(--cream); padding: 1rem 1.5rem; border-radius: 20px; border: 1px solid var(--border);">
-      <div class="calc-chip-item" style="display: flex; align-items: center; gap: 0.5rem; background: #fff; padding: 0.5rem 1rem; border-radius: 12px; border: 1px solid var(--border);">
-        <span class="chip-lbl" style="font-size: 0.75rem; font-weight: 800; color: var(--muted);">1. LEVEL:</span>
-        <select id="calc-level-select" class="calc-chip-select" aria-label="Level" style="border: none; background: transparent; font-weight: 700; color: var(--ink); font-size: 0.9rem; cursor: pointer;">
-          <option value="beginner">Beginner (A1)</option>
-          <option value="a2">Elementary (A2)</option>
-          <option value="intermediate" selected>Intermediate (B1–B2)</option>
-          <option value="advanced">Advanced (C1–C2)</option>
-        </select>
-      </div>
-
-      <div class="calc-chip-item" style="display: flex; align-items: center; gap: 0.5rem; background: #fff; padding: 0.5rem 1rem; border-radius: 12px; border: 1px solid var(--border);">
-        <span class="chip-lbl" style="font-size: 0.75rem; font-weight: 800; color: var(--muted);">2. TARIFF PLAN:</span>
-        <select id="calc-plan-select" class="calc-chip-select" aria-label="Tariff plan" style="border: none; background: transparent; font-weight: 700; color: var(--ink); font-size: 0.9rem; cursor: pointer;">
-          <option value="single">Single Session Pass (1st Session FREE!)</option>
-          <option value="week">⚡ 1-Week Pass (€15 / week)</option>
-          <option value="month" selected>⭐ 1-Month Pass (€45 / month - Best Value)</option>
-        </select>
-      </div>
-    </div>
-
-    <!-- Output Result Display Box -->
-    <div id="calc-result-display" class="calc-result-box" style="background: var(--sage-dark, #0b4749); color: white; border-radius: 24px; padding: 2rem; display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 1.5rem;">
-      <div style="flex: 1; min-width: 260px;">
-        <div style="display: flex; align-items: baseline; gap: 0.75rem; margin-bottom: 0.5rem;">
-          <span id="calc-price-display" style="font-size: 2.8rem; font-weight: 800; font-family: var(--font-serif); line-height: 1;">€45</span>
-          <span id="calc-billing-period" style="font-size: 0.9rem; opacity: 0.85; text-transform: uppercase; font-weight: 700; letter-spacing: 0.05em;">/ month</span>
-        </div>
-        <h3 id="calc-plan-title" style="font-size: 1.25rem; font-weight: 700; margin-bottom: 0.5rem; color: #fff;">1-Month Pass • Intermediate (B1–B2)</h3>
-        <p id="calc-plan-desc" style="font-size: 0.9rem; opacity: 0.9; line-height: 1.5; margin-bottom: 0.75rem;">
-          Unlimited access to <strong>up to 14 live events/month</strong> (8 Intermediate Clubs 2x/wk, 4 Karaoke Nights 1x/wk, 1 Film Night, 1 Game Evening).
-        </p>
-        <div style="display: flex; flex-wrap: wrap; gap: 0.5rem; font-size: 0.8rem; font-weight: 700;">
-          <span style="background: rgba(255,255,255,0.18); padding: 4px 10px; border-radius: 12px;" id="calc-unit-price">~€3.21 per session</span>
-          <span style="background: rgba(255,255,255,0.18); padding: 4px 10px; border-radius: 12px;">Max 10 people/session</span>
-          <span style="background: rgba(255,255,255,0.18); padding: 4px 10px; border-radius: 12px;">handcrafted Decks</span>
-        </div>
-      </div>
-
-      <div style="display: flex; flex-direction: column; gap: 0.75rem; min-width: 220px;">
-        <a id="calc-wa-btn" href="https://wa.me/330766784195?text=Hi!%20I%27d%20like%20to%20reserve%20a%201-Month%20Pass%20(Intermediate%20B1-B2)." target="_blank" rel="noopener" class="btn-primary" style="background: #087A80; color: white; width: 100%; text-align: center; justify-content: center; font-weight: 800; border: none; padding: 0.8rem 1.2rem; border-radius: 100px; text-decoration: none;">Claim Pass via WhatsApp</a>
-        <a id="calc-tg-btn" href="https://t.me/cosylanguagesproject" target="_blank" rel="noopener" class="btn-secondary" style="background: rgba(255,255,255,0.15); border: 1px solid rgba(255,255,255,0.3); color: white; width: 100%; text-align: center; justify-content: center; font-weight: 700; padding: 0.7rem 1.2rem; border-radius: 100px; text-decoration: none;">✈ Ask on Telegram</a>
-      </div>
-    </div>
+<section id="tariff-calculator" class="ecalc-section" data-rail-label="Pricing" aria-labelledby="tariff-title">
+  <div class="ecalc-intro">
+    <span class="ecalc-kicker">Flexible access tariffs</span>
+    <h2 data-cms-id="h2-2-bbb28a" class="ecalc-title" id="tariff-title">Event Passes &amp; Price Calculator</h2>
+    <p data-cms-id="p-7-9bf30a" class="ecalc-subtitle">Choose your level and pass. The quote updates instantly, with no hidden fees.</p>
   </div>
+
+  <details class="ecalc-details" open>
+    <summary class="ecalc-summary">
+      <span>Interactive price calculator</span>
+      <span class="ecalc-summary-action">Build your pass</span>
+    </summary>
+
+    <div class="ecalc-card" data-event-calculator>
+      <div class="ecalc-controls" role="group" aria-label="Price calculator configuration">
+        <label class="ecalc-chip">
+          <span class="ecalc-chip-label" id="calc-level-label">Level</span>
+          <select id="calc-level-select" class="ecalc-select" aria-labelledby="calc-level-label">
+            <option value="beginner">Beginner (A1)</option>
+            <option value="a2">Elementary (A2)</option>
+            <option value="intermediate" selected>Intermediate (B1–B2)</option>
+            <option value="advanced">Advanced (C1–C2)</option>
+          </select>
+        </label>
+
+        <label class="ecalc-chip">
+          <span class="ecalc-chip-label" id="calc-plan-label">Pass</span>
+          <select id="calc-plan-select" class="ecalc-select" aria-labelledby="calc-plan-label">
+            <option value="single">Single session</option>
+            <option value="week">1-Week Pass</option>
+            <option value="month" selected>1-Month Pass</option>
+          </select>
+        </label>
+
+        <label class="ecalc-chip">
+          <span class="ecalc-chip-label" id="calc-currency-label">Currency</span>
+          <select id="calc-currency-select" class="ecalc-select" aria-labelledby="calc-currency-label">
+            <option value="EUR" selected>Euro (€)</option>
+            <option value="USD">Dollar ($)</option>
+            <option value="RUB">Ruble (₽)</option>
+          </select>
+        </label>
+      </div>
+
+      <noscript>
+        <p class="ecalc-noscript">The live calculator needs JavaScript. Message us on WhatsApp for a quote: <a href="https://wa.me/330766784195?text=Hi!%20I%27d%20like%20a%20quote.">+33 7 66 78 41 95</a>.</p>
+      </noscript>
+
+      <div class="ecalc-result" aria-live="polite">
+        <div class="ecalc-result-main">
+          <div class="ecalc-price-row">
+            <span id="calc-price-display" class="ecalc-price">€45</span>
+            <span id="calc-billing-period" class="ecalc-price-period">/ month</span>
+          </div>
+          <h3 id="calc-plan-title" class="ecalc-result-title">1-Month Pass • Intermediate (B1–B2)</h3>
+          <p id="calc-plan-desc" class="ecalc-result-desc">Access to all live sessions at your level for one month, up to 14 in a typical month (8 Speaking Clubs at 2 a week, 4 Karaoke Nights, 1 Film Night and 1 Game Evening). Includes session decks and COSYlanguages Passport progress backup.</p>
+          <div class="ecalc-badges">
+            <span id="calc-unit-price" class="ecalc-badge">≈ €3.21 per session if you attend all 14</span>
+            <span class="ecalc-badge">Max 10 people per session</span>
+            <span class="ecalc-badge">Handcrafted decks</span>
+          </div>
+          <p id="calc-note" class="ecalc-note">Best value • save ≈ €67 compared with 14 single sessions.</p>
+        </div>
+
+        <div class="ecalc-actions">
+          <a id="calc-wa-btn" href="https://wa.me/330766784195?text=Hi!%20I%27d%20like%20to%20reserve%20a%201-Month%20Pass%20(Intermediate%20B1-B2)." target="_blank" rel="noopener" class="ecalc-btn ecalc-btn-primary">Claim pass via WhatsApp</a>
+          <a id="calc-tg-btn" href="https://t.me/cosylanguagesproject" target="_blank" rel="noopener" class="ecalc-btn ecalc-btn-secondary" aria-label="Ask about the 1-Month Pass on Telegram">Ask on Telegram</a>
+        </div>
+      </div>
+
+      <p data-cms-id="p-8-f9a66e" class="ecalc-footnote">For group lessons, offline sessions and events, <a href="https://wa.me/330766784195">contact us directly</a>.</p>
+    </div>
+  </details>
 </section>
 
 <!-- Section 3: Browse Clubs -->
-<section id="clubs">
+<section id="clubs" data-rail-label="Clubs">
 <span class="sec-tag"> Browse our clubs</span>
 <h2 data-cms-id="h2-3-654238" class="sec-h2">Find your favorite topic</h2>
 <p data-cms-id="p-8-a4eb2e" class="sec-p">From science to philosophy, our clubs cover the topics that matter to adults.</p>
@@ -486,8 +504,8 @@
   .theme-bank-meta { display: block; margin-top: 0.15rem; font-size: 0.7rem; color: var(--muted); }
   @media (max-width: 700px) { .theme-bank-table { font-size: 0.8rem; } }
 </style>
-<h2 data-cms-id="h2-5-07ab6a" style="font-family: var(--font-serif); font-size: 1.7rem; margin-bottom: 0.5rem; color: var(--ink);">Modern theme bank: 120 adult sessions</h2>
-<p data-cms-id="p-22-170b98" style="max-width: 780px; color: var(--muted); line-height: 1.65; margin-bottom: 1.25rem;">Every level has 30 sessions. Each session focuses on one vocabulary theme, includes 10 vocabulary units, and runs in six rounds: vocabulary, discussion, this-or-that, roleplay, future plans, and reflection. The A1 decks are built to run without a teacher; A2 and above are led by a COSYlanguages teacher.</p>
+<h2 data-cms-id="h2-4-07ab6a" style="font-family: var(--font-serif); font-size: 1.7rem; margin-bottom: 0.5rem; color: var(--ink);">Modern theme bank: 120 adult sessions</h2>
+<p data-cms-id="p-23-170b98" style="max-width: 780px; color: var(--muted); line-height: 1.65; margin-bottom: 1.25rem;">Every level has 30 sessions. Each session focuses on one vocabulary theme, includes 10 vocabulary units, and runs in six rounds: vocabulary, discussion, this-or-that, roleplay, future plans, and reflection. The A1 decks are built to run without a teacher; A2 and above are led by a COSYlanguages teacher.</p>
 <div class="theme-bank-wrap">
 <table class="theme-bank-table">
 <thead><tr><th data-cms-id="th-1-d08f88">#</th><th data-cms-id="th-2-1ffd4b">A1</th><th data-cms-id="th-3-b62a4d">A2</th><th data-cms-id="th-4-c42058">B1–B2</th><th data-cms-id="th-5-bf1f7c">C1–C2</th></tr></thead>
@@ -529,12 +547,12 @@
 <!-- modern-theme-bank:end -->
 
 <!-- Section: Member reviews -->
-<section id="reviews" class="reviews-section" style="margin-top: 2rem;">
+<section id="reviews" class="reviews-section" data-rail-label="Reviews" style="margin-top: 2rem;">
   <div data-club-reviews></div>
 </section>
 
 <!-- Section 5: CTA -->
-<section id="join">
+<section id="join" data-rail-label="Join">
 <div class="cta-section">
 <h2 data-cms-id="h2-4-910f76">Message us to join the next event</h2>
 <p data-cms-id="p-20-8e45f9">Ready to jump in? Connect with us on your preferred platform and we'll help you find the right session.</p>
@@ -544,7 +562,9 @@
 </div>
 </div>
 </section>
-</main>
+
+    <p data-cms-id="p-24-e72aa8" class="family-directory-link"><a class="back-link" href="browse.html?family=speaking-clubs">View all Speaking Clubs in the session directory →</a></p>
+  </main>
 
 <footer>
 <div class="footer-inner">
@@ -610,71 +630,8 @@ document.addEventListener('DOMContentLoaded', () => {
 
   // Tariff & Price Calculator Logic
   const levelSelect = document.getElementById('calc-level-select');
-  const planSelect = document.getElementById('calc-plan-select');
 
-  if (levelSelect && planSelect) {
-    function updateCalculator() {
-      const level = levelSelect.value;
-      const plan = planSelect.value;
-
-      const priceElem = document.getElementById('calc-price-display');
-      const periodElem = document.getElementById('calc-billing-period');
-      const titleElem = document.getElementById('calc-plan-title');
-      const descElem = document.getElementById('calc-plan-desc');
-      const unitElem = document.getElementById('calc-unit-price');
-      const waBtn = document.getElementById('calc-wa-btn');
-
-      let levelLabel = 'Intermediate (B1–B2)';
-      if (level === 'beginner') levelLabel = 'Beginner (A1)';
-      if (level === 'a2') levelLabel = 'Elementary (A2)';
-      if (level === 'advanced') levelLabel = 'Advanced (C1–C2)';
-
-      let priceStr = '€45';
-      let periodStr = '/ month';
-      let planTitle = `1-Month Pass • ${levelLabel}`;
-      let planDesc = '';
-      let unitPrice = '';
-      let waMessage = `Hi! I'd like to reserve a 1-Month Pass (${levelLabel}).`;
-
-      if (plan === 'single') {
-        priceStr = '€0';
-        periodStr = '1st session free';
-        planTitle = `Free Trial Session Pass • ${levelLabel}`;
-        planDesc = `Join 1 live session of your choice for free (€0). If you love it, single sessions thereafter are only €8/session.`;
-        unitPrice = 'First Session FREE (€0)';
-        waMessage = `Hi! I'd like to claim my Free Trial Session (${levelLabel}).`;
-      } else if (plan === 'week') {
-        priceStr = '€15';
-        periodStr = '/ week';
-        planTitle = `1-Week Unlimited Pass • ${levelLabel}`;
-        planDesc = `Unlimited access to all live sessions of your level for 7 days (e.g., 2 Speaking Clubs + 1 Karaoke Night).`;
-        unitPrice = '~€5.00 per session';
-        waMessage = `Hi! I'd like to reserve a 1-Week Pass (${levelLabel}).`;
-      } else if (plan === 'month') {
-        priceStr = '€45';
-        periodStr = '/ month';
-        planTitle = `1-Month Pass • ${levelLabel}`;
-        let sessionCount = 'up to 14 live sessions/month (8 Speaking Clubs 2x/wk, 4 Karaoke Nights 1x/wk, 1 Film Night, 1 Game Evening)';
-        if (level === 'beginner') sessionCount = 'up to 14 live sessions/month (8 Basic Clubs 2x/wk, 4 Karaoke Nights, 1 Film Night, 1 Game Evening)';
-        planDesc = `Unlimited monthly access to ${sessionCount}. Includes session decks and COSYlanguages Passport progress backup.`;
-        unitPrice = '~€3.21 per session (Save 60%)';
-        waMessage = `Hi! I'd like to reserve a 1-Month Pass (${levelLabel}).`;
-      }
-
-      if (priceElem) priceElem.textContent = priceStr;
-      if (periodElem) periodElem.textContent = periodStr;
-      if (titleElem) titleElem.textContent = planTitle;
-      if (descElem) descElem.innerHTML = planDesc;
-      if (unitElem) unitElem.textContent = unitPrice;
-      if (waBtn) waBtn.href = `https://wa.me/330766784195?text=${encodeURIComponent(waMessage)}`;
-    }
-
-    levelSelect.addEventListener('change', updateCalculator);
-    planSelect.addEventListener('change', updateCalculator);
-    updateCalculator();
-  }
-
-  // Quiz Logic
+      // Quiz Logic
   const quizForm = document.getElementById('level-quiz-form');
   const quizTitle = document.getElementById('quiz-result-title');
   const quizDesc = document.getElementById('quiz-result-desc');
@@ -701,7 +658,7 @@ document.addEventListener('DOMContentLoaded', () => {
       } else if (scores.intermediate >= 2 || scores.advanced === 1) {
         recommendedLevelVal = 'intermediate';
         quizTitle.textContent = 'Recommended Level: Intermediate (B1–B2)';
-        quizDesc.innerHTML = 'We recommend <strong>Debatable &amp; Relatable</strong>, <strong>My Life With/Without</strong>, and <strong>Cinema Club</strong>. Great for idiom expansion and natural conversation flow.';
+        quizDesc.innerHTML = 'We recommend <strong>Debatable &amp; Relatable</strong>, <strong>My Life With/Without</strong>, and <strong>Cinema Nights</strong>. Great for idiom expansion and natural conversation flow.';
       } else {
         recommendedLevelVal = 'beginner';
         quizTitle.textContent = 'Recommended Level: Beginner (A1)';
@@ -722,7 +679,9 @@ document.addEventListener('DOMContentLoaded', () => {
   }
 });
 </script>
-<script src="shared/js/cosyevents-session.js?v=20261206-6"></script>
+<script src="shared/js/section-rail.js?v=20261211-1" defer></script>
+<script src="shared/js/cosyevents-session.js?v=20261211-1"></script>
+<script src="shared/js/event-calculator.js?v=20261211-1" defer></script>
 <script src="shared/js/daily-wheel.js?v=20261207-3" defer></script>
 <script src="shared/js/daily-wheel-preview.js" defer></script>
 <script src="shared/js/club-reviews.js"></script>
