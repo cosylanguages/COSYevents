@@ -211,7 +211,7 @@
   // Dynamically ensure cosyevents-lang.js, cosy-auth.js, auth-sso.js, and cms-boot.js (founder editor) are loaded
   if (!window.CosyLang && !document.querySelector('script[src*="cosyevents-lang.js"]')) {
     var langScript = document.createElement('script');
-    langScript.src = root + 'shared/js/cosyevents-lang.js?v=20261211-4';
+    langScript.src = root + 'shared/js/cosyevents-lang.js?v=20261211-6';
     langScript.defer = true;
     document.head.appendChild(langScript);
   }
@@ -785,11 +785,13 @@
     var pageLang = getPageLang();
     var clubsLabel = t('clubs');
     var browseHref = pageLang === 'en' ? root + 'browse.html' : root + pageLang + '/browse.html';
+    // The brand is the ecosystem trigger only where the strip is actually mounted.
+    var ecoTrigger = document.querySelector('[data-ecosystem-strip]') ? ' data-ecosystem-trigger' : '';
 
     var html =
       // A second <header> is a duplicate banner landmark; this bar is navigation.
       '<nav class="ce-session-nav" aria-label="' + pageLang.toUpperCase() + ' session navigation">' +
-        '<a class="ce-nav-brand" href="' + root + 'index.html">' +
+        '<a class="ce-nav-brand"' + ecoTrigger + ' href="' + root + 'index.html">' +
           '<img src="' + root + 'shared/images/logo-96.png" alt="COSYlanguages logo" />' +
           '<span>COSYevents</span>' +
         '</a>' +
