@@ -1,223 +1,148 @@
 {
-  "updated_at": "2026-12-11T20:19:41.167Z",
-  "display_date": "December 11, 2026",
-  "date": "2026-12-11",
-  "day": 11,
+  "updated_at": "2026-12-12T19:08:10.383Z",
+  "display_date": "December 12, 2026",
+  "date": "2026-12-12",
+  "day": 12,
   "month": 12,
   "items": {
     "celebration": {
       "category": "celebration",
       "categoryTitle": "Holiday of the Day",
-      "title": "World Kindness & Cultural Exchange Day",
+      "title": "Constitution Day",
       "badge": "Celebration",
-      "description": "A global occasion celebrating unity, cross-cultural appreciation, and community traditions around the world.",
-      "details": "International Day of Global Friendship & Cultural Understanding",
+      "description": "Constitution Day is a holiday to honour the constitution of a country. Constitution Day is often celebrated on the anniversary of the signing, promulgation or adoption of the constitution, or in some cases, to commemorate the change to constitutional monarchy.",
+      "details": "Constitution Day (Russia)",
       "clubLink": "lets-celebrate.html",
       "clubName": "Let's Celebrate",
-      "source": "Global Traditions & Festivals",
-      "sourceUrl": "https://cosylanguages.github.io/COSYevents/lets-celebrate.html",
+      "source": "International & Cultural Observances",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Portal:Current_events",
       "i18n": {
         "en": {
-          "title": "World Kindness & Cultural Exchange Day",
-          "description": "A global occasion celebrating unity, cross-cultural appreciation, and community traditions around the world."
+          "title": "Constitution Day",
+          "description": "Constitution Day is a holiday to honour the constitution of a country. Constitution Day is often celebrated on the anniversary of the signing, promulgation or adoption of the constitution, or in some cases, to commemorate the change to constitutional monarchy."
         },
         "fr": {
-          "title": "Journée mondiale de la bienveillance et des échanges culturels",
-          "description": "Une célébration planétaire dédiée à l’amitié, au dialogue interculturel et à la découverte des traditions de chaque pays."
+          "title": "La journée de la constitution",
+          "description": "La Journée de la Constitution est un jour férié destiné à rendre hommage à la constitution d'un pays."
         },
         "it": {
-          "title": "Giornata mondiale della gentilezza e dello scambio culturale",
-          "description": "Un momento globale per celebrare l’amicizia tra i popoli, il dialogo interculturale e le tradizioni della comunità."
+          "title": "Festa della costituzione",
+          "description": "La Giornata della Costituzione è una festa che celebra la costituzione di un Paese."
         },
         "ru": {
-          "title": "Всемирный день доброты и культурного обмена",
-          "description": "Праздник взаимопонимания, межкультурного общения и уважения к традициям разных народов мира."
+          "title": "День Конституции",
+          "description": "День Конституции — это праздник в честь конституции страны. День Конституции часто отмечается в годовщину подписания, промульгации или принятия конституции, а в некоторых случаях — в ознаменование перехода к конституционной монархии."
         },
         "el": {
-          "title": "Παγκόσμια Ημέρα Καλοσύνης και Πολιτιστικής Ανταλλαγής",
-          "description": "Μια παγκόσμια γιορτή αφιερωμένη στην αλληλοκατανόηση, τον διαπολιτισμικό διάλογο και τις κοινές παραδόσεις."
+          "title": "/ Ν ;0.5!",
+          "description": "Η Ημέρα του Συντάγματος είναι μια εορτή προς τιμήν του συντάγματος μιας χώρας. Η Ημέρα του Συντάγματος γιορτάζεται συχνά την επέτειο της υπογραφής, της θέσπισης ή της υιοθέτησης του συντάγματος ή, σε ορισμένες περιπτώσεις, για τον εορτασμό της μετάβασης σε συνταγματική μοναρχία."
         }
       }
     },
     "science": {
       "category": "science",
       "categoryTitle": "Today in Science",
-      "title": "First Leaf EV delivered",
-      "year": "2010",
+      "title": "Yangtze freshwater dolphin extinct",
+      "year": "",
       "badge": "Research & Discovery",
-      "description": "In 2010, the world's first customer delivery of a Nissan Leaf all-electric vehicle was made at by a dealer at Petaluma, California. It was assembled at Nissan's factory in Oppama, Japan, which started manufacturing the model on 22 Oct 2010.",
+      "description": "(source) In 2006, the Baiji Yangtze freshwater dolphin was presumed functionally extinct when a search expedition ended an intense six-week search for the animal without any results.",
       "clubLink": "keeping-up-with-science.html",
       "clubName": "Keeping Up with Science",
       "source": "Today in Science History",
-      "sourceUrl": "https://todayinsci.com/12/12_11.htm",
+      "sourceUrl": "https://todayinsci.com/12/12_12.htm",
       "i18n": {
         "en": {
-          "title": "First Leaf EV delivered",
-          "description": "In 2010, the world's first customer delivery of a Nissan Leaf all-electric vehicle was made at by a dealer at Petaluma, California. It was assembled at Nissan's factory in Oppama, Japan, which started manufacturing the model on 22 Oct 2010."
+          "title": "Yangtze freshwater dolphin extinct",
+          "description": "(source) In 2006, the Baiji Yangtze freshwater dolphin was presumed functionally extinct when a search expedition ended an intense six-week search for the animal without any results."
         },
         "fr": {
-          "title": "Première Leaf électrique livrée",
-          "description": "En 2010, la première livraison au monde d'un véhicule 100 % électrique Nissan Leaf a été effectuée par un concessionnaire à Petaluma, en Californie. Elle a été assemblée dans l'usine Nissan d'Oppama, au Japon, qui a commencé à fabriquer le modèle le 22 octobre 2010."
+          "title": "Le dauphin d'eau douce du Yangtsé est éteint",
+          "description": "(source) En 2006, le dauphin d'eau douce du Yangtsé, ou Baiji, a été présumé fonctionnellement éteint lorsqu'une expédition de recherche a mis fin à une intense recherche de six semaines de l'animal sans aucun résultat."
         },
         "it": {
-          "title": "Consegnata la prima Leaf EV",
-          "description": "Nel 2010, la prima consegna al mondo di un veicolo completamente elettrico Nissan Leaf è stata effettuata da un concessionario di Petaluma, in California. L'auto era stata assemblata nello stabilimento Nissan di Oppama, in Giappone, che aveva avviato la produzione del modello il 22 ottobre 2010."
+          "title": "Il delfino d'acqua dolce dello Yangtze è estinto",
+          "description": "(fonte) Nel 2006, il delfino d'acqua dolce Baiji dello Yangtze è stato dichiarato funzionalmente estinto quando una spedizione di ricerca ha concluso un'intensa ricerca di sei settimane dell'animale senza alcun risultato."
         },
         "ru": {
-          "title": "Доставлен первый электромобиль Leaf",
-          "description": "В 2010 году дилер в Петалуме, штат Калифорния, осуществил первую в мире поставку клиенту полностью электрического автомобиля Nissan Leaf. Он был собран на заводе Nissan в Оппаме, Япония, который начал производство этой модели 22 октября 2010 года."
+          "title": "Вымерший пресноводный дельфин Янцзы",
+          "description": "(источник) В 2006 году было сделано предположение о функциональном вымирании пресноводного дельфина Янцзы (байцзи), когда поисковая экспедиция завершила интенсивные шестинедельные поиски животного без каких-либо результатов."
         },
         "el": {
-          "title": "Παράδοση του πρώτου ηλεκτρικού οχήματος Leaf",
-          "description": "Το 2010, η πρώτη παράδοση στον κόσμο ενός πλήρως ηλεκτρικού οχήματος Nissan Leaf σε πελάτη πραγματοποιήθηκε από έναν αντιπρόσωπο στην Πεταλούμα της Καλιφόρνια. Συναρμολογήθηκε στο εργοστάσιο της Nissan στην Οπαμάμα της Ιαπωνίας, το οποίο ξεκίνησε την κατασκευή του μοντέλου στις 22 Οκτωβρίου 2010."
+          "title": "Το γλυκόνερo δελφίνι του Γιανγκτσέ εξαφανίστηκε",
+          "description": "(πηγή) Το 2006, το δελφίνι του γλυκού νερού του ποταμού Γιανγκτσέ (Baiji) θεωρήθηκε λειτουργικά εξαφανισμένο, όταν μια αποστολή αναζήτησης ολοκλήρωσε μια εντατική έξι εβδομάδων αναζήτηση του ζώου χωρίς κανένα αποτέλεσμα."
         }
       }
     },
     "music": {
       "category": "music",
       "categoryTitle": "Today in Music",
-      "title": "Iolanthe",
-      "year": "1882",
+      "title": "Flemish composer Adrian Willaert moves from...",
+      "year": "1527",
       "badge": "Music History",
-      "description": "Boston's Bijou Theatre, the first American playhouse lit exclusively by electricity, holds its first performance: W. S. Gilbert and Arthur Sullivan's comic opera \"Iolanthe\"",
+      "description": "Flemish composer Adrian Willaert moves from Milan to Venice to begin is engagement as maestro di cappella of St. Mark's Basilica",
       "clubLink": "karaoke-club.html",
       "clubName": "Karaoke Club",
       "source": "On This Day - Today in Music",
       "sourceUrl": "https://www.onthisday.com/music/",
       "i18n": {
         "en": {
-          "title": "Iolanthe",
-          "description": "Boston's Bijou Theatre, the first American playhouse lit exclusively by electricity, holds its first performance: W. S. Gilbert and Arthur Sullivan's comic opera \"Iolanthe\""
+          "title": "Flemish composer Adrian Willaert moves from...",
+          "description": "Flemish composer Adrian Willaert moves from Milan to Venice to begin is engagement as maestro di cappella of St. Mark's Basilica"
         },
         "fr": {
-          "title": "Iolanthe",
-          "description": "Le Bijou Theatre de Boston, le premier théâtre américain éclairé exclusivement à l'électricité, accueille sa première représentation : l'opéra-comique « Iolanthe » de W. S. Gilbert et Arthur Sullivan."
+          "title": "Le compositeur flamand Adrian Willaert quitte...",
+          "description": "Le compositeur flamand Adrian Willaert quitte Milan pour Venise afin de commencer son engagement en tant que maestro di cappella de la basilique Saint-Marc."
         },
         "it": {
-          "title": "Iolanthe",
-          "description": "Il Bijou Theatre di Boston, il primo teatro americano illuminato esclusivamente con l'elettricità, ospita la sua prima rappresentazione: l'opera comica \"Iolanthe\" di W. S. Gilbert e Arthur Sullivan"
+          "title": "Il compositore fiammingo Adrian Willaert si trasferisce da...",
+          "description": "Il compositore fiammingo Adrian Willaert si trasferisce da Milano a Venezia per iniziare il suo incarico di maestro di cappella della Basilica di San Marco"
         },
         "ru": {
-          "title": "«Иоланта»",
-          "description": "В бостонском театре «Бижу», первом американском театре, освещаемом исключительно электричеством, состоялось первое представление: комическая опера Уильяма С. Гилберта и Артура Салливана «Иоланта»."
+          "title": "Фламандский композитор Адриан Вилларт переезжает из...",
+          "description": "Фламандский композитор Адриан Вилларт переезжает из Милана в Венецию, чтобы приступить к исполнению обязанностей капельмейстера собора Святого Марка."
         },
         "el": {
-          "title": "Ιολάνθη",
-          "description": "Το θέατρο Bijou της Βοστόνης, το πρώτο αμερικανικό θέατρο που φωτίζεται αποκλειστικά με ηλεκτρικό ρεύμα, παρουσιάζει την πρώτη του παράσταση: την κωμική όπερα «Ιολάνθη» των Γουίλιαμ Σβάνκ Γκίλμπερτ και Άρθουρ Σάλιβαν"
+          "title": "Ο Φλαμανδός συνθέτης Αντριάν Βιλαέρτ μετακομίζει από...",
+          "description": "Ο Φλαμανδός συνθέτης Αντριάν Βιλαέρτ μετακομίζει από το Μιλάνο στη Βενετία για να ξεκινήσει τη θητεία του ως μαέστρος της χορωδίας του καθεδρικού ναού του Αγίου Μάρκου"
         }
       }
     },
     "film": {
       "category": "film",
       "categoryTitle": "Today in Film & TV",
-      "title": "Fedora",
-      "year": "1882",
+      "title": "The Katzenjammer Kids",
+      "year": "1897",
       "badge": "Cinema & Screen",
-      "description": "Victorien Sardous play \"Fedora\" with Sarah Bernhardt premieres in Paris",
+      "description": "Rudolph Dirks' first \"The Katzenjammer Kids\" cartoon strip appears in the New York Journal",
       "clubLink": "cinema-club.html",
       "clubName": "Cinema Club",
       "source": "On This Day - Today in Film & TV",
       "sourceUrl": "https://www.onthisday.com/film-tv/",
       "i18n": {
         "en": {
-          "title": "Fedora",
-          "description": "Victorien Sardous play \"Fedora\" with Sarah Bernhardt premieres in Paris"
+          "title": "The Katzenjammer Kids",
+          "description": "Rudolph Dirks' first \"The Katzenjammer Kids\" cartoon strip appears in the New York Journal"
         },
         "fr": {
-          "title": "Fedora",
-          "description": "La pièce « Fédora » de Victorien Sardou avec Sarah Bernhardt est créée à Paris"
+          "title": "Les Enfants Katzenjammer",
+          "description": "La première bande dessinée « The Katzenjammer Kids » de Rudolph Dirks paraît dans le New York Journal"
         },
         "it": {
-          "title": "Fedora",
-          "description": "Va in scena a Parigi la prima dell'opera teatrale \"Fedora\" di Victorien Sardou con Sarah Bernhardt"
+          "title": "I ragazzi di Katzenjammer",
+          "description": "La prima striscia a fumetti di Rudolph Dirks, \"The Katzenjammer Kids\", appare sul New York Journal"
         },
         "ru": {
-          "title": "Fedora",
-          "description": "В Париже состоялась премьера пьесы Виктора Сарду «Федора» с Сарой Бернар в главной роли"
+          "title": "«Приключения детей Кэтценджаммер»",
+          "description": "В газете New York Journal опубликована первая серия комикса Рудольфа Диркса «The Katzenjammer Kids»"
         },
         "el": {
-          "title": "Fedora",
-          "description": "Πρεμιέρα στο Παρίσι του έργου του Βικτοριέν Σαρντού «Φεντόρα» με τη Σαρα Μπερναρ"
+          "title": "Τα παιδιά του Κάτζεντζάμερ",
+          "description": "Το πρώτο στριπ του Ρούντολφ Ντιρκς «The Katzenjammer Kids» δημοσιεύεται στη New York Journal"
         }
       }
     }
   },
   "days": {
-    "2026-12-10": {
-      "display_date": "December 10, 2026",
-      "day": 10,
-      "month": 12,
-      "items": {
-        "celebration": {
-          "category": "celebration",
-          "categoryTitle": "Holiday of the Day",
-          "title": "World Kindness & Cultural Exchange Day",
-          "badge": "Celebration",
-          "description": "A global occasion celebrating unity, cross-cultural appreciation, and community traditions around the world.",
-          "details": "International Day of Global Friendship & Cultural Understanding",
-          "clubLink": "lets-celebrate.html",
-          "clubName": "Let's Celebrate",
-          "source": "Global Traditions & Festivals",
-          "sourceUrl": "https://cosylanguages.github.io/COSYevents/lets-celebrate.html",
-          "i18n": {
-            "en": {
-              "title": "World Kindness & Cultural Exchange Day",
-              "description": "A global occasion celebrating unity, cross-cultural appreciation, and community traditions around the world."
-            },
-            "fr": {
-              "title": "Journée mondiale de la bienveillance et des échanges culturels",
-              "description": "Une célébration planétaire dédiée à l’amitié, au dialogue interculturel et à la découverte des traditions de chaque pays."
-            },
-            "it": {
-              "title": "Giornata mondiale della gentilezza e dello scambio culturale",
-              "description": "Un momento globale per celebrare l’amicizia tra i popoli, il dialogo interculturale e le tradizioni della comunità."
-            },
-            "ru": {
-              "title": "Всемирный день доброты и культурного обмена",
-              "description": "Праздник взаимопонимания, межкультурного общения и уважения к традициям разных народов мира."
-            },
-            "el": {
-              "title": "Παγκόσμια Ημέρα Καλοσύνης και Πολιτιστικής Ανταλλαγής",
-              "description": "Μια παγκόσμια γιορτή αφιερωμένη στην αλληλοκατανόηση, τον διαπολιτισμικό διάλογο και τις κοινές παραδόσεις."
-            }
-          }
-        },
-        "science": {
-          "category": "science",
-          "categoryTitle": "Today in Science",
-          "title": "Hubble Telescope repaired",
-          "year": "1993",
-          "badge": "Research & Discovery",
-          "description": "In 1993, the crew of the space shuttle \"Endeavour\" deployed the repaired Hubble Space Telescope into Earth orbit.",
-          "clubLink": "keeping-up-with-science.html",
-          "clubName": "Keeping Up with Science",
-          "source": "Today in Science History",
-          "sourceUrl": "https://todayinsci.com/12/12_10.htm",
-          "i18n": {
-            "en": {
-              "title": "Hubble Telescope repaired",
-              "description": "In 1993, the crew of the space shuttle \"Endeavour\" deployed the repaired Hubble Space Telescope into Earth orbit."
-            },
-            "fr": {
-              "title": "Réparation du télescope Hubble",
-              "description": "En 1993, l’équipage de la navette spatiale « Endeavour » a mis en orbite terrestre le télescope spatial Hubble réparé."
-            },
-            "it": {
-              "title": "Telescopio Hubble riparato",
-              "description": "Nel 1993, l'equipaggio dello space shuttle \"Endeavour\" mise in orbita terrestre il telescopio spaziale Hubble riparato."
-            },
-            "ru": {
-              "title": "Телескоп «Хаббл» отремонтирован",
-              "description": "В 1993 году экипаж космического челнока «Индевор» вывел на орбиту Земли отремонтированный космический телескоп «Хаббл»."
-            },
-            "el": {
-              "title": "Επισκευάστηκε το τηλεσκόπιο Χαμπλ",
-              "description": "Το 1993, το πλήρωμα του διαστημικού λεωφορείου «Endeavour» έθεσε σε τροχιά γύρω από τη Γη το επισκευασμένο διαστημικό τηλεσκόπιο Χαμπλ."
-            }
-          }
-        }
-      }
-    },
     "2026-12-11": {
       "display_date": "December 11, 2026",
       "day": 11,
@@ -226,34 +151,34 @@
         "celebration": {
           "category": "celebration",
           "categoryTitle": "Holiday of the Day",
-          "title": "World Kindness & Cultural Exchange Day",
+          "title": "Establishment of Kurdish Women's Union",
           "badge": "Celebration",
-          "description": "A global occasion celebrating unity, cross-cultural appreciation, and community traditions around the world.",
-          "details": "International Day of Global Friendship & Cultural Understanding",
+          "description": "This is a list of public holidays in Iraq.",
+          "details": "Establishment of Kurdish Women's Union (Iraqi Kurdistan)",
           "clubLink": "lets-celebrate.html",
           "clubName": "Let's Celebrate",
-          "source": "Global Traditions & Festivals",
-          "sourceUrl": "https://cosylanguages.github.io/COSYevents/lets-celebrate.html",
+          "source": "International & Cultural Observances",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Portal:Current_events",
           "i18n": {
             "en": {
-              "title": "World Kindness & Cultural Exchange Day",
-              "description": "A global occasion celebrating unity, cross-cultural appreciation, and community traditions around the world."
+              "title": "Establishment of Kurdish Women's Union",
+              "description": "This is a list of public holidays in Iraq."
             },
             "fr": {
-              "title": "Journée mondiale de la bienveillance et des échanges culturels",
-              "description": "Une célébration planétaire dédiée à l’amitié, au dialogue interculturel et à la découverte des traditions de chaque pays."
+              "title": "Création de l'Union des femmes kurdes",
+              "description": "Voici une liste des jours fériés en Irak."
             },
             "it": {
-              "title": "Giornata mondiale della gentilezza e dello scambio culturale",
-              "description": "Un momento globale per celebrare l’amicizia tra i popoli, il dialogo interculturale e le tradizioni della comunità."
+              "title": "Costituzione dell'Unione delle donne curde",
+              "description": "Questo è un elenco delle festività nazionali in Iraq."
             },
             "ru": {
-              "title": "Всемирный день доброты и культурного обмена",
-              "description": "Праздник взаимопонимания, межкультурного общения и уважения к традициям разных народов мира."
+              "title": "Создание Союза курдских женщин",
+              "description": "Список праздников, официально отмечаемых в Ираке."
             },
             "el": {
-              "title": "Παγκόσμια Ημέρα Καλοσύνης και Πολιτιστικής Ανταλλαγής",
-              "description": "Μια παγκόσμια γιορτή αφιερωμένη στην αλληλοκατανόηση, τον διαπολιτισμικό διάλογο και τις κοινές παραδόσεις."
+              "title": "Ίδρυση της Ένωσης Κούρδισσων Γυναικών",
+              "description": "Ακολουθεί ένας κατάλογος με τις αργίες στο Ιράκ."
             }
           }
         },
@@ -274,88 +199,20 @@
               "description": "In 2010, the world's first customer delivery of a Nissan Leaf all-electric vehicle was made at by a dealer at Petaluma, California. It was assembled at Nissan's factory in Oppama, Japan, which started manufacturing the model on 22 Oct 2010."
             },
             "fr": {
-              "title": "Première Leaf électrique livrée",
+              "title": "Première Leaf EV livrée",
               "description": "En 2010, la première livraison au monde d'un véhicule 100 % électrique Nissan Leaf a été effectuée par un concessionnaire à Petaluma, en Californie. Elle a été assemblée dans l'usine Nissan d'Oppama, au Japon, qui a commencé à fabriquer le modèle le 22 octobre 2010."
             },
             "it": {
               "title": "Consegnata la prima Leaf EV",
-              "description": "Nel 2010, la prima consegna al mondo di un veicolo completamente elettrico Nissan Leaf è stata effettuata da un concessionario di Petaluma, in California. L'auto era stata assemblata nello stabilimento Nissan di Oppama, in Giappone, che aveva avviato la produzione del modello il 22 ottobre 2010."
+              "description": "Nel 2010, la prima consegna al mondo di un veicolo completamente elettrico Nissan Leaf è stata effettuata da un concessionario a Petaluma, in California. L'auto era stata assemblata nello stabilimento Nissan di Oppama, in Giappone, che aveva avviato la produzione del modello il 22 ottobre 2010."
             },
             "ru": {
               "title": "Доставлен первый электромобиль Leaf",
-              "description": "В 2010 году дилер в Петалуме, штат Калифорния, осуществил первую в мире поставку клиенту полностью электрического автомобиля Nissan Leaf. Он был собран на заводе Nissan в Оппаме, Япония, который начал производство этой модели 22 октября 2010 года."
+              "description": "В 2010 году дилер в Петалуме, штат Калифорния, осуществил первую в мире поставку клиенту полностью электрического автомобиля Nissan Leaf. Автомобиль был собран на заводе Nissan в Оппаме, Япония, где производство модели началось 22 октября 2010 года."
             },
             "el": {
               "title": "Παράδοση του πρώτου ηλεκτρικού οχήματος Leaf",
-              "description": "Το 2010, η πρώτη παράδοση στον κόσμο ενός πλήρως ηλεκτρικού οχήματος Nissan Leaf σε πελάτη πραγματοποιήθηκε από έναν αντιπρόσωπο στην Πεταλούμα της Καλιφόρνια. Συναρμολογήθηκε στο εργοστάσιο της Nissan στην Οπαμάμα της Ιαπωνίας, το οποίο ξεκίνησε την κατασκευή του μοντέλου στις 22 Οκτωβρίου 2010."
-            }
-          }
-        },
-        "music": {
-          "category": "music",
-          "categoryTitle": "Today in Music",
-          "title": "Iolanthe",
-          "year": "1882",
-          "badge": "Music History",
-          "description": "Boston's Bijou Theatre, the first American playhouse lit exclusively by electricity, holds its first performance: W. S. Gilbert and Arthur Sullivan's comic opera \"Iolanthe\"",
-          "clubLink": "karaoke-club.html",
-          "clubName": "Karaoke Club",
-          "source": "On This Day - Today in Music",
-          "sourceUrl": "https://www.onthisday.com/music/",
-          "i18n": {
-            "en": {
-              "title": "Iolanthe",
-              "description": "Boston's Bijou Theatre, the first American playhouse lit exclusively by electricity, holds its first performance: W. S. Gilbert and Arthur Sullivan's comic opera \"Iolanthe\""
-            },
-            "fr": {
-              "title": "Iolanthe",
-              "description": "Le Bijou Theatre de Boston, le premier théâtre américain éclairé exclusivement à l'électricité, accueille sa première représentation : l'opéra-comique « Iolanthe » de W. S. Gilbert et Arthur Sullivan."
-            },
-            "it": {
-              "title": "Iolanthe",
-              "description": "Il Bijou Theatre di Boston, il primo teatro americano illuminato esclusivamente con l'elettricità, ospita la sua prima rappresentazione: l'opera comica \"Iolanthe\" di W. S. Gilbert e Arthur Sullivan"
-            },
-            "ru": {
-              "title": "«Иоланта»",
-              "description": "В бостонском театре «Бижу», первом американском театре, освещаемом исключительно электричеством, состоялось первое представление: комическая опера Уильяма С. Гилберта и Артура Салливана «Иоланта»."
-            },
-            "el": {
-              "title": "Ιολάνθη",
-              "description": "Το θέατρο Bijou της Βοστόνης, το πρώτο αμερικανικό θέατρο που φωτίζεται αποκλειστικά με ηλεκτρικό ρεύμα, παρουσιάζει την πρώτη του παράσταση: την κωμική όπερα «Ιολάνθη» των Γουίλιαμ Σβάνκ Γκίλμπερτ και Άρθουρ Σάλιβαν"
-            }
-          }
-        },
-        "film": {
-          "category": "film",
-          "categoryTitle": "Today in Film & TV",
-          "title": "Fedora",
-          "year": "1882",
-          "badge": "Cinema & Screen",
-          "description": "Victorien Sardous play \"Fedora\" with Sarah Bernhardt premieres in Paris",
-          "clubLink": "cinema-club.html",
-          "clubName": "Cinema Club",
-          "source": "On This Day - Today in Film & TV",
-          "sourceUrl": "https://www.onthisday.com/film-tv/",
-          "i18n": {
-            "en": {
-              "title": "Fedora",
-              "description": "Victorien Sardous play \"Fedora\" with Sarah Bernhardt premieres in Paris"
-            },
-            "fr": {
-              "title": "Fedora",
-              "description": "La pièce « Fédora » de Victorien Sardou avec Sarah Bernhardt est créée à Paris"
-            },
-            "it": {
-              "title": "Fedora",
-              "description": "Va in scena a Parigi la prima dell'opera teatrale \"Fedora\" di Victorien Sardou con Sarah Bernhardt"
-            },
-            "ru": {
-              "title": "Fedora",
-              "description": "В Париже состоялась премьера пьесы Виктора Сарду «Федора» с Сарой Бернар в главной роли"
-            },
-            "el": {
-              "title": "Fedora",
-              "description": "Πρεμιέρα στο Παρίσι του έργου του Βικτοριέν Σαρντού «Φεντόρα» με τη Σαρα Μπερναρ"
+              "description": "Το 2010, η πρώτη παράδοση στον κόσμο ενός πλήρως ηλεκτρικού οχήματος Nissan Leaf σε πελάτη πραγματοποιήθηκε από έναν αντιπρόσωπο στην Πεταλούμα της Καλιφόρνια. Συναρμολογήθηκε στο εργοστάσιο της Nissan στην Οπάμα της Ιαπωνίας, το οποίο ξεκίνησε την κατασκευή του μοντέλου στις 22 Οκτωβρίου 2010."
             }
           }
         }
@@ -369,34 +226,34 @@
         "celebration": {
           "category": "celebration",
           "categoryTitle": "Holiday of the Day",
-          "title": "World Kindness & Cultural Exchange Day",
+          "title": "Constitution Day",
           "badge": "Celebration",
-          "description": "A global occasion celebrating unity, cross-cultural appreciation, and community traditions around the world.",
-          "details": "International Day of Global Friendship & Cultural Understanding",
+          "description": "Constitution Day is a holiday to honour the constitution of a country. Constitution Day is often celebrated on the anniversary of the signing, promulgation or adoption of the constitution, or in some cases, to commemorate the change to constitutional monarchy.",
+          "details": "Constitution Day (Russia)",
           "clubLink": "lets-celebrate.html",
           "clubName": "Let's Celebrate",
-          "source": "Global Traditions & Festivals",
-          "sourceUrl": "https://cosylanguages.github.io/COSYevents/lets-celebrate.html",
+          "source": "International & Cultural Observances",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Portal:Current_events",
           "i18n": {
             "en": {
-              "title": "World Kindness & Cultural Exchange Day",
-              "description": "A global occasion celebrating unity, cross-cultural appreciation, and community traditions around the world."
+              "title": "Constitution Day",
+              "description": "Constitution Day is a holiday to honour the constitution of a country. Constitution Day is often celebrated on the anniversary of the signing, promulgation or adoption of the constitution, or in some cases, to commemorate the change to constitutional monarchy."
             },
             "fr": {
-              "title": "Journée mondiale de la bienveillance et des échanges culturels",
-              "description": "Une célébration planétaire dédiée à l’amitié, au dialogue interculturel et à la découverte des traditions de chaque pays."
+              "title": "La journée de la constitution",
+              "description": "La Journée de la Constitution est un jour férié destiné à rendre hommage à la constitution d'un pays."
             },
             "it": {
-              "title": "Giornata mondiale della gentilezza e dello scambio culturale",
-              "description": "Un momento globale per celebrare l’amicizia tra i popoli, il dialogo interculturale e le tradizioni della comunità."
+              "title": "Festa della costituzione",
+              "description": "La Giornata della Costituzione è una festa che celebra la costituzione di un Paese."
             },
             "ru": {
-              "title": "Всемирный день доброты и культурного обмена",
-              "description": "Праздник взаимопонимания, межкультурного общения и уважения к традициям разных народов мира."
+              "title": "День Конституции",
+              "description": "День Конституции — это праздник в честь конституции страны. День Конституции часто отмечается в годовщину подписания, промульгации или принятия конституции, а в некоторых случаях — в ознаменование перехода к конституционной монархии."
             },
             "el": {
-              "title": "Παγκόσμια Ημέρα Καλοσύνης και Πολιτιστικής Ανταλλαγής",
-              "description": "Μια παγκόσμια γιορτή αφιερωμένη στην αλληλοκατανόηση, τον διαπολιτισμικό διάλογο και τις κοινές παραδόσεις."
+              "title": "/ Ν ;0.5!",
+              "description": "Η Ημέρα του Συντάγματος είναι μια εορτή προς τιμήν του συντάγματος μιας χώρας. Η Ημέρα του Συντάγματος γιορτάζεται συχνά την επέτειο της υπογραφής, της θέσπισης ή της υιοθέτησης του συντάγματος ή, σε ορισμένες περιπτώσεις, για τον εορτασμό της μετάβασης σε συνταγματική μοναρχία."
             }
           }
         },
@@ -422,15 +279,158 @@
             },
             "it": {
               "title": "Il delfino d'acqua dolce dello Yangtze è estinto",
-              "description": "(fonte) Nel 2006, il delfino d'acqua dolce Baiji dello Yangtze è stato dichiarato funzionalmente estinto quando una spedizione di ricerca ha concluso una serrata ricerca di sei settimane dell'animale senza alcun risultato."
+              "description": "(fonte) Nel 2006, il delfino d'acqua dolce Baiji dello Yangtze è stato dichiarato funzionalmente estinto quando una spedizione di ricerca ha concluso un'intensa ricerca di sei settimane dell'animale senza alcun risultato."
             },
             "ru": {
               "title": "Вымерший пресноводный дельфин Янцзы",
-              "description": "(источник) В 2006 году было сделано предположение о функциональном вымирании пресноводного дельфина байцзи, обитавшего в реке Янцзы, после того как поисковая экспедиция завершила интенсивные шестинедельные поиски животного без каких-либо результатов."
+              "description": "(источник) В 2006 году было сделано предположение о функциональном вымирании пресноводного дельфина Янцзы (байцзи), когда поисковая экспедиция завершила интенсивные шестинедельные поиски животного без каких-либо результатов."
             },
             "el": {
-              "title": "Το γλυκογεφικό δελφίνι του Γιανγκτσέ εξαφανίστηκε",
-              "description": "(πηγή) Το 2006, το δελφίνι του γλυκού νερού του ποταμού Γιανγκτσέ, Μπάιτζι, θεωρήθηκε λειτουργικά εξαφανισμένο όταν μια αποστολή αναζήτησης ολοκλήρωσε μια εντατική, εξαεβδομάδων αναζήτηση του ζώου χωρίς κανένα αποτέλεσμα."
+              "title": "Το γλυκόνερo δελφίνι του Γιανγκτσέ εξαφανίστηκε",
+              "description": "(πηγή) Το 2006, το δελφίνι του γλυκού νερού του ποταμού Γιανγκτσέ (Baiji) θεωρήθηκε λειτουργικά εξαφανισμένο, όταν μια αποστολή αναζήτησης ολοκλήρωσε μια εντατική έξι εβδομάδων αναζήτηση του ζώου χωρίς κανένα αποτέλεσμα."
+            }
+          }
+        },
+        "music": {
+          "category": "music",
+          "categoryTitle": "Today in Music",
+          "title": "Flemish composer Adrian Willaert moves from...",
+          "year": "1527",
+          "badge": "Music History",
+          "description": "Flemish composer Adrian Willaert moves from Milan to Venice to begin is engagement as maestro di cappella of St. Mark's Basilica",
+          "clubLink": "karaoke-club.html",
+          "clubName": "Karaoke Club",
+          "source": "On This Day - Today in Music",
+          "sourceUrl": "https://www.onthisday.com/music/",
+          "i18n": {
+            "en": {
+              "title": "Flemish composer Adrian Willaert moves from...",
+              "description": "Flemish composer Adrian Willaert moves from Milan to Venice to begin is engagement as maestro di cappella of St. Mark's Basilica"
+            },
+            "fr": {
+              "title": "Le compositeur flamand Adrian Willaert quitte...",
+              "description": "Le compositeur flamand Adrian Willaert quitte Milan pour Venise afin de commencer son engagement en tant que maestro di cappella de la basilique Saint-Marc."
+            },
+            "it": {
+              "title": "Il compositore fiammingo Adrian Willaert si trasferisce da...",
+              "description": "Il compositore fiammingo Adrian Willaert si trasferisce da Milano a Venezia per iniziare il suo incarico di maestro di cappella della Basilica di San Marco"
+            },
+            "ru": {
+              "title": "Фламандский композитор Адриан Вилларт переезжает из...",
+              "description": "Фламандский композитор Адриан Вилларт переезжает из Милана в Венецию, чтобы приступить к исполнению обязанностей капельмейстера собора Святого Марка."
+            },
+            "el": {
+              "title": "Ο Φλαμανδός συνθέτης Αντριάν Βιλαέρτ μετακομίζει από...",
+              "description": "Ο Φλαμανδός συνθέτης Αντριάν Βιλαέρτ μετακομίζει από το Μιλάνο στη Βενετία για να ξεκινήσει τη θητεία του ως μαέστρος της χορωδίας του καθεδρικού ναού του Αγίου Μάρκου"
+            }
+          }
+        },
+        "film": {
+          "category": "film",
+          "categoryTitle": "Today in Film & TV",
+          "title": "The Katzenjammer Kids",
+          "year": "1897",
+          "badge": "Cinema & Screen",
+          "description": "Rudolph Dirks' first \"The Katzenjammer Kids\" cartoon strip appears in the New York Journal",
+          "clubLink": "cinema-club.html",
+          "clubName": "Cinema Club",
+          "source": "On This Day - Today in Film & TV",
+          "sourceUrl": "https://www.onthisday.com/film-tv/",
+          "i18n": {
+            "en": {
+              "title": "The Katzenjammer Kids",
+              "description": "Rudolph Dirks' first \"The Katzenjammer Kids\" cartoon strip appears in the New York Journal"
+            },
+            "fr": {
+              "title": "Les Enfants Katzenjammer",
+              "description": "La première bande dessinée « The Katzenjammer Kids » de Rudolph Dirks paraît dans le New York Journal"
+            },
+            "it": {
+              "title": "I ragazzi di Katzenjammer",
+              "description": "La prima striscia a fumetti di Rudolph Dirks, \"The Katzenjammer Kids\", appare sul New York Journal"
+            },
+            "ru": {
+              "title": "«Приключения детей Кэтценджаммер»",
+              "description": "В газете New York Journal опубликована первая серия комикса Рудольфа Диркса «The Katzenjammer Kids»"
+            },
+            "el": {
+              "title": "Τα παιδιά του Κάτζεντζάμερ",
+              "description": "Το πρώτο στριπ του Ρούντολφ Ντιρκς «The Katzenjammer Kids» δημοσιεύεται στη New York Journal"
+            }
+          }
+        }
+      }
+    },
+    "2026-12-13": {
+      "display_date": "December 13, 2026",
+      "day": 13,
+      "month": 12,
+      "items": {
+        "celebration": {
+          "category": "celebration",
+          "categoryTitle": "Holiday of the Day",
+          "title": "Acadian Remembrance Day",
+          "badge": "Celebration",
+          "description": "The Acadians are an ethnic group descended from the French who settled in the New France colony of Acadia during the 17th and 18th centuries.",
+          "details": "Acadian Remembrance Day (Acadians)",
+          "clubLink": "lets-celebrate.html",
+          "clubName": "Let's Celebrate",
+          "source": "International & Cultural Observances",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Portal:Current_events",
+          "i18n": {
+            "en": {
+              "title": "Acadian Remembrance Day",
+              "description": "The Acadians are an ethnic group descended from the French who settled in the New France colony of Acadia during the 17th and 18th centuries."
+            },
+            "fr": {
+              "title": "Jour du souvenir acadien",
+              "description": "Les Acadiens sont un groupe ethnique issu des Français qui se sont installés dans la colonie de la Nouvelle-France, l'Acadie, aux XVIIe et XVIIIe siècles."
+            },
+            "it": {
+              "title": "Giornata della memoria acadiana",
+              "description": "Gli acadiani sono un gruppo etnico discendente dai francesi che si stabilirono nella colonia della Nuova Francia dell’Acadia durante il XVII e il XVIII secolo."
+            },
+            "ru": {
+              "title": "День памяти акадийцев",
+              "description": "Акадийцы — это этническая группа, происходящая от французов, которые поселились в колонии Новой Франции Акадия в XVII–XVIII веках."
+            },
+            "el": {
+              "title": "Ημέρα Μνήμης των Ακαδιάνων",
+              "description": "Οι Ακαδιέοι είναι μια εθνοτική ομάδα που κατάγεται από τους Γάλλους οι οποίοι εγκαταστάθηκαν στην αποικία της Νέας Γαλλίας, την Ακαδία, κατά τον 17ο και τον 18ο αιώνα."
+            }
+          }
+        },
+        "science": {
+          "category": "science",
+          "categoryTitle": "Today in Science",
+          "title": "Tragedy Of The Commons",
+          "year": "",
+          "badge": "Research & Discovery",
+          "description": "1966(source) In 1968, the journal Science published the classic essay Tragedy of the Commons by Garrett Hardin.",
+          "clubLink": "keeping-up-with-science.html",
+          "clubName": "Keeping Up with Science",
+          "source": "Today in Science History",
+          "sourceUrl": "https://todayinsci.com/12/12_13.htm",
+          "i18n": {
+            "en": {
+              "title": "Tragedy Of The Commons",
+              "description": "1966(source) In 1968, the journal Science published the classic essay Tragedy of the Commons by Garrett Hardin."
+            },
+            "fr": {
+              "title": "La tragédie des communs",
+              "description": "1966 (source) En 1968, la revue Science a publié l'essai devenu un classique, La tragédie des biens communs, de Garrett Hardin."
+            },
+            "it": {
+              "title": "Tragedia dei beni comuni",
+              "description": "1966 (fonte) Nel 1968, la rivista Science pubblicò il celebre saggio Tragedy of the Commons di Garrett Hardin."
+            },
+            "ru": {
+              "title": "Трагедия общих ресурсов",
+              "description": "1966 г. (источник) В 1968 году в журнале Science было опубликовано классическое эссе Гарретта Хардина «Трагедия общин»."
+            },
+            "el": {
+              "title": "Η τραγωδία των κοινών αγαθών",
+              "description": "1966 (πηγή) Το 1968, το περιοδικό Science δημοσίευσε το κλασικό δοκίμιο «Η τραγωδία των κοινών» του Γκάρετ Χάρντιν."
             }
           }
         }
