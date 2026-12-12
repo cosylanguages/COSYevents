@@ -5,7 +5,7 @@ breadcrumbs_current: 'Session 2: Salary, Security & the Shape of a Career'
 club_tag: B1–B2 Speaking Club
 date: 22 February 2027
 theme_class: theme-b1-b2-speaking
-decorator_icon: 🚀
+decorator_icon: ↗
 duration: 60 minutes
 languages: English
 level: Intermediate (B1–B2)

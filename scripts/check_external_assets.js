@@ -12,10 +12,9 @@
  * scripts/vendor_supabase.js after changing the dependency.
  *
  * A page can also pull a CDN script at runtime by assigning script.src, which
- * no markup scan sees: shared/js/cms-boot.js and auth-sso.js both loaded
- * Supabase from jsDelivr that way long after the vendoring was done. Those
- * .js files are scanned too, with comments stripped so a file may still
- * document which package it vendors.
+ * no markup scan sees: auth-sso.js loaded Supabase from jsDelivr that way long
+ * after the vendoring was done. Those .js files are scanned too, with comments
+ * stripped so a file may still document which package it vendors.
  *
  * The privacy pages used to disclose the Google Fonts request, so removing
  * that dependency also required updating that text. Keep both in step.

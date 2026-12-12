@@ -44,7 +44,7 @@
       allLevelsCard: 'All Levels',
       languageNA: 'Language N/A',
       speakingClub: 'Speaking Club',
-      loading: 'Loading session directory... ⏳',
+      loading: 'Loading session directory... ◷',
       loadErrorTitle: 'Unable to load sessions',
       loadErrorBody: 'Please check your network connection or reload the page.'
     },
@@ -85,7 +85,7 @@
       allLevelsCard: 'Tous les niveaux',
       languageNA: 'Langue non précisée',
       speakingClub: 'Club de conversation',
-      loading: 'Chargement du répertoire des séances… ⏳',
+      loading: 'Chargement du répertoire des séances… ◷',
       loadErrorTitle: 'Impossible de charger les séances',
       loadErrorBody: 'Vérifiez votre connexion réseau ou rechargez la page.'
     },
@@ -126,7 +126,7 @@
       allLevelsCard: 'Tutti i livelli',
       languageNA: 'Lingua non indicata',
       speakingClub: 'Club di conversazione',
-      loading: 'Caricamento del repertorio delle sessioni… ⏳',
+      loading: 'Caricamento del repertorio delle sessioni… ◷',
       loadErrorTitle: 'Impossibile caricare le sessioni',
       loadErrorBody: 'Controlla la connessione di rete o ricarica la pagina.'
     },
@@ -167,7 +167,7 @@
       allLevelsCard: 'Все уровни',
       languageNA: 'Язык не указан',
       speakingClub: 'Клуб разговорного языка',
-      loading: 'Загрузка каталога сессий… ⏳',
+      loading: 'Загрузка каталога сессий… ◷',
       loadErrorTitle: 'Не удалось загрузить сессии',
       loadErrorBody: 'Проверьте подключение к сети или перезагрузите страницу.'
     },
@@ -208,7 +208,7 @@
       allLevelsCard: 'Όλα τα επίπεδα',
       languageNA: 'Γλώσσα μη διαθέσιμη',
       speakingClub: 'Λέσχη συνομιλίας',
-      loading: 'Φόρτωση καταλόγου συνεδριών… ⏳',
+      loading: 'Φόρτωση καταλόγου συνεδριών… ◷',
       loadErrorTitle: 'Δεν ήταν δυνατή η φόρτωση των συνεδριών',
       loadErrorBody: 'Ελέγξτε τη σύνδεση δικτύου ή επαναφορτώστε τη σελίδα.'
     }
@@ -846,6 +846,7 @@
             }
             bookmark.classList.toggle('saved', nowSaved);
             bookmark.textContent = nowSaved ? '★' : '☆';
+            bookmark.setAttribute('aria-pressed', nowSaved ? 'true' : 'false');
             bookmark.setAttribute('aria-label', nowSaved ? this.label('removeWishlist') : this.label('saveWishlist'));
             bookmark.setAttribute('title', nowSaved ? this.label('removeSaved') : this.label('saveSession'));
             return;
@@ -1309,14 +1310,15 @@
             type="button"
             class="sd-bookmark-btn ${isBookmarked ? 'saved' : ''}"
             data-href="${this.escapeAttr(session.href)}"
+            aria-pressed="${isBookmarked ? 'true' : 'false'}"
             aria-label="${isBookmarked ? this.label('removeWishlist') : this.label('saveWishlist')}"
             title="${isBookmarked ? this.label('removeSaved') : this.label('saveSession')}"
-            style="position: absolute; top: 1rem; right: 1rem; background: transparent; border: none; font-size: 1.25rem; cursor: pointer; transition: transform 0.2s ease; z-index: 2;"
+            style="position: absolute; top: 1rem; right: 1rem; width: 44px; height: 44px; display: inline-flex; align-items: center; justify-content: center; background: transparent; border: none; font-size: 1.25rem; cursor: pointer; transition: transform 0.2s ease; z-index: 2;"
           >
             ${isBookmarked ? '★' : '☆'}
           </button>
 
-          <div class="sd-card-badges" style="padding-right: 2rem; display: flex; flex-wrap: wrap; gap: 4px;">
+          <div class="sd-card-badges" style="padding-right: 3rem; display: flex; flex-wrap: wrap; gap: 4px;">
             <span class="sd-badge sd-badge-family">${this.escapeText(familyLabel)}</span>
             <span class="sd-badge sd-badge-level">${this.escapeText(levelLabel)}</span>
             <span class="sd-badge sd-badge-format">${this.escapeText(formatLabel)}</span>

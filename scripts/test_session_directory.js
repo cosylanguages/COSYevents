@@ -285,4 +285,4 @@ assert.deepStrictEqual(
   `browse.html noscript list must name every club hub; missing: ${missingHubs.join(', ')}`
 );
 
-console.log('✅ All session directory filter tests passed successfully!');
+console.log('✓ All session directory filter tests passed successfully!');

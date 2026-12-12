@@ -1,5 +1,5 @@
 @import "tokens.css";
-@import "cosy-icons.css?v=20261211-7";
+@import "cosy-icons.css?v=20261212-2";
 
 /* COSYevents sessions.css — vendored from COSYlanguages legacy CSS. */
 /* 1. cosy-tokens (was @import in tokens.css) */
@@ -4439,6 +4439,7 @@ body.club-keeping-up-with-science { --club-accent: #0F6E56; }
   display: flex;
   align-items: center;
   gap: 0.3rem;
+  min-height: 32px;
   transition: transform 0.2s ease, color 0.2s ease;
 }
 
@@ -4729,7 +4730,7 @@ body.club-keeping-up-with-science { --club-accent: #0F6E56; }
   line-height: 1.4;
 }
 
-/* ⚖️ My Life With & Without Ledger Style */
+/* ⚖︎ My Life With & Without Ledger Style */
 .life-balance-grid {
   display: grid;
   grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
@@ -4842,7 +4843,7 @@ body.club-keeping-up-with-science { --club-accent: #0F6E56; }
   color: var(--sage-dark, #1d3608);
 }
 
-/* ⚖️ My Life With & Without Session Ledgers */
+/* ⚖︎ My Life With & Without Session Ledgers */
 .life-ledger-box {
   background: var(--surface-color, #FFFDF9);
   border: 1px solid var(--border);
@@ -4946,7 +4947,7 @@ body.club-keeping-up-with-science { --club-accent: #0F6E56; }
 
 
 
-/* 🧠 MIND MATTERS: Clinical Case Study Folder Index Grid */
+/* ◈ MIND MATTERS: Clinical Case Study Folder Index Grid */
 .mind-history-grid {
   display: grid;
   grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
@@ -5094,7 +5095,7 @@ body.club-keeping-up-with-science { --club-accent: #0F6E56; }
   transform: translateX(3px);
 }
 
-/* 🧠 MIND MATTERS: Subconscious Mind Profile Box */
+/* ◈ MIND MATTERS: Subconscious Mind Profile Box */
 .mind-profile-box {
   background: var(--surface-color, #FFFDF9);
   border: 1px solid var(--border);
@@ -5182,7 +5183,7 @@ body.club-keeping-up-with-science { --club-accent: #0F6E56; }
 }
 
 .wonder-card::before {
-  content: "✍️";
+  content: "✎";
   position: absolute;
   top: 1rem;
   right: 1.25rem;
@@ -6512,11 +6513,17 @@ body.theme-cinema::after {
   padding-bottom: 2px;
 }
 
-.ce-slide-tabs-scroll.is-scrollable {
+.ce-slide-tabs-scroll.is-scrollable:not(.is-at-start):not(.is-at-end) {
+  -webkit-mask-image: linear-gradient(90deg, transparent 0, #000 18px, #000 calc(100% - 18px), transparent 100%);
+          mask-image: linear-gradient(90deg, transparent 0, #000 18px, #000 calc(100% - 18px), transparent 100%);
 }
-.ce-slide-tabs-scroll.is-scrollable:not(.is-at-start) {
+.ce-slide-tabs-scroll.is-scrollable.is-at-start:not(.is-at-end) {
+  -webkit-mask-image: linear-gradient(90deg, #000 calc(100% - 18px), transparent 100%);
+          mask-image: linear-gradient(90deg, #000 calc(100% - 18px), transparent 100%);
 }
-.ce-slide-tabs-scroll.is-scrollable.is-at-end {
+.ce-slide-tabs-scroll.is-scrollable.is-at-end:not(.is-at-start) {
+  -webkit-mask-image: linear-gradient(90deg, transparent 0, #000 18px);
+          mask-image: linear-gradient(90deg, transparent 0, #000 18px);
 }
 
 .ce-slide-mode-toggle { align-self: flex-end; }
@@ -6532,6 +6539,7 @@ body.theme-cinema::after {
   color: var(--cosy-color-ink-soft, #4a4a4a);
   cursor: pointer;
   white-space: nowrap;
+  min-height: 44px;
   transition: all 0.2s ease;
   display: inline-flex;
   align-items: center;
@@ -6660,8 +6668,20 @@ body.theme-cinema::after {
 
 /* Vocabulary is the free preview; later slides wait for a signed-in account. */
 .ce-access-hidden { display: none !important; }
+
+/* The active-slide rule above is more specific than the single class, so repeat
+   the hide after it: otherwise a locked slide stays painted above the gate. */
+.ce-slide-mode-active .ce-access-hidden { display: none !important; }
 .ce-access-tab-locked { opacity: 0.72; }
-.ce-tab-lock { font-size: 0.72rem; line-height: 1; }
+.ce-tab-lock {
+  display: inline-block;
+  flex: 0 0 auto;
+  width: 0.72rem;
+  height: 0.72rem;
+  background: currentColor;
+  -webkit-mask: var(--cosy-icon-lock) center / contain no-repeat;
+          mask: var(--cosy-icon-lock) center / contain no-repeat;
+}
 .ce-access-gate {
   grid-column: 1 / -1;
   max-width: 640px;
@@ -6782,7 +6802,7 @@ body.theme-cinema::after {
 }
 
 /* ──────────────────────────────────────────────────────────────
-   🎓 MODERN CLASSROOM UI (Skyeng / Edvibe / Preply Style)
+   △ MODERN CLASSROOM UI (Skyeng / Edvibe / Preply Style)
    Interactive student-teacher widgets, timers, speaker chips,
    turn-taking cards, sentence starters, and interactive flash polls.
    ────────────────────────────────────────────────────────────── */
@@ -6836,7 +6856,12 @@ body.theme-cinema::after {
   background: none;
   border: none;
   cursor: pointer;
-  padding: 2px 4px;
+  min-width: 32px;
+  min-height: 32px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0;
   font-size: 0.85rem;
   line-height: 1;
   color: var(--cosy-color-ink-soft, #4a4a4a);
@@ -7267,9 +7292,9 @@ body.ce-has-float-controls main {
   .ce-nav-right { gap: 0.3rem; }
   .ce-nav-right .cosy-account-login-btn { padding: 0.35rem 0.55rem; font-size: 0.8rem; white-space: nowrap; }
   .ce-nav-right .ce-lang-label { display: none; }
-    .sd-jump-links { flex-wrap: wrap; overflow-x: visible; white-space: normal; }
-  .sd-jump-link { flex-shrink: 1; }
-  .session-hero .session-date { font-size: clamp(0.72rem, 3.2vw, 1.05rem); white-space: nowrap; }
+    .sd-jump-links { flex-wrap: nowrap; overflow-x: auto; white-space: nowrap; gap: 0.4rem; padding-bottom: 0.2rem; scrollbar-width: thin; }
+  .sd-jump-link { flex-shrink: 0; }
+  .session-hero .session-date { font-size: clamp(0.68rem, 3vw, 0.9rem); white-space: normal; overflow-wrap: normal; text-wrap: balance; hyphens: none; }
 }
 
 /* Club pages: stack content and sidebar on tablets/phones */
@@ -7466,13 +7491,9 @@ body.theme-wonder-watched .lst-item div {
 
 @media (min-width: 900px) {
   .ce-slide-tabs-scroll { overflow-x: visible; }
-  .ce-slide-tabs { flex-wrap: wrap; }
-  .ce-slide-tabs-scroll.is-scrollable,
-  .ce-slide-tabs-scroll.is-scrollable:not(.is-at-start),
-  .ce-slide-tabs-scroll.is-scrollable.is-at-end {
-    -webkit-mask-image: none;
-    mask-image: none;
-  }
+  .ce-slide-tabs { flex-wrap: nowrap; }
+  .ce-slide-deck-header { flex-direction: column; align-items: stretch; }
+  .ce-slide-mode-toggle { align-self: flex-end; }
 }
 
 /* floating session controls: printed tabs */
@@ -7831,11 +7852,20 @@ body.theme-cinema.is-club-hub .join-btn {
   .calc-chip-select { width: 100%; }
 }
 
-/* The ecosystem dock and the floating Phrases control share the bottom-right
-   corner. Lift the dock above the control on phones and tablets so neither
-   button covers the other. */
+/* The ecosystem dock and the floating music/phrases controls share the
+   bottom-right corner. Lift the dock above both controls on phones and tablets
+   so no button covers another. */
 @media (max-width: 900px) {
   body.ce-has-float-controls .cosy-ecosystem-strip {
-    bottom: calc(max(12px, env(safe-area-inset-bottom)) + 54px);
+    bottom: calc(max(12px, env(safe-area-inset-bottom)) + 120px);
+  }
+}
+
+/* Floating music/toolkit controls sit over the footer's right edge on phones;
+   keep the ecosystem note clear of them instead of letting the FAB cover links. */
+@media (max-width: 640px) {
+  body.ce-has-float-controls .cosy-gated-ecosystem-note {
+    padding-left: 1rem;
+    padding-right: 4.75rem;
   }
 }

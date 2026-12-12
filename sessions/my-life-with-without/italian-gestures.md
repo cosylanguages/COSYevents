@@ -5,14 +5,14 @@ breadcrumbs_current: Italian Gestures
 club_tag: My Life With &amp; Without
 date: 15 July 2026
 theme_class: theme-life-gestures
-decorator_icon: 🎙️
+decorator_icon: ◉
 duration: 60 minutes
 languages: 🇬🇧 English
 level: Intermediate (B1)
 hero_background: 'linear-gradient(135deg, #1C6B4E, #0e3527);'
 description: <p>This session explores the fascinating world of Italian gestures and body language. We will discuss how non-verbal communication shapes human interaction, helps express emotions, and differs across cultures. Join us as we examine what our lives would be like with and without the rich vocabulary of physical expressions.</p>
 life_ledger:
-  title: '⚖️ Dual-Perspective Balance Sheet: Italian Gestures'
+  title: '⚖︎ Dual-Perspective Balance Sheet: Italian Gestures'
   with_title: Presence (With)
   with_content: • High emotional clarity, passion, and rapid non-verbal emphasis.<br>• Rich theatricality that bridges language barriers with physical signs.<br>• Potential for cultural misinterpretation or looking overly aggressive.
   without_title: Absence (Without)
@@ -82,10 +82,10 @@ lets_speak_together:
   title: Let's Speak Together
   note: |-
     <div class="lst-grid" style="display:grid; grid-template-columns:1fr 1fr; gap:15px;">
-    <div class="lst-item" style="text-align:center;"><span style="font-size:2.5rem;">🗣️</span><div style="font-weight:600;">Pure Spoken Words
+    <div class="lst-item" style="text-align:center;"><span style="font-size:2.5rem;">❝</span><div style="font-weight:600;">Pure Spoken Words
     </div>
     </div>
-    <div class="lst-item" style="text-align:center;"><span style="font-size:2.5rem;">🔄</span><div style="font-weight:600;">The Alternative</div></div>
+    <div class="lst-item" style="text-align:center;"><span style="font-size:2.5rem;">↺</span><div style="font-weight:600;">The Alternative</div></div>
     </div>
 round_2:
   title: 'Round 2 : Life WITHOUT Gestures'

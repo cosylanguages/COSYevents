@@ -19,12 +19,12 @@
       "bytes": 6047
     },
     "js/ecosystem-strip.js": {
-      "sha256": "9c0ae470aba2392d668d3b1b172cbf80d333f8ad20f006b070201935508d656a",
-      "bytes": 38182
+      "sha256": "c019e94992119600a684b5f047f180baa4c0c10f8235e3b05fa6dbfa8e8e2000",
+      "bytes": 38154
     },
     "js/daily-directory.js": {
-      "sha256": "8cfd12ddce24cad6b31709a2fc0a860b2a3a8d2eb00cc612e84bc740882756cd",
-      "bytes": 35687
+      "sha256": "260042c760cd401e4e6e926d17861796df4051e825a191ff43f0ac54a2c7dd6c",
+      "bytes": 35675
     },
     "fonts/fraunces-latin-soft-normal.woff2": {
       "sha256": "9fc3a8586b9152f25ffb3627789e5b1b4a9437b2bf67fb1bee275833bf05fcaa",

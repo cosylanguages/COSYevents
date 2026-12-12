@@ -169,3 +169,740 @@
     --cosy-color-border:       rgba(107, 143, 146, 0.20);
     --cosy-color-border-hover: rgba(107, 143, 146, 0.35);
 }
+
+/* ── Ecosystem component alignment ─────────────────────────────────────────
+ * COSYlanguages uses soft pill controls, rounded cards and teal primary
+ * actions. COSYevents keeps its paper, serif and terracotta identity, but the
+ * controls should read as the same family. This block is loaded from
+ * tokens.css on every page and uses `html body` specificity so it can settle
+ * the hard-edged rules in editorial.css and print-look.css without editing
+ * either component layer.
+ * ------------------------------------------------------------------------ */
+
+:root {
+    --eco-radius-card: 24px;
+    --eco-radius-field: 14px;
+    --eco-radius-pill: 999px;
+    --eco-shadow-card: 0 12px 32px rgba(28, 33, 30, 0.08);
+    --eco-shadow-card-hover: 0 18px 42px rgba(28, 33, 30, 0.14);
+    --eco-shadow-button: 0 4px 14px rgba(8, 122, 128, 0.18);
+    --eco-shadow-button-hover: 0 8px 22px rgba(8, 122, 128, 0.24);
+    --eco-primary: var(--cosy-primary-fill, #087A80);
+    --eco-primary-hover: var(--cosy-primary-fill-hover, #0B4749);
+    --eco-ink: var(--ed-ink, var(--cosy-color-ink, #1c211e));
+    --eco-secondary-surface: var(--cosy-color-surface, #fffdf8);
+    --eco-secondary-border: var(--cosy-color-border-hover, rgba(28, 33, 30, 0.28));
+}
+
+/* One pill shape for every button-like anchor and control. */
+html body :is(a, button)[class*="btn"],
+html body :is(a, button)[class*="cta"],
+html body :is(a, button)[class*="chip"],
+html body :is(a, button)[class*="pill"] {
+    border-radius: var(--eco-radius-pill) !important;
+    font-family: var(--ed-sans, var(--cosy-font-sans)) !important;
+    letter-spacing: 0 !important;
+    text-transform: none !important;
+    transition:
+        background-color 0.18s ease,
+        color 0.18s ease,
+        border-color 0.18s ease,
+        box-shadow 0.18s ease,
+        transform 0.18s ease !important;
+}
+
+html body :is(a, button)[class*="btn"]:focus-visible,
+html body :is(a, button)[class*="cta"]:focus-visible,
+html body :is(a, button)[class*="chip"]:focus-visible,
+html body :is(a, button)[class*="pill"]:focus-visible {
+    outline: 3px solid var(--cosy-signal-ink, #087A80) !important;
+    outline-offset: 3px !important;
+}
+
+/* Shared button geometry, close to the 48px pill COSYlanguages uses. */
+html body .btn,
+html body .btn-primary,
+html body .btn-secondary,
+html body .btn-outline,
+html body .ev-btn,
+html body .hero-btn,
+html body .hero-btn-primary,
+html body .hero-btn-outline,
+html body .ecalc-btn,
+html body .ecalc-btn-primary,
+html body .ecalc-btn-secondary,
+html body .join-btn,
+html body .btn-print,
+html body .ev-next-join,
+html body .sd-card-link-btn,
+html body .ce-view-btn,
+html body .ce-slide-nav-btn,
+html body .ce-slide-fs-btn,
+html body .ce-call-view-btn,
+html body .filter-btn,
+html body .hub-nav-link,
+html body .ce-clubs-btn,
+html body .cosy-global-login,
+html body .cosy-global-contact,
+html body .cosy-global-ecosystem,
+html body .ce-access-login-btn,
+html body .cosy-account-login-btn,
+html body .today-nav a,
+html body .tb-cta,
+html body .sd-pill,
+html body .dw-band,
+html body .ce-slide-tab,
+html body .club-reviews-nav-btn,
+html body .coming-soon-cta-btn,
+html body .btn-refresh-sm,
+html body .btn-reset,
+html body .btn-verify,
+html body .btn-action-sm,
+html body .btn-save {
+    display: inline-flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+    gap: 0.45rem !important;
+    min-height: 44px !important;
+    height: auto !important;
+    padding: 0.62rem 1.2rem !important;
+    border-radius: var(--eco-radius-pill) !important;
+    font-family: var(--ed-sans, var(--cosy-font-sans)) !important;
+    font-size: 0.92rem !important;
+    font-weight: 700 !important;
+    letter-spacing: 0 !important;
+    line-height: 1.1 !important;
+    text-transform: none !important;
+    text-decoration: none !important;
+    transform: none !important;
+}
+
+/* Primary actions: the teal fill is the ecosystem signal. */
+html body .btn-primary,
+html body .ev-btn-primary,
+html body .hero-btn-primary,
+html body .ecalc-btn-primary,
+html body .join-btn,
+html body .ev-next-join,
+html body .sd-card-link-btn,
+html body .btn-start,
+html body .calc-book,
+html body .coming-soon-cta-btn,
+html body .today-banner a,
+html body .ce-view-btn.active,
+html body .filter-btn.active,
+html body .sd-pill.active,
+html body .dw-band.is-active,
+html body .ce-slide-tab.active {
+    background: var(--eco-primary) !important;
+    background-image: none !important;
+    color: #ffffff !important;
+    border: 1px solid var(--eco-primary) !important;
+    box-shadow: var(--eco-shadow-button) !important;
+}
+
+html body .btn-primary:hover,
+html body .ev-btn-primary:hover,
+html body .hero-btn-primary:hover,
+html body .ecalc-btn-primary:hover,
+html body .join-btn:hover,
+html body .ev-next-join:hover,
+html body .sd-card-link-btn:hover,
+html body .btn-start:hover,
+html body .calc-book:hover,
+html body .coming-soon-cta-btn:hover,
+html body .today-banner a:hover,
+html body .ce-view-btn.active:hover,
+html body .filter-btn.active:hover,
+html body .sd-pill.active:hover,
+html body .dw-band.is-active:hover,
+html body .ce-slide-tab.active:hover {
+    background: var(--eco-primary-hover) !important;
+    border-color: var(--eco-primary-hover) !important;
+    color: #ffffff !important;
+    box-shadow: var(--eco-shadow-button-hover) !important;
+    transform: translateY(-2px) !important;
+}
+
+/* Secondary actions: a quiet white pill with the same hairline as the cards. */
+html body .btn-secondary,
+html body .btn-outline,
+html body .ev-btn-secondary,
+html body .hero-btn-outline,
+html body .ecalc-btn-secondary,
+html body .btn-print,
+html body .ce-view-btn,
+html body .ce-slide-nav-btn,
+html body .ce-slide-fs-btn,
+html body .ce-call-view-btn,
+html body .filter-btn:not(.active),
+html body .hub-nav-link,
+html body .ce-clubs-btn,
+html body .cosy-global-login,
+html body .ce-access-login-btn,
+html body .cosy-account-login-btn,
+html body .today-nav a,
+html body .sd-pill:not(.active),
+html body .dw-band:not(.is-active),
+html body .ce-slide-tab:not(.active),
+html body .btn-refresh-sm,
+html body .btn-reset,
+html body .btn-verify,
+html body .btn-action-sm {
+    background: var(--eco-secondary-surface) !important;
+    color: var(--eco-ink) !important;
+    border: 1px solid var(--eco-secondary-border) !important;
+    box-shadow: none !important;
+}
+
+html body .btn-secondary:hover,
+html body .btn-outline:hover,
+html body .ev-btn-secondary:hover,
+html body .hero-btn-outline:hover,
+html body .ecalc-btn-secondary:hover,
+html body .btn-print:hover,
+html body .ce-view-btn:hover,
+html body .ce-slide-nav-btn:hover,
+html body .ce-slide-fs-btn:hover,
+html body .ce-call-view-btn:hover,
+html body .filter-btn:not(.active):hover,
+html body .hub-nav-link:hover,
+html body .ce-clubs-btn:hover,
+html body .cosy-global-login:hover,
+html body .ce-access-login-btn:hover,
+html body .cosy-account-login-btn:hover,
+html body .today-nav a:hover,
+html body .sd-pill:not(.active):hover,
+html body .dw-band:not(.is-active):hover,
+html body .ce-slide-tab:not(.active):hover,
+html body .btn-refresh-sm:hover,
+html body .btn-reset:hover,
+html body .btn-verify:hover,
+html body .btn-action-sm:hover {
+    background: var(--product-signal-tint) !important;
+    color: var(--product-signal-text) !important;
+    border-color: var(--product-signal-border) !important;
+    transform: translateY(-1px) !important;
+}
+
+/* The contact action is the one always-filled pill in the top bar. */
+html body .cosy-global-contact {
+    background: var(--eco-primary) !important;
+    color: #ffffff !important;
+    border: 0 !important;
+    box-shadow: var(--eco-shadow-button) !important;
+    min-height: 42px !important;
+    padding: 0.55rem 1rem !important;
+}
+
+html body .cosy-global-contact:hover {
+    background: var(--eco-primary-hover) !important;
+    color: #ffffff !important;
+    transform: translateY(-2px) !important;
+    box-shadow: var(--eco-shadow-button-hover) !important;
+}
+
+html body .cosy-global-ecosystem {
+    background: transparent !important;
+    border: 0 !important;
+    box-shadow: none !important;
+}
+
+/* The wordmark is a link, not a boxed tab. */
+html body .ev-brand,
+html body .ce-nav-brand,
+html body [data-ecosystem-trigger].ev-brand,
+html body [data-ecosystem-trigger].ce-nav-brand {
+    background: transparent !important;
+    border: 0 !important;
+    border-radius: 0 !important;
+    box-shadow: none !important;
+    padding: 0 !important;
+    color: var(--eco-ink) !important;
+    font-family: var(--ed-serif, var(--cosy-font-serif)) !important;
+}
+
+html body .ev-brand img,
+html body .ce-nav-brand img {
+    border-radius: 8px !important;
+}
+
+/* Small labels are pills, but remain labels rather than buttons. */
+html body .club-tag,
+html body .hero-tag,
+html body .ev-eyebrow,
+html body .daily-spotlights-tag,
+html body .event-badge,
+html body .type-pill,
+html body .pill-sm,
+html body .sd-badge,
+html body .sd-structure-tag,
+html body .sd-results-count,
+html body .daily-spotlights-date-badge,
+html body .daily-spotlights-stale-badge {
+    border-radius: var(--eco-radius-pill) !important;
+    border: 1px solid var(--product-signal-border) !important;
+    background: var(--product-signal-tint) !important;
+    color: var(--product-signal-text) !important;
+    box-shadow: none !important;
+    padding: 0.32rem 0.7rem !important;
+    font-family: var(--ed-sans, var(--cosy-font-sans)) !important;
+    font-size: 0.68rem !important;
+    font-weight: 800 !important;
+    letter-spacing: 0.08em !important;
+    text-transform: uppercase !important;
+}
+
+html body .hero .hero-tag,
+html body .club-hero .club-tag {
+    background: transparent !important;
+    color: var(--ed-hero-ink, #fffaf0) !important;
+    border-color: color-mix(in srgb, var(--ed-hero-ink, #fffaf0) 35%, transparent) !important;
+}
+
+html body .ev-chip {
+    border-radius: var(--eco-radius-pill) !important;
+    border: 1px solid var(--eco-secondary-border) !important;
+    background: var(--eco-secondary-surface) !important;
+    color: var(--eco-ink) !important;
+    box-shadow: none !important;
+    padding: 0.42rem 0.8rem !important;
+    font-size: 0.8rem !important;
+    font-weight: 600 !important;
+    letter-spacing: 0 !important;
+    text-transform: none !important;
+}
+
+html body .ev-chip:hover {
+    background: var(--product-signal-tint) !important;
+    color: var(--product-signal-text) !important;
+    border-color: var(--product-signal-border) !important;
+}
+
+/* Cards follow the same 24px rhythm as COSYlanguages surfaces. */
+html body .card,
+html body .frame-box,
+html body .vocab-card,
+html body .vocab-item,
+html body .session-meta-grid,
+html body .club-card,
+html body .guide-card,
+html body .event-card,
+html body .event-card-item,
+html body .daily-spotlight-card,
+html body .run-sheet,
+html body .calc-card,
+html body .calc-result-box,
+html body .history-session:not(.cinema-clapperboard-card),
+html body .session-info-card,
+html body .sidebar-promo,
+html body .dw,
+html body .calendar-controls,
+html body .sd-card,
+html body .ev-next,
+html body .daily-spotlights-container,
+html body .daily-spotlights-section,
+html body .club-review-card-inner,
+html body .live-event-card,
+html body .explore-card,
+html body .ce-conversion-banner,
+html body .ce-also-available,
+html body .week-list a,
+html body .ce-slide-deck-bar {
+    border-radius: var(--eco-radius-card) !important;
+    box-shadow: var(--eco-shadow-card) !important;
+}
+
+html body .ev-next,
+html body .explore-card,
+html body .calc-card,
+html body .daily-spotlight-card,
+html body .event-card-item,
+html body .live-event-card,
+html body .club-review-card-inner,
+html body .calendar-controls,
+html body .sd-card,
+html body .daily-spotlights-container,
+html body .daily-spotlights-section,
+html body .ce-conversion-banner,
+html body .ce-also-available,
+html body .week-list a {
+    border: 1px solid var(--eco-secondary-border) !important;
+}
+
+html body .club-card:hover,
+html body .history-session:hover,
+html body .vocab-card:hover,
+html body .daily-spotlight-card:hover,
+html body .event-card:hover,
+html body .explore-card:hover,
+html body .sd-card:hover,
+html body .week-list a:hover {
+    transform: translateY(-3px) !important;
+    box-shadow: var(--eco-shadow-card-hover) !important;
+}
+
+html body .club-card {
+    border-top-width: 4px !important;
+}
+
+html body .ev-next-item {
+    border-radius: 16px !important;
+    border: 1px solid var(--eco-secondary-border) !important;
+    border-left: 3px solid var(--ed-accent) !important;
+}
+
+html body .ev-next-date {
+    border-radius: 12px !important;
+}
+
+html body .ev-next-icon,
+html body .explore-card-icon {
+    border-radius: 50% !important;
+}
+
+html body .round-header {
+    border-radius: 14px !important;
+}
+
+html body .ce-timer,
+html body .edv-timer-widget,
+html body .ce-slide-progress-track,
+html body .ce-slide-progress-fill {
+    border-radius: var(--eco-radius-pill) !important;
+}
+
+html body .cosy-eco-close {
+    width: 44px !important;
+    height: 44px !important;
+}
+
+html body .ce-slide-tab {
+    min-height: 44px !important;
+    padding: 0.4rem 0.7rem !important;
+    font-size: 0.72rem !important;
+}
+
+html body .say-btn {
+    border-radius: var(--eco-radius-pill) !important;
+    min-width: 32px;
+    min-height: 32px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    padding: 0.2rem !important;
+}
+
+html body .sd-search-input,
+html body .sd-select,
+html body .calendar-select,
+html body .ce-lang-trigger,
+html body .ce-lang-chip {
+    border-radius: var(--eco-radius-pill) !important;
+    background: var(--eco-secondary-surface) !important;
+    border: 1px solid var(--eco-secondary-border) !important;
+    box-shadow: none !important;
+}
+
+html body .ce-lang-menu,
+html body .ce-clubs-panel {
+    border-radius: 20px !important;
+    border: 1px solid var(--eco-secondary-border) !important;
+    box-shadow: var(--eco-shadow-card) !important;
+}
+
+html body .today-banner .tb-cta {
+    background: transparent !important;
+    color: var(--ed-paper) !important;
+    border: 1px solid currentColor !important;
+    box-shadow: none !important;
+}
+
+/* Heroes keep a thin product-accent rule instead of the old 6px slab. */
+html body .ev-hero {
+    background: var(--ed-paper) !important;
+    border-bottom: 1px solid var(--eco-secondary-border) !important;
+}
+
+html body .session-hero,
+html body .hero,
+html body .club-hero,
+html body .hub-header,
+html body .today-hero {
+    border-bottom-width: 3px !important;
+}
+
+@media (prefers-reduced-motion: reduce) {
+    html body :is(a, button)[class*="btn"],
+    html body :is(a, button)[class*="cta"],
+    html body :is(a, button)[class*="chip"],
+    html body :is(a, button)[class*="pill"] {
+        transition: none !important;
+        transform: none !important;
+    }
+}
+
+/* Hero actions need one extra step of specificity: editorial.css sets
+   `.hero .btn-primary` and `.club-hero .btn-secondary` with !important. */
+html body .hero .btn-primary,
+html body .club-hero .btn-primary,
+html body .hero .hero-btn-primary,
+html body .club-hero .hero-btn-primary {
+    background: var(--eco-primary) !important;
+    background-image: none !important;
+    color: #ffffff !important;
+    border: 1px solid var(--eco-primary) !important;
+    box-shadow: var(--eco-shadow-button) !important;
+}
+
+html body .hero .btn-primary:hover,
+html body .club-hero .btn-primary:hover,
+html body .hero .hero-btn-primary:hover,
+html body .club-hero .hero-btn-primary:hover {
+    background: var(--eco-primary-hover) !important;
+    border-color: var(--eco-primary-hover) !important;
+    color: #ffffff !important;
+    box-shadow: var(--eco-shadow-button-hover) !important;
+    transform: translateY(-2px) !important;
+}
+
+html body .hero .btn-secondary,
+html body .club-hero .btn-secondary,
+html body .hero .hero-btn-outline,
+html body .club-hero .hero-btn-outline {
+    background: var(--eco-secondary-surface) !important;
+    color: var(--eco-ink) !important;
+    border: 1px solid var(--eco-secondary-border) !important;
+    box-shadow: none !important;
+}
+
+html body .hero .btn-secondary:hover,
+html body .club-hero .btn-secondary:hover,
+html body .hero .hero-btn-outline:hover,
+html body .club-hero .hero-btn-outline:hover {
+    background: var(--product-signal-tint) !important;
+    color: var(--product-signal-text) !important;
+    border-color: var(--product-signal-border) !important;
+    transform: translateY(-1px) !important;
+}
+
+/* The active language chip keeps the teal fill; the generic pill rule above
+   otherwise leaves its white label on a white surface. */
+html body .ce-lang-chip {
+    color: var(--eco-ink) !important;
+}
+
+html body .ce-lang-chip.active {
+    background: var(--eco-primary) !important;
+    color: #ffffff !important;
+    border-color: var(--eco-primary) !important;
+}
+
+html body .ce-lang-trigger {
+    color: var(--eco-ink) !important;
+}
+
+/* Active deck tabs and banner kickers use small text, so keep the darker
+   step-800 fill and remove inherited opacity before measuring contrast. */
+html body .ce-slide-tab.active {
+    background: var(--cosy-signal-800, #0A5F63) !important;
+    border-color: var(--cosy-signal-800, #0A5F63) !important;
+    color: #ffffff !important;
+}
+
+html body .ce-tab-num,
+html body .today-banner .tb-kicker {
+    opacity: 1 !important;
+}
+
+html body.theme-cinema .sd-card .sd-card-link-btn {
+    color: #ffffff !important;
+}
+
+/* Directory filter card and the browse masthead sit inside the content column,
+   so they should read as rounded surfaces rather than full-bleed paper. */
+html body .sd-filter-bar {
+    border-radius: var(--eco-radius-card) !important;
+    border: 1px solid var(--eco-secondary-border) !important;
+    box-shadow: var(--eco-shadow-card) !important;
+}
+
+html body .content-container > .session-hero {
+    border-radius: var(--eco-radius-card) !important;
+}
+
+/* Floating controls follow the same pill language as the header actions. */
+html body .edv-phrases-fab,
+html body .cosy-club-music-btn,
+html body .cosy-eco-trigger {
+    border-radius: var(--eco-radius-pill) !important;
+    border: 0 !important;
+    font-family: var(--ed-sans, var(--cosy-font-sans)) !important;
+    font-weight: 700 !important;
+    letter-spacing: 0 !important;
+    text-transform: none !important;
+}
+
+html body .edv-phrases-fab {
+    background: var(--eco-primary) !important;
+    color: #ffffff !important;
+    box-shadow: var(--eco-shadow-button) !important;
+}
+
+html body .cosy-club-music-btn {
+    background: var(--eco-secondary-surface) !important;
+    color: var(--eco-ink) !important;
+    border: 1px solid var(--eco-secondary-border) !important;
+    box-shadow: var(--eco-shadow-card) !important;
+}
+
+/* The sage-ink alias was missed by the remap, so card icons and text CTAs
+   still rendered the old green. Keep every legacy sage name on the signal. */
+:root {
+    --cosy-color-sage-ink: #087A80;
+    --cosy-color-sage-strong: #087A80;
+    --cosy-color-sage-strong-hover: #0B4749;
+}
+
+html body .club-review-card-inner .club-review-level {
+    background: var(--product-signal-tint) !important;
+    color: var(--product-signal-text) !important;
+    border-radius: var(--eco-radius-pill) !important;
+}
+
+/* On phones the two fixed controls sat on top of the hero card and the first
+   actions. Keep them out of the way until the reader has scrolled past the
+   opening screen; both scripts add ce-scrolled to the body. */
+@media (max-width: 1100px) {
+  body.ce-has-float-controls:not(.ce-scrolled) .edv-phrases-fab,
+  body.ce-has-float-controls:not(.ce-scrolled) .cosy-club-music-float {
+    opacity: 0;
+    visibility: hidden;
+    pointer-events: none;
+    transform: translateY(8px);
+  }
+
+  .edv-phrases-fab,
+  .cosy-club-music-float {
+    transition: opacity 0.2s ease, transform 0.2s ease, visibility 0.2s ease;
+  }
+}
+
+
+/* On pages that run the scroll sync, the fixed ecosystem dock covered the
+   opening actions. Keep it for the scrolled page, where it is a useful
+   shortcut, but not over the first screen. */
+@media (max-width: 1100px) {
+  /* Music and phrases sit at bottom-right on session pages. Lift the ecosystem
+     dock above them so its trigger cannot cover the music button. */
+  body.ce-has-float-controls .cosy-ecosystem-strip {
+    bottom: 132px;
+  }
+
+  body.ce-dock-ready:not(.ce-scrolled) .cosy-ecosystem-strip {
+    opacity: 0;
+    visibility: hidden;
+    pointer-events: none;
+    transform: translateY(8px);
+  }
+
+  .cosy-ecosystem-strip {
+    transition: opacity 0.2s ease, transform 0.2s ease, visibility 0.2s ease;
+  }
+}
+
+/* A page whose header already carries the ecosystem trigger hides the dock
+   (the vendor rule above does that at >=901px). Keep the strip itself in the
+   layout: the panel is a fixed child of it, so hiding the strip also hid the
+   menu that the brand and top-bar button open. */
+/* A touch tablet has no hover, so the wordmark cannot reveal the panel and
+   clicking it goes home. Keep the dock as the visible entry point there. */
+@media (min-width: 901px) and (hover: none) {
+  body:has(.ce-nav-brand[data-ecosystem-trigger]) .cosy-ecosystem-strip .cosy-eco-dock,
+  body:has(.cosy-global-ecosystem) .cosy-ecosystem-strip .cosy-eco-dock {
+    display: flex !important;
+  }
+}
+
+/* Legal pages carry their own ecosystem trigger in the footer, so the fixed
+   dock would only cover the dense privacy copy. The panel stays in the dock,
+   so hide the trigger rather than the whole strip. */
+body.legal-page .cosy-ecosystem-strip {
+  background: transparent;
+  box-shadow: none;
+  pointer-events: none;
+}
+
+body.legal-page .cosy-ecosystem-strip .cosy-eco-dock {
+  display: none;
+}
+
+body.legal-page .cosy-ecosystem-strip .cosy-eco-panel,
+body.legal-page .cosy-ecosystem-strip .cosy-eco-backdrop {
+  pointer-events: auto;
+}
+
+/* The footer trigger is far below the top bar, so the vendor's topbar panel
+   offset would open the panel below the viewport. Anchor it to the bottom. */
+@media (min-width: 901px) {
+  body.legal-page .cosy-ecosystem-strip .cosy-eco-panel {
+    top: auto !important;
+    right: auto !important;
+    bottom: 24px !important;
+    left: 50% !important;
+    width: min(720px, calc(100vw - 32px)) !important;
+    max-height: calc(100vh - 48px) !important;
+    transform: translate(-50%, 8px) scale(0.985) !important;
+    transform-origin: bottom center !important;
+  }
+
+  body.legal-page .cosy-ecosystem-strip .cosy-eco-panel.open {
+    transform: translate(-50%, 0) scale(1) !important;
+  }
+}
+
+.legal-eco-link {
+  background: none;
+  border: 0;
+  padding: 0;
+  font: inherit;
+  color: var(--cosy-primary);
+  text-decoration: underline;
+  cursor: pointer;
+}
+
+.legal-eco-link:focus-visible {
+  outline: 2px solid var(--cosy-signal);
+  outline-offset: 2px;
+}
+
+.legal-page-nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  margin-top: 1rem;
+}
+
+.legal-page-nav a {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  padding: 0.4rem 0.8rem;
+  border: 1px solid var(--cosy-border);
+  border-radius: 999px;
+  background: var(--cosy-color-surface);
+  color: var(--cosy-primary);
+  font-size: 0.9rem;
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.legal-page-nav a:hover,
+.legal-page-nav a:focus-visible {
+  border-color: var(--cosy-primary);
+  background: var(--cosy-color-surface-raised);
+}
+
+body:has(.cosy-ecosystem-strip:not(.has-topbar-trigger)):not(:has(.cosy-global-ecosystem)) {
+  padding-bottom: 4.5rem;
+}

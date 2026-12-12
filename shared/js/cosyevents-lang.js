@@ -878,7 +878,7 @@
     if (typeof document === 'undefined' || !document.querySelectorAll) return;
     document.querySelectorAll('.cosy-strip-brand').forEach(function (el) {
       var text = el.textContent || '';
-      var cleaned = text.replace(/^\s*🌐\uFE0F?\s*/, '');
+      var cleaned = text.replace(/^\s*⊕\uFE0F?\s*/, '');
       if (cleaned !== text) el.textContent = cleaned;
     });
 

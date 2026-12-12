@@ -5,7 +5,7 @@ breadcrumbs_current: Robin Williams Quote (B2)
 club_tag: The Greatest Quotes
 date: 21 June 2026
 theme_class: theme-quotes-relationships
-decorator_icon: 💬
+decorator_icon: ❝
 duration: 60 minutes
 languages: 🇬🇧 🇫🇷 🇪🇸 🇮🇹 🇷🇺
 level: Upper-Intermediate (B2)
@@ -55,14 +55,14 @@ warm_up:
 grammar_html: |-
     <div class="round-block grammar speaking-practice-block open" id="s-grammar">
   <div class="round-header speaking-practice-header" onclick="COSY.toggleRound('s-grammar')">
-  <span>🗣️ Speaking Practice : Imaginary Situations</span><span class="round-toggle">▲</span>
+  <span>❝ Speaking Practice : Imaginary Situations</span><span class="round-toggle">▲</span>
   </div>
   <div class="round-body speaking-practice-body" style="display:block;">
   <p class="round-instruction">Use the language in speech, not as a rule to analyse. Say your answer out loud, then make it longer.</p>
   <div class="speaking-task-grid">
-  <div class="speaking-task-card"><strong>🎯 First answer:</strong> <p>If you could meet someone with absolute empathy and sincerity, what deep thoughts would you share with them?</p></div>
-  <div class="speaking-task-card"><strong>🔁 Partner round:</strong> <p>Ask your partner the same question. Listen for one interesting phrase, then answer again with one new detail, one example, and one reason.</p></div>
-  <div class="speaking-task-card"><strong>⚡ 30-second stretch:</strong> <p>Say three more sentences about your own life on this topic. Use the target language naturally, and keep going if you make a mistake.</p></div>
+  <div class="speaking-task-card"><strong>◎ First answer:</strong> <p>If you could meet someone with absolute empathy and sincerity, what deep thoughts would you share with them?</p></div>
+  <div class="speaking-task-card"><strong>↻ Partner round:</strong> <p>Ask your partner the same question. Listen for one interesting phrase, then answer again with one new detail, one example, and one reason.</p></div>
+  <div class="speaking-task-card"><strong>↯ 30-second stretch:</strong> <p>Say three more sentences about your own life on this topic. Use the target language naturally, and keep going if you make a mistake.</p></div>
   </div>
   </div>
   </div>
@@ -94,12 +94,12 @@ round_1:
 lets_speak_together:
   title: Let's Speak Together
   note: |-
-    <p data-cms-id="p-9-ce8419" class="round-note">Visual prompt: Mental Health vs Facade.</p>
+    <p class="round-note">Visual prompt: Mental Health vs Facade.</p>
     <div class="lst-grid" style="display:grid; grid-template-columns:1fr 1fr; gap:15px;">
     <div class="lst-item" style="text-align:center;"><span style="font-size:2.5rem;">😊</span><div style="font-weight:600;">Being Okay (Expected)
     </div>
     </div>
-    <div class="lst-item" style="text-align:center;"><span style="font-size:2.5rem;">🔄</span><div style="font-weight:600;">Facade</div></div>
+    <div class="lst-item" style="text-align:center;"><span style="font-size:2.5rem;">↺</span><div style="font-weight:600;">Facade</div></div>
     </div>
 round_2:
   title: 'Round 2 : The Future: Agree or Disagree?'

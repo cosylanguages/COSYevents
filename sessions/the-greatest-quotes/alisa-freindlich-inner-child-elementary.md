@@ -14,9 +14,9 @@ hero_background: 'linear-gradient(135deg, #5D4037, #3E2723);'
 description: '<p>Alisa Freindlich is the person who captivated generations of theatre and cinema lovers with her unparalleled grace and profound dramatic intensity, and in this session they focus on the following quote: "The longer we keep our inner child alive, the longer we keep the natural gifts we were born with." Why is it that growing up so often feels like a slow, quiet betrayal of who we once were? Do we bury our childhood curiosity to survive the expectations of the adult world, or can we choose to keep that early magic alive? Join us as we explore the art of preserving our natural talents.</p>'
 philosophers_ledger:
   stamp: ''
-  title: '☕ The Philosophers'' Ledger: Café Debates'
+  title: '◡ The Philosophers'' Ledger: Café Debates'
   quote: '"The longer we keep our inner child alive, the longer we keep the natural gifts we were born with." : Alisa Freindlich'
-  button_text: Next Page in Ledger 📖
+  button_text: Next Page in Ledger ▤
 vocabulary:
   - word: 'Inner child'
     definition: 'A person''s childhood self, especially regarded as an active part of their adult personality.'

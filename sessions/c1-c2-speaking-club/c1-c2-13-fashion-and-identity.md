@@ -5,7 +5,7 @@ breadcrumbs_current: 'Session 13: Ethical Fashion & the Contradictions of Capita
 club_tag: C1–C2 Speaking Club
 date: 7 June 2027
 theme_class: theme-c1-c2-speaking
-decorator_icon: 🧠
+decorator_icon: ◈
 duration: 60 minutes
 languages: English
 level: Advanced (C1–C2)

@@ -87,7 +87,7 @@ ${items.map(req => `<li>${req}</li>`).join('\n')}
 
     return `
 <div style="background:#fff; border:1px solid #534AB7; border-radius:12px; padding:1.25rem; box-shadow: var(--shadow-sm);">
-<h4 style="margin:0 0 0.75rem 0; color:#534AB7;">🗣️ ${lst.task_title || "The Integration Challenge"}:</h4>
+<h4 style="margin:0 0 0.75rem 0; color:#534AB7;">❝ ${lst.task_title || "The Integration Challenge"}:</h4>
 <p style="margin:0 0 1rem 0; font-size:0.95rem; line-height:1.6; color:var(--ink);">${lst.task_description || ''}</p>
 ${focusHtml}
 </div>`;
@@ -188,7 +188,7 @@ function renderFormatProfile(data, clubSlug = '', slug = '') {
   if (data.mind_profile) {
     return `
 <div class="mind-profile-box">
-<p class="box-title">🧠 Subconscious Mind Profile</p>
+<p class="box-title">◈ Subconscious Mind Profile</p>
 <div class="mind-profile-grid">
 <div class="mind-profile-item">
 <strong>Core Human Tendency</strong>
@@ -266,7 +266,7 @@ function renderFormatProfile(data, clubSlug = '', slug = '') {
     const l = data.life_ledger;
     return `
 <div class="life-ledger-box">
-<p class="life-ledger-title">${l.title || '⚖️ Dual-Perspective Balance Sheet'}</p>
+<p class="life-ledger-title">${l.title || '⚖︎ Dual-Perspective Balance Sheet'}</p>
 <div class="life-ledger-grid">
 <div class="life-ledger-column with">
 <p class="box-title">${l.with_title || 'Presence (With)'}</p>
@@ -284,12 +284,12 @@ function renderFormatProfile(data, clubSlug = '', slug = '') {
     const p = data.perspective_mirror;
     const anchorHtml = p.anchor ? `
 <div style="margin-top:1.25rem; border-top:1px solid #D2CFFE; padding-top:0.75rem; font-size:0.88rem; color:#4F46E5; line-height:1.5;">
-<strong>🗣️ Speculative Syntactic Anchor:</strong> ${p.anchor}
+<strong>❝ Speculative Syntactic Anchor:</strong> ${p.anchor}
 </div>` : '';
     return `
 <div class="perspective-mirror-box">
 <h2 style="margin-top:0; margin-bottom:1rem; font-family:'Fraunces', 'Literata', Georgia, serif; font-size:1.3rem; display:flex; align-items:center; gap:0.5rem; color:#4F46E5;">
-<span>⚖️</span> ${p.title || 'Perspective Mirror Box'}
+<span>⚖︎</span> ${p.title || 'Perspective Mirror Box'}
 </h2>
 <div class="perspective-mirror-grid">
 <div class="pm-col">
@@ -308,9 +308,9 @@ function renderFormatProfile(data, clubSlug = '', slug = '') {
     const q = data.philosophers_ledger;
     return `
 <div class="philosophers-ledger" style="background: #FFFDF9; border: 2px solid #5D4037; border-radius: 12px; padding: 1.5rem; margin-bottom: 2rem; box-shadow: var(--shadow-sm); font-family: 'Fraunces', 'Literata', Georgia, serif; font-style: italic; color: #3E2723;"><div class="quotes-theme-stamp">${q.stamp || '🧭'}</div>
-<h4 style="margin: 0 0 0.5rem; font-family: 'Commissioner', system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif; font-size: 0.75rem; text-transform: uppercase; letter-spacing: 0.1em; color: #5D4037; font-style: normal; font-weight: 700;">${q.title || "☕ The Philosophers' Ledger: Café Debates"}</h4>
+<h4 style="margin: 0 0 0.5rem; font-family: 'Commissioner', system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif; font-size: 0.75rem; text-transform: uppercase; letter-spacing: 0.1em; color: #5D4037; font-style: normal; font-weight: 700;">${q.title || "◡ The Philosophers' Ledger: Café Debates"}</h4>
 <p id="ledger-quote" style="font-size: 1.05rem; line-height: 1.6; margin-bottom: 1rem;">${q.quote || ''}</p>
-<button class="btn-primary" id="ledger-next-btn" style="background: #5D4037; color: white; border: none; padding: 0.4rem 0.8rem; border-radius: 6px; font-size: 0.8rem; font-family: 'Commissioner', system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif; font-style: normal; cursor: pointer; font-weight: 700; transition: background 0.2s;">${q.button_text || 'Next Page in Ledger 📖'}</button>
+<button class="btn-primary" id="ledger-next-btn" style="background: #5D4037; color: white; border: none; padding: 0.4rem 0.8rem; border-radius: 6px; font-size: 0.8rem; font-family: 'Commissioner', system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif; font-style: normal; cursor: pointer; font-weight: 700; transition: background 0.2s;">${q.button_text || 'Next Page in Ledger ▤'}</button>
 </div>`;
   }
 
@@ -318,7 +318,7 @@ function renderFormatProfile(data, clubSlug = '', slug = '') {
     const f = data.film_metadata;
     return `
 <div class="mind-profile-box">
-<p class="box-title">🎬 Film Profile</p>
+<p class="box-title">▷ Film Profile</p>
 <div class="mind-profile-grid">
 <div class="mind-profile-item"><strong>Movie Title</strong><span>${f.movie_title || ''}</span></div>
 <div class="mind-profile-item"><strong>Director</strong><span>${f.director || ''}</span></div>
@@ -337,7 +337,7 @@ function renderFormatProfile(data, clubSlug = '', slug = '') {
     }
     const gapFillHtml = gapFillLines.length > 0 ? `
 <div style="margin-top:1rem; padding:0.75rem; background:#FAF7F2; border-radius:8px;">
-<strong>🎵 Key Song Lines / Gap-Fill (Max 8 lines allowed):</strong>
+<strong>♪ Key Song Lines / Gap-Fill (Max 8 lines allowed):</strong>
 <ol style="margin:0.5rem 0 0 1.25rem; font-size:0.9rem;">
 ${gapFillLines.map(l => `<li>${l}</li>`).join('\n')}
 </ol>
@@ -397,7 +397,7 @@ function generateSessionHtml(data, clubSlug = 'mind-matters', sessionSlug = '') 
   const themeClass = data.theme_class || 'theme-mind';
   const heroStyle = data.hero_background ? ` style="background: ${data.hero_background};"` : '';
   const clubTag = data.club_tag || config.tag;
-  const decoratorIcon = data.decorator_icon || '🎙️';
+  const decoratorIcon = data.decorator_icon || '◉';
   const breadcrumbCurrent = data.breadcrumbs_current || data.title;
   const duration = data.duration || '60 minutes';
   const languages = data.languages || '🇬🇧 English';
@@ -509,12 +509,12 @@ ${targetGrammar}
 ${descriptionHtml}
 </div>${profileHtml}${sensitiveTopicHtml}
 <section id="vocabulary">
-<h2 class="section-title">📖 Session Vocabulary</h2>
+<h2 class="section-title">▤ Session Vocabulary</h2>
 <div class="vocab-grid-10">${vocabCardsHtml}
 </div>
 </section>
 <section id="structure">
-<h2 class="section-title">🎙️ Discussion Structure</h2>
+<h2 class="section-title">◉ Discussion Structure</h2>
 <div class="rounds-container">
 <div class="round-block warm-up open" id="s-warm">
 <h3 class="round-header" onclick="COSY.toggleRound('s-warm')" style="background:#EFFCFB;">
@@ -528,7 +528,7 @@ ${warmUpQuestionsHtml}
 </div>${grammarHtml}
 <div class="round-block round-1 open" id="s-r1">
 <h3 class="round-header" onclick="COSY.toggleRound('s-r1')" style="background:#E1F5EE;">
-<span>🔵 ${round1Title}</span><span class="round-toggle">▲</span>
+<span>● ${round1Title}</span><span class="round-toggle">▲</span>
 </h3>
 <div class="round-body" style="display:block;">
 ${round1Badge}
@@ -554,7 +554,7 @@ ${round2Instruction}${round2ItemsHtml}
 </div>${closingHtml}
 <div class="mistake-block open" id="s-mistakes">
 <div class="mistake-header" onclick="COSY.toggleBlock('s-mistakes')">
-<span>🗣️ Speaking Fixes: Say It Better</span><span class="round-toggle">▲</span>
+<span>❝ Speaking Fixes: Say It Better</span><span class="round-toggle">▲</span>
 </div>
 <div class="mistake-body" style="display:block;">${mistakesHtml}
 </div>
@@ -569,23 +569,23 @@ ${round2Instruction}${round2ItemsHtml}
 <img width="96" height="96" alt="COSYlanguages logo" src="../../shared/images/logo-96.png"/>
 <span class="fb-name">COSYlanguages</span>
 </div>
-<p data-translate-key="footer_fb_p">Your friendly corner to master new languages and connect with the world. 🌍</p>
+<p data-translate-key="footer_fb_p">Your friendly corner to master new languages and connect with the world. ⊕</p>
 </div>
 <div class="footer-links-col">
 <h3 data-translate-key="footer_h5_courses">Courses</h3>
-<a data-translate-key="course_general" href="https://cosylanguages.github.io/COSYlanguages/courses/general.html">General Course 📖</a>
-<a data-translate-key="course_spoken" href="https://cosylanguages.github.io/COSYlanguages/courses/spoken.html">Spoken Course 🗣️</a>
-<a data-translate-key="course_exam" href="https://cosylanguages.github.io/COSYlanguages/courses/exam-preparation.html">Exam Preparation 📝</a>
-<a data-translate-key="course_travelling" href="https://cosylanguages.github.io/COSYlanguages/courses/travelling.html">Travelling Course ✈️</a>
+<a data-translate-key="course_general" href="https://cosylanguages.github.io/COSYlanguages/courses/general.html">General Course ▤</a>
+<a data-translate-key="course_spoken" href="https://cosylanguages.github.io/COSYlanguages/courses/spoken.html">Spoken Course ❝</a>
+<a data-translate-key="course_exam" href="https://cosylanguages.github.io/COSYlanguages/courses/exam-preparation.html">Exam Preparation ✎</a>
+<a data-translate-key="course_travelling" href="https://cosylanguages.github.io/COSYlanguages/courses/travelling.html">Travelling Course ✈︎</a>
 <a data-translate-key="course_professional" href="https://cosylanguages.github.io/COSYlanguages/courses/professional.html">Professional Course 💼</a>
-<a data-translate-key="course_relocation" href="https://cosylanguages.github.io/COSYlanguages/courses/relocation.html">Relocation Course 🏡</a>
+<a data-translate-key="course_relocation" href="https://cosylanguages.github.io/COSYlanguages/courses/relocation.html">Relocation Course ⌂</a>
 </div>
 <div class="footer-links-col">
 <h3 data-translate-key="footer_h5_explore">Explore</h3>
-<a data-translate-key="nav_languages" href="../../../#languages">Languages 🌍</a>
+<a data-translate-key="nav_languages" href="../../../#languages">Languages ⊕</a>
 <a data-translate-key="nav_practice" href="../../practice/index.html">Free Practice 💡</a>
-<a data-translate-key="nav_events" href="../../index.html">Events 🎉</a>
-<a data-translate-key="nav_games" href="../../games/index.html">Games 🎮</a>
+<a data-translate-key="nav_events" href="../../index.html">Events ✧</a>
+<a data-translate-key="nav_games" href="../../games/index.html">Games ⚄</a>
 </div>
 <div class="footer-links-col">
 <h3>Project</h3>
@@ -594,13 +594,13 @@ ${round2Instruction}${round2ItemsHtml}
 <div class="footer-links-col">
 <h3 data-translate-key="footer_h5_contact">Contact</h3>
 <a href="https://wa.me/330766784195">WhatsApp 📱</a>
-<a href="https://t.me/cosylanguagesproject">Telegram ✈️</a>
-<a href="mailto:cosylanguages@gmail.com">cosylanguages@gmail.com ✉️</a>
+<a href="https://t.me/cosylanguagesproject">Telegram ✈︎</a>
+<a href="mailto:cosylanguages@gmail.com">cosylanguages@gmail.com ✉︎</a>
 </div>
 </div>
 <div class="footer-bottom" data-translate-key="footer_copy">© 2026 COSYlanguages: All rights reserved</div>
 </footer>
-<script src="../../shared/js/cosyevents-session.js"></script>${customScriptHtml}
+<script src="../../shared/js/cosyevents-session.js?v=20261212-4"></script>${customScriptHtml}
 </body>
 </html>
 `;
@@ -740,7 +740,7 @@ function generateGatedSessionHtml(data, clubSlug = 'mind-matters', sessionId = '
   const themeClass = data.theme_class || 'theme-mind';
   const heroStyle = data.hero_background ? ` style="background: ${data.hero_background};"` : '';
   const clubTag = data.club_tag || config.tag;
-  const decoratorIcon = data.decorator_icon || '🎙️';
+  const decoratorIcon = data.decorator_icon || '◉';
   const breadcrumbCurrent = data.breadcrumbs_current || data.title;
   const duration = data.duration || '60 minutes';
   const languages = data.languages || '🇬🇧 English';

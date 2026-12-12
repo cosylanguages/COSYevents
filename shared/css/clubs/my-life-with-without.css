@@ -1,6 +1,6 @@
 
 /* ==========================================================================
-   ⚖️ MY LIFE WITH & WITHOUT: THEMATIC ATMOSPHERIC STYLE OVERRIDES
+   ⚖︎ MY LIFE WITH & WITHOUT: THEMATIC ATMOSPHERIC STYLE OVERRIDES
    ========================================================================== */
 body[class*="theme-life-"] {
   background-color: var(--life-theme-bg, #FFFDF9) !important;
@@ -9,7 +9,7 @@ body[class*="theme-life-"] {
 }
 
 body[class*="theme-life-"]::after {
-  content: var(--life-theme-watermark, "⚖️") !important;
+  content: var(--life-theme-watermark, "⚖︎") !important;
   position: fixed;
   bottom: 25px;
   right: 25px;
@@ -95,7 +95,7 @@ body.theme-life-airplane {
   --life-theme-card-bg: #FFFFFF;
   --life-theme-accent: #2B6CB0;
   --life-theme-border: #D2EBEC;
-  --life-theme-watermark: "✈️";
+  --life-theme-watermark: "✈︎";
   --life-theme-hero: #2B6CB0;
   --life-theme-accent-contrast: #B25E14;
   --life-theme-column-bg: rgba(43, 108, 176, 0.02);
@@ -128,7 +128,7 @@ body.theme-life-diversity {
   --life-theme-card-bg: #FFFFFF;
   --life-theme-accent: #3E7D58;
   --life-theme-border: #DCEBEC;
-  --life-theme-watermark: "🌍";
+  --life-theme-watermark: "⊕";
   --life-theme-hero: #3E7D58;
   --life-theme-accent-contrast: #8C6239;
   --life-theme-column-bg: rgba(62, 125, 88, 0.02);
@@ -190,7 +190,7 @@ body.theme-life-obsolete-jobs {
   --life-theme-card-bg: #FFFFFF;
   --life-theme-accent: #8C6239;
   --life-theme-border: #D8E7E8;
-  --life-theme-watermark: "⏳";
+  --life-theme-watermark: "◷";
   --life-theme-hero: #8C6239;
   --life-theme-accent-contrast: #5C4A9E;
   --life-theme-column-bg: rgba(140, 98, 57, 0.02);
@@ -262,15 +262,15 @@ body.theme-life-social-media {
 
 
 
-body.theme-life-airplane::after { content: "✈️"; }
+body.theme-life-airplane::after { content: "✈︎"; }
 body.theme-life-car::after { content: "🚗"; }
 body.theme-life-celebrity::after { content: "🌟"; }
-body.theme-life-diversity::after { content: "🌍"; }
+body.theme-life-diversity::after { content: "⊕"; }
 body.theme-life-fridge::after { content: "🧊"; }
 body.theme-life-skyscrapers::after { content: "🏙️"; }
 body.theme-life-holidays::after { content: "🏖️"; }
 body.theme-life-gestures::after { content: "🤌"; }
-body.theme-life-obsolete-jobs::after { content: "⏳"; }
+body.theme-life-obsolete-jobs::after { content: "◷"; }
 body.theme-life-pets::after { content: "🐾"; }
 body.theme-life-private-cars::after { content: "🚘"; }
 body.theme-life-series::after { content: "📺"; }

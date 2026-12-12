@@ -8,9 +8,8 @@
 <link rel="alternate" hreflang="en" href="https://cosylanguages.github.io/COSYevents/privacy.html"/>
 <link rel="alternate" hreflang="fr" href="https://cosylanguages.github.io/COSYevents/fr/privacy.html"/>
 <link rel="alternate" hreflang="x-default" href="https://cosylanguages.github.io/COSYevents/privacy.html"/>
-<link rel="stylesheet" href="shared/css/tokens.css?v=20261211-7">
+<link rel="stylesheet" href="shared/css/tokens.css?v=20261212-18">
   <link rel="stylesheet" href="shared/css/hub.css?v=20261207-2">
-  <link rel="stylesheet" href="shared/css/cosy-icons.css?v=20261211-7">
     <meta name="description" content="How COSYevents handles local storage, magic links and optional accounts, with the privacy policy and legal notice.">
   <link rel="icon" href="shared/assets/favicon-32.png" type="image/png" sizes="32x32">
   <link rel="apple-touch-icon" href="shared/assets/apple-touch-icon.png">
@@ -24,7 +23,7 @@
   <meta name="twitter:card" content="summary_large_image">
   <link rel="stylesheet" href="shared/vendor/cosylanguages/css/ecosystem-strip.css?v=20261207-1">
 </head>
-<body data-product="social">
+<body class="legal-page" data-product="social">
 <a class="skip-link" href="#main">Skip to content</a>
 
   <div data-ecosystem-strip data-self="events"></div>
@@ -32,7 +31,7 @@
   <header class="hub-header">
     <div class="hub-header-content">
       <div style="display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 0.75rem; margin-bottom: 0.5rem;">
-        <span class="hub-brand" style="margin-bottom: 0;">COSYlanguages Ecosystem</span>
+        <a class="hub-brand" href="index.html" style="margin-bottom: 0; text-decoration: none; display: inline-flex; align-items: center; gap: 0.45rem;"><img src="shared/images/logo-96.png" alt="" width="96" height="96" style="width: 24px; height: 24px;">COSYevents</a>
         <div style="display: flex; align-items: center; gap: 0.75rem; flex-wrap: wrap;">
           <div data-cosy-account></div>
           <div data-ce-lang-switcher></div><noscript><style>.ce-lang-noscript{display:inline-flex;flex-wrap:wrap;align-items:center;gap:.4rem;font-size:.85rem;font-family:system-ui,sans-serif}.ce-lang-noscript a{color:inherit;text-decoration:none}.ce-lang-noscript a:hover,.ce-lang-noscript a:focus-visible{text-decoration:underline}</style><nav class="ce-lang-noscript" aria-label="Language"><a href="index.html">English</a> <span aria-hidden="true">·</span> <a href="fr/">Français</a> <span aria-hidden="true">·</span> <a href="it/">Italiano</a> <span aria-hidden="true">·</span> <a href="ru/">Русский</a> <span aria-hidden="true">·</span> <a href="el/">Ελληνικά</a></nav></noscript>
@@ -42,6 +41,12 @@
       <p class="hub-subtitle">
         Information on data processing, browser storage, registration, external services, and legal mentions for COSYevents.
       </p>
+      <nav class="legal-page-nav" aria-label="Main navigation">
+        <a href="index.html">Home</a>
+        <a href="speaking-clubs.html">Speaking Clubs</a>
+        <a href="browse.html">Browse events</a>
+      </nav>
+
     </div>
   </header>
 
@@ -158,14 +163,37 @@
   </main>
 
   <footer class="hub-footer">
-    <p>COSYevents &copy; COSYlanguages Ecosystem. All event registrations flow to main hub.</p>
+    <p>COSYevents &copy; COSYlanguages ecosystem. All event registrations flow to main hub.</p>
     <p style="margin-top: 0.5rem; font-size: 0.85rem;">
       <a href="privacy.html">Privacy &amp; legal notice</a>
+      <span aria-hidden="true"> · </span>
+      <button type="button" class="legal-eco-link" data-ecosystem-trigger aria-haspopup="dialog">Explore the COSYlanguages ecosystem</button>
     </p>
   </footer>
 
   <script src="shared/js/cosyevents-lang.js?v=20261211-6" defer></script>
-  <script src="shared/js/cosy-auth.js?v=20261206-5" defer></script>
-  <script src="shared/vendor/cosylanguages/js/ecosystem-strip.js?v=20261207-2" defer></script>
+  <script src="shared/js/cosy-auth.js?v=20261211-1" defer></script>
+  <script src="shared/vendor/cosylanguages/js/ecosystem-strip.js?v=20261212-1" defer></script>
+
+  <script>
+    (function () {
+      var trigger = document.querySelector('.legal-eco-link');
+      if (!trigger || !window.MutationObserver) return;
+      var wasOpen = false;
+      new MutationObserver(function () {
+        var isOpen = trigger.getAttribute('aria-expanded') === 'true';
+        if (wasOpen && !isOpen) {
+          setTimeout(function () {
+            var active = document.activeElement;
+            if (active === document.body || active === document.documentElement ||
+                (active && active.closest && active.closest('.cosy-ecosystem-strip'))) {
+              trigger.focus({ preventScroll: true });
+            }
+          }, 0);
+        }
+        wasOpen = isOpen;
+      }).observe(trigger, { attributes: true, attributeFilter: ['aria-expanded'] });
+    })();
+  </script>
 </body>
 </html>

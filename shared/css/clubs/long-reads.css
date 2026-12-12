@@ -136,8 +136,8 @@ body[class*="theme-longreads-"]::after {
 }
 
 body.theme-longreads-addict::after { content: "📱"; }
-body.theme-longreads-attention::after { content: "⌛"; }
-body.theme-longreads-brains::after { content: "🧠"; }
+body.theme-longreads-attention::after { content: "◷"; }
+body.theme-longreads-brains::after { content: "◈"; }
 body.theme-longreads-breakup::after { content: "💔"; }
 
 /* ---------------------------------------------------------------------

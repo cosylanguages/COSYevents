@@ -5,14 +5,14 @@ breadcrumbs_current: My Life With &amp; Without a Car
 club_tag: My Life With & Without
 date: 12 August 2025
 theme_class: theme-life-car
-decorator_icon: 🏡
+decorator_icon: ⌂
 duration: 60 minutes
 languages: 🇬🇧 🇫🇷 🇪🇸 🇮🇹 🇷🇺
 level: Intermediate (B1)
 hero_background: 'linear-gradient(135deg, #f39c12, #7e5109);'
 description: <p>The car has long been a symbol of personal freedom and autonomy, yet its dominance in urban planning is increasingly being questioned. This session explores the practicalities of car ownership versus the benefits of an active, car-free lifestyle. We will analyze how our mobility choices shape our daily stress levels, financial health, and the environment of our cities.</p>
 life_ledger:
-  title: '⚖️ Dual-Perspective Balance Sheet: Car Life'
+  title: '⚖︎ Dual-Perspective Balance Sheet: Car Life'
   with_title: Presence (With)
   with_content: • Unrestricted point-to-point mobility and spontaneous travel autonomy.<br>• Comfort of a private cabin shelter from cold/inclement weather.<br>• Regular financial outlays for fuel, maintenance, insurance, and parking.
   without_title: Absence (Without)
@@ -85,7 +85,7 @@ lets_speak_together:
     <div class="lst-item" style="text-align:center;"><span style="font-size:2.5rem;">🚗</span><div style="font-weight:600;">The Private Cabin (With)
     </div>
     </div>
-    <div class="lst-item" style="text-align:center;"><span style="font-size:2.5rem;">🔄</span><div style="font-weight:600;">The Alternative</div></div>
+    <div class="lst-item" style="text-align:center;"><span style="font-size:2.5rem;">↺</span><div style="font-weight:600;">The Alternative</div></div>
     </div>
 round_2:
   title: 'Round 2 : My Life Without a Car'

@@ -5,14 +5,14 @@ breadcrumbs_current: Life With &amp; Without Pets
 club_tag: My Life With & Without
 date: 08 June 2025
 theme_class: theme-life-pets
-decorator_icon: 🏡
+decorator_icon: ⌂
 duration: 60 minutes
 languages: 🇬🇧 🇫🇷 🇪🇸 🇩🇪 🇮🇹
 level: Intermediate (B1)
 hero_background: 'linear-gradient(135deg, #f39c12, #7e5109);'
 description: <p>Pets have evolved from working animals to integral members of the modern family, providing unique emotional support and companionship. This session explores the deep psychological bond between humans and their animal friends and the responsibilities that come with pet ownership. We will imagine how our lives and mental well-being might differ without the presence of pets and what alternative forms of companionship could exist.</p>
 life_ledger:
-  title: '⚖️ Dual-Perspective Balance Sheet: Pets Life'
+  title: '⚖︎ Dual-Perspective Balance Sheet: Pets Life'
   with_title: Presence (With)
   with_content: • Constant emotional support, unconditional love, and companionship.<br>• Forced daily physical routine (dog walking) and home vibrancy.<br>• High recurring expenses (veterinarian, food) and restricted travel freedom.
   without_title: Absence (Without)
@@ -85,7 +85,7 @@ lets_speak_together:
     <div class="lst-item" style="text-align:center;"><span style="font-size:2.5rem;">🐕</span><div style="font-weight:600;">The Multi-Species Home (With)
     </div>
     </div>
-    <div class="lst-item" style="text-align:center;"><span style="font-size:2.5rem;">🔄</span><div style="font-weight:600;">The Alternative</div></div>
+    <div class="lst-item" style="text-align:center;"><span style="font-size:2.5rem;">↺</span><div style="font-weight:600;">The Alternative</div></div>
     </div>
 round_2:
   title: 'Round 2 : My Life Without Pets'

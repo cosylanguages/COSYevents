@@ -56,14 +56,14 @@ warm_up:
 grammar_html: |-
     <div class="round-block grammar speaking-practice-block open" id="s-grammar">
   <div class="round-header speaking-practice-header" onclick="COSY.toggleRound('s-grammar')">
-  <span>🗣️ Speaking Practice : Describing People, Places and Reasons</span><span class="round-toggle">▲</span>
+  <span>❝ Speaking Practice : Describing People, Places and Reasons</span><span class="round-toggle">▲</span>
   </div>
   <div class="round-body speaking-practice-body" style="display:block;">
   <p class="round-instruction">Use the language in speech, not as a rule to analyse. Say your answer out loud, then make it longer.</p>
   <div class="speaking-task-grid">
-  <div class="speaking-task-card"><strong>🎯 First answer:</strong> <p>Describe an esteemed colleague or family member whose impact on your life is profound. What steps did you take in order to convey your appreciation to them?</p></div>
-  <div class="speaking-task-card"><strong>🔁 Partner round:</strong> <p>Ask your partner the same question. Listen for one interesting phrase, then answer again with one new detail, one example, and one reason.</p></div>
-  <div class="speaking-task-card"><strong>⚡ 30-second stretch:</strong> <p>Say three more sentences about your own life on this topic. Use the target language naturally, and keep going if you make a mistake.</p></div>
+  <div class="speaking-task-card"><strong>◎ First answer:</strong> <p>Describe an esteemed colleague or family member whose impact on your life is profound. What steps did you take in order to convey your appreciation to them?</p></div>
+  <div class="speaking-task-card"><strong>↻ Partner round:</strong> <p>Ask your partner the same question. Listen for one interesting phrase, then answer again with one new detail, one example, and one reason.</p></div>
+  <div class="speaking-task-card"><strong>↯ 30-second stretch:</strong> <p>Say three more sentences about your own life on this topic. Use the target language naturally, and keep going if you make a mistake.</p></div>
   </div>
   </div>
   </div>
@@ -96,25 +96,25 @@ lets_speak_together:
   title: 'Let''s Speak Together : Collaborative Activities'
   note: |-
     <div style="background: rgba(99, 102, 241, 0.03); border: 1px solid rgba(99, 102, 241, 0.2); padding: 1.25rem; border-radius: 12px; margin-bottom: 1.5rem; box-shadow: var(--shadow-sm);">
-    <h4 data-cms-id="h4-5-ecf4ac" style="margin: 0 0 0.5rem 0; color: #4f46e5; display: flex; align-items: center; gap: 8px;">💌 Activity 1: The Wall of Gratitude</h4>
-    <p data-cms-id="p-10-03058f" style="margin: 0 0 1rem 0; font-size: 0.9rem; line-height: 1.5; color: var(--ink-soft);">
+    <h4 style="margin: 0 0 0.5rem 0; color: #4f46e5; display: flex; align-items: center; gap: 8px;">💌 Activity 1: The Wall of Gratitude</h4>
+    <p style="margin: 0 0 1rem 0; font-size: 0.9rem; line-height: 1.5; color: var(--ink-soft);">
     Expressing appreciation strengthens human bonds. Together with your partner, choose a person whom you want to thank today. Draft a short, heartfelt thank-you card to them. Practice using relative clauses (<em>the person whose...</em>, <em>the guide for whom...</em>) and infinitives of purpose (<em>so as to...</em>, <em>in order to...</em>):
     </p>
     <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 1rem; margin-top: 1rem;">
     <div style="background: #ffffff; border: 1px solid var(--border); border-radius: 8px; padding: 1rem; text-align: center; box-shadow: var(--shadow-sm);">
-    <span style="font-size: 2rem;">👩‍🏫</span>
-    <h5 data-cms-id="h5-1-7fbc19" style="margin: 0.5rem 0 0.25rem 0; font-size: 0.95rem;">An Unsung Teacher</h5>
-    <p data-cms-id="p-11-776f51" style="margin: 0; font-size: 0.8rem; color: var(--muted);">The mentor <strong>whose</strong> advice was critical <strong>in order to</strong> build confidence and resilience.</p>
+    <span style="font-size: 2rem;">◉‍⌂</span>
+    <h5 style="margin: 0.5rem 0 0.25rem 0; font-size: 0.95rem;">An Unsung Teacher</h5>
+    <p style="margin: 0; font-size: 0.8rem; color: var(--muted);">The mentor <strong>whose</strong> advice was critical <strong>in order to</strong> build confidence and resilience.</p>
     </div>
     <div style="background: #ffffff; border: 1px solid var(--border); border-radius: 8px; padding: 1rem; text-align: center; box-shadow: var(--shadow-sm);">
     <span style="font-size: 2rem;">💼</span>
-    <h5 data-cms-id="h5-2-e8b802" style="margin: 0.5rem 0 0.25rem 0; font-size: 0.95rem;">A Supportive Coworker</h5>
-    <p data-cms-id="p-12-472785" style="margin: 0; font-size: 0.8rem; color: var(--muted);">The colleague <strong>whose</strong> hard work on a tough project was offered <strong>so as to</strong> support you.</p>
+    <h5 style="margin: 0.5rem 0 0.25rem 0; font-size: 0.95rem;">A Supportive Coworker</h5>
+    <p style="margin: 0; font-size: 0.8rem; color: var(--muted);">The colleague <strong>whose</strong> hard work on a tough project was offered <strong>so as to</strong> support you.</p>
     </div>
     <div style="background: #ffffff; border: 1px solid var(--border); border-radius: 8px; padding: 1rem; text-align: center; box-shadow: var(--shadow-sm);">
-    <span style="font-size: 2rem;">🏡</span>
-    <h5 data-cms-id="h5-3-f2f1f7" style="margin: 0.5rem 0 0.25rem 0; font-size: 0.95rem;">A Caring Neighbor</h5>
-    <p data-cms-id="p-13-eea213" style="margin: 0; font-size: 0.8rem; color: var(--muted);">The friend <strong>upon whom</strong> you rely to watch your home <strong>in order to</strong> prevent worry.</p>
+    <span style="font-size: 2rem;">⌂</span>
+    <h5 style="margin: 0.5rem 0 0.25rem 0; font-size: 0.95rem;">A Caring Neighbor</h5>
+    <p style="margin: 0; font-size: 0.8rem; color: var(--muted);">The friend <strong>upon whom</strong> you rely to watch your home <strong>in order to</strong> prevent worry.</p>
     </div>
     </div>
     </div>

@@ -260,7 +260,7 @@ body[class*="theme-celebrate-"] {
 
 /* Base custom background watermarks */
 body[class*="theme-celebrate-"]::after {
-  content: var(--celebrate-theme-watermark, "🎉") !important;
+  content: var(--celebrate-theme-watermark, "✧") !important;
   position: fixed;
   bottom: 25px;
   right: 25px;
@@ -373,7 +373,7 @@ body.theme-celebrate-workaholics {
   --celebrate-theme-card-bg: #FFFFFF;
   --celebrate-theme-accent: #8C6239;
   --celebrate-theme-border: #D8E7E8;
-  --celebrate-theme-watermark: "⏳";
+  --celebrate-theme-watermark: "◷";
   --celebrate-theme-hero: #8C6239;
 }
 body.theme-celebrate-remittances {
@@ -382,7 +382,7 @@ body.theme-celebrate-remittances {
   --celebrate-theme-card-bg: #FFFFFF;
   --celebrate-theme-accent: #4A777A;
   --celebrate-theme-border: #E2EBEC;
-  --celebrate-theme-watermark: "✉️";
+  --celebrate-theme-watermark: "✉︎";
   --celebrate-theme-hero: #4A777A;
 }
 body.theme-celebrate-beekeeping {

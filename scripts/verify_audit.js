@@ -287,7 +287,7 @@ async function run() {
   }
 
   if (consoleErrors.length === 0 && navHeightIssues.length === 0 && horizScrollPages.length === 0 && lowContrastPages.length === 0) {
-    console.log('\n✅ ALL VERIFICATION AUDITS PASSED WITH ZERO ISSUES!');
+    console.log('\n✓ ALL VERIFICATION AUDITS PASSED WITH ZERO ISSUES!');
   } else {
     process.exit(1);
   }

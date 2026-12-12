@@ -1,5 +1,5 @@
 
-/* ☕ THE GREATEST QUOTES: Vintage Café Napkin & Coaster Grid */
+/* ◡ THE GREATEST QUOTES: Vintage Café Napkin & Coaster Grid */
 .quotes-history-grid {
   display: grid;
   grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
@@ -160,7 +160,7 @@
   text-transform: uppercase;
 }
 
-/* ☕ Philosophers' Ledger Global Styles */
+/* ◡ Philosophers' Ledger Global Styles */
 .philosophers-ledger {
   background: var(--cream-dark, #FAF5EF) !important;
   border: 4px double #5D4037 !important;
@@ -213,7 +213,7 @@
 
 
 
-/* ☕ Theme Stamp inside Café Ledger */
+/* ◡ Theme Stamp inside Café Ledger */
 .quotes-theme-stamp {
   position: absolute;
   top: 15px;
@@ -272,7 +272,7 @@ body.theme-quotes-nostalgia {
   --quotes-theme-card-bg: #FFFDF9;
   --quotes-theme-accent: #9C4221;
   --quotes-theme-border: #D6EEF0;
-  --quotes-theme-watermark: "⏳";
+  --quotes-theme-watermark: "◷";
 }
 body.theme-quotes-parenting {
   --quotes-theme-bg: #F0FDF4;
@@ -280,7 +280,7 @@ body.theme-quotes-parenting {
   --quotes-theme-card-bg: #FFFFFF;
   --quotes-theme-accent: #276749;
   --quotes-theme-border: #CFEBED;
-  --quotes-theme-watermark: "🌱";
+  --quotes-theme-watermark: "❧";
 }
 body.theme-quotes-relationships {
   --quotes-theme-bg: #FAF5FF;
@@ -296,7 +296,7 @@ body.theme-quotes-justice {
   --quotes-theme-card-bg: #FFFFFF;
   --quotes-theme-accent: #975A16;
   --quotes-theme-border: #D0ECED;
-  --quotes-theme-watermark: "⚖️";
+  --quotes-theme-watermark: "⚖︎";
 }
 body.theme-quotes-empathy {
   --quotes-theme-bg: #F0FDFA;
@@ -354,7 +354,7 @@ body.theme-quotes-empathy .session-hero { background: #0B6E67 !important; }
 body.theme-quotes-existential .session-hero { background: #3B0764 !important; }
 body.theme-quotes-digital .session-hero { background: #065F46 !important; }
 
-/* ☕ Custom background watermarks */
+/* ◡ Custom background watermarks */
 body[class*="theme-quotes-"]::after {
   content: var(--quotes-theme-watermark, "📜") !important;
   position: fixed;

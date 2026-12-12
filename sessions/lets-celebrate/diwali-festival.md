@@ -55,14 +55,14 @@ warm_up:
 grammar_html: |-
     <div class="round-block grammar speaking-practice-block open" id="s-grammar">
   <div class="round-header speaking-practice-header" onclick="COSY.toggleRound('s-grammar')">
-  <span>🗣️ Speaking Practice : Telling Stories</span><span class="round-toggle">▲</span>
+  <span>❝ Speaking Practice : Telling Stories</span><span class="round-toggle">▲</span>
   </div>
   <div class="round-body speaking-practice-body" style="display:block;">
   <p class="round-instruction">Use the language in speech, not as a rule to analyse. Say your answer out loud, then make it longer.</p>
   <div class="speaking-task-grid">
-  <div class="speaking-task-card"><strong>🎯 First answer:</strong> <p>Describe a memorable holiday celebration from your childhood. What were you doing when it started, and what had your family prepared beforehand?</p></div>
-  <div class="speaking-task-card"><strong>🔁 Partner round:</strong> <p>Ask your partner the same question. Listen for one interesting phrase, then answer again with one new detail, one example, and one reason.</p></div>
-  <div class="speaking-task-card"><strong>⚡ 30-second stretch:</strong> <p>Say three more sentences about your own life on this topic. Use the target language naturally, and keep going if you make a mistake.</p></div>
+  <div class="speaking-task-card"><strong>◎ First answer:</strong> <p>Describe a memorable holiday celebration from your childhood. What were you doing when it started, and what had your family prepared beforehand?</p></div>
+  <div class="speaking-task-card"><strong>↻ Partner round:</strong> <p>Ask your partner the same question. Listen for one interesting phrase, then answer again with one new detail, one example, and one reason.</p></div>
+  <div class="speaking-task-card"><strong>↯ 30-second stretch:</strong> <p>Say three more sentences about your own life on this topic. Use the target language naturally, and keep going if you make a mistake.</p></div>
   </div>
   </div>
   </div>
@@ -95,25 +95,25 @@ lets_speak_together:
   title: 'Let''s Speak Together : Collaborative Activities'
   note: |-
     <div style="background: rgba(99, 102, 241, 0.03); border: 1px solid rgba(99, 102, 241, 0.2); padding: 1.25rem; border-radius: 12px; margin-bottom: 1.5rem; box-shadow: var(--shadow-sm);">
-    <h4 data-cms-id="h4-4-7a1d74" style="margin: 0 0 0.5rem 0; color: #4f46e5; display: flex; align-items: center; gap: 8px;">🎨 Activity 1: The Rangoli Collaborative Masterpiece</h4>
-    <p data-cms-id="p-9-dc6e31" style="margin: 0 0 1rem 0; font-size: 0.9rem; line-height: 1.5; color: var(--ink-soft);">
+    <h4 style="margin: 0 0 0.5rem 0; color: #4f46e5; display: flex; align-items: center; gap: 8px;">🎨 Activity 1: The Rangoli Collaborative Masterpiece</h4>
+    <p style="margin: 0 0 1rem 0; font-size: 0.9rem; line-height: 1.5; color: var(--ink-soft);">
     A Rangoli is a geometric floor design made to welcome guests. Together with your partner, choose the design elements, colors, and patterns for your communal Rangoli. Practice using narrative past tenses to describe the traditional patterns your families used to prepare:
     </p>
     <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 1rem; margin-top: 1rem;">
     <div style="background: #ffffff; border: 1px solid var(--border); border-radius: 8px; padding: 1rem; text-align: center; box-shadow: var(--shadow-sm);">
     <span style="font-size: 2rem;">🌀</span>
-    <h5 data-cms-id="h5-1-05bc77" style="margin: 0.5rem 0 0.25rem 0; font-size: 0.95rem;">Geometric Mandala</h5>
-    <p data-cms-id="p-10-2972e7" style="margin: 0; font-size: 0.8rem; color: var(--muted);">Representing cosmic harmony, symmetry, and infinite prosperity.</p>
+    <h5 style="margin: 0.5rem 0 0.25rem 0; font-size: 0.95rem;">Geometric Mandala</h5>
+    <p style="margin: 0; font-size: 0.8rem; color: var(--muted);">Representing cosmic harmony, symmetry, and infinite prosperity.</p>
     </div>
     <div style="background: #ffffff; border: 1px solid var(--border); border-radius: 8px; padding: 1rem; text-align: center; box-shadow: var(--shadow-sm);">
     <span style="font-size: 2rem;">🦚</span>
-    <h5 data-cms-id="h5-2-07b95f" style="margin: 0.5rem 0 0.25rem 0; font-size: 0.95rem;">Peacock Motif</h5>
-    <p data-cms-id="p-11-1893fc" style="margin: 0; font-size: 0.8rem; color: var(--muted);">A vibrant symbol of grace, luck, and natural beauty.</p>
+    <h5 style="margin: 0.5rem 0 0.25rem 0; font-size: 0.95rem;">Peacock Motif</h5>
+    <p style="margin: 0; font-size: 0.8rem; color: var(--muted);">A vibrant symbol of grace, luck, and natural beauty.</p>
     </div>
     <div style="background: #ffffff; border: 1px solid var(--border); border-radius: 8px; padding: 1rem; text-align: center; box-shadow: var(--shadow-sm);">
     <span style="font-size: 2rem;">🌸</span>
-    <h5 data-cms-id="h5-3-8abe83" style="margin: 0.5rem 0 0.25rem 0; font-size: 0.95rem;">Lotus Flower Base</h5>
-    <p data-cms-id="p-12-03176c" style="margin: 0; font-size: 0.8rem; color: var(--muted);">Symbolizing spiritual purity and a clean heart welcoming prosperity.</p>
+    <h5 style="margin: 0.5rem 0 0.25rem 0; font-size: 0.95rem;">Lotus Flower Base</h5>
+    <p style="margin: 0; font-size: 0.8rem; color: var(--muted);">Symbolizing spiritual purity and a clean heart welcoming prosperity.</p>
     </div>
     </div>
     </div>

@@ -5,7 +5,7 @@ breadcrumbs_current: 'Session 20: Resilience, Burnout & the Politics of Wellbein
 club_tag: B1–B2 Speaking Club
 date: 28 June 2027
 theme_class: theme-b1-b2-speaking
-decorator_icon: 🚀
+decorator_icon: ↗
 duration: 60 minutes
 languages: English
 level: Intermediate (B1–B2)

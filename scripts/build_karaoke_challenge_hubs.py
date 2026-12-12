@@ -199,7 +199,7 @@ def hub_main(page, page_path):
 {desc_html}
 <p style="margin-top:0.75rem;"><strong>{esc(labels['separate'])}</strong></p>
 </div>
-<h2 style="margin: 2rem 0 1rem; font-size: 1.5rem;">🎵 {esc(labels['sessions'])}</h2>
+<h2 style="margin: 2rem 0 1rem; font-size: 1.5rem;">♪ {esc(labels['sessions'])}</h2>
 <div style="display:grid; grid-template-columns:repeat(auto-fit, minmax(260px, 1fr)); gap:1.25rem;">
 {cards}
 </div>

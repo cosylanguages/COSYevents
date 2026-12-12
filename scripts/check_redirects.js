@@ -143,7 +143,7 @@ function main() {
 
   if (update) {
     fs.writeFileSync(BASELINE_PATH, serialize(stubs));
-    console.log(`✅ Recorded ${stubs.length} redirect stubs in data/redirect-stubs.json`);
+    console.log(`✓ Recorded ${stubs.length} redirect stubs in data/redirect-stubs.json`);
     if (problems.length) {
       console.log('\n⚠️  Unresolved targets (fix these before relying on the baseline):');
       problems.forEach((p) => console.log(`   - ${p}`));
@@ -153,7 +153,7 @@ function main() {
 
   const baseline = loadBaseline();
   if (!baseline) {
-    console.error('❌ Missing data/redirect-stubs.json. Run: npm run check-redirects -- --update');
+    console.error('✕ Missing data/redirect-stubs.json. Run: npm run check-redirects -- --update');
     process.exit(1);
   }
 
@@ -172,17 +172,17 @@ function main() {
   }
 
   if (problems.length) {
-    console.error('❌ Redirect stub problems:');
+    console.error('✕ Redirect stub problems:');
     problems.forEach((p) => console.error(`   - ${p}`));
   }
   if (drift.length) {
-    console.error('❌ Redirect stub inventory changed since the baseline was recorded:');
+    console.error('✕ Redirect stub inventory changed since the baseline was recorded:');
     drift.forEach((d) => console.error(`   - ${d}`));
     console.error('\n   If intentional, run: npm run check-redirects -- --update');
   }
   if (problems.length || drift.length) process.exit(1);
 
-  console.log(`✅ ${stubs.length} redirect stubs verified; every target resolves.`);
+  console.log(`✓ ${stubs.length} redirect stubs verified; every target resolves.`);
 }
 
 main();

@@ -68,7 +68,6 @@ Scripts marked with an npm name are exposed in `package.json`; the rest are run 
 | `test_event_filter.js` | `test-event-filter` | Tests event filtering |
 | `test_auth.js` | `test-auth` | Tests auth redirect and next-parameter validation |
 | `test_auth_e2e.js` | — | End-to-end auth across enabled and disabled modes |
-| `test_sso_cms.js` | `test-sso-cms` | Tests cross-domain SSO and CMS overrides |
 | `test_vocab_export.js` | `test-vocab-export` | Tests the vocabulary export |
 | `test_private_export.js` | `test:private-export` | Tests the private session export |
 | `test_round_trip.js` | — | Round-trip verification across 10 clubs, 50 sessions |

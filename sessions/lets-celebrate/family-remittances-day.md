@@ -12,7 +12,7 @@ level: Intermediate (B1)
 hero_background: 'linear-gradient(135deg, #BA7517, #5d3a0b);'
 description: <p>International Day of Family Remittances recognizes the crucial financial contribution that over 200 million migrant workers make to their families back home. This session explores the economic impact of these transfers on developing nations and the personal sacrifices made by those working abroad. We will discuss the challenges of migration, the importance of financial inclusion, and the future of global money transfers in a digital age.</p>
 celebrate_theme:
-  thematic_symbol: ✉️ International Day of Family Remittances Emblem
+  thematic_symbol: ✉︎ International Day of Family Remittances Emblem
   traditional_rituals: Sending financial support overseas, writing encouraging family letters
   signature_treat: Traditional family home-cooked recipes
   linguistic_focus: Expressing Support &amp; Subjunctive Wishes
@@ -54,14 +54,14 @@ warm_up:
 grammar_html: |-
     <div class="round-block grammar speaking-practice-block open" id="s-grammar">
   <div class="round-header speaking-practice-header" onclick="COSY.toggleRound('s-grammar')">
-  <span>🗣️ Speaking Practice : Support and Wishes</span><span class="round-toggle">▲</span>
+  <span>❝ Speaking Practice : Support and Wishes</span><span class="round-toggle">▲</span>
   </div>
   <div class="round-body speaking-practice-body" style="display:block;">
   <p class="round-instruction">Use the language in speech, not as a rule to analyse. Say your answer out loud, then make it longer.</p>
   <div class="speaking-task-grid">
-  <div class="speaking-task-card"><strong>🎯 First answer:</strong> <p>Share 3 wishes or hopes you have for your family's future financial stability and prosperity using 'I wish' and 'I hope' structures.</p></div>
-  <div class="speaking-task-card"><strong>🔁 Partner round:</strong> <p>Ask your partner the same question. Listen for one interesting phrase, then answer again with one new detail, one example, and one reason.</p></div>
-  <div class="speaking-task-card"><strong>⚡ 30-second stretch:</strong> <p>Say three more sentences about your own life on this topic. Use the target language naturally, and keep going if you make a mistake.</p></div>
+  <div class="speaking-task-card"><strong>◎ First answer:</strong> <p>Share 3 wishes or hopes you have for your family's future financial stability and prosperity using 'I wish' and 'I hope' structures.</p></div>
+  <div class="speaking-task-card"><strong>↻ Partner round:</strong> <p>Ask your partner the same question. Listen for one interesting phrase, then answer again with one new detail, one example, and one reason.</p></div>
+  <div class="speaking-task-card"><strong>↯ 30-second stretch:</strong> <p>Say three more sentences about your own life on this topic. Use the target language naturally, and keep going if you make a mistake.</p></div>
   </div>
   </div>
   </div>
@@ -94,25 +94,25 @@ lets_speak_together:
   title: 'Let''s Speak Together : Collaborative Activities'
   note: |-
     <div style="background: rgba(99, 102, 241, 0.03); border: 1px solid rgba(99, 102, 241, 0.2); padding: 1.25rem; border-radius: 12px; margin-bottom: 1.5rem; box-shadow: var(--shadow-sm);">
-    <h4 data-cms-id="h4-4-a1f5bc" style="margin: 0 0 0.5rem 0; color: #4f46e5; display: flex; align-items: center; gap: 8px;">🗺️ Activity 1: The Global Care Map</h4>
-    <p data-cms-id="p-9-75cb88" style="margin: 0 0 1rem 0; font-size: 0.9rem; line-height: 1.5; color: var(--ink-soft);">
+    <h4 style="margin: 0 0 0.5rem 0; color: #4f46e5; display: flex; align-items: center; gap: 8px;">🗺️ Activity 1: The Global Care Map</h4>
+    <p style="margin: 0 0 1rem 0; font-size: 0.9rem; line-height: 1.5; color: var(--ink-soft);">
     Remittances represent a flow of care across global borders. Together with your partner, evaluate the primary ways migrant workers connect with their families. Discuss how technology has simplified these connections. Practice using subjunctive wishes (<em>I wish my family lived...</em>, <em>It is crucial that...</em>):
     </p>
     <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 1rem; margin-top: 1rem;">
     <div style="background: #ffffff; border: 1px solid var(--border); border-radius: 8px; padding: 1rem; text-align: center; box-shadow: var(--shadow-sm);">
     <span style="font-size: 2rem;">📲</span>
-    <h5 data-cms-id="h5-1-3323a8" style="margin: 0.5rem 0 0.25rem 0; font-size: 0.95rem;">Instant Mobile Wallet</h5>
-    <p data-cms-id="p-10-64d60b" style="margin: 0; font-size: 0.8rem; color: var(--muted);">Promoting immediate <strong>financial inclusion</strong> with zero delays or heavy travel requirements.</p>
+    <h5 style="margin: 0.5rem 0 0.25rem 0; font-size: 0.95rem;">Instant Mobile Wallet</h5>
+    <p style="margin: 0; font-size: 0.8rem; color: var(--muted);">Promoting immediate <strong>financial inclusion</strong> with zero delays or heavy travel requirements.</p>
     </div>
     <div style="background: #ffffff; border: 1px solid var(--border); border-radius: 8px; padding: 1rem; text-align: center; box-shadow: var(--shadow-sm);">
-    <span style="font-size: 2rem;">✉️</span>
-    <h5 data-cms-id="h5-2-fad1f8" style="margin: 0.5rem 0 0.25rem 0; font-size: 0.95rem;">The Personal Letter</h5>
-    <p data-cms-id="p-11-2dffdb" style="margin: 0; font-size: 0.8rem; color: var(--muted);">A deep, handwritten emotional message that accompanies any financial transfer.</p>
+    <span style="font-size: 2rem;">✉︎</span>
+    <h5 style="margin: 0.5rem 0 0.25rem 0; font-size: 0.95rem;">The Personal Letter</h5>
+    <p style="margin: 0; font-size: 0.8rem; color: var(--muted);">A deep, handwritten emotional message that accompanies any financial transfer.</p>
     </div>
     <div style="background: #ffffff; border: 1px solid var(--border); border-radius: 8px; padding: 1rem; text-align: center; box-shadow: var(--shadow-sm);">
     <span style="font-size: 2rem;">🎁</span>
-    <h5 data-cms-id="h5-3-e9e7a9" style="margin: 0.5rem 0 0.25rem 0; font-size: 0.95rem;">Physical Box of Goods</h5>
-    <p data-cms-id="p-12-1b9f10" style="margin: 0; font-size: 0.8rem; color: var(--muted);">Filling a container with special snacks and clothes to send over cargo ships.</p>
+    <h5 style="margin: 0.5rem 0 0.25rem 0; font-size: 0.95rem;">Physical Box of Goods</h5>
+    <p style="margin: 0; font-size: 0.8rem; color: var(--muted);">Filling a container with special snacks and clothes to send over cargo ships.</p>
     </div>
     </div>
     </div>

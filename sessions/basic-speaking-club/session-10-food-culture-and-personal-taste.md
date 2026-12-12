@@ -5,7 +5,7 @@ breadcrumbs_current: 'Session 10: Food'
 club_tag: Basic Speaking Club
 date: 19 March 2027
 theme_class: theme-basic-speaking
-decorator_icon: 🌱
+decorator_icon: ❧
 duration: 60 minutes
 languages: English
 level: Beginner (A1)

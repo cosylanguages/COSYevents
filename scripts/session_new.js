@@ -167,7 +167,7 @@ function renderSessionPage(session, clubSlug, eventSlug) {
     <div id="session-content" aria-live="polite">Loading session…</div>
   </main>
   <script src="../../shared/js/session-renderer.js"></script>
-  <script src="../../shared/js/cosyevents-session.js"></script>
+  <script src="../../shared/js/cosyevents-session.js?v=20261212-4"></script>
   <script>
     (function () {
       var sessionUrl = '${jsonPath}';

@@ -5,7 +5,7 @@ breadcrumbs_current: 'Session 25: Travelling with Curiosity'
 club_tag: A2 Speaking Club
 date: 2 July 2027
 theme_class: theme-a2-speaking
-decorator_icon: 🌿
+decorator_icon: ❧
 duration: 60 minutes
 languages: English
 level: Elementary (A2)

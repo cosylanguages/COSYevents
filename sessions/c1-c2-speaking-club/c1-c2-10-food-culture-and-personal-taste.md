@@ -5,7 +5,7 @@ breadcrumbs_current: 'Session 10: Food, Identity & the Political Plate'
 club_tag: C1–C2 Speaking Club
 date: 17 May 2027
 theme_class: theme-c1-c2-speaking
-decorator_icon: 🧠
+decorator_icon: ◈
 duration: 60 minutes
 languages: English
 level: Advanced (C1–C2)

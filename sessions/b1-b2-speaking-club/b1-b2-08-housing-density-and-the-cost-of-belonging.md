@@ -5,7 +5,7 @@ breadcrumbs_current: 'Session 8: Housing, Density & the Cost of Belonging'
 club_tag: B1–B2 Speaking Club
 date: 5 April 2027
 theme_class: theme-b1-b2-speaking
-decorator_icon: 🚀
+decorator_icon: ↗
 duration: 60 minutes
 languages: English
 level: Intermediate (B1–B2)

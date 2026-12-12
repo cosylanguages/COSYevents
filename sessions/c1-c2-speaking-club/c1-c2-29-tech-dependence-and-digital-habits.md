@@ -5,7 +5,7 @@ breadcrumbs_current: 'Session 29: Attention Economies, Algorithms & Digital Mini
 club_tag: C1–C2 Speaking Club
 date: 27 September 2027
 theme_class: theme-c1-c2-speaking
-decorator_icon: 🧠
+decorator_icon: ◈
 duration: 60 minutes
 languages: English
 level: Advanced (C1–C2)

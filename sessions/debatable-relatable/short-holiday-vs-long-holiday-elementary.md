@@ -5,7 +5,7 @@ breadcrumbs_current: Short Holiday vs Long Holiday
 club_tag: Debatable &amp; Relatable
 date: 18 July 2026
 theme_class: theme-debate-holidays
-decorator_icon: 🎙️
+decorator_icon: ◉
 duration: 60 minutes
 languages: 🇬🇧 English
 level: Elementary (A2)
@@ -16,7 +16,7 @@ debate_duel:
   core_dilemma: Many short trips vs. one long vacation
   side_a: Short holidays are cheap and easy to plan.
   side_b: Long holidays let you completely relax.
-  thematic_symbol: 📅 Many short weekends vs. 🗓️ One long trip
+  thematic_symbol: ▦ Many short weekends vs. 🗓️ One long trip
 vocabulary:
   - word: 'Holiday'
     definition: 'A day of festivity or recreation when no work is done.'
@@ -56,14 +56,14 @@ warm_up:
 grammar_html: |-
     <div class="round-block grammar speaking-practice-block open" id="s-grammar">
   <div class="round-header speaking-practice-header" onclick="COSY.toggleRound('s-grammar')">
-  <span>🗣️ Speaking Practice : Holidays and Travel</span><span class="round-toggle">▲</span>
+  <span>❝ Speaking Practice : Holidays and Travel</span><span class="round-toggle">▲</span>
   </div>
   <div class="round-body speaking-practice-body" style="display:block;">
   <p class="round-instruction">Use the language in speech, not as a rule to analyse. Say your answer out loud, then make it longer.</p>
   <div class="speaking-task-grid">
-  <div class="speaking-task-card"><strong>🎯 First answer:</strong> <p>Talk for one minute about this topic. Give one example from your own life and explain why it matters to you.</p></div>
-  <div class="speaking-task-card"><strong>🔁 Partner round:</strong> <p>Ask your partner the same question. Listen for one interesting phrase, then answer again with one new detail, one example, and one reason.</p></div>
-  <div class="speaking-task-card"><strong>⚡ 30-second stretch:</strong> <p>Say three more sentences about your own life on this topic. Use the target language naturally, and keep going if you make a mistake.</p></div>
+  <div class="speaking-task-card"><strong>◎ First answer:</strong> <p>Talk for one minute about this topic. Give one example from your own life and explain why it matters to you.</p></div>
+  <div class="speaking-task-card"><strong>↻ Partner round:</strong> <p>Ask your partner the same question. Listen for one interesting phrase, then answer again with one new detail, one example, and one reason.</p></div>
+  <div class="speaking-task-card"><strong>↯ 30-second stretch:</strong> <p>Say three more sentences about your own life on this topic. Use the target language naturally, and keep going if you make a mistake.</p></div>
   </div>
   </div>
   </div>
@@ -95,12 +95,12 @@ round_1:
 lets_speak_together:
   title: Let's Speak Together
   note: |-
-    <p data-cms-id="p-8-66e216" class="round-note">Visual comparison: A small backpack for a weekend getaway vs a massive suitcase for a 3-week vacation.</p>
+    <p class="round-note">Visual comparison: A small backpack for a weekend getaway vs a massive suitcase for a 3-week vacation.</p>
     <div class="lst-grid" style="display:grid; grid-template-columns:1fr 1fr; gap:15px;">
     <div class="lst-item" style="text-align:center;"><span style="font-size:2.5rem;">🎒</span><div style="font-weight:600;">The Quick Backpack
     </div>
     </div>
-    <div class="lst-item" style="text-align:center;"><span style="font-size:2.5rem;">🔄</span><div style="font-weight:600;">A massive suitcase for a 3-week vacation</div></div>
+    <div class="lst-item" style="text-align:center;"><span style="font-size:2.5rem;">↺</span><div style="font-weight:600;">A massive suitcase for a 3-week vacation</div></div>
     </div>
 round_2:
   title: 'Round 2 : Disadvantages (A/B Ideas)'

@@ -5,14 +5,14 @@ breadcrumbs_current: Life With &amp; Without a Fridge
 club_tag: My Life With & Without
 date: 15 July 2025
 theme_class: theme-life-fridge
-decorator_icon: 🏡
+decorator_icon: ⌂
 duration: 60 minutes
 languages: 🇬🇧 🇫🇷 🇪🇸 🇮🇹 🇷🇺
 level: Intermediate (B1)
 hero_background: 'linear-gradient(135deg, #f39c12, #7e5109);'
 description: <p>The refrigerator is perhaps the most essential yet overlooked appliance in the modern home, fundamentally changing how we shop, eat, and live. This session examines the impact of food preservation on our daily routines and the global supply chain. We will imagine the logistical and health challenges of a life without artificial cooling and how it would return us to more traditional, local ways of consuming food.</p>
 life_ledger:
-  title: '⚖️ Dual-Perspective Balance Sheet: Fridge Life'
+  title: '⚖︎ Dual-Perspective Balance Sheet: Fridge Life'
   with_title: Presence (With)
   with_content: • Unprecedented food safety, preservation, and reduction of bacterial spoilage.<br>• Ability to bulk-buy and store fresh produce for multiple weeks.<br>• Tendency to over-purchase, leading to major domestic food waste.
   without_title: Absence (Without)
@@ -85,7 +85,7 @@ lets_speak_together:
     <div class="lst-item" style="text-align:center;"><span style="font-size:2.5rem;">🛒</span><div style="font-weight:600;">The Stocked Larder (With)
     </div>
     </div>
-    <div class="lst-item" style="text-align:center;"><span style="font-size:2.5rem;">🔄</span><div style="font-weight:600;">The Alternative</div></div>
+    <div class="lst-item" style="text-align:center;"><span style="font-size:2.5rem;">↺</span><div style="font-weight:600;">The Alternative</div></div>
     </div>
 round_2:
   title: 'Round 2 : My Life Without a Fridge'

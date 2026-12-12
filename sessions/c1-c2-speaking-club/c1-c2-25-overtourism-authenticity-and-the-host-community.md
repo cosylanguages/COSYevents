@@ -5,7 +5,7 @@ breadcrumbs_current: 'Session 25: Overtourism, Authenticity & the Host Community
 club_tag: C1–C2 Speaking Club
 date: 30 August 2027
 theme_class: theme-c1-c2-speaking
-decorator_icon: 🧠
+decorator_icon: ◈
 duration: 60 minutes
 languages: English
 level: Advanced (C1–C2)

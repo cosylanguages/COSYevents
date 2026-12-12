@@ -5,7 +5,7 @@ breadcrumbs_current: 'Session 11: Sharing Dishes & Splitting the Bill'
 club_tag: A2 Speaking Club
 date: 26 March 2027
 theme_class: theme-a2-speaking
-decorator_icon: 🌿
+decorator_icon: ❧
 duration: 60 minutes
 languages: English
 level: Elementary (A2)

@@ -5,7 +5,7 @@ breadcrumbs_current: 'Session 5: Looks and Glasses'
 club_tag: Basic Speaking Club
 date: 12 February 2027
 theme_class: theme-basic-speaking
-decorator_icon: 🌱
+decorator_icon: ❧
 duration: 60 minutes
 languages: English
 level: Beginner (A1)

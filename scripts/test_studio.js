@@ -178,4 +178,4 @@ assert.ok(!/localStorage\.(get|set)Item\(\s*['"]cosy_user/.test(studioSrc), 'stu
 assert.ok(!/userRole\s*=\s*['"]founder['"]/.test(studioSrc), 'founder role must never be assigned as a literal');
 console.log('PASS: studio auth is session-verified only.\n');
 
-console.log('All COSYevents Studio tests passed successfully! ✅');
+console.log('All COSYevents Studio tests passed successfully! ✓');

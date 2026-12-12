@@ -81,8 +81,8 @@ body[class*="theme-ifyouwere-"]::after {
 body.theme-ifyouwere-blind::after { content: "🕶️"; }
 body.theme-ifyouwere-deaf::after { content: "🔇"; }
 body.theme-ifyouwere-child-again::after { content: "👶"; }
-body.theme-ifyouwere-parent-to-yourself::after { content: "🧬"; }
-body.theme-ifyouwere-teacher::after { content: "🏫"; }
+body.theme-ifyouwere-parent-to-yourself::after { content: "⌬"; }
+body.theme-ifyouwere-teacher::after { content: "⌂"; }
 
 /* ---------------------------------------------------------------------
  * BRAND THEME OVERRIDE

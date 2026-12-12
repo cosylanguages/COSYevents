@@ -106,9 +106,8 @@ ecosystem**, never "the COSY ecosystem".
 
 `npm run check-brand-name` (part of `npm test`) fails on a bare "COSY" in
 user-visible copy: page text, `alt`/`title`/`aria-label`/`placeholder`/`content`
-attributes, JSON data and Markdown prose. Comments are ignored, and
-`shared/js/cms-editor.js` is skipped because it must stay byte-identical to
-COSYstudio's copy. Legacy naming is worth grepping for when a page looks off:
+attributes, JSON data and Markdown prose. Comments are ignored. Legacy naming is
+worth grepping for when a page looks off:
 `COSY Facilitator`, `COSY Passport`, `COSY Editorial Team` all shipped once.
 
 Titles take two shapes. A session deck is `Session 7: Switching Off After Work —
@@ -174,9 +173,7 @@ and that remap only reaches code that asks for a token; a hard-coded `#416b49`
 ignores it, which is exactly how half the site stayed green during the rebrand.
 
 `shared/vendor/` is excluded because it is a sha-pinned copy that still defines
-sage. Override it in the product layer, never in place. `shared/js/cms-editor.js`
-is excluded too: it must stay byte-identical to COSYstudio's copy
-(`cms-editor.lock.json`), so its colour changes upstream first.
+sage. Override it in the product layer, never in place.
 
 Dark neutrals are overridden in the same file. The canonical dark palette is
 green-tinted (`#181C18`, `#222B22`, `#E8F0E9`), so dark mode read as a green
@@ -198,8 +195,7 @@ so the type does not move.
 Heading order is a hard gate now: the migration finished, so
 `reports/heading-order-baseline.json` is `{}` and `check_heading_order.js` fails on
 any skip on any page. Re-levelling still means touching CSS that selects a heading
-by tag (`.meta-item h4`, `.footer-links-col h5`), and `data-cms-id` must be carried
-over so saved studio edits keep applying. When a page needs a heading that the
+by tag (`.meta-item h4`, `.footer-links-col h5`). When a page needs a heading that the
 visual design does not want, use `.sr-only` or a non-heading element rather than
 reintroducing a skip.
 
@@ -291,7 +287,9 @@ after it would have broken every embed.
 The nine loopable club tracks in `shared/audio/music/` were 166 kb/s stereo with a
 360x360 cover image in the ID3 tag: 46 MB in total, fetched by autoplay on every
 club page. They are now mono, 44.1 kHz, 96 kb/s, no cover art, 24 MB in total,
-with identical durations. The music plays quietly under speech, which is why the
+with identical durations. `club-music.js` sets `preload="none"` and lets `play()`
+fetch the chosen track on demand, so a page no longer pays 2-3 MB before the
+visitor starts the music. The music plays quietly under speech, which is why the
 drop is inaudible there; do not swap in a louder master without re-checking.
 
 `scripts/optimize_music.sh [bitrate]` does the re-encode (needs ffmpeg, or
@@ -320,18 +318,14 @@ meant an arbitrary future release executed on the page. Keep the vendored SDK
 at 2.110 or newer: older 2.x releases raise a Firefox-only Navigator LockManager
 error during auth initialization, even when the page is anonymous.
 
-The SDK is about 223 KB, so `shared/js/cms-boot.js` does not load it for readers. It
-asks `cms_page_overrides` whether this path carries stored edits and only then
-loads the SDK; a signed-in founder gets it immediately. Do not "simplify" that
-into a session check alone: `Cms.init` applies stored overrides for every
-visitor, so gating on a session would hide edited copy from readers.
+The SDK is about 223 KB and is loaded on demand by the auth surfaces, not on
+public pages.
 
 `npm run check-external-assets` also scans `.js`, because a loader can pull a CDN
 script by assigning `script.src` where no markup scan will see it.
-`shared/js/cms-boot.js` and `auth-sso.js` both fetched Supabase from jsDelivr
-that way for months after the vendoring, on every page that loads the founder
-CMS or the cross-site SSO. If you add a loader, point it at
-`shared/vendor/supabase.js`.
+`auth-sso.js` fetched Supabase from jsDelivr that way for months after the
+vendoring, on every page that loads the cross-site SSO. If you add a loader,
+point it at `shared/vendor/supabase.js`.
 
 Italic cuts live in `shared/fonts/` and are declared in
 `shared/css/product-fonts.css`, because the vendored `fonts.css` ships upright
@@ -486,10 +480,8 @@ alongside a live source.
 three hand-written cards against eighteen archived sessions, so the search box
 searched almost nothing.
 
-Cards take their `data-cms-id` from the event id (`h3-evt-2025-001`) instead of
-the positional keys the stamper assigns, so adding a session never renumbers
-the others. Ids must be unique; the build fails rather than emit two cards that
-edit as one. Finished calendar events arrive here through
+Event ids must be unique; the build fails rather than emit two cards that
+share one. Finished calendar events arrive here through
 `scripts/prune_past_events.py`.
 
 ## Method page
@@ -718,10 +710,6 @@ the title look through CSS, so they stay out of the outline. When a component's
 title tag changes, mirror the tag selector with the class selector in every
 theme and dark variant, or the title silently loses its styling.
 
-Round headers are exempt from CMS stamping (`SKIP_CLASS` in
-`scripts/lib/cms_stamp.js`): they carry the `onclick` collapse handler, and the
-editor's sanitizer would strip it on save.
-
 Club hubs list their sessions as cards. The card title is an `h3` under the hub's
 `h2`, and a card title that carries its own inline `font-size` must keep it: the
 user-agent size for `h3` is larger, so dropping the pin changes the card. Several
@@ -874,7 +862,6 @@ brings back a generic prompt. After regenerating karaoke pages, rerun:
 python3 scripts/rewrite_karaoke_challenges.py --force
 python3 scripts/rewrite_karaoke_challenges_localized.py --force
 python3 scripts/rewrite_karaoke_roots_localized.py --force
-node scripts/stamp_cms_ids.js
 ```
 
 The localized scripts preserve existing song-specific Round 1 questions and
@@ -889,8 +876,7 @@ to the last Round 1 item and the first Round 2 item, and replaces the vague
 `scripts/build_cinema_localized.py`, which now applies the same theme sentence;
 regenerate those pages with that script rather than editing them by hand. Part 2
 also names any target word its prompt would otherwise miss, so every round stays
-vocabulary-driven. After either change, run `node scripts/stamp_cms_ids.js` and
-`npm test`. `npm test` also runs `scripts/check_cinema_vocabulary.js`, which
+vocabulary-driven. After either change, run `npm test`. `npm test` also runs `scripts/check_cinema_vocabulary.js`, which
 keeps the rendered vocabulary grid in sync with `data/cinema-vocabulary.json`.
 `scripts/verify_cinema_scripts.py` now skips a film when its cached script is
 missing, so it no longer downgrades verified units. It still rewrites units for
@@ -1031,7 +1017,7 @@ has.
 
 Three things resist element-by-element translation and need the other maps: a
 grammar topic name arrives after the shared prefix rule has already run, so its
-per-deck key is the translated form (`⚡ Грамматика : Focus Adverbs`); the diary
+per-deck key is the translated form (`↯ Грамматика : Focus Adverbs`); the diary
 carousel quotes and the honesty commentary are string literals inside an inline
 `<script>`, which the `js` map replaces verbatim; and a drill's expected answers
 live in `data-answer` attributes, which the `attrs` map rewrites.

@@ -5,7 +5,7 @@ breadcrumbs_current: "Addicted to Drama"
 club_tag: "Mind Matters"
 date: "10 February 2027"
 theme_class: "theme-mind-drama"
-decorator_icon: "🎙️"
+decorator_icon: "◉"
 duration: "60 minutes"
 languages: "🇬🇧 English"
 level: "Intermediate (B1)"
@@ -75,7 +75,7 @@ lets_speak_together:
   title: "Let's Speak Together : The Integration Challenge"
   note: |
     <div style="background:#fff; border:1px solid #534AB7; border-radius:12px; padding:1.25rem; box-shadow: var(--shadow-sm);">
-    <h4 style="margin:0 0 0.75rem 0; color:#534AB7;">🗣️ The Speculative Therapy Roleplay:</h4>
+    <h4 style="margin:0 0 0.75rem 0; color:#534AB7;">❝ The Speculative Therapy Roleplay:</h4>
     <p style="margin:0 0 1rem 0; font-size:0.95rem; line-height:1.6; color:var(--ink);">
                   Work with your partner to analyze a fictional "drama addict" case study. One of you plays the patient, and the other plays the wise therapist.
                 </p>

@@ -26,13 +26,13 @@ ROOT = Path(__file__).resolve().parent.parent
 KARAOKE = ROOT / "sessions" / "karaoke-club"
 
 HEADER_RE = re.compile(
-    r"<span>\s*(?:✨\s*)?Stage 5:\s*Language Focus\s*</span>", re.I
+    r"<span>\s*(?:✧\s*)?Stage 5:\s*Language Focus\s*</span>", re.I
 )
 PRACTICE_RE = re.compile(
     r"(<strong[^>]*>)\s*Let['’]s Practise\s*:\s*Three Examples:\s*(</strong>)", re.I
 )
 GAUGE_TITLE_RE = re.compile(r'title="Language Focus \(10%\)"')
-GAUGE_LABEL_RE = re.compile(r"<span>\s*✨\s*Language Focus \(10%\)\s*</span>")
+GAUGE_LABEL_RE = re.compile(r"<span>\s*✧\s*Language Focus \(10%\)\s*</span>")
 H3_RE = re.compile(r"(<h3[^>]*>)(.*?)(</h3>)", re.S | re.I)
 P_RE = re.compile(r"(<p[^>]*>)(.*?)(</p>)", re.S | re.I)
 LI_RE = re.compile(r"(<li[^>]*>)(.*?)(</li>)", re.S | re.I)

@@ -653,7 +653,7 @@ async function main() {
   }
 
   fs.writeFileSync(OUTPUT_PATH, JSON.stringify(output, null, 2), 'utf-8');
-  console.log(`✅ Daily spotlights successfully written to ${OUTPUT_PATH}`);
+  console.log(`✓ Daily spotlights successfully written to ${OUTPUT_PATH}`);
 }
 
 if (require.main === module) {

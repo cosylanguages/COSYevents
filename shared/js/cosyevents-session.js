@@ -173,7 +173,7 @@
     if (!clubPath && !playing) return;
     if (window.COSYClubMusic || document.querySelector('script[data-cosy-club-music]')) return;
     var s = document.createElement('script');
-    s.setAttribute('src', root + 'shared/js/club-music.js');
+    s.setAttribute('src', root + 'shared/js/club-music.js?v=20261212-5');
     s.setAttribute('data-cosy-club-music', '');
     document.head.appendChild(s);
   })();
@@ -208,7 +208,7 @@
     }
   })();
 
-  // Dynamically ensure cosyevents-lang.js, cosy-auth.js, auth-sso.js, and cms-boot.js (founder editor) are loaded
+  // Dynamically ensure the language and auth scripts are available.
   if (!window.CosyLang && !document.querySelector('script[src*="cosyevents-lang.js"]')) {
     var langScript = document.createElement('script');
     langScript.src = root + 'shared/js/cosyevents-lang.js?v=20261211-6';
@@ -217,7 +217,7 @@
   }
   if (!window.CosyAuth && !document.querySelector('script[src*="cosy-auth.js"]')) {
     var authScript = document.createElement('script');
-    authScript.src = root + 'shared/js/cosy-auth.js';
+    authScript.src = root + 'shared/js/cosy-auth.js?v=20261211-1';
     authScript.defer = true;
     document.head.appendChild(authScript);
   }
@@ -226,12 +226,6 @@
     ssoScript.src = root + 'shared/js/auth-sso.js';
     ssoScript.defer = true;
     document.head.appendChild(ssoScript);
-  }
-  if (!window.__cosyCmsBoot && !document.querySelector('script[src*="cms-boot.js"]')) {
-    var cmsScript = document.createElement('script');
-    cmsScript.src = root + 'shared/js/cms-boot.js';
-    cmsScript.defer = true;
-    document.head.appendChild(cmsScript);
   }
 
   var DICTIONARY = {
@@ -270,11 +264,14 @@
       access_gate_body: 'This preview is free. Log in to open the discussion rounds and speaking tasks.',
       access_login_btn: 'Log in',
       access_locked: 'Locked',
+      poll_option: 'Option',
+      poll_votes: 'votes',
+      access_preview_end: 'Preview ends here',
       privacy_text: 'Privacy &amp; legal notice',
       ecosystem_note_part: 'Part of the',
       ecosystem_note_explore: 'Explore',
       lesson_converted: 'A self-study version is available on COSYplatform &rarr;',
-      lesson_planned: '⏳ A self-study version of this session is coming soon.',
+      lesson_planned: '◷ A self-study version of this session is coming soon.',
       nav_languages: 'Languages ',
       nav_practice: 'Free Practice ',
       nav_events: 'Events ',
@@ -291,7 +288,7 @@
       course_general: 'General Course ',
       course_spoken: 'Spoken Course ',
       course_exam: 'Exam Preparation ',
-      course_travelling: 'Travelling Course ✈',
+      course_travelling: 'Travelling Course ✈︎',
       course_professional: 'Professional Course ',
       course_relocation: 'Relocation Course ',
       footer_privacy: 'Privacy &amp; Safety ',
@@ -349,11 +346,14 @@
       access_gate_body: 'Cet aperçu est gratuit. Connectez-vous pour ouvrir les discussions et les tâches orales.',
       access_login_btn: 'Se connecter',
       access_locked: 'Verrouillé',
+      poll_option: 'Option',
+      poll_votes: 'votes',
+      access_preview_end: 'L’aperçu s’arrête ici',
       privacy_text: 'Politique de confidentialité &amp; mentions légales',
       ecosystem_note_part: 'Fait partie de l’écosystème',
       ecosystem_note_explore: 'Explorer',
       lesson_converted: 'Une version en autonomie est disponible sur COSYplatform &rarr;',
-      lesson_planned: '⏳ Une version en autonomie de cette session arrive bientôt.',
+      lesson_planned: '◷ Une version en autonomie de cette session arrive bientôt.',
       nav_languages: 'Langues ',
       nav_practice: 'Pratique libre ',
       nav_events: 'Événements ',
@@ -370,7 +370,7 @@
       course_general: 'Cours général ',
       course_spoken: 'Cours oral ',
       course_exam: 'Préparation aux examens ',
-      course_travelling: 'Cours pour voyager ✈',
+      course_travelling: 'Cours pour voyager ✈︎',
       course_professional: 'Cours professionnel ',
       course_relocation: 'Cours pour s’expatrier ',
       footer_privacy: 'Confidentialité et sécurité ',
@@ -428,11 +428,14 @@
       access_gate_body: 'Questa anteprima è gratuita. Accedi per aprire le discussioni e le attività orali.',
       access_login_btn: 'Accedi',
       access_locked: 'Bloccato',
+      poll_option: 'Opzione',
+      poll_votes: 'voti',
+      access_preview_end: 'L’anteprima finisce qui',
       privacy_text: 'Informativa sulla privacy &amp; note legali',
       ecosystem_note_part: 'Parte dell’ecosistema',
       ecosystem_note_explore: 'Esplora',
       lesson_converted: 'Una versione in autoapprendimento è disponibile su COSYplatform &rarr;',
-      lesson_planned: '⏳ Una versione in autoapprendimento di questa sessione arriverà presto.',
+      lesson_planned: '◷ Una versione in autoapprendimento di questa sessione arriverà presto.',
       nav_languages: 'Lingue ',
       nav_practice: 'Pratica libera ',
       nav_events: 'Eventi ',
@@ -449,7 +452,7 @@
       course_general: 'Corso generale ',
       course_spoken: 'Corso orale ',
       course_exam: 'Preparazione esami ',
-      course_travelling: 'Corso per viaggiare ✈',
+      course_travelling: 'Corso per viaggiare ✈︎',
       course_professional: 'Corso professionale ',
       course_relocation: 'Corso per il trasferimento ',
       footer_privacy: 'Privacy e sicurezza ',
@@ -507,11 +510,14 @@
       access_gate_body: 'Esta vista previa es gratuita. Inicia sesión para abrir las conversaciones y las tareas orales.',
       access_login_btn: 'Iniciar sesión',
       access_locked: 'Bloqueado',
+      poll_option: 'Opción',
+      poll_votes: 'votos',
+      access_preview_end: 'La vista previa termina aquí',
       privacy_text: 'Política de privacidad y aviso legal',
       ecosystem_note_part: 'Forma parte del ecosistema',
       ecosystem_note_explore: 'Explorar',
       lesson_converted: 'Una versión de autoestudio está disponible en COSYplatform &rarr;',
-      lesson_planned: '⏳ Una versión de autoestudio de esta sesión llegará pronto.',
+      lesson_planned: '◷ Una versión de autoestudio de esta sesión llegará pronto.',
       nav_languages: 'Idiomas ',
       nav_practice: 'Práctica libre ',
       nav_events: 'Eventos ',
@@ -528,7 +534,7 @@
       course_general: 'Curso general ',
       course_spoken: 'Curso oral ',
       course_exam: 'Preparación de exámenes ',
-      course_travelling: 'Curso para viajar ✈',
+      course_travelling: 'Curso para viajar ✈︎',
       course_professional: 'Curso profesional ',
       course_relocation: 'Curso para la reubicación ',
       footer_privacy: 'Privacidad y seguridad ',
@@ -586,11 +592,14 @@
       access_gate_body: 'Этот предварительный просмотр бесплатный. Войдите, чтобы открыть обсуждения и разговорные задания.',
       access_login_btn: 'Войти',
       access_locked: 'Закрыто',
+      poll_option: 'Вариант',
+      poll_votes: 'голосов',
+      access_preview_end: 'Предпросмотр заканчивается здесь',
       privacy_text: 'Политика конфиденциальности и правовая информация',
       ecosystem_note_part: 'Часть экосистемы',
       ecosystem_note_explore: 'Исследовать',
       lesson_converted: 'Версия для самостоятельной работы доступна на COSYplatform &rarr;',
-      lesson_planned: '⏳ Скоро появится версия этой сессии для самостоятельной работы.',
+      lesson_planned: '◷ Скоро появится версия этой сессии для самостоятельной работы.',
       nav_languages: 'Языки ',
       nav_practice: 'Свободная практика ',
       nav_events: 'Мероприятия ',
@@ -607,7 +616,7 @@
       course_general: 'Общий курс ',
       course_spoken: 'Разговорный курс ',
       course_exam: 'Подготовка к экзаменам ',
-      course_travelling: 'Курс для путешествий ✈',
+      course_travelling: 'Курс для путешествий ✈︎',
       course_professional: 'Профессиональный курс ',
       course_relocation: 'Курс для релокации ',
       footer_privacy: 'Конфиденциальность и безопасность ',
@@ -665,11 +674,14 @@
       access_gate_body: 'Αυτή η προεπισκόπηση είναι δωρεάν. Συνδεθείτε για να ανοίξετε τις συζητήσεις και τις προφορικές εργασίες.',
       access_login_btn: 'Σύνδεση',
       access_locked: 'Κλειδωμένο',
+      poll_option: 'Επιλογή',
+      poll_votes: 'ψήφοι',
+      access_preview_end: 'Η προεπισκόπηση τελειώνει εδώ',
       privacy_text: 'Πολιτική απορρήτου &amp; νομική σημείωση',
       ecosystem_note_part: 'Μέρος του οικοσυστήματος',
       ecosystem_note_explore: 'Εξερευνήστε',
       lesson_converted: 'Μια έκδοση αυτομελέτης είναι διαθέσιμη στο COSYplatform &rarr;',
-      lesson_planned: '⏳ Μια έκδοση αυτομελέτης αυτής της συνεδρίας έρχεται σύντομα.',
+      lesson_planned: '◷ Μια έκδοση αυτομελέτης αυτής της συνεδρίας έρχεται σύντομα.',
       nav_languages: 'Γλώσσες ',
       nav_practice: 'Ελεύθερη εξάσκηση ',
       nav_events: 'Εκδηλώσεις ',
@@ -686,7 +698,7 @@
       course_general: 'Γενικό μάθημα ',
       course_spoken: 'Μάθημα προφορικού λόγου ',
       course_exam: 'Προετοιμασία εξετάσεων ',
-      course_travelling: 'Μάθημα για ταξίδια ✈',
+      course_travelling: 'Μάθημα για ταξίδια ✈︎',
       course_professional: 'Επαγγελματικό μάθημα ',
       course_relocation: 'Μάθημα για μετεγκατάσταση ',
       footer_privacy: 'Απόρρητο και ασφάλεια ',
@@ -1121,6 +1133,8 @@
       shortTitle = shortTitle.replace(/^Round\s+\d+\s*(?:[—–-]|:)\s*/i, '');
       shortTitle = shortTitle.split(/\s+[—–-]\s+/)[0];
       shortTitle = shortTitle.split(/\s*[:+]\s*/)[0].trim();
+      shortTitle = shortTitle.replace(/^Real-life\s+/i, '').replace(/^Outro\s*&\s*/i, '');
+      if (shortTitle) shortTitle = shortTitle.charAt(0).toUpperCase() + shortTitle.slice(1);
       if (!shortTitle) shortTitle = s.title.trim();
       if (shortTitle.length > 25) shortTitle = shortTitle.substring(0, 22) + '...';
       return '<button type="button" class="ce-slide-tab ' + (idx === 0 ? 'active' : '') + '" data-slide-goto="' + idx + '">' +
@@ -1143,7 +1157,7 @@
       '</div>' +
       '<div class="ce-slide-deck-footer">' +
         '<button type="button" class="ce-slide-nav-btn ce-prev-btn" disabled>' + t('prev_btn') + '</button>' +
-        '<span class="ce-slide-counter">' + t('slide_counter_prefix') + ' <strong class="ce-curr-num">1</strong> ' + t('slide_counter_of') + ' ' + slides.length + '</span>' +
+        '<span class="ce-slide-counter" aria-live="polite">' + t('slide_counter_prefix') + ' <strong class="ce-curr-num">1</strong> ' + t('slide_counter_of') + ' ' + slides.length + '</span>' +
         '<button type="button" class="ce-slide-nav-btn ce-next-btn">' + t('next_btn') + '</button>' +
         '<button type="button" class="ce-slide-fs-btn" title="' + t('fullscreen_title') + '">' + t('fullscreen_btn') + '</button>' +
       '</div>';
@@ -1175,7 +1189,7 @@
 
     var prevBtn = deckControls.querySelector('.ce-prev-btn');
     var nextBtn = deckControls.querySelector('.ce-next-btn');
-    var counterNum = deckControls.querySelector('.ce-curr-num');
+    var counter = deckControls.querySelector('.ce-slide-counter');
     var progressFill = deckControls.querySelector('.ce-slide-progress-fill');
     var slidesBtn = deckControls.querySelector('.ce-btn-slides');
     var scrollBtn = deckControls.querySelector('.ce-btn-scroll');
@@ -1208,6 +1222,7 @@
       accessGate.className = 'ce-access-gate';
       accessGate.setAttribute('role', 'region');
       accessGate.setAttribute('aria-label', t('access_gate_title'));
+      accessGate.setAttribute('tabindex', '-1');
 
       var title = document.createElement('p');
       title.className = 'ce-access-gate-title';
@@ -1265,10 +1280,13 @@
           lock = document.createElement('span');
           lock.className = 'ce-tab-lock';
           lock.textContent = '';
+          lock.setAttribute('role', 'img');
           lock.setAttribute('aria-label', t('access_locked'));
           tab.appendChild(lock);
+          tab.title = t('access_locked');
         } else if (!lockedTab && lock) {
           lock.remove();
+          tab.removeAttribute('title');
         }
       });
     }
@@ -1281,6 +1299,7 @@
       scrollBtn.classList.remove('active');
       updateSlideDisplay();
       accessGate.scrollIntoView({ behavior: 'smooth', block: 'center' });
+      try { accessGate.focus({ preventScroll: true }); } catch (e) { accessGate.focus(); }
     }
 
     function refreshAccessState() {
@@ -1289,6 +1308,18 @@
         accessGateActive = true;
       }
       updateSlideDisplay();
+    }
+
+    function renderCounter(gate) {
+      if (gate) {
+        counter.textContent = t('access_preview_end');
+        prevBtn.disabled = true;
+        nextBtn.disabled = true;
+        return;
+      }
+      counter.innerHTML = t('slide_counter_prefix') + ' <strong class="ce-curr-num">' + (currentSlideIndex + 1) + '</strong> ' + t('slide_counter_of') + ' ' + slides.length;
+      prevBtn.disabled = currentSlideIndex === 0;
+      nextBtn.disabled = currentSlideIndex === slides.length - 1;
     }
 
     function updateSlideDisplay() {
@@ -1302,6 +1333,7 @@
             if (body) body.style.display = 'block';
           }
         });
+        renderCounter(false);
         applyAccessVisibility();
         return;
       }
@@ -1338,15 +1370,12 @@
         }
       });
 
-      // Update Navigation Buttons & Counter
-      prevBtn.disabled = currentSlideIndex === 0;
-      nextBtn.disabled = currentSlideIndex === slides.length - 1;
-      counterNum.textContent = currentSlideIndex + 1;
+      renderCounter(accessGateActive);
       progressFill.style.width = Math.round((currentSlideIndex + 1) / slides.length * 100) + '%';
       applyAccessVisibility();
     }
 
-    function goToSlide(idx) {
+    function goToSlide(idx, focusContent) {
       if (idx < 0 || idx >= slides.length) return;
       if (!accessUnlocked && !slides[idx].free) {
         showAccessGate();
@@ -1361,7 +1390,13 @@
       currentSlideIndex = idx;
       updateSlideDisplay();
 
-      deckControls.scrollIntoView({ behavior: 'smooth', block: 'start' });
+      if (focusContent) {
+        var target = slides[currentSlideIndex].element;
+        var top = target.getBoundingClientRect().top + window.scrollY - 72;
+        window.scrollTo({ top: Math.max(0, top), behavior: 'smooth' });
+      } else {
+        deckControls.scrollIntoView({ behavior: 'smooth', block: 'start' });
+      }
     }
 
     buildAccessGate();
@@ -1375,7 +1410,7 @@
           scrollBtn.classList.remove('active');
         }
         var idx = parseInt(tab.getAttribute('data-slide-goto'), 10);
-        goToSlide(idx);
+        goToSlide(idx, true);
       });
     });
 
@@ -1497,7 +1532,7 @@
     }
     if (document.querySelector('script[src*="section-rail.js"]')) return;
     var script = document.createElement('script');
-    script.src = root + 'shared/js/section-rail.js?v=20261211-1';
+    script.src = root + 'shared/js/section-rail.js?v=20261212-1';
     script.defer = true;
     script.onload = function () {
       if (window.CosySectionRail) window.CosySectionRail.init();
@@ -1752,11 +1787,11 @@
 
     // 3. Transform Interlude Flash Debate & Vote into Interactive Poll Widget
     var lstBlock = document.querySelector('#s-lst .round-body');
-    if (lstBlock && !lstBlock.querySelector('.edv-poll-container')) {
+    if (lstBlock && !lstBlock.querySelector('.edv-poll-container') && !lstBlock.querySelector('.ranker-container')) {
       var optADiv = null;
       var optBDiv = null;
       var gridChild = lstBlock.querySelector('div[style*="grid"]');
-      if (gridChild && gridChild.children.length >= 2) {
+      if (gridChild && !gridChild.querySelector('.rank-card') && gridChild.children.length >= 2) {
         optADiv = gridChild.children[0];
         optBDiv = gridChild.children[1];
       }
@@ -1776,7 +1811,7 @@
 
         var tag = document.createElement('span');
         tag.className = 'edv-poll-tag';
-        tag.textContent = 'Option ' + letter;
+        tag.textContent = t('poll_option') + ' ' + letter;
 
         var title = document.createElement('div');
         title.className = 'edv-poll-title';
@@ -1808,17 +1843,29 @@
       var cardObjA = createPollCard('A', textA, votesA, true);
       var cardObjB = createPollCard('B', textB, votesB, false);
 
+      function pollVotesText(n) {
+        var lang = (document.documentElement.lang || 'en').slice(0, 2);
+        if (lang === 'ru') {
+          var n10 = n % 10;
+          var n100 = n % 100;
+          if (n10 === 1 && n100 !== 11) return n + ' голос';
+          if (n10 >= 2 && n10 <= 4 && (n100 < 12 || n100 > 14)) return n + ' голоса';
+          return n + ' голосов';
+        }
+        return n + ' ' + t('poll_votes');
+      }
+
       function updatePollUI() {
         var total = votesA + votesB;
         var pctA = total > 0 ? Math.round((votesA / total) * 100) : 50;
         var pctB = 100 - pctA;
 
         cardObjA.fill.style.width = pctA + '%';
-        cardObjA.voteCount.textContent = votesA + ' votes';
+        cardObjA.voteCount.textContent = pollVotesText(votesA);
         cardObjA.percent.textContent = pctA + '%';
 
         cardObjB.fill.style.width = pctB + '%';
-        cardObjB.voteCount.textContent = votesB + ' votes';
+        cardObjB.voteCount.textContent = pollVotesText(votesB);
         cardObjB.percent.textContent = pctB + '%';
       }
 
@@ -1980,6 +2027,16 @@
       btn.setAttribute('aria-hidden', 'true');
     }
   }
+
+
+  function syncFloatControls() {
+    var body = document.body;
+    if (!body || !body.classList || typeof body.classList.toggle !== 'function') return;
+    body.classList.add('ce-dock-ready');
+    body.classList.toggle('ce-scrolled', window.scrollY > 240);
+  }
+  window.addEventListener('scroll', syncFloatControls, { passive: true });
+  syncFloatControls();
 
   window.initSlideDeck = initSlideDeck;
   window.initClassroomWidgets = initClassroomWidgets;

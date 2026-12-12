@@ -375,6 +375,21 @@
           const now = new Date();
           currentMonth = now.getMonth();
           currentYear = now.getFullYear();
+          // A calendar that opens on an empty month reads as "nothing scheduled".
+          // If the current month has no upcoming event, open the next month that does.
+          const upcoming = allEvents
+            .map(evt => ({ evt, utc: parseParisDateTime(evt.date, evt.time) }))
+            .filter(item => item.utc && item.utc >= now)
+            .sort((a, b) => a.utc - b.utc);
+          const hasCurrentMonth = upcoming.some(item => {
+            const d = new Date(item.evt.date + 'T12:00:00');
+            return d.getMonth() === currentMonth && d.getFullYear() === currentYear;
+          });
+          if (!hasCurrentMonth && upcoming.length) {
+            const next = new Date(upcoming[0].evt.date + 'T12:00:00');
+            currentMonth = next.getMonth();
+            currentYear = next.getFullYear();
+          }
           render();
         })
         .catch(err => {
@@ -659,6 +674,7 @@
         const titleText = getEventField(evt, 'title');
         const textContent = `${evt.time} ${titleText}`;
         marker.textContent = textContent;
+        marker.title = textContent;
 
         const langText = formatEventLanguage(evt.language || '');
         const ariaLabelText = `${evt.time} ${evt.host || ''} - ${titleText}, ${langText} ${evt.level || ''}${isEnded ? ' (' + t('event_ended_badge') + ')' : ''}`.trim();
@@ -878,7 +894,7 @@
 
     if (title) title.textContent = titleText;
     if (meta) {
-      const endedBadge = isEnded ? `<span class="pill-sm seat-pill-low" style="background:#FFF3CD; color:#856404; font-weight:700;">⌛ ${escapeHtml(t('event_ended_badge'))}</span>` : '';
+      const endedBadge = isEnded ? `<span class="pill-sm seat-pill-low" style="background:#FFF3CD; color:#856404; font-weight:700;">◷ ${escapeHtml(t('event_ended_badge'))}</span>` : '';
       meta.innerHTML = `
         <span class="type-pill badge-${escapeAttribute(evt.type)}">${escapeHtml(formatTypeLabel(evt.type))}</span>
         <span class="pill-sm">${escapeHtml(formatEventLanguage(evt.language || ''))}</span>

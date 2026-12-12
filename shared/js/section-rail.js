@@ -136,6 +136,11 @@
         if (rect.height && rect.top <= line) current = item;
       });
       if (!current && dots.length) current = dots[0];
+      // At the bottom the last section may sit above the reading line because
+      // the footer fills the rest of the viewport; keep its dot active anyway.
+      if (dots.length && window.innerHeight + window.scrollY >= document.documentElement.scrollHeight - 2) {
+        current = dots[dots.length - 1];
+      }
       dots.forEach(function (item) {
         var on = item === current;
         item.btn.classList.toggle('active', on);
@@ -148,6 +153,17 @@
       queued = true;
       window.requestAnimationFrame(updateActive);
     };
+
+    if (document.querySelector('.ev-brand[data-ecosystem-trigger], .ce-nav-brand[data-ecosystem-trigger], .cosy-global-ecosystem')) {
+      var syncDock = function () {
+        var body = document.body;
+        if (!body || !body.classList) return;
+        body.classList.add('ce-dock-ready');
+        body.classList.toggle('ce-scrolled', window.scrollY > 240);
+      };
+      window.addEventListener('scroll', syncDock, { passive: true });
+      syncDock();
+    }
 
     window.addEventListener('scroll', queueUpdate, { passive: true });
     window.addEventListener('resize', queueUpdate, { passive: true });

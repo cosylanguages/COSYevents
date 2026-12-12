@@ -818,3 +818,11 @@ body.ce-has-float-controls footer { padding-bottom: 7rem; }
   .calc-chip-item { flex-wrap: wrap; }
   .calc-chip-select { width: 100%; }
 }
+
+/* The fixed section rail sits over the right edge of the hero card at 1240px
+   and above. Reserve its gutter so the card keeps its rounded corner. */
+@media (min-width: 1240px) {
+  body.has-section-rail .ev-hero-inner {
+    padding-right: 4.5rem;
+  }
+}

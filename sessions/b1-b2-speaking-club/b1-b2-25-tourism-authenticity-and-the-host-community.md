@@ -5,7 +5,7 @@ breadcrumbs_current: 'Session 25: Tourism, Authenticity & the Host Community'
 club_tag: B1–B2 Speaking Club
 date: 2 August 2027
 theme_class: theme-b1-b2-speaking
-decorator_icon: 🚀
+decorator_icon: ↗
 duration: 60 minutes
 languages: English
 level: Intermediate (B1–B2)

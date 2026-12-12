@@ -5,7 +5,7 @@ breadcrumbs_current: 'Session 11: Restaurants'
 club_tag: Basic Speaking Club
 date: 26 March 2027
 theme_class: theme-basic-speaking
-decorator_icon: 🌱
+decorator_icon: ❧
 duration: 60 minutes
 languages: English
 level: Beginner (A1)

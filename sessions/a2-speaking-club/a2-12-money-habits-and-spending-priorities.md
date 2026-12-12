@@ -5,7 +5,7 @@ breadcrumbs_current: 'Session 12: Saving, Spending & Enjoying Money'
 club_tag: A2 Speaking Club
 date: 2 April 2027
 theme_class: theme-a2-speaking
-decorator_icon: 🌿
+decorator_icon: ❧
 duration: 60 minutes
 languages: English
 level: Elementary (A2)

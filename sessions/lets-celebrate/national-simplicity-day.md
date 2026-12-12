@@ -5,7 +5,7 @@ breadcrumbs_current: National Simplicity Day
 club_tag: Let's Celebrate
 date: 12 July 2026
 theme_class: theme-celebrate-simplicity
-decorator_icon: 🌍
+decorator_icon: ⊕
 duration: 60 minutes
 languages: 🇬🇧 🇫🇷 🇪🇸 🇮🇹 🇷🇺
 level: Beginner (A1)
@@ -55,14 +55,14 @@ warm_up:
 grammar_html: |-
     <div class="round-block grammar speaking-practice-block open" id="s-grammar">
   <div class="round-header speaking-practice-header" onclick="COSY.toggleRound('s-grammar')">
-  <span>🗣️ Speaking Practice : Talking About Your Routine</span><span class="round-toggle">▲</span>
+  <span>❝ Speaking Practice : Talking About Your Routine</span><span class="round-toggle">▲</span>
   </div>
   <div class="round-body speaking-practice-body" style="display:block;">
   <p class="round-instruction">Use the language in speech, not as a rule to analyse. Say your answer out loud, then make it longer.</p>
   <div class="speaking-task-grid">
-  <div class="speaking-task-card"><strong>🎯 First answer:</strong> <p>Describe your daily morning routine to your partner in 3 simple sentences using the Simple Present tense.</p></div>
-  <div class="speaking-task-card"><strong>🔁 Partner round:</strong> <p>Ask your partner the same question. Listen for one interesting phrase, then answer again with one new detail, one example, and one reason.</p></div>
-  <div class="speaking-task-card"><strong>⚡ 30-second stretch:</strong> <p>Say three more sentences about your own life on this topic. Use the target language naturally, and keep going if you make a mistake.</p></div>
+  <div class="speaking-task-card"><strong>◎ First answer:</strong> <p>Describe your daily morning routine to your partner in 3 simple sentences using the Simple Present tense.</p></div>
+  <div class="speaking-task-card"><strong>↻ Partner round:</strong> <p>Ask your partner the same question. Listen for one interesting phrase, then answer again with one new detail, one example, and one reason.</p></div>
+  <div class="speaking-task-card"><strong>↯ 30-second stretch:</strong> <p>Say three more sentences about your own life on this topic. Use the target language naturally, and keep going if you make a mistake.</p></div>
   </div>
   </div>
   </div>
@@ -95,20 +95,20 @@ lets_speak_together:
   title: 'Let''s Speak Together : Collaborative Activities'
   note: |-
     <div style="background: rgba(99, 102, 241, 0.03); border: 1px solid rgba(99, 102, 241, 0.2); padding: 1.25rem; border-radius: 12px; margin-bottom: 1.5rem; box-shadow: var(--shadow-sm);">
-    <h4 data-cms-id="h4-4-e33e3f" style="margin: 0 0 0.5rem 0; color: #4f46e5; display: flex; align-items: center; gap: 8px;">🌀 Activity 1: Minimalist Desk vs Cluttered Desk</h4>
-    <p data-cms-id="p-9-f349b8" style="margin: 0 0 1rem 0; font-size: 0.9rem; line-height: 1.5; color: var(--ink-soft);">
+    <h4 style="margin: 0 0 0.5rem 0; color: #4f46e5; display: flex; align-items: center; gap: 8px;">🌀 Activity 1: Minimalist Desk vs Cluttered Desk</h4>
+    <p style="margin: 0 0 1rem 0; font-size: 0.9rem; line-height: 1.5; color: var(--ink-soft);">
     Where do you work best? Together with your partner, compare these two physical workspaces. Talk about what is on each desk. Practice using the Simple Present tense (<em>I see...</em>, <em>I prefer...</em>):
     </p>
     <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 1rem; margin-top: 1rem;">
     <div style="background: #ffffff; border: 1px solid var(--border); border-radius: 8px; padding: 1rem; text-align: center; box-shadow: var(--shadow-sm);">
-    <span style="font-size: 2rem;">📅</span>
-    <h5 data-cms-id="h5-1-3a6f1d" style="margin: 0.5rem 0 0.25rem 0; font-size: 0.95rem;">📅 The Perfect Plan (Minimalist)</h5>
-    <p data-cms-id="p-10-bb1ffd" style="margin: 0; font-size: 0.8rem; color: var(--muted);">Only a single laptop, a glass of water, and absolute quiet focus.</p>
+    <span style="font-size: 2rem;">▦</span>
+    <h5 style="margin: 0.5rem 0 0.25rem 0; font-size: 0.95rem;">▦ The Perfect Plan (Minimalist)</h5>
+    <p style="margin: 0; font-size: 0.8rem; color: var(--muted);">Only a single laptop, a glass of water, and absolute quiet focus.</p>
     </div>
     <div style="background: #ffffff; border: 1px solid var(--border); border-radius: 8px; padding: 1rem; text-align: center; box-shadow: var(--shadow-sm);">
     <span style="font-size: 2rem;">🌀</span>
-    <h5 data-cms-id="h5-2-1d99f2" style="margin: 0.5rem 0 0.25rem 0; font-size: 0.95rem;">🌀 The Happy Accident (Cluttered)</h5>
-    <p data-cms-id="p-11-14b817" style="margin: 0; font-size: 0.8rem; color: var(--muted);">Filled with colorful markers, notebooks, coffee cups, and spontaneous ideas.</p>
+    <h5 style="margin: 0.5rem 0 0.25rem 0; font-size: 0.95rem;">🌀 The Happy Accident (Cluttered)</h5>
+    <p style="margin: 0; font-size: 0.8rem; color: var(--muted);">Filled with colorful markers, notebooks, coffee cups, and spontaneous ideas.</p>
     </div>
     </div>
     </div>

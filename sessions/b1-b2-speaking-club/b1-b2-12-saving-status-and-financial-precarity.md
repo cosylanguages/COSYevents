@@ -5,7 +5,7 @@ breadcrumbs_current: 'Session 12: Saving, Status & Financial Precarity'
 club_tag: B1–B2 Speaking Club
 date: 3 May 2027
 theme_class: theme-b1-b2-speaking
-decorator_icon: 🚀
+decorator_icon: ↗
 duration: 60 minutes
 languages: English
 level: Intermediate (B1–B2)

@@ -73,6 +73,7 @@ const flush = () => new Promise((r) => setImmediate(r));
     assert.equal(e1.audios[0].paused, false);
     assert.equal(e1.audios[0].volume, 0.15);
     assert.equal(e1.audios[0].loop, false, 'must not loop a single track, or the playlist never advances');
+    assert.equal(e1.audios[0].preload, 'none', 'must not fetch a multi-megabyte track before playback');
     assert.equal(e1.store.get('cosy_wonder_music_playing'), 'true');
   });
 

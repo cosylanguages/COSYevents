@@ -5,7 +5,7 @@ breadcrumbs_current: 'Session 3: Time and Appointments'
 club_tag: Basic Speaking Club
 date: 29 January 2027
 theme_class: theme-basic-speaking
-decorator_icon: 🌱
+decorator_icon: ❧
 duration: 60 minutes
 languages: English
 level: Beginner (A1)

@@ -13,8 +13,6 @@ const parse5 = require('parse5');
 
 const ROOT = path.resolve(__dirname, '..');
 const SKIP_DIRS = new Set(['node_modules', '.git', 'test-results', 'playwright-report', '.agent_tmp']);
-// cms-editor.js must stay byte-identical to COSYstudio's copy (cms-editor.lock.json).
-const SKIP_FILES = new Set(['shared/js/cms-editor.js']);
 const PRODUCTS = ['languages', 'events', 'games', 'practice', 'platform', 'data', 'tools',
   'magazine', 'manuals', 'studio', 'passport', 'auth', 'clubmusic', 'vocab'];
 const ATTRIBUTES = new Set(['alt', 'title', 'aria-label', 'placeholder', 'content', 'value', 'label']);
@@ -114,7 +112,6 @@ const comments = [];
 
 for (const file of files) {
   const rel = path.relative(ROOT, file).split(path.sep).join('/');
-  if (SKIP_FILES.has(rel)) continue;
   const source = fs.readFileSync(file, 'utf8');
   if (!source.includes('COSY')) continue;
   if (file.endsWith('.html')) {
@@ -142,4 +139,4 @@ if (failures) {
   console.log(`use "COSYlanguages", or a product name such as ${PRODUCTS.slice(0, 3).map((p) => 'COSY' + p).join(', ')}.`);
   process.exit(1);
 }
-console.log(`✅ Brand name: no bare "COSY" in user-visible copy across ${files.length} files.`);
+console.log(`✓ Brand name: no bare "COSY" in user-visible copy across ${files.length} files.`);

@@ -602,12 +602,12 @@ body[class*="theme-science"]::after {
 /* ─── Science Club Thematic Watermarks ─── */
 body.theme-science-fingers::after { content: "🖐️"; }
 body.theme-science-spider::after { content: "🕷️"; }
-body.theme-science-sensory::after { content: "⚡"; }
+body.theme-science-sensory::after { content: "↯"; }
 body.theme-science-climate::after { content: "🌡️"; }
 body.theme-science-ozempic::after { content: "💊"; }
 body.theme-science-animal::after { content: "🦜"; }
-body.theme-science-hidden::after { content: "🧬"; }
-body.theme-science-brain90::after { content: "🧠"; }
+body.theme-science-hidden::after { content: "⌬"; }
+body.theme-science-brain90::after { content: "◈"; }
 body.theme-science-football::after { content: "⚽"; }
 body.theme-science-aibrain::after { content: "🤖"; }
 body.theme-science-museums::after { content: "🏛️"; }
@@ -615,13 +615,13 @@ body.theme-science-dementia::after { content: "🏘️"; }
 body.theme-science-grandmother::after { content: "👵"; }
 body.theme-science-creative::after { content: "💡"; }
 body.theme-science-grandparents::after { content: "👴"; }
-body.theme-science-handedness::after { content: "✍️"; }
+body.theme-science-handedness::after { content: "✎"; }
 body.theme-science-delusion::after { content: "🔮"; }
-body.theme-science-impersonation::after { content: "👤"; }
+body.theme-science-impersonation::after { content: "◉"; }
 body.theme-science-fusion::after { content: "⚛️"; }
-body.theme-science-losing::after { content: "🗣️"; }
-body.theme-science-social::after { content: "👥"; }
-body.theme-science-mendelian::after { content: "🧬"; }
+body.theme-science-losing::after { content: "❝"; }
+body.theme-science-social::after { content: "◉"; }
+body.theme-science-mendelian::after { content: "⌬"; }
 body.theme-science-vliyanie::after { content: "📢"; }
 body.theme-science-laughter::after { content: "🐒"; }
 body.theme-science-obesity::after { content: "🍽️"; }

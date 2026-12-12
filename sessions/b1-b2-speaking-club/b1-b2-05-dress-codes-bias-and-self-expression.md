@@ -5,7 +5,7 @@ breadcrumbs_current: 'Session 5: Dress Codes, Bias & Self-Expression'
 club_tag: B1–B2 Speaking Club
 date: 15 March 2027
 theme_class: theme-b1-b2-speaking
-decorator_icon: 🚀
+decorator_icon: ↗
 duration: 60 minutes
 languages: English
 level: Intermediate (B1–B2)

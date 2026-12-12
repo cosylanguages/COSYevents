@@ -267,10 +267,10 @@ async function runBrowser(name) {
     check(pageErrors.length === 0, `${name}: page errors: ${pageErrors.slice(0, 3).join(' | ')}`);
     check(consoleErrors.length === 0, `${name}: console errors: ${consoleErrors.slice(0, 3).join(' | ')}`);
     check(badResponses.length === 0, `${name}: HTTP errors: ${badResponses.slice(0, 3).join(' | ')}`);
-    console.log(`✅ ${name}: calculator, rail, player, Media Session and localized directory`);
+    console.log(`✓ ${name}: calculator, rail, player, Media Session and localized directory`);
   } catch (err) {
     failures.push(`${name}: ${String(err.message || err).split('\n')[0]}`);
-    console.log(`❌ ${name}: ${String(err.message || err).split('\n')[0]}`);
+    console.log(`✕ ${name}: ${String(err.message || err).split('\n')[0]}`);
   } finally {
     if (browser) await browser.close().catch(() => {});
   }

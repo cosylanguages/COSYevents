@@ -5,7 +5,7 @@ breadcrumbs_current: 'Session 17: Cities, Towns & the Geography of Opportunity'
 club_tag: B1–B2 Speaking Club
 date: 7 June 2027
 theme_class: theme-b1-b2-speaking
-decorator_icon: 🚀
+decorator_icon: ↗
 duration: 60 minutes
 languages: English
 level: Intermediate (B1–B2)

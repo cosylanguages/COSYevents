@@ -171,4 +171,4 @@ const manifest = JSON.parse(read('manifest.json'));
 assert(manifest.shortcuts && manifest.shortcuts[0].url === './today.html', 'app shortcut opens today');
 console.log('  PASS: discovery — today page, hub banner, homepage banner, nav entry, app shortcut');
 
-console.log('\n🎉 Daily wheel tests passed');
+console.log('\n✧ Daily wheel tests passed');

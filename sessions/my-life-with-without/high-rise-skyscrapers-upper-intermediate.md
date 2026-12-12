@@ -5,7 +5,7 @@ breadcrumbs_current: My Life With &amp; Without Skyscrapers (B2)
 club_tag: My Life With &amp; Without
 date: 28 June 2026
 theme_class: theme-life-skyscrapers
-decorator_icon: 🌍
+decorator_icon: ⊕
 duration: 60 minutes
 languages: 🇬🇧 English
 level: Upper-Intermediate (B2)
@@ -13,7 +13,7 @@ theme: Skyscrapers, Urban Living, and Community Structure
 hero_background: 'linear-gradient(135deg, #3B6D11, #1d3608);'
 description: <p>This session analyzes the practical, psychological, and visual impacts of skyscrapers on modern metropolitan environments and our personal lives. We will debate the architectural feats of vertical urbanization versus the horizontal layouts of traditional townscapes. Participants will share complex stories of how towering structures influence neighborhood cohesion, daily commutes, and our general well-being.</p>
 life_ledger:
-  title: '⚖️ Dual-Perspective Balance Sheet: High-Rise Skyscrapers (B2)'
+  title: '⚖︎ Dual-Perspective Balance Sheet: High-Rise Skyscrapers (B2)'
   with_title: Presence (With)
   with_content: • Spectacular metropolitan verticality, scenic views, and high land-use efficiency.<br>• Every desired physical amenity (gyms, pools, security desks) under one roof.<br>• Psychological alienation and lower general community cohesion.
   without_title: Absence (Without)
@@ -86,7 +86,7 @@ lets_speak_together:
                 <div class="lst-item" style="text-align:center;"><span style="font-size:2.5rem;">🏢</span><div style="font-weight:600;">The Vertical Hive (With)
     </div>
     </div>
-    <div class="lst-item" style="text-align:center;"><span style="font-size:2.5rem;">🔄</span><div style="font-weight:600;">The Alternative</div></div>
+    <div class="lst-item" style="text-align:center;"><span style="font-size:2.5rem;">↺</span><div style="font-weight:600;">The Alternative</div></div>
     </div>
 round_2:
   title: 'Round 2 : My Life Without Skyscrapers'

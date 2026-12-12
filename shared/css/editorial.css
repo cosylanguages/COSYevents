@@ -1307,6 +1307,23 @@ body .hub-header .hub-brand {
     text-transform: uppercase;
 }
 
+/* Hubs that carry the wordmark alone get the same small brand mark as the
+   pages that already ship it in their markup. */
+body .hub-header .hub-brand:not(:has(img)) {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.5rem;
+}
+
+body .hub-header .hub-brand:not(:has(img))::before {
+    content: "";
+    width: 22px;
+    height: 22px;
+    flex: 0 0 auto;
+    border-radius: 5px;
+    background: url("../images/logo-96.png") center / contain no-repeat;
+}
+
 body .hub-nav-link {
     border-radius: 0 !important;
     border: 1px solid var(--ed-rule-strong) !important;
@@ -1577,6 +1594,28 @@ body .debate-history-grid > .pinned-challenges-section {
   }
 }
 
+/* Keep the login label readable wherever the global chrome would collapse it:
+   a bare padlock reads as "secure", not "sign in". Contact stays available
+   from the hero and footer CTAs on phones. */
+@media (max-width: 1180px) {
+  .ev-topbar .cosy-global-login .cosy-global-link-label {
+    display: inline !important;
+    position: static !important;
+    width: auto !important;
+    height: auto !important;
+    padding: 0 !important;
+    margin: 0 !important;
+    overflow: visible !important;
+    clip: auto !important;
+    white-space: nowrap !important;
+    border: 0 !important;
+  }
+}
+
+@media (max-width: 640px) {
+  .ev-topbar .cosy-global-contact { display: none !important; }
+}
+
 /* On phones the floating ecosystem launcher otherwise covers a wide strip of
    the page, including hero CTAs. Keep the accessible button but make it a
    compact 44px target. */
@@ -1592,6 +1631,12 @@ body .debate-history-grid > .pinned-challenges-section {
     padding: 0;
     justify-content: center;
   }
+}
+
+/* The panel is a light surface even on a dark-themed page, so its title must
+   not inherit the page heading ink. */
+body .cosy-eco-panel .cosy-eco-panel-title {
+  color: var(--cosy-strip-ink, #1C1917) !important;
 }
 
 /* Match the COSYlanguages ecosystem gesture: the wordmark is the trigger, the

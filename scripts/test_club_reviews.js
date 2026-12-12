@@ -302,4 +302,4 @@ for (const review of data.reviews) {
 }
 console.log('  PASS: No redundant club_name in the data file.\n');
 
-console.log('🎉 All Club Reviews tests passed successfully!');
+console.log('✧ All Club Reviews tests passed successfully!');

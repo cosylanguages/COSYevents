@@ -5,7 +5,7 @@ breadcrumbs_current: 'Session 3: Priorities, Deadlines & Saying No'
 club_tag: B1–B2 Speaking Club
 date: 1 March 2027
 theme_class: theme-b1-b2-speaking
-decorator_icon: 🚀
+decorator_icon: ↗
 duration: 60 minutes
 languages: English
 level: Intermediate (B1–B2)

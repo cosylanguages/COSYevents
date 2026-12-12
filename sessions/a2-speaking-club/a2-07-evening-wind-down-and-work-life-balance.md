@@ -5,7 +5,7 @@ breadcrumbs_current: 'Session 7: Switching Off After Work'
 club_tag: A2 Speaking Club
 date: 26 February 2027
 theme_class: theme-a2-speaking
-decorator_icon: 🌿
+decorator_icon: ❧
 duration: 60 minutes
 languages: English
 level: Elementary (A2)

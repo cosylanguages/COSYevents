@@ -40,8 +40,8 @@ console.log(`French sessions on disk: ${frSessionFiles.length}, Unlinked on Fren
 console.log(`Russian sessions on disk: ${ruSessionFiles.length}, Unlinked on Russian pages: ${missingRu.length}`);
 
 if (missingFr.length === 0 && missingRu.length === 0) {
-  console.log('✅ Localized hub linkage verification PASSED! 100% of French and Russian sessions are displayed and linked on language hubs.');
+  console.log('✓ Localized hub linkage verification PASSED! 100% of French and Russian sessions are displayed and linked on language hubs.');
 } else {
-  console.error('❌ Missing linkage:', { missingFr, missingRu });
+  console.error('✕ Missing linkage:', { missingFr, missingRu });
   process.exit(1);
 }

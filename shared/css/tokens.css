@@ -14,8 +14,9 @@
 
 @import url("../vendor/cosylanguages/css/fonts.css");
 @import url("./product-fonts.css");
+@import url("./cosy-icons.css?v=20261212-2");
 @import url("../vendor/cosylanguages/shared/css/tokens.css");
-@import url("./product-tokens.css");
+@import url("./product-tokens.css?v=20261212-18");
 @import url("./skip-link.css");
 @import url("./editorial.css?v=20261211-7");
 @import url("./section-rail.css");

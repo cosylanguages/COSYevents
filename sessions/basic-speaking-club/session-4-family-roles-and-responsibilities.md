@@ -5,7 +5,7 @@ breadcrumbs_current: 'Session 4: Family'
 club_tag: Basic Speaking Club
 date: 5 February 2027
 theme_class: theme-basic-speaking
-decorator_icon: 🌱
+decorator_icon: ❧
 duration: 60 minutes
 languages: English
 level: Beginner (A1)

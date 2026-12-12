@@ -51,7 +51,7 @@
 
 /* Subtle subconscious watermark brain */
 .mind-card::after {
-  content: '🧠';
+  content: '◈';
   position: absolute;
   bottom: 1.5rem;
   right: 1.5rem;
@@ -152,7 +152,7 @@
   transform: translateX(3px);
 }
 
-/* 🧠 MIND MATTERS: Subconscious Mind Profile Box & Session Card Box */
+/* ◈ MIND MATTERS: Subconscious Mind Profile Box & Session Card Box */
 .mind-profile-box {
   background: var(--surface-color, #FFFDF9);
   border: 1px solid var(--border);
@@ -223,7 +223,7 @@
   line-height: 1.4;
 }
 body[class*="theme-mind"]::after {
-  content: "🧠";
+  content: "◈";
   position: fixed;
   bottom: 25px;
   right: 25px;
@@ -242,7 +242,7 @@ body[class*="theme-mind-"] {
 }
 
 body[class*="theme-mind-"]::after {
-  content: var(--mind-theme-watermark, "🧠") !important;
+  content: var(--mind-theme-watermark, "◈") !important;
   position: fixed;
   bottom: 25px;
   right: 25px;
@@ -326,7 +326,7 @@ body.theme-mind-dopamine {
   --mind-theme-card-bg: #FFFFFF;
   --mind-theme-accent: #D45D00;
   --mind-theme-border: #D3EDEE;
-  --mind-theme-watermark: "⚡";
+  --mind-theme-watermark: "↯";
   --mind-theme-hero: #9A3B00;
 }
 body.theme-mind-sleep {
@@ -416,7 +416,7 @@ body.theme-mind-attraction {
   --mind-theme-card-bg: #FFFFFF;
   --mind-theme-accent: #673AB7;
   --mind-theme-border: #D9F0F1;
-  --mind-theme-watermark: "✨";
+  --mind-theme-watermark: "✧";
   --mind-theme-hero: #673AB7;
 }
 body.theme-mind-connection {
@@ -425,7 +425,7 @@ body.theme-mind-connection {
   --mind-theme-card-bg: #FFFFFF;
   --mind-theme-accent: #A0522D;
   --mind-theme-border: #DAF0F1;
-  --mind-theme-watermark: "☕";
+  --mind-theme-watermark: "◡";
   --mind-theme-hero: #A0522D;
 }
 body.theme-mind-inspiration {
@@ -434,7 +434,7 @@ body.theme-mind-inspiration {
   --mind-theme-card-bg: #FFFFFF;
   --mind-theme-accent: #2E7D32;
   --mind-theme-border: #DBE5E6;
-  --mind-theme-watermark: "🌱";
+  --mind-theme-watermark: "❧";
   --mind-theme-hero: #2E7D32;
 }
 body.theme-mind-habits {
@@ -443,7 +443,7 @@ body.theme-mind-habits {
   --mind-theme-card-bg: #FFFFFF;
   --mind-theme-accent: #00796B;
   --mind-theme-border: #D2E5E6;
-  --mind-theme-watermark: "🔄";
+  --mind-theme-watermark: "↺";
   --mind-theme-hero: #00796B;
 }
 body.theme-mind-franklin {
@@ -461,7 +461,7 @@ body.theme-mind-rationality {
   --mind-theme-card-bg: #FFFFFF;
   --mind-theme-accent: #006666;
   --mind-theme-border: #D1DFE6;
-  --mind-theme-watermark: "🧩";
+  --mind-theme-watermark: "◈";
   --mind-theme-hero: #008080;
 }
 body.theme-mind-relocation {
@@ -479,7 +479,7 @@ body.theme-mind-impersonation {
   --mind-theme-card-bg: #FFFFFF;
   --mind-theme-accent: #D32F2F;
   --mind-theme-border: #DBF0F1;
-  --mind-theme-watermark: "🎭";
+  --mind-theme-watermark: "◑";
   --mind-theme-hero: #D32F2F;
 }
 body.theme-mind-propaganda {
@@ -497,7 +497,7 @@ body.theme-mind-drama {
   --mind-theme-card-bg: #FFFFFF;
   --mind-theme-accent: #C2185B;
   --mind-theme-border: #D5EEEF;
-  --mind-theme-watermark: "⚡";
+  --mind-theme-watermark: "↯";
   --mind-theme-hero: #C2185B;
 }
 body.theme-mind-smiles {
@@ -515,7 +515,7 @@ body.theme-mind-conversations {
   --mind-theme-card-bg: #FFFFFF;
   --mind-theme-accent: #8D5B4C;
   --mind-theme-border: #D1ECED;
-  --mind-theme-watermark: "💬";
+  --mind-theme-watermark: "❝";
   --mind-theme-hero: #8D5B4C;
 }
 body.theme-mind-work {
@@ -533,7 +533,7 @@ body.theme-mind-language {
   --mind-theme-card-bg: #FFFFFF;
   --mind-theme-accent: #993556;
   --mind-theme-border: #D1ECED;
-  --mind-theme-watermark: "🗣️";
+  --mind-theme-watermark: "❝";
   --mind-theme-hero: #993556;
 }
 body.theme-mind-grief {

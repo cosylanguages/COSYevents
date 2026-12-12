@@ -5,7 +5,7 @@ breadcrumbs_current: Richard Feynman Quote
 club_tag: The Greatest Quotes
 date: 22 June 2026
 theme_class: theme-quotes-intellect
-decorator_icon: 💬
+decorator_icon: ❝
 duration: 60 minutes
 languages: 🇬🇧 🇫🇷 🇪🇸 🇮🇹 🇷🇺
 level: Beginner / Starter (A2)
@@ -55,14 +55,14 @@ warm_up:
 grammar_html: |-
     <div class="round-block grammar speaking-practice-block open" id="s-grammar">
   <div class="round-header speaking-practice-header" onclick="COSY.toggleRound('s-grammar')">
-  <span>🗣️ Speaking Practice : Making Strong Points</span><span class="round-toggle">▲</span>
+  <span>❝ Speaking Practice : Making Strong Points</span><span class="round-toggle">▲</span>
   </div>
   <div class="round-body speaking-practice-body" style="display:block;">
   <p class="round-instruction">Use the language in speech, not as a rule to analyse. Say your answer out loud, then make it longer.</p>
   <div class="speaking-task-grid">
-  <div class="speaking-task-card"><strong>🎯 First answer:</strong> <p>Rarely do we encounter people who challenge their own biases. Why is genuine wisdom so rare in modern society?</p></div>
-  <div class="speaking-task-card"><strong>🔁 Partner round:</strong> <p>Ask your partner the same question. Listen for one interesting phrase, then answer again with one new detail, one example, and one reason.</p></div>
-  <div class="speaking-task-card"><strong>⚡ 30-second stretch:</strong> <p>Say three more sentences about your own life on this topic. Use the target language naturally, and keep going if you make a mistake.</p></div>
+  <div class="speaking-task-card"><strong>◎ First answer:</strong> <p>Rarely do we encounter people who challenge their own biases. Why is genuine wisdom so rare in modern society?</p></div>
+  <div class="speaking-task-card"><strong>↻ Partner round:</strong> <p>Ask your partner the same question. Listen for one interesting phrase, then answer again with one new detail, one example, and one reason.</p></div>
+  <div class="speaking-task-card"><strong>↯ 30-second stretch:</strong> <p>Say three more sentences about your own life on this topic. Use the target language naturally, and keep going if you make a mistake.</p></div>
   </div>
   </div>
   </div>
@@ -94,12 +94,12 @@ round_1:
 lets_speak_together:
   title: Let's Speak Together
   note: |-
-    <p data-cms-id="p-9-20397f" class="round-note">Visual comparison: Studying alone vs in class.</p>
+    <p class="round-note">Visual comparison: Studying alone vs in class.</p>
     <div class="lst-grid" style="display:grid; grid-template-columns:1fr 1fr; gap:15px;">
-    <div class="lst-item" style="text-align:center;"><span style="font-size:2.5rem;">📖</span><div style="font-weight:600;">Self Study (Books)
+    <div class="lst-item" style="text-align:center;"><span style="font-size:2.5rem;">▤</span><div style="font-weight:600;">Self Study (Books)
     </div>
     </div>
-    <div class="lst-item" style="text-align:center;"><span style="font-size:2.5rem;">🏫</span><div style="font-weight:600;">In class</div></div>
+    <div class="lst-item" style="text-align:center;"><span style="font-size:2.5rem;">⌂</span><div style="font-weight:600;">In class</div></div>
     </div>
 round_2:
   title: 'Round 2 : Simple Future Discussion'

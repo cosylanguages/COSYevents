@@ -644,6 +644,11 @@ main.content-container:has(.sd-container) {
 
 .sd-bookmark-btn {
   color: #a0a0a0;
+  min-width: 44px;
+  min-height: 44px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
 }
 
 .sd-bookmark-btn:hover {

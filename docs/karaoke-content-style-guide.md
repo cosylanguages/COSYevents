@@ -14,7 +14,7 @@ This style guide establishes strict, non-negotiable standards for all Karaoke Cl
 
 ### Contrast Examples
 
-| ❌ Banned Generic Pattern | ✅ Required Song-Specific Pattern |
+| ✕ Banned Generic Pattern | ✓ Required Song-Specific Pattern |
 | :--- | :--- |
 | *How does the clash between technology and humanity in 'Army Dreamers' by Kate Bush change how we think about Mourning?* | *In 'Army Dreamers', Kate Bush describes a mother receiving her dead son coming home in a tin box from B.F.P.O. How does her focus on lost ordinary careers (rock star, politician) heighten the tragedy of military recruitment?* |
 | *Comment 'Le monde est stone' par Fabienne Thibeault capture-t-il le fardeau silencieux de éclate face aux épreuves ?* | *Dans 'Le monde est stone', la chanteuse affirme vouloir 'chercher du soleil au milieu de la nuit'. Pourquoi la recherche de beauté dans un environnement urbain déhumanisé est-elle si centrale dans son désespoir ?* |
@@ -33,9 +33,9 @@ This style guide establishes strict, non-negotiable standards for all Karaoke Cl
 
 ### Banned vs. Corrected Vocabulary Framing
 
-* ❌ **Banned:** *"Is it easy for you to share your feelings about streetlights / bathroom / buttons with others?"*
-* ❌ **Banned:** *"How much do digital devices influence your daily experience of coat?"*
-* ✅ **Corrected:** *"In 'Where's the Bathroom?', Paula's frantic focus on a physical facility masks her anxiety about meeting her daughter's new life. Have you ever focused on an insignificant detail when facing an awkward social situation?"*
+* ✕ **Banned:** *"Is it easy for you to share your feelings about streetlights / bathroom / buttons with others?"*
+* ✕ **Banned:** *"How much do digital devices influence your daily experience of coat?"*
+* ✓ **Corrected:** *"In 'Where's the Bathroom?', Paula's frantic focus on a physical facility masks her anxiety about meeting her daughter's new life. Have you ever focused on an insignificant detail when facing an awkward social situation?"*
 
 ---
 
@@ -105,7 +105,7 @@ This style guide establishes strict, non-negotiable standards for all Karaoke Cl
 ```html
 <div class="mistake-block open" id="s-mistakes">
   <div class="mistake-header" onclick="COSY.toggleBlock('s-mistakes')">
-    <span>✏️ Teacher's Note (Linguistic Corrections)</span><span class="round-toggle">▲</span>
+    <span>✎ Teacher's Note (Linguistic Corrections)</span><span class="round-toggle">▲</span>
   </div>
   <div class="mistake-body" style="display:block;">
     <div class="mistake-item">

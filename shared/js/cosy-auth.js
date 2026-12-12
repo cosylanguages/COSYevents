@@ -468,12 +468,6 @@
       sso.defer = true;
       document.head.appendChild(sso);
     }
-    if (!window.CMSEditor && !document.querySelector('script[src*="cms-editor.js"]')) {
-      var cms = document.createElement('script');
-      cms.src = baseUrl + 'shared/js/cms-editor.js';
-      cms.defer = true;
-      document.head.appendChild(cms);
-    }
   }
 
   function autoInit() {

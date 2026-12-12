@@ -109,7 +109,10 @@
   function trackUrl(n) { return root + 'shared/audio/music/background' + n + '.mp3'; }
 
   var state = playlist();
-  var audio = new Audio(trackUrl(state.queue[state.index] || 1));
+  // Keep the 2-3 MB track off the first paint; play() fetches it on demand.
+  var audio = new Audio();
+  audio.preload = 'none';
+  audio.src = trackUrl(state.queue[state.index] || 1);
   audio.loop = false;
   audio.volume = VOLUME;
   window.cosyWonderAudio = audio; // legacy name, kept for compatibility
@@ -238,6 +241,16 @@
     return b;
   }
 
+
+  function syncFloatControls() {
+    var body = document.body;
+    if (!body || !body.classList || typeof body.classList.toggle !== 'function') return;
+    body.classList.add('ce-dock-ready');
+    body.classList.toggle('ce-scrolled', window.scrollY > 240);
+  }
+  window.addEventListener('scroll', syncFloatControls, { passive: true });
+  syncFloatControls();
+
   function mountButton() {
     if (document.getElementById('cosy-club-music-toggle')) return;
     addStyles();
@@ -269,7 +282,7 @@
         // the first calculator or section-rail click moved the visitor into
         // the player shell before the control could do its job.
         if (event && event.target && event.target.closest &&
-            event.target.closest('a, button, select, input, textarea, summary, label, .cosy-side-dots')) {
+            event.target.closest('a, button, select, input, textarea, summary, label, [onclick], [role="button"], .rank-card, .edv-poll-card, .cosy-side-dots')) {
           return;
         }
         if (muted()) return release();

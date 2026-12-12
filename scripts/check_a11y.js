@@ -106,7 +106,7 @@ const failOnArg = process.argv.find(arg => arg.startsWith('--fail-on='));
 const failOn = failOnArg ? failOnArg.slice('--fail-on='.length).split(',').filter(Boolean) : GUARDED;
 
 if (issues.length === 0) {
-  console.log(`✅ ${pages.length} pages: no static accessibility issues.`);
+  console.log(`✓ ${pages.length} pages: no static accessibility issues.`);
   process.exit(0);
 }
 

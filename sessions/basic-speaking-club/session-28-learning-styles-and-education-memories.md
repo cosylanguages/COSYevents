@@ -5,7 +5,7 @@ breadcrumbs_current: 'Session 28: Learning English'
 club_tag: Basic Speaking Club
 date: 23 July 2027
 theme_class: theme-basic-speaking
-decorator_icon: 🌱
+decorator_icon: ❧
 duration: 60 minutes
 languages: English
 level: Beginner (A1)
