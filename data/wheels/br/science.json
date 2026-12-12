@@ -1,0 +1,764 @@
+{
+  "id": "science",
+  "version": 1,
+  "title": "Heul ar skiantoù",
+  "subtitle": "Displegañ ur mennozh skiantel evit ma komprenfe ur mignon dedennet",
+  "lang": "br",
+  "bands": [
+    "a1",
+    "a2",
+    "b1-b2",
+    "c1-c2"
+  ],
+  "task": {
+    "prep_seconds": 300,
+    "speak_seconds": 300,
+    "output": "spoken"
+  },
+  "rules": {
+    "research_allowed": true,
+    "ai_allowed": false
+  },
+  "prompts": [
+    {
+      "band": "a1",
+      "prompt": "Perak e kouskomp?",
+      "follow_ups": [
+        "Pet eurvezh e kouskit?"
+      ],
+      "structures": [
+        "bremañ eeun",
+        "rak"
+      ],
+      "vocabulary": [
+        "kousket",
+        "skuizh",
+        "hunvre"
+      ],
+      "id": "br:wheel-science:a1:01",
+      "lang": "br"
+    },
+    {
+      "band": "a1",
+      "prompt": "Perak eo glas an oabl?",
+      "follow_ups": [
+        "Peseurt liv en deus an oabl diouzh an noz?"
+      ],
+      "structures": [
+        "bremañ eeun",
+        "gerioù liv |"
+      ],
+      "vocabulary": [
+        "oabl",
+        "gouloù",
+        "liv"
+      ],
+      "id": "br:wheel-science:a1:02",
+      "lang": "br"
+    },
+    {
+      "band": "a1",
+      "prompt": "Perak e teuz ar skorn ?",
+      "follow_ups": [
+        "Petra c'hoarvez gant an dour er yenerez ?"
+      ],
+      "structures": [
+        "bremañ eeun",
+        "abeg hag efed |"
+      ],
+      "vocabulary": [
+        "skorn",
+        "teuziñ",
+        "yen"
+      ],
+      "id": "br:wheel-science:a1:03",
+      "lang": "br"
+    },
+    {
+      "band": "a1",
+      "prompt": "Perak e rank ar plant bezañ ezhomm eus an heol ?",
+      "follow_ups": [
+        "Petra c'hoarvez gant ur blantenn en ur sal teñval?"
+      ],
+      "structures": [
+        "bremañ eeun",
+        "ezhomm + anv"
+      ],
+      "vocabulary": [
+        "plant",
+        "heol",
+        "kreskiñ"
+      ],
+      "id": "br:wheel-science:a1:04",
+      "lang": "br"
+    },
+    {
+      "band": "a1",
+      "prompt": "Perak e ra glav?",
+      "follow_ups": [
+        "Petra a implijit pa ra glav?"
+      ],
+      "structures": [
+        "bremañ eeun",
+        "gerioù an amzer"
+      ],
+      "vocabulary": [
+        "glav |",
+        "goumoulenn |",
+        "dour"
+      ],
+      "id": "br:wheel-science:a1:05",
+      "lang": "br"
+    },
+    {
+      "band": "a1",
+      "prompt": "Perak hon eus naon ?",
+      "follow_ups": [
+        "Petra a zebrit pa vez naon bras ganeoc'h?"
+      ],
+      "structures": [
+        "bremañ eeun",
+        "gerioù ar c'horf |"
+      ],
+      "vocabulary": [
+        "naon",
+        "boued",
+        "stomog"
+      ],
+      "id": "br:wheel-science:a1:06",
+      "lang": "br"
+    },
+    {
+      "band": "a1",
+      "prompt": "Perak e strinkomp ?",
+      "follow_ups": [
+        "Petra a lavarez goude ur c'hwezhadenn?"
+      ],
+      "structures": [
+        "bremañ eeun",
+        "gerioù ar c'horf |"
+      ],
+      "vocabulary": [
+        "terniñ",
+        "fri",
+        "poultr"
+      ],
+      "id": "br:wheel-science:a1:07",
+      "lang": "br"
+    },
+    {
+      "band": "a1",
+      "prompt": "Perak eo sall ar mor?",
+      "follow_ups": [
+        "Plijout a ra dit neuial er mor ?"
+      ],
+      "structures": [
+        "bremañ eeun",
+        "keñverioù"
+      ],
+      "vocabulary": [
+        "mor",
+        "holen",
+        "dour"
+      ],
+      "id": "br:wheel-science:a1:08",
+      "lang": "br"
+    },
+    {
+      "band": "a1",
+      "prompt": "Perak e ronron ar c'hizhier ?",
+      "follow_ups": [
+        "Ur c'hazh pe ur c'hi hoc'h eus ?"
+      ],
+      "structures": [
+        "bremañ eeun",
+        "gerioù loened |"
+      ],
+      "vocabulary": [
+        "kazh",
+        "son",
+        "laouen"
+      ],
+      "id": "br:wheel-science:a1:09",
+      "lang": "br"
+    },
+    {
+      "band": "a1",
+      "prompt": "Perak hon eus dent?",
+      "follow_ups": [
+        "Peseurt gwech bemdez e broustit anezho?"
+      ],
+      "structures": [
+        "bremañ eeun",
+        "gerioù ar c'horf |"
+      ],
+      "vocabulary": [
+        "dent",
+        "debriñ",
+        "mousc'hoarzhin"
+      ],
+      "id": "br:wheel-science:a1:10",
+      "lang": "br"
+    },
+    {
+      "band": "a2",
+      "prompt": "Perak e ankouaomp an traoù ?",
+      "follow_ups": [
+        "Petra a rit evit derc'hel soñj eus an emgavioù ?"
+      ],
+      "structures": [
+        "bremañ eeun",
+        "rak"
+      ],
+      "vocabulary": [
+        "memor |",
+        "ankounac'haat",
+        "degas soñj"
+      ],
+      "id": "br:wheel-science:a2:11",
+      "lang": "br"
+    },
+    {
+      "band": "a2",
+      "prompt": "Perak eo mat ar sport evit an empenn ?",
+      "follow_ups": [
+        "Pegen alies e rit sport?"
+      ],
+      "structures": [
+        "bremañ eeun",
+        "a zlefe"
+      ],
+      "vocabulary": [
+        "poelladenn",
+        "empenn",
+        "yac'h"
+      ],
+      "id": "br:wheel-science:a2:12",
+      "lang": "br"
+    },
+    {
+      "band": "a2",
+      "prompt": "Perak e vez alergiezhioù gant tud zo ?",
+      "follow_ups": [
+        "Un alergiezh hoc'h eus ?"
+      ],
+      "structures": [
+        "bremañ eeun",
+        "frekañs"
+      ],
+      "vocabulary": [
+        "alergiezh",
+        "pollen",
+        "reaktadur"
+      ],
+      "id": "br:wheel-science:a2:13",
+      "lang": "br"
+    },
+    {
+      "band": "a2",
+      "prompt": "Penaos e ya en-dro ur vaksin ?",
+      "follow_ups": [
+        "Hag ur vaksin hoc'h eus bet ar bloaz-mañ ?"
+      ],
+      "structures": [
+        "bremañ eeun",
+        "pasivel"
+      ],
+      "vocabulary": [
+        "vaksin",
+        "gwareziñ",
+        "viruz"
+      ],
+      "id": "br:wheel-science:a2:14",
+      "lang": "br"
+    },
+    {
+      "band": "a2",
+      "prompt": "Perak e hunvreomp ?",
+      "follow_ups": [
+        "Soñj hoc'h eus eus ho hunvre diwezhañ ?"
+      ],
+      "structures": [
+        "tremened eeun",
+        "bremañ eeun"
+      ],
+      "vocabulary": [
+        "hunvre",
+        "noz",
+        "derc'hel soñj"
+      ],
+      "id": "br:wheel-science:a2:15",
+      "lang": "br"
+    },
+    {
+      "band": "a2",
+      "prompt": "Penaos e oar ar GPS pelec'h emaoc'h ?",
+      "follow_ups": [
+        "Pegoulz e implijit ur gartenn ?"
+      ],
+      "structures": [
+        "bremañ eeun",
+        "verboù teknologiezh |"
+      ],
+      "vocabulary": [
+        "sinal",
+        "loarell",
+        "lec'hiadur"
+      ],
+      "id": "br:wheel-science:a2:16",
+      "lang": "br"
+    },
+    {
+      "band": "a2",
+      "prompt": "Perak e cheñch stumm al loar?",
+      "follow_ups": [
+        "Gwelout a rez al loar fenoz ?"
+      ],
+      "structures": [
+        "bremañ eeun",
+        "eztaolioù amzer"
+      ],
+      "vocabulary": [
+        "loar",
+        "gouloù",
+        "noz"
+      ],
+      "id": "br:wheel-science:a2:17",
+      "lang": "br"
+    },
+    {
+      "band": "a2",
+      "prompt": "Perak e teuomp da vezañ koshoc'h ?",
+      "follow_ups": [
+        "Piv eo an den koshañ a anavezit?"
+      ],
+      "structures": [
+        "bremañ eeun",
+        "keñverioù"
+      ],
+      "vocabulary": [
+        "oad",
+        "korf",
+        "cheñch"
+      ],
+      "id": "br:wheel-science:a2:18",
+      "lang": "br"
+    },
+    {
+      "band": "a2",
+      "prompt": "Perak e rank ar plant kaout dour ?",
+      "follow_ups": [
+        "Plant ho peus en ho ti ?"
+      ],
+      "structures": [
+        "bremañ eeun",
+        "ezhomm da"
+      ],
+      "vocabulary": [
+        "dour",
+        "plant",
+        "kreskiñ"
+      ],
+      "id": "br:wheel-science:a2:19",
+      "lang": "br"
+    },
+    {
+      "band": "a2",
+      "prompt": "Perak e santomp yen er goañv?",
+      "follow_ups": [
+        "Petra a wiskit er goañv?"
+      ],
+      "structures": [
+        "bremañ eeun",
+        "rak"
+      ],
+      "vocabulary": [
+        "yen",
+        "ar goañv |",
+        "dilhad"
+      ],
+      "id": "br:wheel-science:a2:20",
+      "lang": "br"
+    },
+    {
+      "band": "b1-b2",
+      "prompt": "Penaos e vez stummet ar reizhiad emzalc'h gant ur vaksin ?",
+      "follow_ups": [
+        "Perak e ranker kaout daou dosenn evit lod eus ar vaksinoù ?",
+        "Petra eo an emzalc'h stroll ?"
+      ],
+      "structures": [
+        "mouezh pasivel",
+        "heuliañ"
+      ],
+      "vocabulary": [
+        "difenn",
+        "enepkorf",
+        "diskouezadur"
+      ],
+      "id": "br:wheel-science:b1-b2:21",
+      "lang": "br"
+    },
+    {
+      "band": "b1-b2",
+      "prompt": "Perak e c'hoarvez ar resistañs ouzh an antibiotikoù, ha perak eo pouezus ?",
+      "follow_ups": [
+        "Eus pelec'h e teu an dreistimplij ?",
+        "Petra a cheñchfe an emzalc'h ?"
+      ],
+      "structures": [
+        "abeg hag efed |",
+        "modaloù"
+      ],
+      "vocabulary": [
+        "bakteri",
+        "enebiezh",
+        "rekipe"
+      ],
+      "id": "br:wheel-science:b1-b2:22",
+      "lang": "br"
+    },
+    {
+      "band": "b1-b2",
+      "prompt": "Penaos gouzout emañ an hin o tommañ ?",
+      "follow_ups": [
+        "Peseurt testeni a gendrec'h an dud ?",
+        "Perak n'eo ket heñvel an amzer ouzh an hin ?"
+      ],
+      "structures": [
+        "bremañ parfet",
+        "yezh an testenioù"
+      ],
+      "vocabulary": [
+        "keitat",
+        "emdroadur",
+        "enrollañ"
+      ],
+      "id": "br:wheel-science:b1-b2:23",
+      "lang": "br"
+    },
+    {
+      "band": "b1-b2",
+      "prompt": "Petra eo un toull du, e gerioù simpl ?",
+      "follow_ups": [
+        "Petra c'hoarvez war ar ribl?",
+        "Perak e vezomp nec'het ganto ?"
+      ],
+      "structures": [
+        "heñvelster",
+        "termeniñ frazennoù keñverel"
+      ],
+      "vocabulary": [
+        "gravitadur",
+        "dremmwel",
+        "diskar"
+      ],
+      "id": "br:wheel-science:b1-b2:24",
+      "lang": "br"
+    },
+    {
+      "band": "b1-b2",
+      "prompt": "Penaos e vez levezonet ar memor gant ar c'housk?",
+      "follow_ups": [
+        "Petra c’hoarvez goude un nozvezh fall ?",
+        "Petra a lavarfec'h d'ur studier a-raok un arnodenn ?"
+      ],
+      "structures": [
+        "kondisioneloù",
+        "abeg hag efed |"
+      ],
+      "vocabulary": [
+        "kendeuziñ",
+        "adkavout",
+        "diskuizh"
+      ],
+      "id": "br:wheel-science:b1-b2:25",
+      "lang": "br"
+    },
+    {
+      "band": "b1-b2",
+      "prompt": "Perak eo gwir an efed plasebo ?",
+      "follow_ups": [
+        "Pelec'h hoc'h eus gwelet ar c'hortoz o cheñch un disoc'h ?",
+        "Petra a zlefe ar vedisined ober gantañ ?"
+      ],
+      "structures": [
+        "pasivel",
+        "gwareziñ"
+      ],
+      "vocabulary": [
+        "gortoz",
+        "prosez",
+        "ar sell"
+      ],
+      "id": "br:wheel-science:b1-b2:26",
+      "lang": "br"
+    },
+    {
+      "band": "b1-b2",
+      "prompt": "Penaos e vez treuzkaset roadennoù dre ar bed gant internet ?",
+      "follow_ups": [
+        "Petra eo ur fun dindan ar mor?",
+        "Perak eo disheñvel an dale diouzh an tizh ?"
+      ],
+      "structures": [
+        "deskrivadur an argerzh",
+        "pasivel"
+      ],
+      "vocabulary": [
+        "pakad",
+        "hent",
+        "dale"
+      ],
+      "id": "br:wheel-science:b1-b2:27",
+      "lang": "br"
+    },
+    {
+      "band": "b1-b2",
+      "prompt": "Petra eo barrek un urzhiataer kwantek ?",
+      "follow_ups": [
+        "Pelec'h e c'hwit?",
+        "Perak n'eo ket ur portable buanoc'h hepken ?"
+      ],
+      "structures": [
+        "keñverioù",
+        "ar spekuladur"
+      ],
+      "vocabulary": [
+        "qubit",
+        "dreistlec'hiadur",
+        "faktor"
+      ],
+      "id": "br:wheel-science:b1-b2:28",
+      "lang": "br"
+    },
+    {
+      "band": "b1-b2",
+      "prompt": "Perak e c'hoarzhomp ?",
+      "follow_ups": [
+        "Ha skignañ a ra ar c'hoarzhin ?",
+        "Petra eo an displegadenn wellañ ho peus klevet ?"
+      ],
+      "structures": [
+        "bremañ eeun",
+        "yezh an hipotezenn"
+      ],
+      "vocabulary": [
+        "kontammus",
+        "oksigen",
+        "astenn"
+      ],
+      "id": "br:wheel-science:b1-b2:29",
+      "lang": "br"
+    },
+    {
+      "band": "b1-b2",
+      "prompt": "Penaos e vez produet kemplezhder gant an emdroadur ?",
+      "follow_ups": [
+        "Petra eo ur fazi kompren a-bouez?",
+        "Pegen pell e pad?"
+      ],
+      "structures": [
+        "bremañ parfet",
+        "konsesion"
+      ],
+      "vocabulary": [
+        "dibab",
+        "kemmadur",
+        "rummad"
+      ],
+      "id": "br:wheel-science:b1-b2:30",
+      "lang": "br"
+    },
+    {
+      "band": "c1-c2",
+      "prompt": "Perak eo an entropiezh un hent unvan?",
+      "follow_ups": [
+        "Eus pelec’h e teu saezh an amzer ?",
+        "Penaos e klot ar vuhez gant un hollved entropiezh o kreskiñ ?"
+      ],
+      "structures": [
+        "anvadur",
+        "kondisioneloù"
+      ],
+      "vocabulary": [
+        "entropiezh",
+        "dic'hortoz",
+        "dizurzh |"
+      ],
+      "id": "br:wheel-science:c1-c2:31",
+      "lang": "br"
+    },
+    {
+      "band": "c1-c2",
+      "prompt": "Penaos e ouzomp ez eus danvez teñval ma ne c'hellomp ket he gwelout ?",
+      "follow_ups": [
+        "Petra a fazife anezhañ ?",
+        "Peseurt displegadennoù all a chom bev ?"
+      ],
+      "structures": [
+        "modaloù an diverkañ",
+        "gwareziñ"
+      ],
+      "vocabulary": [
+        "diferadur",
+        "gravitadurel",
+        "kannad"
+      ],
+      "id": "br:wheel-science:c1-c2:32",
+      "lang": "br"
+    },
+    {
+      "band": "c1-c2",
+      "prompt": "Petra a dalvez evit un deorienn bezañ faos?",
+      "follow_ups": [
+        "Roit ur skouer eus ur goulenn na c'haller ket faos.",
+        "Skiant eo teorienn ar c'herdin ?"
+      ],
+      "structures": [
+        "termeniñ ar yezh",
+        "konsesion"
+      ],
+      "vocabulary": [
+        "falsifiañ",
+        "rakwelet",
+        "amprouadus"
+      ],
+      "id": "br:wheel-science:c1-c2:33",
+      "lang": "br"
+    },
+    {
+      "band": "c1-c2",
+      "prompt": "Penaos e torr ar prionoù reolennoù ar c'hleñved?",
+      "follow_ups": [
+        "Petra a dalvez kement-se evit ar medisinerezh ?",
+        "Perak e oa bet enebet ouzh ar soñj ?"
+      ],
+      "structures": [
+        "pasivel",
+        "keñveriañ"
+      ],
+      "vocabulary": [
+        "protein",
+        "plegañ fall",
+        "treuzkas"
+      ],
+      "id": "br:wheel-science:c1-c2:34",
+      "lang": "br"
+    },
+    {
+      "band": "c1-c2",
+      "prompt": "Perak eo ken diaes studiañ ar c'houstians ?",
+      "follow_ups": [
+        "Petra a vefe kontet evel testeni ?",
+        "Gwir eo ar gudenn diaes pe ur c'hemmesk ?"
+      ],
+      "structures": [
+        "goulennoù retorik |",
+        "anvadur"
+      ],
+      "vocabulary": [
+        "danvezel",
+        "qualia",
+        "keñveriañ"
+      ],
+      "id": "br:wheel-science:c1-c2:35",
+      "lang": "br"
+    },
+    {
+      "band": "c1-c2",
+      "prompt": "Penaos e cheñch ar CRISPR ster an hêrezh ?",
+      "follow_ups": [
+        "Pelec'h e ranker tresañ al linenn ?",
+        "Piv a ziviz?"
+      ],
+      "structures": [
+        "kondisioneloù",
+        "pasivel"
+      ],
+      "vocabulary": [
+        "kemmañ",
+        "genom",
+        "hêrezhel"
+      ],
+      "id": "br:wheel-science:c1-c2:36",
+      "lang": "br"
+    },
+    {
+      "band": "c1-c2",
+      "prompt": "Petra eo ar c'hriz eilañ, ha petra en deus he c'haoz ?",
+      "follow_ups": [
+        "Peseurt tachennoù a zo bet adkavet ar buanañ ?",
+        "Petra a cheñchfec'h en embann ?"
+      ],
+      "structures": [
+        "anvadur",
+        "abeg hag efed |"
+      ],
+      "vocabulary": [
+        "adtapout",
+        "talvoudegezh",
+        "stignad"
+      ],
+      "id": "br:wheel-science:c1-c2:37",
+      "lang": "br"
+    },
+    {
+      "band": "c1-c2",
+      "prompt": "Perak e seblant an amzer mont buanoc'h a-feur ma koshaomp?",
+      "follow_ups": [
+        "Petra a lakafe anezhañ da gorrekaat ?",
+        "Memor pe evezh eo ?"
+      ],
+      "structures": [
+        "keñverioù",
+        "ar spekuladur"
+      ],
+      "vocabulary": [
+        "ar sell",
+        "nevezenti |",
+        "sellet a-dreñv"
+      ],
+      "id": "br:wheel-science:c1-c2:38",
+      "lang": "br"
+    },
+    {
+      "band": "c1-c2",
+      "prompt": "Penaos e ra ar reizhiad emzalc'h evit chom hep tagañ ar c'horf ?",
+      "follow_ups": [
+        "Petra c'hoarvez pa c'hwit?",
+        "Perak eo o kreskiñ an emzalc'h?"
+      ],
+      "structures": [
+        "bremañ eeun pasivel",
+        "konsesion"
+      ],
+      "vocabulary": [
+        "gouzañvidigezh",
+        "emwaredek",
+        "anavezout"
+      ],
+      "id": "br:wheel-science:c1-c2:39",
+      "lang": "br"
+    },
+    {
+      "band": "c1-c2",
+      "prompt": "Petra a vefe ret evit prouiñ e vevomp en ur simuladur ?",
+      "follow_ups": [
+        "Ha fiziañs a c'hellfe bezañ en testenioù-se ?",
+        "Ha cheñch a ra ar goulenn un dra bennak ?"
+      ],
+      "structures": [
+        "kondisioneloù",
+        "modal parfet"
+      ],
+      "vocabulary": [
+        "simuladur",
+        "testenioù",
+        "difazius"
+      ],
+      "id": "br:wheel-science:c1-c2:40",
+      "lang": "br"
+    }
+  ]
+}

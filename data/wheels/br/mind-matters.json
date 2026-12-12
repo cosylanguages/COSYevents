@@ -1,0 +1,759 @@
+{
+  "id": "mind-matters",
+  "version": 1,
+  "title": "Ar spered a gont",
+  "subtitle": "Goulennoù psikologel da zisplegañ, da skeudenniñ ha da brederiañ",
+  "lang": "br",
+  "bands": [
+    "a1",
+    "a2",
+    "b1-b2",
+    "c1-c2"
+  ],
+  "task": {
+    "prep_seconds": 300,
+    "speak_seconds": 300,
+    "output": "spoken"
+  },
+  "rules": {
+    "research_allowed": true,
+    "ai_allowed": false
+  },
+  "prompts": [
+    {
+      "band": "a1",
+      "prompt": "Petra a laka ac'hanoc'h da vezañ laouen? Roit daou skouer.",
+      "follow_ups": [
+        "Hag ar memes tra eo evit ho familh ?"
+      ],
+      "structures": [
+        "bremañ eeun"
+      ],
+      "vocabulary": [
+        "laouen",
+        "hobby",
+        "mignon"
+      ],
+      "id": "br:wheel-mind-matters:a1:01",
+      "lang": "br"
+    },
+    {
+      "band": "a1",
+      "prompt": "Pegoulz e santez skuizh? Petra a rit neuze ?",
+      "follow_ups": [
+        "Da bet eur ez it da gousket?"
+      ],
+      "structures": [
+        "bremañ eeun",
+        "eztaolioù amzer"
+      ],
+      "vocabulary": [
+        "skuizh",
+        "diskuizh",
+        "abred"
+      ],
+      "id": "br:wheel-mind-matters:a1:02",
+      "lang": "br"
+    },
+    {
+      "band": "a1",
+      "prompt": "Petra a sikour ac'hanoc'h da gousket mat ?",
+      "follow_ups": [
+        "Implijout a rit ho pellgomzer er gwele ?"
+      ],
+      "structures": [
+        "bremañ eeun",
+        "rak"
+      ],
+      "vocabulary": [
+        "kousket",
+        "sioul",
+        "kambr-noz"
+      ],
+      "id": "br:wheel-mind-matters:a1:03",
+      "lang": "br"
+    },
+    {
+      "band": "a1",
+      "prompt": "Ur boaz mat hoc'h eus ? Kontit deomp diwar e benn.",
+      "follow_ups": [
+        "Pegoulz oc'h kroget ?"
+      ],
+      "structures": [
+        "bremañ eeun",
+        "adverboù frekañs |"
+      ],
+      "vocabulary": [
+        "kustum",
+        "bemdez",
+        "yac'h"
+      ],
+      "id": "br:wheel-mind-matters:a1:04",
+      "lang": "br"
+    },
+    {
+      "band": "a1",
+      "prompt": "Petra a laka ac'hanoc'h da c'hoarzhin ?",
+      "follow_ups": [
+        "Piv a laka ac'hanoc'h da c'hoarzhiñ ar muiañ ?"
+      ],
+      "structures": [
+        "bremañ eeun"
+      ],
+      "vocabulary": [
+        "fentus",
+        "farsadenn",
+        "mousc'hoarzhin"
+      ],
+      "id": "br:wheel-mind-matters:a1:05",
+      "lang": "br"
+    },
+    {
+      "band": "a1",
+      "prompt": "Ha spontet oc'h a-wechoù ? Petra ?",
+      "follow_ups": [
+        "Petra a rit pa vezit spontet?"
+      ],
+      "structures": [
+        "bremañ eeun",
+        "bezañ + anv-gwan"
+      ],
+      "vocabulary": [
+        "aon",
+        "teñval",
+        "e-unan"
+      ],
+      "id": "br:wheel-mind-matters:a1:06",
+      "lang": "br"
+    },
+    {
+      "band": "a1",
+      "prompt": "Penaos derc'hel soñj eus gerioù nevez?",
+      "follow_ups": [
+        "Skrivañ a rit anezho ?"
+      ],
+      "structures": [
+        "bremañ eeun",
+        "goulennoù"
+      ],
+      "vocabulary": [
+        "derc'hel soñj",
+        "ger",
+        "kaier"
+      ],
+      "id": "br:wheel-mind-matters:a1:07",
+      "lang": "br"
+    },
+    {
+      "band": "a1",
+      "prompt": "Plijout a ra dit bezañ da-unan ? Pegoulz?",
+      "follow_ups": [
+        "Petra a rit hoc’h-unan ?"
+      ],
+      "structures": [
+        "bremañ eeun",
+        "evel + -ing"
+      ],
+      "vocabulary": [
+        "e-unan",
+        "sioul",
+        "sonerezh |"
+      ],
+      "id": "br:wheel-mind-matters:a1:08",
+      "lang": "br"
+    },
+    {
+      "band": "a1",
+      "prompt": "Petra a rit pa vezit fuloret?",
+      "follow_ups": [
+        "Ha sikour a ra ?"
+      ],
+      "structures": [
+        "bremañ eeun",
+        "frazennoù pa"
+      ],
+      "vocabulary": [
+        "fuloret",
+        "analañ",
+        "kerzhout"
+      ],
+      "id": "br:wheel-mind-matters:a1:09",
+      "lang": "br"
+    },
+    {
+      "band": "a1",
+      "prompt": "Gant piv e komzit pa vezit glac'haret?",
+      "follow_ups": [
+        "Petra a lavaront deoc’h ?"
+      ],
+      "structures": [
+        "bremañ eeun",
+        "piv a c'houlenn"
+      ],
+      "vocabulary": [
+        "trist",
+        "komz",
+        "selaou"
+      ],
+      "id": "br:wheel-mind-matters:a1:10",
+      "lang": "br"
+    },
+    {
+      "band": "a2",
+      "prompt": "Ur boaz a fell deoc'h cheñch, ha perak.",
+      "follow_ups": [
+        "Petra eo ar pazenn vihan kentañ ?"
+      ],
+      "structures": [
+        "fellout a rafe deoc'h / fellout a rafe din",
+        "rak"
+      ],
+      "vocabulary": [
+        "kustum",
+        "cheñch",
+        "routine"
+      ],
+      "id": "br:wheel-mind-matters:a2:11",
+      "lang": "br"
+    },
+    {
+      "band": "a2",
+      "prompt": "Penaos derc'hel soñj eus traoù : rolloù, luc'hskeudennoù pe arloadoù ?",
+      "follow_ups": [
+        "Ha disoñjet hoc'h eus un dra bennak a-bouez ?"
+      ],
+      "structures": [
+        "bremañ eeun ouzh amzer dremenet eeun"
+      ],
+      "vocabulary": [
+        "degas soñj",
+        "ankounac'haat",
+        "notenn"
+      ],
+      "id": "br:wheel-mind-matters:a2:12",
+      "lang": "br"
+    },
+    {
+      "band": "a2",
+      "prompt": "Petra a laka ac'hanoc'h da vezañ stresset a-raok un arnodenn, ha petra a sikour ?",
+      "follow_ups": [
+        "Peseurt ali a rofec'h d'ur mignon ?"
+      ],
+      "structures": [
+        "abegoù ha disoc'hoù",
+        "a zlefe"
+      ],
+      "vocabulary": [
+        "stress",
+        "prientiñ",
+        "sioul"
+      ],
+      "id": "br:wheel-mind-matters:a2:13",
+      "lang": "br"
+    },
+    {
+      "band": "a2",
+      "prompt": "Gwiriañ a rit re ho pellgomzer ? Petra c'hoarvez?",
+      "follow_ups": [
+        "Penaos e c'hellfec'h implijout anezhañ nebeutoc'h ?"
+      ],
+      "structures": [
+        "bremañ eeun",
+        "adverboù frekañs |"
+      ],
+      "vocabulary": [
+        "skramm",
+        "kemenn",
+        "evezhiañ"
+      ],
+      "id": "br:wheel-mind-matters:a2:14",
+      "lang": "br"
+    },
+    {
+      "band": "a2",
+      "prompt": "Deskrivit ur mare m'hoc'h eus ankounac'haet un dra bennak pouezus.",
+      "follow_ups": [
+        "Penaos e oac'h bet? Petra 'peus graet ?"
+      ],
+      "structures": [
+        "tremened eeun",
+        "liammoù amzer"
+      ],
+      "vocabulary": [
+        "ankounac'haat",
+        "diwezhat",
+        "digarez"
+      ],
+      "id": "br:wheel-mind-matters:a2:15",
+      "lang": "br"
+    },
+    {
+      "band": "a2",
+      "prompt": "Perak e rank an dud kaout mignoned ?",
+      "follow_ups": [
+        "Penaos e sikour ar vignoned ac'hanoc'h ?"
+      ],
+      "structures": [
+        "goulennoù perak",
+        "rak"
+      ],
+      "vocabulary": [
+        "skoazell",
+        "fiziañs",
+        "embregerezh |"
+      ],
+      "id": "br:wheel-mind-matters:a2:16",
+      "lang": "br"
+    },
+    {
+      "band": "a2",
+      "prompt": "Petra eo un doare mat da ziskuizhañ goude al labour pe ar studi ?",
+      "follow_ups": [
+        "Petra a rit peurliesañ ?"
+      ],
+      "structures": [
+        "gerundioù |",
+        "peurliesañ"
+      ],
+      "vocabulary": [
+        "dihuniñ",
+        "distreiñ",
+        "hobby"
+      ],
+      "id": "br:wheel-mind-matters:a2:17",
+      "lang": "br"
+    },
+    {
+      "band": "a2",
+      "prompt": "Ha keñveriañ a rez ac'hanout gant tud all ? Perak?",
+      "follow_ups": [
+        "Sikour a ra pe get ?"
+      ],
+      "structures": [
+        "keñverioù",
+        "bremañ eeun"
+      ],
+      "vocabulary": [
+        "keñveriañ",
+        "gwelloc'h",
+        "fiziañs ennañ"
+      ],
+      "id": "br:wheel-mind-matters:a2:18",
+      "lang": "br"
+    },
+    {
+      "band": "a2",
+      "prompt": "Petra a laka un den da vezañ dous? Roit ur skouer.",
+      "follow_ups": [
+        "Piv eo an hini dousañ a anavezit ?"
+      ],
+      "structures": [
+        "frazennoù keñverel",
+        "bremañ eeun"
+      ],
+      "vocabulary": [
+        "madelezhus",
+        "sikour",
+        "generus"
+      ],
+      "id": "br:wheel-mind-matters:a2:19",
+      "lang": "br"
+    },
+    {
+      "band": "a2",
+      "prompt": "Ha mat eo bezañ e-unan a-wechoù ?",
+      "follow_ups": [
+        "Pegoulz e ranker kaout amzer da-unan ?"
+      ],
+      "structures": [
+        "frazennoù mennozhioù |",
+        "bremañ eeun"
+      ],
+      "vocabulary": [
+        "e-unan",
+        "adkargañ",
+        "egor"
+      ],
+      "id": "br:wheel-mind-matters:a2:20",
+      "lang": "br"
+    },
+    {
+      "band": "b1-b2",
+      "prompt": "Daleañ : perak e vezomp daleet traoù a blij deomp e gwirionez ?",
+      "follow_ups": [
+        "Petra eo ho patrom daleañ hoc'h-unan ?",
+        "Peseurt trouz a ya en-dro evidoc'h ?"
+      ],
+      "structures": [
+        "bremañ parfet",
+        "abeg hag efed |"
+      ],
+      "vocabulary": [
+        "dale",
+        "termen",
+        "trec'hiñ"
+      ],
+      "id": "br:wheel-mind-matters:b1-b2:21",
+      "lang": "br"
+    },
+    {
+      "band": "b1-b2",
+      "prompt": "Deskrivit ur skoilh kognitivel a welit ennoc'h hoc'h-unan.",
+      "follow_ups": [
+        "Pegoulz hoc'h eus tapet anezhañ evit ar wech diwezhañ ?",
+        "Penaos e reizhañ anezhañ ?"
+      ],
+      "structures": [
+        "mouezh pasivel",
+        "gwareziñ"
+      ],
+      "vocabulary": [
+        "tuoù",
+        "merdeiñ",
+        "testenioù"
+      ],
+      "id": "br:wheel-mind-matters:b1-b2:22",
+      "lang": "br"
+    },
+    {
+      "band": "b1-b2",
+      "prompt": "Armerzh an evezh : penaos e c'hoari an arloadoù evit ho evezh ?",
+      "follow_ups": [
+        "Peseurt dibaboù tresañ a glot ganeoc'h ?",
+        "Penaos e vefe un tres reizhoc'h ?"
+      ],
+      "structures": [
+        "bremañ kendalc'hus",
+        "doareoù ar spekuladur"
+      ],
+      "vocabulary": [
+        "evezh",
+        "riklañ",
+        "emouestl"
+      ],
+      "id": "br:wheel-mind-matters:b1-b2:23",
+      "lang": "br"
+    },
+    {
+      "band": "b1-b2",
+      "prompt": "Burnout : petra eo ar sinoù kentañ, ha petra a sikour e gwirionez ?",
+      "follow_ups": [
+        "Gwelet hoc'h eus anezhañ en unan bennak all ?",
+        "Petra a lavarfec'h d'ur merour ?"
+      ],
+      "structures": [
+        "bremañ parfet",
+        "doareoù kuzuliañ"
+      ],
+      "vocabulary": [
+        "skuizhder",
+        "harzoù",
+        "adtapout"
+      ],
+      "id": "br:wheel-mind-matters:b1-b2:24",
+      "lang": "br"
+    },
+    {
+      "band": "b1-b2",
+      "prompt": "Nostalgiezh : perak e tegas kanaouennoù pe c'hwezhioù resis an amzer dremenet en-dro ?",
+      "follow_ups": [
+        "Peseurt son pe c'hwezh a gas ac'hanoc'h en-dro ?",
+        "Ha talvoudus eo an nostalgiezh ?"
+      ],
+      "structures": [
+        "tremenet eeun ouzh bremañ parfet",
+        "verboù skiantel"
+      ],
+      "vocabulary": [
+        "memor |",
+        "degaser",
+        "bugaleaj |"
+      ],
+      "id": "br:wheel-mind-matters:b1-b2:25",
+      "lang": "br"
+    },
+    {
+      "band": "b1-b2",
+      "prompt": "Boukloù kustumoù : sin, routin, gopr. Anavezit unan ac'hanoc'h.",
+      "follow_ups": [
+        "Petra eo ar sin n'hoc'h eus ket merzet biskoazh ?",
+        "Penaos e c'hellfec'h eskemm ar c'houlzad?"
+      ],
+      "structures": [
+        "heuliañ",
+        "bremañ eeun"
+      ],
+      "vocabulary": [
+        "sin",
+        "routine",
+        "gopr"
+      ],
+      "id": "br:wheel-mind-matters:b1-b2:26",
+      "lang": "br"
+    },
+    {
+      "band": "b1-b2",
+      "prompt": "Keñveriañ sokial : penaos e cheñch ar riklañ an doare ma welit ac'hanoc'h hoc'h-unan ?",
+      "follow_ups": [
+        "Gant piv e keñverit ac'hanoc'h?",
+        "Ha broudañ a ra ac'hanoc'h biskoazh ?"
+      ],
+      "structures": [
+        "keñverioù",
+        "bremañ parfet"
+      ],
+      "vocabulary": [
+        "keñveriañ",
+        "emskeudenn",
+        "bobinell lakaat war wel"
+      ],
+      "id": "br:wheel-mind-matters:b1-b2:27",
+      "lang": "br"
+    },
+    {
+      "band": "b1-b2",
+      "prompt": "Reoliañ an emzalc'hioù : petra a rit pa vez re vras ur santimant ?",
+      "follow_ups": [
+        "Petra hoc'h eus desket digant ho familh ?",
+        "Petra a zeskiñ d'ur bugel ?"
+      ],
+      "structures": [
+        "pa / kerkent ha",
+        "verboù emskiant |"
+      ],
+      "vocabulary": [
+        "reoliañ",
+        "analañ",
+        "anv ar santimant"
+      ],
+      "id": "br:wheel-mind-matters:b1-b2:28",
+      "lang": "br"
+    },
+    {
+      "band": "b1-b2",
+      "prompt": "Ment ar c'hresk : deskrivit ur varregezh hoc'h eus gwellaet dre c'hwitañ warni.",
+      "follow_ups": [
+        "Petra en deus desket ar c'hwitadenn deoc'h ?",
+        "Petra a glaskfec'h da c'houde ?"
+      ],
+      "structures": [
+        "amzer dremenet peurvat",
+        "kustum da"
+      ],
+      "vocabulary": [
+        "c'hwitañ",
+        "gwellaat",
+        "striv |"
+      ],
+      "id": "br:wheel-mind-matters:b1-b2:29",
+      "lang": "br"
+    },
+    {
+      "band": "b1-b2",
+      "prompt": "Empatiezh : deskrivit ur mare ma'z oc'h bet komprenet gant unan bennak na oac'h ket a-du gantañ.",
+      "follow_ups": [
+        "Petra zo cheñchet er gaozeadenn ?",
+        "Ha gallout a reer deskiñ empatiezh ?"
+      ],
+      "structures": [
+        "amzerioù danevellañ",
+        "konsesion"
+      ],
+      "vocabulary": [
+        "savboent",
+        "selaou",
+        "dizemglev"
+      ],
+      "id": "br:wheel-mind-matters:b1-b2:30",
+      "lang": "br"
+    },
+    {
+      "band": "c1-c2",
+      "prompt": "Disonañs kognitivel : ur gredenn hoc'h eus cheñchet, hag an dic'hoant a oa a-raok.",
+      "follow_ups": [
+        "Petra en deus cheñchet anezhañ a-benn ar fin ?",
+        "Penaos e vez dalc'het an diasurded bremañ ?"
+      ],
+      "structures": [
+        "amzer dremenet parfet kendalc'hus",
+        "klozennoù dilezel"
+      ],
+      "vocabulary": [
+        "disonañs",
+        "reizhañ",
+        "kondaonidigezh"
+      ],
+      "id": "br:wheel-mind-matters:c1-c2:31",
+      "lang": "br"
+    },
+    {
+      "band": "c1-c2",
+      "prompt": "Dopamin ha startijenn : gwelloc'h eo ar c'hoant peurliesañ eget ar gopr ?",
+      "follow_ups": [
+        "Pelec'h e welit kement-se en ho labour hoc'h-unan ?",
+        "Petra a vefe adkempennet ganeoc'h ?"
+      ],
+      "structures": [
+        "anvadur",
+        "modaloù spekulativel"
+      ],
+      "vocabulary": [
+        "gortoz",
+        "gopr",
+        "bleniañ"
+      ],
+      "id": "br:wheel-mind-matters:c1-c2:32",
+      "lang": "br"
+    },
+    {
+      "band": "c1-c2",
+      "prompt": "Ar c'hwitadennoù kadarnaat en emgavioù foran : penaos e stumm ar pezh a lennomp hag a rannomp ?",
+      "follow_ups": [
+        "Peseurt stalioù a fiziit enno, ha perak ?",
+        "Petra a dorrfe ar boukl ?"
+      ],
+      "structures": [
+        "savadurioù pasivel",
+        "gwareziñ"
+      ],
+      "vocabulary": [
+        "kambr an echo",
+        "kuzuliañ",
+        "polarizañ"
+      ],
+      "id": "br:wheel-mind-matters:c1-c2:33",
+      "lang": "br"
+    },
+    {
+      "band": "c1-c2",
+      "prompt": "Doareoù stagañ : penaos e vez stummet an darempredoù kentañ gant an dud deuet ?",
+      "follow_ups": [
+        "Anavezout a rit ur patrom ennoc'h hoc'h-unan ?",
+        "Pegen bras e c'hell an dud cheñch ?"
+      ],
+      "structures": [
+        "stummoù kondisionel",
+        "pellaat ar yezh"
+      ],
+      "vocabulary": [
+        "stagadenn",
+        "sur",
+        "evitañ"
+      ],
+      "id": "br:wheel-mind-matters:c1-c2:34",
+      "lang": "br"
+    },
+    {
+      "band": "c1-c2",
+      "prompt": "Gouzañv an amjestregezh : penaos e ra an dud hep kaout ur respont sklaer ?",
+      "follow_ups": [
+        "Pegoulz e kavit dedennus an amjestregezh, ha pegoulz eo dic'houzañvus ?"
+      ],
+      "structures": [
+        "sevel dibersonel",
+        "modal parfet"
+      ],
+      "vocabulary": [
+        "amjestregezh",
+        "gouzañv",
+        "diskoulmañ"
+      ],
+      "id": "br:wheel-mind-matters:c1-c2:35",
+      "lang": "br"
+    },
+    {
+      "band": "c1-c2",
+      "prompt": "An den danevellet : penaos e vez bevennet an istor a gontez diwar da benn ?",
+      "follow_ups": [
+        "Peseurt pennad a adskrivfec'h ?",
+        "Piv all a skriv ho istor ?"
+      ],
+      "structures": [
+        "metaforenn",
+        "amzerioù danevellañ"
+      ],
+      "vocabulary": [
+        "danevell",
+        "identelezh |",
+        "kempoell"
+      ],
+      "id": "br:wheel-mind-matters:c1-c2:36",
+      "lang": "br"
+    },
+    {
+      "band": "c1-c2",
+      "prompt": "Empatiezh a-enep simpatiezh : pelec'h e talvez an diforc'h e gwirionez ?",
+      "follow_ups": [
+        "Pegoulz eo bet ar c'hompatiezh ar respont fall ?"
+      ],
+      "structures": [
+        "frammoù keñverel",
+        "enrollañ ar c'hemm"
+      ],
+      "vocabulary": [
+        "empatiezh",
+        "trugarekaat",
+        "kadarnaat"
+      ],
+      "id": "br:wheel-mind-matters:c1-c2:37",
+      "lang": "br"
+    },
+    {
+      "band": "c1-c2",
+      "prompt": "Chañs moral : barn a reomp disoc'hoù n'hon eus ket kontrollet penn-da-benn. Ha reizh eo ?",
+      "follow_ups": [
+        "Roit ur skouer eus ar vuhez foran.",
+        "Penaos e tlefe al lezenn ober gantañ ?"
+      ],
+      "structures": [
+        "kondisioneloù",
+        "mouezh pasivel"
+      ],
+      "vocabulary": [
+        "disoc'h",
+        "mennad",
+        "kablusded"
+      ],
+      "id": "br:wheel-mind-matters:c1-c2:38",
+      "lang": "br"
+    },
+    {
+      "band": "c1-c2",
+      "prompt": "Stadoù ar red : peseurt stadoù a brodu anezho, ha perak int ral ?",
+      "follow_ups": [
+        "Pegoulz hoc'h eus kollet an amzer evit ar wech diwezhañ ?",
+        "Ha gallout a ra al labour bezañ savet evit ar red?"
+      ],
+      "structures": [
+        "bremañ parfet",
+        "verboù kaoz"
+      ],
+      "vocabulary": [
+        "sunadur",
+        "taol-esae",
+        "kempouez barregezhioù"
+      ],
+      "id": "br:wheel-mind-matters:c1-c2:39",
+      "lang": "br"
+    },
+    {
+      "band": "c1-c2",
+      "prompt": "Sevenadur ar burnout : perak eo deuet ar skuizhder da vezañ un arouez statud ?",
+      "follow_ups": [
+        "Petra a c'hounez ho lec'h labour ?",
+        "Penaos e vefe un doare all yac'h ?"
+      ],
+      "structures": [
+        "goulennoù retorik |",
+        "anvadur"
+      ],
+      "vocabulary": [
+        "hustle",
+        "brud",
+        "padus"
+      ],
+      "id": "br:wheel-mind-matters:c1-c2:40",
+      "lang": "br"
+    }
+  ]
+}

@@ -1,0 +1,783 @@
+{
+  "id": "karaoke",
+  "version": 1,
+  "title": "Clube de karaokê",
+  "subtitle": "Dê um nome à música, cante uma frase e depois fale sobre ela",
+  "lang": "pt",
+  "bands": [
+    "a1",
+    "a2",
+    "b1-b2",
+    "c1-c2"
+  ],
+  "task": {
+    "prep_seconds": 120,
+    "speak_seconds": 300,
+    "output": "spoken and sung"
+  },
+  "rules": {
+    "research_allowed": true,
+    "ai_allowed": false
+  },
+  "prompts": [
+    {
+      "band": "a1",
+      "prompt": "Uma música para um aniversário.",
+      "sing": "Cante a primeira linha de “Parabéns pra você”.",
+      "follow_ups": [
+        "Quando as pessoas cantam?"
+      ],
+      "structures": [
+        "presente simples"
+      ],
+      "vocabulary": [
+        "aniversário",
+        "cantar",
+        "festa"
+      ],
+      "id": "pt:wheel-karaoke:a1:01",
+      "lang": "pt"
+    },
+    {
+      "band": "a1",
+      "prompt": "Uma música sobre amor.",
+      "sing": "Cante uma palavra da música.",
+      "follow_ups": [
+        "Você gosta dessa música?"
+      ],
+      "structures": [
+        "presente simples"
+      ],
+      "vocabulary": [
+        "amor",
+        "canção",
+        "palavras"
+      ],
+      "id": "pt:wheel-karaoke:a1:02",
+      "lang": "pt"
+    },
+    {
+      "band": "a1",
+      "prompt": "Uma música que você conhece em inglês.",
+      "sing": "Cante a parte que você conhece melhor.",
+      "follow_ups": [
+        "Onde você aprendeu isso?"
+      ],
+      "structures": [
+        "presente simples"
+      ],
+      "vocabulary": [
+        "sabe",
+        "aprender",
+        "Inglês"
+      ],
+      "id": "pt:wheel-karaoke:a1:03",
+      "lang": "pt"
+    },
+    {
+      "band": "a1",
+      "prompt": "Uma música da sua infância.",
+      "sing": "Cante uma linha de memória.",
+      "follow_ups": [
+        "Quem cantou para você?"
+      ],
+      "structures": [
+        "passado simples"
+      ],
+      "vocabulary": [
+        "criança",
+        "memória",
+        "família"
+      ],
+      "id": "pt:wheel-karaoke:a1:04",
+      "lang": "pt"
+    },
+    {
+      "band": "a1",
+      "prompt": "Uma música com uma cor no título.",
+      "sing": "Cante o título.",
+      "follow_ups": [
+        "Qual é a cor da música?"
+      ],
+      "structures": [
+        "palavras coloridas"
+      ],
+      "vocabulary": [
+        "cor",
+        "título",
+        "canção"
+      ],
+      "id": "pt:wheel-karaoke:a1:05",
+      "lang": "pt"
+    },
+    {
+      "band": "a1",
+      "prompt": "Uma música para uma festa.",
+      "sing": "Cante o refrão, até mal.",
+      "follow_ups": [
+        "O que as pessoas fazem nas suas festas?"
+      ],
+      "structures": [
+        "presente simples",
+        "imperativos"
+      ],
+      "vocabulary": [
+        "festa",
+        "dançar",
+        "refrão"
+      ],
+      "id": "pt:wheel-karaoke:a1:06",
+      "lang": "pt"
+    },
+    {
+      "band": "a1",
+      "prompt": "Uma música que te faz dançar.",
+      "sing": "Cante e mexa-se um pouco.",
+      "follow_ups": [
+        "Quando você ouve isso?"
+      ],
+      "structures": [
+        "presente simples"
+      ],
+      "vocabulary": [
+        "dançar",
+        "mover",
+        "música"
+      ],
+      "id": "pt:wheel-karaoke:a1:07",
+      "lang": "pt"
+    },
+    {
+      "band": "a1",
+      "prompt": "Uma música sobre o clima.",
+      "sing": "Cante a frase sobre o tempo.",
+      "follow_ups": [
+        "Qual é o tempo hoje?"
+      ],
+      "structures": [
+        "palavras meteorológicas"
+      ],
+      "vocabulary": [
+        "chuva",
+        "sol",
+        "vento"
+      ],
+      "id": "pt:wheel-karaoke:a1:08",
+      "lang": "pt"
+    },
+    {
+      "band": "a1",
+      "prompt": "Uma música que você canta no chuveiro.",
+      "sing": "Cante agora, sem desculpas.",
+      "follow_ups": [
+        "Você canta alto?"
+      ],
+      "structures": [
+        "presente simples"
+      ],
+      "vocabulary": [
+        "chuveiro",
+        "alto",
+        "engraçado"
+      ],
+      "id": "pt:wheel-karaoke:a1:09",
+      "lang": "pt"
+    },
+    {
+      "band": "a1",
+      "prompt": "Uma música com um número.",
+      "sing": "Cante a reta numérica.",
+      "follow_ups": [
+        "Você consegue contar na música?"
+      ],
+      "structures": [
+        "números"
+      ],
+      "vocabulary": [
+        "um",
+        "dois",
+        "número"
+      ],
+      "id": "pt:wheel-karaoke:a1:10",
+      "lang": "pt"
+    },
+    {
+      "band": "a2",
+      "prompt": "Uma música que te deixa feliz.",
+      "sing": "Cante a parte que te faz feliz.",
+      "follow_ups": [
+        "Quando você ouviu isso pela primeira vez?",
+        "Com quem você ouve?"
+      ],
+      "structures": [
+        "presente simples",
+        "passado simples"
+      ],
+      "vocabulary": [
+        "feliz",
+        "humor",
+        "favorito"
+      ],
+      "id": "pt:wheel-karaoke:a2:11",
+      "lang": "pt"
+    },
+    {
+      "band": "a2",
+      "prompt": "Uma música do seu país.",
+      "sing": "Cante uma linha, no seu idioma.",
+      "follow_ups": [
+        "Sobre o que é a música?"
+      ],
+      "structures": [
+        "presente simples",
+        "tradução"
+      ],
+      "vocabulary": [
+        "país",
+        "idioma",
+        "tradicional"
+      ],
+      "id": "pt:wheel-karaoke:a2:12",
+      "lang": "pt"
+    },
+    {
+      "band": "a2",
+      "prompt": "Uma música que você cantaria em um casamento.",
+      "sing": "Cante o refrão.",
+      "follow_ups": [
+        "Por que essa música?"
+      ],
+      "structures": [
+        "faria",
+        "presente simples"
+      ],
+      "vocabulary": [
+        "casamento",
+        "comemorar",
+        "convidados"
+      ],
+      "id": "pt:wheel-karaoke:a2:13",
+      "lang": "pt"
+    },
+    {
+      "band": "a2",
+      "prompt": "Uma música que você conhece de cor.",
+      "sing": "Cante duas linhas sem a letra.",
+      "follow_ups": [
+        "Como você aprendeu isso?"
+      ],
+      "structures": [
+        "presente perfeito"
+      ],
+      "vocabulary": [
+        "letras",
+        "memória",
+        "coração"
+      ],
+      "id": "pt:wheel-karaoke:a2:14",
+      "lang": "pt"
+    },
+    {
+      "band": "a2",
+      "prompt": "Uma música com um nome no título.",
+      "sing": "Cante o nome.",
+      "follow_ups": [
+        "Você conhece alguém com esse nome?"
+      ],
+      "structures": [
+        "substantivos próprios"
+      ],
+      "vocabulary": [
+        "nome",
+        "título",
+        "pessoa"
+      ],
+      "id": "pt:wheel-karaoke:a2:15",
+      "lang": "pt"
+    },
+    {
+      "band": "a2",
+      "prompt": "Uma música que lembra a escola.",
+      "sing": "Cante a parte que você lembra.",
+      "follow_ups": [
+        "Em que ano foi?"
+      ],
+      "structures": [
+        "passado simples",
+        "lembrar de"
+      ],
+      "vocabulary": [
+        "escola",
+        "lembre-se",
+        "ano"
+      ],
+      "id": "pt:wheel-karaoke:a2:16",
+      "lang": "pt"
+    },
+    {
+      "band": "a2",
+      "prompt": "Uma música para uma longa viagem.",
+      "sing": "Cante o refrão como se estivesse dirigindo.",
+      "follow_ups": [
+        "Para onde você dirigiria?"
+      ],
+      "structures": [
+        "faria",
+        "imperativos"
+      ],
+      "vocabulary": [
+        "dirigir",
+        "estrada",
+        "alto"
+      ],
+      "id": "pt:wheel-karaoke:a2:17",
+      "lang": "pt"
+    },
+    {
+      "band": "a2",
+      "prompt": "Uma música que era popular quando você tinha quinze anos.",
+      "sing": "Cante a parte que todos conheciam.",
+      "follow_ups": [
+        "Você gostou então?"
+      ],
+      "structures": [
+        "passado simples",
+        "costumava"
+      ],
+      "vocabulary": [
+        "populares",
+        "adolescente",
+        "rádio"
+      ],
+      "id": "pt:wheel-karaoke:a2:18",
+      "lang": "pt"
+    },
+    {
+      "band": "a2",
+      "prompt": "Uma música em um idioma que você não fala.",
+      "sing": "Cante o melhor que puder.",
+      "follow_ups": [
+        "O que você acha que isso significa?"
+      ],
+      "structures": [
+        "especulação",
+        "presente simples"
+      ],
+      "vocabulary": [
+        "idioma",
+        "som",
+        "acho"
+      ],
+      "id": "pt:wheel-karaoke:a2:19",
+      "lang": "pt"
+    },
+    {
+      "band": "a2",
+      "prompt": "Uma música que você cantaria para um bebê.",
+      "sing": "Cante suavemente.",
+      "follow_ups": [
+        "Quem cantou para você?"
+      ],
+      "structures": [
+        "faria",
+        "passado simples"
+      ],
+      "vocabulary": [
+        "querido",
+        "macio",
+        "canção de ninar"
+      ],
+      "id": "pt:wheel-karaoke:a2:20",
+      "lang": "pt"
+    },
+    {
+      "band": "b1-b2",
+      "prompt": "Uma música cuja letra te surpreendeu quando você a entendeu.",
+      "sing": "Cante a frase que te surpreendeu.",
+      "follow_ups": [
+        "O que você achava que isso significava antes?",
+        "O significado muda a música?"
+      ],
+      "structures": [
+        "passado simples vs presente perfeito",
+        "contraste"
+      ],
+      "vocabulary": [
+        "letras",
+        "ouvido mal",
+        "significado"
+      ],
+      "id": "pt:wheel-karaoke:b1-b2:21",
+      "lang": "pt"
+    },
+    {
+      "band": "b1-b2",
+      "prompt": "Uma música que mudou de significado para você com o tempo.",
+      "sing": "Cante a linha que mudou.",
+      "follow_ups": [
+        "O que mudou: você ou a música?"
+      ],
+      "structures": [
+        "costumava",
+        "presente perfeito"
+      ],
+      "vocabulary": [
+        "significado",
+        "mudança",
+        "experiência"
+      ],
+      "id": "pt:wheel-karaoke:b1-b2:22",
+      "lang": "pt"
+    },
+    {
+      "band": "b1-b2",
+      "prompt": "Uma canção de protesto que ainda funciona.",
+      "sing": "Cante a frase que as pessoas gritam.",
+      "follow_ups": [
+        "O que está protestando?",
+        "A música de protesto ainda importa?"
+      ],
+      "structures": [
+        "passivo",
+        "perguntas retóricas"
+      ],
+      "vocabulary": [
+        "protesto",
+        "poder",
+        "gritar"
+      ],
+      "id": "pt:wheel-karaoke:b1-b2:23",
+      "lang": "pt"
+    },
+    {
+      "band": "b1-b2",
+      "prompt": "Uma música que você não gostou e agora gosta.",
+      "sing": "Cante a parte que você gosta agora.",
+      "follow_ups": [
+        "O que mudou sua mente?"
+      ],
+      "structures": [
+        "costumava",
+        "comparativos"
+      ],
+      "vocabulary": [
+        "provar",
+        "mudar",
+        "crescer"
+      ],
+      "id": "pt:wheel-karaoke:b1-b2:24",
+      "lang": "pt"
+    },
+    {
+      "band": "b1-b2",
+      "prompt": "Um dueto que você cantaria com alguém.",
+      "sing": "Cante as duas partes ou uma e descreva a outra.",
+      "follow_ups": [
+        "Com quem você cantaria?"
+      ],
+      "structures": [
+        "condicionais",
+        "faria"
+      ],
+      "vocabulary": [
+        "dueto",
+        "harmonia",
+        "parceiro"
+      ],
+      "id": "pt:wheel-karaoke:b1-b2:25",
+      "lang": "pt"
+    },
+    {
+      "band": "b1-b2",
+      "prompt": "Uma música que conta uma história.",
+      "sing": "Cante a linha onde a história gira.",
+      "follow_ups": [
+        "O que acontece na história?",
+        "A música acompanha a história?"
+      ],
+      "structures": [
+        "tempos narrativos",
+        "sequenciamento"
+      ],
+      "vocabulary": [
+        "história",
+        "verso",
+        "personagem"
+      ],
+      "id": "pt:wheel-karaoke:b1-b2:26",
+      "lang": "pt"
+    },
+    {
+      "band": "b1-b2",
+      "prompt": "Uma música que é melhor ao vivo.",
+      "sing": "Cante a parte que a multidão canta.",
+      "follow_ups": [
+        "Por que é melhor viver?"
+      ],
+      "structures": [
+        "comparativos",
+        "presente simples"
+      ],
+      "vocabulary": [
+        "viver",
+        "multidão",
+        "energia"
+      ],
+      "id": "pt:wheel-karaoke:b1-b2:27",
+      "lang": "pt"
+    },
+    {
+      "band": "b1-b2",
+      "prompt": "Uma capa melhor que a original.",
+      "sing": "Cante uma frase da capa.",
+      "follow_ups": [
+        "Qual versão veio primeiro?",
+        "O que a capa mudou?"
+      ],
+      "structures": [
+        "comparativos",
+        "passivo"
+      ],
+      "vocabulary": [
+        "capa",
+        "originais",
+        "versão"
+      ],
+      "id": "pt:wheel-karaoke:b1-b2:28",
+      "lang": "pt"
+    },
+    {
+      "band": "b1-b2",
+      "prompt": "Uma música para desgosto.",
+      "sing": "Cante a frase que todo mundo conhece.",
+      "follow_ups": [
+        "Por que músicas tristes ajudam?"
+      ],
+      "structures": [
+        "presente simples",
+        "gerúndios"
+      ],
+      "vocabulary": [
+        "desgosto",
+        "triste",
+        "conforto"
+      ],
+      "id": "pt:wheel-karaoke:b1-b2:29",
+      "lang": "pt"
+    },
+    {
+      "band": "b1-b2",
+      "prompt": "Uma música que marcou uma década.",
+      "sing": "Cante a linha de abertura.",
+      "follow_ups": [
+        "O que isso diz sobre aquela época?"
+      ],
+      "structures": [
+        "passado simples",
+        "nominalização"
+      ],
+      "vocabulary": [
+        "década",
+        "era",
+        "hino"
+      ],
+      "id": "pt:wheel-karaoke:b1-b2:30",
+      "lang": "pt"
+    },
+    {
+      "band": "c1-c2",
+      "prompt": "Uma letra que envelheceu mal.",
+      "sing": "Cante a frase e explique o problema.",
+      "follow_ups": [
+        "Ainda deveríamos cantar?",
+        "Quem decide?"
+      ],
+      "structures": [
+        "modais",
+        "concessão"
+      ],
+      "vocabulary": [
+        "datado",
+        "ofensivo",
+        "contexto"
+      ],
+      "id": "pt:wheel-karaoke:c1-c2:31",
+      "lang": "pt"
+    },
+    {
+      "band": "c1-c2",
+      "prompt": "Uma música que funciona como poesia na página.",
+      "sing": "Leia um verso como um poema e depois cante-o.",
+      "follow_ups": [
+        "O que a música acrescenta?"
+      ],
+      "structures": [
+        "contraste",
+        "nominalização"
+      ],
+      "vocabulary": [
+        "poesia",
+        "ritmo",
+        "imagem"
+      ],
+      "id": "pt:wheel-karaoke:c1-c2:32",
+      "lang": "pt"
+    },
+    {
+      "band": "c1-c2",
+      "prompt": "Um hino nacional e o que ele afirma.",
+      "sing": "Cante a frase que você achar mais reveladora.",
+      "follow_ups": [
+        "O que isso deixa de fora?",
+        "Os hinos deveriam ser reescritos?"
+      ],
+      "structures": [
+        "passivo",
+        "perguntas retóricas"
+      ],
+      "vocabulary": [
+        "hino",
+        "nação",
+        "reivindicação"
+      ],
+      "id": "pt:wheel-karaoke:c1-c2:33",
+      "lang": "pt"
+    },
+    {
+      "band": "c1-c2",
+      "prompt": "Uma música que foi censurada em algum lugar.",
+      "sing": "Cante a frase que causou isso.",
+      "follow_ups": [
+        "A proibição foi justificada?",
+        "O que uma proibição alcança?"
+      ],
+      "structures": [
+        "passivo",
+        "condicionais"
+      ],
+      "vocabulary": [
+        "censurar",
+        "proibição",
+        "provocar"
+      ],
+      "id": "pt:wheel-karaoke:c1-c2:34",
+      "lang": "pt"
+    },
+    {
+      "band": "c1-c2",
+      "prompt": "Uma música cuja tradução a muda completamente.",
+      "sing": "Cante uma frase e dê sua tradução.",
+      "follow_ups": [
+        "O que é intraduzível?"
+      ],
+      "structures": [
+        "tradução",
+        "comparativos"
+      ],
+      "vocabulary": [
+        "traduzir",
+        "significado",
+        "perda"
+      ],
+      "id": "pt:wheel-karaoke:c1-c2:35",
+      "lang": "pt"
+    },
+    {
+      "band": "c1-c2",
+      "prompt": "Uma música sobre uma cidade.",
+      "sing": "Cante a linha que o nomeia.",
+      "follow_ups": [
+        "Parece o lugar?"
+      ],
+      "structures": [
+        "presente simples",
+        "linguagem sensorial"
+      ],
+      "vocabulary": [
+        "cidade",
+        "lugar",
+        "atmosfera"
+      ],
+      "id": "pt:wheel-karaoke:c1-c2:36",
+      "lang": "pt"
+    },
+    {
+      "band": "c1-c2",
+      "prompt": "Uma música cantada em um dialeto.",
+      "sing": "Cante uma frase e diga o que significa.",
+      "follow_ups": [
+        "Por que cantar em dialeto?",
+        "Para quem é?"
+      ],
+      "structures": [
+        "registrar",
+        "explicação"
+      ],
+      "vocabulary": [
+        "dialeto",
+        "regionais",
+        "identidade"
+      ],
+      "id": "pt:wheel-karaoke:c1-c2:37",
+      "lang": "pt"
+    },
+    {
+      "band": "c1-c2",
+      "prompt": "Uma música sobre trabalho.",
+      "sing": "Cante a frase sobre o trabalho.",
+      "follow_ups": [
+        "Romantiza ou expõe?"
+      ],
+      "structures": [
+        "presente simples",
+        "contraste"
+      ],
+      "vocabulary": [
+        "trabalho",
+        "mudança",
+        "salário"
+      ],
+      "id": "pt:wheel-karaoke:c1-c2:38",
+      "lang": "pt"
+    },
+    {
+      "band": "c1-c2",
+      "prompt": "Uma música sobre dinheiro.",
+      "sing": "Cante a frase sobre dinheiro.",
+      "follow_ups": [
+        "O que a música acredita sobre isso?"
+      ],
+      "structures": [
+        "presente simples",
+        "nominalização"
+      ],
+      "vocabulary": [
+        "dinheiro",
+        "riqueza",
+        "desejo"
+      ],
+      "id": "pt:wheel-karaoke:c1-c2:39",
+      "lang": "pt"
+    },
+    {
+      "band": "c1-c2",
+      "prompt": "Uma música que você escolheria para ser lembrado.",
+      "sing": "Cante a frase que você deseja que as pessoas ouçam.",
+      "follow_ups": [
+        "Por que essa linha?",
+        "O que as pessoas entenderiam mal?"
+      ],
+      "structures": [
+        "condicionais",
+        "modal perfeito"
+      ],
+      "vocabulary": [
+        "legado",
+        "memória",
+        "escolha"
+      ],
+      "id": "pt:wheel-karaoke:c1-c2:40",
+      "lang": "pt"
+    }
+  ]
+}

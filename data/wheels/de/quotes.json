@@ -1,0 +1,795 @@
+{
+  "id": "quotes",
+  "version": 1,
+  "title": "Die größten Zitate",
+  "subtitle": "Nehmen Sie das Zitat auseinander und stimmen Sie ihm zu oder lehnen Sie es ab",
+  "lang": "de",
+  "bands": [
+    "a1",
+    "a2",
+    "b1-b2",
+    "c1-c2"
+  ],
+  "task": {
+    "prep_seconds": 300,
+    "speak_seconds": 300,
+    "output": "spoken"
+  },
+  "rules": {
+    "research_allowed": true,
+    "ai_allowed": false
+  },
+  "prompts": [
+    {
+      "band": "a1",
+      "prompt": "Übung macht den Meister.",
+      "attribution": "Englisches Sprichwort",
+      "follow_ups": [
+        "Was übst du jeden Tag?"
+      ],
+      "structures": [
+        "Präsens einfach"
+      ],
+      "vocabulary": [
+        "üben",
+        "perfekt",
+        "Geschicklichkeit"
+      ],
+      "id": "de:wheel-quotes:a1:01",
+      "lang": "de"
+    },
+    {
+      "band": "a1",
+      "prompt": "Besser spät als nie.",
+      "attribution": "Englisches Sprichwort",
+      "follow_ups": [
+        "Wann waren Sie das letzte Mal zu spät?"
+      ],
+      "structures": [
+        "Vergleiche"
+      ],
+      "vocabulary": [
+        "spät",
+        "niemals",
+        "besser"
+      ],
+      "id": "de:wheel-quotes:a1:02",
+      "lang": "de"
+    },
+    {
+      "band": "a1",
+      "prompt": "Zuhause ist dort, wo das Herz ist.",
+      "attribution": "Englisches Sprichwort",
+      "follow_ups": [
+        "Was bedeutet Heimat für Sie?"
+      ],
+      "structures": [
+        "Präsens einfach",
+        "definieren"
+      ],
+      "vocabulary": [
+        "Zuhause",
+        "Herz",
+        "Familie"
+      ],
+      "id": "de:wheel-quotes:a1:03",
+      "lang": "de"
+    },
+    {
+      "band": "a1",
+      "prompt": "Lachen ist die beste Medizin.",
+      "attribution": "Englisches Sprichwort",
+      "follow_ups": [
+        "Was bringt dich zum Lachen?"
+      ],
+      "structures": [
+        "Superlative"
+      ],
+      "vocabulary": [
+        "Lachen",
+        "Medizin",
+        "am besten"
+      ],
+      "id": "de:wheel-quotes:a1:04",
+      "lang": "de"
+    },
+    {
+      "band": "a1",
+      "prompt": "Taten sagen mehr als Worte.",
+      "attribution": "Englisches Sprichwort",
+      "follow_ups": [
+        "Können Sie ein Beispiel nennen?"
+      ],
+      "structures": [
+        "Vergleiche"
+      ],
+      "vocabulary": [
+        "Aktion",
+        "Wort",
+        "laut"
+      ],
+      "id": "de:wheel-quotes:a1:05",
+      "lang": "de"
+    },
+    {
+      "band": "a1",
+      "prompt": "Jede Wolke hat einen Silberstreifen.",
+      "attribution": "Englisches Sprichwort",
+      "follow_ups": [
+        "Erzählen Sie uns von einem schlechten Tag mit einem guten Ende."
+      ],
+      "structures": [
+        "Präsens einfach"
+      ],
+      "vocabulary": [
+        "Wolke",
+        "Hoffnung",
+        "gut"
+      ],
+      "id": "de:wheel-quotes:a1:06",
+      "lang": "de"
+    },
+    {
+      "band": "a1",
+      "prompt": "Ehrlichkeit ist die beste Politik.",
+      "attribution": "Englisches Sprichwort",
+      "follow_ups": [
+        "Ist es immer einfach, ehrlich zu sein?"
+      ],
+      "structures": [
+        "Superlative",
+        "Präsens einfach"
+      ],
+      "vocabulary": [
+        "ehrlich",
+        "Politik",
+        "Wahrheit"
+      ],
+      "id": "de:wheel-quotes:a1:07",
+      "lang": "de"
+    },
+    {
+      "band": "a1",
+      "prompt": "Die Zeit vergeht wie im Flug.",
+      "attribution": "Englisches Sprichwort",
+      "follow_ups": [
+        "Wann ist die Zeit für dich schnell vergangen?"
+      ],
+      "structures": [
+        "Vergangenheitsform"
+      ],
+      "vocabulary": [
+        "Zeit",
+        "schnell",
+        "Jahr"
+      ],
+      "id": "de:wheel-quotes:a1:08",
+      "lang": "de"
+    },
+    {
+      "band": "a1",
+      "prompt": "Zwei Köpfe sind besser als einer.",
+      "attribution": "Englisches Sprichwort",
+      "follow_ups": [
+        "Arbeiten Sie gerne im Team?"
+      ],
+      "structures": [
+        "Vergleiche"
+      ],
+      "vocabulary": [
+        "Team",
+        "Idee",
+        "zusammen"
+      ],
+      "id": "de:wheel-quotes:a1:09",
+      "lang": "de"
+    },
+    {
+      "band": "a1",
+      "prompt": "Gib niemals auf.",
+      "attribution": "Englisches Sprichwort",
+      "follow_ups": [
+        "Was hast du nicht aufgegeben?"
+      ],
+      "structures": [
+        "Imperative",
+        "Vergangenheitsform"
+      ],
+      "vocabulary": [
+        "aufgeben",
+        "Versuchen Sie es",
+        "wieder"
+      ],
+      "id": "de:wheel-quotes:a1:10",
+      "lang": "de"
+    },
+    {
+      "band": "a2",
+      "prompt": "Die Reise von tausend Meilen beginnt mit einem einzigen Schritt.",
+      "attribution": "Laotse",
+      "follow_ups": [
+        "Was ist Ihr nächster Einzelschritt?"
+      ],
+      "structures": [
+        "Präsens einfach",
+        "Gerundien"
+      ],
+      "vocabulary": [
+        "Reise",
+        "Schritt",
+        "beginnen"
+      ],
+      "id": "de:wheel-quotes:a2:11",
+      "lang": "de"
+    },
+    {
+      "band": "a2",
+      "prompt": "Sie verpassen 100 % der Aufnahmen, die Sie nicht machen.",
+      "attribution": "Wayne Gretzky",
+      "follow_ups": [
+        "Wann sind Sie ein Risiko eingegangen?"
+      ],
+      "structures": [
+        "Bedingungen",
+        "Vergangenheitsform"
+      ],
+      "vocabulary": [
+        "Schuss",
+        "Risiko",
+        "Chance"
+      ],
+      "id": "de:wheel-quotes:a2:12",
+      "lang": "de"
+    },
+    {
+      "band": "a2",
+      "prompt": "Glück hängt von uns selbst ab.",
+      "attribution": "Aristoteles",
+      "follow_ups": [
+        "Sind Sie einverstanden? Was macht dich glücklich?"
+      ],
+      "structures": [
+        "Präsens einfach",
+        "hängen davon ab"
+      ],
+      "vocabulary": [
+        "Glück",
+        "Wahl",
+        "Haltung"
+      ],
+      "id": "de:wheel-quotes:a2:13",
+      "lang": "de"
+    },
+    {
+      "band": "a2",
+      "prompt": "Reden ist billig.",
+      "attribution": "Englisches Sprichwort",
+      "follow_ups": [
+        "Wann reicht Reden nicht aus?"
+      ],
+      "structures": [
+        "Präsens einfach"
+      ],
+      "vocabulary": [
+        "reden",
+        "Aktion",
+        "Versprechen"
+      ],
+      "id": "de:wheel-quotes:a2:14",
+      "lang": "de"
+    },
+    {
+      "band": "a2",
+      "prompt": "Ein Freund in Not ist in der Tat ein Freund.",
+      "attribution": "Englisches Sprichwort",
+      "follow_ups": [
+        "Wer hat Ihnen geholfen, als Sie es brauchten?"
+      ],
+      "structures": [
+        "Relativsätze",
+        "Vergangenheitsform"
+      ],
+      "vocabulary": [
+        "Freund",
+        "Hilfe",
+        "brauchen"
+      ],
+      "id": "de:wheel-quotes:a2:15",
+      "lang": "de"
+    },
+    {
+      "band": "a2",
+      "prompt": "Beurteilen Sie ein Buch nicht nach seinem Einband.",
+      "attribution": "Englisches Sprichwort",
+      "follow_ups": [
+        "Haben Sie sich jemals bei jemandem geirrt?"
+      ],
+      "structures": [
+        "Imperative",
+        "Vergangenheitsform"
+      ],
+      "vocabulary": [
+        "Richter",
+        "Aussehen",
+        "Überraschung"
+      ],
+      "id": "de:wheel-quotes:a2:16",
+      "lang": "de"
+    },
+    {
+      "band": "a2",
+      "prompt": "Wo ein Wille ist, ist auch ein Weg.",
+      "attribution": "Englisches Sprichwort",
+      "follow_ups": [
+        "Erzählen Sie uns von einer schwierigen Lösung."
+      ],
+      "structures": [
+        "es gibt / gibt es",
+        "Bedingungen"
+      ],
+      "vocabulary": [
+        "wird",
+        "Weg",
+        "lösen"
+      ],
+      "id": "de:wheel-quotes:a2:17",
+      "lang": "de"
+    },
+    {
+      "band": "a2",
+      "prompt": "Der frühe Vogel fängt den Wurm.",
+      "attribution": "Englisches Sprichwort",
+      "follow_ups": [
+        "Sind Sie ein Morgenmensch?"
+      ],
+      "structures": [
+        "Präsens einfach"
+      ],
+      "vocabulary": [
+        "früh",
+        "Morgen",
+        "Routine"
+      ],
+      "id": "de:wheel-quotes:a2:18",
+      "lang": "de"
+    },
+    {
+      "band": "a2",
+      "prompt": "Man kann einen Fisch nicht nach seiner Fähigkeit beurteilen, auf einen Baum zu klettern.",
+      "attribution": "Wird oft Albert Einstein zugeschrieben",
+      "follow_ups": [
+        "Was sagt das über Schultests aus?"
+      ],
+      "structures": [
+        "Modalitäten",
+        "Vergleiche"
+      ],
+      "vocabulary": [
+        "Fähigkeit",
+        "Richter",
+        "messen"
+      ],
+      "id": "de:wheel-quotes:a2:19",
+      "lang": "de"
+    },
+    {
+      "band": "a2",
+      "prompt": "Seien Sie die Veränderung, die Sie in der Welt sehen möchten.",
+      "attribution": "Wird oft Mahatma Gandhi zugeschrieben",
+      "follow_ups": [
+        "Mit welcher kleinen Veränderung würden Sie beginnen?"
+      ],
+      "structures": [
+        "Imperative",
+        "Wunsch"
+      ],
+      "vocabulary": [
+        "ändern",
+        "Welt",
+        "beginnen"
+      ],
+      "id": "de:wheel-quotes:a2:20",
+      "lang": "de"
+    },
+    {
+      "band": "b1-b2",
+      "prompt": "Das ungeprüfte Leben ist nicht lebenswert.",
+      "attribution": "Sokrates",
+      "follow_ups": [
+        "Wie sieht ein untersuchtes Leben aus?",
+        "Ist Nachdenken ein Luxus?"
+      ],
+      "structures": [
+        "passiv",
+        "Nominalisierung"
+      ],
+      "vocabulary": [
+        "untersuchen",
+        "Reflexion",
+        "wert"
+      ],
+      "id": "de:wheel-quotes:b1-b2:21",
+      "lang": "de"
+    },
+    {
+      "band": "b1-b2",
+      "prompt": "Ich denke, also bin ich.",
+      "attribution": "René Descartes",
+      "follow_ups": [
+        "Was würden Sie behalten, wenn Sie an allem zweifeln würden?",
+        "Reicht Denken aus, um die Existenz zu beweisen?"
+      ],
+      "structures": [
+        "Bedingungen",
+        "Absicherung"
+      ],
+      "vocabulary": [
+        "Zweifel",
+        "existieren",
+        "Gewissheit"
+      ],
+      "id": "de:wheel-quotes:b1-b2:22",
+      "lang": "de"
+    },
+    {
+      "band": "b1-b2",
+      "prompt": "Der Mensch ist zur Freiheit verdammt.",
+      "attribution": "Jean-Paul Sartre",
+      "follow_ups": [
+        "Wo fühlst du dich am freisten und wo am wenigsten frei?",
+        "Fühlt sich Freiheit wie eine Last an?"
+      ],
+      "structures": [
+        "passiv",
+        "Zugeständnis"
+      ],
+      "vocabulary": [
+        "verurteilt",
+        "Freiheit",
+        "Wahl"
+      ],
+      "id": "de:wheel-quotes:b1-b2:23",
+      "lang": "de"
+    },
+    {
+      "band": "b1-b2",
+      "prompt": "Die Hölle sind andere Menschen.",
+      "attribution": "Jean-Paul Sartre",
+      "follow_ups": [
+        "Stimmen Sie zu, oder handelt es sich um eine Fehlinterpretation?",
+        "Bei welchen Menschen fühlst du dich am meisten du selbst?"
+      ],
+      "structures": [
+        "Präsens einfach",
+        "Kontrast"
+      ],
+      "vocabulary": [
+        "andere",
+        "Urteil",
+        "Blick"
+      ],
+      "id": "de:wheel-quotes:b1-b2:24",
+      "lang": "de"
+    },
+    {
+      "band": "b1-b2",
+      "prompt": "Das Medium ist die Botschaft.",
+      "attribution": "Marshall McLuhan",
+      "follow_ups": [
+        "Wie verändert die Plattform Ihre Aussagen?",
+        "Nennen Sie ein Beispiel aus Ihrem eigenen Leben."
+      ],
+      "structures": [
+        "Nominalisierung",
+        "Ursache und Wirkung"
+      ],
+      "vocabulary": [
+        "mittel",
+        "Nachricht",
+        "Plattform"
+      ],
+      "id": "de:wheel-quotes:b1-b2:25",
+      "lang": "de"
+    },
+    {
+      "band": "b1-b2",
+      "prompt": "Macht neigt dazu, zu korrumpieren, und absolute Macht korrumpiert absolut.",
+      "attribution": "Lord Acton",
+      "follow_ups": [
+        "Wo haben Sie das bei der Arbeit oder in der Politik gesehen?",
+        "Reichen Schecks?"
+      ],
+      "structures": [
+        "Präsens perfekt",
+        "passiv"
+      ],
+      "vocabulary": [
+        "Macht",
+        "korrupt",
+        "Verantwortung"
+      ],
+      "id": "de:wheel-quotes:b1-b2:26",
+      "lang": "de"
+    },
+    {
+      "band": "b1-b2",
+      "prompt": "Nicht der Stärkste überlebt, sondern der Anpassungsfähigste.",
+      "attribution": "Wird oft fälschlicherweise Charles Darwin zugeschrieben",
+      "follow_ups": [
+        "Warum ist die falsche Zuordnung beliebt?",
+        "Was bedeutet Anpassung für Sie?"
+      ],
+      "structures": [
+        "gespaltene Sätze",
+        "Vergleiche"
+      ],
+      "vocabulary": [
+        "anpassen",
+        "überleben",
+        "falsch zitieren"
+      ],
+      "id": "de:wheel-quotes:b1-b2:27",
+      "lang": "de"
+    },
+    {
+      "band": "b1-b2",
+      "prompt": "Das Einzige, wovor wir Angst haben müssen, ist die Angst selbst.",
+      "attribution": "Franklin D. Roosevelt",
+      "follow_ups": [
+        "Wann war die Angst schlimmer als das Ereignis?",
+        "Was hilft Ihnen, damit umzugehen?"
+      ],
+      "structures": [
+        "Präsens perfekt",
+        "Bedingungen"
+      ],
+      "vocabulary": [
+        "Angst",
+        "Mut",
+        "Panik"
+      ],
+      "id": "de:wheel-quotes:b1-b2:28",
+      "lang": "de"
+    },
+    {
+      "band": "b1-b2",
+      "prompt": "Eine Lüge kann um die halbe Welt reisen, während die Wahrheit an die Oberfläche tritt.",
+      "attribution": "Zuschreibung umstritten, oft Mark Twain zugeschrieben",
+      "follow_ups": [
+        "Warum verbreiten sich falsche Nachrichten schneller?",
+        "Was würde es verlangsamen?"
+      ],
+      "structures": [
+        "gegenwärtig kontinuierlich",
+        "Vergleiche"
+      ],
+      "vocabulary": [
+        "Gerücht",
+        "verbreiten",
+        "Korrektur"
+      ],
+      "id": "de:wheel-quotes:b1-b2:29",
+      "lang": "de"
+    },
+    {
+      "band": "b1-b2",
+      "prompt": "Einfachheit ist die ultimative Raffinesse.",
+      "attribution": "Zuschreibung umstritten, oft Leonardo da Vinci zugeschrieben",
+      "follow_ups": [
+        "Was ist wirklich einfach, nicht nur einfach?",
+        "Wann ist Komplexität notwendig?"
+      ],
+      "structures": [
+        "Superlative",
+        "Kontrast"
+      ],
+      "vocabulary": [
+        "einfach",
+        "Design",
+        "Klarheit"
+      ],
+      "id": "de:wheel-quotes:b1-b2:30",
+      "lang": "de"
+    },
+    {
+      "band": "c1-c2",
+      "prompt": "Wovon man nicht sprechen kann, darüber muss man schweigen.",
+      "attribution": "Ludwig Wittgenstein",
+      "follow_ups": [
+        "Was ist das Wichtigste, was Sie nicht in Worte fassen können?",
+        "Ist Schweigen ein Versagen oder eine Disziplin?"
+      ],
+      "structures": [
+        "formelles Register",
+        "Verneinung"
+      ],
+      "vocabulary": [
+        "unbeschreiblich",
+        "Schweigen",
+        "Grenze"
+      ],
+      "id": "de:wheel-quotes:c1-c2:31",
+      "lang": "de"
+    },
+    {
+      "band": "c1-c2",
+      "prompt": "Freiheit ist die Anerkennung der Notwendigkeit.",
+      "attribution": "G. W. F. Hegel",
+      "follow_ups": [
+        "Welche Zwänge machen Sie freier?",
+        "Ist das ein Trost oder eine Wahrheit?"
+      ],
+      "structures": [
+        "Nominalisierung",
+        "Zugeständnis"
+      ],
+      "vocabulary": [
+        "Notwendigkeit",
+        "erkennen",
+        "Einschränkung"
+      ],
+      "id": "de:wheel-quotes:c1-c2:32",
+      "lang": "de"
+    },
+    {
+      "band": "c1-c2",
+      "prompt": "Der Bogen des moralischen Universums ist lang, aber er strebt nach Gerechtigkeit.",
+      "attribution": "Martin Luther King Jr.",
+      "follow_ups": [
+        "Unterstützt die Geschichte dies?",
+        "Was würde es schneller biegen lassen?"
+      ],
+      "structures": [
+        "Metapher",
+        "Bedingungen"
+      ],
+      "vocabulary": [
+        "Bogen",
+        "Gerechtigkeit",
+        "Fortschritt"
+      ],
+      "id": "de:wheel-quotes:c1-c2:33",
+      "lang": "de"
+    },
+    {
+      "band": "c1-c2",
+      "prompt": "Alles, was fest ist, verschmilzt zu Luft.",
+      "attribution": "Karl Marx und Friedrich Engels",
+      "follow_ups": [
+        "Was fühlt sich in Ihrem Leben im Moment solide an?",
+        "Was hat die alten Gewissheiten ersetzt?"
+      ],
+      "structures": [
+        "Metapher",
+        "Präsens perfekt"
+      ],
+      "vocabulary": [
+        "solide",
+        "auflösen",
+        "Moderne"
+      ],
+      "id": "de:wheel-quotes:c1-c2:34",
+      "lang": "de"
+    },
+    {
+      "band": "c1-c2",
+      "prompt": "Man wird nicht geboren, sondern wird eine Frau.",
+      "attribution": "Simone de Beauvoir",
+      "follow_ups": [
+        "Wie viel Identität wird geschaffen statt gegeben?",
+        "Wo sehen Sie das in der Sprache?"
+      ],
+      "structures": [
+        "passiv",
+        "Nominalisierung"
+      ],
+      "vocabulary": [
+        "werden",
+        "Identität",
+        "konstruiert"
+      ],
+      "id": "de:wheel-quotes:c1-c2:35",
+      "lang": "de"
+    },
+    {
+      "band": "c1-c2",
+      "prompt": "Die Werkzeuge des Meisters werden niemals das Haus des Meisters zerstören.",
+      "attribution": "Audre Lorde",
+      "follow_ups": [
+        "Kann man ein System von innen heraus reformieren?",
+        "Wie würden neue Tools aussehen?"
+      ],
+      "structures": [
+        "Metapher",
+        "Modalitäten"
+      ],
+      "vocabulary": [
+        "demontieren",
+        "System",
+        "Instrument"
+      ],
+      "id": "de:wheel-quotes:c1-c2:36",
+      "lang": "de"
+    },
+    {
+      "band": "c1-c2",
+      "prompt": "Gerechtigkeit ist die erste Tugend sozialer Institutionen.",
+      "attribution": "John Rawls",
+      "follow_ups": [
+        "Würden Sie etwas Gerechtigkeit gegen Stabilität eintauschen?",
+        "Welche Institution besteht diesen Test nicht?"
+      ],
+      "structures": [
+        "Bedingungen",
+        "abstrakte Substantive"
+      ],
+      "vocabulary": [
+        "Gerechtigkeit",
+        "Institution",
+        "Gerechtigkeit"
+      ],
+      "id": "de:wheel-quotes:c1-c2:37",
+      "lang": "de"
+    },
+    {
+      "band": "c1-c2",
+      "prompt": "Die Grenzen meiner Sprache bedeuten die Grenzen meiner Welt.",
+      "attribution": "Ludwig Wittgenstein",
+      "follow_ups": [
+        "Wie hat das Erlernen einer Sprache Ihr Denken verändert?",
+        "Geht bei der Übersetzung etwas verloren?"
+      ],
+      "structures": [
+        "Nominalisierung",
+        "Zugeständnis"
+      ],
+      "vocabulary": [
+        "Grenze",
+        "Sprache",
+        "Welt"
+      ],
+      "id": "de:wheel-quotes:c1-c2:38",
+      "lang": "de"
+    },
+    {
+      "band": "c1-c2",
+      "prompt": "Der Tod eines Menschen ist eine Tragödie, der Tod von Millionen ist eine Statistik.",
+      "attribution": "Joseph Stalin zugeschrieben, möglicherweise apokryphisch",
+      "follow_ups": [
+        "Warum betäuben uns Zahlen?",
+        "Wie soll sich der Journalismus dagegen wehren?"
+      ],
+      "structures": [
+        "passiv",
+        "rhetorische Fragen"
+      ],
+      "vocabulary": [
+        "Statistik",
+        "Tragödie",
+        "Skala"
+      ],
+      "id": "de:wheel-quotes:c1-c2:39",
+      "lang": "de"
+    },
+    {
+      "band": "c1-c2",
+      "prompt": "Es gibt kein Dokument der Zivilisation, das nicht zugleich ein Dokument der Barbarei ist.",
+      "attribution": "Walter Benjamin",
+      "follow_ups": [
+        "Welcher Fortschritt war mit versteckten Kosten verbunden?",
+        "Können Sie ein Denkmal nennen, das dies beweist?"
+      ],
+      "structures": [
+        "Antithese",
+        "passiv"
+      ],
+      "vocabulary": [
+        "Zivilisation",
+        "Barbarei",
+        "Fortschritt"
+      ],
+      "id": "de:wheel-quotes:c1-c2:40",
+      "lang": "de"
+    }
+  ]
+}

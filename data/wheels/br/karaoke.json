@@ -1,0 +1,783 @@
+{
+  "id": "karaoke",
+  "version": 1,
+  "title": "Klub karaoke",
+  "subtitle": "Anv ar ganaouenn, kanañ ul linenn, ha goude komz diwar he fenn",
+  "lang": "br",
+  "bands": [
+    "a1",
+    "a2",
+    "b1-b2",
+    "c1-c2"
+  ],
+  "task": {
+    "prep_seconds": 120,
+    "speak_seconds": 300,
+    "output": "spoken and sung"
+  },
+  "rules": {
+    "research_allowed": true,
+    "ai_allowed": false
+  },
+  "prompts": [
+    {
+      "band": "a1",
+      "prompt": "Ur ganaouenn evit un deiz-ha-bloaz.",
+      "sing": "Kanañ al linenn gentañ eus “Deiz-ha-bloaz laouen”.",
+      "follow_ups": [
+        "Pegoulz e vez kanet gant an dud ?"
+      ],
+      "structures": [
+        "bremañ eeun"
+      ],
+      "vocabulary": [
+        "deiz-ha-bloaz",
+        "kanañ",
+        "fest"
+      ],
+      "id": "br:wheel-karaoke:a1:01",
+      "lang": "br"
+    },
+    {
+      "band": "a1",
+      "prompt": "Ur ganaouenn diwar-benn ar garantez.",
+      "sing": "Kanit ur ger eus ar ganaouenn.",
+      "follow_ups": [
+        "Plijout a ra dit ar ganaouenn-mañ ?"
+      ],
+      "structures": [
+        "bremañ eeun"
+      ],
+      "vocabulary": [
+        "karantez",
+        "kanaouenn",
+        "gerioù"
+      ],
+      "id": "br:wheel-karaoke:a1:02",
+      "lang": "br"
+    },
+    {
+      "band": "a1",
+      "prompt": "Ur ganaouenn a anavezit e saozneg.",
+      "sing": "Kanit ar perzh a anavezit gwellañ.",
+      "follow_ups": [
+        "Pelec'h hoc'h eus desket anezhañ ?"
+      ],
+      "structures": [
+        "bremañ eeun"
+      ],
+      "vocabulary": [
+        "gouzout",
+        "deskiñ",
+        "saozneg"
+      ],
+      "id": "br:wheel-karaoke:a1:03",
+      "lang": "br"
+    },
+    {
+      "band": "a1",
+      "prompt": "Ur ganaouenn eus ho bugaleaj.",
+      "sing": "Kanañ ul linenn diwar eñvor.",
+      "follow_ups": [
+        "Piv he deus kanet deoc'h ?"
+      ],
+      "structures": [
+        "tremened eeun"
+      ],
+      "vocabulary": [
+        "bugel",
+        "memor |",
+        "familh |"
+      ],
+      "id": "br:wheel-karaoke:a1:04",
+      "lang": "br"
+    },
+    {
+      "band": "a1",
+      "prompt": "Ur ganaouenn gant ul liv en titl.",
+      "sing": "Kanit an titl.",
+      "follow_ups": [
+        "Peseurt liv a zo er ganaouenn?"
+      ],
+      "structures": [
+        "gerioù liv |"
+      ],
+      "vocabulary": [
+        "liv",
+        "titl",
+        "kanaouenn"
+      ],
+      "id": "br:wheel-karaoke:a1:05",
+      "lang": "br"
+    },
+    {
+      "band": "a1",
+      "prompt": "Ur ganaouenn evit ur fest.",
+      "sing": "Kanañ ar c'hor, zoken fall.",
+      "follow_ups": [
+        "Petra a ra an dud en ho festoù ?"
+      ],
+      "structures": [
+        "bremañ eeun",
+        "reolennoù"
+      ],
+      "vocabulary": [
+        "fest",
+        "dañs",
+        "laz-kanañ"
+      ],
+      "id": "br:wheel-karaoke:a1:06",
+      "lang": "br"
+    },
+    {
+      "band": "a1",
+      "prompt": "Ur ganaouenn hag a laka ac'hanoc'h da zañsal.",
+      "sing": "Kanañ ha fiñval un tamm.",
+      "follow_ups": [
+        "Pegoulz e klevit anezhañ?"
+      ],
+      "structures": [
+        "bremañ eeun"
+      ],
+      "vocabulary": [
+        "dañs",
+        "dilec'hiañ",
+        "sonerezh |"
+      ],
+      "id": "br:wheel-karaoke:a1:07",
+      "lang": "br"
+    },
+    {
+      "band": "a1",
+      "prompt": "Ur ganaouenn diwar-benn an amzer.",
+      "sing": "Kan al linenn diwar-benn an amzer.",
+      "follow_ups": [
+        "Penaos eo an amzer hiziv?"
+      ],
+      "structures": [
+        "gerioù an amzer"
+      ],
+      "vocabulary": [
+        "glav |",
+        "heol",
+        "avel"
+      ],
+      "id": "br:wheel-karaoke:a1:08",
+      "lang": "br"
+    },
+    {
+      "band": "a1",
+      "prompt": "Ur ganaouenn a vez kanet en dour.",
+      "sing": "Kanit anezhañ bremañ, digarez ebet.",
+      "follow_ups": [
+        "Ha kanañ a rez a vouezh uhel?"
+      ],
+      "structures": [
+        "bremañ eeun"
+      ],
+      "vocabulary": [
+        "douch",
+        "kreñv",
+        "fentus"
+      ],
+      "id": "br:wheel-karaoke:a1:09",
+      "lang": "br"
+    },
+    {
+      "band": "a1",
+      "prompt": "Ur ganaouenn gant un niverenn enni.",
+      "sing": "Kan al linenn niverel.",
+      "follow_ups": [
+        "Ha gallout a rez kontañ er ganaouenn ?"
+      ],
+      "structures": [
+        "niveroù"
+      ],
+      "vocabulary": [
+        "unan",
+        "daou",
+        "niverenn"
+      ],
+      "id": "br:wheel-karaoke:a1:10",
+      "lang": "br"
+    },
+    {
+      "band": "a2",
+      "prompt": "Ur ganaouenn hag a laka ac'hanoc'h da vezañ laouen.",
+      "sing": "Kanit al lodenn a laka ac'hanoc'h da vezañ laouen.",
+      "follow_ups": [
+        "Pegoulz hoc'h eus klevet anezhañ evit ar wech kentañ ?",
+        "Gant piv e selaouit anezhañ ?"
+      ],
+      "structures": [
+        "bremañ eeun",
+        "tremened eeun"
+      ],
+      "vocabulary": [
+        "laouen",
+        "aergelc'h",
+        "karetañ"
+      ],
+      "id": "br:wheel-karaoke:a2:11",
+      "lang": "br"
+    },
+    {
+      "band": "a2",
+      "prompt": "Ur ganaouenn eus ho bro.",
+      "sing": "Kanit ul linenn, en ho yezh.",
+      "follow_ups": [
+        "Diwar-benn petra eo ar ganaouenn?"
+      ],
+      "structures": [
+        "bremañ eeun",
+        "troidigezh |"
+      ],
+      "vocabulary": [
+        "bro",
+        "yezh |",
+        "hengounel |"
+      ],
+      "id": "br:wheel-karaoke:a2:12",
+      "lang": "br"
+    },
+    {
+      "band": "a2",
+      "prompt": "Ur ganaouenn a vez kanet en un eured.",
+      "sing": "Kanit ar c'hor.",
+      "follow_ups": [
+        "Perak ar ganaouenn-se ?"
+      ],
+      "structures": [
+        "a rafe",
+        "bremañ eeun"
+      ],
+      "vocabulary": [
+        "eured |",
+        "lidañ",
+        "gweladennerien"
+      ],
+      "id": "br:wheel-karaoke:a2:13",
+      "lang": "br"
+    },
+    {
+      "band": "a2",
+      "prompt": "Ur ganaouenn a ouzer dre eñvor.",
+      "sing": "Kanañ div linenn hep ar gerioù.",
+      "follow_ups": [
+        "Penaos ho peus desket anezhañ ?"
+      ],
+      "structures": [
+        "bremañ parfet"
+      ],
+      "vocabulary": [
+        "komzoù",
+        "memor |",
+        "kalon"
+      ],
+      "id": "br:wheel-karaoke:a2:14",
+      "lang": "br"
+    },
+    {
+      "band": "a2",
+      "prompt": "Ur ganaouenn gant un anv en titl.",
+      "sing": "Kanit an anv.",
+      "follow_ups": [
+        "Anaout a rez unan bennak gant an anv-se ?"
+      ],
+      "structures": [
+        "anvioù-kadarn"
+      ],
+      "vocabulary": [
+        "anv",
+        "titl",
+        "den |"
+      ],
+      "id": "br:wheel-karaoke:a2:15",
+      "lang": "br"
+    },
+    {
+      "band": "a2",
+      "prompt": "Ur ganaouenn hag a zegas soñj eus ar skol.",
+      "sing": "Kanit al lodenn a soñjit.",
+      "follow_ups": [
+        "Peseurt bloavezh e oa?"
+      ],
+      "structures": [
+        "tremened eeun",
+        "degas soñj eus"
+      ],
+      "vocabulary": [
+        "skol",
+        "derc'hel soñj",
+        "bloaz"
+      ],
+      "id": "br:wheel-karaoke:a2:16",
+      "lang": "br"
+    },
+    {
+      "band": "a2",
+      "prompt": "Ur ganaouenn evit ur veaj hir.",
+      "sing": "Kanit ar c'hor evel ma vefec'h o vleniañ.",
+      "follow_ups": [
+        "Pelec'h e vefec'h o vleniañ ?"
+      ],
+      "structures": [
+        "a rafe",
+        "reolennoù"
+      ],
+      "vocabulary": [
+        "bleniañ",
+        "hent",
+        "kreñv"
+      ],
+      "id": "br:wheel-karaoke:a2:17",
+      "lang": "br"
+    },
+    {
+      "band": "a2",
+      "prompt": "Ur ganaouenn a oa brudet pa oac'h pemzek vloaz.",
+      "sing": "Kanañ ar perzh a anaveze pep hini.",
+      "follow_ups": [
+        "Plijet oc'h bet neuze ?"
+      ],
+      "structures": [
+        "tremened eeun",
+        "kustum da"
+      ],
+      "vocabulary": [
+        "brudet",
+        "krennard",
+        "radio |"
+      ],
+      "id": "br:wheel-karaoke:a2:18",
+      "lang": "br"
+    },
+    {
+      "band": "a2",
+      "prompt": "Ur ganaouenn en ur yezh na gomzit ket.",
+      "sing": "Kanit anezhañ ar gwellañ ma c'hellit.",
+      "follow_ups": [
+        "Petra a dalvez, d'ho soñj ?"
+      ],
+      "structures": [
+        "ar spekuladur",
+        "bremañ eeun"
+      ],
+      "vocabulary": [
+        "yezh |",
+        "son",
+        "divinout"
+      ],
+      "id": "br:wheel-karaoke:a2:19",
+      "lang": "br"
+    },
+    {
+      "band": "a2",
+      "prompt": "Ur ganaouenn a vez kanet d'ur babig.",
+      "sing": "Kanit anezhañ en un doare dous.",
+      "follow_ups": [
+        "Piv a gane dit?"
+      ],
+      "structures": [
+        "a rafe",
+        "tremened eeun"
+      ],
+      "vocabulary": [
+        "babig",
+        "dous",
+        "kanaouenn-breud"
+      ],
+      "id": "br:wheel-karaoke:a2:20",
+      "lang": "br"
+    },
+    {
+      "band": "b1-b2",
+      "prompt": "Ur ganaouenn hag a zo souezhet ac'hanoc'h gant he c'homzoù pa'z oc'h o kompren.",
+      "sing": "Kanit al linenn he deus souezhet ac'hanoc'h.",
+      "follow_ups": [
+        "Petra a soñje deoc'h e talveze a-raok ?",
+        "Ha cheñch a ra ar ster ar ganaouenn ?"
+      ],
+      "structures": [
+        "tremenet eeun ouzh bremañ parfet",
+        "keñveriañ"
+      ],
+      "vocabulary": [
+        "komzoù",
+        "klevet fall",
+        "ster"
+      ],
+      "id": "br:wheel-karaoke:b1-b2:21",
+      "lang": "br"
+    },
+    {
+      "band": "b1-b2",
+      "prompt": "Ur ganaouenn he deus cheñchet ster evidoc'h a-hed an amzer.",
+      "sing": "Kanit al linenn a zo cheñchet.",
+      "follow_ups": [
+        "Petra zo cheñchet : c'hwi pe ar ganaouenn ?"
+      ],
+      "structures": [
+        "kustum da",
+        "bremañ parfet"
+      ],
+      "vocabulary": [
+        "ster",
+        "dilec'hiañ",
+        "barregezh"
+      ],
+      "id": "br:wheel-karaoke:b1-b2:22",
+      "lang": "br"
+    },
+    {
+      "band": "b1-b2",
+      "prompt": "Ur ganaouenn vanifestadeg a ya en-dro c'hoazh.",
+      "sing": "Kanit al linenn a gri an dud.",
+      "follow_ups": [
+        "Petra a vanifest ?",
+        "Ha pouezus eo c'hoazh sonerezh ar vanifestadegoù ?"
+      ],
+      "structures": [
+        "pasivel",
+        "goulennoù retorik |"
+      ],
+      "vocabulary": [
+        "manifestadeg",
+        "galloud",
+        "krial"
+      ],
+      "id": "br:wheel-karaoke:b1-b2:23",
+      "lang": "br"
+    },
+    {
+      "band": "b1-b2",
+      "prompt": "Ur ganaouenn ne blije ket deoc'h ha plijout a ra deoc'h bremañ.",
+      "sing": "Kanit ar perzh a blij deoc'h bremañ.",
+      "follow_ups": [
+        "Petra en deus cheñchet ho soñj ?"
+      ],
+      "structures": [
+        "kustum da",
+        "keñverioù"
+      ],
+      "vocabulary": [
+        "blaz",
+        "cheñch",
+        "kreskiñ"
+      ],
+      "id": "br:wheel-karaoke:b1-b2:24",
+      "lang": "br"
+    },
+    {
+      "band": "b1-b2",
+      "prompt": "Un daouad a ganfec'h gant unan bennak.",
+      "sing": "Kanit an div lodenn, pe an eil ha deskrivit an eil.",
+      "follow_ups": [
+        "Gant piv e kanfec'h anezhañ ?"
+      ],
+      "structures": [
+        "kondisioneloù",
+        "a rafe"
+      ],
+      "vocabulary": [
+        "daouad",
+        "emglev |",
+        "keveler"
+      ],
+      "id": "br:wheel-karaoke:b1-b2:25",
+      "lang": "br"
+    },
+    {
+      "band": "b1-b2",
+      "prompt": "Ur ganaouenn hag a gont un istor.",
+      "sing": "Kanañ al linenn e-lec'h ma tro an istor.",
+      "follow_ups": [
+        "Petra c'hoarvez en istor?",
+        "Heuliañ a ra ar sonerezh an istor ?"
+      ],
+      "structures": [
+        "amzerioù danevellañ",
+        "heuliañ"
+      ],
+      "vocabulary": [
+        "istor",
+        "gwerzenn",
+        "arouezenn"
+      ],
+      "id": "br:wheel-karaoke:b1-b2:26",
+      "lang": "br"
+    },
+    {
+      "band": "b1-b2",
+      "prompt": "Ur ganaouenn hag a zo gwelloc'h live.",
+      "sing": "Kanit ar perzh a gan ar bobl.",
+      "follow_ups": [
+        "Perak eo gwelloc'h live?"
+      ],
+      "structures": [
+        "keñverioù",
+        "bremañ eeun"
+      ],
+      "vocabulary": [
+        "bevañ",
+        "engroez",
+        "energiezh |"
+      ],
+      "id": "br:wheel-karaoke:b1-b2:27",
+      "lang": "br"
+    },
+    {
+      "band": "b1-b2",
+      "prompt": "Ur golo hag a zo gwelloc'h eget an hini orin.",
+      "sing": "Kanañ ul linenn eus ar golo.",
+      "follow_ups": [
+        "Peseurt stumm a zo deuet da gentañ ?",
+        "Petra en deus cheñchet ar golo ?"
+      ],
+      "structures": [
+        "keñverioù",
+        "pasivel"
+      ],
+      "vocabulary": [
+        "golo",
+        "orin",
+        "stumm"
+      ],
+      "id": "br:wheel-karaoke:b1-b2:28",
+      "lang": "br"
+    },
+    {
+      "band": "b1-b2",
+      "prompt": "Ur ganaouenn evit ar glac'har.",
+      "sing": "Kanañ al linenn a anavez pep hini.",
+      "follow_ups": [
+        "Perak e sikour ar c'hanaouennoù trist ?"
+      ],
+      "structures": [
+        "bremañ eeun",
+        "gerundioù |"
+      ],
+      "vocabulary": [
+        "kalon torret",
+        "trist",
+        "aesded"
+      ],
+      "id": "br:wheel-karaoke:b1-b2:29",
+      "lang": "br"
+    },
+    {
+      "band": "b1-b2",
+      "prompt": "Ur ganaouenn a zivizas un dekvloaziad.",
+      "sing": "Kanañ al linenn digoradur.",
+      "follow_ups": [
+        "Petra a lavar diwar-benn ar mare-se ?"
+      ],
+      "structures": [
+        "tremened eeun",
+        "anvadur"
+      ],
+      "vocabulary": [
+        "dekvloaziad",
+        "marevezh",
+        "kan"
+      ],
+      "id": "br:wheel-karaoke:b1-b2:30",
+      "lang": "br"
+    },
+    {
+      "band": "c1-c2",
+      "prompt": "Ur ganaouenn hag a zo kozh-tre.",
+      "sing": "Kanit al linenn ha displegit ar gudenn.",
+      "follow_ups": [
+        "Ha ret eo deomp kanañ anezhañ c'hoazh ?",
+        "Piv a ziviz?"
+      ],
+      "structures": [
+        "modaloù",
+        "konsesion"
+      ],
+      "vocabulary": [
+        "deiziataet",
+        "tagus",
+        "amdro"
+      ],
+      "id": "br:wheel-karaoke:c1-c2:31",
+      "lang": "br"
+    },
+    {
+      "band": "c1-c2",
+      "prompt": "Ur ganaouenn a ya en-dro evel barzhoniezh war ar bajenn.",
+      "sing": "Lenn ul linenn evel ur varzhoneg, goude kanañ anezhi.",
+      "follow_ups": [
+        "Petra a ouzhpenn ar sonerezh ?"
+      ],
+      "structures": [
+        "keñveriañ",
+        "anvadur"
+      ],
+      "vocabulary": [
+        "barzhoniezh",
+        "lusk",
+        "skeudenn"
+      ],
+      "id": "br:wheel-karaoke:c1-c2:32",
+      "lang": "br"
+    },
+    {
+      "band": "c1-c2",
+      "prompt": "Ur c'han broadel hag ar pezh a lavar.",
+      "sing": "Kanit al linenn a gavit ar muiañ diskuliet.",
+      "follow_ups": [
+        "Petra a lez a-gostez ?",
+        "Ha ret eo adskrivañ ar c'hantikoù ?"
+      ],
+      "structures": [
+        "pasivel",
+        "goulennoù retorik |"
+      ],
+      "vocabulary": [
+        "kan",
+        "broad",
+        "goulenn"
+      ],
+      "id": "br:wheel-karaoke:c1-c2:33",
+      "lang": "br"
+    },
+    {
+      "band": "c1-c2",
+      "prompt": "Ur ganaouenn a oa bet censuret en ul lec'h bennak.",
+      "sing": "Kanit al linenn he deus kaoz anezhañ.",
+      "follow_ups": [
+        "Ha reizh e oa an difenn ?",
+        "Petra a c'hounez ur bann ?"
+      ],
+      "structures": [
+        "pasivel",
+        "kondisioneloù"
+      ],
+      "vocabulary": [
+        "sensour",
+        "difenn",
+        "broudañ"
+      ],
+      "id": "br:wheel-karaoke:c1-c2:34",
+      "lang": "br"
+    },
+    {
+      "band": "c1-c2",
+      "prompt": "Ur ganaouenn a cheñch he droidigezh penn-da-benn.",
+      "sing": "Kanit ul linenn ha roit ho troidigezh.",
+      "follow_ups": [
+        "Petra eo didroc'hus?"
+      ],
+      "structures": [
+        "troidigezh |",
+        "keñverioù"
+      ],
+      "vocabulary": [
+        "treiñ",
+        "ster",
+        "koll"
+      ],
+      "id": "br:wheel-karaoke:c1-c2:35",
+      "lang": "br"
+    },
+    {
+      "band": "c1-c2",
+      "prompt": "Ur ganaouenn diwar-benn ur gêr.",
+      "sing": "Kanit al linenn a ra anv anezhi.",
+      "follow_ups": [
+        "Ha seblantout a ra bezañ al lec'h ?"
+      ],
+      "structures": [
+        "bremañ eeun",
+        "yezh ar skiantoù"
+      ],
+      "vocabulary": [
+        "kêr |",
+        "lec'h",
+        "aergelc'h"
+      ],
+      "id": "br:wheel-karaoke:c1-c2:36",
+      "lang": "br"
+    },
+    {
+      "band": "c1-c2",
+      "prompt": "Ur ganaouenn kanet en ur rannyezh.",
+      "sing": "Kanit ul linenn ha lavarit petra a dalvez.",
+      "follow_ups": [
+        "Perak kanañ e rannyezh ?",
+        "Evit piv eo ?"
+      ],
+      "structures": [
+        "en em enskrivañ",
+        "displegadenn |"
+      ],
+      "vocabulary": [
+        "rannyezh |",
+        "rannvroel |",
+        "identelezh |"
+      ],
+      "id": "br:wheel-karaoke:c1-c2:37",
+      "lang": "br"
+    },
+    {
+      "band": "c1-c2",
+      "prompt": "Ur ganaouenn diwar-benn al labour.",
+      "sing": "Kanañ al linenn diwar-benn ar vicher.",
+      "follow_ups": [
+        "Ha romantel pe diskouez a ra ?"
+      ],
+      "structures": [
+        "bremañ eeun",
+        "keñveriañ"
+      ],
+      "vocabulary": [
+        "labour",
+        "dilec'hiañ",
+        "gopr"
+      ],
+      "id": "br:wheel-karaoke:c1-c2:38",
+      "lang": "br"
+    },
+    {
+      "band": "c1-c2",
+      "prompt": "Ur ganaouenn diwar-benn an arc'hant.",
+      "sing": "Kanañ al linenn diwar-benn an arc'hant.",
+      "follow_ups": [
+        "Petra a gred ar ganaouenn diwar e benn ?"
+      ],
+      "structures": [
+        "bremañ eeun",
+        "anvadur"
+      ],
+      "vocabulary": [
+        "arc'hant",
+        "pinvidigezh |",
+        "c'hoant"
+      ],
+      "id": "br:wheel-karaoke:c1-c2:39",
+      "lang": "br"
+    },
+    {
+      "band": "c1-c2",
+      "prompt": "Ur ganaouenn a zibabfec'h bezañ dalc'het soñj anezhi.",
+      "sing": "Kanit al linenn a fell deoc'h e vefe klevet gant an dud.",
+      "follow_ups": [
+        "Perak al linenn-se ?",
+        "Petra a vefe komprenet fall gant an dud ?"
+      ],
+      "structures": [
+        "kondisioneloù",
+        "modal parfet"
+      ],
+      "vocabulary": [
+        "hêrezh",
+        "memor |",
+        "dibab"
+      ],
+      "id": "br:wheel-karaoke:c1-c2:40",
+      "lang": "br"
+    }
+  ]
+}

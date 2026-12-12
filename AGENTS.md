@@ -777,6 +777,25 @@ language names, format badges and load-more copy from `DIRECTORY_LABELS`,
 at a time and the bookmark action is delegated, so a new card action must be
 handled on `#sd-cards-grid` rather than bound per card.
 
+## Localized daily wheels
+
+The seven English club wheels in `data/wheels/*.json` have localized copies in
+`data/wheels/<lang>/<club>.json` for `fr`, `it`, `ru`, `el`, `de`, `es`, `pt`,
+`hy`, `ka`, `tt`, `ba`, `cv` and `br`. Each copy keeps the same 40 prompts,
+bands and ids, with `lang` and the prompt id prefix changed to the target
+language.
+
+The COSYlanguages daily board requests `/data/wheels/<lang>/<club>.json` and
+falls back to the English wheel when a localized file is absent, showing an
+`EN` badge in that case. Do not point the club pages at the localized copies
+without checking their wheel UI; the English pages continue to use the root
+files.
+
+Translations are machine-assisted. Club names are manually adapted, but prompt
+wording should be reviewed before treating a locale as editorial copy. When the
+English wheel changes, regenerate the localized copies rather than editing one
+language in isolation.
+
 ## Verification
 
 ```bash
