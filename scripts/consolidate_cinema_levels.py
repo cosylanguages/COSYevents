@@ -364,7 +364,6 @@ def main():
             )
             merged = re.sub(r'data-level="[^"]*"', 'data-level="b1-b2"', merged, count=1)
             merged = set_badge(merged, 'B1–B2')
-            merged = re.sub(r'\sdata-cms-id="[^"]*"', '', merged)
             replacements.append((start, end, merged))
         else:
             band = sid_band.get(sid)

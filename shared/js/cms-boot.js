@@ -83,9 +83,11 @@
       if (!ok || !window.CosyCms) return;
       loadSdk(function (lib) {
         if (!lib) return;
-        var client = lib.createClient(cfg.url, cfg.anonKey, {
-          auth: { persistSession: true, autoRefreshToken: true, detectSessionInUrl: false, flowType: 'pkce', storageKey: cfg.storageKey || 'cosy-auth' }
-        });
+        var client = (window.CosyAuth && window.CosyAuth.getClient && window.CosyAuth.getClient())
+          || (window.AuthSSO && window.AuthSSO.getState && window.AuthSSO.getState().client)
+          || lib.createClient(cfg.url, cfg.anonKey, {
+            auth: { persistSession: true, autoRefreshToken: true, detectSessionInUrl: false, flowType: 'pkce', storageKey: cfg.storageKey || 'cosy-auth' }
+          });
         var Cms = window.CosyCms;
         Cms.init({ getClient: function () { return client; } });
         // Show the toolbar after a login on this page, without re-applying overrides over any edits.

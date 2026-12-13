@@ -1,0 +1,759 @@
+{
+  "id": "mind-matters",
+  "version": 1,
+  "title": "Le mental compte",
+  "subtitle": "Des questions psychologiques pour expliquer, illustrer et réfléchir",
+  "lang": "fr",
+  "bands": [
+    "a1",
+    "a2",
+    "b1-b2",
+    "c1-c2"
+  ],
+  "task": {
+    "prep_seconds": 300,
+    "speak_seconds": 300,
+    "output": "spoken"
+  },
+  "rules": {
+    "research_allowed": true,
+    "ai_allowed": false
+  },
+  "prompts": [
+    {
+      "band": "a1",
+      "prompt": "Qu'est-ce qui vous rend heureux ? Donnez deux exemples.",
+      "follow_ups": [
+        "Est-ce la même chose pour votre famille ?"
+      ],
+      "structures": [
+        "présent simple"
+      ],
+      "vocabulary": [
+        "heureux",
+        "passe-temps",
+        "ami"
+      ],
+      "id": "fr:wheel-mind-matters:a1:01",
+      "lang": "fr"
+    },
+    {
+      "band": "a1",
+      "prompt": "Quand te sens-tu fatigué ? Que fais-tu alors ?",
+      "follow_ups": [
+        "A quelle heure vas-tu te coucher ?"
+      ],
+      "structures": [
+        "présent simple",
+        "expression du temps"
+      ],
+      "vocabulary": [
+        "fatigué",
+        "repos",
+        "tôt"
+      ],
+      "id": "fr:wheel-mind-matters:a1:02",
+      "lang": "fr"
+    },
+    {
+      "band": "a1",
+      "prompt": "Qu'est-ce qui vous aide à bien dormir ?",
+      "follow_ups": [
+        "Utilisez-vous votre téléphone au lit ?"
+      ],
+      "structures": [
+        "présent simple",
+        "parce que"
+      ],
+      "vocabulary": [
+        "dormir",
+        "calme",
+        "chambre à coucher"
+      ],
+      "id": "fr:wheel-mind-matters:a1:03",
+      "lang": "fr"
+    },
+    {
+      "band": "a1",
+      "prompt": "Avez-vous une bonne habitude ? Parlez-nous-en.",
+      "follow_ups": [
+        "Quand as-tu commencé ?"
+      ],
+      "structures": [
+        "présent simple",
+        "adverbes de fréquence"
+      ],
+      "vocabulary": [
+        "habitude",
+        "tous les jours",
+        "en bonne santé"
+      ],
+      "id": "fr:wheel-mind-matters:a1:04",
+      "lang": "fr"
+    },
+    {
+      "band": "a1",
+      "prompt": "Qu'est-ce qui te fait rire ?",
+      "follow_ups": [
+        "Qui vous fait le plus rire ?"
+      ],
+      "structures": [
+        "présent simple"
+      ],
+      "vocabulary": [
+        "drôle",
+        "blague",
+        "sourire"
+      ],
+      "id": "fr:wheel-mind-matters:a1:05",
+      "lang": "fr"
+    },
+    {
+      "band": "a1",
+      "prompt": "Avez-vous parfois peur ? De quoi ?",
+      "follow_ups": [
+        "Que fais-tu quand tu as peur ?"
+      ],
+      "structures": [
+        "présent simple",
+        "être + adjectif"
+      ],
+      "vocabulary": [
+        "peur",
+        "sombre",
+        "seul"
+      ],
+      "id": "fr:wheel-mind-matters:a1:06",
+      "lang": "fr"
+    },
+    {
+      "band": "a1",
+      "prompt": "Comment mémorisez-vous de nouveaux mots ?",
+      "follow_ups": [
+        "Les écrivez-vous ?"
+      ],
+      "structures": [
+        "présent simple",
+        "des questions"
+      ],
+      "vocabulary": [
+        "souviens-toi",
+        "mot",
+        "cahier"
+      ],
+      "id": "fr:wheel-mind-matters:a1:07",
+      "lang": "fr"
+    },
+    {
+      "band": "a1",
+      "prompt": "Aimez-vous être seul? Quand?",
+      "follow_ups": [
+        "Que fais-tu seul ?"
+      ],
+      "structures": [
+        "présent simple",
+        "comme + -ing"
+      ],
+      "vocabulary": [
+        "seul",
+        "calme",
+        "musique"
+      ],
+      "id": "fr:wheel-mind-matters:a1:08",
+      "lang": "fr"
+    },
+    {
+      "band": "a1",
+      "prompt": "Que fais-tu quand tu es en colère ?",
+      "follow_ups": [
+        "Est-ce que ça aide ?"
+      ],
+      "structures": [
+        "présent simple",
+        "quand les clauses"
+      ],
+      "vocabulary": [
+        "en colère",
+        "respirer",
+        "marcher"
+      ],
+      "id": "fr:wheel-mind-matters:a1:09",
+      "lang": "fr"
+    },
+    {
+      "band": "a1",
+      "prompt": "À qui parles-tu quand tu es triste ?",
+      "follow_ups": [
+        "Que te disent-ils ?"
+      ],
+      "structures": [
+        "présent simple",
+        "qui questionne"
+      ],
+      "vocabulary": [
+        "triste",
+        "parler",
+        "écoute"
+      ],
+      "id": "fr:wheel-mind-matters:a1:10",
+      "lang": "fr"
+    },
+    {
+      "band": "a2",
+      "prompt": "Une habitude que vous souhaitez changer, et pourquoi.",
+      "follow_ups": [
+        "Quel est le premier petit pas ?"
+      ],
+      "structures": [
+        "vouloir / voudrais",
+        "parce que"
+      ],
+      "vocabulary": [
+        "habitude",
+        "changement",
+        "routine"
+      ],
+      "id": "fr:wheel-mind-matters:a2:11",
+      "lang": "fr"
+    },
+    {
+      "band": "a2",
+      "prompt": "Comment vous souvenez-vous des choses : listes, photos ou applications ?",
+      "follow_ups": [
+        "Avez-vous déjà oublié quelque chose d'important ?"
+      ],
+      "structures": [
+        "présent simple vs passé simple"
+      ],
+      "vocabulary": [
+        "rappeler",
+        "oublier",
+        "remarque"
+      ],
+      "id": "fr:wheel-mind-matters:a2:12",
+      "lang": "fr"
+    },
+    {
+      "band": "a2",
+      "prompt": "Qu’est-ce qui vous stresse avant un examen et qu’est-ce qui vous aide ?",
+      "follow_ups": [
+        "Quel conseil donneriez-vous à un ami ?"
+      ],
+      "structures": [
+        "causes et résultats",
+        "devrait"
+      ],
+      "vocabulary": [
+        "stress",
+        "préparer",
+        "calme"
+      ],
+      "id": "fr:wheel-mind-matters:a2:13",
+      "lang": "fr"
+    },
+    {
+      "band": "a2",
+      "prompt": "Vérifiez-vous trop votre téléphone ? Ce qui se produit?",
+      "follow_ups": [
+        "Comment pourriez-vous l’utiliser moins ?"
+      ],
+      "structures": [
+        "présent simple",
+        "adverbes de fréquence"
+      ],
+      "vocabulary": [
+        "écran",
+        "notification",
+        "se concentrer"
+      ],
+      "id": "fr:wheel-mind-matters:a2:14",
+      "lang": "fr"
+    },
+    {
+      "band": "a2",
+      "prompt": "Décrivez une fois où vous avez oublié quelque chose d'important.",
+      "follow_ups": [
+        "Comment vous êtes-vous senti ? Qu'est-ce que tu as fait?"
+      ],
+      "structures": [
+        "passé simple",
+        "liens temporels"
+      ],
+      "vocabulary": [
+        "oublier",
+        "en retard",
+        "s'excuser"
+      ],
+      "id": "fr:wheel-mind-matters:a2:15",
+      "lang": "fr"
+    },
+    {
+      "band": "a2",
+      "prompt": "Pourquoi les gens ont-ils besoin d’amis ?",
+      "follow_ups": [
+        "Comment les amis vous aident-ils ?"
+      ],
+      "structures": [
+        "pourquoi des questions",
+        "parce que"
+      ],
+      "vocabulary": [
+        "soutien",
+        "confiance",
+        "entreprise"
+      ],
+      "id": "fr:wheel-mind-matters:a2:16",
+      "lang": "fr"
+    },
+    {
+      "band": "a2",
+      "prompt": "Quelle est une bonne façon de se détendre après le travail ou les études ?",
+      "follow_ups": [
+        "Que fais-tu habituellement ?"
+      ],
+      "structures": [
+        "gérondifs",
+        "habituellement"
+      ],
+      "vocabulary": [
+        "se détendre",
+        "se détendre",
+        "passe-temps"
+      ],
+      "id": "fr:wheel-mind-matters:a2:17",
+      "lang": "fr"
+    },
+    {
+      "band": "a2",
+      "prompt": "Vous comparez-vous aux autres ? Pourquoi?",
+      "follow_ups": [
+        "Est-ce que ça aide ou pas ?"
+      ],
+      "structures": [
+        "comparatifs",
+        "présent simple"
+      ],
+      "vocabulary": [
+        "comparer",
+        "mieux",
+        "confiant"
+      ],
+      "id": "fr:wheel-mind-matters:a2:18",
+      "lang": "fr"
+    },
+    {
+      "band": "a2",
+      "prompt": "Qu’est-ce qui rend une personne gentille ? Donnez un exemple.",
+      "follow_ups": [
+        "Quelle est la personne la plus gentille que vous connaissez ?"
+      ],
+      "structures": [
+        "clauses relatives",
+        "présent simple"
+      ],
+      "vocabulary": [
+        "gentil",
+        "aide",
+        "généreux"
+      ],
+      "id": "fr:wheel-mind-matters:a2:19",
+      "lang": "fr"
+    },
+    {
+      "band": "a2",
+      "prompt": "Est-ce que c'est bon d'être seul parfois ?",
+      "follow_ups": [
+        "Quand avez-vous besoin de passer du temps seul ?"
+      ],
+      "structures": [
+        "phrases d'opinion",
+        "présent simple"
+      ],
+      "vocabulary": [
+        "seul",
+        "recharger",
+        "espace"
+      ],
+      "id": "fr:wheel-mind-matters:a2:20",
+      "lang": "fr"
+    },
+    {
+      "band": "b1-b2",
+      "prompt": "Procrastination : pourquoi retardons-nous les choses qui nous tiennent réellement à cœur ?",
+      "follow_ups": [
+        "Quel est votre propre modèle de procrastination ?",
+        "Quelle astuce fonctionne pour vous ?"
+      ],
+      "structures": [
+        "présent parfait",
+        "cause et effet"
+      ],
+      "vocabulary": [
+        "retard",
+        "date limite",
+        "submerger"
+      ],
+      "id": "fr:wheel-mind-matters:b1-b2:21",
+      "lang": "fr"
+    },
+    {
+      "band": "b1-b2",
+      "prompt": "Décrivez un biais cognitif que vous remarquez chez vous.",
+      "follow_ups": [
+        "Quand l'avez-vous attrapé pour la dernière fois ?",
+        "Comment corrigez-vous cela?"
+      ],
+      "structures": [
+        "voix passive",
+        "couverture"
+      ],
+      "vocabulary": [
+        "biais",
+        "hypothèse",
+        "preuve"
+      ],
+      "id": "fr:wheel-mind-matters:b1-b2:22",
+      "lang": "fr"
+    },
+    {
+      "band": "b1-b2",
+      "prompt": "L’économie de l’attention : comment les applications rivalisent-elles pour attirer votre attention ?",
+      "follow_ups": [
+        "Quels choix de conception vous conviennent ?",
+        "À quoi ressemblerait un design plus juste ?"
+      ],
+      "structures": [
+        "présent continu",
+        "modalités de spéculation"
+      ],
+      "vocabulary": [
+        "attention",
+        "faire défiler",
+        "fiançailles"
+      ],
+      "id": "fr:wheel-mind-matters:b1-b2:23",
+      "lang": "fr"
+    },
+    {
+      "band": "b1-b2",
+      "prompt": "Burnout : quels sont les premiers signes et qu’est-ce qui aide réellement ?",
+      "follow_ups": [
+        "L'avez-vous vu chez quelqu'un d'autre ?",
+        "Que diriez-vous à un manager ?"
+      ],
+      "structures": [
+        "présent parfait",
+        "modalités de conseils"
+      ],
+      "vocabulary": [
+        "épuisement",
+        "limites",
+        "récupérer"
+      ],
+      "id": "fr:wheel-mind-matters:b1-b2:24",
+      "lang": "fr"
+    },
+    {
+      "band": "b1-b2",
+      "prompt": "Nostalgie : pourquoi certaines chansons ou odeurs font revivre le passé ?",
+      "follow_ups": [
+        "Quel son ou quelle odeur vous ramène ?",
+        "La nostalgie est-elle utile ?"
+      ],
+      "structures": [
+        "passé simple vs présent parfait",
+        "verbes sensoriels"
+      ],
+      "vocabulary": [
+        "mémoire",
+        "déclencheur",
+        "enfance"
+      ],
+      "id": "fr:wheel-mind-matters:b1-b2:25",
+      "lang": "fr"
+    },
+    {
+      "band": "b1-b2",
+      "prompt": "Boucles d'habitudes : signal, routine, récompense. Analysez l’un des vôtres.",
+      "follow_ups": [
+        "Quel est le signal que vous n'avez jamais remarqué ?",
+        "Comment échangeriez-vous la routine ?"
+      ],
+      "structures": [
+        "séquençage",
+        "présent simple"
+      ],
+      "vocabulary": [
+        "signal",
+        "routine",
+        "récompense"
+      ],
+      "id": "fr:wheel-mind-matters:b1-b2:26",
+      "lang": "fr"
+    },
+    {
+      "band": "b1-b2",
+      "prompt": "Comparaison sociale : comment le défilement change-t-il la façon dont vous vous voyez ?",
+      "follow_ups": [
+        "Avec qui vous comparez-vous ?",
+        "Est-ce que ça vous motive parfois ?"
+      ],
+      "structures": [
+        "comparatifs",
+        "présent parfait"
+      ],
+      "vocabulary": [
+        "comparaison",
+        "image de soi",
+        "bobine de surbrillance"
+      ],
+      "id": "fr:wheel-mind-matters:b1-b2:27",
+      "lang": "fr"
+    },
+    {
+      "band": "b1-b2",
+      "prompt": "Régulation émotionnelle : que faire lorsqu'un sentiment est trop fort ?",
+      "follow_ups": [
+        "Qu'avez-vous appris de votre famille ?",
+        "Qu’enseigneriez-vous à un enfant ?"
+      ],
+      "structures": [
+        "quand/dès que",
+        "verbes réfléchis"
+      ],
+      "vocabulary": [
+        "réguler",
+        "respirer",
+        "nommer le sentiment"
+      ],
+      "id": "fr:wheel-mind-matters:b1-b2:28",
+      "lang": "fr"
+    },
+    {
+      "band": "b1-b2",
+      "prompt": "Esprit de croissance : décrivez une compétence que vous avez améliorée en échouant.",
+      "follow_ups": [
+        "Que vous a appris l’échec ?",
+        "Que voudriez-vous essayer ensuite ?"
+      ],
+      "structures": [
+        "plus-que-parfait",
+        "utilisé pour"
+      ],
+      "vocabulary": [
+        "échouer",
+        "améliorer",
+        "effort"
+      ],
+      "id": "fr:wheel-mind-matters:b1-b2:29",
+      "lang": "fr"
+    },
+    {
+      "band": "b1-b2",
+      "prompt": "Empathie : décrivez une occasion où vous avez compris quelqu'un avec qui vous n'étiez pas d'accord.",
+      "follow_ups": [
+        "Qu'est-ce qui a changé dans la conversation ?",
+        "L'empathie s'apprend-elle ?"
+      ],
+      "structures": [
+        "temps narratifs",
+        "concession"
+      ],
+      "vocabulary": [
+        "point de vue",
+        "écoute",
+        "pas d'accord"
+      ],
+      "id": "fr:wheel-mind-matters:b1-b2:30",
+      "lang": "fr"
+    },
+    {
+      "band": "c1-c2",
+      "prompt": "Dissonance cognitive : une croyance que vous avez modifiée et l'inconfort qui l'a précédé.",
+      "follow_ups": [
+        "Qu’est-ce qui a finalement changé la donne ?",
+        "Comment gérez-vous l’incertitude maintenant ?"
+      ],
+      "structures": [
+        "plus-que-parfait continu",
+        "clauses concessionnelles"
+      ],
+      "vocabulary": [
+        "dissonance",
+        "rationaliser",
+        "condamnation"
+      ],
+      "id": "fr:wheel-mind-matters:c1-c2:31",
+      "lang": "fr"
+    },
+    {
+      "band": "c1-c2",
+      "prompt": "Dopamine et motivation : la poursuite est-elle souvent meilleure que la récompense ?",
+      "follow_ups": [
+        "Où voyez-vous cela dans votre propre travail ?",
+        "Que redessineriez-vous ?"
+      ],
+      "structures": [
+        "nominalisation",
+        "modaux spéculatifs"
+      ],
+      "vocabulary": [
+        "anticipation",
+        "récompense",
+        "conduire"
+      ],
+      "id": "fr:wheel-mind-matters:c1-c2:32",
+      "lang": "fr"
+    },
+    {
+      "band": "c1-c2",
+      "prompt": "Biais de confirmation dans le débat public : comment façonne-t-il ce que nous lisons et partageons ?",
+      "follow_ups": [
+        "À quels médias faites-vous confiance et pourquoi ?",
+        "Qu'est-ce qui briserait la boucle ?"
+      ],
+      "structures": [
+        "constructions passives",
+        "couverture"
+      ],
+      "vocabulary": [
+        "chambre d'écho",
+        "curé",
+        "polariser"
+      ],
+      "id": "fr:wheel-mind-matters:c1-c2:33",
+      "lang": "fr"
+    },
+    {
+      "band": "c1-c2",
+      "prompt": "Styles d’attachement : comment les premières relations façonnent-elles celles des adultes ?",
+      "follow_ups": [
+        "Reconnaissez-vous un modèle en vous ?",
+        "Dans quelle mesure les gens peuvent-ils changer ?"
+      ],
+      "structures": [
+        "formes conditionnelles",
+        "langage distanciant"
+      ],
+      "vocabulary": [
+        "pièce jointe",
+        "sécurisé",
+        "évitant"
+      ],
+      "id": "fr:wheel-mind-matters:c1-c2:34",
+      "lang": "fr"
+    },
+    {
+      "band": "c1-c2",
+      "prompt": "Tolérance à l’ambiguïté : comment les gens font-ils face sans réponse claire ?",
+      "follow_ups": [
+        "Quand trouvez-vous l’ambiguïté passionnante et quand trouvez-vous insupportable ?"
+      ],
+      "structures": [
+        "constructions impersonnelles",
+        "modal parfait"
+      ],
+      "vocabulary": [
+        "ambiguïté",
+        "tolérer",
+        "résoudre"
+      ],
+      "id": "fr:wheel-mind-matters:c1-c2:35",
+      "lang": "fr"
+    },
+    {
+      "band": "c1-c2",
+      "prompt": "Le moi narratif : en quoi l’histoire que vous racontez sur vous-même vous limite-t-elle ?",
+      "follow_ups": [
+        "Quel chapitre réécririez-vous ?",
+        "Qui d’autre écrit votre histoire ?"
+      ],
+      "structures": [
+        "métaphore",
+        "temps narratifs"
+      ],
+      "vocabulary": [
+        "récit",
+        "identité",
+        "cohérent"
+      ],
+      "id": "fr:wheel-mind-matters:c1-c2:36",
+      "lang": "fr"
+    },
+    {
+      "band": "c1-c2",
+      "prompt": "Empathie versus sympathie : où la différence compte-t-elle réellement ?",
+      "follow_ups": [
+        "Quand la sympathie a-t-elle été une mauvaise réponse ?"
+      ],
+      "structures": [
+        "structures contrastées",
+        "décalage de registre"
+      ],
+      "vocabulary": [
+        "empathie",
+        "sympathie",
+        "valider"
+      ],
+      "id": "fr:wheel-mind-matters:c1-c2:37",
+      "lang": "fr"
+    },
+    {
+      "band": "c1-c2",
+      "prompt": "Chance morale : nous jugeons les résultats que nous ne contrôlons pas entièrement. Est-ce juste ?",
+      "follow_ups": [
+        "Donnez un exemple tiré de la vie publique.",
+        "Comment la loi devrait-elle gérer cela ?"
+      ],
+      "structures": [
+        "conditions",
+        "voix passive"
+      ],
+      "vocabulary": [
+        "résultat",
+        "intention",
+        "culpabilité"
+      ],
+      "id": "fr:wheel-mind-matters:c1-c2:38",
+      "lang": "fr"
+    },
+    {
+      "band": "c1-c2",
+      "prompt": "États de flux : quelles conditions les produisent et pourquoi sont-ils rares ?",
+      "follow_ups": [
+        "Quand avez-vous perdu la notion du temps pour la dernière fois ?",
+        "Le travail peut-il être conçu pour le flux ?"
+      ],
+      "structures": [
+        "présent parfait",
+        "verbes causatifs"
+      ],
+      "vocabulary": [
+        "absorption",
+        "défi",
+        "équilibre des compétences"
+      ],
+      "id": "fr:wheel-mind-matters:c1-c2:39",
+      "lang": "fr"
+    },
+    {
+      "band": "c1-c2",
+      "prompt": "Culture du burn-out : pourquoi l’épuisement est-il devenu un symbole de statut social ?",
+      "follow_ups": [
+        "Qu'est-ce que votre lieu de travail récompense ?",
+        "À quoi ressemblerait une alternative saine ?"
+      ],
+      "structures": [
+        "questions rhétoriques",
+        "nominalisation"
+      ],
+      "vocabulary": [
+        "bousculade",
+        "prestige",
+        "durable"
+      ],
+      "id": "fr:wheel-mind-matters:c1-c2:40",
+      "lang": "fr"
+    }
+  ]
+}

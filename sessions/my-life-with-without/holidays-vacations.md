@@ -5,7 +5,7 @@ breadcrumbs_current: My Life With &amp; Without Holidays
 club_tag: My Life With &amp; Without
 date: 19 July 2026
 theme_class: theme-life-holidays
-decorator_icon: 🏡
+decorator_icon: ⌂
 duration: 60 minutes
 languages: 🇬🇧 English
 level: Intermediate (B1)
@@ -13,7 +13,7 @@ theme: Work-Life Balance, Holidays, and Well-being
 hero_background: 'linear-gradient(135deg, #3B6D11, #1d3805);'
 description: <p>Holidays and vacations are traditionally viewed as essential for rest and mental recovery, yet many modern professionals struggle to completely disconnect from work. This session compares a life enriched by regular vacations with a life driven by constant, uninterrupted productivity. We will discuss the psychological costs of never taking a break, and how changing our resting habits can change our entire life perspective.</p>
 life_ledger:
-  title: '⚖️ Dual-Perspective Balance Sheet: Holidays & Vacations'
+  title: '⚖︎ Dual-Perspective Balance Sheet: Holidays & Vacations'
   with_title: Presence (With)
   with_content: • Essential psychological decompression, burnout prevention, and rest.<br>• Opportunity for travel, cultural enrichment, and family bonding.<br>• Potential pile-up of work duties and high travel financial costs.
   without_title: Absence (Without)
@@ -84,6 +84,10 @@ lets_speak_together:
   note: |-
     <div class="lst-grid" style="display:grid; grid-template-columns:1fr 1fr; gap:15px;">
     <div class="lst-item" style="text-align:center;"><span style="font-size:2.5rem;">🌴</span><div style="font-weight:600;">The Rested Life
+    </div>
+    </div>
+    <div class="lst-item" style="text-align:center;"><span style="font-size:2.5rem;">↺</span><div style="font-weight:600;">The Alternative</div></div>
+    </div>
 round_2:
   title: 'Round 2 : My Life Without Holidays'
   badge: Speculative Adaptation

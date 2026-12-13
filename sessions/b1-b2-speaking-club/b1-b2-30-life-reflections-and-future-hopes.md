@@ -5,7 +5,7 @@ breadcrumbs_current: 'Session 30: Purpose, Regret & the Good Life'
 club_tag: B1–B2 Speaking Club
 date: 6 September 2027
 theme_class: theme-b1-b2-speaking
-decorator_icon: 🚀
+decorator_icon: ↗
 duration: 60 minutes
 languages: English
 level: Intermediate (B1–B2)
@@ -189,7 +189,7 @@ Picture the scene: you have to advise your younger self. What comes next? Over s
 
 **By the end:** you can discuss purpose, regret & the good life and manage "advise your younger self" with reasons and examples.
 
-**Grammar focus (target):** Hedging and concession: seem, tend, although — e.g. He must be reflective. She might change her plans. It could be true.
+**Language to use in speech:** Hedging and concession: seem, tend, although — e.g. He must be reflective. She might change her plans. It could be true.
 
 **Pronunciation:** Stress practice: LEG-uh-see, PUR-pus, ri-GRET. Say each word, then use it in a sentence.
 

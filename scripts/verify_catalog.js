@@ -102,8 +102,8 @@ for (const f of allSessionFilesOnDisk) {
 }
 
 if (errors === 0) {
-  console.log(`✅ Master session catalog verification PASSED! All ${allSessionFilesOnDisk.length} sessions are correctly cataloged and exist on disk.`);
+  console.log(`✓ Master session catalog verification PASSED! All ${allSessionFilesOnDisk.length} sessions are correctly cataloged and exist on disk.`);
 } else {
-  console.error(`❌ Verification failed with ${errors} errors.`);
+  console.error(`✕ Verification failed with ${errors} errors.`);
   process.exit(1);
 }

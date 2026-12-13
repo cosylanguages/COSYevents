@@ -5,14 +5,14 @@ breadcrumbs_current: Life With &amp; Without Diversity
 club_tag: My Life With & Without
 date: 22 June 2026
 theme_class: theme-life-diversity
-decorator_icon: 🎙️
+decorator_icon: ◉
 duration: 60 minutes
 languages: 🇬🇧 🇫🇷 🇪🇸 🇮🇹 🇷🇺
 level: Intermediate (B1)
 hero_background: 'linear-gradient(135deg, #f39c12, #7e5109);'
 description: <p>Living in a diverse society provides constant exposure to new ideas, languages, and cultural traditions that enrich our personal perspective. This session explores the benefits of multiculturalism and the challenges of maintaining a unique identity within a globalized community. We will imagine how our lives and social circles might differ in a more uniform environment versus the vibrant diversity of the modern world.</p>
 life_ledger:
-  title: '⚖️ Dual-Perspective Balance Sheet: Diversity Life'
+  title: '⚖︎ Dual-Perspective Balance Sheet: Diversity Life'
   with_title: Presence (With)
   with_content: • Immense exposure to varied worldviews, gastronomies, and languages.<br>• Enhanced flexibility, problem-solving, and tolerance in community spaces.<br>• Potential cultural friction, misunderstandings, and integration challenges.
   without_title: Absence (Without)

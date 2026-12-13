@@ -5,7 +5,7 @@ breadcrumbs_current: 'Session 10: Food, Identity & the Political Plate'
 club_tag: C1–C2 Speaking Club
 date: 17 May 2027
 theme_class: theme-c1-c2-speaking
-decorator_icon: 🧠
+decorator_icon: ◈
 duration: 60 minutes
 languages: English
 level: Advanced (C1–C2)
@@ -109,7 +109,7 @@ rounds:
       - main: How is food both a private pleasure and a political act? Take a position and use “gastronomy” and “terroir” to defend it.
         personal: What is the strongest counter-argument?
       - main: 'The model answer is “A defensible view is that every meal is both: it expresses taste and it participates in a system of production and power”. Rewrite it for a sceptical academic audience, keeping “food sovereignty”.'
-        personal: 'What did you change: lexis, grammar, or tone?'
+        personal: Which words or tone did you change? Say the new version aloud.
       - main: 'Some people say “A defensible view is that every meal is both: it expresses taste and it participates in a system of production and power”. Use “ultra-processed” or “provenance” to challenge the claim, then qualify your challenge.'
         personal: What evidence would you need?
       - main: Tell a short case study about “Food, Identity & the Political Plate” using “conviviality”, “cultural hybridity”, and “scarcity”. End with a policy implication.
@@ -189,7 +189,7 @@ You order a meal and wonder who grew it, shipped it and cooked it. This deck giv
 
 **By the end:** you can discuss food, identity & the political plate and lead "debate a food policy" with evidence and concession.
 
-**Grammar focus (target):** Subjunctive and formal stance: It is essential that..., Were I to... — e.g. Not only did the meal satisfy, but it also carried politics. Rarely have I seen such a plate.
+**Language to use in speech:** Subjunctive and formal stance: It is essential that..., Were I to... — e.g. Not only did the meal satisfy, but it also carried politics. Rarely have I seen such a plate.
 
 **Pronunciation:** Stress practice: gas-TRON-uh-mee, tair-WAHR, food SOV-ur-un-tee. Say each word, then use it in a sentence.
 
@@ -234,7 +234,7 @@ Synonyms / antonyms: need = necessitate ≠ forgo · use = utilise ≠ squander 
 1. **Main:** How is food both a private pleasure and a political act? Take a position and use “gastronomy” and “terroir” to defend it.
    **Personal:** What is the strongest counter-argument?
 2. **Main:** The model answer is “A defensible view is that every meal is both: it expresses taste and it participates in a system of production and power”. Rewrite it for a sceptical academic audience, keeping “food sovereignty”.
-   **Personal:** What did you change: lexis, grammar, or tone?
+   **Personal:** Which words or tone did you change? Say the new version aloud.
 3. **Main:** Some people say “A defensible view is that every meal is both: it expresses taste and it participates in a system of production and power”. Use “ultra-processed” or “provenance” to challenge the claim, then qualify your challenge.
    **Personal:** What evidence would you need?
 4. **Main:** Tell a short case study about “Food, Identity & the Political Plate” using “conviviality”, “cultural hybridity”, and “scarcity”. End with a policy implication.

@@ -1,4 +1,5 @@
 @import "tokens.css";
+@import "cosy-icons.css?v=20261212-2";
 
 /* COSYevents sessions.css — vendored from COSYlanguages legacy CSS. */
 /* 1. cosy-tokens (was @import in tokens.css) */
@@ -55,7 +56,7 @@
     /* Track 5: Relocation Course — Warm Rust / Amber */
     --cosy-track-relocation:             #C24141;
     --cosy-track-relocation-light:       #fcebeb;
-    --cosy-color-warm-rust:              #d66161;
+    --cosy-color-warm-rust:              #0CA2B0;
     --cosy-color-amber:                  #945e05;
     --cosy-color-amber-dark:             #7d4d03;
     --cosy-color-amber-pale:             #fff8e7;
@@ -83,7 +84,7 @@
     --cosy-color-rose:                   #a32d2d;
     --cosy-color-rose-light:             #fcebeb;
 
-    --cosy-color-accent:                 #d66161;
+    --cosy-color-accent:                 #0CA2B0;
 
     /* Accessibility Tag Colors */
     --cosy-tag-a2-bg:                    #FAF0E6;
@@ -221,55 +222,7 @@
     --orange-light: #FFEDD5;
 }
 
-/* ── 8. Dark Mode Theme Overrides ────────────────────────────────────────── */
-html[data-theme="dark"], body.theme-dark {
 
-
-
-    --cosy-color-sage:                   #3fd6ce;
-    --cosy-color-sage-dark:              #8fb3b1;
-    --cosy-color-sage-deep:              #d6f7f5;
-    --cosy-color-sage-pale:              #0b2e2e;
-    --cosy-color-sage-mist:              #0a2a2b;
-    --cosy-color-sage-light:             #0b2e2e;
-
-    --cosy-color-honey-pale:             #172C2D;
-    --cosy-color-honey-mid:              #1B3435;
-    --cosy-color-coral-light:            #152C2D;
-    --cosy-color-plum-light:             #1A2526;
-    --cosy-color-blue-light:             #1A2C2D;
-    --cosy-color-green-light:            #152324;
-    --cosy-color-rose-light:             #152C2D;
-    --cosy-color-navy-light:             #142829;
-    --indigo: #4F46E5;
-    --indigo-light: #2A2F55;
-    --orange: #C2410C;
-    --orange-light: #3A2417;
-
-    --cosy-color-honey-dark: #96D4D7;
-    --cosy-color-amber-dark: #96D4D7;
-    --cosy-color-honey: #8BCFD3;
-    --cosy-color-coral: #87CED1;
-    --cosy-color-navy: #A9DCDE;
-    --cosy-color-green: #8FB5B7;
-    --cosy-color-blue: #A9DCDE;
-    --cosy-color-plum: #8FD1D4;
-    --cosy-color-rose: #9FD8DB;
-    --cosy-color-forest-green: #9FD0D3;
-    --cosy-color-sage-soft: #8FB5B7;
-    --cosy-track-general: #3F7A50;
-    --cosy-track-spoken: #A34A28;
-    --cosy-track-professional: #3A4E8C;
-    --cosy-track-travelling: #4A6B50;
-    --cosy-track-relocation: #B04A4A;
-    --cosy-track-exam: #7A5C3A;
-    --cosy-track-general-light: #1f2b21;
-    --cosy-track-spoken-light: #2d1a15;
-    --cosy-track-professional-light: #1a202d;
-    --cosy-track-travelling-light: #15241b;
-    --cosy-track-relocation-light: #2d1515;
-    --cosy-track-exam-light: #2a2118;
-}
 
 /* 2. tokens */
 
@@ -329,7 +282,7 @@ html[data-theme="dark"], body.theme-dark {
     --navy:       var(--cosy-color-navy, #1e2f6b);
     --navy-light: var(--cosy-color-navy-light, #e8ecf5);
 
-    --accent-color: var(--cosy-color-accent, #d66161);
+    --accent-color: var(--cosy-color-accent, #0CA2B0);
 
     /* ── Mistake block variables ── */
     --mistake-bg:          #FFFDF5;
@@ -337,12 +290,12 @@ html[data-theme="dark"], body.theme-dark {
     --mistake-header-text: #8c2e2e;
     --mistake-wrong-color: #C0392B;
     --mistake-right-color: #1A7A4A;
-    --mistake-null-color:  #9CA3AF;
-    --mistake-subj-color:  #2B6CB0;
+    --mistake-null-color:  #4B5563;
+    --mistake-subj-color:  #1D4ED8;
     --mistake-verb-color:  #0F766E;
-    --mistake-obj-color:   #087A80;
-    --mistake-mod-color:   #C05621;
-    --mistake-other-color: #B45309;
+    --mistake-obj-color:   #0B5F63;
+    --mistake-mod-color:   #8A3E14;
+    --mistake-other-color: #8A3E14;
 
     /* ── Dictionary Panel variables ── */
     --dict-panel-bg:       rgba(255, 255, 255, 0.95);
@@ -429,78 +382,7 @@ html[data-theme="dark"], body.theme-dark {
     --ire-col: #9B59B6;
 }
 
-html[data-theme="dark"], body.theme-dark {
-    --cream:      var(--cosy-color-cream, #1a1f1a);
-    --cream-dark: var(--cosy-color-cream-dark, #141914);
-    --warm-white: var(--cosy-color-warm-white, #222b22);
-    --ink:        var(--cosy-color-ink, #d6f7f5);
-    --ink-soft:   var(--cosy-color-ink-soft, #c9e9e7);
-    --ink-muted:  var(--cosy-color-ink-muted, #c9e9e7);
-    --ink-faint:  var(--cosy-color-ink-faint, #8fb3b1);
-    --muted:      var(--cosy-color-muted, #8fb3b1);
-    --border:     var(--cosy-color-border, rgba(107,143,113,.2));
-    --border-hover: var(--cosy-color-border-hover, rgba(107,143,113,.35));
 
-    /* Sage Theme dark variations */
-    --sage:       var(--cosy-color-sage, #3fd6ce);
-    --sage-dark:  var(--cosy-color-sage-dark, #8fb3b1);
-    --sage-deep:  var(--cosy-color-sage-deep, #d6f7f5);
-    --sage-pale:  var(--cosy-color-sage-pale, #0b2e2e);
-    --sage-mist:  var(--cosy-color-sage-mist, #0a2a2b);
-    --sage-light: var(--cosy-color-sage-light, #0b2e2e);
-
-    --paper-bg:   #1a1f1a;
-    --paper-txt:  #d6f7f5;
-
-    --ink-deep:   var(--cosy-color-ink, #d6f7f5);
-    --ink-sage:   #9fd3aa;
-
-    --background-color: var(--cream);
-    --surface-color:    #222b22;
-    --text-color:       var(--ink);
-    --light-gray:       var(--cream-dark);
-
-    /* ── Dark overrides for light color tints ── */
-    --honey-pale:  var(--cosy-color-honey-pale, #172C2D);
-    --honey-mid:   var(--cosy-color-honey-mid, #1B3435);
-    --coral-light: var(--cosy-color-coral-light, #152C2D);
-    --gold-light:  var(--cosy-color-honey-pale, #172C2D);
-    --plum-light:  var(--cosy-color-plum-light, #1A2526);
-    --blue-light:  var(--cosy-color-blue-light, #1A2C2D);
-    --green-light: var(--cosy-color-green-light, #152324);
-    --rose-light:  var(--cosy-color-rose-light, #152C2D);
-    --navy-light:  var(--cosy-color-navy-light, #142829);
-
-    /* ── Mistake block variables ── */
-    --mistake-bg:          #241a15;
-    --mistake-header-bg:   #2e211a;
-    --mistake-header-text: #fca5a5;
-    --mistake-wrong-color: #93D3D6;
-    --mistake-right-color: #64BFC4;
-    --mistake-null-color:  #C1C7D0;
-    --mistake-subj-color:  #81CBCF;
-    --mistake-verb-color:  #2DD4BF;
-    --mistake-obj-color:   #A7DBDE;
-    --mistake-mod-color:   #7DCACE;
-    --mistake-other-color: #5DBDC2;
-
-    /* ── Dictionary Panel variables ── */
-    --dict-panel-bg:       rgba(34, 43, 34, 0.95);
-    --harvest-card-bg:     rgba(34, 43, 34, 0.98);
-
-    /* ── Homepage Note variables ── */
-    --group-note-bg:       #2d261a;
-
-    /* ── Cosy Button System Dark Overrides ──────────────── */
-    --btn-primary-bg: var(--sage);
-    --btn-primary-hover-bg: var(--sage-dark);
-    --btn-secondary-border: 1.5px solid var(--sage-soft);
-    --btn-secondary-color: var(--sage-deep);
-    --btn-secondary-hover-bg: rgba(107,143,113,0.15);
-    --btn-secondary-hover-color: #ffffff;
-    --btn-tertiary-color: var(--sage-deep);
-    --btn-tertiary-hover-color: #ffffff;
-}
 
 /* 3. base */
 *, *::before, *::after {
@@ -643,10 +525,7 @@ body.theme-contrast {
     padding: 7rem 2rem 7rem;
     position: relative;
     overflow: hidden;
-    background:
-        radial-gradient(ellipse at 80% 20%, rgba(143,177,147,.35) 0%, transparent 55%),
-        radial-gradient(ellipse at 15% 80%, rgba(232,168,56,.18) 0%, transparent 50%),
-        linear-gradient(160deg, var(--sage-dark) 0%, var(--sage) 100%);
+    background: var(--sage-dark);
     color: #fff;
     text-align: left;
 }
@@ -886,32 +765,9 @@ footer {
   color: var(--sensitive-tag-color) !important;
 }
 
-/* The chip keeps its inline red-50 fill, so in dark mode the ink is the light
-   pink the dark remap already picks; the fill has to follow it. */
-html[data-theme="dark"] :is([style*="background:#FFF5F5" i], [style*="background: #FFF5F5" i]) {
-  background-color: #3A1D1D !important;
-  border-color: #6B3A3A !important;
-  color: #FCA5A5 !important;
-}
 
-html[data-theme="dark"], body.theme-dark {
-    /* Cosy Button System Dark Overrides */
-    --btn-primary-bg: var(--sage, #6c9172);
-    --btn-primary-hover-bg: var(--sage-dark, #a8c0ab);
-    --btn-secondary-border: 1.5px solid var(--sage-soft, #0ca2b0);
-    --btn-secondary-color: var(--sage-dark, #A8BFC0);
-    --btn-secondary-hover-bg: rgba(107,143,113,0.15);
-    --btn-secondary-hover-color: #ffffff;
-    --btn-tertiary-color: var(--sage-dark, #A8BFC0);
-    --btn-tertiary-hover-color: #ffffff;
 
-    /* Dictionary Panel Dark Overrides */
-    --dict-panel-bg:       rgba(34, 43, 34, 0.95);
-    --harvest-card-bg:     rgba(34, 43, 34, 0.98);
 
-    /* Dark Overrides for Base variables */
-    --group-note-bg:       #2d261a;
-}
 
 /* ── Navigation ────────────────────────────────────── */
 #cosy-nav {
@@ -931,11 +787,7 @@ html[data-theme="dark"], body.theme-dark {
   gap: 1rem;
 }
 
-html[data-theme="dark"] #cosy-nav,
-body.theme-dark #cosy-nav {
-  background: rgba(22, 26, 23, 0.95) !important;
-  border-color: #323A34 !important;
-}
+
 .nav-container {
   display: flex;
   align-items: center;
@@ -1375,7 +1227,7 @@ body.theme-dark #cosy-nav {
 }
 .power-test-title {
   color: var(--honey-dark, #b7791f);
-  font-family: 'Lora', serif;
+  font-family: var(--cosy-font-serif);
   font-size: 1.45rem;
   margin-bottom: 1rem;
 }
@@ -1389,7 +1241,7 @@ body.theme-dark #cosy-nav {
 
 /* Hybrid Sub-Pages & Events Clean CSS Classes */
 .speak-badge-plum {
-  background: linear-gradient(135deg, #7c4a24, #3d2310);
+  background: #7c4a24;
 }
 .btn-disabled-stub {
   opacity: 0.6;
@@ -1419,7 +1271,7 @@ body.theme-dark #cosy-nav {
   color: #78350f;
 }
 .radio-purple-badge {
-  background: linear-gradient(135deg, #5b3554, #2c1629);
+  background: #5b3554;
 }
 .radio-coming-soon {
   font-weight: bold;
@@ -1797,7 +1649,7 @@ body.theme-dark #cosy-nav {
 .chc-add-btn {
   width: 100%;
   padding: 8px 12px;
-  background: linear-gradient(135deg, var(--sage-dark), var(--sage-deep));
+  background: var(--sage-dark);
   color: #fff;
   border: none;
   border-radius: 20px;
@@ -1829,7 +1681,7 @@ body.theme-dark #cosy-nav {
   left: 2rem;
   z-index: 600;
   padding: 12px 22px;
-  background: linear-gradient(135deg, var(--sage-deep, #2a412e), var(--sage-dark, #1f3022));
+  background: var(--sage-deep, #2a412e);
   color: #faf7f2;
   border: none;
   border-radius: 50px;
@@ -2278,7 +2130,7 @@ body.theme-dark #cosy-nav {
   justify-content: center;
   gap: 0.75rem;
   padding: 1rem 1.25rem;
-  background: linear-gradient(135deg, var(--cream, #F4EFEB), #EFE9E4);
+  background: var(--cream, #F4EFEB);
   border: 1px solid var(--border);
   border-radius: 24px;
   box-shadow: inset 0 2px 4px rgba(0,0,0,0.02);
@@ -2314,6 +2166,7 @@ body.theme-dark #cosy-nav {
 }
 
 .calc-chip-select {
+  max-width: 100%;
   appearance: none;
   -webkit-appearance: none;
   background: transparent;
@@ -2490,11 +2343,26 @@ body.theme-dark #cosy-nav {
   transition: all 0.2s ease;
 }
 
+html:has(link[rel="alternate"][hreflang]) .sd-header-inner:not(:has(.ce-also-available))::after {
+  content: "";
+  flex: 0 0 100%;
+  height: 50px;
+  margin-top: 0.35rem;
+}
+
+@media (max-width: 900px) {
+  .sd-header-inner .sd-jump-links {
+    flex: 1 0 100%;
+    width: 100%;
+  }
+}
+
 .sd-header-inner {
   max-width: 1140px;
   margin: 0 auto;
   padding: 0.75rem 1.5rem;
   display: flex;
+  flex-wrap: wrap;
   align-items: center;
   justify-content: space-between;
   gap: 1.25rem;
@@ -2623,37 +2491,13 @@ body.theme-dark #cosy-nav {
   outline-offset: 2px;
 }
 
-/* Dark Mode Support for In-Page Jump Navigation */
-html[data-theme="dark"] .session-mini-nav,
-body.theme-dark .session-mini-nav {
-  background: rgba(30, 36, 32, 0.95) !important;
-  border-color: #38423b !important;
-  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.4) !important;
-}
 
-html[data-theme="dark"] .sd-jump-link,
-body.theme-dark .sd-jump-link,
-html[data-theme="dark"] .session-mini-nav .sd-jump-link,
-body.theme-dark .session-mini-nav .sd-jump-link {
-  color: #c2cfc5 !important;
-}
 
-html[data-theme="dark"] .sd-jump-link:hover,
-body.theme-dark .sd-jump-link:hover,
-html[data-theme="dark"] .session-mini-nav .sd-jump-link:hover,
-body.theme-dark .session-mini-nav .sd-jump-link:hover {
-  color: #ffffff !important;
-  background: rgba(255, 255, 255, 0.1) !important;
-}
 
-html[data-theme="dark"] .sd-jump-link.active,
-body.theme-dark .sd-jump-link.active,
-html[data-theme="dark"] .session-mini-nav .sd-jump-link.active,
-body.theme-dark .session-mini-nav .sd-jump-link.active {
-  color: #ffffff !important;
-  background: var(--indigo, #66C0C5) !important;
-  box-shadow: 0 2px 8px rgba(79, 70, 229, 0.4);
-}
+
+
+
+
 
 /* Mobile Responsive Adaptation */
 @media (max-width: 640px) {
@@ -2746,7 +2590,7 @@ body.theme-dark .session-mini-nav .sd-jump-link.active {
   flex-wrap: wrap;
 }
 .speak-badge-sage {
-  background: linear-gradient(135deg, var(--sage-deep), #223826);
+  background: var(--sage-deep);
 }
 .hybrid-prose-summary {
   background: rgba(255, 255, 255, 0.08);
@@ -2820,15 +2664,15 @@ body.theme-dark .session-mini-nav .sd-jump-link.active {
   line-height: 1.5;
 }
 .course-card-bridge {
-  background: linear-gradient(135deg, #2b4836, #16281c);
+  background: #2b4836;
   color: white;
 }
 .course-card-zine {
-  background: linear-gradient(135deg, #7c4a24, #44240e);
+  background: #7c4a24;
   color: white;
 }
 .course-card-radio {
-  background: linear-gradient(135deg, #5b3554, #2c1629);
+  background: #5b3554;
   color: white;
 }
 .cc-icon-lg {
@@ -2879,7 +2723,7 @@ body.theme-dark .session-mini-nav .sd-jump-link.active {
 }
 .transfer-tips-title-text {
   margin: 0;
-  font-family: 'Poppins', system-ui, sans-serif;
+  font-family: var(--cosy-font-sans);
   font-size: 16px;
   color: #7a5200;
   display: flex;
@@ -2936,26 +2780,26 @@ body.theme-dark .session-mini-nav .sd-jump-link.active {
 
 /* Premium Courses Hub Clean CSS Classes */
 .course-card-general {
-  background: linear-gradient(135deg, var(--sage-deep), #1a2a1d);
+  background: var(--sage-deep);
 }
 .course-card-spoken {
-  background: linear-gradient(135deg, var(--coral), #8a3a1d);
+  background: var(--coral);
   color: white;
 }
 .course-card-exam {
-  background: linear-gradient(135deg, var(--plum), #4a3a2a);
+  background: var(--plum);
   color: white;
 }
 .course-card-travelling {
-  background: linear-gradient(135deg, var(--green), #2a4a33);
+  background: var(--green);
   color: white;
 }
 .course-card-professional {
-  background: linear-gradient(135deg, var(--navy), #0a112b);
+  background: var(--navy);
   color: white;
 }
 .course-card-relocation {
-  background: linear-gradient(135deg, #d66161, #8a2a2a);
+  background: #0CA2B0;
   color: white;
 }
 .course-card-upcoming {
@@ -2976,7 +2820,7 @@ body.theme-dark .session-mini-nav .sd-jump-link.active {
 .btn-card-white[data-accent="plum"] { --btn-accent-color: var(--plum); }
 .btn-card-white[data-accent="green"] { --btn-accent-color: var(--green); }
 .btn-card-white[data-accent="navy"] { --btn-accent-color: var(--navy); }
-.btn-card-white[data-accent="relocation"] { --btn-accent-color: #d66161; }
+.btn-card-white[data-accent="relocation"] { --btn-accent-color: #0CA2B0; }
 
 /* Coming Soon Clean CSS Classes */
 .coming-soon-cta-sec {
@@ -3232,7 +3076,7 @@ body.theme-dark .session-mini-nav .sd-jump-link.active {
   right: 0;
   bottom: 0;
   width: 24px;
-  background: linear-gradient(to right, transparent, rgba(0, 0, 0, 0.05));
+  background: transparent;
   pointer-events: none;
 }
 
@@ -3407,49 +3251,15 @@ body.theme-dark .session-mini-nav .sd-jump-link.active {
     color: var(--cosy-signal-800);
 }
 
-html[data-theme="dark"] .sensitive-topic-warning,
-html[data-theme="dark"] .sensitive-topic-warning.tier-1,
-body.theme-dark .sensitive-topic-warning,
-body.theme-dark .sensitive-topic-warning.tier-1 {
-    background: rgba(229, 62, 62, 0.12);
-    border-left-color: #93D3D6;
-    color: #D8EFF0;
-}
 
-html[data-theme="dark"] .sensitive-topic-warning strong,
-html[data-theme="dark"] .sensitive-topic-warning.tier-1 strong,
-body.theme-dark .sensitive-topic-warning strong,
-body.theme-dark .sensitive-topic-warning.tier-1 strong {
-    color: #93D3D6;
-}
 
-html[data-theme="dark"] .discussion-topic-warning,
-html[data-theme="dark"] .sensitive-topic-warning.tier-2,
-body.theme-dark .discussion-topic-warning,
-body.theme-dark .sensitive-topic-warning.tier-2 {
-    background: rgba(63, 214, 201, 0.10);
-    border-left-color: #A7DBDE;
-    color: #E1F3F3;
-}
 
-html[data-theme="dark"] .discussion-topic-warning strong,
-html[data-theme="dark"] .sensitive-topic-warning.tier-2 strong,
-body.theme-dark .discussion-topic-warning strong,
-body.theme-dark .sensitive-topic-warning.tier-2 strong {
-    color: #C8E8EA;
-}
 
-html[data-theme="dark"], body.theme-dark {
-    /* Mistake block variables */
-    --mistake-bg:          #241a15;
-    --mistake-header-bg:   #2e211a;
-    --mistake-header-text: #fca5a5;
-    --mistake-wrong-color: #93D3D6;
-    --mistake-right-color: #64BFC4;
 
-    /* Dark Overrides for Base variables */
-    --group-note-bg:       #2d261a;
-}
+
+
+
+
 
 /* ── Events Hub Specifics ─────────────────────────── */
 .coming-soon-note { font-size: .8rem; color: var(--muted); display: flex; align-items: center; gap: .4rem; padding-top: .6rem; border-top: 1px solid var(--border); margin-top: .5rem; }
@@ -3484,10 +3294,123 @@ html[data-theme="dark"], body.theme-dark {
 .session-info td { padding: .18rem 0; vertical-align: top; }
 .session-info td:first-child { color: var(--muted); width: 86px; }
 
+.session-info-card {
+  max-width: 760px;
+  padding: 1.25rem 1.5rem;
+  background: var(--cosy-color-surface-raised, #fff);
+  border: 1px solid var(--border);
+  border-left: 4px solid var(--cosy-signal);
+  border-radius: 16px;
+  box-shadow: var(--shadow-sm);
+}
+.session-info-kicker {
+  margin: 0;
+  color: var(--ink-muted, var(--muted));
+  font-size: .72rem;
+  font-weight: 700;
+  letter-spacing: .08em;
+  text-transform: uppercase;
+}
+.session-info-title {
+  margin: .25rem 0 .5rem;
+  font-family: 'Fraunces', 'Literata', Georgia, serif;
+  font-size: 1.3rem;
+  line-height: 1.25;
+  color: var(--ink);
+}
+.session-info-desc {
+  margin: 0;
+  color: var(--ink-soft, var(--muted));
+  font-size: .92rem;
+  line-height: 1.55;
+}
+.session-info-meta {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 1rem;
+  margin: 1rem 0 0;
+}
+.session-info-meta dt {
+  color: var(--ink-muted, var(--muted));
+  font-size: .7rem;
+  font-weight: 700;
+  letter-spacing: .06em;
+  text-transform: uppercase;
+}
+.session-info-meta dd {
+  margin: .2rem 0 0;
+  color: var(--ink);
+  font-size: .9rem;
+  font-weight: 600;
+}
+@media (max-width: 640px) {
+  .session-info-card { padding: 1rem 1.1rem; }
+  .session-info-meta { grid-template-columns: 1fr; gap: .7rem; }
+}
+
 /* Discussion Rounds */
 .round-block { border: 1px solid var(--border); border-radius: 24px; overflow: hidden; margin-bottom: 1rem; background: var(--surface-color); box-shadow: 0 2px 8px rgba(0,0,0,0.02); transition: all 0.2s; }
 .round-block:hover { box-shadow: 0 4px 12px rgba(0,0,0,0.05); }
 .round-header { display: flex; align-items: center; justify-content: space-between; padding: .8rem 1.2rem; margin: 0; font-family: inherit; cursor: pointer; user-select: none; font-size: .85rem; font-weight: 700; transition: background 0.2s; }
+
+.speaking-practice-header {
+  background: var(--cosy-color-surface-raised, #FBFBF9);
+  border-left: 5px solid var(--cosy-signal);
+}
+.speaking-practice-body { padding: 1.25rem; }
+.speaking-task-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 1rem;
+  margin-top: 1rem;
+}
+.speaking-task-card {
+  /* Tint with the page ink so the card follows bespoke dark decks that paint
+     their own night surface without overriding the shared surface token. */
+  background: color-mix(in srgb, var(--ink) 5%, transparent);
+  border: 1px solid var(--border);
+  border-left: 4px solid var(--cosy-signal);
+  border-radius: 12px;
+  padding: 1rem;
+  box-shadow: var(--shadow-sm);
+}
+.speaking-task-card strong {
+  display: block;
+  margin-bottom: .5rem;
+  color: var(--ink);
+  font-size: .95rem;
+}
+.speaking-task-card p {
+  margin: 0;
+  font-size: .92rem;
+  color: var(--ink-soft);
+  line-height: 1.55;
+}
+
+.speaking-practice-lead {
+  margin: 0;
+  color: var(--ink-soft);
+  font-size: .95rem;
+  line-height: 1.55;
+}
+.speaking-task-card .speaking-card-prompt {
+  margin: 0 0 .75rem;
+  color: var(--ink);
+  font-size: .95rem;
+  line-height: 1.55;
+}
+.speaking-task-card .speaking-card-followup {
+  margin: 0;
+  padding-top: .65rem;
+  border-top: 1px solid var(--border);
+  color: var(--ink-soft);
+  font-size: .88rem;
+  line-height: 1.45;
+}
+@media (max-width: 760px) {
+  .speaking-task-grid { grid-template-columns: 1fr; }
+  .speaking-task-card { padding: .9rem; }
+}
 .round-toggle { font-size: .72rem; color: var(--muted); transition: transform .2s; }
 .round-block.open .round-toggle { transform: rotate(180deg); }
 .round-body { display: none; padding: .7rem 1rem 1rem; border-top: 1px solid var(--border); }
@@ -3502,13 +3425,13 @@ html[data-theme="dark"], body.theme-dark {
 
 /* Let's Speak Together grid */
 .lst-grid { margin-top: .8rem; }
-.lst-item { background: var(--surface-color); padding: 1rem; border-radius: 16px; border: 1px solid var(--border); transition: transform 0.2s; }
+.lst-item { background: #ffffff !important; color: #1C1917 !important; padding: 1rem; border-radius: 16px; border: 1px solid var(--border); transition: transform 0.2s; }
 .lst-item:hover { transform: scale(1.02); border-color: var(--teal-light); }
 
 /* Mistake Notes - Cosy "Teacher's Note" Style */
 .mistake-block { border: 1px dashed #6FC4C8; border-radius: 24px; overflow: hidden; margin-top: 1.5rem; background: var(--mistake-bg); position: relative; }
 .mistake-header { display: flex; align-items: center; justify-content: space-between; padding: .8rem 1.2rem; cursor: pointer; user-select: none; font-size: .85rem; font-weight: 700; background: var(--mistake-header-bg); color: var(--mistake-header-text); }
-.mistake-body { display: none; padding: 1rem 1.2rem; border-top: 1px dashed rgba(214, 97, 97, 0.2); }
+.mistake-body { display: none; padding: 1rem 1.2rem; border-top: 1px dashed rgba(12, 162, 176, 0.2); }
 .mistake-block.open .mistake-body { display: block; }
 
 .mistake-item { display: flex; align-items: flex-start; gap: .6rem; margin-bottom: .65rem; font-size: .83rem; line-height: 1.5; }
@@ -3534,7 +3457,7 @@ html[data-theme="dark"], body.theme-dark {
 
 /* ── Club Specific Hero ── */
 .club-hero { position: relative; overflow: hidden; }
-.club-hero::before { content: ''; position: absolute; top: 0; left: 0; right: 0; bottom: 0; background: radial-gradient(circle at 70% 30%, rgba(255,255,255,0.15), transparent); pointer-events: none; }
+.club-hero::before { content: ''; position: absolute; top: 0; left: 0; right: 0; bottom: 0; background: transparent; pointer-events: none; }
 .club-hero .club-hero-inner { position: relative; z-index: 1; max-width: 1180px; margin: 0 auto; display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 460px); gap: 2.5rem; align-items: start; text-align: left; }
 .club-hero .club-hero-copy h1 { margin-bottom: .75rem; }
 .club-hero .club-hero-copy p { max-width: 46ch; margin: 0; opacity: .9; }
@@ -4233,7 +4156,7 @@ body.club-keeping-up-with-science { --club-accent: #0F6E56; }
 }
 
 .cinema-ticket-banner {
-  background: linear-gradient(135deg, #3D2B1F, #1F140D);
+  background: #3D2B1F;
   padding: 0.8rem 1.2rem;
   color: white;
   font-size: 0.75rem;
@@ -4287,7 +4210,7 @@ body.club-keeping-up-with-science { --club-accent: #0F6E56; }
 
 /* ─── Cinema Parent & Session Theme Overrides (.theme-cinema) ─── */
 .theme-cinema .club-hero {
-  background: linear-gradient(135deg, #1F3C3D, #0D1E1F);
+  background: #1F3C3D;
   color: #FAF7F2;
   padding: 4rem 2rem;
   text-align: center;
@@ -4403,13 +4326,7 @@ body.club-keeping-up-with-science { --club-accent: #0F6E56; }
 /* Clapperboard Strip top bar with diagonal stripes */
 .clapper-strip {
   height: 28px;
-  background: repeating-linear-gradient(
-    45deg,
-    #3D2B1F,
-    #3D2B1F 12px,
-    #FAF7F2 12px,
-    #FAF7F2 24px
-  );
+  background: #3D2B1F;
   border-bottom: 2px solid #3D2B1F;
   display: flex;
   justify-content: space-between;
@@ -4522,6 +4439,7 @@ body.club-keeping-up-with-science { --club-accent: #0F6E56; }
   display: flex;
   align-items: center;
   gap: 0.3rem;
+  min-height: 32px;
   transition: transform 0.2s ease, color 0.2s ease;
 }
 
@@ -4612,9 +4530,7 @@ body.club-keeping-up-with-science { --club-accent: #0F6E56; }
 
 .science-card {
   background: var(--surface-color, #FFF);
-  background-image:
-    linear-gradient(var(--border) 1px, transparent 1px),
-    linear-gradient(90deg, var(--border) 1px, transparent 1px);
+  background-image: none;
   background-size: 15px 15px;
   border: 1px solid var(--border);
   border-radius: 16px;
@@ -4654,12 +4570,7 @@ body.club-keeping-up-with-science { --club-accent: #0F6E56; }
   left: 0;
   width: 100%;
   height: 100%;
-  background-image: repeating-linear-gradient(
-    transparent,
-    transparent 9px,
-    rgba(15, 110, 86, 0.3) 9px,
-    rgba(15, 110, 86, 0.3) 10px
-  );
+  background-image: none;
 }
 
 .science-ruler::after {
@@ -4669,12 +4580,7 @@ body.club-keeping-up-with-science { --club-accent: #0F6E56; }
   left: 0;
   width: 100%;
   height: 100%;
-  background-image: repeating-linear-gradient(
-    transparent,
-    transparent 49px,
-    rgba(15, 110, 86, 0.6) 49px,
-    rgba(15, 110, 86, 0.6) 50px
-  );
+  background-image: none;
 }
 
 /* Level tags styled as Periodic Table element squares */
@@ -4784,8 +4690,7 @@ body.club-keeping-up-with-science { --club-accent: #0F6E56; }
   padding: 1.25rem 1.5rem;
   margin-top: 1.5rem;
   margin-bottom: 2rem;
-  background-image:
-    linear-gradient(rgba(15, 110, 86, 0.02) 1px, transparent 1px);
+  background-image: none;
   background-size: 100% 20px;
 }
 
@@ -4825,7 +4730,7 @@ body.club-keeping-up-with-science { --club-accent: #0F6E56; }
   line-height: 1.4;
 }
 
-/* ⚖️ My Life With & Without Ledger Style */
+/* ⚖︎ My Life With & Without Ledger Style */
 .life-balance-grid {
   display: grid;
   grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
@@ -4858,7 +4763,7 @@ body.club-keeping-up-with-science { --club-accent: #0F6E56; }
   bottom: 0;
   left: 50%;
   width: 1px;
-  background: repeating-linear-gradient(to bottom, var(--border), var(--border) 4px, transparent 4px, transparent 8px);
+  background: var(--border);
   opacity: 0.5;
 }
 
@@ -4938,7 +4843,7 @@ body.club-keeping-up-with-science { --club-accent: #0F6E56; }
   color: var(--sage-dark, #1d3608);
 }
 
-/* ⚖️ My Life With & Without Session Ledgers */
+/* ⚖︎ My Life With & Without Session Ledgers */
 .life-ledger-box {
   background: var(--surface-color, #FFFDF9);
   border: 1px solid var(--border);
@@ -5030,46 +4935,19 @@ body.club-keeping-up-with-science { --club-accent: #0F6E56; }
   color: var(--indigo);
 }
 
-/* Dark mode override for high contrast compatibility */
-html[data-theme="dark"] .life-balance-card,
-body.theme-dark .life-balance-card,
-html[data-theme="dark"] .life-ledger-box,
-body.theme-dark .life-ledger-box {
-  background: #1a1e1b;
-  border-color: #2d332f;
-}
 
-html[data-theme="dark"] .life-balance-card::before,
-body.theme-dark .life-balance-card::before {
-  background: repeating-linear-gradient(to bottom, #2d332f, #2d332f 4px, transparent 4px, transparent 8px);
-}
 
-html[data-theme="dark"] .life-balance-title,
-body.theme-dark .life-balance-title {
-  color: #ffffff;
-}
 
-html[data-theme="dark"] .life-ledger-column,
-body.theme-dark .life-ledger-column {
-  background: rgba(255, 255, 255, 0.02);
-  border-color: #2d332f;
-}
 
-html[data-theme="dark"] .life-ledger-column.with h5,
-html[data-theme="dark"] .life-ledger-column.with .box-title,
-body.theme-dark .life-ledger-column.with h5,
-body.theme-dark .life-ledger-column.with .box-title {
-  color: #a3e4d7;
-}
 
-html[data-theme="dark"] .life-ledger-column.without h5,
-html[data-theme="dark"] .life-ledger-column.without .box-title,
-body.theme-dark .life-ledger-column.without h5,
-body.theme-dark .life-ledger-column.without .box-title {
-  color: #6EC3C8;
-}
 
-/* 🧠 MIND MATTERS: Clinical Case Study Folder Index Grid */
+
+
+
+
+
+
+/* ◈ MIND MATTERS: Clinical Case Study Folder Index Grid */
 .mind-history-grid {
   display: grid;
   grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
@@ -5116,7 +4994,7 @@ body.theme-dark .life-ledger-column.without .box-title {
 
 /* Subtle subconscious watermark brain */
 .mind-card::after {
-  content: '🧠';
+  content: '◆';
   position: absolute;
   bottom: 1.5rem;
   right: 1.5rem;
@@ -5217,7 +5095,7 @@ body.theme-dark .life-ledger-column.without .box-title {
   transform: translateX(3px);
 }
 
-/* 🧠 MIND MATTERS: Subconscious Mind Profile Box */
+/* ◈ MIND MATTERS: Subconscious Mind Profile Box */
 .mind-profile-box {
   background: var(--surface-color, #FFFDF9);
   border: 1px solid var(--border);
@@ -5289,7 +5167,7 @@ body.theme-dark .life-ledger-column.without .box-title {
 
 .wonder-card {
   background: var(--surface-color, #FFF);
-  background-image: radial-gradient(rgba(139, 92, 246, 0.05) 1px, transparent 1px);
+  background-image: none;
   background-size: 16px 16px;
   border: 2px dashed rgba(139, 92, 246, 0.25);
   border-radius: 16px;
@@ -5305,7 +5183,7 @@ body.theme-dark .life-ledger-column.without .box-title {
 }
 
 .wonder-card::before {
-  content: "✍️";
+  content: "✎";
   position: absolute;
   top: 1rem;
   right: 1.25rem;
@@ -5506,7 +5384,7 @@ body.theme-dark .life-ledger-column.without .box-title {
   position: absolute;
   top: 1rem;
   right: 1rem;
-  background: linear-gradient(135deg, #0B4749, #4d1e0f);
+  background: #0B4749;
   color: white;
   font-weight: 800;
   font-size: 0.72rem;
@@ -5562,20 +5440,10 @@ body.theme-dark .life-ledger-column.without .box-title {
   gap: 4px;
 }
 
-/* Dark mode support */
-html[data-theme="dark"] .debate-placard-card {
-  background: #252220;
-}
-html[data-theme="dark"] .debate-placard-card::before {
-  background: rgba(153, 60, 29, 0.08);
-  border-right-color: rgba(153, 60, 29, 0.3);
-}
-html[data-theme="dark"] .debate-placard-card::after {
-  background: rgba(43, 108, 176, 0.05);
-}
-html[data-theme="dark"] .debate-card-title {
-  color: #FAF7F2;
-}
+
+
+
+
 
 /* ─── Premium Debatable & Relatable Custom Theme Duel Arena Box ─── */
 .debate-duel-box {
@@ -5635,16 +5503,9 @@ html[data-theme="dark"] .debate-card-title {
   color: var(--ink-soft, #44403C);
 }
 
-html[data-theme="dark"] .debate-duel-box {
-  background: #252220;
-}
-html[data-theme="dark"] .debate-duel-box h3,
-html[data-theme="dark"] .debate-duel-box .box-title {
-  color: #FAF7F2;
-}
-html[data-theme="dark"] .debate-duel-item span {
-  color: #E7E5E4;
-}
+
+
+
 
 
 
@@ -5874,7 +5735,7 @@ html[data-theme="dark"] .debate-duel-item span {
 }
 
 body.theme-cinema::after {
-  content: "🎬";
+  content: "◆";
   position: fixed;
   bottom: 25px;
   right: 25px;
@@ -5884,27 +5745,11 @@ body.theme-cinema::after {
   z-index: -1;
 }
 
-/* ─── Global Dark Theme Overrides for Event Hubs & Sessions ─── */
 
-html[data-theme="dark"] .history-session,
-body.theme-dark .history-session {
-  background: #1f2320 !important;
-  border-color: #38423b !important;
-  color: #f3f5f3 !important;
-}
 
-html[data-theme="dark"] .history-session h3,
-html[data-theme="dark"] .history-session h4,
-body.theme-dark .history-session h3,
-body.theme-dark .history-session h4 {
-  color: #ffffff !important;
-}
 
-html[data-theme="dark"] .pinned-challenges-section,
-body.theme-dark .pinned-challenges-section {
-  background: rgba(153, 53, 86, 0.12) !important;
-  border-color: #4DAEB3 !important;
-}
+
+
 
 /* ─── Session Sticky Quick-Jump Bar ─── */
 .session-jump-bar {
@@ -5974,33 +5819,17 @@ body.theme-dark .pinned-challenges-section {
   box-shadow: 0 2px 6px rgba(79, 70, 229, 0.25);
 }
 
-html[data-theme="dark"] .session-jump-bar,
-body.theme-dark .session-jump-bar {
-  background: rgba(28, 32, 29, 0.95) !important;
-  border-color: #323A34 !important;
-}
 
-html[data-theme="dark"] .session-jump-link,
-body.theme-dark .session-jump-link {
-  color: #d1d5db !important;
-  background: rgba(255, 255, 255, 0.06) !important;
-}
 
-html[data-theme="dark"] .session-jump-link:hover,
-body.theme-dark .session-jump-link:hover {
-  background: rgba(255, 255, 255, 0.12) !important;
-  color: #ffffff !important;
-}
 
-html[data-theme="dark"] .session-jump-link.active,
-body.theme-dark .session-jump-link.active {
-  background: var(--indigo, #84CCD0) !important;
-  color: #ffffff !important;
-}
+
+
+
+
 
 /* Event Category Clean CSS Classes */
 .game-hero-dark {
-  background: linear-gradient(135deg, #1b263b, #0d1b2a);
+  background: #1b263b;
   color: white;
 }
 .game-ev-icon-lg {
@@ -6240,7 +6069,7 @@ body.theme-dark .session-jump-link.active {
 }
 .event-type-card:hover { transform: translateY(-4px); border-color: var(--border-hover); }
 .event-type-card-speaking {
-  background: linear-gradient(135deg, #fdfcf8, #effcfb);
+  background: #fdfcf8;
 }
 .etc-icon { font-size: 2.5rem; margin-bottom: 1.2rem; }
 .etc-icon-img {
@@ -6295,6 +6124,7 @@ body.theme-dark .session-jump-link.active {
 .club-grid {
   display: grid;
   grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+  grid-auto-rows: 1fr;
   gap: 1.5rem;
 }
 .club-card {
@@ -6316,43 +6146,43 @@ body.theme-dark .session-jump-link.active {
 .club-desc { font-size: 0.88rem; color: var(--muted); line-height: 1.6; margin-bottom: 1rem; flex-grow: 1; }
 
 .club-card-basic {
-  background: linear-gradient(135deg, #0F6E56, #0A5F63);
+  background: #0F6E56;
   color: white;
 }
 .club-card-science {
-  background: linear-gradient(135deg, #0F6E56, #073b2d);
+  background: #0F6E56;
   color: white;
 }
 .club-card-celebrate {
-  background: linear-gradient(135deg, #BA7517, #5c390b);
+  background: #BA7517;
   color: white;
 }
 .club-card-quotes {
-  background: linear-gradient(135deg, #5D4037, #3E2723);
+  background: #5D4037;
   color: white;
 }
 .club-card-mind {
-  background: linear-gradient(135deg, #993556, #4d1a2b);
+  background: #993556;
   color: white;
 }
 .club-card-life {
-  background: linear-gradient(135deg, #3B6D11, #1d3608);
+  background: #3B6D11;
   color: white;
 }
 .club-card-debate {
-  background: linear-gradient(135deg, #0B4749, #4d1e0f);
+  background: #0B4749;
   color: white;
 }
 .club-card-wonder {
-  background: linear-gradient(135deg, #087A80, #0B4749);
+  background: #087A80;
   color: white;
 }
 .club-card-ifyouwere {
-  background: linear-gradient(135deg, #4F46E5, #1e1b4b);
+  background: #4F46E5;
   color: white;
 }
 .club-card-longreads {
-  background: linear-gradient(135deg, #7A1C1C, #3E0F0F);
+  background: #7A1C1C;
   color: white;
 }
 
@@ -6481,7 +6311,7 @@ body.theme-dark .session-jump-link.active {
   background: rgba(247,246,242,0.95); backdrop-filter: blur(10px);
   border-bottom: 1px solid var(--border, #d4d1ca);
 }
-:root[data-theme="dark"] .ce-session-nav { background: rgba(23,22,20,0.95); border-bottom-color: #393836; }
+
 .ce-nav-brand {
   display: inline-flex; align-items: center; gap: 0.5rem; text-decoration: none;
   font-family: var(--cosy-font-serif, 'Fraunces', Georgia, serif), serif; font-weight: 700; font-size: 1.1rem;
@@ -6504,52 +6334,69 @@ body.theme-dark .session-jump-link.active {
 
 .ce-clubs-panel {
   position: absolute; top: calc(100% + 8px); left: 0;
-  width: min(560px, calc(100vw - 2rem)); max-height: calc(100vh - 80px); overflow-y: auto;
-  background: #ffffff; border: 1px solid #d4d1ca; border-radius: 12px;
+  width: min(560px, calc(100vw - 4rem)); max-height: calc(100vh - 80px); overflow-y: auto;
+  background: var(--cosy-color-surface, #ffffff);
+  border: 1px solid var(--cosy-color-border, #d4d1ca); border-radius: 12px;
   box-shadow: 0 10px 30px rgba(0,0,0,0.12); padding: 0.75rem; z-index: 200;
 }
-:root[data-theme="dark"] .ce-clubs-panel {
-  background: #1e1d1a; border-color: #393836; box-shadow: 0 10px 30px rgba(0,0,0,0.5);
-}
+
 
 .ce-clubs-grid {
   display: grid; grid-template-columns: repeat(3, 1fr); gap: 0.35rem;
 }
+.ce-clubs-group {
+  grid-column: 1 / -1; margin: 0.65rem 0.2rem 0.1rem;
+  font-size: 0.66rem; font-weight: 800; letter-spacing: 0.08em;
+  text-transform: uppercase; color: var(--cosy-color-ink-muted, #5C5957);
+}
+.ce-clubs-group:first-of-type { margin-top: 0.25rem; }
 @media (min-width: 900px) {
   .ce-clubs-grid { grid-template-columns: repeat(4, 1fr); }
   .ce-clubs-panel { width: 680px; }
 }
+@media (max-width: 899px) {
+  /* The panel is anchored to the Clubs button, whose left edge moves with the
+     nav. Below the desktop breakpoint anchor it to the viewport instead, so it
+     cannot run off the right edge at 320–899px. */
+  .ce-clubs-panel {
+    position: fixed;
+    top: 68px;
+    left: 1rem;
+    right: auto;
+    width: calc(100vw - 3rem);
+    max-width: 560px;
+    max-height: calc(100vh - 84px);
+  }
+}
 @media (max-width: 520px) {
   .ce-clubs-grid { grid-template-columns: repeat(2, 1fr); }
-  .ce-clubs-panel { width: min(360px, calc(100vw - 1.5rem)); left: -10px; }
 }
 
 .ce-club-link {
   display: flex; align-items: center; padding: 0.5rem 0.6rem; border-radius: 6px;
-  text-decoration: none; font-size: 0.82rem; font-weight: 600; color: #37352f;
+  text-decoration: none; font-size: 0.82rem; font-weight: 600;
+  color: var(--cosy-color-ink, #37352f);
   transition: background 0.15s ease, color 0.15s ease; min-height: 40px; box-sizing: border-box;
 }
 .ce-club-link:hover, .ce-club-link:focus {
-  background: #e6efe6; color: #01696f; outline: none;
-}
-:root[data-theme="dark"] .ce-club-link { color: #cdccca; }
-:root[data-theme="dark"] .ce-club-link:hover, :root[data-theme="dark"] .ce-club-link:focus {
-  background: #2a2925; color: #fff;
+  background: var(--cosy-color-surface-raised, #e6efe6);
+  color: var(--cosy-color-ink, #01696f); outline: none;
 }
 
+
+
 .ce-nav-right { display: flex; align-items: center; gap: 0.5rem; margin-left: auto; flex-shrink: 0; }
+.ce-session-nav .cosy-account-login-btn {
+  color: var(--cosy-color-sage-deep, #062B2D);
+  background: var(--cosy-color-sage-mist, #f2f7f2);
+  border: 1px solid var(--cosy-color-border, #d8e0d8);
+  border-radius: var(--cosy-radius-sm, 8px);
+  padding: 0.4rem 0.85rem;
+  text-decoration: none;
+}
 .ce-nav-right-switcher { display: flex; align-items: center; }
-.ce-theme-btn {
-  background: none; border: 1px solid #d4d1ca; border-radius: 50%;
-  width: 38px; height: 38px; font-size: 1rem; cursor: pointer; color: #28251d;
-  display: inline-flex; align-items: center; justify-content: center; transition: all .18s ease; flex-shrink: 0;
-}
-.ce-theme-btn:hover { border-color: #01696f; color: #01696f; }
-:root[data-theme="dark"] .ce-nav-brand, :root[data-theme="dark"] .ce-clubs-btn,
-:root[data-theme="dark"] .ce-theme-btn { color: #cdccca; border-color: #393836; }
-:root[data-theme="dark"] .ce-clubs-btn:hover, :root[data-theme="dark"] .ce-theme-btn:hover {
-  border-color: #01696f; color: #fff;
-}
+
+
 
 @media (max-width: 480px) {
   .ce-session-nav { padding: 0 0.75rem; gap: 0.4rem; }
@@ -6565,18 +6412,21 @@ body.theme-dark .session-jump-link.active {
 .back-link { display: inline-block; margin-bottom: 1.5rem; color: var(--primary, #01696f); text-decoration: none; font-weight: 600; font-size: 0.9rem; }
 .back-link:hover { text-decoration: underline; }
 
-/* Meta-grid contrast: scope dark tokens inside the card so session themes
-   that force --ink light (cinema) don't cause white-on-white. */
-.session-meta-grid { --ink: #28251d; --ink-muted: #5f5e58; --muted: #5f5e58; color: #28251d; }
-.session-meta-grid .meta-item, .session-meta-grid .meta-item p { color: #28251d; }
+/* Meta-grid contrast: pair the surface and the ink from the same semantic
+   layer so a dark-by-design club page never paints dark ink on a dark card. */
+.session-meta-grid {
+  --ink: var(--cosy-color-ink, #1C1917);
+  --ink-muted: var(--cosy-color-ink-muted, #5C5957);
+  --muted: var(--cosy-color-ink-muted, #5C5957);
+  background: var(--cosy-color-surface, #FFFFFF);
+  color: var(--cosy-color-ink, #1C1917);
+}
+.session-meta-grid .meta-item,
+.session-meta-grid .meta-item p { color: var(--cosy-color-ink, #1C1917); }
 .session-meta-grid .meta-item h4,
-.session-meta-grid .meta-item .meta-label { color: #5f5e58; }
-:root[data-theme="dark"] .session-meta-grid, :root[data-theme="dark"] .session-meta-grid .meta-item,
-:root[data-theme="dark"] .session-meta-grid .meta-item p { color: #cdccca; }
-:root[data-theme="dark"] .session-meta-grid .meta-item h4,
-:root[data-theme="dark"] .session-meta-grid .meta-item .meta-label { color: #a9b3aa; }
-:root[data-theme="dark"] .session-meta-grid .meta-item a,
-:root[data-theme="dark"] .session-meta-grid .meta-item p a { color: var(--cosy-ink-sage, #8fb3b1); }
+.session-meta-grid .meta-item .meta-label { color: var(--cosy-color-ink-muted, #5C5957); }
+.session-meta-grid .meta-item a,
+.session-meta-grid .meta-item p a { color: var(--cosy-event-accent-ink, #087A80); }
 
 /* ─── Session visual refinements ─── */
 
@@ -6631,24 +6481,26 @@ body.theme-dark .session-jump-link.active {
   background: var(--cosy-color-surface, #ffffff);
   border: 1px solid var(--cosy-color-border, rgba(74, 107, 80, 0.12));
   border-radius: var(--cosy-radius-base, 18px);
-  padding: 1rem 1.25rem;
-  margin: 1.5rem 0 2rem;
+  padding: 0.85rem 1rem;
+  margin: 1.25rem auto 1.75rem;
+  max-width: 980px;
   box-shadow: var(--cosy-shadow-sm, 0 2px 12px rgba(46, 74, 51, 0.07));
   display: flex;
   flex-direction: column;
-  gap: 0.75rem;
+  gap: 0.65rem;
 }
 
 .ce-slide-deck-header {
   display: flex;
-  justify-content: space-between;
-  align-items: center;
-  gap: 1rem;
-  flex-wrap: wrap;
+  flex-direction: column;
+  align-items: stretch;
+  gap: 0.5rem;
 }
 
+/* One row of tabs that scrolls sideways. Wrapping eleven round names into
+   four rows made the bar taller than the content it navigates. */
 .ce-slide-tabs-scroll {
-  flex: 1;
+  width: 100%;
   overflow-x: auto;
   scrollbar-width: thin;
   -webkit-overflow-scrolling: touch;
@@ -6656,9 +6508,25 @@ body.theme-dark .session-jump-link.active {
 
 .ce-slide-tabs {
   display: flex;
+  flex-wrap: nowrap;
   gap: 0.5rem;
   padding-bottom: 2px;
 }
+
+.ce-slide-tabs-scroll.is-scrollable:not(.is-at-start):not(.is-at-end) {
+  -webkit-mask-image: linear-gradient(90deg, transparent 0, #000 18px, #000 calc(100% - 18px), transparent 100%);
+          mask-image: linear-gradient(90deg, transparent 0, #000 18px, #000 calc(100% - 18px), transparent 100%);
+}
+.ce-slide-tabs-scroll.is-scrollable.is-at-start:not(.is-at-end) {
+  -webkit-mask-image: linear-gradient(90deg, #000 calc(100% - 18px), transparent 100%);
+          mask-image: linear-gradient(90deg, #000 calc(100% - 18px), transparent 100%);
+}
+.ce-slide-tabs-scroll.is-scrollable.is-at-end:not(.is-at-start) {
+  -webkit-mask-image: linear-gradient(90deg, transparent 0, #000 18px);
+          mask-image: linear-gradient(90deg, transparent 0, #000 18px);
+}
+
+.ce-slide-mode-toggle { align-self: flex-end; }
 
 .ce-slide-tab {
   background: var(--cosy-color-cream, #fdfcf8);
@@ -6671,6 +6539,7 @@ body.theme-dark .session-jump-link.active {
   color: var(--cosy-color-ink-soft, #4a4a4a);
   cursor: pointer;
   white-space: nowrap;
+  min-height: 44px;
   transition: all 0.2s ease;
   display: inline-flex;
   align-items: center;
@@ -6719,6 +6588,107 @@ body.theme-dark .session-jump-link.active {
 .ce-view-btn.active {
   background: var(--cosy-primary-fill, #087a80);
   color: #ffffff;
+}
+
+.ce-slide-view-actions {
+  display: flex;
+  justify-content: flex-end;
+  align-items: center;
+  gap: 0.5rem;
+  flex-wrap: wrap;
+}
+
+.ce-call-view-btn {
+  background: var(--cosy-color-cream, #fdfcf8);
+  border: 1px solid var(--cosy-color-border, rgba(74, 107, 80, 0.15));
+  border-radius: var(--cosy-radius-full, 100px);
+  padding: 0.42rem 0.85rem;
+  font-family: var(--cosy-font-sans, sans-serif);
+  font-size: 0.8rem;
+  font-weight: 700;
+  color: var(--cosy-color-ink-soft, #4a4a4a);
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.ce-call-view-btn[aria-pressed="true"] {
+  background: var(--cosy-primary-fill, #087a80);
+  border-color: transparent;
+  color: #ffffff;
+}
+
+/* ─── Video-call view ──────────────────────────────────────────────
+   A clean stage for screen sharing: no hero, breadcrumbs, meta card or
+   footer, one slide at a time, and a right-hand gutter where the video
+   call's floating camera boxes sit instead of covering the prompts. */
+body.ce-call-view #cosy-nav,
+body.ce-call-view .session-hero,
+body.ce-call-view .cosy-breadcrumbs,
+body.ce-call-view .back-link,
+body.ce-call-view .session-meta-grid,
+body.ce-call-view footer,
+body.ce-call-view .edv-phrases-fab,
+body.ce-call-view .cosy-club-music-float {
+  display: none !important;
+}
+
+body.ce-call-view .ce-slide-deck-bar {
+  position: sticky;
+  top: 0;
+  z-index: 40;
+  margin-top: 0.75rem;
+}
+
+body.ce-call-view .ce-slide-item {
+  font-size: 1.06rem;
+}
+
+body.ce-call-view .ce-slide-item h2 {
+  font-size: 2rem;
+}
+
+body.ce-call-view .ce-slide-item h3 {
+  font-size: 1.35rem;
+}
+
+body.ce-call-view .content-container {
+  padding-bottom: 6rem;
+}
+
+@media (min-width: 1100px) {
+  body.ce-call-view::after {
+    content: "";
+    position: fixed;
+    top: 0;
+    right: 0;
+    width: 320px;
+    height: 100vh;
+    pointer-events: none;
+    z-index: 5;
+    border-left: 1px dashed var(--cosy-color-border, rgba(74, 107, 80, 0.18));
+    background: linear-gradient(to left,
+      color-mix(in srgb, var(--cosy-color-surface, #ffffff) 55%, transparent),
+      transparent 40%);
+  }
+
+  body.ce-call-view .content-container,
+  body.ce-call-view .ce-slide-deck-bar {
+    width: calc(100% - 320px);
+    max-width: 980px;
+    margin-left: auto;
+    margin-right: 320px;
+  }
+
+  body.ce-call-view .content-container {
+    padding-left: 1.5rem;
+    padding-right: 1.5rem;
+  }
+}
+
+@media (max-width: 1099px) {
+  body.ce-call-view .content-container {
+    padding-bottom: 12rem;
+  }
 }
 
 .ce-slide-progress-track {
@@ -6796,6 +6766,59 @@ body.theme-dark .session-jump-link.active {
   display: block !important;
   animation: slideFadeIn 0.3s ease-out;
 }
+
+/* Vocabulary is the free preview; later slides wait for a signed-in account. */
+.ce-access-hidden { display: none !important; }
+
+/* The active-slide rule above is more specific than the single class, so repeat
+   the hide after it: otherwise a locked slide stays painted above the gate. */
+.ce-slide-mode-active .ce-access-hidden { display: none !important; }
+.ce-access-tab-locked { opacity: 0.72; }
+.ce-tab-lock {
+  display: inline-block;
+  flex: 0 0 auto;
+  width: 0.72rem;
+  height: 0.72rem;
+  background: currentColor;
+  -webkit-mask: var(--cosy-icon-lock) center / contain no-repeat;
+          mask: var(--cosy-icon-lock) center / contain no-repeat;
+}
+.ce-access-gate {
+  grid-column: 1 / -1;
+  max-width: 640px;
+  margin: 1.5rem auto;
+  padding: 1.5rem;
+  background: var(--cosy-color-surface, #ffffff);
+  border: 1px solid var(--cosy-color-border, rgba(74, 107, 80, 0.15));
+  border-radius: var(--cosy-radius-base, 18px);
+  box-shadow: var(--cosy-shadow-sm, 0 2px 12px rgba(46, 74, 51, 0.07));
+  text-align: center;
+}
+.ce-access-gate[hidden] { display: none !important; }
+.ce-access-gate-title {
+  margin: 0 0 0.5rem;
+  font-family: var(--cosy-font-display, 'Fraunces', 'Literata', Georgia, serif);
+  font-size: 1.2rem;
+  font-weight: 700;
+  color: var(--cosy-color-ink, #222222);
+}
+.ce-access-gate-body {
+  margin: 0 auto 1rem;
+  max-width: 48ch;
+  font-size: 0.95rem;
+  line-height: 1.55;
+  color: var(--cosy-color-ink-soft, #4a4a4a);
+}
+.ce-access-login-btn {
+  display: inline-block;
+  padding: 0.65rem 1.2rem;
+  border-radius: var(--cosy-radius-full, 100px);
+  background: var(--cosy-primary-fill, #087a80);
+  color: #ffffff;
+  font-weight: 700;
+  text-decoration: none;
+}
+.ce-access-login-btn:hover { background: var(--cosy-primary-fill-hover, #0b4749); }
 
 @keyframes slideFadeIn {
   from { opacity: 0; transform: translateY(6px); }
@@ -6880,7 +6903,7 @@ body.theme-dark .session-jump-link.active {
 }
 
 /* ──────────────────────────────────────────────────────────────
-   🎓 MODERN CLASSROOM UI (Skyeng / Edvibe / Preply Style)
+   △ MODERN CLASSROOM UI (Skyeng / Edvibe / Preply Style)
    Interactive student-teacher widgets, timers, speaker chips,
    turn-taking cards, sentence starters, and interactive flash polls.
    ────────────────────────────────────────────────────────────── */
@@ -6905,7 +6928,7 @@ body.theme-dark .session-jump-link.active {
 .edv-stage-badge.round-1   { background: #e8ecf5; color: #1e2f6b; border-color: rgba(30, 47, 107, 0.25); }
 .edv-stage-badge.interlude { background: #f5ede0; color: #7a5c3a; border-color: rgba(122, 92, 58, 0.25); }
 .edv-stage-badge.round-2   { background: #e5f4ec; color: #4a6b50; border-color: rgba(74, 107, 80, 0.25); }
-.edv-stage-badge.outro     { background: #fcebeb; color: #d66161; border-color: rgba(214, 97, 97, 0.25); }
+.edv-stage-badge.outro     { background: #fcebeb; color: #0CA2B0; border-color: rgba(12, 162, 176, 0.25); }
 
 /* Interactive Classroom Timer Widget */
 .edv-timer-widget {
@@ -6934,7 +6957,12 @@ body.theme-dark .session-jump-link.active {
   background: none;
   border: none;
   cursor: pointer;
-  padding: 2px 4px;
+  min-width: 32px;
+  min-height: 32px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0;
   font-size: 0.85rem;
   line-height: 1;
   color: var(--cosy-color-ink-soft, #4a4a4a);
@@ -6948,7 +6976,7 @@ body.theme-dark .session-jump-link.active {
 }
 
 .edv-timer-btn.active {
-  color: #d66161;
+  color: #0CA2B0;
 }
 
 /* Turn-Taking & Speaker Badges */
@@ -7353,70 +7381,10 @@ body.ce-has-float-controls main {
 .join-btn { background: #1a7f45; }   /* white on WhatsApp green was 2:1 in both themes */
 .join-btn:hover { background: #146637; }
 
-html[data-theme="dark"] body.theme-karaoke {
-  background: radial-gradient(circle at top right, rgba(214, 170, 195, 0.10), transparent), #131B1B !important;
-  color: #E4F2F3 !important;
-  --ink: #f3e4ec !important;
-  --ink-soft: #e0cbd7 !important;
-  --ink-muted: #c7aebb !important;
-  --muted: #b295a6 !important;
-  --border: rgba(214, 170, 195, 0.22) !important;
-  --cream: #241a20 !important;
-  --surface-color: #1E292A !important;
-}
 
-/* Inline brand text colours -> lighter tints on dark.
-   `[style*="color: #087A80"]` also matches `background-color: #087A80`, which
-   repainted white labels on teal CTAs to a 3.33:1 tint. These selectors start at
-   a declaration boundary, so a fill can no longer be mistaken for an ink. */
-html[data-theme="dark"] :is([style^="color: #0B4749"], [style^="color:#0B4749"], [style*="; color: #0B4749"], [style*=";color: #0B4749"], [style*="; color:#0B4749"], [style*=";color:#0B4749"]) { color: #E2F3F4 !important; }
-html[data-theme="dark"] :is([style^="color: #087A80"], [style^="color:#087A80"], [style*="; color: #087A80"], [style*=";color: #087A80"], [style*="; color:#087A80"], [style*=";color:#087A80"]) { color: #6DE3DE !important; }
-html[data-theme="dark"] :is([style^="color: #0F6E56"], [style^="color:#0F6E56"], [style*="; color: #0F6E56"], [style*=";color: #0F6E56"], [style*="; color:#0F6E56"], [style*=";color:#0F6E56"]) { color: #6fd1b4 !important; }
-html[data-theme="dark"] :is([style^="color: #07372b"], [style^="color:#07372b"], [style*="; color: #07372b"], [style*=";color: #07372b"], [style*="; color:#07372b"], [style*=";color:#07372b"]) { color: #a8e6d2 !important; }
-html[data-theme="dark"] :is([style^="color: #29696D"], [style^="color:#29696D"], [style*="; color: #29696D"], [style*=";color: #29696D"], [style*="; color:#29696D"], [style*=";color:#29696D"]) { color: #ACDDDF !important; }
-html[data-theme="dark"] :is([style^="color: #399195"], [style^="color:#399195"], [style*="; color: #399195"], [style*=";color: #399195"], [style*="; color:#399195"], [style*=";color:#399195"]) { color: #B3E0E2 !important; }
-html[data-theme="dark"] :is([style^="color: #23595B"], [style^="color:#23595B"], [style*="; color: #23595B"], [style*=";color: #23595B"], [style*="; color:#23595B"], [style*=";color:#23595B"]) { color: #74C6CA !important; }
-html[data-theme="dark"] :is([style^="color: #375B5D"], [style^="color:#375B5D"], [style*="; color: #375B5D"], [style*=";color: #375B5D"], [style*="; color:#375B5D"], [style*=";color:#375B5D"]) { color: #B4D7D9 !important; }
-html[data-theme="dark"] :is([style^="color: #1A4346"], [style^="color:#1A4346"], [style*="; color: #1A4346"], [style*=";color: #1A4346"], [style*="; color:#1A4346"], [style*=";color:#1A4346"]) { color: #B6DFE1 !important; }
-html[data-theme="dark"] :is([style^="color: var(--muted)"], [style^="color:var(--muted)"], [style*="; color: var(--muted)"], [style*=";color: var(--muted)"], [style*="; color:var(--muted)"], [style*=";color:var(--muted)"]) { color: #b9c6ba !important; }
 
-html[data-theme="dark"] .sd-breadcrumbs a,
-html[data-theme="dark"] .breadcrumb a { color: #8fd0c8; }
-html[data-theme="dark"] .mind-card-view { color: #B3E0E2; }
-html[data-theme="dark"] .debate-card-footer .view-link { color: #9DD7DA; }
-html[data-theme="dark"] .keyboard-hint { color: #6DE3DE; }
-html[data-theme="dark"] .edv-drawer-title { color: #E8F5F6; }
-html[data-theme="dark"] .back-link { color: #b9c6ba; }
-html[data-theme="dark"] .sd-card-club { color: #71C5C9; }
-html[data-theme="dark"] [style*="color: #0f6e56" i], html[data-theme="dark"] [style*="color:#0f6e56" i] { color: #6fd1b4 !important; }
 
-/* Dark-mode repairs (round 2) */
-html[data-theme="dark"] .cosy-breadcrumbs a { color: #8fd0c8; }
-html[data-theme="dark"] .life-balance-card[style*="background: white"] { background: #1f2320 !important; }
-html[data-theme="dark"] .sd-badge-format,
-html[data-theme="dark"] .sd-badge-lang { color: #E8EEEE; background: rgba(255,255,255,0.12); }
-html[data-theme="dark"] .sd-card .sd-card-club, html[data-theme="dark"] .sd-card[data-club] .sd-card-club, html[data-theme="dark"] .sd-card[data-format] .sd-card-club { color: #ACDDDF !important; }
-html[data-theme="dark"] a[href*="mave.stream"][style] { background: #1D292A !important; border-color: #6fd1b4 !important; color: #6fd1b4 !important; }
-html[data-theme="dark"] .life-balance-footer[style*="#FAF7F2" i] { background: #262b27 !important; }
-html[data-theme="dark"] a[style*="#FFFDF9" i][style*="border"] { background: #1D292A !important; border-color: #6fd1b4 !important; }
-html[data-theme="dark"] .target-grammar, html[data-theme="dark"] [style*="background: #F8FAF9" i] strong { color: #1a1f1a !important; }
-html[data-theme="dark"] .life-balance-view[style*="#66C0C5" i] { color: #BCE4E6 !important; }
 
-/* Hub pages, dark mode: hero + calculator controls */
-html[data-theme="dark"] .hero {
-  background:
-    radial-gradient(ellipse at 80% 20%, rgba(111,209,180,.16) 0%, transparent 55%),
-    radial-gradient(ellipse at 15% 80%, rgba(232,168,56,.10) 0%, transparent 50%),
-    linear-gradient(160deg, #1b2a22 0%, #16201b 100%);
-}
-html[data-theme="dark"] .hero-tag { background: rgba(111,209,180,.14); color: #8fd0c8; border-color: rgba(111,209,180,.3); }
-html[data-theme="dark"] .calc-chip-item { background: #262b27 !important; }
-html[data-theme="dark"] .calc-chip-select { color: #d6f7f5 !important; }
-html[data-theme="dark"] .calc-chip-select option { background: #262b27; color: #d6f7f5; }
-html[data-theme="dark"] .calc-result-box { background: linear-gradient(135deg, var(--cosy-primary-fill, #0a5f63), var(--cosy-primary-fill-hover, #087a80)) !important; }
-html[data-theme="dark"] .power-feature-title-teal { color: #6fd1b4 !important; }
-html[data-theme="dark"] .power-feature-title-coral { color: #f2a085 !important; }
-html[data-theme="dark"] .hybrid-badge { color: #f0c36b !important; }
 
 /* Phone: keep Log in, language and theme controls reachable */
 @media (max-width: 560px) {
@@ -7425,7 +7393,9 @@ html[data-theme="dark"] .hybrid-badge { color: #f0c36b !important; }
   .ce-nav-right { gap: 0.3rem; }
   .ce-nav-right .cosy-account-login-btn { padding: 0.35rem 0.55rem; font-size: 0.8rem; white-space: nowrap; }
   .ce-nav-right .ce-lang-label { display: none; }
-  .ce-theme-btn { width: 34px; height: 34px; }
+    .sd-jump-links { flex-wrap: nowrap; overflow-x: auto; white-space: nowrap; gap: 0.4rem; padding-bottom: 0.2rem; scrollbar-width: thin; }
+  .sd-jump-link { flex-shrink: 0; }
+  .session-hero .session-date { font-size: clamp(0.68rem, 3vw, 0.9rem); white-space: normal; overflow-wrap: normal; text-wrap: balance; hyphens: none; }
 }
 
 /* Club pages: stack content and sidebar on tablets/phones */
@@ -7492,14 +7462,511 @@ html[data-theme="dark"] .hybrid-badge { color: #f0c36b !important; }
   color: #b42318;
 }
 
-html[data-theme="dark"] .grammar-gap.filled {
-  color: #cfc2ff;
+
+
+
+
+
+
+/* Bare session sections (vocabulary, structure, rounds) do not need the
+   generic 3rem section padding plus the title's own 3rem margin: together
+   they left ~128px of empty air between a card and the next heading. */
+.content-container > section#vocabulary,
+.content-container > section#structure,
+.content-container > section#rounds {
+  padding-top: 1.25rem;
+  padding-bottom: 1.25rem;
+}
+.content-container > section#vocabulary > .section-title:first-child,
+.content-container > section#structure > .section-title:first-child,
+.content-container > section#rounds > .section-title:first-child {
+  margin-top: 0;
 }
 
-html[data-theme="dark"] .grammar-gap.correct {
-  color: #7be3a0;
+/* ─── Equal, compact session cards ─── */
+
+/* Ten vocabulary units fill a 5x2 block on desktop and a 2x5 block below it,
+   so no card is left alone on a row. */
+.vocab-grid-10 {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  grid-auto-rows: 1fr;
+  gap: 0.85rem;
+  margin-top: 1.25rem;
+  align-items: stretch;
+}
+@media (min-width: 900px) {
+  .vocab-grid-10 { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+  .vocab-grid-10 > .vocab-card:nth-last-child(-n + 2) { grid-column: span 2; }
+}
+.vocab-grid-10 .vocab-card { padding: 1rem; border-radius: 14px; }
+
+/* Prompt cards sit in equal columns; a fifth (or ninth) card spans the row
+   instead of leaving a half-empty one. */
+.round-items {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  grid-auto-rows: 1fr;
+  gap: 0.85rem;
+  margin: 1rem 0;
+  align-items: stretch;
+}
+.round-items > .round-item {
+  margin: 0;
+  display: flex;
+}
+.round-items > .round-item > .edv-prompt-card { width: 100%; }
+.round-items > .round-item:last-child:nth-child(odd) { grid-column: 1 / -1; }
+@media (max-width: 720px) {
+  .round-items { grid-template-columns: minmax(0, 1fr); }
+  .round-items > .round-item:last-child:nth-child(odd) { grid-column: auto; }
 }
 
-html[data-theme="dark"] .grammar-gap.incorrect {
-  color: #ffb4ab;
+.edv-prompt-card {
+  height: 100%;
+  margin-bottom: 0;
+  padding: 0.9rem 1rem;
+  border-radius: 14px;
+  display: flex;
+  flex-direction: column;
+}
+.edv-prompt-header { margin-bottom: 0.4rem; }
+.edv-prompt-text { font-size: 0.95rem; line-height: 1.45; margin-bottom: 0.35rem; }
+.edv-prompt-personal { font-size: 0.82rem; line-height: 1.4; padding: 0.45rem 0.65rem; margin-top: 0.4rem; }
+
+/* One sentence-starter bar per round instead of a chip row on every card. */
+.edv-round-starters {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.4rem;
+  margin: 0.5rem 0 0.6rem;
+}
+.edv-round-starters .edv-starters-label { margin-right: 0.2rem; }
+.edv-prompt-card .edv-starters-wrap { display: none; }
+
+/* Speaking extension that replaces the old grammar drill on thematic decks. */
+.speaking-extension-lead {
+  margin: 0 0 0.75rem;
+  color: var(--ink-muted);
+  font-size: 0.92rem;
+  line-height: 1.5;
+}
+
+
+/* Verification controls are painted by deck scripts; a darker green keeps the
+   white label readable in both themes. */
+.btn-verify {
+  background: #0B5F4A !important;
+  border-color: #0B5F4A !important;
+  color: #ffffff !important;
+}
+.btn-verify:hover {
+  background: #084C3B !important;
+  border-color: #084C3B !important;
+}
+
+
+
+
+body.theme-wonder-amy .lst-item,
+body.theme-wonder-album .lst-item,
+body.theme-wonder-watched .lst-item {
+  background: #141C1C !important;
+  color: #f1f0f3 !important;
+}
+body.theme-wonder-amy .lst-item div,
+body.theme-wonder-album .lst-item div,
+body.theme-wonder-watched .lst-item div {
+  color: #f1f0f3 !important;
+}
+
+/* Seven round tabs fit one row at desktop width when the pills are compact;
+   the bar still scrolls on narrow screens. */
+@media (min-width: 900px) {
+  .ce-slide-tab {
+    padding: 0.35rem 0.65rem;
+    font-size: 0.76rem;
+  }
+}
+
+@media (min-width: 900px) {
+  .ce-slide-tabs-scroll { overflow-x: visible; }
+  .ce-slide-tabs { flex-wrap: nowrap; }
+  .ce-slide-deck-header { flex-direction: column; align-items: stretch; }
+  .ce-slide-mode-toggle { align-self: flex-end; }
+}
+
+/* floating session controls: printed tabs */
+html .edv-phrases-fab,
+html [data-ecosystem-trigger] {
+  border-radius: 2px !important;
+  border: 2px solid var(--pl-strong, #1c1917) !important;
+  background: var(--pl-card, #faf7f2) !important;
+  color: var(--pl-ink, #1c1917) !important;
+  box-shadow: 3px 3px 0 var(--pl-strong, #1c1917) !important;
+  font-family: 'Fraunces', Georgia, serif !important;
+  font-weight: 600 !important;
+}
+
+/* ─── Session shell polish ─────────────────────────────────────────────
+   Session pages share one shell, but their metadata has three, four, five
+   or six items. A fixed auto-fit grid left the last row half empty and the
+   cards unequal, so size the grid to the number of items actually present. */
+@media (min-width: 721px) {
+  .session-meta-grid {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    align-items: stretch;
+  }
+  .session-meta-grid:has(> :nth-child(1):last-child) { grid-template-columns: minmax(0, 1fr); }
+  .session-meta-grid:has(> :nth-child(2):last-child) { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .session-meta-grid:has(> :nth-child(3):last-child) { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+  .session-meta-grid:has(> :nth-child(4):last-child) { grid-template-columns: repeat(3, minmax(0, 1fr)) minmax(0, 2fr); }
+  .session-meta-grid:has(> :nth-child(5):last-child) { grid-template-columns: repeat(5, minmax(0, 1fr)); }
+  .session-meta-grid:has(> :nth-child(6):last-child) { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+  .session-meta-grid .meta-item {
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    min-width: 0;
+  }
+}
+
+/* A phone is too narrow for two vocabulary columns: equal-height rows made
+   every short card as tall as the longest card in its row, leaving large
+   blank blocks. One natural-height column keeps the deck readable. */
+@media (max-width: 600px) {
+  .vocab-grid-10 {
+    grid-template-columns: minmax(0, 1fr);
+    grid-auto-rows: auto;
+  }
+  .vocab-grid-10 > .vocab-card:nth-last-child(-n + 2) { grid-column: auto; }
+}
+
+/* The session hero does not need a full 5rem of air above and below the
+   title; that pushed the actual session controls below the first screen. */
+.session-hero {
+  padding: clamp(2.75rem, 6vw, 4rem) 1.5rem;
+}
+
+.speaking-task-grid {
+  grid-auto-rows: 1fr;
+  align-items: stretch;
+}
+
+/* Eight-round decks wrap their last tab onto a second row at desktop width.
+   Compact only those bars; seven-tab decks keep the normal pill size. */
+@media (min-width: 900px) {
+  .ce-slide-tabs:has(> .ce-slide-tab:nth-child(8):last-child) {
+    gap: 0.15rem;
+  }
+  .ce-slide-tabs:has(> .ce-slide-tab:nth-child(8):last-child) > .ce-slide-tab {
+    padding: 0.2rem 0.3rem;
+    font-size: 0.72rem;
+    letter-spacing: 0;
+  }
+  /* Editorial pages raise tab specificity with `body .ce-slide-tab`, so the
+     compact rule has to match that specificity too. */
+  body .ce-slide-tabs:has(> .ce-slide-tab:nth-child(8):last-child) > .ce-slide-tab {
+    font-size: 0.64rem;
+    letter-spacing: 0.04em;
+  }
+}
+
+/* Honesty-spectrum commentary: editorial quote block, no emoji or fixed-height clipping. */
+.honesty-spectrums-grid {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+.honesty-pair {
+  background: #fffdf8;
+  border: 1px solid var(--border, #e2d9c8);
+  border-radius: 12px;
+  padding: 1rem;
+}
+.honesty-btn {
+  flex: 1 1 200px;
+  min-width: 0;
+  padding: 10px 14px;
+  border: 1px solid #3f2b96;
+  background: transparent;
+  color: #3f2b96;
+  font: inherit;
+  font-weight: 500;
+  line-height: 1.35;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background-color .18s ease, color .18s ease, transform .18s ease;
+}
+.honesty-btn:hover,
+.honesty-btn:focus-visible {
+  background: #f1edff;
+  outline: none;
+  box-shadow: 0 0 0 3px rgba(63, 43, 150, .16);
+}
+.honesty-btn.is-selected {
+  background: #3f2b96;
+  color: #fff;
+}
+.comment-reveal-box {
+  max-height: 0;
+  overflow: hidden;
+  margin-top: 0;
+  padding: 0 0 0 .9rem;
+  border-left: 2px dashed #9d81d9;
+  color: #3b2a63;
+  font-family: var(--font-serif, Georgia, serif);
+  font-style: italic;
+  font-size: .95rem;
+  line-height: 1.55;
+  transition: max-height .3s ease-out, margin-top .3s ease-out, padding .3s ease-out, background-color .3s ease-out;
+}
+.comment-reveal-box.is-open {
+  max-height: 40rem;
+  margin-top: 1rem;
+  padding: .7rem .9rem;
+  background: #f7f3ff;
+  border-left: 3px solid #6b4cb8;
+  border-radius: 0 10px 10px 0;
+}
+
+/* ── Deck contrast on dark-by-design and pastel session themes ──
+   These decks paint their own page background, so the shared light-page
+   inks do not always land on a surface they contrast with. */
+body[class*="theme-wonder-"] .cosy-breadcrumbs .current,
+body[class*="theme-wonder-"] .cosy-gated-ecosystem-note a,
+body[class*="theme-wonder-"] .cosy-eco-panel a,
+.wonder-voiceover-player [style*="color: #087A80"],
+.wonder-voiceover-player [style*="color:#087A80"] {
+  color: #0B5F63 !important;
+}
+body[class*="theme-wonder-"] .speech-status-text { color: #555 !important; }
+body[class*="theme-wonder-"] .footer-bottom,
+body[class*="theme-science-"] .footer-bottom { color: #4A4A4A !important; }
+
+body.theme-wonder-amy .cosy-breadcrumbs a,
+body.theme-wonder-amy .cosy-breadcrumbs .current,
+body.theme-wonder-album .cosy-breadcrumbs a,
+body.theme-wonder-album .cosy-breadcrumbs .current,
+body.theme-wonder-watched .cosy-breadcrumbs a,
+body.theme-wonder-watched .cosy-breadcrumbs .current,
+body.theme-cinema .cosy-breadcrumbs a,
+body.theme-cinema .cosy-breadcrumbs .current,
+body.theme-cinema .back-link,
+body[class*="theme-science-"]:not(.theme-science-light) .cosy-breadcrumbs a,
+body[class*="theme-science-"]:not(.theme-science-light) .cosy-breadcrumbs .current,
+body[class*="theme-science-"]:not(.theme-science-light) .back-link {
+  color: #93D3D6 !important;
+}
+
+body.theme-wonder-amy .cosy-gated-ecosystem-note a,
+body.theme-wonder-album .cosy-gated-ecosystem-note a,
+body.theme-wonder-watched .cosy-gated-ecosystem-note a,
+body.theme-cinema.ce-slide-deck-present .cosy-gated-ecosystem-note a,
+body[class*="theme-science-"]:not(.theme-science-light) .cosy-gated-ecosystem-note a {
+  color: #8FD0C8 !important;
+}
+
+body.theme-wonder-amy .speech-status-text,
+body.theme-wonder-album .speech-status-text,
+body.theme-wonder-watched .speech-status-text { color: #b8c4bd !important; }
+
+body.theme-wonder-amy .wonder-voiceover-player [style*="color: #087A80"],
+body.theme-wonder-amy .wonder-voiceover-player [style*="color:#087A80"],
+body.theme-wonder-album .wonder-voiceover-player [style*="color: #087A80"],
+body.theme-wonder-album .wonder-voiceover-player [style*="color:#087A80"],
+body.theme-wonder-watched .wonder-voiceover-player [style*="color: #087A80"],
+body.theme-wonder-watched .wonder-voiceover-player [style*="color:#087A80"] {
+  color: #8FD0C8 !important;
+}
+
+body.theme-wonder-amy .footer-bottom,
+body.theme-wonder-album .footer-bottom,
+body.theme-wonder-watched .footer-bottom,
+body.theme-cinema .footer-bottom,
+body[class*="theme-science-"]:not(.theme-science-light) .footer-bottom {
+  color: #a9bcac !important;
+}
+
+body.theme-cinema .vocab-subtitle { color: #F1E6D6 !important; }
+body[class*="theme-science-"]:not(.theme-science-light) .science-journal-title { color: #8FD0C8 !important; }
+body[class*="theme-science-"]:not(.theme-science-light) .transcript-details summary { color: #C7B8FF !important; }
+
+body.theme-cinema .sensitive-topic-warning,
+body.theme-cinema .sensitive-topic-warning strong,
+body.theme-wonder-amy .sensitive-topic-warning,
+body.theme-wonder-amy .sensitive-topic-warning strong,
+body.theme-wonder-album .sensitive-topic-warning,
+body.theme-wonder-album .sensitive-topic-warning strong,
+body.theme-wonder-watched .sensitive-topic-warning,
+body.theme-wonder-watched .sensitive-topic-warning strong {
+  background: #3A2020 !important;
+  color: #F0A0A0 !important;
+}
+
+body.theme-wonder-amy .cosy-perspective-panel,
+body.theme-wonder-album .cosy-perspective-panel,
+body.theme-wonder-watched .cosy-perspective-panel,
+body.theme-cinema .cosy-perspective-panel,
+body[class*="theme-science-"]:not(.theme-science-light) .cosy-perspective-panel {
+  color: #3A3330 !important;
+}
+body.theme-wonder-amy .cosy-perspective-panel *,
+body.theme-wonder-album .cosy-perspective-panel *,
+body.theme-wonder-watched .cosy-perspective-panel *,
+body.theme-cinema .cosy-perspective-panel *,
+body[class*="theme-science-"]:not(.theme-science-light) .cosy-perspective-panel * {
+  color: #3A3330 !important;
+}
+body.theme-wonder-amy .cosy-perspective-panel .box-title,
+body.theme-wonder-album .cosy-perspective-panel .box-title,
+body.theme-wonder-watched .cosy-perspective-panel .box-title,
+body.theme-cinema .cosy-perspective-panel .box-title,
+body[class*="theme-science-"]:not(.theme-science-light) .cosy-perspective-panel .box-title {
+  color: #5A4F66 !important;
+}
+
+html body[class*="theme-wonder-"] .cosy-breadcrumbs .current { color: #0B5F63 !important; }
+html body.theme-wonder-amy .cosy-breadcrumbs .current,
+html body.theme-wonder-album .cosy-breadcrumbs .current,
+html body.theme-wonder-watched .cosy-breadcrumbs .current { color: #93D3D6 !important; }
+
+html body.theme-wonder-amy .section-title,
+html body.theme-wonder-album .section-title,
+html body.theme-wonder-watched .section-title { color: #b7dcc0 !important; }
+
+html body.theme-wonder-amy .vocab-def,
+html body.theme-wonder-album .vocab-def,
+html body.theme-wonder-watched .vocab-def { color: #d6f7f5 !important; }
+
+html body.theme-wonder-amy .speech-mode-badge,
+html body.theme-wonder-album .speech-mode-badge,
+html body.theme-wonder-watched .speech-mode-badge {
+  background: #232c24 !important;
+  color: #d6f7f5 !important;
+}
+
+html body.theme-wonder-amy footer h3,
+html body.theme-wonder-album footer h3,
+html body.theme-wonder-watched footer h3 { color: #d6f7f5 !important; }
+
+/* Hub cards that sit on a dark editorial surface */
+body.theme-cinema .event-card-item .event-card-desc { color: #cdbfb0 !important; }
+body.theme-cinema .history-session em { color: #cdbfb0 !important; }
+body.theme-cinema .power-play-box h2,
+body.theme-cinema .game-ev-card h3,
+body.theme-cinema .club-sidebar-box h3,
+body.theme-cinema .club-sidebar-box h4 { color: #1C211E !important; }
+
+body .club-card .view-btn {
+  background: #0B5F63 !important;
+  color: #fff !important;
+}
+
+body[class*="theme-science-"]:not(.theme-science-light) strong { color: #8FD0C8 !important; }
+
+body.theme-cinema .club-sidebar-box strong { color: #4C504A !important; }
+body.theme-cinema .sd-filter-bar .sd-pills-label { color: #cdbfb0 !important; }
+body.theme-cinema .sd-card a { color: #f4ebdd !important; }
+body.theme-cinema .sd-card .sd-card-link-btn { color: #1C211E !important; }
+
+/* Hub pages borrow the cinema palette for their hero, but the content below
+   it is light. Reset the editorial ink there, then give the dark cards their
+   own cream pair. */
+body.theme-cinema.is-club-hub .container {
+  --ed-ink: #1c211e;
+  --ed-ink-soft: #4c504a;
+  --ed-rule: rgba(28, 33, 30, 0.18);
+  --ed-rule-strong: rgba(28, 33, 30, 0.36);
+}
+body.theme-cinema.is-club-hub .cinema-clapperboard-card,
+body.theme-cinema.is-club-hub .history-session,
+body.theme-cinema.is-club-hub .event-card-item,
+body.theme-cinema.is-club-hub .sd-card {
+  --ed-ink: #f4ebdd;
+  --ed-ink-soft: #cdbfb0;
+}
+body.theme-cinema.is-club-hub .container .back-link { color: #0B5F63 !important; }
+body.theme-cinema.is-club-hub .join-btn {
+  background: var(--cosy-primary-fill, #087a80) !important;
+  border-color: var(--cosy-primary-fill, #087a80) !important;
+  color: #fff !important;
+}
+
+.speaking-application-note {
+  margin: 0 0 1rem;
+  padding: 0.7rem 0.9rem;
+  border-left: 3px solid var(--cosy-event-accent, #087a80);
+  border-radius: 0 8px 8px 0;
+  background: var(--cosy-color-surface-raised, #ffffff);
+  color: var(--cosy-color-ink-soft, #4a4a4a);
+  font-size: 0.92rem;
+  line-height: 1.55;
+}
+
+/* The deck bar sat 20px wider than the content column because its padding was
+   added outside max-width. Match the column, then trim it on a phone. */
+.ce-slide-deck-bar {
+  box-sizing: border-box;
+  width: 100%;
+}
+
+@media (max-width: 640px) {
+  body.ce-slide-deck-present .ce-slide-deck-bar {
+    padding: 0.65rem 0.7rem;
+    gap: 0.45rem;
+    margin: 0.9rem auto 1.2rem;
+    border-radius: 14px;
+  }
+  .ce-slide-nav-btn {
+    padding: 0.4rem 0.8rem;
+    font-size: 0.8rem;
+  }
+  .ce-slide-fs-btn {
+    padding: 0.35rem 0.6rem;
+    font-size: 0.75rem;
+  }
+  .ce-slide-counter {
+    font-size: 0.78rem;
+  }
+}
+
+/* Karaoke lyrics carry both <br> and source newlines, and pre-wrap rendered
+   every line twice. Keep the <br> breaks, drop the duplicate blank lines. */
+.lyrics-container p[style*="white-space: pre-wrap"] {
+  white-space: normal !important;
+  line-height: 1.6;
+}
+
+/* Long session titles wrap into ragged three-line blocks at wide widths. */
+.session-hero h1,
+.club-hero h1 {
+  text-wrap: balance;
+}
+
+.family-directory-link { margin: 2rem 0 0; text-align: center; }
+
+@media (max-width: 680px) {
+  /* mobile: let the long tariff options wrap under their label */
+  .calc-chip-item { flex-wrap: wrap; }
+  .calc-chip-select { width: 100%; }
+}
+
+/* The ecosystem dock and the floating music/phrases controls share the
+   bottom-right corner. Lift the dock above both controls on phones and tablets
+   so no button covers another. */
+@media (max-width: 900px) {
+  body.ce-has-float-controls .cosy-ecosystem-strip {
+    bottom: calc(max(12px, env(safe-area-inset-bottom)) + 120px);
+  }
+}
+
+/* Floating music/toolkit controls sit over the footer's right edge on phones;
+   keep the ecosystem note clear of them instead of letting the FAB cover links. */
+@media (max-width: 640px) {
+  body.ce-has-float-controls .cosy-gated-ecosystem-note {
+    padding-left: 1rem;
+    padding-right: 4.75rem;
+  }
 }

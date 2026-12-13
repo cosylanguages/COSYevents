@@ -5,7 +5,7 @@ breadcrumbs_current: 'Session 4: Filial Piety, Care & the Family Burden'
 club_tag: C1–C2 Speaking Club
 date: 5 April 2027
 theme_class: theme-c1-c2-speaking
-decorator_icon: 🧠
+decorator_icon: ◈
 duration: 60 minutes
 languages: English
 level: Advanced (C1–C2)
@@ -109,7 +109,7 @@ rounds:
       - main: When does filial piety become a virtue, and when does it become an unfair burden? Take a position and use “intergenerational” and “care burden” to defend it.
         personal: What is the strongest counter-argument?
       - main: The model answer is “A defensible view is that filial piety is valuable when it is chosen, but harmful when it is imposed without support”. Rewrite it for a sceptical academic audience, keeping “filial piety”.
-        personal: 'What did you change: lexis, grammar, or tone?'
+        personal: Which words or tone did you change? Say the new version aloud.
       - main: Some people say “A defensible view is that filial piety is valuable when it is chosen, but harmful when it is imposed without support”. Use “dependency ratio” or “emotional labour” to challenge the claim, then qualify your challenge.
         personal: What evidence would you need?
       - main: Tell a short case study about “Filial Piety, Care & the Family Burden” using “obligation”, “reciprocity”, and “kinship”. End with a policy implication.
@@ -189,7 +189,7 @@ Your parents expect care; your life expects something else. By the end, you will
 
 **By the end:** you can discuss filial piety, care & the family burden and lead "mediate a family dispute" with evidence and concession.
 
-**Grammar focus (target):** Subjunctive and formal stance: It is essential that..., Were I to... — e.g. It is essential that every family voice be heard. Were I to mediate, I would start with care.
+**Language to use in speech:** Subjunctive and formal stance: It is essential that..., Were I to... — e.g. It is essential that every family voice be heard. Were I to mediate, I would start with care.
 
 **Pronunciation:** Stress practice: in-tur-jen-uh-RAY-shun-ul, kair BUR-dun, FIL-ee-ul PY-i-tee. Say each word, then use it in a sentence.
 
@@ -234,7 +234,7 @@ Synonyms / antonyms: need = necessitate ≠ forgo · use = utilise ≠ squander 
 1. **Main:** When does filial piety become a virtue, and when does it become an unfair burden? Take a position and use “intergenerational” and “care burden” to defend it.
    **Personal:** What is the strongest counter-argument?
 2. **Main:** The model answer is “A defensible view is that filial piety is valuable when it is chosen, but harmful when it is imposed without support”. Rewrite it for a sceptical academic audience, keeping “filial piety”.
-   **Personal:** What did you change: lexis, grammar, or tone?
+   **Personal:** Which words or tone did you change? Say the new version aloud.
 3. **Main:** Some people say “A defensible view is that filial piety is valuable when it is chosen, but harmful when it is imposed without support”. Use “dependency ratio” or “emotional labour” to challenge the claim, then qualify your challenge.
    **Personal:** What evidence would you need?
 4. **Main:** Tell a short case study about “Filial Piety, Care & the Family Burden” using “obligation”, “reciprocity”, and “kinship”. End with a policy implication.

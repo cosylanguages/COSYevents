@@ -31,11 +31,11 @@ files.forEach(f => {
 });
 
 if (violations.length > 0) {
-  console.error(`❌ Check names failed! Found forbidden name(s) in ${violations.length} file(s):`);
+  console.error(`✕ Check names failed! Found forbidden name(s) in ${violations.length} file(s):`);
   violations.forEach(v => {
     console.error(`  - ${v.file}: matched ${v.name}`);
   });
   process.exit(1);
 } else {
-  console.log('✅ Check names passed! No forbidden names found.');
+  console.log('✓ Check names passed! No forbidden names found.');
 }

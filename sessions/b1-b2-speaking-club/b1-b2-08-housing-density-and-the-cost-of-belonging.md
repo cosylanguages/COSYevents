@@ -5,7 +5,7 @@ breadcrumbs_current: 'Session 8: Housing, Density & the Cost of Belonging'
 club_tag: B1–B2 Speaking Club
 date: 5 April 2027
 theme_class: theme-b1-b2-speaking
-decorator_icon: 🚀
+decorator_icon: ↗
 duration: 60 minutes
 languages: English
 level: Intermediate (B1–B2)
@@ -189,7 +189,7 @@ Your task today: advise a home buyer. What language do you need? By the end, you
 
 **By the end:** you can discuss housing, density & the cost of belonging and manage "advise a home buyer" with reasons and examples.
 
-**Grammar focus (target):** First and second conditionals — e.g. The flat that we rented was expensive. However, I still recommend the area.
+**Language to use in speech:** First and second conditionals — e.g. The flat that we rented was expensive. However, I still recommend the area.
 
 **Pronunciation:** Stress practice: uh-FOR-duh-bul, MOR-gij, NAY-buh-hood. Say each word, then use it in a sentence.
 

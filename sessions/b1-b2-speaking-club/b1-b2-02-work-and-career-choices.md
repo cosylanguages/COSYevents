@@ -5,7 +5,7 @@ breadcrumbs_current: 'Session 2: Salary, Security & the Shape of a Career'
 club_tag: B1–B2 Speaking Club
 date: 22 February 2027
 theme_class: theme-b1-b2-speaking
-decorator_icon: 🚀
+decorator_icon: ↗
 duration: 60 minutes
 languages: English
 level: Intermediate (B1–B2)
@@ -189,7 +189,7 @@ Imagine you have to negotiate a job offer. Where do you start? Over six rounds, 
 
 **By the end:** you can discuss salary, security & the shape of a career and manage "negotiate a job offer" with reasons and examples.
 
-**Grammar focus (target):** First and second conditionals — e.g. If I negotiate the offer, I will ask for more. If I had more security, I would take the risk.
+**Language to use in speech:** First and second conditionals — e.g. If I negotiate the offer, I will ask for more. If I had more security, I would take the risk.
 
 **Pronunciation:** Stress practice: wurk-lyf BAL-uns, BURN-owt, FLEK-si-bul. Say each word, then use it in a sentence.
 

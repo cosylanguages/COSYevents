@@ -57,7 +57,7 @@ function extractFromMarkdown(filepath, relPath) {
     cefr,
     date: cleanText(data.date || ''),
     duration: cleanText(data.duration || '60 minutes'),
-    decorator_icon: data.decorator_icon || '🎙️',
+    decorator_icon: data.decorator_icon || '◉',
     theme_class: data.theme_class || '',
     resources: cleanText(data.resources || ''),
     description: cleanText((data.description || '').replace(/<[^>]+>/g, '')),
@@ -135,7 +135,7 @@ function extractFromHtml(filepath, catalogEntry) {
     cefr,
     date: cleanText($('.session-date').first().text()),
     duration: cleanText($('.meta-item:contains("Duration") p').text() || '60 minutes'),
-    decorator_icon: cleanText($('.session-decorator-icon').first().text()) || '🎙️',
+    decorator_icon: cleanText($('.session-decorator-icon').first().text()) || '◉',
     description,
     vocabulary: vocab,
     source_file: relPath

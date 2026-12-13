@@ -1,436 +1,436 @@
 {
-  "updated_at": "2026-12-04T04:55:02.687Z",
-  "display_date": "December 4, 2026",
-  "date": "2026-12-04",
-  "day": 4,
+  "updated_at": "2026-12-13T18:41:58.620Z",
+  "display_date": "December 13, 2026",
+  "date": "2026-12-13",
+  "day": 13,
   "month": 12,
   "items": {
     "celebration": {
       "category": "celebration",
       "categoryTitle": "Holiday of the Day",
-      "title": "World Kindness & Cultural Exchange Day",
+      "title": "Acadian Remembrance Day",
       "badge": "Celebration",
-      "description": "A global occasion celebrating unity, cross-cultural appreciation, and community traditions around the world.",
-      "details": "International Day of Global Friendship & Cultural Understanding",
+      "description": "The Acadians are an ethnic group descended from the French who settled in the New France colony of Acadia during the 17th and 18th centuries.",
+      "details": "Acadian Remembrance Day (Acadians)",
       "clubLink": "lets-celebrate.html",
       "clubName": "Let's Celebrate",
-      "source": "Global Traditions & Festivals",
-      "sourceUrl": "https://cosylanguages.github.io/COSYevents/lets-celebrate.html",
+      "source": "International & Cultural Observances",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Portal:Current_events",
       "i18n": {
         "en": {
-          "title": "World Kindness & Cultural Exchange Day",
-          "description": "A global occasion celebrating unity, cross-cultural appreciation, and community traditions around the world."
+          "title": "Acadian Remembrance Day",
+          "description": "The Acadians are an ethnic group descended from the French who settled in the New France colony of Acadia during the 17th and 18th centuries."
         },
         "fr": {
-          "title": "Journée mondiale de la bienveillance et des échanges culturels",
-          "description": "Une célébration planétaire dédiée à l’amitié, au dialogue interculturel et à la découverte des traditions de chaque pays."
+          "title": "Acadian Remembrance Day",
+          "description": "The Acadians are an ethnic group descended from the French who settled in the New France colony of Acadia during the 17th and 18th centuries."
         },
         "it": {
-          "title": "Giornata mondiale della gentilezza e dello scambio culturale",
-          "description": "Un momento globale per celebrare l’amicizia tra i popoli, il dialogo interculturale e le tradizioni della comunità."
+          "title": "Acadian Remembrance Day",
+          "description": "The Acadians are an ethnic group descended from the French who settled in the New France colony of Acadia during the 17th and 18th centuries."
         },
         "ru": {
-          "title": "Всемирный день доброты и культурного обмена",
-          "description": "Праздник взаимопонимания, межкультурного общения и уважения к традициям разных народов мира."
+          "title": "Acadian Remembrance Day",
+          "description": "The Acadians are an ethnic group descended from the French who settled in the New France colony of Acadia during the 17th and 18th centuries."
         },
         "el": {
-          "title": "Παγκόσμια Ημέρα Καλοσύνης και Πολιτιστικής Ανταλλαγής",
-          "description": "Μια παγκόσμια γιορτή αφιερωμένη στην αλληλοκατανόηση, τον διαπολιτισμικό διάλογο και τις κοινές παραδόσεις."
+          "title": "Acadian Remembrance Day",
+          "description": "The Acadians are an ethnic group descended from the French who settled in the New France colony of Acadia during the 17th and 18th centuries."
         }
       }
     },
     "science": {
       "category": "science",
       "categoryTitle": "Today in Science",
-      "title": "Space station",
-      "year": "1998",
+      "title": "Tragedy Of The Commons",
+      "year": "",
       "badge": "Research & Discovery",
-      "description": "In 1998, the space shuttle Endeavour and a crew of six blasted off on the first mission to begin assembling the international space station.",
+      "description": "1966(source) In 1968, the journal Science published the classic essay Tragedy of the Commons by Garrett Hardin.",
       "clubLink": "keeping-up-with-science.html",
       "clubName": "Keeping Up with Science",
       "source": "Today in Science History",
-      "sourceUrl": "https://todayinsci.com/12/12_04.htm",
+      "sourceUrl": "https://todayinsci.com/12/12_13.htm",
       "i18n": {
         "en": {
-          "title": "Space station",
-          "description": "In 1998, the space shuttle Endeavour and a crew of six blasted off on the first mission to begin assembling the international space station."
+          "title": "Tragedy Of The Commons",
+          "description": "1966(source) In 1968, the journal Science published the classic essay Tragedy of the Commons by Garrett Hardin."
         },
         "fr": {
-          "title": "Station spatiale",
-          "description": "En 1998, la navette spatiale Endeavour et un équipage de six personnes ont décollé pour la première mission visant à commencer l'assemblage de la Station spatiale internationale."
+          "title": "Tragedy Of The Commons",
+          "description": "1966(source) In 1968, the journal Science published the classic essay Tragedy of the Commons by Garrett Hardin."
         },
         "it": {
-          "title": "Stazione spaziale",
-          "description": "Nel 1998, lo space shuttle Endeavour e un equipaggio di sei persone decollarono per la prima missione volta a iniziare l'assemblaggio della Stazione Spaziale Internazionale."
+          "title": "Tragedy Of The Commons",
+          "description": "1966(source) In 1968, the journal Science published the classic essay Tragedy of the Commons by Garrett Hardin."
         },
         "ru": {
-          "title": "Орбитальная станция",
-          "description": "В 1998 году космический челнок «Индевор» с экипажем из шести человек стартовал в первую миссию, чтобы начать сборку Международной космической станции."
+          "title": "Tragedy Of The Commons",
+          "description": "1966(source) In 1968, the journal Science published the classic essay Tragedy of the Commons by Garrett Hardin."
         },
         "el": {
-          "title": "Διαστημικός σταθμός",
-          "description": "Το 1998, το διαστημικό λεωφορείο Endeavour και ένα πλήρωμα έξι ατόμων εκτοξεύτηκαν στην πρώτη αποστολή για την έναρξη της συναρμολόγησης του Διεθνούς Διαστημικού Σταθμού."
+          "title": "Tragedy Of The Commons",
+          "description": "1966(source) In 1968, the journal Science published the classic essay Tragedy of the Commons by Garrett Hardin."
         }
       }
     },
     "music": {
       "category": "music",
       "categoryTitle": "Today in Music",
-      "title": "Edward Elgar's Symphony No. 1 in...",
-      "year": "1908",
+      "title": "Jeux d'eau",
+      "year": "1901",
       "badge": "Music History",
-      "description": "Edward Elgar's Symphony No. 1 in A is first performed by the Hallé Orchestra, conducted by Hans Richter, premiering in Manchester, England",
+      "description": "Maurice Ravel's piano composition \"Jeux d'eau\" premieres",
       "clubLink": "karaoke-club.html",
       "clubName": "Karaoke Club",
       "source": "On This Day - Today in Music",
       "sourceUrl": "https://www.onthisday.com/music/",
       "i18n": {
         "en": {
-          "title": "Edward Elgar's Symphony No. 1 in...",
-          "description": "Edward Elgar's Symphony No. 1 in A is first performed by the Hallé Orchestra, conducted by Hans Richter, premiering in Manchester, England"
+          "title": "Jeux d'eau",
+          "description": "Maurice Ravel's piano composition \"Jeux d'eau\" premieres"
         },
         "fr": {
-          "title": "Symphonie n° 1 d'Edward Elgar en...",
-          "description": "La Symphonie nº 1 en la majeur d’Edward Elgar est interprétée pour la première fois par l’Orchestre Hallé, dirigé par Hans Richter, lors de sa création à Manchester, en Angleterre."
+          "title": "Jeux d'eau",
+          "description": "Maurice Ravel's piano composition \"Jeux d'eau\" premieres"
         },
         "it": {
-          "title": "Sinfonia n. 1 di Edward Elgar in...",
-          "description": "La Sinfonia n. 1 in La maggiore di Edward Elgar viene eseguita per la prima volta dalla Hallé Orchestra, diretta da Hans Richter, in anteprima a Manchester, in Inghilterra"
+          "title": "Jeux d'eau",
+          "description": "Maurice Ravel's piano composition \"Jeux d'eau\" premieres"
         },
         "ru": {
-          "title": "Симфония № 1 Эдварда Элгара в...",
-          "description": "Симфония № 1 ля мажор Эдварда Элгара впервые исполнена оркестром «Халле» под управлением Ханса Рихтера в Манчестере, Англия."
+          "title": "Jeux d'eau",
+          "description": "Maurice Ravel's piano composition \"Jeux d'eau\" premieres"
         },
         "el": {
-          "title": "Η Συμφωνία Αρ. 1 του Έντουαρντ Έλγκαρ σε...",
-          "description": "Η Συμφωνία Αρ. 1 σε Λα μείζονα του Έντουαρντ Έλγκαρ παρουσιάζεται για πρώτη φορά από την Ορχήστρα Hallé, υπό τη διεύθυνση του Χανς Ρίχτερ, με πρεμιέρα στο Μάντσεστερ της Αγγλίας"
+          "title": "Jeux d'eau",
+          "description": "Maurice Ravel's piano composition \"Jeux d'eau\" premieres"
         }
       }
     },
     "film": {
       "category": "film",
       "categoryTitle": "Today in Film & TV",
-      "title": "Colley Cibber is appointed British Poet...",
-      "year": "1730",
+      "title": "Gentlemen's Agreement",
+      "year": "1947",
       "badge": "Cinema & Screen",
-      "description": "Colley Cibber is appointed British Poet Laureate under King George II",
+      "description": "\"Gentlemen's Agreement\" directed by Elia Kazan, and starring Gregory Peck and Dorothy McGuire, premieres in New York City (Best Picture 1948)",
       "clubLink": "cinema-club.html",
       "clubName": "Cinema Club",
       "source": "On This Day - Today in Film & TV",
       "sourceUrl": "https://www.onthisday.com/film-tv/",
       "i18n": {
         "en": {
-          "title": "Colley Cibber is appointed British Poet...",
-          "description": "Colley Cibber is appointed British Poet Laureate under King George II"
+          "title": "Gentlemen's Agreement",
+          "description": "\"Gentlemen's Agreement\" directed by Elia Kazan, and starring Gregory Peck and Dorothy McGuire, premieres in New York City (Best Picture 1948)"
         },
         "fr": {
-          "title": "Colley Cibber est nommé poète britannique...",
-          "description": "Colley Cibber est nommé poète lauréat britannique sous le règne du roi George II"
+          "title": "Gentlemen's Agreement",
+          "description": "\"Gentlemen's Agreement\" directed by Elia Kazan, and starring Gregory Peck and Dorothy McGuire, premieres in New York City (Best Picture 1948)"
         },
         "it": {
-          "title": "Colley Cibber viene nominato Poeta Laureato...",
-          "description": "Colley Cibber viene nominato poeta laureato britannico sotto il re Giorgio II"
+          "title": "Gentlemen's Agreement",
+          "description": "\"Gentlemen's Agreement\" directed by Elia Kazan, and starring Gregory Peck and Dorothy McGuire, premieres in New York City (Best Picture 1948)"
         },
         "ru": {
-          "title": "Колли Сиббера назначают поэтом-лауреатом Великобритании...",
-          "description": "Колли Сиббер назначен поэтом-лауреатом Великобритании при короле Георге II."
+          "title": "Gentlemen's Agreement",
+          "description": "\"Gentlemen's Agreement\" directed by Elia Kazan, and starring Gregory Peck and Dorothy McGuire, premieres in New York City (Best Picture 1948)"
         },
         "el": {
-          "title": "Ο Κόλεϊ Σίμπερ διορίζεται Βρετανός Ποιητής...",
-          "description": "Ο Κόλεϊ Σίμπερ διορίζεται Βρετανός ποιητής-δαφνοστεφανωμένος υπό τον βασιλιά Γεώργιο Β΄"
+          "title": "Gentlemen's Agreement",
+          "description": "\"Gentlemen's Agreement\" directed by Elia Kazan, and starring Gregory Peck and Dorothy McGuire, premieres in New York City (Best Picture 1948)"
         }
       }
     }
   },
   "days": {
-    "2026-12-03": {
-      "display_date": "December 3, 2026",
-      "day": 3,
+    "2026-12-12": {
+      "display_date": "December 12, 2026",
+      "day": 12,
       "month": 12,
       "items": {
         "celebration": {
           "category": "celebration",
           "categoryTitle": "Holiday of the Day",
-          "title": "World Kindness & Cultural Exchange Day",
+          "title": "Constitution Day",
           "badge": "Celebration",
-          "description": "A global occasion celebrating unity, cross-cultural appreciation, and community traditions around the world.",
-          "details": "International Day of Global Friendship & Cultural Understanding",
+          "description": "Constitution Day is a holiday to honour the constitution of a country. Constitution Day is often celebrated on the anniversary of the signing, promulgation or adoption of the constitution, or in some cases, to commemorate the change to constitutional monarchy.",
+          "details": "Constitution Day (Russia)",
           "clubLink": "lets-celebrate.html",
           "clubName": "Let's Celebrate",
-          "source": "Global Traditions & Festivals",
-          "sourceUrl": "https://cosylanguages.github.io/COSYevents/lets-celebrate.html",
+          "source": "International & Cultural Observances",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Portal:Current_events",
           "i18n": {
             "en": {
-              "title": "World Kindness & Cultural Exchange Day",
-              "description": "A global occasion celebrating unity, cross-cultural appreciation, and community traditions around the world."
+              "title": "Constitution Day",
+              "description": "Constitution Day is a holiday to honour the constitution of a country. Constitution Day is often celebrated on the anniversary of the signing, promulgation or adoption of the constitution, or in some cases, to commemorate the change to constitutional monarchy."
             },
             "fr": {
-              "title": "Journée mondiale de la bienveillance et des échanges culturels",
-              "description": "Une célébration planétaire dédiée à l’amitié, au dialogue interculturel et à la découverte des traditions de chaque pays."
+              "title": "Constitution Day",
+              "description": "Constitution Day is a holiday to honour the constitution of a country. Constitution Day is often celebrated on the anniversary of the signing, promulgation or adoption of the constitution, or in some cases, to commemorate the change to constitutional monarchy."
             },
             "it": {
-              "title": "Giornata mondiale della gentilezza e dello scambio culturale",
-              "description": "Un momento globale per celebrare l’amicizia tra i popoli, il dialogo interculturale e le tradizioni della comunità."
+              "title": "Constitution Day",
+              "description": "Constitution Day is a holiday to honour the constitution of a country. Constitution Day is often celebrated on the anniversary of the signing, promulgation or adoption of the constitution, or in some cases, to commemorate the change to constitutional monarchy."
             },
             "ru": {
-              "title": "Всемирный день доброты и культурного обмена",
-              "description": "Праздник взаимопонимания, межкультурного общения и уважения к традициям разных народов мира."
+              "title": "Constitution Day",
+              "description": "Constitution Day is a holiday to honour the constitution of a country. Constitution Day is often celebrated on the anniversary of the signing, promulgation or adoption of the constitution, or in some cases, to commemorate the change to constitutional monarchy."
             },
             "el": {
-              "title": "Παγκόσμια Ημέρα Καλοσύνης και Πολιτιστικής Ανταλλαγής",
-              "description": "Μια παγκόσμια γιορτή αφιερωμένη στην αλληλοκατανόηση, τον διαπολιτισμικό διάλογο και τις κοινές παραδόσεις."
+              "title": "Constitution Day",
+              "description": "Constitution Day is a holiday to honour the constitution of a country. Constitution Day is often celebrated on the anniversary of the signing, promulgation or adoption of the constitution, or in some cases, to commemorate the change to constitutional monarchy."
             }
           }
         },
         "science": {
           "category": "science",
           "categoryTitle": "Today in Science",
-          "title": "Bhopal chemical leak",
-          "year": "1984",
+          "title": "Yangtze freshwater dolphin extinct",
+          "year": "",
           "badge": "Research & Discovery",
-          "description": "In 1984, shortly after midnight, the inhabitants of the city of Bhopal, India, became victims of the world's worst industrial disaster. Over 40 tonnes of highly poisonous methyl isocyanate gas leaked out of the Union Carbide pesticide factory. Poisonous gases enveloped an area of 40 sq.kms.",
+          "description": "(source) In 2006, the Baiji Yangtze freshwater dolphin was presumed functionally extinct when a search expedition ended an intense six-week search for the animal without any results.",
           "clubLink": "keeping-up-with-science.html",
           "clubName": "Keeping Up with Science",
           "source": "Today in Science History",
-          "sourceUrl": "https://todayinsci.com/12/12_03.htm",
+          "sourceUrl": "https://todayinsci.com/12/12_12.htm",
           "i18n": {
             "en": {
-              "title": "Bhopal chemical leak",
-              "description": "In 1984, shortly after midnight, the inhabitants of the city of Bhopal, India, became victims of the world's worst industrial disaster. Over 40 tonnes of highly poisonous methyl isocyanate gas leaked out of the Union Carbide pesticide factory. Poisonous gases enveloped an area of 40 sq.kms."
+              "title": "Yangtze freshwater dolphin extinct",
+              "description": "(source) In 2006, the Baiji Yangtze freshwater dolphin was presumed functionally extinct when a search expedition ended an intense six-week search for the animal without any results."
             },
             "fr": {
-              "title": "Fuite de produits chimiques à Bhopal",
-              "description": "En 1984, peu après minuit, les habitants de la ville de Bhopal, en Inde, ont été victimes de la pire catastrophe industrielle au monde. Plus de 40 tonnes de gaz d'isocyanate de méthyle hautement toxique se sont échappées de l'usine de pesticides Union Carbide."
+              "title": "Yangtze freshwater dolphin extinct",
+              "description": "(source) In 2006, the Baiji Yangtze freshwater dolphin was presumed functionally extinct when a search expedition ended an intense six-week search for the animal without any results."
             },
             "it": {
-              "title": "Fuga di sostanze chimiche a Bhopal",
-              "description": "Nel 1984, poco dopo la mezzanotte, gli abitanti della città di Bhopal, in India, divennero vittime del peggior disastro industriale del mondo. Oltre 40 tonnellate di gas di isocianato di metile altamente velenoso sono fuoriuscite dallo stabilimento di pesticidi Union Carbide."
+              "title": "Yangtze freshwater dolphin extinct",
+              "description": "(source) In 2006, the Baiji Yangtze freshwater dolphin was presumed functionally extinct when a search expedition ended an intense six-week search for the animal without any results."
             },
             "ru": {
-              "title": "Утечка химикатов в Бхопале",
-              "description": "В 1984 году, вскоре после полуночи, жители города Бхопал в Индии стали жертвами крупнейшей в мире промышленной катастрофы. Более 40 тонн высокотоксичного газа метилизоцианата вырвались из резервуара завода по производству пестицидов компании Union Carbide."
+              "title": "Yangtze freshwater dolphin extinct",
+              "description": "(source) In 2006, the Baiji Yangtze freshwater dolphin was presumed functionally extinct when a search expedition ended an intense six-week search for the animal without any results."
             },
             "el": {
-              "title": "Διαρροή χημικών ουσιών στο Μποπάλ",
-              "description": "Το 1984, λίγο μετά τα μεσάνυχτα, οι κάτοικοι της πόλης Μποπάλ της Ινδίας έπεσαν θύματα της χειρότερης βιομηχανικής καταστροφής στον κόσμο. Πάνω από 40 τόνοι εξαιρετικά τοξικού αερίου ισοκυανικού μεθυλίου διέρρευσαν από το εργοστάσιο παρασκευής φυτοφαρμάκων της Union Carbide."
+              "title": "Yangtze freshwater dolphin extinct",
+              "description": "(source) In 2006, the Baiji Yangtze freshwater dolphin was presumed functionally extinct when a search expedition ended an intense six-week search for the animal without any results."
             }
           }
         }
       }
     },
-    "2026-12-04": {
-      "display_date": "December 4, 2026",
-      "day": 4,
+    "2026-12-13": {
+      "display_date": "December 13, 2026",
+      "day": 13,
       "month": 12,
       "items": {
         "celebration": {
           "category": "celebration",
           "categoryTitle": "Holiday of the Day",
-          "title": "World Kindness & Cultural Exchange Day",
+          "title": "Acadian Remembrance Day",
           "badge": "Celebration",
-          "description": "A global occasion celebrating unity, cross-cultural appreciation, and community traditions around the world.",
-          "details": "International Day of Global Friendship & Cultural Understanding",
+          "description": "The Acadians are an ethnic group descended from the French who settled in the New France colony of Acadia during the 17th and 18th centuries.",
+          "details": "Acadian Remembrance Day (Acadians)",
           "clubLink": "lets-celebrate.html",
           "clubName": "Let's Celebrate",
-          "source": "Global Traditions & Festivals",
-          "sourceUrl": "https://cosylanguages.github.io/COSYevents/lets-celebrate.html",
+          "source": "International & Cultural Observances",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Portal:Current_events",
           "i18n": {
             "en": {
-              "title": "World Kindness & Cultural Exchange Day",
-              "description": "A global occasion celebrating unity, cross-cultural appreciation, and community traditions around the world."
+              "title": "Acadian Remembrance Day",
+              "description": "The Acadians are an ethnic group descended from the French who settled in the New France colony of Acadia during the 17th and 18th centuries."
             },
             "fr": {
-              "title": "Journée mondiale de la bienveillance et des échanges culturels",
-              "description": "Une célébration planétaire dédiée à l’amitié, au dialogue interculturel et à la découverte des traditions de chaque pays."
+              "title": "Acadian Remembrance Day",
+              "description": "The Acadians are an ethnic group descended from the French who settled in the New France colony of Acadia during the 17th and 18th centuries."
             },
             "it": {
-              "title": "Giornata mondiale della gentilezza e dello scambio culturale",
-              "description": "Un momento globale per celebrare l’amicizia tra i popoli, il dialogo interculturale e le tradizioni della comunità."
+              "title": "Acadian Remembrance Day",
+              "description": "The Acadians are an ethnic group descended from the French who settled in the New France colony of Acadia during the 17th and 18th centuries."
             },
             "ru": {
-              "title": "Всемирный день доброты и культурного обмена",
-              "description": "Праздник взаимопонимания, межкультурного общения и уважения к традициям разных народов мира."
+              "title": "Acadian Remembrance Day",
+              "description": "The Acadians are an ethnic group descended from the French who settled in the New France colony of Acadia during the 17th and 18th centuries."
             },
             "el": {
-              "title": "Παγκόσμια Ημέρα Καλοσύνης και Πολιτιστικής Ανταλλαγής",
-              "description": "Μια παγκόσμια γιορτή αφιερωμένη στην αλληλοκατανόηση, τον διαπολιτισμικό διάλογο και τις κοινές παραδόσεις."
+              "title": "Acadian Remembrance Day",
+              "description": "The Acadians are an ethnic group descended from the French who settled in the New France colony of Acadia during the 17th and 18th centuries."
             }
           }
         },
         "science": {
           "category": "science",
           "categoryTitle": "Today in Science",
-          "title": "Space station",
-          "year": "1998",
+          "title": "Tragedy Of The Commons",
+          "year": "",
           "badge": "Research & Discovery",
-          "description": "In 1998, the space shuttle Endeavour and a crew of six blasted off on the first mission to begin assembling the international space station.",
+          "description": "1966(source) In 1968, the journal Science published the classic essay Tragedy of the Commons by Garrett Hardin.",
           "clubLink": "keeping-up-with-science.html",
           "clubName": "Keeping Up with Science",
           "source": "Today in Science History",
-          "sourceUrl": "https://todayinsci.com/12/12_04.htm",
+          "sourceUrl": "https://todayinsci.com/12/12_13.htm",
           "i18n": {
             "en": {
-              "title": "Space station",
-              "description": "In 1998, the space shuttle Endeavour and a crew of six blasted off on the first mission to begin assembling the international space station."
+              "title": "Tragedy Of The Commons",
+              "description": "1966(source) In 1968, the journal Science published the classic essay Tragedy of the Commons by Garrett Hardin."
             },
             "fr": {
-              "title": "Station spatiale",
-              "description": "En 1998, la navette spatiale Endeavour et un équipage de six personnes ont décollé pour la première mission visant à commencer l'assemblage de la Station spatiale internationale."
+              "title": "Tragedy Of The Commons",
+              "description": "1966(source) In 1968, the journal Science published the classic essay Tragedy of the Commons by Garrett Hardin."
             },
             "it": {
-              "title": "Stazione spaziale",
-              "description": "Nel 1998, lo space shuttle Endeavour e un equipaggio di sei persone decollarono per la prima missione volta a iniziare l'assemblaggio della Stazione Spaziale Internazionale."
+              "title": "Tragedy Of The Commons",
+              "description": "1966(source) In 1968, the journal Science published the classic essay Tragedy of the Commons by Garrett Hardin."
             },
             "ru": {
-              "title": "Орбитальная станция",
-              "description": "В 1998 году космический челнок «Индевор» с экипажем из шести человек стартовал в первую миссию, чтобы начать сборку Международной космической станции."
+              "title": "Tragedy Of The Commons",
+              "description": "1966(source) In 1968, the journal Science published the classic essay Tragedy of the Commons by Garrett Hardin."
             },
             "el": {
-              "title": "Διαστημικός σταθμός",
-              "description": "Το 1998, το διαστημικό λεωφορείο Endeavour και ένα πλήρωμα έξι ατόμων εκτοξεύτηκαν στην πρώτη αποστολή για την έναρξη της συναρμολόγησης του Διεθνούς Διαστημικού Σταθμού."
+              "title": "Tragedy Of The Commons",
+              "description": "1966(source) In 1968, the journal Science published the classic essay Tragedy of the Commons by Garrett Hardin."
             }
           }
         },
         "music": {
           "category": "music",
           "categoryTitle": "Today in Music",
-          "title": "Edward Elgar's Symphony No. 1 in...",
-          "year": "1908",
+          "title": "Jeux d'eau",
+          "year": "1901",
           "badge": "Music History",
-          "description": "Edward Elgar's Symphony No. 1 in A is first performed by the Hallé Orchestra, conducted by Hans Richter, premiering in Manchester, England",
+          "description": "Maurice Ravel's piano composition \"Jeux d'eau\" premieres",
           "clubLink": "karaoke-club.html",
           "clubName": "Karaoke Club",
           "source": "On This Day - Today in Music",
           "sourceUrl": "https://www.onthisday.com/music/",
           "i18n": {
             "en": {
-              "title": "Edward Elgar's Symphony No. 1 in...",
-              "description": "Edward Elgar's Symphony No. 1 in A is first performed by the Hallé Orchestra, conducted by Hans Richter, premiering in Manchester, England"
+              "title": "Jeux d'eau",
+              "description": "Maurice Ravel's piano composition \"Jeux d'eau\" premieres"
             },
             "fr": {
-              "title": "Symphonie n° 1 d'Edward Elgar en...",
-              "description": "La Symphonie nº 1 en la majeur d’Edward Elgar est interprétée pour la première fois par l’Orchestre Hallé, dirigé par Hans Richter, lors de sa création à Manchester, en Angleterre."
+              "title": "Jeux d'eau",
+              "description": "Maurice Ravel's piano composition \"Jeux d'eau\" premieres"
             },
             "it": {
-              "title": "Sinfonia n. 1 di Edward Elgar in...",
-              "description": "La Sinfonia n. 1 in La maggiore di Edward Elgar viene eseguita per la prima volta dalla Hallé Orchestra, diretta da Hans Richter, in anteprima a Manchester, in Inghilterra"
+              "title": "Jeux d'eau",
+              "description": "Maurice Ravel's piano composition \"Jeux d'eau\" premieres"
             },
             "ru": {
-              "title": "Симфония № 1 Эдварда Элгара в...",
-              "description": "Симфония № 1 ля мажор Эдварда Элгара впервые исполнена оркестром «Халле» под управлением Ханса Рихтера в Манчестере, Англия."
+              "title": "Jeux d'eau",
+              "description": "Maurice Ravel's piano composition \"Jeux d'eau\" premieres"
             },
             "el": {
-              "title": "Η Συμφωνία Αρ. 1 του Έντουαρντ Έλγκαρ σε...",
-              "description": "Η Συμφωνία Αρ. 1 σε Λα μείζονα του Έντουαρντ Έλγκαρ παρουσιάζεται για πρώτη φορά από την Ορχήστρα Hallé, υπό τη διεύθυνση του Χανς Ρίχτερ, με πρεμιέρα στο Μάντσεστερ της Αγγλίας"
+              "title": "Jeux d'eau",
+              "description": "Maurice Ravel's piano composition \"Jeux d'eau\" premieres"
             }
           }
         },
         "film": {
           "category": "film",
           "categoryTitle": "Today in Film & TV",
-          "title": "Colley Cibber is appointed British Poet...",
-          "year": "1730",
+          "title": "Gentlemen's Agreement",
+          "year": "1947",
           "badge": "Cinema & Screen",
-          "description": "Colley Cibber is appointed British Poet Laureate under King George II",
+          "description": "\"Gentlemen's Agreement\" directed by Elia Kazan, and starring Gregory Peck and Dorothy McGuire, premieres in New York City (Best Picture 1948)",
           "clubLink": "cinema-club.html",
           "clubName": "Cinema Club",
           "source": "On This Day - Today in Film & TV",
           "sourceUrl": "https://www.onthisday.com/film-tv/",
           "i18n": {
             "en": {
-              "title": "Colley Cibber is appointed British Poet...",
-              "description": "Colley Cibber is appointed British Poet Laureate under King George II"
+              "title": "Gentlemen's Agreement",
+              "description": "\"Gentlemen's Agreement\" directed by Elia Kazan, and starring Gregory Peck and Dorothy McGuire, premieres in New York City (Best Picture 1948)"
             },
             "fr": {
-              "title": "Colley Cibber est nommé poète britannique...",
-              "description": "Colley Cibber est nommé poète lauréat britannique sous le règne du roi George II"
+              "title": "Gentlemen's Agreement",
+              "description": "\"Gentlemen's Agreement\" directed by Elia Kazan, and starring Gregory Peck and Dorothy McGuire, premieres in New York City (Best Picture 1948)"
             },
             "it": {
-              "title": "Colley Cibber viene nominato Poeta Laureato...",
-              "description": "Colley Cibber viene nominato poeta laureato britannico sotto il re Giorgio II"
+              "title": "Gentlemen's Agreement",
+              "description": "\"Gentlemen's Agreement\" directed by Elia Kazan, and starring Gregory Peck and Dorothy McGuire, premieres in New York City (Best Picture 1948)"
             },
             "ru": {
-              "title": "Колли Сиббера назначают поэтом-лауреатом Великобритании...",
-              "description": "Колли Сиббер назначен поэтом-лауреатом Великобритании при короле Георге II."
+              "title": "Gentlemen's Agreement",
+              "description": "\"Gentlemen's Agreement\" directed by Elia Kazan, and starring Gregory Peck and Dorothy McGuire, premieres in New York City (Best Picture 1948)"
             },
             "el": {
-              "title": "Ο Κόλεϊ Σίμπερ διορίζεται Βρετανός Ποιητής...",
-              "description": "Ο Κόλεϊ Σίμπερ διορίζεται Βρετανός ποιητής-δαφνοστεφανωμένος υπό τον βασιλιά Γεώργιο Β΄"
+              "title": "Gentlemen's Agreement",
+              "description": "\"Gentlemen's Agreement\" directed by Elia Kazan, and starring Gregory Peck and Dorothy McGuire, premieres in New York City (Best Picture 1948)"
             }
           }
         }
       }
     },
-    "2026-12-05": {
-      "display_date": "December 5, 2026",
-      "day": 5,
+    "2026-12-14": {
+      "display_date": "December 14, 2026",
+      "day": 14,
       "month": 12,
       "items": {
         "celebration": {
           "category": "celebration",
           "categoryTitle": "Holiday of the Day",
-          "title": "World Kindness & Cultural Exchange Day",
+          "title": "Alabama Day",
           "badge": "Celebration",
-          "description": "A global occasion celebrating unity, cross-cultural appreciation, and community traditions around the world.",
-          "details": "International Day of Global Friendship & Cultural Understanding",
+          "description": "Alabama Day is a holiday celebrated on December 14. It commemorates Alabama's admission to the Union as the 22nd state on December 14, 1819.",
+          "details": "Alabama Day (Alabama)",
           "clubLink": "lets-celebrate.html",
           "clubName": "Let's Celebrate",
-          "source": "Global Traditions & Festivals",
-          "sourceUrl": "https://cosylanguages.github.io/COSYevents/lets-celebrate.html",
+          "source": "International & Cultural Observances",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Portal:Current_events",
           "i18n": {
             "en": {
-              "title": "World Kindness & Cultural Exchange Day",
-              "description": "A global occasion celebrating unity, cross-cultural appreciation, and community traditions around the world."
+              "title": "Alabama Day",
+              "description": "Alabama Day is a holiday celebrated on December 14. It commemorates Alabama's admission to the Union as the 22nd state on December 14, 1819."
             },
             "fr": {
-              "title": "Journée mondiale de la bienveillance et des échanges culturels",
-              "description": "Une célébration planétaire dédiée à l’amitié, au dialogue interculturel et à la découverte des traditions de chaque pays."
+              "title": "Alabama Day",
+              "description": "Alabama Day is a holiday celebrated on December 14. It commemorates Alabama's admission to the Union as the 22nd state on December 14, 1819."
             },
             "it": {
-              "title": "Giornata mondiale della gentilezza e dello scambio culturale",
-              "description": "Un momento globale per celebrare l’amicizia tra i popoli, il dialogo interculturale e le tradizioni della comunità."
+              "title": "Alabama Day",
+              "description": "Alabama Day is a holiday celebrated on December 14. It commemorates Alabama's admission to the Union as the 22nd state on December 14, 1819."
             },
             "ru": {
-              "title": "Всемирный день доброты и культурного обмена",
-              "description": "Праздник взаимопонимания, межкультурного общения и уважения к традициям разных народов мира."
+              "title": "Alabama Day",
+              "description": "Alabama Day is a holiday celebrated on December 14. It commemorates Alabama's admission to the Union as the 22nd state on December 14, 1819."
             },
             "el": {
-              "title": "Παγκόσμια Ημέρα Καλοσύνης και Πολιτιστικής Ανταλλαγής",
-              "description": "Μια παγκόσμια γιορτή αφιερωμένη στην αλληλοκατανόηση, τον διαπολιτισμικό διάλογο και τις κοινές παραδόσεις."
+              "title": "Alabama Day",
+              "description": "Alabama Day is a holiday celebrated on December 14. It commemorates Alabama's admission to the Union as the 22nd state on December 14, 1819."
             }
           }
         },
         "science": {
           "category": "science",
           "categoryTitle": "Today in Science",
-          "title": "ARPANET linked four nodes",
+          "title": "Millau Viaduct opened",
           "year": "",
           "badge": "Research & Discovery",
-          "description": "(source) In 1969, the nacent ARPANET grew to four nodes when ARPA (the U.S.",
+          "description": "(source) In 2004, the Viaduc de Millau (Millau Viaduct) was opened, bridging the River Tarn in Southern France. The Millau Viaduct, designed by Sir Norman Foster, is the longest cable-stayed bridge in the world.",
           "clubLink": "keeping-up-with-science.html",
           "clubName": "Keeping Up with Science",
           "source": "Today in Science History",
-          "sourceUrl": "https://todayinsci.com/12/12_05.htm",
+          "sourceUrl": "https://todayinsci.com/12/12_14.htm",
           "i18n": {
             "en": {
-              "title": "ARPANET linked four nodes",
-              "description": "(source) In 1969, the nacent ARPANET grew to four nodes when ARPA (the U.S."
+              "title": "Millau Viaduct opened",
+              "description": "(source) In 2004, the Viaduc de Millau (Millau Viaduct) was opened, bridging the River Tarn in Southern France. The Millau Viaduct, designed by Sir Norman Foster, is the longest cable-stayed bridge in the world."
             },
             "fr": {
-              "title": "L’ARPANET reliait quatre nœuds",
-              "description": "(source) En 1969, le réseau ARPANET naissant s'est étendu à quatre nœuds lorsque l'ARPA (l'Agence américaine"
+              "title": "Millau Viaduct opened",
+              "description": "(source) In 2004, the Viaduc de Millau (Millau Viaduct) was opened, bridging the River Tarn in Southern France. The Millau Viaduct, designed by Sir Norman Foster, is the longest cable-stayed bridge in the world."
             },
             "it": {
-              "title": "ARPANET collegava quattro nodi",
-              "description": "(fonte) Nel 1969, la nascente ARPANET crebbe fino a quattro nodi quando l'ARPA (l'Agenzia per i progetti di ricerca avanzata"
+              "title": "Millau Viaduct opened",
+              "description": "(source) In 2004, the Viaduc de Millau (Millau Viaduct) was opened, bridging the River Tarn in Southern France. The Millau Viaduct, designed by Sir Norman Foster, is the longest cable-stayed bridge in the world."
             },
             "ru": {
-              "title": "ARPANET объединила четыре узла",
-              "description": "(Источник) В 1969 году сеть ARPANET, находящаяся на стадии становления, расширилась до четырех узлов, когда Агентство передовых оборонных исследовательских проектов США (ARPA)"
+              "title": "Millau Viaduct opened",
+              "description": "(source) In 2004, the Viaduc de Millau (Millau Viaduct) was opened, bridging the River Tarn in Southern France. The Millau Viaduct, designed by Sir Norman Foster, is the longest cable-stayed bridge in the world."
             },
             "el": {
-              "title": "Το ARPANET συνέδεσε τέσσερις κόμβους",
-              "description": "(πηγή) Το 1969, το νεοσύστατο ARPANET επεκτάθηκε σε τέσσερις κόμβους, όταν η ARPA (η Υπηρεσία Προηγμένων Ερευνητικών Έργων των ΗΠΑ)"
+              "title": "Millau Viaduct opened",
+              "description": "(source) In 2004, the Viaduc de Millau (Millau Viaduct) was opened, bridging the River Tarn in Southern France. The Millau Viaduct, designed by Sir Norman Foster, is the longest cable-stayed bridge in the world."
             }
           }
         }

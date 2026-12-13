@@ -5,7 +5,7 @@ breadcrumbs_current: 'Session 21: Prevention, Responsibility & the State'
 club_tag: C1–C2 Speaking Club
 date: 2 August 2027
 theme_class: theme-c1-c2-speaking
-decorator_icon: 🧠
+decorator_icon: ◈
 duration: 60 minutes
 languages: English
 level: Advanced (C1–C2)
@@ -109,7 +109,7 @@ rounds:
       - main: Where does prevention sit between personal responsibility and state obligation? Take a position and use “preventive care” and “screening” to defend it.
         personal: What is the strongest counter-argument?
       - main: The model answer is “It seems to me that prevention is a state obligation, because individual choices are constrained by the environments people live in”. Rewrite it for a sceptical academic audience, keeping “lifestyle”.
-        personal: 'What did you change: lexis, grammar, or tone?'
+        personal: Which words or tone did you change? Say the new version aloud.
       - main: Some people say “It seems to me that prevention is a state obligation, because individual choices are constrained by the environments people live in”. Use “chronic” or “vaccination” to challenge the claim, then qualify your challenge.
         personal: What evidence would you need?
       - main: Tell a short case study about “Prevention, Responsibility & the State” using “nutrition”, “sedentary”, and “sleep hygiene”. End with a policy implication.
@@ -189,7 +189,7 @@ You are asked to prevent illness but not to change the conditions that cause it.
 
 **By the end:** you can discuss prevention, responsibility & the state and lead "debate a sugar tax" with evidence and concession.
 
-**Grammar focus (target):** Concessive clauses: albeit, whereas, notwithstanding — e.g. The prevention was necessary, albeit underfunded. Whereas some acted, others waited.
+**Language to use in speech:** Concessive clauses: albeit, whereas, notwithstanding — e.g. The prevention was necessary, albeit underfunded. Whereas some acted, others waited.
 
 **Pronunciation:** Stress practice: pri-VEN-tiv kair, SKREE-ning, LYF-styl. Say each word, then use it in a sentence.
 
@@ -234,7 +234,7 @@ Synonyms / antonyms: need = necessitate ≠ forgo · use = utilise ≠ squander 
 1. **Main:** Where does prevention sit between personal responsibility and state obligation? Take a position and use “preventive care” and “screening” to defend it.
    **Personal:** What is the strongest counter-argument?
 2. **Main:** The model answer is “It seems to me that prevention is a state obligation, because individual choices are constrained by the environments people live in”. Rewrite it for a sceptical academic audience, keeping “lifestyle”.
-   **Personal:** What did you change: lexis, grammar, or tone?
+   **Personal:** Which words or tone did you change? Say the new version aloud.
 3. **Main:** Some people say “It seems to me that prevention is a state obligation, because individual choices are constrained by the environments people live in”. Use “chronic” or “vaccination” to challenge the claim, then qualify your challenge.
    **Personal:** What evidence would you need?
 4. **Main:** Tell a short case study about “Prevention, Responsibility & the State” using “nutrition”, “sedentary”, and “sleep hygiene”. End with a policy implication.

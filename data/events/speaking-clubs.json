@@ -27,7 +27,7 @@
       ],
       "pinnedBatches": [
         {
-          "title": "🌱 A1 Adult Foundations Series",
+          "title": "❧ A1 Adult Foundations Series",
           "description": "Thirty six-round decks for adult beginners: ten core words, opinion frames, a real-life task and a takeaway.",
           "levels": [
             "A1",
@@ -35,7 +35,7 @@
           ],
           "sessions": [
             {
-              "title": "Session 1: Introductions & First Impressions (A1)",
+              "title": "Session 1: Meeting People & Countries (A1)",
               "href": "../sessions/basic-speaking-club/session-1-meeting-people.html"
             },
             {
@@ -160,9 +160,9 @@
       "sessions": [
         {
           "id": "bsc-1",
-          "title": "Introductions & First Impressions",
+          "title": "Meeting People & Countries",
           "date": "15 January 2027",
-          "topic": "Introductions & First Impressions",
+          "topic": "Meeting People & Countries",
           "url": "sessions/basic-speaking-club/session-1-meeting-people.html"
         },
         {
@@ -394,7 +394,7 @@
       ],
       "pinnedBatches": [
         {
-          "title": "🌿 A2 Everyday Confidence Series",
+          "title": "❧ A2 Everyday Confidence Series",
           "description": "Thirty six-round decks for elementary adults: ten key words, opinion frames and practical everyday tasks.",
           "levels": [
             "A2"
@@ -760,7 +760,7 @@
       ],
       "pinnedBatches": [
         {
-          "title": "🚀 B1–B2 Fluency & Debate Series",
+          "title": "↗ B1–B2 Fluency & Debate Series",
           "description": "Thirty six-round decks for intermediate adults: precise vocabulary, reasoned opinions and real-world dilemmas.",
           "levels": [
             "B1",
@@ -1130,7 +1130,7 @@
       ],
       "pinnedBatches": [
         {
-          "title": "🧠 C1–C2 Nuance & Argument Series",
+          "title": "◈ C1–C2 Nuance & Argument Series",
           "description": "Thirty six-round decks for advanced adults: nuanced lexis, rhetorical frames and complex scenarios.",
           "levels": [
             "C1",
@@ -1630,7 +1630,7 @@
           ]
         },
         {
-          "title": "🎵 Pop Culture, Fame & Media Grief",
+          "title": "♪ Pop Culture, Fame & Media Grief",
           "description": "Reflect on full-length musical narratives, parasocial mourning, and living-room solitude when series end.",
           "levels": [
             "B1",
@@ -7044,7 +7044,7 @@
       ],
       "pinnedBatches": [
         {
-          "title": "🏫 The Future of Education & Pedagogy",
+          "title": "⌂ The Future of Education & Pedagogy",
           "description": "Evaluate the rise of digital classroom integrations, structured out-of-school homework, and keyboarding vs manual ink writing.",
           "levels": [
             "A2",

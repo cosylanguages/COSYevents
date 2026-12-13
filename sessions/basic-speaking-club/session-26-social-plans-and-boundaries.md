@@ -5,7 +5,7 @@ breadcrumbs_current: 'Session 26: Plans with Friends'
 club_tag: Basic Speaking Club
 date: 9 July 2027
 theme_class: theme-basic-speaking
-decorator_icon: 🌱
+decorator_icon: ❧
 duration: 60 minutes
 languages: English
 level: Beginner (A1)
@@ -189,7 +189,7 @@ Saying no politely is the hardest A1 skill and the most useful. This session pra
 
 **By the end:** you can invite a friend and say no politely.
 
-**Grammar focus (target):** Can for ability and requests — e.g. I can invite a friend. Can you help me choose a time?
+**Language to use in speech:** Can for ability and requests — e.g. I can invite a friend. Can you help me choose a time?
 
 **Pronunciation:** Stress practice: plan, in-VIGHT, frend. Say each word, then use it in a sentence.
 

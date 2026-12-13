@@ -1,6 +1,6 @@
 ---
 title: If You Were a Parent to Yourself
-page_title: 'If You Were a Parent to Yourself 🧬 : COSYlanguages'
+page_title: 'If You Were a Parent to Yourself ⌬ : COSYlanguages'
 breadcrumbs_current: If You Were a Parent to Yourself
 club_tag: If You Were
 date: 15 October 2026
@@ -93,6 +93,8 @@ lets_speak_together:
                   <span style="font-size:2rem; display:block; margin-bottom:0.5rem;">⚔️</span>
                   <strong>the hard forge</strong>
                   <p style="font-size:0.8rem; color:var(--muted); margin:0.5rem 0 0;">Teaching serious self-discipline, setting unbreakable boundaries, and preparation for life's competitive realities.</p>
+    </div>
+    </div>
 round_2:
   title: 'Round 2 : Speculative Analysis'
   badge: Projections
@@ -121,7 +123,7 @@ round_2:
 closing_html: |-
   <div class="round-block open" id="s-closing">
           <div class="round-header" style="background:#FAF7F2; border:1px solid var(--border);" onclick="COSY.toggleRound('s-closing')">
-            <span>🏁 Closing Circle : Mic Drop Rituals</span><span class="round-toggle">▲</span>
+            <span>▰ Closing Circle : Mic Drop Rituals</span><span class="round-toggle">▲</span>
           </div>
           <div class="round-body" style="display:block; padding:1.25rem;">
             <p><strong>1. The Adjective Anchor Sentence:</strong> Complete this phrase around the room: <br><em>"If I parented myself, my internal life would feel... [one adjective] because..."</em></p>

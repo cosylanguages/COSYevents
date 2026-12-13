@@ -130,7 +130,7 @@ function parseSessionHtml(htmlContent) {
     if (boxMatch) {
       const box = boxMatch[1];
       const titleMatch = box.match(/<h3[^>]*>[\s\S]*?<\/span>([\s\S]*?)<\/h3>/i);
-      const anchorMatch = box.match(/<strong>🗣️ Speculative Syntactic Anchor:<\/strong>\s*([\s\S]*?)(?:<\/div>|$)/i);
+      const anchorMatch = box.match(/<strong>❝ Speculative Syntactic Anchor:<\/strong>\s*([\s\S]*?)(?:<\/div>|$)/i);
       perspectiveMirror = {
         title: titleMatch ? titleMatch[1].trim() : 'Perspective Mirror Box',
         col1_title: extractMatch(box, /<div class="pm-col">\s*<h5>([\s\S]*?)<\/h5>/i),
@@ -196,7 +196,7 @@ function parseSessionHtml(htmlContent) {
   if (r1BlockMatch) {
     const r1Block = r1BlockMatch[1];
     const headerTitle = extractMatch(r1Block, /<(?:div|h[23]) class="round-header"[^>]*>\s*<span>([\s\S]*?)<\/span>/i);
-    const r1Title = headerTitle ? headerTitle.replace(/^🔵\s*/, '').trim() : 'Round 1';
+    const r1Title = headerTitle ? headerTitle.replace(/^●\s*/, '').trim() : 'Round 1';
     const badge = extractMatch(r1Block, /<div class="round-type-badge">([\s\S]*?)<\/div>/i);
     const instruction = extractMatch(r1Block, /<div class="vim-instruction">([\s\S]*?)<\/div>/i);
     const items = extractRoundItems(r1Block);
@@ -210,16 +210,23 @@ function parseSessionHtml(htmlContent) {
     const lstBlock = lstBlockMatch[1];
     const headerTitle = extractMatch(lstBlock, /<(?:div|h[23]) class="round-header"[^>]*>\s*<span>([\s\S]*?)<\/span>/i);
     const lstTitle = headerTitle ? headerTitle.replace(/^🟣\s*/, '').trim() : "Let's Speak Together";
-    const bodyMatch = lstBlock.match(/<div class="round-body"[^>]*>([\s\S]*?)<\/div>\s*<\/div>/i);
     let note = '';
-    if (bodyMatch) {
-      note = bodyMatch[1].trim();
-    } else {
-      const fallbackMatch = lstBlock.match(/<div class="round-body"[^>]*>([\s\S]*?)$/i);
-      note = fallbackMatch ? fallbackMatch[1].trim() : '';
+    const bodyStart = lstBlock.search(/<div class="round-body"[^>]*>/i);
+    if (bodyStart !== -1) {
+      const openEnd = lstBlock.indexOf('>', bodyStart) + 1;
+      const tagRe = /<div\b[^>]*>|<\/div>/gi;
+      tagRe.lastIndex = openEnd;
+      let depth = 1;
+      let tag;
+      while ((tag = tagRe.exec(lstBlock))) {
+        depth += tag[0].toLowerCase().startsWith('<div') ? 1 : -1;
+        if (depth === 0) {
+          note = lstBlock.slice(openEnd, tag.index).trim();
+          break;
+        }
+      }
     }
-    // Remove any trailing unclosed div tags or comment markers
-    note = note.replace(/<!--[\s\S]*?-->/g, '').replace(/<\/div>\s*$/, '').trim();
+    note = note.replace(/<!--[\s\S]*?-->/g, '').trim();
     letsSpeakTogether = { title: lstTitle, note };
   }
 

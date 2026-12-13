@@ -90,9 +90,11 @@ lets_speak_together:
                   <p style="font-size:0.8rem; color:var(--muted); margin:0.5rem 0 0;">Focusing on visual patterns, posture awareness, physical vibration, and calm stillness.</p>
                 </div>
                 <div style="background:#FAF7F2; border:1px solid var(--border); border-radius:12px; padding:1rem; text-align:center; flex:1; min-width:200px;">
-                  <span style="font-size:2rem; display:block; margin-bottom:0.5rem;">🔊</span>
+                  <span style="font-size:2rem; display:block; margin-bottom:0.5rem;">♪</span>
                   <strong>the acoustic world</strong>
                   <p style="font-size:0.8rem; color:var(--muted); margin:0.5rem 0 0;">Forcing your environment to use speech-to-text apps, live interpreters, and auditory alerts.</p>
+    </div>
+    </div>
 round_2:
   title: 'Round 2 : Speculative Analysis'
   badge: Projections
@@ -121,7 +123,7 @@ round_2:
 closing_html: |-
   <div class="round-block open" id="s-closing">
           <div class="round-header" style="background:#FAF7F2; border:1px solid var(--border);" onclick="COSY.toggleRound('s-closing')">
-            <span>🏁 Closing Circle : Mic Drop Rituals</span><span class="round-toggle">▲</span>
+            <span>▰ Closing Circle : Mic Drop Rituals</span><span class="round-toggle">▲</span>
           </div>
           <div class="round-body" style="display:block; padding:1.25rem;">
             <p><strong>1. The Adjective Anchor Sentence:</strong> Complete this phrase around the room: <br><em>"If I were deaf, my silent life would feel... [one adjective] because..."</em></p>

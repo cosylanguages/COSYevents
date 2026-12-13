@@ -46,11 +46,11 @@
   };
 
   const LANG_FLAGS = {
-    en: '🇬🇧',
-    fr: '🇫🇷',
-    it: '🇮🇹',
-    ru: '🇷🇺',
-    el: '🇬🇷'
+    en: 'EN',
+    fr: 'FR',
+    it: 'IT',
+    ru: 'RU',
+    el: 'EL'
   };
 
   function langNameToCode(name) {
@@ -375,6 +375,21 @@
           const now = new Date();
           currentMonth = now.getMonth();
           currentYear = now.getFullYear();
+          // A calendar that opens on an empty month reads as "nothing scheduled".
+          // If the current month has no upcoming event, open the next month that does.
+          const upcoming = allEvents
+            .map(evt => ({ evt, utc: parseParisDateTime(evt.date, evt.time) }))
+            .filter(item => item.utc && item.utc >= now)
+            .sort((a, b) => a.utc - b.utc);
+          const hasCurrentMonth = upcoming.some(item => {
+            const d = new Date(item.evt.date + 'T12:00:00');
+            return d.getMonth() === currentMonth && d.getFullYear() === currentYear;
+          });
+          if (!hasCurrentMonth && upcoming.length) {
+            const next = new Date(upcoming[0].evt.date + 'T12:00:00');
+            currentMonth = next.getMonth();
+            currentYear = next.getFullYear();
+          }
           render();
         })
         .catch(err => {
@@ -659,6 +674,7 @@
         const titleText = getEventField(evt, 'title');
         const textContent = `${evt.time} ${titleText}`;
         marker.textContent = textContent;
+        marker.title = textContent;
 
         const langText = formatEventLanguage(evt.language || '');
         const ariaLabelText = `${evt.time} ${evt.host || ''} - ${titleText}, ${langText} ${evt.level || ''}${isEnded ? ' (' + t('event_ended_badge') + ')' : ''}`.trim();
@@ -808,10 +824,10 @@
         <h3 class="event-card-title">${escapeHtml(titleText)}</h3>
         ${conversionBannerHtml}
         <div class="event-datetime-info">
-          <span>📅 ${escapeHtml(evt.date || '')}</span>
-          <span>⏰ ${escapeHtml(evt.time || '')} ${escapeHtml(parisLabel)} (${escapeHtml(convertedTime)} ${escapeHtml(userTimezone)})</span>
+          <span><span class="cosy-icon icon-calendar" aria-hidden="true"></span> ${escapeHtml(formatEventDate(evt.date))}</span>
+          <span>${escapeHtml(evt.time || '')} ${escapeHtml(parisLabel)} (${escapeHtml(convertedTime)} ${escapeHtml(userTimezone)})</span>
         </div>
-        <div class="event-host-info">🎙️ ${escapeHtml(t('host_label'))} <strong>${escapeHtml(evt.host || '')}</strong></div>
+        <div class="event-host-info"><span class="cosy-icon icon-mic" aria-hidden="true"></span> ${escapeHtml(t('host_label'))} <strong>${escapeHtml(evt.host || '')}</strong></div>
         <p class="event-card-desc">${escapeHtml(descText)}</p>
         <div class="event-card-actions">
           ${regButtonHtml}
@@ -837,13 +853,13 @@
     }
     const seats = evt.available_seats;
     const capacity = typeof evt.capacity === 'number' ? evt.capacity : (evt.max_capacity || 10);
-    let capacityDot = '🟢';
+    let capacityDot = '<span class="seat-dot"></span>';
     let seatClass = 'seat-pill-ok';
     if (seats <= 2) {
-      capacityDot = '🔥';
+      capacityDot = '<span class="seat-dot"></span>';
       seatClass = 'seat-pill-low';
     } else if (seats <= 4) {
-      capacityDot = '🟡';
+      capacityDot = '<span class="seat-dot"></span>';
       seatClass = 'seat-pill-medium';
     }
     const seatsText = t('seats_left', { n: seats, total: capacity });
@@ -878,7 +894,7 @@
 
     if (title) title.textContent = titleText;
     if (meta) {
-      const endedBadge = isEnded ? `<span class="pill-sm seat-pill-low" style="background:#FFF3CD; color:#856404; font-weight:700;">⌛ ${escapeHtml(t('event_ended_badge'))}</span>` : '';
+      const endedBadge = isEnded ? `<span class="pill-sm seat-pill-low" style="background:#FFF3CD; color:#856404; font-weight:700;">◷ ${escapeHtml(t('event_ended_badge'))}</span>` : '';
       meta.innerHTML = `
         <span class="type-pill badge-${escapeAttribute(evt.type)}">${escapeHtml(formatTypeLabel(evt.type))}</span>
         <span class="pill-sm">${escapeHtml(formatEventLanguage(evt.language || ''))}</span>
@@ -924,7 +940,7 @@
     if (timeBox) {
       timeBox.innerHTML = `
         <div>
-          <strong>${escapeHtml(t('paris_time'))}:</strong> ${escapeHtml(evt.date || '')} @ ${escapeHtml(evt.time || '')} ${escapeHtml(parisLabel)}
+          <strong>${escapeHtml(t('paris_time'))}:</strong> ${escapeHtml(formatEventDate(evt.date))} @ ${escapeHtml(evt.time || '')} ${escapeHtml(parisLabel)}
         </div>
         <div>
           <strong>${escapeHtml(t('your_local_time'))}:</strong> ${escapeHtml(convertedTime)} (${escapeHtml(userTimezone)})
@@ -950,7 +966,7 @@
 
       const gCalUrl = generateGoogleCalendarUrl(evt);
       if (gcalBtn) {
-        gcalBtn.textContent = `📅 ${t('modal_gcal')}`;
+        gcalBtn.textContent = t('modal_gcal');
         gcalBtn.href = gCalUrl;
         gcalBtn.style.display = 'inline-flex';
       }
@@ -969,7 +985,7 @@
         gcalBtn.parentNode.appendChild(icsBtn);
       }
       if (icsBtn) {
-        icsBtn.textContent = '📥 Download .ics File';
+        icsBtn.textContent = 'Download .ics File';
         icsBtn.onclick = () => downloadIcsFile(evt);
         icsBtn.style.display = 'inline-flex';
       }
@@ -1122,6 +1138,19 @@
       });
     } catch (e) {
       return utcDate.toUTCString();
+    }
+  }
+
+  function formatEventDate(dateStr) {
+    const match = /^(\d{4})-(\d{2})-(\d{2})$/.exec(dateStr || '');
+    if (!match) return dateStr || '';
+    const date = new Date(Number(match[1]), Number(match[2]) - 1, Number(match[3]), 12);
+    try {
+      return new Intl.DateTimeFormat(getPageLang(), {
+        day: 'numeric', month: 'short', year: 'numeric'
+      }).format(date);
+    } catch (e) {
+      return dateStr;
     }
   }
 

@@ -209,18 +209,13 @@ async function main() {
       // Screenshot 3: Account Page Light Mode
       await page.screenshot({ path: path.join(SCREENSHOT_DIR, 'account-light.png') });
 
-      // Dark mode screenshots
-      await page.evaluate(() => document.documentElement.setAttribute('data-theme', 'dark'));
-      await page.screenshot({ path: path.join(SCREENSHOT_DIR, 'account-dark.png') });
-
       await page.goto(`${baseUrl}/index.html`, { waitUntil: 'networkidle' });
-      await page.evaluate(() => document.documentElement.setAttribute('data-theme', 'dark'));
-      await page.screenshot({ path: path.join(SCREENSHOT_DIR, 'chip-dark.png') });
+      await page.screenshot({ path: path.join(SCREENSHOT_DIR, 'chip-light.png') });
       await page.click('.cosy-account-chip-btn');
       await page.waitForSelector('.cosy-account-menu:not([hidden])');
-      await page.screenshot({ path: path.join(SCREENSHOT_DIR, 'chip-menu-dark.png') });
+      await page.screenshot({ path: path.join(SCREENSHOT_DIR, 'chip-menu-light.png') });
 
-      console.log('✔ Signed-in student view, menu, ecosystem sync, and light/dark screenshots verified.');
+      console.log('✔ Signed-in student view, menu, ecosystem sync, and screenshots verified.');
       await context.close();
     }
 
@@ -237,11 +232,6 @@ async function main() {
 
       // Screenshot 4: Login Page Light Mode
       await page.screenshot({ path: path.join(SCREENSHOT_DIR, 'login-light.png') });
-
-      // Dark mode screenshot
-      await page.evaluate(() => document.documentElement.setAttribute('data-theme', 'dark'));
-      await page.screenshot({ path: path.join(SCREENSHOT_DIR, 'login-dark.png') });
-      await page.evaluate(() => document.documentElement.removeAttribute('data-theme'));
 
       // Submit email
       await page.fill('#input-email', 'test@example.com');
@@ -379,16 +369,10 @@ async function main() {
         throw new Error(`Unexpected elements generated from XSS payload in grants table: ${extraElementsInTable.join(', ')}`);
       }
 
-      // Screenshots at 1366px (Light and Dark)
-      await page.screenshot({ path: path.join(SCREENSHOT_DIR, 'account-xss-1366-light.png') });
-      await page.evaluate(() => document.documentElement.setAttribute('data-theme', 'dark'));
-      await page.screenshot({ path: path.join(SCREENSHOT_DIR, 'account-xss-1366-dark.png') });
-
-      // Screenshots at 390px (Light and Dark)
+      // Screenshots at 1366px and 390px
+      await page.screenshot({ path: path.join(SCREENSHOT_DIR, 'account-xss-1366.png') });
       await page.setViewportSize({ width: 390, height: 844 });
-      await page.screenshot({ path: path.join(SCREENSHOT_DIR, 'account-xss-390-dark.png') });
-      await page.evaluate(() => document.documentElement.removeAttribute('data-theme'));
-      await page.screenshot({ path: path.join(SCREENSHOT_DIR, 'account-xss-390-light.png') });
+      await page.screenshot({ path: path.join(SCREENSHOT_DIR, 'account-xss-390.png') });
 
       console.log('✔ XSS Payloads rendered literally as text without firing dialogs or injecting DOM nodes; screenshots captured.');
       await context.close();

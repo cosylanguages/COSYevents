@@ -5,7 +5,7 @@ breadcrumbs_current: My Life With &amp; Without Private Cars (B2)
 club_tag: My Life With &amp; Without
 date: 24 June 2026
 theme_class: theme-life-private-cars
-decorator_icon: 🏡
+decorator_icon: ⌂
 duration: 60 minutes
 languages: 🇬🇧 English
 level: Upper-Intermediate (B2)
@@ -13,7 +13,7 @@ theme: Private Cars, Transportation, and Mobility Choices
 hero_background: 'linear-gradient(135deg, #3B6D11, #1d3608);'
 description: <p>This session analyzes the complex transitions from vehicular reliance to sustainable transportation alternatives in our cities and private lives. We will debate how automotive dominance shapes city layouts, financial budgets, and daily stress. Participants will share stories of personal commuting, car ownership burdens, and the environmental mitigation of a car-free lifestyle.</p>
 life_ledger:
-  title: '⚖️ Dual-Perspective Balance Sheet: Private Cars (B2)'
+  title: '⚖︎ Dual-Perspective Balance Sheet: Private Cars (B2)'
   with_title: Presence (With)
   with_content: • High personal sovereignty, convenience, and status symbol advantages.<br>• Unmatched point-to-point mobility across poorly connected suburban hubs.<br>• Extreme financial depreciation, high insurance, and municipal gridlock stress.
   without_title: Absence (Without)
@@ -84,6 +84,10 @@ lets_speak_together:
   note: |-
     <div class="lst-grid" style="display:grid; grid-template-columns:1fr 1fr; gap:15px;">
                 <div class="lst-item" style="text-align:center;"><span style="font-size:2.5rem;">🚗</span><div style="font-weight:600;">The Private Cabin (With)
+    </div>
+    </div>
+    <div class="lst-item" style="text-align:center;"><span style="font-size:2.5rem;">↺</span><div style="font-weight:600;">The Alternative</div></div>
+    </div>
 round_2:
   title: 'Round 2 : My Life Without Private Cars'
   badge: Speculative Adaptation

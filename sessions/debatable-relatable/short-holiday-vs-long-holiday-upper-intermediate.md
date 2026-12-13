@@ -5,7 +5,7 @@ breadcrumbs_current: Short Holiday vs Long Holiday
 club_tag: Debatable &amp; Relatable
 date: 18 July 2026
 theme_class: theme-debate-holidays
-decorator_icon: 🎙️
+decorator_icon: ◉
 duration: 60 minutes
 languages: 🇬🇧 English
 level: Upper-Intermediate (B2)
@@ -16,7 +16,7 @@ debate_duel:
   core_dilemma: Frequent Rapid Weekend Escapes vs. Single Prolonged Restorative Journeys
   side_a: Short breaks keep burnout away by injecting constant moments of anticipation and simple logistics.
   side_b: Only a multi-week immersion completely resets your biological clock and disconnects you from work.
-  thematic_symbol: 📅 Micro Dot Calendars vs. 🗓️ Macro Restorative Blocks
+  thematic_symbol: ▦ Micro Dot Calendars vs. 🗓️ Macro Restorative Blocks
 vocabulary:
   - word: 'Restorative'
     definition: 'Having the ability to restore health, strength, or a feeling of well-being.'
@@ -38,7 +38,7 @@ vocabulary:
     example: 'What is your favorite leisure activity when you are not traveling?'
   - word: 'Beneficial'
     definition: 'Promoting or enhancing well-being.'
-    example: '✏️ Teacher''s Note (Linguistic Corrections) ▲ Taking short trips is more beneficial for me.'
+    example: '✎ Teacher''s Note (Linguistic Corrections) ▲ Taking short trips is more beneficial for me.'
   - word: 'Recuperate'
     definition: 'Regain or make up for.'
     example: 'How many days of rest do you usually need to fully recuperate your energy?'
@@ -54,25 +54,16 @@ warm_up:
     - What was the longest continuous vacation you have ever taken, and how did it influence your work focus upon return?
     - Do you feel anxious when you have to manage complex travel logistics and booking details?
 grammar_html: |-
-  <div class="round-block grammar open" id="s-grammar">
-  <div class="round-header" onclick="COSY.toggleRound('s-grammar')" style="background:#FAEEE8;">
-  <span>🎯 Linguistic Focus (Interactive Grammar)</span><span class="round-toggle">▲</span>
+    <div class="round-block grammar speaking-practice-block open" id="s-grammar">
+  <div class="round-header speaking-practice-header" onclick="COSY.toggleRound('s-grammar')">
+  <span>❝ Speaking Practice : Holidays and Travel</span><span class="round-toggle">▲</span>
   </div>
-  <div class="round-body" style="display:block; padding: 1.5rem;">
-  <p class="round-note" style="margin-top: 0; font-size: 1rem; line-height: 1.6; color: var(--ink);">
-  Use <strong>whereas</strong>, <strong>while</strong>, <strong>on the contrary</strong>, and <strong>conversely</strong> to contrast travel values.
-  </p>
-  <div style="margin: 1.5rem 0;">
-  <div class="grammar-word-bank" style="background: #FFFDF9; border: 2px dashed #993C1D; padding: 1.25rem; border-radius: 12px; min-height: 50px;">
-  <strong style="display: block; margin-bottom: 0.75rem; color: #993C1D; font-size: 0.9rem; text-transform: uppercase; letter-spacing: 0.05em;">📦 Word Bank (Tap to select)</strong>
-  <div class="grammar-chips-container" style="display: flex; flex-wrap: wrap; gap: 8px;">
-  <span class="grammar-tap-chip" onclick="COSY.selectGrammarChip(this)" style="background:#FFFDF9; border:1px solid #993C1D; padding:5px 12px; border-radius:20px; cursor:pointer; font-weight:600; color:#993C1D; font-size:0.85rem; user-select:none; transition:all 0.2s;">whereas</span>
-  <span class="grammar-tap-chip" onclick="COSY.selectGrammarChip(this)" style="background:#FFFDF9; border:1px solid #993C1D; padding:5px 12px; border-radius:20px; cursor:pointer; font-weight:600; color:#993C1D; font-size:0.85rem; user-select:none; transition:all 0.2s;">whereas</span>
-  <span class="grammar-tap-chip" onclick="COSY.selectGrammarChip(this)" style="background:#FFFDF9; border:1px solid #993C1D; padding:5px 12px; border-radius:20px; cursor:pointer; font-weight:600; color:#993C1D; font-size:0.85rem; user-select:none; transition:all 0.2s;">while</span>
-  <span class="grammar-tap-chip" onclick="COSY.selectGrammarChip(this)" style="background:#FFFDF9; border:1px solid #993C1D; padding:5px 12px; border-radius:20px; cursor:pointer; font-weight:600; color:#993C1D; font-size:0.85rem; user-select:none; transition:all 0.2s;">conversely</span>
-  <span class="grammar-tap-chip" onclick="COSY.selectGrammarChip(this)" style="background:#FFFDF9; border:1px solid #993C1D; padding:5px 12px; border-radius:20px; cursor:pointer; font-weight:600; color:#993C1D; font-size:0.85rem; user-select:none; transition:all 0.2s;">conversely</span>
-  <span class="grammar-tap-chip" onclick="COSY.selectGrammarChip(this)" style="background:#FFFDF9; border:1px solid #993C1D; padding:5px 12px; border-radius:20px; cursor:pointer; font-weight:600; color:#993C1D; font-size:0.85rem; user-select:none; transition:all 0.2s;">contrary</span>
-  <span class="grammar-tap-chip" onclick="COSY.selectGrammarChip(this)" style="background:#FFFDF9; border:1px solid #993C1D; padding:5px 12px; border-radius:20px; cursor:pointer; font-weight:600; color:#993C1D; font-size:0.85rem; user-select:none; transition:all 0.2s;">conversely</span>
+  <div class="round-body speaking-practice-body" style="display:block;">
+  <p class="round-instruction">Use the language in speech, not as a rule to analyse. Say your answer out loud, then make it longer.</p>
+  <div class="speaking-task-grid">
+  <div class="speaking-task-card"><strong>◎ First answer:</strong> <p>Talk for one minute about this topic. Give one example from your own life and explain why it matters to you.</p></div>
+  <div class="speaking-task-card"><strong>↻ Partner round:</strong> <p>Ask your partner the same question. Listen for one interesting phrase, then answer again with one new detail, one example, and one reason.</p></div>
+  <div class="speaking-task-card"><strong>↯ 30-second stretch:</strong> <p>Say three more sentences about your own life on this topic. Use the target language naturally, and keep going if you make a mistake.</p></div>
   </div>
   </div>
   </div>
@@ -106,7 +97,11 @@ lets_speak_together:
   note: |-
     <p class="round-note">Visual comparison: A calendar with 12 small orange dots (frequent short breaks) vs a calendar with one large green block (prolonged long break).</p>
     <div class="lst-grid" style="display:grid; grid-template-columns:1fr 1fr; gap:15px;">
-    <div class="lst-item" style="text-align:center;"><span style="font-size:2.5rem;">📅</span><div style="font-weight:600;">The Micro-Break Pattern (Frequency)
+    <div class="lst-item" style="text-align:center;"><span style="font-size:2.5rem;">▦</span><div style="font-weight:600;">The Micro-Break Pattern (Frequency)
+    </div>
+    </div>
+    <div class="lst-item" style="text-align:center;"><span style="font-size:2.5rem;">↺</span><div style="font-weight:600;">The Alternative</div></div>
+    </div>
 round_2:
   title: 'Round 2 : Disadvantages (A/B Ideas)'
   badge: Debate

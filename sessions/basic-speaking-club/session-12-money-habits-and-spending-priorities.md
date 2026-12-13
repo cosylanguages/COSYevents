@@ -5,7 +5,7 @@ breadcrumbs_current: 'Session 12: Money and Shops'
 club_tag: Basic Speaking Club
 date: 2 April 2027
 theme_class: theme-basic-speaking
-decorator_icon: 🌱
+decorator_icon: ❧
 duration: 60 minutes
 languages: English
 level: Beginner (A1)
@@ -189,7 +189,7 @@ Prices are numbers you already know. This session puts them to work at a shop co
 
 **By the end:** you can pay in a shop and ask about the price.
 
-**Grammar focus (target):** Would like + noun; polite requests — e.g. I would like a new card, please. Would you like to pay in cash?
+**Language to use in speech:** Would like + noun; polite requests — e.g. I would like a new card, please. Would you like to pay in cash?
 
 **Pronunciation:** Stress practice: MUN-ee, prighs, cheep. Say each word, then use it in a sentence.
 

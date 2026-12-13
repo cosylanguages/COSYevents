@@ -5,7 +5,7 @@ breadcrumbs_current: "Aspiration vs Inspiration (B1)"
 club_tag: "Mind Matters"
 date: "08 June 2026"
 theme_class: "theme-mind-inspiration"
-decorator_icon: "🎙️"
+decorator_icon: "◉"
 duration: "60 minutes"
 languages: "🇬🇧 🇫🇷 🇪🇸 🇮🇹 🇷🇺"
 level: "Intermediate (B1)"
@@ -79,9 +79,9 @@ round_1:
       personal: "★ What is your primary coping strategy when a project you poured your heart into receives criticism?"
 lets_speak_together:
   title: "Let's Speak Together"
-  note: '<p class="round-note">The Creative Pivot: Imagine you are advising a burnt-out artist who is struggling with severe creative blocks and productivity anxiety. Help them rebalance their creative process using at least one second conditional, one third conditional, and one mixed conditional.</p>'
+  note: '<p class="round-note">The Creative Pivot: Imagine you are advising a burnt-out artist who is struggling with severe creative blocks and productivity anxiety. Help them rebalance their creative process using real examples from your past, present, and imagined future.</p>'
 round_2:
-  title: "Round 2 : Conditional Scenarios"
+  title: "Round 2 : What Would You Do?"
   badge: "Dilemmas & Projections"
   instruction: "10 items required. Speculate, brainstorm, and share your personal opinions and ideas."
   items:

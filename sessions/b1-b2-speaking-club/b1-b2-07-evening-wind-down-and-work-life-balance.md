@@ -5,7 +5,7 @@ breadcrumbs_current: 'Session 7: Always-On Work & the Right to Disconnect'
 club_tag: B1–B2 Speaking Club
 date: 29 March 2027
 theme_class: theme-b1-b2-speaking
-decorator_icon: 🚀
+decorator_icon: ↗
 duration: 60 minutes
 languages: English
 level: Intermediate (B1–B2)
@@ -189,7 +189,7 @@ Imagine you have to negotiate an after-hours policy. Where do you start? Today, 
 
 **By the end:** you can discuss always-on work & the right to disconnect and manage "negotiate an after-hours policy" with reasons and examples.
 
-**Grammar focus (target):** Present perfect simple and continuous — e.g. The policy was negotiated by the team. She said she would review it.
+**Language to use in speech:** Present perfect simple and continuous — e.g. The policy was negotiated by the team. She said she would review it.
 
 **Pronunciation:** Stress practice: dee-kum-PRES, skreen tym, wynd down. Say each word, then use it in a sentence.
 

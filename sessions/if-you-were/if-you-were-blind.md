@@ -93,6 +93,8 @@ lets_speak_together:
                   <span style="font-size:2rem; display:block; margin-bottom:0.5rem;">📱</span>
                   <strong>the screen gaze</strong>
                   <p style="font-size:0.8rem; color:var(--muted); margin:0.5rem 0 0;">Forcing your layout to be translated into active screen-readers, text-to-speech audio streams, and virtual braille pins.</p>
+    </div>
+    </div>
 round_2:
   title: 'Round 2 : Speculative Analysis'
   badge: Projections
@@ -121,7 +123,7 @@ round_2:
 closing_html: |-
   <div class="round-block open" id="s-closing">
           <div class="round-header" style="background:#FAF7F2; border:1px solid var(--border);" onclick="COSY.toggleRound('s-closing')">
-            <span>🏁 Closing Circle : Mic Drop Rituals</span><span class="round-toggle">▲</span>
+            <span>▰ Closing Circle : Mic Drop Rituals</span><span class="round-toggle">▲</span>
           </div>
           <div class="round-body" style="display:block; padding:1.25rem;">
             <p><strong>1. The Adjective Anchor Sentence:</strong> Complete this phrase around the room: <br><em>"If I were blind, my physical life would feel... [one adjective] because..."</em></p>

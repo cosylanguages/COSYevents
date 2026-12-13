@@ -5,7 +5,7 @@ breadcrumbs_current: 'Session 2: Portfolio Careers, Precarity & the Future of Wo
 club_tag: C1–C2 Speaking Club
 date: 22 March 2027
 theme_class: theme-c1-c2-speaking
-decorator_icon: 🧠
+decorator_icon: ◈
 duration: 60 minutes
 languages: English
 level: Advanced (C1–C2)
@@ -109,7 +109,7 @@ rounds:
       - main: How far is a portfolio career liberating, and where does it become precarious? Take a position and use “precarity” and “portfolio career” to defend it.
         personal: What is the strongest counter-argument?
       - main: The model answer is “One could argue that a portfolio career trades security for autonomy, so its value depends on your safety net”. Rewrite it for a sceptical academic audience, keeping “remuneration”.
-        personal: 'What did you change: lexis, grammar, or tone?'
+        personal: Which words or tone did you change? Say the new version aloud.
       - main: Some people say “One could argue that a portfolio career trades security for autonomy, so its value depends on your safety net”. Use “autonomy” or “career capital” to challenge the claim, then qualify your challenge.
         personal: What evidence would you need?
       - main: Tell a short case study about “Portfolio Careers, Precarity & the Future of Work” using “downshifting”, “quiet ambition”, and “leverage”. End with a policy implication.
@@ -189,7 +189,7 @@ You have three clients, no single employer and no fixed office. Over six rounds,
 
 **By the end:** you can discuss portfolio careers, precarity & the future of work and lead "mediate a freelance contract dispute" with evidence and concession.
 
-**Grammar focus (target):** Cleft sentences: What matters is..., It is ... that... — e.g. What matters is not the contract but the precarity. It was the portfolio that exposed it.
+**Language to use in speech:** Cleft sentences: What matters is..., It is ... that... — e.g. What matters is not the contract but the precarity. It was the portfolio that exposed it.
 
 **Pronunciation:** Stress practice: pri-KAIR-i-tee, port-FOH-lee-oh kuh-REER, ri-myoo-nur-AY-shun. Say each word, then use it in a sentence.
 
@@ -234,7 +234,7 @@ Synonyms / antonyms: need = necessitate ≠ forgo · use = utilise ≠ squander 
 1. **Main:** How far is a portfolio career liberating, and where does it become precarious? Take a position and use “precarity” and “portfolio career” to defend it.
    **Personal:** What is the strongest counter-argument?
 2. **Main:** The model answer is “One could argue that a portfolio career trades security for autonomy, so its value depends on your safety net”. Rewrite it for a sceptical academic audience, keeping “remuneration”.
-   **Personal:** What did you change: lexis, grammar, or tone?
+   **Personal:** Which words or tone did you change? Say the new version aloud.
 3. **Main:** Some people say “One could argue that a portfolio career trades security for autonomy, so its value depends on your safety net”. Use “autonomy” or “career capital” to challenge the claim, then qualify your challenge.
    **Personal:** What evidence would you need?
 4. **Main:** Tell a short case study about “Portfolio Careers, Precarity & the Future of Work” using “downshifting”, “quiet ambition”, and “leverage”. End with a policy implication.

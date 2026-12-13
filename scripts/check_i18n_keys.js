@@ -80,4 +80,4 @@ if (problems.length) {
   process.exit(1);
 }
 
-console.log(`✅ i18n keys: ${used.size} keys used in markup, all present in ${LANGS.length} dictionaries.`);
+console.log(`✓ i18n keys: ${used.size} keys used in markup, all present in ${LANGS.length} dictionaries.`);

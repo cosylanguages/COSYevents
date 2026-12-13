@@ -1,20 +1,25 @@
 /* Basic Speaking Club Stylesheet */
 body.theme-basic-speaking,
 body.session-page {
-  --basic-speaking-theme-hero: linear-gradient(135deg, #0F6E56, #0A4737);
+  --basic-speaking-theme-hero: #0F6E56;
 }
 
 body.theme-basic-speaking .session-hero,
 body.session-page .session-hero {
-  background: var(--basic-speaking-theme-hero, linear-gradient(135deg, #0F6E56, #0A4737)) !important;
+  background: #0F6E56 !important;
 }
 
 /* Custom styles for Basic Speaking Club cards */
 .vocab-grid {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 10px;
-  margin: 15px 0;
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  grid-auto-rows: 1fr;
+  gap: 0.6rem;
+  margin: 1rem 0;
+  align-items: stretch;
+}
+@media (min-width: 900px) {
+  .vocab-grid { grid-template-columns: repeat(5, minmax(0, 1fr)); }
 }
 
 /* Card-style vocabulary used by the four level decks. These rules used to live
@@ -28,6 +33,7 @@ body.session-page .session-hero {
   display: flex;
   flex-direction: column;
   gap: 2px;
+  min-height: 100%;
 }
 
 .vocab-word {
@@ -52,6 +58,59 @@ body.session-page .session-hero {
   font-size: 0.78rem;
   font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
   color: var(--teal, #0F6E56);
+}
+
+.country-bank {
+  margin: 1rem 0;
+  padding: 1rem;
+  border: 1px solid var(--color-border, #e0e8e3);
+  border-radius: 12px;
+  background: var(--surface-color, #f8faf9);
+}
+
+.country-bank-title {
+  margin: 0;
+  font-weight: 700;
+  font-size: 1rem;
+  color: var(--color-primary-dark, #1c3b2b);
+  cursor: pointer;
+}
+
+.country-bank[open] .country-bank-title { margin-bottom: 0.35rem; }
+
+.country-bank-note {
+  margin: 0 0 0.75rem;
+  font-size: 0.82rem;
+  line-height: 1.45;
+  color: var(--ink-soft, #3d4a42);
+}
+
+.country-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+  gap: 0.5rem;
+}
+
+.country-card {
+  background: var(--color-background-soft, #f0f4f1);
+  border: 1px solid var(--color-border, #e0e8e3);
+  border-radius: 8px;
+  padding: 0.55rem 0.65rem;
+}
+
+.country-name {
+  display: block;
+  font-weight: 700;
+  font-size: 0.92rem;
+  color: var(--ink);
+}
+
+.country-meta {
+  display: block;
+  margin-top: 0.1rem;
+  font-size: 0.78rem;
+  line-height: 1.35;
+  color: var(--ink-soft, #3d4a42);
 }
 
 .vocab-pill {
@@ -82,12 +141,8 @@ body.session-page .session-hero {
   box-shadow: 0 2px 4px rgba(0,0,0,0.02);
 }
 
-html[data-theme="dark"] .frame-box { background-color: var(--cosy-color-surface-raised); }
-html[data-theme="dark"] .question-card {
-  background: var(--cosy-color-surface-raised);
-  border-color: var(--cosy-color-border);
-  color: var(--cosy-color-ink);
-}
+
+
 
 /* Session card components
    Lived inline on all 120 level decks as an identical 2.5 KB <style> block, so
@@ -204,4 +259,12 @@ html[data-theme="dark"] .question-card {
   font-size: 0.85rem;
   color: var(--muted, #5c6b63);
   margin-top: 0.5rem;
+}
+
+/* Speaking application box replaces the old grammar-lesson box. */
+.speaking-box .speaking-hint {
+  display: block;
+  margin-top: 0.45rem;
+  font-size: 0.8rem;
+  color: var(--muted, #5c6b63);
 }

@@ -5,7 +5,7 @@ breadcrumbs_current: 'Session 4: Care, Duty & the Family Contract'
 club_tag: B1–B2 Speaking Club
 date: 8 March 2027
 theme_class: theme-b1-b2-speaking
-decorator_icon: 🚀
+decorator_icon: ↗
 duration: 60 minutes
 languages: English
 level: Intermediate (B1–B2)
@@ -189,7 +189,7 @@ What would you say if you had to mediate a care dispute? By the end, you will di
 
 **By the end:** you can discuss care, duty & the family contract and manage "mediate a care dispute" with reasons and examples.
 
-**Grammar focus (target):** Relative clauses and discourse markers — e.g. If we share the care, we will cope. If I had more time, I would help more.
+**Language to use in speech:** Relative clauses and discourse markers — e.g. If we share the care, we will cope. If I had more time, I would help more.
 
 **Pronunciation:** Stress practice: KAIR-giv-ing, HOWS-hohld, ek-spek-TAY-shun. Say each word, then use it in a sentence.
 

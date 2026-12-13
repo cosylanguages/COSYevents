@@ -5,7 +5,7 @@ breadcrumbs_current: 'Session 2: Jobs, Hours & Remote Work'
 club_tag: A2 Speaking Club
 date: 22 January 2027
 theme_class: theme-a2-speaking
-decorator_icon: 🌿
+decorator_icon: ❧
 duration: 60 minutes
 languages: English
 level: Elementary (A2)
@@ -189,7 +189,7 @@ Imagine you have to interview for a weekend job. Where do you start? Over six ro
 
 **By the end:** you can handle "interview for a weekend job" and discuss jobs, hours & remote work in short turns.
 
-**Grammar focus (target):** Going to and will for plans and predictions — e.g. I am going to ask about the job this week. I think it will help.
+**Language to use in speech:** Going to and will for plans and predictions — e.g. I am going to ask about the job this week. I think it will help.
 
 **Pronunciation:** Stress practice: shift, SAL-uh-ree, OF-is. Say each word, then use it in a sentence.
 

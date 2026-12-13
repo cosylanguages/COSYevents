@@ -5,7 +5,7 @@ breadcrumbs_current: 'Session 20: Resilience, Stigma & the Politics of Mental He
 club_tag: C1–C2 Speaking Club
 date: 26 July 2027
 theme_class: theme-c1-c2-speaking
-decorator_icon: 🧠
+decorator_icon: ◈
 duration: 60 minutes
 languages: English
 level: Advanced (C1–C2)
@@ -109,7 +109,7 @@ rounds:
       - main: How can the language of resilience become a form of victim-blaming? Take a position and use “resilience” and “anxiety” to defend it.
         personal: What is the strongest counter-argument?
       - main: The model answer is “One could argue that resilience talk helps individuals cope but can excuse the structures that cause harm”. Rewrite it for a sceptical academic audience, keeping “therapy”.
-        personal: 'What did you change: lexis, grammar, or tone?'
+        personal: Which words or tone did you change? Say the new version aloud.
       - main: Some people say “One could argue that resilience talk helps individuals cope but can excuse the structures that cause harm”. Use “stigma” or “burnout” to challenge the claim, then qualify your challenge.
         personal: What evidence would you need?
       - main: Tell a short case study about “Resilience, Stigma & the Politics of Mental Health” using “mindfulness”, “support network”, and “emotional literacy”. End with a policy implication.
@@ -189,7 +189,7 @@ You are told to be resilient while the workload stays the same. This deck gives 
 
 **By the end:** you can discuss resilience, stigma & the politics of mental health and lead "mediate a return-to-work plan" with evidence and concession.
 
-**Grammar focus (target):** Cleft sentences: What matters is..., It is ... that... — e.g. The programme may well help, though it could conceivably hide the workload. Resilience tends to shift blame slowly.
+**Language to use in speech:** Cleft sentences: What matters is..., It is ... that... — e.g. The programme may well help, though it could conceivably hide the workload. Resilience tends to shift blame slowly.
 
 **Pronunciation:** Stress practice: ri-ZIL-yuns, ang-ZY-uh-tee, THER-uh-pee. Say each word, then use it in a sentence.
 
@@ -234,7 +234,7 @@ Synonyms / antonyms: need = necessitate ≠ forgo · use = utilise ≠ squander 
 1. **Main:** How can the language of resilience become a form of victim-blaming? Take a position and use “resilience” and “anxiety” to defend it.
    **Personal:** What is the strongest counter-argument?
 2. **Main:** The model answer is “One could argue that resilience talk helps individuals cope but can excuse the structures that cause harm”. Rewrite it for a sceptical academic audience, keeping “therapy”.
-   **Personal:** What did you change: lexis, grammar, or tone?
+   **Personal:** Which words or tone did you change? Say the new version aloud.
 3. **Main:** Some people say “One could argue that resilience talk helps individuals cope but can excuse the structures that cause harm”. Use “stigma” or “burnout” to challenge the claim, then qualify your challenge.
    **Personal:** What evidence would you need?
 4. **Main:** Tell a short case study about “Resilience, Stigma & the Politics of Mental Health” using “mindfulness”, “support network”, and “emotional literacy”. End with a policy implication.

@@ -5,7 +5,7 @@ breadcrumbs_current: 'Session 27: Finding Places'
 club_tag: Basic Speaking Club
 date: 16 July 2027
 theme_class: theme-basic-speaking
-decorator_icon: 🌱
+decorator_icon: ❧
 duration: 60 minutes
 languages: English
 level: Beginner (A1)
@@ -189,7 +189,7 @@ Left, right, straight, near, far: five words that turn a lost beginner into a pe
 
 **By the end:** you can ask for directions and find a place.
 
-**Grammar focus (target):** Will for plans and offers — e.g. I will ask for directions tomorrow. I will call you.
+**Language to use in speech:** Will for plans and offers — e.g. I will ask for directions tomorrow. I will call you.
 
 **Pronunciation:** Stress practice: map, left, right. Say each word, then use it in a sentence.
 

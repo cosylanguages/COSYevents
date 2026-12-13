@@ -5,7 +5,7 @@ breadcrumbs_current: 'Session 4: Family'
 club_tag: Basic Speaking Club
 date: 5 February 2027
 theme_class: theme-basic-speaking
-decorator_icon: 🌱
+decorator_icon: ❧
 duration: 60 minutes
 languages: English
 level: Beginner (A1)
@@ -189,7 +189,7 @@ Family words are personal, so this session runs on photos and short answers. Rou
 
 **By the end:** you can talk about your family and ask about a friend's family.
 
-**Grammar focus (target):** Past simple: was / were — e.g. Yesterday I was busy. My mother was at home.
+**Language to use in speech:** Past simple: was / were — e.g. Yesterday I was busy. My mother was at home.
 
 **Pronunciation:** Stress practice: MUTH-er, FAH-ther, SIS-ter. Say each word, then use it in a sentence.
 

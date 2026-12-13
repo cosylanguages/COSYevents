@@ -1,0 +1,834 @@
+{
+  "id": "debates",
+  "version": 1,
+  "title": "Da dibattere e vicino alla vita",
+  "subtitle": "Scegli una posizione e difendila con quanti più argomenti possibile",
+  "lang": "it",
+  "bands": [
+    "a1",
+    "a2",
+    "b1-b2",
+    "c1-c2"
+  ],
+  "task": {
+    "prep_seconds": 300,
+    "speak_seconds": 300,
+    "output": "spoken"
+  },
+  "rules": {
+    "research_allowed": true,
+    "ai_allowed": false
+  },
+  "prompts": [
+    {
+      "band": "a1",
+      "prompt": "Quale è meglio per te?",
+      "side_a": "Gatti",
+      "side_b": "Cani",
+      "follow_ups": [
+        "Perché la pensi così?"
+      ],
+      "structures": [
+        "comparativi",
+        "perché"
+      ],
+      "vocabulary": [
+        "animale domestico",
+        "amichevole",
+        "tranquillo"
+      ],
+      "id": "it:wheel-debates:a1:01",
+      "lang": "it"
+    },
+    {
+      "band": "a1",
+      "prompt": "Quale stagione ti piace di più?",
+      "side_a": "Estate",
+      "side_b": "Inverno",
+      "follow_ups": [
+        "Cosa fai in quella stagione?"
+      ],
+      "structures": [
+        "comparativi",
+        "come + sostantivo"
+      ],
+      "vocabulary": [
+        "caldo",
+        "freddo",
+        "vacanza"
+      ],
+      "id": "it:wheel-debates:a1:02",
+      "lang": "it"
+    },
+    {
+      "band": "a1",
+      "prompt": "Cos'è meglio la sera?",
+      "side_a": "Il tuo telefono",
+      "side_b": "Un libro",
+      "follow_ups": [
+        "Per quanto tempo lo usi?"
+      ],
+      "structures": [
+        "comparativi",
+        "presente semplice"
+      ],
+      "vocabulary": [
+        "schermo",
+        "storia",
+        "dormire"
+      ],
+      "id": "it:wheel-debates:a1:03",
+      "lang": "it"
+    },
+    {
+      "band": "a1",
+      "prompt": "Dove si vive meglio?",
+      "side_a": "La città",
+      "side_b": "Un piccolo villaggio",
+      "follow_ups": [
+        "Cosa c'è da fare?"
+      ],
+      "structures": [
+        "c'è/ci sono",
+        "comparativi"
+      ],
+      "vocabulary": [
+        "occupato",
+        "tranquillo",
+        "negozio"
+      ],
+      "id": "it:wheel-debates:a1:04",
+      "lang": "it"
+    },
+    {
+      "band": "a1",
+      "prompt": "Quale colazione è migliore?",
+      "side_a": "Qualcosa di dolce",
+      "side_b": "Qualcosa di saporito",
+      "follow_ups": [
+        "Cosa mangi nel fine settimana?"
+      ],
+      "structures": [
+        "vocabolario alimentare",
+        "comparativi"
+      ],
+      "vocabulary": [
+        "dolce",
+        "salato",
+        "colazione"
+      ],
+      "id": "it:wheel-debates:a1:05",
+      "lang": "it"
+    },
+    {
+      "band": "a1",
+      "prompt": "Quando sei al meglio?",
+      "side_a": "Al mattino",
+      "side_b": "Di notte",
+      "follow_ups": [
+        "A che ora ti alzi?"
+      ],
+      "structures": [
+        "espressioni del tempo",
+        "presente semplice"
+      ],
+      "vocabulary": [
+        "presto",
+        "tardi",
+        "energia"
+      ],
+      "id": "it:wheel-debates:a1:06",
+      "lang": "it"
+    },
+    {
+      "band": "a1",
+      "prompt": "Cos'è più divertente?",
+      "side_a": "televisione",
+      "side_b": "Giochi per computer",
+      "follow_ups": [
+        "Con chi giochi o guardi?"
+      ],
+      "structures": [
+        "comparativi",
+        "presente semplice"
+      ],
+      "vocabulary": [
+        "guardare",
+        "giocare",
+        "divertimento"
+      ],
+      "id": "it:wheel-debates:a1:07",
+      "lang": "it"
+    },
+    {
+      "band": "a1",
+      "prompt": "Come ti muovi nella tua città?",
+      "side_a": "In bicicletta",
+      "side_b": "In autobus",
+      "follow_ups": [
+        "Quanto tempo ci vuole?"
+      ],
+      "structures": [
+        "vocabolario dei trasporti",
+        "da + sostantivo"
+      ],
+      "vocabulary": [
+        "bicicletta",
+        "autobus",
+        "veloce"
+      ],
+      "id": "it:wheel-debates:a1:08",
+      "lang": "it"
+    },
+    {
+      "band": "a1",
+      "prompt": "Qual è la cena migliore?",
+      "side_a": "Pizza",
+      "side_b": "Un hamburger",
+      "follow_ups": [
+        "Cosa ci metti sopra?"
+      ],
+      "structures": [
+        "aggettivi alimentari",
+        "comparativi"
+      ],
+      "vocabulary": [
+        "formaggio",
+        "insalata",
+        "gustoso"
+      ],
+      "id": "it:wheel-debates:a1:09",
+      "lang": "it"
+    },
+    {
+      "band": "a1",
+      "prompt": "Dove preferiresti trascorrere una giornata?",
+      "side_a": "La spiaggia",
+      "side_b": "Le montagne",
+      "follow_ups": [
+        "Con chi andresti?"
+      ],
+      "structures": [
+        "preferirei",
+        "comparativi"
+      ],
+      "vocabulary": [
+        "mare",
+        "camminare",
+        "sole"
+      ],
+      "id": "it:wheel-debates:a1:10",
+      "lang": "it"
+    },
+    {
+      "band": "a2",
+      "prompt": "Dove preferisci fare acquisti?",
+      "side_a": "In linea",
+      "side_b": "In un negozio",
+      "follow_ups": [
+        "Cosa non compri mai online?"
+      ],
+      "structures": [
+        "preferisco/preferirei",
+        "comparativi"
+      ],
+      "vocabulary": [
+        "consegna",
+        "provare",
+        "prezzo"
+      ],
+      "id": "it:wheel-debates:a2:11",
+      "lang": "it"
+    },
+    {
+      "band": "a2",
+      "prompt": "Cosa è meglio per gli studenti?",
+      "side_a": "Compiti a casa",
+      "side_b": "Nessun compito",
+      "follow_ups": [
+        "Quanti compiti sono troppi?"
+      ],
+      "structures": [
+        "frasi di opinione",
+        "dovrebbe"
+      ],
+      "vocabulary": [
+        "pratica",
+        "tempo libero",
+        "stanco"
+      ],
+      "id": "it:wheel-debates:a2:12",
+      "lang": "it"
+    },
+    {
+      "band": "a2",
+      "prompt": "Cosa è meglio dopo la scuola?",
+      "side_a": "Vivere con i tuoi genitori",
+      "side_b": "Vivere da solo",
+      "follow_ups": [
+        "Qual è la parte più difficile?"
+      ],
+      "structures": [
+        "comparativi",
+        "presente semplice"
+      ],
+      "vocabulary": [
+        "affitto",
+        "indipendente",
+        "aiuto"
+      ],
+      "id": "it:wheel-debates:a2:13",
+      "lang": "it"
+    },
+    {
+      "band": "a2",
+      "prompt": "Come dovrebbero spostarsi le persone nelle città?",
+      "side_a": "In macchina",
+      "side_b": "Con i mezzi pubblici",
+      "follow_ups": [
+        "Com'è la tua città?"
+      ],
+      "structures": [
+        "trasporto",
+        "modali"
+      ],
+      "vocabulary": [
+        "traffico",
+        "economico",
+        "confortevole"
+      ],
+      "id": "it:wheel-debates:a2:14",
+      "lang": "it"
+    },
+    {
+      "band": "a2",
+      "prompt": "Quale è meglio leggere?",
+      "side_a": "Libri di carta",
+      "side_b": "E-book",
+      "follow_ups": [
+        "Leggi a letto?"
+      ],
+      "structures": [
+        "comparativi",
+        "presente semplice"
+      ],
+      "vocabulary": [
+        "schermo",
+        "carta",
+        "luce"
+      ],
+      "id": "it:wheel-debates:a2:15",
+      "lang": "it"
+    },
+    {
+      "band": "a2",
+      "prompt": "Cosa c'è di meglio in una giornata impegnativa?",
+      "side_a": "Cucinare a casa",
+      "side_b": "Cibo da asporto",
+      "follow_ups": [
+        "Cosa ordini di solito?"
+      ],
+      "structures": [
+        "presente semplice",
+        "frequenza"
+      ],
+      "vocabulary": [
+        "ricetta",
+        "ordine",
+        "sano"
+      ],
+      "id": "it:wheel-debates:a2:16",
+      "lang": "it"
+    },
+    {
+      "band": "a2",
+      "prompt": "Cosa preferisci al lavoro o a scuola?",
+      "side_a": "Lavoro di gruppo",
+      "side_b": "Lavorare da solo",
+      "follow_ups": [
+        "Cosa c'è di difficile in ciascuno?"
+      ],
+      "structures": [
+        "comparativi",
+        "verbi di preferenza"
+      ],
+      "vocabulary": [
+        "squadra",
+        "condividere",
+        "tranquillo"
+      ],
+      "id": "it:wheel-debates:a2:17",
+      "lang": "it"
+    },
+    {
+      "band": "a2",
+      "prompt": "Cosa è meglio per la tua salute?",
+      "side_a": "Uno sport",
+      "side_b": "La palestra",
+      "follow_ups": [
+        "Quanto spesso lo fai?"
+      ],
+      "structures": [
+        "presente semplice",
+        "avverbi di frequenza"
+      ],
+      "vocabulary": [
+        "adattarsi",
+        "forte",
+        "routine"
+      ],
+      "id": "it:wheel-debates:a2:18",
+      "lang": "it"
+    },
+    {
+      "band": "a2",
+      "prompt": "Cosa dovrebbero avere le scuole?",
+      "side_a": "Un'uniforme scolastica",
+      "side_b": "I tuoi vestiti",
+      "follow_ups": [
+        "Cosa indossi adesso?"
+      ],
+      "structures": [
+        "dovrebbe",
+        "opinione"
+      ],
+      "vocabulary": [
+        "uniforme",
+        "confortevole",
+        "costoso"
+      ],
+      "id": "it:wheel-debates:a2:19",
+      "lang": "it"
+    },
+    {
+      "band": "a2",
+      "prompt": "Cosa è più utile oggi?",
+      "side_a": "Un videoblog",
+      "side_b": "Un blog scritto",
+      "follow_ups": [
+        "Quale guardi o leggi?"
+      ],
+      "structures": [
+        "comparativi",
+        "vocabolario mediatico"
+      ],
+      "vocabulary": [
+        "guardare",
+        "leggere",
+        "iscriviti"
+      ],
+      "id": "it:wheel-debates:a2:20",
+      "lang": "it"
+    },
+    {
+      "band": "b1-b2",
+      "prompt": "Dove il lavoro è più produttivo?",
+      "side_a": "Lavoro a distanza",
+      "side_b": "L'ufficio",
+      "follow_ups": [
+        "Come dovrebbe essere la tua settimana ideale?",
+        "Quali lavori non possono essere remoti?"
+      ],
+      "structures": [
+        "comparativi",
+        "modalità dell'obbligazione"
+      ],
+      "vocabulary": [
+        "pendolarismo",
+        "messa a fuoco",
+        "collaborazione"
+      ],
+      "id": "it:wheel-debates:b1-b2:21",
+      "lang": "it"
+    },
+    {
+      "band": "b1-b2",
+      "prompt": "Cosa è meglio per le amicizie?",
+      "side_a": "Mezzi sociali",
+      "side_b": "Incontro faccia a faccia",
+      "follow_ups": [
+        "È cambiato per te in dieci anni?"
+      ],
+      "structures": [
+        "presente perfetto",
+        "comparativi"
+      ],
+      "vocabulary": [
+        "mantenere",
+        "superficiale",
+        "presenza"
+      ],
+      "id": "it:wheel-debates:b1-b2:22",
+      "lang": "it"
+    },
+    {
+      "band": "b1-b2",
+      "prompt": "Qual è la scelta migliore dopo la scuola?",
+      "side_a": "Un anno sabbatico",
+      "side_b": "Direttamente all'università",
+      "follow_ups": [
+        "Cosa diresti a te stesso più giovane?"
+      ],
+      "structures": [
+        "condizionali",
+        "modalità di consulenza"
+      ],
+      "vocabulary": [
+        "maturità",
+        "slancio",
+        "esperienza"
+      ],
+      "id": "it:wheel-debates:b1-b2:23",
+      "lang": "it"
+    },
+    {
+      "band": "b1-b2",
+      "prompt": "Chi insegna meglio le lingue?",
+      "side_a": "Un tutor di intelligenza artificiale",
+      "side_b": "Un insegnante umano",
+      "follow_ups": [
+        "Dove fallisce ciascuno?",
+        "Pagheresti per entrambi?"
+      ],
+      "structures": [
+        "comparativi",
+        "speculazione"
+      ],
+      "vocabulary": [
+        "feedback",
+        "pazienza",
+        "sfumatura"
+      ],
+      "id": "it:wheel-debates:b1-b2:24",
+      "lang": "it"
+    },
+    {
+      "band": "b1-b2",
+      "prompt": "Come dovrebbero essere pagati i trasporti urbani?",
+      "side_a": "Trasporto pubblico gratuito",
+      "side_b": "Biglietti e tariffe",
+      "follow_ups": [
+        "Chi dovrebbe pagare invece?",
+        "Cosa cambierebbe nella tua città?"
+      ],
+      "structures": [
+        "condizionali",
+        "passivo"
+      ],
+      "vocabulary": [
+        "sussidio",
+        "congestione",
+        "entrate"
+      ],
+      "id": "it:wheel-debates:b1-b2:25",
+      "lang": "it"
+    },
+    {
+      "band": "b1-b2",
+      "prompt": "Quale misura l’apprendimento migliore?",
+      "side_a": "Esami",
+      "side_b": "Corsi",
+      "follow_ups": [
+        "Quale preferisci a scuola?"
+      ],
+      "structures": [
+        "comparativi",
+        "voce passiva"
+      ],
+      "vocabulary": [
+        "valutazione",
+        "pressione",
+        "scadenza"
+      ],
+      "id": "it:wheel-debates:b1-b2:26",
+      "lang": "it"
+    },
+    {
+      "band": "b1-b2",
+      "prompt": "Dove preferiresti vivere?",
+      "side_a": "Una grande città",
+      "side_b": "La campagna",
+      "follow_ups": [
+        "Cosa ti mancherebbe?",
+        "Cosa guadagneresti?"
+      ],
+      "structures": [
+        "preferirei",
+        "concessione"
+      ],
+      "vocabulary": [
+        "opportunità",
+        "spazio",
+        "isolamento"
+      ],
+      "id": "it:wheel-debates:b1-b2:27",
+      "lang": "it"
+    },
+    {
+      "band": "b1-b2",
+      "prompt": "Come dovrebbero essere guardati i film?",
+      "side_a": "Streaming a casa",
+      "side_b": "Al cinema",
+      "follow_ups": [
+        "Qual è stato l'ultimo film che hai visto?"
+      ],
+      "structures": [
+        "comparativi",
+        "passato semplice"
+      ],
+      "vocabulary": [
+        "schermo",
+        "atmosfera",
+        "rilascio"
+      ],
+      "id": "it:wheel-debates:b1-b2:28",
+      "lang": "it"
+    },
+    {
+      "band": "b1-b2",
+      "prompt": "Come dovremmo pagare?",
+      "side_a": "Senza contanti",
+      "side_b": "Contanti",
+      "follow_ups": [
+        "Chi è rimasto indietro?",
+        "Cosa usi di più?"
+      ],
+      "structures": [
+        "modali",
+        "passivo"
+      ],
+      "vocabulary": [
+        "conveniente",
+        "tracciabile",
+        "escluso"
+      ],
+      "id": "it:wheel-debates:b1-b2:29",
+      "lang": "it"
+    },
+    {
+      "band": "b1-b2",
+      "prompt": "Come si impara meglio una lingua?",
+      "side_a": "Studiare la grammatica",
+      "side_b": "Immersione",
+      "follow_ups": [
+        "Cosa ha funzionato per te?",
+        "Puoi combinarli?"
+      ],
+      "structures": [
+        "comparativi",
+        "presente perfetto"
+      ],
+      "vocabulary": [
+        "precisione",
+        "fluidità",
+        "esposizione"
+      ],
+      "id": "it:wheel-debates:b1-b2:30",
+      "lang": "it"
+    },
+    {
+      "band": "c1-c2",
+      "prompt": "Qual è la rete di sicurezza più giusta?",
+      "side_a": "Reddito di base universale",
+      "side_b": "Welfare basato sul reddito",
+      "follow_ups": [
+        "Chi guadagna e chi perde?",
+        "Cosa piloteresti per primo?"
+      ],
+      "structures": [
+        "condizionali",
+        "nominalizzazione"
+      ],
+      "vocabulary": [
+        "universale",
+        "mirato",
+        "incentivo"
+      ],
+      "id": "it:wheel-debates:c1-c2:31",
+      "lang": "it"
+    },
+    {
+      "band": "c1-c2",
+      "prompt": "Come dovrebbero essere gestite le frontiere?",
+      "side_a": "Confini aperti",
+      "side_b": "Migrazione gestita",
+      "follow_ups": [
+        "Cosa cambierebbe tra dieci anni?"
+      ],
+      "structures": [
+        "modali",
+        "concessione"
+      ],
+      "vocabulary": [
+        "sovranità",
+        "lavoro",
+        "integrazione"
+      ],
+      "id": "it:wheel-debates:c1-c2:32",
+      "lang": "it"
+    },
+    {
+      "band": "c1-c2",
+      "prompt": "Chi dovrebbe decidere cosa leggere?",
+      "side_a": "Feed algoritmici",
+      "side_b": "Editori umani",
+      "follow_ups": [
+        "Di quale ti fidi di più e perché?"
+      ],
+      "structures": [
+        "passivo",
+        "copertura"
+      ],
+      "vocabulary": [
+        "cura",
+        "pregiudizio",
+        "raggiungere"
+      ],
+      "id": "it:wheel-debates:c1-c2:33",
+      "lang": "it"
+    },
+    {
+      "band": "c1-c2",
+      "prompt": "Quale settimana lavorativa è migliore?",
+      "side_a": "Quattro giorni",
+      "side_b": "Cinque giorni",
+      "follow_ups": [
+        "La produzione diminuirebbe davvero?",
+        "A chi farebbe male?"
+      ],
+      "structures": [
+        "condizionali",
+        "comparativi"
+      ],
+      "vocabulary": [
+        "produttività",
+        "esaurimento",
+        "salario"
+      ],
+      "id": "it:wheel-debates:c1-c2:34",
+      "lang": "it"
+    },
+    {
+      "band": "c1-c2",
+      "prompt": "Quale principio dovrebbe guidare le ricompense?",
+      "side_a": "Meritocrazia",
+      "side_b": "Parità di risultato",
+      "follow_ups": [
+        "Cosa misura effettivamente il merito?"
+      ],
+      "structures": [
+        "nominalizzazione",
+        "contrasto"
+      ],
+      "vocabulary": [
+        "merito",
+        "equità",
+        "vantaggio"
+      ],
+      "id": "it:wheel-debates:c1-c2:35",
+      "lang": "it"
+    },
+    {
+      "band": "c1-c2",
+      "prompt": "Dove dovrebbero andare i soldi legati all’energia?",
+      "side_a": "Nucleare",
+      "side_b": "Rinnovabili",
+      "follow_ups": [
+        "E che dire dei rifiuti e dello stoccaggio?",
+        "Cosa è politicamente possibile?"
+      ],
+      "structures": [
+        "modalità di speculazione",
+        "passivo"
+      ],
+      "vocabulary": [
+        "carico di base",
+        "intermittente",
+        "rischio"
+      ],
+      "id": "it:wheel-debates:c1-c2:36",
+      "lang": "it"
+    },
+    {
+      "band": "c1-c2",
+      "prompt": "Quale scambi?",
+      "side_a": "Privacy",
+      "side_b": "Sicurezza",
+      "follow_ups": [
+        "Dov'è la linea per te?"
+      ],
+      "structures": [
+        "condizionali",
+        "concessione"
+      ],
+      "vocabulary": [
+        "sorveglianza",
+        "crittografia",
+        "consenso"
+      ],
+      "id": "it:wheel-debates:c1-c2:37",
+      "lang": "it"
+    },
+    {
+      "band": "c1-c2",
+      "prompt": "Come dovrebbe essere limitata la parola?",
+      "side_a": "Annulla la cultura",
+      "side_b": "Libertà di parola assoluta",
+      "follow_ups": [
+        "Chi decide il limite?",
+        "E il danno?"
+      ],
+      "structures": [
+        "modali",
+        "passivo"
+      ],
+      "vocabulary": [
+        "responsabilità",
+        "censura",
+        "danno"
+      ],
+      "id": "it:wheel-debates:c1-c2:38",
+      "lang": "it"
+    },
+    {
+      "band": "c1-c2",
+      "prompt": "Dove dovrebbero andare i soldi pubblici?",
+      "side_a": "Esplorazione dello spazio",
+      "side_b": "Esplorazione dell'oceano",
+      "follow_ups": [
+        "Cosa ci ha dato ciascuno?"
+      ],
+      "structures": [
+        "presente perfetto",
+        "comparativi"
+      ],
+      "vocabulary": [
+        "frontiera",
+        "clima",
+        "scoperta"
+      ],
+      "id": "it:wheel-debates:c1-c2:39",
+      "lang": "it"
+    },
+    {
+      "band": "c1-c2",
+      "prompt": "Come dovrebbero le università ammettere gli studenti?",
+      "side_a": "Test standardizzati",
+      "side_b": "Ammissioni olistiche",
+      "follow_ups": [
+        "Quale prevede meglio il successo?"
+      ],
+      "structures": [
+        "passivo",
+        "copertura"
+      ],
+      "vocabulary": [
+        "attitudine",
+        "contesto",
+        "equità"
+      ],
+      "id": "it:wheel-debates:c1-c2:40",
+      "lang": "it"
+    }
+  ]
+}

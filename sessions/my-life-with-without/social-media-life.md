@@ -12,7 +12,7 @@ level: Intermediate (B1)
 hero_background: 'linear-gradient(135deg, #f39c12, #7e5109);'
 description: <p>Social media has fundamentally rewired our social interactions, offering unprecedented connectivity while simultaneously introducing new psychological pressures. This session explores the balance between the digital world and real-life experiences, focusing on the impact of constant scrolling and online comparison on our mental health. We will imagine what our lives might look like if we returned to a pre-digital social landscape and how we can maintain an authentic identity in an algorithmic age.</p>
 life_ledger:
-  title: '⚖️ Dual-Perspective Balance Sheet: Social Media'
+  title: '⚖︎ Dual-Perspective Balance Sheet: Social Media'
   with_title: Presence (With)
   with_content: • Immediate global connectivity, real-time news, and community building.<br>• Instant platform for self-expression, branding, and professional promotion.<br>• Algorithmic distraction, compulsive scrolling, and unhealthy social comparison.
   without_title: Absence (Without)
@@ -83,6 +83,10 @@ lets_speak_together:
   note: |-
     <div class="lst-grid" style="display:grid; grid-template-columns:1fr 1fr; gap:15px;">
     <div class="lst-item" style="text-align:center;"><span style="font-size:2.5rem;">📱</span><div style="font-weight:600;">The Algorithmic Grid (With)
+    </div>
+    </div>
+    <div class="lst-item" style="text-align:center;"><span style="font-size:2.5rem;">↺</span><div style="font-weight:600;">The Alternative</div></div>
+    </div>
 round_2:
   title: 'Round 2 : My Life Without Social Media'
   badge: Speculative Adaptation

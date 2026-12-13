@@ -33,8 +33,8 @@ function esc(str) {
 }
 
 function vocabularySection(html) {
-  const start = html.indexOf('🎬 Session Vocabulary');
-  const end = html.indexOf('🎥 Film Analysis Structure');
+  const start = html.indexOf('Session Vocabulary');
+  const end = html.indexOf('Film Analysis Structure');
   if (start < 0 || end < 0 || end <= start) return null;
   return html.slice(start, end);
 }

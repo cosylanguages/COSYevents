@@ -21,15 +21,15 @@ This matches CEFR A1 expectations: learners should be able to interact simply, a
 ### COSYlanguages Beginner Teacher Identity
 
 A COSYlanguages teacher is NOT:
-- ❌ A grammar lecturer
-- ❌ A vocabulary translator
-- ❌ A mistake hunter
+- ✕ A grammar lecturer
+- ✕ A vocabulary translator
+- ✕ A mistake hunter
 
 A COSYlanguages teacher IS:
-- ✅ A conversation architect
-- ✅ A confidence builder
-- ✅ A language coach
-- ✅ A facilitator of communication
+- ✓ A conversation architect
+- ✓ A confidence builder
+- ✓ A language coach
+- ✓ A facilitator of communication
 
 ---
 
@@ -229,7 +229,7 @@ A1 decks can be used without a teacher; A2, B1–B2 and C1–C2 are teacher-led.
 
 ### Audio
 
-Tap 🔊 next to a word, question, model or grammar example to hear it. The browser reads the text aloud. If audio is unavailable, use the respelling in the vocabulary grid.
+Tap ♪ next to a word, question, model or grammar example to hear it. The browser reads the text aloud. If audio is unavailable, use the respelling in the vocabulary grid.
 
 ### Feedback and progress
 

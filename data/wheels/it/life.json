@@ -1,0 +1,840 @@
+{
+  "id": "life",
+  "version": 1,
+  "title": "La mia vita con / senza",
+  "subtitle": "Due vite, una scelta: schierarsi e difenderla",
+  "lang": "it",
+  "bands": [
+    "a1",
+    "a2",
+    "b1-b2",
+    "c1-c2"
+  ],
+  "task": {
+    "prep_seconds": 300,
+    "speak_seconds": 300,
+    "output": "spoken"
+  },
+  "rules": {
+    "research_allowed": true,
+    "ai_allowed": false
+  },
+  "prompts": [
+    {
+      "band": "a1",
+      "prompt": "La vita con un animale domestico o la vita senza di esso? Scegli e difendi la tua scelta.",
+      "side_a": "Con un animale domestico",
+      "side_b": "Senza un animale domestico",
+      "follow_ups": [
+        "Quale animale sceglieresti?"
+      ],
+      "structures": [
+        "comparativi",
+        "lo farebbe"
+      ],
+      "vocabulary": [
+        "animale domestico",
+        "animale",
+        "casa"
+      ],
+      "id": "it:wheel-life:a1:01",
+      "lang": "it"
+    },
+    {
+      "band": "a1",
+      "prompt": "Vita con un'auto o vita senza? Scegli e difendi la tua scelta.",
+      "side_a": "Con una macchina",
+      "side_b": "Senza macchina",
+      "follow_ups": [
+        "Come viaggi adesso?"
+      ],
+      "structures": [
+        "presente semplice",
+        "comparativi"
+      ],
+      "vocabulary": [
+        "macchina",
+        "autobus",
+        "guidare"
+      ],
+      "id": "it:wheel-life:a1:02",
+      "lang": "it"
+    },
+    {
+      "band": "a1",
+      "prompt": "La vita con il telefono o la vita senza? Scegli e difendi la tua scelta.",
+      "side_a": "Con un telefono",
+      "side_b": "Senza telefono",
+      "follow_ups": [
+        "Quante ore al giorno lo usi?"
+      ],
+      "structures": [
+        "avverbi di frequenza"
+      ],
+      "vocabulary": [
+        "telefono",
+        "chiamare",
+        "schermo"
+      ],
+      "id": "it:wheel-life:a1:03",
+      "lang": "it"
+    },
+    {
+      "band": "a1",
+      "prompt": "Vita con un giardino o vita senza? Scegli e difendi la tua scelta.",
+      "side_a": "Con giardino",
+      "side_b": "Senza giardino",
+      "follow_ups": [
+        "Ti piacciono le piante?"
+      ],
+      "structures": [
+        "c'è/ci sono"
+      ],
+      "vocabulary": [
+        "giardino",
+        "pianta",
+        "fuori"
+      ],
+      "id": "it:wheel-life:a1:04",
+      "lang": "it"
+    },
+    {
+      "band": "a1",
+      "prompt": "La vita con fratelli e sorelle o la vita senza di essi? Scegli e difendi la tua scelta.",
+      "side_a": "Con fratelli e sorelle",
+      "side_b": "Senza fratelli e sorelle",
+      "follow_ups": [
+        "Sei il più grande o il più giovane?"
+      ],
+      "structures": [
+        "passato semplice",
+        "parole di famiglia"
+      ],
+      "vocabulary": [
+        "fratello",
+        "sorella",
+        "famiglia"
+      ],
+      "id": "it:wheel-life:a1:05",
+      "lang": "it"
+    },
+    {
+      "band": "a1",
+      "prompt": "Vita con un lavoro o vita senza? Scegli e difendi la tua scelta.",
+      "side_a": "Con un lavoro",
+      "side_b": "Senza lavoro",
+      "follow_ups": [
+        "Che lavoro ti piacerebbe?"
+      ],
+      "structures": [
+        "presente semplice",
+        "voglio"
+      ],
+      "vocabulary": [
+        "lavoro",
+        "lavoro",
+        "soldi"
+      ],
+      "id": "it:wheel-life:a1:06",
+      "lang": "it"
+    },
+    {
+      "band": "a1",
+      "prompt": "Vita con la bicicletta o vita senza? Scegli e difendi la tua scelta.",
+      "side_a": "Con una bicicletta",
+      "side_b": "Senza bicicletta",
+      "follow_ups": [
+        "Vai in bicicletta?"
+      ],
+      "structures": [
+        "presente semplice"
+      ],
+      "vocabulary": [
+        "bicicletta",
+        "cavalcare",
+        "città"
+      ],
+      "id": "it:wheel-life:a1:07",
+      "lang": "it"
+    },
+    {
+      "band": "a1",
+      "prompt": "La vita con la TV o la vita senza? Scegli e difendi la tua scelta.",
+      "side_a": "Con un televisore",
+      "side_b": "Senza televisore",
+      "follow_ups": [
+        "Cosa guardi?"
+      ],
+      "structures": [
+        "presente semplice"
+      ],
+      "vocabulary": [
+        "guardare",
+        "pellicola",
+        "notizie"
+      ],
+      "id": "it:wheel-life:a1:08",
+      "lang": "it"
+    },
+    {
+      "band": "a1",
+      "prompt": "La vita con un migliore amico o la vita senza di esso? Scegli e difendi la tua scelta.",
+      "side_a": "Con un migliore amico",
+      "side_b": "Senza un migliore amico",
+      "follow_ups": [
+        "Da quanto tempo li conosci?"
+      ],
+      "structures": [
+        "presente perfetto"
+      ],
+      "vocabulary": [
+        "amico",
+        "insieme",
+        "parlare"
+      ],
+      "id": "it:wheel-life:a1:09",
+      "lang": "it"
+    },
+    {
+      "band": "a1",
+      "prompt": "La vita con un computer o la vita senza di esso? Scegli e difendi la tua scelta.",
+      "side_a": "Con un computer",
+      "side_b": "Senza computer",
+      "follow_ups": [
+        "Per cosa lo usi?"
+      ],
+      "structures": [
+        "presente semplice",
+        "per + -ing"
+      ],
+      "vocabulary": [
+        "computer",
+        "lavoro",
+        "internet"
+      ],
+      "id": "it:wheel-life:a1:10",
+      "lang": "it"
+    },
+    {
+      "band": "a2",
+      "prompt": "La vita con i social media o la vita senza di essi? Scegli e difendi la tua scelta.",
+      "side_a": "Con i social",
+      "side_b": "Senza social",
+      "follow_ups": [
+        "Quale app usi di più?",
+        "Come cambierebbe la tua settimana?"
+      ],
+      "structures": [
+        "condizionali",
+        "comparativi"
+      ],
+      "vocabulary": [
+        "posta",
+        "seguire",
+        "non in linea"
+      ],
+      "id": "it:wheel-life:a2:11",
+      "lang": "it"
+    },
+    {
+      "band": "a2",
+      "prompt": "La vita con l'auto in città o la vita senza? Scegli e difendi la tua scelta.",
+      "side_a": "Con un'auto in città",
+      "side_b": "Senza macchina in città",
+      "follow_ups": [
+        "Com'è il parcheggio dove vivi?"
+      ],
+      "structures": [
+        "c'è",
+        "comparativi"
+      ],
+      "vocabulary": [
+        "traffico",
+        "parcheggio",
+        "camminare"
+      ],
+      "id": "it:wheel-life:a2:12",
+      "lang": "it"
+    },
+    {
+      "band": "a2",
+      "prompt": "La vita con una laurea o la vita senza? Scegli e difendi la tua scelta.",
+      "side_a": "Con un titolo universitario",
+      "side_b": "Senza titolo universitario",
+      "follow_ups": [
+        "Cosa studieresti?"
+      ],
+      "structures": [
+        "lo farebbe",
+        "presente semplice"
+      ],
+      "vocabulary": [
+        "grado",
+        "studiare",
+        "carriera"
+      ],
+      "id": "it:wheel-life:a2:13",
+      "lang": "it"
+    },
+    {
+      "band": "a2",
+      "prompt": "Vita con un animale domestico in un piccolo appartamento o vita senza? Scegli e difendi la tua scelta.",
+      "side_a": "Con un animale domestico in un piccolo appartamento",
+      "side_b": "Senza animale domestico in un piccolo appartamento",
+      "follow_ups": [
+        "È giusto nei confronti dell'animale?"
+      ],
+      "structures": [
+        "modali",
+        "comparativi"
+      ],
+      "vocabulary": [
+        "piatto",
+        "spazio",
+        "camminare"
+      ],
+      "id": "it:wheel-life:a2:14",
+      "lang": "it"
+    },
+    {
+      "band": "a2",
+      "prompt": "Vita con il caffè o vita senza? Scegli e difendi la tua scelta.",
+      "side_a": "Con il caffè",
+      "side_b": "Senza caffè",
+      "follow_ups": [
+        "Cosa bevi la mattina?"
+      ],
+      "structures": [
+        "presente semplice",
+        "frequenza"
+      ],
+      "vocabulary": [
+        "caffè",
+        "mattina",
+        "energia"
+      ],
+      "id": "it:wheel-life:a2:15",
+      "lang": "it"
+    },
+    {
+      "band": "a2",
+      "prompt": "Vita con una vacanza ogni anno o vita senza? Scegli e difendi la tua scelta.",
+      "side_a": "Con una vacanza ogni anno",
+      "side_b": "Senza una vacanza ogni anno",
+      "follow_ups": [
+        "Dove andresti?"
+      ],
+      "structures": [
+        "lo farebbe",
+        "presente semplice"
+      ],
+      "vocabulary": [
+        "vacanza",
+        "viaggio",
+        "riposare"
+      ],
+      "id": "it:wheel-life:a2:16",
+      "lang": "it"
+    },
+    {
+      "band": "a2",
+      "prompt": "La vita con una grande famiglia o la vita senza di essa? Scegli e difendi la tua scelta.",
+      "side_a": "Con una grande famiglia",
+      "side_b": "Senza una grande famiglia",
+      "follow_ups": [
+        "Quante persone ci sono nella tua famiglia?"
+      ],
+      "structures": [
+        "ci sono",
+        "comparativi"
+      ],
+      "vocabulary": [
+        "famiglia",
+        "rumore",
+        "aiuto"
+      ],
+      "id": "it:wheel-life:a2:17",
+      "lang": "it"
+    },
+    {
+      "band": "a2",
+      "prompt": "La vita vivendo da soli o la vita senza? Scegli e difendi la tua scelta.",
+      "side_a": "Con vivere da solo",
+      "side_b": "Senza vivere da soli",
+      "follow_ups": [
+        "Cosa sarebbe difficile?"
+      ],
+      "structures": [
+        "lo farebbe",
+        "condizionali"
+      ],
+      "vocabulary": [
+        "solo",
+        "affitto",
+        "tranquillo"
+      ],
+      "id": "it:wheel-life:a2:18",
+      "lang": "it"
+    },
+    {
+      "band": "a2",
+      "prompt": "La vita con una seconda lingua o la vita senza di essa? Scegli e difendi la tua scelta.",
+      "side_a": "Con una seconda lingua",
+      "side_b": "Senza una seconda lingua",
+      "follow_ups": [
+        "Quale lingua sceglieresti?"
+      ],
+      "structures": [
+        "lo farebbe",
+        "presente semplice"
+      ],
+      "vocabulary": [
+        "lingua",
+        "viaggio",
+        "lavoro"
+      ],
+      "id": "it:wheel-life:a2:19",
+      "lang": "it"
+    },
+    {
+      "band": "a2",
+      "prompt": "Vita con un giardino in città o vita senza? Scegli e difendi la tua scelta.",
+      "side_a": "Con un giardino in città",
+      "side_b": "Senza giardino in città",
+      "follow_ups": [
+        "Cosa coltiveresti?"
+      ],
+      "structures": [
+        "lo farebbe",
+        "c'è"
+      ],
+      "vocabulary": [
+        "crescere",
+        "verde",
+        "fuori"
+      ],
+      "id": "it:wheel-life:a2:20",
+      "lang": "it"
+    },
+    {
+      "band": "b1-b2",
+      "prompt": "Vita con uno smartphone per una settimana o vita senza? Scegli e difendi la tua scelta.",
+      "side_a": "Con uno smartphone per una settimana",
+      "side_b": "Senza smartphone da una settimana",
+      "follow_ups": [
+        "Cosa ti mancherebbe di più?",
+        "Come lo sostituiresti?"
+      ],
+      "structures": [
+        "condizionali",
+        "comparativi"
+      ],
+      "vocabulary": [
+        "notifica",
+        "abitudine",
+        "non in linea"
+      ],
+      "id": "it:wheel-life:b1-b2:21",
+      "lang": "it"
+    },
+    {
+      "band": "b1-b2",
+      "prompt": "Vita con il lavoro a distanza o vita senza? Scegli e difendi la tua scelta.",
+      "side_a": "Con il lavoro a distanza",
+      "side_b": "Senza lavoro a distanza",
+      "follow_ups": [
+        "Come dovrebbe essere la tua settimana ideale?",
+        "Chi perde se tutti restano a casa?"
+      ],
+      "structures": [
+        "comparativi",
+        "concessione"
+      ],
+      "vocabulary": [
+        "pendolarismo",
+        "messa a fuoco",
+        "squadra"
+      ],
+      "id": "it:wheel-life:b1-b2:22",
+      "lang": "it"
+    },
+    {
+      "band": "b1-b2",
+      "prompt": "La vita con un'auto in una grande città o la vita senza? Scegli e difendi la tua scelta.",
+      "side_a": "Con un'auto in una grande città",
+      "side_b": "Senza macchina in una grande città",
+      "follow_ups": [
+        "Cosa cambierebbe per le famiglie?",
+        "Chi paga le strade?"
+      ],
+      "structures": [
+        "condizionali",
+        "passivo"
+      ],
+      "vocabulary": [
+        "congestione",
+        "parcheggio",
+        "sussidio"
+      ],
+      "id": "it:wheel-life:b1-b2:23",
+      "lang": "it"
+    },
+    {
+      "band": "b1-b2",
+      "prompt": "La vita con i bambini o la vita senza di essi? Scegli e difendi la tua scelta.",
+      "side_a": "Con i bambini",
+      "side_b": "Senza figli",
+      "follow_ups": [
+        "Quali cambiamenti di cui nessuno ti avverte?",
+        "La scelta è davvero libera?"
+      ],
+      "structures": [
+        "presente perfetto",
+        "copertura"
+      ],
+      "vocabulary": [
+        "genitore",
+        "tempo",
+        "responsabilità"
+      ],
+      "id": "it:wheel-life:b1-b2:24",
+      "lang": "it"
+    },
+    {
+      "band": "b1-b2",
+      "prompt": "Una vita con ambizione o una vita senza ambizione? Scegli e difendi la tua scelta.",
+      "side_a": "Con ambizione",
+      "side_b": "Senza ambizione",
+      "follow_ups": [
+        "Da dove viene il tuo?",
+        "Cosa costa?"
+      ],
+      "structures": [
+        "passato semplice",
+        "nominalizzazione"
+      ],
+      "vocabulary": [
+        "obiettivo",
+        "guidare",
+        "esaurimento"
+      ],
+      "id": "it:wheel-life:b1-b2:25",
+      "lang": "it"
+    },
+    {
+      "band": "b1-b2",
+      "prompt": "Vita con un mutuo o vita senza? Scegli e difendi la tua scelta.",
+      "side_a": "Con mutuo",
+      "side_b": "Senza mutuo",
+      "follow_ups": [
+        "Cosa cambia possedere?",
+        "L'affitto è un fallimento?"
+      ],
+      "structures": [
+        "comparativi",
+        "passivo"
+      ],
+      "vocabulary": [
+        "prestito",
+        "possedere",
+        "stabilità"
+      ],
+      "id": "it:wheel-life:b1-b2:26",
+      "lang": "it"
+    },
+    {
+      "band": "b1-b2",
+      "prompt": "La vita con un passaporto che apre le porte o la vita senza? Scegli e difendi la tua scelta.",
+      "side_a": "Con un passaporto che apre le porte",
+      "side_b": "Senza passaporto che apre le porte",
+      "follow_ups": [
+        "Cosa faresti prima?",
+        "Cosa decidono per noi i confini?"
+      ],
+      "structures": [
+        "condizionali",
+        "modali"
+      ],
+      "vocabulary": [
+        "visto",
+        "confine",
+        "mobilità"
+      ],
+      "id": "it:wheel-life:b1-b2:27",
+      "lang": "it"
+    },
+    {
+      "band": "b1-b2",
+      "prompt": "Vita con abbonamenti streaming o vita senza? Scegli e difendi la tua scelta.",
+      "side_a": "Con abbonamenti streaming",
+      "side_b": "Senza abbonamenti streaming",
+      "follow_ups": [
+        "Per quanti ne paghi?",
+        "Cosa guardi realmente?"
+      ],
+      "structures": [
+        "presente perfetto",
+        "comparativi"
+      ],
+      "vocabulary": [
+        "iscriviti",
+        "scelta",
+        "costo"
+      ],
+      "id": "it:wheel-life:b1-b2:28",
+      "lang": "it"
+    },
+    {
+      "band": "b1-b2",
+      "prompt": "La vita con un progetto parallelo o la vita senza di esso? Scegli e difendi la tua scelta.",
+      "side_a": "Con un progetto parallelo",
+      "side_b": "Senza un progetto parallelo",
+      "follow_ups": [
+        "Cosa costruiresti?",
+        "Perché così poche persone iniziano?"
+      ],
+      "structures": [
+        "condizionali",
+        "causa ed effetto"
+      ],
+      "vocabulary": [
+        "progetto",
+        "tempo",
+        "iniziare"
+      ],
+      "id": "it:wheel-life:b1-b2:29",
+      "lang": "it"
+    },
+    {
+      "band": "b1-b2",
+      "prompt": "La vita con un piano per i prossimi cinque anni o la vita senza? Scegli e difendi la tua scelta.",
+      "side_a": "Con un piano per i prossimi cinque anni",
+      "side_b": "Senza un piano per i prossimi cinque anni",
+      "follow_ups": [
+        "Cosa succede quando il piano fallisce?",
+        "Pianificare è una comodità?"
+      ],
+      "structures": [
+        "forme future",
+        "concessione"
+      ],
+      "vocabulary": [
+        "piano",
+        "cambiare",
+        "flessibile"
+      ],
+      "id": "it:wheel-life:b1-b2:30",
+      "lang": "it"
+    },
+    {
+      "band": "c1-c2",
+      "prompt": "Vita con certezza o vita senza certezza? Scegli e difendi la tua scelta.",
+      "side_a": "Con certezza",
+      "side_b": "Senza certezza",
+      "follow_ups": [
+        "Cosa perderesti se sapessi tutto?",
+        "Puoi agire senza?"
+      ],
+      "structures": [
+        "condizionali",
+        "perfetto modale"
+      ],
+      "vocabulary": [
+        "certezza",
+        "dubbio",
+        "decidere"
+      ],
+      "id": "it:wheel-life:c1-c2:31",
+      "lang": "it"
+    },
+    {
+      "band": "c1-c2",
+      "prompt": "Vita con una carriera o vita senza di essa? Scegli e difendi la tua scelta.",
+      "side_a": "Con una carriera",
+      "side_b": "Senza carriera",
+      "follow_ups": [
+        "La carriera è una vita o un contenitore per una?",
+        "Chi trae vantaggio da questa idea?"
+      ],
+      "structures": [
+        "nominalizzazione",
+        "domande retoriche"
+      ],
+      "vocabulary": [
+        "carriera",
+        "identità",
+        "traiettoria"
+      ],
+      "id": "it:wheel-life:c1-c2:32",
+      "lang": "it"
+    },
+    {
+      "band": "c1-c2",
+      "prompt": "La vita con un paese o la vita senza di esso? Scegli e difendi la tua scelta.",
+      "side_a": "Con un paese",
+      "side_b": "Senza un paese",
+      "follow_ups": [
+        "Cosa ti chiede di appartenere a qualcuno?",
+        "Potresti venire dal nulla?"
+      ],
+      "structures": [
+        "modali",
+        "concessione"
+      ],
+      "vocabulary": [
+        "nazione",
+        "appartenenza",
+        "cittadinanza"
+      ],
+      "id": "it:wheel-life:c1-c2:33",
+      "lang": "it"
+    },
+    {
+      "band": "c1-c2",
+      "prompt": "La vita con una convinzione che puoi difendere o la vita senza di essa? Scegli e difendi la tua scelta.",
+      "side_a": "Con una convinzione puoi difenderti",
+      "side_b": "Senza una convinzione puoi difenderti",
+      "follow_ups": [
+        "A quale convinzione rinunceresti per ultima?",
+        "Cosa lo scuoterebbe?"
+      ],
+      "structures": [
+        "condizionali",
+        "copertura"
+      ],
+      "vocabulary": [
+        "convinzione",
+        "difendere",
+        "dubbio"
+      ],
+      "id": "it:wheel-life:c1-c2:34",
+      "lang": "it"
+    },
+    {
+      "band": "c1-c2",
+      "prompt": "La vita con una lingua che hai ereditato o la vita senza di essa? Scegli e difendi la tua scelta.",
+      "side_a": "Con una lingua che hai ereditato",
+      "side_b": "Senza una lingua che hai ereditato",
+      "follow_ups": [
+        "Cosa porta con sé che la traduzione non può?",
+        "E se lo perdi?"
+      ],
+      "structures": [
+        "nominalizzazione",
+        "condizionali"
+      ],
+      "vocabulary": [
+        "ereditare",
+        "lingua madre",
+        "perdita"
+      ],
+      "id": "it:wheel-life:c1-c2:35",
+      "lang": "it"
+    },
+    {
+      "band": "c1-c2",
+      "prompt": "La vita con una reputazione pubblica o la vita senza di essa? Scegli e difendi la tua scelta.",
+      "side_a": "Con una reputazione pubblica",
+      "side_b": "Senza una reputazione pubblica",
+      "follow_ups": [
+        "Cosa faresti diversamente se nessuno guardasse?",
+        "La privacy è ancora possibile?"
+      ],
+      "structures": [
+        "condizionali",
+        "passivo"
+      ],
+      "vocabulary": [
+        "reputazione",
+        "pubblico",
+        "esposizione"
+      ],
+      "id": "it:wheel-life:c1-c2:36",
+      "lang": "it"
+    },
+    {
+      "band": "c1-c2",
+      "prompt": "Vita con una scadenza o vita senza scadenza? Scegli e difendi la tua scelta.",
+      "side_a": "Con una scadenza",
+      "side_b": "Senza scadenza",
+      "follow_ups": [
+        "La pressione produce il tuo lavoro migliore?",
+        "Cosa distrugge?"
+      ],
+      "structures": [
+        "presente semplice",
+        "comparativi"
+      ],
+      "vocabulary": [
+        "pressione",
+        "messa a fuoco",
+        "qualità"
+      ],
+      "id": "it:wheel-life:c1-c2:37",
+      "lang": "it"
+    },
+    {
+      "band": "c1-c2",
+      "prompt": "Vita con un'identità fissa o vita senza di essa? Scegli e difendi la tua scelta.",
+      "side_a": "Con un'identità fissa",
+      "side_b": "Senza un'identità fissa",
+      "follow_ups": [
+        "Quale parte della tua identità viene scelta?",
+        "Cosa manterresti se potessi cambiare una cosa?"
+      ],
+      "structures": [
+        "passivo",
+        "condizionali"
+      ],
+      "vocabulary": [
+        "identità",
+        "fisso",
+        "fluido"
+      ],
+      "id": "it:wheel-life:c1-c2:38",
+      "lang": "it"
+    },
+    {
+      "band": "c1-c2",
+      "prompt": "Vita con una comunità o vita senza di essa? Scegli e difendi la tua scelta.",
+      "side_a": "Con una comunità",
+      "side_b": "Senza comunità",
+      "follow_ups": [
+        "Cosa chiede in cambio?",
+        "Puoi costruirne uno da zero?"
+      ],
+      "structures": [
+        "modali",
+        "nominalizzazione"
+      ],
+      "vocabulary": [
+        "comunità",
+        "obbligo",
+        "appartenere"
+      ],
+      "id": "it:wheel-life:c1-c2:39",
+      "lang": "it"
+    },
+    {
+      "band": "c1-c2",
+      "prompt": "La vita con uno scopo o la vita senza di esso? Scegli e difendi la tua scelta.",
+      "side_a": "Con uno scopo",
+      "side_b": "Senza uno scopo",
+      "follow_ups": [
+        "Da dove viene il tuo?",
+        "È possibile creare uno scopo?"
+      ],
+      "structures": [
+        "presente perfetto",
+        "passivo"
+      ],
+      "vocabulary": [
+        "scopo",
+        "significato",
+        "direzione"
+      ],
+      "id": "it:wheel-life:c1-c2:40",
+      "lang": "it"
+    }
+  ]
+}

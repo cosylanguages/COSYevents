@@ -5,7 +5,7 @@ breadcrumbs_current: 'Session 16: Elite Sport, Public Money & Private Spectacle'
 club_tag: C1–C2 Speaking Club
 date: 28 June 2027
 theme_class: theme-c1-c2-speaking
-decorator_icon: 🧠
+decorator_icon: ◈
 duration: 60 minutes
 languages: English
 level: Advanced (C1–C2)
@@ -109,7 +109,7 @@ rounds:
       - main: How is elite sport both a public good and a private spectacle? Take a position and use “performance metrics” and “recovery” to defend it.
         personal: What is the strongest counter-argument?
       - main: The model answer is “A defensible view is that elite sport is a private spectacle subsidised by public money, and that the public should get more in return”. Rewrite it for a sceptical academic audience, keeping “sponsorship”.
-        personal: 'What did you change: lexis, grammar, or tone?'
+        personal: Which words or tone did you change? Say the new version aloud.
       - main: Some people say “A defensible view is that elite sport is a private spectacle subsidised by public money, and that the public should get more in return”. Use “fair play” or “doping” to challenge the claim, then qualify your challenge.
         personal: What evidence would you need?
       - main: Tell a short case study about “Elite Sport, Public Money & Private Spectacle” using “grassroots”, “accessibility”, and “mental health”. End with a policy implication.
@@ -189,7 +189,7 @@ A stadium roars while the local pitch loses its funding. In this session, you wi
 
 **By the end:** you can discuss elite sport, public money & private spectacle and lead "testify at a sports funding inquiry" with evidence and concession.
 
-**Grammar focus (target):** Subjunctive and formal stance: It is essential that..., Were I to... — e.g. Not only did the stadium roar, but it also drained the grassroots. Rarely have I seen such spectacle.
+**Language to use in speech:** Subjunctive and formal stance: It is essential that..., Were I to... — e.g. Not only did the stadium roar, but it also drained the grassroots. Rarely have I seen such spectacle.
 
 **Pronunciation:** Stress practice: pur-FOR-muns MET-riks, ri-KUV-uh-ree, SPON-sur-ship. Say each word, then use it in a sentence.
 
@@ -234,7 +234,7 @@ Synonyms / antonyms: need = necessitate ≠ forgo · get = acquire ≠ forfeit �
 1. **Main:** How is elite sport both a public good and a private spectacle? Take a position and use “performance metrics” and “recovery” to defend it.
    **Personal:** What is the strongest counter-argument?
 2. **Main:** The model answer is “A defensible view is that elite sport is a private spectacle subsidised by public money, and that the public should get more in return”. Rewrite it for a sceptical academic audience, keeping “sponsorship”.
-   **Personal:** What did you change: lexis, grammar, or tone?
+   **Personal:** Which words or tone did you change? Say the new version aloud.
 3. **Main:** Some people say “A defensible view is that elite sport is a private spectacle subsidised by public money, and that the public should get more in return”. Use “fair play” or “doping” to challenge the claim, then qualify your challenge.
    **Personal:** What evidence would you need?
 4. **Main:** Tell a short case study about “Elite Sport, Public Money & Private Spectacle” using “grassroots”, “accessibility”, and “mental health”. End with a policy implication.

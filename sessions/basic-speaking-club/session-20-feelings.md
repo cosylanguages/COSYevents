@@ -5,13 +5,13 @@ breadcrumbs_current: 'Session 20: Feelings'
 club_tag: Basic Speaking Club
 date: 28 May 2027
 theme_class: theme-basic-speaking
-decorator_icon: 🌱
+decorator_icon: ❧
 duration: 60 minutes
 languages: English
 level: Beginner (A1)
 topic: Psychology & Mind
 vocabulary_theme: Feelings
-description: 'Feelings are A1 grammar with a big payoff: "I am tired" is a full conversation opener. Keep the session light and practical.'
+description: 'Feelings are A1 phrases with a big payoff: "I am tired" is a full conversation opener. Keep the session light and practical.'
 vocabulary:
   - word: happy
     pos: adjective
@@ -185,11 +185,11 @@ mistakes: []
 
 # Session 20: Feelings
 
-Feelings are A1 grammar with a big payoff: "I am tired" is a full conversation opener. Keep the session light and practical.
+Feelings are A1 phrases with a big payoff: "I am tired" is a full conversation opener. Keep the session light and practical.
 
 **By the end:** you can ask a friend how they are and say how you feel.
 
-**Grammar focus (target):** Can for ability and requests — e.g. I can talk about my feelings. Can you help me?
+**Language to use in speech:** Can for ability and requests — e.g. I can talk about my feelings. Can you help me?
 
 **Pronunciation:** Stress practice: HAP-ee, sad, TIGH-erd. Say each word, then use it in a sentence.
 

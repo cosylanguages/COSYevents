@@ -62,7 +62,7 @@ if (check) {
     for (const f of changed.slice(0, 20)) console.error('  ' + f);
     process.exit(1);
   }
-  console.log(`✅ Copyright year is ${year} everywhere.`);
+  console.log(`✓ Copyright year is ${year} everywhere.`);
 } else {
-  console.log(`✅ Copyright year rolled to ${year}: ${changed.length} file(s) updated.`);
+  console.log(`✓ Copyright year rolled to ${year}: ${changed.length} file(s) updated.`);
 }

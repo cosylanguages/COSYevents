@@ -5,7 +5,7 @@ breadcrumbs_current: 'Session 29: Attention Economies, Algorithms & Digital Mini
 club_tag: C1–C2 Speaking Club
 date: 27 September 2027
 theme_class: theme-c1-c2-speaking
-decorator_icon: 🧠
+decorator_icon: ◈
 duration: 60 minutes
 languages: English
 level: Advanced (C1–C2)
@@ -109,7 +109,7 @@ rounds:
       - main: When is digital minimalism a solution, and when is it a retreat? Take a position and use “attention economy” and “algorithmic curation” to defend it.
         personal: What is the strongest counter-argument?
       - main: The model answer is “The stronger argument is that digital minimalism helps individuals cope but leaves the attention economy untouched”. Rewrite it for a sceptical academic audience, keeping “digital minimalism”.
-        personal: 'What did you change: lexis, grammar, or tone?'
+        personal: Which words or tone did you change? Say the new version aloud.
       - main: Some people say “The stronger argument is that digital minimalism helps individuals cope but leaves the attention economy untouched”. Use “notification” or “multitasking” to challenge the claim, then qualify your challenge.
         personal: What evidence would you need?
       - main: Tell a short case study about “Attention Economies, Algorithms & Digital Minimalism” using “sleep debt”, “privacy”, and “online identity”. End with a policy implication.
@@ -189,7 +189,7 @@ Your screen time report arrives like a verdict. By the end, you will examine the
 
 **By the end:** you can discuss attention economies, algorithms & digital minimalism and lead "testify before a tech committee" with evidence and concession.
 
-**Grammar focus (target):** Passive and nominalisation — e.g. What matters is not the screen but the attention. It was the algorithm that decided.
+**Language to use in speech:** Passive and nominalisation — e.g. What matters is not the screen but the attention. It was the algorithm that decided.
 
 **Pronunciation:** Stress practice: uh-TEN-shun i-KON-uh-mee, al-guh-RITH-mik kyur-AY-shun, DIJ-i-tul MIN-i-muh-liz-um. Say each word, then use it in a sentence.
 
@@ -234,7 +234,7 @@ Synonyms / antonyms: need = necessitate ≠ forgo · use = utilise ≠ squander 
 1. **Main:** When is digital minimalism a solution, and when is it a retreat? Take a position and use “attention economy” and “algorithmic curation” to defend it.
    **Personal:** What is the strongest counter-argument?
 2. **Main:** The model answer is “The stronger argument is that digital minimalism helps individuals cope but leaves the attention economy untouched”. Rewrite it for a sceptical academic audience, keeping “digital minimalism”.
-   **Personal:** What did you change: lexis, grammar, or tone?
+   **Personal:** Which words or tone did you change? Say the new version aloud.
 3. **Main:** Some people say “The stronger argument is that digital minimalism helps individuals cope but leaves the attention economy untouched”. Use “notification” or “multitasking” to challenge the claim, then qualify your challenge.
    **Personal:** What evidence would you need?
 4. **Main:** Tell a short case study about “Attention Economies, Algorithms & Digital Minimalism” using “sleep debt”, “privacy”, and “online identity”. End with a policy implication.

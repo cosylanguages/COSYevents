@@ -1,4 +1,4 @@
-# COSYevents 🎭 Calendar & Event Hub
+# COSYevents ◑ Calendar & Event Hub
 
 **COSYevents** is the public calendar, event directory, and complete session-material repository for the **COSYlanguages** ecosystem. It hosts speaking-club prompt decks, cinema immersion guides, karaoke and long-read material, multimedia nights, and event archives.
 
@@ -156,7 +156,7 @@ language and the fields to replace:
 ```
 
 As on the COSYlanguages hub strip, the main page ends the daily container with a compact
-"🌐 Daily across the COSYlanguages ecosystem" line of chips linking to the other daily surfaces. It comes from
+"⊕ Daily across the COSYlanguages ecosystem" line of chips linking to the other daily surfaces. It comes from
 the shared directory component mounted from COSYlanguages; COSYevents only marks its own card as
 "You are here". The main page opts in by putting `data-directory="true"` on the mount:
 

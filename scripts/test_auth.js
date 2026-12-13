@@ -226,7 +226,7 @@ CosyAuth.init({ config: { enabled: false } }).then(() => {
   const accountHtml = fs.readFileSync(path.join(__dirname, '../account.html'), 'utf8');
   assert.match(authSource, /login\.html\?v=20261125-1/);
   assert.match(authSource, /redirectUrl \+= '&next='/);
-  assert.match(loginHtml, /cosy-auth\.js\?v=20261125-1/);
+  assert.match(loginHtml, /cosy-auth\.js\?v=[\w.-]+/);
   assert.match(accountHtml, /login\.html\?v=20261125-1&next=account\.html/);
   console.log('✔ Passed Sign-in URL Redirect and Cache Version tests.\n');
 

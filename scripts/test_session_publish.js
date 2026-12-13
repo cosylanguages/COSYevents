@@ -141,4 +141,4 @@ assert.ok(inputLines.length >= 5, 'workflow uses its inputs');
 assert.ok(inputLines.every(l => /^\s+[A-Z_]+:\s*\$\{\{\s*inputs\.[a-z_]+\s*\}\}\s*$/.test(l)),
   'every workflow input reaches the shell only through an environment variable: ' + inputLines.filter(l => !/^\s+[A-Z_]+:\s*\$\{\{\s*inputs\.[a-z_]+\s*\}\}\s*$/.test(l)).join(' | '));
 
-console.log('All session publishing tests passed! ✅');
+console.log('All session publishing tests passed! ✓');

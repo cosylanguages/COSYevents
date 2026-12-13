@@ -5,7 +5,7 @@ breadcrumbs_current: 'Session 3: Planning a Busy Week'
 club_tag: A2 Speaking Club
 date: 29 January 2027
 theme_class: theme-a2-speaking
-decorator_icon: 🌿
+decorator_icon: ❧
 duration: 60 minutes
 languages: English
 level: Elementary (A2)
@@ -189,7 +189,7 @@ Your task today: plan a busy week. What language do you need? Today, you will pl
 
 **By the end:** you can handle "plan a busy week" and discuss planning a busy week in short turns.
 
-**Grammar focus (target):** Past simple for stories — e.g. Last week I planned my week. We finished the urgent tasks together.
+**Language to use in speech:** Past simple for stories — e.g. Last week I planned my week. We finished the urgent tasks together.
 
 **Pronunciation:** Stress practice: SKED-yool, KAL-un-dur, DED-lyn. Say each word, then use it in a sentence.
 

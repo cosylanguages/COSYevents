@@ -33,7 +33,7 @@
       .slice(0, 6);
 
     if (upcoming.length === 0) {
-      renderMessage(container, 'No upcoming sessions are scheduled in this category.');
+      renderMessage(container, container.getAttribute('data-empty-message') || 'No upcoming sessions are scheduled in this category.');
       return;
     }
 
@@ -74,7 +74,7 @@
     const dateLabel = new Intl.DateTimeFormat(document.documentElement.lang || 'en', {
       year: 'numeric', month: 'short', day: 'numeric'
     }).format(eventDate);
-    date.textContent = `📅 ${dateLabel}${event.time ? ` · ${event.time} ${event.timezone || ''}` : ''}`;
+    date.textContent = `${dateLabel}${event.time ? ` · ${event.time} ${event.timezone || ''}` : ''}`;
     card.append(date);
 
     if (event.host) {
@@ -128,10 +128,20 @@
     text.textContent = message;
     card.append(text);
 
+    const lang = (document.documentElement.lang || 'en').slice(0, 2);
+    const labels = {
+      en: 'View the full calendar',
+      fr: 'Voir le calendrier complet',
+      it: 'Vedi il calendario completo',
+      ru: 'Открыть полный календарь',
+      el: 'Δείτε το πλήρες ημερολόγιο',
+      es: 'Ver el calendario completo'
+    };
+    const home = lang === 'en' ? '../../index.html' : '../../' + lang + '/index.html';
     const link = document.createElement('a');
-    link.href = new URL('../../index.html#calendar-controls', scriptUrl).href;
+    link.href = new URL(home + '#calendar-controls', scriptUrl).href;
     link.className = 'btn-outline';
-    link.textContent = 'View the full calendar';
+    link.textContent = labels[lang] || labels.en;
     card.append(link);
 
     container.replaceChildren(card);

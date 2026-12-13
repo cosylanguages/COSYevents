@@ -24,10 +24,6 @@ const path = require('path');
 const ROOT = path.resolve(__dirname, '..');
 const SKIP_DIRS = new Set(['node_modules', '.git', 'shared/vendor', 'scripts', '.agent_tmp']);
 
-// Byte-identical copy of COSYstudio's CMS editor, asserted by
-// shared/js/cms-editor.lock.json. Recolouring it means changing it upstream and
-// re-copying, so its sage hex is not ours to fix here.
-const SKIP_FILES = new Set(['shared/js/cms-editor.js']);
 const EXTENSIONS = new Set(['.html', '.css', '.js', '.json', '.webmanifest']);
 
 // Legacy sage step -> the teal step that replaced it.
@@ -58,7 +54,7 @@ function walk(dir, out = []) {
     if (entry.isDirectory()) {
       if (SKIP_DIRS.has(entry.name) || SKIP_DIRS.has(rel)) continue;
       walk(path.join(dir, entry.name), out);
-    } else if (EXTENSIONS.has(path.extname(entry.name)) && !SKIP_FILES.has(rel)) {
+    } else if (EXTENSIONS.has(path.extname(entry.name))) {
       out.push(path.join(dir, entry.name));
     }
   }

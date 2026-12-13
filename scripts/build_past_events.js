@@ -23,9 +23,9 @@ const END = '<!-- cosy-archive:end -->';
 const MAX_DESCRIPTION = 180;
 
 const TYPES = {
-  'speaking-club': { label: 'Speaking Club', badge: 'badge-speaking-club', action: '📄 Access Discussion Deck' },
-  'cinema-night': { label: 'Cinema Night', badge: 'badge-cinema-night', action: '🎬 Access Film Guide' },
-  'special-event': { label: 'Special Event', badge: 'badge-special-event', action: '📄 Session Materials' }
+  'speaking-club': { label: 'Speaking Club', badge: 'badge-speaking-club', action: 'Access Discussion Deck' },
+  'cinema-night': { label: 'Cinema Night', badge: 'badge-cinema-night', action: 'Access Film Guide' },
+  'special-event': { label: 'Special Event', badge: 'badge-special-event', action: 'Session Materials' }
 };
 
 const esc = s => String(s == null ? '' : s)
@@ -49,7 +49,7 @@ function card(event) {
     `            <a href="${esc(relative(event.materials))}" class="btn-outline">${type.action}</a>`
   ];
   if (event.manuals) {
-    actions.push(`            <a href="${esc(event.manuals)}" target="_blank" rel="noopener" class="btn-outline">📖 Related COSYmanuals</a>`);
+    actions.push(`            <a href="${esc(event.manuals)}" target="_blank" rel="noopener" class="btn-outline">Related COSYmanuals</a>`);
   }
   return `        <div class="event-card-item">
           <div class="event-meta-header">
@@ -60,7 +60,7 @@ function card(event) {
             </div>
           </div>
           <h3 data-cms-id="h3-${id}" class="event-card-title">${esc(event.title)}</h3>
-          <div class="event-datetime-info">📅 ${esc(event.date)}</div>
+          <div class="event-datetime-info">${esc(event.date)}</div>
           <p data-cms-id="p-${id}" class="event-card-desc">${esc(trim(event.description))}</p>
           <div class="event-card-actions">
 ${actions.join('\n')}

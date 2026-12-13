@@ -5,7 +5,7 @@ breadcrumbs_current: 'Session 20: Stress, Calm & Talking It Through'
 club_tag: A2 Speaking Club
 date: 28 May 2027
 theme_class: theme-a2-speaking
-decorator_icon: 🌿
+decorator_icon: ❧
 duration: 60 minutes
 languages: English
 level: Elementary (A2)
@@ -189,7 +189,7 @@ Picture the scene: you have to coach a stressed friend. What comes next? By the 
 
 **By the end:** you can handle "coach a stressed friend" and discuss stress, calm & talking it through in short turns.
 
-**Grammar focus (target):** Going to and will for plans and predictions — e.g. I usually listen to friends, but today I am coaching one.
+**Language to use in speech:** Going to and will for plans and predictions — e.g. I usually listen to friends, but today I am coaching one.
 
 **Pronunciation:** Stress practice: stres, ANG-shus, kahm. Say each word, then use it in a sentence.
 

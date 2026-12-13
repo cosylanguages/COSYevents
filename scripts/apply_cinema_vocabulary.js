@@ -54,8 +54,8 @@ function renderVocabulary(film) {
 }
 
 function replaceVocabulary(html, film) {
-  const startRe = /<h2[^>]*>🎬 Session Vocabulary<\/h2>/;
-  const endRe = /<h2[^>]*>🎥 Film Analysis Structure<\/h2>/;
+  const startRe = /<h2[^>]*>(?:▷\s*)?Session Vocabulary<\/h2>/;
+  const endRe = /<h2[^>]*>(?:🎥\s*)?Film Analysis Structure<\/h2>/;
   const startMatch = html.match(startRe);
   const endMatch = html.match(endRe);
   if (!startMatch || !endMatch) {
@@ -67,10 +67,6 @@ function replaceVocabulary(html, film) {
     throw new Error('Could not find the closing </section> for the vocabulary block');
   }
   return `${html.slice(0, start)}\n\n${renderVocabulary(film)}\n  ${html.slice(endSection)}`;
-}
-
-function normalize(html) {
-  return html.replace(/\s*data-cms-id="[^"]*"/g, '');
 }
 
 function loadFilms() {
@@ -95,7 +91,7 @@ function main() {
     }
     const before = fs.readFileSync(file, 'utf8');
     const after = replaceVocabulary(before, films[id]);
-    if (normalize(before) !== normalize(after)) {
+    if (before !== after) {
       changed += 1;
       if (!check) fs.writeFileSync(file, after);
       else console.error(`Out of date: ${path.relative(ROOT, file)}`);

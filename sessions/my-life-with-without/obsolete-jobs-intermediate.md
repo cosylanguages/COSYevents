@@ -5,7 +5,7 @@ breadcrumbs_current: My Life With &amp; Without Obsolete Jobs (B1)
 club_tag: My Life With &amp; Without
 date: 22 July 2026
 theme_class: theme-life-obsolete-jobs
-decorator_icon: 💬
+decorator_icon: ❝
 duration: 60 minutes
 languages: 🇬🇧 English
 level: Intermediate (B1)
@@ -13,7 +13,7 @@ theme: History, Technological Evolution, and Forgotten Professions
 hero_background: 'linear-gradient(135deg, #3B6D11, #1d3805);'
 description: <p>Modern society is built upon the silent foundations of hundreds of forgotten, manual professions that have vanished in the wake of technological progress. This session explores the history and human impact of extinct careers, such as the knocker-ups who woke up sleeping workers and the switchboard operators who manually connected calls. We will discuss what we have gained and lost in moving from physical human connections to automated systems.</p>
 life_ledger:
-  title: '⚖️ Dual-Perspective Balance Sheet: Obsolete Jobs (B1)'
+  title: '⚖︎ Dual-Perspective Balance Sheet: Obsolete Jobs (B1)'
   with_title: Presence (With)
   with_content: • Wide employment of manual workers across highly repetitive physical trades.<br>• Comforting, highly personalized human touch in daily public service.<br>• Dangerous, exhausting labor under harsh and unregulated working environments.
   without_title: Absence (Without)
@@ -84,6 +84,10 @@ lets_speak_together:
   note: |-
     <div class="lst-grid" style="display:grid; grid-template-columns:1fr 1fr; gap:15px;">
     <div class="lst-item" style="text-align:center;"><span style="font-size:2.5rem;">🕰️</span><div style="font-weight:600;">The Handcrafted Era (With)
+    </div>
+    </div>
+    <div class="lst-item" style="text-align:center;"><span style="font-size:2.5rem;">↺</span><div style="font-weight:600;">The Alternative</div></div>
+    </div>
 round_2:
   title: 'Round 2 : My Life Without Obsolete Jobs'
   badge: Speculative Adaptation

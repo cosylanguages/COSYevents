@@ -5,7 +5,7 @@ breadcrumbs_current: 'Session 5: Clothes, Style & First Judgments'
 club_tag: A2 Speaking Club
 date: 12 February 2027
 theme_class: theme-a2-speaking
-decorator_icon: 🌿
+decorator_icon: ❧
 duration: 60 minutes
 languages: English
 level: Elementary (A2)
@@ -189,7 +189,7 @@ Picture the scene: you have to choose an outfit. What comes next? In this sessio
 
 **By the end:** you can handle "choose an outfit" and discuss clothes, style & first judgments in short turns.
 
-**Grammar focus (target):** Present perfect for experience — e.g. I have chosen an outfit before. Have you ever judged someone by their clothes?
+**Language to use in speech:** Present perfect for experience — e.g. I have chosen an outfit before. Have you ever judged someone by their clothes?
 
 **Pronunciation:** Stress practice: uh-PEER-uns, STY-lish, TY-dee. Say each word, then use it in a sentence.
 

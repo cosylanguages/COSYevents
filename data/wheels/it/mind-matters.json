@@ -1,0 +1,759 @@
+{
+  "id": "mind-matters",
+  "version": 1,
+  "title": "La mente conta",
+  "subtitle": "Domande psicologiche per spiegare, illustrare e su cui riflettere",
+  "lang": "it",
+  "bands": [
+    "a1",
+    "a2",
+    "b1-b2",
+    "c1-c2"
+  ],
+  "task": {
+    "prep_seconds": 300,
+    "speak_seconds": 300,
+    "output": "spoken"
+  },
+  "rules": {
+    "research_allowed": true,
+    "ai_allowed": false
+  },
+  "prompts": [
+    {
+      "band": "a1",
+      "prompt": "Cosa ti rende felice? Fai due esempi.",
+      "follow_ups": [
+        "È lo stesso per la tua famiglia?"
+      ],
+      "structures": [
+        "presente semplice"
+      ],
+      "vocabulary": [
+        "felice",
+        "hobby",
+        "amico"
+      ],
+      "id": "it:wheel-mind-matters:a1:01",
+      "lang": "it"
+    },
+    {
+      "band": "a1",
+      "prompt": "Quando ti senti stanco? Cosa fai allora?",
+      "follow_ups": [
+        "A che ora vai a letto?"
+      ],
+      "structures": [
+        "presente semplice",
+        "espressioni del tempo"
+      ],
+      "vocabulary": [
+        "stanco",
+        "riposare",
+        "presto"
+      ],
+      "id": "it:wheel-mind-matters:a1:02",
+      "lang": "it"
+    },
+    {
+      "band": "a1",
+      "prompt": "Cosa ti aiuta a dormire bene?",
+      "follow_ups": [
+        "Usi il telefono a letto?"
+      ],
+      "structures": [
+        "presente semplice",
+        "perché"
+      ],
+      "vocabulary": [
+        "dormire",
+        "tranquillo",
+        "camera da letto"
+      ],
+      "id": "it:wheel-mind-matters:a1:03",
+      "lang": "it"
+    },
+    {
+      "band": "a1",
+      "prompt": "Hai una buona abitudine? Raccontacelo.",
+      "follow_ups": [
+        "Quando hai iniziato?"
+      ],
+      "structures": [
+        "presente semplice",
+        "avverbi di frequenza"
+      ],
+      "vocabulary": [
+        "abitudine",
+        "ogni giorno",
+        "sano"
+      ],
+      "id": "it:wheel-mind-matters:a1:04",
+      "lang": "it"
+    },
+    {
+      "band": "a1",
+      "prompt": "Cosa ti fa ridere?",
+      "follow_ups": [
+        "Chi ti fa ridere di più?"
+      ],
+      "structures": [
+        "presente semplice"
+      ],
+      "vocabulary": [
+        "divertente",
+        "scherzo",
+        "sorridere"
+      ],
+      "id": "it:wheel-mind-matters:a1:05",
+      "lang": "it"
+    },
+    {
+      "band": "a1",
+      "prompt": "A volte hai paura? Di cosa?",
+      "follow_ups": [
+        "Cosa fai quando hai paura?"
+      ],
+      "structures": [
+        "presente semplice",
+        "essere + aggettivo"
+      ],
+      "vocabulary": [
+        "paura",
+        "buio",
+        "solo"
+      ],
+      "id": "it:wheel-mind-matters:a1:06",
+      "lang": "it"
+    },
+    {
+      "band": "a1",
+      "prompt": "Come ricordi le parole nuove?",
+      "follow_ups": [
+        "Li scrivi?"
+      ],
+      "structures": [
+        "presente semplice",
+        "domande"
+      ],
+      "vocabulary": [
+        "ricorda",
+        "parola",
+        "taccuino"
+      ],
+      "id": "it:wheel-mind-matters:a1:07",
+      "lang": "it"
+    },
+    {
+      "band": "a1",
+      "prompt": "Ti piace stare da solo? Quando?",
+      "follow_ups": [
+        "Cosa fai da solo?"
+      ],
+      "structures": [
+        "presente semplice",
+        "come + -ing"
+      ],
+      "vocabulary": [
+        "solo",
+        "tranquillo",
+        "musica"
+      ],
+      "id": "it:wheel-mind-matters:a1:08",
+      "lang": "it"
+    },
+    {
+      "band": "a1",
+      "prompt": "Cosa fai quando sei arrabbiato?",
+      "follow_ups": [
+        "Aiuta?"
+      ],
+      "structures": [
+        "presente semplice",
+        "quando clausole"
+      ],
+      "vocabulary": [
+        "arrabbiato",
+        "respirare",
+        "camminare"
+      ],
+      "id": "it:wheel-mind-matters:a1:09",
+      "lang": "it"
+    },
+    {
+      "band": "a1",
+      "prompt": "Con chi parli quando sei triste?",
+      "follow_ups": [
+        "Cosa ti dicono?"
+      ],
+      "structures": [
+        "presente semplice",
+        "chi interroga"
+      ],
+      "vocabulary": [
+        "triste",
+        "parlare",
+        "ascolta"
+      ],
+      "id": "it:wheel-mind-matters:a1:10",
+      "lang": "it"
+    },
+    {
+      "band": "a2",
+      "prompt": "Un'abitudine che vuoi cambiare e perché.",
+      "follow_ups": [
+        "Qual è il primo piccolo passo?"
+      ],
+      "structures": [
+        "voglio/vorrei",
+        "perché"
+      ],
+      "vocabulary": [
+        "abitudine",
+        "cambiare",
+        "routine"
+      ],
+      "id": "it:wheel-mind-matters:a2:11",
+      "lang": "it"
+    },
+    {
+      "band": "a2",
+      "prompt": "Come ricordi le cose: elenchi, foto o app?",
+      "follow_ups": [
+        "Hai mai dimenticato qualcosa di importante?"
+      ],
+      "structures": [
+        "presente semplice vs passato semplice"
+      ],
+      "vocabulary": [
+        "ricordare",
+        "dimenticare",
+        "nota"
+      ],
+      "id": "it:wheel-mind-matters:a2:12",
+      "lang": "it"
+    },
+    {
+      "band": "a2",
+      "prompt": "Cosa ti stressa prima di un esame e cosa ti aiuta?",
+      "follow_ups": [
+        "Che consiglio daresti ad un amico?"
+      ],
+      "structures": [
+        "cause e risultati",
+        "dovrebbe"
+      ],
+      "vocabulary": [
+        "stress",
+        "preparare",
+        "calma"
+      ],
+      "id": "it:wheel-mind-matters:a2:13",
+      "lang": "it"
+    },
+    {
+      "band": "a2",
+      "prompt": "Controlli troppo il telefono? Che succede?",
+      "follow_ups": [
+        "Come potresti usarlo di meno?"
+      ],
+      "structures": [
+        "presente semplice",
+        "avverbi di frequenza"
+      ],
+      "vocabulary": [
+        "schermo",
+        "notifica",
+        "messa a fuoco"
+      ],
+      "id": "it:wheel-mind-matters:a2:14",
+      "lang": "it"
+    },
+    {
+      "band": "a2",
+      "prompt": "Descrivi un momento in cui hai dimenticato qualcosa di importante.",
+      "follow_ups": [
+        "Come ti sei sentito? Che cosa hai fatto?"
+      ],
+      "structures": [
+        "passato semplice",
+        "linker temporali"
+      ],
+      "vocabulary": [
+        "dimenticare",
+        "tardi",
+        "chiedere scusa"
+      ],
+      "id": "it:wheel-mind-matters:a2:15",
+      "lang": "it"
+    },
+    {
+      "band": "a2",
+      "prompt": "Perché le persone hanno bisogno di amici?",
+      "follow_ups": [
+        "Come ti aiutano gli amici?"
+      ],
+      "structures": [
+        "perché domande",
+        "perché"
+      ],
+      "vocabulary": [
+        "supporto",
+        "fiducia",
+        "compagnia"
+      ],
+      "id": "it:wheel-mind-matters:a2:16",
+      "lang": "it"
+    },
+    {
+      "band": "a2",
+      "prompt": "Qual è un buon modo per rilassarsi dopo il lavoro o lo studio?",
+      "follow_ups": [
+        "Cosa fai di solito?"
+      ],
+      "structures": [
+        "gerundio",
+        "di solito"
+      ],
+      "vocabulary": [
+        "rilassarsi",
+        "rilassarsi",
+        "hobby"
+      ],
+      "id": "it:wheel-mind-matters:a2:17",
+      "lang": "it"
+    },
+    {
+      "band": "a2",
+      "prompt": "Ti paragoni con le altre persone? Perché?",
+      "follow_ups": [
+        "Aiuta o no?"
+      ],
+      "structures": [
+        "comparativi",
+        "presente semplice"
+      ],
+      "vocabulary": [
+        "confrontare",
+        "meglio",
+        "fiducioso"
+      ],
+      "id": "it:wheel-mind-matters:a2:18",
+      "lang": "it"
+    },
+    {
+      "band": "a2",
+      "prompt": "Cosa rende gentile una persona? Fai un esempio.",
+      "follow_ups": [
+        "Chi è la persona più gentile che conosci?"
+      ],
+      "structures": [
+        "clausole relative",
+        "presente semplice"
+      ],
+      "vocabulary": [
+        "gentile",
+        "aiuto",
+        "generoso"
+      ],
+      "id": "it:wheel-mind-matters:a2:19",
+      "lang": "it"
+    },
+    {
+      "band": "a2",
+      "prompt": "È bello stare da soli qualche volta?",
+      "follow_ups": [
+        "Quando hai bisogno di tempo da solo?"
+      ],
+      "structures": [
+        "frasi di opinione",
+        "presente semplice"
+      ],
+      "vocabulary": [
+        "solo",
+        "ricaricare",
+        "spazio"
+      ],
+      "id": "it:wheel-mind-matters:a2:20",
+      "lang": "it"
+    },
+    {
+      "band": "b1-b2",
+      "prompt": "Procrastinazione: perché rimandiamo le cose a cui teniamo davvero?",
+      "follow_ups": [
+        "Qual è il tuo modello di procrastinazione?",
+        "Quale trucco funziona per te?"
+      ],
+      "structures": [
+        "presente perfetto",
+        "causa ed effetto"
+      ],
+      "vocabulary": [
+        "ritardo",
+        "scadenza",
+        "sopraffare"
+      ],
+      "id": "it:wheel-mind-matters:b1-b2:21",
+      "lang": "it"
+    },
+    {
+      "band": "b1-b2",
+      "prompt": "Descrivi un pregiudizio cognitivo che noti in te stesso.",
+      "follow_ups": [
+        "Quando l'hai preso l'ultima volta?",
+        "Come lo correggi?"
+      ],
+      "structures": [
+        "voce passiva",
+        "copertura"
+      ],
+      "vocabulary": [
+        "pregiudizio",
+        "presupposto",
+        "prove"
+      ],
+      "id": "it:wheel-mind-matters:b1-b2:22",
+      "lang": "it"
+    },
+    {
+      "band": "b1-b2",
+      "prompt": "L’economia dell’attenzione: in che modo le app competono per la tua attenzione?",
+      "follow_ups": [
+        "Quali scelte progettuali funzionano su di te?",
+        "Come sarebbe un design più giusto?"
+      ],
+      "structures": [
+        "presente continuo",
+        "modalità di speculazione"
+      ],
+      "vocabulary": [
+        "attenzione",
+        "scorrere",
+        "fidanzamento"
+      ],
+      "id": "it:wheel-mind-matters:b1-b2:23",
+      "lang": "it"
+    },
+    {
+      "band": "b1-b2",
+      "prompt": "Burnout: quali sono i primi segnali e cosa aiuta effettivamente?",
+      "follow_ups": [
+        "L'hai visto in qualcun altro?",
+        "Cosa diresti a un manager?"
+      ],
+      "structures": [
+        "presente perfetto",
+        "modalità di consulenza"
+      ],
+      "vocabulary": [
+        "esaurimento",
+        "confini",
+        "recuperare"
+      ],
+      "id": "it:wheel-mind-matters:b1-b2:24",
+      "lang": "it"
+    },
+    {
+      "band": "b1-b2",
+      "prompt": "Nostalgia: perché certe canzoni o certi odori riportano alla mente il passato?",
+      "follow_ups": [
+        "Quale suono o odore ti riporta indietro?",
+        "La nostalgia è utile?"
+      ],
+      "structures": [
+        "passato semplice vs presente perfetto",
+        "verbi sensoriali"
+      ],
+      "vocabulary": [
+        "memoria",
+        "grilletto",
+        "infanzia"
+      ],
+      "id": "it:wheel-mind-matters:b1-b2:25",
+      "lang": "it"
+    },
+    {
+      "band": "b1-b2",
+      "prompt": "Cicli di abitudini: segnali, routine, ricompensa. Analizza uno dei tuoi.",
+      "follow_ups": [
+        "Qual è il segnale che non hai mai notato?",
+        "Come scambieresti la routine?"
+      ],
+      "structures": [
+        "sequenziamento",
+        "presente semplice"
+      ],
+      "vocabulary": [
+        "spunto",
+        "routine",
+        "ricompensa"
+      ],
+      "id": "it:wheel-mind-matters:b1-b2:26",
+      "lang": "it"
+    },
+    {
+      "band": "b1-b2",
+      "prompt": "Confronto sociale: in che modo lo scrolling cambia il modo in cui ti vedi?",
+      "follow_ups": [
+        "Con chi ti paragoni?",
+        "Ti motiva mai?"
+      ],
+      "structures": [
+        "comparativi",
+        "presente perfetto"
+      ],
+      "vocabulary": [
+        "confronto",
+        "immagine di sé",
+        "bobina dei momenti salienti"
+      ],
+      "id": "it:wheel-mind-matters:b1-b2:27",
+      "lang": "it"
+    },
+    {
+      "band": "b1-b2",
+      "prompt": "Regolazione emotiva: cosa fare quando un sentimento è troppo grande?",
+      "follow_ups": [
+        "Cosa hai imparato dalla tua famiglia?",
+        "Cosa insegneresti ad un bambino?"
+      ],
+      "structures": [
+        "quando/non appena",
+        "verbi riflessivi"
+      ],
+      "vocabulary": [
+        "regolare",
+        "respirare",
+        "dare un nome al sentimento"
+      ],
+      "id": "it:wheel-mind-matters:b1-b2:28",
+      "lang": "it"
+    },
+    {
+      "band": "b1-b2",
+      "prompt": "Mentalità di crescita: descrivi un'abilità che hai migliorato fallendo.",
+      "follow_ups": [
+        "Cosa ti ha insegnato il fallimento?",
+        "Cosa proveresti dopo?"
+      ],
+      "structures": [
+        "passato perfetto",
+        "usato"
+      ],
+      "vocabulary": [
+        "fallire",
+        "migliorare",
+        "sforzo"
+      ],
+      "id": "it:wheel-mind-matters:b1-b2:29",
+      "lang": "it"
+    },
+    {
+      "band": "b1-b2",
+      "prompt": "Empatia: descrivi un momento in cui hai capito qualcuno con cui non eri d'accordo.",
+      "follow_ups": [
+        "Cosa è cambiato nella conversazione?",
+        "Si può imparare l’empatia?"
+      ],
+      "structures": [
+        "tempi narrativi",
+        "concessione"
+      ],
+      "vocabulary": [
+        "prospettiva",
+        "ascolta",
+        "non sono d'accordo"
+      ],
+      "id": "it:wheel-mind-matters:b1-b2:30",
+      "lang": "it"
+    },
+    {
+      "band": "c1-c2",
+      "prompt": "Dissonanza cognitiva: una convinzione che hai cambiato e il disagio che la precede.",
+      "follow_ups": [
+        "Cosa alla fine lo ha spostato?",
+        "Come gestisci l'incertezza adesso?"
+      ],
+      "structures": [
+        "passato perfetto continuo",
+        "clausole concessive"
+      ],
+      "vocabulary": [
+        "dissonanza",
+        "razionalizzare",
+        "convinzione"
+      ],
+      "id": "it:wheel-mind-matters:c1-c2:31",
+      "lang": "it"
+    },
+    {
+      "band": "c1-c2",
+      "prompt": "Dopamina e motivazione: spesso il perseguimento è migliore della ricompensa?",
+      "follow_ups": [
+        "Dove lo vedi nel tuo lavoro?",
+        "Cosa riprogetteresti?"
+      ],
+      "structures": [
+        "nominalizzazione",
+        "modalità speculative"
+      ],
+      "vocabulary": [
+        "anticipazione",
+        "ricompensa",
+        "guidare"
+      ],
+      "id": "it:wheel-mind-matters:c1-c2:32",
+      "lang": "it"
+    },
+    {
+      "band": "c1-c2",
+      "prompt": "Il bias di conferma nel dibattito pubblico: come influenza ciò che leggiamo e condividiamo?",
+      "follow_ups": [
+        "Di quali punti vendita ti fidi e perché?",
+        "Cosa spezzerebbe il loop?"
+      ],
+      "structures": [
+        "costruzioni passive",
+        "copertura"
+      ],
+      "vocabulary": [
+        "camera dell'eco",
+        "curato",
+        "polarizzare"
+      ],
+      "id": "it:wheel-mind-matters:c1-c2:33",
+      "lang": "it"
+    },
+    {
+      "band": "c1-c2",
+      "prompt": "Stili di attaccamento: in che modo le relazioni precoci modellano quelle adulte?",
+      "follow_ups": [
+        "Riconosci uno schema in te stesso?",
+        "Quanto possono cambiare le persone?"
+      ],
+      "structures": [
+        "forme condizionali",
+        "linguaggio distanziante"
+      ],
+      "vocabulary": [
+        "attaccamento",
+        "sicuro",
+        "evitante"
+      ],
+      "id": "it:wheel-mind-matters:c1-c2:34",
+      "lang": "it"
+    },
+    {
+      "band": "c1-c2",
+      "prompt": "Tolleranza all'ambiguità: come reagiscono le persone senza una risposta chiara?",
+      "follow_ups": [
+        "Quando trovi l’ambiguità eccitante e quando insopportabile?"
+      ],
+      "structures": [
+        "costruzioni impersonali",
+        "perfetto modale"
+      ],
+      "vocabulary": [
+        "ambiguità",
+        "tollerare",
+        "risolvere"
+      ],
+      "id": "it:wheel-mind-matters:c1-c2:35",
+      "lang": "it"
+    },
+    {
+      "band": "c1-c2",
+      "prompt": "Il sé narrativo: in che modo ti limita la storia che racconti di te stesso?",
+      "follow_ups": [
+        "Quale capitolo riscriveresti?",
+        "Chi altro scrive la tua storia?"
+      ],
+      "structures": [
+        "metafora",
+        "tempi narrativi"
+      ],
+      "vocabulary": [
+        "narrativa",
+        "identità",
+        "coerente"
+      ],
+      "id": "it:wheel-mind-matters:c1-c2:36",
+      "lang": "it"
+    },
+    {
+      "band": "c1-c2",
+      "prompt": "Empatia contro simpatia: dove conta davvero la differenza?",
+      "follow_ups": [
+        "Quando la simpatia è stata la risposta sbagliata?"
+      ],
+      "structures": [
+        "strutture contrastanti",
+        "spostamento di registro"
+      ],
+      "vocabulary": [
+        "empatia",
+        "simpatia",
+        "convalidare"
+      ],
+      "id": "it:wheel-mind-matters:c1-c2:37",
+      "lang": "it"
+    },
+    {
+      "band": "c1-c2",
+      "prompt": "Fortuna morale: giudichiamo risultati che non controlliamo completamente. È giusto?",
+      "follow_ups": [
+        "Fai un esempio tratto dalla vita pubblica.",
+        "Come dovrebbe gestirlo la legge?"
+      ],
+      "structures": [
+        "condizionali",
+        "voce passiva"
+      ],
+      "vocabulary": [
+        "risultato",
+        "intento",
+        "colpevolezza"
+      ],
+      "id": "it:wheel-mind-matters:c1-c2:38",
+      "lang": "it"
+    },
+    {
+      "band": "c1-c2",
+      "prompt": "Stati di flusso: quali condizioni li producono e perché sono rari?",
+      "follow_ups": [
+        "Quando è stata l'ultima volta che hai perso la cognizione del tempo?",
+        "È possibile progettare il lavoro per il flusso?"
+      ],
+      "structures": [
+        "presente perfetto",
+        "verbi causativi"
+      ],
+      "vocabulary": [
+        "assorbimento",
+        "sfida",
+        "equilibrio delle competenze"
+      ],
+      "id": "it:wheel-mind-matters:c1-c2:39",
+      "lang": "it"
+    },
+    {
+      "band": "c1-c2",
+      "prompt": "Cultura del burnout: perché l’esaurimento è diventato uno status symbol?",
+      "follow_ups": [
+        "Cosa premia il tuo posto di lavoro?",
+        "Come sarebbe un’alternativa sana?"
+      ],
+      "structures": [
+        "domande retoriche",
+        "nominalizzazione"
+      ],
+      "vocabulary": [
+        "trambusto",
+        "prestigio",
+        "sostenibile"
+      ],
+      "id": "it:wheel-mind-matters:c1-c2:40",
+      "lang": "it"
+    }
+  ]
+}

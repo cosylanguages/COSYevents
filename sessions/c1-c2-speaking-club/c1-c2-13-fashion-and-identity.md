@@ -5,7 +5,7 @@ breadcrumbs_current: 'Session 13: Ethical Fashion & the Contradictions of Capita
 club_tag: C1–C2 Speaking Club
 date: 7 June 2027
 theme_class: theme-c1-c2-speaking
-decorator_icon: 🧠
+decorator_icon: ◈
 duration: 60 minutes
 languages: English
 level: Advanced (C1–C2)
@@ -109,7 +109,7 @@ rounds:
       - main: What would ethical fashion require of capitalism? Take a position and use “fast fashion” and “semiotics” to defend it.
         personal: What is the strongest counter-argument?
       - main: The model answer is “It could be contended that ethical fashion can exist at the margins, but growth pressures push against it”. Rewrite it for a sceptical academic audience, keeping “subculture”.
-        personal: 'What did you change: lexis, grammar, or tone?'
+        personal: Which words or tone did you change? Say the new version aloud.
       - main: Some people say “It could be contended that ethical fashion can exist at the margins, but growth pressures push against it”. Use “identity” or “objectification” to challenge the claim, then qualify your challenge.
         personal: What evidence would you need?
       - main: Tell a short case study about “Ethical Fashion & the Contradictions of Capitalism” using “sustainability”, “labour”, and “trend cycle”. End with a policy implication.
@@ -189,7 +189,7 @@ You love a jacket and hate what its supply chain hides. Today, you will analyse 
 
 **By the end:** you can discuss ethical fashion & the contradictions of capitalism and lead "debate a fashion label" with evidence and concession.
 
-**Grammar focus (target):** Inversion for emphasis: Not only..., Rarely... — e.g. It is essential that every claim be tested. Were I to buy, I would ask for the supply chain.
+**Language to use in speech:** Inversion for emphasis: Not only..., Rarely... — e.g. It is essential that every claim be tested. Were I to buy, I would ask for the supply chain.
 
 **Pronunciation:** Stress practice: fast FASH-un, see-mee-OT-iks, SUB-kul-chur. Say each word, then use it in a sentence.
 
@@ -234,7 +234,7 @@ Synonyms / antonyms: need = necessitate ≠ forgo · use = utilise ≠ squander 
 1. **Main:** What would ethical fashion require of capitalism? Take a position and use “fast fashion” and “semiotics” to defend it.
    **Personal:** What is the strongest counter-argument?
 2. **Main:** The model answer is “It could be contended that ethical fashion can exist at the margins, but growth pressures push against it”. Rewrite it for a sceptical academic audience, keeping “subculture”.
-   **Personal:** What did you change: lexis, grammar, or tone?
+   **Personal:** Which words or tone did you change? Say the new version aloud.
 3. **Main:** Some people say “It could be contended that ethical fashion can exist at the margins, but growth pressures push against it”. Use “identity” or “objectification” to challenge the claim, then qualify your challenge.
    **Personal:** What evidence would you need?
 4. **Main:** Tell a short case study about “Ethical Fashion & the Contradictions of Capitalism” using “sustainability”, “labour”, and “trend cycle”. End with a policy implication.

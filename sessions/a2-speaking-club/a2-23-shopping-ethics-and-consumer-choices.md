@@ -5,7 +5,7 @@ breadcrumbs_current: 'Session 23: Price, Quality & Ethical Shopping'
 club_tag: A2 Speaking Club
 date: 18 June 2027
 theme_class: theme-a2-speaking
-decorator_icon: 🌿
+decorator_icon: ❧
 duration: 60 minutes
 languages: English
 level: Elementary (A2)
@@ -189,7 +189,7 @@ Your task today: choose a product. What language do you need? Today, you will co
 
 **By the end:** you can handle "choose a product" and discuss price, quality & ethical shopping in short turns.
 
-**Grammar focus (target):** Present perfect for experience — e.g. This product is cheaper, but that one is better.
+**Language to use in speech:** Present perfect for experience — e.g. This product is cheaper, but that one is better.
 
 **Pronunciation:** Stress practice: ETH-i-kul, loh-KUL, fair trayd. Say each word, then use it in a sentence.
 

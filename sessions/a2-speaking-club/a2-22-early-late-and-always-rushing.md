@@ -5,7 +5,7 @@ breadcrumbs_current: 'Session 22: Early, Late & Always Rushing'
 club_tag: A2 Speaking Club
 date: 11 June 2027
 theme_class: theme-a2-speaking
-decorator_icon: 🌿
+decorator_icon: ❧
 duration: 60 minutes
 languages: English
 level: Elementary (A2)
@@ -189,7 +189,7 @@ Imagine you have to explain a delay. Where do you start? Over six rounds, you wi
 
 **By the end:** you can handle "explain a delay" and discuss early, late & always rushing in short turns.
 
-**Grammar focus (target):** Comparatives and superlatives — e.g. Last week I explained a delay. We apologised together.
+**Language to use in speech:** Comparatives and superlatives — e.g. Last week I explained a delay. We apologised together.
 
 **Pronunciation:** Stress practice: on tym, layt, di-LAY. Say each word, then use it in a sentence.
 

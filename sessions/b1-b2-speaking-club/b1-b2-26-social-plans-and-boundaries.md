@@ -5,7 +5,7 @@ breadcrumbs_current: 'Session 26: Boundaries, Reciprocity & Social Energy'
 club_tag: B1–B2 Speaking Club
 date: 9 August 2027
 theme_class: theme-b1-b2-speaking
-decorator_icon: 🚀
+decorator_icon: ↗
 duration: 60 minutes
 languages: English
 level: Intermediate (B1–B2)
@@ -189,7 +189,7 @@ You are about to mediate a social-energy conflict. What do you say first? Over s
 
 **By the end:** you can discuss boundaries, reciprocity & social energy and manage "mediate a social-energy conflict" with reasons and examples.
 
-**Grammar focus (target):** First and second conditionals — e.g. It seems that people tend to protect their time, although the friendship is strong.
+**Language to use in speech:** First and second conditionals — e.g. It seems that people tend to protect their time, although the friendship is strong.
 
 **Pronunciation:** Stress practice: BOWN-duh-ree, FOH-moh, kuh-MIT-munt. Say each word, then use it in a sentence.
 

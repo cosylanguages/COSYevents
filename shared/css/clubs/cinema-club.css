@@ -1,7 +1,7 @@
 
 /* ─── Cinema Club Cinematic Aesthetic (Chalk & Gold) ─── */
 body.theme-cinema {
-  background: radial-gradient(circle at 50% 15%, #122B2C 0%, #0d0906 60%, #040302 100%) !important;
+  background: #122B2C !important;
   color: #FAF7F2 !important;
 }
 
@@ -31,13 +31,7 @@ body.theme-cinema {
 }
 .clapper-strip {
   height: 28px;
-  background: repeating-linear-gradient(
-    45deg,
-    #3D2B1F,
-    #3D2B1F 12px,
-    #FAF7F2 12px,
-    #FAF7F2 24px
-  );
+  background: #3D2B1F;
   border-bottom: 2px solid #3D2B1F;
   display: flex;
   justify-content: space-between;
@@ -161,3 +155,20 @@ body.theme-cinema {
 .cinema-slate-item span {
   color: rgba(250, 247, 242, 0.85);
 }
+
+/* Cinema decks are night surfaces with light ink, but their round headers keep
+   light pastel fills. Text inside those headers must switch back to dark ink. */
+body.theme-cinema .round-header,
+body.theme-cinema .round-header span {
+  color: #120B06 !important;
+}
+
+/* The correction table is a light card inside the dark deck. */
+body.theme-cinema .mistake-wrong { color: #0B5F63 !important; }
+body.theme-cinema .mistake-part-mod { color: #8A3E14 !important; }
+body.theme-cinema .mistake-part-obj { color: #0B5F63 !important; }
+body.theme-cinema .mistake-null { color: #4B5563 !important; }
+
+/* Vocabulary source labels and starter labels sit on dark surfaces. */
+body.theme-cinema .vocab-source { color: #F0A58A !important; }
+body.theme-cinema .edv-starters-label { color: #C9E9E7 !important; }

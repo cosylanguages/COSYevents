@@ -89,6 +89,6 @@ test.describe('COSYevents Gate Token & State Unit Tests', () => {
     });
 
     expect(stateData.msg).toBe("Ce lien d'accès a expiré.");
-    expect(stateData.waText).toBe("Écrivez-nous sur WhatsApp 📱");
+    expect(stateData.waText).toBe("Écrivez-nous sur WhatsApp ");
   });
 });

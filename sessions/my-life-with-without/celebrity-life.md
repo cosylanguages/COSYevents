@@ -5,14 +5,14 @@ breadcrumbs_current: Life With &amp; Without Celebrities
 club_tag: My Life With & Without
 date: 15 June 2025
 theme_class: theme-life-celebrity
-decorator_icon: 🎙️
+decorator_icon: ◉
 duration: 60 minutes
 languages: 🇬🇧 🇫🇷 🇪🇸 🇮🇹 🇷🇺
 level: Intermediate (B1)
 hero_background: 'linear-gradient(135deg, #f39c12, #7e5109);'
 description: <p>The allure of fame often hides the significant personal costs of living in the public eye. This session examines the paradox of celebrity life-where extreme visibility meets a total loss of privacy. We will discuss the benefits of recognition versus the freedom of anonymity, imagining how our own lives might transform under the constant gaze of the media.</p>
 life_ledger:
-  title: '⚖️ Dual-Perspective Balance Sheet: Celebrity Life'
+  title: '⚖︎ Dual-Perspective Balance Sheet: Celebrity Life'
   with_title: Presence (With)
   with_content: • Unmatched social influence, prestige, and priority access to elite resources.<br>• Financial prosperity and high-value brand endorsements.<br>• Constant media intrusion, paparazzi harassment, and total loss of privacy.
   without_title: Absence (Without)
@@ -83,6 +83,10 @@ lets_speak_together:
   note: |-
     <div class="lst-grid" style="display:grid; grid-template-columns:1fr 1fr; gap:15px;">
     <div class="lst-item" style="text-align:center;"><span style="font-size:2.5rem;">⭐</span><div style="font-weight:600;">The Spotlight Gaze (With)
+    </div>
+    </div>
+    <div class="lst-item" style="text-align:center;"><span style="font-size:2.5rem;">↺</span><div style="font-weight:600;">The Alternative</div></div>
+    </div>
 round_2:
   title: 'Round 2 : My Life Without Celebrities'
   badge: Speculative Adaptation

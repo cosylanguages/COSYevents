@@ -5,7 +5,7 @@ breadcrumbs_current: 'Session 21: Prevention, Regulation & Public Health'
 club_tag: B1–B2 Speaking Club
 date: 5 July 2027
 theme_class: theme-b1-b2-speaking
-decorator_icon: 🚀
+decorator_icon: ↗
 duration: 60 minutes
 languages: English
 level: Intermediate (B1–B2)
@@ -189,7 +189,7 @@ You are about to interview a public health doctor. What do you say first? In thi
 
 **By the end:** you can discuss prevention, regulation & public health and manage "interview a public health doctor" with reasons and examples.
 
-**Grammar focus (target):** Passive voice and reported speech — e.g. The campaign was launched by the health team. She said she would evaluate it.
+**Language to use in speech:** Passive voice and reported speech — e.g. The campaign was launched by the health team. She said she would evaluate it.
 
 **Pronunciation:** Stress practice: pri-VEN-tiv kair, SKREE-ning, LYF-styl. Say each word, then use it in a sentence.
 

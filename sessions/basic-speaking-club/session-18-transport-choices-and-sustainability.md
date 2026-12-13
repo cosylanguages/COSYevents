@@ -5,7 +5,7 @@ breadcrumbs_current: 'Session 18: Transport'
 club_tag: Basic Speaking Club
 date: 14 May 2027
 theme_class: theme-basic-speaking
-decorator_icon: 🌱
+decorator_icon: ❧
 duration: 60 minutes
 languages: English
 level: Beginner (A1)
@@ -189,7 +189,7 @@ Transport is the language of getting to work on time. Round 4 is a ticket office
 
 **By the end:** you can buy a ticket and ask about the time.
 
-**Grammar focus (target):** Would like + noun; polite requests — e.g. I would like a ticket, please. Would you like to take the bus?
+**Language to use in speech:** Would like + noun; polite requests — e.g. I would like a ticket, please. Would you like to take the bus?
 
 **Pronunciation:** Stress practice: bus, trayn, bighk. Say each word, then use it in a sentence.
 

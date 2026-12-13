@@ -44,7 +44,7 @@ The host reads the round goal, starts the timer, and brings everyone back.
 
 ## Audio
 
-Tap 🔊 next to a word, question, model or grammar example. The browser reads it aloud. If audio is unavailable, use the respelling in the vocabulary grid.
+Tap ♪ next to a word, question, model or grammar example. The browser reads it aloud. If audio is unavailable, use the respelling in the vocabulary grid.
 
 
 ### Platform notes

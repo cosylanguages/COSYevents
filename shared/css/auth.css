@@ -4,6 +4,10 @@
  */
 
 /* Account Chip & Dropdown Menu */
+/* The login page already has a login card; the injected header button is
+   the same action twice. Keep an account menu if a visitor is signed in. */
+body.page-login .cosy-account-login-btn { display: none !important; }
+
 .cosy-account-login-btn {
   display: inline-flex;
   align-items: center;

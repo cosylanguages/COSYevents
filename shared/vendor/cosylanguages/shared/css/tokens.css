@@ -143,7 +143,7 @@
     --cosy-color-rose:                   #A32D2D;
     --cosy-color-rose-light:             #FCEBEB;
 
-    --cosy-color-accent:                 #D66161;
+    --cosy-color-accent:                 #0CA2B0;
 
     /* ── 5b. Text on brand fills, and ink variants of the brand accents ──
        The accents above are fills: they stay dark in both themes, so text
@@ -375,9 +375,9 @@
        One hue per level, aliased from the existing palette so the accent budget
        does not grow. *-fill stays dark in both themes (white text sits on it);
        *-soft and *-ink flip with the theme (chips, headings). */
-    --cosy-level-a0a1-fill:              var(--cosy-color-green);
-    --cosy-level-a0a1-soft:              var(--cosy-color-green-light);
-    --cosy-level-a0a1-ink:               var(--cosy-ink-green);
+    --cosy-level-a1-fill:              var(--cosy-color-green);
+    --cosy-level-a1-soft:              var(--cosy-color-green-light);
+    --cosy-level-a1-ink:               var(--cosy-ink-green);
     --cosy-level-a2-fill:                var(--cosy-color-honey);
     --cosy-level-a2-soft:                var(--cosy-color-honey-pale);
     --cosy-level-a2-ink:                 var(--cosy-ink-honey);
@@ -397,8 +397,8 @@
     /* CEFR band bar: the footer tint on single-purpose pages (marathon levels,
        pronunciation hub). Fixed fill with a fixed light ink, so the band reads
        the same in either theme and the page need not paint it inline. */
-    --cosy-cefr-a0a1-bar:                #1b4332;
-    --cosy-cefr-a0a1-bar-ink:            #d8f3dc;
+    --cosy-cefr-a1-bar:                #1b4332;
+    --cosy-cefr-a1-bar-ink:            #d8f3dc;
     --cosy-cefr-a2-bar:                  #854d0e;
     --cosy-cefr-a2-bar-ink:              #fef08a;
     --cosy-cefr-b1-bar:                  #c2410c;
@@ -578,98 +578,9 @@
 
 /* Native widgets (scrollbars, form controls) must follow the active theme. */
 :root { color-scheme: light; }
-html[data-theme="dark"], body.theme-dark { color-scheme: dark; }
-@media (prefers-color-scheme: dark) {
-    :root:not([data-theme="light"]) { color-scheme: dark; }
-}
-
 /* Dark Mode Fallback via System Preferences when no explicit data-theme is saved */
-@media (prefers-color-scheme: dark) {
-    :root:not([data-theme="light"]) {
-        --cosy-color-cream:                  #181C18;
-        --cosy-color-cream-dark:             #121512;
-        --cosy-color-warm-white:             #222B22;
-        --cosy-color-surface:                #222B22;
-        --cosy-color-surface-raised:         #262C28;
-        --cosy-footer-bg:                    #1B2A20;
-
-        --cosy-color-ink:                    #E8F0E9;
-        --cosy-color-ink-soft:               #C8D8C9;
-        --cosy-color-ink-muted:              #A8B8A9;
-        --cosy-color-ink-faint:              #8A9E8B;
-        --cosy-color-muted:                  #8A9E8B;
-
-        --cosy-color-border:                 rgba(107, 143, 113, 0.20);
-        --cosy-color-border-hover:           rgba(107, 143, 113, 0.35);
-
-        --cosy-color-sage:                   #5A7A5F;
-        --cosy-color-sage-dark:              #8A9E8B;
-        --cosy-color-sage-deep:              #E8F0E9;
-        --cosy-color-sage-pale:              #222C23;
-        --cosy-color-sage-mist:              #1F2720;
-        --cosy-color-sage-light:             #222C23;
-
-        --cosy-color-honey-pale:             #2D2417;
-        --cosy-color-honey-mid:              #35291B;
-        --cosy-color-coral-light:            #2D1A15;
-        --cosy-color-plum-light:             #26201A;
-        --cosy-color-blue-light:             #1A202D;
-        --cosy-color-green-light:            #15241B;
-        --cosy-color-rose-light:             #2D1515;
-        --cosy-color-navy-light:             #141A29;
-
-        --cosy-on-sage-dark:                 #111611;
-        --cosy-ink-sage:                     #8A9E8B;
-        --cosy-ink-coral:                    #F0906B;
-        --cosy-ink-honey:                    #E0B45C;
-        --cosy-ink-blue:                     #93B4F5;
-        --cosy-ink-navy:                     #A8BCF0;
-        --cosy-ink-rose:                     #F09A9A;
-        --cosy-ink-plum:                     #D0AE84;
-    --cosy-ink-green:                    #8FBF95;
-
-        --cosy-semantic-error:               #F87171;
-        --cosy-semantic-error-light:         #2D1515;
-        --cosy-semantic-success:             #4ADE80;
-        --cosy-semantic-success-light:       #15241B;
-        --cosy-semantic-warning:             #FBBF24;
-        --cosy-semantic-warning-light:       #2D2417;
-
-        --cosy-shadow-raised:                0 4px 12px rgba(0, 0, 0, 0.40), 0 2px 0 rgba(0, 0, 0, 0.60);
-        --cosy-shadow-pressed:               0 1px 4px rgba(0, 0, 0, 0.30), 0 0 0 rgba(0, 0, 0, 0);
-
-        --cosy-fill-sage:                    #3C5A42;
-        --cosy-fill-sage-hover:              #47694E;
-
-        --btn-primary-bg:                    var(--cosy-fill-signal);
-        --btn-primary-color:                 var(--cosy-on-signal);
-        --btn-primary-hover-bg:              var(--cosy-fill-signal-hover);
-        --btn-primary-hover-color:           var(--cosy-on-signal);
-        --btn-secondary-border:              2px solid var(--cosy-signal-ink);
-        --btn-secondary-color:               var(--cosy-signal-ink);
-        --btn-secondary-hover-bg:            var(--cosy-signal-soft);
-        --btn-secondary-hover-color:         var(--cosy-signal-ink);
-        --btn-soft-bg:                       var(--cosy-signal-soft);
-        --btn-soft-color:                    var(--cosy-signal-ink);
-        --btn-soft-hover-bg:                 rgba(127, 231, 225, 0.16);
-        --btn-soft-hover-color:              var(--cosy-signal-ink);
-        --btn-tertiary-color:                var(--cosy-signal-ink);
-        --btn-tertiary-hover-color:          var(--cosy-signal-ink);
-
-        --cosy-signal-soft:                  #0B2E2E;
-        --cosy-signal-soft-hover:            #0E3B3B;
-        --cosy-signal-ink:                   #7FE7E1;
-        --focus-ring:                        0 0 0 3px var(--cosy-signal);
-    }
-
-    :root:not([data-theme="light"]) .cosy-ecosystem-strip {
-        background: #141A15;
-        border-bottom-color: rgba(255, 255, 255, 0.08);
-    }
-}
-
-/* Explicit Dark Theme Selector (`html[data-theme="dark"]` / `body.theme-dark`) */
-html[data-theme="dark"], body.theme-dark {
+/* Explicit Dark Theme Selector (`html[data-theme="cosy-dark-disabled"]` / `body.cosy-dark-disabled`) */
+html[data-theme="cosy-dark-disabled"], body.cosy-dark-disabled {
     --cosy-color-cream:                  #181C18;
     --cosy-color-cream-dark:             #121512;
     --cosy-color-warm-white:             #222B22;
@@ -764,8 +675,8 @@ html[data-theme="dark"], body.theme-dark {
     --focus-ring:                        0 0 0 3px var(--cosy-signal);
 }
 
-html[data-theme="dark"] .cosy-ecosystem-strip,
-body.theme-dark .cosy-ecosystem-strip {
+html[data-theme="cosy-dark-disabled"] .cosy-ecosystem-strip,
+body.cosy-dark-disabled .cosy-ecosystem-strip {
     background: #141A15;
     border-bottom-color: rgba(255, 255, 255, 0.08);
 }
@@ -791,3 +702,9 @@ body.theme-dark .cosy-ecosystem-strip {
     border-radius: var(--cosy-product-radius);
     box-shadow: var(--cosy-product-shadow);
 }
+
+/* Light-only policy: dark mode removed; hide now-inert theme toggles. */
+#cosy-theme-toggle, .cosy-theme-toggle-btn, .cosy-theme-fab, #theme-btn,
+[data-cosy-theme-toggle], .cg-theme-btn, .dh-theme-btn, .ex-theme-btn,
+.st-theme-btn, .vd-theme-btn, #bn-theme, .theme-toggle, #themeToggle,
+[data-theme-toggle], .theme-switch { display: none !important; }

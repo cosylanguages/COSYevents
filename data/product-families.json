@@ -1,0 +1,298 @@
+{
+  "schema_version": 1,
+  "updated": "2026-12-11",
+  "goal": "One goal: live, communicative language practice. Each product family reaches it through a different approach.",
+  "rules": {
+    "product_family": "A product family is one of the five event products. The club field is not a family: a speaking-club theme or level is a strand inside Speaking Clubs, not a sibling product.",
+    "long_reads": "Long Reads is a reading-based strand inside Speaking Clubs. It is not a sixth product.",
+    "language_and_level": "Target language and CEFR level are first-class product variants. Keep the display label and derive stable codes for filters, navigation, analytics and future variant pages.",
+    "routes": "Existing .html routes remain until a deliberate move with a noindex redirect stub and a sitemap refresh."
+  },
+  "families": [
+    {
+      "id": "speaking-clubs",
+      "label": "Speaking Clubs",
+      "approach": "Structured conversation in six rounds: vocabulary, discussion, this-or-that, roleplay, future plans and reflection.",
+      "route": "speaking-clubs.html",
+      "entry_routes": [
+        "speaking-clubs.html",
+        "speaking-clubs/index.html"
+      ],
+      "schedule_route": "speaking-clubs/index.html",
+      "source": [
+        "data/events/speaking-clubs.json",
+        "data/events/long-reads.json"
+      ],
+      "strands": [
+        {
+          "id": "basic-speaking-club",
+          "label": "Basic Speaking Club (A1)",
+          "kind": "level",
+          "level": "A1",
+          "route": "basic-speaking-club.html",
+          "catalog_club": "Basic Speaking Club"
+        },
+        {
+          "id": "a2-speaking-club",
+          "label": "A2 Speaking Club",
+          "kind": "level",
+          "level": "A2",
+          "route": "a2-speaking-club.html",
+          "catalog_club": "A2 Speaking Club"
+        },
+        {
+          "id": "b1-b2-speaking-club",
+          "label": "B1–B2 Speaking Club",
+          "kind": "level",
+          "level": "B1–B2",
+          "route": "b1-b2-speaking-club.html",
+          "catalog_club": "B1–B2 Speaking Club"
+        },
+        {
+          "id": "c1-c2-speaking-club",
+          "label": "C1–C2 Speaking Club",
+          "kind": "level",
+          "level": "C1–C2",
+          "route": "c1-c2-speaking-club.html",
+          "catalog_club": "C1–C2 Speaking Club"
+        },
+        {
+          "id": "mind-matters",
+          "label": "Mind Matters",
+          "kind": "theme",
+          "level": "A2–C1",
+          "route": "mind-matters.html",
+          "catalog_club": "Mind Matters"
+        },
+        {
+          "id": "the-greatest-quotes",
+          "label": "The Greatest Quotes",
+          "kind": "theme",
+          "level": "A2–C1",
+          "route": "the-greatest-quotes.html",
+          "catalog_club": "The Greatest Quotes"
+        },
+        {
+          "id": "i-couldnt-help-but-wonder",
+          "label": "I Couldn't Help But Wonder",
+          "kind": "theme",
+          "level": "A2–C1",
+          "route": "i-couldnt-help-but-wonder.html",
+          "catalog_club": "I Couldn't Help But Wonder"
+        },
+        {
+          "id": "keeping-up-with-science",
+          "label": "Keeping Up with Science",
+          "kind": "theme",
+          "level": "A2–C1",
+          "route": "keeping-up-with-science.html",
+          "catalog_club": "Keeping Up with Science"
+        },
+        {
+          "id": "lets-celebrate",
+          "label": "Let's Celebrate",
+          "kind": "theme",
+          "level": "A2–C1",
+          "route": "lets-celebrate.html",
+          "catalog_club": "Let's Celebrate"
+        },
+        {
+          "id": "debatable-and-relatable",
+          "label": "Debatable & Relatable",
+          "kind": "theme",
+          "level": "A2–C1",
+          "route": "debatable-relatable.html",
+          "catalog_club": "Debatable & Relatable"
+        },
+        {
+          "id": "my-life-with-without",
+          "label": "My Life With/Without",
+          "kind": "theme",
+          "level": "A2–C1",
+          "route": "my-life-with-without.html",
+          "catalog_club": "My Life With & Without"
+        },
+        {
+          "id": "if-you-were",
+          "label": "If You Were",
+          "kind": "theme",
+          "level": "A2–C1",
+          "route": "if-you-were.html",
+          "catalog_club": "If You Were"
+        },
+        {
+          "id": "long-reads",
+          "label": "Long Reads",
+          "kind": "reading",
+          "level": "B2–C1",
+          "route": "long-reads.html",
+          "source": "data/events/long-reads.json",
+          "note": "A reading-based strand of Speaking Clubs, not a separate product.",
+          "catalog_club": "Long Reads"
+        }
+      ],
+      "formats": [
+        "Speaking Club",
+        "Long Read"
+      ]
+    },
+    {
+      "id": "cinema-nights",
+      "label": "Cinema Nights",
+      "legacy_label": "Cinema Club",
+      "approach": "Film-based immersion: watch, analyse scenes, learn film-specific vocabulary and discuss.",
+      "route": "cinema-club.html",
+      "stub_routes": [
+        "cinema-club/index.html"
+      ],
+      "source": "data/events/cinema-club.json",
+      "formats": [
+        "Cinema Club"
+      ],
+      "catalog_club": "Cinema Club",
+      "series_id": "cinema-club"
+    },
+    {
+      "id": "karaoke-nights",
+      "label": "Karaoke Nights",
+      "legacy_label": "Karaoke Club",
+      "approach": "Song-based practice: sing, work on pronunciation and unpack the lyrics.",
+      "route": "karaoke-club.html",
+      "stub_routes": [
+        "karaoke-club/index.html"
+      ],
+      "source": "data/events/karaoke-club.json",
+      "formats": [
+        "Karaoke Club"
+      ],
+      "catalog_club": "Karaoke Club",
+      "series_id": "karaoke-club"
+    },
+    {
+      "id": "game-evenings",
+      "label": "Game Evenings",
+      "approach": "Game-led speaking: play together, negotiate rules and use the target language under light pressure.",
+      "route": "game-evenings.html",
+      "stub_routes": [
+        "game-evenings/index.html"
+      ],
+      "source": "data/events/game-evenings.json",
+      "formats": [
+        "Games"
+      ],
+      "catalog_club": "Game Evenings",
+      "series_id": "game-evenings"
+    },
+    {
+      "id": "special-nights",
+      "label": "Special Nights",
+      "legacy_label": "Special Events & Workshops",
+      "approach": "One-off workshops, celebrations and themed events outside the regular club rhythm.",
+      "route": "special-events/index.html",
+      "source": "shared/calendar-data/events.json",
+      "note": "No dedicated programme file yet; currently calendar-driven and empty.",
+      "formats": []
+    }
+  ],
+  "languages": [
+    {
+      "code": "en",
+      "label": "English",
+      "native": "English",
+      "ui_locale": "en"
+    },
+    {
+      "code": "fr",
+      "label": "French",
+      "native": "Français",
+      "ui_locale": "fr"
+    },
+    {
+      "code": "it",
+      "label": "Italian",
+      "native": "Italiano",
+      "ui_locale": "it"
+    },
+    {
+      "code": "ru",
+      "label": "Russian",
+      "native": "Русский",
+      "ui_locale": "ru"
+    },
+    {
+      "code": "el",
+      "label": "Greek",
+      "native": "Ελληνικά",
+      "ui_locale": "el"
+    },
+    {
+      "code": "es",
+      "label": "Spanish",
+      "native": "Español",
+      "ui_locale": null,
+      "note": "Target-language sessions exist; no Spanish UI root or calendar feed yet."
+    }
+  ],
+  "levels": [
+    {
+      "code": "A1",
+      "label": "A1",
+      "min": 1,
+      "max": 1
+    },
+    {
+      "code": "A2",
+      "label": "A2",
+      "min": 2,
+      "max": 2
+    },
+    {
+      "code": "B1",
+      "label": "B1",
+      "min": 3,
+      "max": 3
+    },
+    {
+      "code": "B2",
+      "label": "B2",
+      "min": 4,
+      "max": 4
+    },
+    {
+      "code": "C1",
+      "label": "C1",
+      "min": 5,
+      "max": 5
+    },
+    {
+      "code": "C2",
+      "label": "C2",
+      "min": 6,
+      "max": 6
+    },
+    {
+      "code": "B1-B2",
+      "label": "B1–B2",
+      "min": 3,
+      "max": 4
+    },
+    {
+      "code": "C1-C2",
+      "label": "C1–C2",
+      "min": 5,
+      "max": 6
+    },
+    {
+      "code": "B2-C1",
+      "label": "B2–C1",
+      "min": 4,
+      "max": 5
+    },
+    {
+      "code": "A2-C1",
+      "label": "A2–C1",
+      "min": 2,
+      "max": 5
+    }
+  ]
+}

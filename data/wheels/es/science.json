@@ -1,0 +1,764 @@
+{
+  "id": "science",
+  "version": 1,
+  "title": "Al día con la ciencia",
+  "subtitle": "Explicar una idea científica para que un amigo curioso la entienda",
+  "lang": "es",
+  "bands": [
+    "a1",
+    "a2",
+    "b1-b2",
+    "c1-c2"
+  ],
+  "task": {
+    "prep_seconds": 300,
+    "speak_seconds": 300,
+    "output": "spoken"
+  },
+  "rules": {
+    "research_allowed": true,
+    "ai_allowed": false
+  },
+  "prompts": [
+    {
+      "band": "a1",
+      "prompt": "¿Por qué dormimos?",
+      "follow_ups": [
+        "¿Cuantas horas duermes?"
+      ],
+      "structures": [
+        "presente simple",
+        "porque"
+      ],
+      "vocabulary": [
+        "dormir",
+        "cansado",
+        "soñar"
+      ],
+      "id": "es:wheel-science:a1:01",
+      "lang": "es"
+    },
+    {
+      "band": "a1",
+      "prompt": "¿Por qué el cielo es azul?",
+      "follow_ups": [
+        "¿De qué color es el cielo por la noche?"
+      ],
+      "structures": [
+        "presente simple",
+        "palabras de color"
+      ],
+      "vocabulary": [
+        "cielo",
+        "luz",
+        "color"
+      ],
+      "id": "es:wheel-science:a1:02",
+      "lang": "es"
+    },
+    {
+      "band": "a1",
+      "prompt": "¿Por qué se derrite el hielo?",
+      "follow_ups": [
+        "¿Qué pasa con el agua en el congelador?"
+      ],
+      "structures": [
+        "presente simple",
+        "causa y efecto"
+      ],
+      "vocabulary": [
+        "hielo",
+        "derretir",
+        "frio"
+      ],
+      "id": "es:wheel-science:a1:03",
+      "lang": "es"
+    },
+    {
+      "band": "a1",
+      "prompt": "¿Por qué las plantas necesitan el sol?",
+      "follow_ups": [
+        "¿Qué le sucede a una planta en un cuarto oscuro?"
+      ],
+      "structures": [
+        "presente simple",
+        "necesidad + sustantivo"
+      ],
+      "vocabulary": [
+        "planta",
+        "sol",
+        "crecer"
+      ],
+      "id": "es:wheel-science:a1:04",
+      "lang": "es"
+    },
+    {
+      "band": "a1",
+      "prompt": "¿Por qué llueve?",
+      "follow_ups": [
+        "¿Qué usas cuando llueve?"
+      ],
+      "structures": [
+        "presente simple",
+        "palabras del tiempo"
+      ],
+      "vocabulary": [
+        "lluvia",
+        "nube",
+        "agua"
+      ],
+      "id": "es:wheel-science:a1:05",
+      "lang": "es"
+    },
+    {
+      "band": "a1",
+      "prompt": "¿Por qué tenemos hambre?",
+      "follow_ups": [
+        "¿Qué comes cuando tienes mucha hambre?"
+      ],
+      "structures": [
+        "presente simple",
+        "palabras corporales"
+      ],
+      "vocabulary": [
+        "hambre",
+        "comida",
+        "estómago"
+      ],
+      "id": "es:wheel-science:a1:06",
+      "lang": "es"
+    },
+    {
+      "band": "a1",
+      "prompt": "¿Por qué estornudamos?",
+      "follow_ups": [
+        "¿Qué dices después de un estornudo?"
+      ],
+      "structures": [
+        "presente simple",
+        "palabras corporales"
+      ],
+      "vocabulary": [
+        "estornudar",
+        "nariz",
+        "polvo"
+      ],
+      "id": "es:wheel-science:a1:07",
+      "lang": "es"
+    },
+    {
+      "band": "a1",
+      "prompt": "¿Por qué el mar está salado?",
+      "follow_ups": [
+        "¿Te gusta nadar en el mar?"
+      ],
+      "structures": [
+        "presente simple",
+        "comparativos"
+      ],
+      "vocabulary": [
+        "mar",
+        "sal",
+        "agua"
+      ],
+      "id": "es:wheel-science:a1:08",
+      "lang": "es"
+    },
+    {
+      "band": "a1",
+      "prompt": "¿Por qué ronronean los gatos?",
+      "follow_ups": [
+        "¿Tienes un gato o un perro?"
+      ],
+      "structures": [
+        "presente simple",
+        "palabras de animales"
+      ],
+      "vocabulary": [
+        "gato",
+        "sonido",
+        "feliz"
+      ],
+      "id": "es:wheel-science:a1:09",
+      "lang": "es"
+    },
+    {
+      "band": "a1",
+      "prompt": "¿Por qué tenemos dientes?",
+      "follow_ups": [
+        "¿Cuántas veces al día los cepillas?"
+      ],
+      "structures": [
+        "presente simple",
+        "palabras corporales"
+      ],
+      "vocabulary": [
+        "dientes",
+        "comer",
+        "sonrie"
+      ],
+      "id": "es:wheel-science:a1:10",
+      "lang": "es"
+    },
+    {
+      "band": "a2",
+      "prompt": "¿Por qué olvidamos las cosas?",
+      "follow_ups": [
+        "¿Qué haces para recordar las citas?"
+      ],
+      "structures": [
+        "presente simple",
+        "porque"
+      ],
+      "vocabulary": [
+        "memoria",
+        "olvidar",
+        "recordar"
+      ],
+      "id": "es:wheel-science:a2:11",
+      "lang": "es"
+    },
+    {
+      "band": "a2",
+      "prompt": "¿Por qué el ejercicio es bueno para el cerebro?",
+      "follow_ups": [
+        "¿Con qué frecuencia haces ejercicio?"
+      ],
+      "structures": [
+        "presente simple",
+        "debería"
+      ],
+      "vocabulary": [
+        "ejercicio",
+        "cerebro",
+        "saludable"
+      ],
+      "id": "es:wheel-science:a2:12",
+      "lang": "es"
+    },
+    {
+      "band": "a2",
+      "prompt": "¿Por qué algunas personas tienen alergias?",
+      "follow_ups": [
+        "¿Tienes alergia?"
+      ],
+      "structures": [
+        "presente simple",
+        "frecuencia"
+      ],
+      "vocabulary": [
+        "alergia",
+        "polen",
+        "reacción"
+      ],
+      "id": "es:wheel-science:a2:13",
+      "lang": "es"
+    },
+    {
+      "band": "a2",
+      "prompt": "¿Cómo funciona una vacuna?",
+      "follow_ups": [
+        "¿Recibiste una vacuna este año?"
+      ],
+      "structures": [
+        "presente simple",
+        "pasivo"
+      ],
+      "vocabulary": [
+        "vacuna",
+        "proteger",
+        "virus"
+      ],
+      "id": "es:wheel-science:a2:14",
+      "lang": "es"
+    },
+    {
+      "band": "a2",
+      "prompt": "¿Por qué soñamos?",
+      "follow_ups": [
+        "¿Puedes recordar tu último sueño?"
+      ],
+      "structures": [
+        "pasado simple",
+        "presente simple"
+      ],
+      "vocabulary": [
+        "soñar",
+        "noche",
+        "recuerda"
+      ],
+      "id": "es:wheel-science:a2:15",
+      "lang": "es"
+    },
+    {
+      "band": "a2",
+      "prompt": "¿Cómo sabe el GPS dónde estás?",
+      "follow_ups": [
+        "¿Cuándo usas un mapa?"
+      ],
+      "structures": [
+        "presente simple",
+        "verbos de tecnología"
+      ],
+      "vocabulary": [
+        "señal",
+        "satélite",
+        "ubicación"
+      ],
+      "id": "es:wheel-science:a2:16",
+      "lang": "es"
+    },
+    {
+      "band": "a2",
+      "prompt": "¿Por qué la luna cambia de forma?",
+      "follow_ups": [
+        "¿Puedes ver la luna esta noche?"
+      ],
+      "structures": [
+        "presente simple",
+        "expresiones de tiempo"
+      ],
+      "vocabulary": [
+        "luna",
+        "luz",
+        "noche"
+      ],
+      "id": "es:wheel-science:a2:17",
+      "lang": "es"
+    },
+    {
+      "band": "a2",
+      "prompt": "¿Por qué envejecemos?",
+      "follow_ups": [
+        "¿Quién es la persona de mayor edad que conoces?"
+      ],
+      "structures": [
+        "presente simple",
+        "comparativos"
+      ],
+      "vocabulary": [
+        "edad",
+        "cuerpo",
+        "cambiar"
+      ],
+      "id": "es:wheel-science:a2:18",
+      "lang": "es"
+    },
+    {
+      "band": "a2",
+      "prompt": "¿Por qué las plantas necesitan agua?",
+      "follow_ups": [
+        "¿Tienes plantas en casa?"
+      ],
+      "structures": [
+        "presente simple",
+        "necesito"
+      ],
+      "vocabulary": [
+        "agua",
+        "planta",
+        "crecer"
+      ],
+      "id": "es:wheel-science:a2:19",
+      "lang": "es"
+    },
+    {
+      "band": "a2",
+      "prompt": "¿Por qué sentimos frío en invierno?",
+      "follow_ups": [
+        "¿Qué te pones en invierno?"
+      ],
+      "structures": [
+        "presente simple",
+        "porque"
+      ],
+      "vocabulary": [
+        "frio",
+        "invierno",
+        "ropa"
+      ],
+      "id": "es:wheel-science:a2:20",
+      "lang": "es"
+    },
+    {
+      "band": "b1-b2",
+      "prompt": "¿Cómo entrena una vacuna el sistema inmunológico?",
+      "follow_ups": [
+        "¿Por qué algunas vacunas necesitan dos dosis?",
+        "¿Qué es la inmunidad colectiva?"
+      ],
+      "structures": [
+        "voz pasiva",
+        "secuenciación"
+      ],
+      "vocabulary": [
+        "inmune",
+        "anticuerpo",
+        "exposición"
+      ],
+      "id": "es:wheel-science:b1-b2:21",
+      "lang": "es"
+    },
+    {
+      "band": "b1-b2",
+      "prompt": "¿Por qué ocurre la resistencia a los antibióticos y por qué es importante?",
+      "follow_ups": [
+        "¿De dónde viene el uso excesivo?",
+        "¿Qué cambiaría el comportamiento?"
+      ],
+      "structures": [
+        "causa y efecto",
+        "modales"
+      ],
+      "vocabulary": [
+        "bacterias",
+        "resistencia",
+        "prescripción"
+      ],
+      "id": "es:wheel-science:b1-b2:22",
+      "lang": "es"
+    },
+    {
+      "band": "b1-b2",
+      "prompt": "¿Cómo sabemos que el clima se está calentando?",
+      "follow_ups": [
+        "¿Qué evidencia convence a la gente?",
+        "¿Por qué el tiempo no es lo mismo que el clima?"
+      ],
+      "structures": [
+        "presente perfecto",
+        "lenguaje de evidencia"
+      ],
+      "vocabulary": [
+        "promedio",
+        "tendencia",
+        "grabar"
+      ],
+      "id": "es:wheel-science:b1-b2:23",
+      "lang": "es"
+    },
+    {
+      "band": "b1-b2",
+      "prompt": "¿Qué es un agujero negro, en términos simples?",
+      "follow_ups": [
+        "¿Qué pasa en el borde?",
+        "¿Por qué nos preocupamos por ellos?"
+      ],
+      "structures": [
+        "analogía",
+        "definición de cláusulas relativas"
+      ],
+      "vocabulary": [
+        "gravedad",
+        "horizonte",
+        "colapsar"
+      ],
+      "id": "es:wheel-science:b1-b2:24",
+      "lang": "es"
+    },
+    {
+      "band": "b1-b2",
+      "prompt": "¿Cómo afecta el sueño a la memoria?",
+      "follow_ups": [
+        "¿Qué pasa después de una mala noche?",
+        "¿Qué le dirías a un estudiante antes de un examen?"
+      ],
+      "structures": [
+        "condicionales",
+        "causa y efecto"
+      ],
+      "vocabulary": [
+        "consolidar",
+        "recordar",
+        "descansar"
+      ],
+      "id": "es:wheel-science:b1-b2:25",
+      "lang": "es"
+    },
+    {
+      "band": "b1-b2",
+      "prompt": "¿Por qué es real el efecto placebo?",
+      "follow_ups": [
+        "¿Dónde has visto que las expectativas cambian un resultado?",
+        "¿Qué deberían hacer los médicos con esto?"
+      ],
+      "structures": [
+        "pasivo",
+        "cobertura"
+      ],
+      "vocabulary": [
+        "expectativa",
+        "juicio",
+        "percepción"
+      ],
+      "id": "es:wheel-science:b1-b2:26",
+      "lang": "es"
+    },
+    {
+      "band": "b1-b2",
+      "prompt": "¿Cómo mueve Internet los datos por todo el mundo?",
+      "follow_ups": [
+        "¿Qué es un cable bajo el mar?",
+        "¿Por qué la latencia es diferente de la velocidad?"
+      ],
+      "structures": [
+        "descripción del proceso",
+        "pasivo"
+      ],
+      "vocabulary": [
+        "paquete",
+        "ruta",
+        "latencia"
+      ],
+      "id": "es:wheel-science:b1-b2:27",
+      "lang": "es"
+    },
+    {
+      "band": "b1-b2",
+      "prompt": "¿Para qué es buena una computadora cuántica?",
+      "follow_ups": [
+        "¿Dónde falla?",
+        "¿Por qué no es simplemente una computadora portátil más rápida?"
+      ],
+      "structures": [
+        "comparativos",
+        "especulación"
+      ],
+      "vocabulary": [
+        "cúbit",
+        "superposición",
+        "factor"
+      ],
+      "id": "es:wheel-science:b1-b2:28",
+      "lang": "es"
+    },
+    {
+      "band": "b1-b2",
+      "prompt": "¿Por qué bostezamos?",
+      "follow_ups": [
+        "¿Se propaga el bostezo?",
+        "¿Cuál es la mejor explicación que has escuchado?"
+      ],
+      "structures": [
+        "presente simple",
+        "lenguaje de hipótesis"
+      ],
+      "vocabulary": [
+        "contagioso",
+        "oxígeno",
+        "estirar"
+      ],
+      "id": "es:wheel-science:b1-b2:29",
+      "lang": "es"
+    },
+    {
+      "band": "b1-b2",
+      "prompt": "¿Cómo produce la evolución complejidad?",
+      "follow_ups": [
+        "¿Cuál es un malentendido común?",
+        "¿Cuánto tiempo lleva?"
+      ],
+      "structures": [
+        "presente perfecto",
+        "concesión"
+      ],
+      "vocabulary": [
+        "selección",
+        "variación",
+        "generación"
+      ],
+      "id": "es:wheel-science:b1-b2:30",
+      "lang": "es"
+    },
+    {
+      "band": "c1-c2",
+      "prompt": "¿Por qué la entropía es una calle de sentido único?",
+      "follow_ups": [
+        "¿De dónde viene la flecha del tiempo?",
+        "¿Cómo encaja la vida en un universo de entropía creciente?"
+      ],
+      "structures": [
+        "nominalización",
+        "condicionales"
+      ],
+      "vocabulary": [
+        "entropía",
+        "irreversible",
+        "desorden"
+      ],
+      "id": "es:wheel-science:c1-c2:31",
+      "lang": "es"
+    },
+    {
+      "band": "c1-c2",
+      "prompt": "¿Cómo sabemos que existe materia oscura si no podemos verla?",
+      "follow_ups": [
+        "¿Qué lo falsearía?",
+        "¿Qué explicaciones alternativas sobreviven?"
+      ],
+      "structures": [
+        "modales de deducción",
+        "cobertura"
+      ],
+      "vocabulary": [
+        "inferencia",
+        "gravitacional",
+        "candidato"
+      ],
+      "id": "es:wheel-science:c1-c2:32",
+      "lang": "es"
+    },
+    {
+      "band": "c1-c2",
+      "prompt": "¿Qué significa que una teoría sea falsable?",
+      "follow_ups": [
+        "Dé un ejemplo de una afirmación infalsable.",
+        "¿Es la teoría de cuerdas una ciencia?"
+      ],
+      "structures": [
+        "definir el lenguaje",
+        "concesión"
+      ],
+      "vocabulary": [
+        "falsificar",
+        "predecir",
+        "comprobable"
+      ],
+      "id": "es:wheel-science:c1-c2:33",
+      "lang": "es"
+    },
+    {
+      "band": "c1-c2",
+      "prompt": "¿Cómo rompen los priones las reglas de la infección?",
+      "follow_ups": [
+        "¿Qué implica esto para la medicina?",
+        "¿Por qué se resistió a la idea?"
+      ],
+      "structures": [
+        "pasivo",
+        "contraste"
+      ],
+      "vocabulary": [
+        "proteína",
+        "mal plegado",
+        "transmisible"
+      ],
+      "id": "es:wheel-science:c1-c2:34",
+      "lang": "es"
+    },
+    {
+      "band": "c1-c2",
+      "prompt": "¿Por qué es tan difícil estudiar la conciencia?",
+      "follow_ups": [
+        "¿Qué contaría como evidencia?",
+        "¿El problema difícil es real o una confusión?"
+      ],
+      "structures": [
+        "preguntas retóricas",
+        "nominalización"
+      ],
+      "vocabulary": [
+        "subjetivo",
+        "cualia",
+        "correlacionar"
+      ],
+      "id": "es:wheel-science:c1-c2:35",
+      "lang": "es"
+    },
+    {
+      "band": "c1-c2",
+      "prompt": "¿Cómo cambia CRISPR lo que significa herencia?",
+      "follow_ups": [
+        "¿Dónde debería trazarse la línea?",
+        "¿Quién decide?"
+      ],
+      "structures": [
+        "condicionales",
+        "pasivo"
+      ],
+      "vocabulary": [
+        "editar",
+        "genoma",
+        "heredable"
+      ],
+      "id": "es:wheel-science:c1-c2:36",
+      "lang": "es"
+    },
+    {
+      "band": "c1-c2",
+      "prompt": "¿Qué es la crisis de replicación y qué la causó?",
+      "follow_ups": [
+        "¿Qué campos se recuperaron más rápido?",
+        "¿Qué cambiarías en la edición?"
+      ],
+      "structures": [
+        "nominalización",
+        "causa y efecto"
+      ],
+      "vocabulary": [
+        "replicar",
+        "significado",
+        "incentivo"
+      ],
+      "id": "es:wheel-science:c1-c2:37",
+      "lang": "es"
+    },
+    {
+      "band": "c1-c2",
+      "prompt": "¿Por qué el tiempo parece acelerarse a medida que envejecemos?",
+      "follow_ups": [
+        "¿Qué lo ralentizaría?",
+        "¿Es memoria o atención?"
+      ],
+      "structures": [
+        "comparativos",
+        "especulación"
+      ],
+      "vocabulary": [
+        "percepción",
+        "novedad",
+        "retrospectiva"
+      ],
+      "id": "es:wheel-science:c1-c2:38",
+      "lang": "es"
+    },
+    {
+      "band": "c1-c2",
+      "prompt": "¿Cómo evita el sistema inmunológico atacar al cuerpo?",
+      "follow_ups": [
+        "¿Qué pasa cuando falla?",
+        "¿Por qué está aumentando la autoinmunidad?"
+      ],
+      "structures": [
+        "presente simple pasivo",
+        "concesión"
+      ],
+      "vocabulary": [
+        "tolerancia",
+        "autoinmune",
+        "reconocimiento"
+      ],
+      "id": "es:wheel-science:c1-c2:39",
+      "lang": "es"
+    },
+    {
+      "band": "c1-c2",
+      "prompt": "¿Qué se necesitaría para demostrar que vivimos en una simulación?",
+      "follow_ups": [
+        "¿Podría alguna vez confiarse en esa evidencia?",
+        "¿La pregunta cambia algo?"
+      ],
+      "structures": [
+        "condicionales",
+        "modal perfecto"
+      ],
+      "vocabulary": [
+        "simulación",
+        "evidencia",
+        "infalsificable"
+      ],
+      "id": "es:wheel-science:c1-c2:40",
+      "lang": "es"
+    }
+  ]
+}

@@ -5,7 +5,7 @@ breadcrumbs_current: 'Session 9: Things at Home'
 club_tag: Basic Speaking Club
 date: 12 March 2027
 theme_class: theme-basic-speaking
-decorator_icon: 🌱
+decorator_icon: ❧
 duration: 60 minutes
 languages: English
 level: Beginner (A1)
@@ -189,7 +189,7 @@ mistakes: []
 
 **By the end:** you can give things away and say why.
 
-**Grammar focus (target):** Will for plans and offers — e.g. I will keep this chair. I will throw away the old box.
+**Language to use in speech:** Will for plans and offers — e.g. I will keep this chair. I will throw away the old box.
 
 **Pronunciation:** Stress practice: boks, shelf, ohld. Say each word, then use it in a sentence.
 

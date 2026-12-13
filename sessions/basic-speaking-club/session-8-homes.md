@@ -5,7 +5,7 @@ breadcrumbs_current: 'Session 8: Homes'
 club_tag: Basic Speaking Club
 date: 5 March 2027
 theme_class: theme-basic-speaking
-decorator_icon: 🌱
+decorator_icon: ❧
 duration: 60 minutes
 languages: English
 level: Beginner (A1)
@@ -189,7 +189,7 @@ Rooms and furniture give A1 speakers something to point at and name. Round 4 tur
 
 **By the end:** you can call about a flat and ask three questions.
 
-**Grammar focus (target):** Can for ability and requests — e.g. I can help with the cleaning. Can you open the window?
+**Language to use in speech:** Can for ability and requests — e.g. I can help with the cleaning. Can you open the window?
 
 **Pronunciation:** Stress practice: flat, hows, room. Say each word, then use it in a sentence.
 

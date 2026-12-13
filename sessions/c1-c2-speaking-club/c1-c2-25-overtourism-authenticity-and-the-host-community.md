@@ -5,7 +5,7 @@ breadcrumbs_current: 'Session 25: Overtourism, Authenticity & the Host Community
 club_tag: C1–C2 Speaking Club
 date: 30 August 2027
 theme_class: theme-c1-c2-speaking
-decorator_icon: 🧠
+decorator_icon: ◈
 duration: 60 minutes
 languages: English
 level: Advanced (C1–C2)
@@ -109,7 +109,7 @@ rounds:
       - main: What would truly ethical tourism require? Take a position and use “overtourism” and “cultural appropriation” to defend it.
         personal: What is the strongest counter-argument?
       - main: The model answer is “It could be contended that tourism always has costs, so the ethical question is who bears them and who benefits”. Rewrite it for a sceptical academic audience, keeping “authenticity”.
-        personal: 'What did you change: lexis, grammar, or tone?'
+        personal: Which words or tone did you change? Say the new version aloud.
       - main: Some people say “It could be contended that tourism always has costs, so the ethical question is who bears them and who benefits”. Use “eco-tourism” or “political economy” to challenge the claim, then qualify your challenge.
         personal: What evidence would you need?
       - main: Tell a short case study about “Overtourism, Authenticity & the Host Community” using “language barrier”, “cultural relativism”, and “commodification”. End with a policy implication.
@@ -189,7 +189,7 @@ You want to see the world without becoming part of the problem. This deck gives 
 
 **By the end:** you can discuss overtourism, authenticity & the host community and lead "chair a tourism consultation" with evidence and concession.
 
-**Grammar focus (target):** Inversion for emphasis: Not only..., Rarely... — e.g. The tourism was necessary, albeit destructive. Whereas some hosted, others were displaced.
+**Language to use in speech:** Inversion for emphasis: Not only..., Rarely... — e.g. The tourism was necessary, albeit destructive. Whereas some hosted, others were displaced.
 
 **Pronunciation:** Stress practice: oh-vur-TOOR-iz-um, KUL-chur-ul uh-proh-pree-AY-shun, aw-then-TIS-i-tee. Say each word, then use it in a sentence.
 
@@ -234,7 +234,7 @@ Synonyms / antonyms: need = necessitate ≠ forgo · use = utilise ≠ squander 
 1. **Main:** What would truly ethical tourism require? Take a position and use “overtourism” and “cultural appropriation” to defend it.
    **Personal:** What is the strongest counter-argument?
 2. **Main:** The model answer is “It could be contended that tourism always has costs, so the ethical question is who bears them and who benefits”. Rewrite it for a sceptical academic audience, keeping “authenticity”.
-   **Personal:** What did you change: lexis, grammar, or tone?
+   **Personal:** Which words or tone did you change? Say the new version aloud.
 3. **Main:** Some people say “It could be contended that tourism always has costs, so the ethical question is who bears them and who benefits”. Use “eco-tourism” or “political economy” to challenge the claim, then qualify your challenge.
    **Personal:** What evidence would you need?
 4. **Main:** Tell a short case study about “Overtourism, Authenticity & the Host Community” using “language barrier”, “cultural relativism”, and “commodification”. End with a policy implication.

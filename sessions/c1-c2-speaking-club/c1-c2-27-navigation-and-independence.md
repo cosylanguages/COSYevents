@@ -5,7 +5,7 @@ breadcrumbs_current: 'Session 27: Wayfinding, Access & the Meaning of Independen
 club_tag: C1–C2 Speaking Club
 date: 13 September 2027
 theme_class: theme-c1-c2-speaking
-decorator_icon: 🧠
+decorator_icon: ◈
 duration: 60 minutes
 languages: English
 level: Advanced (C1–C2)
@@ -109,7 +109,7 @@ rounds:
       - main: How does technology both expand and contract our independence? Take a position and use “wayfinding” and “autonomy” to defend it.
         personal: What is the strongest counter-argument?
       - main: The model answer is “It seems to me that technology expands reach while contracting competence, so independence depends on how it is used”. Rewrite it for a sceptical academic audience, keeping “spatial literacy”.
-        personal: 'What did you change: lexis, grammar, or tone?'
+        personal: Which words or tone did you change? Say the new version aloud.
       - main: Some people say “It seems to me that technology expands reach while contracting competence, so independence depends on how it is used”. Use “GPS dependence” or “landmark” to challenge the claim, then qualify your challenge.
         personal: What evidence would you need?
       - main: Tell a short case study about “Wayfinding, Access & the Meaning of Independence” using “mobility”, “confidence”, and “risk assessment”. End with a policy implication.
@@ -189,7 +189,7 @@ Your phone knows the way; you no longer do. Over six rounds, you will examine wa
 
 **By the end:** you can discuss wayfinding, access & the meaning of independence and lead "design an accessible route" with evidence and concession.
 
-**Grammar focus (target):** Concessive clauses: albeit, whereas, notwithstanding — e.g. The app may well guide, though it could conceivably weaken memory. Independence tends to fade slowly.
+**Language to use in speech:** Concessive clauses: albeit, whereas, notwithstanding — e.g. The app may well guide, though it could conceivably weaken memory. Independence tends to fade slowly.
 
 **Pronunciation:** Stress practice: WAY-fynd-ing, aw-TON-uh-mee, SPAY-shul LIT-ur-uh-see. Say each word, then use it in a sentence.
 
@@ -234,7 +234,7 @@ Synonyms / antonyms: need = necessitate ≠ forgo · use = utilise ≠ squander 
 1. **Main:** How does technology both expand and contract our independence? Take a position and use “wayfinding” and “autonomy” to defend it.
    **Personal:** What is the strongest counter-argument?
 2. **Main:** The model answer is “It seems to me that technology expands reach while contracting competence, so independence depends on how it is used”. Rewrite it for a sceptical academic audience, keeping “spatial literacy”.
-   **Personal:** What did you change: lexis, grammar, or tone?
+   **Personal:** Which words or tone did you change? Say the new version aloud.
 3. **Main:** Some people say “It seems to me that technology expands reach while contracting competence, so independence depends on how it is used”. Use “GPS dependence” or “landmark” to challenge the claim, then qualify your challenge.
    **Personal:** What evidence would you need?
 4. **Main:** Tell a short case study about “Wayfinding, Access & the Meaning of Independence” using “mobility”, “confidence”, and “risk assessment”. End with a policy implication.

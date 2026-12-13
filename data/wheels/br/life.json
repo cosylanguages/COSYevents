@@ -1,0 +1,840 @@
+{
+  "id": "life",
+  "version": 1,
+  "title": "Ma buhez gant / hep",
+  "subtitle": "Daou vuhez, un dibab : kemer tu ha difenn anezhañ",
+  "lang": "br",
+  "bands": [
+    "a1",
+    "a2",
+    "b1-b2",
+    "c1-c2"
+  ],
+  "task": {
+    "prep_seconds": 300,
+    "speak_seconds": 300,
+    "output": "spoken"
+  },
+  "rules": {
+    "research_allowed": true,
+    "ai_allowed": false
+  },
+  "prompts": [
+    {
+      "band": "a1",
+      "prompt": "Ar vuhez gant ul loen-ti, pe ar vuhez heptañ ? Dibab ha difenn ho tibab.",
+      "side_a": "Gant ul loen-ti",
+      "side_b": "Hep loen-ti",
+      "follow_ups": [
+        "Peseurt loen a zibabfec'h ?"
+      ],
+      "structures": [
+        "keñverioù",
+        "a rafe"
+      ],
+      "vocabulary": [
+        "loen-ti",
+        "loen |",
+        "ti"
+      ],
+      "id": "br:wheel-life:a1:01",
+      "lang": "br"
+    },
+    {
+      "band": "a1",
+      "prompt": "Ar vuhez gant ur c'harr, pe ar vuhez heptañ ? Dibab ha difenn ho tibab.",
+      "side_a": "Gant ur c'harr",
+      "side_b": "Hep karr",
+      "follow_ups": [
+        "Penaos e veajit bremañ ?"
+      ],
+      "structures": [
+        "bremañ eeun",
+        "keñverioù"
+      ],
+      "vocabulary": [
+        "kirri",
+        "bus",
+        "bleniañ"
+      ],
+      "id": "br:wheel-life:a1:02",
+      "lang": "br"
+    },
+    {
+      "band": "a1",
+      "prompt": "Ar vuhez gant ur pellgomzer, pe ar vuhez heptañ ? Dibab ha difenn ho tibab.",
+      "side_a": "Gant ur pellgomzer",
+      "side_b": "Hep pellgomz",
+      "follow_ups": [
+        "Pet eurvezh bemdez e implijit anezhañ ?"
+      ],
+      "structures": [
+        "adverboù frekañs |"
+      ],
+      "vocabulary": [
+        "pellgomz",
+        "galv",
+        "skramm"
+      ],
+      "id": "br:wheel-life:a1:03",
+      "lang": "br"
+    },
+    {
+      "band": "a1",
+      "prompt": "Ar vuhez gant ul liorzh, pe ar vuhez hepti ? Dibab ha difenn ho tibab.",
+      "side_a": "Gant ul liorzh",
+      "side_b": "Hep liorzh",
+      "follow_ups": [
+        "Plijout a ra dit ar plant ?"
+      ],
+      "structures": [
+        "ez eus / ez eus"
+      ],
+      "vocabulary": [
+        "liorzh |",
+        "plant",
+        "er-maez"
+      ],
+      "id": "br:wheel-life:a1:04",
+      "lang": "br"
+    },
+    {
+      "band": "a1",
+      "prompt": "Ar vuhez gant breudeur ha c'hoarezed, pe ar vuhez hepti ? Dibab ha difenn ho tibab.",
+      "side_a": "Gant breudeur ha c'hoarezed",
+      "side_b": "Hep breudeur ha c'hoarezed",
+      "follow_ups": [
+        "An hini koshañ pe an hini yaouankañ oc'h ?"
+      ],
+      "structures": [
+        "tremened eeun",
+        "gerioù familh |"
+      ],
+      "vocabulary": [
+        "breur",
+        "c'hoar",
+        "familh |"
+      ],
+      "id": "br:wheel-life:a1:05",
+      "lang": "br"
+    },
+    {
+      "band": "a1",
+      "prompt": "Ar vuhez gant ur vicher, pe ar vuhez heptañ ? Dibab ha difenn ho tibab.",
+      "side_a": "Gant ur vicher",
+      "side_b": "Hep labour",
+      "follow_ups": [
+        "Peseurt labour a fellfe deoc'h ?"
+      ],
+      "structures": [
+        "bremañ eeun",
+        "c'hoant"
+      ],
+      "vocabulary": [
+        "labour",
+        "labour",
+        "arc'hant"
+      ],
+      "id": "br:wheel-life:a1:06",
+      "lang": "br"
+    },
+    {
+      "band": "a1",
+      "prompt": "Ar vuhez gant ur marc'h-houarn, pe ar vuhez hepti ? Dibab ha difenn ho tibab.",
+      "side_a": "Gant ur marc'h-houarn",
+      "side_b": "Hep marc'h-houarn",
+      "follow_ups": [
+        "Mont a rez war varc'h-houarn ?"
+      ],
+      "structures": [
+        "bremañ eeun"
+      ],
+      "vocabulary": [
+        "marc'h-houarn",
+        "marc'hegañ",
+        "kêr |"
+      ],
+      "id": "br:wheel-life:a1:07",
+      "lang": "br"
+    },
+    {
+      "band": "a1",
+      "prompt": "Ar vuhez gant ur skinwel, pe ar vuhez hepti ? Dibab ha difenn ho tibab.",
+      "side_a": "Gant un tele",
+      "side_b": "Hep tele",
+      "follow_ups": [
+        "Petra a sellit ?"
+      ],
+      "structures": [
+        "bremañ eeun"
+      ],
+      "vocabulary": [
+        "sellet",
+        "film",
+        "keleier"
+      ],
+      "id": "br:wheel-life:a1:08",
+      "lang": "br"
+    },
+    {
+      "band": "a1",
+      "prompt": "Ar vuhez gant ur mignon gwellañ, pe ar vuhez heptañ ? Dibab ha difenn ho tibab.",
+      "side_a": "Gant ur mignon gwellañ",
+      "side_b": "Hep ur mignon gwellañ",
+      "follow_ups": [
+        "Pegeit amzer hoc'h eus anavezet anezho ?"
+      ],
+      "structures": [
+        "bremañ parfet"
+      ],
+      "vocabulary": [
+        "mignon",
+        "asambles",
+        "komz"
+      ],
+      "id": "br:wheel-life:a1:09",
+      "lang": "br"
+    },
+    {
+      "band": "a1",
+      "prompt": "Ar vuhez gant un urzhiataer, pe ar vuhez heptañ ? Dibab ha difenn ho tibab.",
+      "side_a": "Gant un urzhiataer",
+      "side_b": "Hep urzhiataer",
+      "follow_ups": [
+        "Evit petra e implijit anezhañ ?"
+      ],
+      "structures": [
+        "bremañ eeun",
+        "evit + -ing"
+      ],
+      "vocabulary": [
+        "urzhiataer",
+        "labour",
+        "internet"
+      ],
+      "id": "br:wheel-life:a1:10",
+      "lang": "br"
+    },
+    {
+      "band": "a2",
+      "prompt": "Ar vuhez gant ar mediaoù sokial, pe ar vuhez hepto ? Dibab ha difenn ho tibab.",
+      "side_a": "Gant ar mediaoù sokial",
+      "side_b": "Hep ar mediaoù sokial",
+      "follow_ups": [
+        "Peseurt arload a implijit ar muiañ ?",
+        "Penaos e cheñchfe ho sizhun?"
+      ],
+      "structures": [
+        "kondisioneloù",
+        "keñverioù"
+      ],
+      "vocabulary": [
+        "post",
+        "heuliañ",
+        "ezlinenn"
+      ],
+      "id": "br:wheel-life:a2:11",
+      "lang": "br"
+    },
+    {
+      "band": "a2",
+      "prompt": "Ar vuhez gant ur c'harr e kêr, pe ar vuhez heptañ ? Dibab ha difenn ho tibab.",
+      "side_a": "Gant ur c'harr e kêr",
+      "side_b": "Hep karr e kêr",
+      "follow_ups": [
+        "Penaos eo ar parkañ el lec'h ma vevit ?"
+      ],
+      "structures": [
+        "ez eus",
+        "keñverioù"
+      ],
+      "vocabulary": [
+        "treuzdougen",
+        "parkañ |",
+        "kerzhout"
+      ],
+      "id": "br:wheel-life:a2:12",
+      "lang": "br"
+    },
+    {
+      "band": "a2",
+      "prompt": "Ar vuhez gant un diplom skol-veur, pe ar vuhez hepti ? Dibab ha difenn ho tibab.",
+      "side_a": "Gant un diplom skol-veur",
+      "side_b": "Hep diplom skol-veur",
+      "follow_ups": [
+        "Petra a studifec'h ?"
+      ],
+      "structures": [
+        "a rafe",
+        "bremañ eeun"
+      ],
+      "vocabulary": [
+        "diplom",
+        "studiañ",
+        "micher"
+      ],
+      "id": "br:wheel-life:a2:13",
+      "lang": "br"
+    },
+    {
+      "band": "a2",
+      "prompt": "Ar vuhez gant ul loen-ti en ur ranndi vihan, pe ar vuhez heptañ ? Dibab ha difenn ho tibab.",
+      "side_a": "Gant ul loen-ti en ur flas bihan",
+      "side_b": "Hep loen-ti en ur flas bihan",
+      "follow_ups": [
+        "Ha reizh eo evit al loen ?"
+      ],
+      "structures": [
+        "modaloù",
+        "keñverioù"
+      ],
+      "vocabulary": [
+        "plat",
+        "egor",
+        "kerzhout"
+      ],
+      "id": "br:wheel-life:a2:14",
+      "lang": "br"
+    },
+    {
+      "band": "a2",
+      "prompt": "Ar vuhez gant ar c'hafe, pe ar vuhez heptañ ? Dibab ha difenn ho tibab.",
+      "side_a": "Gant kafe",
+      "side_b": "Hep kafe",
+      "follow_ups": [
+        "Petra a vez evet diouzh ar mintin?"
+      ],
+      "structures": [
+        "bremañ eeun",
+        "frekañs"
+      ],
+      "vocabulary": [
+        "kafe",
+        "beure",
+        "energiezh |"
+      ],
+      "id": "br:wheel-life:a2:15",
+      "lang": "br"
+    },
+    {
+      "band": "a2",
+      "prompt": "Ar vuhez gant ur vakañs bep bloaz, pe ar vuhez hep se ? Dibab ha difenn ho tibab.",
+      "side_a": "Gant ur gouel bep bloaz",
+      "side_b": "Hep vakañsoù bep bloaz",
+      "follow_ups": [
+        "Da belec'h ez afec'h ?"
+      ],
+      "structures": [
+        "a rafe",
+        "bremañ eeun"
+      ],
+      "vocabulary": [
+        "vakañsoù",
+        "beajiñ",
+        "diskuizh"
+      ],
+      "id": "br:wheel-life:a2:16",
+      "lang": "br"
+    },
+    {
+      "band": "a2",
+      "prompt": "Ar vuhez gant ur familh vras, pe ar vuhez hepti ? Dibab ha difenn ho tibab.",
+      "side_a": "Gant ur familh vras",
+      "side_b": "Hep ur familh vras",
+      "follow_ups": [
+        "Peseurt tud a zo en ho familh?"
+      ],
+      "structures": [
+        "ez eus",
+        "keñverioù"
+      ],
+      "vocabulary": [
+        "familh |",
+        "trouz |",
+        "sikour"
+      ],
+      "id": "br:wheel-life:a2:17",
+      "lang": "br"
+    },
+    {
+      "band": "a2",
+      "prompt": "Ar vuhez gant bevañ e-unan, pe ar vuhez hep se ? Dibab ha difenn ho tibab.",
+      "side_a": "Gant bevañ e-unan",
+      "side_b": "Hep bevañ e-unan",
+      "follow_ups": [
+        "Petra a vefe diaes ?"
+      ],
+      "structures": [
+        "a rafe",
+        "kondisioneloù"
+      ],
+      "vocabulary": [
+        "e-unan",
+        "feurmiñ",
+        "sioul"
+      ],
+      "id": "br:wheel-life:a2:18",
+      "lang": "br"
+    },
+    {
+      "band": "a2",
+      "prompt": "Ar vuhez gant un eil yezh, pe ar vuhez hepti ? Dibab ha difenn ho tibab.",
+      "side_a": "Gant un eil yezh",
+      "side_b": "Hep eil yezh",
+      "follow_ups": [
+        "Peseurt yezh a zibabfec'h ?"
+      ],
+      "structures": [
+        "a rafe",
+        "bremañ eeun"
+      ],
+      "vocabulary": [
+        "yezh |",
+        "beajiñ",
+        "labour"
+      ],
+      "id": "br:wheel-life:a2:19",
+      "lang": "br"
+    },
+    {
+      "band": "a2",
+      "prompt": "Ar vuhez gant ul liorzh e kêr, pe ar vuhez hepti ? Dibab ha difenn ho tibab.",
+      "side_a": "Gant ul liorzh e kêr",
+      "side_b": "Hep liorzh e kêr",
+      "follow_ups": [
+        "Petra a greskfec'h ?"
+      ],
+      "structures": [
+        "a rafe",
+        "ez eus"
+      ],
+      "vocabulary": [
+        "kreskiñ",
+        "glas",
+        "er-maez"
+      ],
+      "id": "br:wheel-life:a2:20",
+      "lang": "br"
+    },
+    {
+      "band": "b1-b2",
+      "prompt": "Ar vuhez gant ur pellgomzer hezoug e-pad ur sizhunvezh, pe ar vuhez heptañ ? Dibab ha difenn ho tibab.",
+      "side_a": "Gant ur pellgomzer hezoug e-pad ur sizhunvezh",
+      "side_b": "Hep ur pellgomzer hezoug e-pad ur sizhunvezh",
+      "follow_ups": [
+        "Petra a vankfe deoc'h ar muiañ ?",
+        "Penaos e vefe erlec'hiet ?"
+      ],
+      "structures": [
+        "kondisioneloù",
+        "keñverioù"
+      ],
+      "vocabulary": [
+        "kemenn",
+        "kustum",
+        "ezlinenn"
+      ],
+      "id": "br:wheel-life:b1-b2:21",
+      "lang": "br"
+    },
+    {
+      "band": "b1-b2",
+      "prompt": "Ar vuhez gant al labour a-bell, pe ar vuhez heptañ ? Dibab ha difenn ho tibab.",
+      "side_a": "Gant al labour a-bell",
+      "side_b": "Hep labour a-bell",
+      "follow_ups": [
+        "Petra eo ho sizhunvezh gwellañ ?",
+        "Piv a goll pa chom an holl en o zi ?"
+      ],
+      "structures": [
+        "keñverioù",
+        "konsesion"
+      ],
+      "vocabulary": [
+        "mont-ha-dont",
+        "evezhiañ",
+        "skipailh"
+      ],
+      "id": "br:wheel-life:b1-b2:22",
+      "lang": "br"
+    },
+    {
+      "band": "b1-b2",
+      "prompt": "Ar vuhez gant ur c'harr en ur gêr vras, pe ar vuhez hepti ? Dibab ha difenn ho tibab.",
+      "side_a": "Gant ur c'harr en ur gêr vras",
+      "side_b": "Hep karr en ur gêr vras",
+      "follow_ups": [
+        "Petra a cheñchfe evit ar familhoù ?",
+        "Piv a bae an hentoù ?"
+      ],
+      "structures": [
+        "kondisioneloù",
+        "pasivel"
+      ],
+      "vocabulary": [
+        "stankter",
+        "parkañ |",
+        "skoazell"
+      ],
+      "id": "br:wheel-life:b1-b2:23",
+      "lang": "br"
+    },
+    {
+      "band": "b1-b2",
+      "prompt": "Ar vuhez gant bugale, pe ar vuhez hepti ? Dibab ha difenn ho tibab.",
+      "side_a": "Gant bugale",
+      "side_b": "Hep bugale",
+      "follow_ups": [
+        "Peseurt kemmoù na vez ket kelaouet ac'hanoc'h gant den ?",
+        "Digoust eo an dibab e gwirionez ?"
+      ],
+      "structures": [
+        "bremañ parfet",
+        "gwareziñ"
+      ],
+      "vocabulary": [
+        "kerent",
+        "amzer",
+        "kefridi"
+      ],
+      "id": "br:wheel-life:b1-b2:24",
+      "lang": "br"
+    },
+    {
+      "band": "b1-b2",
+      "prompt": "Ar vuhez gant youl, pe ar vuhez hepti ? Dibab ha difenn ho tibab.",
+      "side_a": "Gant youl",
+      "side_b": "Hep youl",
+      "follow_ups": [
+        "Eus pelec'h e teu ho hini ?",
+        "Petra a goust ?"
+      ],
+      "structures": [
+        "tremened eeun",
+        "anvadur"
+      ],
+      "vocabulary": [
+        "pal",
+        "bleniañ",
+        "skuizhder"
+      ],
+      "id": "br:wheel-life:b1-b2:25",
+      "lang": "br"
+    },
+    {
+      "band": "b1-b2",
+      "prompt": "Ar vuhez gant un amprest, pe ar vuhez hepti ? Dibab ha difenn ho tibab.",
+      "side_a": "Gant un amprest",
+      "side_b": "Hep un amprest",
+      "follow_ups": [
+        "Petra a cheñch bezañ perc'henn ?",
+        "Ur c'hwitadenn eo feurmiñ ?"
+      ],
+      "structures": [
+        "keñverioù",
+        "pasivel"
+      ],
+      "vocabulary": [
+        "prest",
+        "perc'henn",
+        "stabilded |"
+      ],
+      "id": "br:wheel-life:b1-b2:26",
+      "lang": "br"
+    },
+    {
+      "band": "b1-b2",
+      "prompt": "Ar vuhez gant ur pasporzh a zigor dorioù, pe ar vuhez heptañ ? Dibab ha difenn ho tibab.",
+      "side_a": "Gant ur pasporzh a zigor dorioù",
+      "side_b": "Hep pasporzh a zigor an dorioù",
+      "follow_ups": [
+        "Petra a rafec'h da gentañ ?",
+        "Petra a ziviz an harzoù deomp ?"
+      ],
+      "structures": [
+        "kondisioneloù",
+        "modaloù"
+      ],
+      "vocabulary": [
+        "viza",
+        "harzoù",
+        "fiñvusted"
+      ],
+      "id": "br:wheel-life:b1-b2:27",
+      "lang": "br"
+    },
+    {
+      "band": "b1-b2",
+      "prompt": "Ar vuhez gant koumanantoù streaming, pe ar vuhez hepto ? Dibab ha difenn ho tibab.",
+      "side_a": "Gant ar c'houmanantoù dre streaming",
+      "side_b": "Hep koumanantoù dre streaming",
+      "follow_ups": [
+        "Pegement a baeit ?",
+        "Petra a sellit e gwirionez ?"
+      ],
+      "structures": [
+        "bremañ parfet",
+        "keñverioù"
+      ],
+      "vocabulary": [
+        "en em enskrivañ",
+        "dibab",
+        "koust"
+      ],
+      "id": "br:wheel-life:b1-b2:28",
+      "lang": "br"
+    },
+    {
+      "band": "b1-b2",
+      "prompt": "Ar vuhez gant ur raktres a-gostez, pe ar vuhez heptañ ? Dibab ha difenn ho tibab.",
+      "side_a": "Gant ur raktres a-gostez",
+      "side_b": "Hep raktres a-gostez",
+      "follow_ups": [
+        "Petra a savfec'h ?",
+        "Perak e krog ken nebeut a dud ?"
+      ],
+      "structures": [
+        "kondisioneloù",
+        "abeg hag efed |"
+      ],
+      "vocabulary": [
+        "raktres",
+        "amzer",
+        "kregiñ"
+      ],
+      "id": "br:wheel-life:b1-b2:29",
+      "lang": "br"
+    },
+    {
+      "band": "b1-b2",
+      "prompt": "Ar vuhez gant ur raktres evit ar pemp bloavezh da zont, pe ar vuhez heptañ ? Dibab ha difenn ho tibab.",
+      "side_a": "Gant ur raktres evit ar pemp bloavezh da zont",
+      "side_b": "Hep raktres ebet evit ar pemp bloavezh da zont",
+      "follow_ups": [
+        "Petra c'hoarvez pa c'hwit ar raktres ?",
+        "Ur c'hoant eo ar raktresañ ?"
+      ],
+      "structures": [
+        "stummoù da zont",
+        "konsesion"
+      ],
+      "vocabulary": [
+        "raktres",
+        "cheñch",
+        "flemmus"
+      ],
+      "id": "br:wheel-life:b1-b2:30",
+      "lang": "br"
+    },
+    {
+      "band": "c1-c2",
+      "prompt": "Ar vuhez gant ar surentez, pe ar vuhez hepti ? Dibab ha difenn ho tibab.",
+      "side_a": "Gant surentez",
+      "side_b": "Hep sur",
+      "follow_ups": [
+        "Petra a gollfec'h ma ouifec'h pep tra ?",
+        "Ha gallout a rit ober hep se ?"
+      ],
+      "structures": [
+        "kondisioneloù",
+        "modal parfet"
+      ],
+      "vocabulary": [
+        "surded",
+        "douetañs",
+        "divizout"
+      ],
+      "id": "br:wheel-life:c1-c2:31",
+      "lang": "br"
+    },
+    {
+      "band": "c1-c2",
+      "prompt": "Ar vuhez gant ur vicher, pe ar vuhez hepti ? Dibab ha difenn ho tibab.",
+      "side_a": "Gant ur vicher",
+      "side_b": "Hep micher",
+      "follow_ups": [
+        "Ur vuhez eo ur vicher pe un endalc'her evit unan bennak ?",
+        "Piv a denn gounid eus ar soñj-se ?"
+      ],
+      "structures": [
+        "anvadur",
+        "goulennoù retorik |"
+      ],
+      "vocabulary": [
+        "micher",
+        "identelezh |",
+        "hent"
+      ],
+      "id": "br:wheel-life:c1-c2:32",
+      "lang": "br"
+    },
+    {
+      "band": "c1-c2",
+      "prompt": "Ar vuhez gant ur vro, pe ar vuhez hepti ? Dibab ha difenn ho tibab.",
+      "side_a": "Gant ur vro",
+      "side_b": "Hep bro",
+      "follow_ups": [
+        "Petra a c'houlenn bezañ perc'henn war unan bennak diganeoc'h ?",
+        "Ha dont a rafec'h eus netra ?"
+      ],
+      "structures": [
+        "modaloù",
+        "konsesion"
+      ],
+      "vocabulary": [
+        "broad",
+        "perc'henniezh",
+        "keodedouriezh |"
+      ],
+      "id": "br:wheel-life:c1-c2:33",
+      "lang": "br"
+    },
+    {
+      "band": "c1-c2",
+      "prompt": "Ar vuhez gant ur gredenn a c'hellit difenn, pe ar vuhez hepti ? Dibab ha difenn ho tibab.",
+      "side_a": "Gant ur gredenn e c'heller difenn",
+      "side_b": "Hep kreden e c'heller difenn",
+      "follow_ups": [
+        "Peseurt kredenn a zilezfec'h da ziwezhañ ?",
+        "Petra a lakafe anezhañ da grenañ ?"
+      ],
+      "structures": [
+        "kondisioneloù",
+        "gwareziñ"
+      ],
+      "vocabulary": [
+        "kondaonidigezh",
+        "difenn",
+        "douetañs"
+      ],
+      "id": "br:wheel-life:c1-c2:34",
+      "lang": "br"
+    },
+    {
+      "band": "c1-c2",
+      "prompt": "Ar vuhez gant ur yezh ho peus bet hêrezh, pe ar vuhez hepti ? Dibab ha difenn ho tibab.",
+      "side_a": "Gant ur yezh ho peus hêrezh",
+      "side_b": "Hep yezh ho peus hêrezh",
+      "follow_ups": [
+        "Petra a zoug ha n'hall ket an droidigezh ?",
+        "Ha ma kollfec'h anezhañ ?"
+      ],
+      "structures": [
+        "anvadur",
+        "kondisioneloù"
+      ],
+      "vocabulary": [
+        "hêrezh",
+        "yezh vamm |",
+        "koll"
+      ],
+      "id": "br:wheel-life:c1-c2:35",
+      "lang": "br"
+    },
+    {
+      "band": "c1-c2",
+      "prompt": "Ar vuhez gant ur brud foran, pe ar vuhez hepti ? Dibab ha difenn ho tibab.",
+      "side_a": "Gant ur brud foran",
+      "side_b": "Hep brud foran",
+      "follow_ups": [
+        "Petra a rafec'h disheñvel ma ne vefe den o sellet ?",
+        "Ha posupl eo c'hoazh ar prevezded ?"
+      ],
+      "structures": [
+        "kondisioneloù",
+        "pasivel"
+      ],
+      "vocabulary": [
+        "brud",
+        "arvesterien |",
+        "diskouezadur"
+      ],
+      "id": "br:wheel-life:c1-c2:36",
+      "lang": "br"
+    },
+    {
+      "band": "c1-c2",
+      "prompt": "Ar vuhez gant un termen, pe ar vuhez heptañ ? Dibab ha difenn ho tibab.",
+      "side_a": "Gant un termen",
+      "side_b": "Hep termen",
+      "follow_ups": [
+        "Ha produiñ a ra ar gwask ho labour gwellañ ?",
+        "Petra a zistruj ?"
+      ],
+      "structures": [
+        "bremañ eeun",
+        "keñverioù"
+      ],
+      "vocabulary": [
+        "gwask |",
+        "evezhiañ",
+        "kalite"
+      ],
+      "id": "br:wheel-life:c1-c2:37",
+      "lang": "br"
+    },
+    {
+      "band": "c1-c2",
+      "prompt": "Ar vuhez gant un identelezh fiziet, pe ar vuhez hepti ? Dibab ha difenn ho tibab.",
+      "side_a": "Gant un identelezh fiziet",
+      "side_b": "Hep un identelezh fiziet",
+      "follow_ups": [
+        "Peseurt lodenn eus ho identelezh a vez dibabet ?",
+        "Petra a virfec'h ma c'hellfec'h cheñch un dra bennak ?"
+      ],
+      "structures": [
+        "pasivel",
+        "kondisioneloù"
+      ],
+      "vocabulary": [
+        "identelezh |",
+        "reizhet",
+        "liñvenn"
+      ],
+      "id": "br:wheel-life:c1-c2:38",
+      "lang": "br"
+    },
+    {
+      "band": "c1-c2",
+      "prompt": "Ar vuhez gant ur gumuniezh, pe ar vuhez hepti ? Dibab ha difenn ho tibab.",
+      "side_a": "Gant ur gumuniezh",
+      "side_b": "Hep kumuniezh",
+      "follow_ups": [
+        "Petra a c'houlenn en eskemm ?",
+        "Ha gallout a rit sevel unan adalek ar penn-kentañ ?"
+      ],
+      "structures": [
+        "modaloù",
+        "anvadur"
+      ],
+      "vocabulary": [
+        "kumuniezh |",
+        "kefridi",
+        "perc'henn"
+      ],
+      "id": "br:wheel-life:c1-c2:39",
+      "lang": "br"
+    },
+    {
+      "band": "c1-c2",
+      "prompt": "Ar vuhez gant ur santimant a dalvoudegezh, pe ar vuhez heptañ ? Dibab ha difenn ho tibab.",
+      "side_a": "Gant ur santimant a dalvoudegezh",
+      "side_b": "Hep ur santimant a dalvoudegezh",
+      "follow_ups": [
+        "Eus pelec'h e teu ho hini ?",
+        "Hag e c'heller fabrikañ ar pal?"
+      ],
+      "structures": [
+        "bremañ parfet",
+        "pasivel"
+      ],
+      "vocabulary": [
+        "pal",
+        "ster",
+        "tu"
+      ],
+      "id": "br:wheel-life:c1-c2:40",
+      "lang": "br"
+    }
+  ]
+}

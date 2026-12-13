@@ -161,7 +161,7 @@ ${c.headerHtml}
 <div class="science-card-footer" style="display:flex; flex-direction:column; gap:8px; align-items:stretch;">
 <div style="display:flex; justify-content:space-between; align-items:center;">
   <span class="science-card-date">${c.date}</span>
-  <a class="science-card-article-link" href="${articleUrl}" target="_blank" rel="noopener" style="font-size:0.8rem; font-weight:600; color:#0F6E56; text-decoration:none; display:inline-flex; align-items:center; gap:4px;">Original Article 📖</a>
+  <a class="science-card-article-link" href="${articleUrl}" target="_blank" rel="noopener" style="font-size:0.8rem; font-weight:600; color:#0F6E56; text-decoration:none; display:inline-flex; align-items:center; gap:4px;">Original Article ▤</a>
 </div>
 <a class="science-card-view" href="sessions/keeping-up-with-science/${c.filename}" style="text-align:center;">Explore Session ➔</a>
 </div>
@@ -188,9 +188,9 @@ const newPastSection = `
       <button class="filter-btn active" data-area="all">All Areas (57)</button>
       <button class="filter-btn" data-area="health">🩺 Health (34)</button>
       <button class="filter-btn" data-area="tech">💻 Tech (4)</button>
-      <button class="filter-btn" data-area="enviro">🌱 Enviro (3)</button>
+      <button class="filter-btn" data-area="enviro">❧ Enviro (3)</button>
       <button class="filter-btn" data-area="society">🏛️ Society (10)</button>
-      <button class="filter-btn" data-area="quirky">✨ Quirky (6)</button>
+      <button class="filter-btn" data-area="quirky">✧ Quirky (6)</button>
     </div>
   </div>
 
@@ -208,7 +208,7 @@ const newPastSection = `
   <!-- LEVEL & LANGUAGE FILTERS -->
   <div style="display: flex; flex-wrap: wrap; gap: 1.5rem; align-items: center;">
     <div>
-      <div style="font-size: 0.82rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.05em; color: var(--muted); margin-bottom: 0.5rem;">🎯 CEFR Level</div>
+      <div style="font-size: 0.82rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.05em; color: var(--muted); margin-bottom: 0.5rem;">◎ CEFR Level</div>
       <div class="club-filters-level" style="display: flex; gap: 0.5rem; flex-wrap: wrap;">
         <button class="filter-btn active" data-level="all">All Levels</button>
         <button class="filter-btn" data-level="a2">A2 Elementary</button>
@@ -217,7 +217,7 @@ const newPastSection = `
       </div>
     </div>
     <div>
-      <div style="font-size: 0.82rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.05em; color: var(--muted); margin-bottom: 0.5rem;">🌐 Language</div>
+      <div style="font-size: 0.82rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.05em; color: var(--muted); margin-bottom: 0.5rem;">⊕ Language</div>
       <div class="club-filters-lang" style="display: flex; gap: 0.5rem; flex-wrap: wrap;">
         <button class="filter-btn active" data-lang="all">All Languages</button>
         <button class="filter-btn" data-lang="en">🇬🇧 English</button>
@@ -242,7 +242,7 @@ html = beforePast + newPastSection + afterPast;
 
 // Now update JavaScript
 const scriptStart = html.indexOf("<script>\ndocument.addEventListener('DOMContentLoaded'");
-const scriptEnd = html.indexOf('</script><script src="shared/js/cosyevents-session.js">');
+const scriptEnd = html.indexOf('</script><script src="shared/js/cosyevents-session.js');
 
 const newScript = `<script>
 document.addEventListener('DOMContentLoaded', () => {
@@ -366,5 +366,5 @@ document.addEventListener('DOMContentLoaded', () => {
 </script>`;
 
 html = html.substring(0, scriptStart) + newScript + html.substring(scriptEnd);
-fs.writeFileSync('keeping-up-with-science.html', require('./stamp_cms_ids').process('keeping-up-with-science.html', html).html, 'utf8');
+fs.writeFileSync('keeping-up-with-science.html', html, 'utf8');
 console.log('keeping-up-with-science.html rebuilt cleanly!');

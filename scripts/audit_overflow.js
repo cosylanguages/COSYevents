@@ -63,7 +63,7 @@ async function main() {
         const result = await page.evaluate(measure);
         if (result.scrollW > result.docW + 1) {
           failures.push({ width, rel, result });
-          console.error(`❌ ${width}px ${rel}: scrolls to ${result.scrollW}px in a ${result.docW}px viewport`);
+          console.error(`✕ ${width}px ${rel}: scrolls to ${result.scrollW}px in a ${result.docW}px viewport`);
           for (const o of result.offenders) console.error(`     ${o}`);
         }
       } catch (error) {
@@ -79,7 +79,7 @@ async function main() {
     console.error(`\n${failures.length} of ${checked} page/width combinations overflow horizontally.`);
     process.exit(1);
   }
-  console.log(`✅ no horizontal overflow in ${checked} page/width combinations.`);
+  console.log(`✓ no horizontal overflow in ${checked} page/width combinations.`);
 }
 
 if (require.main === module) main();

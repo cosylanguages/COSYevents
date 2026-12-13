@@ -5,7 +5,7 @@ breadcrumbs_current: 'Session 14: Climate, Adaptation & Everyday Choices'
 club_tag: B1–B2 Speaking Club
 date: 17 May 2027
 theme_class: theme-b1-b2-speaking
-decorator_icon: 🚀
+decorator_icon: ↗
 duration: 60 minutes
 languages: English
 level: Intermediate (B1–B2)
@@ -189,7 +189,7 @@ What would you say if you had to plan for extreme weather? Over six rounds, you 
 
 **By the end:** you can discuss climate, adaptation & everyday choices and manage "plan for extreme weather" with reasons and examples.
 
-**Grammar focus (target):** First and second conditionals — e.g. If we plan for extreme weather, we will be safer. If I had more money, I would adapt the house.
+**Language to use in speech:** First and second conditionals — e.g. If we plan for extreme weather, we will be safer. If I had more money, I would adapt the house.
 
 **Pronunciation:** Stress practice: KLY-mut, HEET-wayv, ad-ap-TAY-shun. Say each word, then use it in a sentence.
 
