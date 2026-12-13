@@ -123,6 +123,8 @@
     }
     var chips = document.querySelectorAll('.grammar-tap-chip, .grammar-chip');
     for (var j = 0; j < chips.length; j++) {
+      if (!chips[j].hasAttribute('role')) chips[j].setAttribute('role', 'button');
+      if (!chips[j].hasAttribute('tabindex')) chips[j].setAttribute('tabindex', '0');
       chips[j].setAttribute('aria-pressed', 'false');
     }
   }
