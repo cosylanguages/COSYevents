@@ -5,7 +5,7 @@ breadcrumbs_current: National Aunt &amp; Uncle Day
 club_tag: Let's Celebrate
 date: 26 July 2026
 theme_class: theme-celebrate-family
-decorator_icon: 🎙️
+decorator_icon: ◉
 duration: 60 minutes
 languages: 🇬🇧 English
 level: Beginner / Starter (A2)
@@ -50,14 +50,14 @@ warm_up:
 grammar_html: |-
     <div class="round-block grammar speaking-practice-block open" id="s-grammar">
   <div class="round-header speaking-practice-header" onclick="COSY.toggleRound('s-grammar')">
-  <span>🗣️ Speaking Practice : Family and Belonging</span><span class="round-toggle">▲</span>
+  <span>❝ Speaking Practice : Family and Belonging</span><span class="round-toggle">▲</span>
   </div>
   <div class="round-body speaking-practice-body" style="display:block;">
   <p class="round-instruction">Use the language in speech, not as a rule to analyse. Say your answer out loud, then make it longer.</p>
   <div class="speaking-task-grid">
-  <div class="speaking-task-card"><strong>🎯 First answer:</strong> <p>Talk for one minute about this topic. Give one example from your own life and explain why it matters to you.</p></div>
-  <div class="speaking-task-card"><strong>🔁 Partner round:</strong> <p>Ask your partner the same question. Listen for one interesting phrase, then answer again with one new detail, one example, and one reason.</p></div>
-  <div class="speaking-task-card"><strong>⚡ 30-second stretch:</strong> <p>Say three more sentences about your own life on this topic. Use the target language naturally, and keep going if you make a mistake.</p></div>
+  <div class="speaking-task-card"><strong>◎ First answer:</strong> <p>Talk for one minute about this topic. Give one example from your own life and explain why it matters to you.</p></div>
+  <div class="speaking-task-card"><strong>↻ Partner round:</strong> <p>Ask your partner the same question. Listen for one interesting phrase, then answer again with one new detail, one example, and one reason.</p></div>
+  <div class="speaking-task-card"><strong>↯ 30-second stretch:</strong> <p>Say three more sentences about your own life on this topic. Use the target language naturally, and keep going if you make a mistake.</p></div>
   </div>
   </div>
   </div>

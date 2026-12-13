@@ -158,15 +158,15 @@ function main() {
     // even when no page changed.
     const strip = (s) => s.replace(/<lastmod>[^<]*<\/lastmod>/g, '');
     if (strip(existing) !== strip(xml)) {
-      console.error('❌ sitemap.xml is out of date. Run: npm run build-sitemap');
+      console.error('✕ sitemap.xml is out of date. Run: npm run build-sitemap');
       process.exit(1);
     }
     if (orphans.length) {
-      console.error('❌ sitemap.xml advertises alternates that are not sitemap URLs:');
+      console.error('✕ sitemap.xml advertises alternates that are not sitemap URLs:');
       for (const o of orphans) console.error('  ' + o);
       process.exit(1);
     }
-    console.log(`✅ sitemap.xml is up to date (${count} URLs).`);
+    console.log(`✓ sitemap.xml is up to date (${count} URLs).`);
     return;
   }
 
@@ -175,7 +175,7 @@ function main() {
     console.error('⚠️  alternates outside the sitemap:');
     for (const o of orphans) console.error('  ' + o);
   }
-  console.log(`✅ sitemap.xml written (${count} URLs).`);
+  console.log(`✓ sitemap.xml written (${count} URLs).`);
 }
 
 if (require.main === module) main();

@@ -5,7 +5,7 @@ breadcrumbs_current: 'Session 28: Metacognition, Assessment & the Reproduction o
 club_tag: C1–C2 Speaking Club
 date: 20 September 2027
 theme_class: theme-c1-c2-speaking
-decorator_icon: 🧠
+decorator_icon: ◈
 duration: 60 minutes
 languages: English
 level: Advanced (C1–C2)
@@ -109,7 +109,7 @@ rounds:
       - main: How does education both reproduce and reduce inequality? Take a position and use “metacognition” and “retrieval practice” to defend it.
         personal: What is the strongest counter-argument?
       - main: 'The model answer is “A defensible view is that education does both: it offers mobility while reproducing the advantages that students bring with them”. Rewrite it for a sceptical academic audience, keeping “spaced repetition”.'
-        personal: 'What did you change: lexis, grammar, or tone?'
+        personal: Which words or tone did you change? Say the new version aloud.
       - main: 'Some people say “A defensible view is that education does both: it offers mobility while reproducing the advantages that students bring with them”. Use “rote learning” or “curiosity” to challenge the claim, then qualify your challenge.'
         personal: What evidence would you need?
       - main: Tell a short case study about “Metacognition, Assessment & the Reproduction of Inequality” using “feedback”, “motivation”, and “critical thinking”. End with a policy implication.
@@ -189,7 +189,7 @@ You remember a teacher who made you feel clever, or the opposite. Today, you wil
 
 **By the end:** you can discuss metacognition, assessment & the reproduction of inequality and lead "pitch an assessment reform" with evidence and concession.
 
-**Grammar focus (target):** Subjunctive and formal stance: It is essential that..., Were I to... — e.g. Not only did the assessment reproduce inequality, but it also rewarded memory. Rarely have I seen such a gap.
+**Language to use in speech:** Subjunctive and formal stance: It is essential that..., Were I to... — e.g. Not only did the assessment reproduce inequality, but it also rewarded memory. Rarely have I seen such a gap.
 
 **Pronunciation:** Stress practice: met-uh-KOG-nish-un, ri-TREE-vul PRAK-tis, spayst rep-i-TISH-un. Say each word, then use it in a sentence.
 
@@ -234,7 +234,7 @@ Synonyms / antonyms: need = necessitate ≠ forgo · use = utilise ≠ squander 
 1. **Main:** How does education both reproduce and reduce inequality? Take a position and use “metacognition” and “retrieval practice” to defend it.
    **Personal:** What is the strongest counter-argument?
 2. **Main:** The model answer is “A defensible view is that education does both: it offers mobility while reproducing the advantages that students bring with them”. Rewrite it for a sceptical academic audience, keeping “spaced repetition”.
-   **Personal:** What did you change: lexis, grammar, or tone?
+   **Personal:** Which words or tone did you change? Say the new version aloud.
 3. **Main:** Some people say “A defensible view is that education does both: it offers mobility while reproducing the advantages that students bring with them”. Use “rote learning” or “curiosity” to challenge the claim, then qualify your challenge.
    **Personal:** What evidence would you need?
 4. **Main:** Tell a short case study about “Metacognition, Assessment & the Reproduction of Inequality” using “feedback”, “motivation”, and “critical thinking”. End with a policy implication.

@@ -1,5 +1,5 @@
 /**
- * COSY Ecosystem Auth Module (window.CosyAuth)
+ * COSYlanguages ecosystem Auth Module (window.CosyAuth)
  * Shared authentication library for COSYlanguages, COSYevents, COSYplatform, etc.
  * Uses Supabase Auth & RLS without storing roles/authority in localStorage.
  */
@@ -381,7 +381,10 @@
       var setupClient = function () {
         if (options.client) {
           state.client = options.client;
-        } else if (typeof window !== 'undefined' && window.supabase && window.supabase.createClient) {
+        } else if (typeof window !== 'undefined' && window.AuthSSO && window.AuthSSO.getState) {
+          state.client = window.AuthSSO.getState().client || null;
+        }
+        if (!state.client && typeof window !== 'undefined' && window.supabase && window.supabase.createClient) {
           state.client = window.supabase.createClient(state.config.url, state.config.anonKey, {
             auth: {
               persistSession: true,
@@ -464,12 +467,6 @@
       sso.src = baseUrl + 'shared/js/auth-sso.js';
       sso.defer = true;
       document.head.appendChild(sso);
-    }
-    if (!window.CMSEditor && !document.querySelector('script[src*="cms-editor.js"]')) {
-      var cms = document.createElement('script');
-      cms.src = baseUrl + 'shared/js/cms-editor.js';
-      cms.defer = true;
-      document.head.appendChild(cms);
     }
   }
 
@@ -654,7 +651,7 @@
         var loginBtn = document.createElement('a');
         loginBtn.className = 'cosy-account-login-btn';
         loginBtn.href = loginUrl;
-        loginBtn.textContent = '👤 ' + getTranslation('login', pageLang);
+        loginBtn.textContent = getTranslation('login', pageLang);
         container.appendChild(loginBtn);
       } else {
         var accountUrl = state.baseUrl + 'account.html';
@@ -668,7 +665,7 @@
         chipBtn.setAttribute('aria-expanded', 'false');
         chipBtn.setAttribute('aria-haspopup', 'true');
 
-        chipBtn.appendChild(document.createTextNode('👤 '));
+        chipBtn.appendChild(document.createTextNode(''));
         var nameSpan = document.createElement('span');
         nameSpan.className = 'cosy-chip-name';
         nameSpan.textContent = userDisplayName;
@@ -688,13 +685,13 @@
         accessLink.href = accountUrl;
         accessLink.className = 'cosy-account-menu-item';
         accessLink.setAttribute('role', 'menuitem');
-        accessLink.textContent = '📜 ' + getTranslation('my_access', pageLang);
+        accessLink.textContent = '' + getTranslation('my_access', pageLang);
 
         var logoutBtn = document.createElement('button');
         logoutBtn.type = 'button';
         logoutBtn.className = 'cosy-account-logout-btn';
         logoutBtn.setAttribute('role', 'menuitem');
-        logoutBtn.textContent = '🚪 ' + getTranslation('logout', pageLang);
+        logoutBtn.textContent = '' + getTranslation('logout', pageLang);
 
         menu.appendChild(menuHeader);
         menu.appendChild(accessLink);
@@ -747,6 +744,7 @@
     init: init,
     autoInit: autoInit,
     getSession: getSession,
+    getClient: function () { return state.client; },
     signInWithEmail: signInWithEmail,
     verifyCode: verifyCode,
     signOut: signOut,

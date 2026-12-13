@@ -5,7 +5,7 @@ breadcrumbs_current: 'Session 18: Cars, Public Transport & the Right to Move'
 club_tag: B1–B2 Speaking Club
 date: 14 June 2027
 theme_class: theme-b1-b2-speaking
-decorator_icon: 🚀
+decorator_icon: ↗
 duration: 60 minutes
 languages: English
 level: Intermediate (B1–B2)
@@ -189,7 +189,7 @@ Your task today: pitch a transport plan. What language do you need? Over six rou
 
 **By the end:** you can discuss cars, public transport & the right to move and manage "pitch a transport plan" with reasons and examples.
 
-**Grammar focus (target):** Hedging and concession: seem, tend, although — e.g. If we design a transport plan, we will cut cars. If I had more funding, I would extend the bus route.
+**Language to use in speech:** Hedging and concession: seem, tend, although — e.g. If we design a transport plan, we will cut cars. If I had more funding, I would extend the bus route.
 
 **Pronunciation:** Stress practice: kun-JES-chun, i-MISH-unz, IN-fruh-struk-chur. Say each word, then use it in a sentence.
 

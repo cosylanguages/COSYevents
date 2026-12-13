@@ -318,7 +318,7 @@ console.log('Test 6: Verifying fetch functions return valid structured objects..
   assert(flm.clubLink.includes('cinema-club'));
 
   console.log('  PASS: All extractor functions return valid structured objects.\n');
-  console.log('🎉 All Daily Spotlights tests passed successfully!');
+  console.log('✧ All Daily Spotlights tests passed successfully!');
 })().catch(err => {
   console.error('Test failed:', err);
   process.exit(1);

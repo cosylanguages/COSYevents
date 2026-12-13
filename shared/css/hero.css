@@ -5,6 +5,8 @@
   max-width: 1248px;
   margin: 0 auto;
   padding: 0.75rem 1.5rem 0;
+  min-height: 56px;
+  box-sizing: border-box;
   display: flex;
   align-items: center;
   justify-content: space-between;
@@ -25,19 +27,6 @@
 
 .ev-topbar-tools { display: flex; align-items: center; gap: 0.6rem; }
 
-.ev-theme-btn {
-  width: 2.4rem;
-  height: 2.4rem;
-  border-radius: 50%;
-  border: 1px solid var(--cosy-color-border, rgba(74, 107, 80, 0.2));
-  background: var(--cosy-color-warm-white, #fff);
-  color: inherit;
-  font-size: 1.05rem;
-  line-height: 1;
-  cursor: pointer;
-}
-.ev-theme-btn:hover { border-color: var(--cosy-color-sage, #087a80); }
-.ev-theme-btn:focus-visible,
 .ev-btn:focus-visible,
 .ev-chip:focus-visible,
 .ev-link:focus-visible,
@@ -47,9 +36,7 @@
 .ev-hero {
   position: relative;
   padding: 2.5rem 1.5rem 3.25rem;
-  background:
-    radial-gradient(60% 70% at 85% 10%, var(--cosy-event-accent-mist, #f7fefd) 0, transparent 70%),
-    var(--cosy-color-cream, #fdfcf8);
+  background: var(--cosy-event-accent-mist, #f7fefd);
 }
 
 .ev-hero-inner {
@@ -162,7 +149,7 @@
   position: absolute;
   inset: 0 0 auto 0;
   height: 4px;
-  background: linear-gradient(90deg, var(--cosy-event-accent, #087a80), var(--cosy-color-honey, #945e05));
+  background: var(--cosy-event-accent, #087a80);
 }
 .ev-next-head { display: flex; align-items: center; gap: 0.6rem; margin-bottom: 0.9rem; }
 .ev-next-icon {
@@ -239,6 +226,12 @@
   .ev-brand span { font-size: 1.05rem; }
 }
 
+@media (max-width: 405px) {
+  /* Translated account + language controls need a second row on narrow
+     phones. Reserve it so the hero does not jump when the labels settle. */
+  html:not([lang="en"]) .ev-topbar { min-height: 92px; }
+}
+
 @media (max-width: 880px) {
   .ev-hero { padding: 1.5rem 1rem 2.25rem; }
   .ev-hero-inner { grid-template-columns: minmax(0, 1fr); gap: 2rem; }
@@ -248,26 +241,4 @@
 @media (prefers-reduced-motion: reduce) {
   .ev-btn { transition: none; }
   .ev-btn:hover { transform: none; }
-}
-
-/* Dark: the tokens already darken the surfaces; fix the few fixed colours */
-html[data-theme="dark"] .ev-btn-primary,
-body.theme-dark .ev-btn-primary { box-shadow: 0 4px 14px rgba(0, 0, 0, 0.4); }
-html[data-theme="dark"] .ev-next,
-body.theme-dark .ev-next { box-shadow: 0 10px 30px rgba(0, 0, 0, 0.4); }
-html[data-theme="dark"] .ev-title em,
-html[data-theme="dark"] .ev-eyebrow,
-html[data-theme="dark"] .ev-next-date,
-html[data-theme="dark"] .ev-next-empty a,
-body.theme-dark .ev-title em,
-body.theme-dark .ev-eyebrow,
-body.theme-dark .ev-next-date,
-body.theme-dark .ev-next-empty a { color: #6de3de; }
-html[data-theme="dark"] .ev-next-head h2,
-body.theme-dark .ev-next-head h2 { color: var(--cosy-color-ink, #d6f7f5); }
-html[data-theme="dark"] .ev-next-foot,
-body.theme-dark .ev-next-foot { color: #cfe3d2; }
-html[data-theme="dark"] .ev-hero,
-body.theme-dark .ev-hero {
-  background: radial-gradient(60% 70% at 85% 10%, #152C2D 0, transparent 70%), var(--cosy-color-cream, #1a1f1a);
 }

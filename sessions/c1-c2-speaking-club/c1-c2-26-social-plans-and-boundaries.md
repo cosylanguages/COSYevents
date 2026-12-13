@@ -5,7 +5,7 @@ breadcrumbs_current: 'Session 26: Boundaries, Assertiveness & the Social Contrac
 club_tag: C1–C2 Speaking Club
 date: 6 September 2027
 theme_class: theme-c1-c2-speaking
-decorator_icon: 🧠
+decorator_icon: ◈
 duration: 60 minutes
 languages: English
 level: Advanced (C1–C2)
@@ -109,7 +109,7 @@ rounds:
       - main: How is boundary-setting both a personal skill and a collective negotiation? Take a position and use “boundary” and “FOMO” to defend it.
         personal: What is the strongest counter-argument?
       - main: The model answer is “One could argue that boundaries are personal only in theory; in practice they are negotiated with people who have more or less power”. Rewrite it for a sceptical academic audience, keeping “commitment”.
-        personal: 'What did you change: lexis, grammar, or tone?'
+        personal: Which words or tone did you change? Say the new version aloud.
       - main: Some people say “One could argue that boundaries are personal only in theory; in practice they are negotiated with people who have more or less power”. Use “burnout” or “assertiveness” to challenge the claim, then qualify your challenge.
         personal: What evidence would you need?
       - main: Tell a short case study about “Boundaries, Assertiveness & the Social Contract” using “reciprocity”, “ghosting”, and “social battery”. End with a policy implication.
@@ -189,7 +189,7 @@ A friend asks for your evening and you have nothing left to give. In this sessio
 
 **By the end:** you can discuss boundaries, assertiveness & the social contract and lead "coach a people-pleaser" with evidence and concession.
 
-**Grammar focus (target):** Cleft sentences: What matters is..., It is ... that... — e.g. What matters is not the boundary but the negotiation. It was the refusal that clarified.
+**Language to use in speech:** Cleft sentences: What matters is..., It is ... that... — e.g. What matters is not the boundary but the negotiation. It was the refusal that clarified.
 
 **Pronunciation:** Stress practice: BOWN-duh-ree, FOH-moh, kuh-MIT-munt. Say each word, then use it in a sentence.
 
@@ -234,7 +234,7 @@ Synonyms / antonyms: need = necessitate ≠ forgo · use = utilise ≠ squander 
 1. **Main:** How is boundary-setting both a personal skill and a collective negotiation? Take a position and use “boundary” and “FOMO” to defend it.
    **Personal:** What is the strongest counter-argument?
 2. **Main:** The model answer is “One could argue that boundaries are personal only in theory; in practice they are negotiated with people who have more or less power”. Rewrite it for a sceptical academic audience, keeping “commitment”.
-   **Personal:** What did you change: lexis, grammar, or tone?
+   **Personal:** Which words or tone did you change? Say the new version aloud.
 3. **Main:** Some people say “One could argue that boundaries are personal only in theory; in practice they are negotiated with people who have more or less power”. Use “burnout” or “assertiveness” to challenge the claim, then qualify your challenge.
    **Personal:** What evidence would you need?
 4. **Main:** Tell a short case study about “Boundaries, Assertiveness & the Social Contract” using “reciprocity”, “ghosting”, and “social battery”. End with a policy implication.

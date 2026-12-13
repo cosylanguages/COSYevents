@@ -159,17 +159,23 @@
       }
     }
     if (!src) return '../../';
+    src = src.split('?')[0].split('#')[0];
     return src.replace('shared/js/cosyevents-session.js', '');
   }
 
   var root = rootPrefix();
 
-  // Background music inside speaking clubs (see shared/js/club-music.js; it gates itself by path).
+  // Background music inside speaking clubs, and on any page after the visitor
+  // has started it. club-music.js moves into the persistent player shell, so a
+  // normal link navigation inside that shell does not silence the audio.
   (function loadClubMusic() {
-    if (!/speaking-clubs|i-couldnt-help-but-wonder|keeping-up-with-science|lets-celebrate|the-greatest-quotes|mind-matters|my-life-with-without|debatable-relatable|if-you-were|long-reads|premium-events\/clubs\//.test(window.location.pathname)) return;
+    var clubPath = /speaking-clubs|i-couldnt-help-but-wonder|keeping-up-with-science|lets-celebrate|the-greatest-quotes|mind-matters|my-life-with-without|debatable-relatable|if-you-were|long-reads|premium-events\/clubs\//.test(window.location.pathname);
+    var playing = false;
+    try { playing = window.sessionStorage.getItem('cosy_wonder_music_playing') === 'true'; } catch (e) {}
+    if (!clubPath && !playing) return;
     if (window.COSYClubMusic || document.querySelector('script[data-cosy-club-music]')) return;
     var s = document.createElement('script');
-    s.setAttribute('src', root + 'shared/js/club-music.js');
+    s.setAttribute('src', root + 'shared/js/club-music.js?v=20261212-5');
     s.setAttribute('data-cosy-club-music', '');
     document.head.appendChild(s);
   })();
@@ -204,16 +210,16 @@
     }
   })();
 
-  // Dynamically ensure cosyevents-lang.js, cosy-auth.js, auth-sso.js, and cms-boot.js (founder editor) are loaded
+  // Dynamically ensure the language and auth scripts are available.
   if (!window.CosyLang && !document.querySelector('script[src*="cosyevents-lang.js"]')) {
     var langScript = document.createElement('script');
-    langScript.src = root + 'shared/js/cosyevents-lang.js';
+    langScript.src = root + 'shared/js/cosyevents-lang.js?v=20261211-6';
     langScript.defer = true;
     document.head.appendChild(langScript);
   }
   if (!window.CosyAuth && !document.querySelector('script[src*="cosy-auth.js"]')) {
     var authScript = document.createElement('script');
-    authScript.src = root + 'shared/js/cosy-auth.js';
+    authScript.src = root + 'shared/js/cosy-auth.js?v=20261211-1';
     authScript.defer = true;
     document.head.appendChild(authScript);
   }
@@ -223,12 +229,6 @@
     ssoScript.defer = true;
     document.head.appendChild(ssoScript);
   }
-  if (!window.__cosyCmsBoot && !document.querySelector('script[src*="cms-boot.js"]')) {
-    var cmsScript = document.createElement('script');
-    cmsScript.src = root + 'shared/js/cms-boot.js';
-    cmsScript.defer = true;
-    document.head.appendChild(cmsScript);
-  }
 
   var DICTIONARY = {
     en: {
@@ -236,15 +236,27 @@
       grammar_score: "Correct answers: {right} of {total}.",
       grammar_reset: "Board cleared.",
       clubs: 'Clubs',
+      group_speaking: 'Speaking Clubs',
+      in_english: '(in English)',
+      group_nights: 'Nights & Games',
+      all_speaking: 'All Speaking Clubs',
+      long_reads_strand: 'Long Reads (English)',
+      cinema_nights: 'Cinema Nights',
+      karaoke_nights: 'Karaoke Nights',
+      game_evenings: 'Game Evenings',
+      special_nights: 'Special Nights',
       overview: 'Overview',
       vocabulary: 'Vocabulary',
-      slides_btn: '📺 Slides',
+      slides_btn: 'Slides',
       slides_title: 'Slide Presentation Mode',
-      scroll_btn: '📜 Scroll',
+      scroll_btn: 'Scroll',
       scroll_title: 'Scroll View Mode',
+      call_view_btn: 'Call view',
+      exit_call_btn: 'Exit call view',
+      call_view_title: 'Leave room for the video-call camera boxes and show one slide at a time',
       prev_btn: '← Previous',
       next_btn: 'Next →',
-      fullscreen_btn: '⛶ Fullscreen',
+      fullscreen_btn: 'Fullscreen',
       fullscreen_title: 'Fullscreen Mode',
       slide_counter_prefix: 'Slide',
       slide_counter_of: 'of',
@@ -252,34 +264,41 @@
       gated_rec_title: 'Session Recording',
       gated_default_title: 'Exclusive Session Content',
       gated_desc: 'Access to facilitator notes and session recordings is reserved for enrolled students and teachers.',
-      gated_btn: 'Register / Login via COSYlanguages 🔐',
+      gated_btn: 'Register / Login via COSYlanguages ',
+      access_gate_title: 'Log in to continue',
+      access_gate_body: 'This preview is free. Log in to open the discussion rounds and speaking tasks.',
+      access_login_btn: 'Log in',
+      access_locked: 'Locked',
+      poll_option: 'Option',
+      poll_votes: 'votes',
+      access_preview_end: 'Preview ends here',
       privacy_text: 'Privacy &amp; legal notice',
       ecosystem_note_part: 'Part of the',
       ecosystem_note_explore: 'Explore',
-      lesson_converted: '🎓 This session became a full COSYplatform lesson &rarr;',
-      lesson_planned: '⏳ This topic is scheduled to become a lesson soon.',
-      nav_languages: 'Languages 🌍',
-      nav_practice: 'Free Practice 💡',
-      nav_events: 'Events 🎉',
-      nav_games: 'Games 🎮',
-      today_wheel: '🎡 Today\'s wheel',
+      lesson_converted: 'A self-study version is available on COSYplatform &rarr;',
+      lesson_planned: '◷ A self-study version of this session is coming soon.',
+      nav_languages: 'Languages ',
+      nav_practice: 'Free Practice ',
+      nav_events: 'Events ',
+      nav_games: 'Games ',
+      today_wheel: 'Today\'s wheel',
       clubs_panel_label: 'Event categories',
       deck_controls_label: 'Presentation controls',
-      browse_all: '🗂️ All sessions',
-      footer_fb_p: 'Your friendly corner to master new languages and connect with the world. 🌍',
+      browse_all: ' All sessions',
+      footer_fb_p: 'Your friendly corner to master new languages and connect with the world. ',
       footer_h5_courses: 'Courses',
       footer_h5_explore: 'Explore',
       footer_h5_project: 'Project',
       footer_h5_contact: 'Contact',
-      course_general: 'General Course 📖',
-      course_spoken: 'Spoken Course 🗣️',
-      course_exam: 'Exam Preparation 📝',
-      course_travelling: 'Travelling Course ✈️',
-      course_professional: 'Professional Course 💼',
-      course_relocation: 'Relocation Course 🏡',
-      footer_privacy: 'Privacy &amp; Safety 🛡️',
+      course_general: 'General Course ',
+      course_spoken: 'Spoken Course ',
+      course_exam: 'Exam Preparation ',
+      course_travelling: 'Travelling Course ✈︎',
+      course_professional: 'Professional Course ',
+      course_relocation: 'Relocation Course ',
+      footer_privacy: 'Privacy &amp; Safety ',
       footer_copy: '© 2026 COSYlanguages: All rights reserved',
-      fab_label: '💬 Phrases',
+      fab_label: 'Phrases',
       drawer_title: 'Speaking toolkit and sentence frames',
       drawer_close: 'Close the toolkit',
       copied_label: 'Copied to the clipboard',
@@ -302,15 +321,27 @@
       grammar_score: "Bonnes réponses : {right} sur {total}.",
       grammar_reset: "Tableau réinitialisé.",
       clubs: 'Clubs',
+      group_speaking: 'Clubs de conversation',
+      in_english: '(en anglais)',
+      group_nights: 'Soirées et jeux',
+      all_speaking: 'Tous les clubs de conversation',
+      long_reads_strand: 'Lectures longues (anglais)',
+      cinema_nights: 'Soirées cinéma',
+      karaoke_nights: 'Soirées karaoké',
+      game_evenings: 'Soirées jeux',
+      special_nights: 'Soirées spéciales',
       overview: 'Aperçu',
       vocabulary: 'Vocabulaire',
-      slides_btn: '📺 Diapositives',
+      slides_btn: 'Diapositives',
       slides_title: 'Mode présentation par diapositives',
-      scroll_btn: '📜 Défilement',
+      scroll_btn: 'Défilement',
       scroll_title: 'Mode vue défilante',
+      call_view_btn: 'Vue appel',
+      exit_call_btn: 'Quitter la vue appel',
+      call_view_title: 'Laisser de la place aux caméras de l’appel et afficher une diapositive à la fois',
       prev_btn: '← Précédent',
       next_btn: 'Suivant →',
-      fullscreen_btn: '⛶ Plein écran',
+      fullscreen_btn: 'Plein écran',
       fullscreen_title: 'Mode plein écran',
       slide_counter_prefix: 'Diapositive',
       slide_counter_of: 'sur',
@@ -318,34 +349,41 @@
       gated_rec_title: 'Enregistrement de la session',
       gated_default_title: 'Contenu réservé de la session',
       gated_desc: 'L’accès aux notes de l’animateur et aux enregistrements est réservé aux élèves inscrits et aux enseignants.',
-      gated_btn: 'S’inscrire / Se connecter via COSYlanguages 🔐',
+      gated_btn: 'S’inscrire / Se connecter via COSYlanguages ',
+      access_gate_title: 'Connectez-vous pour continuer',
+      access_gate_body: 'Cet aperçu est gratuit. Connectez-vous pour ouvrir les discussions et les tâches orales.',
+      access_login_btn: 'Se connecter',
+      access_locked: 'Verrouillé',
+      poll_option: 'Option',
+      poll_votes: 'votes',
+      access_preview_end: 'L’aperçu s’arrête ici',
       privacy_text: 'Politique de confidentialité &amp; mentions légales',
       ecosystem_note_part: 'Fait partie de l’écosystème',
       ecosystem_note_explore: 'Explorer',
-      lesson_converted: '🎓 Cette session est devenue une leçon complète COSYplatform &rarr;',
-      lesson_planned: '⏳ Ce sujet sera bientôt transformé en leçon.',
-      nav_languages: 'Langues 🌍',
-      nav_practice: 'Pratique libre 💡',
-      nav_events: 'Événements 🎉',
-      nav_games: 'Jeux 🎮',
-      today_wheel: '🎡 La roue du jour',
+      lesson_converted: 'Une version en autonomie est disponible sur COSYplatform &rarr;',
+      lesson_planned: '◷ Une version en autonomie de cette session arrive bientôt.',
+      nav_languages: 'Langues ',
+      nav_practice: 'Pratique libre ',
+      nav_events: 'Événements ',
+      nav_games: 'Jeux ',
+      today_wheel: 'La roue du jour',
       clubs_panel_label: 'Catégories d’événements',
       deck_controls_label: 'Commandes de présentation',
-      browse_all: '🗂️ Toutes les séances',
-      footer_fb_p: 'Votre coin sympa pour maîtriser de nouvelles langues et vous ouvrir au monde. 🌍',
+      browse_all: ' Toutes les séances',
+      footer_fb_p: 'Votre coin sympa pour maîtriser de nouvelles langues et vous ouvrir au monde. ',
       footer_h5_courses: 'Cours',
       footer_h5_explore: 'Explorer',
       footer_h5_project: 'Projet',
       footer_h5_contact: 'Contact',
-      course_general: 'Cours général 📖',
-      course_spoken: 'Cours oral 🗣️',
-      course_exam: 'Préparation aux examens 📝',
-      course_travelling: 'Cours pour voyager ✈️',
-      course_professional: 'Cours professionnel 💼',
-      course_relocation: 'Cours pour s’expatrier 🏡',
-      footer_privacy: 'Confidentialité et sécurité 🛡️',
+      course_general: 'Cours général ',
+      course_spoken: 'Cours oral ',
+      course_exam: 'Préparation aux examens ',
+      course_travelling: 'Cours pour voyager ✈︎',
+      course_professional: 'Cours professionnel ',
+      course_relocation: 'Cours pour s’expatrier ',
+      footer_privacy: 'Confidentialité et sécurité ',
       footer_copy: '© 2026 COSYlanguages : Tous droits réservés',
-      fab_label: '💬 Formules',
+      fab_label: 'Formules',
       drawer_title: 'Boîte à outils de conversation',
       drawer_close: 'Fermer la boîte à outils',
       copied_label: 'Copié dans le presse-papiers',
@@ -368,15 +406,27 @@
       grammar_score: "Risposte corrette: {right} su {total}.",
       grammar_reset: "Tabella azzerata.",
       clubs: 'Club',
+      group_speaking: 'Club di conversazione',
+      in_english: '(in inglese)',
+      group_nights: 'Serate e giochi',
+      all_speaking: 'Tutti i club di conversazione',
+      long_reads_strand: 'Letture lunghe (inglese)',
+      cinema_nights: 'Serate Cinema',
+      karaoke_nights: 'Serate Karaoke',
+      game_evenings: 'Serate Giochi',
+      special_nights: 'Serate speciali',
       overview: 'Panoramica',
       vocabulary: 'Vocabolario',
-      slides_btn: '📺 Diapositive',
+      slides_btn: 'Diapositive',
       slides_title: 'Modalità presentazione diapositive',
-      scroll_btn: '📜 Scorrimento',
+      scroll_btn: 'Scorrimento',
       scroll_title: 'Modalità vista a scorrimento',
+      call_view_btn: 'Vista chiamata',
+      exit_call_btn: 'Esci dalla vista chiamata',
+      call_view_title: 'Lascia spazio alle videocamere della chiamata e mostra una diapositiva alla volta',
       prev_btn: '← Precedente',
       next_btn: 'Successivo →',
-      fullscreen_btn: '⛶ Schermo intero',
+      fullscreen_btn: 'Schermo intero',
       fullscreen_title: 'Modalità schermo intero',
       slide_counter_prefix: 'Diapositiva',
       slide_counter_of: 'di',
@@ -384,34 +434,41 @@
       gated_rec_title: 'Registrazione della sessione',
       gated_default_title: 'Contenuto esclusivo della sessione',
       gated_desc: 'L’accesso alle note del facilitatore e alle registrazioni è riservato agli studenti iscritti e agli insegnanti.',
-      gated_btn: 'Registrati / Accedi via COSYlanguages 🔐',
+      gated_btn: 'Registrati / Accedi via COSYlanguages ',
+      access_gate_title: 'Accedi per continuare',
+      access_gate_body: 'Questa anteprima è gratuita. Accedi per aprire le discussioni e le attività orali.',
+      access_login_btn: 'Accedi',
+      access_locked: 'Bloccato',
+      poll_option: 'Opzione',
+      poll_votes: 'voti',
+      access_preview_end: 'L’anteprima finisce qui',
       privacy_text: 'Informativa sulla privacy &amp; note legali',
       ecosystem_note_part: 'Parte dell’ecosistema',
       ecosystem_note_explore: 'Esplora',
-      lesson_converted: '🎓 Questa sessione è diventata una lezione completa su COSYplatform &rarr;',
-      lesson_planned: '⏳ Questo argomento diventerà presto una lezione.',
-      nav_languages: 'Lingue 🌍',
-      nav_practice: 'Pratica libera 💡',
-      nav_events: 'Eventi 🎉',
-      nav_games: 'Giochi 🎮',
-      today_wheel: '🎡 La ruota del giorno',
+      lesson_converted: 'Una versione in autoapprendimento è disponibile su COSYplatform &rarr;',
+      lesson_planned: '◷ Una versione in autoapprendimento di questa sessione arriverà presto.',
+      nav_languages: 'Lingue ',
+      nav_practice: 'Pratica libera ',
+      nav_events: 'Eventi ',
+      nav_games: 'Giochi ',
+      today_wheel: 'La ruota del giorno',
       clubs_panel_label: 'Categorie di eventi',
       deck_controls_label: 'Controlli della presentazione',
-      browse_all: '🗂️ Tutte le sessioni',
-      footer_fb_p: 'Il tuo angolo accogliente per padroneggiare nuove lingue e connetterti con il mondo. 🌍',
+      browse_all: ' Tutte le sessioni',
+      footer_fb_p: 'Il tuo angolo accogliente per padroneggiare nuove lingue e connetterti con il mondo. ',
       footer_h5_courses: 'Corsi',
       footer_h5_explore: 'Esplora',
       footer_h5_project: 'Progetto',
       footer_h5_contact: 'Contatti',
-      course_general: 'Corso generale 📖',
-      course_spoken: 'Corso orale 🗣️',
-      course_exam: 'Preparazione esami 📝',
-      course_travelling: 'Corso per viaggiare ✈️',
-      course_professional: 'Corso professionale 💼',
-      course_relocation: 'Corso per il trasferimento 🏡',
-      footer_privacy: 'Privacy e sicurezza 🛡️',
+      course_general: 'Corso generale ',
+      course_spoken: 'Corso orale ',
+      course_exam: 'Preparazione esami ',
+      course_travelling: 'Corso per viaggiare ✈︎',
+      course_professional: 'Corso professionale ',
+      course_relocation: 'Corso per il trasferimento ',
+      footer_privacy: 'Privacy e sicurezza ',
       footer_copy: '© 2026 COSYlanguages: Tutti i diritti riservati',
-      fab_label: '💬 Frasi',
+      fab_label: 'Frasi',
       drawer_title: 'Kit di conversazione',
       drawer_close: 'Chiudi il kit',
       copied_label: 'Copiato negli appunti',
@@ -434,15 +491,27 @@
       grammar_score: "Respuestas correctas: {right} de {total}.",
       grammar_reset: "Tablero reiniciado.",
       clubs: 'Clubes',
+      group_speaking: 'Clubes de conversación',
+      in_english: '(en inglés)',
+      group_nights: 'Noches y juegos',
+      all_speaking: 'Todos los clubes de conversación',
+      long_reads_strand: 'Lecturas largas (inglés)',
+      cinema_nights: 'Noches de cine',
+      karaoke_nights: 'Noches de karaoke',
+      game_evenings: 'Noches de juegos',
+      special_nights: 'Noches especiales',
       overview: 'Resumen',
       vocabulary: 'Vocabulario',
-      slides_btn: '📺 Diapositivas',
+      slides_btn: 'Diapositivas',
       slides_title: 'Modo presentación de diapositivas',
-      scroll_btn: '📜 Desplazar',
+      scroll_btn: 'Desplazar',
       scroll_title: 'Modo de vista con desplazamiento',
+      call_view_btn: 'Vista llamada',
+      exit_call_btn: 'Salir de la vista llamada',
+      call_view_title: 'Deja espacio para las cámaras de la videollamada y muestra una diapositiva a la vez',
       prev_btn: '← Anterior',
       next_btn: 'Siguiente →',
-      fullscreen_btn: '⛶ Pantalla completa',
+      fullscreen_btn: 'Pantalla completa',
       fullscreen_title: 'Modo de pantalla completa',
       slide_counter_prefix: 'Diapositiva',
       slide_counter_of: 'de',
@@ -450,34 +519,41 @@
       gated_rec_title: 'Grabación de la sesión',
       gated_default_title: 'Contenido exclusivo de la sesión',
       gated_desc: 'El acceso a las notas del facilitador y a las grabaciones está reservado a estudiantes matriculados y docentes.',
-      gated_btn: 'Registrarse / Iniciar sesión con COSYlanguages 🔐',
+      gated_btn: 'Registrarse / Iniciar sesión con COSYlanguages ',
+      access_gate_title: 'Inicia sesión para continuar',
+      access_gate_body: 'Esta vista previa es gratuita. Inicia sesión para abrir las conversaciones y las tareas orales.',
+      access_login_btn: 'Iniciar sesión',
+      access_locked: 'Bloqueado',
+      poll_option: 'Opción',
+      poll_votes: 'votos',
+      access_preview_end: 'La vista previa termina aquí',
       privacy_text: 'Política de privacidad y aviso legal',
       ecosystem_note_part: 'Forma parte del ecosistema',
       ecosystem_note_explore: 'Explorar',
-      lesson_converted: '🎓 Esta sesión se convirtió en una lección completa de COSYplatform &rarr;',
-      lesson_planned: '⏳ Este tema se convertirá pronto en una lección.',
-      nav_languages: 'Idiomas 🌍',
-      nav_practice: 'Práctica libre 💡',
-      nav_events: 'Eventos 🎉',
-      nav_games: 'Juegos 🎮',
-      today_wheel: '🎡 La ruleta del día',
+      lesson_converted: 'Una versión de autoestudio está disponible en COSYplatform &rarr;',
+      lesson_planned: '◷ Una versión de autoestudio de esta sesión llegará pronto.',
+      nav_languages: 'Idiomas ',
+      nav_practice: 'Práctica libre ',
+      nav_events: 'Eventos ',
+      nav_games: 'Juegos ',
+      today_wheel: 'La ruleta del día',
       clubs_panel_label: 'Categorías de eventos',
       deck_controls_label: 'Controles de la presentación',
-      browse_all: '🗂️ Todas las sesiones',
-      footer_fb_p: 'Tu rincón acogedor para dominar nuevos idiomas y conectar con el mundo. 🌍',
+      browse_all: ' Todas las sesiones',
+      footer_fb_p: 'Tu rincón acogedor para dominar nuevos idiomas y conectar con el mundo. ',
       footer_h5_courses: 'Cursos',
       footer_h5_explore: 'Explorar',
       footer_h5_project: 'Proyecto',
       footer_h5_contact: 'Contacto',
-      course_general: 'Curso general 📖',
-      course_spoken: 'Curso oral 🗣️',
-      course_exam: 'Preparación de exámenes 📝',
-      course_travelling: 'Curso para viajar ✈️',
-      course_professional: 'Curso profesional 💼',
-      course_relocation: 'Curso para la reubicación 🏡',
-      footer_privacy: 'Privacidad y seguridad 🛡️',
+      course_general: 'Curso general ',
+      course_spoken: 'Curso oral ',
+      course_exam: 'Preparación de exámenes ',
+      course_travelling: 'Curso para viajar ✈︎',
+      course_professional: 'Curso profesional ',
+      course_relocation: 'Curso para la reubicación ',
+      footer_privacy: 'Privacidad y seguridad ',
       footer_copy: '© 2026 COSYlanguages: Todos los derechos reservados',
-      fab_label: '💬 Frases',
+      fab_label: 'Frases',
       drawer_title: 'Kit de conversación',
       drawer_close: 'Cerrar el kit',
       copied_label: 'Copiado al portapapeles',
@@ -500,15 +576,27 @@
       grammar_score: "Верных ответов: {right} из {total}.",
       grammar_reset: "Доска очищена.",
       clubs: 'Клубы',
+      group_speaking: 'Разговорные клубы',
+      in_english: '(на английском)',
+      group_nights: 'Вечера и игры',
+      all_speaking: 'Все разговорные клубы',
+      long_reads_strand: 'Долгие чтения (на английском)',
+      cinema_nights: 'Киновечера',
+      karaoke_nights: 'Караоке-вечера',
+      game_evenings: 'Игровые вечера',
+      special_nights: 'Особые вечера',
       overview: 'Обзор',
       vocabulary: 'Словарь',
-      slides_btn: '📺 Слайды',
+      slides_btn: 'Слайды',
       slides_title: 'Режим презентации слайдов',
-      scroll_btn: '📜 Прокрутка',
+      scroll_btn: 'Прокрутка',
       scroll_title: 'Режим непрерывного просмотра',
+      call_view_btn: 'Режим звонка',
+      exit_call_btn: 'Выйти из режима звонка',
+      call_view_title: 'Оставьте место для камер видеозвонка и показывайте по одному слайду',
       prev_btn: '← Назад',
       next_btn: 'Вперед →',
-      fullscreen_btn: '⛶ Полноэкранный режим',
+      fullscreen_btn: 'Полноэкранный режим',
       fullscreen_title: 'Полноэкранный режим',
       slide_counter_prefix: 'Слайд',
       slide_counter_of: 'из',
@@ -516,34 +604,41 @@
       gated_rec_title: 'Запись сессии',
       gated_default_title: 'Эксклюзивный контент сессии',
       gated_desc: 'Доступ к заметкам ведущего и записям сессий ограничен зачисленными студентами и преподавателями.',
-      gated_btn: 'Зарегистрироваться / Войти через COSYlanguages 🔐',
+      gated_btn: 'Зарегистрироваться / Войти через COSYlanguages ',
+      access_gate_title: 'Войдите, чтобы продолжить',
+      access_gate_body: 'Этот предварительный просмотр бесплатный. Войдите, чтобы открыть обсуждения и разговорные задания.',
+      access_login_btn: 'Войти',
+      access_locked: 'Закрыто',
+      poll_option: 'Вариант',
+      poll_votes: 'голосов',
+      access_preview_end: 'Предпросмотр заканчивается здесь',
       privacy_text: 'Политика конфиденциальности и правовая информация',
       ecosystem_note_part: 'Часть экосистемы',
       ecosystem_note_explore: 'Исследовать',
-      lesson_converted: '🎓 Эта сессия стала полным уроком на COSYplatform &rarr;',
-      lesson_planned: '⏳ Скоро эта тема станет полноценным уроком.',
-      nav_languages: 'Языки 🌍',
-      nav_practice: 'Свободная практика 💡',
-      nav_events: 'Мероприятия 🎉',
-      nav_games: 'Игры 🎮',
-      today_wheel: '🎡 Колесо дня',
+      lesson_converted: 'Версия для самостоятельной работы доступна на COSYplatform &rarr;',
+      lesson_planned: '◷ Скоро появится версия этой сессии для самостоятельной работы.',
+      nav_languages: 'Языки ',
+      nav_practice: 'Свободная практика ',
+      nav_events: 'Мероприятия ',
+      nav_games: 'Игры ',
+      today_wheel: 'Колесо дня',
       clubs_panel_label: 'Категории мероприятий',
       deck_controls_label: 'Управление презентацией',
-      browse_all: '🗂️ Все занятия',
-      footer_fb_p: 'Уютное место, где вы осваиваете новые языки и открываете мир. 🌍',
+      browse_all: ' Все занятия',
+      footer_fb_p: 'Уютное место, где вы осваиваете новые языки и открываете мир. ',
       footer_h5_courses: 'Курсы',
       footer_h5_explore: 'Разделы',
       footer_h5_project: 'Проект',
       footer_h5_contact: 'Контакты',
-      course_general: 'Общий курс 📖',
-      course_spoken: 'Разговорный курс 🗣️',
-      course_exam: 'Подготовка к экзаменам 📝',
-      course_travelling: 'Курс для путешествий ✈️',
-      course_professional: 'Профессиональный курс 💼',
-      course_relocation: 'Курс для релокации 🏡',
-      footer_privacy: 'Конфиденциальность и безопасность 🛡️',
+      course_general: 'Общий курс ',
+      course_spoken: 'Разговорный курс ',
+      course_exam: 'Подготовка к экзаменам ',
+      course_travelling: 'Курс для путешествий ✈︎',
+      course_professional: 'Профессиональный курс ',
+      course_relocation: 'Курс для релокации ',
+      footer_privacy: 'Конфиденциальность и безопасность ',
       footer_copy: '© 2026 COSYlanguages: Все права защищены',
-      fab_label: '💬 Фразы',
+      fab_label: 'Фразы',
       drawer_title: 'Разговорные фразы',
       drawer_close: 'Закрыть панель',
       copied_label: 'Скопировано в буфер обмена',
@@ -566,15 +661,27 @@
       grammar_score: "Σωστές απαντήσεις: {right} από {total}.",
       grammar_reset: "Ο πίνακας καθαρίστηκε.",
       clubs: 'Λέσχες',
+      group_speaking: 'Λέσχες συζήτησης',
+      in_english: '(στα αγγλικά)',
+      group_nights: 'Βραδιές και παιχνίδια',
+      all_speaking: 'Όλες οι λέσχες συζήτησης',
+      long_reads_strand: 'Μεγάλες αναγνώσεις (στα αγγλικά)',
+      cinema_nights: 'Βραδιές κινηματογράφου',
+      karaoke_nights: 'Βραδιές καραόκε',
+      game_evenings: 'Βραδιές παιχνιδιών',
+      special_nights: 'Ειδικές βραδιές',
       overview: 'Επισκόπηση',
       vocabulary: 'Λεξιλόγιο',
-      slides_btn: '📺 Διαφάνειες',
+      slides_btn: 'Διαφάνειες',
       slides_title: 'Λειτουργία παρουσίασης διαφανειών',
-      scroll_btn: '📜 Κύλιση',
+      scroll_btn: 'Κύλιση',
       scroll_title: 'Λειτουργία προβολής κύλισης',
+      call_view_btn: 'Προβολή κλήσης',
+      exit_call_btn: 'Έξοδος από την προβολή κλήσης',
+      call_view_title: 'Αφήστε χώρο για τις κάμερες της βιντεοκλήσης και δείξτε μία διαφάνεια κάθε φορά',
       prev_btn: '← Προηγούμενο',
       next_btn: 'Επόμενο →',
-      fullscreen_btn: '⛶ Πλήρης οθόνη',
+      fullscreen_btn: 'Πλήρης οθόνη',
       fullscreen_title: 'Λειτουργία πλήρους οθόνης',
       slide_counter_prefix: 'Διαφάνεια',
       slide_counter_of: 'από',
@@ -582,34 +689,41 @@
       gated_rec_title: 'Βιντεοσκόπηση συνεδρίας',
       gated_default_title: 'Αποκλειστικό περιεχόμενο συνεδρίας',
       gated_desc: 'Η πρόσβαση στις σημειώσεις συντονιστή και στις εγγραφές προορίζεται αποκλειστικά για εγγεγραμμένους μαθητές και καθηγητές.',
-      gated_btn: 'Εγγραφή / Σύνδεση μέσω COSYlanguages 🔐',
+      gated_btn: 'Εγγραφή / Σύνδεση μέσω COSYlanguages ',
+      access_gate_title: 'Συνδεθείτε για να συνεχίσετε',
+      access_gate_body: 'Αυτή η προεπισκόπηση είναι δωρεάν. Συνδεθείτε για να ανοίξετε τις συζητήσεις και τις προφορικές εργασίες.',
+      access_login_btn: 'Σύνδεση',
+      access_locked: 'Κλειδωμένο',
+      poll_option: 'Επιλογή',
+      poll_votes: 'ψήφοι',
+      access_preview_end: 'Η προεπισκόπηση τελειώνει εδώ',
       privacy_text: 'Πολιτική απορρήτου &amp; νομική σημείωση',
       ecosystem_note_part: 'Μέρος του οικοσυστήματος',
       ecosystem_note_explore: 'Εξερευνήστε',
-      lesson_converted: '🎓 Αυτή η συνεδρία έγινε πλήρες μάθημα στο COSYplatform &rarr;',
-      lesson_planned: '⏳ Αυτό το θέμα προγραμματίζεται να γίνει μάθημα σύντομα.',
-      nav_languages: 'Γλώσσες 🌍',
-      nav_practice: 'Ελεύθερη εξάσκηση 💡',
-      nav_events: 'Εκδηλώσεις 🎉',
-      nav_games: 'Παιχνίδια 🎮',
-      today_wheel: '🎡 Ο τροχός της ημέρας',
+      lesson_converted: 'Μια έκδοση αυτομελέτης είναι διαθέσιμη στο COSYplatform &rarr;',
+      lesson_planned: '◷ Μια έκδοση αυτομελέτης αυτής της συνεδρίας έρχεται σύντομα.',
+      nav_languages: 'Γλώσσες ',
+      nav_practice: 'Ελεύθερη εξάσκηση ',
+      nav_events: 'Εκδηλώσεις ',
+      nav_games: 'Παιχνίδια ',
+      today_wheel: 'Ο τροχός της ημέρας',
       clubs_panel_label: 'Κατηγορίες εκδηλώσεων',
       deck_controls_label: 'Στοιχεία ελέγχου της παρουσίασης',
-      browse_all: '🗂️ Όλες οι συνεδρίες',
-      footer_fb_p: 'Η φιλική σας γωνιά για να κατακτήσετε νέες γλώσσες και να συνδεθείτε με τον κόσμο. 🌍',
+      browse_all: ' Όλες οι συνεδρίες',
+      footer_fb_p: 'Η φιλική σας γωνιά για να κατακτήσετε νέες γλώσσες και να συνδεθείτε με τον κόσμο. ',
       footer_h5_courses: 'Μαθήματα',
       footer_h5_explore: 'Εξερεύνηση',
       footer_h5_project: 'Έργο',
       footer_h5_contact: 'Επικοινωνία',
-      course_general: 'Γενικό μάθημα 📖',
-      course_spoken: 'Μάθημα προφορικού λόγου 🗣️',
-      course_exam: 'Προετοιμασία εξετάσεων 📝',
-      course_travelling: 'Μάθημα για ταξίδια ✈️',
-      course_professional: 'Επαγγελματικό μάθημα 💼',
-      course_relocation: 'Μάθημα για μετεγκατάσταση 🏡',
-      footer_privacy: 'Απόρρητο και ασφάλεια 🛡️',
+      course_general: 'Γενικό μάθημα ',
+      course_spoken: 'Μάθημα προφορικού λόγου ',
+      course_exam: 'Προετοιμασία εξετάσεων ',
+      course_travelling: 'Μάθημα για ταξίδια ✈︎',
+      course_professional: 'Επαγγελματικό μάθημα ',
+      course_relocation: 'Μάθημα για μετεγκατάσταση ',
+      footer_privacy: 'Απόρρητο και ασφάλεια ',
       footer_copy: '© 2026 COSYlanguages: Με την επιφύλαξη παντός δικαιώματος',
-      fab_label: '💬 Φράσεις',
+      fab_label: 'Φράσεις',
       drawer_title: 'Εργαλειοθήκη συζήτησης',
       drawer_close: 'Κλείσιμο εργαλειοθήκης',
       copied_label: 'Αντιγράφηκε στο πρόχειρο',
@@ -667,33 +781,49 @@
     }
   }
 
-  var clubs = [
-    ['Mind Matters', 'mind-matters.html'],
-    ['The Greatest Quotes', 'the-greatest-quotes.html'],
-    ["I Couldn't Help But Wonder", 'i-couldnt-help-but-wonder.html'],
-    ['Debatable & Relatable', 'debatable-relatable.html'],
-    ['Keeping Up with Science', 'keeping-up-with-science.html'],
-    ["Let's Celebrate", 'lets-celebrate.html'],
-    ['My Life With & Without', 'my-life-with-without.html'],
-    ['If You Were', 'if-you-were.html'],
-    ['Cinema Club', 'cinema-club.html'],
-    ['Karaoke Club', 'karaoke-club.html'],
-    ['Long Reads', 'long-reads.html'],
-    ['Basic Speaking Club', 'basic-speaking-club.html'],
-    ['A2 Speaking Club', 'a2-speaking-club.html'],
-    ['B1–B2 Speaking Club', 'b1-b2-speaking-club.html'],
-    ['C1–C2 Speaking Club', 'c1-c2-speaking-club.html'],
+  var clubGroups = [
+    {
+      label: t('group_speaking'),
+      links: [
+        [t('all_speaking'), 'speaking-clubs.html'],
+        ['Basic Speaking Club', 'basic-speaking-club.html'],
+        ['A2 Speaking Club', 'a2-speaking-club.html'],
+        ['B1–B2 Speaking Club', 'b1-b2-speaking-club.html'],
+        ['C1–C2 Speaking Club', 'c1-c2-speaking-club.html'],
+        ['Mind Matters', 'mind-matters.html'],
+        ['The Greatest Quotes', 'the-greatest-quotes.html'],
+        ["I Couldn't Help But Wonder", 'i-couldnt-help-but-wonder.html'],
+        ['Debatable & Relatable', 'debatable-relatable.html'],
+        ['Keeping Up with Science', 'keeping-up-with-science.html'],
+        ["Let's Celebrate", 'lets-celebrate.html'],
+        ['My Life With & Without', 'my-life-with-without.html'],
+        ['If You Were', 'if-you-were.html'],
+        [t('long_reads_strand'), 'long-reads.html', 'en'],
+      ],
+    },
+    {
+      label: t('group_nights'),
+      links: [
+        [t('cinema_nights'), 'cinema-club.html', 'en'],
+        [t('karaoke_nights'), 'karaoke-club.html', 'en'],
+        [t('game_evenings'), 'game-evenings.html', 'en'],
+        [t('special_nights'), 'special-events/index.html'],
+      ],
+    },
   ];
 
   var nav = document.getElementById('cosy-nav');
   if (nav) {
     var pageLang = getPageLang();
     var clubsLabel = t('clubs');
+    var browseHref = pageLang === 'en' ? root + 'browse.html' : root + pageLang + '/browse.html';
+    // The brand is the ecosystem trigger only where the strip is actually mounted.
+    var ecoTrigger = document.querySelector('[data-ecosystem-strip]') ? ' data-ecosystem-trigger' : '';
 
     var html =
       // A second <header> is a duplicate banner landmark; this bar is navigation.
       '<nav class="ce-session-nav" aria-label="' + pageLang.toUpperCase() + ' session navigation">' +
-        '<a class="ce-nav-brand" href="' + root + 'index.html">' +
+        '<a class="ce-nav-brand"' + ecoTrigger + ' href="' + root + 'index.html">' +
           '<img src="' + root + 'shared/images/logo-96.png" alt="COSYlanguages logo" />' +
           '<span>COSYevents</span>' +
         '</a>' +
@@ -704,14 +834,24 @@
           '<div id="ce-clubs-panel" class="ce-clubs-panel" role="region" aria-label="' + t('clubs_panel_label') + '" hidden>' +
             '<div class="ce-clubs-grid">' +
               '<a class="ce-club-link ce-club-link-today" href="' + root + 'today.html">' + t('today_wheel') + '</a>' +
-              '<a class="ce-club-link" href="' + root + 'browse.html">' + t('browse_all') + '</a>' +
-              clubs.map(function (c) {
-                var targetRel = c[1];
-                if (window.CosyLang && window.CosyLang.equivalentPath) {
-                  var eq = window.CosyLang.equivalentPath(pageLang, targetRel, window.CosyLang.state ? window.CosyLang.state.manifest : null, window.CosyLang.state ? window.CosyLang.state.aliases : null);
-                  if (eq) targetRel = eq;
-                }
-                return '<a class="ce-club-link" href="' + root + targetRel + '">' + c[0] + '</a>';
+              '<a class="ce-club-link" href="' + browseHref + '">' + t('browse_all') + '</a>' +
+              clubGroups.map(function (group) {
+                return '<div class="ce-clubs-group">' + group.label + '</div>' +
+                  group.links.map(function (c) {
+                    var targetRel = c[1];
+                    if (c[1] === 'special-events/index.html' && pageLang !== 'en') {
+                      targetRel = pageLang + '/special-events/index.html';
+                    } else if (c[2] !== 'en' && window.CosyLang && window.CosyLang.equivalentPath) {
+                      var eq = window.CosyLang.equivalentPath(pageLang, targetRel, window.CosyLang.state ? window.CosyLang.state.manifest : null, window.CosyLang.state ? window.CosyLang.state.aliases : null);
+                      if (eq) targetRel = eq;
+                    }
+                    var hreflang = c[2] ? ' hreflang="' + c[2] + '"' : '';
+                    var noLocalize = c[2] === 'en' ? ' data-no-localize' : '';
+                    var badge = c[2] === 'en' && pageLang !== 'en'
+                      ? '<span class="ce-lang-badge" aria-hidden="true">EN</span><span class="ce-sr-only">' + t('in_english') + '</span>'
+                      : '';
+                    return '<a class="ce-club-link" href="' + root + targetRel + '"' + hreflang + noLocalize + '>' + c[0] + badge + '</a>';
+                  }).join('');
               }).join('') +
             '</div>' +
           '</div>' +
@@ -719,19 +859,10 @@
         '<div class="ce-nav-right">' +
           '<div class="ce-nav-right-account" data-cosy-account></div>' +
           '<div class="ce-nav-right-switcher" data-ce-lang-switcher></div>' +
-          '<button class="ce-theme-btn" type="button" data-cosy-theme-toggle aria-label="Switch theme"></button>' +
         '</div>' +
       '</nav>';
 
     nav.innerHTML = html;
-
-    // Theme: cosy-theme.js (loaded in <head>; shared by every COSY site) owns the state, the saved choice
-    // and the toggle button. Pages built before that tag existed get it loaded here, a little later.
-    if (!window.CosyTheme) {
-      var themeScript = document.createElement('script');
-      themeScript.src = root + 'shared/js/cosy-theme.js';
-      document.head.appendChild(themeScript);
-    }
 
     // Disclosure Panel logic
     var clubsBtn = nav.querySelector('.ce-clubs-btn');
@@ -858,10 +989,14 @@
 
     var slides = [];
 
-    // Check Strategy A: explicit .session-section elements (e.g. Basic Speaking Club)
+    // Check Strategy A: explicit .session-section elements, or the round cards
+    // used by the speaking-club decks. Both are already one section per page.
     var explicitSections = container.querySelectorAll('.session-section');
-    if (explicitSections.length > 1) {
-      explicitSections.forEach(function (el, idx) {
+    var cardSections = document.querySelector('.session-hero') ?
+      container.querySelectorAll('.card-grid > .card') : [];
+    if (explicitSections.length > 1 || cardSections.length > 1) {
+      var sectionList = explicitSections.length > 1 ? explicitSections : cardSections;
+      sectionList.forEach(function (el, idx) {
         var h = el.querySelector('h1, h2, h3, h4');
         var title = h ? h.textContent.trim() : (t('slide_counter_prefix') + ' ' + (idx + 1));
         slides.push({
@@ -953,7 +1088,22 @@
       });
     });
 
-    if (slides.length <= 1) return; // Not enough content to warrant a slide deck
+    if (slides.length === 0) return;
+
+    // The vocabulary slide is the free preview: it is the preparation page a
+    // student needs before the session. Every other slide needs a signed-in
+    // account. Pages without a vocabulary slide still get one free slide so the
+    // deck is not a blank wall.
+    var hasVocabularySlide = slides.some(function (s) {
+      return s.title === t('vocabulary') || !!s.element.querySelector('.vocab-grid, .vocab-grid-10');
+    });
+    slides.forEach(function (s, idx) {
+      s.free = s.title === t('vocabulary') || s.title === t('overview') ||
+               !!s.element.querySelector('.vocab-grid, .vocab-grid-10') ||
+               (!hasVocabularySlide && idx === 0);
+    });
+
+    if (slides.length === 1 && slides[0].free) return;
 
     // Blocks that sit between rounds without being round blocks (the science
     // evaluation box, the final-challenge box) were never hidden, so they showed on
@@ -993,11 +1143,20 @@
     var currentSlideIndex = 0;
     // Readers land on the full session, not on one slide with the rest hidden.
     // The slide view stays available from the deck bar.
-    var isSlideMode = false;
+    var callView = false;
+    try { callView = window.localStorage.getItem('cosy.callView') === '1'; } catch (e) {}
+    var isSlideMode = callView;
 
     var tabPillsHtml = slides.map(function (s, idx) {
-      // Clean up title for pill display (remove leading numbers, dots, spaces)
+      // Pill labels stay short: the index is already in its own chip, and a
+      // "Round 1 — " prefix or a colon subtitle only pushes the row to wrap.
       var shortTitle = s.title.replace(/^[0-9\.\s:]+/, '').trim();
+      shortTitle = shortTitle.replace(/^[^\p{L}\p{N}]+/u, '');
+      shortTitle = shortTitle.replace(/^Round\s+\d+\s*(?:[—–-]|:)\s*/i, '');
+      shortTitle = shortTitle.split(/\s+[—–-]\s+/)[0];
+      shortTitle = shortTitle.split(/\s*[:+]\s*/)[0].trim();
+      shortTitle = shortTitle.replace(/^Real-life\s+/i, '').replace(/^Outro\s*&\s*/i, '');
+      if (shortTitle) shortTitle = shortTitle.charAt(0).toUpperCase() + shortTitle.slice(1);
       if (!shortTitle) shortTitle = s.title.trim();
       if (shortTitle.length > 25) shortTitle = shortTitle.substring(0, 22) + '...';
       return '<button type="button" class="ce-slide-tab ' + (idx === 0 ? 'active' : '') + '" data-slide-goto="' + idx + '">' +
@@ -1010,9 +1169,12 @@
         '<div class="ce-slide-tabs-scroll">' +
           '<div class="ce-slide-tabs">' + tabPillsHtml + '</div>' +
         '</div>' +
-        '<div class="ce-slide-mode-toggle">' +
-          '<button type="button" class="ce-view-btn ce-btn-slides" title="' + t('slides_title') + '">' + t('slides_btn') + '</button>' +
-          '<button type="button" class="ce-view-btn ce-btn-scroll active" title="' + t('scroll_title') + '">' + t('scroll_btn') + '</button>' +
+        '<div class="ce-slide-view-actions">' +
+          '<div class="ce-slide-mode-toggle">' +
+            '<button type="button" class="ce-view-btn ce-btn-slides" title="' + t('slides_title') + '">' + t('slides_btn') + '</button>' +
+            '<button type="button" class="ce-view-btn ce-btn-scroll active" title="' + t('scroll_title') + '">' + t('scroll_btn') + '</button>' +
+          '</div>' +
+          '<button type="button" class="ce-call-view-btn" aria-pressed="false" title="' + t('call_view_title') + '">' + t('call_view_btn') + '</button>' +
         '</div>' +
       '</div>' +
       '<div class="ce-slide-progress-track">' +
@@ -1020,7 +1182,7 @@
       '</div>' +
       '<div class="ce-slide-deck-footer">' +
         '<button type="button" class="ce-slide-nav-btn ce-prev-btn" disabled>' + t('prev_btn') + '</button>' +
-        '<span class="ce-slide-counter">' + t('slide_counter_prefix') + ' <strong class="ce-curr-num">1</strong> ' + t('slide_counter_of') + ' ' + slides.length + '</span>' +
+        '<span class="ce-slide-counter" aria-live="polite">' + t('slide_counter_prefix') + ' <strong class="ce-curr-num">1</strong> ' + t('slide_counter_of') + ' ' + slides.length + '</span>' +
         '<button type="button" class="ce-slide-nav-btn ce-next-btn">' + t('next_btn') + '</button>' +
         '<button type="button" class="ce-slide-fs-btn" title="' + t('fullscreen_title') + '">' + t('fullscreen_btn') + '</button>' +
       '</div>';
@@ -1037,13 +1199,184 @@
     bodyElem.classList.add('ce-slide-deck-present');
 
     var tabs = deckControls.querySelectorAll('.ce-slide-tab');
+    var tabsScroll = deckControls.querySelector('.ce-slide-tabs-scroll');
+
+    function updateTabScrollState() {
+      if (!tabsScroll) return;
+      var max = tabsScroll.scrollWidth - tabsScroll.clientWidth;
+      tabsScroll.classList.toggle('is-scrollable', max > 2);
+      tabsScroll.classList.toggle('is-at-start', tabsScroll.scrollLeft <= 2);
+      tabsScroll.classList.toggle('is-at-end', max <= 2 || tabsScroll.scrollLeft >= max - 2);
+    }
+    tabsScroll.addEventListener('scroll', updateTabScrollState, { passive: true });
+    window.addEventListener('resize', updateTabScrollState);
+    window.setTimeout(updateTabScrollState, 300);
+
     var prevBtn = deckControls.querySelector('.ce-prev-btn');
     var nextBtn = deckControls.querySelector('.ce-next-btn');
-    var counterNum = deckControls.querySelector('.ce-curr-num');
+    var counter = deckControls.querySelector('.ce-slide-counter');
     var progressFill = deckControls.querySelector('.ce-slide-progress-fill');
     var slidesBtn = deckControls.querySelector('.ce-btn-slides');
     var scrollBtn = deckControls.querySelector('.ce-btn-scroll');
+    var callBtn = deckControls.querySelector('.ce-call-view-btn');
     var fsBtn = deckControls.querySelector('.ce-slide-fs-btn');
+
+    function applyCallView() {
+      bodyElem.classList.toggle('ce-call-view', callView);
+      if (callBtn) {
+        callBtn.setAttribute('aria-pressed', callView ? 'true' : 'false');
+        callBtn.textContent = callView ? t('exit_call_btn') : t('call_view_btn');
+        callBtn.title = t('call_view_title');
+      }
+      if (callView) {
+        isSlideMode = true;
+        slidesBtn.classList.add('active');
+        scrollBtn.classList.remove('active');
+      }
+      updateSlideDisplay();
+      updateTabScrollState();
+    }
+
+    if (callBtn) {
+      callBtn.addEventListener('click', function () {
+        callView = !callView;
+        try { window.localStorage.setItem('cosy.callView', callView ? '1' : '0'); } catch (e) {}
+        if (!callView) {
+          isSlideMode = false;
+          scrollBtn.classList.add('active');
+          slidesBtn.classList.remove('active');
+        }
+        applyCallView();
+        deckControls.scrollIntoView({ behavior: 'smooth', block: 'start' });
+      });
+    }
+
+    var hasLockedSlides = slides.some(function (s) { return !s.free; });
+    var accessUnlocked = !!(window.CosyAuth && window.CosyAuth.getSession && window.CosyAuth.getSession());
+    var accessGateActive = false;
+    var accessGate = null;
+
+    function getLoginUrl() {
+      var base = '../../';
+      if (window.CosyAuth && window.CosyAuth._state && window.CosyAuth._state.baseUrl) {
+        base = window.CosyAuth._state.baseUrl;
+      } else {
+        var scripts = document.querySelectorAll('script[src]');
+        for (var i = 0; i < scripts.length; i++) {
+          var src = scripts[i].getAttribute('src') || '';
+          var idx = src.indexOf('shared/js/');
+          if (idx !== -1) { base = src.substring(0, idx); break; }
+        }
+      }
+      var next = window.location.pathname + window.location.search + window.location.hash;
+      return base + 'login.html?v=20261125-1&next=' + encodeURIComponent(next);
+    }
+
+    function buildAccessGate() {
+      if (!hasLockedSlides) return;
+      accessGate = document.createElement('div');
+      accessGate.className = 'ce-access-gate';
+      accessGate.setAttribute('role', 'region');
+      accessGate.setAttribute('aria-label', t('access_gate_title'));
+      accessGate.setAttribute('tabindex', '-1');
+
+      var title = document.createElement('p');
+      title.className = 'ce-access-gate-title';
+      title.textContent = t('access_gate_title');
+
+      var body = document.createElement('p');
+      body.className = 'ce-access-gate-body';
+      body.textContent = t('access_gate_body');
+
+      var login = document.createElement('a');
+      login.className = 'ce-access-login-btn';
+      login.href = getLoginUrl();
+      login.textContent = t('access_login_btn');
+
+      accessGate.appendChild(title);
+      accessGate.appendChild(body);
+      accessGate.appendChild(login);
+
+      var firstLocked = slides.filter(function (s) { return !s.free; })[0];
+      if (firstLocked && firstLocked.element.parentNode) {
+        firstLocked.element.parentNode.insertBefore(accessGate, firstLocked.element);
+      } else {
+        container.appendChild(accessGate);
+      }
+    }
+
+    function applyAccessVisibility() {
+      if (!accessGate) return;
+      var locked = !accessUnlocked;
+      bodyElem.classList.toggle('ce-access-locked', locked);
+      bodyElem.classList.toggle('ce-access-gate-active', locked && accessGateActive);
+
+      slides.forEach(function (s) {
+        var hide = locked && (!s.free || accessGateActive);
+        s.element.classList.toggle('ce-access-hidden', hide);
+        (s.extras || []).forEach(function (extra) {
+          extra.classList.toggle('ce-access-hidden', hide);
+        });
+      });
+
+      if (locked && accessGateActive) {
+        accessGate.hidden = false;
+      } else if (locked && !isSlideMode) {
+        accessGate.hidden = false;
+      } else {
+        accessGate.hidden = true;
+      }
+
+      tabs.forEach(function (tab, idx) {
+        var lockedTab = locked && !slides[idx].free;
+        tab.classList.toggle('ce-access-tab-locked', lockedTab);
+        tab.setAttribute('aria-disabled', lockedTab ? 'true' : 'false');
+        var lock = tab.querySelector('.ce-tab-lock');
+        if (lockedTab && !lock) {
+          lock = document.createElement('span');
+          lock.className = 'ce-tab-lock';
+          lock.textContent = '';
+          lock.setAttribute('role', 'img');
+          lock.setAttribute('aria-label', t('access_locked'));
+          tab.appendChild(lock);
+          tab.title = t('access_locked');
+        } else if (!lockedTab && lock) {
+          lock.remove();
+          tab.removeAttribute('title');
+        }
+      });
+    }
+
+    function showAccessGate() {
+      if (accessUnlocked || !accessGate) return;
+      accessGateActive = true;
+      isSlideMode = true;
+      slidesBtn.classList.add('active');
+      scrollBtn.classList.remove('active');
+      updateSlideDisplay();
+      accessGate.scrollIntoView({ behavior: 'smooth', block: 'center' });
+      try { accessGate.focus({ preventScroll: true }); } catch (e) { accessGate.focus(); }
+    }
+
+    function refreshAccessState() {
+      if (!accessGate) return;
+      if (!accessUnlocked && currentSlideIndex >= 0 && !slides[currentSlideIndex].free) {
+        accessGateActive = true;
+      }
+      updateSlideDisplay();
+    }
+
+    function renderCounter(gate) {
+      if (gate) {
+        counter.textContent = t('access_preview_end');
+        prevBtn.disabled = true;
+        nextBtn.disabled = true;
+        return;
+      }
+      counter.innerHTML = t('slide_counter_prefix') + ' <strong class="ce-curr-num">' + (currentSlideIndex + 1) + '</strong> ' + t('slide_counter_of') + ' ' + slides.length;
+      prevBtn.disabled = currentSlideIndex === 0;
+      nextBtn.disabled = currentSlideIndex === slides.length - 1;
+    }
 
     function updateSlideDisplay() {
       if (!isSlideMode) {
@@ -1056,6 +1389,8 @@
             if (body) body.style.display = 'block';
           }
         });
+        renderCounter(false);
+        applyAccessVisibility();
         return;
       }
 
@@ -1091,20 +1426,36 @@
         }
       });
 
-      // Update Navigation Buttons & Counter
-      prevBtn.disabled = currentSlideIndex === 0;
-      nextBtn.disabled = currentSlideIndex === slides.length - 1;
-      counterNum.textContent = currentSlideIndex + 1;
+      renderCounter(accessGateActive);
       progressFill.style.width = Math.round((currentSlideIndex + 1) / slides.length * 100) + '%';
+      applyAccessVisibility();
     }
 
-    function goToSlide(idx) {
+    function goToSlide(idx, focusContent) {
       if (idx < 0 || idx >= slides.length) return;
+      if (!accessUnlocked && !slides[idx].free) {
+        showAccessGate();
+        return;
+      }
+      if (!isSlideMode) {
+        isSlideMode = true;
+        slidesBtn.classList.add('active');
+        scrollBtn.classList.remove('active');
+      }
+      accessGateActive = false;
       currentSlideIndex = idx;
       updateSlideDisplay();
 
-      deckControls.scrollIntoView({ behavior: 'smooth', block: 'start' });
+      if (focusContent) {
+        var target = slides[currentSlideIndex].element;
+        var top = target.getBoundingClientRect().top + window.scrollY - 72;
+        window.scrollTo({ top: Math.max(0, top), behavior: 'smooth' });
+      } else {
+        deckControls.scrollIntoView({ behavior: 'smooth', block: 'start' });
+      }
     }
+
+    buildAccessGate();
 
     // Event Listeners for Slide Deck
     tabs.forEach(function (tab) {
@@ -1115,7 +1466,7 @@
           scrollBtn.classList.remove('active');
         }
         var idx = parseInt(tab.getAttribute('data-slide-goto'), 10);
-        goToSlide(idx);
+        goToSlide(idx, true);
       });
     });
 
@@ -1129,6 +1480,7 @@
 
     slidesBtn.addEventListener('click', function () {
       isSlideMode = true;
+      accessGateActive = false;
       slidesBtn.classList.add('active');
       scrollBtn.classList.remove('active');
       updateSlideDisplay();
@@ -1136,6 +1488,7 @@
 
     scrollBtn.addEventListener('click', function () {
       isSlideMode = false;
+      accessGateActive = false;
       scrollBtn.classList.add('active');
       slidesBtn.classList.remove('active');
       updateSlideDisplay();
@@ -1173,8 +1526,31 @@
       }
     });
 
+    function handleAuthState(event) {
+      var session = event && event.detail ? event.detail.session : null;
+      accessUnlocked = !!session;
+      if (accessUnlocked) accessGateActive = false;
+      refreshAccessState();
+    }
+    window.addEventListener('cosy:auth', handleAuthState);
+
+    // CosyAuth loads asynchronously from this script. If auth is disabled (a
+    // local copy without Supabase), do not lock the page forever; otherwise a
+    // null session is the honest answer and the gate stays.
+    window.setTimeout(function () {
+      if (window.CosyAuth && window.CosyAuth._state && window.CosyAuth._state.enabled === false) {
+        accessUnlocked = true;
+        refreshAccessState();
+      } else if (window.CosyAuth && window.CosyAuth.getSession && window.CosyAuth.getSession()) {
+        accessUnlocked = true;
+        refreshAccessState();
+      }
+    }, 1500);
+
     // Initialize display state
     updateSlideDisplay();
+    updateTabScrollState();
+    applyCallView();
   }
 
   // Lighter Footer Note for Gated Session Pages
@@ -1189,7 +1565,7 @@
     if (!document.querySelector('.cosy-gated-ecosystem-note')) {
       var note = document.createElement('div');
       note.className = 'cosy-gated-ecosystem-note';
-      note.innerHTML = t('ecosystem_note_part') + ' <a href="https://cosylanguages.github.io/COSYlanguages/" target="_blank" rel="noopener">COSYlanguages</a> (2020–2026) &bull; COSYevents (2024–2026) &bull; ' + t('ecosystem_note_explore') + ' <a href="https://cosylanguages.github.io/COSYtools/" target="_blank" rel="noopener">COSYtools 🔎</a> &bull; <a href="https://cosylanguages.github.io/COSYgames/" target="_blank" rel="noopener">COSYgames 🎮</a>';
+      note.innerHTML = t('ecosystem_note_part') + ' <a href="https://cosylanguages.github.io/COSYlanguages/" target="_blank" rel="noopener">COSYlanguages</a> (2020–2026) &bull; COSYevents (2024–2026) &bull; ' + t('ecosystem_note_explore') + ' <a href="https://cosylanguages.github.io/COSYtools/" target="_blank" rel="noopener">COSYtools </a> &bull; <a href="https://cosylanguages.github.io/COSYgames/" target="_blank" rel="noopener">COSYgames </a>';
       footer.appendChild(note);
     }
 
@@ -1204,6 +1580,21 @@
       linkContainer.innerHTML = '<a href="' + privacyUrl + '">' + privacyText + '</a>';
       footer.appendChild(linkContainer);
     }
+  }
+
+  function loadSectionRail() {
+    if (window.CosySectionRail) {
+      window.CosySectionRail.init();
+      return;
+    }
+    if (document.querySelector('script[src*="section-rail.js"]')) return;
+    var script = document.createElement('script');
+    script.src = root + 'shared/js/section-rail.js?v=20261212-1';
+    script.defer = true;
+    script.onload = function () {
+      if (window.CosySectionRail) window.CosySectionRail.init();
+    };
+    document.head.appendChild(script);
   }
 
   // Auto-load wonder-voiceover.js if wonder audio placeholder is present
@@ -1348,7 +1739,7 @@
       var speakerChip = document.createElement('span');
       var isSpeakerA = qIndex % 2 === 0;
       speakerChip.className = 'edv-speaker-chip ' + (isSpeakerA ? 'speaker-a' : 'speaker-b');
-      speakerChip.textContent = isSpeakerA ? '👤 Speaker A' : '👥 Speaker B';
+      speakerChip.textContent = isSpeakerA ? 'Speaker A' : 'Speaker B';
 
       var numBadge = document.createElement('span');
       numBadge.className = 'edv-prompt-num';
@@ -1453,11 +1844,11 @@
 
     // 3. Transform Interlude Flash Debate & Vote into Interactive Poll Widget
     var lstBlock = document.querySelector('#s-lst .round-body');
-    if (lstBlock && !lstBlock.querySelector('.edv-poll-container')) {
+    if (lstBlock && !lstBlock.querySelector('.edv-poll-container') && !lstBlock.querySelector('.ranker-container')) {
       var optADiv = null;
       var optBDiv = null;
       var gridChild = lstBlock.querySelector('div[style*="grid"]');
-      if (gridChild && gridChild.children.length >= 2) {
+      if (gridChild && !gridChild.querySelector('.rank-card') && gridChild.children.length >= 2) {
         optADiv = gridChild.children[0];
         optBDiv = gridChild.children[1];
       }
@@ -1477,7 +1868,7 @@
 
         var tag = document.createElement('span');
         tag.className = 'edv-poll-tag';
-        tag.textContent = 'Option ' + letter;
+        tag.textContent = t('poll_option') + ' ' + letter;
 
         var title = document.createElement('div');
         title.className = 'edv-poll-title';
@@ -1509,17 +1900,29 @@
       var cardObjA = createPollCard('A', textA, votesA, true);
       var cardObjB = createPollCard('B', textB, votesB, false);
 
+      function pollVotesText(n) {
+        var lang = (document.documentElement.lang || 'en').slice(0, 2);
+        if (lang === 'ru') {
+          var n10 = n % 10;
+          var n100 = n % 100;
+          if (n10 === 1 && n100 !== 11) return n + ' голос';
+          if (n10 >= 2 && n10 <= 4 && (n100 < 12 || n100 > 14)) return n + ' голоса';
+          return n + ' голосов';
+        }
+        return n + ' ' + t('poll_votes');
+      }
+
       function updatePollUI() {
         var total = votesA + votesB;
         var pctA = total > 0 ? Math.round((votesA / total) * 100) : 50;
         var pctB = 100 - pctA;
 
         cardObjA.fill.style.width = pctA + '%';
-        cardObjA.voteCount.textContent = votesA + ' votes';
+        cardObjA.voteCount.textContent = pollVotesText(votesA);
         cardObjA.percent.textContent = pctA + '%';
 
         cardObjB.fill.style.width = pctB + '%';
-        cardObjB.voteCount.textContent = votesB + ' votes';
+        cardObjB.voteCount.textContent = pollVotesText(votesB);
         cardObjB.percent.textContent = pctB + '%';
       }
 
@@ -1660,12 +2063,45 @@
     }
   }
 
+  // Localized quote decks sometimes carry one quote and no handler, so the
+  // "Next Page in Ledger" button is a control that cannot do anything. Hide it
+  // rather than leave a dead button on the page.
+  function hideDeadLedgerButton() {
+    var btn = document.getElementById('ledger-next-btn');
+    if (!btn) return;
+    var hasClickHandler = false;
+    var scripts = document.querySelectorAll('script:not([src])');
+    for (var i = 0; i < scripts.length; i++) {
+      var text = scripts[i].textContent || '';
+      if (/nextBtn\.addEventListener\s*\(\s*['"]click/.test(text)) {
+        hasClickHandler = true;
+        break;
+      }
+    }
+    if (!hasClickHandler) {
+      btn.hidden = true;
+      btn.style.display = 'none';
+      btn.setAttribute('aria-hidden', 'true');
+    }
+  }
+
+
+  function syncFloatControls() {
+    var body = document.body;
+    if (!body || !body.classList || typeof body.classList.toggle !== 'function') return;
+    body.classList.add('ce-dock-ready');
+    body.classList.toggle('ce-scrolled', window.scrollY > 240);
+  }
+  window.addEventListener('scroll', syncFloatControls, { passive: true });
+  syncFloatControls();
+
   window.initSlideDeck = initSlideDeck;
   window.initClassroomWidgets = initClassroomWidgets;
 
   document.addEventListener('cosy:session-rendered', function () {
     initSlideDeck();
     initClassroomWidgets();
+    hideDeadLedgerButton();
   });
 
   if (document.readyState === 'loading') {
@@ -1674,8 +2110,10 @@
       checkEventConversion();
       initSlideDeck();
       initClassroomWidgets();
+      hideDeadLedgerButton();
       renderGatedFooterNote();
       checkWonderVoiceover();
+      loadSectionRail();
 
     });
   } else {
@@ -1683,8 +2121,10 @@
     checkEventConversion();
     initSlideDeck();
     initClassroomWidgets();
+    hideDeadLedgerButton();
     renderGatedFooterNote();
     checkWonderVoiceover();
+    loadSectionRail();
 
   }
 })();

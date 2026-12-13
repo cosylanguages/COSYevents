@@ -1,0 +1,759 @@
+{
+  "id": "mind-matters",
+  "version": 1,
+  "title": "Psyche zählt",
+  "subtitle": "Psychologische Fragen zum Erklären, Veranschaulichen und Reflektieren",
+  "lang": "de",
+  "bands": [
+    "a1",
+    "a2",
+    "b1-b2",
+    "c1-c2"
+  ],
+  "task": {
+    "prep_seconds": 300,
+    "speak_seconds": 300,
+    "output": "spoken"
+  },
+  "rules": {
+    "research_allowed": true,
+    "ai_allowed": false
+  },
+  "prompts": [
+    {
+      "band": "a1",
+      "prompt": "Was macht dich glücklich? Nennen Sie zwei Beispiele.",
+      "follow_ups": [
+        "Gilt das auch für Ihre Familie?"
+      ],
+      "structures": [
+        "Präsens einfach"
+      ],
+      "vocabulary": [
+        "glücklich",
+        "Hobby",
+        "Freund"
+      ],
+      "id": "de:wheel-mind-matters:a1:01",
+      "lang": "de"
+    },
+    {
+      "band": "a1",
+      "prompt": "Wann fühlen Sie sich müde? Was machst du dann?",
+      "follow_ups": [
+        "Wann gehst du ins Bett?"
+      ],
+      "structures": [
+        "Präsens einfach",
+        "Zeitausdrücke"
+      ],
+      "vocabulary": [
+        "müde",
+        "Ruhe",
+        "früh"
+      ],
+      "id": "de:wheel-mind-matters:a1:02",
+      "lang": "de"
+    },
+    {
+      "band": "a1",
+      "prompt": "Was hilft Ihnen, gut zu schlafen?",
+      "follow_ups": [
+        "Benutzt du dein Telefon im Bett?"
+      ],
+      "structures": [
+        "Präsens einfach",
+        "weil"
+      ],
+      "vocabulary": [
+        "schlafen",
+        "ruhig",
+        "Schlafzimmer"
+      ],
+      "id": "de:wheel-mind-matters:a1:03",
+      "lang": "de"
+    },
+    {
+      "band": "a1",
+      "prompt": "Hast du eine gute Angewohnheit? Erzählen Sie uns davon.",
+      "follow_ups": [
+        "Wann hast du angefangen?"
+      ],
+      "structures": [
+        "Präsens einfach",
+        "Frequenzadverbien"
+      ],
+      "vocabulary": [
+        "Gewohnheit",
+        "jeden Tag",
+        "gesund"
+      ],
+      "id": "de:wheel-mind-matters:a1:04",
+      "lang": "de"
+    },
+    {
+      "band": "a1",
+      "prompt": "Was bringt dich zum Lachen?",
+      "follow_ups": [
+        "Wer bringt dich am meisten zum Lachen?"
+      ],
+      "structures": [
+        "Präsens einfach"
+      ],
+      "vocabulary": [
+        "lustig",
+        "Witz",
+        "lächeln"
+      ],
+      "id": "de:wheel-mind-matters:a1:05",
+      "lang": "de"
+    },
+    {
+      "band": "a1",
+      "prompt": "Haben Sie manchmal Angst? Wovon?",
+      "follow_ups": [
+        "Was tun, wenn man Angst hat?"
+      ],
+      "structures": [
+        "Präsens einfach",
+        "sein + Adjektiv"
+      ],
+      "vocabulary": [
+        "Angst",
+        "dunkel",
+        "allein"
+      ],
+      "id": "de:wheel-mind-matters:a1:06",
+      "lang": "de"
+    },
+    {
+      "band": "a1",
+      "prompt": "Wie merken Sie sich neue Wörter?",
+      "follow_ups": [
+        "Schreibst du sie auf?"
+      ],
+      "structures": [
+        "Präsens einfach",
+        "Fragen"
+      ],
+      "vocabulary": [
+        "Denken Sie daran",
+        "Wort",
+        "Notizbuch"
+      ],
+      "id": "de:wheel-mind-matters:a1:07",
+      "lang": "de"
+    },
+    {
+      "band": "a1",
+      "prompt": "Magst du es, allein zu sein? Wann?",
+      "follow_ups": [
+        "Was machst du alleine?"
+      ],
+      "structures": [
+        "Präsens einfach",
+        "wie + -ing"
+      ],
+      "vocabulary": [
+        "allein",
+        "ruhig",
+        "Musik"
+      ],
+      "id": "de:wheel-mind-matters:a1:08",
+      "lang": "de"
+    },
+    {
+      "band": "a1",
+      "prompt": "Was machst du, wenn du wütend bist?",
+      "follow_ups": [
+        "Hilft es?"
+      ],
+      "structures": [
+        "Präsens einfach",
+        "when-Klauseln"
+      ],
+      "vocabulary": [
+        "wütend",
+        "atmen",
+        "gehen"
+      ],
+      "id": "de:wheel-mind-matters:a1:09",
+      "lang": "de"
+    },
+    {
+      "band": "a1",
+      "prompt": "Mit wem sprichst du, wenn du traurig bist?",
+      "follow_ups": [
+        "Was sagen sie zu dir?"
+      ],
+      "structures": [
+        "Präsens einfach",
+        "wer fragt"
+      ],
+      "vocabulary": [
+        "traurig",
+        "reden",
+        "Hör zu"
+      ],
+      "id": "de:wheel-mind-matters:a1:10",
+      "lang": "de"
+    },
+    {
+      "band": "a2",
+      "prompt": "Eine Gewohnheit, die Sie ändern möchten, und warum.",
+      "follow_ups": [
+        "Was ist der erste kleine Schritt?"
+      ],
+      "structures": [
+        "möchte / möchte",
+        "weil"
+      ],
+      "vocabulary": [
+        "Gewohnheit",
+        "ändern",
+        "Routine"
+      ],
+      "id": "de:wheel-mind-matters:a2:11",
+      "lang": "de"
+    },
+    {
+      "band": "a2",
+      "prompt": "Wie erinnern Sie sich an Dinge: Listen, Fotos oder Apps?",
+      "follow_ups": [
+        "Haben Sie jemals etwas Wichtiges vergessen?"
+      ],
+      "structures": [
+        "Present Simple vs. Past Simple"
+      ],
+      "vocabulary": [
+        "erinnern",
+        "vergessen",
+        "Hinweis"
+      ],
+      "id": "de:wheel-mind-matters:a2:12",
+      "lang": "de"
+    },
+    {
+      "band": "a2",
+      "prompt": "Was stresst Sie vor einer Prüfung und was hilft?",
+      "follow_ups": [
+        "Welchen Rat würden Sie einem Freund geben?"
+      ],
+      "structures": [
+        "Ursachen und Folgen",
+        "sollte"
+      ],
+      "vocabulary": [
+        "Stress",
+        "vorbereiten",
+        "ruhig"
+      ],
+      "id": "de:wheel-mind-matters:a2:13",
+      "lang": "de"
+    },
+    {
+      "band": "a2",
+      "prompt": "Überprüfen Sie Ihr Telefon zu oft? Was geschieht?",
+      "follow_ups": [
+        "Wie könnte man es weniger verbrauchen?"
+      ],
+      "structures": [
+        "Präsens einfach",
+        "Frequenzadverbien"
+      ],
+      "vocabulary": [
+        "Bildschirm",
+        "Benachrichtigung",
+        "Fokus"
+      ],
+      "id": "de:wheel-mind-matters:a2:14",
+      "lang": "de"
+    },
+    {
+      "band": "a2",
+      "prompt": "Beschreiben Sie eine Situation, in der Sie etwas Wichtiges vergessen haben.",
+      "follow_ups": [
+        "Wie hast du dich gefühlt? Was hast du gemacht?"
+      ],
+      "structures": [
+        "Vergangenheitsform",
+        "Zeitlinker"
+      ],
+      "vocabulary": [
+        "vergessen",
+        "spät",
+        "entschuldigen"
+      ],
+      "id": "de:wheel-mind-matters:a2:15",
+      "lang": "de"
+    },
+    {
+      "band": "a2",
+      "prompt": "Warum brauchen Menschen Freunde?",
+      "follow_ups": [
+        "Wie helfen dir Freunde?"
+      ],
+      "structures": [
+        "warum Fragen",
+        "weil"
+      ],
+      "vocabulary": [
+        "Unterstützung",
+        "Vertrauen",
+        "Unternehmen"
+      ],
+      "id": "de:wheel-mind-matters:a2:16",
+      "lang": "de"
+    },
+    {
+      "band": "a2",
+      "prompt": "Wie kann man nach der Arbeit oder dem Studium gut entspannen?",
+      "follow_ups": [
+        "Was machst du normalerweise?"
+      ],
+      "structures": [
+        "Gerundien",
+        "normalerweise"
+      ],
+      "vocabulary": [
+        "entspannen",
+        "entspannen",
+        "Hobby"
+      ],
+      "id": "de:wheel-mind-matters:a2:17",
+      "lang": "de"
+    },
+    {
+      "band": "a2",
+      "prompt": "Vergleichen Sie sich mit anderen Menschen? Warum?",
+      "follow_ups": [
+        "Hilft es oder nicht?"
+      ],
+      "structures": [
+        "Vergleiche",
+        "Präsens einfach"
+      ],
+      "vocabulary": [
+        "vergleichen",
+        "besser",
+        "zuversichtlich"
+      ],
+      "id": "de:wheel-mind-matters:a2:18",
+      "lang": "de"
+    },
+    {
+      "band": "a2",
+      "prompt": "Was macht einen Menschen freundlich? Geben Sie ein Beispiel.",
+      "follow_ups": [
+        "Wer ist die netteste Person, die Sie kennen?"
+      ],
+      "structures": [
+        "Relativsätze",
+        "Präsens einfach"
+      ],
+      "vocabulary": [
+        "nett",
+        "Hilfe",
+        "großzügig"
+      ],
+      "id": "de:wheel-mind-matters:a2:19",
+      "lang": "de"
+    },
+    {
+      "band": "a2",
+      "prompt": "Ist es gut, manchmal allein zu sein?",
+      "follow_ups": [
+        "Wann braucht man Zeit alleine?"
+      ],
+      "structures": [
+        "Meinungssätze",
+        "Präsens einfach"
+      ],
+      "vocabulary": [
+        "allein",
+        "aufladen",
+        "Raum"
+      ],
+      "id": "de:wheel-mind-matters:a2:20",
+      "lang": "de"
+    },
+    {
+      "band": "b1-b2",
+      "prompt": "Prokrastination: Warum verzögern wir Dinge, die uns wirklich wichtig sind?",
+      "follow_ups": [
+        "Was ist Ihr eigenes Prokrastinationsmuster?",
+        "Welcher Trick funktioniert für Sie?"
+      ],
+      "structures": [
+        "Präsens perfekt",
+        "Ursache und Wirkung"
+      ],
+      "vocabulary": [
+        "Verzögerung",
+        "Frist",
+        "überwältigen"
+      ],
+      "id": "de:wheel-mind-matters:b1-b2:21",
+      "lang": "de"
+    },
+    {
+      "band": "b1-b2",
+      "prompt": "Beschreiben Sie eine kognitive Voreingenommenheit, die Sie bei sich selbst bemerken.",
+      "follow_ups": [
+        "Wann haben Sie es das letzte Mal gefangen?",
+        "Wie korrigiert man das?"
+      ],
+      "structures": [
+        "Passiv",
+        "Absicherung"
+      ],
+      "vocabulary": [
+        "Voreingenommenheit",
+        "Annahme",
+        "Beweise"
+      ],
+      "id": "de:wheel-mind-matters:b1-b2:22",
+      "lang": "de"
+    },
+    {
+      "band": "b1-b2",
+      "prompt": "Die Aufmerksamkeitsökonomie: Wie konkurrieren Apps um Ihren Fokus?",
+      "follow_ups": [
+        "Welche Designentscheidungen passen zu Ihnen?",
+        "Wie würde ein gerechteres Design aussehen?"
+      ],
+      "structures": [
+        "gegenwärtig kontinuierlich",
+        "Modalitäten der Spekulation"
+      ],
+      "vocabulary": [
+        "Aufmerksamkeit",
+        "scrollen",
+        "Engagement"
+      ],
+      "id": "de:wheel-mind-matters:b1-b2:23",
+      "lang": "de"
+    },
+    {
+      "band": "b1-b2",
+      "prompt": "Burnout: Was sind die ersten Anzeichen und was hilft tatsächlich?",
+      "follow_ups": [
+        "Hast du es bei jemand anderem gesehen?",
+        "Was würden Sie einem Manager sagen?"
+      ],
+      "structures": [
+        "Präsens perfekt",
+        "Beratungsmodalitäten"
+      ],
+      "vocabulary": [
+        "Erschöpfung",
+        "Grenzen",
+        "erholen"
+      ],
+      "id": "de:wheel-mind-matters:b1-b2:24",
+      "lang": "de"
+    },
+    {
+      "band": "b1-b2",
+      "prompt": "Nostalgie: Warum bringen bestimmte Lieder oder Gerüche die Vergangenheit zurück?",
+      "follow_ups": [
+        "Welcher Klang oder Geruch bringt Sie zurück?",
+        "Ist Nostalgie sinnvoll?"
+      ],
+      "structures": [
+        "Past Simple vs. Present Perfect",
+        "sensorische Verben"
+      ],
+      "vocabulary": [
+        "Erinnerung",
+        "Auslöser",
+        "Kindheit"
+      ],
+      "id": "de:wheel-mind-matters:b1-b2:25",
+      "lang": "de"
+    },
+    {
+      "band": "b1-b2",
+      "prompt": "Gewohnheitsschleifen: Stichwort, Routine, Belohnung. Analysieren Sie eines von Ihnen.",
+      "follow_ups": [
+        "Was ist der Hinweis, den Sie nie bemerkt haben?",
+        "Wie würden Sie die Routine ändern?"
+      ],
+      "structures": [
+        "Sequenzierung",
+        "Präsens einfach"
+      ],
+      "vocabulary": [
+        "Stichwort",
+        "Routine",
+        "Belohnung"
+      ],
+      "id": "de:wheel-mind-matters:b1-b2:26",
+      "lang": "de"
+    },
+    {
+      "band": "b1-b2",
+      "prompt": "Sozialer Vergleich: Wie verändert Scrollen Ihr Selbstbild?",
+      "follow_ups": [
+        "Mit wem vergleichst du dich?",
+        "Motiviert es Sie jemals?"
+      ],
+      "structures": [
+        "Vergleiche",
+        "Präsens perfekt"
+      ],
+      "vocabulary": [
+        "Vergleich",
+        "Selbstbild",
+        "Highlight-Rolle"
+      ],
+      "id": "de:wheel-mind-matters:b1-b2:27",
+      "lang": "de"
+    },
+    {
+      "band": "b1-b2",
+      "prompt": "Emotionale Regulierung: Was tun, wenn ein Gefühl zu groß ist?",
+      "follow_ups": [
+        "Was haben Sie von Ihrer Familie gelernt?",
+        "Was würden Sie einem Kind beibringen?"
+      ],
+      "structures": [
+        "wann / sobald",
+        "reflexive Verben"
+      ],
+      "vocabulary": [
+        "regulieren",
+        "atmen",
+        "Nennen Sie das Gefühl"
+      ],
+      "id": "de:wheel-mind-matters:b1-b2:28",
+      "lang": "de"
+    },
+    {
+      "band": "b1-b2",
+      "prompt": "Wachstumsmentalität: Beschreiben Sie eine Fähigkeit, die Sie verbessert haben, indem Sie daran scheiterten.",
+      "follow_ups": [
+        "Was hat Ihnen der Misserfolg gelehrt?",
+        "Was würden Sie als nächstes versuchen?"
+      ],
+      "structures": [
+        "Vergangenheit perfekt",
+        "Früher"
+      ],
+      "vocabulary": [
+        "scheitern",
+        "verbessern",
+        "Aufwand"
+      ],
+      "id": "de:wheel-mind-matters:b1-b2:29",
+      "lang": "de"
+    },
+    {
+      "band": "b1-b2",
+      "prompt": "Empathie: Beschreiben Sie eine Situation, in der Sie jemanden verstanden haben, mit dem Sie nicht einverstanden waren.",
+      "follow_ups": [
+        "Was hat sich im Gespräch geändert?",
+        "Kann man Empathie lernen?"
+      ],
+      "structures": [
+        "Erzählzeiten",
+        "Zugeständnis"
+      ],
+      "vocabulary": [
+        "Perspektive",
+        "Hör zu",
+        "nicht einverstanden"
+      ],
+      "id": "de:wheel-mind-matters:b1-b2:30",
+      "lang": "de"
+    },
+    {
+      "band": "c1-c2",
+      "prompt": "Kognitive Dissonanz: eine Überzeugung, die Sie geändert haben, und das Unbehagen davor.",
+      "follow_ups": [
+        "Was hat es letztendlich verändert?",
+        "Wie gehen Sie jetzt mit der Unsicherheit um?"
+      ],
+      "structures": [
+        "Vergangenheit perfekt kontinuierlich",
+        "Konzessivsätze"
+      ],
+      "vocabulary": [
+        "Dissonanz",
+        "rationalisieren",
+        "Überzeugung"
+      ],
+      "id": "de:wheel-mind-matters:c1-c2:31",
+      "lang": "de"
+    },
+    {
+      "band": "c1-c2",
+      "prompt": "Dopamin und Motivation: Ist das Streben oft besser als die Belohnung?",
+      "follow_ups": [
+        "Wo sehen Sie das in Ihrer eigenen Arbeit?",
+        "Was würden Sie umgestalten?"
+      ],
+      "structures": [
+        "Nominalisierung",
+        "speculative modals"
+      ],
+      "vocabulary": [
+        "Vorfreude",
+        "Belohnung",
+        "fahren"
+      ],
+      "id": "de:wheel-mind-matters:c1-c2:32",
+      "lang": "de"
+    },
+    {
+      "band": "c1-c2",
+      "prompt": "Bestätigungsvoreingenommenheit in der öffentlichen Debatte: Wie prägt sie das, was wir lesen und teilen?",
+      "follow_ups": [
+        "Welchen Verkaufsstellen vertrauen Sie und warum?",
+        "Was würde die Schleife durchbrechen?"
+      ],
+      "structures": [
+        "Passivkonstruktionen",
+        "Absicherung"
+      ],
+      "vocabulary": [
+        "Echokammer",
+        "kuratieren",
+        "polarisieren"
+      ],
+      "id": "de:wheel-mind-matters:c1-c2:33",
+      "lang": "de"
+    },
+    {
+      "band": "c1-c2",
+      "prompt": "Bindungsstile: Wie prägen frühe Beziehungen die Beziehungen von Erwachsenen?",
+      "follow_ups": [
+        "Erkennen Sie ein Muster in sich selbst?",
+        "Wie sehr können sich Menschen verändern?"
+      ],
+      "structures": [
+        "bedingte Formen",
+        "distanzierende Sprache"
+      ],
+      "vocabulary": [
+        "Anhang",
+        "sicher",
+        "vermeidend"
+      ],
+      "id": "de:wheel-mind-matters:c1-c2:34",
+      "lang": "de"
+    },
+    {
+      "band": "c1-c2",
+      "prompt": "Ambiguitätstoleranz: Wie gehen Menschen ohne klare Antwort zurecht?",
+      "follow_ups": [
+        "Wann empfinden Sie Unklarheiten als aufregend und wann als unerträglich?"
+      ],
+      "structures": [
+        "unpersönliche Konstruktionen",
+        "modal perfekt"
+      ],
+      "vocabulary": [
+        "Mehrdeutigkeit",
+        "tolerieren",
+        "lösen"
+      ],
+      "id": "de:wheel-mind-matters:c1-c2:35",
+      "lang": "de"
+    },
+    {
+      "band": "c1-c2",
+      "prompt": "Das erzählerische Selbst: Wie begrenzt Sie die Geschichte, die Sie über sich selbst erzählen?",
+      "follow_ups": [
+        "Welches Kapitel würden Sie umschreiben?",
+        "Wer sonst schreibt deine Geschichte?"
+      ],
+      "structures": [
+        "Metapher",
+        "Erzählzeiten"
+      ],
+      "vocabulary": [
+        "Erzählung",
+        "Identität",
+        "kohärent"
+      ],
+      "id": "de:wheel-mind-matters:c1-c2:36",
+      "lang": "de"
+    },
+    {
+      "band": "c1-c2",
+      "prompt": "Empathie versus Sympathie: Wo spielt der Unterschied eigentlich eine Rolle?",
+      "follow_ups": [
+        "Wann war Mitgefühl die falsche Reaktion?"
+      ],
+      "structures": [
+        "kontrastierende Strukturen",
+        "Registerverschiebung"
+      ],
+      "vocabulary": [
+        "Empathie",
+        "Sympathie",
+        "validieren"
+      ],
+      "id": "de:wheel-mind-matters:c1-c2:37",
+      "lang": "de"
+    },
+    {
+      "band": "c1-c2",
+      "prompt": "Moralisches Glück: Wir beurteilen Ergebnisse, die wir nicht vollständig kontrollieren konnten. Ist das fair?",
+      "follow_ups": [
+        "Nennen Sie ein Beispiel aus dem öffentlichen Leben.",
+        "Wie soll das Gesetz damit umgehen?"
+      ],
+      "structures": [
+        "Bedingungen",
+        "Passiv"
+      ],
+      "vocabulary": [
+        "Ergebnis",
+        "Absicht",
+        "Schuld"
+      ],
+      "id": "de:wheel-mind-matters:c1-c2:38",
+      "lang": "de"
+    },
+    {
+      "band": "c1-c2",
+      "prompt": "Strömungszustände: Welche Bedingungen erzeugen sie und warum sind sie selten?",
+      "follow_ups": [
+        "Wann haben Sie das letzte Mal das Zeitgefühl verloren?",
+        "Kann Arbeit im Fluss gestaltet werden?"
+      ],
+      "structures": [
+        "Präsens perfekt",
+        "verursachende Verben"
+      ],
+      "vocabulary": [
+        "Absorption",
+        "Herausforderung",
+        "Fähigkeitsbalance"
+      ],
+      "id": "de:wheel-mind-matters:c1-c2:39",
+      "lang": "de"
+    },
+    {
+      "band": "c1-c2",
+      "prompt": "Burnout-Kultur: Warum wurde Erschöpfung zum Statussymbol?",
+      "follow_ups": [
+        "Was belohnt Ihr Arbeitsplatz?",
+        "Wie würde eine gesunde Alternative aussehen?"
+      ],
+      "structures": [
+        "rhetorische Fragen",
+        "Nominalisierung"
+      ],
+      "vocabulary": [
+        "Hektik",
+        "Prestige",
+        "nachhaltig"
+      ],
+      "id": "de:wheel-mind-matters:c1-c2:40",
+      "lang": "de"
+    }
+  ]
+}

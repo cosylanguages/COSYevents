@@ -130,7 +130,7 @@ function parseSessionHtml(htmlContent) {
     if (boxMatch) {
       const box = boxMatch[1];
       const titleMatch = box.match(/<h3[^>]*>[\s\S]*?<\/span>([\s\S]*?)<\/h3>/i);
-      const anchorMatch = box.match(/<strong>🗣️ Speculative Syntactic Anchor:<\/strong>\s*([\s\S]*?)(?:<\/div>|$)/i);
+      const anchorMatch = box.match(/<strong>❝ Speculative Syntactic Anchor:<\/strong>\s*([\s\S]*?)(?:<\/div>|$)/i);
       perspectiveMirror = {
         title: titleMatch ? titleMatch[1].trim() : 'Perspective Mirror Box',
         col1_title: extractMatch(box, /<div class="pm-col">\s*<h5>([\s\S]*?)<\/h5>/i),
@@ -196,7 +196,7 @@ function parseSessionHtml(htmlContent) {
   if (r1BlockMatch) {
     const r1Block = r1BlockMatch[1];
     const headerTitle = extractMatch(r1Block, /<(?:div|h[23]) class="round-header"[^>]*>\s*<span>([\s\S]*?)<\/span>/i);
-    const r1Title = headerTitle ? headerTitle.replace(/^🔵\s*/, '').trim() : 'Round 1';
+    const r1Title = headerTitle ? headerTitle.replace(/^●\s*/, '').trim() : 'Round 1';
     const badge = extractMatch(r1Block, /<div class="round-type-badge">([\s\S]*?)<\/div>/i);
     const instruction = extractMatch(r1Block, /<div class="vim-instruction">([\s\S]*?)<\/div>/i);
     const items = extractRoundItems(r1Block);

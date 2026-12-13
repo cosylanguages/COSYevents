@@ -8,7 +8,7 @@ Thank you for your interest in contributing to **COSYevents**! We welcome commun
 
 To maintain high quality, pedagogical alignment, and architectural integrity across the **COSYlanguages** ecosystem, contributions are divided into two categories:
 
-### ✅ Contributions Allowed Without Maintainer Pre-Approval
+### ✓ Contributions Allowed Without Maintainer Pre-Approval
 You are welcome to submit pull requests directly for:
 * **New Prompt Content:** Adding new prompt cards, discussion items, or vocabulary entries to **existing** event decks and session files in `data/events/`.
 * **Typo & Link Fixes:** Fixing spelling, grammatical mistakes, broken links, or formatting errors in existing html, markdown, or json files.

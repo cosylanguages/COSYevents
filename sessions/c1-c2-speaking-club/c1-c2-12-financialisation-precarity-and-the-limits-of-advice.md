@@ -5,7 +5,7 @@ breadcrumbs_current: 'Session 12: Financialisation, Precarity & the Limits of Ad
 club_tag: C1–C2 Speaking Club
 date: 31 May 2027
 theme_class: theme-c1-c2-speaking
-decorator_icon: 🧠
+decorator_icon: ◈
 duration: 60 minutes
 languages: English
 level: Advanced (C1–C2)
@@ -109,7 +109,7 @@ rounds:
       - main: Why is personal finance advice not a substitute for structural change? Take a position and use “financialisation” and “precarity” to defend it.
         personal: What is the strongest counter-argument?
       - main: The model answer is “My own view is that budgeting helps individuals cope, but it cannot fix wages, housing or healthcare”. Rewrite it for a sceptical academic audience, keeping “conspicuous consumption”.
-        personal: 'What did you change: lexis, grammar, or tone?'
+        personal: Which words or tone did you change? Say the new version aloud.
       - main: Some people say “My own view is that budgeting helps individuals cope, but it cannot fix wages, housing or healthcare”. Use “inflation” or “debt” to challenge the claim, then qualify your challenge.
         personal: What evidence would you need?
       - main: Tell a short case study about “Financialisation, Precarity & the Limits of Advice” using “savings rate”, “investment”, and “inequality”. End with a policy implication.
@@ -189,7 +189,7 @@ You are told to budget better while rent rises faster than your pay. Over six ro
 
 **By the end:** you can discuss financialisation, precarity & the limits of advice and lead "interview a debt counsellor" with evidence and concession.
 
-**Grammar focus (target):** Hedging and modality: may well, could conceivably, tends to — e.g. The advice was necessary, albeit inadequate. Whereas some saved, others were blamed.
+**Language to use in speech:** Hedging and modality: may well, could conceivably, tends to — e.g. The advice was necessary, albeit inadequate. Whereas some saved, others were blamed.
 
 **Pronunciation:** Stress practice: fi-nan-shuh-li-ZAY-shun, pri-KAIR-i-tee, kun-SPIK-yoo-us kun-SUMP-shun. Say each word, then use it in a sentence.
 
@@ -234,7 +234,7 @@ Synonyms / antonyms: need = necessitate ≠ forgo · use = utilise ≠ squander 
 1. **Main:** Why is personal finance advice not a substitute for structural change? Take a position and use “financialisation” and “precarity” to defend it.
    **Personal:** What is the strongest counter-argument?
 2. **Main:** The model answer is “My own view is that budgeting helps individuals cope, but it cannot fix wages, housing or healthcare”. Rewrite it for a sceptical academic audience, keeping “conspicuous consumption”.
-   **Personal:** What did you change: lexis, grammar, or tone?
+   **Personal:** Which words or tone did you change? Say the new version aloud.
 3. **Main:** Some people say “My own view is that budgeting helps individuals cope, but it cannot fix wages, housing or healthcare”. Use “inflation” or “debt” to challenge the claim, then qualify your challenge.
    **Personal:** What evidence would you need?
 4. **Main:** Tell a short case study about “Financialisation, Precarity & the Limits of Advice” using “savings rate”, “investment”, and “inequality”. End with a policy implication.

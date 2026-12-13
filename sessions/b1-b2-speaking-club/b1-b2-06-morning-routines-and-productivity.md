@@ -5,7 +5,7 @@ breadcrumbs_current: 'Session 6: Morning Routines: Tool or Trend?'
 club_tag: B1–B2 Speaking Club
 date: 22 March 2027
 theme_class: theme-b1-b2-speaking
-decorator_icon: 🚀
+decorator_icon: ↗
 duration: 60 minutes
 languages: English
 level: Intermediate (B1–B2)
@@ -189,7 +189,7 @@ You are about to redesign a morning. What do you say first? Over six rounds, you
 
 **By the end:** you can discuss morning routines and manage "redesign a morning" with reasons and examples.
 
-**Grammar focus (target):** Hedging and concession: seem, tend, although — e.g. If I redesign my morning, I will start earlier. If I had more energy, I would exercise.
+**Language to use in speech:** Hedging and concession: seem, tend, although — e.g. If I redesign my morning, I will start earlier. If I had more energy, I would exercise.
 
 **Pronunciation:** Stress practice: KOR-ti-sol, sleep det, MOR-ning PUR-sun. Say each word, then use it in a sentence.
 

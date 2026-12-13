@@ -51,7 +51,7 @@
 
 /* Subtle subconscious watermark brain */
 .mind-card::after {
-  content: '🧠';
+  content: '◈';
   position: absolute;
   bottom: 1.5rem;
   right: 1.5rem;
@@ -152,7 +152,7 @@
   transform: translateX(3px);
 }
 
-/* 🧠 MIND MATTERS: Subconscious Mind Profile Box & Session Card Box */
+/* ◈ MIND MATTERS: Subconscious Mind Profile Box & Session Card Box */
 .mind-profile-box {
   background: var(--surface-color, #FFFDF9);
   border: 1px solid var(--border);
@@ -223,7 +223,7 @@
   line-height: 1.4;
 }
 body[class*="theme-mind"]::after {
-  content: "🧠";
+  content: "◈";
   position: fixed;
   bottom: 25px;
   right: 25px;
@@ -242,7 +242,7 @@ body[class*="theme-mind-"] {
 }
 
 body[class*="theme-mind-"]::after {
-  content: var(--mind-theme-watermark, "🧠") !important;
+  content: var(--mind-theme-watermark, "◈") !important;
   position: fixed;
   bottom: 25px;
   right: 25px;
@@ -253,9 +253,7 @@ body[class*="theme-mind-"]::after {
   transition: content 0.3s ease;
 }
 
-html[data-theme="dark"] body[class*="theme-mind-"]::after {
-  opacity: 0.025 !important;
-}
+
 
 /* Breadcrumbs & links color synchronization */
 body[class*="theme-mind-"] .back-link,
@@ -314,11 +312,11 @@ body[class*="theme-mind-"] .round-block.grammar {
 }
 
 body[class*="theme-mind-"] {
-  --mind-theme-hero: linear-gradient(135deg, #1E293B, #0F172A);
+  --mind-theme-hero: #1E293B;
 }
 
 body[class*="theme-mind-"] .session-hero {
-  background: var(--mind-theme-hero, linear-gradient(135deg, #1E293B, #0F172A)) !important;
+  background: #1E293B !important;
 }
 
 /* ─── Light Mode Definitions ─── */
@@ -328,8 +326,8 @@ body.theme-mind-dopamine {
   --mind-theme-card-bg: #FFFFFF;
   --mind-theme-accent: #D45D00;
   --mind-theme-border: #D3EDEE;
-  --mind-theme-watermark: "⚡";
-  --mind-theme-hero: linear-gradient(135deg, #9A3B00, #4A2306);
+  --mind-theme-watermark: "↯";
+  --mind-theme-hero: #9A3B00;
 }
 body.theme-mind-sleep {
   --mind-theme-bg: #F5F6FC;
@@ -338,7 +336,7 @@ body.theme-mind-sleep {
   --mind-theme-accent: #3F51B5;
   --mind-theme-border: #D6EEEF;
   --mind-theme-watermark: "🌙";
-  --mind-theme-hero: linear-gradient(135deg, #3F51B5, #1A234A);
+  --mind-theme-hero: #3F51B5;
 }
 body.theme-mind-limerence {
   --mind-theme-bg: #FFF0F3;
@@ -347,7 +345,7 @@ body.theme-mind-limerence {
   --mind-theme-accent: #C2185B;
   --mind-theme-border: #D5EEEF;
   --mind-theme-watermark: "🌸";
-  --mind-theme-hero: linear-gradient(135deg, #C2185B, #4A1221);
+  --mind-theme-hero: #C2185B;
 }
 body.theme-mind-depersonalization {
   --mind-theme-bg: #F0F4F8;
@@ -356,7 +354,7 @@ body.theme-mind-depersonalization {
   --mind-theme-accent: #475669;
   --mind-theme-border: #CFD8DC;
   --mind-theme-watermark: "🪞";
-  --mind-theme-hero: linear-gradient(135deg, #475669, #1F2D3D);
+  --mind-theme-hero: #475669;
 }
 body.theme-mind-inner-child {
   --mind-theme-bg: #FAF5EF;
@@ -365,7 +363,7 @@ body.theme-mind-inner-child {
   --mind-theme-accent: #5D4037;
   --mind-theme-border: #C3E4E6;
   --mind-theme-watermark: "🧸";
-  --mind-theme-hero: linear-gradient(135deg, #8D6E63, #42301B);
+  --mind-theme-hero: #8D6E63;
 }
 body.theme-mind-fear-love {
   --mind-theme-bg: #EFF3F3;
@@ -374,7 +372,7 @@ body.theme-mind-fear-love {
   --mind-theme-accent: #3E6161;
   --mind-theme-border: #CADADA;
   --mind-theme-watermark: "🗝️";
-  --mind-theme-hero: linear-gradient(135deg, #3E6161, #1B2D2D);
+  --mind-theme-hero: #3E6161;
 }
 body.theme-mind-kidlin {
   --mind-theme-bg: #FAF7F2;
@@ -383,7 +381,7 @@ body.theme-mind-kidlin {
   --mind-theme-accent: #7B6248;
   --mind-theme-border: #C7E6E8;
   --mind-theme-watermark: "📜";
-  --mind-theme-hero: linear-gradient(135deg, #7B6248, #3E3224);
+  --mind-theme-hero: #7B6248;
 }
 body.theme-mind-gilbert {
   --mind-theme-bg: #FAF9F2;
@@ -392,7 +390,7 @@ body.theme-mind-gilbert {
   --mind-theme-accent: #8B7330;
   --mind-theme-border: #D3EDEE;
   --mind-theme-watermark: "🧭";
-  --mind-theme-hero: linear-gradient(135deg, #8B7330, #3A321A);
+  --mind-theme-hero: #8B7330;
 }
 body.theme-mind-wilson {
   --mind-theme-bg: #F2F4F7;
@@ -401,7 +399,7 @@ body.theme-mind-wilson {
   --mind-theme-accent: #2E4053;
   --mind-theme-border: #D5DBDB;
   --mind-theme-watermark: "🦉";
-  --mind-theme-hero: linear-gradient(135deg, #2E4053, #1C2833);
+  --mind-theme-hero: #2E4053;
 }
 body.theme-mind-murphy {
   --mind-theme-bg: #F2F4F4;
@@ -410,7 +408,7 @@ body.theme-mind-murphy {
   --mind-theme-accent: #566573;
   --mind-theme-border: #D5D8DC;
   --mind-theme-watermark: "☔";
-  --mind-theme-hero: linear-gradient(135deg, #566573, #2C3E50);
+  --mind-theme-hero: #566573;
 }
 body.theme-mind-attraction {
   --mind-theme-bg: #F6F3FA;
@@ -418,8 +416,8 @@ body.theme-mind-attraction {
   --mind-theme-card-bg: #FFFFFF;
   --mind-theme-accent: #673AB7;
   --mind-theme-border: #D9F0F1;
-  --mind-theme-watermark: "✨";
-  --mind-theme-hero: linear-gradient(135deg, #673AB7, #2B1F3D);
+  --mind-theme-watermark: "✧";
+  --mind-theme-hero: #673AB7;
 }
 body.theme-mind-connection {
   --mind-theme-bg: #FAF3F0;
@@ -427,8 +425,8 @@ body.theme-mind-connection {
   --mind-theme-card-bg: #FFFFFF;
   --mind-theme-accent: #A0522D;
   --mind-theme-border: #DAF0F1;
-  --mind-theme-watermark: "☕";
-  --mind-theme-hero: linear-gradient(135deg, #A0522D, #4A2A20);
+  --mind-theme-watermark: "◡";
+  --mind-theme-hero: #A0522D;
 }
 body.theme-mind-inspiration {
   --mind-theme-bg: #F3F7F4;
@@ -436,8 +434,8 @@ body.theme-mind-inspiration {
   --mind-theme-card-bg: #FFFFFF;
   --mind-theme-accent: #2E7D32;
   --mind-theme-border: #DBE5E6;
-  --mind-theme-watermark: "🌱";
-  --mind-theme-hero: linear-gradient(135deg, #2E7D32, #1F2E24);
+  --mind-theme-watermark: "❧";
+  --mind-theme-hero: #2E7D32;
 }
 body.theme-mind-habits {
   --mind-theme-bg: #F1F8F5;
@@ -445,8 +443,8 @@ body.theme-mind-habits {
   --mind-theme-card-bg: #FFFFFF;
   --mind-theme-accent: #00796B;
   --mind-theme-border: #D2E5E6;
-  --mind-theme-watermark: "🔄";
-  --mind-theme-hero: linear-gradient(135deg, #00796B, #1C332A);
+  --mind-theme-watermark: "↺";
+  --mind-theme-hero: #00796B;
 }
 body.theme-mind-franklin {
   --mind-theme-bg: #FAF5E6;
@@ -455,7 +453,7 @@ body.theme-mind-franklin {
   --mind-theme-accent: #A0522D;
   --mind-theme-border: #BCE3E5;
   --mind-theme-watermark: "✒️";
-  --mind-theme-hero: linear-gradient(135deg, #A0522D, #3E2E16);
+  --mind-theme-hero: #A0522D;
 }
 body.theme-mind-rationality {
   --mind-theme-bg: #F0F4F7;
@@ -463,8 +461,8 @@ body.theme-mind-rationality {
   --mind-theme-card-bg: #FFFFFF;
   --mind-theme-accent: #006666;
   --mind-theme-border: #D1DFE6;
-  --mind-theme-watermark: "🧩";
-  --mind-theme-hero: linear-gradient(135deg, #008080, #1B2A36);
+  --mind-theme-watermark: "◈";
+  --mind-theme-hero: #008080;
 }
 body.theme-mind-relocation {
   --mind-theme-bg: #F5F3F7;
@@ -473,7 +471,7 @@ body.theme-mind-relocation {
   --mind-theme-accent: #6A5ACD;
   --mind-theme-border: #DCEFF0;
   --mind-theme-watermark: "🧳";
-  --mind-theme-hero: linear-gradient(135deg, #6A5ACD, #2B2036);
+  --mind-theme-hero: #6A5ACD;
 }
 body.theme-mind-impersonation {
   --mind-theme-bg: #FFF2F2;
@@ -481,8 +479,8 @@ body.theme-mind-impersonation {
   --mind-theme-card-bg: #FFFFFF;
   --mind-theme-accent: #D32F2F;
   --mind-theme-border: #DBF0F1;
-  --mind-theme-watermark: "🎭";
-  --mind-theme-hero: linear-gradient(135deg, #D32F2F, #4A1515);
+  --mind-theme-watermark: "◑";
+  --mind-theme-hero: #D32F2F;
 }
 body.theme-mind-propaganda {
   --mind-theme-bg: #F5F5F5;
@@ -491,7 +489,7 @@ body.theme-mind-propaganda {
   --mind-theme-accent: #616161;
   --mind-theme-border: #E0E0E0;
   --mind-theme-watermark: "👁️‍🗨️";
-  --mind-theme-hero: linear-gradient(135deg, #616161, #212121);
+  --mind-theme-hero: #616161;
 }
 body.theme-mind-drama {
   --mind-theme-bg: #FFF1F4;
@@ -499,8 +497,8 @@ body.theme-mind-drama {
   --mind-theme-card-bg: #FFFFFF;
   --mind-theme-accent: #C2185B;
   --mind-theme-border: #D5EEEF;
-  --mind-theme-watermark: "⚡";
-  --mind-theme-hero: linear-gradient(135deg, #C2185B, #4A0E17);
+  --mind-theme-watermark: "↯";
+  --mind-theme-hero: #C2185B;
 }
 body.theme-mind-smiles {
   --mind-theme-bg: #FFFDF0;
@@ -509,7 +507,7 @@ body.theme-mind-smiles {
   --mind-theme-accent: #E5A900;
   --mind-theme-border: #D6EEF0;
   --mind-theme-watermark: "😊";
-  --mind-theme-hero: linear-gradient(135deg, #8C6500, #4A3B05);
+  --mind-theme-hero: #8C6500;
 }
 body.theme-mind-conversations {
   --mind-theme-bg: #FAF5F0;
@@ -517,8 +515,8 @@ body.theme-mind-conversations {
   --mind-theme-card-bg: #FFFFFF;
   --mind-theme-accent: #8D5B4C;
   --mind-theme-border: #D1ECED;
-  --mind-theme-watermark: "💬";
-  --mind-theme-hero: linear-gradient(135deg, #8D5B4C, #4A3319);
+  --mind-theme-watermark: "❝";
+  --mind-theme-hero: #8D5B4C;
 }
 body.theme-mind-work {
   --mind-theme-bg: #F5F7FA;
@@ -527,7 +525,7 @@ body.theme-mind-work {
   --mind-theme-accent: #34495E;
   --mind-theme-border: #D6DBDF;
   --mind-theme-watermark: "📈";
-  --mind-theme-hero: linear-gradient(135deg, #34495E, #2C3E50);
+  --mind-theme-hero: #34495E;
 }
 body.theme-mind-language {
   --mind-theme-bg: #F9F2F4;
@@ -535,8 +533,8 @@ body.theme-mind-language {
   --mind-theme-card-bg: #FFFFFF;
   --mind-theme-accent: #993556;
   --mind-theme-border: #D1ECED;
-  --mind-theme-watermark: "🗣️";
-  --mind-theme-hero: linear-gradient(135deg, #993556, #4D1A2B);
+  --mind-theme-watermark: "❝";
+  --mind-theme-hero: #993556;
 }
 body.theme-mind-grief {
   --mind-theme-bg: #FAF5F0;
@@ -545,7 +543,7 @@ body.theme-mind-grief {
   --mind-theme-accent: #5D4037;
   --mind-theme-border: #CBE5E6;
   --mind-theme-watermark: "🍂";
-  --mind-theme-hero: linear-gradient(135deg, #8D6E63, #3E2723);
+  --mind-theme-hero: #8D6E63;
 }
 body.theme-mind-pinkwashing {
   --mind-theme-bg: #FFF5F8;
@@ -554,7 +552,7 @@ body.theme-mind-pinkwashing {
   --mind-theme-accent: #E91E63;
   --mind-theme-border: #DAF0F1;
   --mind-theme-watermark: "🦩";
-  --mind-theme-hero: linear-gradient(135deg, #991147, #4A1525);
+  --mind-theme-hero: #991147;
 }
 body.theme-mind-purplewashing {
   --mind-theme-bg: #F9F5FC;
@@ -563,7 +561,7 @@ body.theme-mind-purplewashing {
   --mind-theme-accent: #9C27B0;
   --mind-theme-border: #97D4D7; /* customized border */
   --mind-theme-watermark: "💜";
-  --mind-theme-hero: linear-gradient(135deg, #9C27B0, #2B154A);
+  --mind-theme-hero: #9C27B0;
 }
 body.theme-mind-bluewashing {
   --mind-theme-bg: #F2F7FA;
@@ -572,7 +570,7 @@ body.theme-mind-bluewashing {
   --mind-theme-accent: #2196F3;
   --mind-theme-border: #E1F3F4;
   --mind-theme-watermark: "🌊";
-  --mind-theme-hero: linear-gradient(135deg, #1565C0, #152A4A);
+  --mind-theme-hero: #1565C0;
 }
 body.theme-mind-redwashing {
   --mind-theme-bg: #FFF2F2;
@@ -581,7 +579,7 @@ body.theme-mind-redwashing {
   --mind-theme-accent: #F44336;
   --mind-theme-border: #E0F2F3;
   --mind-theme-watermark: "🚩";
-  --mind-theme-hero: linear-gradient(135deg, #C62828, #4A1111);
+  --mind-theme-hero: #C62828;
 }
 body.theme-mind-sportswashing {
   --mind-theme-bg: #F2FAF4;
@@ -590,7 +588,7 @@ body.theme-mind-sportswashing {
   --mind-theme-accent: #4CAF50;
   --mind-theme-border: #E0F2F3;
   --mind-theme-watermark: "🏆";
-  --mind-theme-hero: linear-gradient(135deg, #2E7D32, #114A22);
+  --mind-theme-hero: #2E7D32;
 }
 body.theme-mind-whitewashing {
   --mind-theme-bg: #FAFBFB;
@@ -599,7 +597,7 @@ body.theme-mind-whitewashing {
   --mind-theme-accent: #546E7A;
   --mind-theme-border: #EAECEE;
   --mind-theme-watermark: "🕊️";
-  --mind-theme-hero: linear-gradient(135deg, #455A64, #2C3E50);
+  --mind-theme-hero: #455A64;
 }
 body.theme-mind-ai {
   --mind-theme-bg: #F2F5FA;
@@ -608,256 +606,47 @@ body.theme-mind-ai {
   --mind-theme-accent: #3F51B5;
   --mind-theme-border: #E0F2F3;
   --mind-theme-watermark: "🤖";
-  --mind-theme-hero: linear-gradient(135deg, #3F51B5, #1A253E);
+  --mind-theme-hero: #3F51B5;
 }
 
-/* ─── Dark Mode Variable Overrides ─── */
-html[data-theme="dark"] body[class*="theme-mind-"] {
-  background-color: var(--mind-theme-bg-dark, #1C1919) !important;
-  color: var(--mind-theme-text-dark, #FAF5F5) !important;
-}
 
-html[data-theme="dark"] body[class*="theme-mind-"] .vocab-card,
-html[data-theme="dark"] body[class*="theme-mind-"] .round-block,
-html[data-theme="dark"] body[class*="theme-mind-"] .mind-profile-box,
-html[data-theme="dark"] body[class*="theme-mind-"] .mind-session-info-box,
-html[data-theme="dark"] body[class*="theme-mind-"] .sensitive-topic-warning,
-html[data-theme="dark"] body[class*="theme-mind-"] .mistake-block {
-  background-color: var(--mind-theme-card-bg-dark, #262222) !important;
-  border-color: var(--mind-theme-border-dark, #3D3535) !important;
-  color: var(--mind-theme-text-dark, #FAF5F5) !important;
-}
 
-html[data-theme="dark"] body[class*="theme-mind-"] .round-header,
-html[data-theme="dark"] body[class*="theme-mind-"] .mistake-header {
-  border-bottom: 1px solid var(--mind-theme-border-dark, #3D3535) !important;
-  color: var(--mind-theme-text-dark, #FAF5F5) !important;
-}
 
-html[data-theme="dark"] body.theme-mind-dopamine {
-  --mind-theme-bg-dark: #1D140E;
-  --mind-theme-text-dark: #FEEFE6;
-  --mind-theme-card-bg-dark: #2B1D14;
-  --mind-theme-border-dark: #245052;
-  --mind-theme-accent: #FF8C33;
-}
-html[data-theme="dark"] body.theme-mind-sleep {
-  --mind-theme-bg-dark: #0F1224;
-  --mind-theme-text-dark: #E8EAF6;
-  --mind-theme-card-bg-dark: #171B33;
-  --mind-theme-border-dark: #305D5F;
-  --mind-theme-accent: #7986CB;
-}
-html[data-theme="dark"] body.theme-mind-limerence {
-  --mind-theme-bg-dark: #210B12;
-  --mind-theme-text-dark: #FCE4EC;
-  --mind-theme-card-bg-dark: #33141F;
-  --mind-theme-border-dark: #275B5E;
-  --mind-theme-accent: #F06292;
-}
-html[data-theme="dark"] body.theme-mind-depersonalization {
-  --mind-theme-bg-dark: #182026;
-  --mind-theme-text-dark: #ECEFF1;
-  --mind-theme-card-bg-dark: #222D35;
-  --mind-theme-border-dark: #3E5859;
-  --mind-theme-accent: #90A4AE;
-}
-html[data-theme="dark"] body.theme-mind-inner-child {
-  --mind-theme-bg-dark: #1C1611;
-  --mind-theme-text-dark: #EFEBE9;
-  --mind-theme-card-bg-dark: #2B221B;
-  --mind-theme-border-dark: #324D4E;
-  --mind-theme-accent: #B0958B;
-}
-html[data-theme="dark"] body.theme-mind-fear-love {
-  --mind-theme-bg-dark: #131A1A;
-  --mind-theme-text-dark: #E0F2F1;
-  --mind-theme-card-bg-dark: #1F2929;
-  --mind-theme-border-dark: #334545;
-  --mind-theme-accent: #80CBC4;
-}
-html[data-theme="dark"] body.theme-mind-kidlin {
-  --mind-theme-bg-dark: #191511;
-  --mind-theme-text-dark: #FFFDF9;
-  --mind-theme-card-bg-dark: #26201B;
-  --mind-theme-border-dark: #364C4D;
-  --mind-theme-accent: #D7CCC8;
-}
-html[data-theme="dark"] body.theme-mind-gilbert {
-  --mind-theme-bg-dark: #1F1B11;
-  --mind-theme-text-dark: #FFFDEE;
-  --mind-theme-card-bg-dark: #2D2719;
-  --mind-theme-border-dark: #305557;
-  --mind-theme-accent: #FFE082;
-}
-html[data-theme="dark"] body.theme-mind-wilson {
-  --mind-theme-bg-dark: #131A21;
-  --mind-theme-text-dark: #ECF0F1;
-  --mind-theme-card-bg-dark: #1F2A36;
-  --mind-theme-border-dark: #345C5E;
-  --mind-theme-accent: #85929E;
-}
-html[data-theme="dark"] body.theme-mind-murphy {
-  --mind-theme-bg-dark: #1A252C;
-  --mind-theme-text-dark: #F2F4F4;
-  --mind-theme-card-bg-dark: #25343F;
-  --mind-theme-border-dark: #3E5A5B;
-  --mind-theme-accent: #A6ACAF;
-}
-html[data-theme="dark"] body.theme-mind-attraction {
-  --mind-theme-bg-dark: #150F1F;
-  --mind-theme-text-dark: #EDE7F6;
-  --mind-theme-card-bg-dark: #231A33;
-  --mind-theme-border-dark: #335F61;
-  --mind-theme-accent: #B39DDB;
-}
-html[data-theme="dark"] body.theme-mind-connection {
-  --mind-theme-bg-dark: #20120D;
-  --mind-theme-text-dark: #FBEBE6;
-  --mind-theme-card-bg-dark: #331E17;
-  --mind-theme-border-dark: #2A5A5C;
-  --mind-theme-accent: #CD853F;
-}
-html[data-theme="dark"] body.theme-mind-inspiration {
-  --mind-theme-bg-dark: #111A13;
-  --mind-theme-text-dark: #E8F5E9;
-  --mind-theme-card-bg-dark: #1A2E1F;
-  --mind-theme-border-dark: #305A5C;
-  --mind-theme-accent: #81C784;
-}
-html[data-theme="dark"] body.theme-mind-habits {
-  --mind-theme-bg-dark: #0D1C17;
-  --mind-theme-text-dark: #E0F2F1;
-  --mind-theme-card-bg-dark: #172F27;
-  --mind-theme-border-dark: #265052;
-  --mind-theme-accent: #4DB6AC;
-}
-html[data-theme="dark"] body.theme-mind-franklin {
-  --mind-theme-bg-dark: #1D170D;
-  --mind-theme-text-dark: #FFFDEE;
-  --mind-theme-card-bg-dark: #2C2215;
-  --mind-theme-border-dark: #275052;
-  --mind-theme-accent: #CD853F;
-}
-html[data-theme="dark"] body.theme-mind-rationality {
-  --mind-theme-bg-dark: #101920;
-  --mind-theme-text-dark: #E0F2F1;
-  --mind-theme-card-bg-dark: #192733;
-  --mind-theme-border-dark: #2F5759;
-  --mind-theme-accent: #4DB6AC;
-}
-html[data-theme="dark"] body.theme-mind-relocation {
-  --mind-theme-bg-dark: #161220;
-  --mind-theme-text-dark: #EDEBF6;
-  --mind-theme-card-bg-dark: #231D33;
-  --mind-theme-border-dark: #355C5E;
-  --mind-theme-accent: #9FA8DA;
-}
-html[data-theme="dark"] body.theme-mind-impersonation {
-  --mind-theme-bg-dark: #200B0B;
-  --mind-theme-text-dark: #FFEBEE;
-  --mind-theme-card-bg-dark: #331414;
-  --mind-theme-border-dark: #275B5E;
-  --mind-theme-accent: #E57373;
-}
-html[data-theme="dark"] body.theme-mind-propaganda {
-  --mind-theme-bg-dark: #121212;
-  --mind-theme-text-dark: #F5F5F5;
-  --mind-theme-card-bg-dark: #1E1E1E;
-  --mind-theme-border-dark: #333333;
-  --mind-theme-accent: #9E9E9E;
-}
-html[data-theme="dark"] body.theme-mind-drama {
-  --mind-theme-bg-dark: #24060B;
-  --mind-theme-text-dark: #FCE4EC;
-  --mind-theme-card-bg-dark: #381119;
-  --mind-theme-border-dark: #276467;
-  --mind-theme-accent: #F48FB1;
-}
-html[data-theme="dark"] body.theme-mind-smiles {
-  --mind-theme-bg-dark: #1C1704;
-  --mind-theme-text-dark: #FFFEE6;
-  --mind-theme-card-bg-dark: #2B240B;
-  --mind-theme-border-dark: #1E4D50;
-  --mind-theme-accent: #FFD54F;
-}
-html[data-theme="dark"] body.theme-mind-conversations {
-  --mind-theme-bg-dark: #21160C;
-  --mind-theme-text-dark: #FBEFE5;
-  --mind-theme-card-bg-dark: #332314;
-  --mind-theme-border-dark: #2B585A;
-  --mind-theme-accent: #D7CCC8;
-}
-html[data-theme="dark"] body.theme-mind-work {
-  --mind-theme-bg-dark: #17202A;
-  --mind-theme-text-dark: #EAECEE;
-  --mind-theme-card-bg-dark: #212F3D;
-  --mind-theme-border-dark: #345C5E;
-  --mind-theme-accent: #AEB6BF;
-}
-html[data-theme="dark"] body.theme-mind-language {
-  --mind-theme-bg-dark: #240E14;
-  --mind-theme-text-dark: #F9EBEF;
-  --mind-theme-card-bg-dark: #3A1822;
-  --mind-theme-border-dark: #336B6E;
-  --mind-theme-accent: #F48FB1;
-}
-html[data-theme="dark"] body.theme-mind-grief {
-  --mind-theme-bg-dark: #1E1512;
-  --mind-theme-text-dark: #EFEBE9;
-  --mind-theme-card-bg-dark: #2D211C;
-  --mind-theme-border-dark: #375354;
-  --mind-theme-accent: #D7CCC8;
-}
-html[data-theme="dark"] body.theme-mind-pinkwashing {
-  --mind-theme-bg-dark: #240B13;
-  --mind-theme-text-dark: #FCE4EC;
-  --mind-theme-card-bg-dark: #3B1724;
-  --mind-theme-border-dark: #336B6E;
-  --mind-theme-accent: #F48FB1;
-}
-html[data-theme="dark"] body.theme-mind-purplewashing {
-  --mind-theme-bg-dark: #170D24;
-  --mind-theme-text-dark: #F3E5F5;
-  --mind-theme-card-bg-dark: #281A38;
-  --mind-theme-border-dark: #37676A;
-  --mind-theme-accent: #CE93D8;
-}
-html[data-theme="dark"] body.theme-mind-bluewashing {
-  --mind-theme-bg-dark: #0D1624;
-  --mind-theme-text-dark: #E3F2FD;
-  --mind-theme-card-bg-dark: #172438;
-  --mind-theme-border-dark: #326A6D;
-  --mind-theme-accent: #90CAF9;
-}
-html[data-theme="dark"] body.theme-mind-redwashing {
-  --mind-theme-bg-dark: #240B0B;
-  --mind-theme-text-dark: #FFEBEE;
-  --mind-theme-card-bg-dark: #3D1B1B;
-  --mind-theme-border-dark: #377073;
-  --mind-theme-accent: #EF9A9A;
-}
-html[data-theme="dark"] body.theme-mind-sportswashing {
-  --mind-theme-bg-dark: #0B2412;
-  --mind-theme-text-dark: #E8F5E9;
-  --mind-theme-card-bg-dark: #1A3B21;
-  --mind-theme-border-dark: #3B7073;
-  --mind-theme-accent: #A5D6A7;
-}
-html[data-theme="dark"] body.theme-mind-whitewashing {
-  --mind-theme-bg-dark: #1C2833;
-  --mind-theme-text-dark: #F2F4F4;
-  --mind-theme-card-bg-dark: #273746;
-  --mind-theme-border-dark: #4D6B6D;
-  --mind-theme-accent: #B0BEC5;
-}
-html[data-theme="dark"] body.theme-mind-ai {
-  --mind-theme-bg-dark: #0F121C;
-  --mind-theme-text-dark: #E8EAF6;
-  --mind-theme-card-bg-dark: #1B2033;
-  --mind-theme-border-dark: #355D5F;
-  --mind-theme-accent: #7986CB;
-}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 /* ---------------------------------------------------------------------
  * BRAND THEME OVERRIDE
@@ -873,36 +662,14 @@ body[class*="theme-mind-"] {
   --mind-theme-bg: #F7FEFD;
   --mind-theme-border: #CFE9E7;
   --mind-theme-card-bg: #FFFFFF;
-  --mind-theme-hero: linear-gradient(135deg, #087A80, #0B4749);
+  --mind-theme-hero: #087A80;
   --mind-theme-text: #1C2B2C;
 }
 
-html[data-theme="dark"] body[class*="theme-mind-"],
-body.theme-dark[class*="theme-mind-"] {
-  --mind-theme-bg-dark: #101617;
-  --mind-theme-border-dark: #2F3D3E;
-  --mind-theme-card-bg-dark: #1F2A2B;
-  --mind-theme-text-dark: #E9F2F1;
-}
+
 
 /* Accents are chosen for light cards. As text they measure under 3.6:1 on the
    dark card, so text uses a lightened mix while fills keep the plain accent. */
 body[class*="theme-mind-"] {
   --mind-theme-accent-ink: var(--mind-theme-accent);
-}
-
-/* The theme override above pins a near-white deck in both modes, so dark mode
-   left the deck light while the page chrome around it used light inks: 1.1:1.
-   The dark block below keeps the deck's own contrast story and repaints it. */
-html[data-theme="dark"] body[class*="theme-mind-"],
-body.theme-dark[class*="theme-mind-"] {
-  --mind-theme-bg: #0E1C1D;
-  --mind-theme-card-bg: #16292A;
-  --mind-theme-border: #1E4344;
-  --mind-theme-text: #E6F2F1;
-  --mind-theme-hero: linear-gradient(135deg, #0B4749, #052E2F);
-}
-
-html[data-theme="dark"] body[class*="theme-mind-"] {
-  --mind-theme-accent-ink: color-mix(in srgb, var(--mind-theme-accent) 32%, #ffffff);
 }

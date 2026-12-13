@@ -156,8 +156,7 @@ function renderSessionPage(session, clubSlug, eventSlug) {
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>${session.slug} — COSYevents</title>
   <meta name="description" content="Complete repository-hosted session materials.">
-  <script src="../../shared/js/cosy-theme.js"></script>
-  <link rel="stylesheet" href="../../shared/css/sessions.css">
+    <link rel="stylesheet" href="../../shared/css/sessions.css">
 </head>
 <body data-product="social">
   <header class="session-hero">
@@ -168,7 +167,7 @@ function renderSessionPage(session, clubSlug, eventSlug) {
     <div id="session-content" aria-live="polite">Loading session…</div>
   </main>
   <script src="../../shared/js/session-renderer.js"></script>
-  <script src="../../shared/js/cosyevents-session.js"></script>
+  <script src="../../shared/js/cosyevents-session.js?v=20261212-4"></script>
   <script>
     (function () {
       var sessionUrl = '${jsonPath}';

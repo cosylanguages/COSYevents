@@ -6,7 +6,10 @@
     "el"
   ],
   "pages": [
+    "el/browse.html",
     "el/index.html",
+    "el/special-events/index.html",
+    "fr/browse.html",
     "fr/index.html",
     "fr/mind-matters.html",
     "fr/privacy.html",
@@ -54,7 +57,11 @@
     "fr/sessions/the-greatest-quotes/women-mothers-tragedy.html",
     "fr/sessions/the-greatest-quotes/you-are-a-soul.html",
     "fr/speaking-clubs.html",
+    "fr/special-events/index.html",
+    "it/browse.html",
     "it/index.html",
+    "it/special-events/index.html",
+    "ru/browse.html",
     "ru/index.html",
     "ru/mind-matters.html",
     "ru/sessions/debatable-relatable/4-dnevnaya-rabochaya-nedelya.html",
@@ -98,6 +105,7 @@
     "ru/sessions/the-greatest-quotes/prishvin-convenient-people-quote.html",
     "ru/sessions/the-greatest-quotes/sukhomlinsky-obedience-quote.html",
     "ru/sessions/the-greatest-quotes/think-for-yourself-quote.html",
-    "ru/speaking-clubs.html"
+    "ru/speaking-clubs.html",
+    "ru/special-events/index.html"
   ]
 }

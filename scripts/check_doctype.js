@@ -54,7 +54,7 @@ for (const page of pages) {
 }
 
 if (failures.length) {
-  console.error(`❌ ${failures.length} page(s) do not open with <!DOCTYPE html>:`);
+  console.error(`✕ ${failures.length} page(s) do not open with <!DOCTYPE html>:`);
   for (const { page, found } of failures) {
     console.error(`  ${page}  starts with: ${found}`);
   }
@@ -62,4 +62,4 @@ if (failures.length) {
   process.exit(1);
 }
 
-console.log(`✅ All ${pages.length} pages open with <!DOCTYPE html>.`);
+console.log(`✓ All ${pages.length} pages open with <!DOCTYPE html>.`);

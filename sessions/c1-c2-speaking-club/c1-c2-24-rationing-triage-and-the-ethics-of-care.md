@@ -5,7 +5,7 @@ breadcrumbs_current: 'Session 24: Rationing, Triage & the Ethics of Care'
 club_tag: C1–C2 Speaking Club
 date: 23 August 2027
 theme_class: theme-c1-c2-speaking
-decorator_icon: 🧠
+decorator_icon: ◈
 duration: 60 minutes
 languages: English
 level: Advanced (C1–C2)
@@ -109,7 +109,7 @@ rounds:
       - main: Why is rationing in healthcare inevitable, and how should it be decided? Take a position and use “universal healthcare” and “waiting times” to defend it.
         personal: What is the strongest counter-argument?
       - main: The model answer is “My own view is that rationing is inevitable, but the real question is whether it is explicit, fair and democratic”. Rewrite it for a sceptical academic audience, keeping “two-tier care”.
-        personal: 'What did you change: lexis, grammar, or tone?'
+        personal: Which words or tone did you change? Say the new version aloud.
       - main: Some people say “My own view is that rationing is inevitable, but the real question is whether it is explicit, fair and democratic”. Use “insurance” or “triage” to challenge the claim, then qualify your challenge.
         personal: What evidence would you need?
       - main: Tell a short case study about “Rationing, Triage & the Ethics of Care” using “primary care”, “mental health services”, and “ageing population”. End with a policy implication.
@@ -189,7 +189,7 @@ Someone waits for care while someone else pays to skip the queue. By the end, yo
 
 **By the end:** you can discuss rationing, triage & the ethics of care and lead "sit on a health prioritisation panel" with evidence and concession.
 
-**Grammar focus (target):** Hedging and modality: may well, could conceivably, tends to — e.g. Not only did the queue ration care, but it also exposed triage. Rarely have I seen such inequality.
+**Language to use in speech:** Hedging and modality: may well, could conceivably, tends to — e.g. Not only did the queue ration care, but it also exposed triage. Rarely have I seen such inequality.
 
 **Pronunciation:** Stress practice: yoo-ni-VUR-sul HELTH-kair, WAY-ting tymz, too-teer kair. Say each word, then use it in a sentence.
 
@@ -234,7 +234,7 @@ Synonyms / antonyms: need = necessitate ≠ forgo · use = utilise ≠ squander 
 1. **Main:** Why is rationing in healthcare inevitable, and how should it be decided? Take a position and use “universal healthcare” and “waiting times” to defend it.
    **Personal:** What is the strongest counter-argument?
 2. **Main:** The model answer is “My own view is that rationing is inevitable, but the real question is whether it is explicit, fair and democratic”. Rewrite it for a sceptical academic audience, keeping “two-tier care”.
-   **Personal:** What did you change: lexis, grammar, or tone?
+   **Personal:** Which words or tone did you change? Say the new version aloud.
 3. **Main:** Some people say “My own view is that rationing is inevitable, but the real question is whether it is explicit, fair and democratic”. Use “insurance” or “triage” to challenge the claim, then qualify your challenge.
    **Personal:** What evidence would you need?
 4. **Main:** Tell a short case study about “Rationing, Triage & the Ethics of Care” using “primary care”, “mental health services”, and “ageing population”. End with a policy implication.

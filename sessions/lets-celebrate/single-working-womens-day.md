@@ -5,7 +5,7 @@ breadcrumbs_current: Single Working Women's Day
 club_tag: Let's Celebrate
 date:  15 June 2026
 theme_class: theme-celebrate-womens
-decorator_icon: 🎙️
+decorator_icon: ◉
 duration: 60 minutes
 languages: 🇬🇧 English
 level: Intermediate (B1)

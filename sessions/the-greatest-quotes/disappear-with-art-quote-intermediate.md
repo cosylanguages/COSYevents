@@ -5,7 +5,7 @@ breadcrumbs_current: Disappear with Art (B1)
 club_tag: The Greatest Quotes
 date: 23 December 2026
 theme_class: theme-quotes-art
-decorator_icon: 💬
+decorator_icon: ❝
 duration: 60 minutes
 languages: 🇬🇧 English
 level: Intermediate (B1)
@@ -56,14 +56,14 @@ warm_up:
 grammar_html: |-
     <div class="round-block grammar speaking-practice-block open" id="s-grammar">
   <div class="round-header speaking-practice-header" onclick="COSY.toggleRound('s-grammar')">
-  <span>🗣️ Speaking Practice : Expressing Preference &amp; Change over Time</span><span class="round-toggle">▲</span>
+  <span>❝ Speaking Practice : Expressing Preference &amp; Change over Time</span><span class="round-toggle">▲</span>
   </div>
   <div class="round-body speaking-practice-body" style="display:block;">
   <p class="round-instruction">Use the language in speech, not as a rule to analyse. Say your answer out loud, then make it longer.</p>
   <div class="speaking-task-grid">
-  <div class="speaking-task-card"><strong>🎯 First answer:</strong> <p>Compare something you used to enjoy in your early twenties with what you prefer doing now.</p></div>
-  <div class="speaking-task-card"><strong>🔁 Partner round:</strong> <p>Ask your partner the same question. Listen for one interesting phrase, then answer again with one new detail, one example, and one reason.</p></div>
-  <div class="speaking-task-card"><strong>⚡ 30-second stretch:</strong> <p>Say three more sentences about your own life on this topic. Use the target language naturally, and keep going if you make a mistake.</p></div>
+  <div class="speaking-task-card"><strong>◎ First answer:</strong> <p>Compare something you used to enjoy in your early twenties with what you prefer doing now.</p></div>
+  <div class="speaking-task-card"><strong>↻ Partner round:</strong> <p>Ask your partner the same question. Listen for one interesting phrase, then answer again with one new detail, one example, and one reason.</p></div>
+  <div class="speaking-task-card"><strong>↯ 30-second stretch:</strong> <p>Say three more sentences about your own life on this topic. Use the target language naturally, and keep going if you make a mistake.</p></div>
   </div>
   </div>
   </div>

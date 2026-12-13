@@ -73,7 +73,7 @@ async function main() {
         const state = await page.evaluate(() => {
           const grid = document.querySelector('[data-upcoming-events]');
           const cards = [...grid.querySelectorAll('.event-card-item')];
-          const noUpcoming = grid.innerText.includes('No upcoming sessions');
+          const noUpcoming = grid.innerText.includes('No upcoming sessions') || (Boolean(grid.dataset.emptyMessage) && grid.innerText.includes(grid.dataset.emptyMessage));
           return {
             hidden: grid.hidden,
             count: cards.length,

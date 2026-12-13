@@ -5,7 +5,7 @@ breadcrumbs_current: 'Session 19: Engagement, Autonomy & the Meaning of Work'
 club_tag: B1–B2 Speaking Club
 date: 21 June 2027
 theme_class: theme-b1-b2-speaking
-decorator_icon: 🚀
+decorator_icon: ↗
 duration: 60 minutes
 languages: English
 level: Intermediate (B1–B2)
@@ -189,7 +189,7 @@ What would you say if you had to discuss a motivation problem? Today, you will d
 
 **By the end:** you can discuss engagement, autonomy & the meaning of work and manage "discuss a motivation problem" with reasons and examples.
 
-**Grammar focus (target):** Present perfect simple and continuous — e.g. I have discussed motivation for years. I have been reviewing engagement lately.
+**Language to use in speech:** Present perfect simple and continuous — e.g. I have discussed motivation for years. I have been reviewing engagement lately.
 
 **Pronunciation:** Stress practice: aw-TON-uh-mee, rek-ug-NISH-un, PUR-pus. Say each word, then use it in a sentence.
 

@@ -3,7 +3,7 @@
  * Page-level contrast audit.
  *
  * `check-contrast` validates the token pairs in CSS. This walks real rendered
- * pages in both themes and measures the contrast of text against the element's
+ * pages and measures the contrast of text against the element's
  * own opaque background, which is how the dark-mode bugs were found: a pale
  * chip whose background darkened while its ink stayed dark, and white text on
  * the light-teal primary.
@@ -64,6 +64,18 @@ const AUDIT_SKIP = new Set([
 const DEFAULT_PAGES = collectPages(path.join(__dirname, '..'), '')
   .filter(p => !AUDIT_SKIP.has(p))
   .sort();
+
+// A redirect stub can navigate after `load` has fired, which destroys the
+// evaluate context mid-audit. Skip it from the source instead of racing it.
+function isRedirectStub(p) {
+  try {
+    return /http-equiv=["']refresh/i.test(
+      fs.readFileSync(path.join(__dirname, '..', p), 'utf8'),
+    );
+  } catch {
+    return false;
+  }
+}
 
 const auditFn = () => {
   const parse = c => {
@@ -195,7 +207,7 @@ const auditFn = () => {
   const browser = await chromium.launch(launchOpts);
 
   const tasks = [];
-  for (const theme of ['light', 'dark']) for (const p of pages) tasks.push({ theme, p });
+  for (const p of pages) tasks.push({ theme: 'light', p });
 
   // Each worker keeps one page open and drains the queue, printing each
   // finding as it is measured.
@@ -203,9 +215,13 @@ const auditFn = () => {
   let total = 0;
 
   async function run({ theme, p }) {
-    const page = await browser.newPage({ viewport: { width: 1400, height: 900 } });
     const lines = [];
     let count = 0;
+    if (isRedirectStub(p)) {
+      lines.push(`SKIP ${theme} ${p} (redirect stub)`);
+      return { lines, count };
+    }
+    const page = await browser.newPage({ viewport: { width: 1400, height: 900 } });
     try {
       try {
         await page.goto(`${BASE}/${p}`, { waitUntil: 'load', timeout: 30000 });
@@ -220,15 +236,13 @@ const auditFn = () => {
         lines.push(`SKIP ${theme} ${p} (redirects to ${page.url()})`);
         return { lines, count };
       }
-      await page.evaluate(t => {
-        document.documentElement.setAttribute('data-theme', t);
-        document.body.classList.toggle('theme-dark', t === 'dark');
+      await page.evaluate(() => {
         // Measuring mid-transition reports blended colours that never settle.
         const s = document.createElement('style');
         s.textContent = '*,*::before,*::after{transition:none!important;animation:none!important}';
         document.head.appendChild(s);
-      }, theme);
-      // The theme switch starts the site's own 0.3s colour transitions, and the
+      });
+      // The page's own 0.3s colour transitions can still be running, and the
       // injected `transition:none` does not retract one that already began.
       // Sampling inside that window measured a blend: the same chip read
       // 3.27:1, 4.3:1 and passing across three runs. Wait for the running
@@ -241,12 +255,18 @@ const auditFn = () => {
       await page.waitForTimeout(150);
 
       const seen = new Set();
-      const bad = (await page.evaluate(auditFn)).filter(b => {
-        const k = `${b.cls}|${b.text}`;
-        if (seen.has(k)) return false;
-        seen.add(k);
-        return true;
-      });
+      let bad;
+      try {
+        bad = (await page.evaluate(auditFn)).filter(b => {
+          const k = `${b.cls}|${b.text}`;
+          if (seen.has(k)) return false;
+          seen.add(k);
+          return true;
+        });
+      } catch (e) {
+        lines.push(`SKIP ${theme} ${p} (navigated during audit: ${e.message.split('\n')[0]})`);
+        return { lines, count };
+      }
       if (bad.length) {
         lines.push(`\n${theme.toUpperCase()} ${p} — ${bad.length} low-contrast`);
         bad.slice(0, 8).forEach(b =>

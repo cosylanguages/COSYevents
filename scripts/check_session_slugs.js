@@ -60,7 +60,7 @@ for (const level of LEVELS) {
 }
 
 if (failures.length) {
-  console.error(`❌ ${failures.length} session slug problem(s) across ${checked} sessions:\n`);
+  console.error(`✕ ${failures.length} session slug problem(s) across ${checked} sessions:\n`);
   for (const failure of failures) console.error(`  - ${failure}`);
   process.exit(1);
 }

@@ -5,7 +5,7 @@ breadcrumbs_current: Human Cloning
 club_tag: Debatable &amp; Relatable
 date: 10 July 2026
 theme_class: theme-debate-human-cloning
-decorator_icon: ⚖️
+decorator_icon: ⚖︎
 duration: 60 minutes
 languages: 🇬🇧 English
 level: Intermediate (B1)
@@ -16,7 +16,7 @@ debate_duel:
   core_dilemma: Therapeutic Medical Breakthroughs vs. Manipulating Human Genetic Individuality
   side_a: Cloning and embryo research offer the ultimate cure for degenerative disease.
   side_b: Duplicating human genetics violates organic human dignity and individuality.
-  thematic_symbol: 🧬 Genetic Double Helix vs. ⚖️ Scales of Ethics
+  thematic_symbol: ⌬ Genetic Double Helix vs. ⚖︎ Scales of Ethics
 vocabulary:
   - word: 'Cloning'
     definition: 'The process of producing genetically identical copies of an organism.'
@@ -56,14 +56,14 @@ warm_up:
 grammar_html: |-
     <div class="round-block grammar speaking-practice-block open" id="s-grammar">
   <div class="round-header speaking-practice-header" onclick="COSY.toggleRound('s-grammar')">
-  <span>🗣️ Speaking Practice : Human Cloning</span><span class="round-toggle">▲</span>
+  <span>❝ Speaking Practice : Human Cloning</span><span class="round-toggle">▲</span>
   </div>
   <div class="round-body speaking-practice-body" style="display:block;">
   <p class="round-instruction">Use the language in speech, not as a rule to analyse. Say your answer out loud, then make it longer.</p>
   <div class="speaking-task-grid">
-  <div class="speaking-task-card"><strong>🎯 First answer:</strong> <p>Talk for one minute about this topic. Give one example from your own life and explain why it matters to you.</p></div>
-  <div class="speaking-task-card"><strong>🔁 Partner round:</strong> <p>Ask your partner the same question. Listen for one interesting phrase, then answer again with one new detail, one example, and one reason.</p></div>
-  <div class="speaking-task-card"><strong>⚡ 30-second stretch:</strong> <p>Say three more sentences about your own life on this topic. Use the target language naturally, and keep going if you make a mistake.</p></div>
+  <div class="speaking-task-card"><strong>◎ First answer:</strong> <p>Talk for one minute about this topic. Give one example from your own life and explain why it matters to you.</p></div>
+  <div class="speaking-task-card"><strong>↻ Partner round:</strong> <p>Ask your partner the same question. Listen for one interesting phrase, then answer again with one new detail, one example, and one reason.</p></div>
+  <div class="speaking-task-card"><strong>↯ 30-second stretch:</strong> <p>Say three more sentences about your own life on this topic. Use the target language naturally, and keep going if you make a mistake.</p></div>
   </div>
   </div>
   </div>
@@ -95,12 +95,12 @@ round_1:
 lets_speak_together:
   title: Let's Speak Together
   note: |-
-    <p data-cms-id="p-8-c28396" class="round-note">Visual comparison: Medical benefits vs Ethical boundaries.</p>
+    <p class="round-note">Visual comparison: Medical benefits vs Ethical boundaries.</p>
     <div class="lst-grid" style="display:grid; grid-template-columns:1fr 1fr; gap:15px;">
     <div class="lst-item" style="text-align:center;"><span style="font-size:2.5rem;">🏥</span><div style="font-weight:600;">Therapeutic Lab Research (Healing)
     </div>
     </div>
-    <div class="lst-item" style="text-align:center;"><span style="font-size:2.5rem;">🔄</span><div style="font-weight:600;">Ethical boundaries</div></div>
+    <div class="lst-item" style="text-align:center;"><span style="font-size:2.5rem;">↺</span><div style="font-weight:600;">Ethical boundaries</div></div>
     </div>
 round_2:
   title: 'Round 2 : Disadvantages (A/B Ideas)'

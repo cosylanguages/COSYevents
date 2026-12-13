@@ -1,0 +1,408 @@
+/* ==========================================================================
+   Print layer: COSYevents as a printed programme, not a SaaS dashboard.
+   Loaded last so it can square the existing rounded components. Colour work
+   is scoped to light mode; dark mode keeps its own tokens.
+   ========================================================================== */
+:root {
+  --pl-paper: #faf7f2;
+  --pl-card: #fffdf8;
+  --pl-ink: #1c1917;
+  --pl-ink2: #44403c;
+  --pl-muted: #6f6862;
+  --pl-rule: #e2dacd;
+  --pl-strong: #292524;
+  --pl-accent: #0d6e66;
+  --pl-grain: url("data:image/svg+xml,%3Csvg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.8' numOctaves='2' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='.05'/%3E%3C/svg%3E");
+}
+
+html body {
+  background-color: var(--pl-paper) !important;
+  background-image: var(--pl-grain);
+}
+
+html .ev-hero {
+  background: none !important;
+}
+
+/* masthead eyebrow: a ruled label, not a pill */
+html .ev-eyebrow {
+  padding: 0 !important;
+  border-radius: 0 !important;
+  background: none !important;
+  color: var(--pl-accent) !important;
+  border-bottom: 2px solid var(--pl-accent);
+  letter-spacing: .16em !important;
+  font-size: .72rem !important;
+}
+
+/* hand-drawn underline under the italic word */
+.ev-title em {
+  padding-bottom: .08em;
+  background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 120 12'%3E%3Cpath d='M2 8q15-8 30 0t30 0t30 0t26 0' fill='none' stroke='%230d6e66' stroke-width='2.5' stroke-linecap='round'/%3E%3C/svg%3E") no-repeat left bottom / 100% .18em;
+}
+
+/* square every capsule */
+.ev-btn, .ev-chip, .ev-next-join, .ev-next-date, .ev-next-icon, .ev-next,
+.ev-next-item, .today-banner a, .tb-cta, .explore-card, .explore-card-icon,
+.calc-card, .calc-chip-item, .calc-tag, .calc-badge, .filter-btn, .nav-btn,
+.lang-chip, .type-pill, .club-reviews-nav-btn, .btn-primary, .btn-outline,
+.daily-spotlight-card, .event-card-item, .live-event-card,
+.club-review-card-inner {
+  border-radius: 3px !important;
+}
+
+html .ev-btn,
+html .ev-chip,
+html .ev-next,
+html .explore-card,
+html .calc-card,
+html .filter-btn,
+html .nav-btn,
+html .lang-chip,
+html .type-pill,
+html .btn-primary,
+html .btn-outline,
+html .daily-spotlight-card,
+html .event-card-item,
+html .live-event-card,
+html .club-review-card-inner {
+  border: 2px solid var(--pl-strong) !important;
+}
+
+html .ev-btn,
+html .ev-chip,
+html .ev-next,
+html .explore-card,
+html .calc-card,
+html .filter-btn,
+html .btn-primary,
+html .btn-outline,
+html .daily-spotlight-card,
+html .event-card-item,
+html .live-event-card,
+html .club-review-card-inner {
+  box-shadow: 3px 3px 0 rgba(28, 25, 23, .16) !important;
+}
+
+html .ev-btn-primary {
+  background: var(--pl-ink) !important;
+  color: var(--pl-paper) !important;
+}
+html .ev-btn-secondary {
+  background: var(--pl-card) !important;
+  color: var(--pl-ink) !important;
+}
+.ev-btn:hover, .ev-chip:hover, .explore-card:hover, .filter-btn:hover {
+  transform: translate(-1px, -1px);
+}
+
+html .ev-chip {
+  padding: .3rem .6rem !important;
+  background: var(--pl-card) !important;
+  color: var(--pl-ink2) !important;
+  font-size: .72rem !important;
+  letter-spacing: .08em;
+  text-transform: uppercase;
+}
+
+html .ev-next::before { display: none !important; }
+html .ev-next-item {
+  border: 2px solid var(--pl-strong) !important;
+  border-left: 6px solid var(--pl-accent) !important;
+}
+html .ev-next-icon {
+  background: var(--pl-paper) !important;
+  border: 2px solid var(--pl-strong);
+  color: var(--pl-accent);
+}
+html .ev-next-join {
+  background: var(--pl-ink) !important;
+  border: 2px solid var(--pl-strong);
+  color: var(--pl-paper) !important;
+}
+.ev-brand img { border-radius: 2px !important; }
+
+/* the daily wheel banner is an inline gradient: flatten it */
+html .today-banner a {
+  background: var(--pl-ink) !important;
+  border: 2px solid var(--pl-strong);
+  box-shadow: 4px 4px 0 rgba(28, 25, 23, .18);
+}
+html .today-banner .tb-cta {
+  border: 2px solid var(--pl-paper);
+  background: transparent !important;
+  border-radius: 2px !important;
+}
+
+/* cards and shelves */
+html .explore-card { background: var(--pl-card) !important; }
+html .explore-card-icon {
+  color: var(--pl-accent) !important;
+}
+html .calc-card:not([style*="background"]) { background: var(--pl-card) !important; }
+html .calc-card[style*="linear-gradient"] {
+  background: var(--pl-ink) !important;
+  color: var(--pl-paper) !important;
+}
+#quiz-result-box { border-radius: 3px !important; }
+html .calc-tag,
+html .calc-badge {
+  border: 2px solid var(--pl-strong);
+  background: var(--pl-paper) !important;
+  color: var(--pl-ink) !important;
+}
+html .calc-card[style*="background"] .calc-tag,
+html .calc-result-box .calc-tag {
+  background: transparent !important;
+  color: var(--pl-paper) !important;
+  border-color: rgba(255, 255, 255, .5);
+}
+html .filter-btn {
+  background: var(--pl-card) !important;
+  color: var(--pl-ink) !important;
+}
+html .filter-btn.active {
+  background: var(--pl-ink) !important;
+  color: var(--pl-paper) !important;
+}
+html .section-title {
+  border-bottom: 3px double var(--pl-strong);
+  padding-bottom: .4rem;
+  font-family: 'Fraunces', Georgia, serif !important;
+  color: var(--pl-ink) !important;
+  letter-spacing: 0 !important;
+}
+html .day-cell { border-radius: 2px !important; }
+
+/* reviews */
+html .club-review-card-inner { background: var(--pl-card) !important; }
+html .club-reviews-nav-btn {
+  border: 2px solid var(--pl-strong) !important;
+  background: var(--pl-card) !important;
+  color: var(--pl-ink) !important;
+}
+
+@media print {
+  body { background: #fff !important; }
+  .ev-hero, .ev-next, .explore-card, .calc-card, .daily-spotlight-card {
+    box-shadow: none !important;
+  }
+}
+
+/* capacity dot instead of an emoji traffic light */
+.seat-dot {
+  display: inline-block;
+  width: .6em;
+  height: .6em;
+  margin-right: .35em;
+  border-radius: 50%;
+  background: currentColor;
+  vertical-align: middle;
+}
+
+/* calendar as a ruled table */
+html .calendar-grid-container {
+  border: 2px solid var(--pl-strong) !important;
+  border-radius: 3px !important;
+  box-shadow: 4px 4px 0 rgba(28, 25, 23, .16);
+}
+html .calendar-weekdays,
+html .calendar-days-grid { border-radius: 0 !important; }
+html .day-cell { border-color: var(--pl-rule) !important; }
+
+/* hub/club mastheads: paper instead of a teal gradient */
+html .hub-header {
+  background: var(--pl-paper) !important;
+  color: var(--pl-ink) !important;
+  border-bottom: 3px double var(--pl-strong);
+}
+html .hub-brand { color: var(--pl-accent) !important; }
+html .hub-title { color: var(--pl-ink) !important; }
+html .hub-subtitle { color: var(--pl-ink2) !important; }
+html .hub-nav-link {
+  border: 2px solid var(--pl-strong) !important;
+  border-radius: 2px !important;
+  background: var(--pl-card) !important;
+  color: var(--pl-ink) !important;
+  box-shadow: 2px 2px 0 rgba(28, 25, 23, .16);
+  font-size: .72rem !important;
+  letter-spacing: .08em;
+  text-transform: uppercase;
+  font-weight: 800;
+}
+html .hub-nav-link:hover {
+  background: var(--pl-ink) !important;
+  color: var(--pl-paper) !important;
+}
+
+/* daily culture pulse: a printed index card */
+html .daily-spotlights-container {
+  background: var(--pl-paper) !important;
+  border: 2px solid var(--pl-ink) !important;
+  border-radius: 3px !important;
+  box-shadow: 6px 6px 0 rgba(28, 25, 23, .14) !important;
+}
+html .daily-spotlight-card {
+  background: var(--pl-card) !important;
+  border: 2px solid var(--pl-ink) !important;
+  border-radius: 3px !important;
+  box-shadow: 4px 4px 0 rgba(28, 25, 23, .12) !important;
+}
+html .daily-spotlights-date-badge {
+  background: #f2ece0 !important;
+  border: 1px solid var(--pl-ink) !important;
+  border-radius: 2px !important;
+  color: var(--pl-ink) !important;
+}
+html .spotlight-badge,
+html .spotlight-year-badge {
+  border-radius: 2px !important;
+}
+
+/* The paper theme repaints the review card light, so the white carousel ink
+   from club-reviews.css has to move to paper ink on every child. */
+html .club-review-card-inner { color: var(--pl-ink) !important; }
+html .club-review-card-inner .club-review-author,
+html .club-review-card-inner .club-review-text { color: var(--pl-ink) !important; }
+html .club-review-card-inner .club-review-club,
+html .club-review-card-inner .club-review-date,
+html .club-review-card-inner .club-review-counter,
+html .club-review-card-inner .club-review-quote { color: var(--pl-muted) !important; }
+html .club-review-card-inner .club-review-level {
+  background: var(--pl-rule) !important;
+  color: var(--pl-ink) !important;
+}
+html .club-review-card-inner .club-review-divider { background: var(--pl-rule) !important; }
+
+/* floating music control: a small printed tab, not a teal pill */
+html .cosy-club-music-btn {
+  border-radius: 2px !important;
+  border: 2px solid var(--pl-strong) !important;
+  background: var(--pl-card) !important;
+  color: var(--pl-ink) !important;
+  box-shadow: 3px 3px 0 var(--pl-strong) !important;
+  font-family: 'Fraunces', Georgia, serif !important;
+  font-weight: 600 !important;
+}
+
+/* emoji-free templates leave empty icon slots; collapse them */
+.session-decorator-icon:empty, .mn-icon:empty, .game-ev-icon:empty { display: none !important; }
+
+/* empty slots left by emoji-free directory icons */
+.sd-search-icon:empty, .sd-empty-icon:empty, .sd-structure-tag span:empty { display: none !important; }
+
+/* ecosystem strip: print tab, no pill, no empty icon slots */
+html .cosy-global-ecosystem {
+  border-radius: 2px !important;
+  border: 2px solid var(--pl-strong) !important;
+  background: var(--pl-card) !important;
+  color: var(--pl-ink) !important;
+  box-shadow: 3px 3px 0 var(--pl-strong) !important;
+  font-family: 'Fraunces', Georgia, serif !important;
+}
+.cosy-eco-card-icon:empty, .cosy-eco-card-lock:empty, .cosy-global-link-icon:empty { display: none !important; }
+
+/* floating session controls: printed tabs */
+html .edv-phrases-fab,
+html [data-ecosystem-trigger] {
+  border-radius: 2px !important;
+  border: 2px solid var(--pl-strong) !important;
+  background: var(--pl-card) !important;
+  color: var(--pl-ink) !important;
+  box-shadow: 3px 3px 0 var(--pl-strong) !important;
+  font-family: 'Fraunces', Georgia, serif !important;
+  font-weight: 600 !important;
+}
+
+
+/* hand-drawn conversation doodle: two voices and a cup */
+:root { --cosy-doodle-conversation: url("data:image/svg+xml,%3Csvg%20xmlns%3D'http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg'%20viewBox%3D'0%200%20260%20180'%20fill%3D'none'%20stroke%3D'%231c1917'%20stroke-width%3D'3'%20stroke-linecap%3D'round'%20stroke-linejoin%3D'round'%3E%3Cpath%20d%3D'M18%2020h142v78H84l-26%2024V98H18z'%2F%3E%3Cpath%20d%3D'M120%2064h124v64h-54l-22%2022v-22h-48z'%2F%3E%3Cpath%20d%3D'M38%2044h88M38%2062h62'%2F%3E%3Cpath%20d%3D'M140%2086h72M140%20104h48'%2F%3E%3Cpath%20d%3D'M48%20138h34v18a17%2017%200%200%201-34%200z'%2F%3E%3Cpath%20d%3D'M82%20144h8a7%207%200%200%201%200%2014h-8'%2F%3E%3Cpath%20d%3D'M58%20130c-5-8%205-12%200-20M72%20130c-5-8%205-12%200-20'%2F%3E%3Cpath%20d%3D'M218%2022l4%2012%2012%204-12%204-4%2012-4-12-12-4%2012-4z'%2F%3E%3C%2Fsvg%3E"); }
+.ev-hero-copy { position: relative; }
+.ev-hero-copy::after {
+  content: "";
+  position: absolute;
+  top: -10px;
+  right: -60px;
+  width: 280px;
+  height: 196px;
+  background: var(--cosy-doodle-conversation) no-repeat center / contain;
+  opacity: 0.09;
+  pointer-events: none;
+  z-index: 0;
+}
+.ev-hero-copy > * { position: relative; z-index: 1; }
+@media (max-width: 900px) {
+  .ev-hero-copy::after { display: none; }
+}
+
+
+/* hand-drawn squiggle after section headings */
+:root { --cosy-doodle-squiggle: url("data:image/svg+xml,%3Csvg%20xmlns%3D'http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg'%20viewBox%3D'0%200%20120%2024'%20fill%3D'none'%20stroke%3D'%23000'%20stroke-width%3D'4'%20stroke-linecap%3D'round'%3E%3Cpath%20d%3D'M6%2014c10-10%2018%208%2028%200s18%208%2028%200%2018%208%2028%200%2014%202%2020-2'%2F%3E%3C%2Fsvg%3E"); }
+.section-title::after,
+.calc-title::after,
+.month-title::after,
+.daily-spotlights-heading::after {
+  content: "";
+  display: inline-block;
+  width: 2.2em;
+  height: 0.38em;
+  margin-left: 0.35em;
+  vertical-align: 0.08em;
+  background: currentColor;
+  opacity: 0.55;
+  -webkit-mask: var(--cosy-doodle-squiggle) no-repeat center / contain;
+  mask: var(--cosy-doodle-squiggle) no-repeat center / contain;
+}
+
+
+/* small hand-drawn marks in the corners of event cards */
+:root { --cosy-doodle-star: url("data:image/svg+xml,%3Csvg%20xmlns%3D'http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg'%20viewBox%3D'0%200%2040%2040'%20fill%3D'none'%20stroke%3D'%23000'%20stroke-width%3D'3'%20stroke-linecap%3D'round'%20stroke-linejoin%3D'round'%3E%3Cpath%20d%3D'M20%204l4%2012%2013%201-10%208%203%2013-10-7-10%207%203-13-10-8%2013-1z'%2F%3E%3C%2Fsvg%3E");
+--cosy-doodle-ticket: url("data:image/svg+xml,%3Csvg%20xmlns%3D'http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg'%20viewBox%3D'0%200%2080%2040'%20fill%3D'none'%20stroke%3D'%23000'%20stroke-width%3D'3'%20stroke-linecap%3D'round'%20stroke-linejoin%3D'round'%3E%3Cpath%20d%3D'M6%208h68v8a6%206%200%200%200%200%208v8H6v-8a6%206%200%200%200%200-8z%20M58%208v24%20M16%2016h30M16%2024h20'%2F%3E%3C%2Fsvg%3E"); }
+.explore-card,
+.event-card-item { position: relative; }
+.explore-card::after,
+.event-card-item::after {
+  content: "";
+  position: absolute;
+  right: 12px;
+  bottom: 12px;
+  width: 22px;
+  height: 22px;
+  background: var(--cosy-event-accent-ink, #087a80);
+  opacity: 0.18;
+  pointer-events: none;
+  -webkit-mask: var(--cosy-doodle-star) no-repeat center / contain;
+  mask: var(--cosy-doodle-star) no-repeat center / contain;
+}
+.event-card-item::after {
+  background: var(--cosy-color-ink, #1c1917);
+  opacity: 0.12;
+  -webkit-mask-image: var(--cosy-doodle-ticket);
+  mask-image: var(--cosy-doodle-ticket);
+}
+
+
+/* hand-drawn envelope in the footer and ink marks on club headings */
+.hub-title::after {
+  content: "";
+  display: inline-block;
+  width: 2.2em;
+  height: 0.38em;
+  margin-left: 0.35em;
+  vertical-align: 0.08em;
+  background: currentColor;
+  opacity: 0.55;
+  -webkit-mask: var(--cosy-doodle-squiggle) no-repeat center / contain;
+  mask: var(--cosy-doodle-squiggle) no-repeat center / contain;
+}
+.club-hero h1::after {
+  content: "";
+  display: block;
+  width: 3.2em;
+  height: 0.28em;
+  margin-top: 0.18em;
+  background: currentColor;
+  opacity: 0.5;
+  -webkit-mask: var(--cosy-doodle-squiggle) no-repeat center / contain;
+  mask: var(--cosy-doodle-squiggle) no-repeat center / contain;
+}

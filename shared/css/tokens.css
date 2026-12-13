@@ -14,6 +14,15 @@
 
 @import url("../vendor/cosylanguages/css/fonts.css");
 @import url("./product-fonts.css");
+@import url("./cosy-icons.css?v=20261212-2");
 @import url("../vendor/cosylanguages/shared/css/tokens.css");
-@import url("./product-tokens.css");
+@import url("./product-tokens.css?v=20261212-18");
 @import url("./skip-link.css");
+@import url("./editorial.css?v=20261211-7");
+@import url("./section-rail.css");
+
+/* Light-only policy: dark mode removed; hide now-inert theme toggles. */
+#cosy-theme-toggle, .cosy-theme-toggle-btn, .cosy-theme-fab, #theme-btn,
+[data-cosy-theme-toggle], .cg-theme-btn, .dh-theme-btn, .ex-theme-btn,
+.st-theme-btn, .vd-theme-btn, #bn-theme, .theme-toggle, #themeToggle,
+[data-theme-toggle], .theme-switch { display: none !important; }

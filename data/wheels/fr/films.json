@@ -1,0 +1,761 @@
+{
+  "id": "films",
+  "version": 1,
+  "title": "Films et séries",
+  "subtitle": "Parler d'un film comme si les autres ne l'avaient pas vu",
+  "lang": "fr",
+  "bands": [
+    "a1",
+    "a2",
+    "b1-b2",
+    "c1-c2"
+  ],
+  "task": {
+    "prep_seconds": 300,
+    "speak_seconds": 300,
+    "output": "spoken"
+  },
+  "rules": {
+    "research_allowed": true,
+    "ai_allowed": false
+  },
+  "prompts": [
+    {
+      "band": "a1",
+      "prompt": "Un film que vous aimez.",
+      "follow_ups": [
+        "Avec qui le regardes-tu ?"
+      ],
+      "structures": [
+        "présent simple"
+      ],
+      "vocabulary": [
+        "cinéma",
+        "amour",
+        "histoire"
+      ],
+      "id": "fr:wheel-films:a1:01",
+      "lang": "fr"
+    },
+    {
+      "band": "a1",
+      "prompt": "Un film drôle.",
+      "follow_ups": [
+        "Quelle est la partie la plus drôle ?"
+      ],
+      "structures": [
+        "présent simple",
+        "superlatifs"
+      ],
+      "vocabulary": [
+        "drôle",
+        "rire",
+        "scène"
+      ],
+      "id": "fr:wheel-films:a1:02",
+      "lang": "fr"
+    },
+    {
+      "band": "a1",
+      "prompt": "Un film pour les enfants.",
+      "follow_ups": [
+        "L'avez-vous regardé étant enfant ?"
+      ],
+      "structures": [
+        "passé simple"
+      ],
+      "vocabulary": [
+        "enfant",
+        "dessin animé",
+        "famille"
+      ],
+      "id": "fr:wheel-films:a1:03",
+      "lang": "fr"
+    },
+    {
+      "band": "a1",
+      "prompt": "Un film avec des animaux.",
+      "follow_ups": [
+        "Quel animal est le meilleur ?"
+      ],
+      "structures": [
+        "présent simple",
+        "mots d'animaux"
+      ],
+      "vocabulary": [
+        "animal",
+        "chien",
+        "sauvage"
+      ],
+      "id": "fr:wheel-films:a1:04",
+      "lang": "fr"
+    },
+    {
+      "band": "a1",
+      "prompt": "Un film que vous avez vu plusieurs fois.",
+      "follow_ups": [
+        "Combien de fois ?"
+      ],
+      "structures": [
+        "présent parfait",
+        "fréquence"
+      ],
+      "vocabulary": [
+        "encore une fois",
+        "préféré",
+        "répéter"
+      ],
+      "id": "fr:wheel-films:a1:05",
+      "lang": "fr"
+    },
+    {
+      "band": "a1",
+      "prompt": "Un film qui a fait pleurer.",
+      "follow_ups": [
+        "Pourquoi ça t'a fait pleurer ?"
+      ],
+      "structures": [
+        "passé simple",
+        "parce que"
+      ],
+      "vocabulary": [
+        "pleurer",
+        "triste",
+        "fin"
+      ],
+      "id": "fr:wheel-films:a1:06",
+      "lang": "fr"
+    },
+    {
+      "band": "a1",
+      "prompt": "Un film que vous n'avez pas aimé.",
+      "follow_ups": [
+        "Pourquoi pas?"
+      ],
+      "structures": [
+        "passé simple",
+        "points négatifs"
+      ],
+      "vocabulary": [
+        "ennuyeux",
+        "lent",
+        "mauvais"
+      ],
+      "id": "fr:wheel-films:a1:07",
+      "lang": "fr"
+    },
+    {
+      "band": "a1",
+      "prompt": "Un film avec une fin heureuse.",
+      "follow_ups": [
+        "Que se passe-t-il à la fin ?"
+      ],
+      "structures": [
+        "présent simple",
+        "mots d'histoire"
+      ],
+      "vocabulary": [
+        "fin",
+        "heureux",
+        "mariage"
+      ],
+      "id": "fr:wheel-films:a1:08",
+      "lang": "fr"
+    },
+    {
+      "band": "a1",
+      "prompt": "Un film sur une famille.",
+      "follow_ups": [
+        "Est-ce que ta famille est comme ça ?"
+      ],
+      "structures": [
+        "présent simple",
+        "mots de famille"
+      ],
+      "vocabulary": [
+        "famille",
+        "maison",
+        "ensemble"
+      ],
+      "id": "fr:wheel-films:a1:09",
+      "lang": "fr"
+    },
+    {
+      "band": "a1",
+      "prompt": "Un film que vous voulez voir ce soir.",
+      "follow_ups": [
+        "Avec qui vas-tu le regarder ?"
+      ],
+      "structures": [
+        "veux",
+        "avenir"
+      ],
+      "vocabulary": [
+        "ce soir",
+        "choisir",
+        "regarder"
+      ],
+      "id": "fr:wheel-films:a1:10",
+      "lang": "fr"
+    },
+    {
+      "band": "a2",
+      "prompt": "Un film qui vous a surpris.",
+      "follow_ups": [
+        "À quoi vous attendiez-vous ?",
+        "Voudriez-vous le revoir ?"
+      ],
+      "structures": [
+        "passé simple",
+        "attentes"
+      ],
+      "vocabulary": [
+        "surprise",
+        "torsion",
+        "s'attendre"
+      ],
+      "id": "fr:wheel-films:a2:11",
+      "lang": "fr"
+    },
+    {
+      "band": "a2",
+      "prompt": "Un film avec une superbe bande-son.",
+      "follow_ups": [
+        "Peux-tu fredonner la musique ?"
+      ],
+      "structures": [
+        "présent simple",
+        "les adjectifs"
+      ],
+      "vocabulary": [
+        "musique",
+        "du son",
+        "chanson"
+      ],
+      "id": "fr:wheel-films:a2:12",
+      "lang": "fr"
+    },
+    {
+      "band": "a2",
+      "prompt": "Un film de votre pays.",
+      "follow_ups": [
+        "Est-ce célèbre à l’étranger ?"
+      ],
+      "structures": [
+        "présent simple",
+        "passif"
+      ],
+      "vocabulary": [
+        "pays",
+        "célèbre",
+        "cinéma"
+      ],
+      "id": "fr:wheel-films:a2:13",
+      "lang": "fr"
+    },
+    {
+      "band": "a2",
+      "prompt": "Un film qui vous a fait peur.",
+      "follow_ups": [
+        "Vous aimez les films d'horreur ?"
+      ],
+      "structures": [
+        "passé simple",
+        "présent simple"
+      ],
+      "vocabulary": [
+        "effrayant",
+        "peur",
+        "nuit"
+      ],
+      "id": "fr:wheel-films:a2:14",
+      "lang": "fr"
+    },
+    {
+      "band": "a2",
+      "prompt": "Un film que vous recommanderiez à un ami.",
+      "follow_ups": [
+        "Qui ne devrait pas le regarder ?"
+      ],
+      "structures": [
+        "serait",
+        "recommander"
+      ],
+      "vocabulary": [
+        "recommander",
+        "public",
+        "parfait"
+      ],
+      "id": "fr:wheel-films:a2:15",
+      "lang": "fr"
+    },
+    {
+      "band": "a2",
+      "prompt": "Un film meilleur que le livre.",
+      "follow_ups": [
+        "Avez-vous lu le livre en premier ?"
+      ],
+      "structures": [
+        "comparatifs",
+        "passé simple"
+      ],
+      "vocabulary": [
+        "livre",
+        "adapter",
+        "mieux"
+      ],
+      "id": "fr:wheel-films:a2:16",
+      "lang": "fr"
+    },
+    {
+      "band": "a2",
+      "prompt": "Un film dans lequel on s'est endormi.",
+      "follow_ups": [
+        "Pourquoi étais-tu fatigué ?"
+      ],
+      "structures": [
+        "passé continu",
+        "parce que"
+      ],
+      "vocabulary": [
+        "dormir",
+        "ennuyeux",
+        "longtemps"
+      ],
+      "id": "fr:wheel-films:a2:17",
+      "lang": "fr"
+    },
+    {
+      "band": "a2",
+      "prompt": "Un film sur un voyage.",
+      "follow_ups": [
+        "Où aimerais-tu aller ?"
+      ],
+      "structures": [
+        "présent simple",
+        "serait"
+      ],
+      "vocabulary": [
+        "voyage",
+        "voyage",
+        "route"
+      ],
+      "id": "fr:wheel-films:a2:18",
+      "lang": "fr"
+    },
+    {
+      "band": "a2",
+      "prompt": "Un film avec un twist.",
+      "follow_ups": [
+        "L'avez-vous deviné ?"
+      ],
+      "structures": [
+        "passé simple",
+        "des questions"
+      ],
+      "vocabulary": [
+        "torsion",
+        "devine",
+        "fin"
+      ],
+      "id": "fr:wheel-films:a2:19",
+      "lang": "fr"
+    },
+    {
+      "band": "a2",
+      "prompt": "Un film que vous avez regardé à cause de la bande-annonce.",
+      "follow_ups": [
+        "La bande-annonce était-elle meilleure ?"
+      ],
+      "structures": [
+        "passé simple",
+        "comparatifs"
+      ],
+      "vocabulary": [
+        "bande annonce",
+        "annonce",
+        "s'attendre"
+      ],
+      "id": "fr:wheel-films:a2:20",
+      "lang": "fr"
+    },
+    {
+      "band": "b1-b2",
+      "prompt": "Un film qui vous a fait changer d'avis sur quelque chose.",
+      "follow_ups": [
+        "Qu'est-ce que tu croyais avant ?",
+        "Qu'est-ce qui vous a convaincu ?"
+      ],
+      "structures": [
+        "plus-que-parfait",
+        "cause et effet"
+      ],
+      "vocabulary": [
+        "changement",
+        "point de vue",
+        "convaincre"
+      ],
+      "id": "fr:wheel-films:b1-b2:21",
+      "lang": "fr"
+    },
+    {
+      "band": "b1-b2",
+      "prompt": "Un méchant vous avez compris.",
+      "follow_ups": [
+        "La compréhension les excuse-t-elle ?",
+        "Qu’est-ce qui les a rendus crédibles ?"
+      ],
+      "structures": [
+        "clauses relatives",
+        "concession"
+      ],
+      "vocabulary": [
+        "méchant",
+        "motif",
+        "sympathie"
+      ],
+      "id": "fr:wheel-films:b1-b2:22",
+      "lang": "fr"
+    },
+    {
+      "band": "b1-b2",
+      "prompt": "Une fin qui a divisé les gens.",
+      "follow_ups": [
+        "De quel côté étiez-vous ?",
+        "Qu'auriez-vous changé ?"
+      ],
+      "structures": [
+        "conditions",
+        "contraste"
+      ],
+      "vocabulary": [
+        "fin",
+        "diviser",
+        "ambigu"
+      ],
+      "id": "fr:wheel-films:b1-b2:23",
+      "lang": "fr"
+    },
+    {
+      "band": "b1-b2",
+      "prompt": "Un remake qui a fonctionné, ou qui a échoué.",
+      "follow_ups": [
+        "Qu’a-t-il gardé et qu’a-t-il perdu ?"
+      ],
+      "structures": [
+        "comparatifs",
+        "passif"
+      ],
+      "vocabulary": [
+        "refaire",
+        "originale",
+        "fidèle"
+      ],
+      "id": "fr:wheel-films:b1-b2:24",
+      "lang": "fr"
+    },
+    {
+      "band": "b1-b2",
+      "prompt": "Un film qui capture une ville.",
+      "follow_ups": [
+        "Quelle scène montre le mieux la ville ?",
+        "Votre ville a-t-elle ce film ?"
+      ],
+      "structures": [
+        "présent simple",
+        "langage sensoriel"
+      ],
+      "vocabulary": [
+        "ville",
+        "ambiance",
+        "rue"
+      ],
+      "id": "fr:wheel-films:b1-b2:25",
+      "lang": "fr"
+    },
+    {
+      "band": "b1-b2",
+      "prompt": "Un documentaire qui vous a marqué.",
+      "follow_ups": [
+        "Qu’est-ce que cela a changé chez vous ?",
+        "Était-ce juste envers ses sujets ?"
+      ],
+      "structures": [
+        "présent parfait",
+        "passif"
+      ],
+      "vocabulary": [
+        "documentaire",
+        "preuve",
+        "sujet"
+      ],
+      "id": "fr:wheel-films:b1-b2:26",
+      "lang": "fr"
+    },
+    {
+      "band": "b1-b2",
+      "prompt": "Un film meilleur dans sa langue originale.",
+      "follow_ups": [
+        "Que perdent les sous-titres ?"
+      ],
+      "structures": [
+        "passif",
+        "comparatifs"
+      ],
+      "vocabulary": [
+        "originale",
+        "sous-titres",
+        "voix"
+      ],
+      "id": "fr:wheel-films:b1-b2:27",
+      "lang": "fr"
+    },
+    {
+      "band": "b1-b2",
+      "prompt": "Un film que vous avez adoré étant adolescent et que vous avez revu.",
+      "follow_ups": [
+        "Est-ce que ça a tenu ?",
+        "Qu’est-ce qui t’a manqué la première fois ?"
+      ],
+      "structures": [
+        "utilisé pour",
+        "passé simple"
+      ],
+      "vocabulary": [
+        "adolescent",
+        "revoir",
+        "nostalgie"
+      ],
+      "id": "fr:wheel-films:b1-b2:28",
+      "lang": "fr"
+    },
+    {
+      "band": "b1-b2",
+      "prompt": "Un film qui utilise bien le silence.",
+      "follow_ups": [
+        "Quelle scène n'a pas de musique ?",
+        "A quoi sert le silence ?"
+      ],
+      "structures": [
+        "présent simple",
+        "cause et effet"
+      ],
+      "vocabulary": [
+        "silence",
+        "tension",
+        "scène"
+      ],
+      "id": "fr:wheel-films:b1-b2:29",
+      "lang": "fr"
+    },
+    {
+      "band": "b1-b2",
+      "prompt": "Un film qui a été mal interprété.",
+      "follow_ups": [
+        "Qui aurait dû jouer le rôle ?",
+        "Le casting fait-il ou défait-il un film ?"
+      ],
+      "structures": [
+        "conditions",
+        "modaux"
+      ],
+      "vocabulary": [
+        "jeter",
+        "acteur",
+        "erreur de diffusion"
+      ],
+      "id": "fr:wheel-films:b1-b2:30",
+      "lang": "fr"
+    },
+    {
+      "band": "c1-c2",
+      "prompt": "Un film dont vous lisez différemment la politique maintenant.",
+      "follow_ups": [
+        "Qu'est-ce qui a changé : le film ou vous ?",
+        "Est-ce que ça marche toujours ?"
+      ],
+      "structures": [
+        "plus-que-parfait",
+        "concession"
+      ],
+      "vocabulary": [
+        "politique",
+        "révision",
+        "contexte"
+      ],
+      "id": "fr:wheel-films:c1-c2:31",
+      "lang": "fr"
+    },
+    {
+      "band": "c1-c2",
+      "prompt": "Un film qui manipule son public et le sait.",
+      "follow_ups": [
+        "Où montre-t-il sa main ?",
+        "La manipulation est-elle toujours une faute ?"
+      ],
+      "structures": [
+        "questions rhétoriques",
+        "nominalisation"
+      ],
+      "vocabulary": [
+        "manipuler",
+        "score",
+        "cadrage"
+      ],
+      "id": "fr:wheel-films:c1-c2:32",
+      "lang": "fr"
+    },
+    {
+      "band": "c1-c2",
+      "prompt": "Une adaptation qui améliore sa source.",
+      "follow_ups": [
+        "Qu’est-ce que le livre a fait de mieux ?",
+        "Qu'est-ce que le cinéma apporte ?"
+      ],
+      "structures": [
+        "comparatifs",
+        "passif"
+      ],
+      "vocabulary": [
+        "adapter",
+        "source",
+        "moyen"
+      ],
+      "id": "fr:wheel-films:c1-c2:33",
+      "lang": "fr"
+    },
+    {
+      "band": "c1-c2",
+      "prompt": "Un film qui échoue dans ses tentatives et qui vaut quand même la peine d’être vu.",
+      "follow_ups": [
+        "Que révèle l’échec ?",
+        "Le recommanderiez-vous ?"
+      ],
+      "structures": [
+        "concession",
+        "conditions"
+      ],
+      "vocabulary": [
+        "ambition",
+        "échec",
+        "imparfait"
+      ],
+      "id": "fr:wheel-films:c1-c2:34",
+      "lang": "fr"
+    },
+    {
+      "band": "c1-c2",
+      "prompt": "Un film sur la mémoire.",
+      "follow_ups": [
+        "Comment la forme reflète-t-elle l’oubli ?",
+        "Quelle scène vous ment ?"
+      ],
+      "structures": [
+        "présent simple",
+        "métaphore"
+      ],
+      "vocabulary": [
+        "mémoire",
+        "peu fiable",
+        "formulaire"
+      ],
+      "id": "fr:wheel-films:c1-c2:35",
+      "lang": "fr"
+    },
+    {
+      "band": "c1-c2",
+      "prompt": "Un film où la forme est l'argument.",
+      "follow_ups": [
+        "Que perdrait-on dans un roman ?",
+        "Quelle technique porte le sens ?"
+      ],
+      "structures": [
+        "passif",
+        "nominalisation"
+      ],
+      "vocabulary": [
+        "formulaire",
+        "structures",
+        "argument"
+      ],
+      "id": "fr:wheel-films:c1-c2:36",
+      "lang": "fr"
+    },
+    {
+      "band": "c1-c2",
+      "prompt": "Un film qui ne pourrait pas être réalisé aujourd'hui.",
+      "follow_ups": [
+        "Qu’est-ce qui a changé : l’argent, le goût ou la politique ?",
+        "Faut-il le refaire ?"
+      ],
+      "structures": [
+        "passif",
+        "modaux"
+      ],
+      "vocabulary": [
+        "censurer",
+        "budget",
+        "goûter"
+      ],
+      "id": "fr:wheel-films:c1-c2:37",
+      "lang": "fr"
+    },
+    {
+      "band": "c1-c2",
+      "prompt": "Un film dont les sous-titres le trahissent.",
+      "follow_ups": [
+        "Quelle ligne a été mal traduite ?",
+        "Une traduction peut-elle être fidèle et fausse ?"
+      ],
+      "structures": [
+        "passif",
+        "contraste"
+      ],
+      "vocabulary": [
+        "sous-titre",
+        "traduction",
+        "trahir"
+      ],
+      "id": "fr:wheel-films:c1-c2:38",
+      "lang": "fr"
+    },
+    {
+      "band": "c1-c2",
+      "prompt": "Un film sur le travail.",
+      "follow_ups": [
+        "Est-ce que cela romantise le travail ?",
+        "Que laisse-t-il de côté ?"
+      ],
+      "structures": [
+        "présent simple",
+        "nominalisation"
+      ],
+      "vocabulary": [
+        "travail",
+        "classe",
+        "changement"
+      ],
+      "id": "fr:wheel-films:c1-c2:39",
+      "lang": "fr"
+    },
+    {
+      "band": "c1-c2",
+      "prompt": "Un film qu'on défendrait contre le consensus.",
+      "follow_ups": [
+        "Pourquoi cela échoue-t-il pour les autres ?",
+        "Que leur manque-t-il ?"
+      ],
+      "structures": [
+        "conditions",
+        "couverture"
+      ],
+      "vocabulary": [
+        "consensus",
+        "défendre",
+        "mal lu"
+      ],
+      "id": "fr:wheel-films:c1-c2:40",
+      "lang": "fr"
+    }
+  ]
+}

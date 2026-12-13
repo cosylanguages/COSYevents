@@ -5,7 +5,7 @@ breadcrumbs_current: Music vs Songs (Intermediate)
 club_tag: Debatable &amp; Relatable
 date: 10 March 2027
 theme_class: theme-debate-music-songs
-decorator_icon: 🎙️
+decorator_icon: ◉
 duration: 60 minutes
 languages: 🇬🇧 English
 level: Intermediate (B1)

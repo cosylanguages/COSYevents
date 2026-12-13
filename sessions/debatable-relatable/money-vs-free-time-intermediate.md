@@ -56,14 +56,14 @@ warm_up:
 grammar_html: |-
     <div class="round-block grammar speaking-practice-block open" id="s-grammar">
   <div class="round-header speaking-practice-header" onclick="COSY.toggleRound('s-grammar')">
-  <span>🗣️ Speaking Practice : Adding Emphasis</span><span class="round-toggle">▲</span>
+  <span>❝ Speaking Practice : Adding Emphasis</span><span class="round-toggle">▲</span>
   </div>
   <div class="round-body speaking-practice-body" style="display:block;">
   <p class="round-instruction">Use the language in speech, not as a rule to analyse. Say your answer out loud, then make it longer.</p>
   <div class="speaking-task-grid">
-  <div class="speaking-task-card"><strong>🎯 First answer:</strong> <p>Discuss your current schedule. Use focus adverbs to explain whether you are solely focused on work or simply prioritizing leisure.</p></div>
-  <div class="speaking-task-card"><strong>🔁 Partner round:</strong> <p>Ask your partner the same question. Listen for one interesting phrase, then answer again with one new detail, one example, and one reason.</p></div>
-  <div class="speaking-task-card"><strong>⚡ 30-second stretch:</strong> <p>Say three more sentences about your own life on this topic. Use the target language naturally, and keep going if you make a mistake.</p></div>
+  <div class="speaking-task-card"><strong>◎ First answer:</strong> <p>Discuss your current schedule. Use focus adverbs to explain whether you are solely focused on work or simply prioritizing leisure.</p></div>
+  <div class="speaking-task-card"><strong>↻ Partner round:</strong> <p>Ask your partner the same question. Listen for one interesting phrase, then answer again with one new detail, one example, and one reason.</p></div>
+  <div class="speaking-task-card"><strong>↯ 30-second stretch:</strong> <p>Say three more sentences about your own life on this topic. Use the target language naturally, and keep going if you make a mistake.</p></div>
   </div>
   </div>
   </div>
@@ -95,12 +95,12 @@ round_1:
 lets_speak_together:
   title: 'Let''s Speak Together : The Lifestyle Balance'
   note: |-
-    <p data-cms-id="p-10-d747f0" class="round-note">Visual comparison: High-powered boardroom vs Peaceful mountain retreat.</p>
+    <p class="round-note">Visual comparison: High-powered boardroom vs Peaceful mountain retreat.</p>
     <div class="lst-grid" style="display:grid; grid-template-columns:1fr 1fr; gap:15px;">
     <div class="lst-item" style="text-align:center;"><span style="font-size:2.5rem;">💼</span><div style="font-weight:600;">Corporate Executive (High Income, 80-hour week)
     </div>
     </div>
-    <div class="lst-item" style="text-align:center;"><span style="font-size:2.5rem;">🔄</span><div style="font-weight:600;">Peaceful mountain retreat</div></div>
+    <div class="lst-item" style="text-align:center;"><span style="font-size:2.5rem;">↺</span><div style="font-weight:600;">Peaceful mountain retreat</div></div>
     </div>
 round_2:
   title: 'Round 2 : Disadvantages (A/B Ideas)'

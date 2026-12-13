@@ -5,7 +5,7 @@ breadcrumbs_current: 'Session 11: Eating Out: Food, Service & Experience'
 club_tag: B1–B2 Speaking Club
 date: 26 April 2027
 theme_class: theme-b1-b2-speaking
-decorator_icon: 🚀
+decorator_icon: ↗
 duration: 60 minutes
 languages: English
 level: Intermediate (B1–B2)
@@ -189,7 +189,7 @@ You are about to handle a restaurant problem. What do you say first? Today, you 
 
 **By the end:** you can discuss eating out and manage "handle a restaurant problem" with reasons and examples.
 
-**Grammar focus (target):** Modals of deduction: must, might, could — e.g. The restaurant that we chose was busy. However, I still enjoyed the service.
+**Language to use in speech:** Modals of deduction: must, might, could — e.g. The restaurant that we chose was busy. However, I still enjoyed the service.
 
 **Pronunciation:** Stress practice: rez-ur-VAY-shun, AM-bee-uns, TAY-sting MEN-yoo. Say each word, then use it in a sentence.
 

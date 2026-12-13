@@ -1,0 +1,783 @@
+{
+  "id": "karaoke",
+  "version": 1,
+  "title": "Karaoke-Club",
+  "subtitle": "Benennen Sie das Lied, singen Sie eine Zeile und sprechen Sie dann darüber",
+  "lang": "de",
+  "bands": [
+    "a1",
+    "a2",
+    "b1-b2",
+    "c1-c2"
+  ],
+  "task": {
+    "prep_seconds": 120,
+    "speak_seconds": 300,
+    "output": "spoken and sung"
+  },
+  "rules": {
+    "research_allowed": true,
+    "ai_allowed": false
+  },
+  "prompts": [
+    {
+      "band": "a1",
+      "prompt": "Ein Lied zum Geburtstag.",
+      "sing": "Singen Sie die erste Zeile von „Happy Birthday“.",
+      "follow_ups": [
+        "Wann wird es gesungen?"
+      ],
+      "structures": [
+        "Präsens einfach"
+      ],
+      "vocabulary": [
+        "Geburtstag",
+        "singen",
+        "Party"
+      ],
+      "id": "de:wheel-karaoke:a1:01",
+      "lang": "de"
+    },
+    {
+      "band": "a1",
+      "prompt": "Ein Lied über die Liebe.",
+      "sing": "Singen Sie ein Wort aus dem Lied.",
+      "follow_ups": [
+        "Gefällt Dir dieses Lied?"
+      ],
+      "structures": [
+        "Präsens einfach"
+      ],
+      "vocabulary": [
+        "Liebe",
+        "Lied",
+        "Worte"
+      ],
+      "id": "de:wheel-karaoke:a1:02",
+      "lang": "de"
+    },
+    {
+      "band": "a1",
+      "prompt": "Ein Lied, das Sie auf Englisch kennen.",
+      "sing": "Singen Sie die Rolle, die Sie am besten kennen.",
+      "follow_ups": [
+        "Wo hast du es gelernt?"
+      ],
+      "structures": [
+        "Präsens einfach"
+      ],
+      "vocabulary": [
+        "wissen",
+        "lernen",
+        "Englisch"
+      ],
+      "id": "de:wheel-karaoke:a1:03",
+      "lang": "de"
+    },
+    {
+      "band": "a1",
+      "prompt": "Ein Lied aus deiner Kindheit.",
+      "sing": "Singen Sie eine Zeile auswendig.",
+      "follow_ups": [
+        "Wer hat es dir vorgesungen?"
+      ],
+      "structures": [
+        "Vergangenheitsform"
+      ],
+      "vocabulary": [
+        "Kind",
+        "Erinnerung",
+        "Familie"
+      ],
+      "id": "de:wheel-karaoke:a1:04",
+      "lang": "de"
+    },
+    {
+      "band": "a1",
+      "prompt": "Ein Lied mit einer Farbe im Titel.",
+      "sing": "Singen Sie den Titel.",
+      "follow_ups": [
+        "Welche Farbe hat das Lied?"
+      ],
+      "structures": [
+        "Farbwörter"
+      ],
+      "vocabulary": [
+        "Farbe",
+        "Titel",
+        "Lied"
+      ],
+      "id": "de:wheel-karaoke:a1:05",
+      "lang": "de"
+    },
+    {
+      "band": "a1",
+      "prompt": "Ein Lied für eine Party.",
+      "sing": "Singe den Refrain, auch wenn er schlecht ist.",
+      "follow_ups": [
+        "Was machen die Leute auf Ihren Partys?"
+      ],
+      "structures": [
+        "Präsens einfach",
+        "Imperative"
+      ],
+      "vocabulary": [
+        "Party",
+        "tanzen",
+        "Chor"
+      ],
+      "id": "de:wheel-karaoke:a1:06",
+      "lang": "de"
+    },
+    {
+      "band": "a1",
+      "prompt": "Ein Lied, das zum Tanzen bringt.",
+      "sing": "Singe und bewege dich ein wenig.",
+      "follow_ups": [
+        "Wann hörst du es?"
+      ],
+      "structures": [
+        "Präsens einfach"
+      ],
+      "vocabulary": [
+        "tanzen",
+        "bewegen",
+        "Musik"
+      ],
+      "id": "de:wheel-karaoke:a1:07",
+      "lang": "de"
+    },
+    {
+      "band": "a1",
+      "prompt": "Ein Lied über das Wetter.",
+      "sing": "Singen Sie die Zeile über das Wetter.",
+      "follow_ups": [
+        "Wie ist das Wetter heute?"
+      ],
+      "structures": [
+        "Wetterwörter"
+      ],
+      "vocabulary": [
+        "Regen",
+        "Sonne",
+        "Wind"
+      ],
+      "id": "de:wheel-karaoke:a1:08",
+      "lang": "de"
+    },
+    {
+      "band": "a1",
+      "prompt": "Ein Lied, das du unter der Dusche singst.",
+      "sing": "Singen Sie es jetzt, keine Ausreden.",
+      "follow_ups": [
+        "Singst du laut?"
+      ],
+      "structures": [
+        "Präsens einfach"
+      ],
+      "vocabulary": [
+        "Dusche",
+        "laut",
+        "lustig"
+      ],
+      "id": "de:wheel-karaoke:a1:09",
+      "lang": "de"
+    },
+    {
+      "band": "a1",
+      "prompt": "Ein Lied mit einer Nummer darin.",
+      "sing": "Singe den Zahlenstrahl.",
+      "follow_ups": [
+        "Kannst du das Lied mitzählen?"
+      ],
+      "structures": [
+        "Zahlen"
+      ],
+      "vocabulary": [
+        "eins",
+        "zwei",
+        "Nummer"
+      ],
+      "id": "de:wheel-karaoke:a1:10",
+      "lang": "de"
+    },
+    {
+      "band": "a2",
+      "prompt": "Ein Lied, das glücklich macht.",
+      "sing": "Singe den Teil, der dich glücklich macht.",
+      "follow_ups": [
+        "Wann hast du es zum ersten Mal gehört?",
+        "Mit wem hörst du es?"
+      ],
+      "structures": [
+        "Präsens einfach",
+        "Vergangenheitsform"
+      ],
+      "vocabulary": [
+        "glücklich",
+        "Stimmung",
+        "Favorit"
+      ],
+      "id": "de:wheel-karaoke:a2:11",
+      "lang": "de"
+    },
+    {
+      "band": "a2",
+      "prompt": "Ein Lied aus deinem Land.",
+      "sing": "Singen Sie eine Zeile in Ihrer Sprache.",
+      "follow_ups": [
+        "Worum geht es in dem Lied?"
+      ],
+      "structures": [
+        "Präsens einfach",
+        "Übersetzung"
+      ],
+      "vocabulary": [
+        "Land",
+        "Sprache",
+        "traditionell"
+      ],
+      "id": "de:wheel-karaoke:a2:12",
+      "lang": "de"
+    },
+    {
+      "band": "a2",
+      "prompt": "Ein Lied, das Sie auf einer Hochzeit singen würden.",
+      "sing": "Singen Sie den Refrain.",
+      "follow_ups": [
+        "Warum dieses Lied?"
+      ],
+      "structures": [
+        "würde",
+        "Präsens einfach"
+      ],
+      "vocabulary": [
+        "Hochzeit",
+        "feiern",
+        "Gäste"
+      ],
+      "id": "de:wheel-karaoke:a2:13",
+      "lang": "de"
+    },
+    {
+      "band": "a2",
+      "prompt": "Ein Lied, das man auswendig kennt.",
+      "sing": "Singen Sie zwei Zeilen ohne Text.",
+      "follow_ups": [
+        "Wie hast du es gelernt?"
+      ],
+      "structures": [
+        "Präsens perfekt"
+      ],
+      "vocabulary": [
+        "Texte",
+        "Erinnerung",
+        "Herz"
+      ],
+      "id": "de:wheel-karaoke:a2:14",
+      "lang": "de"
+    },
+    {
+      "band": "a2",
+      "prompt": "Ein Lied mit einem Namen im Titel.",
+      "sing": "Singe den Namen.",
+      "follow_ups": [
+        "Kennen Sie jemanden mit diesem Namen?"
+      ],
+      "structures": [
+        "Eigennamen"
+      ],
+      "vocabulary": [
+        "Namen",
+        "Titel",
+        "Person"
+      ],
+      "id": "de:wheel-karaoke:a2:15",
+      "lang": "de"
+    },
+    {
+      "band": "a2",
+      "prompt": "Ein Lied, das an die Schule erinnert.",
+      "sing": "Singen Sie den Teil, an den Sie sich erinnern.",
+      "follow_ups": [
+        "Welches Jahr war es?"
+      ],
+      "structures": [
+        "Vergangenheitsform",
+        "erinnern"
+      ],
+      "vocabulary": [
+        "Schule",
+        "Denken Sie daran",
+        "Jahr"
+      ],
+      "id": "de:wheel-karaoke:a2:16",
+      "lang": "de"
+    },
+    {
+      "band": "a2",
+      "prompt": "Ein Lied für eine lange Fahrt.",
+      "sing": "Singen Sie den Refrain, als würden Sie fahren.",
+      "follow_ups": [
+        "Wohin würdest du fahren?"
+      ],
+      "structures": [
+        "würde",
+        "Imperative"
+      ],
+      "vocabulary": [
+        "fahren",
+        "Straße",
+        "laut"
+      ],
+      "id": "de:wheel-karaoke:a2:17",
+      "lang": "de"
+    },
+    {
+      "band": "a2",
+      "prompt": "Ein Lied, das mit fünfzehn beliebt war.",
+      "sing": "Singen Sie die Rolle, die jeder kannte.",
+      "follow_ups": [
+        "Hat es dir damals gefallen?"
+      ],
+      "structures": [
+        "Vergangenheitsform",
+        "Früher"
+      ],
+      "vocabulary": [
+        "beliebt",
+        "Teenager",
+        "Radio"
+      ],
+      "id": "de:wheel-karaoke:a2:18",
+      "lang": "de"
+    },
+    {
+      "band": "a2",
+      "prompt": "Ein Lied in einer Sprache, die du nicht sprichst.",
+      "sing": "Singe es so gut du kannst.",
+      "follow_ups": [
+        "Was bedeutet das Ihrer Meinung nach?"
+      ],
+      "structures": [
+        "Spekulation",
+        "Präsens einfach"
+      ],
+      "vocabulary": [
+        "Sprache",
+        "Ton",
+        "rate mal"
+      ],
+      "id": "de:wheel-karaoke:a2:19",
+      "lang": "de"
+    },
+    {
+      "band": "a2",
+      "prompt": "Ein Lied, das man einem Baby vorsingen würde.",
+      "sing": "Singe es leise.",
+      "follow_ups": [
+        "Wer hat für dich gesungen?"
+      ],
+      "structures": [
+        "würde",
+        "Vergangenheitsform"
+      ],
+      "vocabulary": [
+        "Baby",
+        "weich",
+        "Schlaflied"
+      ],
+      "id": "de:wheel-karaoke:a2:20",
+      "lang": "de"
+    },
+    {
+      "band": "b1-b2",
+      "prompt": "Ein Lied, dessen Text einen überraschte, als man ihn verstand.",
+      "sing": "Singen Sie die Zeile, die Sie überrascht hat.",
+      "follow_ups": [
+        "Was dachten Sie, was es vorher bedeutete?",
+        "Verändert die Bedeutung das Lied?"
+      ],
+      "structures": [
+        "Past Simple vs. Present Perfect",
+        "Kontrast"
+      ],
+      "vocabulary": [
+        "Texte",
+        "falsch verstanden",
+        "Bedeutung"
+      ],
+      "id": "de:wheel-karaoke:b1-b2:21",
+      "lang": "de"
+    },
+    {
+      "band": "b1-b2",
+      "prompt": "Ein Lied, dessen Bedeutung sich für Sie im Laufe der Zeit verändert hat.",
+      "sing": "Singen Sie die Zeile, die sich geändert hat.",
+      "follow_ups": [
+        "Was hat sich geändert: Du oder das Lied?"
+      ],
+      "structures": [
+        "Früher",
+        "Präsens perfekt"
+      ],
+      "vocabulary": [
+        "Bedeutung",
+        "Verschiebung",
+        "Erfahrung"
+      ],
+      "id": "de:wheel-karaoke:b1-b2:22",
+      "lang": "de"
+    },
+    {
+      "band": "b1-b2",
+      "prompt": "Ein Protestsong, der immer noch funktioniert.",
+      "sing": "Singen Sie die Zeile, die die Leute schreien.",
+      "follow_ups": [
+        "Wogegen protestiert es?",
+        "Ist Protestmusik immer noch wichtig?"
+      ],
+      "structures": [
+        "passiv",
+        "rhetorische Fragen"
+      ],
+      "vocabulary": [
+        "Protest",
+        "Macht",
+        "schreien"
+      ],
+      "id": "de:wheel-karaoke:b1-b2:23",
+      "lang": "de"
+    },
+    {
+      "band": "b1-b2",
+      "prompt": "Ein Lied, das Ihnen nicht gefallen hat und das Sie jetzt mögen.",
+      "sing": "Singen Sie den Teil, der Ihnen gerade Spaß macht.",
+      "follow_ups": [
+        "Was hat Ihre Meinung geändert?"
+      ],
+      "structures": [
+        "Früher",
+        "Vergleiche"
+      ],
+      "vocabulary": [
+        "Geschmack",
+        "ändern",
+        "wachsen"
+      ],
+      "id": "de:wheel-karaoke:b1-b2:24",
+      "lang": "de"
+    },
+    {
+      "band": "b1-b2",
+      "prompt": "Ein Duett, das man mit jemandem singen würde.",
+      "sing": "Singen Sie beide Teile oder einen und beschreiben Sie den anderen.",
+      "follow_ups": [
+        "Mit wem würdest du es singen?"
+      ],
+      "structures": [
+        "Bedingungen",
+        "würde"
+      ],
+      "vocabulary": [
+        "Duett",
+        "Harmonie",
+        "Partner"
+      ],
+      "id": "de:wheel-karaoke:b1-b2:25",
+      "lang": "de"
+    },
+    {
+      "band": "b1-b2",
+      "prompt": "Ein Lied, das eine Geschichte erzählt.",
+      "sing": "Singen Sie die Zeile, in der die Geschichte eine Wendung nimmt.",
+      "follow_ups": [
+        "Was passiert in der Geschichte?",
+        "Folgt die Musik der Geschichte?"
+      ],
+      "structures": [
+        "Erzählzeiten",
+        "Sequenzierung"
+      ],
+      "vocabulary": [
+        "Geschichte",
+        "Vers",
+        "Charakter"
+      ],
+      "id": "de:wheel-karaoke:b1-b2:26",
+      "lang": "de"
+    },
+    {
+      "band": "b1-b2",
+      "prompt": "Ein Song, der live besser ist.",
+      "sing": "Singen Sie den Teil, den die Menge singt.",
+      "follow_ups": [
+        "Warum ist es live besser?"
+      ],
+      "structures": [
+        "Vergleiche",
+        "Präsens einfach"
+      ],
+      "vocabulary": [
+        "leben",
+        "Menschenmenge",
+        "Energie"
+      ],
+      "id": "de:wheel-karaoke:b1-b2:27",
+      "lang": "de"
+    },
+    {
+      "band": "b1-b2",
+      "prompt": "Ein Cover, das besser ist als das Original.",
+      "sing": "Singen Sie eine Zeile aus dem Cover.",
+      "follow_ups": [
+        "Welche Version war zuerst da?",
+        "Was hat sich durch das Cover geändert?"
+      ],
+      "structures": [
+        "Vergleiche",
+        "passiv"
+      ],
+      "vocabulary": [
+        "Abdeckung",
+        "Original",
+        "Version"
+      ],
+      "id": "de:wheel-karaoke:b1-b2:28",
+      "lang": "de"
+    },
+    {
+      "band": "b1-b2",
+      "prompt": "Ein Lied für Herzschmerz.",
+      "sing": "Singen Sie die Zeile, die jeder kennt.",
+      "follow_ups": [
+        "Warum helfen traurige Lieder?"
+      ],
+      "structures": [
+        "Präsens einfach",
+        "Gerundien"
+      ],
+      "vocabulary": [
+        "Herzschmerz",
+        "traurig",
+        "Komfort"
+      ],
+      "id": "de:wheel-karaoke:b1-b2:29",
+      "lang": "de"
+    },
+    {
+      "band": "b1-b2",
+      "prompt": "Ein Lied, das ein Jahrzehnt prägte.",
+      "sing": "Singen Sie die Eröffnungszeile.",
+      "follow_ups": [
+        "Was sagt es über diese Zeit?"
+      ],
+      "structures": [
+        "Vergangenheitsform",
+        "Nominalisierung"
+      ],
+      "vocabulary": [
+        "Jahrzehnt",
+        "Ära",
+        "Hymne"
+      ],
+      "id": "de:wheel-karaoke:b1-b2:30",
+      "lang": "de"
+    },
+    {
+      "band": "c1-c2",
+      "prompt": "Ein Text, der stark in die Jahre gekommen ist.",
+      "sing": "Singen Sie die Zeile und erklären Sie das Problem.",
+      "follow_ups": [
+        "Sollen wir es trotzdem singen?",
+        "Wer entscheidet?"
+      ],
+      "structures": [
+        "Modalitäten",
+        "Zugeständnis"
+      ],
+      "vocabulary": [
+        "datiert",
+        "beleidigend",
+        "Kontext"
+      ],
+      "id": "de:wheel-karaoke:c1-c2:31",
+      "lang": "de"
+    },
+    {
+      "band": "c1-c2",
+      "prompt": "Ein Lied, das als Poesie auf der Seite wirkt.",
+      "sing": "Lesen Sie eine Zeile als Gedicht und singen Sie sie dann.",
+      "follow_ups": [
+        "Was fügt die Musik hinzu?"
+      ],
+      "structures": [
+        "Kontrast",
+        "Nominalisierung"
+      ],
+      "vocabulary": [
+        "Poesie",
+        "Rhythmus",
+        "Bild"
+      ],
+      "id": "de:wheel-karaoke:c1-c2:32",
+      "lang": "de"
+    },
+    {
+      "band": "c1-c2",
+      "prompt": "Eine Nationalhymne und was sie verspricht.",
+      "sing": "Singen Sie die Zeile, die Sie am aufschlussreichsten finden.",
+      "follow_ups": [
+        "Was wird ausgelassen?",
+        "Sollten Hymnen neu geschrieben werden?"
+      ],
+      "structures": [
+        "passiv",
+        "rhetorische Fragen"
+      ],
+      "vocabulary": [
+        "Hymne",
+        "Nation",
+        "Anspruch"
+      ],
+      "id": "de:wheel-karaoke:c1-c2:33",
+      "lang": "de"
+    },
+    {
+      "band": "c1-c2",
+      "prompt": "Ein Lied, das irgendwo zensiert wurde.",
+      "sing": "Singen Sie die Zeile, die es verursacht hat.",
+      "follow_ups": [
+        "War das Verbot gerechtfertigt?",
+        "Was bewirkt ein Verbot?"
+      ],
+      "structures": [
+        "passiv",
+        "Bedingungen"
+      ],
+      "vocabulary": [
+        "Zensor",
+        "Verbot",
+        "provozieren"
+      ],
+      "id": "de:wheel-karaoke:c1-c2:34",
+      "lang": "de"
+    },
+    {
+      "band": "c1-c2",
+      "prompt": "Ein Lied, dessen Übersetzung es völlig verändert.",
+      "sing": "Singen Sie eine Zeile und geben Sie Ihre Übersetzung vor.",
+      "follow_ups": [
+        "Was ist unübersetzbar?"
+      ],
+      "structures": [
+        "Übersetzung",
+        "Vergleiche"
+      ],
+      "vocabulary": [
+        "übersetzen",
+        "Bedeutung",
+        "Verlust"
+      ],
+      "id": "de:wheel-karaoke:c1-c2:35",
+      "lang": "de"
+    },
+    {
+      "band": "c1-c2",
+      "prompt": "Ein Lied über eine Stadt.",
+      "sing": "Singen Sie die Zeile, die es benennt.",
+      "follow_ups": [
+        "Klingt es nach dem Ort?"
+      ],
+      "structures": [
+        "Präsens einfach",
+        "Sinnessprache"
+      ],
+      "vocabulary": [
+        "Stadt",
+        "Ort",
+        "Atmosphäre"
+      ],
+      "id": "de:wheel-karaoke:c1-c2:36",
+      "lang": "de"
+    },
+    {
+      "band": "c1-c2",
+      "prompt": "Ein Lied, das in einem Dialekt gesungen wird.",
+      "sing": "Singen Sie eine Zeile und sagen Sie, was sie bedeutet.",
+      "follow_ups": [
+        "Warum im Dialekt singen?",
+        "Für wen ist es?"
+      ],
+      "structures": [
+        "registrieren",
+        "Erklärung"
+      ],
+      "vocabulary": [
+        "Dialekt",
+        "regional",
+        "Identität"
+      ],
+      "id": "de:wheel-karaoke:c1-c2:37",
+      "lang": "de"
+    },
+    {
+      "band": "c1-c2",
+      "prompt": "Ein Lied über die Arbeit.",
+      "sing": "Singen Sie die Zeile über den Job.",
+      "follow_ups": [
+        "Romantisiert oder entlarvt es?"
+      ],
+      "structures": [
+        "Präsens einfach",
+        "Kontrast"
+      ],
+      "vocabulary": [
+        "Arbeit",
+        "Verschiebung",
+        "Lohn"
+      ],
+      "id": "de:wheel-karaoke:c1-c2:38",
+      "lang": "de"
+    },
+    {
+      "band": "c1-c2",
+      "prompt": "Ein Lied über Geld.",
+      "sing": "Singen Sie die Zeile über Geld.",
+      "follow_ups": [
+        "Was glaubt das Lied darüber?"
+      ],
+      "structures": [
+        "Präsens einfach",
+        "Nominalisierung"
+      ],
+      "vocabulary": [
+        "Geld",
+        "Reichtum",
+        "Wunsch"
+      ],
+      "id": "de:wheel-karaoke:c1-c2:39",
+      "lang": "de"
+    },
+    {
+      "band": "c1-c2",
+      "prompt": "Ein Lied, an das Sie sich gern erinnern möchten.",
+      "sing": "Singen Sie die Zeile, die die Leute hören sollen.",
+      "follow_ups": [
+        "Warum diese Zeile?",
+        "Was würden die Leute missverstehen?"
+      ],
+      "structures": [
+        "Bedingungen",
+        "modal perfekt"
+      ],
+      "vocabulary": [
+        "Vermächtnis",
+        "Erinnerung",
+        "Wahl"
+      ],
+      "id": "de:wheel-karaoke:c1-c2:40",
+      "lang": "de"
+    }
+  ]
+}

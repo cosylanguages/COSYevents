@@ -73,10 +73,19 @@ def build_section():
   .theme-bank-table a {{ color: var(--teal); font-weight: 700; text-decoration: underline; text-underline-offset: 2px; }}
   .theme-bank-number {{ color: var(--muted); font-variant-numeric: tabular-nums; font-weight: 700; }}
   .theme-bank-meta {{ display: block; margin-top: 0.15rem; font-size: 0.7rem; color: var(--muted); }}
-  @media (max-width: 700px) {{ .theme-bank-table {{ font-size: 0.8rem; }} }}
+  .theme-bank-swipe {{ display: none; }}
+  @media (max-width: 700px) {{
+    .theme-bank-table {{ font-size: 0.8rem; }}
+    .theme-bank-wrap {{ overscroll-behavior-x: contain; }}
+    .theme-bank-swipe {{ display: block; margin: 0 0 0.65rem; color: var(--muted); font-size: 0.8rem; font-weight: 600; }}
+    .theme-bank-table th:first-child,
+    .theme-bank-table td:first-child {{ position: sticky; left: 0; z-index: 1; background: var(--warm-white); box-shadow: 1px 0 0 var(--border); }}
+    .theme-bank-table th:first-child {{ z-index: 2; background: #087A80; }}
+  }}
 </style>
 <h2 style="font-family: var(--font-serif); font-size: 1.7rem; margin-bottom: 0.5rem; color: var(--ink);">Modern theme bank: 120 adult sessions</h2>
 <p style="max-width: 780px; color: var(--muted); line-height: 1.65; margin-bottom: 1.25rem;">Every level has 30 sessions. Each session focuses on one vocabulary theme, includes 10 vocabulary units, and runs in six rounds: vocabulary, discussion, this-or-that, roleplay, future plans, and reflection. The A1 decks are built to run without a teacher; A2 and above are led by a COSYlanguages teacher.</p>
+<p class="theme-bank-swipe" aria-hidden="true">Swipe the table sideways to compare A1, A2, B1–B2 and C1–C2 →</p>
 <div class="theme-bank-wrap">
 <table class="theme-bank-table">
 <thead><tr><th>#</th>{head}</tr></thead>

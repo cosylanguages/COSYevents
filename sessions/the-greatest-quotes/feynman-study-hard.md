@@ -5,7 +5,7 @@ breadcrumbs_current: Study Hard what Interests You (B2)
 club_tag: The Greatest Quotes
 date: 18 June 2026
 theme_class: theme-quotes-intellect
-decorator_icon: 💬
+decorator_icon: ❝
 duration: 60 minutes
 languages: 🇬🇧 🇫🇷 🇪🇸 🇮🇹 🇷🇺
 level: Upper-Intermediate (B2)
@@ -56,14 +56,14 @@ warm_up:
 grammar_html: |-
     <div class="round-block grammar speaking-practice-block open" id="s-grammar">
   <div class="round-header speaking-practice-header" onclick="COSY.toggleRound('s-grammar')">
-  <span>🗣️ Speaking Practice : Past Choices, Present Life</span><span class="round-toggle">▲</span>
+  <span>❝ Speaking Practice : Past Choices, Present Life</span><span class="round-toggle">▲</span>
   </div>
   <div class="round-body speaking-practice-body" style="display:block;">
   <p class="round-instruction">Use the language in speech, not as a rule to analyse. Say your answer out loud, then make it longer.</p>
   <div class="speaking-task-grid">
-  <div class="speaking-task-card"><strong>🎯 First answer:</strong> <p>If you had studied an unorthodox topic in your youth, how would your professional life be different today? Talk about how the past still shapes your present.</p></div>
-  <div class="speaking-task-card"><strong>🔁 Partner round:</strong> <p>Ask your partner the same question. Listen for one interesting phrase, then answer again with one new detail, one example, and one reason.</p></div>
-  <div class="speaking-task-card"><strong>⚡ 30-second stretch:</strong> <p>Say three more sentences about your own life on this topic. Use the target language naturally, and keep going if you make a mistake.</p></div>
+  <div class="speaking-task-card"><strong>◎ First answer:</strong> <p>If you had studied an unorthodox topic in your youth, how would your professional life be different today? Talk about how the past still shapes your present.</p></div>
+  <div class="speaking-task-card"><strong>↻ Partner round:</strong> <p>Ask your partner the same question. Listen for one interesting phrase, then answer again with one new detail, one example, and one reason.</p></div>
+  <div class="speaking-task-card"><strong>↯ 30-second stretch:</strong> <p>Say three more sentences about your own life on this topic. Use the target language naturally, and keep going if you make a mistake.</p></div>
   </div>
   </div>
   </div>
@@ -93,9 +93,9 @@ round_1:
     - main: What does it mean to be a true <strong>pioneer</strong> in your personal career or study over the next decade?
       personal: ★ If you could master one complex skill with absolute <strong>vigor</strong>, what would it be?
 lets_speak_together:
-  title: 'Let''s Speak Together : Playful Chaos vs. Strict Rigor 🧠'
+  title: 'Let''s Speak Together : Playful Chaos vs. Strict Rigor ◈'
   note: |-
-    <p data-cms-id="p-10-b7a457" class="round-note" style="margin-bottom:1.5rem; font-weight:600; color:#3F2B96;">Discuss with your partner: In which scenario is a nonconformist, unorthodox study method most helpful? Rank them:</p>
+    <p class="round-note" style="margin-bottom:1.5rem; font-weight:600; color:#3F2B96;">Discuss with your partner: In which scenario is a nonconformist, unorthodox study method most helpful? Rank them:</p>
     <div class="lst-grid" style="display:grid; grid-template-columns:1fr 1fr; gap:15px; margin-bottom:1.5rem;">
     <div class="lst-item" onclick="this.style.background='#EEEDFE';" style="border: 1px solid #EEEDFE; padding: 1.25rem; border-radius: 12px; background: rgba(238, 237, 254, 0.2); transition: transform 0.2s; cursor: pointer;">
     <span style="font-size:2rem; display:block; margin-bottom:0.5rem;">🎸 Creative Passion</span>
@@ -103,7 +103,7 @@ lets_speak_together:
     </div>
     </div>
     <div class="lst-item" onclick="this.style.background='#EEEDFE';" style="border: 1px solid #EEEDFE; padding: 1.25rem; border-radius: 12px; background: rgba(238, 237, 254, 0.2); transition: transform 0.2s; cursor: pointer;">
-    <span style="font-size:2rem; display:block; margin-bottom:0.5rem;">📚 Strict Rigor</span>
+    <span style="font-size:2rem; display:block; margin-bottom:0.5rem;">▤ Strict Rigor</span>
     <div style="font-size:0.9rem; line-height:1.5;">The other side of the comparison: follow this priority and see which approach works better for the group.</div>
     </div>
     </div>
@@ -135,7 +135,7 @@ round_2:
 closing_html: |-
   <div class="round-block closing open" id="s-close">
   <div class="round-header" onclick="COSY.toggleRound('s-close')" style="background:#FFF9C4; border-left: 5px solid #FBC02D;">
-  <span>🏁 Closing Circle: Complete the Sentence</span><span class="round-toggle">▲</span>
+  <span>▰ Closing Circle: Complete the Sentence</span><span class="round-toggle">▲</span>
   </div>
   <div class="round-body" style="display:block; padding:1.5rem;">
   <p style="margin-bottom:1rem; font-weight:600; font-size:1.05rem; color:#5D4037;">Finish the session by going in a circle. Each student must complete the following sentence with exactly one adjective or short phrase using the vocabulary learned:</p>

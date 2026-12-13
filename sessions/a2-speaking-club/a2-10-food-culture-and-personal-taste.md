@@ -5,7 +5,7 @@ breadcrumbs_current: 'Session 10: Flavours, Ingredients & Family Food'
 club_tag: A2 Speaking Club
 date: 19 March 2027
 theme_class: theme-a2-speaking
-decorator_icon: 🌿
+decorator_icon: ❧
 duration: 60 minutes
 languages: English
 level: Elementary (A2)
@@ -189,7 +189,7 @@ Picture the scene: you have to pitch a family menu. What comes next? Over six ro
 
 **By the end:** you can handle "pitch a family menu" and discuss flavours, ingredients & family food in short turns.
 
-**Grammar focus (target):** Comparatives and superlatives — e.g. I have cooked this dish before. Have you ever tried it?
+**Language to use in speech:** Comparatives and superlatives — e.g. I have cooked this dish before. Have you ever tried it?
 
 **Pronunciation:** Stress practice: in-GREE-dee-unt, RES-i-pee, SPY-see. Say each word, then use it in a sentence.
 

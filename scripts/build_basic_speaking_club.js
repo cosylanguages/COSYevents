@@ -35,10 +35,10 @@ const LEVELS = [
     levelRange: 'A1',
     teacherLed: false,
     themeClass: 'theme-basic-speaking',
-    decorator: '🌱',
+    decorator: '❧',
     duration: '60 minutes',
     languages: 'English',
-    hero: 'linear-gradient(135deg, #087A80, #0B4749)',
+    hero: '#087A80',
     defaultTopic: 'Everyday Life',
     wordLevel: 'A1',
     run: 'Show the model with one pair (2 min). Breakout rooms of 2 (5 min). Swap roles (5 min). One pair shares one sentence in the main room (3 min).',
@@ -79,10 +79,10 @@ const LEVELS = [
     levelRange: 'A2',
     teacherLed: true,
     themeClass: 'theme-a2-speaking',
-    decorator: '🌿',
+    decorator: '❧',
     duration: '60 minutes',
     languages: 'English',
-    hero: 'linear-gradient(135deg, #0F6E56, #064E4A)',
+    hero: '#0F6E56',
     defaultTopic: 'Everyday Life',
     wordLevel: 'A2',
     run: 'Show the model with one pair (2 min). Breakout rooms of 2 (5 min). Swap roles (5 min). Two pairs report one idea (3 min).',
@@ -123,10 +123,10 @@ const LEVELS = [
     levelRange: 'B1–B2',
     teacherLed: true,
     themeClass: 'theme-b1-b2-speaking',
-    decorator: '🚀',
+    decorator: '↗',
     duration: '60 minutes',
     languages: 'English',
-    hero: 'linear-gradient(135deg, #1e2f6b, #0F6E56)',
+    hero: '#1e2f6b',
     defaultTopic: 'Culture & Society',
     wordLevel: 'B1',
     run: 'Model one exchange (2 min). Breakout rooms of 2–3 (5 min). Swap roles (5 min). Each group shares its decision (3 min).',
@@ -167,10 +167,10 @@ const LEVELS = [
     levelRange: 'C1–C2',
     teacherLed: true,
     themeClass: 'theme-c1-c2-speaking',
-    decorator: '🧠',
+    decorator: '◈',
     duration: '60 minutes',
     languages: 'English',
-    hero: 'linear-gradient(135deg, #3b1f4d, #7A280B)',
+    hero: '#3b1f4d',
     defaultTopic: 'Philosophy & Ethics',
     wordLevel: 'C1',
     run: 'Model one position (2 min). Breakout rooms of 2–3 (5 min). Swap roles (5 min). Hold a short whole-room debate (3 min).',
@@ -263,7 +263,7 @@ function attr(str) {
 }
 
 function sayBtn(text) {
-  return `<button class="say-btn" type="button" data-say="${attr(text)}" aria-label="Say: ${attr(text)}">🔊</button>`;
+  return `<button class="say-btn" type="button" data-say="${attr(text)}" aria-label="Say: ${attr(text)}">▸</button>`;
 }
 
 function sessionHeading(s) {
@@ -397,7 +397,7 @@ function roundItems(s, cfg, n) {
     if (cfg.key === 'C1-C2') {
       return [
         { main: `${s.question} Take a position and use “${w(0)}” and “${w(1)}” to defend it.`, personal: `What is the strongest counter-argument?` },
-        { main: `The model answer is “${mq}”. Rewrite it for a sceptical academic audience, keeping “${w(2)}”.`, personal: `What did you change: lexis, grammar, or tone?` },
+        { main: `The model answer is “${mq}”. Rewrite it for a sceptical academic audience, keeping “${w(2)}”.`, personal: `Which words or tone did you change? Say the new version aloud.` },
         { main: `Some people say “${mq}”. Use “${w(3)}” or “${w(4)}” to challenge the claim, then qualify your challenge.`, personal: `What evidence would you need?` },
         { main: `Tell a short case study about “${theme}” using “${w(5)}”, “${w(6)}”, and “${w(7)}”. End with a policy implication.`, personal: `Who would benefit from your proposal?` },
         { main: `Which of the ten words is most contested in “${theme}”? Choose one and explain the disagreement.`, personal: `Which stakeholder would disagree most?` }
@@ -586,6 +586,23 @@ function synonymBox(cfg, items, s) {
 }
 
 
+function countryBank(s) {
+  const bank = s.country_bank;
+  if (!bank || !Array.isArray(bank.items) || !bank.items.length) return '';
+  const cards = bank.items.map(([country, nationality, language]) => `              <div class="country-card">
+                <span class="country-name">${esc(country)} ${sayBtn(country)}</span>
+                <span class="country-meta"><strong>${esc(nationality)}</strong> · ${esc(language)}</span>
+              </div>`).join('\n');
+  return `            <details class="country-bank">
+              <summary class="country-bank-title">${esc(bank.title || 'Countries and nationalities')} (${bank.items.length})</summary>
+              <p class="country-bank-note">${esc(bank.note || '')}</p>
+              <div class="country-grid">
+${cards}
+              </div>
+            </details>
+`;
+}
+
 function round1(s, cfg) {
   const items = s.words.map(w => `              <div class="vocab-item">
                 <span class="vocab-word">${esc(w[0])} ${sayBtn(w[0])}</span>
@@ -596,11 +613,11 @@ function round1(s, cfg) {
   const prompts = roundItems(s, cfg, 1);
   return `          <section class="card">
 ${roundHead(cfg, 1)}
-            <p>Meet the ten words. Tap 🔊 to hear each word, repeat it, then use it in a sentence with your partner.</p>
+            <p>Meet the ten words. Tap ▸ to hear each word, repeat it, then use it in a sentence with your partner.</p>
             <div class="vocab-grid">
 ${items}
             </div>
-${synonymBox(cfg, prompts, s)}
+${countryBank(s)}${synonymBox(cfg, prompts, s)}
             <div class="question-card">
               <p><strong>Warm-up:</strong> ${esc(s.warmup)}</p>
             </div>
@@ -863,7 +880,7 @@ function renderHtml(s, cfg, template) {
     .replace(/{{LEVEL}}/g, () => esc(cfg.levelLabel))
     .replace(/{{BREADCRUMB}}/g, () => esc(sessionHeading(s)))
     .replace(/{{CLUB_TAG}}/g, () => esc(cfg.clubTag))
-    .replace(/{{DECORATOR}}/g, () => esc(cfg.decorator))
+    .replace(/{{DECORATOR}}/g, '')
     .replace(/{{HERO}}/g, () => cfg.hero)
     .replace(/{{THEME_CLASS}}/g, () => cfg.themeClass)
     .replace(/{{HUB}}/g, () => cfg.hub)
@@ -936,7 +953,7 @@ ${s.lead}
 
 **By the end:** ${s.can_do || ''}
 
-**Grammar focus (target):** ${s.grammar_focus || ''} — e.g. ${s.grammar_example || ''}
+**Language to use in speech:** ${s.grammar_focus || ''} — e.g. ${s.grammar_example || ''}
 
 **Pronunciation:** ${s.pronunciation || ''}
 
@@ -1017,6 +1034,7 @@ Weaker group: ${s.weaker} Stronger group: ${s.stronger}
 function build({ check = false } = {}) {
   const template = fs.readFileSync(path.join(ROOT, 'templates/basic-speaking-club-session.html'), 'utf8');
   const stale = [];
+  const normalize = text => text.replace(/\s*data-cms-id="[^"]*"/g, '');
   let total = 0;
 
   for (const cfg of LEVELS) {
@@ -1035,7 +1053,7 @@ function build({ check = false } = {}) {
 
       for (const [file, next] of [[htmlPath, html], [mdPath, md]]) {
         const current = fs.existsSync(file) ? fs.readFileSync(file, 'utf8') : null;
-        if (current === next) continue;
+        if (current !== null && normalize(current) === normalize(next)) continue;
         if (check) {
           stale.push(path.relative(ROOT, file));
         } else {

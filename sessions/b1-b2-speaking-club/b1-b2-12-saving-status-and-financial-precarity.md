@@ -5,7 +5,7 @@ breadcrumbs_current: 'Session 12: Saving, Status & Financial Precarity'
 club_tag: B1–B2 Speaking Club
 date: 3 May 2027
 theme_class: theme-b1-b2-speaking
-decorator_icon: 🚀
+decorator_icon: ↗
 duration: 60 minutes
 languages: English
 level: Intermediate (B1–B2)
@@ -189,7 +189,7 @@ Imagine you have to coach a friend in debt. Where do you start? By the end, you 
 
 **By the end:** you can discuss saving, status & financial precarity and manage "coach a friend in debt" with reasons and examples.
 
-**Grammar focus (target):** Hedging and concession: seem, tend, although — e.g. I have reviewed my budget for years. I have been saving more lately.
+**Language to use in speech:** Hedging and concession: seem, tend, although — e.g. I have reviewed my budget for years. I have been saving more lately.
 
 **Pronunciation:** Stress practice: dis-POH-zuh-bul IN-kum, IM-puls PUR-chus, SAY-vingz rayt. Say each word, then use it in a sentence.
 

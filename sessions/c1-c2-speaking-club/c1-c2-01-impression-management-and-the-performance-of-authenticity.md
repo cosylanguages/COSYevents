@@ -5,7 +5,7 @@ breadcrumbs_current: 'Session 1: Impression Management & the Performance of Auth
 club_tag: C1–C2 Speaking Club
 date: 15 March 2027
 theme_class: theme-c1-c2-speaking
-decorator_icon: 🧠
+decorator_icon: ◈
 duration: 60 minutes
 languages: English
 level: Advanced (C1–C2)
@@ -109,7 +109,7 @@ rounds:
       - main: To what extent can authenticity coexist with impression management? Take a position and use “impression management” and “self-presentation” to defend it.
         personal: What is the strongest counter-argument?
       - main: The model answer is “It could be contended that all social life involves impression management; authenticity lies in choosing which true parts of yourself to show”. Rewrite it for a sceptical academic audience, keeping “social capital”.
-        personal: 'What did you change: lexis, grammar, or tone?'
+        personal: Which words or tone did you change? Say the new version aloud.
       - main: Some people say “It could be contended that all social life involves impression management; authenticity lies in choosing which true parts of yourself to show”. Use “micro-expression” or “charisma” to challenge the claim, then qualify your challenge.
         personal: What evidence would you need?
       - main: Tell a short case study about “Impression Management & the Performance of Authenticity” using “authenticity”, “performative”, and “rapport”. End with a policy implication.
@@ -189,7 +189,7 @@ You meet someone new and wonder which version of you they are seeing. In this se
 
 **By the end:** you can discuss impression management & the performance of authenticity and lead "host a podcast on charisma" with evidence and concession.
 
-**Grammar focus (target):** Inversion for emphasis: Not only..., Rarely... — e.g. Not only did the interview expose charisma, but it also questioned authenticity. Rarely have I seen such performance.
+**Language to use in speech:** Inversion for emphasis: Not only..., Rarely... — e.g. Not only did the interview expose charisma, but it also questioned authenticity. Rarely have I seen such performance.
 
 **Pronunciation:** Stress practice: im-PRESH-un MAN-ij-munt, self prez-un-TAY-shun, SOH-shul KAP-i-tul. Say each word, then use it in a sentence.
 
@@ -234,7 +234,7 @@ Synonyms / antonyms: need = necessitate ≠ forgo · use = utilise ≠ squander 
 1. **Main:** To what extent can authenticity coexist with impression management? Take a position and use “impression management” and “self-presentation” to defend it.
    **Personal:** What is the strongest counter-argument?
 2. **Main:** The model answer is “It could be contended that all social life involves impression management; authenticity lies in choosing which true parts of yourself to show”. Rewrite it for a sceptical academic audience, keeping “social capital”.
-   **Personal:** What did you change: lexis, grammar, or tone?
+   **Personal:** Which words or tone did you change? Say the new version aloud.
 3. **Main:** Some people say “It could be contended that all social life involves impression management; authenticity lies in choosing which true parts of yourself to show”. Use “micro-expression” or “charisma” to challenge the claim, then qualify your challenge.
    **Personal:** What evidence would you need?
 4. **Main:** Tell a short case study about “Impression Management & the Performance of Authenticity” using “authenticity”, “performative”, and “rapport”. End with a policy implication.

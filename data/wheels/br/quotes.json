@@ -1,0 +1,795 @@
+{
+  "id": "quotes",
+  "version": 1,
+  "title": "Ar c'homzoù meur",
+  "subtitle": "Kemer ar frazenn a-gostez, ha goude-se asantiñ pe get gantañ",
+  "lang": "br",
+  "bands": [
+    "a1",
+    "a2",
+    "b1-b2",
+    "c1-c2"
+  ],
+  "task": {
+    "prep_seconds": 300,
+    "speak_seconds": 300,
+    "output": "spoken"
+  },
+  "rules": {
+    "research_allowed": true,
+    "ai_allowed": false
+  },
+  "prompts": [
+    {
+      "band": "a1",
+      "prompt": "Ar pratik a ra ar pezh a zo parfet.",
+      "attribution": "Tro-lavar saoznek |",
+      "follow_ups": [
+        "Petra a rit bemdez ?"
+      ],
+      "structures": [
+        "bremañ eeun"
+      ],
+      "vocabulary": [
+        "pleustriñ",
+        "parfet",
+        "barregezh"
+      ],
+      "id": "br:wheel-quotes:a1:01",
+      "lang": "br"
+    },
+    {
+      "band": "a1",
+      "prompt": "Gwelloc'h diwezhat eget biskoazh.",
+      "attribution": "Tro-lavar saoznek |",
+      "follow_ups": [
+        "Pegoulz oc'h bet diwezhat evit ar wech diwezhañ ?"
+      ],
+      "structures": [
+        "keñverioù"
+      ],
+      "vocabulary": [
+        "diwezhat",
+        "biken",
+        "gwelloc'h"
+      ],
+      "id": "br:wheel-quotes:a1:02",
+      "lang": "br"
+    },
+    {
+      "band": "a1",
+      "prompt": "An ti eo al lec'h m'emañ ar galon.",
+      "attribution": "Tro-lavar saoznek |",
+      "follow_ups": [
+        "Petra a dalvez an ti evidoc'h ?"
+      ],
+      "structures": [
+        "bremañ eeun",
+        "termeniñ"
+      ],
+      "vocabulary": [
+        "ti",
+        "kalon",
+        "familh |"
+      ],
+      "id": "br:wheel-quotes:a1:03",
+      "lang": "br"
+    },
+    {
+      "band": "a1",
+      "prompt": "Ar c'hoarzh eo ar medisin gwellañ.",
+      "attribution": "Tro-lavar saoznek |",
+      "follow_ups": [
+        "Petra a laka ac'hanoc'h da c'hoarzhin ?"
+      ],
+      "structures": [
+        "dreistlavoù"
+      ],
+      "vocabulary": [
+        "c'hoarzhadenn",
+        "medisinerezh",
+        "gwellañ"
+      ],
+      "id": "br:wheel-quotes:a1:04",
+      "lang": "br"
+    },
+    {
+      "band": "a1",
+      "prompt": "An oberoù a gomz kreñvoc'h eget ar gerioù.",
+      "attribution": "Tro-lavar saoznek |",
+      "follow_ups": [
+        "Gallout a rit reiñ ur skouer ?"
+      ],
+      "structures": [
+        "keñverioù"
+      ],
+      "vocabulary": [
+        "ober",
+        "ger",
+        "kreñv"
+      ],
+      "id": "br:wheel-quotes:a1:05",
+      "lang": "br"
+    },
+    {
+      "band": "a1",
+      "prompt": "Pep koumoul en deus ur gwiskad arc'hant.",
+      "attribution": "Tro-lavar saoznek |",
+      "follow_ups": [
+        "Kontit deomp diwar-benn un devezh fall gant un dibenn mat."
+      ],
+      "structures": [
+        "bremañ eeun"
+      ],
+      "vocabulary": [
+        "goumoulenn |",
+        "esperañs",
+        "mat"
+      ],
+      "id": "br:wheel-quotes:a1:06",
+      "lang": "br"
+    },
+    {
+      "band": "a1",
+      "prompt": "An onestiz eo ar politikerezh gwellañ.",
+      "attribution": "Tro-lavar saoznek |",
+      "follow_ups": [
+        "Hag aes eo bepred bezañ onest ?"
+      ],
+      "structures": [
+        "dreistlavoù",
+        "bremañ eeun"
+      ],
+      "vocabulary": [
+        "onest",
+        "politikerezh |",
+        "gwir"
+      ],
+      "id": "br:wheel-quotes:a1:07",
+      "lang": "br"
+    },
+    {
+      "band": "a1",
+      "prompt": "An amzer a dremen.",
+      "attribution": "Tro-lavar saoznek |",
+      "follow_ups": [
+        "Pegoulz eo aet buan an amzer evidoc'h ?"
+      ],
+      "structures": [
+        "tremened eeun"
+      ],
+      "vocabulary": [
+        "amzer",
+        "buan",
+        "bloaz"
+      ],
+      "id": "br:wheel-quotes:a1:08",
+      "lang": "br"
+    },
+    {
+      "band": "a1",
+      "prompt": "Gwell eo daou benn eget unan.",
+      "attribution": "Tro-lavar saoznek |",
+      "follow_ups": [
+        "Plijout a ra deoc'h labourat e skipailh ?"
+      ],
+      "structures": [
+        "keñverioù"
+      ],
+      "vocabulary": [
+        "skipailh",
+        "mennozh",
+        "asambles"
+      ],
+      "id": "br:wheel-quotes:a1:09",
+      "lang": "br"
+    },
+    {
+      "band": "a1",
+      "prompt": "Arabat dilezel biken.",
+      "attribution": "Tro-lavar saoznek |",
+      "follow_ups": [
+        "Petra n'hoc'h eus ket dilezet ?"
+      ],
+      "structures": [
+        "reolennoù",
+        "tremened eeun"
+      ],
+      "vocabulary": [
+        "dilezel",
+        "klask",
+        "adarre"
+      ],
+      "id": "br:wheel-quotes:a1:10",
+      "lang": "br"
+    },
+    {
+      "band": "a2",
+      "prompt": "Kregiñ a ra ar veaj a vil milmor gant ur pazenn hepken.",
+      "attribution": "Lao Tzu",
+      "follow_ups": [
+        "Petra eo ho pazenn da heul ?"
+      ],
+      "structures": [
+        "bremañ eeun",
+        "gerundioù |"
+      ],
+      "vocabulary": [
+        "beaj |",
+        "pazenn",
+        "kregiñ"
+      ],
+      "id": "br:wheel-quotes:a2:11",
+      "lang": "br"
+    },
+    {
+      "band": "a2",
+      "prompt": "Mankout a ra deoc'h 100% eus ar fotoioù na rit ket.",
+      "attribution": "Wayne Gretzky",
+      "follow_ups": [
+        "Pegoulz hoc'h eus kemeret ur riskl ?"
+      ],
+      "structures": [
+        "kondisioneloù",
+        "tremened eeun"
+      ],
+      "vocabulary": [
+        "tenn",
+        "riskloù",
+        "chañs"
+      ],
+      "id": "br:wheel-quotes:a2:12",
+      "lang": "br"
+    },
+    {
+      "band": "a2",
+      "prompt": "Diwarnomp hon-unan emañ an eürusted.",
+      "attribution": "Aristoteles",
+      "follow_ups": [
+        "Asantiñ a rit ? Petra a laka ac'hanoc'h da vezañ laouen?"
+      ],
+      "structures": [
+        "bremañ eeun",
+        "diouzh"
+      ],
+      "vocabulary": [
+        "eürusted",
+        "dibab",
+        "emzalc'h"
+      ],
+      "id": "br:wheel-quotes:a2:13",
+      "lang": "br"
+    },
+    {
+      "band": "a2",
+      "prompt": "Marc'had-mat eo ar gaozeal.",
+      "attribution": "Tro-lavar saoznek |",
+      "follow_ups": [
+        "Pegoulz n'eo ket a-walc'h komz ?"
+      ],
+      "structures": [
+        "bremañ eeun"
+      ],
+      "vocabulary": [
+        "komz",
+        "ober",
+        "promesa"
+      ],
+      "id": "br:wheel-quotes:a2:14",
+      "lang": "br"
+    },
+    {
+      "band": "a2",
+      "prompt": "Ur mignon en ezhomm a zo ur mignon e gwirionez.",
+      "attribution": "Tro-lavar saoznek |",
+      "follow_ups": [
+        "Piv en deus sikouret ac'hanoc'h pa'z eus ezhomm ?"
+      ],
+      "structures": [
+        "frazennoù keñverel",
+        "tremened eeun"
+      ],
+      "vocabulary": [
+        "mignon",
+        "sikour",
+        "ezhomm"
+      ],
+      "id": "br:wheel-quotes:a2:15",
+      "lang": "br"
+    },
+    {
+      "band": "a2",
+      "prompt": "Na varnit ket ul levr diouzh e golo.",
+      "attribution": "Tro-lavar saoznek |",
+      "follow_ups": [
+        "Ha faziet oc'h bet biskoazh diwar-benn unan bennak ?"
+      ],
+      "structures": [
+        "reolennoù",
+        "tremened eeun"
+      ],
+      "vocabulary": [
+        "barner",
+        "gwel",
+        "souezh"
+      ],
+      "id": "br:wheel-quotes:a2:16",
+      "lang": "br"
+    },
+    {
+      "band": "a2",
+      "prompt": "E-lec'h ma'z eus ur youl, ez eus un hent.",
+      "attribution": "Tro-lavar saoznek |",
+      "follow_ups": [
+        "Kontit deomp diwar-benn un diskoulm diaes."
+      ],
+      "structures": [
+        "ez eus / ez eus",
+        "kondisioneloù"
+      ],
+      "vocabulary": [
+        "a raio",
+        "doare",
+        "diskoulmañ"
+      ],
+      "id": "br:wheel-quotes:a2:17",
+      "lang": "br"
+    },
+    {
+      "band": "a2",
+      "prompt": "An evn abred a dap ar preñv.",
+      "attribution": "Tro-lavar saoznek |",
+      "follow_ups": [
+        "Un den eus ar mintin oc'h ?"
+      ],
+      "structures": [
+        "bremañ eeun"
+      ],
+      "vocabulary": [
+        "abred",
+        "beure",
+        "routine"
+      ],
+      "id": "br:wheel-quotes:a2:18",
+      "lang": "br"
+    },
+    {
+      "band": "a2",
+      "prompt": "Ne c'heller ket barn ur pesk diouzh e varregezh da bignat war ur wezenn.",
+      "attribution": "Alies e vez roet da Albert Einstein",
+      "follow_ups": [
+        "Petra a lavar kement-mañ diwar-benn an amprouennoù skol ?"
+      ],
+      "structures": [
+        "modaloù",
+        "keñverioù"
+      ],
+      "vocabulary": [
+        "barregezh",
+        "barner",
+        "muzuliañ"
+      ],
+      "id": "br:wheel-quotes:a2:19",
+      "lang": "br"
+    },
+    {
+      "band": "a2",
+      "prompt": "Bezit ar cheñchamant a fell deoc'h gwelet er bed.",
+      "attribution": "Alies e vez roet da Mahatma Gandhi",
+      "follow_ups": [
+        "Peseurt cheñchamant bihan a grogfec'h ganto ?"
+      ],
+      "structures": [
+        "reolennoù",
+        "c'hoant"
+      ],
+      "vocabulary": [
+        "cheñch",
+        "bed",
+        "kregiñ"
+      ],
+      "id": "br:wheel-quotes:a2:20",
+      "lang": "br"
+    },
+    {
+      "band": "b1-b2",
+      "prompt": "Ar vuhez dic'hortoz n'eo ket talvoudus bevañ.",
+      "attribution": "Sokrates",
+      "follow_ups": [
+        "Penaos e seblant bezañ ur vuhez studiet ?",
+        "Ur luxus eo ar prederiañ ?"
+      ],
+      "structures": [
+        "pasivel",
+        "anvadur"
+      ],
+      "vocabulary": [
+        "studiañ",
+        "preder",
+        "talvoudus"
+      ],
+      "id": "br:wheel-quotes:b1-b2:21",
+      "lang": "br"
+    },
+    {
+      "band": "b1-b2",
+      "prompt": "Soñjal a ran, dre-se emaon.",
+      "attribution": "René Descartes",
+      "follow_ups": [
+        "Petra a virfec'h ma vefec'h o douetañ eus pep tra ?",
+        "Hag a-walc'h eo prederiañ evit prouiñ an ezhomm ?"
+      ],
+      "structures": [
+        "kondisioneloù",
+        "gwareziñ"
+      ],
+      "vocabulary": [
+        "douetañs",
+        "bez' ez eus anezhañ",
+        "surded"
+      ],
+      "id": "br:wheel-quotes:b1-b2:22",
+      "lang": "br"
+    },
+    {
+      "band": "b1-b2",
+      "prompt": "Kondaonet eo an den da vezañ frank.",
+      "attribution": "Jean-Paul Sartre",
+      "follow_ups": [
+        "Pelec'h e santit ar muiañ a frankiz, hag an nebeutañ a frankiz ?",
+        "Hag ar frankiz a seblant bezañ ur bec'h ?"
+      ],
+      "structures": [
+        "pasivel",
+        "konsesion"
+      ],
+      "vocabulary": [
+        "kondaonet",
+        "frankiz |",
+        "dibab"
+      ],
+      "id": "br:wheel-quotes:b1-b2:23",
+      "lang": "br"
+    },
+    {
+      "band": "b1-b2",
+      "prompt": "An ifern eo an dud all.",
+      "attribution": "Jean-Paul Sartre",
+      "follow_ups": [
+        "Asantiñ a rit, pe ur fazi lenn eo ?",
+        "Peseurt tud a laka ac'hanoc'h da vezañ ar muiañ hoc'h-unan ?"
+      ],
+      "structures": [
+        "bremañ eeun",
+        "keñveriañ"
+      ],
+      "vocabulary": [
+        "all",
+        "barnedigezh",
+        "sell"
+      ],
+      "id": "br:wheel-quotes:b1-b2:24",
+      "lang": "br"
+    },
+    {
+      "band": "b1-b2",
+      "prompt": "Ar meziant eo ar gemennadenn.",
+      "attribution": "Marshall McLuhan",
+      "follow_ups": [
+        "Penaos e cheñch ar bladenn ar pezh a lavarit ?",
+        "Roit ur skouer eus ho buhez hoc'h-unan."
+      ],
+      "structures": [
+        "anvadur",
+        "abeg hag efed |"
+      ],
+      "vocabulary": [
+        "etre",
+        "kemennadenn",
+        "leurenn"
+      ],
+      "id": "br:wheel-quotes:b1-b2:25",
+      "lang": "br"
+    },
+    {
+      "band": "b1-b2",
+      "prompt": "Ar galloud a vez techet da vezañ breinet, hag ar galloud absolut a vez breinet penn-da-benn.",
+      "attribution": "Aotrou Acton",
+      "follow_ups": [
+        "Pelec'h hoc'h eus gwelet kement-se el labour pe er politikerezh ?",
+        "Ha trawalc'h eo ar chekennoù ?"
+      ],
+      "structures": [
+        "bremañ parfet",
+        "pasivel"
+      ],
+      "vocabulary": [
+        "galloud",
+        "breinet",
+        "rentañ kont"
+      ],
+      "id": "br:wheel-quotes:b1-b2:26",
+      "lang": "br"
+    },
+    {
+      "band": "b1-b2",
+      "prompt": "N'eo ket ar c'hreñvañ a chom bev, met an hini barrekañ.",
+      "attribution": "Alies e vez roet fall da Charlez Darwin",
+      "follow_ups": [
+        "Perak eo brudet an displegadenn faos ?",
+        "Petra a dalvez an emdroadur evidoc'h ?"
+      ],
+      "structures": [
+        "frazennoù troc'het |",
+        "keñverioù"
+      ],
+      "vocabulary": [
+        "azasaat",
+        "chom bev",
+        "fazi menegiñ"
+      ],
+      "id": "br:wheel-quotes:b1-b2:27",
+      "lang": "br"
+    },
+    {
+      "band": "b1-b2",
+      "prompt": "An dra nemetañ a rankomp kaout aon outañ eo ar spont e-unan.",
+      "attribution": "Franklin D. Roosevelt",
+      "follow_ups": [
+        "Pegoulz eo bet gwashoc'h ar spont eget an darvoud ?",
+        "Petra a sikour ac'hanoc'h da enebiñ outañ ?"
+      ],
+      "structures": [
+        "bremañ parfet",
+        "kondisioneloù"
+      ],
+      "vocabulary": [
+        "aon",
+        "kalon",
+        "spont"
+      ],
+      "id": "br:wheel-quotes:b1-b2:28",
+      "lang": "br"
+    },
+    {
+      "band": "b1-b2",
+      "prompt": "Ur gaou a c'hell beajiñ hanter-hent dre ar bed e-keit ma vez ar wirionez o lakaat he botoù.",
+      "attribution": "Disputet eo an doare da zeskrivañ, roet alies da Mark Twain",
+      "follow_ups": [
+        "Perak e ya buanoc'h ar c'heloù faos ?",
+        "Petra a lakafe anezhañ da gorrekaat ?"
+      ],
+      "structures": [
+        "bremañ kendalc'hus",
+        "keñverioù"
+      ],
+      "vocabulary": [
+        "brud |",
+        "skignañ",
+        "reizhañ"
+      ],
+      "id": "br:wheel-quotes:b1-b2:29",
+      "lang": "br"
+    },
+    {
+      "band": "b1-b2",
+      "prompt": "Ar simplded eo ar sofistikadur diwezhañ.",
+      "attribution": "Disputet eo an doare da lakaat da dalvezout, roet alies da Leonardo da Vinci",
+      "follow_ups": [
+        "Petra eo ar pezh a zo simpl-kenañ, ha n'eo ket diazez hepken ?",
+        "Pegoulz eo ret ar c'hemplezhder ?"
+      ],
+      "structures": [
+        "dreistlavoù",
+        "keñveriañ"
+      ],
+      "vocabulary": [
+        "simpl",
+        "tresañ",
+        "sklaerder |"
+      ],
+      "id": "br:wheel-quotes:b1-b2:30",
+      "lang": "br"
+    },
+    {
+      "band": "c1-c2",
+      "prompt": "Ar pezh na c'heller ket komz diwar e benn, e ranker chom sioul diwar e benn.",
+      "attribution": "Ludwig Wittgenstein",
+      "follow_ups": [
+        "Petra eo an dra bouezusañ na c'hellit ket displegañ e gerioù ?",
+        "Ur c'hwitadenn pe un diskiblezh eo ar sioulder ?"
+      ],
+      "structures": [
+        "marilh ofisiel",
+        "nac'hañ"
+      ],
+      "vocabulary": [
+        "dic'hortoz",
+        "didrouz",
+        "bevenn"
+      ],
+      "id": "br:wheel-quotes:c1-c2:31",
+      "lang": "br"
+    },
+    {
+      "band": "c1-c2",
+      "prompt": "Ar frankiz eo anavezout an ezhomm.",
+      "attribution": "G. W. F. Hegel",
+      "follow_ups": [
+        "Peseurt strishadurioù a laka ac'hanoc'h da vezañ frankoc'h ?",
+        "Ur frealzidigezh pe ur wirionez eo kement-mañ ?"
+      ],
+      "structures": [
+        "anvadur",
+        "konsesion"
+      ],
+      "vocabulary": [
+        "ezhomm",
+        "anavezout",
+        "strishadur"
+      ],
+      "id": "br:wheel-quotes:c1-c2:32",
+      "lang": "br"
+    },
+    {
+      "band": "c1-c2",
+      "prompt": "Hir eo arc'h an hollved moral, met plegañ a ra war-du ar justis.",
+      "attribution": "Martin Luther King Jr.",
+      "follow_ups": [
+        "Ha skoazellet eo gant an istor ?",
+        "Petra a lakafe anezhañ da blegañ buanoc'h ?"
+      ],
+      "structures": [
+        "metaforenn",
+        "kondisioneloù"
+      ],
+      "vocabulary": [
+        "arc'h",
+        "justis |",
+        "mont war-raok"
+      ],
+      "id": "br:wheel-quotes:c1-c2:33",
+      "lang": "br"
+    },
+    {
+      "band": "c1-c2",
+      "prompt": "An holl draoù kalet a deuz en aer.",
+      "attribution": "Karl Marx ha Friedrich Engels",
+      "follow_ups": [
+        "Petra a seblant bezañ start en ho buhez bremañ ?",
+        "Petra a erlec'hias ar surded kozh ?"
+      ],
+      "structures": [
+        "metaforenn",
+        "bremañ parfet"
+      ],
+      "vocabulary": [
+        "solut",
+        "dizoloiñ",
+        "modernelezh |"
+      ],
+      "id": "br:wheel-quotes:c1-c2:34",
+      "lang": "br"
+    },
+    {
+      "band": "c1-c2",
+      "prompt": "N'eo ket ganet unan, met kentoc'h e teu da vezañ ur vaouez.",
+      "attribution": "Simone de Beauvoir",
+      "follow_ups": [
+        "Peseurt identelezh a vez graet kentoc'h eget roet ?",
+        "Pelec’h e welit an dra-se er yezh ?"
+      ],
+      "structures": [
+        "pasivel",
+        "anvadur"
+      ],
+      "vocabulary": [
+        "dont da vezañ",
+        "identelezh |",
+        "savet"
+      ],
+      "id": "br:wheel-quotes:c1-c2:35",
+      "lang": "br"
+    },
+    {
+      "band": "c1-c2",
+      "prompt": "Ostilhoù ar mestr ne zismantro biken ti ar mestr.",
+      "attribution": "Audre Lorde",
+      "follow_ups": [
+        "Ha gallout a rit adreizhañ ur reizhiad diwar e diabarzh ?",
+        "Penaos e vefe an ostilhoù nevez ?"
+      ],
+      "structures": [
+        "metaforenn",
+        "modaloù"
+      ],
+      "vocabulary": [
+        "dismantrañ",
+        "reizhiad",
+        "benveg |"
+      ],
+      "id": "br:wheel-quotes:c1-c2:36",
+      "lang": "br"
+    },
+    {
+      "band": "c1-c2",
+      "prompt": "Ar justis eo vertuz kentañ an ensavadurioù sokial.",
+      "attribution": "John Rawls",
+      "follow_ups": [
+        "Ha eskemm a rafec'h un tamm justis evit ar stabilded ?",
+        "Peseurt ensavadur a dremeno an amprouenn-mañ ?"
+      ],
+      "structures": [
+        "kondisioneloù",
+        "anvioù difetis"
+      ],
+      "vocabulary": [
+        "justis |",
+        "ensavadur",
+        "reizhded |"
+      ],
+      "id": "br:wheel-quotes:c1-c2:37",
+      "lang": "br"
+    },
+    {
+      "band": "c1-c2",
+      "prompt": "Harzoù ma yezh a dalv harzoù ma bed.",
+      "attribution": "Ludwig Wittgenstein",
+      "follow_ups": [
+        "Penaos en deus desket ur yezh cheñchet ar pezh a c'heller soñjal ?",
+        "Ha kollet e vez un dra bennak en droidigezh ?"
+      ],
+      "structures": [
+        "anvadur",
+        "konsesion"
+      ],
+      "vocabulary": [
+        "bevenn",
+        "yezh |",
+        "bed"
+      ],
+      "id": "br:wheel-quotes:c1-c2:38",
+      "lang": "br"
+    },
+    {
+      "band": "c1-c2",
+      "prompt": "Ur gwallzarvoud eo marv un den, ur stadeg eo marv milionoù a dud.",
+      "attribution": "Lakaet da Jozef Stalin, marteze apokrif",
+      "follow_ups": [
+        "Perak e vez anestezet ac'hanomp gant an niveroù ?",
+        "Penaos e tlefe ar c'hazetenniñ enebiñ outañ ?"
+      ],
+      "structures": [
+        "pasivel",
+        "goulennoù retorik |"
+      ],
+      "vocabulary": [
+        "stadegoù",
+        "reuzeudik |",
+        "skeul"
+      ],
+      "id": "br:wheel-quotes:c1-c2:39",
+      "lang": "br"
+    },
+    {
+      "band": "c1-c2",
+      "prompt": "N'eus teul ebet eus ar sevenadur ha n'eo ket war un dro un teul eus ar varbariezh.",
+      "attribution": "Walter Benjamin",
+      "follow_ups": [
+        "Peseurt araokadenn a zo deuet gant ur c'houst kuzh ?",
+        "Gallout a rit menegiñ ur monumant a brou kement-se ?"
+      ],
+      "structures": [
+        "eneptezenn",
+        "pasivel"
+      ],
+      "vocabulary": [
+        "sevenadur",
+        "barbariezh |",
+        "mont war-raok"
+      ],
+      "id": "br:wheel-quotes:c1-c2:40",
+      "lang": "br"
+    }
+  ]
+}

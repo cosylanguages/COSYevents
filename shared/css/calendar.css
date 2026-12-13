@@ -206,8 +206,10 @@
   display: inline-flex;
   align-items: center;
   justify-content: center;
-  width: 38px;
-  height: 38px;
+  width: 44px;
+  min-width: 44px;
+  height: 44px;
+  flex: 0 0 auto;
   border-radius: 50%;
   border: 1px solid var(--cosy-border, rgba(74, 107, 80, 0.2));
   background: var(--cosy-surface, #ffffff);
@@ -224,6 +226,7 @@
 
 .nav-btn.today-btn {
   width: auto;
+  min-height: 44px;
   padding: 0 0.85rem;
   border-radius: var(--cosy-radius-full, 100px);
   font-size: 0.85rem;
@@ -379,8 +382,17 @@
 
 .upcoming-events-grid, .archive-events-grid {
   display: grid;
-  grid-template-columns: repeat(auto-fill, minmax(min(320px, 100%), 1fr));
+  grid-template-columns: repeat(auto-fit, minmax(min(320px, 100%), 1fr));
   gap: 1.5rem;
+}
+
+/* A lone upcoming event used to sit in a 320px column with the rest of the
+   row empty, which also squeezed its date onto two lines. */
+.upcoming-events-grid > .event-card-item:only-child,
+.archive-events-grid > .event-card-item:only-child {
+  grid-column: 1 / -1;
+  justify-self: center;
+  width: min(100%, 560px);
 }
 
 .event-card-item {
@@ -443,12 +455,17 @@
 
 .event-datetime-info {
   display: flex;
+  flex-wrap: wrap;
   align-items: center;
   gap: 0.5rem;
   font-size: 0.875rem;
   font-weight: 600;
   color: var(--sage-dark, #3C6344);
   margin-bottom: 0.75rem;
+}
+
+.event-datetime-info > span {
+  white-space: nowrap;
 }
 
 .event-host-info {
@@ -467,6 +484,7 @@
 
 .event-card-actions {
   display: flex;
+  flex-wrap: wrap;
   gap: 0.75rem;
   align-items: center;
 }
@@ -480,12 +498,13 @@
   color: #ffffff;
   text-decoration: none;
   font-weight: 700;
-  font-size: 0.875rem;
-  padding: 0.6rem 1.25rem;
+  font-size: 1rem;
+  padding: 0 28px;
   border-radius: var(--cosy-radius-full, 100px);
   transition: background 0.2s ease, transform 0.2s ease;
   border: none;
   cursor: pointer;
+  min-height: 46px;
 }
 
 .btn-primary:hover {
@@ -562,6 +581,11 @@
   position: relative;
 }
 
+.modal-header h3,
+.modal-header .event-card-title {
+  padding-right: 3.25rem;
+}
+
 .modal-close-btn {
   position: absolute;
   top: 1.25rem;
@@ -569,8 +593,8 @@
   background: var(--cosy-primary-light, #d6f7f5);
   border: none;
   color: var(--cosy-primary-dark, #062b2d);
-  width: 32px;
-  height: 32px;
+  width: 44px;
+  height: 44px;
   border-radius: 50%;
   font-size: 1.2rem;
   font-weight: bold;
@@ -679,6 +703,16 @@
 }
 
 @media (max-width: 640px) {
+  .month-nav-header {
+    gap: 0.35rem;
+  }
+  .month-title {
+    font-size: 1.25rem;
+  }
+  .nav-btn.today-btn {
+    padding: 0 0.55rem;
+    font-size: 0.78rem;
+  }
   .calc-chips-bar {
     padding: 1rem 0.75rem !important;
   }
@@ -704,11 +738,13 @@
     align-content: flex-start;
   }
   .event-marker {
-    width: 8px;
-    height: 8px;
-    min-width: 8px;
-    max-width: 8px;
-    padding: 0;
+    width: 28px;
+    height: 28px;
+    min-width: 28px;
+    max-width: 28px;
+    padding: 9px;
+    background-clip: content-box;
+    box-shadow: 0 0 0 2px var(--cosy-surface, #ffffff);
     border-radius: 50%;
     font-size: 0;
     color: transparent;
@@ -800,19 +836,19 @@
 }
 
 .live-event-card.card-speaking {
-  background: linear-gradient(135deg, #2563EB, #1D4ED8);
+  background: #2563EB;
 }
 
 .live-event-card.card-cinema {
-  background: linear-gradient(135deg, #087A80, #0B4749);
+  background: #087A80;
 }
 
 .live-event-card.card-karaoke {
-  background: linear-gradient(135deg, #DB2777, #BE185D);
+  background: #DB2777;
 }
 
 .live-event-card.card-games {
-  background: linear-gradient(135deg, #059669, #047857);
+  background: #059669;
 }
 
 .live-card-icon {
@@ -900,16 +936,39 @@
   box-shadow: 0 0 0 3px color-mix(in srgb, var(--cosy-signal-ink, #087A80) 30%, transparent);
 }
 
-html[data-theme="dark"] .calendar-select,
-body.theme-dark .calendar-select {
-  background-color: var(--cosy-color-warm-white, #222b22);
-  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='16' height='16' viewBox='0 0 24 24' fill='none' stroke='%23e8f0e9' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpolyline points='6 9 12 15 18 9'%3E%3C/polyline%3E%3C/svg%3E");
-  color: var(--cosy-color-ink, #d6f7f5);
-  border-color: var(--cosy-color-border, rgba(107, 143, 113, 0.3));
+/* COSY handmade button language (canonical, mirrors COSYlanguages) */
+.btn-primary {
+  border-radius: 100px;
+  padding: 0 28px;
+  min-height: 46px;
+  font-weight: 700;
+  font-size: 1rem;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 4px 12px rgba(35, 56, 39, 0.20), 0 2px 0 rgba(35, 56, 39, 0.35);
+  transition: transform 0.15s ease, box-shadow 0.15s ease, background-color 0.15s ease, color 0.15s ease;
+}
+.btn-primary:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 1px 2px rgba(35, 56, 39, 0.16), 0 12px 22px -10px rgba(35, 56, 39, 0.45);
+}
+.btn-primary:active {
+  transform: translateY(1px);
+  box-shadow: 0 1px 4px rgba(35, 56, 39, 0.15);
 }
 
-/* Dark mode darkens the warning fill but keeps the dark honey ink. */
-html[data-theme="dark"] .conversion-banner,
-body.theme-dark .conversion-banner,
-html[data-theme="dark"] .conversion-banner a,
-body.theme-dark .conversion-banner a { color: #A4DADD; }
+/* COSY pill/badge language (canonical, mirrors COSYlanguages) */
+.pill-sm {
+  border-radius: 100px;
+  padding: 4px 12px;
+  font-weight: 800;
+  font-size: 0.72rem;
+}
+
+/* COSY card language (canonical, mirrors COSYlanguages .info-card) */
+.event-card-item {
+  border-radius: 14px;
+  box-shadow: 0 2px 8px rgba(46, 74, 51, 0.08);
+  border: 1px solid rgba(74, 107, 80, 0.12);
+}

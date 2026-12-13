@@ -5,7 +5,7 @@ breadcrumbs_current: 'Session 6: Morning Routines'
 club_tag: Basic Speaking Club
 date: 19 February 2027
 theme_class: theme-basic-speaking
-decorator_icon: 🌱
+decorator_icon: ❧
 duration: 60 minutes
 languages: English
 level: Beginner (A1)
@@ -189,7 +189,7 @@ The morning is the easiest place to start speaking: everybody has one, and every
 
 **By the end:** you can buy breakfast and say what you want.
 
-**Grammar focus (target):** Would like + noun; polite requests — e.g. I would like some breakfast, please. Would you like some coffee?
+**Language to use in speech:** Would like + noun; polite requests — e.g. I would like some breakfast, please. Would you like some coffee?
 
 **Pronunciation:** Stress practice: a-LARM, SHOW-er, BREK-fast. Say each word, then use it in a sentence.
 

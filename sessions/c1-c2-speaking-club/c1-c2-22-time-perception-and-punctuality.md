@@ -5,7 +5,7 @@ breadcrumbs_current: 'Session 22: Time Discipline, Power & Temporal Flexibility'
 club_tag: C1–C2 Speaking Club
 date: 9 August 2027
 theme_class: theme-c1-c2-speaking
-decorator_icon: 🧠
+decorator_icon: ◈
 duration: 60 minutes
 languages: English
 level: Advanced (C1–C2)
@@ -109,7 +109,7 @@ rounds:
       - main: How does punctuality function as a form of power? Take a position and use “deadline” and “time pressure” to defend it.
         personal: What is the strongest counter-argument?
       - main: The model answer is “A defensible view is that punctuality is presented as neutral, but it encodes particular cultural and economic assumptions”. Rewrite it for a sceptical academic audience, keeping “procrastination”.
-        personal: 'What did you change: lexis, grammar, or tone?'
+        personal: Which words or tone did you change? Say the new version aloud.
       - main: Some people say “A defensible view is that punctuality is presented as neutral, but it encodes particular cultural and economic assumptions”. Use “time discipline” or “temporal flexibility” to challenge the claim, then qualify your challenge.
         personal: What evidence would you need?
       - main: Tell a short case study about “Time Discipline, Power & Temporal Flexibility” using “flexible hours”, “urgency”, and “attention span”. End with a policy implication.
@@ -189,7 +189,7 @@ A meeting starts late and someone is blamed for the culture. Over six rounds, yo
 
 **By the end:** you can discuss time discipline, power & temporal flexibility and lead "mediate a cross-cultural conflict" with evidence and concession.
 
-**Grammar focus (target):** Subjunctive and formal stance: It is essential that..., Were I to... — e.g. The deadline was set after the meeting. The enforcement of time discipline was contested.
+**Language to use in speech:** Subjunctive and formal stance: It is essential that..., Were I to... — e.g. The deadline was set after the meeting. The enforcement of time discipline was contested.
 
 **Pronunciation:** Stress practice: DED-lyn, tym PRESH-ur, proh-kras-ti-NAY-shun. Say each word, then use it in a sentence.
 
@@ -234,7 +234,7 @@ Synonyms / antonyms: need = necessitate ≠ forgo · use = utilise ≠ squander 
 1. **Main:** How does punctuality function as a form of power? Take a position and use “deadline” and “time pressure” to defend it.
    **Personal:** What is the strongest counter-argument?
 2. **Main:** The model answer is “A defensible view is that punctuality is presented as neutral, but it encodes particular cultural and economic assumptions”. Rewrite it for a sceptical academic audience, keeping “procrastination”.
-   **Personal:** What did you change: lexis, grammar, or tone?
+   **Personal:** Which words or tone did you change? Say the new version aloud.
 3. **Main:** Some people say “A defensible view is that punctuality is presented as neutral, but it encodes particular cultural and economic assumptions”. Use “time discipline” or “temporal flexibility” to challenge the claim, then qualify your challenge.
    **Personal:** What evidence would you need?
 4. **Main:** Tell a short case study about “Time Discipline, Power & Temporal Flexibility” using “flexible hours”, “urgency”, and “attention span”. End with a policy implication.

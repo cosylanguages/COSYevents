@@ -56,14 +56,14 @@ warm_up:
 grammar_html: |-
     <div class="round-block grammar speaking-practice-block open" id="s-grammar">
   <div class="round-header speaking-practice-header" onclick="COSY.toggleRound('s-grammar')">
-  <span>🗣️ Speaking Practice : Imagining Possibilities</span><span class="round-toggle">▲</span>
+  <span>❝ Speaking Practice : Imagining Possibilities</span><span class="round-toggle">▲</span>
   </div>
   <div class="round-body speaking-practice-body" style="display:block;">
   <p class="round-instruction">Use the language in speech, not as a rule to analyse. Say your answer out loud, then make it longer.</p>
   <div class="speaking-task-grid">
-  <div class="speaking-task-card"><strong>🎯 First answer:</strong> <p>Reflect on a chaotic or highly unpredictable event in your past. How would your life or current situation be different today if that event had never occurred?</p></div>
-  <div class="speaking-task-card"><strong>🔁 Partner round:</strong> <p>Ask your partner the same question. Listen for one interesting phrase, then answer again with one new detail, one example, and one reason.</p></div>
-  <div class="speaking-task-card"><strong>⚡ 30-second stretch:</strong> <p>Say three more sentences about your own life on this topic. Use the target language naturally, and keep going if you make a mistake.</p></div>
+  <div class="speaking-task-card"><strong>◎ First answer:</strong> <p>Reflect on a chaotic or highly unpredictable event in your past. How would your life or current situation be different today if that event had never occurred?</p></div>
+  <div class="speaking-task-card"><strong>↻ Partner round:</strong> <p>Ask your partner the same question. Listen for one interesting phrase, then answer again with one new detail, one example, and one reason.</p></div>
+  <div class="speaking-task-card"><strong>↯ 30-second stretch:</strong> <p>Say three more sentences about your own life on this topic. Use the target language naturally, and keep going if you make a mistake.</p></div>
   </div>
   </div>
   </div>
@@ -96,11 +96,11 @@ lets_speak_together:
   title: 'Let''s Speak Together : Pandemonium Hub'
   note: |-
     <div style="margin-bottom: 2rem;">
-    <h3 data-cms-id="h3-3-70d6f7" style="color:#A5650F; margin-bottom:0.5rem;">📅 Visual Contrast: Order vs Happy Accident</h3>
-    <p data-cms-id="p-10-773e03" class="round-note" style="margin-top:0;">Compare two lifestyles and discuss which mindset resonates with you more:</p>
+    <h3 style="color:#A5650F; margin-bottom:0.5rem;">▦ Visual Contrast: Order vs Happy Accident</h3>
+    <p class="round-note" style="margin-top:0;">Compare two lifestyles and discuss which mindset resonates with you more:</p>
     <div class="lst-grid" style="display:grid; grid-template-columns:1fr 1fr; gap:15px;">
-    <div class="lst-item" style="text-align:center; padding: 1rem; border: 1px solid var(--border); border-radius: 8px; background: rgba(0,0,0,0.02);"><span style="font-size:2.5rem;">📅</span><div style="font-weight:600; margin-top:0.5rem;">The Perfect Plan</div><p data-cms-id="p-11-a3b499" style="font-size:0.85rem; color:var(--ink-soft); margin:5px 0 0 0;">Rigid schedules, checklist ticking, absolute control.</p></div>
-    <div class="lst-item" style="text-align:center; padding: 1rem; border: 1px solid var(--border); border-radius: 8px; background: rgba(186, 117, 23, 0.05); border-color: rgba(186, 117, 23, 0.3);"><span style="font-size:2.5rem;">🌀</span><div style="font-weight:600; margin-top:0.5rem; color: #5c390b;">The Happy Accident</div><p data-cms-id="p-12-ef367c" style="font-size:0.85rem; color:var(--ink-soft); margin:5px 0 0 0;">Spontaneous turns, creative messy spaces, trusting the universe.</p>
+    <div class="lst-item" style="text-align:center; padding: 1rem; border: 1px solid var(--border); border-radius: 8px; background: rgba(0,0,0,0.02);"><span style="font-size:2.5rem;">▦</span><div style="font-weight:600; margin-top:0.5rem;">The Perfect Plan</div><p style="font-size:0.85rem; color:var(--ink-soft); margin:5px 0 0 0;">Rigid schedules, checklist ticking, absolute control.</p></div>
+    <div class="lst-item" style="text-align:center; padding: 1rem; border: 1px solid var(--border); border-radius: 8px; background: rgba(186, 117, 23, 0.05); border-color: rgba(186, 117, 23, 0.3);"><span style="font-size:2.5rem;">🌀</span><div style="font-weight:600; margin-top:0.5rem; color: #5c390b;">The Happy Accident</div><p style="font-size:0.85rem; color:var(--ink-soft); margin:5px 0 0 0;">Spontaneous turns, creative messy spaces, trusting the universe.</p>
     </div>
     </div>
     </div>

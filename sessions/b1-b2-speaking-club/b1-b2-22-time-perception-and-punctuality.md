@@ -5,7 +5,7 @@ breadcrumbs_current: 'Session 22: Punctuality, Power & Cultural Time'
 club_tag: B1–B2 Speaking Club
 date: 12 July 2027
 theme_class: theme-b1-b2-speaking
-decorator_icon: 🚀
+decorator_icon: ↗
 duration: 60 minutes
 languages: English
 level: Intermediate (B1–B2)
@@ -189,7 +189,7 @@ Imagine you have to explain a cultural difference. Where do you start? Over six 
 
 **By the end:** you can discuss punctuality, power & cultural time and manage "explain a cultural difference" with reasons and examples.
 
-**Grammar focus (target):** Relative clauses and discourse markers — e.g. The difference that we discussed was cultural. However, I still see a pattern.
+**Language to use in speech:** Relative clauses and discourse markers — e.g. The difference that we discussed was cultural. However, I still see a pattern.
 
 **Pronunciation:** Stress practice: DED-lyn, tym PRESH-ur, proh-kras-ti-NAY-shun. Say each word, then use it in a sentence.
 

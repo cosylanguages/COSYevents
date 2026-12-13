@@ -56,14 +56,14 @@ warm_up:
 grammar_html: |-
     <div class="round-block grammar speaking-practice-block open" id="s-grammar">
   <div class="round-header speaking-practice-header" onclick="COSY.toggleRound('s-grammar')">
-  <span>🗣️ Speaking Practice : Daily Routines and Places</span><span class="round-toggle">▲</span>
+  <span>❝ Speaking Practice : Daily Routines and Places</span><span class="round-toggle">▲</span>
   </div>
   <div class="round-body speaking-practice-body" style="display:block;">
   <p class="round-instruction">Use the language in speech, not as a rule to analyse. Say your answer out loud, then make it longer.</p>
   <div class="speaking-task-grid">
-  <div class="speaking-task-card"><strong>🎯 First answer:</strong> <p>Describe where you usually keep honey and plants in your home using frequency adverbs and prepositions of place (e.g., 'I always keep flowers on the table').</p></div>
-  <div class="speaking-task-card"><strong>🔁 Partner round:</strong> <p>Ask your partner the same question. Listen for one interesting phrase, then answer again with one new detail, one example, and one reason.</p></div>
-  <div class="speaking-task-card"><strong>⚡ 30-second stretch:</strong> <p>Say three more sentences about your own life on this topic. Use the target language naturally, and keep going if you make a mistake.</p></div>
+  <div class="speaking-task-card"><strong>◎ First answer:</strong> <p>Describe where you usually keep honey and plants in your home using frequency adverbs and prepositions of place (e.g., 'I always keep flowers on the table').</p></div>
+  <div class="speaking-task-card"><strong>↻ Partner round:</strong> <p>Ask your partner the same question. Listen for one interesting phrase, then answer again with one new detail, one example, and one reason.</p></div>
+  <div class="speaking-task-card"><strong>↯ 30-second stretch:</strong> <p>Say three more sentences about your own life on this topic. Use the target language naturally, and keep going if you make a mistake.</p></div>
   </div>
   </div>
   </div>
@@ -96,11 +96,11 @@ lets_speak_together:
   title: 'Let''s Speak Together : The Balcony Garden Blueprint'
   note: |-
     <div style="margin-bottom: 2rem;">
-    <h3 data-cms-id="h3-3-7ef41c" style="color:#A5650F; margin-bottom:0.5rem;">🌻 Visual Layout: The Bee Friendly Balcony</h3>
-    <p data-cms-id="p-10-785a6f" class="round-note" style="margin-top:0;">Look at the layout of a modern green balcony and name the prepositions of place:</p>
+    <h3 style="color:#A5650F; margin-bottom:0.5rem;">🌻 Visual Layout: The Bee Friendly Balcony</h3>
+    <p class="round-note" style="margin-top:0;">Look at the layout of a modern green balcony and name the prepositions of place:</p>
     <div class="lst-grid" style="display:grid; grid-template-columns:1fr 1fr; gap:15px;">
-    <div class="lst-item" style="text-align:center; padding: 1rem; border: 1px solid var(--border); border-radius: 8px; background: rgba(0,0,0,0.02);"><span style="font-size:2.5rem;">🌻</span><div style="font-weight:600; margin-top:0.5rem;">The Flower Pots</div><p data-cms-id="p-11-27514c" style="font-size:0.85rem; color:var(--ink-soft); margin:5px 0 0 0;">Yellow sunflowers <strong>on</strong> the wooden table.</p></div>
-    <div class="lst-item" style="text-align:center; padding: 1rem; border: 1px solid var(--border); border-radius: 8px; background: rgba(186, 117, 23, 0.05); border-color: rgba(186, 117, 23, 0.3);"><span style="font-size:2.5rem;">🪵</span><div style="font-weight:600; margin-top:0.5rem; color: #5c390b;">The Bee Hotel</div><p data-cms-id="p-12-3f8976" style="font-size:0.85rem; color:var(--ink-soft); margin:5px 0 0 0;">A cozy wooden house hanging <strong>above</strong> the plants.</p>
+    <div class="lst-item" style="text-align:center; padding: 1rem; border: 1px solid var(--border); border-radius: 8px; background: rgba(0,0,0,0.02);"><span style="font-size:2.5rem;">🌻</span><div style="font-weight:600; margin-top:0.5rem;">The Flower Pots</div><p style="font-size:0.85rem; color:var(--ink-soft); margin:5px 0 0 0;">Yellow sunflowers <strong>on</strong> the wooden table.</p></div>
+    <div class="lst-item" style="text-align:center; padding: 1rem; border: 1px solid var(--border); border-radius: 8px; background: rgba(186, 117, 23, 0.05); border-color: rgba(186, 117, 23, 0.3);"><span style="font-size:2.5rem;">🪵</span><div style="font-weight:600; margin-top:0.5rem; color: #5c390b;">The Bee Hotel</div><p style="font-size:0.85rem; color:var(--ink-soft); margin:5px 0 0 0;">A cozy wooden house hanging <strong>above</strong> the plants.</p>
     </div>
     </div>
     </div>

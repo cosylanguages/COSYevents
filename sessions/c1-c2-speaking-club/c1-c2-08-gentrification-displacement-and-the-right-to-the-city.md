@@ -5,7 +5,7 @@ breadcrumbs_current: 'Session 8: Gentrification, Displacement & the Right to the
 club_tag: C1–C2 Speaking Club
 date: 3 May 2027
 theme_class: theme-c1-c2-speaking
-decorator_icon: 🧠
+decorator_icon: ◈
 duration: 60 minutes
 languages: English
 level: Advanced (C1–C2)
@@ -109,7 +109,7 @@ rounds:
       - main: Under what conditions is gentrification harmful, and when might it help? Take a position and use “gentrification” and “housing affordability” to defend it.
         personal: What is the strongest counter-argument?
       - main: The model answer is “One could argue that investment can improve services, but when it displaces the people who made a place liveable, the harm outweighs the gain”. Rewrite it for a sceptical academic audience, keeping “spatial justice”.
-        personal: 'What did you change: lexis, grammar, or tone?'
+        personal: Which words or tone did you change? Say the new version aloud.
       - main: Some people say “One could argue that investment can improve services, but when it displaces the people who made a place liveable, the harm outweighs the gain”. Use “place attachment” or “density” to challenge the claim, then qualify your challenge.
         personal: What evidence would you need?
       - main: Tell a short case study about “Gentrification, Displacement & the Right to the City” using “public realm”, “tenure”, and “displacement”. End with a policy implication.
@@ -189,7 +189,7 @@ A cafe you loved has become a boutique hotel. Today, you will debate gentrificat
 
 **By the end:** you can discuss gentrification, displacement & the right to the city and lead "argue a planning case" with evidence and concession.
 
-**Grammar focus (target):** Cleft sentences: What matters is..., It is ... that... — e.g. The consultation was necessary, albeit tense. Whereas some gained, others were displaced.
+**Language to use in speech:** Cleft sentences: What matters is..., It is ... that... — e.g. The consultation was necessary, albeit tense. Whereas some gained, others were displaced.
 
 **Pronunciation:** Stress practice: jen-tri-fi-KAY-shun, HOW-zing uh-for-duh-BIL-i-tee, SPAY-shul JUS-tis. Say each word, then use it in a sentence.
 
@@ -234,7 +234,7 @@ Synonyms / antonyms: help = facilitate ≠ obstruct · need = necessitate ≠ fo
 1. **Main:** Under what conditions is gentrification harmful, and when might it help? Take a position and use “gentrification” and “housing affordability” to defend it.
    **Personal:** What is the strongest counter-argument?
 2. **Main:** The model answer is “One could argue that investment can improve services, but when it displaces the people who made a place liveable, the harm outweighs the gain”. Rewrite it for a sceptical academic audience, keeping “spatial justice”.
-   **Personal:** What did you change: lexis, grammar, or tone?
+   **Personal:** Which words or tone did you change? Say the new version aloud.
 3. **Main:** Some people say “One could argue that investment can improve services, but when it displaces the people who made a place liveable, the harm outweighs the gain”. Use “place attachment” or “density” to challenge the claim, then qualify your challenge.
    **Personal:** What evidence would you need?
 4. **Main:** Tell a short case study about “Gentrification, Displacement & the Right to the City” using “public realm”, “tenure”, and “displacement”. End with a policy implication.

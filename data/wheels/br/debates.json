@@ -1,0 +1,834 @@
+{
+  "id": "debates",
+  "version": 1,
+  "title": "Da zizarbenn ha tost",
+  "subtitle": "Dibabit un tu ha difenn anezhañ gant ar muiañ a arguzennoù ma c'hallit",
+  "lang": "br",
+  "bands": [
+    "a1",
+    "a2",
+    "b1-b2",
+    "c1-c2"
+  ],
+  "task": {
+    "prep_seconds": 300,
+    "speak_seconds": 300,
+    "output": "spoken"
+  },
+  "rules": {
+    "research_allowed": true,
+    "ai_allowed": false
+  },
+  "prompts": [
+    {
+      "band": "a1",
+      "prompt": "Petra eo gwelloc'h evidoc'h ?",
+      "side_a": "Kizhier",
+      "side_b": "Chas",
+      "follow_ups": [
+        "Perak e soñj deoc'h evel-se ?"
+      ],
+      "structures": [
+        "keñverioù",
+        "rak"
+      ],
+      "vocabulary": [
+        "loen-ti",
+        "karantezus",
+        "sioul"
+      ],
+      "id": "br:wheel-debates:a1:01",
+      "lang": "br"
+    },
+    {
+      "band": "a1",
+      "prompt": "Peseurt koulzad a blij deoc'h muioc'h ?",
+      "side_a": "An hañv",
+      "side_b": "Goañv",
+      "follow_ups": [
+        "Petra a rit er mare-se ?"
+      ],
+      "structures": [
+        "keñverioù",
+        "evel + anv"
+      ],
+      "vocabulary": [
+        "tomm",
+        "yen",
+        "vakañsoù"
+      ],
+      "id": "br:wheel-debates:a1:02",
+      "lang": "br"
+    },
+    {
+      "band": "a1",
+      "prompt": "Petra eo gwelloc'h diouzh an abardaez?",
+      "side_a": "Ho pellgomzer",
+      "side_b": "Ul levr",
+      "follow_ups": [
+        "Pegen pell e implijit anezhañ ?"
+      ],
+      "structures": [
+        "keñverioù",
+        "bremañ eeun"
+      ],
+      "vocabulary": [
+        "skramm",
+        "istor",
+        "kousket"
+      ],
+      "id": "br:wheel-debates:a1:03",
+      "lang": "br"
+    },
+    {
+      "band": "a1",
+      "prompt": "Pelec'h eo gwelloc'h ar vuhez ?",
+      "side_a": "Ar gêr",
+      "side_b": "Ur gêriadenn vihan",
+      "follow_ups": [
+        "Petra zo d'ober ?"
+      ],
+      "structures": [
+        "ez eus / ez eus",
+        "keñverioù"
+      ],
+      "vocabulary": [
+        "oberiant",
+        "sioul",
+        "stal"
+      ],
+      "id": "br:wheel-debates:a1:04",
+      "lang": "br"
+    },
+    {
+      "band": "a1",
+      "prompt": "Peseurt lein a zo gwelloc'h ?",
+      "side_a": "Un dra bennak dous",
+      "side_b": "Un dra bennak saourus",
+      "follow_ups": [
+        "Petra a zebrit e-pad an dibenn-sizhun ?"
+      ],
+      "structures": [
+        "geriaoueg ar boued |",
+        "keñverioù"
+      ],
+      "vocabulary": [
+        "dous",
+        "sall",
+        "lein"
+      ],
+      "id": "br:wheel-debates:a1:05",
+      "lang": "br"
+    },
+    {
+      "band": "a1",
+      "prompt": "Pegoulz emaoc'h en ho gwellañ?",
+      "side_a": "Diouzh ar mintin",
+      "side_b": "Diouzh an noz",
+      "follow_ups": [
+        "Da bet eur e savez?"
+      ],
+      "structures": [
+        "eztaolioù amzer",
+        "bremañ eeun"
+      ],
+      "vocabulary": [
+        "abred",
+        "diwezhat",
+        "energiezh |"
+      ],
+      "id": "br:wheel-debates:a1:06",
+      "lang": "br"
+    },
+    {
+      "band": "a1",
+      "prompt": "Petra eo plijusoc'h ?",
+      "side_a": "TV",
+      "side_b": "C'hoarioù urzhiataer",
+      "follow_ups": [
+        "Gant piv e c'hoarier pe e sellez?"
+      ],
+      "structures": [
+        "keñverioù",
+        "bremañ eeun"
+      ],
+      "vocabulary": [
+        "sellet",
+        "c'hoari",
+        "plijus"
+      ],
+      "id": "br:wheel-debates:a1:07",
+      "lang": "br"
+    },
+    {
+      "band": "a1",
+      "prompt": "Penaos mont en-dro en ho kêr ?",
+      "side_a": "War varc'h-houarn",
+      "side_b": "Gant ar bus",
+      "follow_ups": [
+        "Pegen pell e pad?"
+      ],
+      "structures": [
+        "geriaoueg an treuzdougen |",
+        "gant + anv"
+      ],
+      "vocabulary": [
+        "marc'h-houarn",
+        "bus",
+        "buan"
+      ],
+      "id": "br:wheel-debates:a1:08",
+      "lang": "br"
+    },
+    {
+      "band": "a1",
+      "prompt": "Pehini eo gwelloc'h an dibenn-pred?",
+      "side_a": "Pizza",
+      "side_b": "Ur burger",
+      "follow_ups": [
+        "Petra a lakait warnañ ?"
+      ],
+      "structures": [
+        "anvioù-gwan boued |",
+        "keñverioù"
+      ],
+      "vocabulary": [
+        "keuz |",
+        "saladenn",
+        "blazus"
+      ],
+      "id": "br:wheel-debates:a1:09",
+      "lang": "br"
+    },
+    {
+      "band": "a1",
+      "prompt": "Pelec'h e vefe gwelloc'h deoc'h tremen un devezh ?",
+      "side_a": "An draezhenn",
+      "side_b": "Ar menezioù",
+      "follow_ups": [
+        "Gant piv ez afec'h ?"
+      ],
+      "structures": [
+        "kentoc'h",
+        "keñverioù"
+      ],
+      "vocabulary": [
+        "mor",
+        "kerzhout",
+        "heol"
+      ],
+      "id": "br:wheel-debates:a1:10",
+      "lang": "br"
+    },
+    {
+      "band": "a2",
+      "prompt": "Pelec'h e kavit gwelloc'h mont da brenañ ?",
+      "side_a": "Enlinenn",
+      "side_b": "En ur stal",
+      "follow_ups": [
+        "Petra ne brenit ket enlinenn biskoazh ?"
+      ],
+      "structures": [
+        "gwelloc'h / a vefe gwelloc'h",
+        "keñverioù"
+      ],
+      "vocabulary": [
+        "degas",
+        "klask war",
+        "priz"
+      ],
+      "id": "br:wheel-debates:a2:11",
+      "lang": "br"
+    },
+    {
+      "band": "a2",
+      "prompt": "Petra zo gwelloc'h evit ar studierien ?",
+      "side_a": "Labour-skol",
+      "side_b": "Dever ebet",
+      "follow_ups": [
+        "Peseurt labour-skol a zo re?"
+      ],
+      "structures": [
+        "frazennoù mennozhioù |",
+        "a zlefe"
+      ],
+      "vocabulary": [
+        "pleustriñ",
+        "amzer vak",
+        "skuizh"
+      ],
+      "id": "br:wheel-debates:a2:12",
+      "lang": "br"
+    },
+    {
+      "band": "a2",
+      "prompt": "Petra zo gwelloc'h goude ar skol ?",
+      "side_a": "Bevañ gant ho zud",
+      "side_b": "Bevañ e-unan",
+      "follow_ups": [
+        "Petra eo ar pezh a zo diaesañ ?"
+      ],
+      "structures": [
+        "keñverioù",
+        "bremañ eeun"
+      ],
+      "vocabulary": [
+        "feurmiñ",
+        "dizalc'h",
+        "sikour"
+      ],
+      "id": "br:wheel-debates:a2:13",
+      "lang": "br"
+    },
+    {
+      "band": "a2",
+      "prompt": "Penaos e rank an dud beajiñ er c'hêrioù ?",
+      "side_a": "Gant ar c'harr",
+      "side_b": "Gant an treuzdougen foran",
+      "follow_ups": [
+        "Penaos eo ho kêr ?"
+      ],
+      "structures": [
+        "treuzdougen |",
+        "modaloù"
+      ],
+      "vocabulary": [
+        "treuzdougen",
+        "marc'had-mat",
+        "aes"
+      ],
+      "id": "br:wheel-debates:a2:14",
+      "lang": "br"
+    },
+    {
+      "band": "a2",
+      "prompt": "Petra eo gwelloc'h evit lenn?",
+      "side_a": "Levrioù paper |",
+      "side_b": "Levrioù elektronek",
+      "follow_ups": [
+        "Lenn a rez er gwele ?"
+      ],
+      "structures": [
+        "keñverioù",
+        "bremañ eeun"
+      ],
+      "vocabulary": [
+        "skramm",
+        "paper",
+        "gouloù"
+      ],
+      "id": "br:wheel-debates:a2:15",
+      "lang": "br"
+    },
+    {
+      "band": "a2",
+      "prompt": "Petra zo gwelloc'h en un devezh oberiant ?",
+      "side_a": "Poazhañ en ti",
+      "side_b": "Boued da gas kuit",
+      "follow_ups": [
+        "Petra a c'houlennit peurliesañ ?"
+      ],
+      "structures": [
+        "bremañ eeun",
+        "frekañs"
+      ],
+      "vocabulary": [
+        "rekipe |",
+        "urzhiañ",
+        "yac'h"
+      ],
+      "id": "br:wheel-debates:a2:16",
+      "lang": "br"
+    },
+    {
+      "band": "a2",
+      "prompt": "Pehini a blij deoc'h el labour pe er skol ?",
+      "side_a": "Labour a-stroll",
+      "side_b": "Labourat e-unan",
+      "follow_ups": [
+        "Petra zo diaes gant pep hini?"
+      ],
+      "structures": [
+        "keñverioù",
+        "verboù dibab"
+      ],
+      "vocabulary": [
+        "skipailh",
+        "rannañ",
+        "sioul"
+      ],
+      "id": "br:wheel-debates:a2:17",
+      "lang": "br"
+    },
+    {
+      "band": "a2",
+      "prompt": "Petra zo gwelloc'h evit ho yec'hed ?",
+      "side_a": "Ur sport",
+      "side_b": "Ar sal-embregiñ",
+      "follow_ups": [
+        "Pegen alies e rit?"
+      ],
+      "structures": [
+        "bremañ eeun",
+        "adverboù frekañs |"
+      ],
+      "vocabulary": [
+        "klotañ",
+        "kreñv |",
+        "routine"
+      ],
+      "id": "br:wheel-debates:a2:18",
+      "lang": "br"
+    },
+    {
+      "band": "a2",
+      "prompt": "Petra a zlefe kaout ar skolioù ?",
+      "side_a": "Un dilhad-skol",
+      "side_b": "Ho dilhad hoc'h-unan",
+      "follow_ups": [
+        "Petra a wiskit bremañ ?"
+      ],
+      "structures": [
+        "a zlefe",
+        "soñj"
+      ],
+      "vocabulary": [
+        "lifre",
+        "aes",
+        "ker"
+      ],
+      "id": "br:wheel-debates:a2:19",
+      "lang": "br"
+    },
+    {
+      "band": "a2",
+      "prompt": "Pehini a zo talvoudusoc'h hiziv an deiz ?",
+      "side_a": "Ur blog video",
+      "side_b": "Ur blog skrivet",
+      "follow_ups": [
+        "Pehini a sellit pe a lennit ?"
+      ],
+      "structures": [
+        "keñverioù",
+        "geriaoueg ar mediaoù"
+      ],
+      "vocabulary": [
+        "sellet",
+        "lenn",
+        "en em enskrivañ"
+      ],
+      "id": "br:wheel-debates:a2:20",
+      "lang": "br"
+    },
+    {
+      "band": "b1-b2",
+      "prompt": "Pelec'h eo produusoc'h al labour ?",
+      "side_a": "Labour a-bell",
+      "side_b": "Ar burev",
+      "follow_ups": [
+        "Petra eo ho sizhunvezh gwellañ ?",
+        "Peseurt labour ne c'hell ket bezañ a-bell ?"
+      ],
+      "structures": [
+        "keñverioù",
+        "doareoù an dlead"
+      ],
+      "vocabulary": [
+        "mont-ha-dont",
+        "evezhiañ",
+        "kenlabour |"
+      ],
+      "id": "br:wheel-debates:b1-b2:21",
+      "lang": "br"
+    },
+    {
+      "band": "b1-b2",
+      "prompt": "Petra eo gwelloc'h evit ar vignoniezh ?",
+      "side_a": "Ar mediaoù sokial",
+      "side_b": "Emgav dremm ouzh dremm",
+      "follow_ups": [
+        "Cheñchet eo bet an traoù evidoc'h abaoe dek vloaz ?"
+      ],
+      "structures": [
+        "bremañ parfet",
+        "keñverioù"
+      ],
+      "vocabulary": [
+        "kempenn",
+        "bas",
+        "bezañs"
+      ],
+      "id": "br:wheel-debates:b1-b2:22",
+      "lang": "br"
+    },
+    {
+      "band": "b1-b2",
+      "prompt": "Petra eo an dibab gwelloc'h goude ar skol ?",
+      "side_a": "Ur bloavezh distro",
+      "side_b": "War-eeun d'ar skol-veur",
+      "follow_ups": [
+        "Petra a lavarfec'h d'ho unan yaouank ?"
+      ],
+      "structures": [
+        "kondisioneloù",
+        "doareoù kuzuliañ"
+      ],
+      "vocabulary": [
+        "oadvezh",
+        "nerzh",
+        "barregezh"
+      ],
+      "id": "br:wheel-debates:b1-b2:23",
+      "lang": "br"
+    },
+    {
+      "band": "b1-b2",
+      "prompt": "Piv a zesk gwelloc'h ar yezhoù ?",
+      "side_a": "Ur c'helenner war an IA",
+      "side_b": "Ur c'helenner denel",
+      "follow_ups": [
+        "Pelec’h e c’hwit pep hini anezho ?",
+        "Ha paeañ a rafec'h evit an eil pe egile ?"
+      ],
+      "structures": [
+        "keñverioù",
+        "ar spekuladur"
+      ],
+      "vocabulary": [
+        "evezhiadennoù",
+        "pasianted",
+        "nuans"
+      ],
+      "id": "br:wheel-debates:b1-b2:24",
+      "lang": "br"
+    },
+    {
+      "band": "b1-b2",
+      "prompt": "Penaos e ranker paeañ an treuzdougen kêr ?",
+      "side_a": "Treuzdougen foran digoust",
+      "side_b": "Tikedoù ha prizioù",
+      "follow_ups": [
+        "Piv a zlefe paeañ kentoc'h ?",
+        "Petra a cheñchfe en ho kêr ?"
+      ],
+      "structures": [
+        "kondisioneloù",
+        "pasivel"
+      ],
+      "vocabulary": [
+        "skoazell",
+        "stankter",
+        "revenidigezh"
+      ],
+      "id": "br:wheel-debates:b1-b2:25",
+      "lang": "br"
+    },
+    {
+      "band": "b1-b2",
+      "prompt": "Petra a vuzul gwelloc'h ar c'helenn ?",
+      "side_a": "Arnodennoù",
+      "side_b": "Labour-skol",
+      "follow_ups": [
+        "Pehini a oa gwelloc'h ganeoc'h er skol?"
+      ],
+      "structures": [
+        "keñverioù",
+        "mouezh pasivel"
+      ],
+      "vocabulary": [
+        "priziañ",
+        "gwask |",
+        "termen"
+      ],
+      "id": "br:wheel-debates:b1-b2:26",
+      "lang": "br"
+    },
+    {
+      "band": "b1-b2",
+      "prompt": "Pelec'h e vefec'h gwelloc'h o chom ?",
+      "side_a": "Ur gêr vras",
+      "side_b": "Ar maezioù |",
+      "follow_ups": [
+        "Petra a vankfe deoc'h ?",
+        "Petra a c'hounezfec'h ?"
+      ],
+      "structures": [
+        "kentoc'h",
+        "konsesion"
+      ],
+      "vocabulary": [
+        "digarez",
+        "egor",
+        "digenvezañ |"
+      ],
+      "id": "br:wheel-debates:b1-b2:27",
+      "lang": "br"
+    },
+    {
+      "band": "b1-b2",
+      "prompt": "Penaos e ranker sellet ouzh ar filmoù ?",
+      "side_a": "Streammañ en ti",
+      "side_b": "Er sinema |",
+      "follow_ups": [
+        "Peseurt film ho peus gwelet diwezhañ ?"
+      ],
+      "structures": [
+        "keñverioù",
+        "tremened eeun"
+      ],
+      "vocabulary": [
+        "skramm",
+        "aergelc'h",
+        "embann"
+      ],
+      "id": "br:wheel-debates:b1-b2:28",
+      "lang": "br"
+    },
+    {
+      "band": "b1-b2",
+      "prompt": "Penaos e rankomp paeañ ?",
+      "side_a": "Hep arc'hant",
+      "side_b": "Arc'hant",
+      "follow_ups": [
+        "Piv a zo chomet war e lerc'h ?",
+        "Petra a implijit ar muiañ?"
+      ],
+      "structures": [
+        "modaloù",
+        "pasivel"
+      ],
+      "vocabulary": [
+        "aes",
+        "heuliadus",
+        "dilezet"
+      ],
+      "id": "br:wheel-debates:b1-b2:29",
+      "lang": "br"
+    },
+    {
+      "band": "b1-b2",
+      "prompt": "Penaos e vez desket gwelloc'h ur yezh gant an dud ?",
+      "side_a": "Studiañ ar yezhadur",
+      "side_b": "Soubidigezh",
+      "follow_ups": [
+        "Petra en deus graet mat evidoc'h ?",
+        "Ha gallout a rit o c'hevreañ ?"
+      ],
+      "structures": [
+        "keñverioù",
+        "bremañ parfet"
+      ],
+      "vocabulary": [
+        "resisted",
+        "soubidigezh",
+        "diskouezadur"
+      ],
+      "id": "br:wheel-debates:b1-b2:30",
+      "lang": "br"
+    },
+    {
+      "band": "c1-c2",
+      "prompt": "Pehini eo ar rouedad surentez reizhañ ?",
+      "side_a": "Revenu diazez hollek",
+      "side_b": "Ar yec'hed gwiriekaet gant ar binvioù",
+      "follow_ups": [
+        "Piv a c'hounez ha piv a goll?",
+        "Petra a pilotfec'h da gentañ ?"
+      ],
+      "structures": [
+        "kondisioneloù",
+        "anvadur"
+      ],
+      "vocabulary": [
+        "hollvedel",
+        "tarzhet",
+        "stignad"
+      ],
+      "id": "br:wheel-debates:c1-c2:31",
+      "lang": "br"
+    },
+    {
+      "band": "c1-c2",
+      "prompt": "Penaos e ranker merañ an harzoù ?",
+      "side_a": "Harzoù digor",
+      "side_b": "Dilec'hiañ meret",
+      "follow_ups": [
+        "Petra a cheñchfe a-benn dek vloaz ?"
+      ],
+      "structures": [
+        "modaloù",
+        "konsesion"
+      ],
+      "vocabulary": [
+        "aotrouniezh |",
+        "labour",
+        "enframmañ |"
+      ],
+      "id": "br:wheel-debates:c1-c2:32",
+      "lang": "br"
+    },
+    {
+      "band": "c1-c2",
+      "prompt": "Piv a zlefe divizout ar pezh a lennomp ?",
+      "side_a": "Magadennoù algoritmek",
+      "side_b": "Embannerien denel",
+      "follow_ups": [
+        "Pehini a fiziit muioc'h, ha perak ?"
+      ],
+      "structures": [
+        "pasivel",
+        "gwareziñ"
+      ],
+      "vocabulary": [
+        "kuzuliañ",
+        "tuoù",
+        "tizhout"
+      ],
+      "id": "br:wheel-debates:c1-c2:33",
+      "lang": "br"
+    },
+    {
+      "band": "c1-c2",
+      "prompt": "Peseurt sizhunvezh labour a zo gwelloc'h ?",
+      "side_a": "Pevar devezh",
+      "side_b": "Pemp devezh",
+      "follow_ups": [
+        "Ha digreskiñ a rafe ar produadur e gwirionez ?",
+        "Piv a rafe poan ?"
+      ],
+      "structures": [
+        "kondisioneloù",
+        "keñverioù"
+      ],
+      "vocabulary": [
+        "produusted |",
+        "skuizhder",
+        "gopr"
+      ],
+      "id": "br:wheel-debates:c1-c2:34",
+      "lang": "br"
+    },
+    {
+      "band": "c1-c2",
+      "prompt": "Peseurt pennaenn a zlefe ren ar goproù ?",
+      "side_a": "Meritokratiezh",
+      "side_b": "Kevatalded an disoc'hoù",
+      "follow_ups": [
+        "Petra a vez muzuliet gant ar merit e gwirionez ?"
+      ],
+      "structures": [
+        "anvadur",
+        "keñveriañ"
+      ],
+      "vocabulary": [
+        "talvoudegezh",
+        "reizhded",
+        "gounid"
+      ],
+      "id": "br:wheel-debates:c1-c2:35",
+      "lang": "br"
+    },
+    {
+      "band": "c1-c2",
+      "prompt": "Pelec'h e tlefe mont arc'hant an energiezh ?",
+      "side_a": "Nukleel",
+      "side_b": "Energiezhioù nevezus",
+      "follow_ups": [
+        "Petra a c'hoarvez gant al lastez hag ar stokañ ?",
+        "Petra a zo posupl war an dachenn bolitikel ?"
+      ],
+      "structures": [
+        "doareoù ar spekuladur",
+        "pasivel"
+      ],
+      "vocabulary": [
+        "karg diazez",
+        "etrebroadel",
+        "riskloù"
+      ],
+      "id": "br:wheel-debates:c1-c2:36",
+      "lang": "br"
+    },
+    {
+      "band": "c1-c2",
+      "prompt": "Pehini a vez eskemmet ganeoc'h ?",
+      "side_a": "Prevezded",
+      "side_b": "Diogelroez",
+      "follow_ups": [
+        "Pelec'h emañ al linenn evidoc'h ?"
+      ],
+      "structures": [
+        "kondisioneloù",
+        "konsesion"
+      ],
+      "vocabulary": [
+        "evezhiañ |",
+        "enrinegañ",
+        "asant"
+      ],
+      "id": "br:wheel-debates:c1-c2:37",
+      "lang": "br"
+    },
+    {
+      "band": "c1-c2",
+      "prompt": "Penaos e ranker bevenniñ ar gomz ?",
+      "side_a": "Nullañ ar sevenadur",
+      "side_b": "Frankiz da gomz penn-da-benn",
+      "follow_ups": [
+        "Piv a ziviz ar vevenn ?",
+        "Petra 'zo gant an droug ?"
+      ],
+      "structures": [
+        "modaloù",
+        "pasivel"
+      ],
+      "vocabulary": [
+        "rentañ kont",
+        "sensurañ |",
+        "noaz"
+      ],
+      "id": "br:wheel-debates:c1-c2:38",
+      "lang": "br"
+    },
+    {
+      "band": "c1-c2",
+      "prompt": "Pelec'h e tlefe mont arc'hant ar Stad ?",
+      "side_a": "Ergerzhañ an egor |",
+      "side_b": "Ergerzhadeg ar meurvor |",
+      "follow_ups": [
+        "Petra en deus roet pep hini deomp ?"
+      ],
+      "structures": [
+        "bremañ parfet",
+        "keñverioù"
+      ],
+      "vocabulary": [
+        "harzoù",
+        "hin",
+        "dizoloadenn"
+      ],
+      "id": "br:wheel-debates:c1-c2:39",
+      "lang": "br"
+    },
+    {
+      "band": "c1-c2",
+      "prompt": "Penaos e rank ar skolioù-meur degemer studierien ?",
+      "side_a": "Testennoù skoueriekaet",
+      "side_b": "Degemer hollek",
+      "follow_ups": [
+        "Petra a ra war-dro ar berzh gwelloc'h ?"
+      ],
+      "structures": [
+        "pasivel",
+        "gwareziñ"
+      ],
+      "vocabulary": [
+        "barregezh",
+        "amdro",
+        "reizhded |"
+      ],
+      "id": "br:wheel-debates:c1-c2:40",
+      "lang": "br"
+    }
+  ]
+}

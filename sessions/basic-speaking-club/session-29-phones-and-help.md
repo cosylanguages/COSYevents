@@ -5,7 +5,7 @@ breadcrumbs_current: 'Session 29: Phones and Help'
 club_tag: Basic Speaking Club
 date: 30 July 2027
 theme_class: theme-basic-speaking
-decorator_icon: 🌱
+decorator_icon: ❧
 duration: 60 minutes
 languages: English
 level: Beginner (A1)
@@ -189,7 +189,7 @@ Everyone in the room has a phone, which makes this the easiest session to make c
 
 **By the end:** you can ask for help with a phone and explain the problem.
 
-**Grammar focus (target):** There is / there are; Please + verb — e.g. There is a phone on the table. Please charge it.
+**Language to use in speech:** There is / there are; Please + verb — e.g. There is a phone on the table. Please charge it.
 
 **Pronunciation:** Stress practice: fone, skreen, ap. Say each word, then use it in a sentence.
 

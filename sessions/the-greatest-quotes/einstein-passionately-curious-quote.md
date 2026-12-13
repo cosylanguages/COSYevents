@@ -5,7 +5,7 @@ breadcrumbs_current: Passionately Curious
 club_tag: The Greatest Quotes
 date: 05 November 2026
 theme_class: theme-quotes-intellect
-decorator_icon: 💬
+decorator_icon: ❝
 duration: 60 minutes
 languages: 🇬🇧 English
 level: Elementary (A2)
@@ -56,14 +56,14 @@ warm_up:
 grammar_html: |-
     <div class="round-block grammar speaking-practice-block open" id="s-grammar">
   <div class="round-header speaking-practice-header" onclick="COSY.toggleRound('s-grammar')">
-  <span>🗣️ Speaking Practice : Describing How You Do Things</span><span class="round-toggle">▲</span>
+  <span>❝ Speaking Practice : Describing How You Do Things</span><span class="round-toggle">▲</span>
   </div>
   <div class="round-body speaking-practice-body" style="display:block;">
   <p class="round-instruction">Use the language in speech, not as a rule to analyse. Say your answer out loud, then make it longer.</p>
   <div class="speaking-task-grid">
-  <div class="speaking-task-card"><strong>🎯 First answer:</strong> <p>How do you learn best? Do you learn languages easily, or do you have to study patiently?</p></div>
-  <div class="speaking-task-card"><strong>🔁 Partner round:</strong> <p>Ask your partner the same question. Listen for one interesting phrase, then answer again with one new detail, one example, and one reason.</p></div>
-  <div class="speaking-task-card"><strong>⚡ 30-second stretch:</strong> <p>Say three more sentences about your own life on this topic. Use the target language naturally, and keep going if you make a mistake.</p></div>
+  <div class="speaking-task-card"><strong>◎ First answer:</strong> <p>How do you learn best? Do you learn languages easily, or do you have to study patiently?</p></div>
+  <div class="speaking-task-card"><strong>↻ Partner round:</strong> <p>Ask your partner the same question. Listen for one interesting phrase, then answer again with one new detail, one example, and one reason.</p></div>
+  <div class="speaking-task-card"><strong>↯ 30-second stretch:</strong> <p>Say three more sentences about your own life on this topic. Use the target language naturally, and keep going if you make a mistake.</p></div>
   </div>
   </div>
   </div>
@@ -93,9 +93,9 @@ round_1:
     - main: Why is it important for very successful people to remain <strong>humble</strong>?
       personal: ★ Who is the most <strong>humble</strong> person you know, and what did they teach you?
 lets_speak_together:
-  title: 'Let''s Speak Together : Talent vs. Curiosity 📊'
+  title: 'Let''s Speak Together : Talent vs. Curiosity ▥'
   note: |-
-    <p data-cms-id="p-10-9c6dca" class="round-note" style="margin-bottom:1.5rem; font-weight:600; color:#3F2B96;">Discuss with your partner: Which quality is most important for achieving great success in these different fields? Rank them:</p>
+    <p class="round-note" style="margin-bottom:1.5rem; font-weight:600; color:#3F2B96;">Discuss with your partner: Which quality is most important for achieving great success in these different fields? Rank them:</p>
     <div class="lst-grid" style="display:grid; grid-template-columns:1fr 1fr; gap:15px; margin-bottom:1.5rem;">
     <div class="lst-item" onclick="this.style.background='#EEEDFE';" style="border: 1px solid #EEEDFE; padding: 1.25rem; border-radius: 12px; background: rgba(238, 237, 254, 0.2); transition: transform 0.2s; cursor: pointer;">
     <span style="font-size:2rem; display:block; margin-bottom:0.5rem;">🎨 Fields of Art &amp; Music</span>
@@ -103,7 +103,7 @@ lets_speak_together:
     </div>
     </div>
     <div class="lst-item" onclick="this.style.background='#EEEDFE';" style="border: 1px solid #EEEDFE; padding: 1.25rem; border-radius: 12px; background: rgba(238, 237, 254, 0.2); transition: transform 0.2s; cursor: pointer;">
-    <span style="font-size:2rem; display:block; margin-bottom:0.5rem;">🔄 Curiosity</span>
+    <span style="font-size:2rem; display:block; margin-bottom:0.5rem;">↺ Curiosity</span>
     <div style="font-size:0.9rem; line-height:1.5;">The other side of the comparison: follow this priority and see which approach works better for the group.</div>
     </div>
     </div>
@@ -135,7 +135,7 @@ round_2:
 closing_html: |-
   <div class="round-block closing open" id="s-close">
   <div class="round-header" onclick="COSY.toggleRound('s-close')" style="background:#FFF9C4; border-left: 5px solid #FBC02D;">
-  <span>🏁 Closing Circle: Complete the Sentence</span><span class="round-toggle">▲</span>
+  <span>▰ Closing Circle: Complete the Sentence</span><span class="round-toggle">▲</span>
   </div>
   <div class="round-body" style="display:block; padding:1.5rem;">
   <p style="margin-bottom:1rem; font-weight:600; font-size:1.05rem; color:#5D4037;">Finish the session by going in a circle. Each student must complete the following sentence with exactly one adjective or short phrase using the vocabulary learned:</p>

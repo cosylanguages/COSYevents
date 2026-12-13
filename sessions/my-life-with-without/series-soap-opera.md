@@ -5,7 +5,7 @@ breadcrumbs_current: Life With &amp; Without Series &amp; Soap Operas
 club_tag: My Life With &amp; Without
 date: 10 March 2027
 theme_class: theme-life-series
-decorator_icon: 🎙️
+decorator_icon: ◉
 duration: 60 minutes
 languages: 🇬🇧 English
 level: Intermediate (B1)

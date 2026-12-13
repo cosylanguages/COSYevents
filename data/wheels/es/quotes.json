@@ -1,0 +1,795 @@
+{
+  "id": "quotes",
+  "version": 1,
+  "title": "Las mejores citas",
+  "subtitle": "Desarme la cita y luego esté de acuerdo o en desacuerdo con ella.",
+  "lang": "es",
+  "bands": [
+    "a1",
+    "a2",
+    "b1-b2",
+    "c1-c2"
+  ],
+  "task": {
+    "prep_seconds": 300,
+    "speak_seconds": 300,
+    "output": "spoken"
+  },
+  "rules": {
+    "research_allowed": true,
+    "ai_allowed": false
+  },
+  "prompts": [
+    {
+      "band": "a1",
+      "prompt": "La práctica hace la perfección.",
+      "attribution": "proverbio inglés",
+      "follow_ups": [
+        "¿Qué practicas todos los días?"
+      ],
+      "structures": [
+        "presente simple"
+      ],
+      "vocabulary": [
+        "practica",
+        "perfecto",
+        "habilidad"
+      ],
+      "id": "es:wheel-quotes:a1:01",
+      "lang": "es"
+    },
+    {
+      "band": "a1",
+      "prompt": "Más vale tarde que nunca.",
+      "attribution": "proverbio inglés",
+      "follow_ups": [
+        "¿Cuándo llegaste tarde por última vez?"
+      ],
+      "structures": [
+        "comparativos"
+      ],
+      "vocabulary": [
+        "tarde",
+        "nunca",
+        "mejor"
+      ],
+      "id": "es:wheel-quotes:a1:02",
+      "lang": "es"
+    },
+    {
+      "band": "a1",
+      "prompt": "El hogar es donde está el corazón.",
+      "attribution": "proverbio inglés",
+      "follow_ups": [
+        "¿Qué significa hogar para ti?"
+      ],
+      "structures": [
+        "presente simple",
+        "definiendo"
+      ],
+      "vocabulary": [
+        "casa",
+        "corazón",
+        "familia"
+      ],
+      "id": "es:wheel-quotes:a1:03",
+      "lang": "es"
+    },
+    {
+      "band": "a1",
+      "prompt": "La risa es la mejor medicina.",
+      "attribution": "proverbio inglés",
+      "follow_ups": [
+        "¿Qué te hace reír?"
+      ],
+      "structures": [
+        "superlativos"
+      ],
+      "vocabulary": [
+        "risa",
+        "medicina",
+        "mejor"
+      ],
+      "id": "es:wheel-quotes:a1:04",
+      "lang": "es"
+    },
+    {
+      "band": "a1",
+      "prompt": "Las acciones hablan más que las palabras.",
+      "attribution": "proverbio inglés",
+      "follow_ups": [
+        "¿Puedes dar un ejemplo?"
+      ],
+      "structures": [
+        "comparativos"
+      ],
+      "vocabulary": [
+        "acción",
+        "palabra",
+        "ruidoso"
+      ],
+      "id": "es:wheel-quotes:a1:05",
+      "lang": "es"
+    },
+    {
+      "band": "a1",
+      "prompt": "Cada nube tiene un lado positivo.",
+      "attribution": "proverbio inglés",
+      "follow_ups": [
+        "Cuéntanos sobre un mal día con un buen final."
+      ],
+      "structures": [
+        "presente simple"
+      ],
+      "vocabulary": [
+        "nube",
+        "esperanza",
+        "bueno"
+      ],
+      "id": "es:wheel-quotes:a1:06",
+      "lang": "es"
+    },
+    {
+      "band": "a1",
+      "prompt": "La honestidad es la mejor política.",
+      "attribution": "proverbio inglés",
+      "follow_ups": [
+        "¿Es siempre fácil ser honesto?"
+      ],
+      "structures": [
+        "superlativos",
+        "presente simple"
+      ],
+      "vocabulary": [
+        "honesto",
+        "política",
+        "verdad"
+      ],
+      "id": "es:wheel-quotes:a1:07",
+      "lang": "es"
+    },
+    {
+      "band": "a1",
+      "prompt": "El tiempo vuela.",
+      "attribution": "proverbio inglés",
+      "follow_ups": [
+        "¿Cuándo el tiempo pasó rápido para ti?"
+      ],
+      "structures": [
+        "pasado simple"
+      ],
+      "vocabulary": [
+        "tiempo",
+        "rapido",
+        "año"
+      ],
+      "id": "es:wheel-quotes:a1:08",
+      "lang": "es"
+    },
+    {
+      "band": "a1",
+      "prompt": "Dos cabezas piensan mejor que una.",
+      "attribution": "proverbio inglés",
+      "follow_ups": [
+        "¿Te gusta trabajar en equipo?"
+      ],
+      "structures": [
+        "comparativos"
+      ],
+      "vocabulary": [
+        "equipo",
+        "ideas",
+        "juntos"
+      ],
+      "id": "es:wheel-quotes:a1:09",
+      "lang": "es"
+    },
+    {
+      "band": "a1",
+      "prompt": "Nunca te rindas.",
+      "attribution": "proverbio inglés",
+      "follow_ups": [
+        "¿A qué no te rendiste?"
+      ],
+      "structures": [
+        "imperativos",
+        "pasado simple"
+      ],
+      "vocabulary": [
+        "rendirse",
+        "intentar",
+        "otra vez"
+      ],
+      "id": "es:wheel-quotes:a1:10",
+      "lang": "es"
+    },
+    {
+      "band": "a2",
+      "prompt": "El viaje de mil millas comienza con un solo paso.",
+      "attribution": "Lao Tsé",
+      "follow_ups": [
+        "¿Cuál es tu próximo paso?"
+      ],
+      "structures": [
+        "presente simple",
+        "gerundios"
+      ],
+      "vocabulary": [
+        "viaje",
+        "paso",
+        "comenzar"
+      ],
+      "id": "es:wheel-quotes:a2:11",
+      "lang": "es"
+    },
+    {
+      "band": "a2",
+      "prompt": "Fallas el 100% de los tiros que no haces.",
+      "attribution": "Wayne Gretzky",
+      "follow_ups": [
+        "¿Cuándo te arriesgaste?"
+      ],
+      "structures": [
+        "condicionales",
+        "pasado simple"
+      ],
+      "vocabulary": [
+        "tiro",
+        "riesgo",
+        "oportunidad"
+      ],
+      "id": "es:wheel-quotes:a2:12",
+      "lang": "es"
+    },
+    {
+      "band": "a2",
+      "prompt": "La felicidad depende de nosotros mismos.",
+      "attribution": "Aristóteles",
+      "follow_ups": [
+        "¿Estás de acuerdo? ¿Qué te hace feliz?"
+      ],
+      "structures": [
+        "presente simple",
+        "depender de"
+      ],
+      "vocabulary": [
+        "felicidad",
+        "elección",
+        "actitud"
+      ],
+      "id": "es:wheel-quotes:a2:13",
+      "lang": "es"
+    },
+    {
+      "band": "a2",
+      "prompt": "Hablar es barato.",
+      "attribution": "proverbio inglés",
+      "follow_ups": [
+        "¿Cuándo hablar no es suficiente?"
+      ],
+      "structures": [
+        "presente simple"
+      ],
+      "vocabulary": [
+        "hablar",
+        "acción",
+        "promesa"
+      ],
+      "id": "es:wheel-quotes:a2:14",
+      "lang": "es"
+    },
+    {
+      "band": "a2",
+      "prompt": "Un amigo necesitado es un verdadero amigo.",
+      "attribution": "proverbio inglés",
+      "follow_ups": [
+        "¿Quién te ayudó cuando lo necesitabas?"
+      ],
+      "structures": [
+        "cláusulas relativas",
+        "pasado simple"
+      ],
+      "vocabulary": [
+        "amigo",
+        "ayuda",
+        "necesitar"
+      ],
+      "id": "es:wheel-quotes:a2:15",
+      "lang": "es"
+    },
+    {
+      "band": "a2",
+      "prompt": "No juzgues un libro por su portada.",
+      "attribution": "proverbio inglés",
+      "follow_ups": [
+        "¿Alguna vez te has equivocado con alguien?"
+      ],
+      "structures": [
+        "imperativos",
+        "pasado simple"
+      ],
+      "vocabulary": [
+        "juez",
+        "apariencia",
+        "sorpresa"
+      ],
+      "id": "es:wheel-quotes:a2:16",
+      "lang": "es"
+    },
+    {
+      "band": "a2",
+      "prompt": "Donde hay voluntad, hay un camino.",
+      "attribution": "proverbio inglés",
+      "follow_ups": [
+        "Cuéntanos sobre una solución difícil."
+      ],
+      "structures": [
+        "hay / hay",
+        "condicionales"
+      ],
+      "vocabulary": [
+        "voluntad",
+        "camino",
+        "resolver"
+      ],
+      "id": "es:wheel-quotes:a2:17",
+      "lang": "es"
+    },
+    {
+      "band": "a2",
+      "prompt": "El que madruga, atrapa el gusano.",
+      "attribution": "proverbio inglés",
+      "follow_ups": [
+        "¿Eres una persona mañanera?"
+      ],
+      "structures": [
+        "presente simple"
+      ],
+      "vocabulary": [
+        "temprano",
+        "mañana",
+        "rutina"
+      ],
+      "id": "es:wheel-quotes:a2:18",
+      "lang": "es"
+    },
+    {
+      "band": "a2",
+      "prompt": "No se puede juzgar a un pez por su capacidad para trepar a un árbol.",
+      "attribution": "A menudo atribuido a Albert Einstein",
+      "follow_ups": [
+        "¿Qué dice esto sobre los exámenes escolares?"
+      ],
+      "structures": [
+        "modales",
+        "comparativos"
+      ],
+      "vocabulary": [
+        "habilidad",
+        "juez",
+        "medida"
+      ],
+      "id": "es:wheel-quotes:a2:19",
+      "lang": "es"
+    },
+    {
+      "band": "a2",
+      "prompt": "Sé el cambio que deseas ver en el mundo.",
+      "attribution": "A menudo atribuido a Mahatma Gandhi.",
+      "follow_ups": [
+        "¿Qué pequeño cambio empezarías?"
+      ],
+      "structures": [
+        "imperativos",
+        "deseo"
+      ],
+      "vocabulary": [
+        "cambiar",
+        "mundo",
+        "empezar"
+      ],
+      "id": "es:wheel-quotes:a2:20",
+      "lang": "es"
+    },
+    {
+      "band": "b1-b2",
+      "prompt": "La vida no examinada no vale la pena vivirla.",
+      "attribution": "Sócrates",
+      "follow_ups": [
+        "¿Cómo es una vida examinada?",
+        "¿Es la reflexión un lujo?"
+      ],
+      "structures": [
+        "pasivo",
+        "nominalización"
+      ],
+      "vocabulary": [
+        "examinar",
+        "reflexión",
+        "vale la pena"
+      ],
+      "id": "es:wheel-quotes:b1-b2:21",
+      "lang": "es"
+    },
+    {
+      "band": "b1-b2",
+      "prompt": "Pienso, luego existo.",
+      "attribution": "René Descartes",
+      "follow_ups": [
+        "¿Qué guardarías si dudaras de todo?",
+        "¿Es suficiente pensar para probar la existencia?"
+      ],
+      "structures": [
+        "condicionales",
+        "cobertura"
+      ],
+      "vocabulary": [
+        "duda",
+        "existir",
+        "certeza"
+      ],
+      "id": "es:wheel-quotes:b1-b2:22",
+      "lang": "es"
+    },
+    {
+      "band": "b1-b2",
+      "prompt": "El hombre está condenado a ser libre.",
+      "attribution": "Jean-Paul Sartre",
+      "follow_ups": [
+        "¿Dónde te sientes más libre y menos libre?",
+        "¿La libertad se siente como una carga?"
+      ],
+      "structures": [
+        "pasivo",
+        "concesión"
+      ],
+      "vocabulary": [
+        "condenado",
+        "libertad",
+        "elección"
+      ],
+      "id": "es:wheel-quotes:b1-b2:23",
+      "lang": "es"
+    },
+    {
+      "band": "b1-b2",
+      "prompt": "El infierno son los demás.",
+      "attribution": "Jean-Paul Sartre",
+      "follow_ups": [
+        "¿Estás de acuerdo o es una mala interpretación?",
+        "¿Qué personas te hacen sentir más tú mismo?"
+      ],
+      "structures": [
+        "presente simple",
+        "contraste"
+      ],
+      "vocabulary": [
+        "otro",
+        "juicio",
+        "mirada"
+      ],
+      "id": "es:wheel-quotes:b1-b2:24",
+      "lang": "es"
+    },
+    {
+      "band": "b1-b2",
+      "prompt": "El medio es el mensaje.",
+      "attribution": "Marshall McLuhan",
+      "follow_ups": [
+        "¿Cómo cambia la plataforma lo que dices?",
+        "Da un ejemplo de tu propia vida."
+      ],
+      "structures": [
+        "nominalización",
+        "causa y efecto"
+      ],
+      "vocabulary": [
+        "medio",
+        "mensaje",
+        "plataforma"
+      ],
+      "id": "es:wheel-quotes:b1-b2:25",
+      "lang": "es"
+    },
+    {
+      "band": "b1-b2",
+      "prompt": "El poder tiende a corromper y el poder absoluto corrompe absolutamente.",
+      "attribution": "Señor Acton",
+      "follow_ups": [
+        "¿Dónde has visto esto en el trabajo o en la política?",
+        "¿Son suficientes los cheques?"
+      ],
+      "structures": [
+        "presente perfecto",
+        "pasivo"
+      ],
+      "vocabulary": [
+        "poder",
+        "corrupto",
+        "responsabilidad"
+      ],
+      "id": "es:wheel-quotes:b1-b2:26",
+      "lang": "es"
+    },
+    {
+      "band": "b1-b2",
+      "prompt": "No es el más fuerte el que sobrevive, sino el más adaptable.",
+      "attribution": "A menudo atribuido erróneamente a Charles Darwin",
+      "follow_ups": [
+        "¿Por qué es popular la atribución errónea?",
+        "¿Qué significa para usted la adaptación?"
+      ],
+      "structures": [
+        "oraciones hendidas",
+        "comparativos"
+      ],
+      "vocabulary": [
+        "adaptarse",
+        "sobrevivir",
+        "citar mal"
+      ],
+      "id": "es:wheel-quotes:b1-b2:27",
+      "lang": "es"
+    },
+    {
+      "band": "b1-b2",
+      "prompt": "Lo único que debemos temer es el miedo mismo.",
+      "attribution": "Franklin D.Roosevelt",
+      "follow_ups": [
+        "¿Cuándo ha sido peor el miedo que el acontecimiento?",
+        "¿Qué te ayuda a afrontarlo?"
+      ],
+      "structures": [
+        "presente perfecto",
+        "condicionales"
+      ],
+      "vocabulary": [
+        "miedo",
+        "coraje",
+        "pánico"
+      ],
+      "id": "es:wheel-quotes:b1-b2:28",
+      "lang": "es"
+    },
+    {
+      "band": "b1-b2",
+      "prompt": "Una mentira puede viajar por medio mundo mientras la verdad se calza los zapatos.",
+      "attribution": "Atribución cuestionada, a menudo otorgada a Mark Twain",
+      "follow_ups": [
+        "¿Por qué las noticias falsas viajan más rápido?",
+        "¿Qué lo ralentizaría?"
+      ],
+      "structures": [
+        "presente continuo",
+        "comparativos"
+      ],
+      "vocabulary": [
+        "rumor",
+        "propagar",
+        "corrección"
+      ],
+      "id": "es:wheel-quotes:b1-b2:29",
+      "lang": "es"
+    },
+    {
+      "band": "b1-b2",
+      "prompt": "La simplicidad es la máxima sofisticación.",
+      "attribution": "Atribución discutida, a menudo otorgada a Leonardo da Vinci",
+      "follow_ups": [
+        "¿Qué es realmente simple, no sólo básico?",
+        "¿Cuándo es necesaria la complejidad?"
+      ],
+      "structures": [
+        "superlativos",
+        "contraste"
+      ],
+      "vocabulary": [
+        "sencillo",
+        "diseño",
+        "claridad"
+      ],
+      "id": "es:wheel-quotes:b1-b2:30",
+      "lang": "es"
+    },
+    {
+      "band": "c1-c2",
+      "prompt": "De lo que no se puede hablar, hay que guardar silencio.",
+      "attribution": "Luis Wittgenstein",
+      "follow_ups": [
+        "¿Qué es lo más importante que no puedes expresar con palabras?",
+        "¿Es el silencio un fracaso o una disciplina?"
+      ],
+      "structures": [
+        "registro formal",
+        "negación"
+      ],
+      "vocabulary": [
+        "inefable",
+        "silencio",
+        "límite"
+      ],
+      "id": "es:wheel-quotes:c1-c2:31",
+      "lang": "es"
+    },
+    {
+      "band": "c1-c2",
+      "prompt": "La libertad es el reconocimiento de la necesidad.",
+      "attribution": "GWF Hegel",
+      "follow_ups": [
+        "¿Qué limitaciones te hacen más libre?",
+        "¿Es esto un consuelo o una verdad?"
+      ],
+      "structures": [
+        "nominalización",
+        "concesión"
+      ],
+      "vocabulary": [
+        "necesidad",
+        "reconocer",
+        "restricción"
+      ],
+      "id": "es:wheel-quotes:c1-c2:32",
+      "lang": "es"
+    },
+    {
+      "band": "c1-c2",
+      "prompt": "El arco del universo moral es largo, pero se inclina hacia la justicia.",
+      "attribution": "Martín Luther King Jr.",
+      "follow_ups": [
+        "¿La historia lo respalda?",
+        "¿Qué haría que se doblara más rápido?"
+      ],
+      "structures": [
+        "metáfora",
+        "condicionales"
+      ],
+      "vocabulary": [
+        "arco",
+        "justicia",
+        "progreso"
+      ],
+      "id": "es:wheel-quotes:c1-c2:33",
+      "lang": "es"
+    },
+    {
+      "band": "c1-c2",
+      "prompt": "Todo lo sólido se disuelve en el aire.",
+      "attribution": "Karl Marx y Federico Engels",
+      "follow_ups": [
+        "¿Qué se siente sólido en tu vida en este momento?",
+        "¿Qué reemplazó a las viejas certezas?"
+      ],
+      "structures": [
+        "metáfora",
+        "presente perfecto"
+      ],
+      "vocabulary": [
+        "sólido",
+        "disolver",
+        "modernidad"
+      ],
+      "id": "es:wheel-quotes:c1-c2:34",
+      "lang": "es"
+    },
+    {
+      "band": "c1-c2",
+      "prompt": "No se nace mujer, sino que se llega a serlo.",
+      "attribution": "Simone de Beauvoir",
+      "follow_ups": [
+        "¿Cuánto de identidad se construye en lugar de darse?",
+        "¿Dónde ves esto en el lenguaje?"
+      ],
+      "structures": [
+        "pasivo",
+        "nominalización"
+      ],
+      "vocabulary": [
+        "convertirse en",
+        "identidad",
+        "construido"
+      ],
+      "id": "es:wheel-quotes:c1-c2:35",
+      "lang": "es"
+    },
+    {
+      "band": "c1-c2",
+      "prompt": "Las herramientas del amo nunca desmantelarán la casa del amo.",
+      "attribution": "Audrey Lorde",
+      "follow_ups": [
+        "¿Se puede reformar un sistema desde dentro?",
+        "¿Cómo serían las nuevas herramientas?"
+      ],
+      "structures": [
+        "metáfora",
+        "modales"
+      ],
+      "vocabulary": [
+        "desmantelar",
+        "sistema",
+        "instrumento"
+      ],
+      "id": "es:wheel-quotes:c1-c2:36",
+      "lang": "es"
+    },
+    {
+      "band": "c1-c2",
+      "prompt": "La justicia es la primera virtud de las instituciones sociales.",
+      "attribution": "Juan Rawls",
+      "follow_ups": [
+        "¿Cambiarías un poco de justicia por estabilidad?",
+        "¿Qué institución no pasa esta prueba?"
+      ],
+      "structures": [
+        "condicionales",
+        "sustantivos abstractos"
+      ],
+      "vocabulary": [
+        "justicia",
+        "institución",
+        "justicia"
+      ],
+      "id": "es:wheel-quotes:c1-c2:37",
+      "lang": "es"
+    },
+    {
+      "band": "c1-c2",
+      "prompt": "Los límites de mi idioma significan los límites de mi mundo.",
+      "attribution": "Luis Wittgenstein",
+      "follow_ups": [
+        "¿Cómo ha cambiado lo que puedes pensar aprender un idioma?",
+        "¿Se pierde algo en la traducción?"
+      ],
+      "structures": [
+        "nominalización",
+        "concesión"
+      ],
+      "vocabulary": [
+        "límite",
+        "idioma",
+        "mundo"
+      ],
+      "id": "es:wheel-quotes:c1-c2:38",
+      "lang": "es"
+    },
+    {
+      "band": "c1-c2",
+      "prompt": "La muerte de un hombre es una tragedia, la muerte de millones es una estadística.",
+      "attribution": "Atribuido a Joseph Stalin, posiblemente apócrifo",
+      "follow_ups": [
+        "¿Por qué los números nos anestesian?",
+        "¿Cómo debería resistir el periodismo?"
+      ],
+      "structures": [
+        "pasivo",
+        "preguntas retóricas"
+      ],
+      "vocabulary": [
+        "estadística",
+        "tragedia",
+        "escala"
+      ],
+      "id": "es:wheel-quotes:c1-c2:39",
+      "lang": "es"
+    },
+    {
+      "band": "c1-c2",
+      "prompt": "No hay documento de civilización que no sea al mismo tiempo un documento de barbarie.",
+      "attribution": "Walter Benjamín",
+      "follow_ups": [
+        "¿Qué progreso tuvo un costo oculto?",
+        "¿Puedes nombrar algún monumento que lo demuestre?"
+      ],
+      "structures": [
+        "antítesis",
+        "pasivo"
+      ],
+      "vocabulary": [
+        "civilización",
+        "barbarie",
+        "progreso"
+      ],
+      "id": "es:wheel-quotes:c1-c2:40",
+      "lang": "es"
+    }
+  ]
+}

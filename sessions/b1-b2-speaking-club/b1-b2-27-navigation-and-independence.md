@@ -5,7 +5,7 @@ breadcrumbs_current: 'Session 27: Navigation, Access & Independence'
 club_tag: B1–B2 Speaking Club
 date: 16 August 2027
 theme_class: theme-b1-b2-speaking
-decorator_icon: 🚀
+decorator_icon: ↗
 duration: 60 minutes
 languages: English
 level: Intermediate (B1–B2)
@@ -189,7 +189,7 @@ Imagine you have to navigate without a phone. Where do you start? Today, you wil
 
 **By the end:** you can discuss navigation, access & independence and manage "navigate without a phone" with reasons and examples.
 
-**Grammar focus (target):** Passive voice and reported speech — e.g. I have navigated without a phone for years. I have been using landmarks lately.
+**Language to use in speech:** Passive voice and reported speech — e.g. I have navigated without a phone for years. I have been using landmarks lately.
 
 **Pronunciation:** Stress practice: sens of di-REK-shun, aw-TON-uh-mee, SPAY-shul uh-WAIR-nis. Say each word, then use it in a sentence.
 

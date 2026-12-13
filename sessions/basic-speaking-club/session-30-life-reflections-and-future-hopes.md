@@ -5,7 +5,7 @@ breadcrumbs_current: 'Session 30: Future Plans'
 club_tag: Basic Speaking Club
 date: 6 August 2027
 theme_class: theme-basic-speaking
-decorator_icon: 🌱
+decorator_icon: ❧
 duration: 60 minutes
 languages: English
 level: Beginner (A1)
@@ -189,7 +189,7 @@ The last session of the course, so the language looks backwards and forwards: wh
 
 **By the end:** you can tell a friend your plan and ask about their plan.
 
-**Grammar focus (target):** Would like + noun; polite requests — e.g. I would like a new job. Would you like to hear my plan?
+**Language to use in speech:** Would like + noun; polite requests — e.g. I would like a new job. Would you like to hear my plan?
 
 **Pronunciation:** Stress practice: yeer, chayn, hohm. Say each word, then use it in a sentence.
 

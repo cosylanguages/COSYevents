@@ -5,7 +5,7 @@ breadcrumbs_current: 'Session 13: Ethical Fashion & the Supply Chain'
 club_tag: B1–B2 Speaking Club
 date: 10 May 2027
 theme_class: theme-b1-b2-speaking
-decorator_icon: 🚀
+decorator_icon: ↗
 duration: 60 minutes
 languages: English
 level: Intermediate (B1–B2)
@@ -189,7 +189,7 @@ Your task today: cross-examine a fashion brand. What language do you need? In th
 
 **By the end:** you can discuss ethical fashion & the supply chain and manage "cross-examine a fashion brand" with reasons and examples.
 
-**Grammar focus (target):** Present perfect simple and continuous — e.g. The brand was criticised by the campaigners. She said she would change the supply chain.
+**Language to use in speech:** Present perfect simple and continuous — e.g. The brand was criticised by the campaigners. She said she would change the supply chain.
 
 **Pronunciation:** Stress practice: fast FASH-un, suh-STAY-nuh-bul, KAP-sul WOR-drohb. Say each word, then use it in a sentence.
 

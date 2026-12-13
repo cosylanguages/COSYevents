@@ -5,7 +5,7 @@ breadcrumbs_current: 'Session 5: Looks and Glasses'
 club_tag: Basic Speaking Club
 date: 12 February 2027
 theme_class: theme-basic-speaking
-decorator_icon: 🌱
+decorator_icon: ❧
 duration: 60 minutes
 languages: English
 level: Beginner (A1)
@@ -189,7 +189,7 @@ Describing people needs only two patterns: is and has. Ten words, three choices,
 
 **By the end:** you can buy new glasses and ask about the price.
 
-**Grammar focus (target):** There is / there are; Please + verb — e.g. There is a mirror in the hall. Please look at your glasses in the mirror.
+**Language to use in speech:** There is / there are; Please + verb — e.g. There is a mirror in the hall. Please look at your glasses in the mirror.
 
 **Pronunciation:** Stress practice: hair, ighz, tawl. Say each word, then use it in a sentence.
 

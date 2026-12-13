@@ -5,7 +5,7 @@ breadcrumbs_current: 'Session 30: Meaning, Agency & the Limits of Choice'
 club_tag: C1–C2 Speaking Club
 date: 4 October 2027
 theme_class: theme-c1-c2-speaking
-decorator_icon: 🧠
+decorator_icon: ◈
 duration: 60 minutes
 languages: English
 level: Advanced (C1–C2)
@@ -109,7 +109,7 @@ rounds:
       - main: How is a meaningful life shaped by both choice and circumstance? Take a position and use “legacy” and “purpose” to defend it.
         personal: What is the strongest counter-argument?
       - main: The model answer is “My own view is that meaning is shaped by circumstance but not determined by it; agency lies in how we respond”. Rewrite it for a sceptical academic audience, keeping “regret”.
-        personal: 'What did you change: lexis, grammar, or tone?'
+        personal: Which words or tone did you change? Say the new version aloud.
       - main: Some people say “My own view is that meaning is shaped by circumstance but not determined by it; agency lies in how we respond”. Use “gratitude” or “resilience” to challenge the claim, then qualify your challenge.
         personal: What evidence would you need?
       - main: Tell a short case study about “Meaning, Agency & the Limits of Choice” using “ambition”, “uncertainty”, and “fulfilment”. End with a policy implication.
@@ -189,7 +189,7 @@ You look back and wonder how much of your life you chose. This deck gives you th
 
 **By the end:** you can discuss meaning, agency & the limits of choice and lead "give a commencement speech" with evidence and concession.
 
-**Grammar focus (target):** Hedging and modality: may well, could conceivably, tends to — e.g. The choice may well matter, though it could conceivably be circumstance. Agency tends to shift slowly.
+**Language to use in speech:** Hedging and modality: may well, could conceivably, tends to — e.g. The choice may well matter, though it could conceivably be circumstance. Agency tends to shift slowly.
 
 **Pronunciation:** Stress practice: LEG-uh-see, PUR-pus, ri-GRET. Say each word, then use it in a sentence.
 
@@ -234,7 +234,7 @@ Synonyms / antonyms: need = necessitate ≠ forgo · use = utilise ≠ squander 
 1. **Main:** How is a meaningful life shaped by both choice and circumstance? Take a position and use “legacy” and “purpose” to defend it.
    **Personal:** What is the strongest counter-argument?
 2. **Main:** The model answer is “My own view is that meaning is shaped by circumstance but not determined by it; agency lies in how we respond”. Rewrite it for a sceptical academic audience, keeping “regret”.
-   **Personal:** What did you change: lexis, grammar, or tone?
+   **Personal:** Which words or tone did you change? Say the new version aloud.
 3. **Main:** Some people say “My own view is that meaning is shaped by circumstance but not determined by it; agency lies in how we respond”. Use “gratitude” or “resilience” to challenge the claim, then qualify your challenge.
    **Personal:** What evidence would you need?
 4. **Main:** Tell a short case study about “Meaning, Agency & the Limits of Choice” using “ambition”, “uncertainty”, and “fulfilment”. End with a policy implication.

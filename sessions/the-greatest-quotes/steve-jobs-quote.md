@@ -5,7 +5,7 @@ breadcrumbs_current: Stay Hungry, Stay Foolish
 club_tag: The Greatest Quotes
 date: 20 August 2025
 theme_class: theme-quotes-intellect
-decorator_icon: 💬
+decorator_icon: ❝
 duration: 60 minutes
 languages: 🇬🇧 🇫🇷 🇪🇸 🇮🇹 🇷🇺
 level: Intermediate (B1)
@@ -56,14 +56,14 @@ warm_up:
 grammar_html: |-
     <div class="round-block grammar speaking-practice-block open" id="s-grammar">
   <div class="round-header speaking-practice-header" onclick="COSY.toggleRound('s-grammar')">
-  <span>🗣️ Speaking Practice : Talking About Actions and Plans</span><span class="round-toggle">▲</span>
+  <span>❝ Speaking Practice : Talking About Actions and Plans</span><span class="round-toggle">▲</span>
   </div>
   <div class="round-body speaking-practice-body" style="display:block;">
   <p class="round-instruction">Use the language in speech, not as a rule to analyse. Say your answer out loud, then make it longer.</p>
   <div class="speaking-task-grid">
-  <div class="speaking-task-card"><strong>🎯 First answer:</strong> <p>Do you enjoy taking unconventional paths, or do you prefer to keep playing it safe in your daily career decisions?</p></div>
-  <div class="speaking-task-card"><strong>🔁 Partner round:</strong> <p>Ask your partner the same question. Listen for one interesting phrase, then answer again with one new detail, one example, and one reason.</p></div>
-  <div class="speaking-task-card"><strong>⚡ 30-second stretch:</strong> <p>Say three more sentences about your own life on this topic. Use the target language naturally, and keep going if you make a mistake.</p></div>
+  <div class="speaking-task-card"><strong>◎ First answer:</strong> <p>Do you enjoy taking unconventional paths, or do you prefer to keep playing it safe in your daily career decisions?</p></div>
+  <div class="speaking-task-card"><strong>↻ Partner round:</strong> <p>Ask your partner the same question. Listen for one interesting phrase, then answer again with one new detail, one example, and one reason.</p></div>
+  <div class="speaking-task-card"><strong>↯ 30-second stretch:</strong> <p>Say three more sentences about your own life on this topic. Use the target language naturally, and keep going if you make a mistake.</p></div>
   </div>
   </div>
   </div>
@@ -93,17 +93,17 @@ round_1:
     - main: Can a person stay true to their own path if they never engage in active <strong>risk-taking</strong>?
       personal: ★ If you had to describe your attitude toward <strong>risk-taking</strong> in one word, what would it be?
 lets_speak_together:
-  title: 'Let''s Speak Together : The Mindset Matrix 🧠'
+  title: 'Let''s Speak Together : The Mindset Matrix ◈'
   note: |-
-    <p data-cms-id="p-10-278a83" class="round-note" style="margin-bottom:1.5rem; font-weight:600; color:#3F2B96;">Discuss with your partner: Which mindset profile is most likely to produce a ground-breaking visionary in the modern era? Rank them:</p>
+    <p class="round-note" style="margin-bottom:1.5rem; font-weight:600; color:#3F2B96;">Discuss with your partner: Which mindset profile is most likely to produce a ground-breaking visionary in the modern era? Rank them:</p>
     <div class="lst-grid" style="display:grid; grid-template-columns:1fr 1fr; gap:15px; margin-bottom:1.5rem;">
     <div class="lst-item" onclick="this.style.background='#EEEDFE';" style="border: 1px solid #EEEDFE; padding: 1.25rem; border-radius: 12px; background: rgba(238, 237, 254, 0.2); transition: transform 0.2s; cursor: pointer;">
-    <span style="font-size:2rem; display:block; margin-bottom:0.5rem;">🚀 The Passionate Innovator</span>
+    <span style="font-size:2rem; display:block; margin-bottom:0.5rem;">↗ The Passionate Innovator</span>
     <div style="font-size:0.9rem; line-height:1.5;">Possesses endless curiosity, values invention, and relies on intuition to design unconventional tools.
     </div>
     </div>
     <div class="lst-item" onclick="this.style.background='#EEEDFE';" style="border: 1px solid #EEEDFE; padding: 1.25rem; border-radius: 12px; background: rgba(238, 237, 254, 0.2); transition: transform 0.2s; cursor: pointer;">
-    <span style="font-size:2rem; display:block; margin-bottom:0.5rem;">🔄 The Alternative</span>
+    <span style="font-size:2rem; display:block; margin-bottom:0.5rem;">↺ The Alternative</span>
     <div style="font-size:0.9rem; line-height:1.5;">The other side of the comparison: follow this priority and see which approach works better for the group.</div>
     </div>
     </div>
@@ -135,7 +135,7 @@ round_2:
 closing_html: |-
   <div class="round-block closing open" id="s-close">
   <div class="round-header" onclick="COSY.toggleRound('s-close')" style="background:#FFF9C4; border-left: 5px solid #FBC02D;">
-  <span>🏁 Closing Circle: Complete the Sentence</span><span class="round-toggle">▲</span>
+  <span>▰ Closing Circle: Complete the Sentence</span><span class="round-toggle">▲</span>
   </div>
   <div class="round-body" style="display:block; padding:1.5rem;">
   <p style="margin-bottom:1rem; font-weight:600; font-size:1.05rem; color:#5D4037;">Finish the session by going in a circle. Each student must complete the following sentence with exactly one adjective or short phrase using the vocabulary learned:</p>

@@ -88,7 +88,7 @@ Place inside `.history-body` of a club card.
       <!-- 2. ROUND 1 -->
       <div class="round-block" id="[SESSION_ID]-r1">
         <div class="round-header" style="background:#E1F5EE;" onclick="toggleRound('[SESSION_ID]-r1')">
-          <span>🔵 Round 1 — [TYPE]</span><span class="round-toggle">▼</span>
+          <span>● Round 1 — [TYPE]</span><span class="round-toggle">▼</span>
         </div>
         <div class="round-body">
           <!-- Template varies by type (Agree/Disagree, Questions, etc.) -->
@@ -130,7 +130,7 @@ Place inside `.history-body` of a club card.
       <!-- 5. TEACHER'S NOTE (LINGUISTIC CORRECTIONS) -->
       <div class="mistake-block" id="[SESSION_ID]-mistakes">
         <div class="mistake-header" onclick="toggleBlock('[SESSION_ID]-mistakes')">
-          <span>✏️ Teacher's Note (Linguistic Corrections)</span><span class="round-toggle">▼</span>
+          <span>✎ Teacher's Note (Linguistic Corrections)</span><span class="round-toggle">▼</span>
         </div>
         <div class="mistake-body">
           <!-- 1. Extra/Wrong Word Example -->
@@ -177,7 +177,7 @@ breadcrumbs_current: "Short Title"
 club_tag: "Mind Matters" # or Cinema Club, Karaoke Club, Keeping Up with Science, etc.
 date: "DD Month YYYY"
 theme_class: "theme-mind-topic"
-decorator_icon: "🎙️" # or 🧠, 🎬, 🎤, 🔬, 🧪
+decorator_icon: "◉" # or ◈, ▷, 🎤, 🔬, 🧪
 duration: "60 minutes"
 languages: "🇬🇧 English"
 level: "Intermediate (B1)"

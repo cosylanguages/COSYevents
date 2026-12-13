@@ -1,0 +1,761 @@
+{
+  "id": "films",
+  "version": 1,
+  "title": "Filmoù ha heuliadoù",
+  "subtitle": "Komz eus ur film evel pa ne vije ket bet gwelet gant ar re all",
+  "lang": "br",
+  "bands": [
+    "a1",
+    "a2",
+    "b1-b2",
+    "c1-c2"
+  ],
+  "task": {
+    "prep_seconds": 300,
+    "speak_seconds": 300,
+    "output": "spoken"
+  },
+  "rules": {
+    "research_allowed": true,
+    "ai_allowed": false
+  },
+  "prompts": [
+    {
+      "band": "a1",
+      "prompt": "Ur film a blij deoc'h.",
+      "follow_ups": [
+        "Gant piv e sellit outañ ?"
+      ],
+      "structures": [
+        "bremañ eeun"
+      ],
+      "vocabulary": [
+        "film",
+        "karantez",
+        "istor"
+      ],
+      "id": "br:wheel-films:a1:01",
+      "lang": "br"
+    },
+    {
+      "band": "a1",
+      "prompt": "Ur film fentus.",
+      "follow_ups": [
+        "Petra eo ar pezh a zo fentusañ ?"
+      ],
+      "structures": [
+        "bremañ eeun",
+        "dreistlavoù"
+      ],
+      "vocabulary": [
+        "fentus",
+        "c'hoarzhin",
+        "arvest"
+      ],
+      "id": "br:wheel-films:a1:02",
+      "lang": "br"
+    },
+    {
+      "band": "a1",
+      "prompt": "Ur film evit ar vugale.",
+      "follow_ups": [
+        "Gwelet hoc'h eus anezhañ pa oac'h bugel ?"
+      ],
+      "structures": [
+        "tremened eeun"
+      ],
+      "vocabulary": [
+        "bugel",
+        "tresadennoù-bev",
+        "familh |"
+      ],
+      "id": "br:wheel-films:a1:03",
+      "lang": "br"
+    },
+    {
+      "band": "a1",
+      "prompt": "Ur film gant loened.",
+      "follow_ups": [
+        "Peseurt loen eo ar gwellañ?"
+      ],
+      "structures": [
+        "bremañ eeun",
+        "gerioù loened |"
+      ],
+      "vocabulary": [
+        "loen |",
+        "ki",
+        "gouez"
+      ],
+      "id": "br:wheel-films:a1:04",
+      "lang": "br"
+    },
+    {
+      "band": "a1",
+      "prompt": "Ur film ho peus sellet meur a wech.",
+      "follow_ups": [
+        "Pet gwech?"
+      ],
+      "structures": [
+        "bremañ parfet",
+        "frekañs"
+      ],
+      "vocabulary": [
+        "adarre",
+        "karetañ",
+        "adlavaret"
+      ],
+      "id": "br:wheel-films:a1:05",
+      "lang": "br"
+    },
+    {
+      "band": "a1",
+      "prompt": "Ur film en deus lakaet ac'hanoc'h da c'hoarzhin.",
+      "follow_ups": [
+        "Perak en deus lakaet ac'hanout da ouelañ ?"
+      ],
+      "structures": [
+        "tremened eeun",
+        "rak"
+      ],
+      "vocabulary": [
+        "ouelañ",
+        "trist",
+        "echuiñ"
+      ],
+      "id": "br:wheel-films:a1:06",
+      "lang": "br"
+    },
+    {
+      "band": "a1",
+      "prompt": "Ur film n'ho peus ket karet.",
+      "follow_ups": [
+        "Perak ket?"
+      ],
+      "structures": [
+        "tremened eeun",
+        "negativeloù"
+      ],
+      "vocabulary": [
+        "bourrus",
+        "gorrek",
+        "fall"
+      ],
+      "id": "br:wheel-films:a1:07",
+      "lang": "br"
+    },
+    {
+      "band": "a1",
+      "prompt": "Ur film gant un dibenn laouen.",
+      "follow_ups": [
+        "Petra c’hoarvez a-benn ar fin ?"
+      ],
+      "structures": [
+        "bremañ eeun",
+        "gerioù an istor |"
+      ],
+      "vocabulary": [
+        "fin",
+        "laouen",
+        "eured |"
+      ],
+      "id": "br:wheel-films:a1:08",
+      "lang": "br"
+    },
+    {
+      "band": "a1",
+      "prompt": "Ur film diwar-benn ur familh.",
+      "follow_ups": [
+        "Evel-se eo ho familh ?"
+      ],
+      "structures": [
+        "bremañ eeun",
+        "gerioù familh |"
+      ],
+      "vocabulary": [
+        "familh |",
+        "ti",
+        "asambles"
+      ],
+      "id": "br:wheel-films:a1:09",
+      "lang": "br"
+    },
+    {
+      "band": "a1",
+      "prompt": "Ur film a fell deoc'h sellet fenoz.",
+      "follow_ups": [
+        "Gant piv e vo sellet outañ ?"
+      ],
+      "structures": [
+        "c'hoant",
+        "dazont"
+      ],
+      "vocabulary": [
+        "fenoz",
+        "dibab",
+        "sellet"
+      ],
+      "id": "br:wheel-films:a1:10",
+      "lang": "br"
+    },
+    {
+      "band": "a2",
+      "prompt": "Ur film hag en deus souezhet ac'hanoc'h.",
+      "follow_ups": [
+        "Petra a c'hortozec'h ?",
+        "Ha sellet a rafec'h outañ en-dro ?"
+      ],
+      "structures": [
+        "tremened eeun",
+        "gortozoù"
+      ],
+      "vocabulary": [
+        "souezh",
+        "treiñ",
+        "gortoz"
+      ],
+      "id": "br:wheel-films:a2:11",
+      "lang": "br"
+    },
+    {
+      "band": "a2",
+      "prompt": "Ur film gant ur sonerezh brav.",
+      "follow_ups": [
+        "Gallout a rit kanañ ar sonerezh ?"
+      ],
+      "structures": [
+        "bremañ eeun",
+        "anvioù-gwan |"
+      ],
+      "vocabulary": [
+        "sonerezh |",
+        "son",
+        "kanaouenn"
+      ],
+      "id": "br:wheel-films:a2:12",
+      "lang": "br"
+    },
+    {
+      "band": "a2",
+      "prompt": "Ur film eus ho bro.",
+      "follow_ups": [
+        "Brudet eo en estrenvro ?"
+      ],
+      "structures": [
+        "bremañ eeun",
+        "pasivel"
+      ],
+      "vocabulary": [
+        "bro",
+        "brudet |",
+        "sinema |"
+      ],
+      "id": "br:wheel-films:a2:13",
+      "lang": "br"
+    },
+    {
+      "band": "a2",
+      "prompt": "Ur film hag en deus spontet ac'hanoc'h.",
+      "follow_ups": [
+        "Plijout a ra deoc'h ar filmoù spont ?"
+      ],
+      "structures": [
+        "tremened eeun",
+        "bremañ eeun"
+      ],
+      "vocabulary": [
+        "spontus",
+        "aon",
+        "noz"
+      ],
+      "id": "br:wheel-films:a2:14",
+      "lang": "br"
+    },
+    {
+      "band": "a2",
+      "prompt": "Ur film a ginnigfec'h d'ur mignon.",
+      "follow_ups": [
+        "Piv ne zlefe ket sellet outañ ?"
+      ],
+      "structures": [
+        "a rafe",
+        "erbedet"
+      ],
+      "vocabulary": [
+        "erbedet",
+        "arvesterien |",
+        "parfet"
+      ],
+      "id": "br:wheel-films:a2:15",
+      "lang": "br"
+    },
+    {
+      "band": "a2",
+      "prompt": "Ur film hag a zo gwelloc’h eget al levr.",
+      "follow_ups": [
+        "Lennet hoc'h eus al levr da gentañ ?"
+      ],
+      "structures": [
+        "keñverioù",
+        "tremened eeun"
+      ],
+      "vocabulary": [
+        "levr |",
+        "azasaat",
+        "gwelloc'h"
+      ],
+      "id": "br:wheel-films:a2:16",
+      "lang": "br"
+    },
+    {
+      "band": "a2",
+      "prompt": "Ur film ma'z oc'h kousket ennañ.",
+      "follow_ups": [
+        "Perak e oac'h skuizh ?"
+      ],
+      "structures": [
+        "tremenet kendalc'hus",
+        "rak"
+      ],
+      "vocabulary": [
+        "kousket",
+        "bourrus",
+        "hir"
+      ],
+      "id": "br:wheel-films:a2:17",
+      "lang": "br"
+    },
+    {
+      "band": "a2",
+      "prompt": "Ur film diwar-benn ur veaj.",
+      "follow_ups": [
+        "Pelec'h e fellfe deoc'h mont ?"
+      ],
+      "structures": [
+        "bremañ eeun",
+        "a rafe"
+      ],
+      "vocabulary": [
+        "beaj |",
+        "beajiñ",
+        "hent"
+      ],
+      "id": "br:wheel-films:a2:18",
+      "lang": "br"
+    },
+    {
+      "band": "a2",
+      "prompt": "Ur film gant un troc'h.",
+      "follow_ups": [
+        "Divinout a rez ?"
+      ],
+      "structures": [
+        "tremened eeun",
+        "goulennoù"
+      ],
+      "vocabulary": [
+        "treiñ",
+        "divinout",
+        "fin"
+      ],
+      "id": "br:wheel-films:a2:19",
+      "lang": "br"
+    },
+    {
+      "band": "a2",
+      "prompt": "Ur film ho peus sellet abalamour d'ar c'hrogad-tredan.",
+      "follow_ups": [
+        "Gwelloc'h e oa ar c'harr-samm ?"
+      ],
+      "structures": [
+        "tremened eeun",
+        "keñverioù"
+      ],
+      "vocabulary": [
+        "trelerc'h",
+        "bruderezh",
+        "gortoz"
+      ],
+      "id": "br:wheel-films:a2:20",
+      "lang": "br"
+    },
+    {
+      "band": "b1-b2",
+      "prompt": "Ur film en deus cheñchet soñj diwar-benn un dra bennak.",
+      "follow_ups": [
+        "Petra a gredec'h a-raok ?",
+        "Petra en deus kendrec'het ac'hanoc'h ?"
+      ],
+      "structures": [
+        "amzer dremenet peurvat",
+        "abeg hag efed |"
+      ],
+      "vocabulary": [
+        "cheñch",
+        "savboent",
+        "kendrec'hiñ"
+      ],
+      "id": "br:wheel-films:b1-b2:21",
+      "lang": "br"
+    },
+    {
+      "band": "b1-b2",
+      "prompt": "Ur vilin a gomprenit.",
+      "follow_ups": [
+        "Hag ar gompren a zigarez anezho ?",
+        "Petra a lakae anezho da vezañ kredus ?"
+      ],
+      "structures": [
+        "frazennoù keñverel",
+        "konsesion"
+      ],
+      "vocabulary": [
+        "drouk",
+        "pal",
+        "trugarekaat"
+      ],
+      "id": "br:wheel-films:b1-b2:22",
+      "lang": "br"
+    },
+    {
+      "band": "b1-b2",
+      "prompt": "Un dibenn a ranne an dud.",
+      "follow_ups": [
+        "Eus peseurt tu e oac'h ?",
+        "Petra ho pefe cheñchet ?"
+      ],
+      "structures": [
+        "kondisioneloù",
+        "keñveriañ"
+      ],
+      "vocabulary": [
+        "echuiñ",
+        "rannañ",
+        "amjestr"
+      ],
+      "id": "br:wheel-films:b1-b2:23",
+      "lang": "br"
+    },
+    {
+      "band": "b1-b2",
+      "prompt": "Un advouezhiañ en deus graet berzh, pe unan en deus c'hwitet.",
+      "follow_ups": [
+        "Petra en deus miret ha petra en deus kollet?"
+      ],
+      "structures": [
+        "keñverioù",
+        "pasivel"
+      ],
+      "vocabulary": [
+        "adsevel",
+        "orin",
+        "leal |"
+      ],
+      "id": "br:wheel-films:b1-b2:24",
+      "lang": "br"
+    },
+    {
+      "band": "b1-b2",
+      "prompt": "Ur film hag a dap ur gêr.",
+      "follow_ups": [
+        "Peseurt skeudenn a ziskouez ar gêr ar gwellañ?",
+        "Hag ar film-se zo en ho kêr ?"
+      ],
+      "structures": [
+        "bremañ eeun",
+        "yezh ar skiantoù"
+      ],
+      "vocabulary": [
+        "kêr |",
+        "aergelc'h",
+        "straed |"
+      ],
+      "id": "br:wheel-films:b1-b2:25",
+      "lang": "br"
+    },
+    {
+      "band": "b1-b2",
+      "prompt": "Un teulfilm a zo chomet ganeoc'h.",
+      "follow_ups": [
+        "Petra en deus cheñchet ennoc'h ?",
+        "Ha reizh e oa evit e sujidi ?"
+      ],
+      "structures": [
+        "bremañ parfet",
+        "pasivel"
+      ],
+      "vocabulary": [
+        "teulfilm |",
+        "testenioù",
+        "danvez"
+      ],
+      "id": "br:wheel-films:b1-b2:26",
+      "lang": "br"
+    },
+    {
+      "band": "b1-b2",
+      "prompt": "Ur film hag a zo gwelloc’h en e yezh orin.",
+      "follow_ups": [
+        "Petra a goll an istitloù ?"
+      ],
+      "structures": [
+        "pasivel",
+        "keñverioù"
+      ],
+      "vocabulary": [
+        "orin",
+        "istitloù |",
+        "mouezh"
+      ],
+      "id": "br:wheel-films:b1-b2:27",
+      "lang": "br"
+    },
+    {
+      "band": "b1-b2",
+      "prompt": "Ur film plijet ganeoc'h pa oac'h krennard hag adwelet ganeoc'h.",
+      "follow_ups": [
+        "Ha dalc'het en deus ?",
+        "Petra ho peus manket ar wech kentañ ?"
+      ],
+      "structures": [
+        "kustum da",
+        "tremened eeun"
+      ],
+      "vocabulary": [
+        "krennard",
+        "adwelet",
+        "nostalgiezh"
+      ],
+      "id": "br:wheel-films:b1-b2:28",
+      "lang": "br"
+    },
+    {
+      "band": "b1-b2",
+      "prompt": "Ur film hag a implij mat ar sioulder.",
+      "follow_ups": [
+        "Peseurt skeudenn n'he deus sonerezh ebet ?",
+        "Petra a ra ar sioulder ?"
+      ],
+      "structures": [
+        "bremañ eeun",
+        "abeg hag efed |"
+      ],
+      "vocabulary": [
+        "didrouz",
+        "tennder",
+        "arvest"
+      ],
+      "id": "br:wheel-films:b1-b2:29",
+      "lang": "br"
+    },
+    {
+      "band": "b1-b2",
+      "prompt": "Ur film a oa bet dibabet fall.",
+      "follow_ups": [
+        "Piv en dije dleet c'hoari ar perzh ?",
+        "Hag-eñ e vez graet pe torret ur film gant ar c'hasting ?"
+      ],
+      "structures": [
+        "kondisioneloù",
+        "modaloù"
+      ],
+      "vocabulary": [
+        "kaset",
+        "aktour",
+        "faos"
+      ],
+      "id": "br:wheel-films:b1-b2:30",
+      "lang": "br"
+    },
+    {
+      "band": "c1-c2",
+      "prompt": "Ur film a vez lennet e bolitikerezh en un doare disheñvel bremañ.",
+      "follow_ups": [
+        "Petra zo cheñchet : ar film pe c’hwi ?",
+        "Ha mont a ra en-dro c'hoazh ?"
+      ],
+      "structures": [
+        "amzer dremenet peurvat",
+        "konsesion"
+      ],
+      "vocabulary": [
+        "politikerezh |",
+        "adwelet",
+        "amdro"
+      ],
+      "id": "br:wheel-films:c1-c2:31",
+      "lang": "br"
+    },
+    {
+      "band": "c1-c2",
+      "prompt": "Ur film a droc'h e arvesterien hag a oar anezhañ.",
+      "follow_ups": [
+        "Pelec’h e tiskouez he dorn ?",
+        "Hag ur fazi eo ar manipuladur bepred ?"
+      ],
+      "structures": [
+        "goulennoù retorik |",
+        "anvadur"
+      ],
+      "vocabulary": [
+        "manipulañ",
+        "skor",
+        "frammañ |"
+      ],
+      "id": "br:wheel-films:c1-c2:32",
+      "lang": "br"
+    },
+    {
+      "band": "c1-c2",
+      "prompt": "Un adaozadur a wella war e orin.",
+      "follow_ups": [
+        "Petra en deus graet gwelloc'h al levr ?",
+        "Petra a ouzhpenn ar sinema ?"
+      ],
+      "structures": [
+        "keñverioù",
+        "pasivel"
+      ],
+      "vocabulary": [
+        "azasaat",
+        "mammenn",
+        "etre"
+      ],
+      "id": "br:wheel-films:c1-c2:33",
+      "lang": "br"
+    },
+    {
+      "band": "c1-c2",
+      "prompt": "Ur film a c'hwit e-barzh ar pezh a glask hag a dalv ar boan sellet outañ c'hoazh.",
+      "follow_ups": [
+        "Petra a ziskouez ar c'hwitadenn ?",
+        "Ha kinnig a rafec'h anezhañ ?"
+      ],
+      "structures": [
+        "konsesion",
+        "kondisioneloù"
+      ],
+      "vocabulary": [
+        "youl vat",
+        "c'hwitadenn",
+        "faziek"
+      ],
+      "id": "br:wheel-films:c1-c2:34",
+      "lang": "br"
+    },
+    {
+      "band": "c1-c2",
+      "prompt": "Ur film diwar-benn an eñvor.",
+      "follow_ups": [
+        "Penaos e tiskouez ar stumm ankounac'haat ?",
+        "Peseurt skeudenn a gav deoc'h ?"
+      ],
+      "structures": [
+        "bremañ eeun",
+        "metaforenn"
+      ],
+      "vocabulary": [
+        "memor |",
+        "difiñv",
+        "furmskrid"
+      ],
+      "id": "br:wheel-films:c1-c2:35",
+      "lang": "br"
+    },
+    {
+      "band": "c1-c2",
+      "prompt": "Ur film ma vez ar stumm an arguzenn.",
+      "follow_ups": [
+        "Petra a vefe kollet en ur romant ?",
+        "Peseurt teknik a zoug ar ster?"
+      ],
+      "structures": [
+        "pasivel",
+        "anvadur"
+      ],
+      "vocabulary": [
+        "furmskrid",
+        "framm",
+        "arguzenn"
+      ],
+      "id": "br:wheel-films:c1-c2:36",
+      "lang": "br"
+    },
+    {
+      "band": "c1-c2",
+      "prompt": "Ur film na c'hellfe ket bezañ graet hiziv an deiz.",
+      "follow_ups": [
+        "Petra zo cheñchet : arc'hant, goust pe politikerezh ?",
+        "Ha ret eo adsevel anezhañ ?"
+      ],
+      "structures": [
+        "pasivel",
+        "modaloù"
+      ],
+      "vocabulary": [
+        "sensour",
+        "budjed",
+        "blaz"
+      ],
+      "id": "br:wheel-films:c1-c2:37",
+      "lang": "br"
+    },
+    {
+      "band": "c1-c2",
+      "prompt": "Ur film a ziskouez e istitloù.",
+      "follow_ups": [
+        "Peseurt linenn a oa bet troet fall ?",
+        "Hag-eñ e c'hell un droidigezh bezañ feal ha direizh ?"
+      ],
+      "structures": [
+        "pasivel",
+        "keñveriañ"
+      ],
+      "vocabulary": [
+        "istitl",
+        "troidigezh |",
+        "treitour"
+      ],
+      "id": "br:wheel-films:c1-c2:38",
+      "lang": "br"
+    },
+    {
+      "band": "c1-c2",
+      "prompt": "Ur film diwar-benn al labour.",
+      "follow_ups": [
+        "Ha romantel eo al labour ?",
+        "Petra a lez a-gostez ?"
+      ],
+      "structures": [
+        "bremañ eeun",
+        "anvadur"
+      ],
+      "vocabulary": [
+        "labour",
+        "klas",
+        "dilec'hiañ"
+      ],
+      "id": "br:wheel-films:c1-c2:39",
+      "lang": "br"
+    },
+    {
+      "band": "c1-c2",
+      "prompt": "Ur film a zifennfec'h a-enep ar c'henemglev.",
+      "follow_ups": [
+        "Perak e c'hwit evit ar re all ?",
+        "Petra a vank dezho ?"
+      ],
+      "structures": [
+        "kondisioneloù",
+        "gwareziñ"
+      ],
+      "vocabulary": [
+        "emglev |",
+        "difenn",
+        "faziet"
+      ],
+      "id": "br:wheel-films:c1-c2:40",
+      "lang": "br"
+    }
+  ]
+}

@@ -1,5 +1,5 @@
 /**
- * COSY Ecosystem Cross-Domain Single Sign-On (SSO) Handler (auth-sso.js)
+ * COSYlanguages ecosystem Cross-Domain Single Sign-On (SSO) Handler (auth-sso.js)
  * - Ensures the vendored Supabase JS SDK (shared/vendor/supabase.js) is loaded.
  * - Strips any tokens in location.hash from address bar without restoring sessions via URL parameters.
  * - Sessions are shared via common localStorage storageKey 'cosy-auth'.
@@ -78,6 +78,10 @@
 
   function getSupabaseClient(config, supabaseLib) {
     if (ssoState.client) return ssoState.client;
+    if (window.CosyAuth && window.CosyAuth.getClient) {
+      ssoState.client = window.CosyAuth.getClient() || null;
+      if (ssoState.client) return ssoState.client;
+    }
     if (!config || !config.url || !config.anonKey) return null;
     ssoState.client = supabaseLib.createClient(config.url, config.anonKey, {
       auth: {

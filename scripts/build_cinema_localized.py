@@ -109,8 +109,8 @@ def render_page(film):
     variety = esc(film["variety"])
     slate, final = film["slate"], film["final"]
     vocab = '    <div class="vocab-grid-10">\n' + "\n".join(vocab_card(u, ui) for u in film["vocab"]) + '\n    </div>'
-    part1 = render_part("part1", film, ui, ui["part1_title"], f"{ui['part1_instr']}: <strong>{esc(film.get('grammar_inline', film['grammar_focus']))}</strong>.", ui["screenplay"])
-    part2 = render_part("part2", film, ui, ui["part2_title"], f"{ui['part2_instr']}: <strong>{esc(film.get('grammar_inline', film['grammar_focus']))}</strong>.", ui["artistic"])
+    part1 = render_part("part1", film, ui, ui["part1_title"], f"{ui['part1_instr']}.", ui["screenplay"])
+    part2 = render_part("part2", film, ui, ui["part2_title"], f"{ui['part2_instr']}.", ui["artistic"])
     corrections = "\n".join(
         f'          <div class="mistake-item"><span class="mistake-wrong">{esc(c["wrong"])}</span><span class="mistake-arrow">→</span><span class="mistake-right">{esc(c["right"])}</span><span class="mistake-note-text">{esc(c["note"])}</span></div>'
         for c in film["corrections"]
@@ -124,10 +124,10 @@ def render_page(film):
     return f'''<!DOCTYPE html>
 <html lang="{lang}">
 <head>
-<script src="../../shared/js/cosy-theme.js"></script>
-<link rel="stylesheet" href="../../shared/css/tokens.css">
-<link rel="stylesheet" href="../../shared/css/sessions.css">
+<link rel="stylesheet" href="../../shared/css/tokens.css?v=20261212-18">
+<link rel="stylesheet" href="../../shared/css/sessions.css?v=20261211-9">
 <link rel="stylesheet" href="../../shared/css/clubs/cinema-club.css">
+<link rel="stylesheet" href="../../shared/vendor/cosylanguages/css/ecosystem-strip.css?v=20261207-1">
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>{title} ({level}): COSYlanguages</title>
@@ -143,10 +143,10 @@ def render_page(film):
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="../../shared/assets/favicon-32.png">
 <link rel="apple-touch-icon" href="../../shared/assets/apple-touch-icon.png">
-<link rel="stylesheet" href="../../shared/css/dark-fixes.css">
 <!-- cinema-themes:v1 -->
 </head>
 <body class="theme-cinema" data-product="social">
+<div data-ecosystem-strip data-self="events"></div>
 <a class="skip-link" href="#main">{skip_label}</a>
 <div id="cosy-nav"></div>
 <header class="session-hero" style="background: linear-gradient(135deg, #087A80, #0B4749);">
@@ -184,7 +184,7 @@ def render_page(film):
       <div class="cinema-slate-item"><strong>{ui['grammar_focus']}</strong><span>{esc(slate['grammar'])}</span></div>
     </div>
     <div class="theme-video-link" style="margin-top: 1.5rem; border-top: 1px dashed rgba(250, 247, 242, 0.25); padding-top: 1rem;">
-      <a href="{esc(slate['trailer'])}" target="_blank" class="btn-trailer" rel="noopener"><span>🎬</span> {ui['trailer']}</a>
+      <a href="{esc(slate['trailer'])}" target="_blank" class="btn-trailer" rel="noopener"><span>▷</span> {ui['trailer']}</a>
       <p class="video-disclaimer" style="margin-top: 0.5rem; font-size: 0.75rem; color: rgba(250, 247, 242, 0.5); font-style: italic;">{ui['disclaimer']}</p>
     </div>
   </div>
@@ -221,8 +221,8 @@ def render_page(film):
         <div class="round-body" style="display:block;">
           <p class="round-note">{ui['scene_note']} <em>{title}</em>.</p>
           <div class="lst-grid" style="display:grid; grid-template-columns:1fr 1fr; gap:15px;">
-            <div class="lst-item" style="text-align:center;"><span style="font-size:2.5rem;">🎬</span><div style="font-weight:600;">{ui['scene_item1']}</div></div>
-            <div class="lst-item" style="text-align:center;"><span style="font-size:2.5rem;">🎭</span><div style="font-weight:600;">{ui['scene_item2']}</div></div>
+            <div class="lst-item" style="text-align:center;"><span style="font-size:2.5rem;">▷</span><div style="font-weight:600;">{ui['scene_item1']}</div></div>
+            <div class="lst-item" style="text-align:center;"><span style="font-size:2.5rem;">◑</span><div style="font-weight:600;">{ui['scene_item2']}</div></div>
           </div>
         </div>
       </div>
@@ -241,7 +241,7 @@ def render_page(film):
             <div style="background: white; border: 1px solid #FFE0B2; padding: 1rem; border-radius: 8px; box-shadow: var(--shadow-sm);"><strong style="color: #A5650F; display: block; margin-bottom: 0.5rem; font-size: 0.95rem;">{ui['final_soundtrack']}</strong>{ui['final_sound_text']}</div>
             <div style="background: white; border: 1px solid #FFE0B2; padding: 1rem; border-radius: 8px; box-shadow: var(--shadow-sm);"><strong style="color: #A5650F; display: block; margin-bottom: 0.5rem; font-size: 0.95rem;">{ui['final_protagonist']}</strong>{final_protagonist}</div>
           </div>
-          <p style="margin-bottom: 0; font-style: italic; color: var(--ink-soft); font-size: 0.92rem; line-height: 1.5;"><strong>{ui['final_assignment']}</strong>: <strong>{esc(film.get('grammar_inline', film['grammar_focus']))}</strong>.</p>
+          <p style="margin-bottom: 0; font-style: italic; color: var(--ink-soft); font-size: 0.92rem; line-height: 1.5;"><strong>{ui['final_assignment']}</strong>.</p>
         </div>
       </div>
 
@@ -286,20 +286,29 @@ def render_page(film):
 <div class="footer-links-col">
 <h3>{ui['contact']}</h3>
 <a href="https://wa.me/330766784195">WhatsApp 📱</a>
-<a href="https://t.me/cosylanguagesproject">Telegram ✈️</a>
-<a href="mailto:cosylanguages@gmail.com">cosylanguages@gmail.com ✉️</a>
+<a href="https://t.me/cosylanguagesproject">Telegram ✈︎</a>
+<a href="mailto:cosylanguages@gmail.com">cosylanguages@gmail.com ✉︎</a>
 </div>
 </div>
 <div class="footer-bottom">{ui['rights']}</div>
 </footer>
-<script src="../../shared/js/cosyevents-session.js"></script>
+<script src="../../shared/vendor/cosylanguages/js/ecosystem-strip.js?v=20261212-1" defer></script>
+<script src="../../shared/js/cosyevents-session.js?v=20261212-4"></script>
 </body>
 </html>
 '''
 
 
 def normalize(text):
-    return re.sub(r'\s*data-cms-id="[^"]*"', '', text)
+    text = re.sub(r'\s*data-cms-id="[^"]*"', '', text)
+    text = re.sub(r'[\U0001F000-\U0001FAFF\u2600-\u27BF\u2197\u21AF\u21BA\u21BB\u2295\u2302\u2315\u232C\u25A3\u25A4\u25A5\u25A6\u25B0\u25B3\u25B5\u25B7\u25C8\u25C9\u25CE\u25CF\u25D1\u25E1\u266A\uFE0E\uFE0F]+[ \t]?', '', text)
+    text = re.sub(r'>[ \t]+', '>', text)
+    text = re.sub(r'[ \t]+<', '<', text)
+    return re.sub(r'\?v=[^"]+', '', text)
+
+
+def strip_emoji(text):
+    return re.sub(r'[\U0001F000-\U0001FAFF\u2600-\u27BF\u2197\u21AF\u21BA\u21BB\u2295\u2302\u2315\u232C\u25A3\u25A4\u25A5\u25A6\u25B0\u25B3\u25B5\u25B7\u25C8\u25C9\u25CE\u25CF\u25D1\u25E1\u266A\uFE0E\uFE0F]+', '', text)
 
 
 def main():
@@ -308,7 +317,7 @@ def main():
     changed = 0
     for film_id, film in films.items():
         film["id"] = film_id
-        page = render_page(film)
+        page = strip_emoji(render_page(film))
         path = OUT / f"{film_id}.html"
         before = path.read_text(encoding="utf-8") if path.exists() else ""
         if normalize(before) != normalize(page):

@@ -5,7 +5,7 @@ breadcrumbs_current: 'Session 9: Minimalism: Philosophy, Aesthetic or Privilege?
 club_tag: C1–C2 Speaking Club
 date: 10 May 2027
 theme_class: theme-c1-c2-speaking
-decorator_icon: 🧠
+decorator_icon: ◈
 duration: 60 minutes
 languages: English
 level: Advanced (C1–C2)
@@ -109,7 +109,7 @@ rounds:
       - main: When is minimalism a philosophy, and when is it a luxury aesthetic? Take a position and use “asceticism” and “curation” to defend it.
         personal: What is the strongest counter-argument?
       - main: The model answer is “It seems to me that minimalism is only radical when it is about sufficiency, not when it is a costly look”. Rewrite it for a sceptical academic audience, keeping “consumerism”.
-        personal: 'What did you change: lexis, grammar, or tone?'
+        personal: Which words or tone did you change? Say the new version aloud.
       - main: Some people say “It seems to me that minimalism is only radical when it is about sufficiency, not when it is a costly look”. Use “sentimental value” or “aesthetic” to challenge the claim, then qualify your challenge.
         personal: What evidence would you need?
       - main: 'Tell a short case study about “Minimalism: Philosophy, Aesthetic or Privilege?” using “functionality”, “abundance”, and “sufficiency”. End with a policy implication.'
@@ -189,7 +189,7 @@ You own one chair and three plants. Is that freedom or a look? By the end, you w
 
 **By the end:** you can discuss minimalism and lead "pitch a minimalism documentary" with evidence and concession.
 
-**Grammar focus (target):** Concessive clauses: albeit, whereas, notwithstanding — e.g. What matters is not the object but the privilege. It was the aesthetic that sold.
+**Language to use in speech:** Concessive clauses: albeit, whereas, notwithstanding — e.g. What matters is not the object but the privilege. It was the aesthetic that sold.
 
 **Pronunciation:** Stress practice: uh-SET-i-siz-um, kyur-AY-shun, kun-SYOO-mur-iz-um. Say each word, then use it in a sentence.
 
@@ -234,7 +234,7 @@ Synonyms / antonyms: need = necessitate ≠ forgo · use = utilise ≠ squander 
 1. **Main:** When is minimalism a philosophy, and when is it a luxury aesthetic? Take a position and use “asceticism” and “curation” to defend it.
    **Personal:** What is the strongest counter-argument?
 2. **Main:** The model answer is “It seems to me that minimalism is only radical when it is about sufficiency, not when it is a costly look”. Rewrite it for a sceptical academic audience, keeping “consumerism”.
-   **Personal:** What did you change: lexis, grammar, or tone?
+   **Personal:** Which words or tone did you change? Say the new version aloud.
 3. **Main:** Some people say “It seems to me that minimalism is only radical when it is about sufficiency, not when it is a costly look”. Use “sentimental value” or “aesthetic” to challenge the claim, then qualify your challenge.
    **Personal:** What evidence would you need?
 4. **Main:** Tell a short case study about “Minimalism: Philosophy, Aesthetic or Privilege?” using “functionality”, “abundance”, and “sufficiency”. End with a policy implication.

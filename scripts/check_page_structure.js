@@ -91,13 +91,13 @@ if (skippedPlaceholders > 0) {
 }
 
 if (failures.length > 0) {
-  console.error(`\n❌ Structure check failed for ${failures.length} page(s):\n`);
+  console.error(`\n✕ Structure check failed for ${failures.length} page(s):\n`);
   failures.forEach(f => {
     console.error(`- ${f.filePath}:`);
     f.errors.forEach(e => console.error(`    * ${e}`));
   });
   process.exit(1);
 } else {
-  console.log('✅ All session pages passed structure check with 0 failures.');
+  console.log('✓ All session pages passed structure check with 0 failures.');
   process.exit(0);
 }

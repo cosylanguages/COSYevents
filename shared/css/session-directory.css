@@ -2,6 +2,10 @@
    COSYlanguages — Session Directory Component Styles
    ========================================================================== */
 
+main.content-container:has(.sd-container) {
+  max-width: 1200px;
+}
+
 .sd-container {
   max-width: 1140px;
   margin: 0 auto;
@@ -476,12 +480,14 @@
 /* ── Cards Grid ────────────────────────────────────────────────────────── */
 .sd-cards-grid {
   display: grid;
-  grid-template-columns: repeat(auto-fill, minmax(min(290px, 100%), 1fr));
+  grid-template-columns: repeat(auto-fill, minmax(min(270px, 100%), 1fr));
   gap: 1.5rem;
 }
 
 /* Card */
 .sd-card {
+  content-visibility: auto;
+  contain-intrinsic-size: auto 320px;
   background: var(--warm-white);
   border: 1px solid var(--border);
   border-top: 4px solid var(--cosy-color-sage, #087a80);
@@ -499,7 +505,7 @@
 .sd-card[data-club="Cinema Club"],
 .sd-card[data-format="Cinema Club"] {
   border-top-color: #d97706;
-  background: linear-gradient(180deg, rgba(217, 119, 6, 0.03) 0%, var(--warm-white) 40%);
+  background: var(--warm-white);
 }
 .sd-card[data-club="Cinema Club"] .sd-card-club,
 .sd-card[data-format="Cinema Club"] .sd-card-club {
@@ -510,7 +516,7 @@
 .sd-card[data-club="Karaoke Club"],
 .sd-card[data-format="Karaoke Club"] {
   border-top-color: #087A80;
-  background: linear-gradient(180deg, rgba(139, 92, 246, 0.03) 0%, var(--warm-white) 40%);
+  background: var(--warm-white);
 }
 .sd-card[data-club="Karaoke Club"] .sd-card-club,
 .sd-card[data-format="Karaoke Club"] .sd-card-club {
@@ -521,7 +527,7 @@
 .sd-card[data-club="Long Reads"],
 .sd-card[data-format="Long Read"] {
   border-top-color: #7a1c1c;
-  background: linear-gradient(180deg, rgba(122, 28, 28, 0.03) 0%, var(--warm-white) 40%);
+  background: var(--warm-white);
 }
 .sd-card[data-club="Long Reads"] .sd-card-club,
 .sd-card[data-format="Long Read"] .sd-card-club {
@@ -532,7 +538,7 @@
 .sd-card[data-club="Game Evenings"],
 .sd-card[data-format="Games"] {
   border-top-color: #059669;
-  background: linear-gradient(180deg, rgba(5, 150, 105, 0.03) 0%, var(--warm-white) 40%);
+  background: var(--warm-white);
 }
 .sd-card[data-club="Game Evenings"] .sd-card-club,
 .sd-card[data-format="Games"] .sd-card-club {
@@ -542,7 +548,7 @@
 /* 5. Keeping Up with Science */
 .sd-card[data-club="Keeping Up with Science"] {
   border-top-color: #0F6E56;
-  background: linear-gradient(180deg, rgba(15, 110, 86, 0.04) 0%, var(--warm-white) 40%);
+  background: var(--warm-white);
 }
 .sd-card[data-club="Keeping Up with Science"] .sd-card-club {
   color: #0F6E56;
@@ -551,7 +557,7 @@
 /* 6. I Couldn't Help But Wonder */
 .sd-card[data-club="I Couldn't Help But Wonder"] {
   border-top-color: #7c2d12;
-  background: linear-gradient(180deg, rgba(124, 45, 18, 0.03) 0%, var(--warm-white) 40%);
+  background: var(--warm-white);
 }
 .sd-card[data-club="I Couldn't Help But Wonder"] .sd-card-club {
   color: #9a3412;
@@ -560,7 +566,7 @@
 /* 7. Debatable & Relatable */
 .sd-card[data-club="Debatable & Relatable"] {
   border-top-color: #0B4749;
-  background: linear-gradient(180deg, rgba(153, 60, 29, 0.03) 0%, var(--warm-white) 40%);
+  background: var(--warm-white);
 }
 .sd-card[data-club="Debatable & Relatable"] .sd-card-club {
   color: #0B4749;
@@ -569,7 +575,7 @@
 /* 8. Mind Matters */
 .sd-card[data-club="Mind Matters"] {
   border-top-color: #993556;
-  background: linear-gradient(180deg, rgba(153, 53, 86, 0.03) 0%, var(--warm-white) 40%);
+  background: var(--warm-white);
 }
 .sd-card[data-club="Mind Matters"] .sd-card-club {
   color: #993556;
@@ -578,7 +584,7 @@
 /* 9. The Greatest Quotes */
 .sd-card[data-club="The Greatest Quotes"] {
   border-top-color: #087A80;
-  background: linear-gradient(180deg, rgba(83, 74, 183, 0.03) 0%, var(--warm-white) 40%);
+  background: var(--warm-white);
 }
 .sd-card[data-club="The Greatest Quotes"] .sd-card-club {
   color: #087A80;
@@ -587,7 +593,7 @@
 /* 10. Let's Celebrate */
 .sd-card[data-club="Let's Celebrate"] {
   border-top-color: #BA7517;
-  background: linear-gradient(180deg, rgba(186, 117, 23, 0.03) 0%, var(--warm-white) 40%);
+  background: var(--warm-white);
 }
 .sd-card[data-club="Let's Celebrate"] .sd-card-club {
   color: #BA7517;
@@ -596,7 +602,7 @@
 /* 11. My Life With & Without */
 .sd-card[data-club="My Life With & Without"] {
   border-top-color: #3B6D11;
-  background: linear-gradient(180deg, rgba(59, 109, 17, 0.03) 0%, var(--warm-white) 40%);
+  background: var(--warm-white);
 }
 .sd-card[data-club="My Life With & Without"] .sd-card-club {
   color: #3B6D11;
@@ -605,7 +611,7 @@
 /* 12. If You Were */
 .sd-card[data-club="If You Were"] {
   border-top-color: #2563EB;
-  background: linear-gradient(180deg, rgba(37, 99, 235, 0.03) 0%, var(--warm-white) 40%);
+  background: var(--warm-white);
 }
 .sd-card[data-club="If You Were"] .sd-card-club {
   color: #1d4ed8;
@@ -614,7 +620,7 @@
 /* 13. Basic Speaking Club */
 .sd-card[data-club="Basic Speaking Club"] {
   border-top-color: #0D9488;
-  background: linear-gradient(180deg, rgba(13, 148, 136, 0.03) 0%, var(--warm-white) 40%);
+  background: var(--warm-white);
 }
 .sd-card[data-club="Basic Speaking Club"] .sd-card-club {
   color: #0f766e;
@@ -638,6 +644,11 @@
 
 .sd-bookmark-btn {
   color: #a0a0a0;
+  min-width: 44px;
+  min-height: 44px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
 }
 
 .sd-bookmark-btn:hover {
@@ -692,6 +703,71 @@
   background: var(--blue-light, #eef1fb);
   color: var(--navy, #1e2f6b);
   border: 1px solid rgba(58, 82, 152, 0.18);
+}
+
+.sd-badge-family {
+  background: var(--sage-mist);
+  color: var(--sage-deep);
+  border: 1px solid rgba(8, 122, 128, 0.2);
+}
+
+.sd-load-more-wrap {
+  grid-column: 1 / -1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.65rem;
+  padding: 1.5rem 0 0.5rem;
+}
+
+.sd-load-more-actions {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 0.6rem;
+}
+
+.sd-load-more {
+  padding: 0.8rem 1.6rem;
+  border: 1.5px solid var(--border-hover);
+  border-radius: 100px;
+  background: var(--cream);
+  color: var(--sage-deep);
+  font-family: var(--font-sans);
+  font-size: 0.92rem;
+  font-weight: 800;
+  cursor: pointer;
+  transition: background 0.2s ease, border-color 0.2s ease;
+}
+
+.sd-load-more:hover {
+  background: var(--sage-mist);
+  border-color: var(--sage);
+}
+
+.sd-load-all {
+  border-color: transparent;
+  background: transparent;
+  color: var(--ink-muted);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+.sd-load-all:hover {
+  background: transparent;
+  color: var(--sage-deep);
+}
+
+.sd-load-more:focus-visible {
+  outline: 2px solid var(--sage);
+  outline-offset: 2px;
+}
+
+.sd-load-more-note {
+  margin: 0;
+  color: var(--ink-muted);
+  font-size: 0.82rem;
+  font-weight: 600;
 }
 
 /* Card Content */
@@ -841,6 +917,12 @@
     flex-direction: column;
     align-items: stretch;
     width: 100%;
+    flex-grow: 0;
+  }
+
+  .sd-search-wrapper {
+    flex: 0 0 auto;
+    min-width: 0;
   }
 
   .sd-search-wrapper,
@@ -854,8 +936,17 @@
     align-items: stretch;
   }
 
+  .sd-results-wrapper {
+    flex-wrap: wrap;
+    width: 100%;
+  }
+
   .sd-results-count {
     align-self: flex-start;
+  }
+
+  .sd-active-reset-btn {
+    margin-left: 0;
   }
 }
 
@@ -913,20 +1004,8 @@
   }
 }
 
-/* Dark mode darkens the pale badge fills but leaves the ink dark, so the
-   language and format badges were near-invisible. Re-ink them for dark. */
-html[data-theme="dark"] .sd-badge-format,
-body.theme-dark .sd-badge-format {
-  background: rgba(245, 158, 11, 0.16);
-  color: #A4DADD;
-  border-color: rgba(246, 206, 139, 0.28);
-}
-html[data-theme="dark"] .sd-badge-lang,
-body.theme-dark .sd-badge-lang {
-  background: rgba(110, 140, 240, 0.16);
-  color: #CEEBEC;
-  border-color: rgba(195, 207, 247, 0.28);
-}
+
+
 
 /* The directory is rendered by JS, so the no-JS fallback in browse.html is the
    only list a scripting-off visitor gets. Keep it readable without new colours. */

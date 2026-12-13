@@ -53,11 +53,11 @@ files.forEach(f => {
 });
 
 if (violations.length > 0) {
-  console.error(`❌ Check failed! Found ${violations.length} disallowed COSYlanguages link(s):`);
+  console.error(`✕ Check failed! Found ${violations.length} disallowed COSYlanguages link(s):`);
   violations.forEach(v => {
     console.error(`  - ${v.file}: ${v.url}`);
   });
   process.exit(1);
 } else {
-  console.log('✅ All COSYlanguages links are valid according to allowed list!');
+  console.log('✓ All COSYlanguages links are valid according to allowed list!');
 }

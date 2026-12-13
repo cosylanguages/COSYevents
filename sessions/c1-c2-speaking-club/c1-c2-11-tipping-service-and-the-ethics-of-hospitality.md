@@ -5,7 +5,7 @@ breadcrumbs_current: 'Session 11: Tipping, Service & the Ethics of Hospitality'
 club_tag: C1–C2 Speaking Club
 date: 24 May 2027
 theme_class: theme-c1-c2-speaking
-decorator_icon: 🧠
+decorator_icon: ◈
 duration: 60 minutes
 languages: English
 level: Advanced (C1–C2)
@@ -109,7 +109,7 @@ rounds:
       - main: What would be gained and lost by abolishing tipping for a service charge? Take a position and use “gastronomy” and “conviviality” to defend it.
         personal: What is the strongest counter-argument?
       - main: The model answer is “The stronger argument is that tipping hides labour costs and makes pay unpredictable, so a transparent service charge is fairer”. Rewrite it for a sceptical academic audience, keeping “hospitality”.
-        personal: 'What did you change: lexis, grammar, or tone?'
+        personal: Which words or tone did you change? Say the new version aloud.
       - main: Some people say “The stronger argument is that tipping hides labour costs and makes pay unpredictable, so a transparent service charge is fairer”. Use “service economy” or “tipping” to challenge the claim, then qualify your challenge.
         personal: What evidence would you need?
       - main: Tell a short case study about “Tipping, Service & the Ethics of Hospitality” using “reservation”, “dietary requirement”, and “ambience”. End with a policy implication.
@@ -189,7 +189,7 @@ The bill arrives and the tip is already a political decision. In this session, y
 
 **By the end:** you can discuss tipping, service & the ethics of hospitality and lead "interrogate a restaurant critic" with evidence and concession.
 
-**Grammar focus (target):** Passive and nominalisation — e.g. The bill was paid after the service. The abolition of tipping was debated.
+**Language to use in speech:** Passive and nominalisation — e.g. The bill was paid after the service. The abolition of tipping was debated.
 
 **Pronunciation:** Stress practice: gas-TRON-uh-mee, kun-viv-ee-AL-i-tee, hos-pi-TAL-i-tee. Say each word, then use it in a sentence.
 
@@ -234,7 +234,7 @@ Synonyms / antonyms: need = necessitate ≠ forgo · use = utilise ≠ squander 
 1. **Main:** What would be gained and lost by abolishing tipping for a service charge? Take a position and use “gastronomy” and “conviviality” to defend it.
    **Personal:** What is the strongest counter-argument?
 2. **Main:** The model answer is “The stronger argument is that tipping hides labour costs and makes pay unpredictable, so a transparent service charge is fairer”. Rewrite it for a sceptical academic audience, keeping “hospitality”.
-   **Personal:** What did you change: lexis, grammar, or tone?
+   **Personal:** Which words or tone did you change? Say the new version aloud.
 3. **Main:** Some people say “The stronger argument is that tipping hides labour costs and makes pay unpredictable, so a transparent service charge is fairer”. Use “service economy” or “tipping” to challenge the claim, then qualify your challenge.
    **Personal:** What evidence would you need?
 4. **Main:** Tell a short case study about “Tipping, Service & the Ethics of Hospitality” using “reservation”, “dietary requirement”, and “ambience”. End with a policy implication.

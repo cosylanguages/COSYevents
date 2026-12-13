@@ -5,7 +5,7 @@ breadcrumbs_current: 'Session 21: Health'
 club_tag: Basic Speaking Club
 date: 4 June 2027
 theme_class: theme-basic-speaking
-decorator_icon: 🌱
+decorator_icon: ❧
 duration: 60 minutes
 languages: English
 level: Beginner (A1)
@@ -189,7 +189,7 @@ Health talk at A1 is a shopping list of small habits. Ten words, three choices, 
 
 **By the end:** you can buy medicine at the pharmacy and ask how to take it.
 
-**Grammar focus (target):** Will for plans and offers — e.g. I will rest tomorrow. I will call the doctor.
+**Language to use in speech:** Will for plans and offers — e.g. I will rest tomorrow. I will call the doctor.
 
 **Pronunciation:** Stress practice: sleep, WAW-ter, froot. Say each word, then use it in a sentence.
 

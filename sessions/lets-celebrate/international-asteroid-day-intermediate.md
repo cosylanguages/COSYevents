@@ -5,7 +5,7 @@ breadcrumbs_current: International Asteroid Day (B1)
 club_tag: Let's Celebrate
 date: 30 June 2026
 theme_class: theme-celebrate-asteroid
-decorator_icon: 🎙️
+decorator_icon: ◉
 duration: 60 minutes
 languages: 🇬🇧 English
 level: Intermediate (B1)
@@ -56,14 +56,14 @@ warm_up:
 grammar_html: |-
     <div class="round-block grammar speaking-practice-block open" id="s-grammar">
   <div class="round-header speaking-practice-header" onclick="COSY.toggleRound('s-grammar')">
-  <span>🗣️ Speaking Practice : Predicting the Future</span><span class="round-toggle">▲</span>
+  <span>❝ Speaking Practice : Predicting the Future</span><span class="round-toggle">▲</span>
   </div>
   <div class="round-body speaking-practice-body" style="display:block;">
   <p class="round-instruction">Use the language in speech, not as a rule to analyse. Say your answer out loud, then make it longer.</p>
   <div class="speaking-task-grid">
-  <div class="speaking-task-card"><strong>🎯 First answer:</strong> <p>Share 2 speculative predictions about what space exploration and planet protection will look like in 50 years using 'might' and 'will'.</p></div>
-  <div class="speaking-task-card"><strong>🔁 Partner round:</strong> <p>Ask your partner the same question. Listen for one interesting phrase, then answer again with one new detail, one example, and one reason.</p></div>
-  <div class="speaking-task-card"><strong>⚡ 30-second stretch:</strong> <p>Say three more sentences about your own life on this topic. Use the target language naturally, and keep going if you make a mistake.</p></div>
+  <div class="speaking-task-card"><strong>◎ First answer:</strong> <p>Share 2 speculative predictions about what space exploration and planet protection will look like in 50 years using 'might' and 'will'.</p></div>
+  <div class="speaking-task-card"><strong>↻ Partner round:</strong> <p>Ask your partner the same question. Listen for one interesting phrase, then answer again with one new detail, one example, and one reason.</p></div>
+  <div class="speaking-task-card"><strong>↯ 30-second stretch:</strong> <p>Say three more sentences about your own life on this topic. Use the target language naturally, and keep going if you make a mistake.</p></div>
   </div>
   </div>
   </div>
@@ -96,11 +96,11 @@ lets_speak_together:
   title: 'Let''s Speak Together : The Planetary Defense Hub'
   note: |-
     <div style="margin-bottom: 2rem;">
-    <h3 data-cms-id="h3-3-6f8378" style="color:#A5650F; margin-bottom:0.5rem;">🛰️ Visual Contrast: Planetary Defense Systems</h3>
-    <p data-cms-id="p-10-c5a5db" class="round-note" style="margin-top:0;">Compare two active strategies to deal with hazardous space threats:</p>
+    <h3 style="color:#A5650F; margin-bottom:0.5rem;">🛰️ Visual Contrast: Planetary Defense Systems</h3>
+    <p class="round-note" style="margin-top:0;">Compare two active strategies to deal with hazardous space threats:</p>
     <div class="lst-grid" style="display:grid; grid-template-columns:1fr 1fr; gap:15px;">
-    <div class="lst-item" style="text-align:center; padding: 1rem; border: 1px solid var(--border); border-radius: 8px; background: rgba(0,0,0,0.02);"><span style="font-size:2.5rem;">🚀</span><div style="font-weight:600; margin-top:0.5rem;">Kinetic Impactor</div><p data-cms-id="p-11-a6aaa6" style="font-size:0.85rem; color:var(--ink-soft); margin:5px 0 0 0;">Crashing a heavy rocket directly into the rock to shift its orbit.</p></div>
-    <div class="lst-item" style="text-align:center; padding: 1rem; border: 1px solid var(--border); border-radius: 8px; background: rgba(186, 117, 23, 0.05); border-color: rgba(186, 117, 23, 0.3);"><span style="font-size:2.5rem;">🛰️</span><div style="font-weight:600; margin-top:0.5rem; color: #5c390b;">Gravity Tractor</div><p data-cms-id="p-12-b88430" style="font-size:0.85rem; color:var(--ink-soft); margin:5px 0 0 0;">Using a nearby satellite's gravity to gently pull the asteroid away.</p>
+    <div class="lst-item" style="text-align:center; padding: 1rem; border: 1px solid var(--border); border-radius: 8px; background: rgba(0,0,0,0.02);"><span style="font-size:2.5rem;">↗</span><div style="font-weight:600; margin-top:0.5rem;">Kinetic Impactor</div><p style="font-size:0.85rem; color:var(--ink-soft); margin:5px 0 0 0;">Crashing a heavy rocket directly into the rock to shift its orbit.</p></div>
+    <div class="lst-item" style="text-align:center; padding: 1rem; border: 1px solid var(--border); border-radius: 8px; background: rgba(186, 117, 23, 0.05); border-color: rgba(186, 117, 23, 0.3);"><span style="font-size:2.5rem;">🛰️</span><div style="font-weight:600; margin-top:0.5rem; color: #5c390b;">Gravity Tractor</div><p style="font-size:0.85rem; color:var(--ink-soft); margin:5px 0 0 0;">Using a nearby satellite's gravity to gently pull the asteroid away.</p>
     </div>
     </div>
     </div>

@@ -22,6 +22,7 @@ Scripts marked with an npm name are exposed in `package.json`; the rest are run 
 | `publish-events.js` | `publish` | Prepares the event catalog for the static site (never uploads session content) |
 | `enrich_all_clubs_taxonomy.js` | — | Adds theme and taxonomy fields to `data/sessions.json` |
 | `vendor_supabase.js` | — | Vendors the Supabase JS bundle into `shared/vendor/` with a hash check |
+| `test_browser_matrix.js` | — | Cross-browser smoke matrix for the player and localized directory (needs a served site and Playwright browsers) |
 | `vendor_cosylanguages.js` | `vendor:cosylanguages`, `check-vendor` | Vendors the COSYlanguages CSS/JS/fonts into `shared/vendor/cosylanguages/` with a sha256 manifest; `--check` verifies the local copy is untouched |
 
 ## Check and verify
@@ -67,7 +68,6 @@ Scripts marked with an npm name are exposed in `package.json`; the rest are run 
 | `test_event_filter.js` | `test-event-filter` | Tests event filtering |
 | `test_auth.js` | `test-auth` | Tests auth redirect and next-parameter validation |
 | `test_auth_e2e.js` | — | End-to-end auth across enabled and disabled modes |
-| `test_sso_cms.js` | `test-sso-cms` | Tests cross-domain SSO and CMS overrides |
 | `test_vocab_export.js` | `test-vocab-export` | Tests the vocabulary export |
 | `test_private_export.js` | `test:private-export` | Tests the private session export |
 | `test_round_trip.js` | — | Round-trip verification across 10 clubs, 50 sessions |

@@ -5,7 +5,7 @@ breadcrumbs_current: 'Session 17: Places to Live'
 club_tag: Basic Speaking Club
 date: 7 May 2027
 theme_class: theme-basic-speaking
-decorator_icon: 🌱
+decorator_icon: ❧
 duration: 60 minutes
 languages: English
 level: Beginner (A1)
@@ -189,7 +189,7 @@ Comparing two places is the first real opinion a beginner can defend. Round 4 ad
 
 **By the end:** you can ask for directions and say where you want to go.
 
-**Grammar focus (target):** There is / there are; Please + verb — e.g. There is a park in my city. Please walk with me.
+**Language to use in speech:** There is / there are; Please + verb — e.g. There is a park in my city. Please walk with me.
 
 **Pronunciation:** Stress practice: SI-tee, town, VIL-ij. Say each word, then use it in a sentence.
 

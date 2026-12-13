@@ -233,7 +233,7 @@ async function run() {
     });
     process.exit(1);
   } else {
-    console.log('\n✅ All session pages pass the 4.5:1 contrast requirement in both light and dark mode!');
+    console.log('\n✓ All session pages pass the 4.5:1 contrast requirement in both light and dark mode!');
   }
 }
 

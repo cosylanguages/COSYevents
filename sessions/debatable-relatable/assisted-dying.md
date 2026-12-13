@@ -5,7 +5,7 @@ breadcrumbs_current: 'Assisted Dying: Yes or No'
 club_tag: Debatable &amp; Relatable
 date: 16 July 2026
 theme_class: theme-debate-assisted-dying
-decorator_icon: ⚖️
+decorator_icon: ⚖︎
 duration: 60 minutes
 languages: 🇬🇧 🇫🇷 🇪🇸 🇮🇹 🇷🇺
 level: Advanced (C1)
@@ -40,7 +40,7 @@ vocabulary:
     example: 'Terminal illness can change a family''s priorities.'
   - word: 'Palliative'
     definition: 'Remedy that alleviates pain without curing.'
-    example: '🏥 Palliative Medical Care 📖 Session Vocabulary Autonomy ≠ Subjugation the right of self-government or independence ≠ the act of bringing under complete control.'
+    example: '🏥 Palliative Medical Care ▤ Session Vocabulary Autonomy ≠ Subjugation the right of self-government or independence ≠ the act of bringing under complete control.'
   - word: 'Dignity'
     definition: 'The quality of being worthy of esteem or respect.'
     example: 'Feeling that life has lost all meaning and dignity).'
@@ -55,14 +55,14 @@ warm_up:
 grammar_html: |-
     <div class="round-block grammar speaking-practice-block open" id="s-grammar">
   <div class="round-header speaking-practice-header" onclick="COSY.toggleRound('s-grammar')">
-  <span>🗣️ Speaking Practice : End-of-Life Choices</span><span class="round-toggle">▲</span>
+  <span>❝ Speaking Practice : End-of-Life Choices</span><span class="round-toggle">▲</span>
   </div>
   <div class="round-body speaking-practice-body" style="display:block;">
   <p class="round-instruction">Use the language in speech, not as a rule to analyse. Say your answer out loud, then make it longer.</p>
   <div class="speaking-task-grid">
-  <div class="speaking-task-card"><strong>🎯 First answer:</strong> <p>Talk for one minute about this topic. Give one example from your own life and explain why it matters to you.</p></div>
-  <div class="speaking-task-card"><strong>🔁 Partner round:</strong> <p>Ask your partner the same question. Listen for one interesting phrase, then answer again with one new detail, one example, and one reason.</p></div>
-  <div class="speaking-task-card"><strong>⚡ 30-second stretch:</strong> <p>Say three more sentences about your own life on this topic. Use the target language naturally, and keep going if you make a mistake.</p></div>
+  <div class="speaking-task-card"><strong>◎ First answer:</strong> <p>Talk for one minute about this topic. Give one example from your own life and explain why it matters to you.</p></div>
+  <div class="speaking-task-card"><strong>↻ Partner round:</strong> <p>Ask your partner the same question. Listen for one interesting phrase, then answer again with one new detail, one example, and one reason.</p></div>
+  <div class="speaking-task-card"><strong>↯ 30-second stretch:</strong> <p>Say three more sentences about your own life on this topic. Use the target language naturally, and keep going if you make a mistake.</p></div>
   </div>
   </div>
   </div>
@@ -94,12 +94,12 @@ round_1:
 lets_speak_together:
   title: Let's Speak Together
   note: |-
-    <p data-cms-id="p-7-7dfdb5" class="round-note">Visual comparison: End-of-life care models</p>
+    <p class="round-note">Visual comparison: End-of-life care models</p>
     <div class="lst-grid" style="display:grid; grid-template-columns:1fr 1fr; gap:15px;">
     <div class="lst-item" style="text-align:center;"><span style="font-size:2.5rem;">🏥</span><div style="font-weight:600;">Palliative Care &amp; Natural End
     </div>
     </div>
-    <div class="lst-item" style="text-align:center;"><span style="font-size:2.5rem;">🔄</span><div style="font-weight:600;">The Alternative</div></div>
+    <div class="lst-item" style="text-align:center;"><span style="font-size:2.5rem;">↺</span><div style="font-weight:600;">The Alternative</div></div>
     </div>
 round_2:
   title: 'Round 2 : Disadvantages (A/B Ideas)'

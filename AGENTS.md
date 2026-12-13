@@ -106,9 +106,8 @@ ecosystem**, never "the COSY ecosystem".
 
 `npm run check-brand-name` (part of `npm test`) fails on a bare "COSY" in
 user-visible copy: page text, `alt`/`title`/`aria-label`/`placeholder`/`content`
-attributes, JSON data and Markdown prose. Comments are ignored, and
-`shared/js/cms-editor.js` is skipped because it must stay byte-identical to
-COSYstudio's copy. Legacy naming is worth grepping for when a page looks off:
+attributes, JSON data and Markdown prose. Comments are ignored. Legacy naming is
+worth grepping for when a page looks off:
 `COSY Facilitator`, `COSY Passport`, `COSY Editorial Team` all shipped once.
 
 Titles take two shapes. A session deck is `Session 7: Switching Off After Work —
@@ -174,9 +173,7 @@ and that remap only reaches code that asks for a token; a hard-coded `#416b49`
 ignores it, which is exactly how half the site stayed green during the rebrand.
 
 `shared/vendor/` is excluded because it is a sha-pinned copy that still defines
-sage. Override it in the product layer, never in place. `shared/js/cms-editor.js`
-is excluded too: it must stay byte-identical to COSYstudio's copy
-(`cms-editor.lock.json`), so its colour changes upstream first.
+sage. Override it in the product layer, never in place.
 
 Dark neutrals are overridden in the same file. The canonical dark palette is
 green-tinted (`#181C18`, `#222B22`, `#E8F0E9`), so dark mode read as a green
@@ -198,8 +195,7 @@ so the type does not move.
 Heading order is a hard gate now: the migration finished, so
 `reports/heading-order-baseline.json` is `{}` and `check_heading_order.js` fails on
 any skip on any page. Re-levelling still means touching CSS that selects a heading
-by tag (`.meta-item h4`, `.footer-links-col h5`), and `data-cms-id` must be carried
-over so saved studio edits keep applying. When a page needs a heading that the
+by tag (`.meta-item h4`, `.footer-links-col h5`). When a page needs a heading that the
 visual design does not want, use `.sr-only` or a non-heading element rather than
 reintroducing a skip.
 
@@ -291,7 +287,9 @@ after it would have broken every embed.
 The nine loopable club tracks in `shared/audio/music/` were 166 kb/s stereo with a
 360x360 cover image in the ID3 tag: 46 MB in total, fetched by autoplay on every
 club page. They are now mono, 44.1 kHz, 96 kb/s, no cover art, 24 MB in total,
-with identical durations. The music plays quietly under speech, which is why the
+with identical durations. `club-music.js` sets `preload="none"` and lets `play()`
+fetch the chosen track on demand, so a page no longer pays 2-3 MB before the
+visitor starts the music. The music plays quietly under speech, which is why the
 drop is inaudible there; do not swap in a louder master without re-checking.
 
 `scripts/optimize_music.sh [bitrate]` does the re-encode (needs ffmpeg, or
@@ -316,20 +314,18 @@ Third-party scripts are vendored too: `@supabase/supabase-js` lives in
 `supabase.VERSION.txt`. After changing the dependency, run
 `node scripts/vendor_supabase.js`. Never point a page at jsDelivr or unpkg, and
 never use a floating range such as `@2` - `live-classroom.html` did, which
-meant an arbitrary future release executed on the page.
+meant an arbitrary future release executed on the page. Keep the vendored SDK
+at 2.110 or newer: older 2.x releases raise a Firefox-only Navigator LockManager
+error during auth initialization, even when the page is anonymous.
 
-The SDK is 110 KB, so `shared/js/cms-boot.js` does not load it for readers. It
-asks `cms_page_overrides` whether this path carries stored edits and only then
-loads the SDK; a signed-in founder gets it immediately. Do not "simplify" that
-into a session check alone: `Cms.init` applies stored overrides for every
-visitor, so gating on a session would hide edited copy from readers.
+The SDK is about 223 KB and is loaded on demand by the auth surfaces, not on
+public pages.
 
 `npm run check-external-assets` also scans `.js`, because a loader can pull a CDN
 script by assigning `script.src` where no markup scan will see it.
-`shared/js/cms-boot.js` and `auth-sso.js` both fetched Supabase from jsDelivr
-that way for months after the vendoring, on every page that loads the founder
-CMS or the cross-site SSO. If you add a loader, point it at
-`shared/vendor/supabase.js`.
+`auth-sso.js` fetched Supabase from jsDelivr that way for months after the
+vendoring, on every page that loads the cross-site SSO. If you add a loader,
+point it at `shared/vendor/supabase.js`.
 
 Italic cuts live in `shared/fonts/` and are declared in
 `shared/css/product-fonts.css`, because the vendored `fonts.css` ships upright
@@ -340,6 +336,58 @@ Removing the CDN also invalidated the privacy pages, which disclosed the Google
 Fonts request. `privacy.html` and `fr/privacy.html` now state that fonts are
 self-hosted. Any future change to hosting or assets must be checked against
 those pages.
+
+## Product families and variants
+
+COSYevents is a portfolio of **five event products** that share one goal —
+live, communicative language practice — but use different approaches:
+
+| Product family | Approach | Current route |
+|---|---|---|
+| **Speaking Clubs** | Structured conversation in six rounds: vocabulary, discussion, this-or-that, roleplay, future plans, reflection. | `speaking-clubs.html` (hub); `speaking-clubs/index.html` (schedule) |
+| **Cinema Nights** | Film-based immersion: watch, analyse scenes, learn film vocabulary, discuss. | `cinema-club.html` (brand: Cinema Club) |
+| **Karaoke Nights** | Song-based practice: sing, pronunciation, lyric analysis. | `karaoke-club.html` (brand: Karaoke Club) |
+| **Game Evenings** | Game-led speaking under light pressure. | `game-evenings.html` |
+| **Special Nights** | One-off workshops, celebrations and themed events. | Special Nights — `special-events/index.html` |
+
+**Long Reads is a strand inside Speaking Clubs, not a sixth product.** The
+Speaking Clubs hub already carries it as a reading strand; the homepage and
+`Clubs` menu must not present it as a sibling product.
+
+**Language and level are product variants, not mere tags.** The model
+classifies every session and programme by:
+- `product_family` — one of the five families above;
+- `series` — for Speaking Clubs, the level/theme/reading strand; for the other
+  families, the club brand;
+- `language_code` — `en`, `fr`, `it`, `ru`, `el`, `es`;
+- `level_code` — a stable CEFR code such as `A1`, `B1-B2`, `C1-C2`, `A2-C1`.
+
+The 705 catalogued sessions are mapped today. `data/events/*.json` programme
+files still need `language_code`/`level_code` before the programme layer can be
+filtered the same way.
+
+The taxonomy source of truth is `data/product-families.json`; the derived
+session mapping is `data/session-taxonomy.json`, generated by:
+
+```bash
+node scripts/build_product_taxonomy.js
+node scripts/build_product_taxonomy.js --check   # part of npm test
+```
+
+The full language/level matrix and the migration sequence live in
+`docs/product-architecture.md`. The availability line on each homepage family
+card is a hand-maintained summary; update it when `data/product-families.json`
+changes.
+
+Do not flatten the five families into a generic "clubs" list, and do not treat
+a speaking-club theme or level as a sibling product. The `club` field stays a
+display label; product decisions use `product_family` and `series`.
+
+Existing `.html` routes remain until a deliberate move with a `noindex` redirect
+stub and a sitemap refresh. The product label can differ from the page brand:
+"Cinema Nights" is the family; "Cinema Club" remains the brand on the cinema
+hub until the route is migrated. The same applies to "Karaoke Nights"/"Karaoke
+Club".
 
 ## Speaking clubs
 
@@ -370,6 +418,28 @@ so `element.style.display = 'none'` from a filter never hides a card. Toggle
 `.is-filtered-out` instead: the matching `display: none !important` rule sits next to
 `.history-session`. `.pinned-challenges-section` accepts the same class, which stops an
 emptied pinned block from showing its dashed frame with no cards in it.
+
+## Price calculator and section rail
+
+`shared/js/event-calculator.js` drives the price calculator on the homepage and
+the speaking-clubs hub. The markup is an empty `[data-event-calculator]`
+container, so do not copy the old inline `.calc-*` markup back into a page: the
+component owns the controls, the live quote and the WhatsApp handoff. The
+calculator adapts COSYlanguages' pass configurator to events (single, week and
+month passes), not to language lessons.
+
+`shared/js/section-rail.js` adds the right-hand dot rail on long pages. It reads
+every visible `[data-rail-section]`, `section[id]` or `div[id].sec-block` inside
+`<main>`, skips empty and off-screen ones, and shows the rail only above
+1240px. Pages that need a section in the rail without a semantic `<section>` can
+add `data-rail-section` and an optional `data-rail-label`. The rail is hidden
+when there are fewer than three usable sections, and it is not shown on the
+short session decks.
+
+The first-click music unlock in `shared/js/club-music.js` ignores clicks on
+links, buttons, form controls, summaries and the rail. Without that guard the
+first calculator or rail click moved the reader into the persistent player
+instead of operating the control.
 
 ## Calendar feed
 
@@ -410,10 +480,8 @@ alongside a live source.
 three hand-written cards against eighteen archived sessions, so the search box
 searched almost nothing.
 
-Cards take their `data-cms-id` from the event id (`h3-evt-2025-001`) instead of
-the positional keys the stamper assigns, so adding a session never renumbers
-the others. Ids must be unique; the build fails rather than emit two cards that
-edit as one. Finished calendar events arrive here through
+Event ids must be unique; the build fails rather than emit two cards that
+share one. Finished calendar events arrive here through
 `scripts/prune_past_events.py`.
 
 ## Method page
@@ -463,6 +531,27 @@ measured at every colour stop and the worst one decides, so a light end cannot
 hide behind a dark start. A hero painted with a background photo is skipped
 rather than guessed at.
 
+## Session access preview
+
+The deck bar is both navigation and the free preview. `initSlideDeck()` marks the
+overview and any slide containing `.vocab-grid` / `.vocab-grid-10` as free; every
+other slide is locked until `CosyAuth` reports a session. The gate card links to
+`login.html?next=...`, and the deck listens for `cosy:auth` so the page unlocks
+without a reload. This is a reader-facing gate, not a security boundary: the
+markup is still in the page. Use the token-gated template when the content must
+actually be private.
+
+Speaking-club decks use `.card-grid > .card` as their slides, so they get the
+same Next/Previous navigation and the same vocabulary preview. The deck bar is
+capped at 980px so it lines up with `.content-container`; tabs wrap on desktop
+and scroll horizontally on phones.
+
+`goToSlide()` must switch `isSlideMode` on. Next/Previous are visible in scroll
+mode, and without that switch `updateSlideDisplay()` returned early and the
+counter moved while the page did not. `hideDeadLedgerButton()` hides the
+localized quote-deck button when no inline script attached a click handler,
+because a visible control that cannot change the quote reads as broken.
+
 ## Inline CSS
 
 Session pages are hand-authored, so a page-level `<style>` block wins over the
@@ -497,7 +586,7 @@ generators together, so it is a separate job.
 
 The switcher is built by script and its stylesheet is injected by the same
 script, so a visitor without JavaScript saw an empty box and no way to change
-language. The thirteen pages that carry `[data-ce-lang-switcher]` hold a
+language. The seventeen pages that carry `[data-ce-lang-switcher]` hold a
 `<noscript>` sibling with plain links and their own inline `<style>`: the
 stylesheet has to travel with the markup, because `lang.css` only arrives with
 the script. Add the block when a new page gains a switcher, and keep the link
@@ -536,9 +625,64 @@ Both floating controls (music and toolkit) sit against the viewport bottom, so
 `cosyevents-session.js` and `club-music.js` add `ce-has-float-controls` to the
 body and `sessions.css` reserves 7rem of footer padding. Without it the controls
 covered the ecosystem note, the privacy link and the copyright, and those links
-could not be clicked.
+could not be clicked. Below 1100px the music pill also shrinks to the same
+44px circle as the phrases control; its text stays in the accessibility tree.
 
-The footer says `© <year>` in every language, in 746 places. It is literal text,
+The schedule is scoped to the Speaking Clubs family (`data-scope-family`), not
+just the `Speaking Club` format, so its 477 sessions include the four Long
+Reads. The top-level nav must not list Long Reads as a sibling family; it stays
+a card on the Speaking Clubs hub and a strand in the series filter.
+
+The `Clubs` panel built by `cosyevents-session.js` has two groups: Speaking
+Clubs (levels, themes and Long Reads) and Nights & Games. The group captions are
+full-width `div.ce-clubs-group` labels, not headings, so they do not create a
+second outline. Keep the panel viewport-safe at 320-899px: it is anchored to the
+viewport there, not to the moving Clubs button.
+
+Family labels, the Long Reads link and the two group captions come from the
+`DICTIONARY` (`group_speaking`, `all_speaking`, `long_reads_strand`,
+`cinema_nights`, ...), so the panel follows the page language. Level and theme
+club names stay English brand names. Long Reads content is English-only; mark
+its links `hreflang="en"` and `data-no-localize` so `cosyevents-lang.js` does not
+bounce them to the locale hub. The visible label already says English.
+
+The four localized roots (`fr/index.html`, `it/index.html`, `ru/index.html`,
+`el/index.html`) carry five family cards and a `p.explore-strand` line for Long
+Reads. Long Reads must not return as a sixth card or chip; it is a strand of
+Speaking Clubs and its content stays English. The Special Nights card points at
+`special-events/index.html` (and its `fr/`, `it/`, `ru/` and `el/` copies), which
+may legitimately have no inventory: these are one-off live events, and the page
+says dates are announced in the calendar and on WhatsApp rather than inventing
+a programme. `shared/js/upcoming-events.js` takes its empty-state CTA from
+`<html lang>` and links to the localized home, so the localized Special Nights
+pages never show an English button.
+
+`browse.html` shows 48 cards initially but the count reads "Showing 48 of 705
+sessions", and the load-more row includes "Show all 705 sessions". The directory
+now loads the next page when the load-more row approaches the viewport and
+renders "Show all" in 96-card frames; `.sd-card` also gets
+`content-visibility: auto` so off-screen cards do not pay layout and paint cost.
+Keep the count, the note and the two controls in sync when `pageSize` changes.
+Family hubs close with a `.family-directory-link` into `browse.html?family=...`,
+so a reader can jump from a curated hub to the complete family list.
+
+Background music is sticky for the visit through a persistent player shell.
+`club-music.js` starts the page audio, then sends the visitor to
+`player-shell.html`, which keeps the audio in the top-level document and loads
+the real page in a same-origin `<iframe>`. Internal links inside the iframe are
+intercepted, `history.pushState` keeps the visible URL honest, and back/forward
+moves the iframe without unloading the audio, so in-shell navigation is gapless.
+Two audio elements preload and crossfade the next track near the end; the player
+bar shows elapsed/total time and a progress bar, and Media Session metadata
+handles lock-screen/headphone play, pause and track buttons. `player-shell.js`
+exposes `COSYPlayerShell`, and `club-music.js` inside the iframe exposes a small
+`COSYClubMusic` proxy so voiceovers still duck the shared track. The shell is
+`noindex` and deliberately absent from the sitemap; closing it pauses playback
+and returns to the current page directly. A direct page load with
+`cosy_wonder_music_playing=true` re-enters the shell, so the player survives a
+reload. Footer room is reserved in `home.css`, `hub.css` and `sessions.css`.
+
+The footer says `© <year>` in every language, in 750 places. It is literal text,
 not a build variable - a static site would otherwise freeze the year the build
 ran - so it is rolled once each January:
 
@@ -566,10 +710,6 @@ the title look through CSS, so they stay out of the outline. When a component's
 title tag changes, mirror the tag selector with the class selector in every
 theme and dark variant, or the title silently loses its styling.
 
-Round headers are exempt from CMS stamping (`SKIP_CLASS` in
-`scripts/lib/cms_stamp.js`): they carry the `onclick` collapse handler, and the
-editor's sanitizer would strip it on save.
-
 Club hubs list their sessions as cards. The card title is an `h3` under the hub's
 `h2`, and a card title that carries its own inline `font-size` must keep it: the
 user-agent size for `h3` is larger, so dropping the pin changes the card. Several
@@ -584,10 +724,10 @@ level. The repo has none, so the baseline is empty; after a deliberate fix, shri
 
 ## Browser audits
 
-Two audits walk real rendered pages and are not in CI because they need a
-browser. Both accept `AUDIT_BASE` (a served copy) and `CHROMIUM_PATH` (a system
-Chromium); `scripts/lib/launch_chromium.js` is shared by every browser script so
-that variable works everywhere, not just in the two that happened to support it.
+These audits walk real rendered pages and are not in CI because they need a
+browser. They accept `AUDIT_BASE` (a served copy); the Chromium-based ones also
+accept `CHROMIUM_PATH` (a system Chromium), and `scripts/lib/launch_chromium.js`
+is shared by them so that variable works everywhere.
 
 - `npm run audit:contrast` measures text against its own background in both
   themes.
@@ -595,6 +735,14 @@ that variable works everywhere, not just in the two that happened to support it.
   sideways at 360, 390 and 768px and names the elements that stick out. It found
   `studio.html` pushing 1033px at tablet width, because its header toolbar only
   wrapped below 700px; the breakpoint is now 900px.
+- `npm run test:browser-matrix` runs the same player and localized-directory
+  journeys in Chromium, Firefox and WebKit. It checks crossfade, seek,
+  next/previous, close, Media Session metadata, localized filters and overflow at
+  390/768/1440px. It needs a served copy (`AUDIT_BASE`) and the Playwright
+  browsers (`npx playwright install firefox webkit`), so it is not in CI.
+  Supabase 2.x builds older than 2.110 also made this
+  matrix fail on the Navigator LockManager during auth initialization in Firefox;
+  the vendored 2.120 SDK no longer does.
 
 ### Pages that need JavaScript
 
@@ -611,6 +759,42 @@ list, so adding a club means adding its line there.
 pages say what needs the script and link out instead of leaving a form that
 cannot submit. Everything else on the site renders from HTML; if a new page
 draws its main content from JS, give it a fallback rather than an empty `<main>`.
+
+### Session directory
+
+`shared/js/session-directory.js` renders `browse.html`, the localized
+`fr/browse.html`, `it/browse.html`, `ru/browse.html` and `el/browse.html`, and
+the scoped hub directories. It loads `data/sessions.json` plus the small
+`data/product-families.json`, so the family/strand mapping has one source. A
+format scope (`data-format`) pins one event type; a family scope
+(`data-scope-family="speaking-clubs"`) is wider. `speaking-clubs/index.html`
+uses the family scope so its 477 sessions include the four Long Reads; do not
+change it to `data-format="Speaking Club"`, which drops them to 473. Localized
+pages set `data-base-path="../"` and get their filter labels, family names,
+language names, format badges and load-more copy from `DIRECTORY_LABELS`,
+`FAMILY_LABELS`, `LANGUAGE_LABELS` and `FORMAT_LABELS`. The dictionary follows
+`<html lang>`, so a new locale page must set that attribute. Results render 48
+at a time and the bookmark action is delegated, so a new card action must be
+handled on `#sd-cards-grid` rather than bound per card.
+
+## Localized daily wheels
+
+The seven English club wheels in `data/wheels/*.json` have localized copies in
+`data/wheels/<lang>/<club>.json` for `fr`, `it`, `ru`, `el`, `de`, `es`, `pt`,
+`hy`, `ka`, `tt`, `ba`, `cv` and `br`. Each copy keeps the same 40 prompts,
+bands and ids, with `lang` and the prompt id prefix changed to the target
+language.
+
+The COSYlanguages daily board requests `/data/wheels/<lang>/<club>.json` and
+falls back to the English wheel when a localized file is absent, showing an
+`EN` badge in that case. Do not point the club pages at the localized copies
+without checking their wheel UI; the English pages continue to use the root
+files.
+
+Translations are machine-assisted. Club names are manually adapted, but prompt
+wording should be reviewed before treating a locale as editorial copy. When the
+English wheel changes, regenerate the localized copies rather than editing one
+language in isolation.
 
 ## Verification
 
@@ -697,7 +881,6 @@ brings back a generic prompt. After regenerating karaoke pages, rerun:
 python3 scripts/rewrite_karaoke_challenges.py --force
 python3 scripts/rewrite_karaoke_challenges_localized.py --force
 python3 scripts/rewrite_karaoke_roots_localized.py --force
-node scripts/stamp_cms_ids.js
 ```
 
 The localized scripts preserve existing song-specific Round 1 questions and
@@ -712,8 +895,7 @@ to the last Round 1 item and the first Round 2 item, and replaces the vague
 `scripts/build_cinema_localized.py`, which now applies the same theme sentence;
 regenerate those pages with that script rather than editing them by hand. Part 2
 also names any target word its prompt would otherwise miss, so every round stays
-vocabulary-driven. After either change, run `node scripts/stamp_cms_ids.js` and
-`npm test`. `npm test` also runs `scripts/check_cinema_vocabulary.js`, which
+vocabulary-driven. After either change, run `npm test`. `npm test` also runs `scripts/check_cinema_vocabulary.js`, which
 keeps the rendered vocabulary grid in sync with `data/cinema-vocabulary.json`.
 `scripts/verify_cinema_scripts.py` now skips a film when its cached script is
 missing, so it no longer downgrades verified units. It still rewrites units for
@@ -854,7 +1036,7 @@ has.
 
 Three things resist element-by-element translation and need the other maps: a
 grammar topic name arrives after the shared prefix rule has already run, so its
-per-deck key is the translated form (`⚡ Грамматика : Focus Adverbs`); the diary
+per-deck key is the translated form (`↯ Грамматика : Focus Adverbs`); the diary
 carousel quotes and the honesty commentary are string literals inside an inline
 `<script>`, which the `js` map replaces verbatim; and a drill's expected answers
 live in `data-answer` attributes, which the `attrs` map rewrites.

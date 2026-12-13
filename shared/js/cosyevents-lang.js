@@ -520,7 +520,7 @@
     if (document.querySelector('link[href*="shared/css/lang.css"]')) return;
     var link = document.createElement('link');
     link.rel = 'stylesheet';
-    link.href = state.rootUrl + 'shared/css/lang.css';
+    link.href = state.rootUrl + 'shared/css/lang.css?v=20261211-4';
     document.head.appendChild(link);
   }
 
@@ -587,7 +587,7 @@
 
     // Dropdown Menu Trigger
     html += '<div class="ce-lang-menu-wrapper">';
-    html += '<button type="button" class="ce-lang-trigger" aria-expanded="false" aria-controls="ce-lang-menu" aria-label="' + getUiString('trigger_aria', currentLang) + '">🌐</button>';
+    html += '<button type="button" class="ce-lang-trigger" aria-expanded="false" aria-controls="ce-lang-menu" aria-label="' + getUiString('trigger_aria', currentLang) + '"><span class="cosy-icon icon-globe" aria-hidden="true"></span></button>';
 
     // Dropdown Menu Content
     html += '<div class="ce-lang-menu" id="ce-lang-menu" hidden>';
@@ -742,7 +742,9 @@
     });
 
     if (breadcrumbs && breadcrumbs.parentNode) {
-      breadcrumbs.parentNode.insertBefore(line, breadcrumbs.nextSibling);
+      var jumpLinks = breadcrumbs.parentNode.querySelector('.sd-jump-links');
+      if (jumpLinks) jumpLinks.parentNode.insertBefore(line, jumpLinks.nextSibling);
+      else breadcrumbs.parentNode.insertBefore(line, breadcrumbs.nextSibling);
     } else if (main && main.firstChild) {
       main.insertBefore(line, main.firstChild);
     }
@@ -867,6 +869,52 @@
     });
   }
 
+  /**
+   * The pinned ecosystem strip prefixes its panel eyebrow with a globe emoji.
+   * Remove it after the strip renders; the product chrome uses the shared icon
+   * set instead. The strip re-renders the eyebrow after an auth refresh.
+   */
+  function cleanEcosystemBrand() {
+    if (typeof document === 'undefined' || !document.querySelectorAll) return;
+    document.querySelectorAll('.cosy-strip-brand').forEach(function (el) {
+      var text = el.textContent || '';
+      var cleaned = text.replace(/^\s*⊕\uFE0F?\s*/, '');
+      if (cleaned !== text) el.textContent = cleaned;
+    });
+
+    // A locked card's vendor label omits the visible title and promise, which
+    // makes the accessible name disagree with what sighted users read.
+    document.querySelectorAll('.cosy-eco-card.is-locked[aria-label]').forEach(function (card) {
+      var title = card.querySelector('.cosy-eco-card-title');
+      var promise = card.querySelector('.cosy-eco-card-promise');
+      var parts = [title && title.textContent, promise && promise.textContent]
+        .map(function (part) { return part ? part.replace(/\s+/g, ' ').trim() : ''; })
+        .filter(Boolean);
+      if (parts.length) card.setAttribute('aria-label', 'Sign in — ' + parts.join('. '));
+    });
+  }
+
+  /**
+   * Keep the ecosystem panel aligned with its actual brand trigger. The strip
+   * positions the panel from the trigger's top edge but not its left edge.
+   */
+  function bindEcosystemAnchors() {
+    if (typeof document === 'undefined' || !document.querySelectorAll) return;
+    document.querySelectorAll('[data-ecosystem-trigger]').forEach(function (el) {
+      if (el.dataset.cosyEcoAnchorBound === 'true') return;
+      el.dataset.cosyEcoAnchorBound = 'true';
+      var setAnchor = function () {
+        var rect = el.getBoundingClientRect();
+        if (rect && rect.left >= 0) {
+          document.documentElement.style.setProperty('--cosy-eco-left', Math.round(rect.left) + 'px');
+        }
+      };
+      el.addEventListener('mouseenter', setAnchor);
+      el.addEventListener('focus', setAnchor);
+      el.addEventListener('click', setAnchor);
+    });
+  }
+
   function init(options) {
     if (options && options.rootUrl) {
       state.rootUrl = options.rootUrl;
@@ -876,6 +924,15 @@
     state.pageLang = detectPageLang(state.currentRelPath);
 
     injectStylesheet();
+    cleanEcosystemBrand();
+    bindEcosystemAnchors();
+    setTimeout(function () {
+      cleanEcosystemBrand();
+      bindEcosystemAnchors();
+    }, 350);
+    document.addEventListener('cosy:auth', function () {
+      setTimeout(cleanEcosystemBrand, 0);
+    });
 
     loadData(function () {
       renderAllSwitchers();

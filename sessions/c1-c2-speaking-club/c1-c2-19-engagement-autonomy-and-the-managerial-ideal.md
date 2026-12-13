@@ -5,7 +5,7 @@ breadcrumbs_current: 'Session 19: Engagement, Autonomy & the Managerial Ideal'
 club_tag: C1–C2 Speaking Club
 date: 19 July 2027
 theme_class: theme-c1-c2-speaking
-decorator_icon: 🧠
+decorator_icon: ◈
 duration: 60 minutes
 languages: English
 level: Advanced (C1–C2)
@@ -109,7 +109,7 @@ rounds:
       - main: When is engagement a meaningful ideal, and when is it a managerial demand? Take a position and use “autonomy” and “recognition” to defend it.
         personal: What is the strongest counter-argument?
       - main: The model answer is “It could be contended that engagement discourse often shifts responsibility onto workers while leaving structures intact”. Rewrite it for a sceptical academic audience, keeping “purpose”.
-        personal: 'What did you change: lexis, grammar, or tone?'
+        personal: Which words or tone did you change? Say the new version aloud.
       - main: Some people say “It could be contended that engagement discourse often shifts responsibility onto workers while leaving structures intact”. Use “micromanagement” or “career capital” to challenge the claim, then qualify your challenge.
         personal: What evidence would you need?
       - main: Tell a short case study about “Engagement, Autonomy & the Managerial Ideal” using “feedback”, “intrinsic motivation”, and “work culture”. End with a policy implication.
@@ -189,7 +189,7 @@ The engagement survey arrives. Nobody feels engaged. By the end, you will interr
 
 **By the end:** you can discuss engagement, autonomy & the managerial ideal and lead "challenge an engagement survey" with evidence and concession.
 
-**Grammar focus (target):** Inversion for emphasis: Not only..., Rarely... — e.g. What matters is not the survey but the autonomy. It was the engagement that felt hollow.
+**Language to use in speech:** Inversion for emphasis: Not only..., Rarely... — e.g. What matters is not the survey but the autonomy. It was the engagement that felt hollow.
 
 **Pronunciation:** Stress practice: aw-TON-uh-mee, rek-ug-NISH-un, PUR-pus. Say each word, then use it in a sentence.
 
@@ -234,7 +234,7 @@ Synonyms / antonyms: need = necessitate ≠ forgo · use = utilise ≠ squander 
 1. **Main:** When is engagement a meaningful ideal, and when is it a managerial demand? Take a position and use “autonomy” and “recognition” to defend it.
    **Personal:** What is the strongest counter-argument?
 2. **Main:** The model answer is “It could be contended that engagement discourse often shifts responsibility onto workers while leaving structures intact”. Rewrite it for a sceptical academic audience, keeping “purpose”.
-   **Personal:** What did you change: lexis, grammar, or tone?
+   **Personal:** Which words or tone did you change? Say the new version aloud.
 3. **Main:** Some people say “It could be contended that engagement discourse often shifts responsibility onto workers while leaving structures intact”. Use “micromanagement” or “career capital” to challenge the claim, then qualify your challenge.
    **Personal:** What evidence would you need?
 4. **Main:** Tell a short case study about “Engagement, Autonomy & the Managerial Ideal” using “feedback”, “intrinsic motivation”, and “work culture”. End with a policy implication.

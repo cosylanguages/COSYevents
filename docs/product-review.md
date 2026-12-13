@@ -71,7 +71,7 @@ Nine hub pages carry a `[data-cosy-account]` chip that needs the Supabase SDK to
 render, which is a fair trade for a hub. The English homepage has neither the
 chip nor the script, so a signed-in learner loses every sign of their account
 the moment they land on it. Decide one way: either the homepage gets a plain
-"Log in" link (no SDK, no weight) or it gets the chip and the 110 KB, but not
+"Log in" link (no SDK, no weight) or it gets the chip and the 223 KB, but not
 nothing.
 
 ## URL naming

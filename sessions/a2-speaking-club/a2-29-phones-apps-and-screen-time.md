@@ -5,7 +5,7 @@ breadcrumbs_current: 'Session 29: Phones, Apps & Screen Time'
 club_tag: A2 Speaking Club
 date: 30 July 2027
 theme_class: theme-a2-speaking
-decorator_icon: 🌿
+decorator_icon: ❧
 duration: 60 minutes
 languages: English
 level: Elementary (A2)
@@ -189,7 +189,7 @@ What would you say if you had to set a digital rule? In this session, you will t
 
 **By the end:** you can handle "set a digital rule" and discuss phones, apps & screen time in short turns.
 
-**Grammar focus (target):** Present perfect for experience — e.g. If I set a digital rule, I will sleep because it is quieter.
+**Language to use in speech:** Present perfect for experience — e.g. If I set a digital rule, I will sleep because it is quieter.
 
 **Pronunciation:** Stress practice: noh-ti-fi-KAY-shun, skreen, ap. Say each word, then use it in a sentence.
 

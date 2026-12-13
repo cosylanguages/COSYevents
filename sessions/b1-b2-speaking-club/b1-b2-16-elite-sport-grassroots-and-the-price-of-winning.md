@@ -5,7 +5,7 @@ breadcrumbs_current: 'Session 16: Elite Sport, Grassroots & the Price of Winning
 club_tag: B1–B2 Speaking Club
 date: 31 May 2027
 theme_class: theme-b1-b2-speaking
-decorator_icon: 🚀
+decorator_icon: ↗
 duration: 60 minutes
 languages: English
 level: Intermediate (B1–B2)
@@ -189,7 +189,7 @@ You are about to discuss a sponsorship deal. What do you say first? By the end, 
 
 **By the end:** you can discuss elite sport, grassroots & the price of winning and manage "discuss a sponsorship deal" with reasons and examples.
 
-**Grammar focus (target):** Relative clauses and discourse markers — e.g. The sponsorship that they offered was generous. However, I still worry about influence.
+**Language to use in speech:** Relative clauses and discourse markers — e.g. The sponsorship that they offered was generous. However, I still worry about influence.
 
 **Pronunciation:** Stress practice: pur-FOR-muns, ri-KUV-uh-ree, SPON-sur-ship. Say each word, then use it in a sentence.
 

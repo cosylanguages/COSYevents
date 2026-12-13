@@ -1,0 +1,840 @@
+{
+  "id": "life",
+  "version": 1,
+  "title": "Mein Leben mit / ohne",
+  "subtitle": "Zwei Leben, eine Wahl: Partei ergreifen und verteidigen",
+  "lang": "de",
+  "bands": [
+    "a1",
+    "a2",
+    "b1-b2",
+    "c1-c2"
+  ],
+  "task": {
+    "prep_seconds": 300,
+    "speak_seconds": 300,
+    "output": "spoken"
+  },
+  "rules": {
+    "research_allowed": true,
+    "ai_allowed": false
+  },
+  "prompts": [
+    {
+      "band": "a1",
+      "prompt": "Leben mit Haustier oder Leben ohne? Wählen und verteidigen Sie Ihre Wahl.",
+      "side_a": "Mit einem Haustier",
+      "side_b": "Ohne Haustier",
+      "follow_ups": [
+        "Welches Tier würdest du wählen?"
+      ],
+      "structures": [
+        "Vergleiche",
+        "würde"
+      ],
+      "vocabulary": [
+        "Haustier",
+        "Tier",
+        "Zuhause"
+      ],
+      "id": "de:wheel-life:a1:01",
+      "lang": "de"
+    },
+    {
+      "band": "a1",
+      "prompt": "Leben mit Auto oder Leben ohne? Wählen und verteidigen Sie Ihre Wahl.",
+      "side_a": "Mit einem Auto",
+      "side_b": "Ohne Auto",
+      "follow_ups": [
+        "Wie reist du jetzt?"
+      ],
+      "structures": [
+        "Präsens einfach",
+        "Vergleiche"
+      ],
+      "vocabulary": [
+        "Auto",
+        "Bus",
+        "fahren"
+      ],
+      "id": "de:wheel-life:a1:02",
+      "lang": "de"
+    },
+    {
+      "band": "a1",
+      "prompt": "Leben mit einem Telefon oder ein Leben ohne? Wählen und verteidigen Sie Ihre Wahl.",
+      "side_a": "Mit einem Telefon",
+      "side_b": "Ohne Telefon",
+      "follow_ups": [
+        "Wie viele Stunden am Tag nutzen Sie es?"
+      ],
+      "structures": [
+        "Frequenzadverbien"
+      ],
+      "vocabulary": [
+        "Telefon",
+        "anrufen",
+        "Bildschirm"
+      ],
+      "id": "de:wheel-life:a1:03",
+      "lang": "de"
+    },
+    {
+      "band": "a1",
+      "prompt": "Leben mit Garten oder Leben ohne? Wählen und verteidigen Sie Ihre Wahl.",
+      "side_a": "Mit Garten",
+      "side_b": "Ohne Garten",
+      "follow_ups": [
+        "Magst du Pflanzen?"
+      ],
+      "structures": [
+        "es gibt / gibt es"
+      ],
+      "vocabulary": [
+        "Garten",
+        "Pflanze",
+        "draußen"
+      ],
+      "id": "de:wheel-life:a1:04",
+      "lang": "de"
+    },
+    {
+      "band": "a1",
+      "prompt": "Leben mit Brüdern und Schwestern oder ein Leben ohne? Wählen und verteidigen Sie Ihre Wahl.",
+      "side_a": "Mit Brüdern und Schwestern",
+      "side_b": "Ohne Brüder und Schwestern",
+      "follow_ups": [
+        "Bist du der Älteste oder der Jüngste?"
+      ],
+      "structures": [
+        "Vergangenheitsform",
+        "Familienwörter"
+      ],
+      "vocabulary": [
+        "Bruder",
+        "Schwester",
+        "Familie"
+      ],
+      "id": "de:wheel-life:a1:05",
+      "lang": "de"
+    },
+    {
+      "band": "a1",
+      "prompt": "Leben mit Job oder Leben ohne? Wählen und verteidigen Sie Ihre Wahl.",
+      "side_a": "Mit einem Job",
+      "side_b": "Ohne Arbeit",
+      "follow_ups": [
+        "Welchen Job hätten Sie gerne?"
+      ],
+      "structures": [
+        "Präsens einfach",
+        "möchte"
+      ],
+      "vocabulary": [
+        "Arbeit",
+        "Arbeit",
+        "Geld"
+      ],
+      "id": "de:wheel-life:a1:06",
+      "lang": "de"
+    },
+    {
+      "band": "a1",
+      "prompt": "Leben mit Fahrrad oder Leben ohne? Wählen und verteidigen Sie Ihre Wahl.",
+      "side_a": "Mit einem Fahrrad",
+      "side_b": "Ohne Fahrrad",
+      "follow_ups": [
+        "Fährst du Fahrrad?"
+      ],
+      "structures": [
+        "Präsens einfach"
+      ],
+      "vocabulary": [
+        "Fahrrad",
+        "fahren",
+        "Stadt"
+      ],
+      "id": "de:wheel-life:a1:07",
+      "lang": "de"
+    },
+    {
+      "band": "a1",
+      "prompt": "Leben mit Fernseher oder Leben ohne? Wählen und verteidigen Sie Ihre Wahl.",
+      "side_a": "Mit einem Fernseher",
+      "side_b": "Ohne Fernseher",
+      "follow_ups": [
+        "Was schaust du?"
+      ],
+      "structures": [
+        "Präsens einfach"
+      ],
+      "vocabulary": [
+        "schau",
+        "Film",
+        "Nachrichten"
+      ],
+      "id": "de:wheel-life:a1:08",
+      "lang": "de"
+    },
+    {
+      "band": "a1",
+      "prompt": "Leben mit einem besten Freund oder ein Leben ohne ihn? Wählen und verteidigen Sie Ihre Wahl.",
+      "side_a": "Mit einer besten Freundin",
+      "side_b": "Ohne einen besten Freund",
+      "follow_ups": [
+        "Wie lange kennst du sie schon?"
+      ],
+      "structures": [
+        "Präsens perfekt"
+      ],
+      "vocabulary": [
+        "Freund",
+        "zusammen",
+        "reden"
+      ],
+      "id": "de:wheel-life:a1:09",
+      "lang": "de"
+    },
+    {
+      "band": "a1",
+      "prompt": "Leben mit Computer oder Leben ohne? Wählen und verteidigen Sie Ihre Wahl.",
+      "side_a": "Mit einem Computer",
+      "side_b": "Ohne Computer",
+      "follow_ups": [
+        "Wofür verwenden Sie es?"
+      ],
+      "structures": [
+        "Präsens einfach",
+        "für + -ing"
+      ],
+      "vocabulary": [
+        "Computer",
+        "Arbeit",
+        "Internet"
+      ],
+      "id": "de:wheel-life:a1:10",
+      "lang": "de"
+    },
+    {
+      "band": "a2",
+      "prompt": "Leben mit sozialen Medien oder Leben ohne? Wählen und verteidigen Sie Ihre Wahl.",
+      "side_a": "Mit sozialen Medien",
+      "side_b": "Ohne soziale Medien",
+      "follow_ups": [
+        "Welche App nutzen Sie am häufigsten?",
+        "Wie würde sich Ihre Woche verändern?"
+      ],
+      "structures": [
+        "Bedingungen",
+        "Vergleiche"
+      ],
+      "vocabulary": [
+        "Beitrag",
+        "folgen",
+        "offline"
+      ],
+      "id": "de:wheel-life:a2:11",
+      "lang": "de"
+    },
+    {
+      "band": "a2",
+      "prompt": "Leben mit Auto in der Stadt oder Leben ohne? Wählen und verteidigen Sie Ihre Wahl.",
+      "side_a": "Mit dem Auto in der Stadt",
+      "side_b": "Ohne Auto in der Stadt",
+      "follow_ups": [
+        "Wie ist das Parken an Ihrem Wohnort?"
+      ],
+      "structures": [
+        "es gibt",
+        "Vergleiche"
+      ],
+      "vocabulary": [
+        "Verkehr",
+        "Parkplatz",
+        "gehen"
+      ],
+      "id": "de:wheel-life:a2:12",
+      "lang": "de"
+    },
+    {
+      "band": "a2",
+      "prompt": "Leben mit Hochschulabschluss oder Leben ohne? Wählen und verteidigen Sie Ihre Wahl.",
+      "side_a": "Mit einem Universitätsabschluss",
+      "side_b": "Ohne Hochschulabschluss",
+      "follow_ups": [
+        "Was würdest du studieren?"
+      ],
+      "structures": [
+        "würde",
+        "Präsens einfach"
+      ],
+      "vocabulary": [
+        "Abschluss",
+        "studieren",
+        "Karriere"
+      ],
+      "id": "de:wheel-life:a2:13",
+      "lang": "de"
+    },
+    {
+      "band": "a2",
+      "prompt": "Leben mit Haustier in einer kleinen Wohnung oder Leben ohne? Wählen und verteidigen Sie Ihre Wahl.",
+      "side_a": "Mit einem Haustier in einer kleinen Wohnung",
+      "side_b": "Ohne Haustier in einer kleinen Wohnung",
+      "follow_ups": [
+        "Ist es fair gegenüber dem Tier?"
+      ],
+      "structures": [
+        "Modalitäten",
+        "Vergleiche"
+      ],
+      "vocabulary": [
+        "flach",
+        "Raum",
+        "gehen"
+      ],
+      "id": "de:wheel-life:a2:14",
+      "lang": "de"
+    },
+    {
+      "band": "a2",
+      "prompt": "Leben mit Kaffee oder Leben ohne? Wählen und verteidigen Sie Ihre Wahl.",
+      "side_a": "Mit Kaffee",
+      "side_b": "Ohne Kaffee",
+      "follow_ups": [
+        "Was trinkst du morgens?"
+      ],
+      "structures": [
+        "Präsens einfach",
+        "Frequenz"
+      ],
+      "vocabulary": [
+        "Kaffee",
+        "Morgen",
+        "Energie"
+      ],
+      "id": "de:wheel-life:a2:15",
+      "lang": "de"
+    },
+    {
+      "band": "a2",
+      "prompt": "Ein Leben mit einem Feiertag jedes Jahr oder ein Leben ohne? Wählen und verteidigen Sie Ihre Wahl.",
+      "side_a": "Mit einem Feiertag jedes Jahr",
+      "side_b": "Ohne jedes Jahr einen Feiertag",
+      "follow_ups": [
+        "Wohin würdest du gehen?"
+      ],
+      "structures": [
+        "würde",
+        "Präsens einfach"
+      ],
+      "vocabulary": [
+        "Feiertag",
+        "reisen",
+        "Ruhe"
+      ],
+      "id": "de:wheel-life:a2:16",
+      "lang": "de"
+    },
+    {
+      "band": "a2",
+      "prompt": "Leben mit einer großen Familie oder ein Leben ohne? Wählen und verteidigen Sie Ihre Wahl.",
+      "side_a": "Mit einer großen Familie",
+      "side_b": "Ohne große Familie",
+      "follow_ups": [
+        "Wie viele Personen sind in Ihrer Familie?"
+      ],
+      "structures": [
+        "Es gibt",
+        "Vergleiche"
+      ],
+      "vocabulary": [
+        "Familie",
+        "Lärm",
+        "Hilfe"
+      ],
+      "id": "de:wheel-life:a2:17",
+      "lang": "de"
+    },
+    {
+      "band": "a2",
+      "prompt": "Leben mit Alleinleben oder Leben ohne? Wählen und verteidigen Sie Ihre Wahl.",
+      "side_a": "Mit dem Alleinleben",
+      "side_b": "Ohne alleine zu leben",
+      "follow_ups": [
+        "Was wäre schwierig?"
+      ],
+      "structures": [
+        "würde",
+        "Bedingungen"
+      ],
+      "vocabulary": [
+        "allein",
+        "Miete",
+        "ruhig"
+      ],
+      "id": "de:wheel-life:a2:18",
+      "lang": "de"
+    },
+    {
+      "band": "a2",
+      "prompt": "Leben mit einer zweiten Sprache oder ein Leben ohne? Wählen und verteidigen Sie Ihre Wahl.",
+      "side_a": "Mit einer zweiten Sprache",
+      "side_b": "Ohne eine zweite Sprache",
+      "follow_ups": [
+        "Welche Sprache würden Sie wählen?"
+      ],
+      "structures": [
+        "würde",
+        "Präsens einfach"
+      ],
+      "vocabulary": [
+        "Sprache",
+        "reisen",
+        "Arbeit"
+      ],
+      "id": "de:wheel-life:a2:19",
+      "lang": "de"
+    },
+    {
+      "band": "a2",
+      "prompt": "Leben mit Garten in der Stadt oder Leben ohne? Wählen und verteidigen Sie Ihre Wahl.",
+      "side_a": "Mit einem Garten in der Stadt",
+      "side_b": "Ohne Garten in der Stadt",
+      "follow_ups": [
+        "Was würdest du anbauen?"
+      ],
+      "structures": [
+        "würde",
+        "es gibt"
+      ],
+      "vocabulary": [
+        "wachsen",
+        "grün",
+        "draußen"
+      ],
+      "id": "de:wheel-life:a2:20",
+      "lang": "de"
+    },
+    {
+      "band": "b1-b2",
+      "prompt": "Eine Woche lang mit einem Smartphone leben oder ein Leben ohne? Wählen und verteidigen Sie Ihre Wahl.",
+      "side_a": "Eine Woche lang mit einem Smartphone",
+      "side_b": "Eine Woche lang ohne Smartphone",
+      "follow_ups": [
+        "Was würdest du am meisten vermissen?",
+        "Wie würden Sie es ersetzen?"
+      ],
+      "structures": [
+        "Bedingungen",
+        "Vergleiche"
+      ],
+      "vocabulary": [
+        "Benachrichtigung",
+        "Gewohnheit",
+        "offline"
+      ],
+      "id": "de:wheel-life:b1-b2:21",
+      "lang": "de"
+    },
+    {
+      "band": "b1-b2",
+      "prompt": "Leben mit Fernarbeit oder Leben ohne? Wählen und verteidigen Sie Ihre Wahl.",
+      "side_a": "Mit Remote-Arbeit",
+      "side_b": "Ohne Remote-Arbeit",
+      "follow_ups": [
+        "Wie sieht Ihre ideale Woche aus?",
+        "Wer verliert, wenn alle zu Hause bleiben?"
+      ],
+      "structures": [
+        "Vergleiche",
+        "Zugeständnis"
+      ],
+      "vocabulary": [
+        "pendeln",
+        "Fokus",
+        "Team"
+      ],
+      "id": "de:wheel-life:b1-b2:22",
+      "lang": "de"
+    },
+    {
+      "band": "b1-b2",
+      "prompt": "Leben mit Auto in der Großstadt oder Leben ohne? Wählen und verteidigen Sie Ihre Wahl.",
+      "side_a": "Mit einem Auto in einer Großstadt",
+      "side_b": "Ohne Auto in einer Großstadt",
+      "follow_ups": [
+        "Was würde sich für Familien ändern?",
+        "Wer bezahlt die Straßen?"
+      ],
+      "structures": [
+        "Bedingungen",
+        "passiv"
+      ],
+      "vocabulary": [
+        "Stau",
+        "Parkplatz",
+        "Subvention"
+      ],
+      "id": "de:wheel-life:b1-b2:23",
+      "lang": "de"
+    },
+    {
+      "band": "b1-b2",
+      "prompt": "Leben mit Kindern oder Leben ohne? Wählen und verteidigen Sie Ihre Wahl.",
+      "side_a": "Mit Kindern",
+      "side_b": "Ohne Kinder",
+      "follow_ups": [
+        "Vor welchen Veränderungen warnt Sie niemand?",
+        "Ist die Wahl wirklich frei?"
+      ],
+      "structures": [
+        "Präsens perfekt",
+        "Absicherung"
+      ],
+      "vocabulary": [
+        "Elternteil",
+        "Zeit",
+        "Verantwortung"
+      ],
+      "id": "de:wheel-life:b1-b2:24",
+      "lang": "de"
+    },
+    {
+      "band": "b1-b2",
+      "prompt": "Leben mit Ehrgeiz oder Leben ohne Ehrgeiz? Wählen und verteidigen Sie Ihre Wahl.",
+      "side_a": "Mit Ehrgeiz",
+      "side_b": "Ohne Ehrgeiz",
+      "follow_ups": [
+        "Woher kommt deines?",
+        "Was kostet es?"
+      ],
+      "structures": [
+        "Vergangenheitsform",
+        "Nominalisierung"
+      ],
+      "vocabulary": [
+        "Ziel",
+        "fahren",
+        "Burnout"
+      ],
+      "id": "de:wheel-life:b1-b2:25",
+      "lang": "de"
+    },
+    {
+      "band": "b1-b2",
+      "prompt": "Leben mit Hypothek oder Leben ohne? Wählen und verteidigen Sie Ihre Wahl.",
+      "side_a": "Mit einer Hypothek",
+      "side_b": "Ohne Hypothek",
+      "follow_ups": [
+        "Was verändert sich durch Besitzen?",
+        "Ist Mieten ein Misserfolg?"
+      ],
+      "structures": [
+        "Vergleiche",
+        "passiv"
+      ],
+      "vocabulary": [
+        "Darlehen",
+        "besitzen",
+        "Stabilität"
+      ],
+      "id": "de:wheel-life:b1-b2:26",
+      "lang": "de"
+    },
+    {
+      "band": "b1-b2",
+      "prompt": "Leben mit einem Reisepass, der Türen öffnet, oder Leben ohne? Wählen und verteidigen Sie Ihre Wahl.",
+      "side_a": "Mit einem Reisepass, der Türen öffnet",
+      "side_b": "Ohne einen Reisepass, der Türen öffnet",
+      "follow_ups": [
+        "Was würden Sie zuerst tun?",
+        "Was entscheiden Grenzen für uns?"
+      ],
+      "structures": [
+        "Bedingungen",
+        "Modalitäten"
+      ],
+      "vocabulary": [
+        "Visum",
+        "Grenze",
+        "Mobilität"
+      ],
+      "id": "de:wheel-life:b1-b2:27",
+      "lang": "de"
+    },
+    {
+      "band": "b1-b2",
+      "prompt": "Leben mit Streaming-Abonnements oder Leben ohne? Wählen und verteidigen Sie Ihre Wahl.",
+      "side_a": "Mit Streaming-Abonnements",
+      "side_b": "Ohne Streaming-Abonnements",
+      "follow_ups": [
+        "Für wie viele zahlen Sie?",
+        "Was guckst du eigentlich?"
+      ],
+      "structures": [
+        "Präsens perfekt",
+        "Vergleiche"
+      ],
+      "vocabulary": [
+        "abonnieren",
+        "Wahl",
+        "Kosten"
+      ],
+      "id": "de:wheel-life:b1-b2:28",
+      "lang": "de"
+    },
+    {
+      "band": "b1-b2",
+      "prompt": "Leben mit Nebenprojekt oder Leben ohne? Wählen und verteidigen Sie Ihre Wahl.",
+      "side_a": "Mit einem Nebenprojekt",
+      "side_b": "Ohne Nebenprojekt",
+      "follow_ups": [
+        "Was würdest du bauen?",
+        "Warum fangen so wenige Leute an?"
+      ],
+      "structures": [
+        "Bedingungen",
+        "Ursache und Wirkung"
+      ],
+      "vocabulary": [
+        "Projekt",
+        "Zeit",
+        "beginnen"
+      ],
+      "id": "de:wheel-life:b1-b2:29",
+      "lang": "de"
+    },
+    {
+      "band": "b1-b2",
+      "prompt": "Leben mit einem Plan für die nächsten fünf Jahre oder ein Leben ohne? Wählen und verteidigen Sie Ihre Wahl.",
+      "side_a": "Mit einem Plan für die nächsten fünf Jahre",
+      "side_b": "Ohne einen Plan für die nächsten fünf Jahre",
+      "follow_ups": [
+        "Was passiert, wenn der Plan scheitert?",
+        "Ist Planung ein Trost?"
+      ],
+      "structures": [
+        "zukünftige Formen",
+        "Zugeständnis"
+      ],
+      "vocabulary": [
+        "planen",
+        "ändern",
+        "flexibel"
+      ],
+      "id": "de:wheel-life:b1-b2:30",
+      "lang": "de"
+    },
+    {
+      "band": "c1-c2",
+      "prompt": "Leben mit Gewissheit oder Leben ohne Gewissheit? Wählen und verteidigen Sie Ihre Wahl.",
+      "side_a": "Mit Sicherheit",
+      "side_b": "Ohne Gewissheit",
+      "follow_ups": [
+        "Was würdest du verlieren, wenn du alles wüsstest?",
+        "Kann man ohne handeln?"
+      ],
+      "structures": [
+        "Bedingungen",
+        "modal perfekt"
+      ],
+      "vocabulary": [
+        "Gewissheit",
+        "Zweifel",
+        "entscheiden"
+      ],
+      "id": "de:wheel-life:c1-c2:31",
+      "lang": "de"
+    },
+    {
+      "band": "c1-c2",
+      "prompt": "Leben mit Karriere oder Leben ohne? Wählen und verteidigen Sie Ihre Wahl.",
+      "side_a": "Mit einer Karriere",
+      "side_b": "Ohne Karriere",
+      "follow_ups": [
+        "Ist eine Karriere ein Leben oder ein Behälter dafür?",
+        "Wer profitiert von dieser Idee?"
+      ],
+      "structures": [
+        "Nominalisierung",
+        "rhetorische Fragen"
+      ],
+      "vocabulary": [
+        "Karriere",
+        "Identität",
+        "Flugbahn"
+      ],
+      "id": "de:wheel-life:c1-c2:32",
+      "lang": "de"
+    },
+    {
+      "band": "c1-c2",
+      "prompt": "Leben mit einem Land oder Leben ohne es? Wählen und verteidigen Sie Ihre Wahl.",
+      "side_a": "Mit einem Land",
+      "side_b": "Ohne Land",
+      "follow_ups": [
+        "Was verlangt die Zugehörigkeit zu einem von Ihnen?",
+        "Könntest du aus dem Nichts kommen?"
+      ],
+      "structures": [
+        "Modalitäten",
+        "Zugeständnis"
+      ],
+      "vocabulary": [
+        "Nation",
+        "Zugehörigkeit",
+        "Staatsbürgerschaft"
+      ],
+      "id": "de:wheel-life:c1-c2:33",
+      "lang": "de"
+    },
+    {
+      "band": "c1-c2",
+      "prompt": "Ein Leben mit einem Glauben, den man verteidigen kann, oder ein Leben ohne ihn? Wählen und verteidigen Sie Ihre Wahl.",
+      "side_a": "Mit einem Glauben, den Sie verteidigen können",
+      "side_b": "Ohne einen Glauben kann man sich verteidigen",
+      "follow_ups": [
+        "Welchen Glauben würden Sie zuletzt aufgeben?",
+        "Was würde es erschüttern?"
+      ],
+      "structures": [
+        "Bedingungen",
+        "Absicherung"
+      ],
+      "vocabulary": [
+        "Überzeugung",
+        "verteidigen",
+        "Zweifel"
+      ],
+      "id": "de:wheel-life:c1-c2:34",
+      "lang": "de"
+    },
+    {
+      "band": "c1-c2",
+      "prompt": "Leben mit einer Sprache, die Sie geerbt haben, oder ein Leben ohne sie? Wählen und verteidigen Sie Ihre Wahl.",
+      "side_a": "Mit einer Sprache, die du geerbt hast",
+      "side_b": "Ohne eine Sprache, die du geerbt hast",
+      "follow_ups": [
+        "Was trägt es, was die Übersetzung nicht kann?",
+        "Was ist, wenn Sie es verlieren?"
+      ],
+      "structures": [
+        "Nominalisierung",
+        "Bedingungen"
+      ],
+      "vocabulary": [
+        "erben",
+        "Muttersprache",
+        "Verlust"
+      ],
+      "id": "de:wheel-life:c1-c2:35",
+      "lang": "de"
+    },
+    {
+      "band": "c1-c2",
+      "prompt": "Leben mit öffentlichem Ruf oder Leben ohne ihn? Wählen und verteidigen Sie Ihre Wahl.",
+      "side_a": "Mit öffentlichem Ruf",
+      "side_b": "Ohne öffentlichen Ruf",
+      "follow_ups": [
+        "Was würden Sie anders machen, wenn niemand zuschauen würde?",
+        "Ist Privatsphäre noch möglich?"
+      ],
+      "structures": [
+        "Bedingungen",
+        "passiv"
+      ],
+      "vocabulary": [
+        "Ruf",
+        "Publikum",
+        "Belichtung"
+      ],
+      "id": "de:wheel-life:c1-c2:36",
+      "lang": "de"
+    },
+    {
+      "band": "c1-c2",
+      "prompt": "Leben mit einer Frist oder ein Leben ohne? Wählen und verteidigen Sie Ihre Wahl.",
+      "side_a": "Mit einer Frist",
+      "side_b": "Ohne Frist",
+      "follow_ups": [
+        "Bringt Druck Ihre beste Arbeit hervor?",
+        "Was zerstört es?"
+      ],
+      "structures": [
+        "Präsens einfach",
+        "Vergleiche"
+      ],
+      "vocabulary": [
+        "Druck",
+        "Fokus",
+        "Qualität"
+      ],
+      "id": "de:wheel-life:c1-c2:37",
+      "lang": "de"
+    },
+    {
+      "band": "c1-c2",
+      "prompt": "Leben mit fester Identität oder Leben ohne? Wählen und verteidigen Sie Ihre Wahl.",
+      "side_a": "Mit einer festen Identität",
+      "side_b": "Ohne feste Identität",
+      "follow_ups": [
+        "Welcher Teil Ihrer Identität wird ausgewählt?",
+        "Was würden Sie behalten, wenn Sie eine Sache ändern könnten?"
+      ],
+      "structures": [
+        "passiv",
+        "Bedingungen"
+      ],
+      "vocabulary": [
+        "Identität",
+        "behoben",
+        "Flüssigkeit"
+      ],
+      "id": "de:wheel-life:c1-c2:38",
+      "lang": "de"
+    },
+    {
+      "band": "c1-c2",
+      "prompt": "Leben mit Gemeinschaft oder Leben ohne? Wählen und verteidigen Sie Ihre Wahl.",
+      "side_a": "Mit einer Gemeinschaft",
+      "side_b": "Ohne Gemeinschaft",
+      "follow_ups": [
+        "Was verlangt es als Gegenleistung?",
+        "Können Sie eines von Grund auf bauen?"
+      ],
+      "structures": [
+        "Modalitäten",
+        "Nominalisierung"
+      ],
+      "vocabulary": [
+        "Gemeinschaft",
+        "Verpflichtung",
+        "gehören"
+      ],
+      "id": "de:wheel-life:c1-c2:39",
+      "lang": "de"
+    },
+    {
+      "band": "c1-c2",
+      "prompt": "Leben mit Sinn oder Leben ohne Sinn? Wählen und verteidigen Sie Ihre Wahl.",
+      "side_a": "Mit Sinn fürs Ziel",
+      "side_b": "Ohne Sinn und Zweck",
+      "follow_ups": [
+        "Woher kommt deines?",
+        "Kann Zweck hergestellt werden?"
+      ],
+      "structures": [
+        "Präsens perfekt",
+        "passiv"
+      ],
+      "vocabulary": [
+        "Zweck",
+        "Bedeutung",
+        "Richtung"
+      ],
+      "id": "de:wheel-life:c1-c2:40",
+      "lang": "de"
+    }
+  ]
+}

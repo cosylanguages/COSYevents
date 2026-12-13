@@ -5,7 +5,7 @@ breadcrumbs_current: 'Session 10: Food'
 club_tag: Basic Speaking Club
 date: 19 March 2027
 theme_class: theme-basic-speaking
-decorator_icon: 🌱
+decorator_icon: ❧
 duration: 60 minutes
 languages: English
 level: Beginner (A1)
@@ -189,7 +189,7 @@ Food is the safest topic in any language: everyone has an opinion and a photo. T
 
 **By the end:** you can talk about food from your country and ask about other food.
 
-**Grammar focus (target):** Past simple: was / were — e.g. Yesterday I was hungry. The rice was good.
+**Language to use in speech:** Past simple: was / were — e.g. Yesterday I was hungry. The rice was good.
 
 **Pronunciation:** Stress practice: righs, bred, soop. Say each word, then use it in a sentence.
 

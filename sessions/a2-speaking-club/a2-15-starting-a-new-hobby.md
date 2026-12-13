@@ -5,7 +5,7 @@ breadcrumbs_current: 'Session 15: Starting a New Hobby'
 club_tag: A2 Speaking Club
 date: 23 April 2027
 theme_class: theme-a2-speaking
-decorator_icon: 🌿
+decorator_icon: ❧
 duration: 60 minutes
 languages: English
 level: Elementary (A2)
@@ -189,7 +189,7 @@ Picture the scene: you have to pitch a new hobby to a friend. What comes next? T
 
 **By the end:** you can handle "pitch a new hobby to a friend" and discuss starting a new hobby in short turns.
 
-**Grammar focus (target):** Past simple for stories — e.g. I have tried a new hobby before. Have you ever painted?
+**Language to use in speech:** Past simple for stories — e.g. I have tried a new hobby before. Have you ever painted?
 
 **Pronunciation:** Stress practice: HOB-ee, skil, PRAK-tis. Say each word, then use it in a sentence.
 

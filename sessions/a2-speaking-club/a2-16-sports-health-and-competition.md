@@ -5,7 +5,7 @@ breadcrumbs_current: 'Session 16: Competition, Teamwork & Health'
 club_tag: A2 Speaking Club
 date: 30 April 2027
 theme_class: theme-a2-speaking
-decorator_icon: 🌿
+decorator_icon: ❧
 duration: 60 minutes
 languages: English
 level: Elementary (A2)
@@ -189,7 +189,7 @@ You are about to interview a club coach. What do you say first? By the end, you 
 
 **By the end:** you can handle "interview a club coach" and discuss competition, teamwork & health in short turns.
 
-**Grammar focus (target):** Comparatives and superlatives — e.g. If I join the club, I will train because it is fun.
+**Language to use in speech:** Comparatives and superlatives — e.g. If I join the club, I will train because it is fun.
 
 **Pronunciation:** Stress practice: kohch, teem, mach. Say each word, then use it in a sentence.
 

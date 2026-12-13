@@ -5,7 +5,7 @@ breadcrumbs_current: Old vs Modern Upbringing
 club_tag: Debatable &amp; Relatable
 date: 15 June 2026
 theme_class: theme-debate-upbringing
-decorator_icon: ⚖️
+decorator_icon: ⚖︎
 duration: 60 minutes
 languages: 🇬🇧 🇫🇷 🇪🇸 🇮🇹 🇷🇺
 level: Intermediate (B1)
@@ -16,7 +16,7 @@ debate_duel:
   core_dilemma: Authoritarian High-Discipline Demands vs. Gentle Emotion-Led Nurturing Guidance
   side_a: Traditional strict upbringing builds exceptional grit, resilience, and respect for authority.
   side_b: Gentle child-led parenting nurtures high self-esteem, deep emotional security, and trust.
-  thematic_symbol: 🦁 Authoritarian Lion vs. 🌱 Nurturing Seedling
+  thematic_symbol: 🦁 Authoritarian Lion vs. ❧ Nurturing Seedling
 vocabulary:
   - word: 'Resilience ≠ Fragility'
     definition: 'The capacity to recover quickly from difficulties ≠ the quality of being easily broken or damaged.'
@@ -57,14 +57,14 @@ warm_up:
 grammar_html: |-
     <div class="round-block grammar speaking-practice-block open" id="s-grammar">
   <div class="round-header speaking-practice-header" onclick="COSY.toggleRound('s-grammar')">
-  <span>🗣️ Speaking Practice : Old and Modern Upbringing</span><span class="round-toggle">▲</span>
+  <span>❝ Speaking Practice : Old and Modern Upbringing</span><span class="round-toggle">▲</span>
   </div>
   <div class="round-body speaking-practice-body" style="display:block;">
   <p class="round-instruction">Use the language in speech, not as a rule to analyse. Say your answer out loud, then make it longer.</p>
   <div class="speaking-task-grid">
-  <div class="speaking-task-card"><strong>🎯 First answer:</strong> <p>Talk for one minute about this topic. Give one example from your own life and explain why it matters to you.</p></div>
-  <div class="speaking-task-card"><strong>🔁 Partner round:</strong> <p>Ask your partner the same question. Listen for one interesting phrase, then answer again with one new detail, one example, and one reason.</p></div>
-  <div class="speaking-task-card"><strong>⚡ 30-second stretch:</strong> <p>Say three more sentences about your own life on this topic. Use the target language naturally, and keep going if you make a mistake.</p></div>
+  <div class="speaking-task-card"><strong>◎ First answer:</strong> <p>Talk for one minute about this topic. Give one example from your own life and explain why it matters to you.</p></div>
+  <div class="speaking-task-card"><strong>↻ Partner round:</strong> <p>Ask your partner the same question. Listen for one interesting phrase, then answer again with one new detail, one example, and one reason.</p></div>
+  <div class="speaking-task-card"><strong>↯ 30-second stretch:</strong> <p>Say three more sentences about your own life on this topic. Use the target language naturally, and keep going if you make a mistake.</p></div>
   </div>
   </div>
   </div>
@@ -96,24 +96,24 @@ round_1:
 lets_speak_together:
   title: Let's Speak Together
   note: |-
-    <p data-cms-id="p-8-eedb05" class="round-note">Can you create a perfect "Hybrid" upbringing?</p>
+    <p class="round-note">Can you create a perfect "Hybrid" upbringing?</p>
     <div style="display:grid; grid-template-columns: 1fr 1fr; gap: 20px; margin-top: 15px;">
     <div style="background: white; padding: 15px; border-radius: 10px; border: 1px dashed var(--indigo);">
-    <h4 data-cms-id="h4-5-8f88b2" style="margin-top:0; color:var(--indigo);">The "Old" Pack</h4>
+    <h4 style="margin-top:0; color:var(--indigo);">The "Old" Pack</h4>
     <ul style="margin-bottom:0; font-size: 0.9rem;">
-    <li data-cms-id="li-4-7d5a53">Discipline &amp; Rules</li>
-    <li data-cms-id="li-5-0b008b">Respect for Elders</li>
-    <li data-cms-id="li-6-58ee77">Early Responsibility</li>
-    <li data-cms-id="li-7-a0c7d5">Family Structure</li>
+    <li>Discipline &amp; Rules</li>
+    <li>Respect for Elders</li>
+    <li>Early Responsibility</li>
+    <li>Family Structure</li>
     </ul>
     </div>
     <div style="background: white; padding: 15px; border-radius: 10px; border: 1px dashed var(--indigo);">
-    <h4 data-cms-id="h4-6-03e081" style="margin-top:0; color:var(--indigo);">The "Modern" Pack</h4>
+    <h4 style="margin-top:0; color:var(--indigo);">The "Modern" Pack</h4>
     <ul style="margin-bottom:0; font-size: 0.9rem;">
-    <li data-cms-id="li-8-982020">Self-expression</li>
-    <li data-cms-id="li-9-d9f481">Emotional Support</li>
-    <li data-cms-id="li-10-1db51a">Independence</li>
-    <li data-cms-id="li-11-2c058a">Creative Freedom</li>
+    <li>Self-expression</li>
+    <li>Emotional Support</li>
+    <li>Independence</li>
+    <li>Creative Freedom</li>
     </ul>
     </div>
     </div>
