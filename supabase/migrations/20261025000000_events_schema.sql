@@ -14,7 +14,9 @@ CREATE TABLE IF NOT EXISTS public.profiles (
   created_at timestamptz NOT NULL DEFAULT now()
 );
 
-CREATE OR REPLACE FUNCTION public.is_founder(p_user_id uuid DEFAULT auth.uid())
+-- Keep the zero-argument helper separate: a DEFAULT argument here makes
+-- is_founder() ambiguous with the helper from ecosystem_access.sql.
+CREATE OR REPLACE FUNCTION public.is_founder_for(p_user_id uuid)
 RETURNS boolean
 LANGUAGE sql
 STABLE
@@ -27,6 +29,16 @@ AS $$
     WHERE id = p_user_id
       AND role = 'founder'
   );
+$$;
+
+CREATE OR REPLACE FUNCTION public.is_founder()
+RETURNS boolean
+LANGUAGE sql
+STABLE
+SECURITY DEFINER
+SET search_path = public
+AS $$
+  SELECT public.is_founder_for(auth.uid());
 $$;
 
 -- ============================================================================
@@ -60,6 +72,11 @@ CREATE TABLE IF NOT EXISTS public.session_content (
   content jsonb NOT NULL,
   updated_at timestamptz NOT NULL DEFAULT now()
 );
+
+-- The earlier ecosystem migration created session_content with session_id; add
+-- the event link used by these policies without rewriting the table.
+ALTER TABLE public.session_content
+  ADD COLUMN IF NOT EXISTS event_slug text REFERENCES public.events_public(slug) ON DELETE CASCADE;
 
 -- Event access grants for paid or invited students
 CREATE TABLE IF NOT EXISTS public.event_access (
@@ -205,3 +222,6 @@ CREATE POLICY "event_hosts_select" ON public.event_hosts
 DROP POLICY IF EXISTS "event_hosts_write_founder" ON public.event_hosts;
 CREATE POLICY "event_hosts_write_founder" ON public.event_hosts
   FOR ALL USING (public.is_founder());
+
+-- The session_content policies read these tables on behalf of the caller.
+GRANT SELECT ON TABLE public.event_access, public.event_hosts TO authenticated;
