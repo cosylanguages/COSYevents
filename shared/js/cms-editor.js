@@ -194,8 +194,8 @@
     var s = d.createElement('style');
     s.id = 'cosy-cms-editor-styles';
     s.textContent =
-      '#cosy-founder-cms-toolbar{position:fixed;bottom:20px;right:20px;z-index:999999;display:flex;align-items:center;gap:10px;background:#1b3120;color:#fff;padding:10px 16px;border-radius:30px;box-shadow:0 4px 20px rgba(0,0,0,.35);border:1.5px solid #416b49;font:0.88rem system-ui,-apple-system,sans-serif}' +
-      '.cosy-cms-title{font-weight:700;color:#f59e0b}.cosy-cms-btn{background:#416b49;color:#fff;border:0;padding:6px 14px;border-radius:20px;font-weight:600;cursor:pointer}' +
+      '#cosy-founder-cms-toolbar{position:fixed;bottom:20px;right:20px;z-index:999999;display:flex;align-items:center;gap:10px;background:#1b3120;color:#fff;padding:10px 16px;border-radius:30px;box-shadow:0 4px 20px rgba(0,0,0,.35);border:1.5px solid var(--cosy-color-sage);font:0.88rem system-ui,-apple-system,sans-serif}' +
+      '.cosy-cms-title{font-weight:700;color:#f59e0b}.cosy-cms-btn{background:var(--cosy-color-sage);color:#fff;border:0;padding:6px 14px;border-radius:20px;font-weight:600;cursor:pointer}' +
       '.cosy-cms-btn.primary{background:#f59e0b;color:#000;font-weight:700}.cosy-cms-btn:disabled{opacity:.4;cursor:not-allowed}' +
       '.cosy-cms-status{font-size:.82rem;color:#a7f3d0;font-weight:600}' +
       '[contenteditable="true"].cosy-cms-editing{outline:2px dashed #f59e0b!important;outline-offset:3px;border-radius:4px;cursor:text}';
