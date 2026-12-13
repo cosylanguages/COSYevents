@@ -1,223 +1,148 @@
 {
-  "updated_at": "2026-12-12T19:08:10.383Z",
-  "display_date": "December 12, 2026",
-  "date": "2026-12-12",
-  "day": 12,
+  "updated_at": "2026-12-13T18:41:58.620Z",
+  "display_date": "December 13, 2026",
+  "date": "2026-12-13",
+  "day": 13,
   "month": 12,
   "items": {
     "celebration": {
       "category": "celebration",
       "categoryTitle": "Holiday of the Day",
-      "title": "Constitution Day",
+      "title": "Acadian Remembrance Day",
       "badge": "Celebration",
-      "description": "Constitution Day is a holiday to honour the constitution of a country. Constitution Day is often celebrated on the anniversary of the signing, promulgation or adoption of the constitution, or in some cases, to commemorate the change to constitutional monarchy.",
-      "details": "Constitution Day (Russia)",
+      "description": "The Acadians are an ethnic group descended from the French who settled in the New France colony of Acadia during the 17th and 18th centuries.",
+      "details": "Acadian Remembrance Day (Acadians)",
       "clubLink": "lets-celebrate.html",
       "clubName": "Let's Celebrate",
       "source": "International & Cultural Observances",
       "sourceUrl": "https://en.wikipedia.org/wiki/Portal:Current_events",
       "i18n": {
         "en": {
-          "title": "Constitution Day",
-          "description": "Constitution Day is a holiday to honour the constitution of a country. Constitution Day is often celebrated on the anniversary of the signing, promulgation or adoption of the constitution, or in some cases, to commemorate the change to constitutional monarchy."
+          "title": "Acadian Remembrance Day",
+          "description": "The Acadians are an ethnic group descended from the French who settled in the New France colony of Acadia during the 17th and 18th centuries."
         },
         "fr": {
-          "title": "La journée de la constitution",
-          "description": "La Journée de la Constitution est un jour férié destiné à rendre hommage à la constitution d'un pays."
+          "title": "Acadian Remembrance Day",
+          "description": "The Acadians are an ethnic group descended from the French who settled in the New France colony of Acadia during the 17th and 18th centuries."
         },
         "it": {
-          "title": "Festa della costituzione",
-          "description": "La Giornata della Costituzione è una festa che celebra la costituzione di un Paese."
+          "title": "Acadian Remembrance Day",
+          "description": "The Acadians are an ethnic group descended from the French who settled in the New France colony of Acadia during the 17th and 18th centuries."
         },
         "ru": {
-          "title": "День Конституции",
-          "description": "День Конституции — это праздник в честь конституции страны. День Конституции часто отмечается в годовщину подписания, промульгации или принятия конституции, а в некоторых случаях — в ознаменование перехода к конституционной монархии."
+          "title": "Acadian Remembrance Day",
+          "description": "The Acadians are an ethnic group descended from the French who settled in the New France colony of Acadia during the 17th and 18th centuries."
         },
         "el": {
-          "title": "/ Ν ;0.5!",
-          "description": "Η Ημέρα του Συντάγματος είναι μια εορτή προς τιμήν του συντάγματος μιας χώρας. Η Ημέρα του Συντάγματος γιορτάζεται συχνά την επέτειο της υπογραφής, της θέσπισης ή της υιοθέτησης του συντάγματος ή, σε ορισμένες περιπτώσεις, για τον εορτασμό της μετάβασης σε συνταγματική μοναρχία."
+          "title": "Acadian Remembrance Day",
+          "description": "The Acadians are an ethnic group descended from the French who settled in the New France colony of Acadia during the 17th and 18th centuries."
         }
       }
     },
     "science": {
       "category": "science",
       "categoryTitle": "Today in Science",
-      "title": "Yangtze freshwater dolphin extinct",
+      "title": "Tragedy Of The Commons",
       "year": "",
       "badge": "Research & Discovery",
-      "description": "(source) In 2006, the Baiji Yangtze freshwater dolphin was presumed functionally extinct when a search expedition ended an intense six-week search for the animal without any results.",
+      "description": "1966(source) In 1968, the journal Science published the classic essay Tragedy of the Commons by Garrett Hardin.",
       "clubLink": "keeping-up-with-science.html",
       "clubName": "Keeping Up with Science",
       "source": "Today in Science History",
-      "sourceUrl": "https://todayinsci.com/12/12_12.htm",
+      "sourceUrl": "https://todayinsci.com/12/12_13.htm",
       "i18n": {
         "en": {
-          "title": "Yangtze freshwater dolphin extinct",
-          "description": "(source) In 2006, the Baiji Yangtze freshwater dolphin was presumed functionally extinct when a search expedition ended an intense six-week search for the animal without any results."
+          "title": "Tragedy Of The Commons",
+          "description": "1966(source) In 1968, the journal Science published the classic essay Tragedy of the Commons by Garrett Hardin."
         },
         "fr": {
-          "title": "Le dauphin d'eau douce du Yangtsé est éteint",
-          "description": "(source) En 2006, le dauphin d'eau douce du Yangtsé, ou Baiji, a été présumé fonctionnellement éteint lorsqu'une expédition de recherche a mis fin à une intense recherche de six semaines de l'animal sans aucun résultat."
+          "title": "Tragedy Of The Commons",
+          "description": "1966(source) In 1968, the journal Science published the classic essay Tragedy of the Commons by Garrett Hardin."
         },
         "it": {
-          "title": "Il delfino d'acqua dolce dello Yangtze è estinto",
-          "description": "(fonte) Nel 2006, il delfino d'acqua dolce Baiji dello Yangtze è stato dichiarato funzionalmente estinto quando una spedizione di ricerca ha concluso un'intensa ricerca di sei settimane dell'animale senza alcun risultato."
+          "title": "Tragedy Of The Commons",
+          "description": "1966(source) In 1968, the journal Science published the classic essay Tragedy of the Commons by Garrett Hardin."
         },
         "ru": {
-          "title": "Вымерший пресноводный дельфин Янцзы",
-          "description": "(источник) В 2006 году было сделано предположение о функциональном вымирании пресноводного дельфина Янцзы (байцзи), когда поисковая экспедиция завершила интенсивные шестинедельные поиски животного без каких-либо результатов."
+          "title": "Tragedy Of The Commons",
+          "description": "1966(source) In 1968, the journal Science published the classic essay Tragedy of the Commons by Garrett Hardin."
         },
         "el": {
-          "title": "Το γλυκόνερo δελφίνι του Γιανγκτσέ εξαφανίστηκε",
-          "description": "(πηγή) Το 2006, το δελφίνι του γλυκού νερού του ποταμού Γιανγκτσέ (Baiji) θεωρήθηκε λειτουργικά εξαφανισμένο, όταν μια αποστολή αναζήτησης ολοκλήρωσε μια εντατική έξι εβδομάδων αναζήτηση του ζώου χωρίς κανένα αποτέλεσμα."
+          "title": "Tragedy Of The Commons",
+          "description": "1966(source) In 1968, the journal Science published the classic essay Tragedy of the Commons by Garrett Hardin."
         }
       }
     },
     "music": {
       "category": "music",
       "categoryTitle": "Today in Music",
-      "title": "Flemish composer Adrian Willaert moves from...",
-      "year": "1527",
+      "title": "Jeux d'eau",
+      "year": "1901",
       "badge": "Music History",
-      "description": "Flemish composer Adrian Willaert moves from Milan to Venice to begin is engagement as maestro di cappella of St. Mark's Basilica",
+      "description": "Maurice Ravel's piano composition \"Jeux d'eau\" premieres",
       "clubLink": "karaoke-club.html",
       "clubName": "Karaoke Club",
       "source": "On This Day - Today in Music",
       "sourceUrl": "https://www.onthisday.com/music/",
       "i18n": {
         "en": {
-          "title": "Flemish composer Adrian Willaert moves from...",
-          "description": "Flemish composer Adrian Willaert moves from Milan to Venice to begin is engagement as maestro di cappella of St. Mark's Basilica"
+          "title": "Jeux d'eau",
+          "description": "Maurice Ravel's piano composition \"Jeux d'eau\" premieres"
         },
         "fr": {
-          "title": "Le compositeur flamand Adrian Willaert quitte...",
-          "description": "Le compositeur flamand Adrian Willaert quitte Milan pour Venise afin de commencer son engagement en tant que maestro di cappella de la basilique Saint-Marc."
+          "title": "Jeux d'eau",
+          "description": "Maurice Ravel's piano composition \"Jeux d'eau\" premieres"
         },
         "it": {
-          "title": "Il compositore fiammingo Adrian Willaert si trasferisce da...",
-          "description": "Il compositore fiammingo Adrian Willaert si trasferisce da Milano a Venezia per iniziare il suo incarico di maestro di cappella della Basilica di San Marco"
+          "title": "Jeux d'eau",
+          "description": "Maurice Ravel's piano composition \"Jeux d'eau\" premieres"
         },
         "ru": {
-          "title": "Фламандский композитор Адриан Вилларт переезжает из...",
-          "description": "Фламандский композитор Адриан Вилларт переезжает из Милана в Венецию, чтобы приступить к исполнению обязанностей капельмейстера собора Святого Марка."
+          "title": "Jeux d'eau",
+          "description": "Maurice Ravel's piano composition \"Jeux d'eau\" premieres"
         },
         "el": {
-          "title": "Ο Φλαμανδός συνθέτης Αντριάν Βιλαέρτ μετακομίζει από...",
-          "description": "Ο Φλαμανδός συνθέτης Αντριάν Βιλαέρτ μετακομίζει από το Μιλάνο στη Βενετία για να ξεκινήσει τη θητεία του ως μαέστρος της χορωδίας του καθεδρικού ναού του Αγίου Μάρκου"
+          "title": "Jeux d'eau",
+          "description": "Maurice Ravel's piano composition \"Jeux d'eau\" premieres"
         }
       }
     },
     "film": {
       "category": "film",
       "categoryTitle": "Today in Film & TV",
-      "title": "The Katzenjammer Kids",
-      "year": "1897",
+      "title": "Gentlemen's Agreement",
+      "year": "1947",
       "badge": "Cinema & Screen",
-      "description": "Rudolph Dirks' first \"The Katzenjammer Kids\" cartoon strip appears in the New York Journal",
+      "description": "\"Gentlemen's Agreement\" directed by Elia Kazan, and starring Gregory Peck and Dorothy McGuire, premieres in New York City (Best Picture 1948)",
       "clubLink": "cinema-club.html",
       "clubName": "Cinema Club",
       "source": "On This Day - Today in Film & TV",
       "sourceUrl": "https://www.onthisday.com/film-tv/",
       "i18n": {
         "en": {
-          "title": "The Katzenjammer Kids",
-          "description": "Rudolph Dirks' first \"The Katzenjammer Kids\" cartoon strip appears in the New York Journal"
+          "title": "Gentlemen's Agreement",
+          "description": "\"Gentlemen's Agreement\" directed by Elia Kazan, and starring Gregory Peck and Dorothy McGuire, premieres in New York City (Best Picture 1948)"
         },
         "fr": {
-          "title": "Les Enfants Katzenjammer",
-          "description": "La première bande dessinée « The Katzenjammer Kids » de Rudolph Dirks paraît dans le New York Journal"
+          "title": "Gentlemen's Agreement",
+          "description": "\"Gentlemen's Agreement\" directed by Elia Kazan, and starring Gregory Peck and Dorothy McGuire, premieres in New York City (Best Picture 1948)"
         },
         "it": {
-          "title": "I ragazzi di Katzenjammer",
-          "description": "La prima striscia a fumetti di Rudolph Dirks, \"The Katzenjammer Kids\", appare sul New York Journal"
+          "title": "Gentlemen's Agreement",
+          "description": "\"Gentlemen's Agreement\" directed by Elia Kazan, and starring Gregory Peck and Dorothy McGuire, premieres in New York City (Best Picture 1948)"
         },
         "ru": {
-          "title": "«Приключения детей Кэтценджаммер»",
-          "description": "В газете New York Journal опубликована первая серия комикса Рудольфа Диркса «The Katzenjammer Kids»"
+          "title": "Gentlemen's Agreement",
+          "description": "\"Gentlemen's Agreement\" directed by Elia Kazan, and starring Gregory Peck and Dorothy McGuire, premieres in New York City (Best Picture 1948)"
         },
         "el": {
-          "title": "Τα παιδιά του Κάτζεντζάμερ",
-          "description": "Το πρώτο στριπ του Ρούντολφ Ντιρκς «The Katzenjammer Kids» δημοσιεύεται στη New York Journal"
+          "title": "Gentlemen's Agreement",
+          "description": "\"Gentlemen's Agreement\" directed by Elia Kazan, and starring Gregory Peck and Dorothy McGuire, premieres in New York City (Best Picture 1948)"
         }
       }
     }
   },
   "days": {
-    "2026-12-11": {
-      "display_date": "December 11, 2026",
-      "day": 11,
-      "month": 12,
-      "items": {
-        "celebration": {
-          "category": "celebration",
-          "categoryTitle": "Holiday of the Day",
-          "title": "Establishment of Kurdish Women's Union",
-          "badge": "Celebration",
-          "description": "This is a list of public holidays in Iraq.",
-          "details": "Establishment of Kurdish Women's Union (Iraqi Kurdistan)",
-          "clubLink": "lets-celebrate.html",
-          "clubName": "Let's Celebrate",
-          "source": "International & Cultural Observances",
-          "sourceUrl": "https://en.wikipedia.org/wiki/Portal:Current_events",
-          "i18n": {
-            "en": {
-              "title": "Establishment of Kurdish Women's Union",
-              "description": "This is a list of public holidays in Iraq."
-            },
-            "fr": {
-              "title": "Création de l'Union des femmes kurdes",
-              "description": "Voici une liste des jours fériés en Irak."
-            },
-            "it": {
-              "title": "Costituzione dell'Unione delle donne curde",
-              "description": "Questo è un elenco delle festività nazionali in Iraq."
-            },
-            "ru": {
-              "title": "Создание Союза курдских женщин",
-              "description": "Список праздников, официально отмечаемых в Ираке."
-            },
-            "el": {
-              "title": "Ίδρυση της Ένωσης Κούρδισσων Γυναικών",
-              "description": "Ακολουθεί ένας κατάλογος με τις αργίες στο Ιράκ."
-            }
-          }
-        },
-        "science": {
-          "category": "science",
-          "categoryTitle": "Today in Science",
-          "title": "First Leaf EV delivered",
-          "year": "2010",
-          "badge": "Research & Discovery",
-          "description": "In 2010, the world's first customer delivery of a Nissan Leaf all-electric vehicle was made at by a dealer at Petaluma, California. It was assembled at Nissan's factory in Oppama, Japan, which started manufacturing the model on 22 Oct 2010.",
-          "clubLink": "keeping-up-with-science.html",
-          "clubName": "Keeping Up with Science",
-          "source": "Today in Science History",
-          "sourceUrl": "https://todayinsci.com/12/12_11.htm",
-          "i18n": {
-            "en": {
-              "title": "First Leaf EV delivered",
-              "description": "In 2010, the world's first customer delivery of a Nissan Leaf all-electric vehicle was made at by a dealer at Petaluma, California. It was assembled at Nissan's factory in Oppama, Japan, which started manufacturing the model on 22 Oct 2010."
-            },
-            "fr": {
-              "title": "Première Leaf EV livrée",
-              "description": "En 2010, la première livraison au monde d'un véhicule 100 % électrique Nissan Leaf a été effectuée par un concessionnaire à Petaluma, en Californie. Elle a été assemblée dans l'usine Nissan d'Oppama, au Japon, qui a commencé à fabriquer le modèle le 22 octobre 2010."
-            },
-            "it": {
-              "title": "Consegnata la prima Leaf EV",
-              "description": "Nel 2010, la prima consegna al mondo di un veicolo completamente elettrico Nissan Leaf è stata effettuata da un concessionario a Petaluma, in California. L'auto era stata assemblata nello stabilimento Nissan di Oppama, in Giappone, che aveva avviato la produzione del modello il 22 ottobre 2010."
-            },
-            "ru": {
-              "title": "Доставлен первый электромобиль Leaf",
-              "description": "В 2010 году дилер в Петалуме, штат Калифорния, осуществил первую в мире поставку клиенту полностью электрического автомобиля Nissan Leaf. Автомобиль был собран на заводе Nissan в Оппаме, Япония, где производство модели началось 22 октября 2010 года."
-            },
-            "el": {
-              "title": "Παράδοση του πρώτου ηλεκτρικού οχήματος Leaf",
-              "description": "Το 2010, η πρώτη παράδοση στον κόσμο ενός πλήρως ηλεκτρικού οχήματος Nissan Leaf σε πελάτη πραγματοποιήθηκε από έναν αντιπρόσωπο στην Πεταλούμα της Καλιφόρνια. Συναρμολογήθηκε στο εργοστάσιο της Nissan στην Οπάμα της Ιαπωνίας, το οποίο ξεκίνησε την κατασκευή του μοντέλου στις 22 Οκτωβρίου 2010."
-            }
-          }
-        }
-      }
-    },
     "2026-12-12": {
       "display_date": "December 12, 2026",
       "day": 12,
@@ -240,20 +165,20 @@
               "description": "Constitution Day is a holiday to honour the constitution of a country. Constitution Day is often celebrated on the anniversary of the signing, promulgation or adoption of the constitution, or in some cases, to commemorate the change to constitutional monarchy."
             },
             "fr": {
-              "title": "La journée de la constitution",
-              "description": "La Journée de la Constitution est un jour férié destiné à rendre hommage à la constitution d'un pays."
+              "title": "Constitution Day",
+              "description": "Constitution Day is a holiday to honour the constitution of a country. Constitution Day is often celebrated on the anniversary of the signing, promulgation or adoption of the constitution, or in some cases, to commemorate the change to constitutional monarchy."
             },
             "it": {
-              "title": "Festa della costituzione",
-              "description": "La Giornata della Costituzione è una festa che celebra la costituzione di un Paese."
+              "title": "Constitution Day",
+              "description": "Constitution Day is a holiday to honour the constitution of a country. Constitution Day is often celebrated on the anniversary of the signing, promulgation or adoption of the constitution, or in some cases, to commemorate the change to constitutional monarchy."
             },
             "ru": {
-              "title": "День Конституции",
-              "description": "День Конституции — это праздник в честь конституции страны. День Конституции часто отмечается в годовщину подписания, промульгации или принятия конституции, а в некоторых случаях — в ознаменование перехода к конституционной монархии."
+              "title": "Constitution Day",
+              "description": "Constitution Day is a holiday to honour the constitution of a country. Constitution Day is often celebrated on the anniversary of the signing, promulgation or adoption of the constitution, or in some cases, to commemorate the change to constitutional monarchy."
             },
             "el": {
-              "title": "/ Ν ;0.5!",
-              "description": "Η Ημέρα του Συντάγματος είναι μια εορτή προς τιμήν του συντάγματος μιας χώρας. Η Ημέρα του Συντάγματος γιορτάζεται συχνά την επέτειο της υπογραφής, της θέσπισης ή της υιοθέτησης του συντάγματος ή, σε ορισμένες περιπτώσεις, για τον εορτασμό της μετάβασης σε συνταγματική μοναρχία."
+              "title": "Constitution Day",
+              "description": "Constitution Day is a holiday to honour the constitution of a country. Constitution Day is often celebrated on the anniversary of the signing, promulgation or adoption of the constitution, or in some cases, to commemorate the change to constitutional monarchy."
             }
           }
         },
@@ -274,88 +199,20 @@
               "description": "(source) In 2006, the Baiji Yangtze freshwater dolphin was presumed functionally extinct when a search expedition ended an intense six-week search for the animal without any results."
             },
             "fr": {
-              "title": "Le dauphin d'eau douce du Yangtsé est éteint",
-              "description": "(source) En 2006, le dauphin d'eau douce du Yangtsé, ou Baiji, a été présumé fonctionnellement éteint lorsqu'une expédition de recherche a mis fin à une intense recherche de six semaines de l'animal sans aucun résultat."
+              "title": "Yangtze freshwater dolphin extinct",
+              "description": "(source) In 2006, the Baiji Yangtze freshwater dolphin was presumed functionally extinct when a search expedition ended an intense six-week search for the animal without any results."
             },
             "it": {
-              "title": "Il delfino d'acqua dolce dello Yangtze è estinto",
-              "description": "(fonte) Nel 2006, il delfino d'acqua dolce Baiji dello Yangtze è stato dichiarato funzionalmente estinto quando una spedizione di ricerca ha concluso un'intensa ricerca di sei settimane dell'animale senza alcun risultato."
+              "title": "Yangtze freshwater dolphin extinct",
+              "description": "(source) In 2006, the Baiji Yangtze freshwater dolphin was presumed functionally extinct when a search expedition ended an intense six-week search for the animal without any results."
             },
             "ru": {
-              "title": "Вымерший пресноводный дельфин Янцзы",
-              "description": "(источник) В 2006 году было сделано предположение о функциональном вымирании пресноводного дельфина Янцзы (байцзи), когда поисковая экспедиция завершила интенсивные шестинедельные поиски животного без каких-либо результатов."
+              "title": "Yangtze freshwater dolphin extinct",
+              "description": "(source) In 2006, the Baiji Yangtze freshwater dolphin was presumed functionally extinct when a search expedition ended an intense six-week search for the animal without any results."
             },
             "el": {
-              "title": "Το γλυκόνερo δελφίνι του Γιανγκτσέ εξαφανίστηκε",
-              "description": "(πηγή) Το 2006, το δελφίνι του γλυκού νερού του ποταμού Γιανγκτσέ (Baiji) θεωρήθηκε λειτουργικά εξαφανισμένο, όταν μια αποστολή αναζήτησης ολοκλήρωσε μια εντατική έξι εβδομάδων αναζήτηση του ζώου χωρίς κανένα αποτέλεσμα."
-            }
-          }
-        },
-        "music": {
-          "category": "music",
-          "categoryTitle": "Today in Music",
-          "title": "Flemish composer Adrian Willaert moves from...",
-          "year": "1527",
-          "badge": "Music History",
-          "description": "Flemish composer Adrian Willaert moves from Milan to Venice to begin is engagement as maestro di cappella of St. Mark's Basilica",
-          "clubLink": "karaoke-club.html",
-          "clubName": "Karaoke Club",
-          "source": "On This Day - Today in Music",
-          "sourceUrl": "https://www.onthisday.com/music/",
-          "i18n": {
-            "en": {
-              "title": "Flemish composer Adrian Willaert moves from...",
-              "description": "Flemish composer Adrian Willaert moves from Milan to Venice to begin is engagement as maestro di cappella of St. Mark's Basilica"
-            },
-            "fr": {
-              "title": "Le compositeur flamand Adrian Willaert quitte...",
-              "description": "Le compositeur flamand Adrian Willaert quitte Milan pour Venise afin de commencer son engagement en tant que maestro di cappella de la basilique Saint-Marc."
-            },
-            "it": {
-              "title": "Il compositore fiammingo Adrian Willaert si trasferisce da...",
-              "description": "Il compositore fiammingo Adrian Willaert si trasferisce da Milano a Venezia per iniziare il suo incarico di maestro di cappella della Basilica di San Marco"
-            },
-            "ru": {
-              "title": "Фламандский композитор Адриан Вилларт переезжает из...",
-              "description": "Фламандский композитор Адриан Вилларт переезжает из Милана в Венецию, чтобы приступить к исполнению обязанностей капельмейстера собора Святого Марка."
-            },
-            "el": {
-              "title": "Ο Φλαμανδός συνθέτης Αντριάν Βιλαέρτ μετακομίζει από...",
-              "description": "Ο Φλαμανδός συνθέτης Αντριάν Βιλαέρτ μετακομίζει από το Μιλάνο στη Βενετία για να ξεκινήσει τη θητεία του ως μαέστρος της χορωδίας του καθεδρικού ναού του Αγίου Μάρκου"
-            }
-          }
-        },
-        "film": {
-          "category": "film",
-          "categoryTitle": "Today in Film & TV",
-          "title": "The Katzenjammer Kids",
-          "year": "1897",
-          "badge": "Cinema & Screen",
-          "description": "Rudolph Dirks' first \"The Katzenjammer Kids\" cartoon strip appears in the New York Journal",
-          "clubLink": "cinema-club.html",
-          "clubName": "Cinema Club",
-          "source": "On This Day - Today in Film & TV",
-          "sourceUrl": "https://www.onthisday.com/film-tv/",
-          "i18n": {
-            "en": {
-              "title": "The Katzenjammer Kids",
-              "description": "Rudolph Dirks' first \"The Katzenjammer Kids\" cartoon strip appears in the New York Journal"
-            },
-            "fr": {
-              "title": "Les Enfants Katzenjammer",
-              "description": "La première bande dessinée « The Katzenjammer Kids » de Rudolph Dirks paraît dans le New York Journal"
-            },
-            "it": {
-              "title": "I ragazzi di Katzenjammer",
-              "description": "La prima striscia a fumetti di Rudolph Dirks, \"The Katzenjammer Kids\", appare sul New York Journal"
-            },
-            "ru": {
-              "title": "«Приключения детей Кэтценджаммер»",
-              "description": "В газете New York Journal опубликована первая серия комикса Рудольфа Диркса «The Katzenjammer Kids»"
-            },
-            "el": {
-              "title": "Τα παιδιά του Κάτζεντζάμερ",
-              "description": "Το πρώτο στριπ του Ρούντολφ Ντιρκς «The Katzenjammer Kids» δημοσιεύεται στη New York Journal"
+              "title": "Yangtze freshwater dolphin extinct",
+              "description": "(source) In 2006, the Baiji Yangtze freshwater dolphin was presumed functionally extinct when a search expedition ended an intense six-week search for the animal without any results."
             }
           }
         }
@@ -383,20 +240,20 @@
               "description": "The Acadians are an ethnic group descended from the French who settled in the New France colony of Acadia during the 17th and 18th centuries."
             },
             "fr": {
-              "title": "Jour du souvenir acadien",
-              "description": "Les Acadiens sont un groupe ethnique issu des Français qui se sont installés dans la colonie de la Nouvelle-France, l'Acadie, aux XVIIe et XVIIIe siècles."
+              "title": "Acadian Remembrance Day",
+              "description": "The Acadians are an ethnic group descended from the French who settled in the New France colony of Acadia during the 17th and 18th centuries."
             },
             "it": {
-              "title": "Giornata della memoria acadiana",
-              "description": "Gli acadiani sono un gruppo etnico discendente dai francesi che si stabilirono nella colonia della Nuova Francia dell’Acadia durante il XVII e il XVIII secolo."
+              "title": "Acadian Remembrance Day",
+              "description": "The Acadians are an ethnic group descended from the French who settled in the New France colony of Acadia during the 17th and 18th centuries."
             },
             "ru": {
-              "title": "День памяти акадийцев",
-              "description": "Акадийцы — это этническая группа, происходящая от французов, которые поселились в колонии Новой Франции Акадия в XVII–XVIII веках."
+              "title": "Acadian Remembrance Day",
+              "description": "The Acadians are an ethnic group descended from the French who settled in the New France colony of Acadia during the 17th and 18th centuries."
             },
             "el": {
-              "title": "Ημέρα Μνήμης των Ακαδιάνων",
-              "description": "Οι Ακαδιέοι είναι μια εθνοτική ομάδα που κατάγεται από τους Γάλλους οι οποίοι εγκαταστάθηκαν στην αποικία της Νέας Γαλλίας, την Ακαδία, κατά τον 17ο και τον 18ο αιώνα."
+              "title": "Acadian Remembrance Day",
+              "description": "The Acadians are an ethnic group descended from the French who settled in the New France colony of Acadia during the 17th and 18th centuries."
             }
           }
         },
@@ -417,20 +274,163 @@
               "description": "1966(source) In 1968, the journal Science published the classic essay Tragedy of the Commons by Garrett Hardin."
             },
             "fr": {
-              "title": "La tragédie des communs",
-              "description": "1966 (source) En 1968, la revue Science a publié l'essai devenu un classique, La tragédie des biens communs, de Garrett Hardin."
+              "title": "Tragedy Of The Commons",
+              "description": "1966(source) In 1968, the journal Science published the classic essay Tragedy of the Commons by Garrett Hardin."
             },
             "it": {
-              "title": "Tragedia dei beni comuni",
-              "description": "1966 (fonte) Nel 1968, la rivista Science pubblicò il celebre saggio Tragedy of the Commons di Garrett Hardin."
+              "title": "Tragedy Of The Commons",
+              "description": "1966(source) In 1968, the journal Science published the classic essay Tragedy of the Commons by Garrett Hardin."
             },
             "ru": {
-              "title": "Трагедия общих ресурсов",
-              "description": "1966 г. (источник) В 1968 году в журнале Science было опубликовано классическое эссе Гарретта Хардина «Трагедия общин»."
+              "title": "Tragedy Of The Commons",
+              "description": "1966(source) In 1968, the journal Science published the classic essay Tragedy of the Commons by Garrett Hardin."
             },
             "el": {
-              "title": "Η τραγωδία των κοινών αγαθών",
-              "description": "1966 (πηγή) Το 1968, το περιοδικό Science δημοσίευσε το κλασικό δοκίμιο «Η τραγωδία των κοινών» του Γκάρετ Χάρντιν."
+              "title": "Tragedy Of The Commons",
+              "description": "1966(source) In 1968, the journal Science published the classic essay Tragedy of the Commons by Garrett Hardin."
+            }
+          }
+        },
+        "music": {
+          "category": "music",
+          "categoryTitle": "Today in Music",
+          "title": "Jeux d'eau",
+          "year": "1901",
+          "badge": "Music History",
+          "description": "Maurice Ravel's piano composition \"Jeux d'eau\" premieres",
+          "clubLink": "karaoke-club.html",
+          "clubName": "Karaoke Club",
+          "source": "On This Day - Today in Music",
+          "sourceUrl": "https://www.onthisday.com/music/",
+          "i18n": {
+            "en": {
+              "title": "Jeux d'eau",
+              "description": "Maurice Ravel's piano composition \"Jeux d'eau\" premieres"
+            },
+            "fr": {
+              "title": "Jeux d'eau",
+              "description": "Maurice Ravel's piano composition \"Jeux d'eau\" premieres"
+            },
+            "it": {
+              "title": "Jeux d'eau",
+              "description": "Maurice Ravel's piano composition \"Jeux d'eau\" premieres"
+            },
+            "ru": {
+              "title": "Jeux d'eau",
+              "description": "Maurice Ravel's piano composition \"Jeux d'eau\" premieres"
+            },
+            "el": {
+              "title": "Jeux d'eau",
+              "description": "Maurice Ravel's piano composition \"Jeux d'eau\" premieres"
+            }
+          }
+        },
+        "film": {
+          "category": "film",
+          "categoryTitle": "Today in Film & TV",
+          "title": "Gentlemen's Agreement",
+          "year": "1947",
+          "badge": "Cinema & Screen",
+          "description": "\"Gentlemen's Agreement\" directed by Elia Kazan, and starring Gregory Peck and Dorothy McGuire, premieres in New York City (Best Picture 1948)",
+          "clubLink": "cinema-club.html",
+          "clubName": "Cinema Club",
+          "source": "On This Day - Today in Film & TV",
+          "sourceUrl": "https://www.onthisday.com/film-tv/",
+          "i18n": {
+            "en": {
+              "title": "Gentlemen's Agreement",
+              "description": "\"Gentlemen's Agreement\" directed by Elia Kazan, and starring Gregory Peck and Dorothy McGuire, premieres in New York City (Best Picture 1948)"
+            },
+            "fr": {
+              "title": "Gentlemen's Agreement",
+              "description": "\"Gentlemen's Agreement\" directed by Elia Kazan, and starring Gregory Peck and Dorothy McGuire, premieres in New York City (Best Picture 1948)"
+            },
+            "it": {
+              "title": "Gentlemen's Agreement",
+              "description": "\"Gentlemen's Agreement\" directed by Elia Kazan, and starring Gregory Peck and Dorothy McGuire, premieres in New York City (Best Picture 1948)"
+            },
+            "ru": {
+              "title": "Gentlemen's Agreement",
+              "description": "\"Gentlemen's Agreement\" directed by Elia Kazan, and starring Gregory Peck and Dorothy McGuire, premieres in New York City (Best Picture 1948)"
+            },
+            "el": {
+              "title": "Gentlemen's Agreement",
+              "description": "\"Gentlemen's Agreement\" directed by Elia Kazan, and starring Gregory Peck and Dorothy McGuire, premieres in New York City (Best Picture 1948)"
+            }
+          }
+        }
+      }
+    },
+    "2026-12-14": {
+      "display_date": "December 14, 2026",
+      "day": 14,
+      "month": 12,
+      "items": {
+        "celebration": {
+          "category": "celebration",
+          "categoryTitle": "Holiday of the Day",
+          "title": "Alabama Day",
+          "badge": "Celebration",
+          "description": "Alabama Day is a holiday celebrated on December 14. It commemorates Alabama's admission to the Union as the 22nd state on December 14, 1819.",
+          "details": "Alabama Day (Alabama)",
+          "clubLink": "lets-celebrate.html",
+          "clubName": "Let's Celebrate",
+          "source": "International & Cultural Observances",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Portal:Current_events",
+          "i18n": {
+            "en": {
+              "title": "Alabama Day",
+              "description": "Alabama Day is a holiday celebrated on December 14. It commemorates Alabama's admission to the Union as the 22nd state on December 14, 1819."
+            },
+            "fr": {
+              "title": "Alabama Day",
+              "description": "Alabama Day is a holiday celebrated on December 14. It commemorates Alabama's admission to the Union as the 22nd state on December 14, 1819."
+            },
+            "it": {
+              "title": "Alabama Day",
+              "description": "Alabama Day is a holiday celebrated on December 14. It commemorates Alabama's admission to the Union as the 22nd state on December 14, 1819."
+            },
+            "ru": {
+              "title": "Alabama Day",
+              "description": "Alabama Day is a holiday celebrated on December 14. It commemorates Alabama's admission to the Union as the 22nd state on December 14, 1819."
+            },
+            "el": {
+              "title": "Alabama Day",
+              "description": "Alabama Day is a holiday celebrated on December 14. It commemorates Alabama's admission to the Union as the 22nd state on December 14, 1819."
+            }
+          }
+        },
+        "science": {
+          "category": "science",
+          "categoryTitle": "Today in Science",
+          "title": "Millau Viaduct opened",
+          "year": "",
+          "badge": "Research & Discovery",
+          "description": "(source) In 2004, the Viaduc de Millau (Millau Viaduct) was opened, bridging the River Tarn in Southern France. The Millau Viaduct, designed by Sir Norman Foster, is the longest cable-stayed bridge in the world.",
+          "clubLink": "keeping-up-with-science.html",
+          "clubName": "Keeping Up with Science",
+          "source": "Today in Science History",
+          "sourceUrl": "https://todayinsci.com/12/12_14.htm",
+          "i18n": {
+            "en": {
+              "title": "Millau Viaduct opened",
+              "description": "(source) In 2004, the Viaduc de Millau (Millau Viaduct) was opened, bridging the River Tarn in Southern France. The Millau Viaduct, designed by Sir Norman Foster, is the longest cable-stayed bridge in the world."
+            },
+            "fr": {
+              "title": "Millau Viaduct opened",
+              "description": "(source) In 2004, the Viaduc de Millau (Millau Viaduct) was opened, bridging the River Tarn in Southern France. The Millau Viaduct, designed by Sir Norman Foster, is the longest cable-stayed bridge in the world."
+            },
+            "it": {
+              "title": "Millau Viaduct opened",
+              "description": "(source) In 2004, the Viaduc de Millau (Millau Viaduct) was opened, bridging the River Tarn in Southern France. The Millau Viaduct, designed by Sir Norman Foster, is the longest cable-stayed bridge in the world."
+            },
+            "ru": {
+              "title": "Millau Viaduct opened",
+              "description": "(source) In 2004, the Viaduc de Millau (Millau Viaduct) was opened, bridging the River Tarn in Southern France. The Millau Viaduct, designed by Sir Norman Foster, is the longest cable-stayed bridge in the world."
+            },
+            "el": {
+              "title": "Millau Viaduct opened",
+              "description": "(source) In 2004, the Viaduc de Millau (Millau Viaduct) was opened, bridging the River Tarn in Southern France. The Millau Viaduct, designed by Sir Norman Foster, is the longest cable-stayed bridge in the world."
             }
           }
         }
