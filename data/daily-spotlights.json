@@ -1,223 +1,148 @@
 {
-  "updated_at": "2026-12-13T18:41:58.620Z",
-  "display_date": "December 13, 2026",
-  "date": "2026-12-13",
-  "day": 13,
+  "updated_at": "2026-12-14T20:15:10.230Z",
+  "display_date": "December 14, 2026",
+  "date": "2026-12-14",
+  "day": 14,
   "month": 12,
   "items": {
     "celebration": {
       "category": "celebration",
       "categoryTitle": "Holiday of the Day",
-      "title": "Acadian Remembrance Day",
+      "title": "Alabama Day",
       "badge": "Celebration",
-      "description": "The Acadians are an ethnic group descended from the French who settled in the New France colony of Acadia during the 17th and 18th centuries.",
-      "details": "Acadian Remembrance Day (Acadians)",
+      "description": "Alabama Day is a holiday celebrated on December 14. It commemorates Alabama's admission to the Union as the 22nd state on December 14, 1819.",
+      "details": "Alabama Day (Alabama)",
       "clubLink": "lets-celebrate.html",
       "clubName": "Let's Celebrate",
       "source": "International & Cultural Observances",
       "sourceUrl": "https://en.wikipedia.org/wiki/Portal:Current_events",
       "i18n": {
         "en": {
-          "title": "Acadian Remembrance Day",
-          "description": "The Acadians are an ethnic group descended from the French who settled in the New France colony of Acadia during the 17th and 18th centuries."
+          "title": "Alabama Day",
+          "description": "Alabama Day is a holiday celebrated on December 14. It commemorates Alabama's admission to the Union as the 22nd state on December 14, 1819."
         },
         "fr": {
-          "title": "Acadian Remembrance Day",
-          "description": "The Acadians are an ethnic group descended from the French who settled in the New France colony of Acadia during the 17th and 18th centuries."
+          "title": "Fête de l'Alabama",
+          "description": "La Journée de l'Alabama est un jour férié célébré le 14 décembre. Elle commémore l'admission de l'Alabama dans l'Union en tant que 22e État, le 14 décembre 1819."
         },
         "it": {
-          "title": "Acadian Remembrance Day",
-          "description": "The Acadians are an ethnic group descended from the French who settled in the New France colony of Acadia during the 17th and 18th centuries."
+          "title": "Alabama",
+          "description": "L'Alabama Day è una festa celebrata il 14 dicembre. Commemora l'ammissione dell'Alabama nell'Unione come 22° Stato il 14 dicembre 1819."
         },
         "ru": {
-          "title": "Acadian Remembrance Day",
-          "description": "The Acadians are an ethnic group descended from the French who settled in the New France colony of Acadia during the 17th and 18th centuries."
+          "title": "День Алабамы",
+          "description": "День Алабамы — праздник, который отмечается 14 декабря. Он посвящен принятию Алабамы в Союз в качестве 22-го штата 14 декабря 1819 года."
         },
         "el": {
-          "title": "Acadian Remembrance Day",
-          "description": "The Acadians are an ethnic group descended from the French who settled in the New France colony of Acadia during the 17th and 18th centuries."
+          "title": "Ημέρα της Αλαμπάμα",
+          "description": "Η Ημέρα της Αλαμπάμα είναι μια εορτή που γιορτάζεται στις 14 Δεκεμβρίου. Τιμά την ένταξη της Αλαμπάμα στην Ένωση ως 22ης πολιτείας στις 14 Δεκεμβρίου 1819."
         }
       }
     },
     "science": {
       "category": "science",
       "categoryTitle": "Today in Science",
-      "title": "Tragedy Of The Commons",
+      "title": "Millau Viaduct opened",
       "year": "",
       "badge": "Research & Discovery",
-      "description": "1966(source) In 1968, the journal Science published the classic essay Tragedy of the Commons by Garrett Hardin.",
+      "description": "(source) In 2004, the Viaduc de Millau (Millau Viaduct) was opened, bridging the River Tarn in Southern France. The Millau Viaduct, designed by Sir Norman Foster, is the longest cable-stayed bridge in the world.",
       "clubLink": "keeping-up-with-science.html",
       "clubName": "Keeping Up with Science",
       "source": "Today in Science History",
-      "sourceUrl": "https://todayinsci.com/12/12_13.htm",
+      "sourceUrl": "https://todayinsci.com/12/12_14.htm",
       "i18n": {
         "en": {
-          "title": "Tragedy Of The Commons",
-          "description": "1966(source) In 1968, the journal Science published the classic essay Tragedy of the Commons by Garrett Hardin."
+          "title": "Millau Viaduct opened",
+          "description": "(source) In 2004, the Viaduc de Millau (Millau Viaduct) was opened, bridging the River Tarn in Southern France. The Millau Viaduct, designed by Sir Norman Foster, is the longest cable-stayed bridge in the world."
         },
         "fr": {
-          "title": "Tragedy Of The Commons",
-          "description": "1966(source) In 1968, the journal Science published the classic essay Tragedy of the Commons by Garrett Hardin."
+          "title": "Ouverture du viaduc de Millau",
+          "description": "(source) En 2004, le viaduc de Millau a été inauguré, enjambant le Tarn dans le sud de la France. Le viaduc de Millau, conçu par Sir Norman Foster, est le plus long pont à haubans au monde."
         },
         "it": {
-          "title": "Tragedy Of The Commons",
-          "description": "1966(source) In 1968, the journal Science published the classic essay Tragedy of the Commons by Garrett Hardin."
+          "title": "Apertura del Viadotto di Millau",
+          "description": "(fonte) Nel 2004 è stato inaugurato il Viaduc de Millau (Viadotto di Millau), che attraversa il fiume Tarn nella Francia meridionale. Il Viadotto di Millau, progettato da Sir Norman Foster, è il ponte strallato più lungo del mondo."
         },
         "ru": {
-          "title": "Tragedy Of The Commons",
-          "description": "1966(source) In 1968, the journal Science published the classic essay Tragedy of the Commons by Garrett Hardin."
+          "title": "Открытие виадука Мийо",
+          "description": "(источник) В 2004 году был открыт виадук Мийо, соединивший берега реки Тарн на юге Франции. Виадук Мийо, спроектированный сэром Норманом Фостером, является самым длинным вантовым мостом в мире."
         },
         "el": {
-          "title": "Tragedy Of The Commons",
-          "description": "1966(source) In 1968, the journal Science published the classic essay Tragedy of the Commons by Garrett Hardin."
+          "title": "Εγκαινιάστηκε η γέφυρα του Μιγιό",
+          "description": "(πηγή) Το 2004, εγκαινιάστηκε το Viaduc de Millau (Βιαδούκτο του Μιγιό), το οποίο γεφυρώνει τον ποταμό Ταρν στη Νότια Γαλλία. Το Βιαδούκτο του Μιγιό, που σχεδιάστηκε από τον Σερ Νόρμαν Φόστερ, είναι η μεγαλύτερη καλωδιωτή γέφυρα στον κόσμο."
         }
       }
     },
     "music": {
       "category": "music",
       "categoryTitle": "Today in Music",
-      "title": "Jeux d'eau",
-      "year": "1901",
+      "title": "First chamber music group in the...",
+      "year": "1849",
       "badge": "Music History",
-      "description": "Maurice Ravel's piano composition \"Jeux d'eau\" premieres",
+      "description": "First chamber music group in the US gives its first concert in Boston, Massachusetts",
       "clubLink": "karaoke-club.html",
       "clubName": "Karaoke Club",
       "source": "On This Day - Today in Music",
       "sourceUrl": "https://www.onthisday.com/music/",
       "i18n": {
         "en": {
-          "title": "Jeux d'eau",
-          "description": "Maurice Ravel's piano composition \"Jeux d'eau\" premieres"
+          "title": "First chamber music group in the...",
+          "description": "First chamber music group in the US gives its first concert in Boston, Massachusetts"
         },
         "fr": {
-          "title": "Jeux d'eau",
-          "description": "Maurice Ravel's piano composition \"Jeux d'eau\" premieres"
+          "title": "Premier ensemble de musique de chambre dans le...",
+          "description": "Le premier ensemble de musique de chambre des États-Unis donne son premier concert à Boston, dans le Massachusetts"
         },
         "it": {
-          "title": "Jeux d'eau",
-          "description": "Maurice Ravel's piano composition \"Jeux d'eau\" premieres"
+          "title": "Primo gruppo di musica da camera nel...",
+          "description": "Il primo gruppo di musica da camera degli Stati Uniti tiene il suo primo concerto a Boston, Massachusetts"
         },
         "ru": {
-          "title": "Jeux d'eau",
-          "description": "Maurice Ravel's piano composition \"Jeux d'eau\" premieres"
+          "title": "Первый камерный музыкальный коллектив в...",
+          "description": "Первый камерный музыкальный коллектив в США дает свой первый концерт в Бостоне, штат Массачусетс"
         },
         "el": {
-          "title": "Jeux d'eau",
-          "description": "Maurice Ravel's piano composition \"Jeux d'eau\" premieres"
+          "title": "Το πρώτο μουσικό σύνολο μουσικής δωματίου στην...",
+          "description": "Το πρώτο συγκρότημα μουσικής δωματίου στις ΗΠΑ δίνει την πρώτη του συναυλία στη Βοστώνη της Μασαχουσέτης"
         }
       }
     },
     "film": {
       "category": "film",
       "categoryTitle": "Today in Film & TV",
-      "title": "Gentlemen's Agreement",
-      "year": "1947",
+      "title": "KROD (now KDBC) TV channel 4...",
+      "year": "1952",
       "badge": "Cinema & Screen",
-      "description": "\"Gentlemen's Agreement\" directed by Elia Kazan, and starring Gregory Peck and Dorothy McGuire, premieres in New York City (Best Picture 1948)",
+      "description": "KROD (now KDBC) TV channel 4 in El Paso, TX (CBS) begins broadcasting",
       "clubLink": "cinema-club.html",
       "clubName": "Cinema Club",
       "source": "On This Day - Today in Film & TV",
       "sourceUrl": "https://www.onthisday.com/film-tv/",
       "i18n": {
         "en": {
-          "title": "Gentlemen's Agreement",
-          "description": "\"Gentlemen's Agreement\" directed by Elia Kazan, and starring Gregory Peck and Dorothy McGuire, premieres in New York City (Best Picture 1948)"
+          "title": "KROD (now KDBC) TV channel 4...",
+          "description": "KROD (now KDBC) TV channel 4 in El Paso, TX (CBS) begins broadcasting"
         },
         "fr": {
-          "title": "Gentlemen's Agreement",
-          "description": "\"Gentlemen's Agreement\" directed by Elia Kazan, and starring Gregory Peck and Dorothy McGuire, premieres in New York City (Best Picture 1948)"
+          "title": "Chaîne de télévision 4 KROD (maintenant KDBC)...",
+          "description": "La chaîne de télévision 4 KROD (devenue KDBC) à El Paso, au Texas (CBS), commence à émettre"
         },
         "it": {
-          "title": "Gentlemen's Agreement",
-          "description": "\"Gentlemen's Agreement\" directed by Elia Kazan, and starring Gregory Peck and Dorothy McGuire, premieres in New York City (Best Picture 1948)"
+          "title": "Canale 4 della rete televisiva KROD (ora KDBC)...",
+          "description": "Il canale televisivo 4 KROD (ora KDBC) a El Paso, Texas (CBS) inizia a trasmettere"
         },
         "ru": {
-          "title": "Gentlemen's Agreement",
-          "description": "\"Gentlemen's Agreement\" directed by Elia Kazan, and starring Gregory Peck and Dorothy McGuire, premieres in New York City (Best Picture 1948)"
+          "title": "Телеканал KROD (ныне KDBC) 4...",
+          "description": "Телеканал KROD (ныне KDBC) 4 в Эль-Пасо, штат Техас (CBS), начинает вещание"
         },
         "el": {
-          "title": "Gentlemen's Agreement",
-          "description": "\"Gentlemen's Agreement\" directed by Elia Kazan, and starring Gregory Peck and Dorothy McGuire, premieres in New York City (Best Picture 1948)"
+          "title": "Τηλεοπτικό κανάλι KROD (νυν KDBC) 4...",
+          "description": "Το τηλεοπτικό κανάλι KROD (νυν KDBC) 4 στο Ελ Πάσο του Τέξας (CBS) ξεκινά τις εκπομπές του"
         }
       }
     }
   },
   "days": {
-    "2026-12-12": {
-      "display_date": "December 12, 2026",
-      "day": 12,
-      "month": 12,
-      "items": {
-        "celebration": {
-          "category": "celebration",
-          "categoryTitle": "Holiday of the Day",
-          "title": "Constitution Day",
-          "badge": "Celebration",
-          "description": "Constitution Day is a holiday to honour the constitution of a country. Constitution Day is often celebrated on the anniversary of the signing, promulgation or adoption of the constitution, or in some cases, to commemorate the change to constitutional monarchy.",
-          "details": "Constitution Day (Russia)",
-          "clubLink": "lets-celebrate.html",
-          "clubName": "Let's Celebrate",
-          "source": "International & Cultural Observances",
-          "sourceUrl": "https://en.wikipedia.org/wiki/Portal:Current_events",
-          "i18n": {
-            "en": {
-              "title": "Constitution Day",
-              "description": "Constitution Day is a holiday to honour the constitution of a country. Constitution Day is often celebrated on the anniversary of the signing, promulgation or adoption of the constitution, or in some cases, to commemorate the change to constitutional monarchy."
-            },
-            "fr": {
-              "title": "Constitution Day",
-              "description": "Constitution Day is a holiday to honour the constitution of a country. Constitution Day is often celebrated on the anniversary of the signing, promulgation or adoption of the constitution, or in some cases, to commemorate the change to constitutional monarchy."
-            },
-            "it": {
-              "title": "Constitution Day",
-              "description": "Constitution Day is a holiday to honour the constitution of a country. Constitution Day is often celebrated on the anniversary of the signing, promulgation or adoption of the constitution, or in some cases, to commemorate the change to constitutional monarchy."
-            },
-            "ru": {
-              "title": "Constitution Day",
-              "description": "Constitution Day is a holiday to honour the constitution of a country. Constitution Day is often celebrated on the anniversary of the signing, promulgation or adoption of the constitution, or in some cases, to commemorate the change to constitutional monarchy."
-            },
-            "el": {
-              "title": "Constitution Day",
-              "description": "Constitution Day is a holiday to honour the constitution of a country. Constitution Day is often celebrated on the anniversary of the signing, promulgation or adoption of the constitution, or in some cases, to commemorate the change to constitutional monarchy."
-            }
-          }
-        },
-        "science": {
-          "category": "science",
-          "categoryTitle": "Today in Science",
-          "title": "Yangtze freshwater dolphin extinct",
-          "year": "",
-          "badge": "Research & Discovery",
-          "description": "(source) In 2006, the Baiji Yangtze freshwater dolphin was presumed functionally extinct when a search expedition ended an intense six-week search for the animal without any results.",
-          "clubLink": "keeping-up-with-science.html",
-          "clubName": "Keeping Up with Science",
-          "source": "Today in Science History",
-          "sourceUrl": "https://todayinsci.com/12/12_12.htm",
-          "i18n": {
-            "en": {
-              "title": "Yangtze freshwater dolphin extinct",
-              "description": "(source) In 2006, the Baiji Yangtze freshwater dolphin was presumed functionally extinct when a search expedition ended an intense six-week search for the animal without any results."
-            },
-            "fr": {
-              "title": "Yangtze freshwater dolphin extinct",
-              "description": "(source) In 2006, the Baiji Yangtze freshwater dolphin was presumed functionally extinct when a search expedition ended an intense six-week search for the animal without any results."
-            },
-            "it": {
-              "title": "Yangtze freshwater dolphin extinct",
-              "description": "(source) In 2006, the Baiji Yangtze freshwater dolphin was presumed functionally extinct when a search expedition ended an intense six-week search for the animal without any results."
-            },
-            "ru": {
-              "title": "Yangtze freshwater dolphin extinct",
-              "description": "(source) In 2006, the Baiji Yangtze freshwater dolphin was presumed functionally extinct when a search expedition ended an intense six-week search for the animal without any results."
-            },
-            "el": {
-              "title": "Yangtze freshwater dolphin extinct",
-              "description": "(source) In 2006, the Baiji Yangtze freshwater dolphin was presumed functionally extinct when a search expedition ended an intense six-week search for the animal without any results."
-            }
-          }
-        }
-      }
-    },
     "2026-12-13": {
       "display_date": "December 13, 2026",
       "day": 13,
@@ -226,34 +151,34 @@
         "celebration": {
           "category": "celebration",
           "categoryTitle": "Holiday of the Day",
-          "title": "Acadian Remembrance Day",
+          "title": "World Kindness & Cultural Exchange Day",
           "badge": "Celebration",
-          "description": "The Acadians are an ethnic group descended from the French who settled in the New France colony of Acadia during the 17th and 18th centuries.",
-          "details": "Acadian Remembrance Day (Acadians)",
+          "description": "A global occasion celebrating unity, cross-cultural appreciation, and community traditions around the world.",
+          "details": "International Day of Global Friendship & Cultural Understanding",
           "clubLink": "lets-celebrate.html",
           "clubName": "Let's Celebrate",
-          "source": "International & Cultural Observances",
-          "sourceUrl": "https://en.wikipedia.org/wiki/Portal:Current_events",
+          "source": "Global Traditions & Festivals",
+          "sourceUrl": "https://cosylanguages.github.io/COSYevents/lets-celebrate.html",
           "i18n": {
             "en": {
-              "title": "Acadian Remembrance Day",
-              "description": "The Acadians are an ethnic group descended from the French who settled in the New France colony of Acadia during the 17th and 18th centuries."
+              "title": "World Kindness & Cultural Exchange Day",
+              "description": "A global occasion celebrating unity, cross-cultural appreciation, and community traditions around the world."
             },
             "fr": {
-              "title": "Acadian Remembrance Day",
-              "description": "The Acadians are an ethnic group descended from the French who settled in the New France colony of Acadia during the 17th and 18th centuries."
+              "title": "Journée mondiale de la bienveillance et des échanges culturels",
+              "description": "Une célébration planétaire dédiée à l’amitié, au dialogue interculturel et à la découverte des traditions de chaque pays."
             },
             "it": {
-              "title": "Acadian Remembrance Day",
-              "description": "The Acadians are an ethnic group descended from the French who settled in the New France colony of Acadia during the 17th and 18th centuries."
+              "title": "Giornata mondiale della gentilezza e dello scambio culturale",
+              "description": "Un momento globale per celebrare l’amicizia tra i popoli, il dialogo interculturale e le tradizioni della comunità."
             },
             "ru": {
-              "title": "Acadian Remembrance Day",
-              "description": "The Acadians are an ethnic group descended from the French who settled in the New France colony of Acadia during the 17th and 18th centuries."
+              "title": "Всемирный день доброты и культурного обмена",
+              "description": "Праздник взаимопонимания, межкультурного общения и уважения к традициям разных народов мира."
             },
             "el": {
-              "title": "Acadian Remembrance Day",
-              "description": "The Acadians are an ethnic group descended from the French who settled in the New France colony of Acadia during the 17th and 18th centuries."
+              "title": "Παγκόσμια Ημέρα Καλοσύνης και Πολιτιστικής Ανταλλαγής",
+              "description": "Μια παγκόσμια γιορτή αφιερωμένη στην αλληλοκατανόηση, τον διαπολιτισμικό διάλογο και τις κοινές παραδόσεις."
             }
           }
         },
@@ -274,88 +199,20 @@
               "description": "1966(source) In 1968, the journal Science published the classic essay Tragedy of the Commons by Garrett Hardin."
             },
             "fr": {
-              "title": "Tragedy Of The Commons",
-              "description": "1966(source) In 1968, the journal Science published the classic essay Tragedy of the Commons by Garrett Hardin."
+              "title": "La tragédie des communs",
+              "description": "1966 (source) En 1968, la revue Science a publié l'essai devenu un classique, La tragédie des biens communs, de Garrett Hardin."
             },
             "it": {
-              "title": "Tragedy Of The Commons",
-              "description": "1966(source) In 1968, the journal Science published the classic essay Tragedy of the Commons by Garrett Hardin."
+              "title": "Tragedia dei beni comuni",
+              "description": "1966 (fonte) Nel 1968, la rivista Science pubblicò il celebre saggio Tragedy of the Commons di Garrett Hardin."
             },
             "ru": {
-              "title": "Tragedy Of The Commons",
-              "description": "1966(source) In 1968, the journal Science published the classic essay Tragedy of the Commons by Garrett Hardin."
+              "title": "Трагедия общих ресурсов",
+              "description": "1966 г. (источник) В 1968 году в журнале Science было опубликовано классическое эссе Гарретта Хардина «Трагедия общин»."
             },
             "el": {
-              "title": "Tragedy Of The Commons",
-              "description": "1966(source) In 1968, the journal Science published the classic essay Tragedy of the Commons by Garrett Hardin."
-            }
-          }
-        },
-        "music": {
-          "category": "music",
-          "categoryTitle": "Today in Music",
-          "title": "Jeux d'eau",
-          "year": "1901",
-          "badge": "Music History",
-          "description": "Maurice Ravel's piano composition \"Jeux d'eau\" premieres",
-          "clubLink": "karaoke-club.html",
-          "clubName": "Karaoke Club",
-          "source": "On This Day - Today in Music",
-          "sourceUrl": "https://www.onthisday.com/music/",
-          "i18n": {
-            "en": {
-              "title": "Jeux d'eau",
-              "description": "Maurice Ravel's piano composition \"Jeux d'eau\" premieres"
-            },
-            "fr": {
-              "title": "Jeux d'eau",
-              "description": "Maurice Ravel's piano composition \"Jeux d'eau\" premieres"
-            },
-            "it": {
-              "title": "Jeux d'eau",
-              "description": "Maurice Ravel's piano composition \"Jeux d'eau\" premieres"
-            },
-            "ru": {
-              "title": "Jeux d'eau",
-              "description": "Maurice Ravel's piano composition \"Jeux d'eau\" premieres"
-            },
-            "el": {
-              "title": "Jeux d'eau",
-              "description": "Maurice Ravel's piano composition \"Jeux d'eau\" premieres"
-            }
-          }
-        },
-        "film": {
-          "category": "film",
-          "categoryTitle": "Today in Film & TV",
-          "title": "Gentlemen's Agreement",
-          "year": "1947",
-          "badge": "Cinema & Screen",
-          "description": "\"Gentlemen's Agreement\" directed by Elia Kazan, and starring Gregory Peck and Dorothy McGuire, premieres in New York City (Best Picture 1948)",
-          "clubLink": "cinema-club.html",
-          "clubName": "Cinema Club",
-          "source": "On This Day - Today in Film & TV",
-          "sourceUrl": "https://www.onthisday.com/film-tv/",
-          "i18n": {
-            "en": {
-              "title": "Gentlemen's Agreement",
-              "description": "\"Gentlemen's Agreement\" directed by Elia Kazan, and starring Gregory Peck and Dorothy McGuire, premieres in New York City (Best Picture 1948)"
-            },
-            "fr": {
-              "title": "Gentlemen's Agreement",
-              "description": "\"Gentlemen's Agreement\" directed by Elia Kazan, and starring Gregory Peck and Dorothy McGuire, premieres in New York City (Best Picture 1948)"
-            },
-            "it": {
-              "title": "Gentlemen's Agreement",
-              "description": "\"Gentlemen's Agreement\" directed by Elia Kazan, and starring Gregory Peck and Dorothy McGuire, premieres in New York City (Best Picture 1948)"
-            },
-            "ru": {
-              "title": "Gentlemen's Agreement",
-              "description": "\"Gentlemen's Agreement\" directed by Elia Kazan, and starring Gregory Peck and Dorothy McGuire, premieres in New York City (Best Picture 1948)"
-            },
-            "el": {
-              "title": "Gentlemen's Agreement",
-              "description": "\"Gentlemen's Agreement\" directed by Elia Kazan, and starring Gregory Peck and Dorothy McGuire, premieres in New York City (Best Picture 1948)"
+              "title": "Η τραγωδία των κοινών αγαθών",
+              "description": "1966 (πηγή) Το 1968, το περιοδικό Science δημοσίευσε το κλασικό δοκίμιο «Η τραγωδία των κοινών» του Γκάρετ Χάρντιν."
             }
           }
         }
@@ -383,20 +240,20 @@
               "description": "Alabama Day is a holiday celebrated on December 14. It commemorates Alabama's admission to the Union as the 22nd state on December 14, 1819."
             },
             "fr": {
-              "title": "Alabama Day",
-              "description": "Alabama Day is a holiday celebrated on December 14. It commemorates Alabama's admission to the Union as the 22nd state on December 14, 1819."
+              "title": "Fête de l'Alabama",
+              "description": "La Journée de l'Alabama est un jour férié célébré le 14 décembre. Elle commémore l'admission de l'Alabama dans l'Union en tant que 22e État, le 14 décembre 1819."
             },
             "it": {
-              "title": "Alabama Day",
-              "description": "Alabama Day is a holiday celebrated on December 14. It commemorates Alabama's admission to the Union as the 22nd state on December 14, 1819."
+              "title": "Alabama",
+              "description": "L'Alabama Day è una festa celebrata il 14 dicembre. Commemora l'ammissione dell'Alabama nell'Unione come 22° Stato il 14 dicembre 1819."
             },
             "ru": {
-              "title": "Alabama Day",
-              "description": "Alabama Day is a holiday celebrated on December 14. It commemorates Alabama's admission to the Union as the 22nd state on December 14, 1819."
+              "title": "День Алабамы",
+              "description": "День Алабамы — праздник, который отмечается 14 декабря. Он посвящен принятию Алабамы в Союз в качестве 22-го штата 14 декабря 1819 года."
             },
             "el": {
-              "title": "Alabama Day",
-              "description": "Alabama Day is a holiday celebrated on December 14. It commemorates Alabama's admission to the Union as the 22nd state on December 14, 1819."
+              "title": "Ημέρα της Αλαμπάμα",
+              "description": "Η Ημέρα της Αλαμπάμα είναι μια εορτή που γιορτάζεται στις 14 Δεκεμβρίου. Τιμά την ένταξη της Αλαμπάμα στην Ένωση ως 22ης πολιτείας στις 14 Δεκεμβρίου 1819."
             }
           }
         },
@@ -417,20 +274,163 @@
               "description": "(source) In 2004, the Viaduc de Millau (Millau Viaduct) was opened, bridging the River Tarn in Southern France. The Millau Viaduct, designed by Sir Norman Foster, is the longest cable-stayed bridge in the world."
             },
             "fr": {
-              "title": "Millau Viaduct opened",
-              "description": "(source) In 2004, the Viaduc de Millau (Millau Viaduct) was opened, bridging the River Tarn in Southern France. The Millau Viaduct, designed by Sir Norman Foster, is the longest cable-stayed bridge in the world."
+              "title": "Ouverture du viaduc de Millau",
+              "description": "(source) En 2004, le viaduc de Millau a été inauguré, enjambant le Tarn dans le sud de la France. Le viaduc de Millau, conçu par Sir Norman Foster, est le plus long pont à haubans au monde."
             },
             "it": {
-              "title": "Millau Viaduct opened",
-              "description": "(source) In 2004, the Viaduc de Millau (Millau Viaduct) was opened, bridging the River Tarn in Southern France. The Millau Viaduct, designed by Sir Norman Foster, is the longest cable-stayed bridge in the world."
+              "title": "Apertura del Viadotto di Millau",
+              "description": "(fonte) Nel 2004 è stato inaugurato il Viaduc de Millau (Viadotto di Millau), che attraversa il fiume Tarn nella Francia meridionale. Il Viadotto di Millau, progettato da Sir Norman Foster, è il ponte strallato più lungo del mondo."
             },
             "ru": {
-              "title": "Millau Viaduct opened",
-              "description": "(source) In 2004, the Viaduc de Millau (Millau Viaduct) was opened, bridging the River Tarn in Southern France. The Millau Viaduct, designed by Sir Norman Foster, is the longest cable-stayed bridge in the world."
+              "title": "Открытие виадука Мийо",
+              "description": "(источник) В 2004 году был открыт виадук Мийо, соединивший берега реки Тарн на юге Франции. Виадук Мийо, спроектированный сэром Норманом Фостером, является самым длинным вантовым мостом в мире."
             },
             "el": {
-              "title": "Millau Viaduct opened",
-              "description": "(source) In 2004, the Viaduc de Millau (Millau Viaduct) was opened, bridging the River Tarn in Southern France. The Millau Viaduct, designed by Sir Norman Foster, is the longest cable-stayed bridge in the world."
+              "title": "Εγκαινιάστηκε η γέφυρα του Μιγιό",
+              "description": "(πηγή) Το 2004, εγκαινιάστηκε το Viaduc de Millau (Βιαδούκτο του Μιγιό), το οποίο γεφυρώνει τον ποταμό Ταρν στη Νότια Γαλλία. Το Βιαδούκτο του Μιγιό, που σχεδιάστηκε από τον Σερ Νόρμαν Φόστερ, είναι η μεγαλύτερη καλωδιωτή γέφυρα στον κόσμο."
+            }
+          }
+        },
+        "music": {
+          "category": "music",
+          "categoryTitle": "Today in Music",
+          "title": "First chamber music group in the...",
+          "year": "1849",
+          "badge": "Music History",
+          "description": "First chamber music group in the US gives its first concert in Boston, Massachusetts",
+          "clubLink": "karaoke-club.html",
+          "clubName": "Karaoke Club",
+          "source": "On This Day - Today in Music",
+          "sourceUrl": "https://www.onthisday.com/music/",
+          "i18n": {
+            "en": {
+              "title": "First chamber music group in the...",
+              "description": "First chamber music group in the US gives its first concert in Boston, Massachusetts"
+            },
+            "fr": {
+              "title": "Premier ensemble de musique de chambre dans le...",
+              "description": "Le premier ensemble de musique de chambre des États-Unis donne son premier concert à Boston, dans le Massachusetts"
+            },
+            "it": {
+              "title": "Primo gruppo di musica da camera nel...",
+              "description": "Il primo gruppo di musica da camera degli Stati Uniti tiene il suo primo concerto a Boston, Massachusetts"
+            },
+            "ru": {
+              "title": "Первый камерный музыкальный коллектив в...",
+              "description": "Первый камерный музыкальный коллектив в США дает свой первый концерт в Бостоне, штат Массачусетс"
+            },
+            "el": {
+              "title": "Το πρώτο μουσικό σύνολο μουσικής δωματίου στην...",
+              "description": "Το πρώτο συγκρότημα μουσικής δωματίου στις ΗΠΑ δίνει την πρώτη του συναυλία στη Βοστώνη της Μασαχουσέτης"
+            }
+          }
+        },
+        "film": {
+          "category": "film",
+          "categoryTitle": "Today in Film & TV",
+          "title": "KROD (now KDBC) TV channel 4...",
+          "year": "1952",
+          "badge": "Cinema & Screen",
+          "description": "KROD (now KDBC) TV channel 4 in El Paso, TX (CBS) begins broadcasting",
+          "clubLink": "cinema-club.html",
+          "clubName": "Cinema Club",
+          "source": "On This Day - Today in Film & TV",
+          "sourceUrl": "https://www.onthisday.com/film-tv/",
+          "i18n": {
+            "en": {
+              "title": "KROD (now KDBC) TV channel 4...",
+              "description": "KROD (now KDBC) TV channel 4 in El Paso, TX (CBS) begins broadcasting"
+            },
+            "fr": {
+              "title": "Chaîne de télévision 4 KROD (maintenant KDBC)...",
+              "description": "La chaîne de télévision 4 KROD (devenue KDBC) à El Paso, au Texas (CBS), commence à émettre"
+            },
+            "it": {
+              "title": "Canale 4 della rete televisiva KROD (ora KDBC)...",
+              "description": "Il canale televisivo 4 KROD (ora KDBC) a El Paso, Texas (CBS) inizia a trasmettere"
+            },
+            "ru": {
+              "title": "Телеканал KROD (ныне KDBC) 4...",
+              "description": "Телеканал KROD (ныне KDBC) 4 в Эль-Пасо, штат Техас (CBS), начинает вещание"
+            },
+            "el": {
+              "title": "Τηλεοπτικό κανάλι KROD (νυν KDBC) 4...",
+              "description": "Το τηλεοπτικό κανάλι KROD (νυν KDBC) 4 στο Ελ Πάσο του Τέξας (CBS) ξεκινά τις εκπομπές του"
+            }
+          }
+        }
+      }
+    },
+    "2026-12-15": {
+      "display_date": "December 15, 2026",
+      "day": 15,
+      "month": 12,
+      "items": {
+        "celebration": {
+          "category": "celebration",
+          "categoryTitle": "Holiday of the Day",
+          "title": "World Kindness & Cultural Exchange Day",
+          "badge": "Celebration",
+          "description": "A global occasion celebrating unity, cross-cultural appreciation, and community traditions around the world.",
+          "details": "International Day of Global Friendship & Cultural Understanding",
+          "clubLink": "lets-celebrate.html",
+          "clubName": "Let's Celebrate",
+          "source": "Global Traditions & Festivals",
+          "sourceUrl": "https://cosylanguages.github.io/COSYevents/lets-celebrate.html",
+          "i18n": {
+            "en": {
+              "title": "World Kindness & Cultural Exchange Day",
+              "description": "A global occasion celebrating unity, cross-cultural appreciation, and community traditions around the world."
+            },
+            "fr": {
+              "title": "Journée mondiale de la bienveillance et des échanges culturels",
+              "description": "Une célébration planétaire dédiée à l’amitié, au dialogue interculturel et à la découverte des traditions de chaque pays."
+            },
+            "it": {
+              "title": "Giornata mondiale della gentilezza e dello scambio culturale",
+              "description": "Un momento globale per celebrare l’amicizia tra i popoli, il dialogo interculturale e le tradizioni della comunità."
+            },
+            "ru": {
+              "title": "Всемирный день доброты и культурного обмена",
+              "description": "Праздник взаимопонимания, межкультурного общения и уважения к традициям разных народов мира."
+            },
+            "el": {
+              "title": "Παγκόσμια Ημέρα Καλοσύνης και Πολιτιστικής Ανταλλαγής",
+              "description": "Μια παγκόσμια γιορτή αφιερωμένη στην αλληλοκατανόηση, τον διαπολιτισμικό διάλογο και τις κοινές παραδόσεις."
+            }
+          }
+        },
+        "science": {
+          "category": "science",
+          "categoryTitle": "Today in Science",
+          "title": "Leaning Tower of Pisa",
+          "year": "2001",
+          "badge": "Research & Discovery",
+          "description": "In 2001, the Leaning Tower of Pisa, Italy, was reopened to the public after a $27 million realignment that took over a decade",
+          "clubLink": "keeping-up-with-science.html",
+          "clubName": "Keeping Up with Science",
+          "source": "Today in Science History",
+          "sourceUrl": "https://todayinsci.com/12/12_15.htm",
+          "i18n": {
+            "en": {
+              "title": "Leaning Tower of Pisa",
+              "description": "In 2001, the Leaning Tower of Pisa, Italy, was reopened to the public after a $27 million realignment that took over a decade"
+            },
+            "fr": {
+              "title": "La Tour Penchée de Pise",
+              "description": "En 2001, la tour penchée de Pise, en Italie, a été rouverte au public après un réalignement ayant coûté 27 millions de dollars et duré plus de dix ans."
+            },
+            "it": {
+              "title": "Leaning Tower of Pisa",
+              "description": "Nel 2001, la Torre pendente di Pisa, in Italia, è stata riaperta al pubblico dopo un intervento di riallineamento da 27 milioni di dollari durato oltre un decennio."
+            },
+            "ru": {
+              "title": "Теперь Пизанская башня не упадет",
+              "description": "В 2001 году Пизанская башня в Италии была вновь открыта для публики после работ по выравниванию, которые длились более десяти лет и обошлись в 27 миллионов долларов."
+            },
+            "el": {
+              "title": "Πύργος της Πίζας",
+              "description": "Το 2001, ο Πύργος της Πίζας στην Ιταλία άνοιξε ξανά για το κοινό μετά από εργασίες ευθυγράμμισης κόστους 27 εκατομμυρίων δολαρίων, οι οποίες διήρκεσαν πάνω από μια δεκαετία."
             }
           }
         }
