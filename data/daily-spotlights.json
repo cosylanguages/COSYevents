@@ -1,151 +1,151 @@
 {
-  "updated_at": "2026-12-14T20:15:10.230Z",
-  "display_date": "December 14, 2026",
-  "date": "2026-12-14",
-  "day": 14,
+  "updated_at": "2026-12-15T23:57:34.957Z",
+  "display_date": "December 15, 2026",
+  "date": "2026-12-15",
+  "day": 15,
   "month": 12,
   "items": {
     "celebration": {
       "category": "celebration",
       "categoryTitle": "Holiday of the Day",
-      "title": "Alabama Day",
+      "title": "Bill of Rights Day (United States)\n2nd Amendment Day",
       "badge": "Celebration",
-      "description": "Alabama Day is a holiday celebrated on December 14. It commemorates Alabama's admission to the Union as the 22nd state on December 14, 1819.",
-      "details": "Alabama Day (Alabama)",
+      "description": "2nd Amendment Day is a public awareness day observed in Oklahoma, Pennsylvania, and South Carolina in the United States. Its purpose is to promote the view that the Second Amendment to the United States Constitution grants absolute rights to for adult-age Americans to own any type of firearms.",
+      "details": "Bill of Rights Day (United States)\n2nd Amendment Day (South Carolina)",
       "clubLink": "lets-celebrate.html",
       "clubName": "Let's Celebrate",
       "source": "International & Cultural Observances",
       "sourceUrl": "https://en.wikipedia.org/wiki/Portal:Current_events",
       "i18n": {
         "en": {
-          "title": "Alabama Day",
-          "description": "Alabama Day is a holiday celebrated on December 14. It commemorates Alabama's admission to the Union as the 22nd state on December 14, 1819."
+          "title": "Bill of Rights Day (United States)\n2nd Amendment Day",
+          "description": "2nd Amendment Day is a public awareness day observed in Oklahoma, Pennsylvania, and South Carolina in the United States. Its purpose is to promote the view that the Second Amendment to the United States Constitution grants absolute rights to for adult-age Americans to own any type of firearms."
         },
         "fr": {
-          "title": "Fête de l'Alabama",
-          "description": "La Journée de l'Alabama est un jour férié célébré le 14 décembre. Elle commémore l'admission de l'Alabama dans l'Union en tant que 22e État, le 14 décembre 1819."
+          "title": "Journée de la Déclaration des droits (États-Unis)\nJournée du Deuxième Amendement",
+          "description": "La Journée du Deuxième Amendement est une journée de sensibilisation du public célébrée dans l'Oklahoma, en Pennsylvanie et en Caroline du Sud, aux États-Unis."
         },
         "it": {
-          "title": "Alabama",
-          "description": "L'Alabama Day è una festa celebrata il 14 dicembre. Commemora l'ammissione dell'Alabama nell'Unione come 22° Stato il 14 dicembre 1819."
+          "title": "Giornata della Dichiarazione dei diritti (Stati Uniti)\nGiornata del Secondo Emendamento",
+          "description": "La Giornata del Secondo Emendamento è una giornata di sensibilizzazione pubblica celebrata in Oklahoma, Pennsylvania e Carolina del Sud negli Stati Uniti."
         },
         "ru": {
-          "title": "День Алабамы",
-          "description": "День Алабамы — праздник, который отмечается 14 декабря. Он посвящен принятию Алабамы в Союз в качестве 22-го штата 14 декабря 1819 года."
+          "title": "День Билля о правах (США)\nДень Второй поправки",
+          "description": "День Второй поправки — это день повышения осведомленности общественности, который отмечается в штатах Оклахома, Пенсильвания и Южная Каролина в Соединенных Штатах Америки."
         },
         "el": {
-          "title": "Ημέρα της Αλαμπάμα",
-          "description": "Η Ημέρα της Αλαμπάμα είναι μια εορτή που γιορτάζεται στις 14 Δεκεμβρίου. Τιμά την ένταξη της Αλαμπάμα στην Ένωση ως 22ης πολιτείας στις 14 Δεκεμβρίου 1819."
+          "title": "Ημέρα του Χάρτη των Θεμελιωδών Δικαιωμάτων (Ηνωμένες Πολιτείες)\nΗμέρα της Δεύτερης Τροπολογίας",
+          "description": "Η Ημέρα της Δεύτερης Τροπολογίας είναι μια ημέρα ευαισθητοποίησης του κοινού που εορτάζεται στην Οκλαχόμα, την Πενσυλβάνια και τη Νότια Καρολίνα των Ηνωμένων Πολιτειών."
         }
       }
     },
     "science": {
       "category": "science",
       "categoryTitle": "Today in Science",
-      "title": "Millau Viaduct opened",
-      "year": "",
+      "title": "Leaning Tower of Pisa",
+      "year": "2001",
       "badge": "Research & Discovery",
-      "description": "(source) In 2004, the Viaduc de Millau (Millau Viaduct) was opened, bridging the River Tarn in Southern France. The Millau Viaduct, designed by Sir Norman Foster, is the longest cable-stayed bridge in the world.",
+      "description": "In 2001, the Leaning Tower of Pisa, Italy, was reopened to the public after a $27 million realignment that took over a decade",
       "clubLink": "keeping-up-with-science.html",
       "clubName": "Keeping Up with Science",
       "source": "Today in Science History",
-      "sourceUrl": "https://todayinsci.com/12/12_14.htm",
+      "sourceUrl": "https://todayinsci.com/12/12_15.htm",
       "i18n": {
         "en": {
-          "title": "Millau Viaduct opened",
-          "description": "(source) In 2004, the Viaduc de Millau (Millau Viaduct) was opened, bridging the River Tarn in Southern France. The Millau Viaduct, designed by Sir Norman Foster, is the longest cable-stayed bridge in the world."
+          "title": "Leaning Tower of Pisa",
+          "description": "In 2001, the Leaning Tower of Pisa, Italy, was reopened to the public after a $27 million realignment that took over a decade"
         },
         "fr": {
-          "title": "Ouverture du viaduc de Millau",
-          "description": "(source) En 2004, le viaduc de Millau a été inauguré, enjambant le Tarn dans le sud de la France. Le viaduc de Millau, conçu par Sir Norman Foster, est le plus long pont à haubans au monde."
+          "title": "La Tour Penchée de Pise",
+          "description": "En 2001, la tour penchée de Pise, en Italie, a été rouverte au public après un réalignement ayant coûté 27 millions de dollars et duré plus de dix ans."
         },
         "it": {
-          "title": "Apertura del Viadotto di Millau",
-          "description": "(fonte) Nel 2004 è stato inaugurato il Viaduc de Millau (Viadotto di Millau), che attraversa il fiume Tarn nella Francia meridionale. Il Viadotto di Millau, progettato da Sir Norman Foster, è il ponte strallato più lungo del mondo."
+          "title": "Leaning Tower of Pisa",
+          "description": "Nel 2001, la Torre pendente di Pisa, in Italia, è stata riaperta al pubblico dopo un intervento di riallineamento da 27 milioni di dollari durato oltre un decennio."
         },
         "ru": {
-          "title": "Открытие виадука Мийо",
-          "description": "(источник) В 2004 году был открыт виадук Мийо, соединивший берега реки Тарн на юге Франции. Виадук Мийо, спроектированный сэром Норманом Фостером, является самым длинным вантовым мостом в мире."
+          "title": "Теперь Пизанская башня не упадет",
+          "description": "В 2001 году Пизанская башня в Италии была вновь открыта для посетителей после работ по выравниванию, которые длились более десяти лет и обошлись в 27 миллионов долларов."
         },
         "el": {
-          "title": "Εγκαινιάστηκε η γέφυρα του Μιγιό",
-          "description": "(πηγή) Το 2004, εγκαινιάστηκε το Viaduc de Millau (Βιαδούκτο του Μιγιό), το οποίο γεφυρώνει τον ποταμό Ταρν στη Νότια Γαλλία. Το Βιαδούκτο του Μιγιό, που σχεδιάστηκε από τον Σερ Νόρμαν Φόστερ, είναι η μεγαλύτερη καλωδιωτή γέφυρα στον κόσμο."
+          "title": "Πύργος της Πίζας",
+          "description": "Το 2001, ο Πύργος της Πίζας στην Ιταλία άνοιξε ξανά για το κοινό μετά από εργασίες ευθυγράμμισης κόστους 27 εκατομμυρίων δολαρίων, οι οποίες διήρκεσαν πάνω από μια δεκαετία."
         }
       }
     },
     "music": {
       "category": "music",
       "categoryTitle": "Today in Music",
-      "title": "First chamber music group in the...",
-      "year": "1849",
+      "title": "Almaviva",
+      "year": "1815",
       "badge": "Music History",
-      "description": "First chamber music group in the US gives its first concert in Boston, Massachusetts",
+      "description": "Italian composer Gioachino Rossini (24) gets commission from Teatro Argentina to write his opera \"Almaviva\", later known as \"Il barbiere di Siviglia\" (The Barber of Seville)",
       "clubLink": "karaoke-club.html",
       "clubName": "Karaoke Club",
       "source": "On This Day - Today in Music",
       "sourceUrl": "https://www.onthisday.com/music/",
       "i18n": {
         "en": {
-          "title": "First chamber music group in the...",
-          "description": "First chamber music group in the US gives its first concert in Boston, Massachusetts"
+          "title": "Almaviva",
+          "description": "Italian composer Gioachino Rossini (24) gets commission from Teatro Argentina to write his opera \"Almaviva\", later known as \"Il barbiere di Siviglia\" (The Barber of Seville)"
         },
         "fr": {
-          "title": "Premier ensemble de musique de chambre dans le...",
-          "description": "Le premier ensemble de musique de chambre des États-Unis donne son premier concert à Boston, dans le Massachusetts"
+          "title": "ALMAVIVA",
+          "description": "Le compositeur italien Gioachino Rossini (24 ans) est chargé par le Teatro Argentina d'écrire son opéra « Almaviva », plus tard connu sous le nom de « Il barbiere di Siviglia » (Le Barbier de Séville)."
         },
         "it": {
-          "title": "Primo gruppo di musica da camera nel...",
-          "description": "Il primo gruppo di musica da camera degli Stati Uniti tiene il suo primo concerto a Boston, Massachusetts"
+          "title": "Almaviva",
+          "description": "Il compositore italiano Gioachino Rossini (24 anni) riceve l'incarico dal Teatro Argentina di scrivere l'opera \"Almaviva\", poi nota come \"Il barbiere di Siviglia\""
         },
         "ru": {
-          "title": "Первый камерный музыкальный коллектив в...",
-          "description": "Первый камерный музыкальный коллектив в США дает свой первый концерт в Бостоне, штат Массачусетс"
+          "title": "Almaviva",
+          "description": "Итальянский композитор Джоаккино Россини (24 года) получает заказ от театра «Аргентина» на написание оперы «Альмавива», позже известной как «Севильский цирюльник»."
         },
         "el": {
-          "title": "Το πρώτο μουσικό σύνολο μουσικής δωματίου στην...",
-          "description": "Το πρώτο συγκρότημα μουσικής δωματίου στις ΗΠΑ δίνει την πρώτη του συναυλία στη Βοστώνη της Μασαχουσέτης"
+          "title": "Almaviva",
+          "description": "Ο Ιταλός συνθέτης Τζοακίνο Ροσσίνι (24) αναλαμβάνει την παραγγελία του Θεάτρου Αργεντινά να γράψει την όπερά του «Almaviva», αργότερα γνωστή ως «Il barbiere di Siviglia» (Ο κουρέας της Σεβίλλης)"
         }
       }
     },
     "film": {
       "category": "film",
       "categoryTitle": "Today in Film & TV",
-      "title": "KROD (now KDBC) TV channel 4...",
-      "year": "1952",
+      "title": "Gone with the Wind",
+      "year": "1939",
       "badge": "Cinema & Screen",
-      "description": "KROD (now KDBC) TV channel 4 in El Paso, TX (CBS) begins broadcasting",
+      "description": "\"Gone with the Wind\", drama film directed by Victor Fleming and starring Clark Gable and Vivien Leigh, premieres in Atlanta (Best Picture 1940, highest-grossing film of all time unadjusted for inflation)",
       "clubLink": "cinema-club.html",
       "clubName": "Cinema Club",
       "source": "On This Day - Today in Film & TV",
       "sourceUrl": "https://www.onthisday.com/film-tv/",
       "i18n": {
         "en": {
-          "title": "KROD (now KDBC) TV channel 4...",
-          "description": "KROD (now KDBC) TV channel 4 in El Paso, TX (CBS) begins broadcasting"
+          "title": "Gone with the Wind",
+          "description": "\"Gone with the Wind\", drama film directed by Victor Fleming and starring Clark Gable and Vivien Leigh, premieres in Atlanta (Best Picture 1940, highest-grossing film of all time unadjusted for inflation)"
         },
         "fr": {
-          "title": "Chaîne de télévision 4 KROD (maintenant KDBC)...",
-          "description": "La chaîne de télévision 4 KROD (devenue KDBC) à El Paso, au Texas (CBS), commence à émettre"
+          "title": "Au Gré du Vent",
+          "description": "« Autant en emporte le vent », film dramatique réalisé par Victor Fleming et mettant en vedette Clark Gable et Vivien Leigh, sort en première à Atlanta (meilleur film en 1940, film le plus rentable de tous les temps sans ajustement pour l’inflation)"
         },
         "it": {
-          "title": "Canale 4 della rete televisiva KROD (ora KDBC)...",
-          "description": "Il canale televisivo 4 KROD (ora KDBC) a El Paso, Texas (CBS) inizia a trasmettere"
+          "title": "Via col Vento",
+          "description": "\"Via col vento\", film drammatico diretto da Victor Fleming e interpretato da Clark Gable e Vivien Leigh, viene proiettato per la prima volta ad Atlanta (Miglior film nel 1940, film di maggior incasso di tutti i tempi senza tenere conto dell'inflazione)"
         },
         "ru": {
-          "title": "Телеканал KROD (ныне KDBC) 4...",
-          "description": "Телеканал KROD (ныне KDBC) 4 в Эль-Пасо, штат Техас (CBS), начинает вещание"
+          "title": "Проблема с телефоном",
+          "description": "В Атланте состоялась премьера драматического фильма «Унесенные ветром» режиссера Виктора Флеминга с Кларком Гейблом и Вивьен Ли в главных ролях (лучший фильм 1940 года, самый кассовый фильм всех времен без учета инфляции)."
         },
         "el": {
-          "title": "Τηλεοπτικό κανάλι KROD (νυν KDBC) 4...",
-          "description": "Το τηλεοπτικό κανάλι KROD (νυν KDBC) 4 στο Ελ Πάσο του Τέξας (CBS) ξεκινά τις εκπομπές του"
+          "title": "El viento se llevó",
+          "description": "Πραγματοποιείται στην Ατλάντα η πρεμιέρα της ταινίας «Όσα παίρνει ο άνεμος», ενός δραματικού φιλμ σε σκηνοθεσία Βίκτορ Φλέμινγκ με πρωταγωνιστές τον Κλαρκ Γκέιμπλ και τη Βίβιαν Λι (Καλύτερη Ταινία 1940, ταινία με τις υψηλότερες εισπράξεις όλων των εποχών χωρίς προσαρμογή για τον πληθωρισμό)"
         }
       }
     }
   },
   "days": {
-    "2026-12-13": {
-      "display_date": "December 13, 2026",
-      "day": 13,
+    "2026-12-14": {
+      "display_date": "December 14, 2026",
+      "day": 14,
       "month": 12,
       "items": {
         "celebration": {
@@ -179,81 +179,6 @@
             "el": {
               "title": "Παγκόσμια Ημέρα Καλοσύνης και Πολιτιστικής Ανταλλαγής",
               "description": "Μια παγκόσμια γιορτή αφιερωμένη στην αλληλοκατανόηση, τον διαπολιτισμικό διάλογο και τις κοινές παραδόσεις."
-            }
-          }
-        },
-        "science": {
-          "category": "science",
-          "categoryTitle": "Today in Science",
-          "title": "Tragedy Of The Commons",
-          "year": "",
-          "badge": "Research & Discovery",
-          "description": "1966(source) In 1968, the journal Science published the classic essay Tragedy of the Commons by Garrett Hardin.",
-          "clubLink": "keeping-up-with-science.html",
-          "clubName": "Keeping Up with Science",
-          "source": "Today in Science History",
-          "sourceUrl": "https://todayinsci.com/12/12_13.htm",
-          "i18n": {
-            "en": {
-              "title": "Tragedy Of The Commons",
-              "description": "1966(source) In 1968, the journal Science published the classic essay Tragedy of the Commons by Garrett Hardin."
-            },
-            "fr": {
-              "title": "La tragédie des communs",
-              "description": "1966 (source) En 1968, la revue Science a publié l'essai devenu un classique, La tragédie des biens communs, de Garrett Hardin."
-            },
-            "it": {
-              "title": "Tragedia dei beni comuni",
-              "description": "1966 (fonte) Nel 1968, la rivista Science pubblicò il celebre saggio Tragedy of the Commons di Garrett Hardin."
-            },
-            "ru": {
-              "title": "Трагедия общих ресурсов",
-              "description": "1966 г. (источник) В 1968 году в журнале Science было опубликовано классическое эссе Гарретта Хардина «Трагедия общин»."
-            },
-            "el": {
-              "title": "Η τραγωδία των κοινών αγαθών",
-              "description": "1966 (πηγή) Το 1968, το περιοδικό Science δημοσίευσε το κλασικό δοκίμιο «Η τραγωδία των κοινών» του Γκάρετ Χάρντιν."
-            }
-          }
-        }
-      }
-    },
-    "2026-12-14": {
-      "display_date": "December 14, 2026",
-      "day": 14,
-      "month": 12,
-      "items": {
-        "celebration": {
-          "category": "celebration",
-          "categoryTitle": "Holiday of the Day",
-          "title": "Alabama Day",
-          "badge": "Celebration",
-          "description": "Alabama Day is a holiday celebrated on December 14. It commemorates Alabama's admission to the Union as the 22nd state on December 14, 1819.",
-          "details": "Alabama Day (Alabama)",
-          "clubLink": "lets-celebrate.html",
-          "clubName": "Let's Celebrate",
-          "source": "International & Cultural Observances",
-          "sourceUrl": "https://en.wikipedia.org/wiki/Portal:Current_events",
-          "i18n": {
-            "en": {
-              "title": "Alabama Day",
-              "description": "Alabama Day is a holiday celebrated on December 14. It commemorates Alabama's admission to the Union as the 22nd state on December 14, 1819."
-            },
-            "fr": {
-              "title": "Fête de l'Alabama",
-              "description": "La Journée de l'Alabama est un jour férié célébré le 14 décembre. Elle commémore l'admission de l'Alabama dans l'Union en tant que 22e État, le 14 décembre 1819."
-            },
-            "it": {
-              "title": "Alabama",
-              "description": "L'Alabama Day è una festa celebrata il 14 dicembre. Commemora l'ammissione dell'Alabama nell'Unione come 22° Stato il 14 dicembre 1819."
-            },
-            "ru": {
-              "title": "День Алабамы",
-              "description": "День Алабамы — праздник, который отмечается 14 декабря. Он посвящен принятию Алабамы в Союз в качестве 22-го штата 14 декабря 1819 года."
-            },
-            "el": {
-              "title": "Ημέρα της Αλαμπάμα",
-              "description": "Η Ημέρα της Αλαμπάμα είναι μια εορτή που γιορτάζεται στις 14 Δεκεμβρίου. Τιμά την ένταξη της Αλαμπάμα στην Ένωση ως 22ης πολιτείας στις 14 Δεκεμβρίου 1819."
             }
           }
         },
@@ -283,79 +208,11 @@
             },
             "ru": {
               "title": "Открытие виадука Мийо",
-              "description": "(источник) В 2004 году был открыт виадук Мийо, соединивший берега реки Тарн на юге Франции. Виадук Мийо, спроектированный сэром Норманом Фостером, является самым длинным вантовым мостом в мире."
+              "description": "(источник) В 2004 году был открыт Виадук Мийо (Millau Viaduct), перекинутый через реку Тарн на юге Франции. Виадук Мийо, спроектированный сэром Норманом Фостером, является самым длинным вантовым мостом в мире."
             },
             "el": {
               "title": "Εγκαινιάστηκε η γέφυρα του Μιγιό",
-              "description": "(πηγή) Το 2004, εγκαινιάστηκε το Viaduc de Millau (Βιαδούκτο του Μιγιό), το οποίο γεφυρώνει τον ποταμό Ταρν στη Νότια Γαλλία. Το Βιαδούκτο του Μιγιό, που σχεδιάστηκε από τον Σερ Νόρμαν Φόστερ, είναι η μεγαλύτερη καλωδιωτή γέφυρα στον κόσμο."
-            }
-          }
-        },
-        "music": {
-          "category": "music",
-          "categoryTitle": "Today in Music",
-          "title": "First chamber music group in the...",
-          "year": "1849",
-          "badge": "Music History",
-          "description": "First chamber music group in the US gives its first concert in Boston, Massachusetts",
-          "clubLink": "karaoke-club.html",
-          "clubName": "Karaoke Club",
-          "source": "On This Day - Today in Music",
-          "sourceUrl": "https://www.onthisday.com/music/",
-          "i18n": {
-            "en": {
-              "title": "First chamber music group in the...",
-              "description": "First chamber music group in the US gives its first concert in Boston, Massachusetts"
-            },
-            "fr": {
-              "title": "Premier ensemble de musique de chambre dans le...",
-              "description": "Le premier ensemble de musique de chambre des États-Unis donne son premier concert à Boston, dans le Massachusetts"
-            },
-            "it": {
-              "title": "Primo gruppo di musica da camera nel...",
-              "description": "Il primo gruppo di musica da camera degli Stati Uniti tiene il suo primo concerto a Boston, Massachusetts"
-            },
-            "ru": {
-              "title": "Первый камерный музыкальный коллектив в...",
-              "description": "Первый камерный музыкальный коллектив в США дает свой первый концерт в Бостоне, штат Массачусетс"
-            },
-            "el": {
-              "title": "Το πρώτο μουσικό σύνολο μουσικής δωματίου στην...",
-              "description": "Το πρώτο συγκρότημα μουσικής δωματίου στις ΗΠΑ δίνει την πρώτη του συναυλία στη Βοστώνη της Μασαχουσέτης"
-            }
-          }
-        },
-        "film": {
-          "category": "film",
-          "categoryTitle": "Today in Film & TV",
-          "title": "KROD (now KDBC) TV channel 4...",
-          "year": "1952",
-          "badge": "Cinema & Screen",
-          "description": "KROD (now KDBC) TV channel 4 in El Paso, TX (CBS) begins broadcasting",
-          "clubLink": "cinema-club.html",
-          "clubName": "Cinema Club",
-          "source": "On This Day - Today in Film & TV",
-          "sourceUrl": "https://www.onthisday.com/film-tv/",
-          "i18n": {
-            "en": {
-              "title": "KROD (now KDBC) TV channel 4...",
-              "description": "KROD (now KDBC) TV channel 4 in El Paso, TX (CBS) begins broadcasting"
-            },
-            "fr": {
-              "title": "Chaîne de télévision 4 KROD (maintenant KDBC)...",
-              "description": "La chaîne de télévision 4 KROD (devenue KDBC) à El Paso, au Texas (CBS), commence à émettre"
-            },
-            "it": {
-              "title": "Canale 4 della rete televisiva KROD (ora KDBC)...",
-              "description": "Il canale televisivo 4 KROD (ora KDBC) a El Paso, Texas (CBS) inizia a trasmettere"
-            },
-            "ru": {
-              "title": "Телеканал KROD (ныне KDBC) 4...",
-              "description": "Телеканал KROD (ныне KDBC) 4 в Эль-Пасо, штат Техас (CBS), начинает вещание"
-            },
-            "el": {
-              "title": "Τηλεοπτικό κανάλι KROD (νυν KDBC) 4...",
-              "description": "Το τηλεοπτικό κανάλι KROD (νυν KDBC) 4 στο Ελ Πάσο του Τέξας (CBS) ξεκινά τις εκπομπές του"
+              "description": "(πηγή) Το 2004, εγκαινιάστηκε το Viaduc de Millau (Βιαδούκτο του Μιγιό), το οποίο γεφυρώνει τον ποταμό Ταρν στη Νότια Γαλλία. Η Γέφυρα του Μιγιώ, σχεδιασμένη από τον Σερ Νόρμαν Φόστερ, είναι η μεγαλύτερη καλωδιωτή γέφυρα στον κόσμο."
             }
           }
         }
@@ -364,6 +221,149 @@
     "2026-12-15": {
       "display_date": "December 15, 2026",
       "day": 15,
+      "month": 12,
+      "items": {
+        "celebration": {
+          "category": "celebration",
+          "categoryTitle": "Holiday of the Day",
+          "title": "Bill of Rights Day (United States)\n2nd Amendment Day",
+          "badge": "Celebration",
+          "description": "2nd Amendment Day is a public awareness day observed in Oklahoma, Pennsylvania, and South Carolina in the United States. Its purpose is to promote the view that the Second Amendment to the United States Constitution grants absolute rights to for adult-age Americans to own any type of firearms.",
+          "details": "Bill of Rights Day (United States)\n2nd Amendment Day (South Carolina)",
+          "clubLink": "lets-celebrate.html",
+          "clubName": "Let's Celebrate",
+          "source": "International & Cultural Observances",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Portal:Current_events",
+          "i18n": {
+            "en": {
+              "title": "Bill of Rights Day (United States)\n2nd Amendment Day",
+              "description": "2nd Amendment Day is a public awareness day observed in Oklahoma, Pennsylvania, and South Carolina in the United States. Its purpose is to promote the view that the Second Amendment to the United States Constitution grants absolute rights to for adult-age Americans to own any type of firearms."
+            },
+            "fr": {
+              "title": "Journée de la Déclaration des droits (États-Unis)\nJournée du Deuxième Amendement",
+              "description": "La Journée du Deuxième Amendement est une journée de sensibilisation du public célébrée dans l'Oklahoma, en Pennsylvanie et en Caroline du Sud, aux États-Unis."
+            },
+            "it": {
+              "title": "Giornata della Dichiarazione dei diritti (Stati Uniti)\nGiornata del Secondo Emendamento",
+              "description": "La Giornata del Secondo Emendamento è una giornata di sensibilizzazione pubblica celebrata in Oklahoma, Pennsylvania e Carolina del Sud negli Stati Uniti."
+            },
+            "ru": {
+              "title": "День Билля о правах (США)\nДень Второй поправки",
+              "description": "День Второй поправки — это день повышения осведомленности общественности, который отмечается в штатах Оклахома, Пенсильвания и Южная Каролина в Соединенных Штатах Америки."
+            },
+            "el": {
+              "title": "Ημέρα του Χάρτη των Θεμελιωδών Δικαιωμάτων (Ηνωμένες Πολιτείες)\nΗμέρα της Δεύτερης Τροπολογίας",
+              "description": "Η Ημέρα της Δεύτερης Τροπολογίας είναι μια ημέρα ευαισθητοποίησης του κοινού που εορτάζεται στην Οκλαχόμα, την Πενσυλβάνια και τη Νότια Καρολίνα των Ηνωμένων Πολιτειών."
+            }
+          }
+        },
+        "science": {
+          "category": "science",
+          "categoryTitle": "Today in Science",
+          "title": "Leaning Tower of Pisa",
+          "year": "2001",
+          "badge": "Research & Discovery",
+          "description": "In 2001, the Leaning Tower of Pisa, Italy, was reopened to the public after a $27 million realignment that took over a decade",
+          "clubLink": "keeping-up-with-science.html",
+          "clubName": "Keeping Up with Science",
+          "source": "Today in Science History",
+          "sourceUrl": "https://todayinsci.com/12/12_15.htm",
+          "i18n": {
+            "en": {
+              "title": "Leaning Tower of Pisa",
+              "description": "In 2001, the Leaning Tower of Pisa, Italy, was reopened to the public after a $27 million realignment that took over a decade"
+            },
+            "fr": {
+              "title": "La Tour Penchée de Pise",
+              "description": "En 2001, la tour penchée de Pise, en Italie, a été rouverte au public après un réalignement ayant coûté 27 millions de dollars et duré plus de dix ans."
+            },
+            "it": {
+              "title": "Leaning Tower of Pisa",
+              "description": "Nel 2001, la Torre pendente di Pisa, in Italia, è stata riaperta al pubblico dopo un intervento di riallineamento da 27 milioni di dollari durato oltre un decennio."
+            },
+            "ru": {
+              "title": "Теперь Пизанская башня не упадет",
+              "description": "В 2001 году Пизанская башня в Италии была вновь открыта для посетителей после работ по выравниванию, которые длились более десяти лет и обошлись в 27 миллионов долларов."
+            },
+            "el": {
+              "title": "Πύργος της Πίζας",
+              "description": "Το 2001, ο Πύργος της Πίζας στην Ιταλία άνοιξε ξανά για το κοινό μετά από εργασίες ευθυγράμμισης κόστους 27 εκατομμυρίων δολαρίων, οι οποίες διήρκεσαν πάνω από μια δεκαετία."
+            }
+          }
+        },
+        "music": {
+          "category": "music",
+          "categoryTitle": "Today in Music",
+          "title": "Almaviva",
+          "year": "1815",
+          "badge": "Music History",
+          "description": "Italian composer Gioachino Rossini (24) gets commission from Teatro Argentina to write his opera \"Almaviva\", later known as \"Il barbiere di Siviglia\" (The Barber of Seville)",
+          "clubLink": "karaoke-club.html",
+          "clubName": "Karaoke Club",
+          "source": "On This Day - Today in Music",
+          "sourceUrl": "https://www.onthisday.com/music/",
+          "i18n": {
+            "en": {
+              "title": "Almaviva",
+              "description": "Italian composer Gioachino Rossini (24) gets commission from Teatro Argentina to write his opera \"Almaviva\", later known as \"Il barbiere di Siviglia\" (The Barber of Seville)"
+            },
+            "fr": {
+              "title": "ALMAVIVA",
+              "description": "Le compositeur italien Gioachino Rossini (24 ans) est chargé par le Teatro Argentina d'écrire son opéra « Almaviva », plus tard connu sous le nom de « Il barbiere di Siviglia » (Le Barbier de Séville)."
+            },
+            "it": {
+              "title": "Almaviva",
+              "description": "Il compositore italiano Gioachino Rossini (24 anni) riceve l'incarico dal Teatro Argentina di scrivere l'opera \"Almaviva\", poi nota come \"Il barbiere di Siviglia\""
+            },
+            "ru": {
+              "title": "Almaviva",
+              "description": "Итальянский композитор Джоаккино Россини (24 года) получает заказ от театра «Аргентина» на написание оперы «Альмавива», позже известной как «Севильский цирюльник»."
+            },
+            "el": {
+              "title": "Almaviva",
+              "description": "Ο Ιταλός συνθέτης Τζοακίνο Ροσσίνι (24) αναλαμβάνει την παραγγελία του Θεάτρου Αργεντινά να γράψει την όπερά του «Almaviva», αργότερα γνωστή ως «Il barbiere di Siviglia» (Ο κουρέας της Σεβίλλης)"
+            }
+          }
+        },
+        "film": {
+          "category": "film",
+          "categoryTitle": "Today in Film & TV",
+          "title": "Gone with the Wind",
+          "year": "1939",
+          "badge": "Cinema & Screen",
+          "description": "\"Gone with the Wind\", drama film directed by Victor Fleming and starring Clark Gable and Vivien Leigh, premieres in Atlanta (Best Picture 1940, highest-grossing film of all time unadjusted for inflation)",
+          "clubLink": "cinema-club.html",
+          "clubName": "Cinema Club",
+          "source": "On This Day - Today in Film & TV",
+          "sourceUrl": "https://www.onthisday.com/film-tv/",
+          "i18n": {
+            "en": {
+              "title": "Gone with the Wind",
+              "description": "\"Gone with the Wind\", drama film directed by Victor Fleming and starring Clark Gable and Vivien Leigh, premieres in Atlanta (Best Picture 1940, highest-grossing film of all time unadjusted for inflation)"
+            },
+            "fr": {
+              "title": "Au Gré du Vent",
+              "description": "« Autant en emporte le vent », film dramatique réalisé par Victor Fleming et mettant en vedette Clark Gable et Vivien Leigh, sort en première à Atlanta (meilleur film en 1940, film le plus rentable de tous les temps sans ajustement pour l’inflation)"
+            },
+            "it": {
+              "title": "Via col Vento",
+              "description": "\"Via col vento\", film drammatico diretto da Victor Fleming e interpretato da Clark Gable e Vivien Leigh, viene proiettato per la prima volta ad Atlanta (Miglior film nel 1940, film di maggior incasso di tutti i tempi senza tenere conto dell'inflazione)"
+            },
+            "ru": {
+              "title": "Проблема с телефоном",
+              "description": "В Атланте состоялась премьера драматического фильма «Унесенные ветром» режиссера Виктора Флеминга с Кларком Гейблом и Вивьен Ли в главных ролях (лучший фильм 1940 года, самый кассовый фильм всех времен без учета инфляции)."
+            },
+            "el": {
+              "title": "El viento se llevó",
+              "description": "Πραγματοποιείται στην Ατλάντα η πρεμιέρα της ταινίας «Όσα παίρνει ο άνεμος», ενός δραματικού φιλμ σε σκηνοθεσία Βίκτορ Φλέμινγκ με πρωταγωνιστές τον Κλαρκ Γκέιμπλ και τη Βίβιαν Λι (Καλύτερη Ταινία 1940, ταινία με τις υψηλότερες εισπράξεις όλων των εποχών χωρίς προσαρμογή για τον πληθωρισμό)"
+            }
+          }
+        }
+      }
+    },
+    "2026-12-16": {
+      "display_date": "December 16, 2026",
+      "day": 16,
       "month": 12,
       "items": {
         "celebration": {
@@ -403,34 +403,34 @@
         "science": {
           "category": "science",
           "categoryTitle": "Today in Science",
-          "title": "Leaning Tower of Pisa",
-          "year": "2001",
+          "title": "First paper on true 1306 leg millipede",
+          "year": "1306",
           "badge": "Research & Discovery",
-          "description": "In 2001, the Leaning Tower of Pisa, Italy, was reopened to the public after a $27 million realignment that took over a decade",
+          "description": "(source) In 2021, a paper was published online in Scientific Reports, by Paul E. Marek, et al., reporting the discovery of the first millipede species that lived up to its name. Although called millipedes, meaning 1000 legs, never before had a species been found with truly that many legs.",
           "clubLink": "keeping-up-with-science.html",
           "clubName": "Keeping Up with Science",
           "source": "Today in Science History",
-          "sourceUrl": "https://todayinsci.com/12/12_15.htm",
+          "sourceUrl": "https://todayinsci.com/12/12_16.htm",
           "i18n": {
             "en": {
-              "title": "Leaning Tower of Pisa",
-              "description": "In 2001, the Leaning Tower of Pisa, Italy, was reopened to the public after a $27 million realignment that took over a decade"
+              "title": "First paper on true 1306 leg millipede",
+              "description": "(source) In 2021, a paper was published online in Scientific Reports, by Paul E. Marek, et al., reporting the discovery of the first millipede species that lived up to its name. Although called millipedes, meaning 1000 legs, never before had a species been found with truly that many legs."
             },
             "fr": {
-              "title": "La Tour Penchée de Pise",
-              "description": "En 2001, la tour penchée de Pise, en Italie, a été rouverte au public après un réalignement ayant coûté 27 millions de dollars et duré plus de dix ans."
+              "title": "Premier article sur le véritable mille-pattes à 1 306 pattes",
+              "description": "(source) En 2021, un article a été publié en ligne dans Scientific Reports, par Paul E. Marek et al., faisant état de la découverte de la première espèce de mille-pattes qui portait bien son nom."
             },
             "it": {
-              "title": "Leaning Tower of Pisa",
-              "description": "Nel 2001, la Torre pendente di Pisa, in Italia, è stata riaperta al pubblico dopo un intervento di riallineamento da 27 milioni di dollari durato oltre un decennio."
+              "title": "Primo articolo sul vero millepiedi a 1306 zampe",
+              "description": "(fonte) Nel 2021, Paul E. Marek e altri hanno pubblicato online un articolo su Scientific Reports, in cui riferivano della scoperta della prima specie di millepiedi che fosse all'altezza del suo nome."
             },
             "ru": {
-              "title": "Теперь Пизанская башня не упадет",
-              "description": "В 2001 году Пизанская башня в Италии была вновь открыта для публики после работ по выравниванию, которые длились более десяти лет и обошлись в 27 миллионов долларов."
+              "title": "Первая статья об истинной многоножке с 1306 ногами",
+              "description": "(источник) В 2021 году в журнале Scientific Reports была опубликована статья Пола Э. Марека и соавторов, в которой сообщалось об открытии первого вида многоножек, соответствующего своему названию."
             },
             "el": {
-              "title": "Πύργος της Πίζας",
-              "description": "Το 2001, ο Πύργος της Πίζας στην Ιταλία άνοιξε ξανά για το κοινό μετά από εργασίες ευθυγράμμισης κόστους 27 εκατομμυρίων δολαρίων, οι οποίες διήρκεσαν πάνω από μια δεκαετία."
+              "title": "Πρώτη δημοσίευση για τον πραγματικό χιλιοπόδη με 1.306 πόδια",
+              "description": "(πηγή) Το 2021, δημοσιεύτηκε διαδικτυακά μια εργασία στο περιοδικό Scientific Reports, από τον Paul E. Marek, κ.ά., η οποία αναφερόταν στην ανακάλυψη του πρώτου είδους δίποδου που δικαιολογούσε το όνομά του."
             }
           }
         }
