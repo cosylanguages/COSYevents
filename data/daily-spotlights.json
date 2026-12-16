@@ -1,151 +1,151 @@
 {
-  "updated_at": "2026-12-15T23:57:34.957Z",
-  "display_date": "December 15, 2026",
-  "date": "2026-12-15",
-  "day": 15,
+  "updated_at": "2026-12-16T14:59:13.489Z",
+  "display_date": "December 16, 2026",
+  "date": "2026-12-16",
+  "day": 16,
   "month": 12,
   "items": {
     "celebration": {
       "category": "celebration",
       "categoryTitle": "Holiday of the Day",
-      "title": "Bill of Rights Day (United States)\n2nd Amendment Day",
+      "title": "Day of Reconciliation, formerly celebrated as Day of the Vow by the Afrikaners",
       "badge": "Celebration",
-      "description": "2nd Amendment Day is a public awareness day observed in Oklahoma, Pennsylvania, and South Carolina in the United States. Its purpose is to promote the view that the Second Amendment to the United States Constitution grants absolute rights to for adult-age Americans to own any type of firearms.",
-      "details": "Bill of Rights Day (United States)\n2nd Amendment Day (South Carolina)",
+      "description": "The Day of Reconciliation is a public holiday in South Africa held annually on 16 December. The holiday came into effect in 1995 after the end of apartheid, with the intention of fostering reconciliation and national unity for the country.",
+      "details": "Day of Reconciliation, formerly celebrated as Day of the Vow by the Afrikaners (South Africa)",
       "clubLink": "lets-celebrate.html",
       "clubName": "Let's Celebrate",
       "source": "International & Cultural Observances",
       "sourceUrl": "https://en.wikipedia.org/wiki/Portal:Current_events",
       "i18n": {
         "en": {
-          "title": "Bill of Rights Day (United States)\n2nd Amendment Day",
-          "description": "2nd Amendment Day is a public awareness day observed in Oklahoma, Pennsylvania, and South Carolina in the United States. Its purpose is to promote the view that the Second Amendment to the United States Constitution grants absolute rights to for adult-age Americans to own any type of firearms."
+          "title": "Day of Reconciliation, formerly celebrated as Day of the Vow by the Afrikaners",
+          "description": "The Day of Reconciliation is a public holiday in South Africa held annually on 16 December. The holiday came into effect in 1995 after the end of apartheid, with the intention of fostering reconciliation and national unity for the country."
         },
         "fr": {
-          "title": "Journée de la Déclaration des droits (États-Unis)\nJournée du Deuxième Amendement",
-          "description": "La Journée du Deuxième Amendement est une journée de sensibilisation du public célébrée dans l'Oklahoma, en Pennsylvanie et en Caroline du Sud, aux États-Unis."
+          "title": "Jour de la Réconciliation, autrefois célébré comme le Jour du Vœu par les Afrikaners",
+          "description": "Le Jour de la réconciliation est un jour férié en Afrique du Sud, célébré chaque année le 16 décembre. Ce jour férié a été instauré en 1995, après la fin de l'apartheid, dans le but de promouvoir la réconciliation et l'unité nationale dans le pays."
         },
         "it": {
-          "title": "Giornata della Dichiarazione dei diritti (Stati Uniti)\nGiornata del Secondo Emendamento",
-          "description": "La Giornata del Secondo Emendamento è una giornata di sensibilizzazione pubblica celebrata in Oklahoma, Pennsylvania e Carolina del Sud negli Stati Uniti."
+          "title": "Giorno della riconciliazione, precedentemente celebrato come Giorno del voto dagli afrikaner",
+          "description": "Il Giorno della riconciliazione è una festa nazionale sudafricana che si celebra ogni anno il 16 dicembre. La festività è stata istituita nel 1995, dopo la fine dell'apartheid, con l'intento di promuovere la riconciliazione e l'unità nazionale del Paese."
         },
         "ru": {
-          "title": "День Билля о правах (США)\nДень Второй поправки",
-          "description": "День Второй поправки — это день повышения осведомленности общественности, который отмечается в штатах Оклахома, Пенсильвания и Южная Каролина в Соединенных Штатах Америки."
+          "title": "День примирения, ранее отмечавшийся африканерами как День обета",
+          "description": "День примирения — это государственный праздник в Южной Африке, который ежегодно отмечается 16 декабря. Праздник был учрежден в 1995 году после окончания апартеида с целью содействия примирению и национальному единству в стране."
         },
         "el": {
-          "title": "Ημέρα του Χάρτη των Θεμελιωδών Δικαιωμάτων (Ηνωμένες Πολιτείες)\nΗμέρα της Δεύτερης Τροπολογίας",
-          "description": "Η Ημέρα της Δεύτερης Τροπολογίας είναι μια ημέρα ευαισθητοποίησης του κοινού που εορτάζεται στην Οκλαχόμα, την Πενσυλβάνια και τη Νότια Καρολίνα των Ηνωμένων Πολιτειών."
+          "title": "Ημέρα Συμφιλίωσης, που παλαιότερα εορταζόταν ως Ημέρα του Όρκου από τους Αφρικάνερς",
+          "description": "Η Ημέρα Συμφιλίωσης είναι μια αργία στη Νότια Αφρική που εορτάζεται κάθε χρόνο στις 16 Δεκεμβρίου. Η αργία θεσπίστηκε το 1995 μετά το τέλος του απαρτχάιντ, με σκοπό την προώθηση της συμφιλίωσης και της εθνικής ενότητας στη χώρα."
         }
       }
     },
     "science": {
       "category": "science",
       "categoryTitle": "Today in Science",
-      "title": "Leaning Tower of Pisa",
-      "year": "2001",
+      "title": "First paper on true 1306 leg millipede",
+      "year": "1306",
       "badge": "Research & Discovery",
-      "description": "In 2001, the Leaning Tower of Pisa, Italy, was reopened to the public after a $27 million realignment that took over a decade",
+      "description": "(source) In 2021, a paper was published online in Scientific Reports, by Paul E. Marek, et al., reporting the discovery of the first millipede species that lived up to its name. Although called millipedes, meaning 1000 legs, never before had a species been found with truly that many legs.",
       "clubLink": "keeping-up-with-science.html",
       "clubName": "Keeping Up with Science",
       "source": "Today in Science History",
-      "sourceUrl": "https://todayinsci.com/12/12_15.htm",
+      "sourceUrl": "https://todayinsci.com/12/12_16.htm",
       "i18n": {
         "en": {
-          "title": "Leaning Tower of Pisa",
-          "description": "In 2001, the Leaning Tower of Pisa, Italy, was reopened to the public after a $27 million realignment that took over a decade"
+          "title": "First paper on true 1306 leg millipede",
+          "description": "(source) In 2021, a paper was published online in Scientific Reports, by Paul E. Marek, et al., reporting the discovery of the first millipede species that lived up to its name. Although called millipedes, meaning 1000 legs, never before had a species been found with truly that many legs."
         },
         "fr": {
-          "title": "La Tour Penchée de Pise",
-          "description": "En 2001, la tour penchée de Pise, en Italie, a été rouverte au public après un réalignement ayant coûté 27 millions de dollars et duré plus de dix ans."
+          "title": "Premier article sur le véritable mille-pattes à 1 306 pattes",
+          "description": "(source) En 2021, un article a été publié en ligne dans Scientific Reports, par Paul E. Marek et al., faisant état de la découverte de la première espèce de mille-pattes qui portait bien son nom."
         },
         "it": {
-          "title": "Leaning Tower of Pisa",
-          "description": "Nel 2001, la Torre pendente di Pisa, in Italia, è stata riaperta al pubblico dopo un intervento di riallineamento da 27 milioni di dollari durato oltre un decennio."
+          "title": "Primo articolo sul vero millepiedi a 1306 zampe",
+          "description": "(fonte) Nel 2021, Paul E. Marek e altri hanno pubblicato online un articolo su Scientific Reports, in cui riferivano della scoperta della prima specie di millepiedi che fosse all'altezza del suo nome."
         },
         "ru": {
-          "title": "Теперь Пизанская башня не упадет",
-          "description": "В 2001 году Пизанская башня в Италии была вновь открыта для посетителей после работ по выравниванию, которые длились более десяти лет и обошлись в 27 миллионов долларов."
+          "title": "Первая статья об истинной многоножке с 1306 ногами",
+          "description": "(источник) В 2021 году в журнале Scientific Reports была опубликована статья Пола Э. Марека и соавторов, в которой сообщалось об открытии первого вида многоножек, соответствующего своему названию."
         },
         "el": {
-          "title": "Πύργος της Πίζας",
-          "description": "Το 2001, ο Πύργος της Πίζας στην Ιταλία άνοιξε ξανά για το κοινό μετά από εργασίες ευθυγράμμισης κόστους 27 εκατομμυρίων δολαρίων, οι οποίες διήρκεσαν πάνω από μια δεκαετία."
+          "title": "Πρώτη δημοσίευση για τον πραγματικό χιλιοποδαρόμορφο με 1306 πόδια",
+          "description": "(πηγή) Το 2021, δημοσιεύτηκε διαδικτυακά μια εργασία στο περιοδικό Scientific Reports, από τον Paul E. Marek, κ.ά., η οποία ανέφερε την ανακάλυψη του πρώτου είδους δίποδου που δικαιολογούσε το όνομά του."
         }
       }
     },
     "music": {
       "category": "music",
       "categoryTitle": "Today in Music",
-      "title": "Almaviva",
-      "year": "1815",
+      "title": "Alceste",
+      "year": "1767",
       "badge": "Music History",
-      "description": "Italian composer Gioachino Rossini (24) gets commission from Teatro Argentina to write his opera \"Almaviva\", later known as \"Il barbiere di Siviglia\" (The Barber of Seville)",
+      "description": "Van Ritter von Glucks opera \"Alceste\" premieres",
       "clubLink": "karaoke-club.html",
       "clubName": "Karaoke Club",
       "source": "On This Day - Today in Music",
       "sourceUrl": "https://www.onthisday.com/music/",
       "i18n": {
         "en": {
-          "title": "Almaviva",
-          "description": "Italian composer Gioachino Rossini (24) gets commission from Teatro Argentina to write his opera \"Almaviva\", later known as \"Il barbiere di Siviglia\" (The Barber of Seville)"
+          "title": "Alceste",
+          "description": "Van Ritter von Glucks opera \"Alceste\" premieres"
         },
         "fr": {
-          "title": "ALMAVIVA",
-          "description": "Le compositeur italien Gioachino Rossini (24 ans) est chargé par le Teatro Argentina d'écrire son opéra « Almaviva », plus tard connu sous le nom de « Il barbiere di Siviglia » (Le Barbier de Séville)."
+          "title": "Alceste",
+          "description": "Première de l'opéra « Alceste » de Van Ritter von Gluck"
         },
         "it": {
-          "title": "Almaviva",
-          "description": "Il compositore italiano Gioachino Rossini (24 anni) riceve l'incarico dal Teatro Argentina di scrivere l'opera \"Almaviva\", poi nota come \"Il barbiere di Siviglia\""
+          "title": "Alceste",
+          "description": "Va in scena l'opera \"Alceste\" di Ritter von Gluck"
         },
         "ru": {
-          "title": "Almaviva",
-          "description": "Итальянский композитор Джоаккино Россини (24 года) получает заказ от театра «Аргентина» на написание оперы «Альмавива», позже известной как «Севильский цирюльник»."
+          "title": "Альцеста",
+          "description": "Премьера оперы Кристофа Виллибальда Глюка «Альцеста»"
         },
         "el": {
-          "title": "Almaviva",
-          "description": "Ο Ιταλός συνθέτης Τζοακίνο Ροσσίνι (24) αναλαμβάνει την παραγγελία του Θεάτρου Αργεντινά να γράψει την όπερά του «Almaviva», αργότερα γνωστή ως «Il barbiere di Siviglia» (Ο κουρέας της Σεβίλλης)"
+          "title": "Αλκμήνη",
+          "description": "Πρώτη παράσταση της όπερας «Αλκέστις» του Άντον Γκλουκ"
         }
       }
     },
     "film": {
       "category": "film",
       "categoryTitle": "Today in Film & TV",
-      "title": "Gone with the Wind",
-      "year": "1939",
+      "title": "Charlie Chaplin begins his film career...",
+      "year": "1913",
       "badge": "Cinema & Screen",
-      "description": "\"Gone with the Wind\", drama film directed by Victor Fleming and starring Clark Gable and Vivien Leigh, premieres in Atlanta (Best Picture 1940, highest-grossing film of all time unadjusted for inflation)",
+      "description": "Charlie Chaplin begins his film career at Keystone for $150 a week",
       "clubLink": "cinema-club.html",
       "clubName": "Cinema Club",
       "source": "On This Day - Today in Film & TV",
       "sourceUrl": "https://www.onthisday.com/film-tv/",
       "i18n": {
         "en": {
-          "title": "Gone with the Wind",
-          "description": "\"Gone with the Wind\", drama film directed by Victor Fleming and starring Clark Gable and Vivien Leigh, premieres in Atlanta (Best Picture 1940, highest-grossing film of all time unadjusted for inflation)"
+          "title": "Charlie Chaplin begins his film career...",
+          "description": "Charlie Chaplin begins his film career at Keystone for $150 a week"
         },
         "fr": {
-          "title": "Au Gré du Vent",
-          "description": "« Autant en emporte le vent », film dramatique réalisé par Victor Fleming et mettant en vedette Clark Gable et Vivien Leigh, sort en première à Atlanta (meilleur film en 1940, film le plus rentable de tous les temps sans ajustement pour l’inflation)"
+          "title": "Charlie Chaplin commence sa carrière cinématographique...",
+          "description": "Charlie Chaplin commence sa carrière cinématographique chez Keystone pour 150 $ par semaine"
         },
         "it": {
-          "title": "Via col Vento",
-          "description": "\"Via col vento\", film drammatico diretto da Victor Fleming e interpretato da Clark Gable e Vivien Leigh, viene proiettato per la prima volta ad Atlanta (Miglior film nel 1940, film di maggior incasso di tutti i tempi senza tenere conto dell'inflazione)"
+          "title": "Charlie Chaplin inizia la sua carriera cinematografica...",
+          "description": "Charlie Chaplin inizia la sua carriera cinematografica alla Keystone per 150 dollari a settimana"
         },
         "ru": {
-          "title": "Проблема с телефоном",
-          "description": "В Атланте состоялась премьера драматического фильма «Унесенные ветром» режиссера Виктора Флеминга с Кларком Гейблом и Вивьен Ли в главных ролях (лучший фильм 1940 года, самый кассовый фильм всех времен без учета инфляции)."
+          "title": "Чарли Чаплин начинает свою кинематографическую карьеру...",
+          "description": "Чарли Чаплин начинает свою кинокарьеру в Keystone за 150 долларов в неделю."
         },
         "el": {
-          "title": "El viento se llevó",
-          "description": "Πραγματοποιείται στην Ατλάντα η πρεμιέρα της ταινίας «Όσα παίρνει ο άνεμος», ενός δραματικού φιλμ σε σκηνοθεσία Βίκτορ Φλέμινγκ με πρωταγωνιστές τον Κλαρκ Γκέιμπλ και τη Βίβιαν Λι (Καλύτερη Ταινία 1940, ταινία με τις υψηλότερες εισπράξεις όλων των εποχών χωρίς προσαρμογή για τον πληθωρισμό)"
+          "title": "Ο Τσάρλι Τσάπλιν ξεκινά την κινηματογραφική του καριέρα...",
+          "description": "Ο Τσάρλι Τσάπλιν ξεκινά την κινηματογραφική του καριέρα στην Keystone με 150 δολάρια την εβδομάδα"
         }
       }
     }
   },
   "days": {
-    "2026-12-14": {
-      "display_date": "December 14, 2026",
-      "day": 14,
+    "2026-12-15": {
+      "display_date": "December 15, 2026",
+      "day": 15,
       "month": 12,
       "items": {
         "celebration": {
@@ -179,81 +179,6 @@
             "el": {
               "title": "Παγκόσμια Ημέρα Καλοσύνης και Πολιτιστικής Ανταλλαγής",
               "description": "Μια παγκόσμια γιορτή αφιερωμένη στην αλληλοκατανόηση, τον διαπολιτισμικό διάλογο και τις κοινές παραδόσεις."
-            }
-          }
-        },
-        "science": {
-          "category": "science",
-          "categoryTitle": "Today in Science",
-          "title": "Millau Viaduct opened",
-          "year": "",
-          "badge": "Research & Discovery",
-          "description": "(source) In 2004, the Viaduc de Millau (Millau Viaduct) was opened, bridging the River Tarn in Southern France. The Millau Viaduct, designed by Sir Norman Foster, is the longest cable-stayed bridge in the world.",
-          "clubLink": "keeping-up-with-science.html",
-          "clubName": "Keeping Up with Science",
-          "source": "Today in Science History",
-          "sourceUrl": "https://todayinsci.com/12/12_14.htm",
-          "i18n": {
-            "en": {
-              "title": "Millau Viaduct opened",
-              "description": "(source) In 2004, the Viaduc de Millau (Millau Viaduct) was opened, bridging the River Tarn in Southern France. The Millau Viaduct, designed by Sir Norman Foster, is the longest cable-stayed bridge in the world."
-            },
-            "fr": {
-              "title": "Ouverture du viaduc de Millau",
-              "description": "(source) En 2004, le viaduc de Millau a été inauguré, enjambant le Tarn dans le sud de la France. Le viaduc de Millau, conçu par Sir Norman Foster, est le plus long pont à haubans au monde."
-            },
-            "it": {
-              "title": "Apertura del Viadotto di Millau",
-              "description": "(fonte) Nel 2004 è stato inaugurato il Viaduc de Millau (Viadotto di Millau), che attraversa il fiume Tarn nella Francia meridionale. Il Viadotto di Millau, progettato da Sir Norman Foster, è il ponte strallato più lungo del mondo."
-            },
-            "ru": {
-              "title": "Открытие виадука Мийо",
-              "description": "(источник) В 2004 году был открыт Виадук Мийо (Millau Viaduct), перекинутый через реку Тарн на юге Франции. Виадук Мийо, спроектированный сэром Норманом Фостером, является самым длинным вантовым мостом в мире."
-            },
-            "el": {
-              "title": "Εγκαινιάστηκε η γέφυρα του Μιγιό",
-              "description": "(πηγή) Το 2004, εγκαινιάστηκε το Viaduc de Millau (Βιαδούκτο του Μιγιό), το οποίο γεφυρώνει τον ποταμό Ταρν στη Νότια Γαλλία. Η Γέφυρα του Μιγιώ, σχεδιασμένη από τον Σερ Νόρμαν Φόστερ, είναι η μεγαλύτερη καλωδιωτή γέφυρα στον κόσμο."
-            }
-          }
-        }
-      }
-    },
-    "2026-12-15": {
-      "display_date": "December 15, 2026",
-      "day": 15,
-      "month": 12,
-      "items": {
-        "celebration": {
-          "category": "celebration",
-          "categoryTitle": "Holiday of the Day",
-          "title": "Bill of Rights Day (United States)\n2nd Amendment Day",
-          "badge": "Celebration",
-          "description": "2nd Amendment Day is a public awareness day observed in Oklahoma, Pennsylvania, and South Carolina in the United States. Its purpose is to promote the view that the Second Amendment to the United States Constitution grants absolute rights to for adult-age Americans to own any type of firearms.",
-          "details": "Bill of Rights Day (United States)\n2nd Amendment Day (South Carolina)",
-          "clubLink": "lets-celebrate.html",
-          "clubName": "Let's Celebrate",
-          "source": "International & Cultural Observances",
-          "sourceUrl": "https://en.wikipedia.org/wiki/Portal:Current_events",
-          "i18n": {
-            "en": {
-              "title": "Bill of Rights Day (United States)\n2nd Amendment Day",
-              "description": "2nd Amendment Day is a public awareness day observed in Oklahoma, Pennsylvania, and South Carolina in the United States. Its purpose is to promote the view that the Second Amendment to the United States Constitution grants absolute rights to for adult-age Americans to own any type of firearms."
-            },
-            "fr": {
-              "title": "Journée de la Déclaration des droits (États-Unis)\nJournée du Deuxième Amendement",
-              "description": "La Journée du Deuxième Amendement est une journée de sensibilisation du public célébrée dans l'Oklahoma, en Pennsylvanie et en Caroline du Sud, aux États-Unis."
-            },
-            "it": {
-              "title": "Giornata della Dichiarazione dei diritti (Stati Uniti)\nGiornata del Secondo Emendamento",
-              "description": "La Giornata del Secondo Emendamento è una giornata di sensibilizzazione pubblica celebrata in Oklahoma, Pennsylvania e Carolina del Sud negli Stati Uniti."
-            },
-            "ru": {
-              "title": "День Билля о правах (США)\nДень Второй поправки",
-              "description": "День Второй поправки — это день повышения осведомленности общественности, который отмечается в штатах Оклахома, Пенсильвания и Южная Каролина в Соединенных Штатах Америки."
-            },
-            "el": {
-              "title": "Ημέρα του Χάρτη των Θεμελιωδών Δικαιωμάτων (Ηνωμένες Πολιτείες)\nΗμέρα της Δεύτερης Τροπολογίας",
-              "description": "Η Ημέρα της Δεύτερης Τροπολογίας είναι μια ημέρα ευαισθητοποίησης του κοινού που εορτάζεται στην Οκλαχόμα, την Πενσυλβάνια και τη Νότια Καρολίνα των Ηνωμένων Πολιτειών."
             }
           }
         },
@@ -275,87 +200,19 @@
             },
             "fr": {
               "title": "La Tour Penchée de Pise",
-              "description": "En 2001, la tour penchée de Pise, en Italie, a été rouverte au public après un réalignement ayant coûté 27 millions de dollars et duré plus de dix ans."
+              "description": "En 2001, la tour penchée de Pise, en Italie, a été rouverte au public après un réalignement de 27 millions de dollars qui a duré plus de dix ans."
             },
             "it": {
               "title": "Leaning Tower of Pisa",
-              "description": "Nel 2001, la Torre pendente di Pisa, in Italia, è stata riaperta al pubblico dopo un intervento di riallineamento da 27 milioni di dollari durato oltre un decennio."
+              "description": "Nel 2001, la Torre pendente di Pisa, in Italia, è stata riaperta al pubblico dopo un intervento di raddrizzamento da 27 milioni di dollari che è durato oltre un decennio."
             },
             "ru": {
               "title": "Теперь Пизанская башня не упадет",
-              "description": "В 2001 году Пизанская башня в Италии была вновь открыта для посетителей после работ по выравниванию, которые длились более десяти лет и обошлись в 27 миллионов долларов."
+              "description": "В 2001 году Пизанская башня в Италии была вновь открыта для посещения после работ по выравниванию, которые длились более десяти лет и обошлись в 27 миллионов долларов."
             },
             "el": {
               "title": "Πύργος της Πίζας",
               "description": "Το 2001, ο Πύργος της Πίζας στην Ιταλία άνοιξε ξανά για το κοινό μετά από εργασίες ευθυγράμμισης κόστους 27 εκατομμυρίων δολαρίων, οι οποίες διήρκεσαν πάνω από μια δεκαετία."
-            }
-          }
-        },
-        "music": {
-          "category": "music",
-          "categoryTitle": "Today in Music",
-          "title": "Almaviva",
-          "year": "1815",
-          "badge": "Music History",
-          "description": "Italian composer Gioachino Rossini (24) gets commission from Teatro Argentina to write his opera \"Almaviva\", later known as \"Il barbiere di Siviglia\" (The Barber of Seville)",
-          "clubLink": "karaoke-club.html",
-          "clubName": "Karaoke Club",
-          "source": "On This Day - Today in Music",
-          "sourceUrl": "https://www.onthisday.com/music/",
-          "i18n": {
-            "en": {
-              "title": "Almaviva",
-              "description": "Italian composer Gioachino Rossini (24) gets commission from Teatro Argentina to write his opera \"Almaviva\", later known as \"Il barbiere di Siviglia\" (The Barber of Seville)"
-            },
-            "fr": {
-              "title": "ALMAVIVA",
-              "description": "Le compositeur italien Gioachino Rossini (24 ans) est chargé par le Teatro Argentina d'écrire son opéra « Almaviva », plus tard connu sous le nom de « Il barbiere di Siviglia » (Le Barbier de Séville)."
-            },
-            "it": {
-              "title": "Almaviva",
-              "description": "Il compositore italiano Gioachino Rossini (24 anni) riceve l'incarico dal Teatro Argentina di scrivere l'opera \"Almaviva\", poi nota come \"Il barbiere di Siviglia\""
-            },
-            "ru": {
-              "title": "Almaviva",
-              "description": "Итальянский композитор Джоаккино Россини (24 года) получает заказ от театра «Аргентина» на написание оперы «Альмавива», позже известной как «Севильский цирюльник»."
-            },
-            "el": {
-              "title": "Almaviva",
-              "description": "Ο Ιταλός συνθέτης Τζοακίνο Ροσσίνι (24) αναλαμβάνει την παραγγελία του Θεάτρου Αργεντινά να γράψει την όπερά του «Almaviva», αργότερα γνωστή ως «Il barbiere di Siviglia» (Ο κουρέας της Σεβίλλης)"
-            }
-          }
-        },
-        "film": {
-          "category": "film",
-          "categoryTitle": "Today in Film & TV",
-          "title": "Gone with the Wind",
-          "year": "1939",
-          "badge": "Cinema & Screen",
-          "description": "\"Gone with the Wind\", drama film directed by Victor Fleming and starring Clark Gable and Vivien Leigh, premieres in Atlanta (Best Picture 1940, highest-grossing film of all time unadjusted for inflation)",
-          "clubLink": "cinema-club.html",
-          "clubName": "Cinema Club",
-          "source": "On This Day - Today in Film & TV",
-          "sourceUrl": "https://www.onthisday.com/film-tv/",
-          "i18n": {
-            "en": {
-              "title": "Gone with the Wind",
-              "description": "\"Gone with the Wind\", drama film directed by Victor Fleming and starring Clark Gable and Vivien Leigh, premieres in Atlanta (Best Picture 1940, highest-grossing film of all time unadjusted for inflation)"
-            },
-            "fr": {
-              "title": "Au Gré du Vent",
-              "description": "« Autant en emporte le vent », film dramatique réalisé par Victor Fleming et mettant en vedette Clark Gable et Vivien Leigh, sort en première à Atlanta (meilleur film en 1940, film le plus rentable de tous les temps sans ajustement pour l’inflation)"
-            },
-            "it": {
-              "title": "Via col Vento",
-              "description": "\"Via col vento\", film drammatico diretto da Victor Fleming e interpretato da Clark Gable e Vivien Leigh, viene proiettato per la prima volta ad Atlanta (Miglior film nel 1940, film di maggior incasso di tutti i tempi senza tenere conto dell'inflazione)"
-            },
-            "ru": {
-              "title": "Проблема с телефоном",
-              "description": "В Атланте состоялась премьера драматического фильма «Унесенные ветром» режиссера Виктора Флеминга с Кларком Гейблом и Вивьен Ли в главных ролях (лучший фильм 1940 года, самый кассовый фильм всех времен без учета инфляции)."
-            },
-            "el": {
-              "title": "El viento se llevó",
-              "description": "Πραγματοποιείται στην Ατλάντα η πρεμιέρα της ταινίας «Όσα παίρνει ο άνεμος», ενός δραματικού φιλμ σε σκηνοθεσία Βίκτορ Φλέμινγκ με πρωταγωνιστές τον Κλαρκ Γκέιμπλ και τη Βίβιαν Λι (Καλύτερη Ταινία 1940, ταινία με τις υψηλότερες εισπράξεις όλων των εποχών χωρίς προσαρμογή για τον πληθωρισμό)"
             }
           }
         }
@@ -369,34 +226,34 @@
         "celebration": {
           "category": "celebration",
           "categoryTitle": "Holiday of the Day",
-          "title": "World Kindness & Cultural Exchange Day",
+          "title": "Day of Reconciliation, formerly celebrated as Day of the Vow by the Afrikaners",
           "badge": "Celebration",
-          "description": "A global occasion celebrating unity, cross-cultural appreciation, and community traditions around the world.",
-          "details": "International Day of Global Friendship & Cultural Understanding",
+          "description": "The Day of Reconciliation is a public holiday in South Africa held annually on 16 December. The holiday came into effect in 1995 after the end of apartheid, with the intention of fostering reconciliation and national unity for the country.",
+          "details": "Day of Reconciliation, formerly celebrated as Day of the Vow by the Afrikaners (South Africa)",
           "clubLink": "lets-celebrate.html",
           "clubName": "Let's Celebrate",
-          "source": "Global Traditions & Festivals",
-          "sourceUrl": "https://cosylanguages.github.io/COSYevents/lets-celebrate.html",
+          "source": "International & Cultural Observances",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Portal:Current_events",
           "i18n": {
             "en": {
-              "title": "World Kindness & Cultural Exchange Day",
-              "description": "A global occasion celebrating unity, cross-cultural appreciation, and community traditions around the world."
+              "title": "Day of Reconciliation, formerly celebrated as Day of the Vow by the Afrikaners",
+              "description": "The Day of Reconciliation is a public holiday in South Africa held annually on 16 December. The holiday came into effect in 1995 after the end of apartheid, with the intention of fostering reconciliation and national unity for the country."
             },
             "fr": {
-              "title": "Journée mondiale de la bienveillance et des échanges culturels",
-              "description": "Une célébration planétaire dédiée à l’amitié, au dialogue interculturel et à la découverte des traditions de chaque pays."
+              "title": "Jour de la Réconciliation, autrefois célébré comme le Jour du Vœu par les Afrikaners",
+              "description": "Le Jour de la réconciliation est un jour férié en Afrique du Sud, célébré chaque année le 16 décembre. Ce jour férié a été instauré en 1995, après la fin de l'apartheid, dans le but de promouvoir la réconciliation et l'unité nationale dans le pays."
             },
             "it": {
-              "title": "Giornata mondiale della gentilezza e dello scambio culturale",
-              "description": "Un momento globale per celebrare l’amicizia tra i popoli, il dialogo interculturale e le tradizioni della comunità."
+              "title": "Giorno della riconciliazione, precedentemente celebrato come Giorno del voto dagli afrikaner",
+              "description": "Il Giorno della riconciliazione è una festa nazionale sudafricana che si celebra ogni anno il 16 dicembre. La festività è stata istituita nel 1995, dopo la fine dell'apartheid, con l'intento di promuovere la riconciliazione e l'unità nazionale del Paese."
             },
             "ru": {
-              "title": "Всемирный день доброты и культурного обмена",
-              "description": "Праздник взаимопонимания, межкультурного общения и уважения к традициям разных народов мира."
+              "title": "День примирения, ранее отмечавшийся африканерами как День обета",
+              "description": "День примирения — это государственный праздник в Южной Африке, который ежегодно отмечается 16 декабря. Праздник был учрежден в 1995 году после окончания апартеида с целью содействия примирению и национальному единству в стране."
             },
             "el": {
-              "title": "Παγκόσμια Ημέρα Καλοσύνης και Πολιτιστικής Ανταλλαγής",
-              "description": "Μια παγκόσμια γιορτή αφιερωμένη στην αλληλοκατανόηση, τον διαπολιτισμικό διάλογο και τις κοινές παραδόσεις."
+              "title": "Ημέρα Συμφιλίωσης, που παλαιότερα εορταζόταν ως Ημέρα του Όρκου από τους Αφρικάνερς",
+              "description": "Η Ημέρα Συμφιλίωσης είναι μια αργία στη Νότια Αφρική που εορτάζεται κάθε χρόνο στις 16 Δεκεμβρίου. Η αργία θεσπίστηκε το 1995 μετά το τέλος του απαρτχάιντ, με σκοπό την προώθηση της συμφιλίωσης και της εθνικής ενότητας στη χώρα."
             }
           }
         },
@@ -429,8 +286,151 @@
               "description": "(источник) В 2021 году в журнале Scientific Reports была опубликована статья Пола Э. Марека и соавторов, в которой сообщалось об открытии первого вида многоножек, соответствующего своему названию."
             },
             "el": {
-              "title": "Πρώτη δημοσίευση για τον πραγματικό χιλιοπόδη με 1.306 πόδια",
-              "description": "(πηγή) Το 2021, δημοσιεύτηκε διαδικτυακά μια εργασία στο περιοδικό Scientific Reports, από τον Paul E. Marek, κ.ά., η οποία αναφερόταν στην ανακάλυψη του πρώτου είδους δίποδου που δικαιολογούσε το όνομά του."
+              "title": "Πρώτη δημοσίευση για τον πραγματικό χιλιοποδαρόμορφο με 1306 πόδια",
+              "description": "(πηγή) Το 2021, δημοσιεύτηκε διαδικτυακά μια εργασία στο περιοδικό Scientific Reports, από τον Paul E. Marek, κ.ά., η οποία ανέφερε την ανακάλυψη του πρώτου είδους δίποδου που δικαιολογούσε το όνομά του."
+            }
+          }
+        },
+        "music": {
+          "category": "music",
+          "categoryTitle": "Today in Music",
+          "title": "Alceste",
+          "year": "1767",
+          "badge": "Music History",
+          "description": "Van Ritter von Glucks opera \"Alceste\" premieres",
+          "clubLink": "karaoke-club.html",
+          "clubName": "Karaoke Club",
+          "source": "On This Day - Today in Music",
+          "sourceUrl": "https://www.onthisday.com/music/",
+          "i18n": {
+            "en": {
+              "title": "Alceste",
+              "description": "Van Ritter von Glucks opera \"Alceste\" premieres"
+            },
+            "fr": {
+              "title": "Alceste",
+              "description": "Première de l'opéra « Alceste » de Van Ritter von Gluck"
+            },
+            "it": {
+              "title": "Alceste",
+              "description": "Va in scena l'opera \"Alceste\" di Ritter von Gluck"
+            },
+            "ru": {
+              "title": "Альцеста",
+              "description": "Премьера оперы Кристофа Виллибальда Глюка «Альцеста»"
+            },
+            "el": {
+              "title": "Αλκμήνη",
+              "description": "Πρώτη παράσταση της όπερας «Αλκέστις» του Άντον Γκλουκ"
+            }
+          }
+        },
+        "film": {
+          "category": "film",
+          "categoryTitle": "Today in Film & TV",
+          "title": "Charlie Chaplin begins his film career...",
+          "year": "1913",
+          "badge": "Cinema & Screen",
+          "description": "Charlie Chaplin begins his film career at Keystone for $150 a week",
+          "clubLink": "cinema-club.html",
+          "clubName": "Cinema Club",
+          "source": "On This Day - Today in Film & TV",
+          "sourceUrl": "https://www.onthisday.com/film-tv/",
+          "i18n": {
+            "en": {
+              "title": "Charlie Chaplin begins his film career...",
+              "description": "Charlie Chaplin begins his film career at Keystone for $150 a week"
+            },
+            "fr": {
+              "title": "Charlie Chaplin commence sa carrière cinématographique...",
+              "description": "Charlie Chaplin commence sa carrière cinématographique chez Keystone pour 150 $ par semaine"
+            },
+            "it": {
+              "title": "Charlie Chaplin inizia la sua carriera cinematografica...",
+              "description": "Charlie Chaplin inizia la sua carriera cinematografica alla Keystone per 150 dollari a settimana"
+            },
+            "ru": {
+              "title": "Чарли Чаплин начинает свою кинематографическую карьеру...",
+              "description": "Чарли Чаплин начинает свою кинокарьеру в Keystone за 150 долларов в неделю."
+            },
+            "el": {
+              "title": "Ο Τσάρλι Τσάπλιν ξεκινά την κινηματογραφική του καριέρα...",
+              "description": "Ο Τσάρλι Τσάπλιν ξεκινά την κινηματογραφική του καριέρα στην Keystone με 150 δολάρια την εβδομάδα"
+            }
+          }
+        }
+      }
+    },
+    "2026-12-17": {
+      "display_date": "December 17, 2026",
+      "day": 17,
+      "month": 12,
+      "items": {
+        "celebration": {
+          "category": "celebration",
+          "categoryTitle": "Holiday of the Day",
+          "title": "World Kindness & Cultural Exchange Day",
+          "badge": "Celebration",
+          "description": "A global occasion celebrating unity, cross-cultural appreciation, and community traditions around the world.",
+          "details": "International Day of Global Friendship & Cultural Understanding",
+          "clubLink": "lets-celebrate.html",
+          "clubName": "Let's Celebrate",
+          "source": "Global Traditions & Festivals",
+          "sourceUrl": "https://cosylanguages.github.io/COSYevents/lets-celebrate.html",
+          "i18n": {
+            "en": {
+              "title": "World Kindness & Cultural Exchange Day",
+              "description": "A global occasion celebrating unity, cross-cultural appreciation, and community traditions around the world."
+            },
+            "fr": {
+              "title": "Journée mondiale de la bienveillance et des échanges culturels",
+              "description": "Une célébration planétaire dédiée à l’amitié, au dialogue interculturel et à la découverte des traditions de chaque pays."
+            },
+            "it": {
+              "title": "Giornata mondiale della gentilezza e dello scambio culturale",
+              "description": "Un momento globale per celebrare l’amicizia tra i popoli, il dialogo interculturale e le tradizioni della comunità."
+            },
+            "ru": {
+              "title": "Всемирный день доброты и культурного обмена",
+              "description": "Праздник взаимопонимания, межкультурного общения и уважения к традициям разных народов мира."
+            },
+            "el": {
+              "title": "Παγκόσμια Ημέρα Καλοσύνης και Πολιτιστικής Ανταλλαγής",
+              "description": "Μια παγκόσμια γιορτή αφιερωμένη στην αλληλοκατανόηση, τον διαπολιτισμικό διάλογο και τις κοινές παραδόσεις."
+            }
+          }
+        },
+        "science": {
+          "category": "science",
+          "categoryTitle": "Today in Science",
+          "title": "Land rocket vehicle",
+          "year": "1979",
+          "badge": "Research & Discovery",
+          "description": "In 1979, the first rocket automobile vehicle claimed to break the sound barrier on land was driven by stunt driver Stan Barrett who reached 739.7 mph (faster than the speed of sound) on a 3-mile test-strip at Rogers Lake, Edwards Air Force Base, California. His 3-wheel vehicle had a 48,000 h.p.",
+          "clubLink": "keeping-up-with-science.html",
+          "clubName": "Keeping Up with Science",
+          "source": "Today in Science History",
+          "sourceUrl": "https://todayinsci.com/12/12_17.htm",
+          "i18n": {
+            "en": {
+              "title": "Land rocket vehicle",
+              "description": "In 1979, the first rocket automobile vehicle claimed to break the sound barrier on land was driven by stunt driver Stan Barrett who reached 739.7 mph (faster than the speed of sound) on a 3-mile test-strip at Rogers Lake, Edwards Air Force Base, California. His 3-wheel vehicle had a 48,000 h.p."
+            },
+            "fr": {
+              "title": "Véhicule terrestre à propulsion-fusée",
+              "description": "En 1979, le premier véhicule automobile à propulsion par fusée ayant prétendu franchir le mur du son sur terre a été conduit par le pilote cascadeur Stan Barrett, qui a atteint 1 190 km/h (soit une vitesse supérieure à celle du son) sur une piste d'essai de 4,8 km au lac Rogers, sur la base…"
+            },
+            "it": {
+              "title": "Razzo spaziale",
+              "description": "Nel 1979, il primo veicolo automobilistico a razzo che si affermò per aver superato la barriera del suono su terra fu guidato dal pilota acrobatico Stan Barrett, che raggiunse i 739,7 mph (più veloce della velocità del suono) su una pista di prova di 3 miglia presso il lago Rogers, nella base…"
+            },
+            "ru": {
+              "title": "Наземный ракетный аппарат",
+              "description": "В 1979 году первый ракетный автомобиль, который, как утверждалось, преодолел звуковой барьер на суше, управлялся каскадером Стэном Барреттом, который достиг скорости 739,7 миль в час (превышающей скорость звука) на 3-мильной испытательной трассе на озере Роджерс, база ВВС Эдвардс, Калифорния."
+            },
+            "el": {
+              "title": "Επίγειο όχημα με προωθητικό σύστημα",
+              "description": "Το 1979, το πρώτο όχημα με κινητήρα πυραύλου που ισχυρίστηκε ότι έσπασε το φράγμα του ήχου στο έδαφος οδηγούνταν από τον οδηγό ακροβατικών Σταν Μπάρετ, ο οποίος έφτασε τα 739,7 μίλια/ώρα (ταχύτερα από την ταχύτητα του ήχου) σε μια διαδρομή δοκιμών 3 μιλίων στη λίμνη Ρότζερς, στη Βάση της Πολεμικής…"
             }
           }
         }
