@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-17T10:42:26.974Z",
-  "display_date": "December 17, 2026",
-  "date": "2026-12-17",
-  "day": 17,
+  "updated_at": "2026-12-18T10:12:53.039Z",
+  "display_date": "December 18, 2026",
+  "date": "2026-12-18",
+  "day": 18,
   "month": 12,
   "items": {
     "celebration": {
@@ -42,182 +42,107 @@
     "science": {
       "category": "science",
       "categoryTitle": "Today in Science",
-      "title": "Land rocket vehicle",
-      "year": "1979",
+      "title": "Tokyo Bay tunnel",
+      "year": "",
       "badge": "Research & Discovery",
-      "description": "In 1979, the first rocket automobile vehicle claimed to break the sound barrier on land was driven by stunt driver Stan Barrett who reached 739.7 mph (faster than the speed of sound) on a 3-mile test-strip at Rogers Lake, Edwards Air Force Base, California. His 3-wheel vehicle had a 48,000 h.p.",
+      "description": "Umi-hotaru(source) In 1997, the 15-kilometer (9.3-mile) toll expressway, Tokyo Bay Aqualine bridge and tunnel that spans the narrowest gap of Tokyo Bay, opened to traffic after 31 years of studies. It connects the cities of Kawasaki and Kisarazu.",
       "clubLink": "keeping-up-with-science.html",
       "clubName": "Keeping Up with Science",
       "source": "Today in Science History",
-      "sourceUrl": "https://todayinsci.com/12/12_17.htm",
+      "sourceUrl": "https://todayinsci.com/12/12_18.htm",
       "i18n": {
         "en": {
-          "title": "Land rocket vehicle",
-          "description": "In 1979, the first rocket automobile vehicle claimed to break the sound barrier on land was driven by stunt driver Stan Barrett who reached 739.7 mph (faster than the speed of sound) on a 3-mile test-strip at Rogers Lake, Edwards Air Force Base, California. His 3-wheel vehicle had a 48,000 h.p."
+          "title": "Tokyo Bay tunnel",
+          "description": "Umi-hotaru(source) In 1997, the 15-kilometer (9.3-mile) toll expressway, Tokyo Bay Aqualine bridge and tunnel that spans the narrowest gap of Tokyo Bay, opened to traffic after 31 years of studies. It connects the cities of Kawasaki and Kisarazu."
         },
         "fr": {
-          "title": "Véhicule terrestre à propulsion-fusée",
-          "description": "En 1979, le premier véhicule automobile à propulsion par fusée ayant prétendu franchir le mur du son sur terre a été conduit par le cascadeur Stan Barrett, qui a atteint 1 190 km/h (soit une vitesse supérieure à celle du son) sur une piste d'essai de 4,8 km au lac Rogers, sur la base aérienne…"
+          "title": "Tunnel de la baie de Tokyo",
+          "description": "Umi-hotaru (source) En 1997, l’autoroute à péage de 15 kilomètres (9,3 miles), le pont et le tunnel Tokyo Bay Aqualine, qui enjambent le passage le plus étroit de la baie de Tokyo, ont été ouverts à la circulation après 31 ans d’études. Elle relie les villes de Kawasaki et de Kisarazu."
         },
         "it": {
-          "title": "Razzo spaziale",
-          "description": "Nel 1979, il primo veicolo automobilistico a razzo che si affermò per aver superato la barriera del suono su terra fu guidato dal pilota acrobatico Stan Barrett, che raggiunse i 739,7 mph (una velocità superiore a quella del suono) su una pista di prova di 3 miglia presso il lago Rogers, nella base…"
+          "title": "Tunnel della baia di Tokyo",
+          "description": "Umi-hotaru (fonte) Nel 1997, dopo 31 anni di studi, è stata aperta al traffico l'autostrada a pedaggio di 15 chilometri (9,3 miglia), il ponte e il tunnel Tokyo Bay Aqualine, che attraversano il punto più stretto della baia di Tokyo. Collega le città di Kawasaki e Kisarazu."
         },
         "ru": {
-          "title": "Наземный ракетный аппарат",
-          "description": "В 1979 году первый ракетный автомобиль, который, как утверждалось, преодолел звуковой барьер на суше, управлялся каскадером Стэном Барреттом, который достиг скорости 739,7 миль/ч (превышающей скорость звука) на 3-мильной испытательной трассе на озере Роджерс, база ВВС Эдвардс, Калифорния."
+          "title": "Туннель в Токийском заливе",
+          "description": "Уми-хотару (источник) В 1997 году после 31 года исследований для движения был открыт 15-километровый (9,3-мильный) платный скоростной автобан, мост и туннель «Токийский залив Аквалайн», который пересекает самое узкое место Токийского залива. Она соединяет города Кавасаки и Кисарадзу."
         },
         "el": {
-          "title": "Επίγειο όχημα με προωθητήρα",
-          "description": "Το 1979, το πρώτο όχημα με κινητήρα πυραύλου που ισχυρίστηκε ότι ξεπέρασε το φράγμα του ήχου στο έδαφος οδηγήθηκε από τον οδηγό ακροβατικών Σταν Μπάρετ, ο οποίος έφτασε τα 739,7 μίλια/ώρα (ταχύτερα από την ταχύτητα του ήχου) σε μια διαδρομή δοκιμών 3 μιλίων στη λίμνη Ρότζερς, στη Βάση της Πολεμικής…"
+          "title": "Σήραγγα του κόλπου του Τόκιο",
+          "description": "Umi-hotaru (πηγή) Το 1997, ο αυτοκινητόδρομος διοδίων μήκους 15 χιλιομέτρων (9,3 μιλίων), η γέφυρα και η σήραγγα Tokyo Bay Aqualine, που εκτείνονται στο στενότερο σημείο του κόλπου του Τόκιο, άνοιξαν για την κυκλοφορία μετά από 31 χρόνια μελετών. Συνδέει τις πόλεις Καβασάκι και Κισαράζου."
         }
       }
     },
     "music": {
       "category": "music",
       "categoryTitle": "Today in Music",
-      "title": "Unfinished Symphony",
-      "year": "1865",
+      "title": "Anton Bruckner's Symphony No. 8 premieres...",
+      "year": "1892",
       "badge": "Music History",
-      "description": "Franz Schubert's Symphony No. 8, \"Unfinished Symphony\", premieres in Vienna with Johann von Herbeck conducting",
+      "description": "Anton Bruckner's Symphony No. 8 premieres at the Vienna Musikverein, with Hans Richter leading the Vienna Philharmonic",
       "clubLink": "karaoke-club.html",
       "clubName": "Karaoke Club",
       "source": "On This Day - Today in Music",
       "sourceUrl": "https://www.onthisday.com/music/",
       "i18n": {
         "en": {
-          "title": "Unfinished Symphony",
-          "description": "Franz Schubert's Symphony No. 8, \"Unfinished Symphony\", premieres in Vienna with Johann von Herbeck conducting"
+          "title": "Anton Bruckner's Symphony No. 8 premieres...",
+          "description": "Anton Bruckner's Symphony No. 8 premieres at the Vienna Musikverein, with Hans Richter leading the Vienna Philharmonic"
         },
         "fr": {
-          "title": "Symphonie inachevée",
-          "description": "La Symphonie nº 8 de Franz Schubert, « Symphonie inachevée », est créée à Vienne sous la direction de Johann von Herbeck."
+          "title": "Créations de la Symphonie nº 8 d'Anton Bruckner...",
+          "description": "La Symphonie nº 8 d'Anton Bruckner est créée au Musikverein de Vienne, sous la direction de Hans Richter à la tête de l'Orchestre philharmonique de Vienne."
         },
         "it": {
-          "title": "Sinfonia Incompiuta",
-          "description": "La Sinfonia n. 8 di Franz Schubert, \"Sinfonia incompiuta\", viene eseguita per la prima volta a Vienna sotto la direzione di Johann von Herbeck"
+          "title": "La Sinfonia n. 8 di Anton Bruckner viene eseguita per la prima volta...",
+          "description": "Prima esecuzione della Sinfonia n. 8 di Anton Bruckner al Musikverein di Vienna, con Hans Richter alla guida dell'Orchestra Filarmonica di Vienna"
         },
         "ru": {
-          "title": "Неоконченная симфония",
-          "description": "В Вене под управлением Иоганна фон Хербека состоялась премьера Симфонии № 8 Франца Шуберта «Незаконченная симфония»."
+          "title": "Премьеры Симфонии № 8 Антона Брукнера...",
+          "description": "Премьера Симфонии № 8 Антона Брукнера в Венском музыкальном обществе под управлением Ханса Рихтера и в исполнении Венского филармонического оркестра"
         },
         "el": {
-          "title": "Ημιτελής Συμφωνία",
-          "description": "Η Συμφωνία Αρ. 8 του Φραντς Σούμπερτ, «Ημιτελής Συμφωνία», παρουσιάζεται για πρώτη φορά στη Βιέννη με μαέστρο τον Γιόχαν φον Χέρμπεκ"
+          "title": "Πρώτη εκτέλεση της Συμφωνίας Αρ. 8 του Άντον Μπρούκνερ...",
+          "description": "Πρώτη εκτέλεση της Συμφωνίας Αρ. 8 του Άντον Μπρούκνερ στο Musikverein της Βιέννης, με τον Χανς Ρίχτερ να διευθύνει τη Φιλαρμονική της Βιέννης"
         }
       }
     },
     "film": {
       "category": "film",
       "categoryTitle": "Today in Film & TV",
-      "title": "Der Erdgeist",
-      "year": "1902",
+      "title": "WDSU TV channel 6 in New...",
+      "year": "1948",
       "badge": "Cinema & Screen",
-      "description": "Frank Wedekind's play \"Der Erdgeist\" (Earth Spirit) premieres in Berlin",
+      "description": "WDSU TV channel 6 in New Orleans, LA (NBC) begins broadcasting",
       "clubLink": "cinema-club.html",
       "clubName": "Cinema Club",
       "source": "On This Day - Today in Film & TV",
       "sourceUrl": "https://www.onthisday.com/film-tv/",
       "i18n": {
         "en": {
-          "title": "Der Erdgeist",
-          "description": "Frank Wedekind's play \"Der Erdgeist\" (Earth Spirit) premieres in Berlin"
+          "title": "WDSU TV channel 6 in New...",
+          "description": "WDSU TV channel 6 in New Orleans, LA (NBC) begins broadcasting"
         },
         "fr": {
-          "title": "Der Erdgeist",
-          "description": "La pièce de Frank Wedekind « Der Erdgeist » (L'Esprit de la terre) est créée à Berlin"
+          "title": "Chaîne de télévision WDSU 6 à New...",
+          "description": "La chaîne de télévision WDSU 6 à La Nouvelle-Orléans, en Louisiane (NBC), commence à émettre"
         },
         "it": {
-          "title": "Der Erdgeist",
-          "description": "A Berlino va in scena per la prima volta l'opera teatrale di Frank Wedekind \"Der Erdgeist\" (Lo spirito della terra)"
+          "title": "Canale 6 di WDSU TV a New...",
+          "description": "Il canale televisivo WDSU 6 a New Orleans, LA (NBC) inizia le trasmissioni"
         },
         "ru": {
-          "title": "«Дух земли»",
-          "description": "В Берлине состоялась премьера пьесы Франка Ведекинда «Der Erdgeist» («Дух земли»)"
+          "title": "Телеканал WDSU 6 в Новом...",
+          "description": "Начало вещания телеканала WDSU TV channel 6 в Новом Орлеане, штат Луизиана (NBC)"
         },
         "el": {
-          "title": "Der Erdgeist",
-          "description": "Πρεμιέρα του θεατρικού έργου του Φρανκ Βέντεκιντ «Der Erdgeist» (Το πνεύμα της γης) στο Βερολίνο"
+          "title": "Τηλεοπτικό κανάλι WDSU 6 στη Νέα...",
+          "description": "Το τηλεοπτικό κανάλι WDSU 6 στη Νέα Ορλεάνη της Λουιζιάνα (NBC) ξεκινά τις εκπομπές του"
         }
       }
     }
   },
   "days": {
-    "2026-12-16": {
-      "display_date": "December 16, 2026",
-      "day": 16,
-      "month": 12,
-      "items": {
-        "celebration": {
-          "category": "celebration",
-          "categoryTitle": "Holiday of the Day",
-          "title": "World Kindness & Cultural Exchange Day",
-          "badge": "Celebration",
-          "description": "A global occasion celebrating unity, cross-cultural appreciation, and community traditions around the world.",
-          "details": "International Day of Global Friendship & Cultural Understanding",
-          "clubLink": "lets-celebrate.html",
-          "clubName": "Let's Celebrate",
-          "source": "Global Traditions & Festivals",
-          "sourceUrl": "https://cosylanguages.github.io/COSYevents/lets-celebrate.html",
-          "i18n": {
-            "en": {
-              "title": "World Kindness & Cultural Exchange Day",
-              "description": "A global occasion celebrating unity, cross-cultural appreciation, and community traditions around the world."
-            },
-            "fr": {
-              "title": "Journée mondiale de la bienveillance et des échanges culturels",
-              "description": "Une célébration planétaire dédiée à l’amitié, au dialogue interculturel et à la découverte des traditions de chaque pays."
-            },
-            "it": {
-              "title": "Giornata mondiale della gentilezza e dello scambio culturale",
-              "description": "Un momento globale per celebrare l’amicizia tra i popoli, il dialogo interculturale e le tradizioni della comunità."
-            },
-            "ru": {
-              "title": "Всемирный день доброты и культурного обмена",
-              "description": "Праздник взаимопонимания, межкультурного общения и уважения к традициям разных народов мира."
-            },
-            "el": {
-              "title": "Παγκόσμια Ημέρα Καλοσύνης και Πολιτιστικής Ανταλλαγής",
-              "description": "Μια παγκόσμια γιορτή αφιερωμένη στην αλληλοκατανόηση, τον διαπολιτισμικό διάλογο και τις κοινές παραδόσεις."
-            }
-          }
-        },
-        "science": {
-          "category": "science",
-          "categoryTitle": "Today in Science",
-          "title": "First paper on true 1306 leg millipede",
-          "year": "1306",
-          "badge": "Research & Discovery",
-          "description": "(source) In 2021, a paper was published online in Scientific Reports, by Paul E. Marek, et al., reporting the discovery of the first millipede species that lived up to its name. Although called millipedes, meaning 1000 legs, never before had a species been found with truly that many legs.",
-          "clubLink": "keeping-up-with-science.html",
-          "clubName": "Keeping Up with Science",
-          "source": "Today in Science History",
-          "sourceUrl": "https://todayinsci.com/12/12_16.htm",
-          "i18n": {
-            "en": {
-              "title": "First paper on true 1306 leg millipede",
-              "description": "(source) In 2021, a paper was published online in Scientific Reports, by Paul E. Marek, et al., reporting the discovery of the first millipede species that lived up to its name. Although called millipedes, meaning 1000 legs, never before had a species been found with truly that many legs."
-            },
-            "fr": {
-              "title": "Premier article sur le véritable mille-pattes à 1 306 pattes",
-              "description": "(source) En 2021, un article a été publié en ligne dans Scientific Reports, par Paul E. Marek et al., faisant état de la découverte de la première espèce de mille-pattes qui portait bien son nom."
-            },
-            "it": {
-              "title": "Primo articolo sul vero millepiedi a 1306 zampe",
-              "description": "(fonte) Nel 2021, Paul E. Marek e altri hanno pubblicato online un articolo su Scientific Reports, in cui riferivano della scoperta della prima specie di millepiedi che fosse all'altezza del suo nome."
-            },
-            "ru": {
-              "title": "Первая статья об истинной многоножке с 1306 ногами",
-              "description": "(источник) В 2021 году в журнале Scientific Reports была опубликована статья Пола Э. Марека и соавторов, в которой сообщалось об открытии первого вида многоножек, соответствующего своему названию."
-            },
-            "el": {
-              "title": "Πρώτη δημοσίευση για τον πραγματικό χιλιοπόδαρα με 1.306 πόδια",
-              "description": "(πηγή) Το 2021, δημοσιεύτηκε διαδικτυακά μια εργασία στο περιοδικό Scientific Reports, από τον Paul E. Marek, κ.ά., στην οποία αναφερόταν η ανακάλυψη του πρώτου είδους δίποδου που δικαιολογούσε το όνομά του."
-            }
-          }
-        }
-      }
-    },
     "2026-12-17": {
       "display_date": "December 17, 2026",
       "day": 17,
@@ -275,7 +200,7 @@
             },
             "fr": {
               "title": "Véhicule terrestre à propulsion-fusée",
-              "description": "En 1979, le premier véhicule automobile à propulsion par fusée ayant prétendu franchir le mur du son sur terre a été conduit par le cascadeur Stan Barrett, qui a atteint 1 190 km/h (soit une vitesse supérieure à celle du son) sur une piste d'essai de 4,8 km au lac Rogers, sur la base aérienne…"
+              "description": "En 1979, le premier véhicule automobile à propulsion par fusée ayant prétendu franchir le mur du son sur terre était conduit par le cascadeur Stan Barrett, qui a atteint 1 190 km/h (soit une vitesse supérieure à celle du son) sur une piste d'essai de 4,8 km au lac Rogers, sur la base aérienne…"
             },
             "it": {
               "title": "Razzo spaziale",
@@ -287,75 +212,7 @@
             },
             "el": {
               "title": "Επίγειο όχημα με προωθητήρα",
-              "description": "Το 1979, το πρώτο όχημα με κινητήρα πυραύλου που ισχυρίστηκε ότι ξεπέρασε το φράγμα του ήχου στο έδαφος οδηγήθηκε από τον οδηγό ακροβατικών Σταν Μπάρετ, ο οποίος έφτασε τα 739,7 μίλια/ώρα (ταχύτερα από την ταχύτητα του ήχου) σε μια διαδρομή δοκιμών 3 μιλίων στη λίμνη Ρότζερς, στη Βάση της Πολεμικής…"
-            }
-          }
-        },
-        "music": {
-          "category": "music",
-          "categoryTitle": "Today in Music",
-          "title": "Unfinished Symphony",
-          "year": "1865",
-          "badge": "Music History",
-          "description": "Franz Schubert's Symphony No. 8, \"Unfinished Symphony\", premieres in Vienna with Johann von Herbeck conducting",
-          "clubLink": "karaoke-club.html",
-          "clubName": "Karaoke Club",
-          "source": "On This Day - Today in Music",
-          "sourceUrl": "https://www.onthisday.com/music/",
-          "i18n": {
-            "en": {
-              "title": "Unfinished Symphony",
-              "description": "Franz Schubert's Symphony No. 8, \"Unfinished Symphony\", premieres in Vienna with Johann von Herbeck conducting"
-            },
-            "fr": {
-              "title": "Symphonie inachevée",
-              "description": "La Symphonie nº 8 de Franz Schubert, « Symphonie inachevée », est créée à Vienne sous la direction de Johann von Herbeck."
-            },
-            "it": {
-              "title": "Sinfonia Incompiuta",
-              "description": "La Sinfonia n. 8 di Franz Schubert, \"Sinfonia incompiuta\", viene eseguita per la prima volta a Vienna sotto la direzione di Johann von Herbeck"
-            },
-            "ru": {
-              "title": "Неоконченная симфония",
-              "description": "В Вене под управлением Иоганна фон Хербека состоялась премьера Симфонии № 8 Франца Шуберта «Незаконченная симфония»."
-            },
-            "el": {
-              "title": "Ημιτελής Συμφωνία",
-              "description": "Η Συμφωνία Αρ. 8 του Φραντς Σούμπερτ, «Ημιτελής Συμφωνία», παρουσιάζεται για πρώτη φορά στη Βιέννη με μαέστρο τον Γιόχαν φον Χέρμπεκ"
-            }
-          }
-        },
-        "film": {
-          "category": "film",
-          "categoryTitle": "Today in Film & TV",
-          "title": "Der Erdgeist",
-          "year": "1902",
-          "badge": "Cinema & Screen",
-          "description": "Frank Wedekind's play \"Der Erdgeist\" (Earth Spirit) premieres in Berlin",
-          "clubLink": "cinema-club.html",
-          "clubName": "Cinema Club",
-          "source": "On This Day - Today in Film & TV",
-          "sourceUrl": "https://www.onthisday.com/film-tv/",
-          "i18n": {
-            "en": {
-              "title": "Der Erdgeist",
-              "description": "Frank Wedekind's play \"Der Erdgeist\" (Earth Spirit) premieres in Berlin"
-            },
-            "fr": {
-              "title": "Der Erdgeist",
-              "description": "La pièce de Frank Wedekind « Der Erdgeist » (L'Esprit de la terre) est créée à Berlin"
-            },
-            "it": {
-              "title": "Der Erdgeist",
-              "description": "A Berlino va in scena per la prima volta l'opera teatrale di Frank Wedekind \"Der Erdgeist\" (Lo spirito della terra)"
-            },
-            "ru": {
-              "title": "«Дух земли»",
-              "description": "В Берлине состоялась премьера пьесы Франка Ведекинда «Der Erdgeist» («Дух земли»)"
-            },
-            "el": {
-              "title": "Der Erdgeist",
-              "description": "Πρεμιέρα του θεατρικού έργου του Φρανκ Βέντεκιντ «Der Erdgeist» (Το πνεύμα της γης) στο Βερολίνο"
+              "description": "Το 1979, το πρώτο όχημα με κινητήρα πυραύλου που ισχυρίστηκε ότι ξεπέρασε το φράγμα του ήχου στο έδαφος οδηγούνταν από τον οδηγό ακροβατικών Σταν Μπάρετ, ο οποίος έφτασε τα 739,7 μίλια/ώρα (ταχύτερα από την ταχύτητα του ήχου) σε μια πίστα δοκιμών 3 μιλίων στη λίμνη Ρότζερς, στη Βάση της Πολεμικής…"
             }
           }
         }
@@ -418,19 +275,162 @@
             },
             "fr": {
               "title": "Tunnel de la baie de Tokyo",
-              "description": "Umi-hotaru (source) En 1997, l'autoroute à péage de 15 kilomètres (9,3 miles), le pont et le tunnel Tokyo Bay Aqualine, qui enjambent le passage le plus étroit de la baie de Tokyo, ont été ouverts à la circulation après 31 ans d'études. Elle relie les villes de Kawasaki et de Kisarazu."
+              "description": "Umi-hotaru (source) En 1997, l’autoroute à péage de 15 kilomètres (9,3 miles), le pont et le tunnel Tokyo Bay Aqualine, qui enjambent le passage le plus étroit de la baie de Tokyo, ont été ouverts à la circulation après 31 ans d’études. Elle relie les villes de Kawasaki et de Kisarazu."
             },
             "it": {
               "title": "Tunnel della baia di Tokyo",
               "description": "Umi-hotaru (fonte) Nel 1997, dopo 31 anni di studi, è stata aperta al traffico l'autostrada a pedaggio di 15 chilometri (9,3 miglia), il ponte e il tunnel Tokyo Bay Aqualine, che attraversano il punto più stretto della baia di Tokyo. Collega le città di Kawasaki e Kisarazu."
             },
             "ru": {
-              "title": "Тоннель в Токийском заливе",
-              "description": "Уми-хотару (источник) В 1997 году после 31 года исследований для движения был открыт 15-километровый (9,3-мильный) платный скоростной автобан, мост и туннель «Аквалайн» через Токийский залив, который пересекает самый узкий участок залива. Она соединяет города Кавасаки и Кисарадзу."
+              "title": "Туннель в Токийском заливе",
+              "description": "Уми-хотару (источник) В 1997 году после 31 года исследований для движения был открыт 15-километровый (9,3-мильный) платный скоростной автобан, мост и туннель «Токийский залив Аквалайн», который пересекает самое узкое место Токийского залива. Она соединяет города Кавасаки и Кисарадзу."
             },
             "el": {
               "title": "Σήραγγα του κόλπου του Τόκιο",
               "description": "Umi-hotaru (πηγή) Το 1997, ο αυτοκινητόδρομος διοδίων μήκους 15 χιλιομέτρων (9,3 μιλίων), η γέφυρα και η σήραγγα Tokyo Bay Aqualine, που εκτείνονται στο στενότερο σημείο του κόλπου του Τόκιο, άνοιξαν για την κυκλοφορία μετά από 31 χρόνια μελετών. Συνδέει τις πόλεις Καβασάκι και Κισαράζου."
+            }
+          }
+        },
+        "music": {
+          "category": "music",
+          "categoryTitle": "Today in Music",
+          "title": "Anton Bruckner's Symphony No. 8 premieres...",
+          "year": "1892",
+          "badge": "Music History",
+          "description": "Anton Bruckner's Symphony No. 8 premieres at the Vienna Musikverein, with Hans Richter leading the Vienna Philharmonic",
+          "clubLink": "karaoke-club.html",
+          "clubName": "Karaoke Club",
+          "source": "On This Day - Today in Music",
+          "sourceUrl": "https://www.onthisday.com/music/",
+          "i18n": {
+            "en": {
+              "title": "Anton Bruckner's Symphony No. 8 premieres...",
+              "description": "Anton Bruckner's Symphony No. 8 premieres at the Vienna Musikverein, with Hans Richter leading the Vienna Philharmonic"
+            },
+            "fr": {
+              "title": "Créations de la Symphonie nº 8 d'Anton Bruckner...",
+              "description": "La Symphonie nº 8 d'Anton Bruckner est créée au Musikverein de Vienne, sous la direction de Hans Richter à la tête de l'Orchestre philharmonique de Vienne."
+            },
+            "it": {
+              "title": "La Sinfonia n. 8 di Anton Bruckner viene eseguita per la prima volta...",
+              "description": "Prima esecuzione della Sinfonia n. 8 di Anton Bruckner al Musikverein di Vienna, con Hans Richter alla guida dell'Orchestra Filarmonica di Vienna"
+            },
+            "ru": {
+              "title": "Премьеры Симфонии № 8 Антона Брукнера...",
+              "description": "Премьера Симфонии № 8 Антона Брукнера в Венском музыкальном обществе под управлением Ханса Рихтера и в исполнении Венского филармонического оркестра"
+            },
+            "el": {
+              "title": "Πρώτη εκτέλεση της Συμφωνίας Αρ. 8 του Άντον Μπρούκνερ...",
+              "description": "Πρώτη εκτέλεση της Συμφωνίας Αρ. 8 του Άντον Μπρούκνερ στο Musikverein της Βιέννης, με τον Χανς Ρίχτερ να διευθύνει τη Φιλαρμονική της Βιέννης"
+            }
+          }
+        },
+        "film": {
+          "category": "film",
+          "categoryTitle": "Today in Film & TV",
+          "title": "WDSU TV channel 6 in New...",
+          "year": "1948",
+          "badge": "Cinema & Screen",
+          "description": "WDSU TV channel 6 in New Orleans, LA (NBC) begins broadcasting",
+          "clubLink": "cinema-club.html",
+          "clubName": "Cinema Club",
+          "source": "On This Day - Today in Film & TV",
+          "sourceUrl": "https://www.onthisday.com/film-tv/",
+          "i18n": {
+            "en": {
+              "title": "WDSU TV channel 6 in New...",
+              "description": "WDSU TV channel 6 in New Orleans, LA (NBC) begins broadcasting"
+            },
+            "fr": {
+              "title": "Chaîne de télévision WDSU 6 à New...",
+              "description": "La chaîne de télévision WDSU 6 à La Nouvelle-Orléans, en Louisiane (NBC), commence à émettre"
+            },
+            "it": {
+              "title": "Canale 6 di WDSU TV a New...",
+              "description": "Il canale televisivo WDSU 6 a New Orleans, LA (NBC) inizia le trasmissioni"
+            },
+            "ru": {
+              "title": "Телеканал WDSU 6 в Новом...",
+              "description": "Начало вещания телеканала WDSU TV channel 6 в Новом Орлеане, штат Луизиана (NBC)"
+            },
+            "el": {
+              "title": "Τηλεοπτικό κανάλι WDSU 6 στη Νέα...",
+              "description": "Το τηλεοπτικό κανάλι WDSU 6 στη Νέα Ορλεάνη της Λουιζιάνα (NBC) ξεκινά τις εκπομπές του"
+            }
+          }
+        }
+      }
+    },
+    "2026-12-19": {
+      "display_date": "December 19, 2026",
+      "day": 19,
+      "month": 12,
+      "items": {
+        "celebration": {
+          "category": "celebration",
+          "categoryTitle": "Holiday of the Day",
+          "title": "World Kindness & Cultural Exchange Day",
+          "badge": "Celebration",
+          "description": "A global occasion celebrating unity, cross-cultural appreciation, and community traditions around the world.",
+          "details": "International Day of Global Friendship & Cultural Understanding",
+          "clubLink": "lets-celebrate.html",
+          "clubName": "Let's Celebrate",
+          "source": "Global Traditions & Festivals",
+          "sourceUrl": "https://cosylanguages.github.io/COSYevents/lets-celebrate.html",
+          "i18n": {
+            "en": {
+              "title": "World Kindness & Cultural Exchange Day",
+              "description": "A global occasion celebrating unity, cross-cultural appreciation, and community traditions around the world."
+            },
+            "fr": {
+              "title": "Journée mondiale de la bienveillance et des échanges culturels",
+              "description": "Une célébration planétaire dédiée à l’amitié, au dialogue interculturel et à la découverte des traditions de chaque pays."
+            },
+            "it": {
+              "title": "Giornata mondiale della gentilezza e dello scambio culturale",
+              "description": "Un momento globale per celebrare l’amicizia tra i popoli, il dialogo interculturale e le tradizioni della comunità."
+            },
+            "ru": {
+              "title": "Всемирный день доброты и культурного обмена",
+              "description": "Праздник взаимопонимания, межкультурного общения и уважения к традициям разных народов мира."
+            },
+            "el": {
+              "title": "Παγκόσμια Ημέρα Καλοσύνης και Πολιτιστικής Ανταλλαγής",
+              "description": "Μια παγκόσμια γιορτή αφιερωμένη στην αλληλοκατανόηση, τον διαπολιτισμικό διάλογο και τις κοινές παραδόσεις."
+            }
+          }
+        },
+        "science": {
+          "category": "science",
+          "categoryTitle": "Today in Science",
+          "title": "Chauvet Cave discovery",
+          "year": "1994",
+          "badge": "Research & Discovery",
+          "description": "In 1994, the Chauvet Cave was discovered in the Ardèche Gorges, of southeastern France. It subsequently revealed one of the biggest scientific discoveries of the 20th Century.",
+          "clubLink": "keeping-up-with-science.html",
+          "clubName": "Keeping Up with Science",
+          "source": "Today in Science History",
+          "sourceUrl": "https://todayinsci.com/12/12_19.htm",
+          "i18n": {
+            "en": {
+              "title": "Chauvet Cave discovery",
+              "description": "In 1994, the Chauvet Cave was discovered in the Ardèche Gorges, of southeastern France. It subsequently revealed one of the biggest scientific discoveries of the 20th Century."
+            },
+            "fr": {
+              "title": "Découverte de la grotte Chauvet",
+              "description": "En 1994, la grotte Chauvet a été découverte dans les gorges de l'Ardèche, dans le sud-est de la France. Elle a ensuite révélé l'une des plus grandes découvertes scientifiques du XXe siècle."
+            },
+            "it": {
+              "title": "Scoperta della Grotta Chauvet",
+              "description": "Nel 1994, la grotta Chauvet fu scoperta nelle gole dell'Ardèche, nel sud-est della Francia. Successivamente, ha portato alla luce una delle più grandi scoperte scientifiche del XX secolo."
+            },
+            "ru": {
+              "title": "Открытие пещеры Шове",
+              "description": "В 1994 году в ущелье Ардеш на юго-востоке Франции была обнаружена пещера Шове. Впоследствии она стала местом одного из величайших научных открытий XX века."
+            },
+            "el": {
+              "title": "Ανακάλυψη του σπηλαίου Σοβέ",
+              "description": "Το 1994, ανακαλύφθηκε το Σπήλαιο Σοβέ στα φαράγγια του ποταμού Αρντές, στη νοτιοανατολική Γαλλία. Στη συνέχεια, αποκαλύφθηκε μία από τις μεγαλύτερες επιστημονικές ανακαλύψεις του 20ού αιώνα."
             }
           }
         }
