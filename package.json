@@ -1,5 +1,6 @@
 {
   "name": "cosyevents",
+  "license": "UNLICENSED",
   "version": "1.0.0",
   "description": "COSYevents Calendar & Event Hub for the COSYlanguages ecosystem",
   "main": "index.html",

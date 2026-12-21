@@ -196,3 +196,7 @@ npm run check-redirects -- --update
 - [COSYplatform](https://cosylanguages.github.io/COSYplatform/) — Speaking-club sessions and structured lessons.
 - [COSYtools](https://cosylanguages.github.io/COSYtools/) — Offline reference engines.
 - [COSYgames](https://cosylanguages.github.io/COSYgames/) — Interactive language-learning games.
+
+## License
+
+Copyright (c) 2026 COSY Languages. All rights reserved. This repository is public so that it can be read and used online; it is not open source. See `LICENSE`.
