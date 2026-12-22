@@ -83,7 +83,7 @@
   },
   "devDependencies": {
     "@playwright/test": "^1.65.2",
-    "@supabase/supabase-js": "^2.120.0",
+    "@supabase/supabase-js": "^2.120.1",
     "ajv": "^8.20.0",
     "cheerio": "^1.2.0",
     "parse5": "^8.1.1",
