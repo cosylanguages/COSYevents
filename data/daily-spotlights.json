@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-22T10:55:52.526Z",
-  "display_date": "December 22, 2026",
-  "date": "2026-12-22",
-  "day": 22,
+  "updated_at": "2026-12-23T11:04:44.697Z",
+  "display_date": "December 23, 2026",
+  "date": "2026-12-23",
+  "day": 23,
   "month": 12,
   "items": {
     "celebration": {
@@ -42,34 +42,34 @@
     "science": {
       "category": "science",
       "categoryTitle": "Today in Science",
-      "title": "First Indian National Mathematics Day",
+      "title": "Smallpox virus",
       "year": "",
       "badge": "Research & Discovery",
-      "description": "(source) In 2012, for the first time, India’s National Mathematics Day was celebrated, creating more awareness of the importance of mathematics. There were various educational activities in schools, colleges and universities across India, such as competitions and quizzes.",
+      "description": "(source) In 1993, the U.S. Centers for Disease Control, Atlanta, Georgia, announced that the smallpox virus stockpile would now not be destroyed.",
       "clubLink": "keeping-up-with-science.html",
       "clubName": "Keeping Up with Science",
       "source": "Today in Science History",
-      "sourceUrl": "https://todayinsci.com/12/12_22.htm",
+      "sourceUrl": "https://todayinsci.com/12/12_23.htm",
       "i18n": {
         "en": {
-          "title": "First Indian National Mathematics Day",
-          "description": "(source) In 2012, for the first time, India’s National Mathematics Day was celebrated, creating more awareness of the importance of mathematics. There were various educational activities in schools, colleges and universities across India, such as competitions and quizzes."
+          "title": "Smallpox virus",
+          "description": "(source) In 1993, the U.S. Centers for Disease Control, Atlanta, Georgia, announced that the smallpox virus stockpile would now not be destroyed."
         },
         "fr": {
-          "title": "First Indian National Mathematics Day",
-          "description": "(source) In 2012, for the first time, India’s National Mathematics Day was celebrated, creating more awareness of the importance of mathematics. There were various educational activities in schools, colleges and universities across India, such as competitions and quizzes."
+          "title": "Smallpox virus",
+          "description": "(source) In 1993, the U.S. Centers for Disease Control, Atlanta, Georgia, announced that the smallpox virus stockpile would now not be destroyed."
         },
         "it": {
-          "title": "First Indian National Mathematics Day",
-          "description": "(source) In 2012, for the first time, India’s National Mathematics Day was celebrated, creating more awareness of the importance of mathematics. There were various educational activities in schools, colleges and universities across India, such as competitions and quizzes."
+          "title": "Smallpox virus",
+          "description": "(source) In 1993, the U.S. Centers for Disease Control, Atlanta, Georgia, announced that the smallpox virus stockpile would now not be destroyed."
         },
         "ru": {
-          "title": "First Indian National Mathematics Day",
-          "description": "(source) In 2012, for the first time, India’s National Mathematics Day was celebrated, creating more awareness of the importance of mathematics. There were various educational activities in schools, colleges and universities across India, such as competitions and quizzes."
+          "title": "Smallpox virus",
+          "description": "(source) In 1993, the U.S. Centers for Disease Control, Atlanta, Georgia, announced that the smallpox virus stockpile would now not be destroyed."
         },
         "el": {
-          "title": "First Indian National Mathematics Day",
-          "description": "(source) In 2012, for the first time, India’s National Mathematics Day was celebrated, creating more awareness of the importance of mathematics. There were various educational activities in schools, colleges and universities across India, such as competitions and quizzes."
+          "title": "Smallpox virus",
+          "description": "(source) In 1993, the U.S. Centers for Disease Control, Atlanta, Georgia, announced that the smallpox virus stockpile would now not be destroyed."
         }
       }
     },
@@ -143,81 +143,6 @@
     }
   },
   "days": {
-    "2026-12-21": {
-      "display_date": "December 21, 2026",
-      "day": 21,
-      "month": 12,
-      "items": {
-        "celebration": {
-          "category": "celebration",
-          "categoryTitle": "Holiday of the Day",
-          "title": "World Kindness & Cultural Exchange Day",
-          "badge": "Celebration",
-          "description": "A global occasion celebrating unity, cross-cultural appreciation, and community traditions around the world.",
-          "details": "International Day of Global Friendship & Cultural Understanding",
-          "clubLink": "lets-celebrate.html",
-          "clubName": "Let's Celebrate",
-          "source": "Global Traditions & Festivals",
-          "sourceUrl": "https://cosylanguages.github.io/COSYevents/lets-celebrate.html",
-          "i18n": {
-            "en": {
-              "title": "World Kindness & Cultural Exchange Day",
-              "description": "A global occasion celebrating unity, cross-cultural appreciation, and community traditions around the world."
-            },
-            "fr": {
-              "title": "Journée mondiale de la bienveillance et des échanges culturels",
-              "description": "Une célébration planétaire dédiée à l’amitié, au dialogue interculturel et à la découverte des traditions de chaque pays."
-            },
-            "it": {
-              "title": "Giornata mondiale della gentilezza e dello scambio culturale",
-              "description": "Un momento globale per celebrare l’amicizia tra i popoli, il dialogo interculturale e le tradizioni della comunità."
-            },
-            "ru": {
-              "title": "Всемирный день доброты и культурного обмена",
-              "description": "Праздник взаимопонимания, межкультурного общения и уважения к традициям разных народов мира."
-            },
-            "el": {
-              "title": "Παγκόσμια Ημέρα Καλοσύνης και Πολιτιστικής Ανταλλαγής",
-              "description": "Μια παγκόσμια γιορτή αφιερωμένη στην αλληλοκατανόηση, τον διαπολιτισμικό διάλογο και τις κοινές παραδόσεις."
-            }
-          }
-        },
-        "science": {
-          "category": "science",
-          "categoryTitle": "Today in Science",
-          "title": "First SpaceX rocket vertical ground landing",
-          "year": "",
-          "badge": "Research & Discovery",
-          "description": "(source) In 2015, SpaceX both launched a rocket and, for this company’s first first time, gently landed the first stage at Cape Canaveral. After lifting the Falcon-9 rocket, the first stage booster was guided back to earth to make its first successful vertical landing. (Earlier trials had failed).",
-          "clubLink": "keeping-up-with-science.html",
-          "clubName": "Keeping Up with Science",
-          "source": "Today in Science History",
-          "sourceUrl": "https://todayinsci.com/12/12_21.htm",
-          "i18n": {
-            "en": {
-              "title": "First SpaceX rocket vertical ground landing",
-              "description": "(source) In 2015, SpaceX both launched a rocket and, for this company’s first first time, gently landed the first stage at Cape Canaveral. After lifting the Falcon-9 rocket, the first stage booster was guided back to earth to make its first successful vertical landing. (Earlier trials had failed)."
-            },
-            "fr": {
-              "title": "First SpaceX rocket vertical ground landing",
-              "description": "(source) In 2015, SpaceX both launched a rocket and, for this company’s first first time, gently landed the first stage at Cape Canaveral. After lifting the Falcon-9 rocket, the first stage booster was guided back to earth to make its first successful vertical landing. (Earlier trials had failed)."
-            },
-            "it": {
-              "title": "First SpaceX rocket vertical ground landing",
-              "description": "(source) In 2015, SpaceX both launched a rocket and, for this company’s first first time, gently landed the first stage at Cape Canaveral. After lifting the Falcon-9 rocket, the first stage booster was guided back to earth to make its first successful vertical landing. (Earlier trials had failed)."
-            },
-            "ru": {
-              "title": "First SpaceX rocket vertical ground landing",
-              "description": "(source) In 2015, SpaceX both launched a rocket and, for this company’s first first time, gently landed the first stage at Cape Canaveral. After lifting the Falcon-9 rocket, the first stage booster was guided back to earth to make its first successful vertical landing. (Earlier trials had failed)."
-            },
-            "el": {
-              "title": "First SpaceX rocket vertical ground landing",
-              "description": "(source) In 2015, SpaceX both launched a rocket and, for this company’s first first time, gently landed the first stage at Cape Canaveral. After lifting the Falcon-9 rocket, the first stage booster was guided back to earth to make its first successful vertical landing. (Earlier trials had failed)."
-            }
-          }
-        }
-      }
-    },
     "2026-12-22": {
       "display_date": "December 22, 2026",
       "day": 22,
@@ -288,6 +213,81 @@
             "el": {
               "title": "First Indian National Mathematics Day",
               "description": "(source) In 2012, for the first time, India’s National Mathematics Day was celebrated, creating more awareness of the importance of mathematics. There were various educational activities in schools, colleges and universities across India, such as competitions and quizzes."
+            }
+          }
+        }
+      }
+    },
+    "2026-12-23": {
+      "display_date": "December 23, 2026",
+      "day": 23,
+      "month": 12,
+      "items": {
+        "celebration": {
+          "category": "celebration",
+          "categoryTitle": "Holiday of the Day",
+          "title": "World Kindness & Cultural Exchange Day",
+          "badge": "Celebration",
+          "description": "A global occasion celebrating unity, cross-cultural appreciation, and community traditions around the world.",
+          "details": "International Day of Global Friendship & Cultural Understanding",
+          "clubLink": "lets-celebrate.html",
+          "clubName": "Let's Celebrate",
+          "source": "Global Traditions & Festivals",
+          "sourceUrl": "https://cosylanguages.github.io/COSYevents/lets-celebrate.html",
+          "i18n": {
+            "en": {
+              "title": "World Kindness & Cultural Exchange Day",
+              "description": "A global occasion celebrating unity, cross-cultural appreciation, and community traditions around the world."
+            },
+            "fr": {
+              "title": "Journée mondiale de la bienveillance et des échanges culturels",
+              "description": "Une célébration planétaire dédiée à l’amitié, au dialogue interculturel et à la découverte des traditions de chaque pays."
+            },
+            "it": {
+              "title": "Giornata mondiale della gentilezza e dello scambio culturale",
+              "description": "Un momento globale per celebrare l’amicizia tra i popoli, il dialogo interculturale e le tradizioni della comunità."
+            },
+            "ru": {
+              "title": "Всемирный день доброты и культурного обмена",
+              "description": "Праздник взаимопонимания, межкультурного общения и уважения к традициям разных народов мира."
+            },
+            "el": {
+              "title": "Παγκόσμια Ημέρα Καλοσύνης και Πολιτιστικής Ανταλλαγής",
+              "description": "Μια παγκόσμια γιορτή αφιερωμένη στην αλληλοκατανόηση, τον διαπολιτισμικό διάλογο και τις κοινές παραδόσεις."
+            }
+          }
+        },
+        "science": {
+          "category": "science",
+          "categoryTitle": "Today in Science",
+          "title": "Smallpox virus",
+          "year": "",
+          "badge": "Research & Discovery",
+          "description": "(source) In 1993, the U.S. Centers for Disease Control, Atlanta, Georgia, announced that the smallpox virus stockpile would now not be destroyed.",
+          "clubLink": "keeping-up-with-science.html",
+          "clubName": "Keeping Up with Science",
+          "source": "Today in Science History",
+          "sourceUrl": "https://todayinsci.com/12/12_23.htm",
+          "i18n": {
+            "en": {
+              "title": "Smallpox virus",
+              "description": "(source) In 1993, the U.S. Centers for Disease Control, Atlanta, Georgia, announced that the smallpox virus stockpile would now not be destroyed."
+            },
+            "fr": {
+              "title": "Smallpox virus",
+              "description": "(source) In 1993, the U.S. Centers for Disease Control, Atlanta, Georgia, announced that the smallpox virus stockpile would now not be destroyed."
+            },
+            "it": {
+              "title": "Smallpox virus",
+              "description": "(source) In 1993, the U.S. Centers for Disease Control, Atlanta, Georgia, announced that the smallpox virus stockpile would now not be destroyed."
+            },
+            "ru": {
+              "title": "Smallpox virus",
+              "description": "(source) In 1993, the U.S. Centers for Disease Control, Atlanta, Georgia, announced that the smallpox virus stockpile would now not be destroyed."
+            },
+            "el": {
+              "title": "Smallpox virus",
+              "description": "(source) In 1993, the U.S. Centers for Disease Control, Atlanta, Georgia, announced that the smallpox virus stockpile would now not be destroyed."
             }
           }
         },
@@ -361,76 +361,76 @@
         }
       }
     },
-    "2026-12-23": {
-      "display_date": "December 23, 2026",
-      "day": 23,
+    "2026-12-24": {
+      "display_date": "December 24, 2026",
+      "day": 24,
       "month": 12,
       "items": {
         "celebration": {
           "category": "celebration",
           "categoryTitle": "Holiday of the Day",
-          "title": "Birthday of the Queen Silvia, an official flag flying day",
+          "title": "World Kindness & Cultural Exchange Day",
           "badge": "Celebration",
-          "description": "By an ordinance issued by the government of Sweden, a number of days of the calendar year are designated as official flag flying days when the Swedish flag is flown on all public flagpoles and buildings.",
-          "details": "Birthday of the Queen Silvia, an official flag flying day (Sweden)",
+          "description": "A global occasion celebrating unity, cross-cultural appreciation, and community traditions around the world.",
+          "details": "International Day of Global Friendship & Cultural Understanding",
           "clubLink": "lets-celebrate.html",
           "clubName": "Let's Celebrate",
-          "source": "International & Cultural Observances",
-          "sourceUrl": "https://en.wikipedia.org/wiki/Portal:Current_events",
+          "source": "Global Traditions & Festivals",
+          "sourceUrl": "https://cosylanguages.github.io/COSYevents/lets-celebrate.html",
           "i18n": {
             "en": {
-              "title": "Birthday of the Queen Silvia, an official flag flying day",
-              "description": "By an ordinance issued by the government of Sweden, a number of days of the calendar year are designated as official flag flying days when the Swedish flag is flown on all public flagpoles and buildings."
+              "title": "World Kindness & Cultural Exchange Day",
+              "description": "A global occasion celebrating unity, cross-cultural appreciation, and community traditions around the world."
             },
             "fr": {
-              "title": "Birthday of the Queen Silvia, an official flag flying day",
-              "description": "By an ordinance issued by the government of Sweden, a number of days of the calendar year are designated as official flag flying days when the Swedish flag is flown on all public flagpoles and buildings."
+              "title": "Journée mondiale de la bienveillance et des échanges culturels",
+              "description": "Une célébration planétaire dédiée à l’amitié, au dialogue interculturel et à la découverte des traditions de chaque pays."
             },
             "it": {
-              "title": "Birthday of the Queen Silvia, an official flag flying day",
-              "description": "By an ordinance issued by the government of Sweden, a number of days of the calendar year are designated as official flag flying days when the Swedish flag is flown on all public flagpoles and buildings."
+              "title": "Giornata mondiale della gentilezza e dello scambio culturale",
+              "description": "Un momento globale per celebrare l’amicizia tra i popoli, il dialogo interculturale e le tradizioni della comunità."
             },
             "ru": {
-              "title": "Birthday of the Queen Silvia, an official flag flying day",
-              "description": "By an ordinance issued by the government of Sweden, a number of days of the calendar year are designated as official flag flying days when the Swedish flag is flown on all public flagpoles and buildings."
+              "title": "Всемирный день доброты и культурного обмена",
+              "description": "Праздник взаимопонимания, межкультурного общения и уважения к традициям разных народов мира."
             },
             "el": {
-              "title": "Birthday of the Queen Silvia, an official flag flying day",
-              "description": "By an ordinance issued by the government of Sweden, a number of days of the calendar year are designated as official flag flying days when the Swedish flag is flown on all public flagpoles and buildings."
+              "title": "Παγκόσμια Ημέρα Καλοσύνης και Πολιτιστικής Ανταλλαγής",
+              "description": "Μια παγκόσμια γιορτή αφιερωμένη στην αλληλοκατανόηση, τον διαπολιτισμικό διάλογο και τις κοινές παραδόσεις."
             }
           }
         },
         "science": {
           "category": "science",
           "categoryTitle": "Today in Science",
-          "title": "Smallpox virus",
+          "title": "Cassini released Huygens space probe",
           "year": "",
           "badge": "Research & Discovery",
-          "description": "(source) In 1993, the U.S. Centers for Disease Control, Atlanta, Georgia, announced that the smallpox virus stockpile would now not be destroyed.",
+          "description": "(source) In 2004, the Huygens probe began a 22-day descent towards Saturn's largest moon, Titan. It had been launched as part of the Cassini spacecraft in 1997, and together they entered Saturn's orbit in June 2004.",
           "clubLink": "keeping-up-with-science.html",
           "clubName": "Keeping Up with Science",
           "source": "Today in Science History",
-          "sourceUrl": "https://todayinsci.com/12/12_23.htm",
+          "sourceUrl": "https://todayinsci.com/12/12_24.htm",
           "i18n": {
             "en": {
-              "title": "Smallpox virus",
-              "description": "(source) In 1993, the U.S. Centers for Disease Control, Atlanta, Georgia, announced that the smallpox virus stockpile would now not be destroyed."
+              "title": "Cassini released Huygens space probe",
+              "description": "(source) In 2004, the Huygens probe began a 22-day descent towards Saturn's largest moon, Titan. It had been launched as part of the Cassini spacecraft in 1997, and together they entered Saturn's orbit in June 2004."
             },
             "fr": {
-              "title": "Smallpox virus",
-              "description": "(source) In 1993, the U.S. Centers for Disease Control, Atlanta, Georgia, announced that the smallpox virus stockpile would now not be destroyed."
+              "title": "Cassini released Huygens space probe",
+              "description": "(source) In 2004, the Huygens probe began a 22-day descent towards Saturn's largest moon, Titan. It had been launched as part of the Cassini spacecraft in 1997, and together they entered Saturn's orbit in June 2004."
             },
             "it": {
-              "title": "Smallpox virus",
-              "description": "(source) In 1993, the U.S. Centers for Disease Control, Atlanta, Georgia, announced that the smallpox virus stockpile would now not be destroyed."
+              "title": "Cassini released Huygens space probe",
+              "description": "(source) In 2004, the Huygens probe began a 22-day descent towards Saturn's largest moon, Titan. It had been launched as part of the Cassini spacecraft in 1997, and together they entered Saturn's orbit in June 2004."
             },
             "ru": {
-              "title": "Smallpox virus",
-              "description": "(source) In 1993, the U.S. Centers for Disease Control, Atlanta, Georgia, announced that the smallpox virus stockpile would now not be destroyed."
+              "title": "Cassini released Huygens space probe",
+              "description": "(source) In 2004, the Huygens probe began a 22-day descent towards Saturn's largest moon, Titan. It had been launched as part of the Cassini spacecraft in 1997, and together they entered Saturn's orbit in June 2004."
             },
             "el": {
-              "title": "Smallpox virus",
-              "description": "(source) In 1993, the U.S. Centers for Disease Control, Atlanta, Georgia, announced that the smallpox virus stockpile would now not be destroyed."
+              "title": "Cassini released Huygens space probe",
+              "description": "(source) In 2004, the Huygens probe began a 22-day descent towards Saturn's largest moon, Titan. It had been launched as part of the Cassini spacecraft in 1997, and together they entered Saturn's orbit in June 2004."
             }
           }
         }
