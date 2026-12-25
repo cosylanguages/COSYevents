@@ -1,151 +1,151 @@
 {
-  "updated_at": "2026-12-24T11:05:03.612Z",
-  "display_date": "December 24, 2026",
-  "date": "2026-12-24",
-  "day": 24,
+  "updated_at": "2026-12-25T11:15:29.339Z",
+  "display_date": "December 25, 2026",
+  "date": "2026-12-25",
+  "day": 25,
   "month": 12,
   "items": {
     "celebration": {
       "category": "celebration",
       "categoryTitle": "Holiday of the Day",
-      "title": "Christmas Eve (Christianity) and its related observances:\nAðfangadagskvöld, the day when the 13th and the last Yule Lad arrives to towns.",
+      "title": "World Kindness & Cultural Exchange Day",
       "badge": "Celebration",
-      "description": "Christmas in Iceland (Jól) begins on 24 December (Aðfangadagur) and ends thirteen days later on 6 January.",
-      "details": "Christmas Eve (Christianity) and its related observances:\nAðfangadagskvöld, the day when the 13th and the last Yule Lad arrives to towns. (Iceland)",
+      "description": "A global occasion celebrating unity, cross-cultural appreciation, and community traditions around the world.",
+      "details": "International Day of Global Friendship & Cultural Understanding",
       "clubLink": "lets-celebrate.html",
       "clubName": "Let's Celebrate",
-      "source": "International & Cultural Observances",
-      "sourceUrl": "https://en.wikipedia.org/wiki/Portal:Current_events",
+      "source": "Global Traditions & Festivals",
+      "sourceUrl": "https://cosylanguages.github.io/COSYevents/lets-celebrate.html",
       "i18n": {
         "en": {
-          "title": "Christmas Eve (Christianity) and its related observances:\nAðfangadagskvöld, the day when the 13th and the last Yule Lad arrives to towns.",
-          "description": "Christmas in Iceland (Jól) begins on 24 December (Aðfangadagur) and ends thirteen days later on 6 January."
+          "title": "World Kindness & Cultural Exchange Day",
+          "description": "A global occasion celebrating unity, cross-cultural appreciation, and community traditions around the world."
         },
         "fr": {
-          "title": "La veille de Noël (christianisme) et les célébrations qui y sont liées :\nAðfangadagskvöld, le jour où le 13e et dernier lutin de Noël arrive dans les villes.",
-          "description": "En Islande, Noël (Jól) commence le 24 décembre (Aðfangadagur) et se termine treize jours plus tard, le 6 janvier."
+          "title": "Journée mondiale de la bienveillance et des échanges culturels",
+          "description": "Une célébration planétaire dédiée à l’amitié, au dialogue interculturel et à la découverte des traditions de chaque pays."
         },
         "it": {
-          "title": "La vigilia di Natale (cristianesimo) e le celebrazioni ad essa correlate:\nAðfangadagskvöld, il giorno in cui il tredicesimo e ultimo Yule Lad arriva nelle città.",
-          "description": "Il Natale in Islanda (Jól) inizia il 24 dicembre (Aðfangadagur) e termina tredici giorni dopo, il 6 gennaio."
+          "title": "Giornata mondiale della gentilezza e dello scambio culturale",
+          "description": "Un momento globale per celebrare l’amicizia tra i popoli, il dialogo interculturale e le tradizioni della comunità."
         },
         "ru": {
-          "title": "Сочельник (христианство) и связанные с ним обряды:\nAðfangadagskvöld — день, когда в города приходит 13-й и последний йольский божок.",
-          "description": "Рождество в Исландии (Jól) начинается 24 декабря (Aðfangadagur) и заканчивается тринадцать дней спустя, 6 января."
+          "title": "Всемирный день доброты и культурного обмена",
+          "description": "Праздник взаимопонимания, межкультурного общения и уважения к традициям разных народов мира."
         },
         "el": {
-          "title": "Παραμονή Χριστουγέννων (Χριστιανισμός) και οι σχετικές εορταστικές εκδηλώσεις:\nAðfangadagskvöld, η ημέρα κατά την οποία ο 13ος και τελευταίος Γιορτινός Νάνος φτάνει στις πόλεις.",
-          "description": "Τα Χριστούγεννα στην Ισλανδία (Jól) ξεκινούν στις 24 Δεκεμβρίου (Aðfangadagur) και τελειώνουν δεκατρείς ημέρες αργότερα, στις 6 Ιανουαρίου."
+          "title": "Παγκόσμια Ημέρα Καλοσύνης και Πολιτιστικής Ανταλλαγής",
+          "description": "Μια παγκόσμια γιορτή αφιερωμένη στην αλληλοκατανόηση, τον διαπολιτισμικό διάλογο και τις κοινές παραδόσεις."
         }
       }
     },
     "science": {
       "category": "science",
       "categoryTitle": "Today in Science",
-      "title": "Cassini released Huygens space probe",
+      "title": "Hubble telescope",
       "year": "",
       "badge": "Research & Discovery",
-      "description": "(source) In 2004, the Huygens probe began a 22-day descent towards Saturn's largest moon, Titan. It had been launched as part of the Cassini spacecraft in 1997, and together they entered Saturn's orbit in June 2004.",
+      "description": "(source) In 1999, space shuttle Discovery's astronauts finished their mainenance work on the Hubble Space Telescope, installing correcting optics to repair problems due to a design flaw in the mirror.",
       "clubLink": "keeping-up-with-science.html",
       "clubName": "Keeping Up with Science",
       "source": "Today in Science History",
-      "sourceUrl": "https://todayinsci.com/12/12_24.htm",
+      "sourceUrl": "https://todayinsci.com/12/12_25.htm",
       "i18n": {
         "en": {
-          "title": "Cassini released Huygens space probe",
-          "description": "(source) In 2004, the Huygens probe began a 22-day descent towards Saturn's largest moon, Titan. It had been launched as part of the Cassini spacecraft in 1997, and together they entered Saturn's orbit in June 2004."
+          "title": "Hubble telescope",
+          "description": "(source) In 1999, space shuttle Discovery's astronauts finished their mainenance work on the Hubble Space Telescope, installing correcting optics to repair problems due to a design flaw in the mirror."
         },
         "fr": {
-          "title": "Cassini a largué la sonde spatiale Huygens",
-          "description": "(source) En 2004, la sonde Huygens a entamé une descente de 22 jours vers Titan, la plus grande lune de Saturne. Elle avait été lancée dans le cadre de la mission de la sonde Cassini en 1997, et elles sont entrées ensemble en orbite autour de Saturne en juin 2004."
+          "title": "Hubble telescope",
+          "description": "(source) In 1999, space shuttle Discovery's astronauts finished their mainenance work on the Hubble Space Telescope, installing correcting optics to repair problems due to a design flaw in the mirror."
         },
         "it": {
-          "title": "Cassini ha rilasciato la sonda spaziale Huygens",
-          "description": "(fonte) Nel 2004, la sonda Huygens iniziò una discesa di 22 giorni verso Titano, la luna più grande di Saturno. Era stata lanciata come parte della sonda spaziale Cassini nel 1997 e insieme erano entrate nell'orbita di Saturno nel giugno 2004."
+          "title": "Hubble telescope",
+          "description": "(source) In 1999, space shuttle Discovery's astronauts finished their mainenance work on the Hubble Space Telescope, installing correcting optics to repair problems due to a design flaw in the mirror."
         },
         "ru": {
-          "title": "«Кассини» выпустил космический зонд «Гюйгенс»",
-          "description": "(источник) В 2004 году зонд «Гюйгенс» начал 22-дневный спуск к Титану, крупнейшему спутнику Сатурна. Он был запущен в составе космического аппарата «Кассини» в 1997 году, и вместе они вышли на орбиту Сатурна в июне 2004 года."
+          "title": "Hubble telescope",
+          "description": "(source) In 1999, space shuttle Discovery's astronauts finished their mainenance work on the Hubble Space Telescope, installing correcting optics to repair problems due to a design flaw in the mirror."
         },
         "el": {
-          "title": "Το Cassini απελευθέρωσε το διαστημικό σκάφος Huygens",
-          "description": "(πηγή) Το 2004, το διαστημικό όχημα Χόιγκενς ξεκίνησε μια κατάβαση 22 ημερών προς τον Τιτάνα, το μεγαλύτερο φεγγάρι του Κρόνου. Είχε εκτοξευθεί ως μέρος του διαστημικού σκάφους Κασίνι το 1997 και μαζί μπήκαν σε τροχιά γύρω από τον Κρόνο τον Ιούνιο του 2004."
+          "title": "Hubble telescope",
+          "description": "(source) In 1999, space shuttle Discovery's astronauts finished their mainenance work on the Hubble Space Telescope, installing correcting optics to repair problems due to a design flaw in the mirror."
         }
       }
     },
     "music": {
       "category": "music",
       "categoryTitle": "Today in Music",
-      "title": "The Reward, or the Revival of the Polish Kingdom",
-      "year": "1815",
+      "title": "Jeux d'eau",
+      "year": "1901",
       "badge": "Music History",
-      "description": "Karol Kurpiński's melodramatic opera \"The Reward, or the Revival of the Polish Kingdom\" premieres at the Warsaw Opera",
+      "description": "Maurice Ravel's piano composition \"Jeux d'eau\" premieres",
       "clubLink": "karaoke-club.html",
       "clubName": "Karaoke Club",
       "source": "On This Day - Today in Music",
       "sourceUrl": "https://www.onthisday.com/music/",
       "i18n": {
         "en": {
-          "title": "The Reward, or the Revival of the Polish Kingdom",
-          "description": "Karol Kurpiński's melodramatic opera \"The Reward, or the Revival of the Polish Kingdom\" premieres at the Warsaw Opera"
+          "title": "Jeux d'eau",
+          "description": "Maurice Ravel's piano composition \"Jeux d'eau\" premieres"
         },
         "fr": {
-          "title": "La récompense, ou la renaissance du royaume de Pologne",
-          "description": "L'opéra mélodramatique de Karol Kurpiński « La Récompense, ou la Renaissance du royaume de Pologne » est créé à l'Opéra de Varsovie"
+          "title": "Jeux d'eau",
+          "description": "Maurice Ravel's piano composition \"Jeux d'eau\" premieres"
         },
         "it": {
-          "title": "La ricompensa, o la rinascita del Regno di Polonia",
-          "description": "L'opera melodrammatica di Karol Kurpiński \"La ricompensa, o la rinascita del Regno di Polonia\" debutta all'Opera di Varsavia"
+          "title": "Jeux d'eau",
+          "description": "Maurice Ravel's piano composition \"Jeux d'eau\" premieres"
         },
         "ru": {
-          "title": "Награда, или Возрождение Польского королевства",
-          "description": "В Варшавской опере состоялась премьера мелодраматической оперы Кароля Курпинского «Награда, или Возрождение Польского королевства»"
+          "title": "Jeux d'eau",
+          "description": "Maurice Ravel's piano composition \"Jeux d'eau\" premieres"
         },
         "el": {
-          "title": "Η ανταμοιβή, ή η αναβίωση του Πολωνικού Βασιλείου",
-          "description": "Πρεμιέρα της μελοδραματικής όπερας του Karol Kurpiński «Η ανταμοιβή, ή η αναβίωση του Πολωνικού Βασιλείου» στην Όπερα της Βαρσοβίας"
+          "title": "Jeux d'eau",
+          "description": "Maurice Ravel's piano composition \"Jeux d'eau\" premieres"
         }
       }
     },
     "film": {
       "category": "film",
       "categoryTitle": "Today in Film & TV",
-      "title": "Rip Van Winkle",
-      "year": "1860",
+      "title": "Gentlemen's Agreement",
+      "year": "1947",
       "badge": "Cinema & Screen",
-      "description": "Actor Joseph Jefferson's dramatization of \"Rip Van Winkle\" premieres in NYC",
+      "description": "\"Gentlemen's Agreement\" directed by Elia Kazan, and starring Gregory Peck and Dorothy McGuire, premieres in New York City (Best Picture 1948)",
       "clubLink": "cinema-club.html",
       "clubName": "Cinema Club",
       "source": "On This Day - Today in Film & TV",
       "sourceUrl": "https://www.onthisday.com/film-tv/",
       "i18n": {
         "en": {
-          "title": "Rip Van Winkle",
-          "description": "Actor Joseph Jefferson's dramatization of \"Rip Van Winkle\" premieres in NYC"
+          "title": "Gentlemen's Agreement",
+          "description": "\"Gentlemen's Agreement\" directed by Elia Kazan, and starring Gregory Peck and Dorothy McGuire, premieres in New York City (Best Picture 1948)"
         },
         "fr": {
-          "title": "Rip Van Winkle",
-          "description": "La première de l'adaptation théâtrale de « Rip Van Winkle » par l'acteur Joseph Jefferson a lieu à New York"
+          "title": "Gentlemen's Agreement",
+          "description": "\"Gentlemen's Agreement\" directed by Elia Kazan, and starring Gregory Peck and Dorothy McGuire, premieres in New York City (Best Picture 1948)"
         },
         "it": {
-          "title": "RIP VAN WINKLE",
-          "description": "A New York va in scena la prima della rappresentazione teatrale di \"Rip Van Winkle\" dell'attore Joseph Jefferson"
+          "title": "Gentlemen's Agreement",
+          "description": "\"Gentlemen's Agreement\" directed by Elia Kazan, and starring Gregory Peck and Dorothy McGuire, premieres in New York City (Best Picture 1948)"
         },
         "ru": {
-          "title": "Рип Ван Винкль",
-          "description": "В Нью-Йорке состоялась премьера инсценировки «Рипа Ван Винкля» актера Джозефа Джефферсона"
+          "title": "Gentlemen's Agreement",
+          "description": "\"Gentlemen's Agreement\" directed by Elia Kazan, and starring Gregory Peck and Dorothy McGuire, premieres in New York City (Best Picture 1948)"
         },
         "el": {
-          "title": "Ριπ βαν Γουίνκλ",
-          "description": "Πρεμιέρα της θεατρικής διασκευής του «Ριπ βαν Γουίνκλ» από τον ηθοποιό Τζόζεφ Τζέφερσον στη Νέα Υόρκη"
+          "title": "Gentlemen's Agreement",
+          "description": "\"Gentlemen's Agreement\" directed by Elia Kazan, and starring Gregory Peck and Dorothy McGuire, premieres in New York City (Best Picture 1948)"
         }
       }
     }
   },
   "days": {
-    "2026-12-23": {
-      "display_date": "December 23, 2026",
-      "day": 23,
+    "2026-12-24": {
+      "display_date": "December 24, 2026",
+      "day": 24,
       "month": 12,
       "items": {
         "celebration": {
@@ -185,81 +185,6 @@
         "science": {
           "category": "science",
           "categoryTitle": "Today in Science",
-          "title": "Smallpox virus",
-          "year": "",
-          "badge": "Research & Discovery",
-          "description": "(source) In 1993, the U.S. Centers for Disease Control, Atlanta, Georgia, announced that the smallpox virus stockpile would now not be destroyed.",
-          "clubLink": "keeping-up-with-science.html",
-          "clubName": "Keeping Up with Science",
-          "source": "Today in Science History",
-          "sourceUrl": "https://todayinsci.com/12/12_23.htm",
-          "i18n": {
-            "en": {
-              "title": "Smallpox virus",
-              "description": "(source) In 1993, the U.S. Centers for Disease Control, Atlanta, Georgia, announced that the smallpox virus stockpile would now not be destroyed."
-            },
-            "fr": {
-              "title": "Poxvirus variolae",
-              "description": "(source) En 1993, les Centres pour le contrôle et la prévention des maladies des États-Unis, situés à Atlanta, en Géorgie, ont annoncé que le stock de virus de la variole ne serait plus détruit."
-            },
-            "it": {
-              "title": "Virus del vaiolo",
-              "description": "(fonte) Nel 1993, i Centri per il controllo delle malattie degli Stati Uniti, ad Atlanta, in Georgia, annunciarono che la scorta di virus del vaiolo non sarebbe stata distrutta."
-            },
-            "ru": {
-              "title": "NATURAL&apos;NAIA OSPA, VIRUS",
-              "description": "(источник) В 1993 году Центры по контролю и профилактике заболеваний США в Атланте, штат Джорджия, объявили, что запасы вируса оспы уничтожаться не будут."
-            },
-            "el": {
-              "title": "Ιός της ευλογιάς",
-              "description": "(πηγή) Το 1993, τα Κέντρα Ελέγχου και Πρόληψης Νοσημάτων των ΗΠΑ, στην Ατλάντα της Τζόρτζια, ανακοίνωσαν ότι το απόθεμα του ιού της ευλογιάς δεν επρόκειτο πλέον να καταστραφεί."
-            }
-          }
-        }
-      }
-    },
-    "2026-12-24": {
-      "display_date": "December 24, 2026",
-      "day": 24,
-      "month": 12,
-      "items": {
-        "celebration": {
-          "category": "celebration",
-          "categoryTitle": "Holiday of the Day",
-          "title": "Christmas Eve (Christianity) and its related observances:\nAðfangadagskvöld, the day when the 13th and the last Yule Lad arrives to towns.",
-          "badge": "Celebration",
-          "description": "Christmas in Iceland (Jól) begins on 24 December (Aðfangadagur) and ends thirteen days later on 6 January.",
-          "details": "Christmas Eve (Christianity) and its related observances:\nAðfangadagskvöld, the day when the 13th and the last Yule Lad arrives to towns. (Iceland)",
-          "clubLink": "lets-celebrate.html",
-          "clubName": "Let's Celebrate",
-          "source": "International & Cultural Observances",
-          "sourceUrl": "https://en.wikipedia.org/wiki/Portal:Current_events",
-          "i18n": {
-            "en": {
-              "title": "Christmas Eve (Christianity) and its related observances:\nAðfangadagskvöld, the day when the 13th and the last Yule Lad arrives to towns.",
-              "description": "Christmas in Iceland (Jól) begins on 24 December (Aðfangadagur) and ends thirteen days later on 6 January."
-            },
-            "fr": {
-              "title": "La veille de Noël (christianisme) et les célébrations qui y sont liées :\nAðfangadagskvöld, le jour où le 13e et dernier lutin de Noël arrive dans les villes.",
-              "description": "En Islande, Noël (Jól) commence le 24 décembre (Aðfangadagur) et se termine treize jours plus tard, le 6 janvier."
-            },
-            "it": {
-              "title": "La vigilia di Natale (cristianesimo) e le celebrazioni ad essa correlate:\nAðfangadagskvöld, il giorno in cui il tredicesimo e ultimo Yule Lad arriva nelle città.",
-              "description": "Il Natale in Islanda (Jól) inizia il 24 dicembre (Aðfangadagur) e termina tredici giorni dopo, il 6 gennaio."
-            },
-            "ru": {
-              "title": "Сочельник (христианство) и связанные с ним обряды:\nAðfangadagskvöld — день, когда в города приходит 13-й и последний йольский божок.",
-              "description": "Рождество в Исландии (Jól) начинается 24 декабря (Aðfangadagur) и заканчивается тринадцать дней спустя, 6 января."
-            },
-            "el": {
-              "title": "Παραμονή Χριστουγέννων (Χριστιανισμός) και οι σχετικές εορταστικές εκδηλώσεις:\nAðfangadagskvöld, η ημέρα κατά την οποία ο 13ος και τελευταίος Γιορτινός Νάνος φτάνει στις πόλεις.",
-              "description": "Τα Χριστούγεννα στην Ισλανδία (Jól) ξεκινούν στις 24 Δεκεμβρίου (Aðfangadagur) και τελειώνουν δεκατρείς ημέρες αργότερα, στις 6 Ιανουαρίου."
-            }
-          }
-        },
-        "science": {
-          "category": "science",
-          "categoryTitle": "Today in Science",
           "title": "Cassini released Huygens space probe",
           "year": "",
           "badge": "Research & Discovery",
@@ -274,88 +199,20 @@
               "description": "(source) In 2004, the Huygens probe began a 22-day descent towards Saturn's largest moon, Titan. It had been launched as part of the Cassini spacecraft in 1997, and together they entered Saturn's orbit in June 2004."
             },
             "fr": {
-              "title": "Cassini a largué la sonde spatiale Huygens",
-              "description": "(source) En 2004, la sonde Huygens a entamé une descente de 22 jours vers Titan, la plus grande lune de Saturne. Elle avait été lancée dans le cadre de la mission de la sonde Cassini en 1997, et elles sont entrées ensemble en orbite autour de Saturne en juin 2004."
+              "title": "Cassini released Huygens space probe",
+              "description": "(source) In 2004, the Huygens probe began a 22-day descent towards Saturn's largest moon, Titan. It had been launched as part of the Cassini spacecraft in 1997, and together they entered Saturn's orbit in June 2004."
             },
             "it": {
-              "title": "Cassini ha rilasciato la sonda spaziale Huygens",
-              "description": "(fonte) Nel 2004, la sonda Huygens iniziò una discesa di 22 giorni verso Titano, la luna più grande di Saturno. Era stata lanciata come parte della sonda spaziale Cassini nel 1997 e insieme erano entrate nell'orbita di Saturno nel giugno 2004."
+              "title": "Cassini released Huygens space probe",
+              "description": "(source) In 2004, the Huygens probe began a 22-day descent towards Saturn's largest moon, Titan. It had been launched as part of the Cassini spacecraft in 1997, and together they entered Saturn's orbit in June 2004."
             },
             "ru": {
-              "title": "«Кассини» выпустил космический зонд «Гюйгенс»",
-              "description": "(источник) В 2004 году зонд «Гюйгенс» начал 22-дневный спуск к Титану, крупнейшему спутнику Сатурна. Он был запущен в составе космического аппарата «Кассини» в 1997 году, и вместе они вышли на орбиту Сатурна в июне 2004 года."
+              "title": "Cassini released Huygens space probe",
+              "description": "(source) In 2004, the Huygens probe began a 22-day descent towards Saturn's largest moon, Titan. It had been launched as part of the Cassini spacecraft in 1997, and together they entered Saturn's orbit in June 2004."
             },
             "el": {
-              "title": "Το Cassini απελευθέρωσε το διαστημικό σκάφος Huygens",
-              "description": "(πηγή) Το 2004, το διαστημικό όχημα Χόιγκενς ξεκίνησε μια κατάβαση 22 ημερών προς τον Τιτάνα, το μεγαλύτερο φεγγάρι του Κρόνου. Είχε εκτοξευθεί ως μέρος του διαστημικού σκάφους Κασίνι το 1997 και μαζί μπήκαν σε τροχιά γύρω από τον Κρόνο τον Ιούνιο του 2004."
-            }
-          }
-        },
-        "music": {
-          "category": "music",
-          "categoryTitle": "Today in Music",
-          "title": "The Reward, or the Revival of the Polish Kingdom",
-          "year": "1815",
-          "badge": "Music History",
-          "description": "Karol Kurpiński's melodramatic opera \"The Reward, or the Revival of the Polish Kingdom\" premieres at the Warsaw Opera",
-          "clubLink": "karaoke-club.html",
-          "clubName": "Karaoke Club",
-          "source": "On This Day - Today in Music",
-          "sourceUrl": "https://www.onthisday.com/music/",
-          "i18n": {
-            "en": {
-              "title": "The Reward, or the Revival of the Polish Kingdom",
-              "description": "Karol Kurpiński's melodramatic opera \"The Reward, or the Revival of the Polish Kingdom\" premieres at the Warsaw Opera"
-            },
-            "fr": {
-              "title": "La récompense, ou la renaissance du royaume de Pologne",
-              "description": "L'opéra mélodramatique de Karol Kurpiński « La Récompense, ou la Renaissance du royaume de Pologne » est créé à l'Opéra de Varsovie"
-            },
-            "it": {
-              "title": "La ricompensa, o la rinascita del Regno di Polonia",
-              "description": "L'opera melodrammatica di Karol Kurpiński \"La ricompensa, o la rinascita del Regno di Polonia\" debutta all'Opera di Varsavia"
-            },
-            "ru": {
-              "title": "Награда, или Возрождение Польского королевства",
-              "description": "В Варшавской опере состоялась премьера мелодраматической оперы Кароля Курпинского «Награда, или Возрождение Польского королевства»"
-            },
-            "el": {
-              "title": "Η ανταμοιβή, ή η αναβίωση του Πολωνικού Βασιλείου",
-              "description": "Πρεμιέρα της μελοδραματικής όπερας του Karol Kurpiński «Η ανταμοιβή, ή η αναβίωση του Πολωνικού Βασιλείου» στην Όπερα της Βαρσοβίας"
-            }
-          }
-        },
-        "film": {
-          "category": "film",
-          "categoryTitle": "Today in Film & TV",
-          "title": "Rip Van Winkle",
-          "year": "1860",
-          "badge": "Cinema & Screen",
-          "description": "Actor Joseph Jefferson's dramatization of \"Rip Van Winkle\" premieres in NYC",
-          "clubLink": "cinema-club.html",
-          "clubName": "Cinema Club",
-          "source": "On This Day - Today in Film & TV",
-          "sourceUrl": "https://www.onthisday.com/film-tv/",
-          "i18n": {
-            "en": {
-              "title": "Rip Van Winkle",
-              "description": "Actor Joseph Jefferson's dramatization of \"Rip Van Winkle\" premieres in NYC"
-            },
-            "fr": {
-              "title": "Rip Van Winkle",
-              "description": "La première de l'adaptation théâtrale de « Rip Van Winkle » par l'acteur Joseph Jefferson a lieu à New York"
-            },
-            "it": {
-              "title": "RIP VAN WINKLE",
-              "description": "A New York va in scena la prima della rappresentazione teatrale di \"Rip Van Winkle\" dell'attore Joseph Jefferson"
-            },
-            "ru": {
-              "title": "Рип Ван Винкль",
-              "description": "В Нью-Йорке состоялась премьера инсценировки «Рипа Ван Винкля» актера Джозефа Джефферсона"
-            },
-            "el": {
-              "title": "Ριπ βαν Γουίνκλ",
-              "description": "Πρεμιέρα της θεατρικής διασκευής του «Ριπ βαν Γουίνκλ» από τον ηθοποιό Τζόζεφ Τζέφερσον στη Νέα Υόρκη"
+              "title": "Cassini released Huygens space probe",
+              "description": "(source) In 2004, the Huygens probe began a 22-day descent towards Saturn's largest moon, Titan. It had been launched as part of the Cassini spacecraft in 1997, and together they entered Saturn's orbit in June 2004."
             }
           }
         }
@@ -417,20 +274,163 @@
               "description": "(source) In 1999, space shuttle Discovery's astronauts finished their mainenance work on the Hubble Space Telescope, installing correcting optics to repair problems due to a design flaw in the mirror."
             },
             "fr": {
-              "title": "Hubble",
-              "description": "(source) En 1999, les astronautes de la navette spatiale Discovery ont terminé leurs travaux de maintenance sur le télescope spatial Hubble, en installant des éléments optiques correcteurs pour remédier aux problèmes dus à un défaut de conception du miroir."
+              "title": "Hubble telescope",
+              "description": "(source) In 1999, space shuttle Discovery's astronauts finished their mainenance work on the Hubble Space Telescope, installing correcting optics to repair problems due to a design flaw in the mirror."
             },
             "it": {
-              "title": "Telescopio Hubble",
-              "description": "(fonte) Nel 1999, gli astronauti dello space shuttle Discovery hanno completato i lavori di manutenzione sul telescopio spaziale Hubble, installando un sistema ottico correttivo per risolvere i problemi dovuti a un difetto di progettazione dello specchio."
+              "title": "Hubble telescope",
+              "description": "(source) In 1999, space shuttle Discovery's astronauts finished their mainenance work on the Hubble Space Telescope, installing correcting optics to repair problems due to a design flaw in the mirror."
             },
             "ru": {
-              "title": "Телескоп \"Хаббл\"",
-              "description": "(источник) В 1999 году астронавты космического корабля «Дискавери» завершили работы по техническому обслуживанию космического телескопа «Хаббл», установив корректирующую оптику для устранения проблем, вызванных конструктивным дефектом зеркала."
+              "title": "Hubble telescope",
+              "description": "(source) In 1999, space shuttle Discovery's astronauts finished their mainenance work on the Hubble Space Telescope, installing correcting optics to repair problems due to a design flaw in the mirror."
             },
             "el": {
-              "title": "Τηλεσκόπιο Χαμπλ",
-              "description": "(πηγή) Το 1999, οι αστροναύτες του διαστημικού λεωφορείου Discovery ολοκλήρωσαν τις εργασίες συντήρησης στο διαστημικό τηλεσκόπιο Hubble, εγκαθιστώντας διορθωτικά οπτικά συστήματα για την αποκατάσταση προβλημάτων που οφείλονταν σε κατασκευαστικό ελάττωμα του καθρέφτη."
+              "title": "Hubble telescope",
+              "description": "(source) In 1999, space shuttle Discovery's astronauts finished their mainenance work on the Hubble Space Telescope, installing correcting optics to repair problems due to a design flaw in the mirror."
+            }
+          }
+        },
+        "music": {
+          "category": "music",
+          "categoryTitle": "Today in Music",
+          "title": "Jeux d'eau",
+          "year": "1901",
+          "badge": "Music History",
+          "description": "Maurice Ravel's piano composition \"Jeux d'eau\" premieres",
+          "clubLink": "karaoke-club.html",
+          "clubName": "Karaoke Club",
+          "source": "On This Day - Today in Music",
+          "sourceUrl": "https://www.onthisday.com/music/",
+          "i18n": {
+            "en": {
+              "title": "Jeux d'eau",
+              "description": "Maurice Ravel's piano composition \"Jeux d'eau\" premieres"
+            },
+            "fr": {
+              "title": "Jeux d'eau",
+              "description": "Maurice Ravel's piano composition \"Jeux d'eau\" premieres"
+            },
+            "it": {
+              "title": "Jeux d'eau",
+              "description": "Maurice Ravel's piano composition \"Jeux d'eau\" premieres"
+            },
+            "ru": {
+              "title": "Jeux d'eau",
+              "description": "Maurice Ravel's piano composition \"Jeux d'eau\" premieres"
+            },
+            "el": {
+              "title": "Jeux d'eau",
+              "description": "Maurice Ravel's piano composition \"Jeux d'eau\" premieres"
+            }
+          }
+        },
+        "film": {
+          "category": "film",
+          "categoryTitle": "Today in Film & TV",
+          "title": "Gentlemen's Agreement",
+          "year": "1947",
+          "badge": "Cinema & Screen",
+          "description": "\"Gentlemen's Agreement\" directed by Elia Kazan, and starring Gregory Peck and Dorothy McGuire, premieres in New York City (Best Picture 1948)",
+          "clubLink": "cinema-club.html",
+          "clubName": "Cinema Club",
+          "source": "On This Day - Today in Film & TV",
+          "sourceUrl": "https://www.onthisday.com/film-tv/",
+          "i18n": {
+            "en": {
+              "title": "Gentlemen's Agreement",
+              "description": "\"Gentlemen's Agreement\" directed by Elia Kazan, and starring Gregory Peck and Dorothy McGuire, premieres in New York City (Best Picture 1948)"
+            },
+            "fr": {
+              "title": "Gentlemen's Agreement",
+              "description": "\"Gentlemen's Agreement\" directed by Elia Kazan, and starring Gregory Peck and Dorothy McGuire, premieres in New York City (Best Picture 1948)"
+            },
+            "it": {
+              "title": "Gentlemen's Agreement",
+              "description": "\"Gentlemen's Agreement\" directed by Elia Kazan, and starring Gregory Peck and Dorothy McGuire, premieres in New York City (Best Picture 1948)"
+            },
+            "ru": {
+              "title": "Gentlemen's Agreement",
+              "description": "\"Gentlemen's Agreement\" directed by Elia Kazan, and starring Gregory Peck and Dorothy McGuire, premieres in New York City (Best Picture 1948)"
+            },
+            "el": {
+              "title": "Gentlemen's Agreement",
+              "description": "\"Gentlemen's Agreement\" directed by Elia Kazan, and starring Gregory Peck and Dorothy McGuire, premieres in New York City (Best Picture 1948)"
+            }
+          }
+        }
+      }
+    },
+    "2026-12-26": {
+      "display_date": "December 26, 2026",
+      "day": 26,
+      "month": 12,
+      "items": {
+        "celebration": {
+          "category": "celebration",
+          "categoryTitle": "Holiday of the Day",
+          "title": "World Kindness & Cultural Exchange Day",
+          "badge": "Celebration",
+          "description": "A global occasion celebrating unity, cross-cultural appreciation, and community traditions around the world.",
+          "details": "International Day of Global Friendship & Cultural Understanding",
+          "clubLink": "lets-celebrate.html",
+          "clubName": "Let's Celebrate",
+          "source": "Global Traditions & Festivals",
+          "sourceUrl": "https://cosylanguages.github.io/COSYevents/lets-celebrate.html",
+          "i18n": {
+            "en": {
+              "title": "World Kindness & Cultural Exchange Day",
+              "description": "A global occasion celebrating unity, cross-cultural appreciation, and community traditions around the world."
+            },
+            "fr": {
+              "title": "Journée mondiale de la bienveillance et des échanges culturels",
+              "description": "Une célébration planétaire dédiée à l’amitié, au dialogue interculturel et à la découverte des traditions de chaque pays."
+            },
+            "it": {
+              "title": "Giornata mondiale della gentilezza e dello scambio culturale",
+              "description": "Un momento globale per celebrare l’amicizia tra i popoli, il dialogo interculturale e le tradizioni della comunità."
+            },
+            "ru": {
+              "title": "Всемирный день доброты и культурного обмена",
+              "description": "Праздник взаимопонимания, межкультурного общения и уважения к традициям разных народов мира."
+            },
+            "el": {
+              "title": "Παγκόσμια Ημέρα Καλοσύνης και Πολιτιστικής Ανταλλαγής",
+              "description": "Μια παγκόσμια γιορτή αφιερωμένη στην αλληλοκατανόηση, τον διαπολιτισμικό διάλογο και τις κοινές παραδόσεις."
+            }
+          }
+        },
+        "science": {
+          "category": "science",
+          "categoryTitle": "Today in Science",
+          "title": "Computer - Man of the Year",
+          "year": "",
+          "badge": "Research & Discovery",
+          "description": "(source) In 1982, The Man of the Year in Time magazine was a non-human for the first time.",
+          "clubLink": "keeping-up-with-science.html",
+          "clubName": "Keeping Up with Science",
+          "source": "Today in Science History",
+          "sourceUrl": "https://todayinsci.com/12/12_26.htm",
+          "i18n": {
+            "en": {
+              "title": "Computer - Man of the Year",
+              "description": "(source) In 1982, The Man of the Year in Time magazine was a non-human for the first time."
+            },
+            "fr": {
+              "title": "Computer - Man of the Year",
+              "description": "(source) In 1982, The Man of the Year in Time magazine was a non-human for the first time."
+            },
+            "it": {
+              "title": "Computer - Man of the Year",
+              "description": "(source) In 1982, The Man of the Year in Time magazine was a non-human for the first time."
+            },
+            "ru": {
+              "title": "Computer - Man of the Year",
+              "description": "(source) In 1982, The Man of the Year in Time magazine was a non-human for the first time."
+            },
+            "el": {
+              "title": "Computer - Man of the Year",
+              "description": "(source) In 1982, The Man of the Year in Time magazine was a non-human for the first time."
             }
           }
         }
