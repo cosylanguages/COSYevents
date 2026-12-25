@@ -30,7 +30,7 @@
     // dropped via data-self.
     var PUBLIC_DESTINATIONS = [
         { key: 'languages', label: 'COSYlanguages', icon: '⌂', url: BASE + 'COSYlanguages/', promise: 'Lessons, teachers and the whole map', group: 'learn' },
-        { key: 'data',      label: 'COSYdata',      icon: '▥', url: BASE + 'COSYdata/',      promise: 'Vocabulary, dictionaries and open data', group: 'learn' },
+        { key: 'data',      label: 'COSYdictionary',      icon: '▥', url: BASE + 'COSYdictionary/',      promise: 'Vocabulary, dictionaries and open data', group: 'learn' },
         { key: 'tools',     label: 'COSYtools',     icon: '⌕', url: BASE + 'COSYtools/',     promise: 'Conjugation, grammar and reference tools', group: 'learn' },
         { key: 'practice',  label: 'COSYpractice',  icon: '❝', url: BASE + 'COSYpractice/',  promise: 'Daily drills and speaking prompts', group: 'learn' },
         { key: 'manuals',   label: 'COSYmanuals',   icon: '▤', url: BASE + 'COSYmanuals/',   promise: 'Grammar manuals and textbooks', group: 'learn' },

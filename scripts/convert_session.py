@@ -3,7 +3,7 @@
 scripts/convert_session.py
 
 Reads a session JSON file (public summary + key_vocabulary) and generates:
-1. A PR-ready vocabulary JSON snippet matching COSYdata's actual schema
+1. A PR-ready vocabulary JSON snippet matching COSYdictionary's actual schema
    (id scheme: lang:word:form, required fields per schemas/vocabulary.schema.json:
     id, word, language, form, transcription).
 2. A lesson-shell JSON matching COSYplatform's lesson format for manual review.
@@ -45,7 +45,7 @@ def convert_session(session_file, out_dir="output"):
 
     os.makedirs(out_dir, exist_ok=True)
 
-    # 1. Generate COSYdata vocabulary entries
+    # 1. Generate COSYdictionary vocabulary entries
     vocab_entries = []
     for item in key_vocab:
         term = (item.get("term") or item.get("word") or "").strip()
@@ -56,7 +56,7 @@ def convert_session(session_file, out_dir="output"):
         if form not in ["noun", "verb", "adjective", "adverb", "phrase", "expression", "idiom"]:
             form = "noun"
 
-        # COSYdata id scheme: lang:word:form
+        # COSYdictionary id scheme: lang:word:form
         vocab_id = f"{language}:{slugify(term)}:{form}"
         definition = item.get("definition") or item.get("translation") or term
         example = item.get("example", "")
@@ -129,7 +129,7 @@ def convert_session(session_file, out_dir="output"):
     print(f"Generated lesson-shell JSON: {lesson_output_path}")
 
 def main():
-    parser = argparse.ArgumentParser(description="Convert COSYevents session JSON into COSYdata vocabulary snippet and COSYplatform lesson shell.")
+    parser = argparse.ArgumentParser(description="Convert COSYevents session JSON into COSYdictionary vocabulary snippet and COSYplatform lesson shell.")
     parser.add_argument("session_file", help="Path to input session JSON file")
     parser.add_argument("--out-dir", default="output", help="Directory for generated output files")
     args = parser.parse_args()

@@ -307,7 +307,7 @@ reviews and letting the carousel show them.
 
 ## The magazine has no home here
 
-The ecosystem strip lists nine products (COSYlanguages, COSYevents, COSYdata,
+The ecosystem strip lists nine products (COSYlanguages, COSYevents, COSYdictionary,
 COSYtools, COSYpractice, COSYgames, COSYmagazine, COSYplatform, COSYmanuals),
 and COSYmagazine is the only one of the three named products that this
 repository does not host a page for. That is fine if the magazine is a sibling

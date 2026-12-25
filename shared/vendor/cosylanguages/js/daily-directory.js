@@ -8,7 +8,7 @@
  *
  * Hosts mount it with:
  *   <link rel="stylesheet" href="https://cosylanguages.github.io/COSYlanguages/css/daily-directory.css">
- *   <div data-daily-directory data-self="COSYdata"></div>
+ *   <div data-daily-directory data-self="COSYdictionary"></div>
  *   <script src="https://cosylanguages.github.io/COSYlanguages/js/daily-directory.js" defer></script>
  *
  * `data-self` (data|practice|languages|events|tools) marks the host's own card as "You are here";
@@ -29,9 +29,9 @@
     // owners (COSYtools/shared/js/daily-feed.js DAILY_DESTINATIONS), since there it is the host itself.
     var DESTINATIONS = [
         {
-            key: 'data', repo: 'COSYdata', icon: '▤',
+            key: 'data', repo: 'COSYdictionary', icon: '▤',
             title: 'Vocabulary of the Day',
-            url: BASE + 'COSYdata/',
+            url: BASE + 'COSYdictionary/',
             description: 'Noun, verb, adjective and idiom of the day, generated from the dictionary.',
             slots: [
                 { label: 'Noun of the Day', icon: '▤' },
