@@ -136,7 +136,7 @@ and the page links out to them.
 | Element | Owner |
 |---|---|
 | Cultural spotlights (holiday, science, music, film & TV) | COSYevents (`shared/js/daily-spotlights.js`, date-keyed spotlight data) |
-| Word, verb, verb + preposition, phrasal verb and idiom of the day | [COSYdata](https://github.com/cosylanguages/COSYdata) |
+| Word, verb, verb + preposition, phrasal verb and idiom of the day | [COSYdictionary](https://github.com/cosylanguages/COSYdictionary) |
 | Speaking and writing prompts, Daily Challenge | [COSYpractice](https://github.com/cosylanguages/COSYpractice) |
 | Fun fact and the hub daily strip | [COSYlanguages](https://github.com/cosylanguages/COSYlanguages) |
 

@@ -99,7 +99,7 @@ it in `scripts/` before assuming the move is complete:
 
 The product is **COSYlanguages**. Nothing is called plain "COSY": the bare word
 is only the shared prefix of the sibling products (COSYevents, COSYgames,
-COSYpractice, COSYplatform, COSYdata, COSYtools, COSYmanuals, COSYstudio) and it
+COSYpractice, COSYplatform, COSYdictionary, COSYtools, COSYmanuals, COSYstudio) and it
 survives in code identifiers — `window.COSY`, `cosy-*` class names, the
 `cosy.theme` storage key. The family is referred to as the **COSYlanguages
 ecosystem**, never "the COSY ecosystem".
@@ -612,7 +612,7 @@ goes into that list, the dictionary and `scripts/check_i18n_keys.js` together.
 A missing key falls back to English, which is why `npm run check-i18n-keys`
 (part of `npm test`) requires every language block to define every key.
 
-`shared/js/cosy-theme.js` is shared with COSYlanguages, COSYdata and COSYtools,
+`shared/js/cosy-theme.js` is shared with COSYlanguages, COSYdictionary and COSYtools,
 so its "Switch to dark theme" label stays English here. Change it in all four
 copies or in none.
 

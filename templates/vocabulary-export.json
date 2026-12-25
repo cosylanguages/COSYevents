@@ -1,7 +1,7 @@
 {
   "$schema": "http://json-schema.org/draft-07/schema#",
   "title": "COSYevents Session Vocabulary Export Interchange Format",
-  "description": "Schema for per-session vocabulary export files intended for automated or script-based ingestion into COSYdata.",
+  "description": "Schema for per-session vocabulary export files intended for automated or script-based ingestion into COSYdictionary.",
   "type": "object",
   "properties": {
     "sessionId": {
@@ -72,7 +72,7 @@
             "items": {
               "type": "string"
             },
-            "description": "Tags for categorizing in COSYdata (e.g. ['psychology', 'biases'])"
+            "description": "Tags for categorizing in COSYdictionary (e.g. ['psychology', 'biases'])"
           }
         },
         "required": ["id", "term", "definition", "example", "primary_theme", "sub_theme"]

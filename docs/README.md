@@ -26,7 +26,7 @@ Specifications, guides and reference material for COSYevents. Start with the
 | Document | What it covers |
 |---|---|
 | [session-conversion-spec.md](session-conversion-spec.md) | Session-to-lesson conversion |
-| [vocabulary-pipeline.md](vocabulary-pipeline.md) | Vocabulary export and deduplication into COSYdata |
+| [vocabulary-pipeline.md](vocabulary-pipeline.md) | Vocabulary export and deduplication into COSYdictionary |
 | [ui-ux-design-specification.md](ui-ux-design-specification.md) | UI/UX design system and conventions |
 
 ## Data and access
