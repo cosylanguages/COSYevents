@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-25T11:15:29.339Z",
-  "display_date": "December 25, 2026",
-  "date": "2026-12-25",
-  "day": 25,
+  "updated_at": "2026-12-26T10:45:17.878Z",
+  "display_date": "December 26, 2026",
+  "date": "2026-12-26",
+  "day": 26,
   "month": 12,
   "items": {
     "celebration": {
@@ -42,182 +42,107 @@
     "science": {
       "category": "science",
       "categoryTitle": "Today in Science",
-      "title": "Hubble telescope",
+      "title": "Computer - Man of the Year",
       "year": "",
       "badge": "Research & Discovery",
-      "description": "(source) In 1999, space shuttle Discovery's astronauts finished their mainenance work on the Hubble Space Telescope, installing correcting optics to repair problems due to a design flaw in the mirror.",
+      "description": "(source) In 1982, The Man of the Year in Time magazine was a non-human for the first time.",
       "clubLink": "keeping-up-with-science.html",
       "clubName": "Keeping Up with Science",
       "source": "Today in Science History",
-      "sourceUrl": "https://todayinsci.com/12/12_25.htm",
+      "sourceUrl": "https://todayinsci.com/12/12_26.htm",
       "i18n": {
         "en": {
-          "title": "Hubble telescope",
-          "description": "(source) In 1999, space shuttle Discovery's astronauts finished their mainenance work on the Hubble Space Telescope, installing correcting optics to repair problems due to a design flaw in the mirror."
+          "title": "Computer - Man of the Year",
+          "description": "(source) In 1982, The Man of the Year in Time magazine was a non-human for the first time."
         },
         "fr": {
-          "title": "Hubble telescope",
-          "description": "(source) In 1999, space shuttle Discovery's astronauts finished their mainenance work on the Hubble Space Telescope, installing correcting optics to repair problems due to a design flaw in the mirror."
+          "title": "Ordinateur - Homme de l'année",
+          "description": "(source) En 1982, pour la première fois, la personnalité de l'année du magazine Time n'était pas un être humain."
         },
         "it": {
-          "title": "Hubble telescope",
-          "description": "(source) In 1999, space shuttle Discovery's astronauts finished their mainenance work on the Hubble Space Telescope, installing correcting optics to repair problems due to a design flaw in the mirror."
+          "title": "Computer - Uomo dell'anno",
+          "description": "(fonte) Nel 1982, per la prima volta, l'Uomo dell'anno della rivista Time non era un essere umano."
         },
         "ru": {
-          "title": "Hubble telescope",
-          "description": "(source) In 1999, space shuttle Discovery's astronauts finished their mainenance work on the Hubble Space Telescope, installing correcting optics to repair problems due to a design flaw in the mirror."
+          "title": "Компьютер — человек года",
+          "description": "(источник) В 1982 году впервые «Человеком года» по версии журнала Time стал не человек."
         },
         "el": {
-          "title": "Hubble telescope",
-          "description": "(source) In 1999, space shuttle Discovery's astronauts finished their mainenance work on the Hubble Space Telescope, installing correcting optics to repair problems due to a design flaw in the mirror."
+          "title": "Υπολογιστής - Άνθρωπος της Χρονιάς",
+          "description": "(πηγή) Το 1982, ο Άνθρωπος της Χρονιάς στο περιοδικό Time ήταν για πρώτη φορά ένα μη ανθρώπινο ον."
         }
       }
     },
     "music": {
       "category": "music",
       "categoryTitle": "Today in Music",
-      "title": "Jeux d'eau",
-      "year": "1901",
+      "title": "Anna Bolena",
+      "year": "1830",
       "badge": "Music History",
-      "description": "Maurice Ravel's piano composition \"Jeux d'eau\" premieres",
+      "description": "Gaetano Donizetti's opera \"Anna Bolena\" premieres in Milan",
       "clubLink": "karaoke-club.html",
       "clubName": "Karaoke Club",
       "source": "On This Day - Today in Music",
       "sourceUrl": "https://www.onthisday.com/music/",
       "i18n": {
         "en": {
-          "title": "Jeux d'eau",
-          "description": "Maurice Ravel's piano composition \"Jeux d'eau\" premieres"
+          "title": "Anna Bolena",
+          "description": "Gaetano Donizetti's opera \"Anna Bolena\" premieres in Milan"
         },
         "fr": {
-          "title": "Jeux d'eau",
-          "description": "Maurice Ravel's piano composition \"Jeux d'eau\" premieres"
+          "title": "Anne Boleyn",
+          "description": "L'opéra « Anna Bolena » de Gaetano Donizetti est créé à Milan"
         },
         "it": {
-          "title": "Jeux d'eau",
-          "description": "Maurice Ravel's piano composition \"Jeux d'eau\" premieres"
+          "title": "Anna Bolena",
+          "description": "Prima rappresentazione dell'opera \"Anna Bolena\" di Gaetano Donizetti a Milano"
         },
         "ru": {
-          "title": "Jeux d'eau",
-          "description": "Maurice Ravel's piano composition \"Jeux d'eau\" premieres"
+          "title": "Анна Болейн",
+          "description": "Премьера оперы Гаэтано Доницетти «Анна Болейн» в Милане"
         },
         "el": {
-          "title": "Jeux d'eau",
-          "description": "Maurice Ravel's piano composition \"Jeux d'eau\" premieres"
+          "title": "Άννα Μπολένα",
+          "description": "Πρεμιέρα της όπερας του Γκαετάνο Ντονιτσέτι «Άννα Μπολένα» στο Μιλάνο"
         }
       }
     },
     "film": {
       "category": "film",
       "categoryTitle": "Today in Film & TV",
-      "title": "Gentlemen's Agreement",
-      "year": "1947",
+      "title": "Frances Gumm (later Judy Garland), age...",
+      "year": "1924",
       "badge": "Cinema & Screen",
-      "description": "\"Gentlemen's Agreement\" directed by Elia Kazan, and starring Gregory Peck and Dorothy McGuire, premieres in New York City (Best Picture 1948)",
+      "description": "Frances Gumm (later Judy Garland), age 2½, billed as 'Baby Frances', makes her show business debut at her father's vaudeville theater in Grand Rapids, Minnesota",
       "clubLink": "cinema-club.html",
       "clubName": "Cinema Club",
       "source": "On This Day - Today in Film & TV",
       "sourceUrl": "https://www.onthisday.com/film-tv/",
       "i18n": {
         "en": {
-          "title": "Gentlemen's Agreement",
-          "description": "\"Gentlemen's Agreement\" directed by Elia Kazan, and starring Gregory Peck and Dorothy McGuire, premieres in New York City (Best Picture 1948)"
+          "title": "Frances Gumm (later Judy Garland), age...",
+          "description": "Frances Gumm (later Judy Garland), age 2½, billed as 'Baby Frances', makes her show business debut at her father's vaudeville theater in Grand Rapids, Minnesota"
         },
         "fr": {
-          "title": "Gentlemen's Agreement",
-          "description": "\"Gentlemen's Agreement\" directed by Elia Kazan, and starring Gregory Peck and Dorothy McGuire, premieres in New York City (Best Picture 1948)"
+          "title": "Frances Gumm (plus tard Judy Garland), âgée de...",
+          "description": "Frances Gumm (plus tard Judy Garland), âgée de 2 ans et demi, présentée sous le nom de « Baby Frances », fait ses débuts dans le monde du spectacle au théâtre de vaudeville de son père à Grand Rapids, dans le Minnesota."
         },
         "it": {
-          "title": "Gentlemen's Agreement",
-          "description": "\"Gentlemen's Agreement\" directed by Elia Kazan, and starring Gregory Peck and Dorothy McGuire, premieres in New York City (Best Picture 1948)"
+          "title": "Frances Gumm (in seguito Judy Garland), età...",
+          "description": "Frances Gumm (in seguito Judy Garland), di 2 anni e mezzo, presentata come \"Baby Frances\", fa il suo debuto nel mondo dello spettacolo nel teatro di varietà del padre a Grand Rapids, nel Minnesota"
         },
         "ru": {
-          "title": "Gentlemen's Agreement",
-          "description": "\"Gentlemen's Agreement\" directed by Elia Kazan, and starring Gregory Peck and Dorothy McGuire, premieres in New York City (Best Picture 1948)"
+          "title": "Фрэнсис Гамм (позже Джуди Гарленд), возраст...",
+          "description": "Фрэнсис Гамм (позже Джуди Гарленд), 2,5 года, выступает под псевдонимом «Малышка Фрэнсис» и дебютирует в шоу-бизнесе в водевильном театре своего отца в Гранд-Рапидс, штат Миннесота."
         },
         "el": {
-          "title": "Gentlemen's Agreement",
-          "description": "\"Gentlemen's Agreement\" directed by Elia Kazan, and starring Gregory Peck and Dorothy McGuire, premieres in New York City (Best Picture 1948)"
+          "title": "Φράνσις Γκαμ (αργότερα Τζούντι Γκάρλαντ), ηλικία...",
+          "description": "Η Φράνσις Γκαμ (αργότερα Τζούντι Γκάρλαντ), ηλικίας 2½ ετών, με το καλλιτεχνικό όνομα «Μπέιμπι Φράνσις», κάνει το ντεμπούτο της στον χώρο του θεάματος στο θέατρο βαριετέ του πατέρα της στο Γκραντ Ράπιντς της Μινεσότα."
         }
       }
     }
   },
   "days": {
-    "2026-12-24": {
-      "display_date": "December 24, 2026",
-      "day": 24,
-      "month": 12,
-      "items": {
-        "celebration": {
-          "category": "celebration",
-          "categoryTitle": "Holiday of the Day",
-          "title": "World Kindness & Cultural Exchange Day",
-          "badge": "Celebration",
-          "description": "A global occasion celebrating unity, cross-cultural appreciation, and community traditions around the world.",
-          "details": "International Day of Global Friendship & Cultural Understanding",
-          "clubLink": "lets-celebrate.html",
-          "clubName": "Let's Celebrate",
-          "source": "Global Traditions & Festivals",
-          "sourceUrl": "https://cosylanguages.github.io/COSYevents/lets-celebrate.html",
-          "i18n": {
-            "en": {
-              "title": "World Kindness & Cultural Exchange Day",
-              "description": "A global occasion celebrating unity, cross-cultural appreciation, and community traditions around the world."
-            },
-            "fr": {
-              "title": "Journée mondiale de la bienveillance et des échanges culturels",
-              "description": "Une célébration planétaire dédiée à l’amitié, au dialogue interculturel et à la découverte des traditions de chaque pays."
-            },
-            "it": {
-              "title": "Giornata mondiale della gentilezza e dello scambio culturale",
-              "description": "Un momento globale per celebrare l’amicizia tra i popoli, il dialogo interculturale e le tradizioni della comunità."
-            },
-            "ru": {
-              "title": "Всемирный день доброты и культурного обмена",
-              "description": "Праздник взаимопонимания, межкультурного общения и уважения к традициям разных народов мира."
-            },
-            "el": {
-              "title": "Παγκόσμια Ημέρα Καλοσύνης και Πολιτιστικής Ανταλλαγής",
-              "description": "Μια παγκόσμια γιορτή αφιερωμένη στην αλληλοκατανόηση, τον διαπολιτισμικό διάλογο και τις κοινές παραδόσεις."
-            }
-          }
-        },
-        "science": {
-          "category": "science",
-          "categoryTitle": "Today in Science",
-          "title": "Cassini released Huygens space probe",
-          "year": "",
-          "badge": "Research & Discovery",
-          "description": "(source) In 2004, the Huygens probe began a 22-day descent towards Saturn's largest moon, Titan. It had been launched as part of the Cassini spacecraft in 1997, and together they entered Saturn's orbit in June 2004.",
-          "clubLink": "keeping-up-with-science.html",
-          "clubName": "Keeping Up with Science",
-          "source": "Today in Science History",
-          "sourceUrl": "https://todayinsci.com/12/12_24.htm",
-          "i18n": {
-            "en": {
-              "title": "Cassini released Huygens space probe",
-              "description": "(source) In 2004, the Huygens probe began a 22-day descent towards Saturn's largest moon, Titan. It had been launched as part of the Cassini spacecraft in 1997, and together they entered Saturn's orbit in June 2004."
-            },
-            "fr": {
-              "title": "Cassini released Huygens space probe",
-              "description": "(source) In 2004, the Huygens probe began a 22-day descent towards Saturn's largest moon, Titan. It had been launched as part of the Cassini spacecraft in 1997, and together they entered Saturn's orbit in June 2004."
-            },
-            "it": {
-              "title": "Cassini released Huygens space probe",
-              "description": "(source) In 2004, the Huygens probe began a 22-day descent towards Saturn's largest moon, Titan. It had been launched as part of the Cassini spacecraft in 1997, and together they entered Saturn's orbit in June 2004."
-            },
-            "ru": {
-              "title": "Cassini released Huygens space probe",
-              "description": "(source) In 2004, the Huygens probe began a 22-day descent towards Saturn's largest moon, Titan. It had been launched as part of the Cassini spacecraft in 1997, and together they entered Saturn's orbit in June 2004."
-            },
-            "el": {
-              "title": "Cassini released Huygens space probe",
-              "description": "(source) In 2004, the Huygens probe began a 22-day descent towards Saturn's largest moon, Titan. It had been launched as part of the Cassini spacecraft in 1997, and together they entered Saturn's orbit in June 2004."
-            }
-          }
-        }
-      }
-    },
     "2026-12-25": {
       "display_date": "December 25, 2026",
       "day": 25,
@@ -274,88 +199,20 @@
               "description": "(source) In 1999, space shuttle Discovery's astronauts finished their mainenance work on the Hubble Space Telescope, installing correcting optics to repair problems due to a design flaw in the mirror."
             },
             "fr": {
-              "title": "Hubble telescope",
-              "description": "(source) In 1999, space shuttle Discovery's astronauts finished their mainenance work on the Hubble Space Telescope, installing correcting optics to repair problems due to a design flaw in the mirror."
+              "title": "Hubble",
+              "description": "(source) En 1999, les astronautes de la navette spatiale Discovery ont terminé leurs travaux de maintenance sur le télescope spatial Hubble, en installant des éléments optiques correcteurs pour remédier aux problèmes dus à un défaut de conception du miroir."
             },
             "it": {
-              "title": "Hubble telescope",
-              "description": "(source) In 1999, space shuttle Discovery's astronauts finished their mainenance work on the Hubble Space Telescope, installing correcting optics to repair problems due to a design flaw in the mirror."
+              "title": "Telescopio Hubble",
+              "description": "(fonte) Nel 1999, gli astronauti dello space shuttle Discovery hanno completato i lavori di manutenzione sul telescopio spaziale Hubble, installando un sistema ottico correttivo per risolvere i problemi dovuti a un difetto di progettazione dello specchio."
             },
             "ru": {
-              "title": "Hubble telescope",
-              "description": "(source) In 1999, space shuttle Discovery's astronauts finished their mainenance work on the Hubble Space Telescope, installing correcting optics to repair problems due to a design flaw in the mirror."
+              "title": "Телескоп \"Хаббл\"",
+              "description": "(источник) В 1999 году астронавты космического корабля «Дискавери» завершили работы по техническому обслуживанию космического телескопа «Хаббл», установив корректирующую оптику для устранения проблем, вызванных конструктивным дефектом зеркала."
             },
             "el": {
-              "title": "Hubble telescope",
-              "description": "(source) In 1999, space shuttle Discovery's astronauts finished their mainenance work on the Hubble Space Telescope, installing correcting optics to repair problems due to a design flaw in the mirror."
-            }
-          }
-        },
-        "music": {
-          "category": "music",
-          "categoryTitle": "Today in Music",
-          "title": "Jeux d'eau",
-          "year": "1901",
-          "badge": "Music History",
-          "description": "Maurice Ravel's piano composition \"Jeux d'eau\" premieres",
-          "clubLink": "karaoke-club.html",
-          "clubName": "Karaoke Club",
-          "source": "On This Day - Today in Music",
-          "sourceUrl": "https://www.onthisday.com/music/",
-          "i18n": {
-            "en": {
-              "title": "Jeux d'eau",
-              "description": "Maurice Ravel's piano composition \"Jeux d'eau\" premieres"
-            },
-            "fr": {
-              "title": "Jeux d'eau",
-              "description": "Maurice Ravel's piano composition \"Jeux d'eau\" premieres"
-            },
-            "it": {
-              "title": "Jeux d'eau",
-              "description": "Maurice Ravel's piano composition \"Jeux d'eau\" premieres"
-            },
-            "ru": {
-              "title": "Jeux d'eau",
-              "description": "Maurice Ravel's piano composition \"Jeux d'eau\" premieres"
-            },
-            "el": {
-              "title": "Jeux d'eau",
-              "description": "Maurice Ravel's piano composition \"Jeux d'eau\" premieres"
-            }
-          }
-        },
-        "film": {
-          "category": "film",
-          "categoryTitle": "Today in Film & TV",
-          "title": "Gentlemen's Agreement",
-          "year": "1947",
-          "badge": "Cinema & Screen",
-          "description": "\"Gentlemen's Agreement\" directed by Elia Kazan, and starring Gregory Peck and Dorothy McGuire, premieres in New York City (Best Picture 1948)",
-          "clubLink": "cinema-club.html",
-          "clubName": "Cinema Club",
-          "source": "On This Day - Today in Film & TV",
-          "sourceUrl": "https://www.onthisday.com/film-tv/",
-          "i18n": {
-            "en": {
-              "title": "Gentlemen's Agreement",
-              "description": "\"Gentlemen's Agreement\" directed by Elia Kazan, and starring Gregory Peck and Dorothy McGuire, premieres in New York City (Best Picture 1948)"
-            },
-            "fr": {
-              "title": "Gentlemen's Agreement",
-              "description": "\"Gentlemen's Agreement\" directed by Elia Kazan, and starring Gregory Peck and Dorothy McGuire, premieres in New York City (Best Picture 1948)"
-            },
-            "it": {
-              "title": "Gentlemen's Agreement",
-              "description": "\"Gentlemen's Agreement\" directed by Elia Kazan, and starring Gregory Peck and Dorothy McGuire, premieres in New York City (Best Picture 1948)"
-            },
-            "ru": {
-              "title": "Gentlemen's Agreement",
-              "description": "\"Gentlemen's Agreement\" directed by Elia Kazan, and starring Gregory Peck and Dorothy McGuire, premieres in New York City (Best Picture 1948)"
-            },
-            "el": {
-              "title": "Gentlemen's Agreement",
-              "description": "\"Gentlemen's Agreement\" directed by Elia Kazan, and starring Gregory Peck and Dorothy McGuire, premieres in New York City (Best Picture 1948)"
+              "title": "Τηλεσκόπιο Χαμπλ",
+              "description": "(πηγή) Το 1999, οι αστροναύτες του διαστημικού λεωφορείου Discovery ολοκλήρωσαν τις εργασίες συντήρησης στο διαστημικό τηλεσκόπιο Hubble, εγκαθιστώντας διορθωτικά οπτικά συστήματα για την αποκατάσταση προβλημάτων που οφείλονταν σε κατασκευαστικό ελάττωμα του καθρέπτη."
             }
           }
         }
@@ -417,20 +274,163 @@
               "description": "(source) In 1982, The Man of the Year in Time magazine was a non-human for the first time."
             },
             "fr": {
-              "title": "Computer - Man of the Year",
-              "description": "(source) In 1982, The Man of the Year in Time magazine was a non-human for the first time."
+              "title": "Ordinateur - Homme de l'année",
+              "description": "(source) En 1982, pour la première fois, la personnalité de l'année du magazine Time n'était pas un être humain."
             },
             "it": {
-              "title": "Computer - Man of the Year",
-              "description": "(source) In 1982, The Man of the Year in Time magazine was a non-human for the first time."
+              "title": "Computer - Uomo dell'anno",
+              "description": "(fonte) Nel 1982, per la prima volta, l'Uomo dell'anno della rivista Time non era un essere umano."
             },
             "ru": {
-              "title": "Computer - Man of the Year",
-              "description": "(source) In 1982, The Man of the Year in Time magazine was a non-human for the first time."
+              "title": "Компьютер — человек года",
+              "description": "(источник) В 1982 году впервые «Человеком года» по версии журнала Time стал не человек."
             },
             "el": {
-              "title": "Computer - Man of the Year",
-              "description": "(source) In 1982, The Man of the Year in Time magazine was a non-human for the first time."
+              "title": "Υπολογιστής - Άνθρωπος της Χρονιάς",
+              "description": "(πηγή) Το 1982, ο Άνθρωπος της Χρονιάς στο περιοδικό Time ήταν για πρώτη φορά ένα μη ανθρώπινο ον."
+            }
+          }
+        },
+        "music": {
+          "category": "music",
+          "categoryTitle": "Today in Music",
+          "title": "Anna Bolena",
+          "year": "1830",
+          "badge": "Music History",
+          "description": "Gaetano Donizetti's opera \"Anna Bolena\" premieres in Milan",
+          "clubLink": "karaoke-club.html",
+          "clubName": "Karaoke Club",
+          "source": "On This Day - Today in Music",
+          "sourceUrl": "https://www.onthisday.com/music/",
+          "i18n": {
+            "en": {
+              "title": "Anna Bolena",
+              "description": "Gaetano Donizetti's opera \"Anna Bolena\" premieres in Milan"
+            },
+            "fr": {
+              "title": "Anne Boleyn",
+              "description": "L'opéra « Anna Bolena » de Gaetano Donizetti est créé à Milan"
+            },
+            "it": {
+              "title": "Anna Bolena",
+              "description": "Prima rappresentazione dell'opera \"Anna Bolena\" di Gaetano Donizetti a Milano"
+            },
+            "ru": {
+              "title": "Анна Болейн",
+              "description": "Премьера оперы Гаэтано Доницетти «Анна Болейн» в Милане"
+            },
+            "el": {
+              "title": "Άννα Μπολένα",
+              "description": "Πρεμιέρα της όπερας του Γκαετάνο Ντονιτσέτι «Άννα Μπολένα» στο Μιλάνο"
+            }
+          }
+        },
+        "film": {
+          "category": "film",
+          "categoryTitle": "Today in Film & TV",
+          "title": "Frances Gumm (later Judy Garland), age...",
+          "year": "1924",
+          "badge": "Cinema & Screen",
+          "description": "Frances Gumm (later Judy Garland), age 2½, billed as 'Baby Frances', makes her show business debut at her father's vaudeville theater in Grand Rapids, Minnesota",
+          "clubLink": "cinema-club.html",
+          "clubName": "Cinema Club",
+          "source": "On This Day - Today in Film & TV",
+          "sourceUrl": "https://www.onthisday.com/film-tv/",
+          "i18n": {
+            "en": {
+              "title": "Frances Gumm (later Judy Garland), age...",
+              "description": "Frances Gumm (later Judy Garland), age 2½, billed as 'Baby Frances', makes her show business debut at her father's vaudeville theater in Grand Rapids, Minnesota"
+            },
+            "fr": {
+              "title": "Frances Gumm (plus tard Judy Garland), âgée de...",
+              "description": "Frances Gumm (plus tard Judy Garland), âgée de 2 ans et demi, présentée sous le nom de « Baby Frances », fait ses débuts dans le monde du spectacle au théâtre de vaudeville de son père à Grand Rapids, dans le Minnesota."
+            },
+            "it": {
+              "title": "Frances Gumm (in seguito Judy Garland), età...",
+              "description": "Frances Gumm (in seguito Judy Garland), di 2 anni e mezzo, presentata come \"Baby Frances\", fa il suo debuto nel mondo dello spettacolo nel teatro di varietà del padre a Grand Rapids, nel Minnesota"
+            },
+            "ru": {
+              "title": "Фрэнсис Гамм (позже Джуди Гарленд), возраст...",
+              "description": "Фрэнсис Гамм (позже Джуди Гарленд), 2,5 года, выступает под псевдонимом «Малышка Фрэнсис» и дебютирует в шоу-бизнесе в водевильном театре своего отца в Гранд-Рапидс, штат Миннесота."
+            },
+            "el": {
+              "title": "Φράνσις Γκαμ (αργότερα Τζούντι Γκάρλαντ), ηλικία...",
+              "description": "Η Φράνσις Γκαμ (αργότερα Τζούντι Γκάρλαντ), ηλικίας 2½ ετών, με το καλλιτεχνικό όνομα «Μπέιμπι Φράνσις», κάνει το ντεμπούτο της στον χώρο του θεάματος στο θέατρο βαριετέ του πατέρα της στο Γκραντ Ράπιντς της Μινεσότα."
+            }
+          }
+        }
+      }
+    },
+    "2026-12-27": {
+      "display_date": "December 27, 2026",
+      "day": 27,
+      "month": 12,
+      "items": {
+        "celebration": {
+          "category": "celebration",
+          "categoryTitle": "Holiday of the Day",
+          "title": "World Kindness & Cultural Exchange Day",
+          "badge": "Celebration",
+          "description": "A global occasion celebrating unity, cross-cultural appreciation, and community traditions around the world.",
+          "details": "International Day of Global Friendship & Cultural Understanding",
+          "clubLink": "lets-celebrate.html",
+          "clubName": "Let's Celebrate",
+          "source": "Global Traditions & Festivals",
+          "sourceUrl": "https://cosylanguages.github.io/COSYevents/lets-celebrate.html",
+          "i18n": {
+            "en": {
+              "title": "World Kindness & Cultural Exchange Day",
+              "description": "A global occasion celebrating unity, cross-cultural appreciation, and community traditions around the world."
+            },
+            "fr": {
+              "title": "Journée mondiale de la bienveillance et des échanges culturels",
+              "description": "Une célébration planétaire dédiée à l’amitié, au dialogue interculturel et à la découverte des traditions de chaque pays."
+            },
+            "it": {
+              "title": "Giornata mondiale della gentilezza e dello scambio culturale",
+              "description": "Un momento globale per celebrare l’amicizia tra i popoli, il dialogo interculturale e le tradizioni della comunità."
+            },
+            "ru": {
+              "title": "Всемирный день доброты и культурного обмена",
+              "description": "Праздник взаимопонимания, межкультурного общения и уважения к традициям разных народов мира."
+            },
+            "el": {
+              "title": "Παγκόσμια Ημέρα Καλοσύνης και Πολιτιστικής Ανταλλαγής",
+              "description": "Μια παγκόσμια γιορτή αφιερωμένη στην αλληλοκατανόηση, τον διαπολιτισμικό διάλογο και τις κοινές παραδόσεις."
+            }
+          }
+        },
+        "science": {
+          "category": "science",
+          "categoryTitle": "Today in Science",
+          "title": "Parity conservation disproved",
+          "year": "",
+          "badge": "Research & Discovery",
+          "description": "(source) In 1956, the formerly believed “law” of conservation of parity was disproved in the first successful results from an experiment conducted by Madame Chien-Shiung Wu at Columbia University on the beta-decay of cobalt-60.",
+          "clubLink": "keeping-up-with-science.html",
+          "clubName": "Keeping Up with Science",
+          "source": "Today in Science History",
+          "sourceUrl": "https://todayinsci.com/12/12_27.htm",
+          "i18n": {
+            "en": {
+              "title": "Parity conservation disproved",
+              "description": "(source) In 1956, the formerly believed “law” of conservation of parity was disproved in the first successful results from an experiment conducted by Madame Chien-Shiung Wu at Columbia University on the beta-decay of cobalt-60."
+            },
+            "fr": {
+              "title": "La conservation de la parité réfutée",
+              "description": "(source) En 1956, la « loi » de la conservation de la parité, jusque-là admise, a été réfutée par les premiers résultats concluants d'une expérience menée par Mme Chien-Shiung Wu à l'Université Columbia sur la désintégration bêta du cobalt-60."
+            },
+            "it": {
+              "title": "Smentita la conservazione della parità",
+              "description": "(fonte) Nel 1956, la cosiddetta \"legge\" della conservazione della parità, precedentemente ritenuta valida, fu confutata dai primi risultati positivi di un esperimento condotto dalla signora Chien-Shiung Wu presso l'Università di Columbia sul decadimento beta del cobalto-60."
+            },
+            "ru": {
+              "title": "Опровержение закона сохранения четности",
+              "description": "(источник) В 1956 году ранее считавшийся «законом» принцип сохранения четности был опровергнут первыми успешными результатами эксперимента, проведенного мадам Цзянь-Сюн Ву в Колумбийском университете, по бета-распаду кобальта-60."
+            },
+            "el": {
+              "title": "Διαψεύστηκε η διατήρηση της ισοτιμίας",
+              "description": "(πηγή) Το 1956, ο πρώην θεωρούμενος «νόμος» της διατήρησης της ισοτιμίας καταρρίφθηκε με τα πρώτα επιτυχή αποτελέσματα από ένα πείραμα που διεξήγαγε η κυρία Τσιέν-Σιούνγκ Γου στο Πανεπιστήμιο Κολούμπια σχετικά με τη β-ακτινοβολία του κοβαλτίου-60."
             }
           }
         }
