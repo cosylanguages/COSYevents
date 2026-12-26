@@ -719,11 +719,6 @@
   font-weight: 700;
 }
 
-.footer-ecosystem-line {
-  font-size: 0.85rem;
-  color: var(--cosy-color-muted, #5c5957);
-}
-
 /* Localized hub pages: explore grid extras and grouped footer */
 .explore-section {
   margin-top: 3rem;
