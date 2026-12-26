@@ -39,9 +39,7 @@ const FONTS = [
 const FILES = [
   'shared/css/tokens.css',
   'css/fonts.css',
-  'css/ecosystem-strip.css',
   'css/daily-directory.css',
-  'js/ecosystem-strip.js',
   'js/daily-directory.js',
   ...FONTS,
 ];

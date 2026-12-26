@@ -21,12 +21,10 @@
   <meta property="og:image" content="https://cosylanguages.github.io/COSYevents/shared/assets/og-image.png">
   <meta property="og:locale" content="en_US">
   <meta name="twitter:card" content="summary_large_image">
-  <link rel="stylesheet" href="shared/vendor/cosylanguages/css/ecosystem-strip.css?v=20261207-1">
 </head>
 <body class="legal-page" data-product="social">
 <a class="skip-link" href="#main">Skip to content</a>
 
-  <div data-ecosystem-strip data-self="events"></div>
 
   <header class="hub-header">
     <div class="hub-header-content">
@@ -167,13 +165,11 @@
     <p style="margin-top: 0.5rem; font-size: 0.85rem;">
       <a href="privacy.html">Privacy &amp; legal notice</a>
       <span aria-hidden="true"> · </span>
-      <button type="button" class="legal-eco-link" data-ecosystem-trigger aria-haspopup="dialog">Explore the COSYlanguages ecosystem</button>
     </p>
   </footer>
 
   <script src="shared/js/cosyevents-lang.js?v=20261211-6" defer></script>
   <script src="shared/js/cosy-auth.js?v=20261211-1" defer></script>
-  <script src="shared/vendor/cosylanguages/js/ecosystem-strip.js?v=20261212-1" defer></script>
 
   <script>
     (function () {
@@ -186,7 +182,7 @@
           setTimeout(function () {
             var active = document.activeElement;
             if (active === document.body || active === document.documentElement ||
-                (active && active.closest && active.closest('.cosy-ecosystem-strip'))) {
+                false) {
               trigger.focus({ preventScroll: true });
             }
           }, 0);

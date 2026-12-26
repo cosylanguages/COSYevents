@@ -127,7 +127,6 @@ def render_page(film):
 <link rel="stylesheet" href="../../shared/css/tokens.css?v=20261212-18">
 <link rel="stylesheet" href="../../shared/css/sessions.css?v=20261211-9">
 <link rel="stylesheet" href="../../shared/css/clubs/cinema-club.css">
-<link rel="stylesheet" href="../../shared/vendor/cosylanguages/css/ecosystem-strip.css?v=20261207-1">
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>{title} ({level}): COSYlanguages</title>
@@ -146,7 +145,6 @@ def render_page(film):
 <!-- cinema-themes:v1 -->
 </head>
 <body class="theme-cinema" data-product="social">
-<div data-ecosystem-strip data-self="events"></div>
 <a class="skip-link" href="#main">{skip_label}</a>
 <div id="cosy-nav"></div>
 <header class="session-hero" style="background: linear-gradient(135deg, #087A80, #0B4749);">
@@ -292,7 +290,6 @@ def render_page(film):
 </div>
 <div class="footer-bottom">{ui['rights']}</div>
 </footer>
-<script src="../../shared/vendor/cosylanguages/js/ecosystem-strip.js?v=20261212-1" defer></script>
 <script src="../../shared/js/cosyevents-session.js?v=20261212-4"></script>
 </body>
 </html>
