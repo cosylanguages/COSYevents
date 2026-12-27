@@ -1,223 +1,148 @@
 {
-  "updated_at": "2026-12-26T10:45:17.878Z",
-  "display_date": "December 26, 2026",
-  "date": "2026-12-26",
-  "day": 26,
+  "updated_at": "2026-12-27T10:51:36.536Z",
+  "display_date": "December 27, 2026",
+  "date": "2026-12-27",
+  "day": 27,
   "month": 12,
   "items": {
     "celebration": {
       "category": "celebration",
       "categoryTitle": "Holiday of the Day",
-      "title": "World Kindness & Cultural Exchange Day",
+      "title": "Constitution Day",
       "badge": "Celebration",
-      "description": "A global occasion celebrating unity, cross-cultural appreciation, and community traditions around the world.",
-      "details": "International Day of Global Friendship & Cultural Understanding",
+      "description": "This is a list of public holidays in North Korea, known as myŏngjŏl. See also the Korean calendar for a list of traditional holidays. As of 2017, the North Korean calendar has 71 official public holidays, including Sundays.",
+      "details": "Constitution Day (North Korea)",
       "clubLink": "lets-celebrate.html",
       "clubName": "Let's Celebrate",
-      "source": "Global Traditions & Festivals",
-      "sourceUrl": "https://cosylanguages.github.io/COSYevents/lets-celebrate.html",
+      "source": "International & Cultural Observances",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Portal:Current_events",
       "i18n": {
         "en": {
-          "title": "World Kindness & Cultural Exchange Day",
-          "description": "A global occasion celebrating unity, cross-cultural appreciation, and community traditions around the world."
+          "title": "Constitution Day",
+          "description": "This is a list of public holidays in North Korea, known as myŏngjŏl. See also the Korean calendar for a list of traditional holidays. As of 2017, the North Korean calendar has 71 official public holidays, including Sundays."
         },
         "fr": {
-          "title": "Journée mondiale de la bienveillance et des échanges culturels",
-          "description": "Une célébration planétaire dédiée à l’amitié, au dialogue interculturel et à la découverte des traditions de chaque pays."
+          "title": "La journée de la constitution",
+          "description": "Voici une liste des jours fériés en Corée du Nord, appelés myŏngjŏl. Voir également le calendrier coréen pour une liste des fêtes traditionnelles. En 2017, le calendrier nord-coréen comptait 71 jours fériés officiels, y compris les dimanches."
         },
         "it": {
-          "title": "Giornata mondiale della gentilezza e dello scambio culturale",
-          "description": "Un momento globale per celebrare l’amicizia tra i popoli, il dialogo interculturale e le tradizioni della comunità."
+          "title": "Festa della costituzione",
+          "description": "Questo è un elenco delle festività nazionali della Corea del Nord, note come myŏngjŏl. Per un elenco delle festività tradizionali, consultare anche il calendario coreano. A partire dal 2017, il calendario nordcoreano prevede 71 giorni festivi ufficiali, comprese le domeniche."
         },
         "ru": {
-          "title": "Всемирный день доброты и культурного обмена",
-          "description": "Праздник взаимопонимания, межкультурного общения и уважения к традициям разных народов мира."
+          "title": "День Конституции",
+          "description": "Это список государственных праздников в Северной Корее, известных как мёнчжоль. Список традиционных праздников также можно найти в корейском календаре. По состоянию на 2017 год в северокорейском календаре насчитывается 71 официальный государственный праздник, включая воскресенья."
         },
         "el": {
-          "title": "Παγκόσμια Ημέρα Καλοσύνης και Πολιτιστικής Ανταλλαγής",
-          "description": "Μια παγκόσμια γιορτή αφιερωμένη στην αλληλοκατανόηση, τον διαπολιτισμικό διάλογο και τις κοινές παραδόσεις."
+          "title": "/ Ν ;0.5!",
+          "description": "Αυτός είναι ένας κατάλογος των αργιών στη Βόρεια Κορέα, γνωστών ως myŏngjŏl. Δείτε επίσης το κορεατικό ημερολόγιο για έναν κατάλογο των παραδοσιακών αργιών. Από το 2017, το ημερολόγιο της Βόρειας Κορέας περιλαμβάνει 71 επίσημες αργίες, συμπεριλαμβανομένων των Κυριακών."
         }
       }
     },
     "science": {
       "category": "science",
       "categoryTitle": "Today in Science",
-      "title": "Computer - Man of the Year",
+      "title": "Parity conservation disproved",
       "year": "",
       "badge": "Research & Discovery",
-      "description": "(source) In 1982, The Man of the Year in Time magazine was a non-human for the first time.",
+      "description": "(source) In 1956, the formerly believed “law” of conservation of parity was disproved in the first successful results from an experiment conducted by Madame Chien-Shiung Wu at Columbia University on the beta-decay of cobalt-60.",
       "clubLink": "keeping-up-with-science.html",
       "clubName": "Keeping Up with Science",
       "source": "Today in Science History",
-      "sourceUrl": "https://todayinsci.com/12/12_26.htm",
+      "sourceUrl": "https://todayinsci.com/12/12_27.htm",
       "i18n": {
         "en": {
-          "title": "Computer - Man of the Year",
-          "description": "(source) In 1982, The Man of the Year in Time magazine was a non-human for the first time."
+          "title": "Parity conservation disproved",
+          "description": "(source) In 1956, the formerly believed “law” of conservation of parity was disproved in the first successful results from an experiment conducted by Madame Chien-Shiung Wu at Columbia University on the beta-decay of cobalt-60."
         },
         "fr": {
-          "title": "Ordinateur - Homme de l'année",
-          "description": "(source) En 1982, pour la première fois, la personnalité de l'année du magazine Time n'était pas un être humain."
+          "title": "La conservation de la parité réfutée",
+          "description": "(Source) En 1956, la « loi » de la conservation de la parité, jusque-là admise, a été réfutée par les premiers résultats concluants d'une expérience menée par Madame Chien-Shiung Wu à l'Université Columbia sur la désintégration bêta du cobalt-60."
         },
         "it": {
-          "title": "Computer - Uomo dell'anno",
-          "description": "(fonte) Nel 1982, per la prima volta, l'Uomo dell'anno della rivista Time non era un essere umano."
+          "title": "Smentita la conservazione della parità",
+          "description": "(fonte) Nel 1956, la cosiddetta \"legge\" della conservazione della parità, precedentemente ritenuta valida, fu confutata dai primi risultati positivi di un esperimento condotto dalla signora Chien-Shiung Wu presso l'Università Columbia sul decadimento beta del cobalto-60."
         },
         "ru": {
-          "title": "Компьютер — человек года",
-          "description": "(источник) В 1982 году впервые «Человеком года» по версии журнала Time стал не человек."
+          "title": "Опровержение закона сохранения четности",
+          "description": "(источник) В 1956 году ранее считавшийся «законом» принцип сохранения четности был опровергнут первыми успешными результатами эксперимента, проведенного мадам Цзянь-Сюн Ву в Колумбийском университете, по бета-распаду кобальта-60."
         },
         "el": {
-          "title": "Υπολογιστής - Άνθρωπος της Χρονιάς",
-          "description": "(πηγή) Το 1982, ο Άνθρωπος της Χρονιάς στο περιοδικό Time ήταν για πρώτη φορά ένα μη ανθρώπινο ον."
+          "title": "Διαψεύστηκε η διατήρηση της ισοτιμίας",
+          "description": "(πηγή) Το 1956, ο πρώην θεωρούμενος «νόμος» της διατήρησης της ισοτιμίας διαψεύστηκε με τα πρώτα επιτυχή αποτελέσματα ενός πειράματος που διεξήγαγε η κυρία Τσιέν-Σιούνγκ Γου στο Πανεπιστήμιο Κολούμπια σχετικά με τη β-ακτινοβολία του κοβαλτίου-60."
         }
       }
     },
     "music": {
       "category": "music",
       "categoryTitle": "Today in Music",
-      "title": "Anna Bolena",
-      "year": "1830",
+      "title": "Sweet Adeline",
+      "year": "1903",
       "badge": "Music History",
-      "description": "Gaetano Donizetti's opera \"Anna Bolena\" premieres in Milan",
+      "description": "\"Sweet Adeline\", a barbershop quartet favorite, with lyrics by Richard Husch Gerard and music by Harry Armstrong, is first sung",
       "clubLink": "karaoke-club.html",
       "clubName": "Karaoke Club",
       "source": "On This Day - Today in Music",
       "sourceUrl": "https://www.onthisday.com/music/",
       "i18n": {
         "en": {
-          "title": "Anna Bolena",
-          "description": "Gaetano Donizetti's opera \"Anna Bolena\" premieres in Milan"
+          "title": "Sweet Adeline",
+          "description": "\"Sweet Adeline\", a barbershop quartet favorite, with lyrics by Richard Husch Gerard and music by Harry Armstrong, is first sung"
         },
         "fr": {
-          "title": "Anne Boleyn",
-          "description": "L'opéra « Anna Bolena » de Gaetano Donizetti est créé à Milan"
+          "title": "Sweet Adeline",
+          "description": "« Sweet Adeline », un morceau populaire des quatuors de barbershop, avec des paroles de Richard Husch Gerard et une musique de Harry Armstrong, est chanté pour la première fois"
         },
         "it": {
-          "title": "Anna Bolena",
-          "description": "Prima rappresentazione dell'opera \"Anna Bolena\" di Gaetano Donizetti a Milano"
+          "title": "Sweet Adeline",
+          "description": "Viene cantata per la prima volta \"Sweet Adeline\", un brano molto amato dai quartetti barbershop, con testo di Richard Husch Gerard e musica di Harry Armstrong"
         },
         "ru": {
-          "title": "Анна Болейн",
-          "description": "Премьера оперы Гаэтано Доницетти «Анна Болейн» в Милане"
+          "title": "Sweet Adeline",
+          "description": "Впервые исполняется «Sweet Adeline» — популярная песня в стиле барбершоп-квартета на слова Ричарда Хуша Джерарда и музыку Гарри Армстронга."
         },
         "el": {
-          "title": "Άννα Μπολένα",
-          "description": "Πρεμιέρα της όπερας του Γκαετάνο Ντονιτσέτι «Άννα Μπολένα» στο Μιλάνο"
+          "title": "Γλυκιά Αντέλιν",
+          "description": "Τραγουδιέται για πρώτη φορά το «Sweet Adeline», ένα αγαπημένο τραγούδι κουαρτέτου μπαρμπέρικου, με στίχους του Richard Husch Gerard και μουσική του Harry Armstrong"
         }
       }
     },
     "film": {
       "category": "film",
       "categoryTitle": "Today in Film & TV",
-      "title": "Frances Gumm (later Judy Garland), age...",
-      "year": "1924",
+      "title": "Show Boat",
+      "year": "1927",
       "badge": "Cinema & Screen",
-      "description": "Frances Gumm (later Judy Garland), age 2½, billed as 'Baby Frances', makes her show business debut at her father's vaudeville theater in Grand Rapids, Minnesota",
+      "description": "Jerome Kern and Oscar Hammerstein II's landmark musical \"Show Boat\", based on Edna Ferber's novel, opens at the Ziegfeld Theatre, NYC; runs for 572 performances",
       "clubLink": "cinema-club.html",
       "clubName": "Cinema Club",
       "source": "On This Day - Today in Film & TV",
       "sourceUrl": "https://www.onthisday.com/film-tv/",
       "i18n": {
         "en": {
-          "title": "Frances Gumm (later Judy Garland), age...",
-          "description": "Frances Gumm (later Judy Garland), age 2½, billed as 'Baby Frances', makes her show business debut at her father's vaudeville theater in Grand Rapids, Minnesota"
+          "title": "Show Boat",
+          "description": "Jerome Kern and Oscar Hammerstein II's landmark musical \"Show Boat\", based on Edna Ferber's novel, opens at the Ziegfeld Theatre, NYC; runs for 572 performances"
         },
         "fr": {
-          "title": "Frances Gumm (plus tard Judy Garland), âgée de...",
-          "description": "Frances Gumm (plus tard Judy Garland), âgée de 2 ans et demi, présentée sous le nom de « Baby Frances », fait ses débuts dans le monde du spectacle au théâtre de vaudeville de son père à Grand Rapids, dans le Minnesota."
+          "title": "théâtre flottant",
+          "description": "La comédie musicale emblématique « Show Boat » de Jerome Kern et Oscar Hammerstein II, basée sur le roman d'Edna Ferber, est créée au Ziegfeld Theatre de New York ; elle est jouée 572 fois."
         },
         "it": {
-          "title": "Frances Gumm (in seguito Judy Garland), età...",
-          "description": "Frances Gumm (in seguito Judy Garland), di 2 anni e mezzo, presentata come \"Baby Frances\", fa il suo debuto nel mondo dello spettacolo nel teatro di varietà del padre a Grand Rapids, nel Minnesota"
+          "title": "Show Boat",
+          "description": "Il musical di riferimento di Jerome Kern e Oscar Hammerstein II, \"Show Boat\", basato sul romanzo di Edna Ferber, debutta allo Ziegfeld Theatre di New York e va in scena per 572 rappresentazioni."
         },
         "ru": {
-          "title": "Фрэнсис Гамм (позже Джуди Гарленд), возраст...",
-          "description": "Фрэнсис Гамм (позже Джуди Гарленд), 2,5 года, выступает под псевдонимом «Малышка Фрэнсис» и дебютирует в шоу-бизнесе в водевильном театре своего отца в Гранд-Рапидс, штат Миннесота."
+          "title": "«Плавучий театр»",
+          "description": "В театре Зигфелда в Нью-Йорке состоялась премьера эпохального мюзикла Джерома Керна и Оскара Хаммерстайна II «Плавучий театр», основанного на романе Эдны Фербер. Мюзикл был показан 572 раза."
         },
         "el": {
-          "title": "Φράνσις Γκαμ (αργότερα Τζούντι Γκάρλαντ), ηλικία...",
-          "description": "Η Φράνσις Γκαμ (αργότερα Τζούντι Γκάρλαντ), ηλικίας 2½ ετών, με το καλλιτεχνικό όνομα «Μπέιμπι Φράνσις», κάνει το ντεμπούτο της στον χώρο του θεάματος στο θέατρο βαριετέ του πατέρα της στο Γκραντ Ράπιντς της Μινεσότα."
+          "title": "Show Boat",
+          "description": "Το εμβληματικό μιούζικαλ «Show Boat» των Τζερόμ Κερν και Όσκαρ Χάμερσταϊν ΙΙ, βασισμένο στο μυθιστόρημα της Έντνα Φέρμπερ, κάνει πρεμιέρα στο θέατρο Ziegfeld της Νέας Υόρκης και παίζεται για 572 παραστάσεις"
         }
       }
     }
   },
   "days": {
-    "2026-12-25": {
-      "display_date": "December 25, 2026",
-      "day": 25,
-      "month": 12,
-      "items": {
-        "celebration": {
-          "category": "celebration",
-          "categoryTitle": "Holiday of the Day",
-          "title": "World Kindness & Cultural Exchange Day",
-          "badge": "Celebration",
-          "description": "A global occasion celebrating unity, cross-cultural appreciation, and community traditions around the world.",
-          "details": "International Day of Global Friendship & Cultural Understanding",
-          "clubLink": "lets-celebrate.html",
-          "clubName": "Let's Celebrate",
-          "source": "Global Traditions & Festivals",
-          "sourceUrl": "https://cosylanguages.github.io/COSYevents/lets-celebrate.html",
-          "i18n": {
-            "en": {
-              "title": "World Kindness & Cultural Exchange Day",
-              "description": "A global occasion celebrating unity, cross-cultural appreciation, and community traditions around the world."
-            },
-            "fr": {
-              "title": "Journée mondiale de la bienveillance et des échanges culturels",
-              "description": "Une célébration planétaire dédiée à l’amitié, au dialogue interculturel et à la découverte des traditions de chaque pays."
-            },
-            "it": {
-              "title": "Giornata mondiale della gentilezza e dello scambio culturale",
-              "description": "Un momento globale per celebrare l’amicizia tra i popoli, il dialogo interculturale e le tradizioni della comunità."
-            },
-            "ru": {
-              "title": "Всемирный день доброты и культурного обмена",
-              "description": "Праздник взаимопонимания, межкультурного общения и уважения к традициям разных народов мира."
-            },
-            "el": {
-              "title": "Παγκόσμια Ημέρα Καλοσύνης και Πολιτιστικής Ανταλλαγής",
-              "description": "Μια παγκόσμια γιορτή αφιερωμένη στην αλληλοκατανόηση, τον διαπολιτισμικό διάλογο και τις κοινές παραδόσεις."
-            }
-          }
-        },
-        "science": {
-          "category": "science",
-          "categoryTitle": "Today in Science",
-          "title": "Hubble telescope",
-          "year": "",
-          "badge": "Research & Discovery",
-          "description": "(source) In 1999, space shuttle Discovery's astronauts finished their mainenance work on the Hubble Space Telescope, installing correcting optics to repair problems due to a design flaw in the mirror.",
-          "clubLink": "keeping-up-with-science.html",
-          "clubName": "Keeping Up with Science",
-          "source": "Today in Science History",
-          "sourceUrl": "https://todayinsci.com/12/12_25.htm",
-          "i18n": {
-            "en": {
-              "title": "Hubble telescope",
-              "description": "(source) In 1999, space shuttle Discovery's astronauts finished their mainenance work on the Hubble Space Telescope, installing correcting optics to repair problems due to a design flaw in the mirror."
-            },
-            "fr": {
-              "title": "Hubble",
-              "description": "(source) En 1999, les astronautes de la navette spatiale Discovery ont terminé leurs travaux de maintenance sur le télescope spatial Hubble, en installant des éléments optiques correcteurs pour remédier aux problèmes dus à un défaut de conception du miroir."
-            },
-            "it": {
-              "title": "Telescopio Hubble",
-              "description": "(fonte) Nel 1999, gli astronauti dello space shuttle Discovery hanno completato i lavori di manutenzione sul telescopio spaziale Hubble, installando un sistema ottico correttivo per risolvere i problemi dovuti a un difetto di progettazione dello specchio."
-            },
-            "ru": {
-              "title": "Телескоп \"Хаббл\"",
-              "description": "(источник) В 1999 году астронавты космического корабля «Дискавери» завершили работы по техническому обслуживанию космического телескопа «Хаббл», установив корректирующую оптику для устранения проблем, вызванных конструктивным дефектом зеркала."
-            },
-            "el": {
-              "title": "Τηλεσκόπιο Χαμπλ",
-              "description": "(πηγή) Το 1999, οι αστροναύτες του διαστημικού λεωφορείου Discovery ολοκλήρωσαν τις εργασίες συντήρησης στο διαστημικό τηλεσκόπιο Hubble, εγκαθιστώντας διορθωτικά οπτικά συστήματα για την αποκατάσταση προβλημάτων που οφείλονταν σε κατασκευαστικό ελάττωμα του καθρέπτη."
-            }
-          }
-        }
-      }
-    },
     "2026-12-26": {
       "display_date": "December 26, 2026",
       "day": 26,
@@ -226,34 +151,34 @@
         "celebration": {
           "category": "celebration",
           "categoryTitle": "Holiday of the Day",
-          "title": "World Kindness & Cultural Exchange Day",
+          "title": "Boxing Day, except when December 26 is a Sunday. If it is a Sunday, Boxing Day is transferred to December 27 by Royal Proclamation. (Commonwealth of Nations), and its related observances:\nDay of Good Will",
           "badge": "Celebration",
-          "description": "A global occasion celebrating unity, cross-cultural appreciation, and community traditions around the world.",
-          "details": "International Day of Global Friendship & Cultural Understanding",
+          "description": "Boxing Day, also known as Offering Day, is a holiday celebrated on 26 December, the day after Christmas Day. Boxing Day was once a day to donate gifts to those in need, but it has evolved to become a part of Christmas festivities.",
+          "details": "Boxing Day, except when December 26 is a Sunday. If it is a Sunday, Boxing Day is transferred to December 27 by Royal Proclamation. (Commonwealth of Nations), and its related observances:\nDay of Good Will (South Africa and Namibia)",
           "clubLink": "lets-celebrate.html",
           "clubName": "Let's Celebrate",
-          "source": "Global Traditions & Festivals",
-          "sourceUrl": "https://cosylanguages.github.io/COSYevents/lets-celebrate.html",
+          "source": "International & Cultural Observances",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Portal:Current_events",
           "i18n": {
             "en": {
-              "title": "World Kindness & Cultural Exchange Day",
-              "description": "A global occasion celebrating unity, cross-cultural appreciation, and community traditions around the world."
+              "title": "Boxing Day, except when December 26 is a Sunday. If it is a Sunday, Boxing Day is transferred to December 27 by Royal Proclamation. (Commonwealth of Nations), and its related observances:\nDay of Good Will",
+              "description": "Boxing Day, also known as Offering Day, is a holiday celebrated on 26 December, the day after Christmas Day. Boxing Day was once a day to donate gifts to those in need, but it has evolved to become a part of Christmas festivities."
             },
             "fr": {
-              "title": "Journée mondiale de la bienveillance et des échanges culturels",
-              "description": "Une célébration planétaire dédiée à l’amitié, au dialogue interculturel et à la découverte des traditions de chaque pays."
+              "title": "Le lendemain de Noël, sauf lorsque le 26 décembre tombe un dimanche. S'il s'agit d'un dimanche, le lendemain de Noël est reporté au 27 décembre par proclamation royale. (Commonwealth des Nations), et les célébrations qui lui sont liées :\nJournée de la bonne volonté",
+              "description": "Le lendemain de Noël, également appelé Boxing Day ou Jour des offrandes, est un jour férié célébré le 26 décembre, le lendemain du jour de Noël."
             },
             "it": {
-              "title": "Giornata mondiale della gentilezza e dello scambio culturale",
-              "description": "Un momento globale per celebrare l’amicizia tra i popoli, il dialogo interculturale e le tradizioni della comunità."
+              "title": "Santo Stefano, tranne quando il 26 dicembre cade di domenica. Se cade di domenica, il Santo Stefano viene spostato al 27 dicembre per Proclamazione Reale. (Commonwealth delle Nazioni) e le relative ricorrenze:\nGiorno della buona volontà",
+              "description": "Il Santo Stefano, noto anche come Giorno delle Offerte, è una festività celebrata il 26 dicembre, il giorno dopo Natale. Un tempo il Boxing Day era una giornata dedicata alla donazione di regali alle persone bisognose, ma si è evoluto fino a diventare parte dei festeggiamenti natalizi."
             },
             "ru": {
-              "title": "Всемирный день доброты и культурного обмена",
-              "description": "Праздник взаимопонимания, межкультурного общения и уважения к традициям разных народов мира."
+              "title": "День подарков, за исключением случаев, когда 26 декабря выпадает на воскресенье. Если это воскресенье, День подарков переносится на 27 декабря по королевскому указу. (Содружество наций) и связанные с ним праздники:\nДень доброй воли",
+              "description": "День подарков, также известный как День пожертвований, — это праздник, который отмечается 26 декабря, на следующий день после Рождества. Раньше в День подарков принято было дарить подарки нуждающимся, но со временем он стал частью рождественских праздников."
             },
             "el": {
-              "title": "Παγκόσμια Ημέρα Καλοσύνης και Πολιτιστικής Ανταλλαγής",
-              "description": "Μια παγκόσμια γιορτή αφιερωμένη στην αλληλοκατανόηση, τον διαπολιτισμικό διάλογο και τις κοινές παραδόσεις."
+              "title": "Boxing Day, εκτός εάν η 26η Δεκεμβρίου είναι Κυριακή. Εάν είναι Κυριακή, η Boxing Day μεταφέρεται στις 27 Δεκεμβρίου με Βασιλικό Διάταγμα. (Κοινοπολιτεία των Εθνών) και οι σχετικές εορτές:\nΗμέρα της Καλής Θέλησης",
+              "description": "Η Μποξίνγκ Ντέι, γνωστή και ως Ημέρα των Δώρων, είναι μια γιορτή που εορτάζεται στις 26 Δεκεμβρίου, την επόμενη ημέρα μετά τα Χριστούγεννα. Η Boxing Day ήταν κάποτε μια ημέρα για τη δωρεά δώρων σε όσους είχαν ανάγκη, αλλά έχει εξελιχθεί και έχει γίνει μέρος των εορτασμών των Χριστουγέννων."
             }
           }
         },
@@ -275,7 +200,7 @@
             },
             "fr": {
               "title": "Ordinateur - Homme de l'année",
-              "description": "(source) En 1982, pour la première fois, la personnalité de l'année du magazine Time n'était pas un être humain."
+              "description": "(source) En 1982, pour la première fois, le titre d'« homme de l'année » du magazine Time a été décerné à un non-humain."
             },
             "it": {
               "title": "Computer - Uomo dell'anno",
@@ -283,79 +208,11 @@
             },
             "ru": {
               "title": "Компьютер — человек года",
-              "description": "(источник) В 1982 году впервые «Человеком года» по версии журнала Time стал не человек."
+              "description": "(источник) В 1982 году «Человеком года» по версии журнала Time впервые стал не человек."
             },
             "el": {
               "title": "Υπολογιστής - Άνθρωπος της Χρονιάς",
               "description": "(πηγή) Το 1982, ο Άνθρωπος της Χρονιάς στο περιοδικό Time ήταν για πρώτη φορά ένα μη ανθρώπινο ον."
-            }
-          }
-        },
-        "music": {
-          "category": "music",
-          "categoryTitle": "Today in Music",
-          "title": "Anna Bolena",
-          "year": "1830",
-          "badge": "Music History",
-          "description": "Gaetano Donizetti's opera \"Anna Bolena\" premieres in Milan",
-          "clubLink": "karaoke-club.html",
-          "clubName": "Karaoke Club",
-          "source": "On This Day - Today in Music",
-          "sourceUrl": "https://www.onthisday.com/music/",
-          "i18n": {
-            "en": {
-              "title": "Anna Bolena",
-              "description": "Gaetano Donizetti's opera \"Anna Bolena\" premieres in Milan"
-            },
-            "fr": {
-              "title": "Anne Boleyn",
-              "description": "L'opéra « Anna Bolena » de Gaetano Donizetti est créé à Milan"
-            },
-            "it": {
-              "title": "Anna Bolena",
-              "description": "Prima rappresentazione dell'opera \"Anna Bolena\" di Gaetano Donizetti a Milano"
-            },
-            "ru": {
-              "title": "Анна Болейн",
-              "description": "Премьера оперы Гаэтано Доницетти «Анна Болейн» в Милане"
-            },
-            "el": {
-              "title": "Άννα Μπολένα",
-              "description": "Πρεμιέρα της όπερας του Γκαετάνο Ντονιτσέτι «Άννα Μπολένα» στο Μιλάνο"
-            }
-          }
-        },
-        "film": {
-          "category": "film",
-          "categoryTitle": "Today in Film & TV",
-          "title": "Frances Gumm (later Judy Garland), age...",
-          "year": "1924",
-          "badge": "Cinema & Screen",
-          "description": "Frances Gumm (later Judy Garland), age 2½, billed as 'Baby Frances', makes her show business debut at her father's vaudeville theater in Grand Rapids, Minnesota",
-          "clubLink": "cinema-club.html",
-          "clubName": "Cinema Club",
-          "source": "On This Day - Today in Film & TV",
-          "sourceUrl": "https://www.onthisday.com/film-tv/",
-          "i18n": {
-            "en": {
-              "title": "Frances Gumm (later Judy Garland), age...",
-              "description": "Frances Gumm (later Judy Garland), age 2½, billed as 'Baby Frances', makes her show business debut at her father's vaudeville theater in Grand Rapids, Minnesota"
-            },
-            "fr": {
-              "title": "Frances Gumm (plus tard Judy Garland), âgée de...",
-              "description": "Frances Gumm (plus tard Judy Garland), âgée de 2 ans et demi, présentée sous le nom de « Baby Frances », fait ses débuts dans le monde du spectacle au théâtre de vaudeville de son père à Grand Rapids, dans le Minnesota."
-            },
-            "it": {
-              "title": "Frances Gumm (in seguito Judy Garland), età...",
-              "description": "Frances Gumm (in seguito Judy Garland), di 2 anni e mezzo, presentata come \"Baby Frances\", fa il suo debuto nel mondo dello spettacolo nel teatro di varietà del padre a Grand Rapids, nel Minnesota"
-            },
-            "ru": {
-              "title": "Фрэнсис Гамм (позже Джуди Гарленд), возраст...",
-              "description": "Фрэнсис Гамм (позже Джуди Гарленд), 2,5 года, выступает под псевдонимом «Малышка Фрэнсис» и дебютирует в шоу-бизнесе в водевильном театре своего отца в Гранд-Рапидс, штат Миннесота."
-            },
-            "el": {
-              "title": "Φράνσις Γκαμ (αργότερα Τζούντι Γκάρλαντ), ηλικία...",
-              "description": "Η Φράνσις Γκαμ (αργότερα Τζούντι Γκάρλαντ), ηλικίας 2½ ετών, με το καλλιτεχνικό όνομα «Μπέιμπι Φράνσις», κάνει το ντεμπούτο της στον χώρο του θεάματος στο θέατρο βαριετέ του πατέρα της στο Γκραντ Ράπιντς της Μινεσότα."
             }
           }
         }
@@ -369,34 +226,34 @@
         "celebration": {
           "category": "celebration",
           "categoryTitle": "Holiday of the Day",
-          "title": "World Kindness & Cultural Exchange Day",
+          "title": "Constitution Day",
           "badge": "Celebration",
-          "description": "A global occasion celebrating unity, cross-cultural appreciation, and community traditions around the world.",
-          "details": "International Day of Global Friendship & Cultural Understanding",
+          "description": "This is a list of public holidays in North Korea, known as myŏngjŏl. See also the Korean calendar for a list of traditional holidays. As of 2017, the North Korean calendar has 71 official public holidays, including Sundays.",
+          "details": "Constitution Day (North Korea)",
           "clubLink": "lets-celebrate.html",
           "clubName": "Let's Celebrate",
-          "source": "Global Traditions & Festivals",
-          "sourceUrl": "https://cosylanguages.github.io/COSYevents/lets-celebrate.html",
+          "source": "International & Cultural Observances",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Portal:Current_events",
           "i18n": {
             "en": {
-              "title": "World Kindness & Cultural Exchange Day",
-              "description": "A global occasion celebrating unity, cross-cultural appreciation, and community traditions around the world."
+              "title": "Constitution Day",
+              "description": "This is a list of public holidays in North Korea, known as myŏngjŏl. See also the Korean calendar for a list of traditional holidays. As of 2017, the North Korean calendar has 71 official public holidays, including Sundays."
             },
             "fr": {
-              "title": "Journée mondiale de la bienveillance et des échanges culturels",
-              "description": "Une célébration planétaire dédiée à l’amitié, au dialogue interculturel et à la découverte des traditions de chaque pays."
+              "title": "La journée de la constitution",
+              "description": "Voici une liste des jours fériés en Corée du Nord, appelés myŏngjŏl. Voir également le calendrier coréen pour une liste des fêtes traditionnelles. En 2017, le calendrier nord-coréen comptait 71 jours fériés officiels, y compris les dimanches."
             },
             "it": {
-              "title": "Giornata mondiale della gentilezza e dello scambio culturale",
-              "description": "Un momento globale per celebrare l’amicizia tra i popoli, il dialogo interculturale e le tradizioni della comunità."
+              "title": "Festa della costituzione",
+              "description": "Questo è un elenco delle festività nazionali della Corea del Nord, note come myŏngjŏl. Per un elenco delle festività tradizionali, consultare anche il calendario coreano. A partire dal 2017, il calendario nordcoreano prevede 71 giorni festivi ufficiali, comprese le domeniche."
             },
             "ru": {
-              "title": "Всемирный день доброты и культурного обмена",
-              "description": "Праздник взаимопонимания, межкультурного общения и уважения к традициям разных народов мира."
+              "title": "День Конституции",
+              "description": "Это список государственных праздников в Северной Корее, известных как мёнчжоль. Список традиционных праздников также можно найти в корейском календаре. По состоянию на 2017 год в северокорейском календаре насчитывается 71 официальный государственный праздник, включая воскресенья."
             },
             "el": {
-              "title": "Παγκόσμια Ημέρα Καλοσύνης και Πολιτιστικής Ανταλλαγής",
-              "description": "Μια παγκόσμια γιορτή αφιερωμένη στην αλληλοκατανόηση, τον διαπολιτισμικό διάλογο και τις κοινές παραδόσεις."
+              "title": "/ Ν ;0.5!",
+              "description": "Αυτός είναι ένας κατάλογος των αργιών στη Βόρεια Κορέα, γνωστών ως myŏngjŏl. Δείτε επίσης το κορεατικό ημερολόγιο για έναν κατάλογο των παραδοσιακών αργιών. Από το 2017, το ημερολόγιο της Βόρειας Κορέας περιλαμβάνει 71 επίσημες αργίες, συμπεριλαμβανομένων των Κυριακών."
             }
           }
         },
@@ -418,11 +275,11 @@
             },
             "fr": {
               "title": "La conservation de la parité réfutée",
-              "description": "(source) En 1956, la « loi » de la conservation de la parité, jusque-là admise, a été réfutée par les premiers résultats concluants d'une expérience menée par Mme Chien-Shiung Wu à l'Université Columbia sur la désintégration bêta du cobalt-60."
+              "description": "(Source) En 1956, la « loi » de la conservation de la parité, jusque-là admise, a été réfutée par les premiers résultats concluants d'une expérience menée par Madame Chien-Shiung Wu à l'Université Columbia sur la désintégration bêta du cobalt-60."
             },
             "it": {
               "title": "Smentita la conservazione della parità",
-              "description": "(fonte) Nel 1956, la cosiddetta \"legge\" della conservazione della parità, precedentemente ritenuta valida, fu confutata dai primi risultati positivi di un esperimento condotto dalla signora Chien-Shiung Wu presso l'Università di Columbia sul decadimento beta del cobalto-60."
+              "description": "(fonte) Nel 1956, la cosiddetta \"legge\" della conservazione della parità, precedentemente ritenuta valida, fu confutata dai primi risultati positivi di un esperimento condotto dalla signora Chien-Shiung Wu presso l'Università Columbia sul decadimento beta del cobalto-60."
             },
             "ru": {
               "title": "Опровержение закона сохранения четности",
@@ -430,7 +287,150 @@
             },
             "el": {
               "title": "Διαψεύστηκε η διατήρηση της ισοτιμίας",
-              "description": "(πηγή) Το 1956, ο πρώην θεωρούμενος «νόμος» της διατήρησης της ισοτιμίας καταρρίφθηκε με τα πρώτα επιτυχή αποτελέσματα από ένα πείραμα που διεξήγαγε η κυρία Τσιέν-Σιούνγκ Γου στο Πανεπιστήμιο Κολούμπια σχετικά με τη β-ακτινοβολία του κοβαλτίου-60."
+              "description": "(πηγή) Το 1956, ο πρώην θεωρούμενος «νόμος» της διατήρησης της ισοτιμίας διαψεύστηκε με τα πρώτα επιτυχή αποτελέσματα ενός πειράματος που διεξήγαγε η κυρία Τσιέν-Σιούνγκ Γου στο Πανεπιστήμιο Κολούμπια σχετικά με τη β-ακτινοβολία του κοβαλτίου-60."
+            }
+          }
+        },
+        "music": {
+          "category": "music",
+          "categoryTitle": "Today in Music",
+          "title": "Sweet Adeline",
+          "year": "1903",
+          "badge": "Music History",
+          "description": "\"Sweet Adeline\", a barbershop quartet favorite, with lyrics by Richard Husch Gerard and music by Harry Armstrong, is first sung",
+          "clubLink": "karaoke-club.html",
+          "clubName": "Karaoke Club",
+          "source": "On This Day - Today in Music",
+          "sourceUrl": "https://www.onthisday.com/music/",
+          "i18n": {
+            "en": {
+              "title": "Sweet Adeline",
+              "description": "\"Sweet Adeline\", a barbershop quartet favorite, with lyrics by Richard Husch Gerard and music by Harry Armstrong, is first sung"
+            },
+            "fr": {
+              "title": "Sweet Adeline",
+              "description": "« Sweet Adeline », un morceau populaire des quatuors de barbershop, avec des paroles de Richard Husch Gerard et une musique de Harry Armstrong, est chanté pour la première fois"
+            },
+            "it": {
+              "title": "Sweet Adeline",
+              "description": "Viene cantata per la prima volta \"Sweet Adeline\", un brano molto amato dai quartetti barbershop, con testo di Richard Husch Gerard e musica di Harry Armstrong"
+            },
+            "ru": {
+              "title": "Sweet Adeline",
+              "description": "Впервые исполняется «Sweet Adeline» — популярная песня в стиле барбершоп-квартета на слова Ричарда Хуша Джерарда и музыку Гарри Армстронга."
+            },
+            "el": {
+              "title": "Γλυκιά Αντέλιν",
+              "description": "Τραγουδιέται για πρώτη φορά το «Sweet Adeline», ένα αγαπημένο τραγούδι κουαρτέτου μπαρμπέρικου, με στίχους του Richard Husch Gerard και μουσική του Harry Armstrong"
+            }
+          }
+        },
+        "film": {
+          "category": "film",
+          "categoryTitle": "Today in Film & TV",
+          "title": "Show Boat",
+          "year": "1927",
+          "badge": "Cinema & Screen",
+          "description": "Jerome Kern and Oscar Hammerstein II's landmark musical \"Show Boat\", based on Edna Ferber's novel, opens at the Ziegfeld Theatre, NYC; runs for 572 performances",
+          "clubLink": "cinema-club.html",
+          "clubName": "Cinema Club",
+          "source": "On This Day - Today in Film & TV",
+          "sourceUrl": "https://www.onthisday.com/film-tv/",
+          "i18n": {
+            "en": {
+              "title": "Show Boat",
+              "description": "Jerome Kern and Oscar Hammerstein II's landmark musical \"Show Boat\", based on Edna Ferber's novel, opens at the Ziegfeld Theatre, NYC; runs for 572 performances"
+            },
+            "fr": {
+              "title": "théâtre flottant",
+              "description": "La comédie musicale emblématique « Show Boat » de Jerome Kern et Oscar Hammerstein II, basée sur le roman d'Edna Ferber, est créée au Ziegfeld Theatre de New York ; elle est jouée 572 fois."
+            },
+            "it": {
+              "title": "Show Boat",
+              "description": "Il musical di riferimento di Jerome Kern e Oscar Hammerstein II, \"Show Boat\", basato sul romanzo di Edna Ferber, debutta allo Ziegfeld Theatre di New York e va in scena per 572 rappresentazioni."
+            },
+            "ru": {
+              "title": "«Плавучий театр»",
+              "description": "В театре Зигфелда в Нью-Йорке состоялась премьера эпохального мюзикла Джерома Керна и Оскара Хаммерстайна II «Плавучий театр», основанного на романе Эдны Фербер. Мюзикл был показан 572 раза."
+            },
+            "el": {
+              "title": "Show Boat",
+              "description": "Το εμβληματικό μιούζικαλ «Show Boat» των Τζερόμ Κερν και Όσκαρ Χάμερσταϊν ΙΙ, βασισμένο στο μυθιστόρημα της Έντνα Φέρμπερ, κάνει πρεμιέρα στο θέατρο Ziegfeld της Νέας Υόρκης και παίζεται για 572 παραστάσεις"
+            }
+          }
+        }
+      }
+    },
+    "2026-12-28": {
+      "display_date": "December 28, 2026",
+      "day": 28,
+      "month": 12,
+      "items": {
+        "celebration": {
+          "category": "celebration",
+          "categoryTitle": "Holiday of the Day",
+          "title": "King Taksin Memorial Day",
+          "badge": "Celebration",
+          "description": "Public holidays in Thailand are regulated by the government, and most are observed by both the public and private sectors. There are usually nineteen public holidays in a year, but more may be declared by the cabinet.",
+          "details": "King Taksin Memorial Day (Thailand)",
+          "clubLink": "lets-celebrate.html",
+          "clubName": "Let's Celebrate",
+          "source": "International & Cultural Observances",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Portal:Current_events",
+          "i18n": {
+            "en": {
+              "title": "King Taksin Memorial Day",
+              "description": "Public holidays in Thailand are regulated by the government, and most are observed by both the public and private sectors. There are usually nineteen public holidays in a year, but more may be declared by the cabinet."
+            },
+            "fr": {
+              "title": "Journée commémorative du roi Taksin",
+              "description": "Les jours fériés en Thaïlande sont réglementés par le gouvernement, et la plupart sont observés à la fois par les secteurs public et privé. Il y a généralement dix-neuf jours fériés par an, mais le cabinet peut en décréter d'autres."
+            },
+            "it": {
+              "title": "Giornata commemorativa del re Taksin",
+              "description": "Le festività nazionali in Thailandia sono disciplinate dal governo e la maggior parte di esse è osservata sia dal settore pubblico che da quello privato. Di solito ci sono diciannove giorni festivi all'anno, ma il governo può dichiararne altri."
+            },
+            "ru": {
+              "title": "День памяти короля Таксина",
+              "description": "Государственные праздники в Таиланде регулируются правительством, и большинство из них отмечаются как в государственном, так и в частном секторе. Обычно в году девятнадцать государственных праздников, но правительство может объявить и большее количество."
+            },
+            "el": {
+              "title": "Ημέρα Μνήμης του Βασιλιά Τακσίν",
+              "description": "Οι αργίες στην Ταϊλάνδη ρυθμίζονται από την κυβέρνηση και οι περισσότερες τηρούνται τόσο από τον δημόσιο όσο και από τον ιδιωτικό τομέα. Συνήθως υπάρχουν δεκαεννέα αργίες τον χρόνο, αλλά το υπουργικό συμβούλιο μπορεί να ανακηρύξει περισσότερες."
+            }
+          }
+        },
+        "science": {
+          "category": "science",
+          "categoryTitle": "Today in Science",
+          "title": "Galileo satellite launched",
+          "year": "2005",
+          "badge": "Research & Discovery",
+          "description": "In 2005, the first in a network of satellites, named Galileo, was launched by a consortium of European goverments and companies. It was expected that by 2011, Galileo was to consist of 30 satellites providing worldwide coverage as an alternative to the U.S.",
+          "clubLink": "keeping-up-with-science.html",
+          "clubName": "Keeping Up with Science",
+          "source": "Today in Science History",
+          "sourceUrl": "https://todayinsci.com/12/12_28.htm",
+          "i18n": {
+            "en": {
+              "title": "Galileo satellite launched",
+              "description": "In 2005, the first in a network of satellites, named Galileo, was launched by a consortium of European goverments and companies. It was expected that by 2011, Galileo was to consist of 30 satellites providing worldwide coverage as an alternative to the U.S."
+            },
+            "fr": {
+              "title": "Lancement du satellite Galileo",
+              "description": "En 2005, le premier d'un réseau de satellites, baptisé Galileo, a été lancé par un consortium de gouvernements et d'entreprises européens. Il était prévu que, d'ici 2011, Galileo soit constitué de 30 satellites offrant une couverture mondiale en tant qu'alternative au système américain"
+            },
+            "it": {
+              "title": "Lancio del satellite Galileo",
+              "description": "Nel 2005, un consorzio di governi e aziende europei ha lanciato il primo di una rete di satelliti, denominata Galileo. Si prevedeva che, entro il 2011, Galileo sarebbe stato composto da 30 satelliti che avrebbero fornito una copertura mondiale come alternativa al sistema statunitense"
+            },
+            "ru": {
+              "title": "Запуск спутника Galileo",
+              "description": "В 2005 году консорциум европейских правительств и компаний запустил первый спутник в сети под названием «Галилео». Ожидалось, что к 2011 году Galileo будет состоять из 30 спутников, обеспечивающих глобальное покрытие в качестве альтернативы американской"
+            },
+            "el": {
+              "title": "Εκτόξευση δορυφόρου Galileo",
+              "description": "Το 2005, μια κοινοπραξία ευρωπαϊκών κυβερνήσεων και εταιρειών εκτόξευσε τον πρώτο δορυφόρο ενός δικτύου δορυφόρων, με την ονομασία Galileo. Αναμενόταν ότι έως το 2011, το Galileo θα αποτελούνταν από 30 δορυφόρους που θα παρείχαν παγκόσμια κάλυψη ως εναλλακτική λύση στο"
             }
           }
         }
