@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-28T12:42:03.880Z",
-  "display_date": "December 28, 2026",
-  "date": "2026-12-28",
-  "day": 28,
+  "updated_at": "2026-12-29T11:52:19.315Z",
+  "display_date": "December 29, 2026",
+  "date": "2026-12-29",
+  "day": 29,
   "month": 12,
   "items": {
     "celebration": {
@@ -42,182 +42,107 @@
     "science": {
       "category": "science",
       "categoryTitle": "Today in Science",
-      "title": "Galileo satellite launched",
-      "year": "2005",
+      "title": "Hong Kong bird flu",
+      "year": "",
       "badge": "Research & Discovery",
-      "description": "In 2005, the first in a network of satellites, named Galileo, was launched by a consortium of European goverments and companies. It was expected that by 2011, Galileo was to consist of 30 satellites providing worldwide coverage as an alternative to the U.S.",
+      "description": "(source) In 1997, Hong Kong began killing its entire chicken population of up to 1.4 million birds to stem the spread of a mysterious avian flu that had already killed four people. The Hong Kong government decision came after birds at two sites were found to be infected with the H5N1 virus.",
       "clubLink": "keeping-up-with-science.html",
       "clubName": "Keeping Up with Science",
       "source": "Today in Science History",
-      "sourceUrl": "https://todayinsci.com/12/12_28.htm",
+      "sourceUrl": "https://todayinsci.com/12/12_29.htm",
       "i18n": {
         "en": {
-          "title": "Galileo satellite launched",
-          "description": "In 2005, the first in a network of satellites, named Galileo, was launched by a consortium of European goverments and companies. It was expected that by 2011, Galileo was to consist of 30 satellites providing worldwide coverage as an alternative to the U.S."
+          "title": "Hong Kong bird flu",
+          "description": "(source) In 1997, Hong Kong began killing its entire chicken population of up to 1.4 million birds to stem the spread of a mysterious avian flu that had already killed four people. The Hong Kong government decision came after birds at two sites were found to be infected with the H5N1 virus."
         },
         "fr": {
-          "title": "Lancement du satellite Galileo",
-          "description": "En 2005, le premier d'un réseau de satellites, baptisé Galileo, a été lancé par un consortium de gouvernements et d'entreprises européens. Il était prévu que, d'ici 2011, Galileo soit composé de 30 satellites offrant une couverture mondiale comme alternative au système américain"
+          "title": "Grippe aviaire de Hong Kong",
+          "description": "(source) En 1997, Hong Kong a commencé à abattre l’ensemble de sa population de poulets, qui comptait jusqu’à 1,4 million d’oiseaux, afin d’enrayer la propagation d’une mystérieuse grippe aviaire qui avait déjà tué quatre personnes."
         },
         "it": {
-          "title": "Lancio del satellite Galileo",
-          "description": "Nel 2005, un consorzio di governi e aziende europei ha lanciato il primo di una rete di satelliti, denominata Galileo. Si prevedeva che entro il 2011 Galileo sarebbe stato composto da 30 satelliti che avrebbero fornito una copertura mondiale come alternativa al sistema statunitense"
+          "title": "Influenza aviaria di Hong Kong",
+          "description": "(fonte) Nel 1997, Hong Kong ha iniziato ad abbattere l'intera popolazione di polli, pari a circa 1,4 milioni di esemplari, per arginare la diffusione di un'influenza aviaria misteriosa che aveva già ucciso quattro persone."
         },
         "ru": {
-          "title": "Запуск спутника Galileo",
-          "description": "В 2005 году консорциум европейских правительств и компаний запустил первый спутник в сети под названием Galileo. Ожидалось, что к 2011 году Galileo будет состоять из 30 спутников, обеспечивающих глобальное покрытие в качестве альтернативы американской"
+          "title": "Птичий грипп в Гонконге",
+          "description": "(источник) В 1997 году Гонконг начал уничтожать всю свою популяцию кур численностью до 1,4 миллиона птиц, чтобы остановить распространение загадочного птичьего гриппа, от которого уже погибли четыре человека."
         },
         "el": {
-          "title": "Εκτόξευση δορυφόρου Galileo",
-          "description": "Το 2005, μια κοινοπραξία ευρωπαϊκών κυβερνήσεων και εταιρειών εκτόξευσε τον πρώτο δορυφόρο ενός δικτύου δορυφόρων, με την ονομασία Galileo. Αναμενόταν ότι έως το 2011, το Galileo θα αποτελούνταν από 30 δορυφόρους που θα παρείχαν παγκόσμια κάλυψη ως εναλλακτική λύση έναντι του αμερικανικού"
+          "title": "Γρίπη των πτηνών του Χονγκ Κονγκ",
+          "description": "(πηγή) Το 1997, το Χονγκ Κονγκ άρχισε να θανατώνει ολόκληρο τον πληθυσμό των κοτόπουλών του, που ανερχόταν σε έως και 1,4 εκατομμύρια πτηνά, για να ανακόψει τη μετάδοση μιας μυστηριώδους γρίπης των πτηνών που είχε ήδη προκαλέσει τον θάνατο τεσσάρων ανθρώπων."
         }
       }
     },
     "music": {
       "category": "music",
       "categoryTitle": "Today in Music",
-      "title": "Italian opera composer Gioachino Rossini moves...",
-      "year": "1821",
+      "title": "Hunnenschlacht (The Battle of the Huns)",
+      "year": "1857",
       "badge": "Music History",
-      "description": "Italian opera composer Gioachino Rossini moves to Bologna in the Papal States",
+      "description": "Franz Liszt's symphonic poem \"Hunnenschlacht (The Battle of the Huns)\" premieres in Weimar",
       "clubLink": "karaoke-club.html",
       "clubName": "Karaoke Club",
       "source": "On This Day - Today in Music",
       "sourceUrl": "https://www.onthisday.com/music/",
       "i18n": {
         "en": {
-          "title": "Italian opera composer Gioachino Rossini moves...",
-          "description": "Italian opera composer Gioachino Rossini moves to Bologna in the Papal States"
+          "title": "Hunnenschlacht (The Battle of the Huns)",
+          "description": "Franz Liszt's symphonic poem \"Hunnenschlacht (The Battle of the Huns)\" premieres in Weimar"
         },
         "fr": {
-          "title": "Le compositeur d'opéra italien Gioachino Rossini s'installe...",
-          "description": "Le compositeur d'opéra italien Gioachino Rossini s'installe à Bologne, dans les États pontificaux"
+          "title": "Hunnenschlacht (La Bataille des Huns)",
+          "description": "Le poème symphonique de Franz Liszt « Hunnenschlacht (La Bataille des Huns) » est créé à Weimar."
         },
         "it": {
-          "title": "Il compositore d'opera italiano Gioachino Rossini si trasferisce...",
-          "description": "Il compositore operistico italiano Gioachino Rossini si trasferisce a Bologna, nello Stato Pontificio"
+          "title": "Hunnenschlacht (La battaglia degli Unni)",
+          "description": "A Weimar viene eseguito per la prima volta il poema sinfonico di Franz Liszt \"Hunnenschlacht\" (\"La battaglia degli Unni\")"
         },
         "ru": {
-          "title": "Итальянский оперный композитор Джоаккино Россини переезжает...",
-          "description": "Итальянский оперный композитор Джоаккино Россини переезжает в Болонью, находящуюся в Папской области"
+          "title": "«Битва с гуннами»",
+          "description": "В Веймаре состоялась премьера симфонической поэмы Ференца Листа «Битва гуннов»"
         },
         "el": {
-          "title": "Ο Ιταλός συνθέτης όπερας Τζοακίνο Ροσσίνι μετακομίζει...",
-          "description": "Ο Ιταλός συνθέτης όπερας Τζοακίνο Ροσσίνι μετακομίζει στη Μπολόνια των Παπικών Κρατών"
+          "title": "Hunnenschlacht (Η μάχη των Ούννων)",
+          "description": "Πρώτη παρουσίαση του συμφωνικού ποιήματος του Φραντς Λιστ «Hunnenschlacht (Η μάχη των Ούννων)» στη Βαϊμάρη"
         }
       }
     },
     "film": {
       "category": "film",
       "categoryTitle": "Today in Film & TV",
-      "title": "Filmmakers the Lumière brothers hold the...",
-      "year": "1895",
+      "title": "Harlequin and Mother Goose",
+      "year": "1806",
       "badge": "Cinema & Screen",
-      "description": "Filmmakers the Lumière brothers hold the first commercial film screening at the Salon Indien du Grand Café in Paris",
+      "description": "Thomas Dibdin's pantomime \"Harlequin and Mother Goose\" starring Joseph Grimaldi, in his most famous clown performance, opens at the Covent Garden Theatre, London",
       "clubLink": "cinema-club.html",
       "clubName": "Cinema Club",
       "source": "On This Day - Today in Film & TV",
       "sourceUrl": "https://www.onthisday.com/film-tv/",
       "i18n": {
         "en": {
-          "title": "Filmmakers the Lumière brothers hold the...",
-          "description": "Filmmakers the Lumière brothers hold the first commercial film screening at the Salon Indien du Grand Café in Paris"
+          "title": "Harlequin and Mother Goose",
+          "description": "Thomas Dibdin's pantomime \"Harlequin and Mother Goose\" starring Joseph Grimaldi, in his most famous clown performance, opens at the Covent Garden Theatre, London"
         },
         "fr": {
-          "title": "Les cinéastes frères Lumière détiennent le...",
-          "description": "Les cinéastes frères Lumière organisent la première projection de film commerciale au Salon Indien du Grand Café à Paris"
+          "title": "Arlequin et Mère-Grand",
+          "description": "La pantomime de Thomas Dibdin « Harlequin and Mother Goose » avec Joseph Grimaldi, dans son interprétation de clown la plus célèbre, est présentée pour la première fois au théâtre de Covent Garden, à Londres."
         },
         "it": {
-          "title": "I cineasti fratelli Lumière detengono il...",
-          "description": "I cineasti fratelli Lumière organizzano la prima proiezione cinematografica commerciale al Salon Indien du Grand Café di Parigi"
+          "title": "Arlecchino e Mamma Oca",
+          "description": "La pantomima di Thomas Dibdin \"Arlecchino e Madre Oca\", con Joseph Grimaldi nella sua più celebre interpretazione da clown, debutta al Teatro Covent Garden di Londra"
         },
         "ru": {
-          "title": "Кинематографисты братья Люмьер владеют...",
-          "description": "Кинематографисты братья Люмьер проводят первый коммерческий показ фильма в парижском салоне «Индиен» в «Гран-Кафе»"
+          "title": "Арлекин и Матушка Гусыня",
+          "description": "В театре Ковент-Гарден в Лондоне состоялась премьера пантомимы Томаса Дибдина «Арлекин и Матушка Гусыня» с Джозефом Гримальди в главной роли, исполнившим свою самую известную роль клоуна."
         },
         "el": {
-          "title": "Οι κινηματογραφιστές αδελφοί Λουμιέρ κατέχουν την...",
-          "description": "Οι κινηματογραφιστές αδελφοί Λουμιέρ πραγματοποιούν την πρώτη εμπορική προβολή ταινίας στο Salon Indien du Grand Café στο Παρίσι"
+          "title": "Ο Αρλεκίνος και η Μάνα Χήνα",
+          "description": "Η παντομίμα του Τόμας Ντίμπντιν «Ο Αρλεκίνος και η Μητέρα Χήνα» με πρωταγωνιστή τον Τζόζεφ Γκριμάλντι, στην πιο διάσημη παράστασή του ως κλόουν, κάνει πρεμιέρα στο Θέατρο Κόβεντ Γκάρντεν του Λονδίνου"
         }
       }
     }
   },
   "days": {
-    "2026-12-27": {
-      "display_date": "December 27, 2026",
-      "day": 27,
-      "month": 12,
-      "items": {
-        "celebration": {
-          "category": "celebration",
-          "categoryTitle": "Holiday of the Day",
-          "title": "World Kindness & Cultural Exchange Day",
-          "badge": "Celebration",
-          "description": "A global occasion celebrating unity, cross-cultural appreciation, and community traditions around the world.",
-          "details": "International Day of Global Friendship & Cultural Understanding",
-          "clubLink": "lets-celebrate.html",
-          "clubName": "Let's Celebrate",
-          "source": "Global Traditions & Festivals",
-          "sourceUrl": "https://cosylanguages.github.io/COSYevents/lets-celebrate.html",
-          "i18n": {
-            "en": {
-              "title": "World Kindness & Cultural Exchange Day",
-              "description": "A global occasion celebrating unity, cross-cultural appreciation, and community traditions around the world."
-            },
-            "fr": {
-              "title": "Journée mondiale de la bienveillance et des échanges culturels",
-              "description": "Une célébration planétaire dédiée à l’amitié, au dialogue interculturel et à la découverte des traditions de chaque pays."
-            },
-            "it": {
-              "title": "Giornata mondiale della gentilezza e dello scambio culturale",
-              "description": "Un momento globale per celebrare l’amicizia tra i popoli, il dialogo interculturale e le tradizioni della comunità."
-            },
-            "ru": {
-              "title": "Всемирный день доброты и культурного обмена",
-              "description": "Праздник взаимопонимания, межкультурного общения и уважения к традициям разных народов мира."
-            },
-            "el": {
-              "title": "Παγκόσμια Ημέρα Καλοσύνης και Πολιτιστικής Ανταλλαγής",
-              "description": "Μια παγκόσμια γιορτή αφιερωμένη στην αλληλοκατανόηση, τον διαπολιτισμικό διάλογο και τις κοινές παραδόσεις."
-            }
-          }
-        },
-        "science": {
-          "category": "science",
-          "categoryTitle": "Today in Science",
-          "title": "Parity conservation disproved",
-          "year": "",
-          "badge": "Research & Discovery",
-          "description": "(source) In 1956, the formerly believed “law” of conservation of parity was disproved in the first successful results from an experiment conducted by Madame Chien-Shiung Wu at Columbia University on the beta-decay of cobalt-60.",
-          "clubLink": "keeping-up-with-science.html",
-          "clubName": "Keeping Up with Science",
-          "source": "Today in Science History",
-          "sourceUrl": "https://todayinsci.com/12/12_27.htm",
-          "i18n": {
-            "en": {
-              "title": "Parity conservation disproved",
-              "description": "(source) In 1956, the formerly believed “law” of conservation of parity was disproved in the first successful results from an experiment conducted by Madame Chien-Shiung Wu at Columbia University on the beta-decay of cobalt-60."
-            },
-            "fr": {
-              "title": "La conservation de la parité réfutée",
-              "description": "(Source) En 1956, la « loi » de la conservation de la parité, jusque-là admise, a été réfutée par les premiers résultats concluants d'une expérience menée par Madame Chien-Shiung Wu à l'Université Columbia sur la désintégration bêta du cobalt 60."
-            },
-            "it": {
-              "title": "Smentita la conservazione della parità",
-              "description": "(fonte) Nel 1956, la cosiddetta \"legge\" della conservazione della parità, precedentemente ritenuta valida, fu confutata dai primi risultati positivi di un esperimento condotto dalla signora Chien-Shiung Wu presso l'Università di Columbia sul decadimento beta del cobalto-60."
-            },
-            "ru": {
-              "title": "Опровержение закона сохранения четности",
-              "description": "(источник) В 1956 году ранее считавшийся «законом» принцип сохранения четности был опровергнут первыми успешными результатами эксперимента, проведенного мадам Цзянь-Шюн Ву в Колумбийском университете, по бета-распаду кобальта-60."
-            },
-            "el": {
-              "title": "Η διατήρηση της ισοτιμίας καταρρίφθηκε",
-              "description": "(πηγή) Το 1956, ο πρώην θεωρούμενος «νόμος» της διατήρησης της ισοτιμίας καταρρίφθηκε με τα πρώτα επιτυχημένα αποτελέσματα ενός πειράματος που διεξήγαγε η κυρία Τσιέν-Σιούνγκ Γου στο Πανεπιστήμιο Κολούμπια σχετικά με τη β-αποσύνθεση του κοβαλτίου-60."
-            }
-          }
-        }
-      }
-    },
     "2026-12-28": {
       "display_date": "December 28, 2026",
       "day": 28,
@@ -279,83 +204,15 @@
             },
             "it": {
               "title": "Lancio del satellite Galileo",
-              "description": "Nel 2005, un consorzio di governi e aziende europei ha lanciato il primo di una rete di satelliti, denominata Galileo. Si prevedeva che entro il 2011 Galileo sarebbe stato composto da 30 satelliti che avrebbero fornito una copertura mondiale come alternativa al sistema statunitense"
+              "description": "Nel 2005, un consorzio di governi e aziende europei ha lanciato il primo di una rete di satelliti, denominata Galileo. Si prevedeva che entro il 2011 Galileo sarebbe stato costituito da 30 satelliti che avrebbero fornito una copertura mondiale come alternativa al sistema statunitense"
             },
             "ru": {
-              "title": "Запуск спутника Galileo",
+              "title": "Запущен спутник Galileo",
               "description": "В 2005 году консорциум европейских правительств и компаний запустил первый спутник в сети под названием Galileo. Ожидалось, что к 2011 году Galileo будет состоять из 30 спутников, обеспечивающих глобальное покрытие в качестве альтернативы американской"
             },
             "el": {
               "title": "Εκτόξευση δορυφόρου Galileo",
-              "description": "Το 2005, μια κοινοπραξία ευρωπαϊκών κυβερνήσεων και εταιρειών εκτόξευσε τον πρώτο δορυφόρο ενός δικτύου δορυφόρων, με την ονομασία Galileo. Αναμενόταν ότι έως το 2011, το Galileo θα αποτελούνταν από 30 δορυφόρους που θα παρείχαν παγκόσμια κάλυψη ως εναλλακτική λύση έναντι του αμερικανικού"
-            }
-          }
-        },
-        "music": {
-          "category": "music",
-          "categoryTitle": "Today in Music",
-          "title": "Italian opera composer Gioachino Rossini moves...",
-          "year": "1821",
-          "badge": "Music History",
-          "description": "Italian opera composer Gioachino Rossini moves to Bologna in the Papal States",
-          "clubLink": "karaoke-club.html",
-          "clubName": "Karaoke Club",
-          "source": "On This Day - Today in Music",
-          "sourceUrl": "https://www.onthisday.com/music/",
-          "i18n": {
-            "en": {
-              "title": "Italian opera composer Gioachino Rossini moves...",
-              "description": "Italian opera composer Gioachino Rossini moves to Bologna in the Papal States"
-            },
-            "fr": {
-              "title": "Le compositeur d'opéra italien Gioachino Rossini s'installe...",
-              "description": "Le compositeur d'opéra italien Gioachino Rossini s'installe à Bologne, dans les États pontificaux"
-            },
-            "it": {
-              "title": "Il compositore d'opera italiano Gioachino Rossini si trasferisce...",
-              "description": "Il compositore operistico italiano Gioachino Rossini si trasferisce a Bologna, nello Stato Pontificio"
-            },
-            "ru": {
-              "title": "Итальянский оперный композитор Джоаккино Россини переезжает...",
-              "description": "Итальянский оперный композитор Джоаккино Россини переезжает в Болонью, находящуюся в Папской области"
-            },
-            "el": {
-              "title": "Ο Ιταλός συνθέτης όπερας Τζοακίνο Ροσσίνι μετακομίζει...",
-              "description": "Ο Ιταλός συνθέτης όπερας Τζοακίνο Ροσσίνι μετακομίζει στη Μπολόνια των Παπικών Κρατών"
-            }
-          }
-        },
-        "film": {
-          "category": "film",
-          "categoryTitle": "Today in Film & TV",
-          "title": "Filmmakers the Lumière brothers hold the...",
-          "year": "1895",
-          "badge": "Cinema & Screen",
-          "description": "Filmmakers the Lumière brothers hold the first commercial film screening at the Salon Indien du Grand Café in Paris",
-          "clubLink": "cinema-club.html",
-          "clubName": "Cinema Club",
-          "source": "On This Day - Today in Film & TV",
-          "sourceUrl": "https://www.onthisday.com/film-tv/",
-          "i18n": {
-            "en": {
-              "title": "Filmmakers the Lumière brothers hold the...",
-              "description": "Filmmakers the Lumière brothers hold the first commercial film screening at the Salon Indien du Grand Café in Paris"
-            },
-            "fr": {
-              "title": "Les cinéastes frères Lumière détiennent le...",
-              "description": "Les cinéastes frères Lumière organisent la première projection de film commerciale au Salon Indien du Grand Café à Paris"
-            },
-            "it": {
-              "title": "I cineasti fratelli Lumière detengono il...",
-              "description": "I cineasti fratelli Lumière organizzano la prima proiezione cinematografica commerciale al Salon Indien du Grand Café di Parigi"
-            },
-            "ru": {
-              "title": "Кинематографисты братья Люмьер владеют...",
-              "description": "Кинематографисты братья Люмьер проводят первый коммерческий показ фильма в парижском салоне «Индиен» в «Гран-Кафе»"
-            },
-            "el": {
-              "title": "Οι κινηματογραφιστές αδελφοί Λουμιέρ κατέχουν την...",
-              "description": "Οι κινηματογραφιστές αδελφοί Λουμιέρ πραγματοποιούν την πρώτη εμπορική προβολή ταινίας στο Salon Indien du Grand Café στο Παρίσι"
+              "description": "Το 2005, μια κοινοπραξία ευρωπαϊκών κυβερνήσεων και εταιρειών εκτόξευσε τον πρώτο δορυφόρο ενός δικτύου δορυφόρων, με την ονομασία Galileo. Αναμενόταν ότι έως το 2011, το Galileo θα αποτελούνταν από 30 δορυφόρους που θα παρείχαν παγκόσμια κάλυψη ως εναλλακτική λύση στο αμερικανικό"
             }
           }
         }
@@ -418,19 +275,162 @@
             },
             "fr": {
               "title": "Grippe aviaire de Hong Kong",
-              "description": "(source) En 1997, Hong Kong a commencé à abattre l'ensemble de sa population de poulets, qui comptait jusqu'à 1,4 million d'oiseaux, afin d'enrayer la propagation d'une mystérieuse grippe aviaire qui avait déjà tué quatre personnes."
+              "description": "(source) En 1997, Hong Kong a commencé à abattre l’ensemble de sa population de poulets, qui comptait jusqu’à 1,4 million d’oiseaux, afin d’enrayer la propagation d’une mystérieuse grippe aviaire qui avait déjà tué quatre personnes."
             },
             "it": {
               "title": "Influenza aviaria di Hong Kong",
-              "description": "(fonte) Nel 1997, Hong Kong ha iniziato ad abbattere l'intera popolazione di polli, pari a circa 1,4 milioni di esemplari, per arginare la diffusione di un'influenza aviaria misteriosa che aveva già causato la morte di quattro persone."
+              "description": "(fonte) Nel 1997, Hong Kong ha iniziato ad abbattere l'intera popolazione di polli, pari a circa 1,4 milioni di esemplari, per arginare la diffusione di un'influenza aviaria misteriosa che aveva già ucciso quattro persone."
             },
             "ru": {
               "title": "Птичий грипп в Гонконге",
-              "description": "(источник) В 1997 году Гонконг начал уничтожать всю свою популяцию кур, насчитывавшую до 1,4 миллиона птиц, чтобы остановить распространение загадочного птичьего гриппа, от которого уже погибли четыре человека."
+              "description": "(источник) В 1997 году Гонконг начал уничтожать всю свою популяцию кур численностью до 1,4 миллиона птиц, чтобы остановить распространение загадочного птичьего гриппа, от которого уже погибли четыре человека."
             },
             "el": {
               "title": "Γρίπη των πτηνών του Χονγκ Κονγκ",
-              "description": "(πηγή) Το 1997, το Χονγκ Κονγκ ξεκίνησε τη θανάτωση ολόκληρου του πληθυσμού κοτόπουλων, που ανερχόταν σε έως και 1,4 εκατομμύρια πτηνά, για να αναχαιτίσει την εξάπλωση μιας μυστηριώδους γρίπης των πτηνών που είχε ήδη προκαλέσει τον θάνατο τεσσάρων ανθρώπων."
+              "description": "(πηγή) Το 1997, το Χονγκ Κονγκ άρχισε να θανατώνει ολόκληρο τον πληθυσμό των κοτόπουλών του, που ανερχόταν σε έως και 1,4 εκατομμύρια πτηνά, για να ανακόψει τη μετάδοση μιας μυστηριώδους γρίπης των πτηνών που είχε ήδη προκαλέσει τον θάνατο τεσσάρων ανθρώπων."
+            }
+          }
+        },
+        "music": {
+          "category": "music",
+          "categoryTitle": "Today in Music",
+          "title": "Hunnenschlacht (The Battle of the Huns)",
+          "year": "1857",
+          "badge": "Music History",
+          "description": "Franz Liszt's symphonic poem \"Hunnenschlacht (The Battle of the Huns)\" premieres in Weimar",
+          "clubLink": "karaoke-club.html",
+          "clubName": "Karaoke Club",
+          "source": "On This Day - Today in Music",
+          "sourceUrl": "https://www.onthisday.com/music/",
+          "i18n": {
+            "en": {
+              "title": "Hunnenschlacht (The Battle of the Huns)",
+              "description": "Franz Liszt's symphonic poem \"Hunnenschlacht (The Battle of the Huns)\" premieres in Weimar"
+            },
+            "fr": {
+              "title": "Hunnenschlacht (La Bataille des Huns)",
+              "description": "Le poème symphonique de Franz Liszt « Hunnenschlacht (La Bataille des Huns) » est créé à Weimar."
+            },
+            "it": {
+              "title": "Hunnenschlacht (La battaglia degli Unni)",
+              "description": "A Weimar viene eseguito per la prima volta il poema sinfonico di Franz Liszt \"Hunnenschlacht\" (\"La battaglia degli Unni\")"
+            },
+            "ru": {
+              "title": "«Битва с гуннами»",
+              "description": "В Веймаре состоялась премьера симфонической поэмы Ференца Листа «Битва гуннов»"
+            },
+            "el": {
+              "title": "Hunnenschlacht (Η μάχη των Ούννων)",
+              "description": "Πρώτη παρουσίαση του συμφωνικού ποιήματος του Φραντς Λιστ «Hunnenschlacht (Η μάχη των Ούννων)» στη Βαϊμάρη"
+            }
+          }
+        },
+        "film": {
+          "category": "film",
+          "categoryTitle": "Today in Film & TV",
+          "title": "Harlequin and Mother Goose",
+          "year": "1806",
+          "badge": "Cinema & Screen",
+          "description": "Thomas Dibdin's pantomime \"Harlequin and Mother Goose\" starring Joseph Grimaldi, in his most famous clown performance, opens at the Covent Garden Theatre, London",
+          "clubLink": "cinema-club.html",
+          "clubName": "Cinema Club",
+          "source": "On This Day - Today in Film & TV",
+          "sourceUrl": "https://www.onthisday.com/film-tv/",
+          "i18n": {
+            "en": {
+              "title": "Harlequin and Mother Goose",
+              "description": "Thomas Dibdin's pantomime \"Harlequin and Mother Goose\" starring Joseph Grimaldi, in his most famous clown performance, opens at the Covent Garden Theatre, London"
+            },
+            "fr": {
+              "title": "Arlequin et Mère-Grand",
+              "description": "La pantomime de Thomas Dibdin « Harlequin and Mother Goose » avec Joseph Grimaldi, dans son interprétation de clown la plus célèbre, est présentée pour la première fois au théâtre de Covent Garden, à Londres."
+            },
+            "it": {
+              "title": "Arlecchino e Mamma Oca",
+              "description": "La pantomima di Thomas Dibdin \"Arlecchino e Madre Oca\", con Joseph Grimaldi nella sua più celebre interpretazione da clown, debutta al Teatro Covent Garden di Londra"
+            },
+            "ru": {
+              "title": "Арлекин и Матушка Гусыня",
+              "description": "В театре Ковент-Гарден в Лондоне состоялась премьера пантомимы Томаса Дибдина «Арлекин и Матушка Гусыня» с Джозефом Гримальди в главной роли, исполнившим свою самую известную роль клоуна."
+            },
+            "el": {
+              "title": "Ο Αρλεκίνος και η Μάνα Χήνα",
+              "description": "Η παντομίμα του Τόμας Ντίμπντιν «Ο Αρλεκίνος και η Μητέρα Χήνα» με πρωταγωνιστή τον Τζόζεφ Γκριμάλντι, στην πιο διάσημη παράστασή του ως κλόουν, κάνει πρεμιέρα στο Θέατρο Κόβεντ Γκάρντεν του Λονδίνου"
+            }
+          }
+        }
+      }
+    },
+    "2026-12-30": {
+      "display_date": "December 30, 2026",
+      "day": 30,
+      "month": 12,
+      "items": {
+        "celebration": {
+          "category": "celebration",
+          "categoryTitle": "Holiday of the Day",
+          "title": "World Kindness & Cultural Exchange Day",
+          "badge": "Celebration",
+          "description": "A global occasion celebrating unity, cross-cultural appreciation, and community traditions around the world.",
+          "details": "International Day of Global Friendship & Cultural Understanding",
+          "clubLink": "lets-celebrate.html",
+          "clubName": "Let's Celebrate",
+          "source": "Global Traditions & Festivals",
+          "sourceUrl": "https://cosylanguages.github.io/COSYevents/lets-celebrate.html",
+          "i18n": {
+            "en": {
+              "title": "World Kindness & Cultural Exchange Day",
+              "description": "A global occasion celebrating unity, cross-cultural appreciation, and community traditions around the world."
+            },
+            "fr": {
+              "title": "Journée mondiale de la bienveillance et des échanges culturels",
+              "description": "Une célébration planétaire dédiée à l’amitié, au dialogue interculturel et à la découverte des traditions de chaque pays."
+            },
+            "it": {
+              "title": "Giornata mondiale della gentilezza e dello scambio culturale",
+              "description": "Un momento globale per celebrare l’amicizia tra i popoli, il dialogo interculturale e le tradizioni della comunità."
+            },
+            "ru": {
+              "title": "Всемирный день доброты и культурного обмена",
+              "description": "Праздник взаимопонимания, межкультурного общения и уважения к традициям разных народов мира."
+            },
+            "el": {
+              "title": "Παγκόσμια Ημέρα Καλοσύνης και Πολιτιστικής Ανταλλαγής",
+              "description": "Μια παγκόσμια γιορτή αφιερωμένη στην αλληλοκατανόηση, τον διαπολιτισμικό διάλογο και τις κοινές παραδόσεις."
+            }
+          }
+        },
+        "science": {
+          "category": "science",
+          "categoryTitle": "Today in Science",
+          "title": "Coal mine canaries retired",
+          "year": "",
+          "badge": "Research & Discovery",
+          "description": "(source) In 1986, the BBC reported that the British government planned to replace about 200 canaries used in mining pits with modern electronic gas detectors. From 1987, as new technology was gradually phased in, the birds were retired.",
+          "clubLink": "keeping-up-with-science.html",
+          "clubName": "Keeping Up with Science",
+          "source": "Today in Science History",
+          "sourceUrl": "https://todayinsci.com/12/12_30.htm",
+          "i18n": {
+            "en": {
+              "title": "Coal mine canaries retired",
+              "description": "(source) In 1986, the BBC reported that the British government planned to replace about 200 canaries used in mining pits with modern electronic gas detectors. From 1987, as new technology was gradually phased in, the birds were retired."
+            },
+            "fr": {
+              "title": "Les canaris des mines de charbon ont pris leur retraite",
+              "description": "(source) En 1986, la BBC a rapporté que le gouvernement britannique envisageait de remplacer environ 200 canaris utilisés dans les mines par des détecteurs de gaz électroniques modernes."
+            },
+            "it": {
+              "title": "I canarini delle miniere di carbone sono andati in pensione",
+              "description": "(fonte) Nel 1986, la BBC riferì che il governo britannico intendeva sostituire circa 200 canarini utilizzati nelle miniere con moderni rilevatori di gas elettronici. A partire dal 1987, con la graduale introduzione delle nuove tecnologie, gli uccelli furono messi a riposo."
+            },
+            "ru": {
+              "title": "Канарейки в угольных шахтах вышли на пенсию",
+              "description": "(источник) В 1986 году «Би-би-си» сообщила, что британское правительство планирует заменить около 200 канареек, используемых в шахтах, современными электронными детекторами газа. С 1987 года, по мере постепенного внедрения новых технологий, птиц перестали использовать."
+            },
+            "el": {
+              "title": "Τα καναρίνια στα ορυχεία άνθρακα αποσύρθηκαν",
+              "description": "(πηγή) Το 1986, το BBC ανέφερε ότι η βρετανική κυβέρνηση σχεδίαζε να αντικαταστήσει περίπου 200 καναρίνια που χρησιμοποιούνταν σε ορυχεία με σύγχρονους ηλεκτρονικούς ανιχνευτές αερίων. Από το 1987, καθώς η νέα τεχνολογία άρχισε να εφαρμόζεται σταδιακά, τα πουλιά αποσύρθηκαν."
             }
           }
         }
