@@ -1,223 +1,148 @@
 {
-  "updated_at": "2026-12-30T11:28:04.712Z",
-  "display_date": "December 30, 2026",
-  "date": "2026-12-30",
-  "day": 30,
+  "updated_at": "2026-12-31T11:46:34.086Z",
+  "display_date": "December 31, 2026",
+  "date": "2026-12-31",
+  "day": 31,
   "month": 12,
   "items": {
     "celebration": {
       "category": "celebration",
       "categoryTitle": "Holiday of the Day",
-      "title": "World Kindness & Cultural Exchange Day",
+      "title": "International Solidarity Day of Azerbaijanis",
       "badge": "Celebration",
-      "description": "A global occasion celebrating unity, cross-cultural appreciation, and community traditions around the world.",
-      "details": "International Day of Global Friendship & Cultural Understanding",
+      "description": "International Solidarity Day of Azerbaijanis is an annual public holiday in Azerbaijan celebrating the worldwide solidarity and unity of Azerbaijanis.",
+      "details": "International Solidarity Day of Azerbaijanis (Azerbaijan)",
       "clubLink": "lets-celebrate.html",
       "clubName": "Let's Celebrate",
-      "source": "Global Traditions & Festivals",
-      "sourceUrl": "https://cosylanguages.github.io/COSYevents/lets-celebrate.html",
+      "source": "International & Cultural Observances",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Portal:Current_events",
       "i18n": {
         "en": {
-          "title": "World Kindness & Cultural Exchange Day",
-          "description": "A global occasion celebrating unity, cross-cultural appreciation, and community traditions around the world."
+          "title": "International Solidarity Day of Azerbaijanis",
+          "description": "International Solidarity Day of Azerbaijanis is an annual public holiday in Azerbaijan celebrating the worldwide solidarity and unity of Azerbaijanis."
         },
         "fr": {
-          "title": "Journée mondiale de la bienveillance et des échanges culturels",
-          "description": "Une célébration planétaire dédiée à l’amitié, au dialogue interculturel et à la découverte des traditions de chaque pays."
+          "title": "Journée internationale de la solidarité des Azerbaïdjanais",
+          "description": "La Journée internationale de la solidarité des Azerbaïdjanais est un jour férié annuel en Azerbaïdjan qui célèbre la solidarité et l'unité des Azerbaïdjanais dans le monde entier."
         },
         "it": {
-          "title": "Giornata mondiale della gentilezza e dello scambio culturale",
-          "description": "Un momento globale per celebrare l’amicizia tra i popoli, il dialogo interculturale e le tradizioni della comunità."
+          "title": "Giornata internazionale della solidarietà degli azeri",
+          "description": "La Giornata internazionale della solidarietà degli azeri è una festa nazionale annuale in Azerbaigian che celebra la solidarietà e l'unità degli azeri in tutto il mondo."
         },
         "ru": {
-          "title": "Всемирный день доброты и культурного обмена",
-          "description": "Праздник взаимопонимания, межкультурного общения и уважения к традициям разных народов мира."
+          "title": "День солидарности азербайджанцев мира",
+          "description": "День солидарности азербайджанцев мира — ежегодный государственный праздник в Азербайджане, посвященный солидарности и единству азербайджанцев во всем мире."
         },
         "el": {
-          "title": "Παγκόσμια Ημέρα Καλοσύνης και Πολιτιστικής Ανταλλαγής",
-          "description": "Μια παγκόσμια γιορτή αφιερωμένη στην αλληλοκατανόηση, τον διαπολιτισμικό διάλογο και τις κοινές παραδόσεις."
+          "title": "Διεθνής Ημέρα Αλληλεγγύης των Αζερμπαϊτζάνων",
+          "description": "Η Διεθνής Ημέρα Αλληλεγγύης των Αζερμπαϊτζανών είναι μια ετήσια εθνική εορτή στο Αζερμπαϊτζάν που τιμά την παγκόσμια αλληλεγγύη και ενότητα των Αζερμπαϊτζανών."
         }
       }
     },
     "science": {
       "category": "science",
       "categoryTitle": "Today in Science",
-      "title": "Coal mine canaries retired",
+      "title": "Smallpox virus",
       "year": "",
       "badge": "Research & Discovery",
-      "description": "(source) In 1986, the BBC reported that the British government planned to replace about 200 canaries used in mining pits with modern electronic gas detectors. From 1987, as new technology was gradually phased in, the birds were retired.",
+      "description": "(source) In 1993, the last research samples of the smallpox virus were scheduled to be destroyed. Smallpox was the world's most dreaded plagues until 1977, when it was declared eradicated. However, some scientists who wanted to continue research on the virus stopped the destruction plan.",
       "clubLink": "keeping-up-with-science.html",
       "clubName": "Keeping Up with Science",
       "source": "Today in Science History",
-      "sourceUrl": "https://todayinsci.com/12/12_30.htm",
+      "sourceUrl": "https://todayinsci.com/12/12_31.htm",
       "i18n": {
         "en": {
-          "title": "Coal mine canaries retired",
-          "description": "(source) In 1986, the BBC reported that the British government planned to replace about 200 canaries used in mining pits with modern electronic gas detectors. From 1987, as new technology was gradually phased in, the birds were retired."
+          "title": "Smallpox virus",
+          "description": "(source) In 1993, the last research samples of the smallpox virus were scheduled to be destroyed. Smallpox was the world's most dreaded plagues until 1977, when it was declared eradicated. However, some scientists who wanted to continue research on the virus stopped the destruction plan."
         },
         "fr": {
-          "title": "Les canaris des mines de charbon ont pris leur retraite",
-          "description": "(source) En 1986, la BBC a rapporté que le gouvernement britannique envisageait de remplacer environ 200 canaris utilisés dans les mines par des détecteurs de gaz électroniques modernes."
+          "title": "Poxvirus variolae",
+          "description": "(source) En 1993, les derniers échantillons de recherche du virus de la variole devaient être détruits. La variole a été la maladie la plus redoutée au monde jusqu'en 1977, date à laquelle elle a été déclarée éradiquée."
         },
         "it": {
-          "title": "I canarini delle miniere di carbone sono stati messi a riposo",
-          "description": "(fonte) Nel 1986, la BBC riferì che il governo britannico intendeva sostituire circa 200 canarini utilizzati nelle miniere con moderni rilevatori di gas elettronici. A partire dal 1987, con la graduale introduzione delle nuove tecnologie, gli uccelli furono messi a riposo."
+          "title": "Virus del vaiolo",
+          "description": "(fonte) Nel 1993 era prevista la distruzione degli ultimi campioni di ricerca del virus del vaiolo. Il vaiolo è stato il morbo più temuto al mondo fino al 1977, quando è stato dichiarato debellato."
         },
         "ru": {
-          "title": "Канарейки в угольных шахтах вышли на пенсию",
-          "description": "(источник) В 1986 году BBC сообщила, что британское правительство планирует заменить около 200 канареек, используемых в шахтах, современными электронными детекторами газа. С 1987 года, по мере постепенного внедрения новых технологий, птиц перестали использовать."
+          "title": "NATURAL&apos;NAIA OSPA, VIRUS",
+          "description": "(источник) В 1993 году было запланировано уничтожение последних исследовательских образцов вируса оспы. Оспа была самой страшной эпидемией в мире до 1977 года, когда ее объявили полностью ликвидированной."
         },
         "el": {
-          "title": "Τα καναρίνια των ανθρακωρυχείων αποσύρθηκαν",
-          "description": "(πηγή) Το 1986, το BBC ανέφερε ότι η βρετανική κυβέρνηση σχεδίαζε να αντικαταστήσει περίπου 200 καναρίνια που χρησιμοποιούνταν σε ορυχεία με σύγχρονους ηλεκτρονικούς ανιχνευτές αερίων. Από το 1987, καθώς η νέα τεχνολογία άρχισε να εφαρμόζεται σταδιακά, τα πουλιά αποσύρθηκαν."
+          "title": "Ιός της ευλογιάς",
+          "description": "(πηγή) Το 1993, είχε προγραμματιστεί η καταστροφή των τελευταίων δειγμάτων του ιού της ευλογιάς που προορίζονταν για ερευνητικούς σκοπούς. Η ευλογιά ήταν η πιο φοβερή μάστιγα στον κόσμο μέχρι το 1977, όταν κηρύχθηκε η εξάλειψή της."
         }
       }
     },
     "music": {
       "category": "music",
       "categoryTitle": "Today in Music",
-      "title": "Dido & Aeneas",
-      "year": "1689",
+      "title": "La Fatiche d'Ercole per Deianira",
+      "year": "1680",
       "badge": "Music History",
-      "description": "Henry Purcell & Nahum Tate's opera \"Dido & Aeneas\" premieres at Josias Priest's girls' school in Chelsea, London",
+      "description": "De Italiaanse Opera (The Italian Opera) theater opens on the Leidsegracht in Amsterdam with \"La Fatiche d'Ercole per Deianira\" by PA Ziani",
       "clubLink": "karaoke-club.html",
       "clubName": "Karaoke Club",
       "source": "On This Day - Today in Music",
       "sourceUrl": "https://www.onthisday.com/music/",
       "i18n": {
         "en": {
-          "title": "Dido & Aeneas",
-          "description": "Henry Purcell & Nahum Tate's opera \"Dido & Aeneas\" premieres at Josias Priest's girls' school in Chelsea, London"
+          "title": "La Fatiche d'Ercole per Deianira",
+          "description": "De Italiaanse Opera (The Italian Opera) theater opens on the Leidsegracht in Amsterdam with \"La Fatiche d'Ercole per Deianira\" by PA Ziani"
         },
         "fr": {
-          "title": "Didon et Énée",
-          "description": "L'opéra « Didon et Énée » d'Henry Purcell et Nahum Tate est créé à l'école de filles de Josias Priest à Chelsea, Londres."
+          "title": "La Fatiche d'Ercole per Deianira",
+          "description": "Le théâtre De Italiaanse Opera (L'Opéra italien) ouvre ses portes sur le Leidsegracht à Amsterdam avec « La Fatiche d'Ercole per Deianira » de PA Ziani"
         },
         "it": {
-          "title": "Didone ed Enea",
-          "description": "L'opera \"Dido & Aeneas\" di Henry Purcell e Nahum Tate debutta presso la scuola femminile di Josias Priest a Chelsea, Londra"
+          "title": "La Fatiche d'Ercole per Deianira",
+          "description": "Apertura del teatro De Italiaanse Opera (L'Opera Italiana) sulla Leidsegracht di Amsterdam con \"La Fatiche d'Ercole per Deianira\" di PA Ziani"
         },
         "ru": {
-          "title": "«Дидона и Эней»",
-          "description": "Премьера оперы Генри Пёрселла и Нахума Тейта «Дидона и Эней» в школе для девочек Джозайаса Приста в лондонском районе Челси"
+          "title": "«Труд Геракла ради Деяниры»",
+          "description": "На Лейдсеграхте в Амстердаме открывается театр «Итальянская опера» с постановкой «Труды Геркулеса ради Деяниры» П. А. Дзиани."
         },
         "el": {
-          "title": "Διδώ και Αινείας",
-          "description": "Πρεμιέρα της όπερας «Διδώ και Αινείας» των Henry Purcell και Nahum Tate στο σχολείο κοριτσιών του Josias Priest στο Τσέλσι του Λονδίνου"
+          "title": "Ο άθλος του Ηρακλή για τη Δηιάνειρα",
+          "description": "Εγκαίνια του θεάτρου De Italiaanse Opera (Η Ιταλική Όπερα) στο Leidsegracht του Άμστερνταμ με την όπερα «La Fatiche d'Ercole per Deianira» του Π.Α. Τζιάνι"
         }
       }
     },
     "film": {
       "category": "film",
       "categoryTitle": "Today in Film & TV",
-      "title": "feud",
-      "year": "1936",
+      "title": "BBC begins using Big Ben's chimes...",
+      "year": "1923",
       "badge": "Cinema & Screen",
-      "description": "Beginning of the \"feud\" between comedians Fred Allen and Jack Benny on Allen's \"Town Hall Tonight\" show",
+      "description": "BBC begins using Big Ben's chimes as an interval signal",
       "clubLink": "cinema-club.html",
       "clubName": "Cinema Club",
       "source": "On This Day - Today in Film & TV",
       "sourceUrl": "https://www.onthisday.com/film-tv/",
       "i18n": {
         "en": {
-          "title": "feud",
-          "description": "Beginning of the \"feud\" between comedians Fred Allen and Jack Benny on Allen's \"Town Hall Tonight\" show"
+          "title": "BBC begins using Big Ben's chimes...",
+          "description": "BBC begins using Big Ben's chimes as an interval signal"
         },
         "fr": {
-          "title": "rivalité",
-          "description": "Début de la « querelle » entre les humoristes Fred Allen et Jack Benny dans l'émission « Town Hall Tonight » d'Allen"
+          "title": "La BBC commence à utiliser les carillons de Big Ben...",
+          "description": "La BBC commence à utiliser les carillons de Big Ben comme signal d'intervalle"
         },
         "it": {
-          "title": "Faida",
-          "description": "Inizio della \"faida\" tra i comici Fred Allen e Jack Benny nello spettacolo di Allen \"Town Hall Tonight\""
+          "title": "La BBC inizia a usare i rintocchi del Big Ben...",
+          "description": "La BBC inizia a utilizzare i rintocchi del Big Ben come segnale di intervallo"
         },
         "ru": {
-          "title": "Месть",
-          "description": "Начало «вражды» между комиками Фредом Алленом и Джеком Бенни в шоу Аллена «Town Hall Tonight»"
+          "title": "BBC начинает использовать бой курантов Биг-Бена...",
+          "description": "Би-би-си начинает использовать бой Биг-Бена в качестве сигнала между передачами"
         },
         "el": {
-          "title": "βεντέτα",
-          "description": "Έναρξη της «κόντρας» μεταξύ των κωμικών Φρεντ Άλεν και Τζακ Μπένι στην εκπομπή του Άλεν «Town Hall Tonight»"
+          "title": "Το BBC αρχίζει να χρησιμοποιεί τους χτύπους του Μπιγκ Μπεν...",
+          "description": "Το BBC αρχίζει να χρησιμοποιεί τους χτύπους του Μπιγκ Μπεν ως σήμα διαλείμματος"
         }
       }
     }
   },
   "days": {
-    "2026-12-29": {
-      "display_date": "December 29, 2026",
-      "day": 29,
-      "month": 12,
-      "items": {
-        "celebration": {
-          "category": "celebration",
-          "categoryTitle": "Holiday of the Day",
-          "title": "World Kindness & Cultural Exchange Day",
-          "badge": "Celebration",
-          "description": "A global occasion celebrating unity, cross-cultural appreciation, and community traditions around the world.",
-          "details": "International Day of Global Friendship & Cultural Understanding",
-          "clubLink": "lets-celebrate.html",
-          "clubName": "Let's Celebrate",
-          "source": "Global Traditions & Festivals",
-          "sourceUrl": "https://cosylanguages.github.io/COSYevents/lets-celebrate.html",
-          "i18n": {
-            "en": {
-              "title": "World Kindness & Cultural Exchange Day",
-              "description": "A global occasion celebrating unity, cross-cultural appreciation, and community traditions around the world."
-            },
-            "fr": {
-              "title": "Journée mondiale de la bienveillance et des échanges culturels",
-              "description": "Une célébration planétaire dédiée à l’amitié, au dialogue interculturel et à la découverte des traditions de chaque pays."
-            },
-            "it": {
-              "title": "Giornata mondiale della gentilezza e dello scambio culturale",
-              "description": "Un momento globale per celebrare l’amicizia tra i popoli, il dialogo interculturale e le tradizioni della comunità."
-            },
-            "ru": {
-              "title": "Всемирный день доброты и культурного обмена",
-              "description": "Праздник взаимопонимания, межкультурного общения и уважения к традициям разных народов мира."
-            },
-            "el": {
-              "title": "Παγκόσμια Ημέρα Καλοσύνης και Πολιτιστικής Ανταλλαγής",
-              "description": "Μια παγκόσμια γιορτή αφιερωμένη στην αλληλοκατανόηση, τον διαπολιτισμικό διάλογο και τις κοινές παραδόσεις."
-            }
-          }
-        },
-        "science": {
-          "category": "science",
-          "categoryTitle": "Today in Science",
-          "title": "Hong Kong bird flu",
-          "year": "",
-          "badge": "Research & Discovery",
-          "description": "(source) In 1997, Hong Kong began killing its entire chicken population of up to 1.4 million birds to stem the spread of a mysterious avian flu that had already killed four people. The Hong Kong government decision came after birds at two sites were found to be infected with the H5N1 virus.",
-          "clubLink": "keeping-up-with-science.html",
-          "clubName": "Keeping Up with Science",
-          "source": "Today in Science History",
-          "sourceUrl": "https://todayinsci.com/12/12_29.htm",
-          "i18n": {
-            "en": {
-              "title": "Hong Kong bird flu",
-              "description": "(source) In 1997, Hong Kong began killing its entire chicken population of up to 1.4 million birds to stem the spread of a mysterious avian flu that had already killed four people. The Hong Kong government decision came after birds at two sites were found to be infected with the H5N1 virus."
-            },
-            "fr": {
-              "title": "Grippe aviaire de Hong Kong",
-              "description": "(source) En 1997, Hong Kong a commencé à abattre l'ensemble de sa population de poulets, qui comptait jusqu'à 1,4 million d'oiseaux, afin d'enrayer la propagation d'une mystérieuse grippe aviaire qui avait déjà tué quatre personnes."
-            },
-            "it": {
-              "title": "Influenza aviaria di Hong Kong",
-              "description": "(fonte) Nel 1997, Hong Kong ha iniziato ad abbattere l'intera popolazione di polli, pari a circa 1,4 milioni di esemplari, per arginare la diffusione di un'influenza aviaria misteriosa che aveva già ucciso quattro persone."
-            },
-            "ru": {
-              "title": "Птичий грипп в Гонконге",
-              "description": "(источник) В 1997 году Гонконг начал уничтожать всю свою популяцию кур, насчитывавшую до 1,4 миллиона птиц, чтобы остановить распространение загадочного птичьего гриппа, от которого уже погибли четыре человека."
-            },
-            "el": {
-              "title": "Γρίπη των πτηνών του Χονγκ Κονγκ",
-              "description": "(πηγή) Το 1997, το Χονγκ Κονγκ ξεκίνησε τη θανάτωση ολόκληρου του πληθυσμού των κοτόπουλών του, που ανερχόταν σε έως και 1,4 εκατομμύρια πτηνά, για να αναχαιτίσει την εξάπλωση μιας μυστηριώδους γρίπης των πτηνών που είχε ήδη προκαλέσει τον θάνατο τεσσάρων ανθρώπων."
-            }
-          }
-        }
-      }
-    },
     "2026-12-30": {
       "display_date": "December 30, 2026",
       "day": 30,
@@ -226,34 +151,34 @@
         "celebration": {
           "category": "celebration",
           "categoryTitle": "Holiday of the Day",
-          "title": "World Kindness & Cultural Exchange Day",
+          "title": "Day of the Declaration of Slovakia as an Independent Ecclesiastic Province",
           "badge": "Celebration",
-          "description": "A global occasion celebrating unity, cross-cultural appreciation, and community traditions around the world.",
-          "details": "International Day of Global Friendship & Cultural Understanding",
+          "description": "Remembrance Days in Slovakia are working days.",
+          "details": "Day of the Declaration of Slovakia as an Independent Ecclesiastic Province (Slovakia)",
           "clubLink": "lets-celebrate.html",
           "clubName": "Let's Celebrate",
-          "source": "Global Traditions & Festivals",
-          "sourceUrl": "https://cosylanguages.github.io/COSYevents/lets-celebrate.html",
+          "source": "International & Cultural Observances",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Portal:Current_events",
           "i18n": {
             "en": {
-              "title": "World Kindness & Cultural Exchange Day",
-              "description": "A global occasion celebrating unity, cross-cultural appreciation, and community traditions around the world."
+              "title": "Day of the Declaration of Slovakia as an Independent Ecclesiastic Province",
+              "description": "Remembrance Days in Slovakia are working days."
             },
             "fr": {
-              "title": "Journée mondiale de la bienveillance et des échanges culturels",
-              "description": "Une célébration planétaire dédiée à l’amitié, au dialogue interculturel et à la découverte des traditions de chaque pays."
+              "title": "Jour de la déclaration de la Slovaquie en tant que province ecclésiastique indépendante",
+              "description": "Les journées du souvenir en Slovaquie sont des jours ouvrables."
             },
             "it": {
-              "title": "Giornata mondiale della gentilezza e dello scambio culturale",
-              "description": "Un momento globale per celebrare l’amicizia tra i popoli, il dialogo interculturale e le tradizioni della comunità."
+              "title": "Giornata della dichiarazione della Slovacchia come provincia ecclesiastica indipendente",
+              "description": "Le Giornate della Memoria in Slovacchia sono giorni lavorativi."
             },
             "ru": {
-              "title": "Всемирный день доброты и культурного обмена",
-              "description": "Праздник взаимопонимания, межкультурного общения и уважения к традициям разных народов мира."
+              "title": "День провозглашения Словакии независимой церковной провинцией",
+              "description": "Дни памяти в Словакии являются рабочими днями."
             },
             "el": {
-              "title": "Παγκόσμια Ημέρα Καλοσύνης και Πολιτιστικής Ανταλλαγής",
-              "description": "Μια παγκόσμια γιορτή αφιερωμένη στην αλληλοκατανόηση, τον διαπολιτισμικό διάλογο και τις κοινές παραδόσεις."
+              "title": "Ημέρα της Διακήρυξης της Σλοβακίας ως Ανεξάρτητης Εκκλησιαστικής Επαρχίας",
+              "description": "Οι Ημέρες Μνήμης στη Σλοβακία είναι εργάσιμες ημέρες."
             }
           }
         },
@@ -278,84 +203,16 @@
               "description": "(source) En 1986, la BBC a rapporté que le gouvernement britannique envisageait de remplacer environ 200 canaris utilisés dans les mines par des détecteurs de gaz électroniques modernes."
             },
             "it": {
-              "title": "I canarini delle miniere di carbone sono stati messi a riposo",
+              "title": "I canarini delle miniere di carbone sono andati in pensione",
               "description": "(fonte) Nel 1986, la BBC riferì che il governo britannico intendeva sostituire circa 200 canarini utilizzati nelle miniere con moderni rilevatori di gas elettronici. A partire dal 1987, con la graduale introduzione delle nuove tecnologie, gli uccelli furono messi a riposo."
             },
             "ru": {
-              "title": "Канарейки в угольных шахтах вышли на пенсию",
-              "description": "(источник) В 1986 году BBC сообщила, что британское правительство планирует заменить около 200 канареек, используемых в шахтах, современными электронными детекторами газа. С 1987 года, по мере постепенного внедрения новых технологий, птиц перестали использовать."
+              "title": "Канарейки в угольных шахтах больше не используются",
+              "description": "(источник) В 1986 году «Би-би-си» сообщила, что британское правительство планирует заменить около 200 канареек, используемых в шахтах, современными электронными газоанализаторами. С 1987 года, по мере постепенного внедрения новых технологий, птиц перестали использовать."
             },
             "el": {
-              "title": "Τα καναρίνια των ανθρακωρυχείων αποσύρθηκαν",
+              "title": "Τα καναρίνια στα ορυχεία άνθρακα αποσύρθηκαν",
               "description": "(πηγή) Το 1986, το BBC ανέφερε ότι η βρετανική κυβέρνηση σχεδίαζε να αντικαταστήσει περίπου 200 καναρίνια που χρησιμοποιούνταν σε ορυχεία με σύγχρονους ηλεκτρονικούς ανιχνευτές αερίων. Από το 1987, καθώς η νέα τεχνολογία άρχισε να εφαρμόζεται σταδιακά, τα πουλιά αποσύρθηκαν."
-            }
-          }
-        },
-        "music": {
-          "category": "music",
-          "categoryTitle": "Today in Music",
-          "title": "Dido & Aeneas",
-          "year": "1689",
-          "badge": "Music History",
-          "description": "Henry Purcell & Nahum Tate's opera \"Dido & Aeneas\" premieres at Josias Priest's girls' school in Chelsea, London",
-          "clubLink": "karaoke-club.html",
-          "clubName": "Karaoke Club",
-          "source": "On This Day - Today in Music",
-          "sourceUrl": "https://www.onthisday.com/music/",
-          "i18n": {
-            "en": {
-              "title": "Dido & Aeneas",
-              "description": "Henry Purcell & Nahum Tate's opera \"Dido & Aeneas\" premieres at Josias Priest's girls' school in Chelsea, London"
-            },
-            "fr": {
-              "title": "Didon et Énée",
-              "description": "L'opéra « Didon et Énée » d'Henry Purcell et Nahum Tate est créé à l'école de filles de Josias Priest à Chelsea, Londres."
-            },
-            "it": {
-              "title": "Didone ed Enea",
-              "description": "L'opera \"Dido & Aeneas\" di Henry Purcell e Nahum Tate debutta presso la scuola femminile di Josias Priest a Chelsea, Londra"
-            },
-            "ru": {
-              "title": "«Дидона и Эней»",
-              "description": "Премьера оперы Генри Пёрселла и Нахума Тейта «Дидона и Эней» в школе для девочек Джозайаса Приста в лондонском районе Челси"
-            },
-            "el": {
-              "title": "Διδώ και Αινείας",
-              "description": "Πρεμιέρα της όπερας «Διδώ και Αινείας» των Henry Purcell και Nahum Tate στο σχολείο κοριτσιών του Josias Priest στο Τσέλσι του Λονδίνου"
-            }
-          }
-        },
-        "film": {
-          "category": "film",
-          "categoryTitle": "Today in Film & TV",
-          "title": "feud",
-          "year": "1936",
-          "badge": "Cinema & Screen",
-          "description": "Beginning of the \"feud\" between comedians Fred Allen and Jack Benny on Allen's \"Town Hall Tonight\" show",
-          "clubLink": "cinema-club.html",
-          "clubName": "Cinema Club",
-          "source": "On This Day - Today in Film & TV",
-          "sourceUrl": "https://www.onthisday.com/film-tv/",
-          "i18n": {
-            "en": {
-              "title": "feud",
-              "description": "Beginning of the \"feud\" between comedians Fred Allen and Jack Benny on Allen's \"Town Hall Tonight\" show"
-            },
-            "fr": {
-              "title": "rivalité",
-              "description": "Début de la « querelle » entre les humoristes Fred Allen et Jack Benny dans l'émission « Town Hall Tonight » d'Allen"
-            },
-            "it": {
-              "title": "Faida",
-              "description": "Inizio della \"faida\" tra i comici Fred Allen e Jack Benny nello spettacolo di Allen \"Town Hall Tonight\""
-            },
-            "ru": {
-              "title": "Месть",
-              "description": "Начало «вражды» между комиками Фредом Алленом и Джеком Бенни в шоу Аллена «Town Hall Tonight»"
-            },
-            "el": {
-              "title": "βεντέτα",
-              "description": "Έναρξη της «κόντρας» μεταξύ των κωμικών Φρεντ Άλεν και Τζακ Μπένι στην εκπομπή του Άλεν «Town Hall Tonight»"
             }
           }
         }
@@ -365,6 +222,149 @@
       "display_date": "December 31, 2026",
       "day": 31,
       "month": 12,
+      "items": {
+        "celebration": {
+          "category": "celebration",
+          "categoryTitle": "Holiday of the Day",
+          "title": "International Solidarity Day of Azerbaijanis",
+          "badge": "Celebration",
+          "description": "International Solidarity Day of Azerbaijanis is an annual public holiday in Azerbaijan celebrating the worldwide solidarity and unity of Azerbaijanis.",
+          "details": "International Solidarity Day of Azerbaijanis (Azerbaijan)",
+          "clubLink": "lets-celebrate.html",
+          "clubName": "Let's Celebrate",
+          "source": "International & Cultural Observances",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Portal:Current_events",
+          "i18n": {
+            "en": {
+              "title": "International Solidarity Day of Azerbaijanis",
+              "description": "International Solidarity Day of Azerbaijanis is an annual public holiday in Azerbaijan celebrating the worldwide solidarity and unity of Azerbaijanis."
+            },
+            "fr": {
+              "title": "Journée internationale de la solidarité des Azerbaïdjanais",
+              "description": "La Journée internationale de la solidarité des Azerbaïdjanais est un jour férié annuel en Azerbaïdjan qui célèbre la solidarité et l'unité des Azerbaïdjanais dans le monde entier."
+            },
+            "it": {
+              "title": "Giornata internazionale della solidarietà degli azeri",
+              "description": "La Giornata internazionale della solidarietà degli azeri è una festa nazionale annuale in Azerbaigian che celebra la solidarietà e l'unità degli azeri in tutto il mondo."
+            },
+            "ru": {
+              "title": "День солидарности азербайджанцев мира",
+              "description": "День солидарности азербайджанцев мира — ежегодный государственный праздник в Азербайджане, посвященный солидарности и единству азербайджанцев во всем мире."
+            },
+            "el": {
+              "title": "Διεθνής Ημέρα Αλληλεγγύης των Αζερμπαϊτζάνων",
+              "description": "Η Διεθνής Ημέρα Αλληλεγγύης των Αζερμπαϊτζανών είναι μια ετήσια εθνική εορτή στο Αζερμπαϊτζάν που τιμά την παγκόσμια αλληλεγγύη και ενότητα των Αζερμπαϊτζανών."
+            }
+          }
+        },
+        "science": {
+          "category": "science",
+          "categoryTitle": "Today in Science",
+          "title": "Smallpox virus",
+          "year": "",
+          "badge": "Research & Discovery",
+          "description": "(source) In 1993, the last research samples of the smallpox virus were scheduled to be destroyed. Smallpox was the world's most dreaded plagues until 1977, when it was declared eradicated. However, some scientists who wanted to continue research on the virus stopped the destruction plan.",
+          "clubLink": "keeping-up-with-science.html",
+          "clubName": "Keeping Up with Science",
+          "source": "Today in Science History",
+          "sourceUrl": "https://todayinsci.com/12/12_31.htm",
+          "i18n": {
+            "en": {
+              "title": "Smallpox virus",
+              "description": "(source) In 1993, the last research samples of the smallpox virus were scheduled to be destroyed. Smallpox was the world's most dreaded plagues until 1977, when it was declared eradicated. However, some scientists who wanted to continue research on the virus stopped the destruction plan."
+            },
+            "fr": {
+              "title": "Poxvirus variolae",
+              "description": "(source) En 1993, les derniers échantillons de recherche du virus de la variole devaient être détruits. La variole a été la maladie la plus redoutée au monde jusqu'en 1977, date à laquelle elle a été déclarée éradiquée."
+            },
+            "it": {
+              "title": "Virus del vaiolo",
+              "description": "(fonte) Nel 1993 era prevista la distruzione degli ultimi campioni di ricerca del virus del vaiolo. Il vaiolo è stato il morbo più temuto al mondo fino al 1977, quando è stato dichiarato debellato."
+            },
+            "ru": {
+              "title": "NATURAL&apos;NAIA OSPA, VIRUS",
+              "description": "(источник) В 1993 году было запланировано уничтожение последних исследовательских образцов вируса оспы. Оспа была самой страшной эпидемией в мире до 1977 года, когда ее объявили полностью ликвидированной."
+            },
+            "el": {
+              "title": "Ιός της ευλογιάς",
+              "description": "(πηγή) Το 1993, είχε προγραμματιστεί η καταστροφή των τελευταίων δειγμάτων του ιού της ευλογιάς που προορίζονταν για ερευνητικούς σκοπούς. Η ευλογιά ήταν η πιο φοβερή μάστιγα στον κόσμο μέχρι το 1977, όταν κηρύχθηκε η εξάλειψή της."
+            }
+          }
+        },
+        "music": {
+          "category": "music",
+          "categoryTitle": "Today in Music",
+          "title": "La Fatiche d'Ercole per Deianira",
+          "year": "1680",
+          "badge": "Music History",
+          "description": "De Italiaanse Opera (The Italian Opera) theater opens on the Leidsegracht in Amsterdam with \"La Fatiche d'Ercole per Deianira\" by PA Ziani",
+          "clubLink": "karaoke-club.html",
+          "clubName": "Karaoke Club",
+          "source": "On This Day - Today in Music",
+          "sourceUrl": "https://www.onthisday.com/music/",
+          "i18n": {
+            "en": {
+              "title": "La Fatiche d'Ercole per Deianira",
+              "description": "De Italiaanse Opera (The Italian Opera) theater opens on the Leidsegracht in Amsterdam with \"La Fatiche d'Ercole per Deianira\" by PA Ziani"
+            },
+            "fr": {
+              "title": "La Fatiche d'Ercole per Deianira",
+              "description": "Le théâtre De Italiaanse Opera (L'Opéra italien) ouvre ses portes sur le Leidsegracht à Amsterdam avec « La Fatiche d'Ercole per Deianira » de PA Ziani"
+            },
+            "it": {
+              "title": "La Fatiche d'Ercole per Deianira",
+              "description": "Apertura del teatro De Italiaanse Opera (L'Opera Italiana) sulla Leidsegracht di Amsterdam con \"La Fatiche d'Ercole per Deianira\" di PA Ziani"
+            },
+            "ru": {
+              "title": "«Труд Геракла ради Деяниры»",
+              "description": "На Лейдсеграхте в Амстердаме открывается театр «Итальянская опера» с постановкой «Труды Геркулеса ради Деяниры» П. А. Дзиани."
+            },
+            "el": {
+              "title": "Ο άθλος του Ηρακλή για τη Δηιάνειρα",
+              "description": "Εγκαίνια του θεάτρου De Italiaanse Opera (Η Ιταλική Όπερα) στο Leidsegracht του Άμστερνταμ με την όπερα «La Fatiche d'Ercole per Deianira» του Π.Α. Τζιάνι"
+            }
+          }
+        },
+        "film": {
+          "category": "film",
+          "categoryTitle": "Today in Film & TV",
+          "title": "BBC begins using Big Ben's chimes...",
+          "year": "1923",
+          "badge": "Cinema & Screen",
+          "description": "BBC begins using Big Ben's chimes as an interval signal",
+          "clubLink": "cinema-club.html",
+          "clubName": "Cinema Club",
+          "source": "On This Day - Today in Film & TV",
+          "sourceUrl": "https://www.onthisday.com/film-tv/",
+          "i18n": {
+            "en": {
+              "title": "BBC begins using Big Ben's chimes...",
+              "description": "BBC begins using Big Ben's chimes as an interval signal"
+            },
+            "fr": {
+              "title": "La BBC commence à utiliser les carillons de Big Ben...",
+              "description": "La BBC commence à utiliser les carillons de Big Ben comme signal d'intervalle"
+            },
+            "it": {
+              "title": "La BBC inizia a usare i rintocchi del Big Ben...",
+              "description": "La BBC inizia a utilizzare i rintocchi del Big Ben come segnale di intervallo"
+            },
+            "ru": {
+              "title": "BBC начинает использовать бой курантов Биг-Бена...",
+              "description": "Би-би-си начинает использовать бой Биг-Бена в качестве сигнала между передачами"
+            },
+            "el": {
+              "title": "Το BBC αρχίζει να χρησιμοποιεί τους χτύπους του Μπιγκ Μπεν...",
+              "description": "Το BBC αρχίζει να χρησιμοποιεί τους χτύπους του Μπιγκ Μπεν ως σήμα διαλείμματος"
+            }
+          }
+        }
+      }
+    },
+    "2027-01-01": {
+      "display_date": "January 1, 2027",
+      "day": 1,
+      "month": 1,
       "items": {
         "celebration": {
           "category": "celebration",
@@ -403,34 +403,34 @@
         "science": {
           "category": "science",
           "categoryTitle": "Today in Science",
-          "title": "Smallpox virus",
-          "year": "",
+          "title": "Incandescent light bulbs",
+          "year": "2014",
           "badge": "Research & Discovery",
-          "description": "(source) In 1993, the last research samples of the smallpox virus were scheduled to be destroyed. Smallpox was the world's most dreaded plagues until 1977, when it was declared eradicated. However, some scientists who wanted to continue research on the virus stopped the destruction plan.",
+          "description": "In 2014, in the U.S., the manufacture and importing of the common 40-watt and 60-watt general service incandescent lamps was ended under the deadline specified in the Energy Independence and Security Act of 2007.",
           "clubLink": "keeping-up-with-science.html",
           "clubName": "Keeping Up with Science",
           "source": "Today in Science History",
-          "sourceUrl": "https://todayinsci.com/12/12_31.htm",
+          "sourceUrl": "https://todayinsci.com/1/1_01.htm",
           "i18n": {
             "en": {
-              "title": "Smallpox virus",
-              "description": "(source) In 1993, the last research samples of the smallpox virus were scheduled to be destroyed. Smallpox was the world's most dreaded plagues until 1977, when it was declared eradicated. However, some scientists who wanted to continue research on the virus stopped the destruction plan."
+              "title": "Incandescent light bulbs",
+              "description": "In 2014, in the U.S., the manufacture and importing of the common 40-watt and 60-watt general service incandescent lamps was ended under the deadline specified in the Energy Independence and Security Act of 2007."
             },
             "fr": {
-              "title": "Poxvirus variolae",
-              "description": "(source) En 1993, les derniers échantillons de recherche du virus de la variole devaient être détruits. La variole était la maladie la plus redoutée au monde jusqu'en 1977, date à laquelle elle a été déclarée éradiquée."
+              "title": "Ampoules à incandescence",
+              "description": "En 2014, aux États-Unis, la fabrication et l’importation des lampes à incandescence d’usage courant de 40 et 60 watts ont pris fin dans le délai prévu par la loi sur l’indépendance et la sécurité énergétiques de 2007."
             },
             "it": {
-              "title": "Virus del vaiolo",
-              "description": "(fonte) Nel 1993 era prevista la distruzione degli ultimi campioni di ricerca del virus del vaiolo. Il vaiolo è stato il morbo più temuto al mondo fino al 1977, quando ne è stata dichiarata l'eradicazione."
+              "title": "Lampadine ad incandescenza",
+              "description": "Nel 2014, negli Stati Uniti, la produzione e l'importazione delle comuni lampade a incandescenza per uso generale da 40 e 60 watt sono state interrotte entro la scadenza stabilita dall'Energy Independence and Security Act del 2007."
             },
             "ru": {
-              "title": "NATURAL&apos;NAIA OSPA, VIRUS",
-              "description": "(источник) В 1993 году было запланировано уничтожение последних исследовательских образцов вируса оспы. Оспа была самой страшной эпидемией в мире до 1977 года, когда ее объявили полностью ликвидированной. Однако некоторые ученые, желавшие продолжить исследования вируса, остановили план уничтожения."
+              "title": "Лампы накаливания",
+              "description": "В 2014 году в США было прекращено производство и импорт обычных ламп накаливания общего назначения мощностью 40 и 60 ватт в соответствии со сроком, указанным в Законе об энергетической независимости и безопасности 2007 года."
             },
             "el": {
-              "title": "Ιός της ευλογιάς",
-              "description": "(πηγή) Το 1993, είχε προγραμματιστεί η καταστροφή των τελευταίων δειγμάτων του ιού της ευλογιάς που προορίζονταν για ερευνητικούς σκοπούς. Η ευλογιά ήταν η πιο φοβερή μάστιγα στον κόσμο μέχρι το 1977, όταν κηρύχθηκε η εξάλειψή της."
+              "title": "Λαμπτήρες πυράκτωσης",
+              "description": "Το 2014, στις ΗΠΑ, η κατασκευή και η εισαγωγή των κοινών λαμπτήρων πυράκτωσης γενικής χρήσης των 40 και 60 watt έληξε σύμφωνα με την προθεσμία που ορίζεται στον Νόμο περί Ενεργειακής Ανεξαρτησίας και Ασφάλειας του 2007."
             }
           }
         }
