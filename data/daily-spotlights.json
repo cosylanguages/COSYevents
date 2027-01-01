@@ -1,223 +1,148 @@
 {
-  "updated_at": "2026-12-31T11:46:34.086Z",
-  "display_date": "December 31, 2026",
-  "date": "2026-12-31",
-  "day": 31,
-  "month": 12,
+  "updated_at": "2027-01-01T12:00:07.592Z",
+  "display_date": "January 1, 2027",
+  "date": "2027-01-01",
+  "day": 1,
+  "month": 1,
   "items": {
     "celebration": {
       "category": "celebration",
       "categoryTitle": "Holiday of the Day",
-      "title": "International Solidarity Day of Azerbaijanis",
+      "title": "The last day of Kwanzaa",
       "badge": "Celebration",
-      "description": "International Solidarity Day of Azerbaijanis is an annual public holiday in Azerbaijan celebrating the worldwide solidarity and unity of Azerbaijanis.",
-      "details": "International Solidarity Day of Azerbaijanis (Azerbaijan)",
+      "description": "Kwanzaa is an annual celebration of African-American culture from December 26 to January 1, culminating in a communal feast called Karamu, usually on the sixth day.",
+      "details": "The last day of Kwanzaa (African Americans)",
       "clubLink": "lets-celebrate.html",
       "clubName": "Let's Celebrate",
       "source": "International & Cultural Observances",
       "sourceUrl": "https://en.wikipedia.org/wiki/Portal:Current_events",
       "i18n": {
         "en": {
-          "title": "International Solidarity Day of Azerbaijanis",
-          "description": "International Solidarity Day of Azerbaijanis is an annual public holiday in Azerbaijan celebrating the worldwide solidarity and unity of Azerbaijanis."
+          "title": "The last day of Kwanzaa",
+          "description": "Kwanzaa is an annual celebration of African-American culture from December 26 to January 1, culminating in a communal feast called Karamu, usually on the sixth day."
         },
         "fr": {
-          "title": "Journée internationale de la solidarité des Azerbaïdjanais",
-          "description": "La Journée internationale de la solidarité des Azerbaïdjanais est un jour férié annuel en Azerbaïdjan qui célèbre la solidarité et l'unité des Azerbaïdjanais dans le monde entier."
+          "title": "The last day of Kwanzaa",
+          "description": "Kwanzaa is an annual celebration of African-American culture from December 26 to January 1, culminating in a communal feast called Karamu, usually on the sixth day."
         },
         "it": {
-          "title": "Giornata internazionale della solidarietà degli azeri",
-          "description": "La Giornata internazionale della solidarietà degli azeri è una festa nazionale annuale in Azerbaigian che celebra la solidarietà e l'unità degli azeri in tutto il mondo."
+          "title": "The last day of Kwanzaa",
+          "description": "Kwanzaa is an annual celebration of African-American culture from December 26 to January 1, culminating in a communal feast called Karamu, usually on the sixth day."
         },
         "ru": {
-          "title": "День солидарности азербайджанцев мира",
-          "description": "День солидарности азербайджанцев мира — ежегодный государственный праздник в Азербайджане, посвященный солидарности и единству азербайджанцев во всем мире."
+          "title": "The last day of Kwanzaa",
+          "description": "Kwanzaa is an annual celebration of African-American culture from December 26 to January 1, culminating in a communal feast called Karamu, usually on the sixth day."
         },
         "el": {
-          "title": "Διεθνής Ημέρα Αλληλεγγύης των Αζερμπαϊτζάνων",
-          "description": "Η Διεθνής Ημέρα Αλληλεγγύης των Αζερμπαϊτζανών είναι μια ετήσια εθνική εορτή στο Αζερμπαϊτζάν που τιμά την παγκόσμια αλληλεγγύη και ενότητα των Αζερμπαϊτζανών."
+          "title": "The last day of Kwanzaa",
+          "description": "Kwanzaa is an annual celebration of African-American culture from December 26 to January 1, culminating in a communal feast called Karamu, usually on the sixth day."
         }
       }
     },
     "science": {
       "category": "science",
       "categoryTitle": "Today in Science",
-      "title": "Smallpox virus",
-      "year": "",
+      "title": "Incandescent light bulbs",
+      "year": "2014",
       "badge": "Research & Discovery",
-      "description": "(source) In 1993, the last research samples of the smallpox virus were scheduled to be destroyed. Smallpox was the world's most dreaded plagues until 1977, when it was declared eradicated. However, some scientists who wanted to continue research on the virus stopped the destruction plan.",
+      "description": "In 2014, U.S. manufacture and importation of conventional 40-watt and 60-watt general-service incandescent lamps ended under efficiency standards established by the Energy Independence and Security Act of 2007. Replacement compact fluorescent, halogen and LED lamps produced more light per watt.",
       "clubLink": "keeping-up-with-science.html",
       "clubName": "Keeping Up with Science",
       "source": "Today in Science History",
-      "sourceUrl": "https://todayinsci.com/12/12_31.htm",
+      "sourceUrl": "https://todayinsci.com/1/1_01.htm",
       "i18n": {
         "en": {
-          "title": "Smallpox virus",
-          "description": "(source) In 1993, the last research samples of the smallpox virus were scheduled to be destroyed. Smallpox was the world's most dreaded plagues until 1977, when it was declared eradicated. However, some scientists who wanted to continue research on the virus stopped the destruction plan."
+          "title": "Incandescent light bulbs",
+          "description": "In 2014, U.S. manufacture and importation of conventional 40-watt and 60-watt general-service incandescent lamps ended under efficiency standards established by the Energy Independence and Security Act of 2007. Replacement compact fluorescent, halogen and LED lamps produced more light per watt."
         },
         "fr": {
-          "title": "Poxvirus variolae",
-          "description": "(source) En 1993, les derniers échantillons de recherche du virus de la variole devaient être détruits. La variole a été la maladie la plus redoutée au monde jusqu'en 1977, date à laquelle elle a été déclarée éradiquée."
+          "title": "Incandescent light bulbs",
+          "description": "In 2014, U.S. manufacture and importation of conventional 40-watt and 60-watt general-service incandescent lamps ended under efficiency standards established by the Energy Independence and Security Act of 2007. Replacement compact fluorescent, halogen and LED lamps produced more light per watt."
         },
         "it": {
-          "title": "Virus del vaiolo",
-          "description": "(fonte) Nel 1993 era prevista la distruzione degli ultimi campioni di ricerca del virus del vaiolo. Il vaiolo è stato il morbo più temuto al mondo fino al 1977, quando è stato dichiarato debellato."
+          "title": "Incandescent light bulbs",
+          "description": "In 2014, U.S. manufacture and importation of conventional 40-watt and 60-watt general-service incandescent lamps ended under efficiency standards established by the Energy Independence and Security Act of 2007. Replacement compact fluorescent, halogen and LED lamps produced more light per watt."
         },
         "ru": {
-          "title": "NATURAL&apos;NAIA OSPA, VIRUS",
-          "description": "(источник) В 1993 году было запланировано уничтожение последних исследовательских образцов вируса оспы. Оспа была самой страшной эпидемией в мире до 1977 года, когда ее объявили полностью ликвидированной."
+          "title": "Incandescent light bulbs",
+          "description": "In 2014, U.S. manufacture and importation of conventional 40-watt and 60-watt general-service incandescent lamps ended under efficiency standards established by the Energy Independence and Security Act of 2007. Replacement compact fluorescent, halogen and LED lamps produced more light per watt."
         },
         "el": {
-          "title": "Ιός της ευλογιάς",
-          "description": "(πηγή) Το 1993, είχε προγραμματιστεί η καταστροφή των τελευταίων δειγμάτων του ιού της ευλογιάς που προορίζονταν για ερευνητικούς σκοπούς. Η ευλογιά ήταν η πιο φοβερή μάστιγα στον κόσμο μέχρι το 1977, όταν κηρύχθηκε η εξάλειψή της."
+          "title": "Incandescent light bulbs",
+          "description": "In 2014, U.S. manufacture and importation of conventional 40-watt and 60-watt general-service incandescent lamps ended under efficiency standards established by the Energy Independence and Security Act of 2007. Replacement compact fluorescent, halogen and LED lamps produced more light per watt."
         }
       }
     },
     "music": {
       "category": "music",
       "categoryTitle": "Today in Music",
-      "title": "La Fatiche d'Ercole per Deianira",
-      "year": "1680",
+      "title": "Jeux d'eau",
+      "year": "1901",
       "badge": "Music History",
-      "description": "De Italiaanse Opera (The Italian Opera) theater opens on the Leidsegracht in Amsterdam with \"La Fatiche d'Ercole per Deianira\" by PA Ziani",
+      "description": "Maurice Ravel's piano composition \"Jeux d'eau\" premieres",
       "clubLink": "karaoke-club.html",
       "clubName": "Karaoke Club",
       "source": "On This Day - Today in Music",
       "sourceUrl": "https://www.onthisday.com/music/",
       "i18n": {
         "en": {
-          "title": "La Fatiche d'Ercole per Deianira",
-          "description": "De Italiaanse Opera (The Italian Opera) theater opens on the Leidsegracht in Amsterdam with \"La Fatiche d'Ercole per Deianira\" by PA Ziani"
+          "title": "Jeux d'eau",
+          "description": "Maurice Ravel's piano composition \"Jeux d'eau\" premieres"
         },
         "fr": {
-          "title": "La Fatiche d'Ercole per Deianira",
-          "description": "Le théâtre De Italiaanse Opera (L'Opéra italien) ouvre ses portes sur le Leidsegracht à Amsterdam avec « La Fatiche d'Ercole per Deianira » de PA Ziani"
+          "title": "Jeux d'eau",
+          "description": "Maurice Ravel's piano composition \"Jeux d'eau\" premieres"
         },
         "it": {
-          "title": "La Fatiche d'Ercole per Deianira",
-          "description": "Apertura del teatro De Italiaanse Opera (L'Opera Italiana) sulla Leidsegracht di Amsterdam con \"La Fatiche d'Ercole per Deianira\" di PA Ziani"
+          "title": "Jeux d'eau",
+          "description": "Maurice Ravel's piano composition \"Jeux d'eau\" premieres"
         },
         "ru": {
-          "title": "«Труд Геракла ради Деяниры»",
-          "description": "На Лейдсеграхте в Амстердаме открывается театр «Итальянская опера» с постановкой «Труды Геркулеса ради Деяниры» П. А. Дзиани."
+          "title": "Jeux d'eau",
+          "description": "Maurice Ravel's piano composition \"Jeux d'eau\" premieres"
         },
         "el": {
-          "title": "Ο άθλος του Ηρακλή για τη Δηιάνειρα",
-          "description": "Εγκαίνια του θεάτρου De Italiaanse Opera (Η Ιταλική Όπερα) στο Leidsegracht του Άμστερνταμ με την όπερα «La Fatiche d'Ercole per Deianira» του Π.Α. Τζιάνι"
+          "title": "Jeux d'eau",
+          "description": "Maurice Ravel's piano composition \"Jeux d'eau\" premieres"
         }
       }
     },
     "film": {
       "category": "film",
       "categoryTitle": "Today in Film & TV",
-      "title": "BBC begins using Big Ben's chimes...",
-      "year": "1923",
+      "title": "Gentlemen's Agreement",
+      "year": "1947",
       "badge": "Cinema & Screen",
-      "description": "BBC begins using Big Ben's chimes as an interval signal",
+      "description": "\"Gentlemen's Agreement\" directed by Elia Kazan, and starring Gregory Peck and Dorothy McGuire, premieres in New York City (Best Picture 1948)",
       "clubLink": "cinema-club.html",
       "clubName": "Cinema Club",
       "source": "On This Day - Today in Film & TV",
       "sourceUrl": "https://www.onthisday.com/film-tv/",
       "i18n": {
         "en": {
-          "title": "BBC begins using Big Ben's chimes...",
-          "description": "BBC begins using Big Ben's chimes as an interval signal"
+          "title": "Gentlemen's Agreement",
+          "description": "\"Gentlemen's Agreement\" directed by Elia Kazan, and starring Gregory Peck and Dorothy McGuire, premieres in New York City (Best Picture 1948)"
         },
         "fr": {
-          "title": "La BBC commence à utiliser les carillons de Big Ben...",
-          "description": "La BBC commence à utiliser les carillons de Big Ben comme signal d'intervalle"
+          "title": "Gentlemen's Agreement",
+          "description": "\"Gentlemen's Agreement\" directed by Elia Kazan, and starring Gregory Peck and Dorothy McGuire, premieres in New York City (Best Picture 1948)"
         },
         "it": {
-          "title": "La BBC inizia a usare i rintocchi del Big Ben...",
-          "description": "La BBC inizia a utilizzare i rintocchi del Big Ben come segnale di intervallo"
+          "title": "Gentlemen's Agreement",
+          "description": "\"Gentlemen's Agreement\" directed by Elia Kazan, and starring Gregory Peck and Dorothy McGuire, premieres in New York City (Best Picture 1948)"
         },
         "ru": {
-          "title": "BBC начинает использовать бой курантов Биг-Бена...",
-          "description": "Би-би-си начинает использовать бой Биг-Бена в качестве сигнала между передачами"
+          "title": "Gentlemen's Agreement",
+          "description": "\"Gentlemen's Agreement\" directed by Elia Kazan, and starring Gregory Peck and Dorothy McGuire, premieres in New York City (Best Picture 1948)"
         },
         "el": {
-          "title": "Το BBC αρχίζει να χρησιμοποιεί τους χτύπους του Μπιγκ Μπεν...",
-          "description": "Το BBC αρχίζει να χρησιμοποιεί τους χτύπους του Μπιγκ Μπεν ως σήμα διαλείμματος"
+          "title": "Gentlemen's Agreement",
+          "description": "\"Gentlemen's Agreement\" directed by Elia Kazan, and starring Gregory Peck and Dorothy McGuire, premieres in New York City (Best Picture 1948)"
         }
       }
     }
   },
   "days": {
-    "2026-12-30": {
-      "display_date": "December 30, 2026",
-      "day": 30,
-      "month": 12,
-      "items": {
-        "celebration": {
-          "category": "celebration",
-          "categoryTitle": "Holiday of the Day",
-          "title": "Day of the Declaration of Slovakia as an Independent Ecclesiastic Province",
-          "badge": "Celebration",
-          "description": "Remembrance Days in Slovakia are working days.",
-          "details": "Day of the Declaration of Slovakia as an Independent Ecclesiastic Province (Slovakia)",
-          "clubLink": "lets-celebrate.html",
-          "clubName": "Let's Celebrate",
-          "source": "International & Cultural Observances",
-          "sourceUrl": "https://en.wikipedia.org/wiki/Portal:Current_events",
-          "i18n": {
-            "en": {
-              "title": "Day of the Declaration of Slovakia as an Independent Ecclesiastic Province",
-              "description": "Remembrance Days in Slovakia are working days."
-            },
-            "fr": {
-              "title": "Jour de la déclaration de la Slovaquie en tant que province ecclésiastique indépendante",
-              "description": "Les journées du souvenir en Slovaquie sont des jours ouvrables."
-            },
-            "it": {
-              "title": "Giornata della dichiarazione della Slovacchia come provincia ecclesiastica indipendente",
-              "description": "Le Giornate della Memoria in Slovacchia sono giorni lavorativi."
-            },
-            "ru": {
-              "title": "День провозглашения Словакии независимой церковной провинцией",
-              "description": "Дни памяти в Словакии являются рабочими днями."
-            },
-            "el": {
-              "title": "Ημέρα της Διακήρυξης της Σλοβακίας ως Ανεξάρτητης Εκκλησιαστικής Επαρχίας",
-              "description": "Οι Ημέρες Μνήμης στη Σλοβακία είναι εργάσιμες ημέρες."
-            }
-          }
-        },
-        "science": {
-          "category": "science",
-          "categoryTitle": "Today in Science",
-          "title": "Coal mine canaries retired",
-          "year": "",
-          "badge": "Research & Discovery",
-          "description": "(source) In 1986, the BBC reported that the British government planned to replace about 200 canaries used in mining pits with modern electronic gas detectors. From 1987, as new technology was gradually phased in, the birds were retired.",
-          "clubLink": "keeping-up-with-science.html",
-          "clubName": "Keeping Up with Science",
-          "source": "Today in Science History",
-          "sourceUrl": "https://todayinsci.com/12/12_30.htm",
-          "i18n": {
-            "en": {
-              "title": "Coal mine canaries retired",
-              "description": "(source) In 1986, the BBC reported that the British government planned to replace about 200 canaries used in mining pits with modern electronic gas detectors. From 1987, as new technology was gradually phased in, the birds were retired."
-            },
-            "fr": {
-              "title": "Les canaris des mines de charbon ont pris leur retraite",
-              "description": "(source) En 1986, la BBC a rapporté que le gouvernement britannique envisageait de remplacer environ 200 canaris utilisés dans les mines par des détecteurs de gaz électroniques modernes."
-            },
-            "it": {
-              "title": "I canarini delle miniere di carbone sono andati in pensione",
-              "description": "(fonte) Nel 1986, la BBC riferì che il governo britannico intendeva sostituire circa 200 canarini utilizzati nelle miniere con moderni rilevatori di gas elettronici. A partire dal 1987, con la graduale introduzione delle nuove tecnologie, gli uccelli furono messi a riposo."
-            },
-            "ru": {
-              "title": "Канарейки в угольных шахтах больше не используются",
-              "description": "(источник) В 1986 году «Би-би-си» сообщила, что британское правительство планирует заменить около 200 канареек, используемых в шахтах, современными электронными газоанализаторами. С 1987 года, по мере постепенного внедрения новых технологий, птиц перестали использовать."
-            },
-            "el": {
-              "title": "Τα καναρίνια στα ορυχεία άνθρακα αποσύρθηκαν",
-              "description": "(πηγή) Το 1986, το BBC ανέφερε ότι η βρετανική κυβέρνηση σχεδίαζε να αντικαταστήσει περίπου 200 καναρίνια που χρησιμοποιούνταν σε ορυχεία με σύγχρονους ηλεκτρονικούς ανιχνευτές αερίων. Από το 1987, καθώς η νέα τεχνολογία άρχισε να εφαρμόζεται σταδιακά, τα πουλιά αποσύρθηκαν."
-            }
-          }
-        }
-      }
-    },
     "2026-12-31": {
       "display_date": "December 31, 2026",
       "day": 31,
@@ -226,34 +151,34 @@
         "celebration": {
           "category": "celebration",
           "categoryTitle": "Holiday of the Day",
-          "title": "International Solidarity Day of Azerbaijanis",
+          "title": "World Kindness & Cultural Exchange Day",
           "badge": "Celebration",
-          "description": "International Solidarity Day of Azerbaijanis is an annual public holiday in Azerbaijan celebrating the worldwide solidarity and unity of Azerbaijanis.",
-          "details": "International Solidarity Day of Azerbaijanis (Azerbaijan)",
+          "description": "A global occasion celebrating unity, cross-cultural appreciation, and community traditions around the world.",
+          "details": "International Day of Global Friendship & Cultural Understanding",
           "clubLink": "lets-celebrate.html",
           "clubName": "Let's Celebrate",
-          "source": "International & Cultural Observances",
-          "sourceUrl": "https://en.wikipedia.org/wiki/Portal:Current_events",
+          "source": "Global Traditions & Festivals",
+          "sourceUrl": "https://cosylanguages.github.io/COSYevents/lets-celebrate.html",
           "i18n": {
             "en": {
-              "title": "International Solidarity Day of Azerbaijanis",
-              "description": "International Solidarity Day of Azerbaijanis is an annual public holiday in Azerbaijan celebrating the worldwide solidarity and unity of Azerbaijanis."
+              "title": "World Kindness & Cultural Exchange Day",
+              "description": "A global occasion celebrating unity, cross-cultural appreciation, and community traditions around the world."
             },
             "fr": {
-              "title": "Journée internationale de la solidarité des Azerbaïdjanais",
-              "description": "La Journée internationale de la solidarité des Azerbaïdjanais est un jour férié annuel en Azerbaïdjan qui célèbre la solidarité et l'unité des Azerbaïdjanais dans le monde entier."
+              "title": "Journée mondiale de la bienveillance et des échanges culturels",
+              "description": "Une célébration planétaire dédiée à l’amitié, au dialogue interculturel et à la découverte des traditions de chaque pays."
             },
             "it": {
-              "title": "Giornata internazionale della solidarietà degli azeri",
-              "description": "La Giornata internazionale della solidarietà degli azeri è una festa nazionale annuale in Azerbaigian che celebra la solidarietà e l'unità degli azeri in tutto il mondo."
+              "title": "Giornata mondiale della gentilezza e dello scambio culturale",
+              "description": "Un momento globale per celebrare l’amicizia tra i popoli, il dialogo interculturale e le tradizioni della comunità."
             },
             "ru": {
-              "title": "День солидарности азербайджанцев мира",
-              "description": "День солидарности азербайджанцев мира — ежегодный государственный праздник в Азербайджане, посвященный солидарности и единству азербайджанцев во всем мире."
+              "title": "Всемирный день доброты и культурного обмена",
+              "description": "Праздник взаимопонимания, межкультурного общения и уважения к традициям разных народов мира."
             },
             "el": {
-              "title": "Διεθνής Ημέρα Αλληλεγγύης των Αζερμπαϊτζάνων",
-              "description": "Η Διεθνής Ημέρα Αλληλεγγύης των Αζερμπαϊτζανών είναι μια ετήσια εθνική εορτή στο Αζερμπαϊτζάν που τιμά την παγκόσμια αλληλεγγύη και ενότητα των Αζερμπαϊτζανών."
+              "title": "Παγκόσμια Ημέρα Καλοσύνης και Πολιτιστικής Ανταλλαγής",
+              "description": "Μια παγκόσμια γιορτή αφιερωμένη στην αλληλοκατανόηση, τον διαπολιτισμικό διάλογο και τις κοινές παραδόσεις."
             }
           }
         },
@@ -274,88 +199,20 @@
               "description": "(source) In 1993, the last research samples of the smallpox virus were scheduled to be destroyed. Smallpox was the world's most dreaded plagues until 1977, when it was declared eradicated. However, some scientists who wanted to continue research on the virus stopped the destruction plan."
             },
             "fr": {
-              "title": "Poxvirus variolae",
-              "description": "(source) En 1993, les derniers échantillons de recherche du virus de la variole devaient être détruits. La variole a été la maladie la plus redoutée au monde jusqu'en 1977, date à laquelle elle a été déclarée éradiquée."
+              "title": "Smallpox virus",
+              "description": "(source) In 1993, the last research samples of the smallpox virus were scheduled to be destroyed. Smallpox was the world's most dreaded plagues until 1977, when it was declared eradicated. However, some scientists who wanted to continue research on the virus stopped the destruction plan."
             },
             "it": {
-              "title": "Virus del vaiolo",
-              "description": "(fonte) Nel 1993 era prevista la distruzione degli ultimi campioni di ricerca del virus del vaiolo. Il vaiolo è stato il morbo più temuto al mondo fino al 1977, quando è stato dichiarato debellato."
+              "title": "Smallpox virus",
+              "description": "(source) In 1993, the last research samples of the smallpox virus were scheduled to be destroyed. Smallpox was the world's most dreaded plagues until 1977, when it was declared eradicated. However, some scientists who wanted to continue research on the virus stopped the destruction plan."
             },
             "ru": {
-              "title": "NATURAL&apos;NAIA OSPA, VIRUS",
-              "description": "(источник) В 1993 году было запланировано уничтожение последних исследовательских образцов вируса оспы. Оспа была самой страшной эпидемией в мире до 1977 года, когда ее объявили полностью ликвидированной."
+              "title": "Smallpox virus",
+              "description": "(source) In 1993, the last research samples of the smallpox virus were scheduled to be destroyed. Smallpox was the world's most dreaded plagues until 1977, when it was declared eradicated. However, some scientists who wanted to continue research on the virus stopped the destruction plan."
             },
             "el": {
-              "title": "Ιός της ευλογιάς",
-              "description": "(πηγή) Το 1993, είχε προγραμματιστεί η καταστροφή των τελευταίων δειγμάτων του ιού της ευλογιάς που προορίζονταν για ερευνητικούς σκοπούς. Η ευλογιά ήταν η πιο φοβερή μάστιγα στον κόσμο μέχρι το 1977, όταν κηρύχθηκε η εξάλειψή της."
-            }
-          }
-        },
-        "music": {
-          "category": "music",
-          "categoryTitle": "Today in Music",
-          "title": "La Fatiche d'Ercole per Deianira",
-          "year": "1680",
-          "badge": "Music History",
-          "description": "De Italiaanse Opera (The Italian Opera) theater opens on the Leidsegracht in Amsterdam with \"La Fatiche d'Ercole per Deianira\" by PA Ziani",
-          "clubLink": "karaoke-club.html",
-          "clubName": "Karaoke Club",
-          "source": "On This Day - Today in Music",
-          "sourceUrl": "https://www.onthisday.com/music/",
-          "i18n": {
-            "en": {
-              "title": "La Fatiche d'Ercole per Deianira",
-              "description": "De Italiaanse Opera (The Italian Opera) theater opens on the Leidsegracht in Amsterdam with \"La Fatiche d'Ercole per Deianira\" by PA Ziani"
-            },
-            "fr": {
-              "title": "La Fatiche d'Ercole per Deianira",
-              "description": "Le théâtre De Italiaanse Opera (L'Opéra italien) ouvre ses portes sur le Leidsegracht à Amsterdam avec « La Fatiche d'Ercole per Deianira » de PA Ziani"
-            },
-            "it": {
-              "title": "La Fatiche d'Ercole per Deianira",
-              "description": "Apertura del teatro De Italiaanse Opera (L'Opera Italiana) sulla Leidsegracht di Amsterdam con \"La Fatiche d'Ercole per Deianira\" di PA Ziani"
-            },
-            "ru": {
-              "title": "«Труд Геракла ради Деяниры»",
-              "description": "На Лейдсеграхте в Амстердаме открывается театр «Итальянская опера» с постановкой «Труды Геркулеса ради Деяниры» П. А. Дзиани."
-            },
-            "el": {
-              "title": "Ο άθλος του Ηρακλή για τη Δηιάνειρα",
-              "description": "Εγκαίνια του θεάτρου De Italiaanse Opera (Η Ιταλική Όπερα) στο Leidsegracht του Άμστερνταμ με την όπερα «La Fatiche d'Ercole per Deianira» του Π.Α. Τζιάνι"
-            }
-          }
-        },
-        "film": {
-          "category": "film",
-          "categoryTitle": "Today in Film & TV",
-          "title": "BBC begins using Big Ben's chimes...",
-          "year": "1923",
-          "badge": "Cinema & Screen",
-          "description": "BBC begins using Big Ben's chimes as an interval signal",
-          "clubLink": "cinema-club.html",
-          "clubName": "Cinema Club",
-          "source": "On This Day - Today in Film & TV",
-          "sourceUrl": "https://www.onthisday.com/film-tv/",
-          "i18n": {
-            "en": {
-              "title": "BBC begins using Big Ben's chimes...",
-              "description": "BBC begins using Big Ben's chimes as an interval signal"
-            },
-            "fr": {
-              "title": "La BBC commence à utiliser les carillons de Big Ben...",
-              "description": "La BBC commence à utiliser les carillons de Big Ben comme signal d'intervalle"
-            },
-            "it": {
-              "title": "La BBC inizia a usare i rintocchi del Big Ben...",
-              "description": "La BBC inizia a utilizzare i rintocchi del Big Ben come segnale di intervallo"
-            },
-            "ru": {
-              "title": "BBC начинает использовать бой курантов Биг-Бена...",
-              "description": "Би-би-си начинает использовать бой Биг-Бена в качестве сигнала между передачами"
-            },
-            "el": {
-              "title": "Το BBC αρχίζει να χρησιμοποιεί τους χτύπους του Μπιγκ Μπεν...",
-              "description": "Το BBC αρχίζει να χρησιμοποιεί τους χτύπους του Μπιγκ Μπεν ως σήμα διαλείμματος"
+              "title": "Smallpox virus",
+              "description": "(source) In 1993, the last research samples of the smallpox virus were scheduled to be destroyed. Smallpox was the world's most dreaded plagues until 1977, when it was declared eradicated. However, some scientists who wanted to continue research on the virus stopped the destruction plan."
             }
           }
         }
@@ -364,6 +221,149 @@
     "2027-01-01": {
       "display_date": "January 1, 2027",
       "day": 1,
+      "month": 1,
+      "items": {
+        "celebration": {
+          "category": "celebration",
+          "categoryTitle": "Holiday of the Day",
+          "title": "The last day of Kwanzaa",
+          "badge": "Celebration",
+          "description": "Kwanzaa is an annual celebration of African-American culture from December 26 to January 1, culminating in a communal feast called Karamu, usually on the sixth day.",
+          "details": "The last day of Kwanzaa (African Americans)",
+          "clubLink": "lets-celebrate.html",
+          "clubName": "Let's Celebrate",
+          "source": "International & Cultural Observances",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Portal:Current_events",
+          "i18n": {
+            "en": {
+              "title": "The last day of Kwanzaa",
+              "description": "Kwanzaa is an annual celebration of African-American culture from December 26 to January 1, culminating in a communal feast called Karamu, usually on the sixth day."
+            },
+            "fr": {
+              "title": "The last day of Kwanzaa",
+              "description": "Kwanzaa is an annual celebration of African-American culture from December 26 to January 1, culminating in a communal feast called Karamu, usually on the sixth day."
+            },
+            "it": {
+              "title": "The last day of Kwanzaa",
+              "description": "Kwanzaa is an annual celebration of African-American culture from December 26 to January 1, culminating in a communal feast called Karamu, usually on the sixth day."
+            },
+            "ru": {
+              "title": "The last day of Kwanzaa",
+              "description": "Kwanzaa is an annual celebration of African-American culture from December 26 to January 1, culminating in a communal feast called Karamu, usually on the sixth day."
+            },
+            "el": {
+              "title": "The last day of Kwanzaa",
+              "description": "Kwanzaa is an annual celebration of African-American culture from December 26 to January 1, culminating in a communal feast called Karamu, usually on the sixth day."
+            }
+          }
+        },
+        "science": {
+          "category": "science",
+          "categoryTitle": "Today in Science",
+          "title": "Incandescent light bulbs",
+          "year": "2014",
+          "badge": "Research & Discovery",
+          "description": "In 2014, U.S. manufacture and importation of conventional 40-watt and 60-watt general-service incandescent lamps ended under efficiency standards established by the Energy Independence and Security Act of 2007. Replacement compact fluorescent, halogen and LED lamps produced more light per watt.",
+          "clubLink": "keeping-up-with-science.html",
+          "clubName": "Keeping Up with Science",
+          "source": "Today in Science History",
+          "sourceUrl": "https://todayinsci.com/1/1_01.htm",
+          "i18n": {
+            "en": {
+              "title": "Incandescent light bulbs",
+              "description": "In 2014, U.S. manufacture and importation of conventional 40-watt and 60-watt general-service incandescent lamps ended under efficiency standards established by the Energy Independence and Security Act of 2007. Replacement compact fluorescent, halogen and LED lamps produced more light per watt."
+            },
+            "fr": {
+              "title": "Incandescent light bulbs",
+              "description": "In 2014, U.S. manufacture and importation of conventional 40-watt and 60-watt general-service incandescent lamps ended under efficiency standards established by the Energy Independence and Security Act of 2007. Replacement compact fluorescent, halogen and LED lamps produced more light per watt."
+            },
+            "it": {
+              "title": "Incandescent light bulbs",
+              "description": "In 2014, U.S. manufacture and importation of conventional 40-watt and 60-watt general-service incandescent lamps ended under efficiency standards established by the Energy Independence and Security Act of 2007. Replacement compact fluorescent, halogen and LED lamps produced more light per watt."
+            },
+            "ru": {
+              "title": "Incandescent light bulbs",
+              "description": "In 2014, U.S. manufacture and importation of conventional 40-watt and 60-watt general-service incandescent lamps ended under efficiency standards established by the Energy Independence and Security Act of 2007. Replacement compact fluorescent, halogen and LED lamps produced more light per watt."
+            },
+            "el": {
+              "title": "Incandescent light bulbs",
+              "description": "In 2014, U.S. manufacture and importation of conventional 40-watt and 60-watt general-service incandescent lamps ended under efficiency standards established by the Energy Independence and Security Act of 2007. Replacement compact fluorescent, halogen and LED lamps produced more light per watt."
+            }
+          }
+        },
+        "music": {
+          "category": "music",
+          "categoryTitle": "Today in Music",
+          "title": "Jeux d'eau",
+          "year": "1901",
+          "badge": "Music History",
+          "description": "Maurice Ravel's piano composition \"Jeux d'eau\" premieres",
+          "clubLink": "karaoke-club.html",
+          "clubName": "Karaoke Club",
+          "source": "On This Day - Today in Music",
+          "sourceUrl": "https://www.onthisday.com/music/",
+          "i18n": {
+            "en": {
+              "title": "Jeux d'eau",
+              "description": "Maurice Ravel's piano composition \"Jeux d'eau\" premieres"
+            },
+            "fr": {
+              "title": "Jeux d'eau",
+              "description": "Maurice Ravel's piano composition \"Jeux d'eau\" premieres"
+            },
+            "it": {
+              "title": "Jeux d'eau",
+              "description": "Maurice Ravel's piano composition \"Jeux d'eau\" premieres"
+            },
+            "ru": {
+              "title": "Jeux d'eau",
+              "description": "Maurice Ravel's piano composition \"Jeux d'eau\" premieres"
+            },
+            "el": {
+              "title": "Jeux d'eau",
+              "description": "Maurice Ravel's piano composition \"Jeux d'eau\" premieres"
+            }
+          }
+        },
+        "film": {
+          "category": "film",
+          "categoryTitle": "Today in Film & TV",
+          "title": "Gentlemen's Agreement",
+          "year": "1947",
+          "badge": "Cinema & Screen",
+          "description": "\"Gentlemen's Agreement\" directed by Elia Kazan, and starring Gregory Peck and Dorothy McGuire, premieres in New York City (Best Picture 1948)",
+          "clubLink": "cinema-club.html",
+          "clubName": "Cinema Club",
+          "source": "On This Day - Today in Film & TV",
+          "sourceUrl": "https://www.onthisday.com/film-tv/",
+          "i18n": {
+            "en": {
+              "title": "Gentlemen's Agreement",
+              "description": "\"Gentlemen's Agreement\" directed by Elia Kazan, and starring Gregory Peck and Dorothy McGuire, premieres in New York City (Best Picture 1948)"
+            },
+            "fr": {
+              "title": "Gentlemen's Agreement",
+              "description": "\"Gentlemen's Agreement\" directed by Elia Kazan, and starring Gregory Peck and Dorothy McGuire, premieres in New York City (Best Picture 1948)"
+            },
+            "it": {
+              "title": "Gentlemen's Agreement",
+              "description": "\"Gentlemen's Agreement\" directed by Elia Kazan, and starring Gregory Peck and Dorothy McGuire, premieres in New York City (Best Picture 1948)"
+            },
+            "ru": {
+              "title": "Gentlemen's Agreement",
+              "description": "\"Gentlemen's Agreement\" directed by Elia Kazan, and starring Gregory Peck and Dorothy McGuire, premieres in New York City (Best Picture 1948)"
+            },
+            "el": {
+              "title": "Gentlemen's Agreement",
+              "description": "\"Gentlemen's Agreement\" directed by Elia Kazan, and starring Gregory Peck and Dorothy McGuire, premieres in New York City (Best Picture 1948)"
+            }
+          }
+        }
+      }
+    },
+    "2027-01-02": {
+      "display_date": "January 2, 2027",
+      "day": 2,
       "month": 1,
       "items": {
         "celebration": {
@@ -403,34 +403,34 @@
         "science": {
           "category": "science",
           "categoryTitle": "Today in Science",
-          "title": "Incandescent light bulbs",
-          "year": "2014",
+          "title": "Monarch butterflies",
+          "year": "",
           "badge": "Research & Discovery",
-          "description": "In 2014, in the U.S., the manufacture and importing of the common 40-watt and 60-watt general service incandescent lamps was ended under the deadline specified in the Energy Independence and Security Act of 2007.",
+          "description": "(source) In 1975, Kenneth C. Brugger discovered the long-unknown winter destination of the monarch butterfly in the mountains of Mexico. From 1937, for 38 years, Canadian zoologist Freud Urquhart patiently investigated to establish the route and destination of the insects.",
           "clubLink": "keeping-up-with-science.html",
           "clubName": "Keeping Up with Science",
           "source": "Today in Science History",
-          "sourceUrl": "https://todayinsci.com/1/1_01.htm",
+          "sourceUrl": "https://todayinsci.com/1/1_02.htm",
           "i18n": {
             "en": {
-              "title": "Incandescent light bulbs",
-              "description": "In 2014, in the U.S., the manufacture and importing of the common 40-watt and 60-watt general service incandescent lamps was ended under the deadline specified in the Energy Independence and Security Act of 2007."
+              "title": "Monarch butterflies",
+              "description": "(source) In 1975, Kenneth C. Brugger discovered the long-unknown winter destination of the monarch butterfly in the mountains of Mexico. From 1937, for 38 years, Canadian zoologist Freud Urquhart patiently investigated to establish the route and destination of the insects."
             },
             "fr": {
-              "title": "Ampoules à incandescence",
-              "description": "En 2014, aux États-Unis, la fabrication et l’importation des lampes à incandescence d’usage courant de 40 et 60 watts ont pris fin dans le délai prévu par la loi sur l’indépendance et la sécurité énergétiques de 2007."
+              "title": "Monarch butterflies",
+              "description": "(source) In 1975, Kenneth C. Brugger discovered the long-unknown winter destination of the monarch butterfly in the mountains of Mexico. From 1937, for 38 years, Canadian zoologist Freud Urquhart patiently investigated to establish the route and destination of the insects."
             },
             "it": {
-              "title": "Lampadine ad incandescenza",
-              "description": "Nel 2014, negli Stati Uniti, la produzione e l'importazione delle comuni lampade a incandescenza per uso generale da 40 e 60 watt sono state interrotte entro la scadenza stabilita dall'Energy Independence and Security Act del 2007."
+              "title": "Monarch butterflies",
+              "description": "(source) In 1975, Kenneth C. Brugger discovered the long-unknown winter destination of the monarch butterfly in the mountains of Mexico. From 1937, for 38 years, Canadian zoologist Freud Urquhart patiently investigated to establish the route and destination of the insects."
             },
             "ru": {
-              "title": "Лампы накаливания",
-              "description": "В 2014 году в США было прекращено производство и импорт обычных ламп накаливания общего назначения мощностью 40 и 60 ватт в соответствии со сроком, указанным в Законе об энергетической независимости и безопасности 2007 года."
+              "title": "Monarch butterflies",
+              "description": "(source) In 1975, Kenneth C. Brugger discovered the long-unknown winter destination of the monarch butterfly in the mountains of Mexico. From 1937, for 38 years, Canadian zoologist Freud Urquhart patiently investigated to establish the route and destination of the insects."
             },
             "el": {
-              "title": "Λαμπτήρες πυράκτωσης",
-              "description": "Το 2014, στις ΗΠΑ, η κατασκευή και η εισαγωγή των κοινών λαμπτήρων πυράκτωσης γενικής χρήσης των 40 και 60 watt έληξε σύμφωνα με την προθεσμία που ορίζεται στον Νόμο περί Ενεργειακής Ανεξαρτησίας και Ασφάλειας του 2007."
+              "title": "Monarch butterflies",
+              "description": "(source) In 1975, Kenneth C. Brugger discovered the long-unknown winter destination of the monarch butterfly in the mountains of Mexico. From 1937, for 38 years, Canadian zoologist Freud Urquhart patiently investigated to establish the route and destination of the insects."
             }
           }
         }
